@@ -668,11 +668,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T14:26:32.708681+00:00",
+  "recordedAtUtc": "2026-11-15T15:08:19.415736+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "c5a1bc2d402397f5bdfc72294437ee598addc49e2817e92bc0838a61dc6c326a",
+    "planSha256": "304c26dcde5dd165facde6c6165dd6ff0e9daff66f041947667ed23375c3a902",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -780,23 +780,24 @@
     ],
     "completeR104b2": true,
     "completeR104b3": true,
-    "executionContractsSha256": "6d3d3398c217eb7d906b1ab076ed20845d998e95330af37a773095c5228c0c92",
-    "currentMathematicalSubstep": "R10.4b.4/W3",
+    "executionContractsSha256": "c28c1dc1285d23c9e47931bac054f3ce164abfe5f21d57048ce0fb8bfa983fdf",
+    "currentMathematicalSubstep": "R10.4b.4/W4",
     "currentUnitCheckedSubsteps": [
       "W1",
-      "W2"
+      "W2",
+      "W3"
     ],
-    "nextConcreteAction": "R10.4b.4/W3.d-full-cost-composition: derive the actual selector fixed/per-bit/tail 43/1/73 step prices, then combine preparation 4440 and verifier 2197 unit-step caps in the all-attempt/fallback report. Keep non-step units separate; continue W4 primary-version/trial-law review and W5 paper acceptance.",
-    "planRevision": "2026-11-15: R10.4b.4 remains open; complete verifier passes with 48 exact names, universal independent-check refinement and 2197/0 caps. Next R10.4b.4/W3.d-full-cost-composition. The full detailed plan has ten acceptance rounds, 31 pending units and 95 ordered unit actions; one of five W3 packages remains pending. Parent 8.5-18.5-hour allowance retained plus build waits.",
+    "nextConcreteAction": "R10.4b.4/W4: reconcile each required Wang/Naito primary version, table, interference correction, worked example and trial law. Reuse the complete source/cost and corrected-124-condition receipts; retain explicit fair-bit/dependence hypotheses, complete failure events and confirmed/suspected errata. Then finish W5 P19-P20 acceptance before conditional RC4.",
+    "planRevision": "2026-11-15: R10.4b.4/W3 accepted in 55 exact new names: actual selector prices, complete measured source, distinct padded collision, all-attempt/fallback bound (n+1)*70,785,455 and an empty whole failure event. Next R10.4b.4/W4, then W5. Ten acceptance rounds/31 units remain; all five W3 packages pass. Parent allowance 8.5-18.5 focused hours plus build waits stays retained.",
     "currentMD4ImmediateNextStep": "R10.4b.4/W3.c-verifier-schedule, then W3.d full cost composition and W4/W5 acceptance.",
-    "nextInternalMathematicalTask": "R10.4b.4/W3.d-full-cost-composition",
-    "nextInternalTask": "R10.4b.4/W3.d-full-cost-composition"
+    "nextInternalMathematicalTask": "R10.4b.4/W4",
+    "nextInternalTask": "R10.4b.4/W4"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "c5a1bc2d402397f5bdfc72294437ee598addc49e2817e92bc0838a61dc6c326a",
-    "docs/PURE_MATH_NEXT.md": "3a03aa000a220e7aff4d22bd9cb43145658ef299e3023fc0494d5a41353be061",
+    "docs/PURE_MATH_ROUNDS.md": "304c26dcde5dd165facde6c6165dd6ff0e9daff66f041947667ed23375c3a902",
+    "docs/PURE_MATH_NEXT.md": "c86a344a8c569b71698252033b6fc311c7776346b41af320710a5cec7c060587",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "ba5fa8af8c756426bdf8a3b06ed0cd1b7284eacdc9a4dd8d55d8ce34de2a5913",
+    "docs/MATHEMATICAL_GAPS.md": "5f1b87c8e9dec5e657a9343c49542ab7248c3f094b024b3b8bbb15238d5019b3",
     "docs/REMAINING_GAPS.md": "8b5b6bc072f8907b62db2fb15e39683e39026d1a8b0b0e96ddea0ad6e7b1086e",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "1ad256a1ed887d688eef879e6430e49ba7e3700abe2f44fb138b7636d625a8e1",
@@ -805,23 +806,23 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "97984e6d35cf27a681d3b575b9d82616446c5cef6339d3ebe83bbb5fa6443308",
     "docs/benchmarks/pure-math-work-unit-status.json": "c0e3651028133d2d61416bcb58ff5b56f647414571f4ed96feeacbfa15ab2821",
-    "docs/benchmarks/pure-math-execution-contracts.json": "6d3d3398c217eb7d906b1ab076ed20845d998e95330af37a773095c5228c0c92",
+    "docs/benchmarks/pure-math-execution-contracts.json": "c28c1dc1285d23c9e47931bac054f3ce164abfe5f21d57048ce0fb8bfa983fdf",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
-    "docs/MD4_PAPER_SCOPE_WORK.md": "2972984d17ac7c17f0eed86d6a0133c046cc9ebc5bf18a77f609d70e06bad99e",
+    "docs/MD4_PAPER_SCOPE_WORK.md": "6bbbf087db0966876ed8d57f2988c67070caafeb9db844087090ea417a5142c0",
     "outputs/research/mathematics/snapshot_round_plan.py": "a423dc6f359039e64d435539a2841e99aeb3688609dd826cbb10e57a240d476d",
-    "docs/benchmarks/md4-verifier-work-source-checkpoint.json": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
-    "docs/MD4_VERIFIER_WORK_COMPONENT.md": "d00815f47a330643fd60d8f4befb3707bf8e5919dbc73c32f333015180efa464"
+    "docs/benchmarks/md4-complete-schedule-source-checkpoint.json": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+    "docs/MD4_COMPLETE_SCHEDULE_WORK.md": "f24902275bbc506599fa38b74d3da14bcc88e0599633df157c6e09a4f8cb1e46"
   },
-  "sourceCheckpointCommit": "98857a1e6dd35594de8ada70e0dc8ab5cb52a740",
+  "sourceCheckpointCommit": "a17bd9912006450d96acaa93fea67b386545559e",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/MD4_VERIFIER_WORK_COMPONENT.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

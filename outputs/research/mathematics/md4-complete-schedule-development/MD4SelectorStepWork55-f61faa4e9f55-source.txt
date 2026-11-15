@@ -1,0 +1,103 @@
+import MD4TrialStepWork55
+import MD4SelectorAccounting55
+import MD4SearchWork55
+
+set_option autoImplicit false
+set_option Elab.async false
+
+namespace Cryptopals.MD4SelectorStepWork55
+
+open MD4StepWork55
+abbrev Block := Vector (BitVec 32) 16
+abbrev Selection := MD4FiniteWork55.Selection Block
+
+private opaque trial (block : Block) (index : Nat) :
+    {report : Report Block // report.value = MD4NaitoSearch55.trial block index ∧
+      price 1 1 report ≤ 43 + (MD4NaitoSearch55.selectedInputBits index).length} :=
+  ⟨MD4TrialStepWork55.trial block index, MD4TrialStepWork55.trial_result _ _,
+    Nat.le_of_eq (MD4TrialStepWork55.trial_unit_price _ _)⟩
+
+private opaque tail (block : Block) :
+    {report : Report Bool // report.value = MD4NaitoSearch55.tailAccepted block ∧ price 1 1 report ≤ 73} :=
+  ⟨MD4TrialStepWork55.tail block, MD4TrialStepWork55.tail_result _, MD4TrialStepWork55.tail_unit_price _⟩
+
+private abbrev editCount (index : Nat) : Nat := (MD4NaitoSearch55.selectedInputBits index).length
+
+private def fields (report : MD4SearchWork55.Report) : Selection :=
+  ⟨report.result, report.trials, report.edits⟩
+
+#check Nat
+
+private theorem scan_model (block : Block) (indices : List Nat) (baseline : Block) :
+    MD4SelectorAccounting55.modelScan MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount block indices baseline = fields (MD4SearchWork55.scan block indices baseline) := by
+  induction indices generalizing baseline with
+  | nil => rfl
+  | cons index rest ih =>
+      simp only [MD4SelectorAccounting55.modelScan, MD4SearchWork55.scan]
+      split
+      · rfl
+      · rw [ih]
+        rfl
+
+#check Nat
+
+private theorem select_model (block : Block) :
+    MD4SelectorAccounting55.modelSelect MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block = fields (MD4SearchWork55.select block) := by
+  simp only [MD4SelectorAccounting55.modelSelect, MD4SearchWork55.select]
+  split
+  · rfl
+  · exact scan_model _ _ _
+
+#check Nat
+
+def run (block : Block) : Report Selection :=
+  MD4SelectorAccounting55.select (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block
+
+#check Nat
+
+theorem counter_result (block : Block) : (run block).value =
+    ⟨(MD4SearchWork55.select block).result, (MD4SearchWork55.select block).trials, (MD4SearchWork55.select block).edits⟩ :=
+  (MD4SelectorAccounting55.select_result _ _ MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+    MD4HostSelector55.restore editCount (fun state index => (trial state index).property.1)
+    (fun state => (tail state).property.1) MD4NaitoSearch55.searchIndices block).trans (select_model block)
+
+#check Nat
+
+theorem result (block : Block) : (run block).value.result = MD4HostSelector55.hostSelection block := by
+  rw [counter_result]
+  exact (MD4SearchWork55.select_result block).trans (MD4HostSelector55.host_selection_eq_model block).symm
+
+#check Nat
+
+theorem trial_count (block : Block) : (run block).value.trials = (MD4SearchWork55.select block).trials :=
+  congrArg MD4FiniteWork55.Selection.trials (counter_result block)
+
+#check Nat
+
+theorem edit_count (block : Block) : (run block).value.edits = (MD4SearchWork55.select block).edits :=
+  congrArg MD4FiniteWork55.Selection.edits (counter_result block)
+
+#check Nat
+
+theorem schedule_price (block : Block) : price 1 1 (run block) ≤ MD4SearchWork55.selectionStepPrice block := by
+  have bound := MD4SelectorAccounting55.select_work
+    (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount 43 73
+    (fun state index => (trial state index).property.2) (fun state => (tail state).property.2)
+    MD4NaitoSearch55.searchIndices block
+  change price 1 1 (run block) ≤ 73 + (43 + 73) * (run block).value.trials + (run block).value.edits at bound
+  rw [trial_count, edit_count] at bound
+  unfold MD4SearchWork55.selectionStepPrice
+  omega
+
+#check Nat
+
+theorem unit_price (block : Block) : price 1 1 (run block) ≤ 73 + 135 * (2 ^ 19 - 1) :=
+  (schedule_price block).trans (MD4SearchWork55.selection_schedule_bound block)
+
+#check Nat
+
+end Cryptopals.MD4SelectorStepWork55

@@ -9,10 +9,10 @@ commit boundaries and allowances. The machine-checked
 [contracts](benchmarks/pure-math-execution-contracts.json) and
 [status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
 
-**Next: R10.4b.4/W3, complete MD4 work accounting.** W1 and the general
+**Next: R10.4b.4/W4, primary-version and trial-law reconciliation.** W1 and the general
 [corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
 committed in `84c49018` with 27 new source modules and 239 checked names.
-No extra implementation shields are required. Continue W3-W5, conditional
+No extra implementation shields are required. W3 now passes; continue W4-W5, conditional
 RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
 66-challenge probability/errata crosswalks, complexity acceptance and five
 release rounds. All required pure mathematics remains in this queue.
@@ -22,7 +22,7 @@ The initial/A5 and D5 schedules now add 150 checked results, committed in
 1632-forward/60-inverse bound. The [91-name C5 component](MD4_C5_WORK_COMPONENT.md)
 also passes: all six branches, source equality and complete initial
 preparation through C5 at 3282 forward/70 inverse steps. The next unproved
-package is now full cost composition. The [65-name B5 component](MD4_B5_WORK_COMPONENT.md)
+package is now primary-version/trial-law review. The [65-name B5 component](MD4_B5_WORK_COMPONENT.md)
 also passes, with full initial preparation through B5 bounded by 3822
 forward/70 inverse steps and all three B5 targets for every initial block.
 The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) also
@@ -34,8 +34,12 @@ C5, B5 and complete preparation are checked. The
 [48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) also passes:
 the complete independent check refines the source for every candidate and
 costs at most 2197 forward/no inverse steps, including both padded digests.
-Full selector-unit and all-attempt cost composition remains pending.
-W3 acceptance is not claimed.
+The [55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md)
+closes W3: actual selector operation prices, exact whole source result,
+collision correctness and at most `(n+1)*70,785,455` unit word steps for
+every finite input list. Failed attempts and the computed fallback are
+included; the complete wrong-or-no-result event is empty. W4/W5 and the
+parent paper acceptance gate remain open.
 
 The low-confidence open-gate allowance remains **8.5-18.5 focused hours
 plus build waits**, with no retirement for a partial parent gate. New

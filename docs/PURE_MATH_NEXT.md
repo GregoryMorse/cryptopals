@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current round: R10.4b. Next task: R10.4b.4/W3, complete MD4 work accounting.**
+**Current round: R10.4b. Next task: R10.4b.4/W4, primary-version and trial-law reconciliation.**
 **10 acceptance rounds / 31 unchecked units remain**, out of 34 registered.
 The [round-by-round plan](PURE_MATH_ROUNDS.md),
 [31 detailed execution contracts](benchmarks/pure-math-execution-contracts.json)
@@ -53,15 +53,19 @@ proves exact independent-check results for every candidate, with at most
 2197 forward/no inverse steps: 2005 for the actual path list and 192 for
 both complete padded digests. All early rejection paths are retained.
 
-Next, follow [W3.d](MD4_PAPER_SCOPE_WORK.md): prove the selector's actual
-43/73/1 schedule units and substitute both complete price producers into
-the all-attempt/fallback bound. Reuse all checked preparation and verifier
-counters and the generic predicate/guard/loop/optional-result interfaces.
-W3 stays open until that full cost composition passes.
+The [55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md)
+now closes W3. The actual selector prices are proved, and the measured
+full program refines the host source for every finite input list. It
+returns distinct messages with equal padded MD4 digests and costs at most
+`(n+1)*70,785,455` unit word steps, including all failed attempts and the
+computed fallback. Its whole wrong-or-no-result event is empty. Non-step
+operations and conditional paper-average claims remain separately labelled.
 The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
 each have a quantified contract, exact inputs and evidence; C5, B5,
-late/preparation and verifier work are checked, and one package remains pending.
-Finish W4/W5 next. No parent unit or round allowance is retired here.
+late/preparation, verifier and complete cost composition are all checked.
+Next, finish W4's primary-version/table/correction/example and explicit
+trial-law matrix, then W5's complete P19-P20 acceptance. Reuse all checked
+cost producers. No parent unit or round allowance is retired here.
 
 ## Latest acceptance
 
@@ -113,6 +117,7 @@ live process handle. Do not restart checked constructions or exhaustive RC4.
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_md4_d5_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_verifier_work.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_md4_complete_schedule.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_step_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify

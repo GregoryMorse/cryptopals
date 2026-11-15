@@ -1,0 +1,119 @@
+import MD4TrialStepWork55
+import MD4SelectorAccounting55
+import MD4SearchWork55
+
+set_option autoImplicit false
+set_option Elab.async false
+
+namespace Cryptopals.MD4SelectorStepWork55
+
+open MD4StepWork55
+abbrev Block := Vector (BitVec 32) 16
+abbrev Selection := MD4FiniteWork55.Selection Block
+
+#check "before_trial"
+
+private opaque trial (block : Block) (index : Nat) :
+    {report : Report Block // report.value = MD4NaitoSearch55.trial block index ∧
+      price 1 1 report ≤ 43 + (MD4NaitoSearch55.selectedInputBits index).length} :=
+  ⟨MD4TrialStepWork55.trial block index, MD4TrialStepWork55.trial_result _ _,
+    Nat.le_of_eq (MD4TrialStepWork55.trial_unit_price _ _)⟩
+
+#check "before_tail"
+
+private opaque tail (block : Block) :
+    {report : Report Bool // report.value = MD4NaitoSearch55.tailAccepted block ∧ price 1 1 report ≤ 73} :=
+  ⟨MD4TrialStepWork55.tail block, MD4TrialStepWork55.tail_result _, MD4TrialStepWork55.tail_unit_price _⟩
+
+private abbrev editCount (index : Nat) : Nat := (MD4NaitoSearch55.selectedInputBits index).length
+
+private abbrev fields (report : MD4SearchWork55.Report) : Selection :=
+  ⟨report.result, report.trials, report.edits⟩
+
+#check "before_scan_model"
+
+private theorem scan_model (block : Block) (indices : List Nat) (baseline : Block) :
+    MD4SelectorAccounting55.modelScan MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount block indices baseline = fields (MD4SearchWork55.scan block indices baseline) := by
+  induction indices generalizing baseline with
+  | nil => rfl
+  | cons index rest ih =>
+      simp only [MD4SelectorAccounting55.modelScan, MD4SearchWork55.scan]
+      split
+      · rfl
+      · rw [ih]
+
+#check "before_select_model"
+
+private theorem select_model (block : Block) :
+    MD4SelectorAccounting55.modelSelect MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block = fields (MD4SearchWork55.select block) := by
+  simp only [MD4SelectorAccounting55.modelSelect, MD4SearchWork55.select]
+  split
+  · rfl
+  · exact scan_model _ _ _
+
+#check "before_implementation"
+
+private def implementation (block : Block) : Report Selection :=
+  MD4SelectorAccounting55.select (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block
+
+#check "before_implementation_counter"
+
+private theorem implementation_counter (block : Block) : (implementation block).value =
+    ⟨(MD4SearchWork55.select block).result, (MD4SearchWork55.select block).trials, (MD4SearchWork55.select block).edits⟩ :=
+  (MD4SelectorAccounting55.select_result _ _ MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+    MD4HostSelector55.restore editCount (fun state index => (trial state index).property.1)
+    (fun state => (tail state).property.1) MD4NaitoSearch55.searchIndices block).trans (select_model block)
+
+#check "before_implementation_price"
+
+private theorem implementation_price (block : Block) : price 1 1 (implementation block) ≤ MD4SearchWork55.selectionStepPrice block := by
+  have bound := MD4SelectorAccounting55.select_work
+    (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount 43 73
+    (fun state index => (trial state index).property.2) (fun state => (tail state).property.2)
+    MD4NaitoSearch55.searchIndices block
+  change price 1 1 (implementation block) ≤ 73 + (43 + 73) * (implementation block).value.trials + (implementation block).value.edits at bound
+  have transported := MD4SelectorAccounting55.model_work (implementation block)
+    (fields (MD4SearchWork55.select block)) 43 73 (implementation_counter block) bound
+  change price 1 1 (implementation block) ≤ 73 + (43 + 73) *
+    (MD4SearchWork55.select block).trials + (MD4SearchWork55.select block).edits at transported
+  unfold MD4SearchWork55.selectionStepPrice
+  omega
+
+#check "before_checked"
+
+private opaque checked (block : Block) :
+    {report : Report Selection // report.value = fields (MD4SearchWork55.select block) ∧
+      price 1 1 report ≤ MD4SearchWork55.selectionStepPrice block} :=
+  ⟨implementation block, implementation_counter block, implementation_price block⟩
+
+#check "before_run"
+
+def run (block : Block) : Report Selection := (checked block).val
+
+#check "before_counter_result"
+
+theorem counter_result (block : Block) : (run block).value =
+    ⟨(MD4SearchWork55.select block).result, (MD4SearchWork55.select block).trials, (MD4SearchWork55.select block).edits⟩ :=
+  (checked block).property.1
+
+#check "before_result"
+
+theorem result (block : Block) : (run block).value.result = MD4HostSelector55.hostSelection block :=
+  (congrArg (fun value : Selection => value.result) (counter_result block)).trans
+    ((MD4SearchWork55.select_result block).trans (MD4HostSelector55.host_selection_eq_model block).symm)
+
+#check "before_schedule_price"
+
+theorem schedule_price (block : Block) : price 1 1 (run block) ≤ MD4SearchWork55.selectionStepPrice block :=
+  (checked block).property.2
+
+#check "before_unit_price"
+
+theorem unit_price (block : Block) : price 1 1 (run block) ≤ 73 + 135 * (2 ^ 19 - 1) :=
+  (schedule_price block).trans (MD4SearchWork55.selection_schedule_bound block)
+
+end Cryptopals.MD4SelectorStepWork55

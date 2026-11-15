@@ -1,0 +1,4 @@
+D:\Source\Repos\cryptopals\lean\MD4SelectorStepWork55.lean:39:8: error: No goals to be solved
+INTERNAL PANIC: out of memory
+
+Stack overflow detected. Aborting.

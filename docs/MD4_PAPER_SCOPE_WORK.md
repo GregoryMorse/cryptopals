@@ -1,16 +1,16 @@
 # R10.4b.4: Wang/Naito mathematical acceptance
 
-**Open parent gate; W1 and W2 accepted. Next: W3.** The corrected paper
-collision now uses only the 124 required conditions. Complete work
-accounting, primary-version reconciliation and the P19-P20 result matrix
-remain. No acceptance manifest for the whole paper scope is issued yet.
+**Open parent gate; W1-W3 accepted. Next: W4.** The corrected paper
+collision uses only the 124 required conditions and complete supported
+word-step accounting passes. Primary-version/trial-law reconciliation and
+the P19-P20 result matrix remain. No acceptance manifest for the whole paper scope is issued yet.
 Native implementation/global challenge runners stay outside this workstream.
 
 | Step | Status and exact work | Acceptance evidence |
 | --- | --- | --- |
 | W1 | Checked: existing differential, correction, selector, verifier and deterministic-completion closure. | [151-source checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md): 144 rebuilt, seven shared exact-hash sources reused; 2041 existing names, standard axioms only. |
 | W2 | Checked: corrected paper path without the two source-only a5 shields. | [27-source/239-name checkpoint](MD4_PAPER124_WORK.md), committed in `84c49018`. Every 16-word block satisfying the 122 printed conditions plus Naito's two fixes yields distinct manually encoded messages with equal ordinary padded MD4 digests. |
-| W3 | Weighted source accounting checked; complete primitive/step prices still pending. | Source-equivalent reports charge preparation, every candidate/edit, failed attempt, independent verifier and zero-input fallback. Distinguish full API-call prices, primitive/step schedule bounds and the conditional paper average. |
+| W3 | Checked: complete source-equivalent word-step accounting, selector prices, every failed attempt and computed fallback. | [55-name complete schedule](MD4_COMPLETE_SCHEDULE_WORK.md): exact full source result, collision correctness, at most `(n+1)*70,785,455` unit word steps and an empty whole wrong-or-no-result event. Distinguish non-step costs and conditional paper averages. |
 | W4 | Pending: reconcile every required primary version, correction and trial law. | Exact version/page/table mapping, confirmed algebraic errata, worked examples and explicit unproved fair-bit/related-trial laws. Classify cached website printouts separately from actual papers. |
 | W5 | Pending: publish the exact P19-P20 result matrix and acceptance. | Every required result has domain, exact names, source/receipt hashes, cost units, trial law and errata. W1-W4 must pass; only then advance to R10.4b.5. |
 
@@ -34,7 +34,7 @@ The old 126-condition source theorem and deterministic completion remain
 unchanged. No fixture or stronger-domain theorem substitutes for the
 accepted corrected-paper implication.
 
-## W3: weighted accounting checked; concrete schedule prices next
+## W3: complete supported word-step accounting, checked
 
 The [34-name work/errata component](MD4_FULL_WORK_COMPONENT.md) now checks
 complete result equality, all failed attempts, independent verification,
@@ -69,10 +69,12 @@ inverse steps, with source equality and successful return for every block.
 The weighted bound holds for all natural step prices. W3.b is complete;
 the [48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now also
 passes. Its complete source-equivalent independent check costs at most
-2197 forward/no inverse steps for every candidate. Full cost substitution
-and verification of the selector's remaining schedule units remain open.
+2197 forward/no inverse steps for every candidate. The
+[55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md)
+now proves the actual selector's 43/73/1 prices, substitutes both producers,
+and prices the complete measured attempt/outer/fallback program. W3 passes.
 
-The next ordered tasks inside W3 are:
+The completed tasks inside W3 are:
 
 1. **W3.b: preparation schedule.** Instrument the finite preparation stages
    remaining in `MD4HostEarlyProgram55`/`MD4HostProgram55` and the late sequence in
@@ -91,19 +93,19 @@ The next ordered tasks inside W3 are:
    short-circuit conjunctions are preserved. The source result holds for
    every candidate, without acceptance premises. Other operations and
    byte/control costs remain separate units.
-3. **W3.d: full cost composition.** Substitute those two proved schedule
-   prices into the accepted complete weighted report, join every failed
-   attempt and the zero-input fallback, compile the changed source closure
-   and query every new exact endpoint. Only then accept the complete W3
-   primitive/step-price obligation and advance to W4/W5 acceptance.
+3. **W3.d: full cost composition, checked.** Source-refined trial and tail
+   counters prove the actual 43/73/1 units. The measured complete source
+   and instantiated weighted reference both satisfy the finite budget,
+   including all failed attempts and the computed zero-input fallback.
+   All 55 new exact names pass the standard-axiom query. Continue W4/W5.
 
 The checked selector schedule gives C=43, H=73 and E=1, hence complete
-mixed work at most `(n+1)*(P+V+73+135*(2^19-1))`. P and V still denote whole
-preparation and verifier prices. The preparation producer now supplies
+word-step work at most `(n+1)*(P+V+73+135*(2^19-1))`. The checked preparation producer supplies
 4352 forward/88 inverse steps, or 4440 unit steps; the verifier producer
-now supplies 2197 forward/no inverse steps. Their substitution and the
-selector-unit derivation remain open. This is not a complete
-primitive-step bound until those tasks pass. No average three-hash or
+now supplies 2197 forward/no inverse steps. Actual trial construction
+costs 42 fixed forward/one inverse step plus one forward step per selected
+bit; the two tail reads cost at most 73. Complete substitution gives
+`(n+1)*70,785,455` unit word steps. No average three-hash or
 concrete population claim follows from the formula. Actual source
 completion retains its zero wrong/no-answer probability independently.
 
@@ -113,10 +115,9 @@ Each package must produce a source-equivalent report for every input in
 its stated domain, explicit finite forward/inverse bounds, checked source
 and exact-name/standard-axiom evidence. Count every executed guard,
 correction, replay and failed optional-result branch. Commit a coherent
-checked package before proceeding, while retaining W3's open status until
-the final composition passes. C5, B5, late/preparation and verifier evidence is accepted; the final
-package below remains planned. The machine-readable contracts contain
-the matching five package IDs and all four exact accepted receipt hashes.
+checked package before proceeding. All five packages now pass, including
+the full composition. The machine-readable contracts contain the matching
+five package IDs and all five exact accepted receipt hashes. W4/W5 remain open.
 
 | Package, in order | Exact claim and existing input | Planned checked package |
 | --- | --- | --- |
@@ -124,7 +125,7 @@ the matching five package IDs and all four exact accepted receipt hashes.
 | W3.b-B5-three-branches | Checked: `MD4HostEarlyProgram55.b5` refinement on every block, host order 28, 29, 31, all guard/edit/replay paths and a complete 540/0 chain bound; initial preparation through B5 at most 3822/70. The actual edits use no inverse step. | [65-name proof map](MD4_B5_WORK_COMPONENT.md) and `benchmarks/md4-b5-work-source-checkpoint.json` |
 | W3.b-late-A6-D6-C6 | Checked: all three A6 branches, D6, both low-C6 branches and high C6 at 530/18; full host/executable preparation at most 4352/88, with successful return and arbitrary natural step-price bounds. The actual guard-free source is preserved. | [56-name proof map](MD4_LATE_WORK_COMPONENT.md) and `benchmarks/md4-late-work-source-checkpoint.json` |
 | W3.c-verifier-schedule | Checked: exact actual path/condition and independent padded-digest results for every candidate, including exceptional indices and short-circuit cases; path 2005/0, each complete digest 96/0, entire verifier 2197/0. Bit/byte/control units remain distinct. | [48-name proof map](MD4_VERIFIER_WORK_COMPONENT.md) and `benchmarks/md4-verifier-work-source-checkpoint.json` |
-| W3.d-full-cost-composition | Substitute the proved preparation/verifier prices into `MD4CompleteWork55.complete_selection_schedule_bound`, after checking the units of every selector term. Join collision correctness, all failed attempts and zero-input fallback for every finite input list. | `MD4_COMPLETE_SCHEDULE_WORK.md` and `benchmarks/md4-complete-schedule-source-checkpoint.json` |
+| W3.d-full-cost-composition | Checked: actual 43/73/1 selector units, complete measured host-source result and at most `(n+1)*70,785,455` unit word steps for every finite input list. Joins collision correctness, all failures and computed fallback; also instantiates the accepted weighted reference. | [55-name proof map](MD4_COMPLETE_SCHEDULE_WORK.md) and `benchmarks/md4-complete-schedule-source-checkpoint.json` |
 
 Do not replace universal source correspondence with successful fixtures,
 assign the missing prices as premises, or erase rejection paths because a
@@ -135,10 +136,9 @@ repeated kernel unfolding without adding axioms. Reuse that pattern for
 the next composition. A source edit invalidates only
 its exact affected dependency closure, not every earlier component.
 
-Allow 1-2 focused hours for these named price/composition tasks within the
-retained .4 audit allowance, with low confidence; this is not measured
-elapsed effort. An evidenced additional missing schedule gets an explicit
-statement and repricing before proceeding. No round or unit is retired.
+The named price/composition tasks now pass. Their former 1-2-hour internal
+allowance is historical, not measured elapsed effort. The parent .4
+allowance stays retained until W4/W5 acceptance; no round or unit is retired.
 
 ## W4: primary-version and probability review
 

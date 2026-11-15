@@ -1,0 +1,18 @@
+{
+  "module": "MD4MeasuredAttempt55",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.1,
+  "sourceSha256": "dc556ba46b2b61881b3e522f926613e1df3d7db2d8c7b138109f90e8c03d9bc8",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "MD4FiniteWork55": "5869a18fa45a196814a2422771712d36511676a7b6042e18a720a3c521110c5f"
+  }
+}

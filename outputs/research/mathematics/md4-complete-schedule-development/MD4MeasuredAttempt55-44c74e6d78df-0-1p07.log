@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:63:30: warning: This simp argument is unused:
+  verify
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [observed, same, Option.bind_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:63:38: warning: This simp argument is unused:
+  observed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [verify, same, Option.bind_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

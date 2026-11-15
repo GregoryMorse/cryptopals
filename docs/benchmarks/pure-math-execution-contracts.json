@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T14:26:32.175646+00:00",
+  "recordedAtUtc": "2026-11-15T15:08:18.785935+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -113,7 +113,9 @@
         "docs/benchmarks/md4-step-work-source-checkpoint.json",
         "docs/MD4_D5_WORK_COMPONENT.md",
         "docs/benchmarks/md4-d5-work-source-checkpoint.json",
-        "lean/MD4HostC5Replay55.lean"
+        "lean/MD4HostC5Replay55.lean",
+        "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
+        "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
@@ -1489,7 +1491,7 @@
     "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4b.4/W3",
+  "currentInternalTask": "R10.4b.4/W4",
   "currentInternalTaskContract": "docs/MD4_PAPER_SCOPE_WORK.md",
   "resultWorksheet": "docs/MD4_PAPER_SCOPE_WORK.md",
   "currentComponentReceipts": [
@@ -1528,26 +1530,24 @@
     },
     {
       "id": "W3",
-      "status": "pending",
+      "status": "checked",
       "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
       "repairSteps": [
-        "Reuse the checked generic/direct-field adapter and complete all-attempt weighted accounting; do not restart the old failed record-projection repair.",
-        "Reuse the complete host/executable preparation price producer: 4352 forward/88 inverse MD4 steps for every initial block, successful return and arbitrary natural step-rate bounds. Do not reopen its checked signed/skipped repair theory, six C5 branches, three B5 branches or late source schedules.",
-        "Reuse the complete source-equivalent verifier price producer: 2197 forward/no inverse steps for every candidate, including the exact 126-condition scan, exceptional indices and both padded digests. Preserve its rejection paths and separate non-step units.",
-        "Derive the actual selector fixed/per-bit/tail schedule prices, then substitute preparation 4440 and verifier 2197 unit-step caps into the complete weighted report; retain all failed outer attempts and zero-input fallback.",
-        "Compile all changed sources and query every new exact endpoint before accepting the complete W3 primitive/step-price obligation; retain explicit model/average-law boundaries."
+        "Reuse the checked generic/direct-field weighted reference accounting and complete all-attempt/fallback source correspondence; the old failed record-projection draft stays historical.",
+        "Reuse complete preparation and independent verification price producers with exact source results, all reached rejection branches and the proved 4352/88 and 2197/0 caps.",
+        "Reuse the 55-name complete measured source/cost receipt: actual incremental trials, complete reset selector and derived 43/73/1 unit prices, including all finite scan and short-circuit cases.",
+        "Reuse the measured complete result/collision and (n+1)*70,785,455 unit word-step theorem, including every failed attempt and computed zero-input fallback; the whole wrong-or-no-result event is empty.",
+        "W3 is accepted on its explicit word-step model with standard axioms only. Do not reopen these source/cost components while completing W4 primary-version/trial-law review and W5 scope acceptance."
       ],
       "checkedComponent": {
         "receipt": "docs/benchmarks/md4-full-work-source-checkpoint.json",
         "sha256": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2",
         "acceptanceField": "completeWeightedOuterWorkProved"
       },
-      "remainingSubtasks": [
-        "W3.d-full-cost-composition"
-      ],
+      "remainingSubtasks": [],
       "remainingFocusedHoursWithinExistingAllowance": [
-        1,
-        2
+        0,
+        0
       ],
       "checkedPriceComponents": [
         {
@@ -1579,6 +1579,11 @@
           "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
           "sha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
           "acceptanceField": "completeVerifierScheduleProved"
+        },
+        {
+          "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+          "sha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+          "acceptanceField": "completeWordStepScheduleProved"
         }
       ],
       "schedulePackets": [
@@ -1680,7 +1685,7 @@
         },
         {
           "id": "W3.d-full-cost-composition",
-          "status": "pending",
+          "status": "checked",
           "dependsOn": [
             "W3.c-verifier-schedule"
           ],
@@ -1724,9 +1729,15 @@
               "step": 5,
               "action": "Compile each new source, query every literal endpoint and pin all unchanged dependencies. Accept W3 only when its full source/cost theorem and result/counter correspondence pass, then continue W4/W5 without reopening accepted components."
             }
-          ]
+          ],
+          "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+          "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+          "acceptanceField": "completeWordStepScheduleProved"
         }
-      ]
+      ],
+      "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+      "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+      "acceptanceField": "completeW3"
     },
     {
       "id": "W4",

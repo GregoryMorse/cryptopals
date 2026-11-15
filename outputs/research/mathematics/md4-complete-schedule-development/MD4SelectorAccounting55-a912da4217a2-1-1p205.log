@@ -1,0 +1,76 @@
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:65:28: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 : Type) → x_0 → Report x_0
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:65:8: error: unsolved goals
+case nil
+State : Type
+trial : State → Nat → Report State
+check : State → Report Bool
+restore : State → State → State
+edits : Nat → Nat
+original : State
+construction tail : Nat
+trialBound : ∀ (state : State) (index : Nat), price 1 1 (trial state index) ≤ construction + edits index
+checkBound : ∀ (state : State), price 1 1 (check state) ≤ tail
+baseline : State
+⊢ (MD4StepWork55.pure { result := none, trials := 0, edits := 0 }).forward +
+      (MD4StepWork55.pure { result := none, trials := 0, edits := 0 }).inverse ≤
+    (construction + tail) * (MD4StepWork55.pure { result := none, trials := 0, edits := 0 }).value.trials +
+      (MD4StepWork55.pure { result := none, trials := 0, edits := 0 }).value.edits
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:65:54: warning: This simp argument is unused:
+  Nat.mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scan, pure, price, Nat.one_mul, Nat.add_zero, Nat.le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:65:68: warning: This simp argument is unused:
+  Nat.add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scan, pure, price, Nat.one_mul, Nat.mul_zero, Nat.le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:65:82: warning: This simp argument is unused:
+  Nat.le_refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scan, pure, price, Nat.one_mul, Nat.mul_zero, Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4SelectorAccounting55.lean:119:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≥ 0
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d + e - f - g ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 0
+  a - h - i + j + k ≤ -1
+where
+ a := ↑tail
+ b := ↑(check block).forward
+ c := ↑(check block).inverse
+ d := ↑(construction + tail) * ↑(scan trial check restore edits block indices block).value.trials
+ e := ↑(scan trial check restore edits block indices block).value.edits
+ f := ↑(scan trial check restore edits block indices block).forward
+ g := ↑(scan trial check restore edits block indices block).inverse
+ h := ↑{ value := (scan trial check restore edits block indices block).value,
+      forward := (check block).forward + (scan trial check restore edits block indices block).forward,
+      inverse := (check block).inverse + (scan trial check restore edits block indices block).inverse }.forward
+ i := ↑{ value := (scan trial check restore edits block indices block).value,
+      forward := (check block).forward + (scan trial check restore edits block indices block).forward,
+      inverse := (check block).inverse + (scan trial check restore edits block indices block).inverse }.inverse
+ j := ↑(construction + tail) *
+  ↑{ value := (scan trial check restore edits block indices block).value,
+          forward := (check block).forward + (scan trial check restore edits block indices block).forward,
+          inverse := (check block).inverse + (scan trial check restore edits block indices block).inverse }.value.trials
+ k := ↑{ value := (scan trial check restore edits block indices block).value,
+        forward := (check block).forward + (scan trial check restore edits block indices block).forward,
+        inverse := (check block).inverse + (scan trial check restore edits block indices block).inverse }.value.edits

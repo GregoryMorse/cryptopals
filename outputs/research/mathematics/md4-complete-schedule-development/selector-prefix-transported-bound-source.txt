@@ -1,0 +1,71 @@
+import MD4TrialStepWork55
+import MD4SelectorAccounting55
+import MD4SearchWork55
+
+set_option autoImplicit false
+set_option Elab.async false
+
+namespace Cryptopals.MD4SelectorStepWork55
+
+open MD4StepWork55
+abbrev Block := Vector (BitVec 32) 16
+abbrev Selection := MD4FiniteWork55.Selection Block
+
+private opaque trial (block : Block) (index : Nat) :
+    {report : Report Block // report.value = MD4NaitoSearch55.trial block index ∧
+      price 1 1 report ≤ 43 + (MD4NaitoSearch55.selectedInputBits index).length} :=
+  ⟨MD4TrialStepWork55.trial block index, MD4TrialStepWork55.trial_result _ _,
+    Nat.le_of_eq (MD4TrialStepWork55.trial_unit_price _ _)⟩
+
+private opaque tail (block : Block) :
+    {report : Report Bool // report.value = MD4NaitoSearch55.tailAccepted block ∧ price 1 1 report ≤ 73} :=
+  ⟨MD4TrialStepWork55.tail block, MD4TrialStepWork55.tail_result _, MD4TrialStepWork55.tail_unit_price _⟩
+
+private abbrev editCount (index : Nat) : Nat := (MD4NaitoSearch55.selectedInputBits index).length
+
+private abbrev fields (report : MD4SearchWork55.Report) : Selection :=
+  ⟨report.result, report.trials, report.edits⟩
+
+private theorem scan_model (block : Block) (indices : List Nat) (baseline : Block) :
+    MD4SelectorAccounting55.modelScan MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount block indices baseline = fields (MD4SearchWork55.scan block indices baseline) := by
+  induction indices generalizing baseline with
+  | nil => rfl
+  | cons index rest ih =>
+      simp only [MD4SelectorAccounting55.modelScan, MD4SearchWork55.scan]
+      split
+      · rfl
+      · rw [ih]
+
+private theorem select_model (block : Block) :
+    MD4SelectorAccounting55.modelSelect MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+      MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block = fields (MD4SearchWork55.select block) := by
+  simp only [MD4SelectorAccounting55.modelSelect, MD4SearchWork55.select]
+  split
+  · rfl
+  · exact scan_model _ _ _
+
+private def implementation (block : Block) : Report Selection :=
+  MD4SelectorAccounting55.select (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount MD4NaitoSearch55.searchIndices block
+
+private theorem implementation_counter (block : Block) : (implementation block).value =
+    ⟨(MD4SearchWork55.select block).result, (MD4SearchWork55.select block).trials, (MD4SearchWork55.select block).edits⟩ :=
+  (MD4SelectorAccounting55.select_result _ _ MD4NaitoSearch55.trial MD4NaitoSearch55.tailAccepted
+    MD4HostSelector55.restore editCount (fun state index => (trial state index).property.1)
+    (fun state => (tail state).property.1) MD4NaitoSearch55.searchIndices block).trans (select_model block)
+
+private theorem implementation_bound (block : Block) : price 1 1 (implementation block) ≤
+    MD4SelectorAccounting55.budget 43 73 (implementation block).value :=
+  MD4SelectorAccounting55.select_work
+    (fun state index => (trial state index).val) (fun state => (tail state).val)
+    MD4HostSelector55.restore editCount 43 73
+    (fun state index => (trial state index).property.2) (fun state => (tail state).property.2)
+    MD4NaitoSearch55.searchIndices block
+
+private theorem model_bound (block : Block) : price 1 1 (implementation block) ≤
+    MD4SelectorAccounting55.budget 43 73 (fields (MD4SearchWork55.select block)) :=
+  MD4SelectorAccounting55.model_work (implementation block)
+    (fields (MD4SearchWork55.select block)) 43 73 (implementation_counter block) (implementation_bound block)
+
+end Cryptopals.MD4SelectorStepWork55

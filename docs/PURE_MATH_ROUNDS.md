@@ -1,11 +1,12 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the **complete independent verifier price producer**
-and its 48-name source/axiom check. Preparation and earlier stages remain accepted in
-`09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. The next unproved schedule is
-**W3.d-full-cost-composition**; W3 and its parent acceptance gate remain open.
+Updated 2026-11-15 after **complete measured MD4 source/cost composition**
+and its 55-name source/axiom check. Preparation and earlier stages remain accepted in
+`09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. **W3 is checked.**
+Next: **R10.4b.4/W4**, primary-version and trial-law reconciliation;
+the parent paper acceptance gate remains open.
 The corrected 124-condition MD4 collision is proved in 27 new modules with
-239 exact checked names. W3-W5 remain open. P16-P18 already pass with
+239 exact checked names. W4-W5 remain open. P16-P18 already pass with
 19 required-result bundles and a joined standard-axiom query of 597 exact
 names in 50 root modules. The actual streaming dynamic source, bounded
 fallback, manual root budgets, complete failure/cost composition and
@@ -35,7 +36,7 @@ components remain reusable evidence inside an open parent round.
 
 The current internal sequence is explicit in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md): W1 source closure and W2 corrected
-paper collision pass; W3 complete source-shaped work, W4 primary-version
+paper collision and W3 complete source-shaped word-step work pass; W4 primary-version
 and trial-law reconciliation, then W5 P19-P20 acceptance remain. The pinned
 failed W3 draft is historical diagnostic evidence. Generic accounting and
 the direct-field concrete adapter now pass in the
@@ -54,13 +55,20 @@ at most 4352 forward/88 inverse steps for every input. The
 [48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now proves
 the exact independent-check result and its complete 2197/0 price for every
 candidate, including both padded digests and all early rejections. The
-remaining schedule package is full selector-unit and cost composition.
+remaining cost composition now passes in the
+[55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md).
+For every finite list, the measured program has the exact host result,
+a distinct padded-digest collision and at most `(n+1)*70,785,455` unit
+word steps, including every failed attempt and the computed fallback.
+Its whole wrong-or-no-result event is empty. W3 is checked on this
+supported operation model; paper-average and non-step costs stay distinct.
 
 The five registered W3 packages have individual source anchors, quantified
 claims, planned evidence and commit boundaries in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages). Their order is
 C5's six branches, B5's three branches and complete late/preparation work
-(checked), the verifier (checked), then full cost composition. One remains pending.
+(checked), the verifier (checked), then full cost composition (checked).
+No W3 package remains pending; continue with W4/W5 paper acceptance.
 These packages refine the existing W3 unit;
 they do not inflate the round count or count as accepted proof work.
 
@@ -93,22 +101,23 @@ population premise remains visible. It is never relabelled an unconditional
 empirical proof. Close the mathematics workstream only when those exits
 pass; the broader goal remains open for separate delegated obligations.
 
-### Immediate execution after the verifier checkpoint
+### Immediate execution after complete cost acceptance
 
 Finish these acceptance obligations consecutively inside R10.4b.4:
 
-1. **W3.d:** derive the actual selector's fixed construction, per-bit edit
-   and tail-check prices from their counted implementations. Check the
-   proposed 43/1/73 step units rather than treating the old price definition
-   as their proof. Combine them with preparation 4440 and verification
-   2197 unit steps; retain the actual failed-attempt and fallback schedule.
-2. **W4:** finish the Wang/Naito version/table/correction/example matrix.
+W3.d is checked: source-refined trial construction, per-bit edits and
+tail checks prove the actual 43/1/73 schedule units. Complete preparation
+4440 and verification 2197 are substituted into both the independently
+measured program and the accepted weighted reference budget. Reuse this
+receipt instead of reopening the completed source/cost construction.
+
+1. **W4:** finish the Wang/Naito version/table/correction/example matrix.
    Map each probability to its exact event and stated sampling/dependence
    law. Keep conditional paper averages separate from the proved complete
    finite implementation budget and deterministic fallback guarantee.
-3. **W5:** validate and commit every required P19-P20 result row, exact
+2. **W5:** validate and commit every required P19-P20 result row, exact
    name, premise, erratum and receipt before accepting R10.4b.4.
-4. **R10.4b.5-.6:** reconcile the accepted cached RC4 hypothesis and full
+3. **R10.4b.5-.6:** reconcile the accepted cached RC4 hypothesis and full
    failure-event split, then join all nine P16-P24 paper scopes. Reuse the
    accepted numerical evidence; no exhaustive RC4 rerun belongs here.
 

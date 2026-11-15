@@ -1,0 +1,45 @@
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:37:12: error: Tactic `rfl` failed: The left-hand side
+  (raw prepared select encode).result
+is not definitionally equal to the right-hand side
+  Option.map (fun result => (result.fst, encode result.snd)) (none.bind selectModel)
+
+case none
+Block Bytes : Type
+prepared : Report (Option Block)
+select : Block → Report (Option (Nat × Block))
+encode : Block → Bytes
+preparedModel : Option Block
+selectModel : Block → Option (Nat × Block)
+samePrepared : prepared.value = preparedModel
+sameSelect : ∀ (block : Block), (select block).value = selectModel block
+observed : prepared.value = none
+⊢ (raw prepared select encode).result =
+    Option.map (fun result => (result.fst, encode result.snd)) (none.bind selectModel)
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:46:35: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  preparationBound
+of type
+  (price 1 1 prepared).le preparation
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:47:18: error: Type mismatch
+  Nat.add_le_add preparationBound (selectionBound block)
+has type
+  price 1 1 prepared + price 1 1 (select block) ≤ preparation + selection
+but is expected to have type
+  (raw prepared select encode).work ≤ preparation + selection
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:60:12: error: Type mismatch
+  observed
+has type
+  before.result = none
+but is expected to have type
+  (verify check before).result = none.bind fun result => if model result.snd = true then some result else none
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:67:12: error: Type mismatch
+  Nat.le_add_right ?m.44 ?m.45
+has type
+  ?m.44 ≤ ?m.44 + ?m.45
+but is expected to have type
+  (verify check before).work ≤ before.work + verification
+D:\Source\Repos\cryptopals\lean\MD4MeasuredAttempt55.lean:68:19: error: Type mismatch
+  Nat.add_le_add_left (bounded result.snd) ?m.62
+has type
+  ?m.62 + price 1 1 (check result.snd) ≤ ?m.62 + verification
+but is expected to have type
+  (verify check before).work ≤ before.work + verification
