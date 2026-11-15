@@ -33,13 +33,18 @@ initial pipeline through D5, with exact C5-entry source refinement and a
 successful prepared result for every initial block. Its complete bound is
 1632 forward/60 inverse steps, including guard/replay rejection paths.
 
-Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): six ordered C5 branches,
-three B5 branches and late A6/D6/C6 prices; then the independent verifier
-and full cost composition. Reuse the checked initial/A5/D5 counters and
+The [91-name C5 component](MD4_C5_WORK_COMPONENT.md) now checks all six
+branches, their complete 1650/10 chain bound, and the full 3282/70 initial
+pipeline through C5, with a successful B5-ready result for every input.
+
+Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): three B5 branches and
+late A6/D6/C6 prices; then the independent verifier and full cost
+composition. Reuse the checked initial/A5/D5/C5 counters and
 generic predicate/guard/loop/optional-result interfaces. W3 stays open
 until both complete preparation and verification price producers pass.
 The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
-now each have a quantified contract, exact inputs and planned receipt.
+each have a quantified contract, exact inputs and evidence; C5 is checked,
+and four packages remain pending.
 Finish W4/W5 next. No parent unit or round allowance is retired here.
 
 ## Latest acceptance

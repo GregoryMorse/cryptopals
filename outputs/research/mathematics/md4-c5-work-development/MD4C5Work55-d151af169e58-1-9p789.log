@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\MD4C5Work55.lean:38:2: error: intentional statement-elaboration diagnostic
+block : Block
+⊢ (run block).value = MD4HostEarlyProgram55.c5 block

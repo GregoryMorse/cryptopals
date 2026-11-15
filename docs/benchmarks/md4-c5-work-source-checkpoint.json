@@ -1,0 +1,1737 @@
+{
+  "recordedAtUtc": "2026-11-15T12:43:03.697940+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "componentOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "MD4BooleanChainWork55",
+    "MD4OptionChainWork55",
+    "MD4C5LowWork55",
+    "MD4C5M8Work55",
+    "MD4C5M14Work55",
+    "MD4C5Work55"
+  ],
+  "theorems": 91,
+  "theoremNames": [
+    "Cryptopals.MD4BooleanChainWork55.two_spec",
+    "Cryptopals.MD4BooleanChainWork55.three_spec",
+    "Cryptopals.MD4BooleanChainWork55.four_spec",
+    "Cryptopals.MD4BooleanChainWork55.seven_spec",
+    "Cryptopals.MD4BooleanChainWork55.eight_spec",
+    "Cryptopals.MD4OptionChainWork55.bind_result",
+    "Cryptopals.MD4OptionChainWork55.bind_forward",
+    "Cryptopals.MD4OptionChainWork55.bind_inverse",
+    "Cryptopals.MD4OptionChainWork55.chain_result",
+    "Cryptopals.MD4OptionChainWork55.chain_forward",
+    "Cryptopals.MD4OptionChainWork55.chain_inverse",
+    "Cryptopals.MD4OptionChainWork55.six_result",
+    "Cryptopals.MD4OptionChainWork55.six_model_result",
+    "Cryptopals.MD4OptionChainWork55.six_forward",
+    "Cryptopals.MD4OptionChainWork55.six_inverse",
+    "Cryptopals.MD4C5LowWork55.met_result",
+    "Cryptopals.MD4C5LowWork55.met_forward",
+    "Cryptopals.MD4C5LowWork55.met_inverse",
+    "Cryptopals.MD4C5LowWork55.ready_result",
+    "Cryptopals.MD4C5LowWork55.ready_forward",
+    "Cryptopals.MD4C5LowWork55.ready_inverse",
+    "Cryptopals.MD4C5LowWork55.edit_result",
+    "Cryptopals.MD4C5LowWork55.edit_forward",
+    "Cryptopals.MD4C5LowWork55.edit_inverse",
+    "Cryptopals.MD4C5LowWork55.replay_spec",
+    "Cryptopals.MD4C5LowWork55.replay_forward",
+    "Cryptopals.MD4C5LowWork55.replay_inverse",
+    "Cryptopals.MD4C5LowWork55.post_spec",
+    "Cryptopals.MD4C5LowWork55.post_forward",
+    "Cryptopals.MD4C5LowWork55.post_inverse",
+    "Cryptopals.MD4C5LowWork55.result25",
+    "Cryptopals.MD4C5LowWork55.result26",
+    "Cryptopals.MD4C5LowWork55.forward_bound",
+    "Cryptopals.MD4C5LowWork55.inverse_bound",
+    "Cryptopals.MD4C5M8Work55.signed_result",
+    "Cryptopals.MD4C5M8Work55.signed_forward",
+    "Cryptopals.MD4C5M8Work55.signed_inverse",
+    "Cryptopals.MD4C5M8Work55.repair_result",
+    "Cryptopals.MD4C5M8Work55.repair_forward",
+    "Cryptopals.MD4C5M8Work55.repair_inverse",
+    "Cryptopals.MD4C5M8Work55.edit_result",
+    "Cryptopals.MD4C5M8Work55.edit_forward",
+    "Cryptopals.MD4C5M8Work55.edit_inverse",
+    "Cryptopals.MD4C5M8Work55.set30_result",
+    "Cryptopals.MD4C5M8Work55.set30_forward",
+    "Cryptopals.MD4C5M8Work55.set30_inverse",
+    "Cryptopals.MD4C5M8Work55.replay_spec",
+    "Cryptopals.MD4C5M8Work55.replay_forward",
+    "Cryptopals.MD4C5M8Work55.replay_inverse",
+    "Cryptopals.MD4C5M8Work55.post_spec",
+    "Cryptopals.MD4C5M8Work55.post_forward",
+    "Cryptopals.MD4C5M8Work55.post_inverse",
+    "Cryptopals.MD4C5M8Work55.result29",
+    "Cryptopals.MD4C5M8Work55.result30",
+    "Cryptopals.MD4C5M8Work55.forward29",
+    "Cryptopals.MD4C5M8Work55.forward30",
+    "Cryptopals.MD4C5M8Work55.inverse29",
+    "Cryptopals.MD4C5M8Work55.inverse30",
+    "Cryptopals.MD4C5M14Work55.ready28_result",
+    "Cryptopals.MD4C5M14Work55.ready28_forward",
+    "Cryptopals.MD4C5M14Work55.ready28_inverse",
+    "Cryptopals.MD4C5M14Work55.ready31_result",
+    "Cryptopals.MD4C5M14Work55.ready31_forward",
+    "Cryptopals.MD4C5M14Work55.ready31_inverse",
+    "Cryptopals.MD4C5M14Work55.edit28_result",
+    "Cryptopals.MD4C5M14Work55.edit31_result",
+    "Cryptopals.MD4C5M14Work55.edit28_forward",
+    "Cryptopals.MD4C5M14Work55.edit31_forward",
+    "Cryptopals.MD4C5M14Work55.edit28_inverse",
+    "Cryptopals.MD4C5M14Work55.edit31_inverse",
+    "Cryptopals.MD4C5M14Work55.replay_spec",
+    "Cryptopals.MD4C5M14Work55.replay_forward",
+    "Cryptopals.MD4C5M14Work55.replay_inverse",
+    "Cryptopals.MD4C5M14Work55.post_spec",
+    "Cryptopals.MD4C5M14Work55.post_forward",
+    "Cryptopals.MD4C5M14Work55.post_inverse",
+    "Cryptopals.MD4C5M14Work55.result28",
+    "Cryptopals.MD4C5M14Work55.result31",
+    "Cryptopals.MD4C5M14Work55.forward28",
+    "Cryptopals.MD4C5M14Work55.forward31",
+    "Cryptopals.MD4C5M14Work55.inverse28",
+    "Cryptopals.MD4C5M14Work55.inverse31",
+    "Cryptopals.MD4C5Work55.result",
+    "Cryptopals.MD4C5Work55.forward_bound",
+    "Cryptopals.MD4C5Work55.inverse_bound",
+    "Cryptopals.MD4C5Work55.unit_steps",
+    "Cryptopals.MD4C5Work55.through_result",
+    "Cryptopals.MD4C5Work55.through_forward",
+    "Cryptopals.MD4C5Work55.through_inverse",
+    "Cryptopals.MD4C5Work55.through_unit_steps",
+    "Cryptopals.MD4C5Work55.through_result_and_prices"
+  ],
+  "sourceSha256": {
+    "lean/MD4BooleanChainWork55.lean": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+    "lean/MD4OptionChainWork55.lean": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+    "lean/MD4C5LowWork55.lean": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+    "lean/MD4C5M8Work55.lean": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+    "lean/MD4C5M14Work55.lean": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+    "lean/MD4C5Work55.lean": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8",
+    "lean/AuditMD4C5Work55.lean": "d4995f8c67290f1e14c9c0a2067481c3a833eb457ac52e79e1dc86149048490c"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/MD4StepWork55.lean": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "lean/MD4StepLoops55.lean": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+    "lean/MD4BooleanWork55.lean": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+    "lean/MD4OptionWork55.lean": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution7_55.lean": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "lean/MD4ModificationCore.lean": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "lean/MD4StateShift55.lean": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+    "lean/MD4GeneralRepair55.lean": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+    "lean/MD4SecondRound55.lean": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+    "lean/MD4Generated55.lean": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+    "lean/MD4Path55Core.lean": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+    "lean/MD4NaitoThird55.lean": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+    "lean/MD4A6Correction55.lean": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+    "lean/MD4SkippedRepair55.lean": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+    "lean/MD4C6Correction55.lean": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+    "lean/MD4C6Bit32Correction55.lean": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+    "lean/MD4B5BitCorrection55.lean": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+    "lean/MD4C5M8Correction55.lean": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+    "lean/MD4C5M5Correction55.lean": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+    "lean/MD4C5M6Fallback55.lean": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+    "lean/MD4C5LowLoop55.lean": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+    "lean/MD4C5Bit32Correction55.lean": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+    "lean/MD4C5Bit29Correction55.lean": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+    "lean/MD4D5M1Correction55.lean": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+    "lean/MD4NaitoPrefix55.lean": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+    "lean/MD4PrefixRepair55.lean": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+    "lean/MD4A5Selector55.lean": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+    "lean/MD4D5HighLoop55.lean": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+    "lean/MD4C5M8Loop55.lean": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+    "lean/MD4C5M14Tail55.lean": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+    "lean/MD4C5LowTo28.lean": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+    "lean/MD4TargetBits55.lean": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+    "lean/MD4FirstLowGuards55.lean": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+    "lean/MD4FirstM14Guards55.lean": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+    "lean/MD4A5FullLoop55.lean": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+    "lean/MD4FirstMiddle55.lean": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+    "lean/MD4FirstMiddleTail55.lean": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+    "lean/MD4FirstRoundWork55.lean": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+    "lean/MD4SecondPrefixWork55.lean": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+    "lean/MD4B5M10Correction55.lean": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+    "lean/MD4B5M10Bit28Correction55.lean": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+    "lean/MD4B5M11Production55.lean": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+    "lean/MD4B5FirstRoundBridge55.lean": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+    "lean/MD4HostC5Replay55.lean": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+    "lean/MD4HostD5Replay55.lean": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+    "lean/MD4D5Bit18Work55.lean": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+    "lean/MD4A5Work55.lean": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+    "lean/MD4D5HighWork55.lean": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+    "lean/MD4B5GuardTransport55.lean": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+    "lean/MD4B5Ordered55.lean": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+    "lean/MD4HostB5Replay55.lean": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+    "lean/MD4A6SignedBit55.lean": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+    "lean/MD4B5OrderedCompletion55.lean": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+    "lean/MD4A6Ordered55.lean": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+    "lean/MD4A6SourceShield55.lean": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+    "lean/MD4A6ShieldTransport55.lean": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+    "lean/MD4A6C5Shield55.lean": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+    "lean/MD4A6B5Shield55.lean": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+    "lean/MD4A6SourceCompletion55.lean": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+    "lean/MD4D6Correction55.lean": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+    "lean/MD4D6SignedBit55.lean": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+    "lean/MD4D6Ordered55.lean": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+    "lean/MD4D6SourceShield55.lean": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+    "lean/MD4D6ShieldTransport55.lean": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+    "lean/MD4D6C5Shield55.lean": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+    "lean/MD4D6B5Shield55.lean": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+    "lean/MD4D6A6Shield55.lean": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+    "lean/MD4D6SourceCompletion55.lean": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+    "lean/MD4C6SignedBit55.lean": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+    "lean/MD4C6LowerBit55.lean": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+    "lean/MD4C6Ordered55.lean": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+    "lean/MD4C6OrderedCompletion55.lean": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+    "lean/MD4C6SourceShield55.lean": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+    "lean/MD4C6HighOrdered55.lean": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+    "lean/MD4C6ShieldA5D555.lean": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+    "lean/MD4C6ShieldC555.lean": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+    "lean/MD4C6ShieldB555.lean": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+    "lean/MD4C6ShieldA6D655.lean": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+    "lean/MD4C6HighSource55.lean": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+    "lean/MD4C6HighC555.lean": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+    "lean/MD4C6HighB555.lean": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+    "lean/MD4C6HighA655.lean": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+    "lean/MD4C6HighD655.lean": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+    "lean/MD4C6ShieldSource55.lean": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+    "lean/MD4HostEarlyProgram55.lean": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+    "lean/MD4BeforeC5Work55.lean": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b"
+  },
+  "projectImportGraph": {
+    "MD4StepWork55": [],
+    "MD4StepLoops55": [
+      "MD4StepWork55"
+    ],
+    "MD4BooleanWork55": [
+      "MD4StepWork55",
+      "MD4StepLoops55"
+    ],
+    "MD4BooleanChainWork55": [
+      "MD4BooleanWork55"
+    ],
+    "MD4OptionWork55": [
+      "MD4StepWork55"
+    ],
+    "MD4OptionChainWork55": [
+      "MD4OptionWork55"
+    ],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Reliability": [],
+    "Solution7_55": [
+      "Solution4_30",
+      "Reliability"
+    ],
+    "MD4ModificationCore": [
+      "Solution7_55"
+    ],
+    "MD4StateShift55": [
+      "MD4ModificationCore"
+    ],
+    "MD4GeneralRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4SecondRound55": [
+      "MD4GeneralRepair55"
+    ],
+    "MD4Generated55": [
+      "Solution7_55"
+    ],
+    "MD4Path55Core": [
+      "MD4Generated55"
+    ],
+    "MD4NaitoThird55": [
+      "MD4ModificationCore",
+      "MD4Path55Core",
+      "MD4SecondRound55"
+    ],
+    "MD4A6Correction55": [
+      "MD4NaitoThird55"
+    ],
+    "MD4SkippedRepair55": [
+      "MD4A6Correction55"
+    ],
+    "MD4C6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4C6Bit32Correction55": [
+      "MD4C6Correction55",
+      "MD4Generated55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4B5BitCorrection55": [
+      "MD4SecondRound55",
+      "MD4Path55Core",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M8Correction55": [
+      "MD4B5BitCorrection55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4C5M5Correction55": [
+      "MD4C5M8Correction55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M6Fallback55": [
+      "MD4C5M5Correction55"
+    ],
+    "MD4C5LowLoop55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4C5Bit32Correction55": [
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5Bit29Correction55": [
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4D5M1Correction55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4NaitoPrefix55": [
+      "MD4D5M1Correction55"
+    ],
+    "MD4PrefixRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4A5Selector55": [
+      "MD4NaitoPrefix55",
+      "MD4PrefixRepair55"
+    ],
+    "MD4D5HighLoop55": [
+      "MD4A5Selector55",
+      "MD4SecondRound55"
+    ],
+    "MD4C5M8Loop55": [
+      "MD4C5M8Correction55",
+      "MD4D5HighLoop55"
+    ],
+    "MD4C5M14Tail55": [
+      "MD4C5M8Loop55",
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4C5LowTo28": [
+      "MD4C5LowLoop55",
+      "MD4C5Bit29Correction55",
+      "MD4C5M14Tail55"
+    ],
+    "MD4TargetBits55": [
+      "MD4ModificationCore"
+    ],
+    "MD4FirstLowGuards55": [
+      "MD4C5LowTo28",
+      "MD4TargetBits55"
+    ],
+    "MD4FirstM14Guards55": [
+      "MD4FirstLowGuards55"
+    ],
+    "MD4A5FullLoop55": [
+      "MD4FirstM14Guards55"
+    ],
+    "MD4FirstMiddle55": [
+      "MD4A5FullLoop55"
+    ],
+    "MD4FirstMiddleTail55": [
+      "MD4FirstMiddle55"
+    ],
+    "MD4FirstRoundWork55": [
+      "MD4StepWork55",
+      "MD4FirstMiddleTail55"
+    ],
+    "MD4SecondPrefixWork55": [
+      "MD4FirstRoundWork55",
+      "MD4SecondRound55"
+    ],
+    "MD4B5M10Correction55": [
+      "MD4B5BitCorrection55"
+    ],
+    "MD4B5M10Bit28Correction55": [
+      "MD4B5M10Correction55"
+    ],
+    "MD4B5M11Production55": [
+      "MD4B5M10Correction55"
+    ],
+    "MD4B5FirstRoundBridge55": [
+      "MD4FirstMiddleTail55",
+      "MD4B5M10Bit28Correction55",
+      "MD4B5M11Production55"
+    ],
+    "MD4HostC5Replay55": [
+      "MD4C5LowTo28",
+      "MD4C5M14Tail55",
+      "MD4B5FirstRoundBridge55"
+    ],
+    "MD4HostD5Replay55": [
+      "MD4HostC5Replay55"
+    ],
+    "MD4D5Bit18Work55": [
+      "MD4BooleanWork55",
+      "MD4SecondPrefixWork55",
+      "MD4HostD5Replay55"
+    ],
+    "MD4C5LowWork55": [
+      "MD4BooleanChainWork55",
+      "MD4D5Bit18Work55"
+    ],
+    "MD4A5Work55": [
+      "MD4FirstRoundWork55",
+      "MD4StepLoops55",
+      "MD4A5FullLoop55"
+    ],
+    "MD4C5M8Work55": [
+      "MD4C5LowWork55",
+      "MD4A5Work55"
+    ],
+    "MD4C5M14Work55": [
+      "MD4C5LowWork55",
+      "MD4A5Work55"
+    ],
+    "MD4D5HighWork55": [
+      "MD4A5Work55",
+      "MD4D5Bit18Work55"
+    ],
+    "MD4B5GuardTransport55": [
+      "MD4B5FirstRoundBridge55"
+    ],
+    "MD4B5Ordered55": [
+      "MD4B5GuardTransport55"
+    ],
+    "MD4HostB5Replay55": [
+      "MD4HostC5Replay55",
+      "MD4B5Ordered55"
+    ],
+    "MD4A6SignedBit55": [
+      "MD4A6Correction55",
+      "MD4B5BitCorrection55"
+    ],
+    "MD4B5OrderedCompletion55": [
+      "MD4B5Ordered55"
+    ],
+    "MD4A6Ordered55": [
+      "MD4A6SignedBit55",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4A6SourceShield55": [
+      "MD4A6Ordered55"
+    ],
+    "MD4A6ShieldTransport55": [
+      "MD4A6SourceShield55"
+    ],
+    "MD4A6C5Shield55": [
+      "MD4A6ShieldTransport55"
+    ],
+    "MD4A6B5Shield55": [
+      "MD4A6C5Shield55"
+    ],
+    "MD4A6SourceCompletion55": [
+      "MD4A6B5Shield55"
+    ],
+    "MD4D6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4D6SignedBit55": [
+      "MD4A6SourceCompletion55",
+      "MD4D6Correction55"
+    ],
+    "MD4D6Ordered55": [
+      "MD4D6SignedBit55"
+    ],
+    "MD4D6SourceShield55": [
+      "MD4D6Ordered55"
+    ],
+    "MD4D6ShieldTransport55": [
+      "MD4D6SourceShield55"
+    ],
+    "MD4D6C5Shield55": [
+      "MD4D6ShieldTransport55"
+    ],
+    "MD4D6B5Shield55": [
+      "MD4D6C5Shield55"
+    ],
+    "MD4D6A6Shield55": [
+      "MD4D6B5Shield55"
+    ],
+    "MD4D6SourceCompletion55": [
+      "MD4D6A6Shield55"
+    ],
+    "MD4C6SignedBit55": [
+      "MD4D6SourceCompletion55",
+      "MD4C6Correction55"
+    ],
+    "MD4C6LowerBit55": [
+      "MD4C6SignedBit55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C6Ordered55": [
+      "MD4C6LowerBit55",
+      "MD4D6Ordered55"
+    ],
+    "MD4C6OrderedCompletion55": [
+      "MD4C6Ordered55"
+    ],
+    "MD4C6SourceShield55": [
+      "MD4C6OrderedCompletion55",
+      "MD4D6SourceShield55"
+    ],
+    "MD4C6HighOrdered55": [
+      "MD4C6SourceShield55"
+    ],
+    "MD4C6ShieldA5D555": [
+      "MD4C6HighOrdered55"
+    ],
+    "MD4C6ShieldC555": [
+      "MD4C6ShieldA5D555",
+      "MD4D6C5Shield55"
+    ],
+    "MD4C6ShieldB555": [
+      "MD4C6ShieldC555",
+      "MD4B5Ordered55"
+    ],
+    "MD4C6ShieldA6D655": [
+      "MD4C6ShieldB555",
+      "MD4D6A6Shield55"
+    ],
+    "MD4C6HighSource55": [
+      "MD4C6HighOrdered55"
+    ],
+    "MD4C6HighC555": [
+      "MD4C6HighSource55",
+      "MD4C5LowTo28"
+    ],
+    "MD4C6HighB555": [
+      "MD4C6HighC555",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4C6HighA655": [
+      "MD4C6HighB555",
+      "MD4A6Ordered55"
+    ],
+    "MD4C6HighD655": [
+      "MD4C6HighA655",
+      "MD4D6Ordered55"
+    ],
+    "MD4C6ShieldSource55": [
+      "MD4C6ShieldA6D655",
+      "MD4D6C5Shield55",
+      "MD4D6B5Shield55",
+      "MD4C6HighD655"
+    ],
+    "MD4HostEarlyProgram55": [
+      "MD4HostD5Replay55",
+      "MD4HostB5Replay55",
+      "MD4C6ShieldSource55",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4BeforeC5Work55": [
+      "MD4D5HighWork55",
+      "MD4OptionWork55",
+      "MD4HostEarlyProgram55"
+    ],
+    "MD4C5Work55": [
+      "MD4C5LowWork55",
+      "MD4C5M8Work55",
+      "MD4C5M14Work55",
+      "MD4OptionChainWork55",
+      "MD4BeforeC5Work55"
+    ],
+    "AuditMD4C5Work55": [
+      "MD4BooleanChainWork55",
+      "MD4OptionChainWork55",
+      "MD4C5LowWork55",
+      "MD4C5M8Work55",
+      "MD4C5M14Work55",
+      "MD4C5Work55"
+    ]
+  },
+  "sourceCompilation": {
+    "MD4BooleanChainWork55": {
+      "module": "MD4BooleanChainWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.098,
+      "sourceSha256": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0"
+      }
+    },
+    "MD4OptionChainWork55": {
+      "module": "MD4OptionChainWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.15,
+      "sourceSha256": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c"
+      }
+    },
+    "MD4C5LowWork55": {
+      "module": "MD4C5LowWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.768,
+      "sourceSha256": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70"
+      }
+    },
+    "MD4C5M8Work55": {
+      "module": "MD4C5M8Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 20.568,
+      "sourceSha256": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c"
+      }
+    },
+    "MD4C5M14Work55": {
+      "module": "MD4C5M14Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.36,
+      "sourceSha256": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c"
+      }
+    },
+    "MD4C5Work55": {
+      "module": "MD4C5Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.675,
+      "sourceSha256": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+        "MD4C5M8Work55": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+        "MD4C5M14Work55": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+        "MD4OptionChainWork55": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+        "MD4D5HighWork55": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4A6SignedBit55": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+        "MD4B5OrderedCompletion55": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+        "MD4A6Ordered55": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+        "MD4A6SourceShield55": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+        "MD4A6ShieldTransport55": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+        "MD4A6C5Shield55": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+        "MD4A6B5Shield55": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+        "MD4A6SourceCompletion55": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+        "MD4D6Correction55": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+        "MD4D6SignedBit55": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+        "MD4D6Ordered55": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+        "MD4D6SourceShield55": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+        "MD4D6ShieldTransport55": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+        "MD4D6C5Shield55": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+        "MD4D6B5Shield55": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+        "MD4D6A6Shield55": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+        "MD4D6SourceCompletion55": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+        "MD4C6SignedBit55": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+        "MD4C6LowerBit55": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+        "MD4C6Ordered55": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+        "MD4C6OrderedCompletion55": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+        "MD4C6SourceShield55": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+        "MD4C6HighOrdered55": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+        "MD4C6ShieldA5D555": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+        "MD4C6ShieldC555": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+        "MD4C6ShieldB555": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+        "MD4C6ShieldA6D655": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+        "MD4C6HighSource55": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+        "MD4C6HighC555": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+        "MD4C6HighB555": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+        "MD4C6HighA655": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+        "MD4C6HighD655": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+        "MD4C6ShieldSource55": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+        "MD4HostEarlyProgram55": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+        "MD4BeforeC5Work55": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b"
+      }
+    },
+    "AuditMD4C5Work55": {
+      "module": "AuditMD4C5Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.875,
+      "sourceSha256": "d4995f8c67290f1e14c9c0a2067481c3a833eb457ac52e79e1dc86149048490c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 91,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+        "MD4OptionChainWork55": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+        "MD4C5M8Work55": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+        "MD4C5M14Work55": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+        "MD4D5HighWork55": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4A6SignedBit55": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+        "MD4B5OrderedCompletion55": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+        "MD4A6Ordered55": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+        "MD4A6SourceShield55": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+        "MD4A6ShieldTransport55": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+        "MD4A6C5Shield55": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+        "MD4A6B5Shield55": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+        "MD4A6SourceCompletion55": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+        "MD4D6Correction55": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+        "MD4D6SignedBit55": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+        "MD4D6Ordered55": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+        "MD4D6SourceShield55": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+        "MD4D6ShieldTransport55": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+        "MD4D6C5Shield55": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+        "MD4D6B5Shield55": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+        "MD4D6A6Shield55": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+        "MD4D6SourceCompletion55": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+        "MD4C6SignedBit55": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+        "MD4C6LowerBit55": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+        "MD4C6Ordered55": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+        "MD4C6OrderedCompletion55": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+        "MD4C6SourceShield55": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+        "MD4C6HighOrdered55": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+        "MD4C6ShieldA5D555": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+        "MD4C6ShieldC555": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+        "MD4C6ShieldB555": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+        "MD4C6ShieldA6D655": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+        "MD4C6HighSource55": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+        "MD4C6HighC555": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+        "MD4C6HighB555": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+        "MD4C6HighA655": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+        "MD4C6HighD655": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+        "MD4C6ShieldSource55": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+        "MD4HostEarlyProgram55": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+        "MD4BeforeC5Work55": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b",
+        "MD4C5Work55": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "MD4BooleanChainWork55": {
+      "module": "MD4BooleanChainWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 851.715,
+      "peakProcessMemoryMiB": 798.68
+    },
+    "MD4OptionChainWork55": {
+      "module": "MD4OptionChainWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 864.172,
+      "peakProcessMemoryMiB": 810.02
+    },
+    "MD4C5LowWork55": {
+      "module": "MD4C5LowWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2251.621,
+      "peakProcessMemoryMiB": 2197.625
+    },
+    "MD4C5M8Work55": {
+      "module": "MD4C5M8Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2284.5,
+      "peakProcessMemoryMiB": 2231.383
+    },
+    "MD4C5M14Work55": {
+      "module": "MD4C5M14Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2250.617,
+      "peakProcessMemoryMiB": 2197.363
+    },
+    "MD4C5Work55": {
+      "module": "MD4C5Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2242.723,
+      "peakProcessMemoryMiB": 2188.422
+    },
+    "AuditMD4C5Work55": {
+      "module": "AuditMD4C5Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2273.723,
+      "peakProcessMemoryMiB": 2219.469
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MD4BooleanChainWork55.json": "53d204ef78bb16d16b0bbb91ed5c679d8dfba1a2967e15f3e6f005bf568e2cba",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4BooleanChainWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4BooleanChainWork55-windows-memory-2048.json": "d68986e2c37fcb241c77f1c9fa01ae5f5384d035f561d956c5f3a3035aacae50",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionChainWork55.json": "320dbc008caa8df7540e3452272ced5d15af7e17d24f2eabb5cfa15b4fe88437",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionChainWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionChainWork55-windows-memory-2048.json": "eab8697008ccd91a51a5e66643450c62b94c600120ca0b3cdefa867990cd0101",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5LowWork55.json": "1246c6e002d17526faf365bcedae9002583b014fd8372741229b50a6c4947c92",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5LowWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5LowWork55-windows-memory-3072.json": "29ce2835edd58607462dc4fc023612e14c5e597a1c290925cb51345406b021c9",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M8Work55.json": "943aaad0ba8566440eb124752b38548a3690b8bd3fd6f21bf664718a9db334e2",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M8Work55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M8Work55-windows-memory-3072.json": "c8f7b083f542227f960d24bb5c347d5cbf2139982d2f7f33f09ee60ecbd0436a",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M14Work55.json": "3657387f6cb016c1ecedb9896d89a3c9c2228396340a839f963fd294a4cf7ee4",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M14Work55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5M14Work55-windows-memory-3072.json": "2a3f41d556daa2f5d65a79d210f2f6773429396491fe0268a97323d7de282bbf",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5Work55.json": "a5fc6d527af99703e4207c591d9157f3876c0f7841b63319415c774c108cc63c",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5Work55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4C5Work55-windows-memory-3072.json": "3456d1d22e14e0e95c341402c5b7fea7d001554bca33fb495df28bf772fe0fa4",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4C5Work55.json": "7ea8d8f8775db33570aa1515b3768e7f6622d815126ac6ffa41a7f4209912c17",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4C5Work55.log": "96010be950b54678551d59034b882299da415a4f78a792924d8304051d54a36f",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4C5Work55-windows-memory-3072.json": "b069b6f3f089ace2fa91e1afab8ee044f560a42741bd85d3e1e9ab0bca63e3ab"
+  },
+  "axiomDependencies": {
+    "Cryptopals.MD4BooleanChainWork55.two_spec": [
+      "propext"
+    ],
+    "Cryptopals.MD4BooleanChainWork55.three_spec": [
+      "propext"
+    ],
+    "Cryptopals.MD4BooleanChainWork55.four_spec": [
+      "propext"
+    ],
+    "Cryptopals.MD4BooleanChainWork55.seven_spec": [
+      "propext"
+    ],
+    "Cryptopals.MD4BooleanChainWork55.eight_spec": [
+      "propext"
+    ],
+    "Cryptopals.MD4OptionChainWork55.bind_result": [],
+    "Cryptopals.MD4OptionChainWork55.bind_forward": [],
+    "Cryptopals.MD4OptionChainWork55.bind_inverse": [],
+    "Cryptopals.MD4OptionChainWork55.chain_result": [
+      "Quot.sound"
+    ],
+    "Cryptopals.MD4OptionChainWork55.chain_forward": [],
+    "Cryptopals.MD4OptionChainWork55.chain_inverse": [],
+    "Cryptopals.MD4OptionChainWork55.six_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4OptionChainWork55.six_model_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4OptionChainWork55.six_forward": [],
+    "Cryptopals.MD4OptionChainWork55.six_inverse": [],
+    "Cryptopals.MD4C5LowWork55.met_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.met_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.met_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.ready_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.ready_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.ready_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.edit_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.edit_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.edit_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.replay_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.replay_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.replay_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.post_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.post_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.post_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.result25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.result26": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.forward_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5LowWork55.inverse_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.signed_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.signed_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.signed_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.repair_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.repair_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.repair_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.edit_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.edit_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.edit_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.set30_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.set30_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.set30_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.replay_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.replay_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.replay_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.post_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.post_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.post_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.result29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.result30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.forward29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.forward30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.inverse29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M8Work55.inverse30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready28_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready28_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready28_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready31_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready31_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.ready31_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit28_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit31_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit28_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit31_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit28_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.edit31_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.replay_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.replay_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.replay_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.post_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.post_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.post_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.result28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.result31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.forward28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.forward31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.inverse28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5M14Work55.inverse31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.forward_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.inverse_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.through_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.through_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.through_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.through_unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4C5Work55.through_result_and_prices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-03c9059a6df6-1-72p769.json": "f952f96cefd38092e0623404f42c2b513bee57ecbf6b9f462323da3e26e4f18b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-03c9059a6df6-1-72p769.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-03c9059a6df6-source.txt": "03c9059a6df6ec7c441cb7b37a8f37dc5c743c596136c06522cc0d96cd8c8dc5",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-03c9059a6df6-windows-memory-3072.json": "d7a9afc20d06d41e40e73c930475932c7b33755a9d7318ffb8ae3309206c2b3d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-e04c8ed13d1a-1-20p475.json": "f620f3e98c315b18faf6231e9f341ea766d72c187689d4f8babb8916774c3f68",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-e04c8ed13d1a-1-20p475.log": "98b975bc2042ff22ac99a5c6b210415170326d965589c88ae2bf264160317e1b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-e04c8ed13d1a-source.txt": "e04c8ed13d1a3f6ec1de4ed654b446b2b0ea360db9193ecd222f277547f59a0d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5LowWork55-e04c8ed13d1a-windows-memory-3072.json": "61f5713652d9eff8b9eba12af2db1b4f720beaabe614ff6c70b016c15911d4d5",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M14Work55-7fdb3002dbce-1-10p423.json": "c1141e0e167a8d43f080102b490a3867e62e1781414010a93e8287c72a236319",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M14Work55-7fdb3002dbce-1-10p423.log": "ccfbbfb6f57d2b4496c55ed6536e416fabd47b68ae52a7d47ff09f65b04d77c3",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M14Work55-7fdb3002dbce-source.txt": "7fdb3002dbce3016e918baef2b858bd04697a6e5b4eaf4b3a60ce6c516d126cc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M14Work55-7fdb3002dbce-windows-memory-3072.json": "5df15217774a4aa83fdd519eb1120f2d95140fb4f8ea8fce582361ad4b5d26d4",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M8Work55-ed3770f6a7b2-1-19p557.json": "3949192efc98fe6d282e29ca4a6176eea09d4d8dbbf8926bd90158d3378cd07c",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M8Work55-ed3770f6a7b2-1-19p557.log": "4bfd65b289aad8de5a4da207839b85a29173ea1ae3facc9f55b93c164a8b41d9",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M8Work55-ed3770f6a7b2-source.txt": "ed3770f6a7b201065379d21ad5de20c2590063837cf051330ec098cb5db31785",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5M8Work55-ed3770f6a7b2-windows-memory-3072.json": "be3272ef3d71628a0658b7be87d6ed5ce4815f48e67626449bd7507eccd2a7aa",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-0017621ff0d9-3221226505-15p774.json": "b83cdcd3092d90b4143d2166ecc3f43d75d046e31fee06f9256a9bd128f91886",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-0017621ff0d9-3221226505-15p774.log": "fb18655fb12f70559a46ceb4b29b8ad6048b3ddec96523f61f455aaa880d94ed",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-0017621ff0d9-source.txt": "0017621ff0d9cea1f25df683692551f1b546269635813778c06ba3092fd79564",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-0017621ff0d9-windows-memory-3072.json": "eebba665eed0ca1f95d8f87124e62cd812b81c25387ae24dccf3b81698fabe8a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-10774a82a9a9-1-17p421.json": "b5eb501efa73409ce6e94716ad96363f9c686fe3357d265fd45fa10106ce5854",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-10774a82a9a9-1-17p421.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-10774a82a9a9-source.txt": "10774a82a9a99c63f9a2d64512a2e752d5d6363b877b2c0e963bdec92b3c3e85",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-10774a82a9a9-windows-memory-3072.json": "9fa62697cbad3bca0e968190865856e4d7429a38d8994a410ee7bb47b7d38f60",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-179f71b363cb-1-19p898.json": "ac258de99f0b8036d133b15525f428b514798833c66eea72edf267d8d32513b8",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-179f71b363cb-1-19p898.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-179f71b363cb-source.txt": "179f71b363cb7861be4740aba8978247820dd433a72fdb48a7779e10efaf5a9b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-179f71b363cb-windows-memory-3072.json": "61dc4576a1765c3f27d7aaeb838d6c8324b7de70d47b9382da2bfc80495bffb7",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-41808bbfd181-3221226505-23p897.json": "f36835da2304e17d5d879d6b452179130a0ceba80b7f6c679b1d3368542f3bfe",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-41808bbfd181-3221226505-23p897.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-41808bbfd181-source.txt": "41808bbfd1819dfb0bcd0b77289b595db4349a8ac66acddd193022fa753b6ade",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-41808bbfd181-windows-memory-3072.json": "97cef959560b3c2adc84c5a71365f0a9eb6b328e00c0e505d32009260d30d955",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-421b5a66c6a3-3221226505-18p364.json": "9ab0a0e2a6b1f30d7801867105928f4ad84ced6a83fdd383c266797354848ebf",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-421b5a66c6a3-3221226505-18p364.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-421b5a66c6a3-source.txt": "421b5a66c6a353556ef591e9d275d363348729c49dc11f4eb30d4b231b23c184",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-421b5a66c6a3-windows-memory-3072.json": "ee53fd2caafcfbb0cbc94c330ac97c4a39df2d41bac39bafad3a13e3f26419ea",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-52441189ac18-3221226505-18p38.json": "8ad1c5e50f283567e27199c5f27d20321230a85d4ee5f9fad543d1462a7daefb",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-52441189ac18-3221226505-18p38.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-52441189ac18-source.txt": "52441189ac18b5b7a8de666d2d11800bc59bd467510522cf4c335af0876d0d1b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-52441189ac18-windows-memory-3072.json": "65c33e72bb14f19ba723c1d0b60543fd0a4a4df81e9ead3ddcdff97b4b0adaed",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-566b77ab6fe2-3221226505-18p173.json": "c7d822e2fdb2578e232042034485698ba83684d79395d61359afc0562768391b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-566b77ab6fe2-3221226505-18p173.log": "c0104180c5b9cdfcb67f95b0299cdf947b1d7e45805806e1bf5f9898c09124aa",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-566b77ab6fe2-source.txt": "566b77ab6fe27890b09fff60889e6e6ed5a11d8e1d45aa7cf542ef37113d1a04",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-566b77ab6fe2-windows-memory-3072.json": "c14435ac4d55d67de2aefba2aabc378e6503247461b6af965dfe6cbaf0b91e08",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-6255fcf1191b-1-8p888.json": "985b94a57a94434910443de9b9b67f91e64602897b4fb3ddfe4b25872b60c3de",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-6255fcf1191b-1-8p888.log": "acf57702d6ee04a7cbb574d85c237c0babeb0616c3070dd6c1ba8b2193ef3940",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-6255fcf1191b-source.txt": "6255fcf1191bfa75c951a7d99f1fba9e215845e3d19ad7b343bd3c8080012dca",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-6255fcf1191b-windows-memory-3072.json": "6de2c2aa96bb69e4f371662d58a1e24d404c8ba6af3c188471d3e17dbc734a90",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-68507bf80449-1-17p263.json": "ce9ce81f6a35b3df632a154587cdc8adb4e864397a2f95c008686a2d8193a760",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-68507bf80449-1-17p263.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-68507bf80449-source.txt": "68507bf80449d036c86e1297985fd5fe98486a2d46bcf7e8788295090e58f9d8",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-68507bf80449-windows-memory-3072.json": "681c1bab9bf7e8239eaf8073755810561970808ba359b331268c7d18e7d320ed",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-91ad7ccd397c-3221226505-34p798.json": "312c6f24d6eaa69825cb24106830c8403f0de2c2e9c3026134e25b9f216dca3d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-91ad7ccd397c-3221226505-34p798.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-91ad7ccd397c-source.txt": "91ad7ccd397cd210c4872909699094bb54d58a4555e65e6088158cef1302e996",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-91ad7ccd397c-windows-memory-3072.json": "a489e79a398e587151bf9f150da82f12fa4b675a38f026f343029b21291cc757",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a35a780ed2ac-3221226505-18p533.json": "96d39d9331f1dc1b5f23fc1c9b4bc1db2e5a159b2d30f09fba76a71d5b95a86d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a35a780ed2ac-3221226505-18p533.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a35a780ed2ac-source.txt": "a35a780ed2ac67514663ae8407babe835a48afe2f315a802274df6a63ea4ed3c",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a35a780ed2ac-windows-memory-3072.json": "80c2382f8b027480e1f41ce4702ab6d14ea4af1ba84af9693d9305ccebb1fdbc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a5d1758f584a-1-17p256.json": "11d34fade2f5fa6dffcd90078ececf8d08347620ab5b62830c9506a2fa428047",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a5d1758f584a-1-17p256.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a5d1758f584a-source.txt": "a5d1758f584aed3e07faf44262284fdad4777b98b911b041685d019219fe04b6",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a5d1758f584a-windows-memory-3072.json": "f60f7001099bec2d21954b0ab820aef15efb9fb66d888c05a570df5da1eb725b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a7a4b05126b3-3221226505-34p018.json": "b345aabc4f7127084b02e9f3bb696954a22c10f89deb91ee3a7f1de9017a11f6",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a7a4b05126b3-3221226505-34p018.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a7a4b05126b3-source.txt": "a7a4b05126b3239b28440ac9a3803f1fc88bb848d8985964bc9132ed093f2345",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-a7a4b05126b3-windows-memory-3072.json": "54afb64eed49ab0ca613462902b45afa9b2a3002e518dfa1604e3fc3f59de7ce",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bb6e14c36635-3221226505-34p189.json": "d0275a43270fe63dd6a58d36f18074602ef906e27cf2e5eec5ff8e524a02bbbc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bb6e14c36635-3221226505-34p189.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bb6e14c36635-source.txt": "bb6e14c36635427f3570b1778741b69a982e0968e94eaba022909de497c64eab",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bb6e14c36635-windows-memory-3072.json": "83a83b3d8ddeec85b7cb934b955ebe5c73b8102c2cd1901096578dd0161f8041",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bbfc36c328bf-1-35p723.json": "da979c8f679b29dd4b5417263e1219d0d10c6f02427ccb16ed43393ecd50a2d2",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bbfc36c328bf-1-35p723.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bbfc36c328bf-source.txt": "bbfc36c328bfedf6f73b712d86c397c630812b342476f717e8571f7b7f3cb979",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-bbfc36c328bf-windows-memory-3072.json": "978b42fd68d853cc030f103ade226641eccb7db74f5f8ac7d056e4c660cebcc7",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-c04b94d1d71f-3221226505-18p713.json": "b1e6ff63955848f7a2d9b25c2ee919c0b768a357e341a4e6e0c7cbd5feafdbf3",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-c04b94d1d71f-3221226505-18p713.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-c04b94d1d71f-source.txt": "c04b94d1d71fdbdf69dc86266e9d7636b3e9894682b2c8b4c68d8a2f43d9db82",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-c04b94d1d71f-windows-memory-3072.json": "134e87f35c8aeeb5663d052c10cdb673b415728591786cf96f70479a1b882704",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-complete-draft.txt": "7ac401e53b732871e6e20b71f5af98181bc7d1419187f7a676dc843af7839ab9",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-conv-full-draft.txt": "a5d1758f584aed3e07faf44262284fdad4777b98b911b041685d019219fe04b6",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-current-full-draft.txt": "10774a82a9a99c63f9a2d64512a2e752d5d6363b877b2c0e963bdec92b3c3e85",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d151af169e58-1-9p789.json": "819099813886707d727931a803f27861ac17564ca67e984d938d0290fb715b2e",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d151af169e58-1-9p789.log": "d2ecb150cc623efdde68c3e86694eb202c114d7e8ab300469f361cb1cfc9f342",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d151af169e58-source.txt": "d151af169e58c4a7ac87fe9aa41eceab9934a990692bc7e14c4e2f17aa1a07b7",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d151af169e58-windows-memory-3072.json": "e67981853a29e831e9a7e6435b4a22c4753c8175f99c86b6b11d69f55150a4b8",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d74981dd6df8-3221226505-19p92.json": "db17d477ed261290febcaa04a46bbd515b256511c1acff465e53092eb5d1ab8a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d74981dd6df8-3221226505-19p92.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d74981dd6df8-source.txt": "d74981dd6df8bcbeb7d875edc9779e867d12ddc1ecb28920c1e6dc2d8ef99375",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d74981dd6df8-windows-memory-3072.json": "48673b66a250bc8da30554af77f79d5f2c68010bafc09d65ebc84a85237be6af",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d9ce2f9102cf-1-17p655.json": "3b77942a6905dbfd644ea2c2a8cba782f88c2bb825581eca22676e909bfa4fdc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d9ce2f9102cf-1-17p655.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d9ce2f9102cf-source.txt": "d9ce2f9102cf30a507a5f1ae017ce089d40e451ee2782483e22a74c5633f91a1",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-d9ce2f9102cf-windows-memory-3072.json": "5d59de25facdd54b3eac3cb83cb16c75de1995c770a14b2743f5bb4317258553",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e0211926ff0c-3221226505-18p655.json": "d5cdb68017f62755dbedef2618030ed7fb3c074d424463d2248def68e1a43e26",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e0211926ff0c-3221226505-18p655.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e0211926ff0c-source.txt": "e0211926ff0c9c7646c273afbf73378480d02df1aab22eea0b67b95423a17cfa",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e0211926ff0c-windows-memory-3072.json": "f51cd6bd3db3846227d49289d266e4a1fc3443a6ce3f651f50cc025383d87090",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e13f51434676-1-8p934.json": "31fb475eab199b7fd0a5e63371a91f50a87c56e4412a06a909ee991b849e0649",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e13f51434676-1-8p934.log": "8d39403d30c9244cc6f6ba87c328248575164024d0e51962f2072f40e0ebc27a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e13f51434676-source.txt": "e13f51434676de223e65ee9435691800532a9736fdb11f729b6bf0a21ec4fade",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e13f51434676-windows-memory-3072.json": "eb4fe582834ed22087a568a09d89f44da0001b18029daefd1352965c7e39d11d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e392b4e66121-3221226505-18p998.json": "2084084efc5d6eeb833d5b38512456f9fe8b719f4e77d367616465f374efbb58",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e392b4e66121-3221226505-18p998.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e392b4e66121-source.txt": "e392b4e66121d3b353577b83a83d55b4d1a9e1a2646066b6e7e9f7e3083f3c4d",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e392b4e66121-windows-memory-3072.json": "3e79ae06c31411e77514c571eccc1ca4cf5e1e9ee21e2965ec384607799e1c4f",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e516cc33befc-1-9p339.json": "4f7be264f5ad750d1fbffa82e117f62d862022f54bcee50aed4bd0d58ef99c8b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e516cc33befc-1-9p339.log": "2c153f9e8cd1779625301d5124f4cb26bb6faf4a0a4ab7029c90b1407138f909",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e516cc33befc-source.txt": "e516cc33befc49943ec5f5bad40415c392ac3646d9668a5fe4a9b1bbc0dcb055",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e516cc33befc-windows-memory-3072.json": "55d151fb138e6f35fd79257f96330ae0595bf5b6c89cc6944d2515973494835a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-1-21p484.json": "2ea9f6ba6fb061ad133fd8dd16dacd2aa327b1955fc6c7c1634fed068b062cf6",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-1-21p484.log": "8ecf7f5a3aad4ea54a120b6cef1a61bd71dd67a07ab44837729a47d20c446e0a",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-3221226505-18p454.json": "f73653dfd513d08b611d4e076f3e16e6e2d9fb903b469e12c1f22aa9f85e4f2c",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-3221226505-18p454.log": "c0104180c5b9cdfcb67f95b0299cdf947b1d7e45805806e1bf5f9898c09124aa",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-source.txt": "e70be19c671980fe5f11bebf6b5f767d0534b5a3ddf0c56ade7c587f8dd99653",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-windows-memory-3072.json": "5bc021b0fd98b37dcfab2a408068cfb7dd80b59298b729a9a0d1398ae5eb3226",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-e70be19c6719-windows-memory-4096.json": "14264fad951ae1fb7c3ef2a0c8cd2e0a4e3f39ac003aa42a333f5d97d3ac2bff",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f55063f32ec0-1-8p745.json": "9374c2f6cb0c982f7fc12282b4af1fb462509cf1adab4603423cd12937e7c6cb",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f55063f32ec0-1-8p745.log": "59d543406c44c9329de5d80a483866e38587b070bb5ea11d229adbf4c723063e",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f55063f32ec0-source.txt": "f55063f32ec038c4b2a607fb79fa64f43e196ba519d4298992bd203a989b53d5",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f55063f32ec0-windows-memory-3072.json": "b9895a1175f0c8bc7160660b6df22ddfb29e0b862b0c75c9b553aeed2bda129b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f8a9e8d3e2e2-1-19p185.json": "bb4558a74fa00ea2dbb30da7413372d822c38b4c13a106027ccc8a40db6e72b8",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f8a9e8d3e2e2-1-19p185.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f8a9e8d3e2e2-source.txt": "f8a9e8d3e2e218d4acb1c1c5fc994c7e0b620a9f7b21fc8ede9a50f1658e8fea",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-f8a9e8d3e2e2-windows-memory-3072.json": "b6ce09483973633ec9861a0606f36f06b51bc999490551ce6f8385fbe68e4bb7",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-final-interface-draft.txt": "179f71b363cb7861be4740aba8978247820dd433a72fdb48a7779e10efaf5a9b",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-goal-directed-draft.txt": "904b08d7e6613ece3a2b6259c5b9c430cd6b29a9fdbd2abbc6a684e9e3fcbfd7",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-opaque-full-draft.txt": "0017621ff0d9cea1f25df683692551f1b546269635813778c06ba3092fd79564",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-restricted-prefix-draft.txt": "d9ce2f9102cf30a507a5f1ae017ce089d40e451ee2782483e22a74c5633f91a1",
+    "outputs/research/mathematics/md4-c5-work-development/MD4C5Work55-six-full-draft.txt": "10774a82a9a99c63f9a2d64512a2e752d5d6363b877b2c0e963bdec92b3c3e85",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-773857abde1a-before-six-adapter-windows-memory-2048.json": "aac1a5528c68afd6f26d89bfbceb4ce6f4019f943a584235e94654a9f24a0031",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-773857abde1a-before-six-adapter.json": "dd356af4aa6427d4f93b63a58d2dcd25a158c73c27656ddfdb853ac2468dd4e0",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-773857abde1a-before-six-adapter.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-773857abde1a-source.txt": "773857abde1a53a4165e0aae5caca426865b58ebf530b1a485862617f85cd0ed",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-a94b5356a5f8-before-lightweight-interface-windows-memory-2048.json": "3b6b48bda3c891551daca934f03348bd24ad673236ede42f58fb374f836671bc",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-a94b5356a5f8-before-lightweight-interface.json": "31329299575a7138d60dc30512b1208fcaded758f3f5a5804721603f68413b78",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-a94b5356a5f8-before-lightweight-interface.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-a94b5356a5f8-source.txt": "a94b5356a5f8386eb4a0ff0b9d055453f1b23fc73823fc86e8c2ac93bc4f3345",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-b6b41d0db718-1-1p173.json": "02008a126a473a43e1b88c52cd28fb364d11753e9ac69191ac0f20c3256e33a5",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-b6b41d0db718-1-1p173.log": "8b852e3a90863e069f6f681488437067b36380810a0d5557fe0289aec27ed374",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-b6b41d0db718-source.txt": "b6b41d0db718a60e9fb9b8079477a9d928103823478af7d08fdb0eb8cd4746b0",
+    "outputs/research/mathematics/md4-c5-work-development/MD4OptionChainWork55-b6b41d0db718-windows-memory-2048.json": "0e396742edb6e6ee409514aa64fe2519fb9cf108173a034e7be84c64c1f5c6e0"
+  },
+  "retainedEvidenceSha256": {
+    "docs/MD4_C5_WORK_COMPONENT.md": "7c2bfb76a80d31639affd79df8160b9b84dd98dc7710d7b13a9f5bfff9fcf242",
+    "outputs/research/mathematics/md4-c5-work-audit-plan.json": "8fbc113eda873f3d2928d42a1951f3d072cb18def7b760519f32a7d703d4af0e",
+    "outputs/research/mathematics/checkpoint_md4_c5_work.py": "620c5e76850e9d8a76d56b395732e734eceaf5d62a1116fc65b043e3bcf166a2",
+    "outputs/research/mathematics/run_md4_c5_work_source.py": "fa06d25ef40224d850cf417e778cd2ae8f3d70e9381a2d724a785670d93a6dcc",
+    "outputs/research/mathematics/run_md4_c5_work_with_os_cap.py": "7ed83fd6b8a54135f87c2f7f01b7a5fe668e9e15aa725309b2b3b8ac335ac9f3"
+  },
+  "sourceCompilerSeconds": 52.619,
+  "exactNameQuerySeconds": 8.875,
+  "parentReceiptSha256": {
+    "docs/benchmarks/md4-d5-work-source-checkpoint.json": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
+    "docs/benchmarks/md4-full-work-source-checkpoint.json": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "initialLargerCapBaselineReuse": {
+    "failure": "outputs/research/mathematics/md4-paper-development/MD4ModificationCore-e86c9c6ff38d-2048.json",
+    "containedImport": "MD4ModificationCore",
+    "sourceSha256": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "exactTarget2048AttemptClaimed": false
+  },
+  "priorReceiptUnionNames": 2487,
+  "disjointNewNames": 91,
+  "checkedReceiptUnionNames": 2578,
+  "freshJoined2578Query": false,
+  "freshCombinedSourceBuild": false,
+  "correctedPaper124CollisionProved": true,
+  "completeWeightedOuterWorkProved": true,
+  "completeInitialWritesAndA5ScheduleProved": true,
+  "completeThroughD5ScheduleProved": true,
+  "c5BranchForwardCaps": {
+    "25": 240,
+    "26": 240,
+    "28": 295,
+    "29": 351,
+    "30": 315,
+    "31": 209
+  },
+  "c5BranchInverseCaps": {
+    "25": 1,
+    "26": 1,
+    "28": 0,
+    "29": 4,
+    "30": 4,
+    "31": 0
+  },
+  "c5SourceOrder": [
+    25,
+    26,
+    28,
+    29,
+    30,
+    31
+  ],
+  "c5ForwardCap": 1650,
+  "c5InverseCap": 10,
+  "c5UnitStepCap": 1660,
+  "beforeB5ForwardCap": 3282,
+  "beforeB5InverseCap": 70,
+  "beforeB5UnitStepCap": 3352,
+  "beforeB5SourceResultAndSuccessfulReturnProved": true,
+  "allSixC5BranchesAndGuardReplayRejectionPathsCovered": true,
+  "completeThroughC5ScheduleProved": true,
+  "completePreparation": false,
+  "fullPrimitiveStepScheduleProved": false,
+  "completeW2": true,
+  "completeW3": false,
+  "completeW4": false,
+  "completeR104b4": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.4",
+  "nextMathematicalObligation": "W3.b: B5 and late preparation prices; W3.c verifier; W3.d complete cost composition; then W4-W5"
+}

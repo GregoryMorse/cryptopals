@@ -1,0 +1,110 @@
+import MD4C5LowWork55
+import MD4C5M8Work55
+import MD4C5M14Work55
+import MD4OptionChainWork55
+import MD4BeforeC5Work55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 2500000
+
+/-! The six actual C5 branches in source order, retaining failed-prefix work. -/
+namespace Cryptopals.MD4C5Work55
+
+abbrev Block := Vector (BitVec 32) 16
+abbrev Report := MD4StepWork55.Report (Option Block)
+
+private theorem source_six {A : Type} (a b c d e f : A → Option A) (initial : A) :
+    MD4HostEarlyProgram55.chain [a,b,c,d,e,f] initial =
+      MD4OptionChainWork55.sixSource a b c d e f initial := by
+  rfl
+
+
+def run (block : Block) : Report :=
+  MD4OptionChainWork55.six (fun value => MD4C5LowWork55.run value 9 25)
+    (fun value => MD4C5LowWork55.run value 10 26) MD4C5M14Work55.run28
+    MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31 block
+
+attribute [local irreducible] run
+  MD4C5LowWork55.run MD4C5M8Work55.run29 MD4C5M8Work55.run30
+  MD4C5M14Work55.run28 MD4C5M14Work55.run31 MD4BeforeC5Work55.run
+  MD4ModificationCore.firstRoundPrefix MD4SecondRound55.secondPrefix
+  MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+  MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+
+theorem result (block : Block) : (run block).value = MD4HostEarlyProgram55.c5 block := by
+  have same := MD4OptionChainWork55.six_model_result
+    (fun value => MD4C5LowWork55.run value 9 25) (fun value => MD4C5LowWork55.run value 10 26)
+    MD4C5M14Work55.run28 MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31
+    MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+    MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+    MD4C5LowWork55.result25 MD4C5LowWork55.result26 MD4C5M14Work55.result28
+    MD4C5M8Work55.result29 MD4C5M8Work55.result30 MD4C5M14Work55.result31 block
+  exact same.trans (source_six MD4HostC5Replay55.host25 MD4HostC5Replay55.host26
+    MD4HostC5Replay55.host28 MD4HostC5Replay55.host29 MD4HostC5Replay55.host30
+    MD4HostC5Replay55.host31 block).symm
+
+
+theorem forward_bound (block : Block) : (run block).forward ≤ 1650 := by
+  unfold run
+  exact MD4OptionChainWork55.six_forward
+    (fun value => MD4C5LowWork55.run value 9 25) (fun value => MD4C5LowWork55.run value 10 26)
+    MD4C5M14Work55.run28 MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31
+    240 240 295 351 315 209
+    (fun value => MD4C5LowWork55.forward_bound value 9 25)
+    (fun value => MD4C5LowWork55.forward_bound value 10 26)
+    MD4C5M14Work55.forward28 MD4C5M8Work55.forward29 MD4C5M8Work55.forward30
+    MD4C5M14Work55.forward31 block
+
+theorem inverse_bound (block : Block) : (run block).inverse ≤ 10 := by
+  unfold run
+  exact MD4OptionChainWork55.six_inverse
+    (fun value => MD4C5LowWork55.run value 9 25) (fun value => MD4C5LowWork55.run value 10 26)
+    MD4C5M14Work55.run28 MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31
+    1 1 0 4 4 0
+    (fun value => MD4C5LowWork55.inverse_bound value 9 25)
+    (fun value => MD4C5LowWork55.inverse_bound value 10 26)
+    MD4C5M14Work55.inverse28 MD4C5M8Work55.inverse29 MD4C5M8Work55.inverse30
+    MD4C5M14Work55.inverse31 block
+
+theorem unit_steps (block : Block) : (run block).forward + (run block).inverse ≤ 1660 := by
+  have forward := forward_bound block
+  have inverse := inverse_bound block
+  omega
+
+def throughC5 (initial : Block) : Report :=
+  MD4OptionChainWork55.bind (MD4BeforeC5Work55.run initial) run
+
+attribute [local irreducible] throughC5
+
+theorem through_result (initial : Block) : (throughC5 initial).value =
+    (MD4HostEarlyProgram55.beforeC5 initial).bind MD4HostEarlyProgram55.c5 := by
+  simp only [throughC5, MD4OptionChainWork55.bind_result, MD4BeforeC5Work55.result, result]
+
+theorem through_forward (initial : Block) : (throughC5 initial).forward ≤ 3282 := by
+  unfold throughC5
+  exact MD4OptionChainWork55.bind_forward _ _ 1632 1650
+    (MD4BeforeC5Work55.forward_bound initial) forward_bound
+
+theorem through_inverse (initial : Block) : (throughC5 initial).inverse ≤ 70 := by
+  unfold throughC5
+  exact MD4OptionChainWork55.bind_inverse _ _ 60 10
+    (MD4BeforeC5Work55.inverse_bound initial) inverse_bound
+
+theorem through_unit_steps (initial : Block) :
+    (throughC5 initial).forward + (throughC5 initial).inverse ≤ 3352 := by
+  have forward := through_forward initial
+  have inverse := through_inverse initial
+  omega
+
+theorem through_result_and_prices (initial : Block) :
+    ∃ final, (throughC5 initial).value = some final ∧
+      MD4B5GuardTransport55.allGuards final ∧
+      (throughC5 initial).forward ≤ 3282 ∧ (throughC5 initial).inverse ≤ 70 := by
+  obtain ⟨final, ready, _, _, _, _, _, _, _, _, _, stages⟩ :=
+    MD4C6ShieldSource55.source_through_c5_next_shields initial
+  refine ⟨final, ?_, ready, through_forward initial, through_inverse initial⟩
+  rw [through_result, MD4HostEarlyProgram55.before_c5_eq_source, Option.bind_some,
+    MD4HostEarlyProgram55.c5_of_stages _ _ stages]
+
+end Cryptopals.MD4C5Work55

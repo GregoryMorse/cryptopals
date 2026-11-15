@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:78:106: error: Type mismatch
+  rfl
+has type
+  ?m.4 = ?m.4
+but is expected to have type
+  (edit28 block).value = MD4C5Bit29Correction55.correction block
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:80:112: error: Type mismatch
+  rfl
+has type
+  ?m.4 = ?m.4
+but is expected to have type
+  (edit31 block).value = MD4C5Bit32Correction55.table3Correction block
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:82:71: error: Type mismatch
+  rfl
+has type
+  ?m.6 = ?m.6
+but is expected to have type
+  (edit28 block).forward = 0
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:84:71: error: Type mismatch
+  rfl
+has type
+  ?m.6 = ?m.6
+but is expected to have type
+  (edit31 block).forward = 0
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:86:71: error: Type mismatch
+  rfl
+has type
+  ?m.6 = ?m.6
+but is expected to have type
+  (edit28 block).inverse = 0
+D:\Source\Repos\cryptopals\lean\MD4C5M14Work55.lean:88:71: error: Type mismatch
+  rfl
+has type
+  ?m.6 = ?m.6
+but is expected to have type
+  (edit31 block).inverse = 0

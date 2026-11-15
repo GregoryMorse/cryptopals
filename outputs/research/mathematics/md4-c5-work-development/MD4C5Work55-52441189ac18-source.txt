@@ -1,0 +1,42 @@
+import MD4C5LowWork55
+import MD4C5M8Work55
+import MD4C5M14Work55
+import MD4OptionChainWork55
+import MD4BeforeC5Work55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 2500000
+
+/-! The six actual C5 branches in source order, retaining failed-prefix work. -/
+namespace Cryptopals.MD4C5Work55
+
+abbrev Block := Vector (BitVec 32) 16
+abbrev Report := MD4StepWork55.Report (Option Block)
+
+def steps : List (Block → Report) :=
+  [fun block => MD4C5LowWork55.run block 9 25,
+   fun block => MD4C5LowWork55.run block 10 26,
+   MD4C5M14Work55.run28, MD4C5M8Work55.run29, MD4C5M8Work55.run30, MD4C5M14Work55.run31]
+
+def models : List (Block → Option Block) :=
+  [MD4HostC5Replay55.host25, MD4HostC5Replay55.host26, MD4HostC5Replay55.host28,
+   MD4HostC5Replay55.host29, MD4HostC5Replay55.host30, MD4HostC5Replay55.host31]
+
+def run (block : Block) : Report := MD4OptionChainWork55.chain steps block
+
+attribute [local irreducible] run
+  MD4C5LowWork55.run MD4C5M8Work55.run29 MD4C5M8Work55.run30
+  MD4C5M14Work55.run28 MD4C5M14Work55.run31 MD4BeforeC5Work55.run
+  MD4ModificationCore.firstRoundPrefix MD4SecondRound55.secondPrefix
+  MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+  MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+
+theorem branch_results : MD4OptionChainWork55.Matches
+    (fun step model => ∀ block, (step block).value = model block) steps models :=
+  .cons MD4C5LowWork55.result25 (.cons MD4C5LowWork55.result26
+    (.cons MD4C5M14Work55.result28 (.cons MD4C5M8Work55.result29
+      (.cons MD4C5M8Work55.result30 (.cons MD4C5M14Work55.result31 .nil)))))
+
+
+end Cryptopals.MD4C5Work55

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T11:40:24.779582+00:00",
+  "recordedAtUtc": "2026-11-15T12:40:13.019509+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -1532,7 +1532,7 @@
       "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
       "repairSteps": [
         "Reuse the checked generic/direct-field adapter and complete all-attempt weighted accounting; do not restart the old failed record-projection repair.",
-        "Reuse the proved initial/A5/D5 schedules through the C5 entry point. Derive all six C5, three B5 and late A6/D6/C6 prices with every actual guard, replay and correction call.",
+        "Reuse the proved initial/A5/D5/C5 schedules through the B5 entry point. Derive all three B5 and late A6/D6/C6 prices with every actual guard, replay and correction call; preserve proof-carrying opaque stage sharing at composition boundaries.",
         "Prove verifier schedule prices for stepWord/holds/allConditions and both complete padded digests, including exceptional indices and short-circuit bounds; separate other operation units.",
         "Substitute the proved preparation/verifier prices into the complete weighted report and join correctness and all failed attempts plus zero-input fallback.",
         "Compile all changed sources and query every new exact endpoint before accepting the complete W3 primitive/step-price obligation; retain explicit model/average-law boundaries."
@@ -1543,7 +1543,6 @@
         "acceptanceField": "completeWeightedOuterWorkProved"
       },
       "remainingSubtasks": [
-        "W3.b-C5-six-branches",
         "W3.b-B5-three-branches",
         "W3.b-late-A6-D6-C6",
         "W3.c-verifier-schedule",
@@ -1563,12 +1562,17 @@
           "receipt": "docs/benchmarks/md4-d5-work-source-checkpoint.json",
           "sha256": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
           "acceptanceField": "completeThroughD5ScheduleProved"
+        },
+        {
+          "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
+          "sha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
+          "acceptanceField": "completeThroughC5ScheduleProved"
         }
       ],
       "schedulePackets": [
         {
           "id": "W3.b-C5-six-branches",
-          "status": "pending",
+          "status": "checked",
           "dependsOn": [
             "checked-through-D5"
           ],
@@ -1585,7 +1589,10 @@
             "docs/benchmarks/md4-c5-work-source-checkpoint.json"
           ],
           "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+          "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
+          "receiptSha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
+          "acceptanceField": "completeThroughC5ScheduleProved"
         },
         {
           "id": "W3.b-B5-three-branches",

@@ -1,0 +1,77 @@
+import MD4OptionWork55
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Counted optional-result sequencing, including failed prefixes. -/
+namespace Cryptopals.MD4OptionChainWork55
+
+open MD4StepWork55
+variable {α β : Type}
+
+def bind (before : Report (Option α)) (next : α → Report (Option β)) : Report (Option β) :=
+  match before.value with
+  | none => ⟨none, before.forward, before.inverse⟩
+  | some value =>
+      let after := next value
+      ⟨after.value, before.forward + after.forward, before.inverse + after.inverse⟩
+
+theorem bind_result (before : Report (Option α)) (next : α → Report (Option β)) :
+    (bind before next).value = before.value.bind (fun value => (next value).value) := by
+  unfold bind
+  cases before.value <;> rfl
+
+theorem bind_forward (before : Report (Option α)) (next : α → Report (Option β))
+    (beforeCap nextCap : Nat) (beforeBound : before.forward ≤ beforeCap)
+    (nextBound : ∀ value, (next value).forward ≤ nextCap) :
+    (bind before next).forward ≤ beforeCap + nextCap := by
+  unfold bind
+  cases before.value with
+  | none => exact Nat.le_trans beforeBound (Nat.le_add_right _ _)
+  | some value => exact Nat.add_le_add beforeBound (nextBound value)
+
+theorem bind_inverse (before : Report (Option α)) (next : α → Report (Option β))
+    (beforeCap nextCap : Nat) (beforeBound : before.inverse ≤ beforeCap)
+    (nextBound : ∀ value, (next value).inverse ≤ nextCap) :
+    (bind before next).inverse ≤ beforeCap + nextCap := by
+  unfold bind
+  cases before.value with
+  | none => exact Nat.le_trans beforeBound (Nat.le_add_right _ _)
+  | some value => exact Nat.add_le_add beforeBound (nextBound value)
+
+def chain : List (α → Report (Option α)) → α → Report (Option α)
+  | [], initial => pure (some initial)
+  | step :: rest, initial => bind (step initial) (chain rest)
+
+def source : List (α → Option α) → α → Option α
+  | [], initial => some initial
+  | step :: rest, initial => (step initial).bind (source rest)
+
+theorem chain_result (steps : List (α → Report (Option α))) (models : List (α → Option α))
+    (same : List.Forall₂ (fun step model => ∀ value, (step value).value = model value) steps models)
+    (initial : α) : (chain steps initial).value = source models initial := by
+  induction same generalizing initial with
+  | nil => rfl
+  | @cons step model steps models head tail ih =>
+      simp only [chain, source, bind_result, head]
+      congr 1
+      funext value
+      exact ih value
+
+theorem chain_forward (steps : List (α → Report (Option α))) (caps : List Nat)
+    (bounded : List.Forall₂ (fun step cap => ∀ value, (step value).forward ≤ cap) steps caps)
+    (initial : α) : (chain steps initial).forward ≤ caps.sum := by
+  induction bounded generalizing initial with
+  | nil => exact Nat.le_refl _
+  | @cons step cap steps caps head tail ih =>
+      exact bind_forward (step initial) (chain steps) cap caps.sum (head initial) ih
+
+theorem chain_inverse (steps : List (α → Report (Option α))) (caps : List Nat)
+    (bounded : List.Forall₂ (fun step cap => ∀ value, (step value).inverse ≤ cap) steps caps)
+    (initial : α) : (chain steps initial).inverse ≤ caps.sum := by
+  induction bounded generalizing initial with
+  | nil => exact Nat.le_refl _
+  | @cons step cap steps caps head tail ih =>
+      exact bind_inverse (step initial) (chain steps) cap caps.sum (head initial) ih
+
+end Cryptopals.MD4OptionChainWork55

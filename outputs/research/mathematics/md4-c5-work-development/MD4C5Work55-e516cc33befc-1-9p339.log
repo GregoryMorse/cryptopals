@@ -1,0 +1,5 @@
+D:\Source\Repos\cryptopals\lean\MD4C5Work55.lean:40:2: error: intentional after-run diagnostic
+block : Block
+⊢ (MD4OptionChainWork55.six (fun value => MD4C5LowWork55.run value 9 25) (fun value => MD4C5LowWork55.run value 10 26)
+        MD4C5M14Work55.run28 MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31 block).value =
+    MD4HostEarlyProgram55.c5 block

@@ -1,0 +1,50 @@
+import MD4C5LowWork55
+import MD4C5M8Work55
+import MD4C5M14Work55
+import MD4OptionChainWork55
+import MD4BeforeC5Work55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 2500000
+
+/-! The six actual C5 branches in source order, retaining failed-prefix work. -/
+namespace Cryptopals.MD4C5Work55
+
+abbrev Block := Vector (BitVec 32) 16
+abbrev Report := MD4StepWork55.Report (Option Block)
+
+private theorem source_six {A : Type} (a b c d e f : A → Option A) (initial : A) :
+    MD4HostEarlyProgram55.chain [a,b,c,d,e,f] initial =
+      MD4OptionChainWork55.sixSource a b c d e f initial := by
+  rfl
+
+
+attribute [local irreducible]
+  MD4OptionChainWork55.six MD4OptionChainWork55.sixSource MD4OptionChainWork55.bind
+  MD4C5LowWork55.run MD4C5M8Work55.run29 MD4C5M8Work55.run30
+  MD4C5M14Work55.run28 MD4C5M14Work55.run31 MD4BeforeC5Work55.run
+  MD4ModificationCore.firstRoundPrefix MD4SecondRound55.secondPrefix
+  MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+  MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+
+def run (block : Block) : Report :=
+  MD4OptionChainWork55.six (α := Block) (fun (value : Block) => MD4C5LowWork55.run value 9 25)
+    (fun (value : Block) => MD4C5LowWork55.run value 10 26) MD4C5M14Work55.run28
+    MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31 block
+
+attribute [local irreducible] run
+
+theorem result (block : Block) : (run block).value = MD4HostEarlyProgram55.c5 block := by
+  unfold run MD4HostEarlyProgram55.c5
+  conv_rhs => rw [source_six]
+  apply MD4OptionChainWork55.six_model_result
+  · intro value; exact MD4C5LowWork55.result25 value
+  · intro value; exact MD4C5LowWork55.result26 value
+  · intro value; exact MD4C5M14Work55.result28 value
+  · intro value; exact MD4C5M8Work55.result29 value
+  · intro value; exact MD4C5M8Work55.result30 value
+  · intro value; exact MD4C5M14Work55.result31 value
+
+
+end Cryptopals.MD4C5Work55

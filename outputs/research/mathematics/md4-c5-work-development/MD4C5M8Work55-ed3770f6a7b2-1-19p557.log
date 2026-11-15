@@ -1,0 +1,57 @@
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:184:5: error: unsolved goals
+block : Block
+⊢ MD4StepWork55.Report.value ?m.8 = true ↔
+    BitVec.getLsbD (MD4SecondRound55.secondPrefix block 3)[1] 29 =
+      BitVec.getLsbD (MD4SecondRound55.secondPrefix block 2)[1] 29
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:185:8: error: `simp` made no progress
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:187:20: error: unsolved goals
+block : Block
+after : MD4HostC5Replay55.Block
+value : Block
+⊢ MD4StepWork55.Report.value (?m.29 after value) = true ↔
+    BitVec.getLsbD (MD4SecondRound55.secondPrefix value 3)[1] 29 =
+      BitVec.getLsbD (MD4SecondRound55.secondPrefix value 2)[1] 29
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:184:19: warning: This simp argument is unused:
+  MD4C5LowWork55.met_result
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowLoop55.target, MD4C5M8Loop55.bit29Met, decide_eq_true_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:184:46: warning: This simp argument is unused:
+  MD4C5LowLoop55.target
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowWork55.met_result, MD4C5M8Loop55.bit29Met, decide_eq_true_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:184:93: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowWork55.met_result, MD4C5LowLoop55.target, MD4C5M8Loop55.bit29Met]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:187:34: warning: This simp argument is unused:
+  MD4C5LowWork55.met_result
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowLoop55.target, MD4C5M8Loop55.bit29Met, decide_eq_true_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:187:61: warning: This simp argument is unused:
+  MD4C5LowLoop55.target
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowWork55.met_result, MD4C5M8Loop55.bit29Met, decide_eq_true_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:188:32: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MD4C5LowWork55.met_result, MD4C5LowLoop55.target, MD4C5M8Loop55.bit29Met]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:196:8: error: `simp` made no progress
+D:\Source\Repos\cryptopals\lean\MD4C5M8Work55.lean:197:8: error: `simp` made no progress

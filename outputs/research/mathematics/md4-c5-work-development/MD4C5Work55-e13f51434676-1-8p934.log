@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\MD4C5Work55.lean:36:82: error: unsolved goals
+case refine_1
+⊢ ∀ (block : Block), ((fun block => MD4C5LowWork55.run block 9 25) block).value = MD4HostC5Replay55.host25 block
+
+case refine_2
+⊢ ∀ (block : Block), ((fun block => MD4C5LowWork55.run block 10 26) block).value = MD4HostC5Replay55.host26 block
+
+case refine_3
+⊢ ∀ (block : Block), (MD4C5M14Work55.run28 block).value = MD4HostC5Replay55.host28 block
+
+case refine_4
+⊢ ∀ (block : Block), (MD4C5M8Work55.run29 block).value = MD4HostC5Replay55.host29 block
+
+case refine_5
+⊢ ∀ (block : Block), (MD4C5M8Work55.run30 block).value = MD4HostC5Replay55.host30 block
+
+case refine_6
+⊢ ∀ (block : Block), (MD4C5M14Work55.run31 block).value = MD4HostC5Replay55.host31 block
+D:\Source\Repos\cryptopals\lean\MD4C5Work55.lean:38:77: error: unexpected token ')'; expected command

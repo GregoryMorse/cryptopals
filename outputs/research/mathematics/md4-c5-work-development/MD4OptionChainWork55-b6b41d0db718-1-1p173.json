@@ -1,0 +1,18 @@
+{
+  "module": "MD4OptionChainWork55",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.173,
+  "sourceSha256": "b6b41d0db718a60e9fb9b8079477a9d928103823478af7d08fdb0eb8cd4746b0",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 3,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c"
+  }
+}

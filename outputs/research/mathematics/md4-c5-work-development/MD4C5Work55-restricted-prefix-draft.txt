@@ -1,0 +1,50 @@
+import MD4C5LowWork55
+import MD4C5M8Work55
+import MD4C5M14Work55
+import MD4OptionChainWork55
+import MD4BeforeC5Work55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 10000
+set_option maxRecDepth 64
+
+/-! The six actual C5 branches in source order, retaining failed-prefix work. -/
+namespace Cryptopals.MD4C5Work55
+
+abbrev Block := Vector (BitVec 32) 16
+abbrev Report := MD4StepWork55.Report (Option Block)
+
+private theorem source_six {A : Type} (a b c d e f : A → Option A) (initial : A) :
+    MD4HostEarlyProgram55.chain [a,b,c,d,e,f] initial =
+      MD4OptionChainWork55.sixSource a b c d e f initial := by
+  rfl
+
+
+def run (block : Block) : Report :=
+  MD4OptionChainWork55.six (fun value => MD4C5LowWork55.run value 9 25)
+    (fun value => MD4C5LowWork55.run value 10 26) MD4C5M14Work55.run28
+    MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31 block
+
+attribute [local irreducible] run
+  MD4C5LowWork55.run MD4C5M8Work55.run29 MD4C5M8Work55.run30
+  MD4C5M14Work55.run28 MD4C5M14Work55.run31 MD4BeforeC5Work55.run
+  MD4ModificationCore.firstRoundPrefix MD4SecondRound55.secondPrefix
+  MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+  MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+
+theorem result (block : Block) : (run block).value = MD4HostEarlyProgram55.c5 block := by
+  have same := MD4OptionChainWork55.six_model_result
+    (fun value => MD4C5LowWork55.run value 9 25) (fun value => MD4C5LowWork55.run value 10 26)
+    MD4C5M14Work55.run28 MD4C5M8Work55.run29 MD4C5M8Work55.run30 MD4C5M14Work55.run31
+    MD4HostC5Replay55.host25 MD4HostC5Replay55.host26 MD4HostC5Replay55.host28
+    MD4HostC5Replay55.host29 MD4HostC5Replay55.host30 MD4HostC5Replay55.host31
+    MD4C5LowWork55.result25 MD4C5LowWork55.result26 MD4C5M14Work55.result28
+    MD4C5M8Work55.result29 MD4C5M8Work55.result30 MD4C5M14Work55.result31 block
+  exact same.trans (source_six MD4HostC5Replay55.host25 MD4HostC5Replay55.host26
+    MD4HostC5Replay55.host28 MD4HostC5Replay55.host29 MD4HostC5Replay55.host30
+    MD4HostC5Replay55.host31 block).symm
+
+
+
+end Cryptopals.MD4C5Work55
