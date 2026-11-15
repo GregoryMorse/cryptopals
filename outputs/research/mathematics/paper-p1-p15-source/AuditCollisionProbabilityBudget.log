@@ -1,0 +1,19 @@
+'Cryptopals.CollisionProbabilityBudget.block_covers_population' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.block_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.good_choice_block_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.ceiling_block_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.event_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.block_union_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.adaptive_bridge_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.power_rate_union_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.adaptive_retry_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.bridge_128_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.source_16bit_retry_budget' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+D:\Source\Repos\cryptopals\lean\CollisionProbabilityBudget.lean:34:4: error: Type mismatch: After simplification, term
+  pow_add_mul_le_add_pow (Nat.zero_le (population - good))
+    (Decidable.byContradiction fun a => good_choice_block_halves._proof_1 population good trials a) trials
+ has type
+  @LE.le ℕ instDistribLatticeOfLinearOrder.toSemilatticeInf.toLE
+    ((population - good) ^ trials + ↑trials * (population - good) ^ (trials - 1) * good) (population ^ trials)
+but is expected to have type
+  @LE.le ℕ instLENat ((population - good) ^ trials + trials * (population - good) ^ (trials - 1) * good)
+    (population ^ trials)

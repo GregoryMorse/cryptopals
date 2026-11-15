@@ -5,6 +5,13 @@
 and [checked/pending register](benchmarks/pure-math-work-unit-status.json).
 The stable cards contain 34 units; R10.4b.1 and R10.4b.2 now pass.
 
+Inside R10.4b.3, the [probability-budget component](COLLISION_PROBABILITY_BUDGET_WORK.md)
+now adds eleven checked names. Its whole paper/law gate remains open.
+Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
+finite stream counts -> selected-parent symmetry -> fresh retry controller
+-> complete bad-event allocation -> primary-paper acceptance. The next
+proof is the finite-stream avoidance/coordinate-agreement count.
+
 ## Latest accepted work unit
 
 The [generated construction/work package](COLLISION_CONSTRUCTION_WORK.md)
@@ -56,14 +63,17 @@ R11 owns the fresh combined source build; baseline remains 8,691.
 | R10 | 5 | Three paper manifests, full probability/errata reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and exact handoff |
 
-The conservative envelope remains **8.5-18.5 focused hours plus build waits**.
-No parent-round allowance is retired by this work-unit exit. Reforecast
-at P16-P18 acceptance and later round exits; a new required theorem needs
+The revised, low-confidence envelope is **11.5-24.5 focused hours plus build waits**.
+It adds a 3-6-hour reserve for the now-explicit counting/symmetry/retry
+proof connection; no parent-round allowance is retired by this component.
+The plan gives every pending unit an ordered action and acceptance evidence.
+Reforecast at P16-P18 acceptance and later round exits; a new required theorem needs
 a bounded repair and explicit estimate change. Forecast the final build
 at R10.5/R11.1. The whole goal remains active.
 
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_collision_diamond.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_probability_budget.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

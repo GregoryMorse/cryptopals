@@ -1,7 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the 47-name counter/cache checkpoint completes
-R10.4b.1, extending the checked 51-name search/cost component. This is the authoritative
+Updated 2026-11-15 after R10.4b.1-R10.4b.2 and the eleven-name probability
+budget component inside the still-open R10.4b.3. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -46,9 +46,13 @@ rounds retain their unfinished gate across context boundaries.
 
 The fixed base inventory was 30 acceptance exits; ten base exits remain.
 Both additional P15 repair exits now pass. C2 remains inactive. The retained
-ten-card allowance is **8.5-18.5 focused hours plus build waits**. The new
-P16-P18 search/cost repair adds 2-4 hours; the prior P1-P15 exit retired
-only its own allowance. Closing
+ten-card allowance is **11.5-24.5 focused hours plus build waits**, with low
+confidence until the current finite-probability connection passes. This
+revision adds 3-6 hours to the former 8.5-18.5 envelope for the now-explicit
+stream-counting, selected-parent symmetry and fresh-retry composition.
+It does not add an acceptance round or retire completed component hours.
+The earlier P16-P18 search/cost repair was already included; the prior
+P1-P15 exit retired only its own allowance. Closing
 R10.4a retires only its 0.75-1.5-hour allowance; this is a remaining-work
 forecast, not measured past effort or a completion-date promise. Review
 again at R10.5 or immediately after an evidenced missing statement. Every
@@ -150,7 +154,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 3–6.5 | Nine mappings plus source-shaped finite search, complete work accounting and exhaustion laws |
+| R10.4b | 6–12.5 | Remaining P16-P18 finite counting/symmetry/retries, Wang/Naito and conditional RC4 mappings |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -160,7 +164,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **8.5–18.5 plus build waits** | P16-P18 search/cost omission adds 2-4 focused hours; next review after its repair |
+| **Total** | **11.5–24.5 plus build waits** | Low confidence; explicit 3-6-hour probability reserve added; reforecast at P16-P18 acceptance |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -187,9 +191,10 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 8.5-18.5-hour envelope is retained conservatively
-until the P16-P18 construction repair is accepted; it is not reduced by
-theorem count. Update the forecast with measured work/build data at that
+compiler run. The current 11.5-24.5-hour envelope is provisional until
+the P16-P18 law connection is accepted; it is not reduced by theorem
+count. The added reserve is a planning correction, not measured progress.
+Update the forecast with measured work/build data at that
 gate and at every later round exit. Record unknown proof work separately.
 
 | Wait | Evidence and planning rule |
@@ -242,7 +247,7 @@ MT observation bridge and nineteen-name integer-Newton package also repair
 required P3/P10/P11 mapping gaps within the existing paper work units.
 
 The accepted R10.4b.2 work unit leaves **10 rounds / 32 unchecked work
-units / 8.5-18.5 provisional focused hours plus build waits**. Its
+units / 11.5-24.5 provisional focused hours plus build waits**. Its
 [267-name joined audit](COLLISION_CONSTRUCTION_WORK.md) connects all generated
 controllers to complete finite work and explicit storage counts. The new
 57-name package supplies diamond/parent/path generation and later-prefix
@@ -555,6 +560,38 @@ Do not infer IID output from deterministic truncated-AES counters or a
 successful fixture. An unavailable quantitative law stays a visible
 premise/remaining parent obligation; it cannot be hidden by closing an
 unconditional challenge claim. Accept P16-P18 only with that exact status.
+
+#### R10.4b.3 probability completion worksheet
+
+This is the detailed proof order inside the existing work unit, not six
+new acceptance rounds. The [eleven-name budget component](COLLISION_PROBABILITY_BUDGET_WORK.md)
+now passes its exact-name standard-axiom query. Its bridge and retry
+arithmetic is reusable; the source-shaped rate and controller connection
+are still pending. The following numeric targets are **proof contracts**,
+not results already accepted or unconditional claims about AES.
+
+| Step | Mathematical deliverable | Acceptance evidence and boundary |
+| --- | --- | --- |
+| A, CHECKED | Adaptive finite-history amplification and actual-target bridge budgets. | The checked budget receipt supplies `ceil(S/m)*(128+ceilLog2 E)` bridge trials and the conditional rate-6/1024-event/23-attempt calculation. The rate hypothesis itself is not proved by this component. |
+| B, NEXT | Exact uniform finite-stream avoidance and coordinate-agreement counts. | Construct finite equivalences, prove avoidance count `(S-m)^t`, pair-equality count and the ordered-pair union bound. For the first 16 left outputs and S right outputs, derive cross-exhaustion at most `241/S` under the explicit fresh-output model. Account for repeated prefixes in doubled batches; do not treat them as new samples. |
+| C | First-hit selected-parent symmetry and duplicate-parent rejection. | Prove the actual cache/search selection equivariant under output-label permutations and restrict the bijections to selection fibers. Derive rejection at most `r/S` for r previously used parents; do not assume the desired selected-parent law. For `S=65536` and `r<=511`, establish `(241+r)/S <= 1/64`. |
+| D | A bounded retry controller with fresh disjoint counter ranges. | Prove first-success/all-failed event equivalence, counter injectivity/disjointness within the encoded field, and complete work/storage bounds including failed attempts. State the fresh-output conditional law explicitly. Repeating the same deterministic search is not amplification. |
+| E | Whole-construction wrong-or-none bounds. | Compose generated-controller correctness with B-D and A. Allocate every stage/merge, duplicate-parent rejection and online bridge within `2^-128`. Use actual occupied distinct target count; prove it positive on the admitted solver domain. Retain the proved level-1 second-preimage admission exception and include every final guard/rejection. Separate existing source behavior from the proposed retry/budget changes. |
+| F | Accept P16-P18 scopes and evidence. | Pin primary versions/sections, map deterministic Joux/cascade completion and conditional expandable/herding laws to exact endpoints, compare implemented pairwise costs with the paper variant, and check any indexing erratum against the primary formula. Save the full probability receipt and exact native handoff before closing R10.4b.3. |
+
+**Execution instruction:** finish B, C, D, E and F consecutively, saving
+coherent checked components and continuing without a routine permission
+request. Compile one source batch at a time. An unsuccessful proof attempt
+must retain the exact remaining statement; it does not create a new round
+or reset A. If a numeric target fails, retain the counterexample and derive
+a corrected finite allocation before advancing. Never silently weaken the
+whole wrong-or-none event or claim a native change already exists.
+
+**Forecast inside R10.4b:** reserve 4-8 focused hours for B-F, 1-3 for
+the Wang/Naito card and 1-1.5 for accepted RC4 provenance/composition and
+the nine-ID manifest. These sum to the 6-12.5-hour round allowance and
+exclude build waits. Reuse checked source results; no new RC4 population
+research, exhaustive run, or unrelated curve-order rebuild is scheduled.
 
 **Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
 

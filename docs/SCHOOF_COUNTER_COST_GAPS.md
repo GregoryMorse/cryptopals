@@ -11,7 +11,10 @@ evidence are reused by exact hash. New source compiler time is 42.143
 seconds; the joined query is 6.602 seconds, peaking at 2364.770 MiB with
 the documented 3072 MiB OS cap and contained-import lower-cap baseline.
 
-**Next: R10.4b.3**, the full P16-P18 paper/event/law acceptance. Generated
+**Next: R10.4b.3**, the full P16-P18 paper/event/law acceptance. The
+[eleven-name budget component](COLLISION_PROBABILITY_BUDGET_WORK.md) now
+passes, but the cross-search rate and retry-controller connection remain
+open. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
 controllers, complete compression work and explicit payload/dense/sparse
 storage counts pass. Stage/bridge intersections and duplicate-parent
 rejection still require the complete quantitative failure contract; no
@@ -21,9 +24,10 @@ and native reliability follow-up. No native code changed or ran.
 
 **10 acceptance rounds / 32 unchecked work units remain**, out of 34
 registered units. The [ordered plan](PURE_MATH_ROUNDS.md) and status register
-match. The unreduced conservative envelope is **8.5-18.5 focused hours plus
-builds**, pending P16-P18 acceptance review. No parent-round allowance is
-retired here. All six protected hashes match. The full goal and A6e.2 stay
+match. The revised low-confidence envelope is **11.5-24.5 focused hours plus
+builds**, adding a 3-6-hour reserve for finite counting, selection symmetry
+and fresh-retry composition. Reforecast at P16-P18 acceptance; no parent
+round closes at this component checkpoint. All six protected hashes match. The full goal and A6e.2 stay
 active; published combined baseline stays 8,691. R11 owns the fresh
 combined source build. Earlier notices below are historical.
 

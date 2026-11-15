@@ -1,0 +1,13 @@
+import CollisionProbabilityBudget
+
+#print axioms Cryptopals.CollisionProbabilityBudget.block_covers_population
+#print axioms Cryptopals.CollisionProbabilityBudget.block_positive
+#print axioms Cryptopals.CollisionProbabilityBudget.good_choice_block_halves
+#print axioms Cryptopals.CollisionProbabilityBudget.ceiling_block_halves
+#print axioms Cryptopals.CollisionProbabilityBudget.event_allocation
+#print axioms Cryptopals.CollisionProbabilityBudget.block_union_budget
+#print axioms Cryptopals.CollisionProbabilityBudget.adaptive_bridge_union_budget
+#print axioms Cryptopals.CollisionProbabilityBudget.power_rate_union_budget
+#print axioms Cryptopals.CollisionProbabilityBudget.adaptive_retry_union_budget
+#print axioms Cryptopals.CollisionProbabilityBudget.bridge_128_probability
+#print axioms Cryptopals.CollisionProbabilityBudget.source_16bit_retry_budget

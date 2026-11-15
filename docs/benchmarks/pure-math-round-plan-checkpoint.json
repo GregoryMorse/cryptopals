@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    8.5,
-    18.5
+    11.5,
+    24.5
   ],
   "inputAnchorFiles": 35,
   "explicitExitChecks": 10,
@@ -651,11 +651,11 @@
   "nextExecutionTask": "R10.4b.3",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T01:36:57.416006+00:00",
+  "recordedAtUtc": "2026-11-15T02:00:44.389034+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "b53e41895319b91afbc86022d157317dc91a6e2b44aee4d7c10bdfcfd34af177",
+    "planSha256": "a2418cb1f63a8276f3cbf8b342e149b8a01333bded7cbca89835e42470d439e2",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -671,8 +671,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      8.5,
-      18.5
+      11.5,
+      24.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -763,13 +763,13 @@
     "completeR104b2": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "b53e41895319b91afbc86022d157317dc91a6e2b44aee4d7c10bdfcfd34af177",
-    "docs/PURE_MATH_NEXT.md": "16fb048b2e516dc7bbcfaea69dcc582283ae399be3c8a7c115262038f2de11b7",
+    "docs/PURE_MATH_ROUNDS.md": "a2418cb1f63a8276f3cbf8b342e149b8a01333bded7cbca89835e42470d439e2",
+    "docs/PURE_MATH_NEXT.md": "468f1f6016b31fc95ed82367eb4945a590417e1514328017c691e3124f6326b0",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "adf638149527db3c74038bc2afd952a20977346548c473db92bfc6720e185148",
-    "docs/REMAINING_GAPS.md": "dc0b6152f389c9e70ff07688dae1d18c8bf6d64eeac9c8c1234c7c1d44c0f1cb",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "a6b073113d6edd8b9b74e4e7486c2687f275258158eb0b6b76dcc4ffc056b0e9",
-    "docs/RESEARCH_PAPERS.md": "e3f78fc2c518057cfd14da18d542c2cbeb99e607b62cf2c914f4825ad5e8fbfe",
+    "docs/MATHEMATICAL_GAPS.md": "fef7301b3db239f035fdf053c34029489410e6f36e901050f6688bbdb27be888",
+    "docs/REMAINING_GAPS.md": "50f375bf954ffd638c94fd2606fc9ccd781cd09600ee8c98334d6956264f2b91",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "752dcb940aad93414aeb0b9f026667528c6b456b66606e3cdd16a1f0e96dbcba",
+    "docs/RESEARCH_PAPERS.md": "c938e93e28a10f9ad5b7d61a82391e68bb93eed0de85ff36de2a0949251c2324",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
@@ -779,7 +779,7 @@
     "docs/benchmarks/collision-construction-work-source-checkpoint.json": "4cb17cbb47e47e5940227852dbcc63f2ad14a17aee5562dedd37221c2b4204a3",
     "docs/COLLISION_CONSTRUCTION_WORK.md": "71adb2a40622fb55b003535254a4bbd96fdf533a73380e330ca5165520c2070a"
   },
-  "sourceCheckpointCommit": "2e2a6fa1245d2f21db850ffe9b241e3ab692841b",
+  "sourceCheckpointCommit": "dab1a5c804b30c675c62462711fd90af396f69cd",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,

@@ -1,0 +1,218 @@
+{
+  "recordedAtUtc": "2026-11-15T01:58:12.914437+00:00",
+  "passed": true,
+  "componentOnly": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "CollisionProbabilityBudget"
+  ],
+  "theorems": 11,
+  "theoremNames": [
+    "Cryptopals.CollisionProbabilityBudget.block_covers_population",
+    "Cryptopals.CollisionProbabilityBudget.block_positive",
+    "Cryptopals.CollisionProbabilityBudget.good_choice_block_halves",
+    "Cryptopals.CollisionProbabilityBudget.ceiling_block_halves",
+    "Cryptopals.CollisionProbabilityBudget.event_allocation",
+    "Cryptopals.CollisionProbabilityBudget.block_union_budget",
+    "Cryptopals.CollisionProbabilityBudget.adaptive_bridge_union_budget",
+    "Cryptopals.CollisionProbabilityBudget.power_rate_union_budget",
+    "Cryptopals.CollisionProbabilityBudget.adaptive_retry_union_budget",
+    "Cryptopals.CollisionProbabilityBudget.bridge_128_probability",
+    "Cryptopals.CollisionProbabilityBudget.source_16bit_retry_budget"
+  ],
+  "sourceSha256": {
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/AuditCollisionProbabilityBudget.lean": "8d9b144d060173aa0c655beb983e1e0ded400f0dc1851b4151eadfd4f59c1c42"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+  },
+  "projectImportGraph": {
+    "CollisionSearchProbability": [],
+    "CollisionProbabilityBudget": [
+      "CollisionSearchProbability"
+    ],
+    "AuditCollisionProbabilityBudget": [
+      "CollisionProbabilityBudget"
+    ]
+  },
+  "sourceCompilation": {
+    "CollisionProbabilityBudget": {
+      "module": "CollisionProbabilityBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.47,
+      "sourceSha256": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+      }
+    },
+    "AuditCollisionProbabilityBudget": {
+      "module": "AuditCollisionProbabilityBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.539,
+      "sourceSha256": "8d9b144d060173aa0c655beb983e1e0ded400f0dc1851b4151eadfd4f59c1c42",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 19,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+        "CollisionProbabilityBudget": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "CollisionProbabilityBudget": {
+      "module": "CollisionProbabilityBudget",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2174.523,
+      "peakProcessMemoryMiB": 2120.93
+    },
+    "AuditCollisionProbabilityBudget": {
+      "module": "AuditCollisionProbabilityBudget",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2171.992,
+      "peakProcessMemoryMiB": 2118.359
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionProbabilityBudget.json": "38971d35841c12a5c12e97b227e43a8aa92b51c7edab4ff9cae5ae1091b888d9",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionProbabilityBudget.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionProbabilityBudget-windows-memory-3072.json": "4b63de9de4e1bccf2bbed477d62d4e5d50a4bc1317385220046d4f2d9e21604f",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionProbabilityBudget.json": "a196cffcf252746e60f543b3c2560e606c56437c056f38393e60c85797463fe5",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionProbabilityBudget.log": "2701924080edc3d1017b476bb9e64463ab383f303fd8314282204901ad10ceff",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionProbabilityBudget-windows-memory-3072.json": "e14de0c4ae67d88ebaeb453fff433de17743103de52576054f8f22d00acb2e34"
+  },
+  "axiomDependencies": {
+    "Cryptopals.CollisionProbabilityBudget.block_covers_population": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.block_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.good_choice_block_halves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.ceiling_block_halves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.event_allocation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.block_union_budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.adaptive_bridge_union_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.power_rate_union_budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.adaptive_retry_union_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.bridge_128_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionProbabilityBudget.source_16bit_retry_budget": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceCompilerSeconds": 9.47,
+  "exactNameQuerySeconds": 8.539,
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-1d7cade0ed1a-1-1p878.json": "ca11d9d62d28fa12ab30ca1e2c096797d835ba5fa8c532ccf1da845e5681e21b",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-1d7cade0ed1a-1-1p878.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-1d7cade0ed1a-windows-memory-2048.json": "33ebf35cbb9a2daa201eff8b3c98768a896244a704acc04e7305126ef149fb81",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-1-1p788.json": "7e78f7496655282dc0183bef78171d13b4bcbc5bc23ac2b01cc1fcee4bc3ec87",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-1-1p788.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-1-5p511.json": "3d0d4d519286e184935156ec13ea56fc5eb8c56f3731a1a7c0473cdb0250d05f",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-1-5p511.log": "461993dc32940eec2154a0edf8fc5db2f69f5772a7d0badc79ce6e7a0bfbf369",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-windows-memory-2048.json": "756d902244c9772b7f233fd285233b2ea4a9c6adb6ca4d3bc1c5f6491c604578",
+    "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-5d348888d80d-windows-memory-3072.json": "01d1983289ba0f44a4f32eca4e6fcce3490722e9775288064fa75512046fe31b"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_collision_probability_budget.py": "e6313046bd8eecbc23b45128cba0f76a62f0ce55f57236e8586c118de3098e21",
+    "outputs/research/mathematics/run_collision_reliability_source.py": "e3343fba36d8f4e222e6bdc660399c51e384e4d6a001a84895f7d0884e718552",
+    "outputs/research/mathematics/run_collision_reliability_with_os_cap.py": "82f81c0e6a6bb39ccc53ccb334e0fa5a4b8de84b77b3165bed44dcaf7e6e088c",
+    "docs/COLLISION_PROBABILITY_BUDGET_WORK.md": "8dce3bf83b3faf9d772e5fff464e44ab7376573c3eb9cca19413f8dfec6cc69f"
+  },
+  "parentReceiptSha256": {
+    "docs/benchmarks/collision-search-source-checkpoint.json": "99e3cf8ca9d03eb30a098c99ec3372c42f6d9ad3d6ac37a0cdf27eab653315f3"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "largerCapJustification": {
+    "sourceExactLowerCapFailure": "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-1d7cade0ed1a-1-1p878.json",
+    "sourceExactLowerCapMemory": "outputs/research/mathematics/collision-reliability-development/CollisionProbabilityBudget-1d7cade0ed1a-windows-memory-2048.json",
+    "queryUsesContainedImportBaseline": "CollisionProbabilityBudget",
+    "auditClosureContainsBudget": true,
+    "exactAudit2048AttemptClaimed": false
+  },
+  "adaptiveFiniteChoiceBudgetProved": true,
+  "actualOccupiedTargetCountBudgetProved": true,
+  "rate6Event1024Attempt23ArithmeticProved": true,
+  "actualCrossSearchRate6Proved": false,
+  "selectionUniformityProved": false,
+  "actualRetryControllerConnected": false,
+  "concreteAesSamplingLawProved": false,
+  "fullP16P18ConstructionAcceptance": false,
+  "completeR104b3": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "freshCombinedSourceBuild": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.3",
+  "remaining": [
+    "Uniform finite-stream counting",
+    "First-hit output-label symmetry and duplicate-parent event",
+    "Fresh bounded retry controller, complete event/work composition",
+    "P16-P18 paper version/result and errata acceptance"
+  ]
+}

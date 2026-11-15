@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T01:35:44.102442+00:00",
+  "recordedAtUtc": "2026-11-15T02:00:02.906053+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "b53e41895319b91afbc86022d157317dc91a6e2b44aee4d7c10bdfcfd34af177",
+  "planSha256": "a2418cb1f63a8276f3cbf8b342e149b8a01333bded7cbca89835e42470d439e2",
   "completedRounds": [
     "R0",
     "R1",
@@ -496,10 +496,10 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    8.5,
-    18.5
+    11.5,
+    24.5
   ],
-  "forecastScope": "R10.4a1 complete: retire 2-4-hour allowance. Remaining twelve cards total 8.75-19 provisional focused hours plus build waits. Review at R10.4a2 and R10.5; historical active time unknown.",
+  "forecastScope": "Ten remaining acceptance cards, 32 pending units; 11.5-24.5 low-confidence focused hours plus build waits. Current component closes no parent round. Reforecast at P16-P18 acceptance and each round exit.",
   "priorComponentAxiomQuerySeconds": 418.245,
   "sourceCheckScope": "Partial R10.1 control/producer component: 137 source-specific conversions and 24 dependency/context/raw-power/width bridge endpoints, all in a fresh 161-name standard-axiom query. Eight source modules checked without diagnostics. Prior 88-name component/prerequisites reused by exact hash; no full R10.1 or combined release source build.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
@@ -1918,15 +1918,16 @@
   },
   "nextExecutionTask": "R10.4b.3",
   "forecastReview": {
-    "reason": "Counter/cache unit accepted; unreduced conservative round envelope until P16-P18 controllers and completion laws pass.",
+    "reason": "Explicit remaining stream-counting, selected-parent symmetry and fresh-retry proof contracts add a 3-6-hour reserve; no additional acceptance rounds.",
     "currentFocusedHours": [
-      8.5,
-      18.5
+      11.5,
+      24.5
     ],
     "buildWaitsIncluded": false,
     "roundsClosedByPlanReview": 0,
     "nextReview": "P16-P18 acceptance, then each round exit",
-    "historicalActiveTimeMeasured": false
+    "historicalActiveTimeMeasured": false,
+    "confidence": "low until P16-P18 acceptance"
   },
   "currentR104a2RecoveryLastSourceCheck": {
     "module": "AuditCompressionFullRound",
@@ -2715,5 +2716,41 @@
     "fullQuerySeconds": 6.602,
     "sourceChecksReusedByExactHash": true,
     "freshCombinedSourceBuild": false
+  },
+  "currentCollisionReliabilityLastSourceCheck": {
+    "module": "AuditCollisionProbabilityBudget",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 8.539,
+    "sourceSha256": "8d9b144d060173aa0c655beb983e1e0ded400f0dc1851b4151eadfd4f59c1c42",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 19,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+      "CollisionProbabilityBudget": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92"
+    }
+  },
+  "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
+  "currentProbabilityBudgetComponentTheorems": 11,
+  "currentProbabilityBudgetComponentAccepted": true,
+  "completeR104b3": false,
+  "currentProbabilityCompletionStep": "R10.4b.3/B: exact finite-stream avoidance and coordinate-agreement counts",
+  "probabilityCompletionForecastRevision": {
+    "previousFocusedHours": [
+      8.5,
+      18.5
+    ],
+    "addedReserveHours": [
+      3,
+      6
+    ],
+    "reason": "Finite stream counting, first-hit selection symmetry and fresh retry/event composition are now explicit contracts. No acceptance round or work-unit count changed.",
+    "confidence": "low until P16-P18 acceptance",
+    "wholeRoundClosed": false
   }
 }
