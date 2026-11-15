@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:287:2: error: Type mismatch: After simplification, term
+  source_full_cross_exhaustion_scaled population (population - 16) sourceSize
+ has type
+  population *
+      Fintype.card
+        { draw : (Fin (16 + (population - 16)) → Fin population) × (Fin population → Fin population) //
+          ∀ (leftIndex : Fin (16 + (population - 16))) (rightIndex : Fin population),
+            draw.1 leftIndex ≠ draw.2 rightIndex } ≤
+    241 * population ^ (population + population)
+but is expected to have type
+  population *
+      Fintype.card
+        { draw : (Fin population → Fin population) × (Fin population → Fin population) //
+          ∀ (leftIndex rightIndex : Fin population), draw.1 leftIndex ≠ draw.2 rightIndex } ≤
+    241 * population ^ (population + population)

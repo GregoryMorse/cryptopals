@@ -1,0 +1,58 @@
+'Cryptopals.CollisionUniformCounting.complement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.avoidance_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.deleted_coordinate_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.agreement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.repeated_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.product_event_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.separated_right_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.cross_exhaustion_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.cross_exhaustion_scaled_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_right_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.prefix_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.full_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_full_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_square_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.selection_fibers_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.all_fibers_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.rejected_selection_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.rejected_selection_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.relabeled_cache_query' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.scan_relabel' depends on axioms: [Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.search_relabel' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.batches_relabel' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_select_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_rejection_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.attempt_failure_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.source_attempt_rate6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.source_terminal_coverage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.manual_attempt_rate6' depends on axioms: [propext, Classical.choice, Quot.sound]

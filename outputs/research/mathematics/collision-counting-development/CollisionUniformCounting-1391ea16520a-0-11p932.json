@@ -1,0 +1,18 @@
+{
+  "module": "CollisionUniformCounting",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 11.932,
+  "sourceSha256": "1391ea16520a0b9cf804602059383d593b2750db7c1084b16c9e06734251dc9b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 4,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+    "CollisionProbabilityBudget": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92"
+  }
+}

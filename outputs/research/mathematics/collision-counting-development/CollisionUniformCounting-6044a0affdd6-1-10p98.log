@@ -1,0 +1,34 @@
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:23:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:31:8: warning: This simp argument is unused:
+  complement_count
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:60:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:68:8: warning: This simp argument is unused:
+  deleted_coordinate_count
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:84:50: error(lean.unknownIdentifier): Unknown identifier `not_implies`
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:84:6: error: Type mismatch: After simplification, term
+  bad
+ has type
+  ∃ x x_1, ∃ (_ : draw x = draw x_1), ¬x = x_1
+but is expected to have type
+  ∃ left right, draw left = draw right ∧ left ≠ right
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:93:53: error: `simp` made no progress

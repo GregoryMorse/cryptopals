@@ -6,11 +6,15 @@ and [checked/pending register](benchmarks/pure-math-work-unit-status.json).
 The stable cards contain 34 units; R10.4b.1 and R10.4b.2 now pass.
 
 Inside R10.4b.3, the [probability-budget component](COLLISION_PROBABILITY_BUDGET_WORK.md)
-now adds eleven checked names. Its whole paper/law gate remains open.
+adds eleven checked names, and the [counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
+adds thirty. Steps A-C now pass. Its whole paper/law gate remains open.
 Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
 finite stream counts -> selected-parent symmetry -> fresh retry controller
 -> complete bad-event allocation -> primary-paper acceptance. The next
-proof is the finite-stream avoidance/coordinate-agreement count.
+proof is step D: bounded fresh retries, disjoint counter ranges and complete
+all-attempt work. The `241/S` cross-exhaustion, selected-parent `r/S` and
+source-schedule `1/64` whole-attempt bounds now pass under uniform streams;
+a concrete AES population law has not been inferred.
 
 ## Latest accepted work unit
 
@@ -74,6 +78,7 @@ at R10.5/R11.1. The whole goal remains active.
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_collision_diamond.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_probability_budget.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_counting.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

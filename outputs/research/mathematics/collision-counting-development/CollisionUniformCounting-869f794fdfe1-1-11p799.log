@@ -1,0 +1,41 @@
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:111:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype { pair // event pair.1 pair.2 }
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:112:21: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype { right // event left right }
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:134:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => Fintype.card (Subtype _a) = (population - (Finset.image left Finset.univ).card) ^ rightTrials
+Error: Application type mismatch: The argument
+  fun a => Nat.decidableForallFin fun leftIndex => ∀ (rightIndex : Fin rightTrials), left leftIndex ≠ a rightIndex
+has type
+  (a : Fin rightTrials → Fin population) →
+    Decidable (∀ (i : Fin leftTrials) (rightIndex : Fin rightTrials), left i ≠ a rightIndex)
+but is expected to have type
+  DecidablePred _a
+in the application
+  @Subtype.fintype (Fin rightTrials → Fin population) _a fun a =>
+    Nat.decidableForallFin fun leftIndex => ∀ (rightIndex : Fin rightTrials), left leftIndex ≠ a rightIndex
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+population leftTrials rightTrials : ℕ
+left : Fin leftTrials → Fin population
+predicate :
+  (fun right => ∀ (index : Fin rightTrials), right index ∉ Finset.image left Finset.univ) = fun right =>
+    ∀ (leftIndex : Fin leftTrials) (rightIndex : Fin rightTrials), left leftIndex ≠ right rightIndex
+⊢ Fintype.card
+      { right // ∀ (leftIndex : Fin leftTrials) (rightIndex : Fin rightTrials), left leftIndex ≠ right rightIndex } =
+    (population - (Finset.image left Finset.univ).card) ^ rightTrials
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:142:35: error(lean.invalidField): Invalid field `val`: The environment does not contain `Prod.val`, so it is not possible to project the field `val` from an expression
+  draw
+of type
+  (Fin leftTrials → Fin population) × (Fin rightTrials → Fin population)
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:142:58: error(lean.invalidField): Invalid field `val`: The environment does not contain `Prod.val`, so it is not possible to project the field `val` from an expression
+  draw
+of type
+  (Fin leftTrials → Fin population) × (Fin rightTrials → Fin population)

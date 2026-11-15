@@ -1,0 +1,35 @@
+D:\Source\Repos\cryptopals\lean\CollisionSelectionSymmetry.lean:69:52: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq Sample
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSelectionSymmetry.lean:69:108: error: unsolved goals
+Sample : Type
+inst✝ : Fintype Sample
+population : ℕ
+select : Sample → Option (Fin population)
+forbidden : Finset (Fin population)
+sample : Sample
+⊢ (∃ value ∈ forbidden, select sample = some value) ↔ sample ∈ sorry ()
+D:\Source\Repos\cryptopals\lean\CollisionSelectionSymmetry.lean:72:27: warning: This simp argument is unused:
+  selectionFiber
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rejectedSelection]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionSelectionSymmetry.lean:93:17: error: unsolved goals
+Sample : Type
+inst✝ : Fintype Sample
+population : ℕ
+select : Sample → Option (Fin population)
+action : Fin population ≃ Fin population → Sample ≃ Sample
+equivariant :
+  ∀ (labels : Fin population ≃ Fin population) (sample : Sample),
+    select ((action labels) sample) = Option.map (⇑labels) (select sample)
+forbidden : Finset (Fin population)
+positive : 0 < population
+reference : Fin population := ⟨0, positive⟩
+weight : ℕ := (selectionFiber population select reference).card
+uniform : ∀ (value : Fin population), (selectionFiber population select value).card = weight
+total : population * weight ≤ Fintype.card Sample
+⊢ forbidden.card * weight = ?m.118

@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:148:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Fintype.card { pair // ?event pair.1 pair.2 }
+in the target expression
+  Fintype.card
+      { draw // ∀ (leftIndex : Fin leftTrials) (rightIndex : Fin rightTrials), draw.1 leftIndex ≠ draw.2 rightIndex } ≤
+    leftTrials * (leftTrials - 1) * population ^ (leftTrials - 1) * population ^ rightTrials +
+      population ^ leftTrials * (population - leftTrials) ^ rightTrials
+
+population leftTrials rightTrials : ℕ
+⊢ Fintype.card
+      { draw // ∀ (leftIndex : Fin leftTrials) (rightIndex : Fin rightTrials), draw.1 leftIndex ≠ draw.2 rightIndex } ≤
+    leftTrials * (leftTrials - 1) * population ^ (leftTrials - 1) * population ^ rightTrials +
+      population ^ leftTrials * (population - leftTrials) ^ rightTrials

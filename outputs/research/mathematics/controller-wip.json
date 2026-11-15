@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T02:00:02.906053+00:00",
+  "recordedAtUtc": "2026-11-15T02:25:42.421158+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "a2418cb1f63a8276f3cbf8b342e149b8a01333bded7cbca89835e42470d439e2",
+  "planSha256": "53ba5625ec79bd6934e4e4b0cf3b890b143530bcf15afa2fae3c80133fa00f07",
   "completedRounds": [
     "R0",
     "R1",
@@ -2718,13 +2718,13 @@
     "freshCombinedSourceBuild": false
   },
   "currentCollisionReliabilityLastSourceCheck": {
-    "module": "AuditCollisionProbabilityBudget",
+    "module": "AuditCollisionCounting",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 8.539,
-    "sourceSha256": "8d9b144d060173aa0c655beb983e1e0ded400f0dc1851b4151eadfd4f59c1c42",
+    "seconds": 8.961,
+    "sourceSha256": "0297515c04f985cbc08df8d241099d95e751eeea9441c797bd1a59c107d267d2",
     "sourceStableDuringCompilation": true,
-    "diagnosticLines": 19,
+    "diagnosticLines": 58,
     "extraCompilerArguments": [
       "-D",
       "exponentiation.threshold=2048"
@@ -2732,14 +2732,32 @@
     "isolatedArtifacts": true,
     "projectDependencySha256": {
       "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
-      "CollisionProbabilityBudget": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92"
+      "CollisionProbabilityBudget": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+      "CollisionUniformCounting": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+      "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+      "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+      "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+      "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+      "CollisionCrossController": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+      "CollisionSelectionSymmetry": "5a9818b105012a3c30bc1366410323ff9df8802706b86f971d84e70391fb3c44"
     }
   },
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
   "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/B: exact finite-stream avoidance and coordinate-agreement counts",
+  "currentProbabilityCompletionStep": "R10.4b.3/D: bounded retry controller, disjoint fresh counter ranges and all-attempt work",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2752,5 +2770,9 @@
     "reason": "Finite stream counting, first-hit selection symmetry and fresh retry/event composition are now explicit contracts. No acceptance round or work-unit count changed.",
     "confidence": "low until P16-P18 acceptance",
     "wholeRoundClosed": false
-  }
+  },
+  "currentCollisionCountingReceipt": "docs/benchmarks/collision-counting-source-checkpoint.json",
+  "currentCollisionCountingTheorems": 30,
+  "completeR104b3StepB": true,
+  "completeR104b3StepC": true
 }

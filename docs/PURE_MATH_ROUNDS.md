@@ -1,7 +1,8 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after R10.4b.1-R10.4b.2 and the eleven-name probability
-budget component inside the still-open R10.4b.3. This is the authoritative
+Updated 2026-11-15 after R10.4b.1-R10.4b.2, the eleven-name probability
+budget and thirty-name counting/selection components inside the still-open
+R10.4b.3. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -565,25 +566,26 @@ unconditional challenge claim. Accept P16-P18 only with that exact status.
 
 This is the detailed proof order inside the existing work unit, not six
 new acceptance rounds. The [eleven-name budget component](COLLISION_PROBABILITY_BUDGET_WORK.md)
-now passes its exact-name standard-axiom query. Its bridge and retry
-arithmetic is reusable; the source-shaped rate and controller connection
-are still pending. The following numeric targets are **proof contracts**,
-not results already accepted or unconditional claims about AES.
+and [thirty-name counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
+pass exact-name standard-axiom queries. Steps A-C now pass; the bounded
+fresh-retry controller and whole-construction connection are still pending.
+Checked numeric bounds apply on their displayed finite sample spaces;
+they are not unconditional distribution claims about AES.
 
 | Step | Mathematical deliverable | Acceptance evidence and boundary |
 | --- | --- | --- |
 | A, CHECKED | Adaptive finite-history amplification and actual-target bridge budgets. | The checked budget receipt supplies `ceil(S/m)*(128+ceilLog2 E)` bridge trials and the conditional rate-6/1024-event/23-attempt calculation. The rate hypothesis itself is not proved by this component. |
-| B, NEXT | Exact uniform finite-stream avoidance and coordinate-agreement counts. | Construct finite equivalences, prove avoidance count `(S-m)^t`, pair-equality count and the ordered-pair union bound. For the first 16 left outputs and S right outputs, derive cross-exhaustion at most `241/S` under the explicit fresh-output model. Account for repeated prefixes in doubled batches; do not treat them as new samples. |
-| C | First-hit selected-parent symmetry and duplicate-parent rejection. | Prove the actual cache/search selection equivariant under output-label permutations and restrict the bijections to selection fibers. Derive rejection at most `r/S` for r previously used parents; do not assume the desired selected-parent law. For `S=65536` and `r<=511`, establish `(241+r)/S <= 1/64`. |
-| D | A bounded retry controller with fresh disjoint counter ranges. | Prove first-success/all-failed event equivalence, counter injectivity/disjointness within the encoded field, and complete work/storage bounds including failed attempts. State the fresh-output conditional law explicitly. Repeating the same deterministic search is not amplification. |
+| B, CHECKED | Exact uniform finite-stream avoidance and coordinate-agreement counts. | The thirty-name receipt checks finite equivalences, `(S-m)^t`, pair-equality/union counts, prefix/suffix lifting and full-stream cross-exhaustion at most `241/S`. Shared earlier batch prefixes remain the same coordinates. |
+| C, CHECKED | First-hit selected-parent symmetry and duplicate-parent rejection. | The same receipt checks actual indexed cache/scan/search/batches relabeling, equal selection fibers, the `r/S` rejection bound and terminal source-batch coverage. It derives the whole-attempt `1/64` bound for `S=65536`, `r<=511` on uniform streams. |
+| D, NEXT | A bounded retry controller with fresh disjoint counter ranges. | Prove first-success/all-failed event equivalence, counter injectivity/disjointness within the encoded field, and complete work/storage bounds including failed attempts. State the fresh-output conditional law explicitly. Repeating the same deterministic search is not amplification. |
 | E | Whole-construction wrong-or-none bounds. | Compose generated-controller correctness with B-D and A. Allocate every stage/merge, duplicate-parent rejection and online bridge within `2^-128`. Use actual occupied distinct target count; prove it positive on the admitted solver domain. Retain the proved level-1 second-preimage admission exception and include every final guard/rejection. Separate existing source behavior from the proposed retry/budget changes. |
 | F | Accept P16-P18 scopes and evidence. | Pin primary versions/sections, map deterministic Joux/cascade completion and conditional expandable/herding laws to exact endpoints, compare implemented pairwise costs with the paper variant, and check any indexing erratum against the primary formula. Save the full probability receipt and exact native handoff before closing R10.4b.3. |
 
-**Execution instruction:** finish B, C, D, E and F consecutively, saving
+**Execution instruction:** reuse checked A-C and finish D, E and F consecutively, saving
 coherent checked components and continuing without a routine permission
 request. Compile one source batch at a time. An unsuccessful proof attempt
 must retain the exact remaining statement; it does not create a new round
-or reset A. If a numeric target fails, retain the counterexample and derive
+or reset A-C. If a numeric target fails, retain the counterexample and derive
 a corrected finite allocation before advancing. Never silently weaken the
 whole wrong-or-none event or claim a native change already exists.
 

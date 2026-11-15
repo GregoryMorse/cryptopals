@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:181:25: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  leftTrials - 1 + 1
+in the target expression
+  population ^ (leftTrials - 1).succ = population ^ leftTrials
+
+population leftTrials rightTrials : ℕ
+positiveLeft : 0 < leftTrials
+rightTail : population * (population - leftTrials) ^ rightTrials ≤ population ^ rightTrials
+⊢ population ^ (leftTrials - 1).succ = population ^ leftTrials
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:201:4: warning: exponent 65536 exceeds the threshold 2048, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:201:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:208:8: warning: exponent 65552 exceeds the threshold 2048, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+D:\Source\Repos\cryptopals\lean\CollisionUniformCounting.lean:208:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
