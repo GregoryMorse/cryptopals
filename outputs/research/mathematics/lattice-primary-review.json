@@ -1,0 +1,157 @@
+{
+  "recordedAtUtc": "2026-11-15T22:24:40.217617+00:00",
+  "pureMathematicsOnly": true,
+  "paperIds": [
+    "P32",
+    "P33",
+    "P34",
+    "P35",
+    "P36"
+  ],
+  "downloadedPrimaryVersions": {
+    "P32": {
+      "url": "https://www.math.uwaterloo.ca/~ajmeneze/publications/definitions.pdf",
+      "sha256": "84e8070b7aefdd100ecef463306315bb4c8fdec5d223e2e444b419978de3036e",
+      "bytes": 365904,
+      "pages": 38,
+      "textPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    "P34": {
+      "url": "https://shiftleft.com/mirrors/www.hpl.hp.com/techreports/1999/HPL-1999-90.pdf",
+      "sha256": "9f38529c4cf83916238d897ee9febd201f4e46bf5bbf27d7d087fc2401a92c2c",
+      "bytes": 187632,
+      "pages": 9,
+      "textPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "P35": {
+      "url": "https://repository.root-me.org/Cryptographie/EN%20-%20The%20Insecurity%20of%20The%20Elliptic%20Curve%20Digital%20Signature%20Algorithm%20with%20Partially%20Known%20Nonces%20-%20Nguyen%2C%20Shparlinski.pdf",
+      "sha256": "c422bc726791b9231814c2dad016840b07012e94bb87dac073bca63a8988e074",
+      "bytes": 3562715,
+      "pages": 18,
+      "textPages": []
+    }
+  },
+  "P32": {
+    "primaryLocations": [
+      "Another Look, section 2.2.2, PDF page 4",
+      "section 2.2.4, PDF pages 5-6"
+    ],
+    "visuallyInspectedPdfPages": [
+      4,
+      5,
+      6
+    ],
+    "finding": "The selected RSA construction needs local logarithms, compatible exponent congruences and an invertible exponent; its special parity/gcd conditions are sufficient for that route. The ECDSA construction changes the generator by an invertible verification coefficient. Exact order and nonidentity of the new point are domain obligations, separate from preserving the verification identity.",
+    "scope": "Only RSA and changed-generator ECDSA are transferred. Other signature schemes and wider security-model discussions are context. This is the pinned 38-page author-hosted version; the 2004 Menezes-Smart journal article is attribution/metadata, not a claim of full-text review."
+  },
+  "P33": {
+    "url": "https://crypto.stanford.edu/~dabo/abstracts/dhmsb.html",
+    "primaryLocations": [
+      "author publication record and abstract"
+    ],
+    "finding": "The stated hidden-number oracle reveals high bits of a Diffie-Hellman product. It motivates the viewpoint but is not a theorem for our low-bit-biased nonce sampler or lattice extractor.",
+    "scope": "Context only; full PostScript and DH hardness reduction are not claimed reviewed or formalized."
+  },
+  "P34": {
+    "primaryLocations": [
+      "HPL-1999-90 section 2, equations (1)-(3), PDF pages 2-4",
+      "section 2 heuristic and section 3 experiments, PDF pages 4-6"
+    ],
+    "visuallyInspectedPdfPages": [
+      3,
+      4
+    ],
+    "finding": "The modular equations and bounded hidden coordinates motivate the actual scaled embedding. The report explicitly labels its closeness/identification argument heuristic. Its Babai/CVP schedule is distinct from the challenge embedding; no empirical success frequency is transferred to our whole-challenge guarantee.",
+    "scope": "Transfer actual equation, embedding, signs and justified readout. Other leakage patterns, Babai implementation and experiments are not required alternative challenge routes."
+  },
+  "P35": {
+    "primaryLocations": [
+      "5 March 2002 manuscript section 2, Lemmas 1-2, PDF page 8",
+      "section 4, Theorems 9-11, PDF pages 14-15"
+    ],
+    "visuallyInspectedPdfPages": [
+      8,
+      14,
+      15
+    ],
+    "finding": "The results require independent uniform nonce/message choices, a quantitative hash collision condition and a sufficiently large modulus; the short-leakage alternative additionally assumes a CVP-infinity oracle. The hidden-number lemma bounds failure by 1/q only on those hypotheses. These are asymptotic algorithms, not an explicit 20-signature/4-zero-bit LLL guarantee. Our exact q is below 2^128, so even a transferred single 1/q term would exceed the target; squaring it suffices arithmetically but does not establish an applicable independent trial law.",
+    "scope": "Supporting transfer/probability audit only. No theorem from this paper is transferred to the actual sampler, and the paper is not asserted wrong. Scan footer identifies a 2002 manuscript distinct from the 2003 journal edition. The scanned PDF has no extractable text; formulas were reviewed visually."
+  },
+  "P36": {
+    "review": "outputs/research/mathematics/lll-parameter-primary-review.json",
+    "reviewSha256": "b09fb08c291463ec28bb58f00b2cb5eb27b8f728d1008a4724b807c23258a8da",
+    "finding": "Reuse the earlier exact scanned-page review and completed full-parameter repair. The required lattice-basis results are covered on their parameter/rank domain; the rational-polynomial factorization application is not transferred."
+  },
+  "confirmedNewPaperErrata": [],
+  "unprovedFreshDataPopulationLawIntroduced": false,
+  "temporaryPrimaryAndRenderedEvidenceRemoved": true,
+  "removedEvidenceSha256": {
+    "download-review.json": "83902c3a75eed1699d76202f09e3f559eb599cb89a4e70ea645b8823b1b22245",
+    "P32-page-4.png": "b4b6707c137de502f8eec77882339c5a78a03fbd22d6f90133b8a45d3b7fbf96",
+    "P32-page-5.png": "d1d0570f2d556b871d88cb26d2286edeebfa2205bf8892f4d0b97a315478b593",
+    "P32-page-6.png": "1ce93dd6ee116887c70a09ce2ad827b96dc0f677909feae5a2f36fafb22a62ac",
+    "P32.pdf": "84e8070b7aefdd100ecef463306315bb4c8fdec5d223e2e444b419978de3036e",
+    "P32.txt": "cf8cdba143e9398a4bf08365c8ad5be53ebb9845cb49ba29ae63581296dc26d0",
+    "P34-page-3.png": "0da9e08989e6a68c9084ba11c8b422d23495618c55e2a40bca5e2275e126831b",
+    "P34-page-4.png": "70fe59ae6ba87b676d0c05858c354393040c5a64d2297b8b54a636a034e36980",
+    "P34.pdf": "9f38529c4cf83916238d897ee9febd201f4e46bf5bbf27d7d087fc2401a92c2c",
+    "P34.txt": "6da8a3be1a4363bc836210d6afb4d7593215529cd682d82346f2618962508348",
+    "P35-contact-1.png": "1762cba30dd9a82e2770835320b8cd01331adbc394b5afc26f5a02a9e5b38c48",
+    "P35-contact-13.png": "f4723b4fd38538c20876f78e793882c84692bfc9a28f5abc940f77a57c92f018",
+    "P35-contact-7.png": "8d01b3372b3ab14850f68a570713abd7e0d2b193c43ecd0cb856d6e3a3e72b04",
+    "P35-page-14.png": "c71c4f1344fbd9838f8b4ffccc465204a6f93c2e737ae96d958fa6209aaf5a9a",
+    "P35-page-15.png": "7a260c00c1d7f6ac081f7e8306e1685fdbfc0ccb58aa5a16501fc2c8107d8a00",
+    "P35-page-8.png": "cfbc32ed011fd867d433715a0f36f6dcdd84e54d0ad962e7fef47f35a13999a7",
+    "P35.pdf": "c422bc726791b9231814c2dad016840b07012e94bb87dac073bca63a8988e074",
+    "P35.txt": "139bdc2877eba4427391d98b5fe53a00a6e58a28fd5f0625b431c3078fcfc625"
+  }
+}

@@ -1,0 +1,142 @@
+'Cryptopals.BiasedECDSAHostBasis62.diagonal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.BiasedECDSAHostBasis62.host_basis_combination_eq_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.BiasedECDSAHostBasis62.published_twenty_row_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.BiasedECDSALatticeWitness.biased_nonce_hidden_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.BiasedECDSALatticeWitness.source_combination_is_bias_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteBiasedECDSA62.exact_lattice_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteBiasedECDSA62.twenty_integer_equations' depends on axioms: [propext]
+'Cryptopals.ConcreteDuplicateECDSA61.duplicated_domain_verification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.duplicated_signature_has_same_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.forged_base_differs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.forged_base_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.forged_public_differs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.forged_public_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.nonce_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.original_verification_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61.verification_point_has_signature_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.forged_base_scalar' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.forged_public_scalar' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.new_coefficient_and_inverse' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.new_scalar_is_nonce' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.old_scalar_is_nonce' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.signature_equation' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.signature_x_coordinate' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateECDSA61Arithmetic.verification_coefficients' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61.copied_signature_verifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61.public_key_is_different' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61.replacement_exponent_coprime_period' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61.replacement_modulus_matches_host' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61.replacement_private_key_roundtrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61Inputs.exponent_matches_p' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61Inputs.exponent_matches_q' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61Inputs.message_below_modulus' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61Inputs.p_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61Inputs.p_q_coprime' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61Inputs.private_inverse_mod_lcm' does not depend on any axioms
+'Cryptopals.ConcreteDuplicateRSA61Inputs.q_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61P.message_period' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61P.signature_local_log' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61P.signature_period' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61Q.message_period' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61Q.signature_local_log' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteDuplicateRSA61Q.signature_period' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.checkedRow_sound' depends on axioms: [propext]
+'Cryptopals.ConcreteLll62Extractor.firstVerified_isSome_of_row' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.firstVerified_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.official_extractor_recovers' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.official_row_one_candidate' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.official_rows_size' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Extractor.rowCandidate_canonical' depends on axioms: [propext]
+'Cryptopals.ConcreteLll62Extractor.witness_row_candidate' depends on axioms: [propext]
+'Cryptopals.ConcreteLll62PublicCheck.accepts_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteLll62PublicCheck.official_extractor_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteLll62PublicCheck.public_check_eq_group_test_of_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ConcreteLll62PublicCheck.rejects_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ConcreteLll62Result.host_basis_replay_witness_row' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Result.receipt_operations_valid' depends on axioms: [propext]
+'Cryptopals.ConcreteLll62Result.receipt_witness_row' depends on axioms: [propext, Quot.sound]
+'Cryptopals.ConcreteLll62Result.recovered_private_key' depends on axioms: [propext, Quot.sound]
+'Cryptopals.DuplicateRSA61FactorTables.p_factor_table_complete' does not depend on any axioms
+'Cryptopals.DuplicateRSA61FactorTables.p_factor_table_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateRSA61FactorTables.q_factor_table_complete' does not depend on any axioms
+'Cryptopals.DuplicateRSA61FactorTables.q_factor_table_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateRSA61TrialPrime.p_factor_table_passes_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateRSA61TrialPrime.q_factor_table_passes_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateRSA61TrialPrime.trial_guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateRSA61TrialPrime.trial_prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.actual_signature_domain_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.forged_base_exact_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.forged_base_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.forged_public_exact_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.forged_public_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.original_public_exact_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.unit_multiple_exact_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureDomain61.verification_point_exact_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureECDSA.selected_base_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.DuplicateSignatureECDSA.selected_domain_recreates_verification_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureRSA.duplicate_rsa_private_key_roundtrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureRSA.duplicate_rsa_public_key_verifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.DuplicateSignatureRSA.local_exponent_transfer' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.digit_lt' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.lower_power_divides' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.prefix_lt' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.quotient_block' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.remainder_cancel' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerLifting.lift_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.collection_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.release_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.release_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.valid_moduli' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LatticeProbabilityBoundary62.actual_modulus_positive' does not depend on any axioms
+'Cryptopals.LatticeProbabilityBoundary62.inverse_order_exceeds_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LatticeProbabilityBoundary62.squared_inverse_order_within_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Pratt61.eve_p_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Pratt61.eve_q_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

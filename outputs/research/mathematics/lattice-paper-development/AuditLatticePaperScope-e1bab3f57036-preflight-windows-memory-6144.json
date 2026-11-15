@@ -1,0 +1,10 @@
+{
+  "module": "AuditLatticePaperScope",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 79.094,
+  "peakProcessMemoryMiB": 79.094,
+  "stage": "preflight-before-any-compiler",
+  "diagnostic": "Accepted group-prime-power artifact directory was missing from the new helper lookup; no source compiler started."
+}

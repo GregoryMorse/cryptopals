@@ -1,0 +1,8 @@
+{
+  "module": "DuplicateSignatureDomain61",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4203.359,
+  "peakProcessMemoryMiB": 4154.004
+}

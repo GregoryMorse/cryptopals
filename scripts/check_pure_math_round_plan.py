@@ -26,12 +26,16 @@ def check_execution_contracts(ids, pending, allowances):
     campaign = contracts['completionCampaign']
     assert campaign['scope'] == 'pure-mathematics'
     assert campaign['planningOnly'] and not campaign['acceptsAnyProofGate']
-    assert campaign['basedOnReceipt'] == 'docs/benchmarks/lll-parameter-full-proofs.json'
+    campaign_acceptance = {
+        'docs/benchmarks/lll-parameter-full-proofs.json':'completeP36R1',
+        'docs/benchmarks/paper-scope-p25-p36.json':'completeR104c',
+    }
+    assert campaign['basedOnReceipt'] in campaign_acceptance
     from hashlib import sha256
     evidence_path = ROOT / campaign['basedOnReceipt']
     assert sha256(evidence_path.read_bytes()).hexdigest() == campaign['basedOnReceiptSha256']
     evidence = json.loads(evidence_path.read_text(encoding='utf8'))
-    assert evidence['passed'] and evidence['completeP36R1'] and not evidence['completeGoal']
+    assert evidence['passed'] and evidence[campaign_acceptance[campaign['basedOnReceipt']]] and not evidence['completeGoal']
     assert campaign['currentTask'] == contracts['currentInternalTask']
     assert [gate['round'] for gate in campaign['rounds']] == ids
     assert [unit for gate in campaign['rounds'] for unit in gate['units']] == pending
@@ -359,8 +363,9 @@ def check() -> dict:
     # exact ID partitions in checked manifests. Remaining cards alone are
     # not the complete paper inventory.
     paper_rounds = ['R10.4a', 'R10.4b', 'R10.4c', 'R10.4d']
-    manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json', 'R10.4b': 'paper-scope-p16-p24.json'}
-    acceptance_by_round = {'R10.4a': 'completeR104a', 'R10.4b': 'completeR104b'}
+    manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json', 'R10.4b': 'paper-scope-p16-p24.json',
+        'R10.4c':'paper-scope-p25-p36.json'}
+    acceptance_by_round = {'R10.4a': 'completeR104a', 'R10.4b': 'completeR104b','R10.4c':'completeR104c'}
     for round_id in paper_rounds:
         if round_id not in ids:
             assert round_id in manifest_by_round, ('Missing closed paper receipt', round_id)
@@ -401,14 +406,15 @@ def check() -> dict:
     assert len(result_rows) == 43
     # Keep the stable work cards while distinguishing checked work inside an
     # open round. A component checkpoint does not retire its parent round.
-    if 'R10.4b' not in ids:
-        # The original six checked units remain in the stable register even
-        # after their parent acceptance round leaves the remaining queue.
-        closed_card, = re.findall(r'^### R10\.4b [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S)
-        closed_units = re.findall(r'^\| (R10\.4b\.[1-6]) \| ([^|\n]+) \| ([^|\n]+) \|$', closed_card, re.M)
-        assert [row[0] for row in closed_units] == ['R10.4b.'+str(i) for i in range(1,7)]
-        work_units = [dict(task=task,round='R10.4b',action=action.strip(),requiredEvidence=evidence.strip())
-            for task,action,evidence in closed_units] + work_units
+    closed_work_units = []
+    for closed_round, count in [('R10.4b',6),('R10.4c',4)]:
+        if closed_round not in ids:
+            closed_card, = re.findall(r'^### '+re.escape(closed_round)+r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S)
+            closed_units = re.findall(r'^\| ('+re.escape(closed_round)+r'\.[1-9][0-9]*) \| ([^|\n]+) \| ([^|\n]+) \|$', closed_card, re.M)
+            assert [row[0] for row in closed_units] == [closed_round+'.'+str(i) for i in range(1,count+1)]
+            closed_work_units.extend(dict(task=task,round=closed_round,action=action.strip(),requiredEvidence=evidence.strip())
+                for task,action,evidence in closed_units)
+    work_units = closed_work_units + work_units
     status_path = ROOT / 'docs/benchmarks/pure-math-work-unit-status.json'
     status = json.loads(status_path.read_text(encoding='utf8'))
     assert status['scope'] == 'pure-mathematics'

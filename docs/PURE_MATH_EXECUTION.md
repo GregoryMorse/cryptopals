@@ -7,8 +7,8 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**9 acceptance rounds / 26 pending units / 78 ordered actions.**
-**Start at R10.4c.3/L1.** Finish each unit before its successor.
+**8 acceptance rounds / 24 pending units / 72 ordered actions.**
+**Start at R10.4d.1/F1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -51,7 +51,6 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4c | 2 | 0.50–1.5 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +59,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **26** | **5–10.5 plus build waits** |
+| **Total** | **24** | **4.5–9 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,16 +71,15 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish the entire remaining mathematical lane in the existing nine acceptance rounds: eight remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 26 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.
+Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.
 
-The first four rounds finish mathematical scope, recovery, probability and
+The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
 publish that same mathematical state. These remain the existing nine
 acceptance rounds; their 26 units are not additional rounds.
 
 | Round | Ordered units | Concrete accepted exit |
 | --- | --- | --- |
-| R10.4c | R10.4c.3, R10.4c.4 | Accept the remaining five-paper lattice/domain/readout scope and the exact thirteen-paper group/curve/lattice join, retaining every sign, order, separation and distribution premise. |
 | R10.4d | R10.4d.1, R10.4d.2, R10.4d.3 | Accept all six field, GCM, linear-algebra, factorization, irreducibility and fault-arithmetic paper scopes with their complete exceptional-input and finite-completion mathematics. |
 | R10.4e | R10.4e.1, R10.4e.2, R10.4e.3 | Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises. |
 | R10.5 | R10.5.1, R10.5.2, R10.5.3 | Accept the complete A6e.2 complexity/paper composition on the supported classical and SEA domains, commit R10 and forecast the deduplicated final build from retained measurements. |
@@ -94,7 +92,7 @@ acceptance rounds; their 26 units are not additional rounds.
 **Execution discipline:**
 
 - Work the fixed mathematical order through complete acceptance gates: lattice/domain/readout, field/rank/factorization, whole failure budgets and errata, complexity, then fresh combined publication. No routine confirmation is needed between units.
-- Reuse accepted exact-source proofs and primary-paper reviews. For the current lattice gate, the 78-name general-parameter LLL repair is complete; inspect missing scope/readout provenance instead of rebuilding its unchanged reducer.
+- Reuse accepted exact-source proofs and primary reviews. R10.4c now accepts all thirteen group/curve/lattice papers; begin the remaining field/rank/affine scope instead of rebuilding unchanged curve or LLL constructions.
 - On an evidenced required omission, state the quantified theorem and domain, missing premise, reusable dependencies and affected gate, then create bounded repair packets with revised hours before acceptance. A review question alone is not evidence of a missing theorem.
 - Keep one active frontier and one owned compiler. Use build waits for independent paper/signature/ledger inspection, preserve checked modules across context changes, and stop a compiler only by exact owned-process identity when cancellation is actually needed.
 - Prefer 2048 MiB, using retained exact failure/import evidence for a larger justified cap. Avoid exhaustive RC4 enumeration and expensive literal transcripts when a proved algorithmic statement and explicit probability model already meet the accepted route.
@@ -111,108 +109,16 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 
 ## Current component and next action
 
-The current work unit is **R10.4c.3**. Its internal
+The current work unit is **R10.4d.1**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**L1 (pending):** Complete P32-P36 group-order/inverse/generalized-CRT and hidden-number embedding/sign mapping. The required P36-R1 repair now passes all three packets with 78 new exact names: full-parameter actual control/termination, quantitative iteration and quality, and exact default specialization. Reuse those checked sources and retain the separate fresh-data exposure boundary.
+**F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key.
 
-Checked component: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
-Its exact acceptance field and fingerprint are pinned in the contracts.
+**F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 
-**L2 (pending):** Reuse the full 1/4 < delta < 1 source/quality package and its exact 99/100 specialization. Map Gram-Schmidt, rounding, unimodular updates, Lovasz, termination, the actual parameter-dependent iteration bound and applicable basis-quality results to their primary sections; keep the existing default full bit-work constant and every rank/domain premise explicit.
-
-**L3 (pending):** Trace the actual post-reduction readout candidates and prove completeness under the exact separation or finite-fallback domain. Lattice quality alone is insufficient; publish exact primary-result/declaration mappings before the five-paper scope can close.
+**F3 (pending):** Map the separate challenge-65 affine-length extension and canonical final readout, discharge required finite composition gaps if evidenced, then publish the exact P37-P39 source/domain/result scope.
 
 ## Ordered round instructions
-
-### R10.4c — papers P25–P36 plus P30a
-
-**Whole-round finish target:** Accept the remaining five-paper lattice/domain/readout scope and the exact thirteen-paper group/curve/lattice join, retaining every sign, order, separation and distribution premise.
-
-**Questions that must be resolved before acceptance:**
-
-- Do the changed-domain signatures use valid inverses, exact compatible point orders and a complete generalized-CRT/local-exponent construction, rather than only a successful verification example?
-- Does the actual challenge-62 row extractor discharge its canonical prime-order public-key check, and is each fixed-fixture, separated-domain or fresh-data success claim supported by the corresponding theorem rather than LLL quality alone?
-
-#### R10.4c.3
-
-**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`, `docs/benchmarks/paper-scope-p28-p30a.json`.
-
-**Allowance including named repair:** 0.25–1 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/LLL_POLYNOMIAL_WORK.md`, `docs/LLL_EXPRESSION_WORK.md`, `docs/LATTICE_ARRAY_REFINEMENT.md`, `docs/LLL_PARAMETER_WORK.md`.
-
-**Precise finish target:** Map every required P32-P36 result to its precise Lean endpoint and source/name evidence. For challenge 61 discharge order, inverse and generalized-CRT conditions. For challenge 62 check the actual scaled witness, sign, output row and canonical prime-order public check; distinguish the fixed fixture, a sufficient separation domain and a fresh-data probability theorem. Reuse the checked full-parameter LLL family.
-
-**Required mathematical or publication obligations:**
-
-- Map P32-P36 changed-domain algebra and compatible group orders/inverses/generalized CRT.
-- Match hidden-number equations, scaled embedding, secret-vector signs and actual readout candidates to the reduction.
-- Check exact Gram-Schmidt, unimodular operations, rounding, Lovasz swaps, termination and quality for 1/4 < delta < 1; retain separation or finite fallback for readout.
-
-**Remaining repair P36-R1 (checked):** 0–0 hours are included above; checked rounds are retired.
-Exact domains, proof route and exit evidence: [docs/LLL_PARAMETER_WORK.md](LLL_PARAMETER_WORK.md).
-
-| Internal round | State | Required statement | Initial hours |
-| --- | --- | --- | ---: |
-| P36-R1.1 | checked | Construct the actual parameterized LLL iteration and processed-prefix invariant, then prove total completion, reducedness and lattice preservation for every independent rectangular integer basis and every rational delta in (1/4,1). | 0.5–1 |
-| P36-R1.2 | checked | Derive a finite delta-dependent halving block and full swap/iteration bound, and prove the general first/all-row, successive-minimum and determinant quality consequences for the actual parameterized reducer without supplied quality or decay premises. | 0.75–1.5 |
-| P36-R1.3 | checked | Prove exact specialization to the existing default 99/100 source execution, source/name-check the full new family, retain its precise parameter-sensitive cost domain, and integrate the repair into all required P36 scope rows before acceptance. | 0.25–0.5 |
-
-Checked P36-R1.1: [docs/benchmarks/lll-parameter-control-proofs.json](benchmarks/lll-parameter-control-proofs.json).
-
-Checked P36-R1.2: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
-
-Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
-
-**Execute in order:**
-
-1. Map changed-domain and hidden-number equations to actual order, inverse, generalized-CRT, scaling and secret-vector sign contracts.
-2. Reuse the accepted 78-name full-parameter LLL package and exact default-execution specialization. Map each required paper statement to the actual generic or default endpoint, preserving the delta-dependent halving/quality constants and the distinct default complete bit-work model; no unchanged reducer rebuild is needed.
-3. Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises.
-
-**Validation:** Primary-result mapping and exact premise audit; close required finite readout/sign lemmas if an omission is evidenced.
-
-**Reject closure if:**
-
-- LLL quality alone is claimed to imply secret readout.
-- A distribution or approximation theorem from another algorithm is silently transferred.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p32-p36.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
-#### R10.4c.4
-
-**Dependency:** `R10.4c.3`.
-
-**Allowance conditional on reuse:** 0.25–0.5 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
-
-**Precise finish target:** Join exactly thirteen paper IDs, P25-P36 and P30a, from the three accepted submanifests. Every required result must retain its proved domain, source/name provenance and failure law; the join must reject a missing mathematical result even when its paper title is present.
-
-**Required mathematical or publication obligations:**
-
-- Join exactly P25-P36 plus P30a, thirteen unique IDs and every required result subrow.
-- Reconcile all sign, rank, separation, order and arithmetic-cost assumptions against the submanifests.
-- Commit the accepted thirteen-ID manifest and advance to field/linear-map mathematics.
-
-**Execute in order:**
-
-1. Load the three accepted curve/group/lattice submanifests and verify all required result subrows.
-2. Join exactly thirteen IDs, P25-P36 plus P30a, with consistent signs, ranks, orders, cost units and separation assumptions.
-3. Verify source/receipt pins, commit complete curve/lattice scope acceptance, and advance directly to R10.4d.1.
-
-**Validation:** Mechanical submanifest coverage and source/premise pin verification, then commit.
-
-**Reject closure if:**
-
-- Any required curve, coordinate or lattice statement is only recorded as missing.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p25-p36.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
 
 ### R10.4d — papers P37–P41 plus P40a
 
@@ -225,7 +131,7 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 #### R10.4d.1
 
-**Dependency:** `R10.4c.4`.
+**Dependency:** `docs/benchmarks/paper-scope-p25-p36.json`.
 
 **Allowance conditional on reuse:** 0.25–0.5 focused hours.
 

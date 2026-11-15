@@ -1,0 +1,8 @@
+{
+  "module": "ConcreteDuplicateRSA61",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2658.082,
+  "peakProcessMemoryMiB": 2611.359
+}

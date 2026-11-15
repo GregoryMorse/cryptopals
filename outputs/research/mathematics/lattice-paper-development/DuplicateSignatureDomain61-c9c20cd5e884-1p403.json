@@ -1,0 +1,101 @@
+{
+  "module": "DuplicateSignatureDomain61",
+  "exitCode": 1,
+  "compilerSeconds": 1.403,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "c9c20cd5e88437ea329ba306f46e91bcc51b8fffd72207c26c4dcb7f9d8903ec",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/DuplicateSignatureDomain61.lean": "c9c20cd5e88437ea329ba306f46e91bcc51b8fffd72207c26c4dcb7f9d8903ec",
+    "lean/ConcreteDuplicateECDSA61.lean": "2183b214c31ffabef681564813cb4ad6af4aa6b3f2c8b2aeaf0d5e1562c57677",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ConcreteDuplicateECDSA61Arithmetic.lean": "300bd80ca6c0c5c95fef3917330929f67751a70b54ba22c4189d42c5a5903bdb",
+    "lean/DuplicateSignatureECDSA.lean": "5ab70a5eaecf09dca59044a9f793ba3ba8bf4cfc28291cb5aec808b9579ab1da"
+  },
+  "importGraph": {
+    "DuplicateSignatureDomain61": [
+      "ConcreteDuplicateECDSA61"
+    ],
+    "ConcreteDuplicateECDSA61": [
+      "ConcreteChallenge60Base",
+      "ConcreteDuplicateECDSA61Arithmetic",
+      "DuplicateSignatureECDSA"
+    ],
+    "ConcreteChallenge60Base": [
+      "ConcreteCurveBase",
+      "PrattOrder",
+      "IncrementalBabyTable"
+    ],
+    "ConcreteCurveBase": [
+      "ConcreteCurve"
+    ],
+    "ConcreteCurve": [
+      "PrattField",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+    ],
+    "PrattField": [
+      "Mathlib.NumberTheory.LucasPrimality",
+      "Mathlib.Data.List.Prime",
+      "Mathlib.Tactic.NormNum.Prime"
+    ],
+    "PrattOrder": [
+      "PrattField"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog",
+      "Mathlib.GroupTheory.OrderOfElement"
+    ],
+    "BoundedDiscreteLog": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Tactic"
+    ],
+    "ConcreteDuplicateECDSA61Arithmetic": [
+      "Std"
+    ],
+    "DuplicateSignatureECDSA": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Algebra.Module.Basic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+    "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+    "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+    "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+    "lean/.lake/build/lib/lean/ConcreteDuplicateECDSA61Arithmetic.olean": "75427b3c2d05c58e8710fd01a77a4a668b95a80e31d20b380265bb1bf673acc2",
+    "lean/.lake/build/lib/lean/DuplicateSignatureECDSA.olean": "f80db0576d227deb6e09303658a8a1ed4a05b08a96021004879c1949c1a7df77",
+    "lean/.lake/build/lib/lean/ConcreteDuplicateECDSA61.olean": "524e5122320646cd5b78fcf15c0a857a566e1ab8942d6472c1ac53d7896faeee",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "0de7abd357cbd0bc24ec98010f0e5b5943b6a4e1389ba5edf385707ec94abd06",
+  "diagnosticLines": 1,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\DuplicateSignatureDomain61.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\DuplicateSignatureDomain61.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\artifacts\\DuplicateSignatureDomain61.olean"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "module": "BiasedECDSAHostBasis62",
+  "exitCode": 0,
+  "compilerSeconds": 10.222,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "a1deba13979471935b0bbe206128659db75fa30ef2cf9f4cdecc7cb61e1615c3",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/BiasedECDSAHostBasis62.lean": "a1deba13979471935b0bbe206128659db75fa30ef2cf9f4cdecc7cb61e1615c3",
+    "lean/ConcreteBiasedECDSA62.lean": "52eb17c48dc922c56eb96a7c951d02c76764ec05b365d6448a153871e31d5bce",
+    "lean/BiasedECDSALatticeWitness.lean": "f0c41f9ecea09d58ad175850573db6dc2ed952f24298d1ef62ed4c5030fbf01f"
+  },
+  "importGraph": {
+    "BiasedECDSAHostBasis62": [
+      "ConcreteBiasedECDSA62",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "ConcreteBiasedECDSA62": [
+      "BiasedECDSALatticeWitness",
+      "Mathlib.Data.Fin.VecNotation"
+    ],
+    "BiasedECDSALatticeWitness": [
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Tactic.FieldSimp"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/BiasedECDSALatticeWitness.olean": "c31e34d60dd9ae541f077d6c38743c9f0b2731cbe45e07151577da6b0c968bac",
+    "lean/.lake/build/lib/lean/ConcreteBiasedECDSA62.olean": "0070835c88fdf38f14a52ae0149e6f1ad0400d6ef638c4bfe30ba721daaf8d66",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "9e87337dae564f6df054b68cbf7c5907cf6adfc7dba9332efee85fe0e808c7e4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.server": "f3050b00ef7400492953c3c8a94b942d0f2d73989b7cf235ac782662ead0bbc4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.private": "2eab9c06302470d9e00eb1423bd8b5fbc5f94025f24511b3076ada1129418f69",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "27e6ae6e346f41e83b233600a22c14803b8cfb0c3dc6788cf5076f83fb554a85",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\BiasedECDSAHostBasis62.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\BiasedECDSAHostBasis62.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\artifacts\\BiasedECDSAHostBasis62.olean"
+  ]
+}

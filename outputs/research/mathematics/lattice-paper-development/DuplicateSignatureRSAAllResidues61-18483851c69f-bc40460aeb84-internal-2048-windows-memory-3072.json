@@ -1,0 +1,8 @@
+{
+  "module": "DuplicateSignatureRSAAllResidues61",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 3073.906,
+  "peakProcessMemoryMiB": 3026.664
+}

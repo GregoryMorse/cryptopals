@@ -1,0 +1,8 @@
+{
+  "module": "DuplicateRSA61TrialPrime",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2088.887,
+  "peakProcessMemoryMiB": 2043.477
+}

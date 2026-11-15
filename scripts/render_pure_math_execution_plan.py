@@ -79,7 +79,7 @@ def render() -> str:
         'exact contrary evidence identifies a required omission.', '',
         '## Completion campaign', '',
         contracts['completionCampaign']['objective'], '',
-        'The first four rounds finish mathematical scope, recovery, probability and',
+        f'The first {len(contracts["completionCampaign"]["mathematicalAcceptanceRounds"])} rounds finish mathematical scope, recovery, probability and',
         'complexity acceptance. The five R11 rounds then register, freshly build and',
         'publish that same mathematical state. These remain the existing nine',
         'acceptance rounds; their 26 units are not additional rounds.', '',

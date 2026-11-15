@@ -2,39 +2,33 @@
 
 ## Current mathematics scope and remaining plan - 2026-11-15
 
-**R10.4c.2 passes:** the [Schoof/SEA/eta acceptance](CURVE_PAPER_ACCEPTANCE.md)
-checks 26 result bundles and 423 distinct mapped declarations for
-P28/P29/P30/P30a. All three P29-R1 repairs pass. The actual guarded fiber
-now has complete factor-count parity, including linear factors, with
-its correspondence, Frobenius law, separability and determinant derived.
-The four newest exact names pass the fresh standard-axiom audit.
+**R10.4c passes:** the [thirteen-paper scope](GROUP_CURVE_LATTICE_ACCEPTANCE.md)
+accepts all 79 bundles and 1,683 distinct mapped declarations for P25-P36
+plus P30a, with an exact 2,641-source closure. This is a scoped receipt
+union, not R11's fresh global build. Published baseline remains 8,691.
 
-**Next: R10.4c.3/L1.** Audit the P32-P36 changed-domain, lattice, sign and
-actual readout mathematics, then join all thirteen curve/group/lattice
-paper scopes. The earlier [P25/P26/P27/P31 scope](GROUP_CURVE_PAPER_SCOPE_WORK.md)
-remains accepted at 24 bundles / 154 declarations, with its separate
-[native observation handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff).
-The original [curve scope worksheet](CURVE_PAPER_SCOPE_WORK.md) remains
-unchanged historical evidence. R10.4c, A6e.2 and the whole goal stay open.
+The [signature/lattice scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) adds
+16 new checked statements, including exact replacement point orders and a
+general RSA roundtrip covering every residue and zero divisor. Eight source
+checks have zero diagnostics; 99 names pass the standard-axiom query. The
+actual canonical public-check consumer closes the abstract LLL checker
+premises. Fixed data, sufficient separation and fresh-data laws remain
+explicitly distinct. No new paper error is asserted.
 
-The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
-cover **9 acceptance rounds / 26 pending units / 78 ordered actions**.
-The complete R10.4c.2 allowance is retired. **5-10.5 focused hours plus
-build waits** remain, low confidence and conditional on reuse, not a
-deadline. Any evidenced new required proof receives a bounded repair
-and an explicit reforecast. The actual consumer/query needed Lean
--M3072 after the retained -M2048 import-memory failure; the small factor
-source passes at -M2048. Measured OS commitment is about 5.5 GiB with
-a 6144 MiB ceiling. Published baseline remains 8,691 until R11.
+**Next: R10.4d.1/F1.** Continue field/GHASH, packed linear algebra and the
+separate affine-length extension, then factorization/irreducibility/fault
+arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
+[execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
+rounds / 24 pending units / 72 ordered actions**, from 34 registered units
+and ten checked. **4.5-9 focused hours plus build waits** remain, low
+confidence and conditional on reuse. R10.4c allowances are retired;
+required new mathematics receives bounded repairs and a reforecast.
+
+All final source/query checks here use Lean -M2048. Larger OS envelopes
+have retained lower-cap evidence; the measured peak is about 4.51 GiB.
+Protected drafts are unchanged and no native protocol runner was executed.
+A6e.2, final combined publication and the whole goal remain open.
 Earlier notices below are historical.
-
-P36-R1 is now checked in the [78-name general LLL package](LLL_PARAMETER_THEORY_WORK.md).
-All rational 1/4 < delta < 1 have constructed total execution, a derived
-parameter-dependent halving/iteration bound and full approximation,
-successive-minimum/volume/determinant quality. Exact default state/count
-specialization also passes. The 1.5-3-hour reserve is fully retired.
-No arbitrary-data exposure law follows from these quality results.
-Next: the remaining P32-P36 result/domain/readout crosswalk at R10.4c.3/L1.
 
 ## Historical construction/work mathematics checkpoint - 2026-11-15
 

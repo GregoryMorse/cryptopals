@@ -1,0 +1,53 @@
+{
+  "module": "LatticeProbabilityBoundary62",
+  "exitCode": 0,
+  "compilerSeconds": 10.836,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "b031431ea795aced6868607ec08eaf474abab18c148d8a7dd57f50fc05e84fc7",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/LatticeProbabilityBoundary62.lean": "b031431ea795aced6868607ec08eaf474abab18c148d8a7dd57f50fc05e84fc7",
+    "lean/ConcreteBiasedECDSA62.lean": "52eb17c48dc922c56eb96a7c951d02c76764ec05b365d6448a153871e31d5bce",
+    "lean/BiasedECDSALatticeWitness.lean": "f0c41f9ecea09d58ad175850573db6dc2ed952f24298d1ef62ed4c5030fbf01f"
+  },
+  "importGraph": {
+    "LatticeProbabilityBoundary62": [
+      "ConcreteBiasedECDSA62",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "ConcreteBiasedECDSA62": [
+      "BiasedECDSALatticeWitness",
+      "Mathlib.Data.Fin.VecNotation"
+    ],
+    "BiasedECDSALatticeWitness": [
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Tactic.FieldSimp"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/BiasedECDSALatticeWitness.olean": "c31e34d60dd9ae541f077d6c38743c9f0b2731cbe45e07151577da6b0c968bac",
+    "lean/.lake/build/lib/lean/ConcreteBiasedECDSA62.olean": "0070835c88fdf38f14a52ae0149e6f1ad0400d6ef638c4bfe30ba721daaf8d66",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean": "fe84859827ef024d030588dc3889122b15cffb434ed5f24784a3a49be83a4596",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean.server": "45fa01d9640eb72a8e8d3455ed359a220a4688b1e9ea2bcaf209d3c548f1d5de",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean.private": "c5aab587b4479ae9a95ee9d63950b90503391d1745913f345d3855740874eec8"
+  },
+  "setupSha256": "bd2dc7a8c2a9f24035c73261cfeefad8a9bf26a4938679095b4dc588192d8f6b",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\LatticeProbabilityBoundary62.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\LatticeProbabilityBoundary62.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\artifacts\\LatticeProbabilityBoundary62.olean"
+  ]
+}

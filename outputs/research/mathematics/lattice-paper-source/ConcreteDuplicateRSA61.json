@@ -1,0 +1,71 @@
+{
+  "module": "ConcreteDuplicateRSA61",
+  "exitCode": 0,
+  "compilerSeconds": 11.622,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "c03b5d93415d68b21295e18cd9a1f3d6576adf3e588b8c87dedcaa322ca43835",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/ConcreteDuplicateRSA61.lean": "c03b5d93415d68b21295e18cd9a1f3d6576adf3e588b8c87dedcaa322ca43835",
+    "lean/ConcreteDuplicateRSA61P.lean": "10c232604bea0889ec5f7900d5f20a3758f6281b8f09833e178fe74080044c27",
+    "lean/ConcreteDuplicateRSA61Inputs.lean": "fee427067b60f06530b4da20f701d1c72dade023fc884365e458ad01ceab1361",
+    "lean/Pratt61.lean": "55916e5ac02fdabb165f76995907f48f358b083c56a441a75fb5274a3adbd2c0",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/DuplicateSignatureRSA.lean": "7df942d24843a29980427662b722e15904ae56c59994d7e0725d6607161f2d90",
+    "lean/ConcreteDuplicateRSA61Q.lean": "07de60ec89752728055af068a721cc782948795fb5ea3ad486e1519408940b8c"
+  },
+  "importGraph": {
+    "ConcreteDuplicateRSA61": [
+      "ConcreteDuplicateRSA61P",
+      "ConcreteDuplicateRSA61Q"
+    ],
+    "ConcreteDuplicateRSA61P": [
+      "ConcreteDuplicateRSA61Inputs"
+    ],
+    "ConcreteDuplicateRSA61Inputs": [
+      "Pratt61",
+      "DuplicateSignatureRSA"
+    ],
+    "Pratt61": [
+      "PrattField"
+    ],
+    "PrattField": [
+      "Mathlib.NumberTheory.LucasPrimality",
+      "Mathlib.Data.List.Prime",
+      "Mathlib.Tactic.NormNum.Prime"
+    ],
+    "DuplicateSignatureRSA": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.Nat.ModEq",
+      "Mathlib.Algebra.Group.Basic"
+    ],
+    "ConcreteDuplicateRSA61Q": [
+      "ConcreteDuplicateRSA61Inputs"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+    "lean/.lake/build/lib/lean/Pratt61.olean": "2c854955a6fcf9f7b2f1f8faf90738780e07fa198009ddd9e43681b2811cd9ca",
+    "lean/.lake/build/lib/lean/DuplicateSignatureRSA.olean": "1a55d65cd969e9aa88148aac2598354da143f2cf6431d0d9bd37941e33387624",
+    "lean/.lake/build/lib/lean/ConcreteDuplicateRSA61Inputs.olean": "f39a357cf4552d0a7a783e0dedcec002192137de734d3263170e0d84d4e4809e",
+    "lean/.lake/build/lib/lean/ConcreteDuplicateRSA61P.olean": "55c25ee8890fbef900540d4af767829895508d1cae71c4288301a0f1ad4a610b",
+    "lean/.lake/build/lib/lean/ConcreteDuplicateRSA61Q.olean": "513396040277bea1a80000026a2049aaeea603b3a52966ac476ed6920d1b7e83",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "bf6b628dab7b8ff1bcd9817a7f9b2d2e3416c1e917f205d74102edd051d468f4",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\ConcreteDuplicateRSA61.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\ConcreteDuplicateRSA61.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\artifacts\\ConcreteDuplicateRSA61.olean"
+  ]
+}

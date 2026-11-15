@@ -1,20 +1,19 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T22:07:21.521676+00:00",
+  "recordedAtUtc": "2026-11-15T22:54:44.366082+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4c.3",
-  "remainingAcceptanceRounds": 9,
-  "remainingWorkUnits": 26,
+  "nextTask": "R10.4d.1",
+  "remainingAcceptanceRounds": 8,
+  "remainingWorkUnits": 24,
   "provisionalFocusedHours": [
-    5,
-    10.5
+    4.5,
+    9
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
   "roundOrder": [
-    "R10.4c",
     "R10.4d",
     "R10.4e",
     "R10.5",
@@ -88,161 +87,10 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4c.3",
-      "round": "R10.4c",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p16-p24.json",
-        "docs/benchmarks/paper-scope-p25-p27-p31.json",
-        "docs/benchmarks/paper-scope-p28-p30a.json"
-      ],
-      "focusedHours": [
-        0.25,
-        1
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/LLL_POLYNOMIAL_WORK.md",
-        "docs/LLL_EXPRESSION_WORK.md",
-        "docs/LATTICE_ARRAY_REFINEMENT.md",
-        "docs/LLL_PARAMETER_WORK.md"
-      ],
-      "requiredStatements": [
-        "Map P32-P36 changed-domain algebra and compatible group orders/inverses/generalized CRT.",
-        "Match hidden-number equations, scaled embedding, secret-vector signs and actual readout candidates to the reduction.",
-        "Check exact Gram-Schmidt, unimodular operations, rounding, Lovasz swaps, termination and quality for 1/4 < delta < 1; retain separation or finite fallback for readout."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p32-p36.json"
-      ],
-      "validation": "Primary-result mapping and exact premise audit; close required finite readout/sign lemmas if an omission is evidenced.",
-      "rejectClosureIf": [
-        "LLL quality alone is claimed to imply secret readout.",
-        "A distribution or approximation theorem from another algorithm is silently transferred."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Map changed-domain and hidden-number equations to actual order, inverse, generalized-CRT, scaling and secret-vector sign contracts."
-        },
-        {
-          "step": 2,
-          "action": "Reuse the accepted 78-name full-parameter LLL package and exact default-execution specialization. Map each required paper statement to the actual generic or default endpoint, preserving the delta-dependent halving/quality constants and the distinct default complete bit-work model; no unchanged reducer rebuild is needed."
-        },
-        {
-          "step": 3,
-          "action": "Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "requiredMathematicalRepairs": [
-        {
-          "id": "P36-R1",
-          "status": "checked",
-          "worksheet": "docs/LLL_PARAMETER_WORK.md",
-          "focusedHours": [
-            0,
-            0
-          ],
-          "initialFocusedHours": [
-            1.5,
-            3
-          ],
-          "rounds": [
-            {
-              "id": "P36-R1.1",
-              "status": "checked",
-              "focusedHours": [
-                0.5,
-                1
-              ],
-              "statement": "Construct the actual parameterized LLL iteration and processed-prefix invariant, then prove total completion, reducedness and lattice preservation for every independent rectangular integer basis and every rational delta in (1/4,1).",
-              "receipt": "docs/benchmarks/lll-parameter-control-proofs.json",
-              "receiptSha256": "d45ebdf4cc28addc2f65530d496cec15eb4fbec98c05b8a59dffd7a887de3c20",
-              "acceptanceField": "completeP36R1_1"
-            },
-            {
-              "id": "P36-R1.2",
-              "status": "checked",
-              "focusedHours": [
-                0.75,
-                1.5
-              ],
-              "statement": "Derive a finite delta-dependent halving block and full swap/iteration bound, and prove the general first/all-row, successive-minimum and determinant quality consequences for the actual parameterized reducer without supplied quality or decay premises.",
-              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
-              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
-              "acceptanceField": "completeP36R1_2"
-            },
-            {
-              "id": "P36-R1.3",
-              "status": "checked",
-              "focusedHours": [
-                0.25,
-                0.5
-              ],
-              "statement": "Prove exact specialization to the existing default 99/100 source execution, source/name-check the full new family, retain its precise parameter-sensitive cost domain, and integrate the repair into all required P36 scope rows before acceptance.",
-              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
-              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
-              "acceptanceField": "completeP36R1_3"
-            }
-          ]
-        }
-      ],
-      "baseFocusedHours": [
-        0.25,
-        1
-      ],
-      "finishTarget": "Map every required P32-P36 result to its precise Lean endpoint and source/name evidence. For challenge 61 discharge order, inverse and generalized-CRT conditions. For challenge 62 check the actual scaled witness, sign, output row and canonical prime-order public check; distinguish the fixed fixture, a sufficient separation domain and a fresh-data probability theorem. Reuse the checked full-parameter LLL family."
-    },
-    {
-      "task": "R10.4c.4",
-      "round": "R10.4c",
-      "dependsOn": [
-        "R10.4c.3"
-      ],
-      "focusedHours": [
-        0.25,
-        0.5
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/MATHEMATICAL_GAPS.md"
-      ],
-      "requiredStatements": [
-        "Join exactly P25-P36 plus P30a, thirteen unique IDs and every required result subrow.",
-        "Reconcile all sign, rank, separation, order and arithmetic-cost assumptions against the submanifests.",
-        "Commit the accepted thirteen-ID manifest and advance to field/linear-map mathematics."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p25-p36.json"
-      ],
-      "validation": "Mechanical submanifest coverage and source/premise pin verification, then commit.",
-      "rejectClosureIf": [
-        "Any required curve, coordinate or lattice statement is only recorded as missing."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Load the three accepted curve/group/lattice submanifests and verify all required result subrows."
-        },
-        {
-          "step": 2,
-          "action": "Join exactly thirteen IDs, P25-P36 plus P30a, with consistent signs, ranks, orders, cost units and separation assumptions."
-        },
-        {
-          "step": 3,
-          "action": "Verify source/receipt pins, commit complete curve/lattice scope acceptance, and advance directly to R10.4d.1."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "Join exactly thirteen paper IDs, P25-P36 and P30a, from the three accepted submanifests. Every required result must retain its proved domain, source/name provenance and failure law; the join must reject a missing mathematical result even when its paper title is present."
-    },
-    {
       "task": "R10.4d.1",
       "round": "R10.4d",
       "dependsOn": [
-        "R10.4c.4"
+        "docs/benchmarks/paper-scope-p25-p36.json"
       ],
       "focusedHours": [
         0.25,
@@ -1321,13 +1169,11 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p16-p24.json": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1",
-    "docs/benchmarks/paper-scope-p25-p27-p31.json": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25",
-    "docs/benchmarks/paper-scope-p28-p30a.json": "d155d34636e051f323e43ff04e3313e858e8d2a337a0285d57017307c63fe1aa"
+    "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4c.3/L1",
-  "currentInternalTaskContract": "docs/PURE_MATH_EXECUTION.md",
+  "currentInternalTask": "R10.4d.1/F1",
+  "currentInternalTaskContract": "R10.4d.1/F1: map actual manual field, GHASH polynomial, packed-row, rank and affine-extension endpoints to P37-P39, preserving encoding, completeness and every finite failure-law premise.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1352,7 +1198,10 @@
     "docs/benchmarks/guarded-fiber-factor-parity-proofs.json",
     "docs/benchmarks/paper-scope-p28-p30a.json",
     "docs/benchmarks/lll-parameter-control-proofs.json",
-    "docs/benchmarks/lll-parameter-full-proofs.json"
+    "docs/benchmarks/lll-parameter-full-proofs.json",
+    "docs/benchmarks/lattice-paper-source-checkpoint.json",
+    "docs/benchmarks/paper-scope-p32-p36.json",
+    "docs/benchmarks/paper-scope-p25-p36.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1361,24 +1210,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "L1",
+      "id": "F1",
       "status": "pending",
-      "action": "Complete P32-P36 group-order/inverse/generalized-CRT and hidden-number embedding/sign mapping. The required P36-R1 repair now passes all three packets with 78 new exact names: full-parameter actual control/termination, quantitative iteration and quality, and exact default specialization. Reuse those checked sources and retain the separate fresh-data exposure boundary.",
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
-        "sha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
-        "acceptanceField": "completeP36R1"
-      }
+      "action": "Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key."
     },
     {
-      "id": "L2",
+      "id": "F2",
       "status": "pending",
-      "action": "Reuse the full 1/4 < delta < 1 source/quality package and its exact 99/100 specialization. Map Gram-Schmidt, rounding, unimodular updates, Lovasz, termination, the actual parameter-dependent iteration bound and applicable basis-quality results to their primary sections; keep the existing default full bit-work constant and every rank/domain premise explicit."
+      "action": "Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery."
     },
     {
-      "id": "L3",
+      "id": "F3",
       "status": "pending",
-      "action": "Trace the actual post-reduction readout candidates and prove completeness under the exact separation or finite-fallback domain. Lattice quality alone is insufficient; publish exact primary-result/declaration mappings before the five-paper scope can close."
+      "action": "Map the separate challenge-65 affine-length extension and canonical final readout, discharge required finite composition gaps if evidenced, then publish the exact P37-P39 source/domain/result scope."
     }
   ],
   "executionPolicy": {
@@ -1763,6 +1607,161 @@
       ],
       "receipt": "docs/benchmarks/paper-scope-p28-p30a.json",
       "acceptanceField": "completeR104c2"
+    },
+    "R10.4c.3": {
+      "task": "R10.4c.3",
+      "round": "R10.4c",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p16-p24.json",
+        "docs/benchmarks/paper-scope-p25-p27-p31.json",
+        "docs/benchmarks/paper-scope-p28-p30a.json"
+      ],
+      "focusedHours": [
+        0.25,
+        1
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/LLL_POLYNOMIAL_WORK.md",
+        "docs/LLL_EXPRESSION_WORK.md",
+        "docs/LATTICE_ARRAY_REFINEMENT.md",
+        "docs/LLL_PARAMETER_WORK.md"
+      ],
+      "requiredStatements": [
+        "Map P32-P36 changed-domain algebra and compatible group orders/inverses/generalized CRT.",
+        "Match hidden-number equations, scaled embedding, secret-vector signs and actual readout candidates to the reduction.",
+        "Check exact Gram-Schmidt, unimodular operations, rounding, Lovasz swaps, termination and quality for 1/4 < delta < 1; retain separation or finite fallback for readout."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p32-p36.json"
+      ],
+      "validation": "Primary-result mapping and exact premise audit; close required finite readout/sign lemmas if an omission is evidenced.",
+      "rejectClosureIf": [
+        "LLL quality alone is claimed to imply secret readout.",
+        "A distribution or approximation theorem from another algorithm is silently transferred."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Map changed-domain and hidden-number equations to actual order, inverse, generalized-CRT, scaling and secret-vector sign contracts."
+        },
+        {
+          "step": 2,
+          "action": "Reuse the accepted 78-name full-parameter LLL package and exact default-execution specialization. Map each required paper statement to the actual generic or default endpoint, preserving the delta-dependent halving/quality constants and the distinct default complete bit-work model; no unchanged reducer rebuild is needed."
+        },
+        {
+          "step": 3,
+          "action": "Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "requiredMathematicalRepairs": [
+        {
+          "id": "P36-R1",
+          "status": "checked",
+          "worksheet": "docs/LLL_PARAMETER_WORK.md",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1.5,
+            3
+          ],
+          "rounds": [
+            {
+              "id": "P36-R1.1",
+              "status": "checked",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Construct the actual parameterized LLL iteration and processed-prefix invariant, then prove total completion, reducedness and lattice preservation for every independent rectangular integer basis and every rational delta in (1/4,1).",
+              "receipt": "docs/benchmarks/lll-parameter-control-proofs.json",
+              "receiptSha256": "d45ebdf4cc28addc2f65530d496cec15eb4fbec98c05b8a59dffd7a887de3c20",
+              "acceptanceField": "completeP36R1_1"
+            },
+            {
+              "id": "P36-R1.2",
+              "status": "checked",
+              "focusedHours": [
+                0.75,
+                1.5
+              ],
+              "statement": "Derive a finite delta-dependent halving block and full swap/iteration bound, and prove the general first/all-row, successive-minimum and determinant quality consequences for the actual parameterized reducer without supplied quality or decay premises.",
+              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+              "acceptanceField": "completeP36R1_2"
+            },
+            {
+              "id": "P36-R1.3",
+              "status": "checked",
+              "focusedHours": [
+                0.25,
+                0.5
+              ],
+              "statement": "Prove exact specialization to the existing default 99/100 source execution, source/name-check the full new family, retain its precise parameter-sensitive cost domain, and integrate the repair into all required P36 scope rows before acceptance.",
+              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+              "acceptanceField": "completeP36R1_3"
+            }
+          ]
+        }
+      ],
+      "baseFocusedHours": [
+        0.25,
+        1
+      ],
+      "finishTarget": "Map every required P32-P36 result to its precise Lean endpoint and source/name evidence. For challenge 61 discharge order, inverse and generalized-CRT conditions. For challenge 62 check the actual scaled witness, sign, output row and canonical prime-order public check; distinguish the fixed fixture, a sufficient separation domain and a fresh-data probability theorem. Reuse the checked full-parameter LLL family.",
+      "receipt": "docs/benchmarks/paper-scope-p32-p36.json",
+      "acceptanceField": "completeR104c3"
+    },
+    "R10.4c.4": {
+      "task": "R10.4c.4",
+      "round": "R10.4c",
+      "dependsOn": [
+        "R10.4c.3"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Join exactly P25-P36 plus P30a, thirteen unique IDs and every required result subrow.",
+        "Reconcile all sign, rank, separation, order and arithmetic-cost assumptions against the submanifests.",
+        "Commit the accepted thirteen-ID manifest and advance to field/linear-map mathematics."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json"
+      ],
+      "validation": "Mechanical submanifest coverage and source/premise pin verification, then commit.",
+      "rejectClosureIf": [
+        "Any required curve, coordinate or lattice statement is only recorded as missing."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load the three accepted curve/group/lattice submanifests and verify all required result subrows."
+        },
+        {
+          "step": 2,
+          "action": "Join exactly thirteen IDs, P25-P36 plus P30a, with consistent signs, ranks, orders, cost units and separation assumptions."
+        },
+        {
+          "step": 3,
+          "action": "Verify source/receipt pins, commit complete curve/lattice scope acceptance, and advance directly to R10.4d.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "finishTarget": "Join exactly thirteen paper IDs, P25-P36 and P30a, from the three accepted submanifests. Every required result must retain its proved domain, source/name provenance and failure law; the join must reject a missing mathematical result even when its paper title is present.",
+      "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
+      "acceptanceField": "completeR104c4"
     }
   },
   "completedUnitWorksheets": {
@@ -2164,19 +2163,75 @@
         "receiptSha256": "d155d34636e051f323e43ff04e3313e858e8d2a337a0285d57017307c63fe1aa",
         "acceptanceField": "completeO3"
       }
+    ],
+    "R10.4c.3": [
+      {
+        "id": "L1",
+        "status": "checked",
+        "action": "Complete P32-P36 group-order/inverse/generalized-CRT and hidden-number embedding/sign mapping. The required P36-R1 repair now passes all three packets with 78 new exact names: full-parameter actual control/termination, quantitative iteration and quality, and exact default specialization. Reuse those checked sources and retain the separate fresh-data exposure boundary.",
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+          "sha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+          "acceptanceField": "completeP36R1"
+        },
+        "receipt": "docs/benchmarks/paper-scope-p32-p36.json",
+        "receiptSha256": "92824dafa0f6cf4f3b59154f3a76ec3a95d66e0098a3c4efa02c5a82b731bdf0",
+        "acceptanceField": "completeR104c3"
+      },
+      {
+        "id": "L2",
+        "status": "checked",
+        "action": "Reuse the full 1/4 < delta < 1 source/quality package and its exact 99/100 specialization. Map Gram-Schmidt, rounding, unimodular updates, Lovasz, termination, the actual parameter-dependent iteration bound and applicable basis-quality results to their primary sections; keep the existing default full bit-work constant and every rank/domain premise explicit.",
+        "receipt": "docs/benchmarks/paper-scope-p32-p36.json",
+        "receiptSha256": "92824dafa0f6cf4f3b59154f3a76ec3a95d66e0098a3c4efa02c5a82b731bdf0",
+        "acceptanceField": "completeR104c3"
+      },
+      {
+        "id": "L3",
+        "status": "checked",
+        "action": "Trace the actual post-reduction readout candidates and prove completeness under the exact separation or finite-fallback domain. Lattice quality alone is insufficient; publish exact primary-result/declaration mappings before the five-paper scope can close.",
+        "receipt": "docs/benchmarks/paper-scope-p32-p36.json",
+        "receiptSha256": "92824dafa0f6cf4f3b59154f3a76ec3a95d66e0098a3c4efa02c5a82b731bdf0",
+        "acceptanceField": "completeR104c3"
+      }
+    ],
+    "R10.4c.4": [
+      {
+        "id": "J1",
+        "status": "checked",
+        "action": "Check each accepted group/curve/lattice submanifest against all required result rows and exact source/name evidence.",
+        "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
+        "receiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
+        "acceptanceField": "completeR104c4"
+      },
+      {
+        "id": "J2",
+        "status": "checked",
+        "action": "Join exactly thirteen paper IDs, preserving every order, sign, rank, separation, population-law and supported-cost boundary.",
+        "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
+        "receiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
+        "acceptanceField": "completeR104c4"
+      },
+      {
+        "id": "J3",
+        "status": "checked",
+        "action": "Check the complete 79-bundle declaration/source/import union, preserve standard-axiom provenance and advance to finite-field mathematics.",
+        "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
+        "receiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
+        "acceptanceField": "completeR104c4"
+      }
     ]
   },
-  "currentUnitTask": "R10.4c.3",
+  "currentUnitTask": "R10.4d.1",
   "completionCampaign": {
     "scope": "pure-mathematics",
     "planningOnly": true,
     "acceptsAnyProofGate": false,
-    "basedOnReceipt": "docs/benchmarks/lll-parameter-full-proofs.json",
-    "basedOnReceiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
-    "currentTask": "R10.4c.3/L1",
-    "objective": "Finish the entire remaining mathematical lane in the existing nine acceptance rounds: eight remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 26 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.",
+    "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
+    "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
+    "currentTask": "R10.4d.1/F1",
+    "objective": "Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.",
     "mathematicalAcceptanceRounds": [
-      "R10.4c",
       "R10.4d",
       "R10.4e",
       "R10.5"
@@ -2189,22 +2244,6 @@
       "R11.5"
     ],
     "rounds": [
-      {
-        "round": "R10.4c",
-        "units": [
-          "R10.4c.3",
-          "R10.4c.4"
-        ],
-        "exit": "Accept the remaining five-paper lattice/domain/readout scope and the exact thirteen-paper group/curve/lattice join, retaining every sign, order, separation and distribution premise.",
-        "proofQuestions": [
-          "Do the changed-domain signatures use valid inverses, exact compatible point orders and a complete generalized-CRT/local-exponent construction, rather than only a successful verification example?",
-          "Does the actual challenge-62 row extractor discharge its canonical prime-order public-key check, and is each fixed-fixture, separated-domain or fresh-data success claim supported by the corresponding theorem rather than LLL quality alone?"
-        ],
-        "acceptanceEvidence": [
-          "docs/benchmarks/paper-scope-p32-p36.json",
-          "docs/benchmarks/paper-scope-p25-p36.json"
-        ]
-      },
       {
         "round": "R10.4d",
         "units": [
@@ -2344,7 +2383,7 @@
     ],
     "executionRules": [
       "Work the fixed mathematical order through complete acceptance gates: lattice/domain/readout, field/rank/factorization, whole failure budgets and errata, complexity, then fresh combined publication. No routine confirmation is needed between units.",
-      "Reuse accepted exact-source proofs and primary-paper reviews. For the current lattice gate, the 78-name general-parameter LLL repair is complete; inspect missing scope/readout provenance instead of rebuilding its unchanged reducer.",
+      "Reuse accepted exact-source proofs and primary reviews. R10.4c now accepts all thirteen group/curve/lattice papers; begin the remaining field/rank/affine scope instead of rebuilding unchanged curve or LLL constructions.",
       "On an evidenced required omission, state the quantified theorem and domain, missing premise, reusable dependencies and affected gate, then create bounded repair packets with revised hours before acceptance. A review question alone is not evidence of a missing theorem.",
       "Keep one active frontier and one owned compiler. Use build waits for independent paper/signature/ledger inspection, preserve checked modules across context changes, and stop a compiler only by exact owned-process identity when cancellation is actually needed.",
       "Prefer 2048 MiB, using retained exact failure/import evidence for a larger justified cap. Avoid exhaustive RC4 enumeration and expensive literal transcripts when a proved algorithmic statement and explicit probability model already meet the accepted route.",

@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\DuplicateSignatureRSAAllResidues61.lean:24:4: error: Type mismatch: After simplification, term
+  common_period_mod_prime p period message repetitions primeP dividesP
+ has type
+  message ^ (1 + repetitions * period) % p = message % p
+but is expected to have type
+  message ^ (1 + repetitions * period) ≡ message [MOD p]
+D:\Source\Repos\cryptopals\lean\DuplicateSignatureRSAAllResidues61.lean:26:4: error: Type mismatch: After simplification, term
+  common_period_mod_prime q period message repetitions primeQ dividesQ
+ has type
+  message ^ (1 + repetitions * period) % q = message % q
+but is expected to have type
+  message ^ (1 + repetitions * period) ≡ message [MOD q]

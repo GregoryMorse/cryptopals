@@ -1,0 +1,42 @@
+{
+  "module": "DuplicateRSA61TrialPrime",
+  "exitCode": 0,
+  "compilerSeconds": 8.936,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "a59b2838618bba36cb7650a7fd07324dfbe18a3687f0c6e4e0a864e6392d32b8",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/DuplicateRSA61TrialPrime.lean": "a59b2838618bba36cb7650a7fd07324dfbe18a3687f0c6e4e0a864e6392d32b8",
+    "lean/DuplicateRSA61FactorTables.lean": "ce320aad38c686070453e3e12eef12b778ab17c3906eabdbc3f0f321dc5c4910"
+  },
+  "importGraph": {
+    "DuplicateRSA61TrialPrime": [
+      "DuplicateRSA61FactorTables"
+    ],
+    "DuplicateRSA61FactorTables": [
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.NormNum.Prime"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/DuplicateRSA61FactorTables.olean": "18ec160e5da92c665827fe64541851e6e4b80f2fcb1ad29218875e3f679c38d1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "d841c8a549e38cfffb51cd685e49bab95c33a61c71016313acee628f90f2e8be",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\DuplicateRSA61TrialPrime.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\DuplicateRSA61TrialPrime.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lattice-paper-source\\artifacts\\DuplicateRSA61TrialPrime.olean"
+  ]
+}
