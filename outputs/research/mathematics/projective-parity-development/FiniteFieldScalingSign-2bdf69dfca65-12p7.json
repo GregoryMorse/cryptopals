@@ -1,0 +1,52 @@
+{
+  "module": "FiniteFieldScalingSign",
+  "exitCode": 1,
+  "compilerSeconds": 12.7,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "2bdf69dfca658a40ab5e24ced9acbc9923f2b3252ca89650e20cfeeb7eb8b2c6",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/FiniteFieldScalingSign.lean": "2bdf69dfca658a40ab5e24ced9acbc9923f2b3252ca89650e20cfeeb7eb8b2c6"
+  },
+  "importGraph": {
+    "FiniteFieldScalingSign": [
+      "Mathlib.LinearAlgebra.Vandermonde",
+      "Mathlib.NumberTheory.LegendreSymbol.Basic",
+      "Mathlib.GroupTheory.Perm.Sign",
+      "Mathlib.Algebra.GroupWithZero.Units.Equiv",
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Lean.Elab.Tactic.Omega"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean": "3b4a19909ffae40485e1a8f562850d54081c328ee44206857a42b537d036cb45",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.server": "0b7610d2c2cb81e1054cd50b437ec97362777da9de25fbd88773e3ac8d1406a1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.private": "0400439333f2513e03247ceea2595667695cec69eb2d8c2390d5eb0e160c156e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean": "55ff45521dc48828c4ec2c1ab5be4e6c8b0f51277c856a066cb4e618b0d9e8e5",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.server": "5d223da72a8840d84cc76bff76952b973330967ce043af9314f96ef5f82ceab8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.private": "45e64d9bd1d8b7d2b4f3d60e1d8d4021c065bd6aa913ce479cce575f8372a26d",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean": "c36ce96bfc8adcc84d2fb813f21b0155397d029dca8bce2c2371af459edfb4d1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.server": "1953a19588ee519e5fe822237227c55fb625ba892df094f0c7a19c979c769ffd",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.private": "e7841b70d0a42ee11e3d2ff245e5bb1e59c70bf3761fcff12c6030c3f3b705da",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean": "2e6bd36e449bc1f8a34c4f1ce0eab868f6805038826a27104aa41e63ef4f7791",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.server": "b45fd2d68c2b8888b1a6c449b97fe54b37dc45adebdedb8990de1eb377ab7d0b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.private": "c1f634ba778611e46564f156601d851c0827178cab70d981101fda9041f7f5b8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean": "7c36a3bc611adf52c17b8a876a062dcd61caf39d4b6f1e6c6720fbb75e5acc5b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.server": "6e56745690728c1b7adcd40027f7540c4f7bf6598eefbf4aed2f19b948f00bec",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.private": "d62ade48641fa1046f52271a39931e1197edc4f2c3e3a8ade6e4b5d1fcb65c73"
+  },
+  "setupSha256": "220568a184ce97df0b65268acfffe92231fe55fd8e1fec8968fa0414384cf3db",
+  "diagnosticLines": 22,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\FiniteFieldScalingSign.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\projective-parity-source\\FiniteFieldScalingSign.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\projective-parity-source\\artifacts\\FiniteFieldScalingSign.olean"
+  ]
+}

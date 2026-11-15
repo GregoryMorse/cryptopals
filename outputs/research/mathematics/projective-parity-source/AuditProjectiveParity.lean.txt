@@ -1,0 +1,51 @@
+import FiniteFieldScalingSign
+import ProjectiveMatrixAction
+import ProjectiveDeterminantSign
+import ProjectiveCycleParity
+import FrobeniusFactorCycles
+
+#print axioms Cryptopals.FiniteFieldScalingSign.scaled_vandermonde
+#print axioms Cryptopals.FiniteFieldScalingSign.multiplication_sign_product
+#print axioms Cryptopals.FiniteFieldScalingSign.odd_index_sum
+#print axioms Cryptopals.FiniteFieldScalingSign.multiplication_sign_euler
+#print axioms Cryptopals.FiniteFieldScalingSign.signed_cast_injective
+#print axioms Cryptopals.FiniteFieldScalingSign.multiplication_sign_legendre
+#print axioms Cryptopals.ProjectiveMatrixAction.vector_nonzero
+#print axioms Cryptopals.ProjectiveMatrixAction.image_nonzero
+#print axioms Cryptopals.ProjectiveMatrixAction.action_one
+#print axioms Cryptopals.ProjectiveMatrixAction.action_mul
+#print axioms Cryptopals.ProjectiveMatrixAction.permutation_apply
+#print axioms Cryptopals.ProjectiveMatrixAction.source_power_image
+#print axioms Cryptopals.ProjectiveMatrixAction.upper_add
+#print axioms Cryptopals.ProjectiveMatrixAction.lower_add
+#print axioms Cryptopals.ProjectiveMatrixAction.upper_zero
+#print axioms Cryptopals.ProjectiveMatrixAction.lower_zero
+#print axioms Cryptopals.ProjectiveMatrixAction.upper_pow
+#print axioms Cryptopals.ProjectiveMatrixAction.lower_pow
+#print axioms Cryptopals.ProjectiveMatrixAction.diagonal_none
+#print axioms Cryptopals.ProjectiveMatrixAction.diagonal_some
+#print axioms Cryptopals.ProjectiveMatrixAction.rotate_entries
+#print axioms Cryptopals.ProjectiveMatrixAction.rotate_det
+#print axioms Cryptopals.ProjectiveMatrixAction.gaussian
+#print axioms Cryptopals.ProjectiveMatrixAction.zero_pivot_rotation
+#print axioms Cryptopals.ProjectiveDeterminantSign.option_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.odd_power_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.upper_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.lower_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.rotate_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.square_factor_character
+#print axioms Cryptopals.ProjectiveDeterminantSign.diagonal_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.nonzero_pivot_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.determinant_sign
+#print axioms Cryptopals.ProjectiveDeterminantSign.determinant_legendre
+#print axioms Cryptopals.ProjectiveCycleParity.identity_count
+#print axioms Cryptopals.ProjectiveCycleParity.full_cycle_sign
+#print axioms Cryptopals.ProjectiveCycleParity.even_cardinality_sign
+#print axioms Cryptopals.ProjectiveCycleParity.projective_cardinality_even
+#print axioms Cryptopals.ProjectiveCycleParity.projective_cycle_legendre
+#print axioms Cryptopals.ProjectiveCycleParity.equivariant_cycle_legendre
+#print axioms Cryptopals.FrobeniusFactorCycles.irreducible_root_period_iff
+#print axioms Cryptopals.FrobeniusFactorCycles.irreducible_root_minimal_period
+#print axioms Cryptopals.FrobeniusFactorCycles.complete_factor_root_iff
+#print axioms Cryptopals.FrobeniusFactorCycles.coprime_no_common_root
+#print axioms Cryptopals.FrobeniusFactorCycles.unique_root_factor

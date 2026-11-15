@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\FrobeniusFactorCycles.lean:17:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (aeval root) ?m.47 = 0
+in the target expression
+  root ^ Nat.card F ^ n = root ↔ factor ∣ X ^ Nat.card F ^ n - X
+
+F : Type u_1
+K : Type u_2
+inst✝⁴ : Field F
+inst✝³ : Finite F
+inst✝² : DecidableEq F
+inst✝¹ : Field K
+inst✝ : Algebra F K
+factor : F[X]
+irreducible : Irreducible factor
+root : K
+vanishes : (aeval root) factor = 0
+n : ℕ
+⊢ root ^ Nat.card F ^ n = root ↔ factor ∣ X ^ Nat.card F ^ n - X
+D:\Source\Repos\cryptopals\lean\FrobeniusFactorCycles.lean:47:38: error: unexpected token '('; expected '_' or identifier

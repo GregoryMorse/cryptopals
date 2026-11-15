@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:17:19: warning: This simp argument is unused:
+  Perm.card_fixedPoints
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cycleCount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:30:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (-@OfNat.ofNat ?m.104 1 (@One.toOfNat1 ?m.104 Ring.toAddGroupWithOne.toOne)) ^ ?n
+in the target expression
+  (-@OfNat.ofNat ℤˣ 1 (@One.toOfNat1 ℤˣ Units.instOne)) ^ (sigma.cycleType.sum + sigma.cycleType.card)
+
+T : Type u_1
+inst✝¹ : Fintype T
+inst✝ : DecidableEq T
+sigma : Perm T
+cover : sigma.cycleType.sum + Fintype.card ↑(Function.fixedPoints ⇑sigma) = Fintype.card T
+parity : (sigma.cycleType.sum + sigma.cycleType.card) % 2 = (Fintype.card T + cycleCount sigma) % 2
+| (-1) ^ (sigma.cycleType.sum + sigma.cycleType.card)
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:46:9: error(lean.unknownIdentifier): Unknown constant `Matrix.GL`
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:48:75: error: unsolved goals
+case calc.step
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+large : 2 < p
+g : sorry
+sign : Perm.sign (permutationHom sorry) = (-1) ^ cycleCount (permutationHom sorry)
+⊢ legendreSym p ↑(↑sorry).det.val = legendreSym p sorry
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:57:9: error(lean.unknownIdentifier): Unknown constant `Matrix.GL`
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:67:60: error: mod_cast has type
+  (-1) ^ cycleCount sigma = Perm.sign sigma
+but is expected to have type
+  Int.negSucc 0 ^ cycleCount sigma = ↑(Perm.sign sigma)
+D:\Source\Repos\cryptopals\lean\ProjectiveCycleParity.lean:60:75: error: unsolved goals
+case calc.step
+T : Type u_1
+inst✝² : Fintype T
+inst✝¹ : DecidableEq T
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+large : 2 < p
+sigma : Perm T
+g : sorry
+e : T ≃ Option (ZMod p)
+equivariant : ∀ (x : T), e (sigma x) = (permutationHom sorry) (e x)
+even : Even (Fintype.card T)
+sign : Perm.sign sigma = (-1) ^ cycleCount sigma
+conjugate : Perm.sign sigma = Perm.sign (permutationHom sorry)
+⊢ legendreSym p ↑(↑sorry).det.val = legendreSym p sorry

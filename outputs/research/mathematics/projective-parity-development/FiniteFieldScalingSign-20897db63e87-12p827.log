@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\FiniteFieldScalingSign.lean:42:42: error: unsolved goals
+case H
+p : ℕ
+odd : p % 2 = 1
+previous : p - 1 = p / 2 * 2
+⊢ 0 < 2

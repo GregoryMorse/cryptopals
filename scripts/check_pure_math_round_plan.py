@@ -133,13 +133,29 @@ def check_execution_contracts(ids, pending, allowances):
         repairs = rows[0]['requiredMathematicalRepairs']
         assert len(repairs) == 1 and repairs[0]['id'] == 'P29-R1'
         repair = repairs[0]
-        assert repair['status'] == 'pending'
+        assert repair['status'] in ('pending','checked')
         assert (ROOT/repair['worksheet']).is_file()
         assert [packet['id'] for packet in repair['rounds']] == ['R1.1','R1.2','R1.3']
         assert all(len(packet['statement']) >= 100 for packet in repair['rounds'])
         assert [sum(Decimal(str(p['focusedHours'][i])) for p in repair['rounds']) for i in range(2)] == [
-            Decimal(str(v)) for v in repair['focusedHours']]
-        assert repair['focusedHours'] == [3,6] and rows[0]['focusedHours'] == [3.25,6.75]
+            Decimal(str(v)) for v in repair['initialFocusedHours']]
+        pending_repairs = []
+        for packet in repair['rounds']:
+            if packet['status'] == 'checked':
+                assert not pending_repairs, 'Skipped an unfinished parity repair round'
+                from hashlib import sha256
+                file = ROOT/packet['receipt']
+                assert sha256(file.read_bytes()).hexdigest() == packet['receiptSha256']
+                proof = json.loads(file.read_text(encoding='utf8'))
+                assert proof['passed'] and proof[packet['acceptanceField']] and not proof['completeGoal']
+            else:
+                assert packet['status'] == 'pending'
+                pending_repairs.append(packet)
+        assert bool(pending_repairs) == (repair['status'] == 'pending')
+        remaining = [sum(Decimal(str(p['focusedHours'][i])) for p in pending_repairs) for i in range(2)]
+        assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))
+        assert [Decimal(str(v)) for v in rows[0]['focusedHours']] == [
+            Decimal('0.25')+remaining[0],Decimal('0.75')+remaining[1]]
     if 'R10.4c.1' in contracts['completedUnitWorksheets']:
         group_scope = contracts['completedUnitWorksheets']['R10.4c.1']
         assert [step['id'] for step in group_scope] == ['C1','C2','C3']

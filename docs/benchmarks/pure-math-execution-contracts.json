@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 9,
   "remainingWorkUnits": 27,
   "provisionalFocusedHours": [
-    8.25,
-    17.25
+    6.75,
+    14.25
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -95,8 +95,8 @@
         "docs/benchmarks/paper-scope-p25-p27-p31.json"
       ],
       "focusedHours": [
-        3.25,
-        6.75
+        1.75,
+        3.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -104,7 +104,8 @@
         "docs/SEA_COMPLEXITY_WORK.md",
         "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
         "docs/SEA_ETA_GENERATOR_WORK.md",
-        "docs/CURVE_PAPER_SCOPE_WORK.md"
+        "docs/CURVE_PAPER_SCOPE_WORK.md",
+        "docs/PROJECTIVE_PARITY_WORK.md"
       ],
       "requiredStatements": [
         "Map P28-P30 and P30a classical torsion/Frobenius/exceptional/residue/CRT and full Schoof/SEA completion routes.",
@@ -125,7 +126,7 @@
       "executionSteps": [
         {
           "step": 1,
-          "action": "Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts. Required repair P29-R1 executes R1.1 general projective sign/determinant, R1.2 full cycle/factor count including fixed points, and R1.3 actual Frobenius/fiber transfer before paper acceptance."
+          "action": "Reuse the accepted P28-P30/P30a source matrix and R1.1 general projective sign/determinant theorem. Finish R1.2 by proving one irreducible factor is one full Frobenius orbit and identifying the actual complete factor count with all cycles, including fixed points; then supply the real guarded fiber correspondence and determinant in R1.3 before paper acceptance."
         },
         {
           "step": 2,
@@ -140,10 +141,10 @@
       "requiredMathematicalRepairs": [
         {
           "id": "P29-R1",
-          "worksheet": "docs/CURVE_PAPER_SCOPE_WORK.md",
+          "worksheet": "docs/PROJECTIVE_PARITY_WORK.md",
           "focusedHours": [
-            3,
-            6
+            1.5,
+            3
           ],
           "status": "pending",
           "rounds": [
@@ -153,7 +154,11 @@
                 1.5,
                 3
               ],
-              "statement": "Every invertible matrix over every odd prime field acts on the full projective line by a permutation whose sign is the quadratic character of its determinant."
+              "statement": "Every invertible matrix over every odd prime field acts on the full projective line by a permutation whose sign is the quadratic character of its determinant.",
+              "status": "checked",
+              "receipt": "docs/benchmarks/projective-parity-proofs.json",
+              "receiptSha256": "ba84dd721d9700e5314e4b20d06b18ed5142caa8a8a9589a9bce277eca1cad1a",
+              "acceptanceField": "completeR1_1"
             },
             {
               "id": "R1.2",
@@ -161,7 +166,9 @@
                 1,
                 2
               ],
-              "statement": "Include fixed points in the full cycle count, prove sign=(-1)^s on the even-size projective line, and identify actual root-Frobenius cycles with complete irreducible factor count."
+              "statement": "Include fixed points in the full cycle count, prove sign=(-1)^s on the even-size projective line, and identify actual root-Frobenius cycles with complete irreducible factor count.",
+              "status": "pending",
+              "checkedCoreReceipt": "docs/benchmarks/projective-parity-proofs.json"
             },
             {
               "id": "R1.3",
@@ -169,11 +176,17 @@
                 0.5,
                 1
               ],
-              "statement": "Substitute the actual determinant p mod ell, torsion action and checked finite-field fiber correspondence, retain all unit/multiplicity domains, and rerun affected source/name checks before accepting the four-paper scope."
+              "statement": "Substitute the actual determinant p mod ell, torsion action and checked finite-field fiber correspondence, retain all unit/multiplicity domains, and rerun affected source/name checks before accepting the four-paper scope.",
+              "status": "pending"
             }
           ],
           "sourceAuditReceipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
-          "sourceAuditReceiptSha256": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d"
+          "sourceAuditReceiptSha256": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d",
+          "initialFocusedHours": [
+            3,
+            6
+          ],
+          "historicalPrimaryWorksheet": "docs/CURVE_PAPER_SCOPE_WORK.md"
         }
       ]
     },
@@ -1330,7 +1343,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4c.2/O1",
-  "currentInternalTaskContract": "docs/CURVE_PAPER_SCOPE_WORK.md",
+  "currentInternalTaskContract": "docs/PROJECTIVE_PARITY_WORK.md",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1362,11 +1375,11 @@
     {
       "id": "O1",
       "status": "pending",
-      "action": "Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain. The 26-bundle/412-name source matrix exposes required P29-R1: first prove the general projective-action sign/determinant law, then full-cycle factor parity and the actual guarded Frobenius/fiber transfer. Follow R1.1-R1.3 in docs/CURVE_PAPER_SCOPE_WORK.md; this substep remains pending.",
+      "action": "Reuse the 26-bundle/412-name primary scope and the checked 45-name universal sign package. R1.1 is complete, including the actual projective power action and every invertible matrix type. R1.2 still must identify irreducible factors with complete Frobenius cycles; exact period, coprime root partition and the full-cycle parity core are checked. R1.3 must then supply the actual guarded eta/kernel action and determinant. Follow docs/PROJECTIVE_PARITY_WORK.md; the paper gate remains open.",
       "checkedComponent": {
-        "receipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
-        "sha256": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d",
-        "acceptanceField": "completeScopeSourceNameAudit"
+        "receipt": "docs/benchmarks/projective-parity-proofs.json",
+        "sha256": "ba84dd721d9700e5314e4b20d06b18ed5142caa8a8a9589a9bce277eca1cad1a",
+        "acceptanceField": "completeR1_1"
       }
     },
     {

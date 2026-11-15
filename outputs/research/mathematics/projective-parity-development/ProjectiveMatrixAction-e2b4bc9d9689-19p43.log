@@ -1,0 +1,5 @@
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:103:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:160:25: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:160:25: error: No goals to be solved

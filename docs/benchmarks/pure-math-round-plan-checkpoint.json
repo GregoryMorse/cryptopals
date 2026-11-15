@@ -5,10 +5,10 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    8.25,
-    17.25
+    6.75,
+    14.25
   ],
-  "inputAnchorFiles": 21,
+  "inputAnchorFiles": 22,
   "explicitExitChecks": 9,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -155,7 +155,8 @@
         "docs/CURVE_AUXILIARY_PARAMETERS_WORK.md",
         "docs/SCHOOF_COUNTER_COST_GAPS.md",
         "docs/RELIABILITY.md",
-        "docs/CURVE_PAPER_SCOPE_WORK.md"
+        "docs/CURVE_PAPER_SCOPE_WORK.md",
+        "docs/PROJECTIVE_PARITY_WORK.md"
       ],
       "exitCheck": "Thirteen exact-ID mappings cover each required result, including both curve-order algorithms, eta modularity, both coordinate signs and lattice rank/quality/readout hypotheses. Required mathematics is proved rather than deferred as host interpretation.",
       "paperIds": [
@@ -628,11 +629,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T19:59:34.971097+00:00",
+  "recordedAtUtc": "2026-11-15T20:40:59.411341+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4c",
   "statePlanningProjection": {
-    "planSha256": "e7dcd138fdaaed444cfccc192dba1b8ef810d27bdc87c68247c27a9a8e87eb77",
+    "planSha256": "d2848d78565b015ecad35f5297a1c26f27d224774f8b62b8dc58d26cf4a5eebd",
     "nextExecutionRound": "R10.4c",
     "remainingExecutionRounds": 9,
     "executionRoundIds": [
@@ -647,8 +648,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      8.25,
-      17.25
+      6.75,
+      14.25
     ],
     "paperInventoryIds": [
       "P1",
@@ -747,31 +748,31 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "0533806bdfb083c9869e23addab5fc09d08b02098a52a2051ee639e2f9dc2762",
+    "executionContractsSha256": "a4c527e31501fb65511eaca55cbeaa3e4432397a88ea69802571fde0aaf0d67c",
     "currentMathematicalSubstep": "R10.4c.2/O1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "P29-R1.1: formalize the actual projective permutation and its sign/determinant-character law over every odd prime field, using the written Vandermonde/elementary-matrix proof route. Then prove full cycle/factor parity and actual guarded Frobenius/fiber transfer; do not accept R10.4c.2 from existing order-candidate retention or finite matrices.",
-    "planRevision": "R10.4c.2/O1 remains pending after a 412-name scoped audit; P29-R1.1-R1.3 add the explicit 3-6-hour required proof reserve. Nine rounds and 27 registered pending units remain.",
+    "nextConcreteAction": "R10.4c.2/O1/P29-R1.2: reuse the complete 45-name general sign/cycle/local-factor package. Prove that an irreducible factor root orbit exhausts its roots using exact period and the polynomial root-count bound, then identify the complete coprime factor partition with all Frobenius cycles. R1.3 must supply the actual guarded eta/kernel correspondence and determinant p mod ell. Do not replace these consumers with supplied count or equivariance premises.",
+    "planRevision": "R10.4c.2/O1: P29-R1.1 is checked with 45 new names, including the full-cycle core and local irreducible-factor facts. Retire its 1.5-3-hour reserve; continue R1.2 then R1.3. Nine acceptance rounds and 27 pending registered units remain.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4c.2/O1",
     "nextInternalTask": "R10.4c.2/O1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "e7dcd138fdaaed444cfccc192dba1b8ef810d27bdc87c68247c27a9a8e87eb77",
-    "docs/PURE_MATH_NEXT.md": "aa3efa8438d7529538faa8aeba845277a1adc16194de5730018540fb100318b6",
+    "docs/PURE_MATH_ROUNDS.md": "d2848d78565b015ecad35f5297a1c26f27d224774f8b62b8dc58d26cf4a5eebd",
+    "docs/PURE_MATH_NEXT.md": "e218cfc3f3234f98948a344303cb67b8a3d6a98958e9d449bd8d345864aff3e4",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "3d603d4ac31ca10aba9fd90f88e7466233187588bfa6450d745c7999ab3ce1b7",
-    "scripts/render_pure_math_execution_plan.py": "24956e4cc2eb94ce4febbfa35248888c0337664491b1b894d041f864e6abcdea",
-    "docs/MATHEMATICAL_GAPS.md": "361385741143d37ef48bdc5f3ad0b94a34fd25c01946bbb0d64981f50dfc5662",
-    "docs/REMAINING_GAPS.md": "4da64821e9a7aa6d974e4894d22497898a7c78d75be9528df24cae2529de5c42",
+    "docs/PURE_MATH_EXECUTION.md": "8366e58d0fdcda8b6471c459681bdedce35cd638bbcc864b05eca6aeeac2e610",
+    "scripts/render_pure_math_execution_plan.py": "701f1fae4f3898ac06d029c2b1083a5ff96c6e750f76cf1383a13b055ab44709",
+    "docs/MATHEMATICAL_GAPS.md": "310987b1bf9023a2b62472bddebae811e9829c4d3c66ae2210b7b6373c684229",
+    "docs/REMAINING_GAPS.md": "1714e455cd8f9907a0416473962415f6f0418fe275cce0ba6efe0563cab85806",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "9b0cb40bc0b55e72bedcf5d54c069c3bc6a682d8073ff8103fdbd92b329c5c3d",
+    "docs/RESEARCH_PAPERS.md": "1b29ce1641d0e64b915f5d707d66907135f2992ab340fe2bedbfb6aefadd3ea4",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "415e5deeb98029b18cd272aecd3c2d3ceafd4b7b0d4ebee7eeddbb4806981076",
+    "scripts/check_pure_math_round_plan.py": "df05de6f8d4128d80bc8d51a7a72ab8be1ef8918f745da869219577bd7205b50",
     "docs/benchmarks/pure-math-work-unit-status.json": "a97a024e6e4028aa5fecfbd02672062c3eea56b7701511dc4d164f6668eeba12",
-    "docs/benchmarks/pure-math-execution-contracts.json": "0533806bdfb083c9869e23addab5fc09d08b02098a52a2051ee639e2f9dc2762",
+    "docs/benchmarks/pure-math-execution-contracts.json": "a4c527e31501fb65511eaca55cbeaa3e4432397a88ea69802571fde0aaf0d67c",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -779,17 +780,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/curve-paper-scope-audit-checkpoint.json": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d",
-    "docs/CURVE_PAPER_SCOPE_WORK.md": "45a76817bd7ea79486e272ad4a0dc12c80915f95e525338d03b5e4fd9d2e9529"
+    "docs/benchmarks/projective-parity-proofs.json": "ba84dd721d9700e5314e4b20d06b18ed5142caa8a8a9589a9bce277eca1cad1a",
+    "docs/PROJECTIVE_PARITY_WORK.md": "7cf32d8a2c559e0f7a1e5b8d01add733b2b4d788bc76a726c848c8c04b913a9f"
   },
-  "sourceCheckpointCommit": "2c5a0ee6b2422124ca241368b6e72442e31c99fb",
+  "sourceCheckpointCommit": "c5b22d11b819e405d63bb39794b3e8c001e2f363",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 4,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_PAPER_SCOPE_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/projective-parity-proofs.json",
+  "currentMathematicalProofMap": "docs/PROJECTIVE_PARITY_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

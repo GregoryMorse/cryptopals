@@ -1,0 +1,60 @@
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:25:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:23:7: error: failed to infer universe levels in `have` declaration type
+  DFunLike.coe.{(max u_1 ?u.28) + 1, (max u_1 ?u.28) + 1, 1} Equiv.Perm.sign.{max u_1 ?u.28}
+      (DFunLike.coe.{max (u_1 + 1) ((max u_1 ?u.28) + 1), u_1 + 1, (max u_1 ?u.28) + 1}
+        (Equiv.permCongr.{u_1, max u_1 ?u.28} e) (Equiv.optionCongr sigma)) =
+    Equiv.Perm.sign (Equiv.optionCongr sigma)
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:18:19: error: failed to infer universe levels in `have` declaration type
+  Eq.{max (u_1 + 1) (?u.28 + 1)}
+    (DFunLike.coe.{max (u_1 + 1) (?u.28 + 1), u_1 + 1, max (u_1 + 1) (?u.28 + 1)}
+      (Equiv.permCongr.{u_1, max u_1 ?u.28} e) (Equiv.optionCongr sigma))
+    (Equiv.sumCongr.{u_1, ?u.28, ?u.28, u_1} sigma (Equiv.refl.{?u.28 + 1} PUnit.{?u.28 + 1}))
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:17:6: error: failed to infer universe levels in `let` declaration type
+  Equiv.{u_1 + 1, max (?u.28 + 1) (u_1 + 1)} (Option T) (Sum.{u_1, ?u.28} T PUnit.{?u.28 + 1})
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:52:32: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:52:56: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:53:48: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:55:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:55:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:55:50: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:57:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:58:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:56:10: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq F
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:55:75: error: unsolved goals
+F : Type u_1
+inst✝¹ : Field F
+inst✝ : Fintype F
+a d : F
+nonzero : d ≠ 0
+scaled : a / d * d ^ 2 = a * d
+⊢ sorry = sorry * sorry
+D:\Source\Repos\cryptopals\lean\ProjectiveDeterminantSign.lean:75:8: error(lean.unknownIdentifier): Unknown identifier `square_factor_character`

@@ -1,0 +1,8 @@
+{
+  "module": "FiniteFieldScalingSign",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 2955.738,
+  "peakProcessMemoryMiB": 2913.449
+}

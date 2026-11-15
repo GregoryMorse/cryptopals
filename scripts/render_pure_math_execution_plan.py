@@ -110,12 +110,16 @@ def render() -> str:
             lines.extend('- ' + value for value in row['requiredStatements'])
             for repair in row.get('requiredMathematicalRepairs', []):
                 low, high = repair['focusedHours']
-                lines.extend(['', f'**Required repair {repair["id"]} ({repair["status"]}):** {low}–{high} hours are included above.',
+                lines.extend(['', f'**Remaining repair {repair["id"]} ({repair["status"]}):** {low}–{high} hours are included above; checked rounds are retired.',
                     f'Exact domains, proof route and exit evidence: [{repair["worksheet"]}]({repair["worksheet"].removeprefix("docs/")}).', '',
-                    '| Internal round | Required statement | Hours |', '| --- | --- | ---: |'])
+                    '| Internal round | State | Required statement | Initial hours |', '| --- | --- | --- | ---: |'])
                 for packet in repair['rounds']:
                     lo, hi = packet['focusedHours']
-                    lines.append(f'| {packet["id"]} | {packet["statement"]} | {lo}–{hi} |')
+                    lines.append(f'| {packet["id"]} | {packet["status"]} | {packet["statement"]} | {lo}–{hi} |')
+                for packet in repair['rounds']:
+                    if packet['status'] == 'checked':
+                        path = packet['receipt']
+                        lines.extend(['', f'Checked {packet["id"]}: [{path}]({path.removeprefix("docs/")}).'])
             lines.extend(['', '**Execute in order:**', ''])
             lines.extend(f'{step["step"]}. {step["action"]}' for step in row['executionSteps'])
             lines.extend(['', '**Validation:** ' + row['validation'], '',

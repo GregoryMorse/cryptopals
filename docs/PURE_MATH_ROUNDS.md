@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **R10.4c.1 acceptance and the R10.4c.2 primary-result audit**.
+Updated 2026-11-15 after **P29-R1.1 general projective parity acceptance**.
 The [four-paper scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) accepts **24 result
 bundles / 154 mapped exact declarations** on their stated domains. All
 three required repairs pass: general prime-power lifting (21 names),
@@ -17,16 +17,20 @@ observation, and the revised 1,418,038-comparison union arithmetic retains
 its explicit 256-bit wrong-tag law. The native observation adapter and its
 parent integration remain in the [exact handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff).
 
-**Next: R10.4c.2/O1/P29-R1.1.** The Schoof/SEA/eta matrix names 412
-declarations in 26 bundles. The primary audit identified a required
-Proposition 6.3 sign/determinant and full factor-count parity theorem that
-is not established by candidate retention alone. The [bounded three-round
-repair](CURVE_PAPER_SCOPE_WORK.md) adds a 3-6-hour reserve before this unit
-can close. Then finish eta/cost acceptance, lattices and the thirteen-paper join. Nine acceptance rounds,
-27 pending units and 81 ordered actions remain. Accepting the whole .1
-unit retires its 2.25-5.25-hour allowance, including all repair reserves:
-**8.25-17.25 focused hours plus build waits** remain, low confidence and
-conditional on reuse. This is not measured effort or a deadline.
+**P29-R1.1 passes:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
+checks 45 new exact theorem names in five modules, including the full-cycle
+core and local irreducible-factor facts. The actual GL2 action has sign
+Legendre(det) for every odd prime and every invertible matrix. No sampled
+law or matrix table is a premise.
+
+**Next: R10.4c.2/O1/P29-R1.2**, identify complete irreducible factors with
+all Frobenius cycles, then supply the actual guarded eta/kernel consumer
+in R1.3. The 26-bundle/412-name primary matrix stays open until that full
+Proposition 6.3 interpretation and eta/cost acceptance pass. Nine acceptance
+rounds, 27 pending units and 81 ordered actions remain. Retire only R1.1's
+1.5-3-hour reserve; **6.75-14.25 focused hours plus build waits** remain,
+including the still-open R1.2/R1.3 reserve of 1.5-3 hours. These are
+low-confidence planning allowances, not measured effort or a deadline.
 
 This is the authoritative **pure mathematics** plan.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
@@ -130,7 +134,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, including the explicit P29-R1 proof reserve,
-is **8.25-17.25 focused hours plus build waits**, low confidence.
+is **6.75-14.25 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -233,7 +237,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4c | 3.75–8.25 | Thirteen mappings and the explicit P29-R1 parity repair |
+| R10.4c | 2.25–5.25 | Thirteen mappings and the explicit P29-R1 parity repair |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
@@ -242,7 +246,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **8.25–17.25 plus build waits** | Low confidence; base reuse allowance plus named P29-R1 reserve; build waits forecast after deduplication |
+| **Total** | **6.75–14.25 plus build waits** | Low confidence; base reuse allowance plus named P29-R1 reserve; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -268,7 +272,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 8.25-17.25-hour allowance adds the evidenced P29-R1 repair reserve and retires the accepted
+compiler run. The current 6.75-14.25-hour allowance retains only the unfinished P29-R1 repair reserve after R1.1 and retires the accepted
 P25/P26/P31 unit and all its repair reserves. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
@@ -731,7 +735,7 @@ All earlier pending notices within this closed card are historical.
 
 **Dependency:** R10.4b, closed M01–M16/A1–A5 and complete curve-order receipts.
 
-**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`.
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`.
 
 **Deliverable:** Thirteen result-level mappings for orders, eta modularity, finite search, ladders/twists/signs and lattice quality/readout.
 
@@ -761,14 +765,19 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 #### Required P29-R1 repair inside R10.4c.2
 
-The [exact repair worksheet](CURVE_PAPER_SCOPE_WORK.md) gives three
-ordered internal rounds: R1.1 the general projective permutation sign and
-determinant character; R1.2 all cycles including fixed points and the
-complete factor count; R1.3 actual Frobenius/guarded-fiber transfer and
-source/name acceptance. The new reserve is 3-6 focused hours plus builds,
-low confidence. It is added to the existing mapping allowance, not hidden
-in it. R10.4c.2 and A6e.2 remain open. This is a required proof gap, not
-a demonstrated paper erratum or counterexample to complete counting.
+The [current proof and repair worksheet](PROJECTIVE_PARITY_WORK.md) accepts
+R1.1's general projective sign/determinant theorem in a 45-name source-closed
+package. It also checks full-cycle parity and local irreducible root-period
+and coprime-factor partition facts. R1.2 still must identify each actual
+factor with one whole Frobenius orbit and the complete factor count with
+all cycles, including fixed points. R1.3 then supplies the actual guarded
+eta/kernel correspondence and determinant before paper acceptance.
+
+The original 3-6-hour repair reserve retires only R1.1's 1.5-3 allowance;
+1.5-3 hours plus builds remain for R1.2/R1.3, low confidence. The primary
+[source/name audit](CURVE_PAPER_SCOPE_WORK.md) is retained unchanged as
+history. R10.4c.2 and A6e.2 remain open. This is a required proof repair,
+not a demonstrated paper erratum or a counterexample to complete counting.
 
 #### Ordered execution worksheet
 

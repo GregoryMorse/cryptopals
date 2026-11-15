@@ -1,0 +1,60 @@
+{
+  "module": "ProjectiveMatrixAction",
+  "exitCode": 1,
+  "compilerSeconds": 20.163,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "10cf930434c53bc09c3c0a6fac93fab8eaa2914961b99b42aea55ca51e725694",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/ProjectiveMatrixAction.lean": "10cf930434c53bc09c3c0a6fac93fab8eaa2914961b99b42aea55ca51e725694",
+    "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+    "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+    "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b"
+  },
+  "importGraph": {
+    "ProjectiveMatrixAction": [
+      "SEAAtkinProjectiveCoordinate",
+      "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+    ],
+    "SEAAtkinProjectiveCoordinate": [
+      "SEAAtkinCompanion",
+      "SEAPrimeProjectiveLines",
+      "Mathlib.Tactic"
+    ],
+    "SEAAtkinCompanion": [
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+      "Mathlib.Tactic"
+    ],
+    "SEAPrimeProjectiveLines": [
+      "Mathlib.Tactic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/SEAAtkinCompanion.olean": "45d3cbebe8d0e0b54cfb7605649d90064e6a24a9ace32e91dbe9defa3a774f9a",
+    "lean/.lake/build/lib/lean/SEAPrimeProjectiveLines.olean": "df25c8f9985d5e36ebdc50ba69da2a365b2705c6dcbf392ccc3eee6d36eba827",
+    "lean/.lake/build/lib/lean/SEAAtkinProjectiveCoordinate.olean": "9e1d9cac9f87a3bbcb7474f4f9deba4861299cc5534585c8eb5c443081513a59",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean": "d9710daeecf29ebed8dcef715e3ec391d0a6307cee61b64efc8efaedd2124b60",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server": "3f5edabfb252033d18c07c1bac493d43d1b7dd3b0a2dfb71b6b391aa5bcec666",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private": "ee4d6facf03280bff74bc2e61c6d40077cf3e5b6966ca6f83b8478a4848bb322",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean": "020414fd100d709bec9e14068fae1b2bb19c0214c1da9a1c40d332be3eb3eecf",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.server": "bceb5b8ae9de37903a0407c3d880be246eced78c976490e2e85d75877c8448ee",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.private": "b5fd3f67ba5454227fdd6ce712700fa3af704802c574ebd7648d4e9ab8f2e3ba"
+  },
+  "setupSha256": "3a5fcfcb5e3a6863cb934c8a7e88259307e5e3e1ec3dbce3077c15e0f1bb7c77",
+  "diagnosticLines": 79,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\ProjectiveMatrixAction.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\projective-parity-source\\ProjectiveMatrixAction.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\projective-parity-source\\artifacts\\ProjectiveMatrixAction.olean"
+  ]
+}

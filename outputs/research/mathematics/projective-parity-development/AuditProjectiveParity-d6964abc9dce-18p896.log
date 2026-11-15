@@ -1,0 +1,45 @@
+'Cryptopals.FiniteFieldScalingSign.scaled_vandermonde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteFieldScalingSign.multiplication_sign_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.FiniteFieldScalingSign.odd_index_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteFieldScalingSign.multiplication_sign_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteFieldScalingSign.signed_cast_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteFieldScalingSign.multiplication_sign_legendre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.vector_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.image_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.action_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.action_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.source_power_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.upper_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.lower_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.upper_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.lower_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.diagonal_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.diagonal_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.rotate_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.rotate_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveMatrixAction.zero_pivot_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.option_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.odd_power_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.upper_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.lower_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.rotate_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.square_factor_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.diagonal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.nonzero_pivot_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.determinant_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveDeterminantSign.determinant_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveCycleParity.identity_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveCycleParity.full_cycle_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveCycleParity.even_cardinality_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveCycleParity.projective_cardinality_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.ProjectiveCycleParity.projective_cycle_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.ProjectiveCycleParity.equivariant_cycle_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]

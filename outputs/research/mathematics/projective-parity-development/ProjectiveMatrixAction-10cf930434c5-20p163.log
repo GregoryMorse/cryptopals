@@ -1,0 +1,79 @@
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:30:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:78:24: error: Type mismatch
+  action_one r
+has type
+  action 1 r = r
+but is expected to have type
+  (permutation 1) r = some a✝ ↔ 1 r = some a✝
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:79:28: error: Type mismatch
+  action_mul g h r
+has type
+  action (g * h) r = action g (action h r)
+but is expected to have type
+  (permutation (g * h)) r = some a✝ ↔ (permutation g * permutation h) r = some a✝
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:89:11: error(lean.unknownIdentifier): Unknown constant `Units.val_pow`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:83:45: error: unsolved goals
+F : Type u_1
+inst✝ : Field F
+g : GL (Fin 2) F
+n : ℕ
+r : Option F
+entries : SEAAtkinCompanion.matrix (↑g 0 0) (↑g 0 1) (↑g 1 0) (↑g 1 1) = ↑g
+⊢ coordinate ((↑(g ^ n) *ᵥ ![(representative r).1, (representative r).2]) 0)
+      ((↑(g ^ n) *ᵥ ![(representative r).1, (representative r).2]) 1) =
+    coordinate ((↑g ^ n *ᵥ ![(representative r).1, (representative r).2]) 0)
+      ((↑g ^ n *ᵥ ![(representative r).1, (representative r).2]) 1)
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:88:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:99:65: error: unsolved goals
+case «0».«1»
+F : Type u_1
+inst✝ : Field F
+s t : F
+⊢ s + t = t + s
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:134:18: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:134:36: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, action, vector, diagonal, ofEntries, representative, coordinate, Matrix.mulVec,
+    Matrix.dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:139:18: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:139:36: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, action, vector, diagonal, ofEntries, representative, coordinate, Matrix.mulVec,
+    Matrix.dotProduct, hd, div_eq_mul_inv, mul_comm, mul_left_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:143:25: error: Type mismatch
+  rotate
+has type
+  GL (Fin 2) ?m.5
+but is expected to have type
+  Matrix (Fin 2) (Fin 2) F
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:148:21: error: Type mismatch
+  rotate
+has type
+  GL (Fin 2) ?m.5
+but is expected to have type
+  Matrix (Fin 2) (Fin 2) F
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:160:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:163:4: error: Function expected at
+  rotate * g
+but this term has type
+  ?m.24
+
+Note: Expected a function because this term is being applied to the argument
+  0
+D:\Source\Repos\cryptopals\lean\ProjectiveMatrixAction.lean:168:23: error(lean.unknownIdentifier): Unknown identifier `rotate_entries`

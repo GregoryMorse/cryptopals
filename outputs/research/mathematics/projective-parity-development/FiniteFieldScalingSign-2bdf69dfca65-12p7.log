@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\FiniteFieldScalingSign.lean:43:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ i, ?f ↑i
+in the target expression
+  ∑ i, ↑i = p * (p / 2)
+
+p : ℕ
+odd : p % 2 = 1
+⊢ ∑ i, ↑i = p * (p / 2)
+D:\Source\Repos\cryptopals\lean\FiniteFieldScalingSign.lean:62:47: warning: This simp argument is unused:
+  different
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Int.cast_one, Int.cast_neg, different.symm, not_false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\FiniteFieldScalingSign.lean:62:74: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Int.cast_one, Int.cast_neg, different, different.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
