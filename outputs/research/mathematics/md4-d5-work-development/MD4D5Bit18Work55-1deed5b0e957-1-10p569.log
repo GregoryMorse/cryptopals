@@ -1,0 +1,22 @@
+after-word-reads
+after-signed-word
+after-correction
+after-skip-test
+after-selector
+after-replays
+after-post-definition
+after-post-result
+after-post-checks
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:291:17: error: failed to set `[local irreducible]`, `met` is currently `[irreducible]`, `[semireducible]`, `[implicit_reducible]` nor `[instance_reducible]` expected
+
+Note: Use `set_option allowUnsafeReducibility true` to override reducibility status validation
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:291:17: error: failed to set `[local irreducible]`, `selector` is currently `[irreducible]`, `[semireducible]`, `[implicit_reducible]` nor `[instance_reducible]` expected
+
+Note: Use `set_option allowUnsafeReducibility true` to override reducibility status validation
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:291:17: error: failed to set `[local irreducible]`, `correction` is currently `[irreducible]`, `[semireducible]`, `[implicit_reducible]` nor `[instance_reducible]` expected
+
+Note: Use `set_option allowUnsafeReducibility true` to override reducibility status validation
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:291:17: error: failed to set `[local irreducible]`, `post` is currently `[irreducible]`, `[semireducible]`, `[implicit_reducible]` nor `[instance_reducible]` expected
+
+Note: Use `set_option allowUnsafeReducibility true` to override reducibility status validation
+after-result

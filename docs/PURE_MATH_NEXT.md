@@ -28,12 +28,17 @@ now proves all initial writes and the complete A5 loop: at most 1030
 forward and 44 inverse steps through A5, for every block. These are
 uncached source-shaped word-step units, not CPU instruction counts.
 
-Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): D5 bit-18/high, C5/B5 and
-late A6/D6/C6 prices; then the independent verifier and full cost composition.
-Reuse the proved first-round/A5 counters and generic loop composition.
-W3 remains open until both whole-call prices have complete producers.
-Finish W4 version/trial-law reconciliation and W5 P19-P20 acceptance next.
-No parent unit or round allowance is retired at this component checkpoint.
+The [90-name D5 component](MD4_D5_WORK_COMPONENT.md) now checks the entire
+initial pipeline through D5, with exact C5-entry source refinement and a
+successful prepared result for every initial block. Its complete bound is
+1632 forward/60 inverse steps, including guard/replay rejection paths.
+
+Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): six ordered C5 branches,
+three B5 branches and late A6/D6/C6 prices; then the independent verifier
+and full cost composition. Reuse the checked initial/A5/D5 counters and
+generic predicate/guard/loop/optional-result interfaces. W3 stays open
+until both complete preparation and verification price producers pass.
+Finish W4/W5 next. No parent unit or round allowance is retired here.
 
 ## Latest acceptance
 
@@ -83,6 +88,7 @@ boundary is not a round exit. Preserve exact remaining statements and any
 live process handle. Do not restart checked constructions or exhaustive RC4.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_md4_d5_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_step_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify

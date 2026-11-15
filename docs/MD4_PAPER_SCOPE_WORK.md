@@ -53,7 +53,11 @@ proves the complete initial writes at exactly 387 forward/16 inverse steps,
 the seven-bit A5 loop at most 643/28, and their composition at most 1030/44.
 All source results refine the original functions for every input. Reuse
 these counters and generic loop/composition lemmas; do not redo them.
-D5 bit-18/high, C5/B5 and the late A6/D6/C6 stages still need their prices.
+The [90-name D5 component](MD4_D5_WORK_COMPONENT.md) also checks the
+special bit-18 guard/edit/replay branch, all four high-bit iterations and
+the complete C5-entry source result. Initial preparation through D5 costs
+at most 1632 forward/60 inverse steps for every initial block. C5/B5 and
+the late A6/D6/C6 stages still need their prices.
 
 The next ordered tasks inside W3 are:
 
@@ -62,7 +66,11 @@ The next ordered tasks inside W3 are:
    `MD4ExecutableSource55`. Prove result equality and a complete finite
    forward/inverse-step bound from the actual stage/bit lists. Include
    skip branches, signed repairs and every protected-state replay/guard.
-   Reuse the proved stage equations; do not assume the desired final price.
+   Initial writes, A5 and D5 are checked; next price all six ordered C5
+   branches, then the three B5 branches and late A6/D6/C6 stages. Reuse
+   generic truth/guard/loop/optional-result interfaces and source-aligned
+   word-read lemmas; do not expand whole decidability circuits or assume
+   the desired final price.
 2. **W3.c: verifier schedule.** Instrument `MD4Path55.stepWord`/`holds`,
    the complete condition-list check and the independent padded-digest
    verifier. Count prefix folds from their actual indices, short-circuit

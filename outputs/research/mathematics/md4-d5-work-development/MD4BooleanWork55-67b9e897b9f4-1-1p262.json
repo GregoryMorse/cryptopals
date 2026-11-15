@@ -1,0 +1,18 @@
+{
+  "module": "MD4BooleanWork55",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.262,
+  "sourceSha256": "67b9e897b9f4315bd1ba03ccb877cbc3ec814ac4f3ea37ef5d2bd8ebc6af6a30",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 15,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791"
+  }
+}

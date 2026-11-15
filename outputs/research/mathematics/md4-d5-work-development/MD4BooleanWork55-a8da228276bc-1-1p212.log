@@ -1,0 +1,55 @@
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:43:14: error: unsolved goals
+case cons.false
+first : Unit → Report Bool
+rest : List (Unit → Report Bool)
+ih : (shortAll rest).value = (all (List.map (fun check => check ()) rest)).value
+tested : (first ()).value = false
+⊢ false = (id false && (List.map Report.value (List.map (fun check => check ()) rest)).all id)
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:44:16: error: Type mismatch: After simplification, term
+  ih
+ has type
+  @Eq Bool (shortAll rest).value (all (List.map (fun check => check ()) rest)).value
+but is expected to have type
+  @Eq Bool (shortAll rest).value (id true && (List.map Report.value (List.map (fun check => check ()) rest)).all id)
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:43:28: warning: This simp argument is unused:
+  tested
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte, Bool.false_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:43:68: warning: This simp argument is unused:
+  Bool.false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tested, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:54:28: warning: This simp argument is unused:
+  tested
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:55:27: warning: This simp argument is unused:
+  tested
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:65:28: warning: This simp argument is unused:
+  tested
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:66:27: warning: This simp argument is unused:
+  tested
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

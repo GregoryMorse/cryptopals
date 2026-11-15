@@ -39,8 +39,9 @@ the direct-field concrete adapter now pass in the
 [34-name component](MD4_FULL_WORK_COMPONENT.md). Continue with the exact
 preparation/verifier schedule-price tasks in the MD4 worksheet. The
 [60-name first-round/A5 component](MD4_STEP_WORK_COMPONENT.md) now proves
-those complete initial stages. The remaining preparation and verifier
-prices still prevent a complete primitive-step bound.
+those complete initial stages. The [90-name D5 component](MD4_D5_WORK_COMPONENT.md)
+also checks the complete C5-entry result and its 1632/60 step bound. C5/B5,
+late A6/D6/C6 and the verifier still need their price producers.
 
 After that, finish the conditional RC4 review and nine-paper join before
 advancing to curve/sign/lattice mathematics, fields/linear maps, all 43

@@ -1,0 +1,20 @@
+after-word-reads
+after-signed-word
+after-correction
+after-skip-test
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:177:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:183:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+after-selector
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:224:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:230:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+after-replays
+after-post-definition
+INTERNAL PANIC: out of memory

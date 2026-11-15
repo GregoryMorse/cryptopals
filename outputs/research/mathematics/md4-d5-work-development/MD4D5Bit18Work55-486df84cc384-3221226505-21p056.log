@@ -1,0 +1,78 @@
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:58:103: error: unsolved goals
+block : Block
+⊢ (if
+        BitVec.getLsbD
+            (forwardFirst (firstRoundPrefix MD4.initial block 1)[0] (firstRoundPrefix MD4.initial block 1)[1]
+              (firstRoundPrefix MD4.initial block 1)[2] (firstRoundPrefix MD4.initial block 1)[3] block[1] 7)
+            13 =
+          true then
+      block[1] - 1 <<< 6
+    else block[1] + 1 <<< 6) =
+    if
+        BitVec.getLsbD
+            (forwardFirst (firstRoundPrefix MD4.initial block 1)[0] (firstRoundPrefix MD4.initial block 1)[1]
+              (firstRoundPrefix MD4.initial block 1)[2] (firstRoundPrefix MD4.initial block 1)[3] block[1] 7)
+            (6 + 7).toNat =
+          true then
+      block[1] - 1 <<< BitVec.toNat 6
+    else block[1] + 1 <<< BitVec.toNat 6
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:134:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le ℕ instLENat
+    (MD4BooleanWork55.shortAll
+        [fun x =>
+          MD4BooleanWork55.test (firstWord block 1) fun word =>
+            decide (word &&& MD4D5M1Correction55.mask = MD4.initial[1] &&& MD4D5M1Correction55.mask),
+          fun x => MD4BooleanWork55.test (firstWord block 3) fun word => decide (word &&& MD4D5M1Correction55.mask = 0),
+          fun x =>
+          MD4BooleanWork55.test (firstWord block 4) fun word => decide (word &&& MD4D5M1Correction55.mask = 0)]).forward
+    (1 + (3 + (4 + 0)))
+but is expected to have type
+  @LE.le ℕ instLENat
+    (MD4BooleanWork55.shortAll
+        [fun x =>
+          MD4BooleanWork55.test (firstWord block 1) fun word =>
+            decide (word &&& MD4D5M1Correction55.mask = MD4.initial[1] &&& MD4D5M1Correction55.mask),
+          fun x => MD4BooleanWork55.test (firstWord block 3) fun word => decide (word &&& MD4D5M1Correction55.mask = 0),
+          fun x =>
+          MD4BooleanWork55.test (firstWord block 4) fun word => decide (word &&& MD4D5M1Correction55.mask = 0)]).forward
+    8
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:139:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le ℕ instLENat
+    (MD4BooleanWork55.shortAll
+        [fun x =>
+          MD4BooleanWork55.test (firstWord block 1) fun word =>
+            decide (word &&& MD4D5M1Correction55.mask = MD4.initial[1] &&& MD4D5M1Correction55.mask),
+          fun x => MD4BooleanWork55.test (firstWord block 3) fun word => decide (word &&& MD4D5M1Correction55.mask = 0),
+          fun x =>
+          MD4BooleanWork55.test (firstWord block 4) fun word => decide (word &&& MD4D5M1Correction55.mask = 0)]).inverse
+    (0 + (0 + (0 + 0)))
+but is expected to have type
+  @LE.le ℕ instLENat
+    (MD4BooleanWork55.shortAll
+        [fun x =>
+          MD4BooleanWork55.test (firstWord block 1) fun word =>
+            decide (word &&& MD4D5M1Correction55.mask = MD4.initial[1] &&& MD4D5M1Correction55.mask),
+          fun x => MD4BooleanWork55.test (firstWord block 3) fun word => decide (word &&& MD4D5M1Correction55.mask = 0),
+          fun x =>
+          MD4BooleanWork55.test (firstWord block 4) fun word => decide (word &&& MD4D5M1Correction55.mask = 0)]).inverse
+    0
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:166:67: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (MD4D5M1Correction55.replayed block)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\MD4D5Bit18Work55.lean:166:114: error: unsolved goals
+block : Block
+⊢ (decide
+        ((firstRoundPrefix MD4.initial (MD4D5M1Correction55.correction block) 3)[1] =
+          (firstRoundPrefix MD4.initial block 3)[1]) &&
+      (decide
+          ((firstRoundPrefix MD4.initial (MD4D5M1Correction55.correction block) 4)[1] =
+            (firstRoundPrefix MD4.initial block 4)[1]) &&
+        (decide
+            ((firstRoundPrefix MD4.initial (MD4D5M1Correction55.correction block) 5)[1] =
+              (firstRoundPrefix MD4.initial block 5)[1]) &&
+          decidlibc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc

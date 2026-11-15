@@ -1,0 +1,118 @@
+import MD4StepWork55
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Conservative eager conjunction prices, and the actual lazy guarded
+edit controller. All constituent checks are charged; short-circuiting can
+only reduce the conjunction work. Pure word/byte/control prices are separate. -/
+namespace Cryptopals.MD4BooleanWork55
+
+open MD4StepWork55
+variable {State : Type}
+
+def all (checks : List (Report Bool)) : Report Bool :=
+  ⟨(checks.map Report.value).all id,
+    (checks.map Report.forward).sum, (checks.map Report.inverse).sum⟩
+
+theorem all_result (checks : List (Report Bool)) :
+    (all checks).value = (checks.map Report.value).all id := rfl
+
+theorem all_forward (checks : List (Report Bool)) :
+    (all checks).forward = (checks.map Report.forward).sum := rfl
+
+theorem all_inverse (checks : List (Report Bool)) :
+    (all checks).inverse = (checks.map Report.inverse).sum := rfl
+
+def shortAll : List (Unit → Report Bool) → Report Bool
+  | [] => pure true
+  | first :: rest =>
+      let current := first ()
+      if current.value then
+        let later := shortAll rest
+        ⟨later.value, current.forward + later.forward, current.inverse + later.inverse⟩
+      else ⟨false, current.forward, current.inverse⟩
+
+theorem short_all_result (checks : List (Unit → Report Bool)) :
+    (shortAll checks).value = (all (checks.map (fun check => check ()))).value := by
+  induction checks with
+  | nil => rfl
+  | cons first rest ih =>
+      simp only [shortAll, all_result, List.map_cons, List.all_cons]
+      cases tested : (first ()).value with
+      | false => simp only [tested, Bool.false_eq_true, ↓reduceIte, Bool.false_and]
+      | true => simpa only [tested, ↓reduceIte, Bool.true_and] using ih
+
+theorem short_all_forward (checks : List (Unit → Report Bool)) :
+    (shortAll checks).forward ≤ (all (checks.map (fun check => check ()))).forward := by
+  induction checks with
+  | nil => exact Nat.le_refl _
+  | cons first rest ih =>
+      simp only [all_forward] at ih
+      simp only [shortAll, all_forward, List.map_cons, List.sum_cons]
+      cases tested : (first ()).value with
+      | false => simp only [tested, Bool.false_eq_true, ↓reduceIte]; exact Nat.le_add_right _ _
+      | true => simp only [tested, ↓reduceIte]; exact Nat.add_le_add_left ih _
+
+theorem short_all_inverse (checks : List (Unit → Report Bool)) :
+    (shortAll checks).inverse ≤ (all (checks.map (fun check => check ()))).inverse := by
+  induction checks with
+  | nil => exact Nat.le_refl _
+  | cons first rest ih =>
+      simp only [all_inverse] at ih
+      simp only [shortAll, all_inverse, List.map_cons, List.sum_cons]
+      cases tested : (first ()).value with
+      | false => simp only [tested, Bool.false_eq_true, ↓reduceIte]; exact Nat.le_add_right _ _
+      | true => simp only [tested, ↓reduceIte]; exact Nat.add_le_add_left ih _
+
+def guarded (skip : Report Bool) (ready : Unit → Report Bool) (edit : Unit → Report State)
+    (check : State → Report Bool) (original : State) : Report (Option State) :=
+  if skip.value then ⟨some original, skip.forward, skip.inverse⟩
+  else
+    let gate := ready ()
+    if gate.value then
+      let changed := edit ()
+      let checked := check changed.value
+      ⟨if checked.value then some changed.value else none,
+        skip.forward + gate.forward + changed.forward + checked.forward,
+        skip.inverse + gate.inverse + changed.inverse + checked.inverse⟩
+    else ⟨none, skip.forward + gate.forward, skip.inverse + gate.inverse⟩
+
+theorem guarded_result (skip : Report Bool) (ready : Unit → Report Bool)
+    (edit : Unit → Report State) (check : State → Report Bool) (original changed : State)
+    (skipValue readyValue : Bool) (checkValue : State → Bool)
+    (skipSame : skip.value = skipValue) (readySame : (ready ()).value = readyValue)
+    (editSame : (edit ()).value = changed) (checkSame : ∀ state, (check state).value = checkValue state) :
+    (guarded skip ready edit check original).value =
+      if skipValue then some original else
+        if readyValue then (if checkValue changed then some changed else none) else none := by
+  simp only [guarded, skipSame, readySame, editSame, checkSame]
+  cases skipValue <;> cases readyValue <;> rfl
+
+theorem guarded_forward (skip : Report Bool) (ready : Unit → Report Bool)
+    (edit : Unit → Report State) (check : State → Report Bool) (original : State)
+    (skipCap readyCap editCap checkCap : Nat)
+    (skipBound : skip.forward ≤ skipCap) (readyBound : (ready ()).forward ≤ readyCap)
+    (editBound : (edit ()).forward ≤ editCap) (checkBound : ∀ state, (check state).forward ≤ checkCap) :
+    (guarded skip ready edit check original).forward ≤ skipCap + readyCap + editCap + checkCap := by
+  have checked := checkBound (edit ()).value
+  by_cases skipped : skip.value = true
+  · simp only [guarded, skipped, ↓reduceIte]; omega
+  · by_cases allowed : (ready ()).value = true
+    · simp only [guarded, skipped, Bool.false_eq_true, ↓reduceIte, allowed]; omega
+    · simp only [guarded, skipped, Bool.false_eq_true, ↓reduceIte, allowed]; omega
+
+theorem guarded_inverse (skip : Report Bool) (ready : Unit → Report Bool)
+    (edit : Unit → Report State) (check : State → Report Bool) (original : State)
+    (skipCap readyCap editCap checkCap : Nat)
+    (skipBound : skip.inverse ≤ skipCap) (readyBound : (ready ()).inverse ≤ readyCap)
+    (editBound : (edit ()).inverse ≤ editCap) (checkBound : ∀ state, (check state).inverse ≤ checkCap) :
+    (guarded skip ready edit check original).inverse ≤ skipCap + readyCap + editCap + checkCap := by
+  have checked := checkBound (edit ()).value
+  by_cases skipped : skip.value = true
+  · simp only [guarded, skipped, ↓reduceIte]; omega
+  · by_cases allowed : (ready ()).value = true
+    · simp only [guarded, skipped, Bool.false_eq_true, ↓reduceIte, allowed]; omega
+    · simp only [guarded, skipped, Bool.false_eq_true, ↓reduceIte, allowed]; omega
+
+end Cryptopals.MD4BooleanWork55

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T10:22:56.021656+00:00",
+  "recordedAtUtc": "2026-11-15T11:30:19.315384+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -110,7 +110,10 @@
         "docs/MD4_FULL_WORK_COMPONENT.md",
         "docs/benchmarks/md4-full-work-source-checkpoint.json",
         "docs/MD4_STEP_WORK_COMPONENT.md",
-        "docs/benchmarks/md4-step-work-source-checkpoint.json"
+        "docs/benchmarks/md4-step-work-source-checkpoint.json",
+        "docs/MD4_D5_WORK_COMPONENT.md",
+        "docs/benchmarks/md4-d5-work-source-checkpoint.json",
+        "lean/MD4HostC5Replay55.lean"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
@@ -1500,7 +1503,8 @@
     "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
     "docs/benchmarks/md4-paper124-source-checkpoint.json",
     "docs/benchmarks/md4-full-work-source-checkpoint.json",
-    "docs/benchmarks/md4-step-work-source-checkpoint.json"
+    "docs/benchmarks/md4-step-work-source-checkpoint.json",
+    "docs/benchmarks/md4-d5-work-source-checkpoint.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1528,7 +1532,7 @@
       "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
       "repairSteps": [
         "Reuse the checked generic/direct-field adapter and complete all-attempt weighted accounting; do not restart the old failed record-projection repair.",
-        "Reuse the proved initial-write and A5 schedules. Derive remaining D5 bit-18/high, C5/B5 and late A6/D6/C6 prices from the actual guard/replay and correction functions.",
+        "Reuse the proved initial/A5/D5 schedules through the C5 entry point. Derive all six C5, three B5 and late A6/D6/C6 prices with every actual guard, replay and correction call.",
         "Prove verifier schedule prices for stepWord/holds/allConditions and both complete padded digests, including exceptional indices and short-circuit bounds; separate other operation units.",
         "Substitute the proved preparation/verifier prices into the complete weighted report and join correctness and all failed attempts plus zero-input fallback.",
         "Compile all changed sources and query every new exact endpoint before accepting the complete W3 primitive/step-price obligation; retain explicit model/average-law boundaries."
@@ -1539,8 +1543,8 @@
         "acceptanceField": "completeWeightedOuterWorkProved"
       },
       "remainingSubtasks": [
-        "W3.b-D5-bit18-high",
-        "W3.b-C5-B5",
+        "W3.b-C5-six-branches",
+        "W3.b-B5-three-branches",
         "W3.b-late-A6-D6-C6",
         "W3.c-verifier-schedule",
         "W3.d-full-cost-composition"
@@ -1554,6 +1558,11 @@
           "receipt": "docs/benchmarks/md4-step-work-source-checkpoint.json",
           "sha256": "f26943b0a7e699b85a6253cdfdd1cb66a60d33fb41e28131ed82072fd46f53ac",
           "acceptanceField": "completeInitialWritesAndA5ScheduleProved"
+        },
+        {
+          "receipt": "docs/benchmarks/md4-d5-work-source-checkpoint.json",
+          "sha256": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
+          "acceptanceField": "completeThroughD5ScheduleProved"
         }
       ]
     },

@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:151:80: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 : Type) → x_0 → Report x_0
+D:\Source\Repos\cryptopals\lean\MD4BooleanWork55.lean:151:2: error: unsolved goals
+case pos
+State : Type
+skip : Report Bool
+edit : Unit → Report State
+original changed : State
+p : Prop
+inst✝ : Decidable p
+valid : skip.value = true ↔ p
+same : (edit ()).value = changed
+selected : skip.value = decide p
+positive : p
+⊢ (MD4StepWork55.pure original).value = original

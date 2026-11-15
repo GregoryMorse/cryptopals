@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\MD4SecondPrefixWork55.lean:19:18: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
