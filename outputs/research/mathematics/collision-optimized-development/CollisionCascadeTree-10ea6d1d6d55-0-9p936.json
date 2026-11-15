@@ -1,0 +1,39 @@
+{
+  "module": "CollisionCascadeTree",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 9.936,
+  "sourceSha256": "10ea6d1d6d558bee32c61fbce20448c8c0c547639425dbc3d2980ef6a9525435",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 16,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+    "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+    "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+    "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+    "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+    "JouxFull": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+    "CollisionJouxController": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+    "CollisionJouxPrefixes": "32f094f1f95be64ec33ffb4d4110f84c25a73432f666ae8b04e1b21c50640cd5",
+    "CollisionByteMessages": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+    "CollisionGeneratedSearch": "0a024b35fede7b40be15b4ced93f2ee800a09c662ba34e9b30d503d56e8d867c",
+    "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+    "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+    "CollisionCascadeController": "341330cec26c133734fdde8f462a155185961ae22dd3227f14ca8878a2deafc1",
+    "CollisionCascadePublic": "7adb3581fc484157b3b70eaa451960438b38967716d5d87f724bcd90d4a880f7"
+  }
+}

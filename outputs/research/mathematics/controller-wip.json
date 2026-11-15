@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T05:21:40.475632+00:00",
+  "recordedAtUtc": "2026-11-15T05:34:41.331494+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -2718,27 +2718,50 @@
     "freshCombinedSourceBuild": false
   },
   "currentCollisionReliabilityLastSourceCheck": {
-    "module": "AuditCollisionPaperErrata",
+    "module": "AuditCollisionCascadeTree",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 6.244,
-    "sourceSha256": "8caf99cec3c632e73be2e6962e57daec6def4ca9ee7af856e5af6fcc834bcbf5",
+    "seconds": 8.159,
+    "sourceSha256": "c38c4a0167ca27049bff7c0d689752fd617e2c0a75733d689e635337e1149e87",
     "sourceStableDuringCompilation": true,
-    "diagnosticLines": 11,
+    "diagnosticLines": 22,
     "extraCompilerArguments": [
       "-D",
       "exponentiation.threshold=2048"
     ],
     "isolatedArtifacts": true,
     "projectDependencySha256": {
-      "CollisionPaperErrata": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b"
+      "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+      "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+      "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+      "JouxFull": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+      "CollisionJouxController": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+      "CollisionJouxPrefixes": "32f094f1f95be64ec33ffb4d4110f84c25a73432f666ae8b04e1b21c50640cd5",
+      "CollisionByteMessages": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+      "CollisionGeneratedSearch": "0a024b35fede7b40be15b4ced93f2ee800a09c662ba34e9b30d503d56e8d867c",
+      "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+      "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+      "CollisionCascadeController": "341330cec26c133734fdde8f462a155185961ae22dd3227f14ca8878a2deafc1",
+      "CollisionCascadePublic": "7adb3581fc484157b3b70eaa451960438b38967716d5d87f724bcd90d4a880f7",
+      "CollisionCascadeTree": "fb3120386df2d1705f2f1a86f7e4270d792598f25839ff38f308783bda20e52d"
     }
   },
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
   "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/F: primary versions, required variants, costs, errata and native handoff",
+  "currentProbabilityCompletionStep": "R10.4b.3/F: dynamic diamond variant, complete costs, paper acceptance and handoff",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2788,7 +2811,7 @@
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
   "executionContractsSha256": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600",
-  "currentMathematicalSubstep": "F",
+  "currentMathematicalSubstep": "F/P18-dynamic",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
   "actualGeneratedSolverProcessRefinementProved": true,
@@ -2797,5 +2820,7 @@
   "confirmedHashConstructionErrata": [
     "P17-E1",
     "P17-E2"
-  ]
+  ],
+  "currentCollisionCascadeTreeReceipt": "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
+  "currentCollisionCascadeTreeTheorems": 22
 }

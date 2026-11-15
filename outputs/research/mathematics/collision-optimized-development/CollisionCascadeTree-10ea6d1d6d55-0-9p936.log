@@ -1,0 +1,16 @@
+D:\Source\Repos\cryptopals\lean\CollisionCascadeTree.lean:262:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionCascadeTree.returned_combined_collision`:
+  [DecidableEq Output]
+  [DecidableEq State]
+  [Fintype Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Output] [DecidableEq State] [Fintype Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionCascadeTree.lean:274:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionCascadeTree.complete_query_bound`:
+  [DecidableEq Output]
+  [DecidableEq State]
+  [Fintype Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Output] [DecidableEq State] [Fintype Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

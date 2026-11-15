@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\CollisionCascadeTree.lean:29:22: error: unsolved goals
+case cons
+Output : Type
+compress : Output → Block → Output
+rest : List (Block × Block)
+ih :
+  ∀ (initial : Output),
+    (evaluate compress initial rest).values = List.map (Joux.iterate compress initial) (JouxFull.paths rest)
+initial : Output
+left right : Block
+⊢ List.map (Joux.iterate compress (compress initial left)) (JouxFull.paths rest) ++
+      List.map (Joux.iterate compress (compress initial right)) (JouxFull.paths rest) =
+    List.map (fun x => List.foldl compress (compress initial left) x) (JouxFull.paths rest) ++
+      List.map (fun x => List.foldl compress (compress initial right) x) (JouxFull.paths rest)
