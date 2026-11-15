@@ -1,0 +1,48 @@
+import CollisionTargetCache
+import CollisionTargetChain
+import CollisionExpandableBridge
+import CollisionExpandablePublic
+
+#print axioms Cryptopals.CollisionTargetCache.lookup_append
+#print axioms Cryptopals.CollisionTargetCache.built_last_lookup
+#print axioms Cryptopals.CollisionTargetCache.empty_last_lookup
+#print axioms Cryptopals.CollisionTargetCache.last_lookup_member
+#print axioms Cryptopals.CollisionTargetCache.last_lookup_none
+#print axioms Cryptopals.CollisionTargetCache.indexed_last_lookup
+#print axioms Cryptopals.CollisionTargetChain.walk_calls
+#print axioms Cryptopals.CollisionTargetChain.walk_state
+#print axioms Cryptopals.CollisionTargetChain.walk_table
+#print axioms Cryptopals.CollisionTargetChain.entries_sound
+#print axioms Cryptopals.CollisionTargetChain.entries_complete
+#print axioms Cryptopals.CollisionTargetChain.prepare_calls
+#print axioms Cryptopals.CollisionTargetChain.prepare_lookup
+#print axioms Cryptopals.CollisionTargetChain.target_entry_iff
+#print axioms Cryptopals.CollisionTargetChain.empty_targets
+#print axioms Cryptopals.CollisionExpandableBridge.search_equivalent
+#print axioms Cryptopals.CollisionExpandableBridge.search_bound
+#print axioms Cryptopals.CollisionExpandableBridge.search_sound
+#print axioms Cryptopals.CollisionExpandableBridge.search_failure_iff
+#print axioms Cryptopals.CollisionExpandableBridge.search_completes
+#print axioms Cryptopals.CollisionExpandableBridge.empty_targets_exhaust
+#print axioms Cryptopals.CollisionExpandableBridge.assembly_correct
+#print axioms Cryptopals.CollisionExpandableBridge.selected_width
+#print axioms Cryptopals.CollisionExpandableBridge.assembly_width
+#print axioms Cryptopals.CollisionExpandablePublic.target_count
+#print axioms Cryptopals.CollisionExpandablePublic.target_domain
+#print axioms Cryptopals.CollisionExpandablePublic.bridge_domain
+#print axioms Cryptopals.CollisionExpandablePublic.finish_facts
+#print axioms Cryptopals.CollisionExpandablePublic.run_sound
+#print axioms Cryptopals.CollisionExpandablePublic.assembly_distinct
+#print axioms Cryptopals.CollisionExpandablePublic.run_returns_on_hit
+#print axioms Cryptopals.CollisionExpandablePublic.complete_work_bound
+#print axioms Cryptopals.CollisionExpandablePublic.one_level_always_exhausts
+#print axioms Cryptopals.CollisionExpandablePublic.target_padding_field
+#print axioms Cryptopals.CollisionExpandablePublic.no_result_iff
+#print axioms Cryptopals.CollisionExpandablePublic.only_construction_or_bridge_failure
+#print axioms Cryptopals.CollisionExpandablePublic.total_on_intersections
+#print axioms Cryptopals.CollisionExpandablePublic.well_sized_storage
+#print axioms Cryptopals.CollisionExpandablePublic.generated_block_storage
+#print axioms Cryptopals.CollisionExpandablePublic.manual_admission
+#print axioms Cryptopals.CollisionExpandablePublic.manual_result_correct
+#print axioms Cryptopals.CollisionExpandablePublic.manual_complete_work
+#print axioms Cryptopals.CollisionExpandablePublic.manual_one_level_exhausts

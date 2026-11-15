@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:309:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

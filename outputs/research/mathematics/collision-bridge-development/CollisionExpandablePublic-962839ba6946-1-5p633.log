@@ -1,0 +1,188 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:84:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have forged := CollisionExpandableBridge.assemble stages.stages index bridge original;
+    have common := digest compress initial original;
+    have checked := digest compress initial forged;
+    if forged.flatten = original.flatten then Except.error Failure.identical
+    else
+      if forged.flatten.length ≠ original.flatten.length then Except.error Failure.length
+      else
+        if checked ≠ common then Except.error Failure.digest
+        else Except.ok (pack original forged common index stages.calls bridgeCalls)) =
+    Except.ok result
+of `returned`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+initial : State
+original : List Block
+stages : CollisionExpandableController.Report State
+index : ℕ
+bridge : Block
+bridgeCalls : ℕ
+result : Result State
+returned :
+  (have forged := CollisionExpandableBridge.assemble stages.stages index bridge original;
+    have common := digest compress initial original;
+    have checked := digest compress initial forged;
+    if forged.flatten = original.flatten then Except.error Failure.identical
+    else
+      if forged.flatten.length ≠ original.flatten.length then Except.error Failure.length
+      else
+        if checked ≠ common then Except.error Failure.digest
+        else Except.ok (pack original forged common index stages.calls bridgeCalls)) =
+    Except.ok result
+⊢ result =
+      pack original (CollisionExpandableBridge.assemble stages.stages index bridge original)
+        (digest compress initial original) index stages.calls bridgeCalls ∧
+    Correct compress initial result
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:128:50: error: invalid `▸` notation, expected result type of cast is 
+  bridge ∈ target levels
+however, the equality 
+  sameBlocks
+of type 
+  CollisionExpandableBridge.assemble stages.stages index bridge (target levels) =
+    CollisionExpandableController.counters 96 (2 ^ levels)
+does not contain the expected result type on either the left or the right hand side
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:153:63: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (CollisionExpandableController.counters 96 (2 ^ levels)).flatten.length
+in the target expression
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).length * 16 =
+    (target levels).flatten.length
+
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+first rounds levels states : ℕ
+initial : State
+stages : CollisionExpandableController.Report State
+built : CollisionExpandableController.build compress encode first rounds levels 0 initial = some stages
+index : ℕ
+bridge : Block
+found :
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).hit =
+    some (index, bridge)
+distinct :
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).flatten ≠ (target levels).flatten
+sameLength :
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).length = (target levels).length
+sameDigest :
+  Joux.iterate compress initial
+      (CollisionExpandableBridge.assemble stages.stages index bridge (target levels) ++
+        padding (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).length) =
+    Joux.iterate compress initial (target levels ++ padding (target levels).length)
+left✝¹ : levels < index
+left✝ : index < (target levels).length
+member : bridge ∈ candidates states
+right✝ : compress stages.state bridge = Joux.iterate compress initial (List.take index (target levels))
+targetWidth : CollisionByteMessages.UniformWidth 16 (CollisionExpandableController.counters 96 (2 ^ levels))
+forgedWidth :
+  CollisionByteMessages.UniformWidth 16 (CollisionExpandableBridge.assemble stages.stages index bridge (target levels))
+⊢ (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).length * 16 =
+    (target levels).flatten.length
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:158:89: error: unsolved goals
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+first rounds levels states : ℕ
+initial : State
+stages : CollisionExpandableController.Report State
+built : CollisionExpandableController.build compress encode first rounds levels 0 initial = some stages
+index : ℕ
+bridge : Block
+found :
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).hit =
+    some (index, bridge)
+distinct :
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).flatten ≠ (target levels).flatten
+sameLength :
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).length = (target levels).length
+left✝¹ : levels < index
+left✝ : index < (target levels).length
+member : bridge ∈ candidates states
+right✝ : compress stages.state bridge = Joux.iterate compress initial (List.take index (target levels))
+targetWidth : CollisionByteMessages.UniformWidth 16 (CollisionExpandableController.counters 96 (2 ^ levels))
+forgedWidth :
+  CollisionByteMessages.UniformWidth 16 (CollisionExpandableBridge.assemble stages.stages index bridge (target levels))
+byteLength :
+  (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)).flatten.length =
+    (target levels).flatten.length
+sameDigest :
+  digest compress initial (CollisionExpandableBridge.assemble stages.stages index bridge (target levels)) =
+    digest compress initial (target levels)
+result : Result State :=
+  pack (target levels) (CollisionExpandableBridge.assemble stages.stages index bridge (target levels))
+    (digest compress initial (target levels)) index stages.calls
+    (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).calls
+⊢ (if False then Except.error Failure.length
+    else
+      if False then Except.error Failure.digest
+      else
+        Except.ok
+          (pack (target levels) (CollisionExpandableBridge.assemble stages.stages index bridge (target levels))
+            (digest compress initial (target levels)) index stages.calls
+            (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+                (candidates states)).calls)) =
+    Except.ok
+      (pack (target levels) (CollisionExpandableBridge.assemble stages.stages index bridge (target levels))
+        (digest compress initial (target levels)) index stages.calls
+        (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+            (candidates states)).calls)
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:160:25: warning: This simp argument is unused:
+  ite_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [run, built, found, finish, ite_eq_right distinct, byteLength, ne_eq, not_true_eq_false, sameDigest,
+    result]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:182:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (CollisionCounterEncoding.candidates ?domain ?states).length
+in the target expression
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).calls ≤
+    (candidates states).length
+
+case some.some
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+first rounds levels states : ℕ
+initial : State
+result : Result State
+returned : run compress encode first (rounds + 1) levels states initial = Except.ok result
+terminal : first * 2 ^ rounds ≤ states
+stages : CollisionExpandableController.Report State
+built : CollisionExpandableController.build compress encode first (rounds + 1) levels 0 initial = some stages
+pair : ℕ × Block
+found :
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).hit =
+    some pair
+data :
+  result =
+    pack (target levels) (CollisionExpandableBridge.assemble stages.stages pair.1 pair.2 (target levels))
+      (digest compress initial (target levels)) pair.1 stages.calls
+      (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+          (candidates states)).calls
+correct : Correct compress initial result
+stageBound :
+  stages.calls ≤
+    levels * CollisionSearchSchedule.completeBatchCap first (rounds + 1) + CollisionConstructionCosts.dummyBlocks levels
+crossBound : CollisionSearchSchedule.completeBatchCap first (rounds + 1) ≤ 4 * states
+bridgeBound :
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).calls ≤
+    (candidates states).length
+⊢ result.calls ≤ levels * (4 * states) + 2 ^ levels + 3 * (target levels).length + states + 1

@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:232:40: error: Application type mismatch: The argument
+  built
+has type
+  CollisionExpandableController.build compress encode first rounds levels 0 initial = some stages
+but is expected to have type
+  some stages = some stages
+in the application
+  And.intro built
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:306:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

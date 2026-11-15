@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:232:45: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.117 = ?m.117
+but is expected to have type
+  (CollisionExpandableBridge.search compress encode levels initial stages.state (target levels)
+        (candidates states)).hit =
+    none
+in the application
+  ⟨rfl, rfl⟩
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:307:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

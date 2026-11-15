@@ -514,6 +514,14 @@ requires image intersections. Continue contract 3's actual target table,
 bridge/suffix and final rejection/work report, then contract 4's diamond.
 The same R10.4b.2 unit and all parent acceptance gates remain open.
 
+The [43-name target/bridge/suffix component](COLLISION_EXPANDABLE_BRIDGE_WORK.md)
+now checks the rest of contract 3's controller, byte distinctness, final
+checks, complete compression work and the generated block payload count.
+Its full completion domain retains stage/bridge intersections. A proved
+one-level solver exhaustion is a native admission handoff, not a paper
+erratum. Next: contract 4's generated diamond, followed by the remaining
+working-storage/counter handoff; R10.4b.2 is still open.
+
 The next unit, **R10.4b.2**, has the following concrete proof contracts.
 These are conjuncts of one unit, not additional short execution rounds:
 

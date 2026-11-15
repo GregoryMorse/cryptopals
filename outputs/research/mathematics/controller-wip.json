@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T00:35:50.556302+00:00",
+  "recordedAtUtc": "2026-11-15T01:00:19.186462+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "95f47b4a11d6667f88336a7f02bda0cf28ed16208f18029d3e978593508dcf90",
+  "planSha256": "c9e4f90fdd4ddc22dee915c61ea620e6857630794684a88c139d347132a6818d",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/collision-expandable-source-checkpoint.json",
-  "sourceCheckpointCommit": "505c9619",
+  "currentReceipt": "docs/benchmarks/collision-bridge-source-checkpoint.json",
+  "sourceCheckpointCommit": "3837886c",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/COLLISION_EXPANDABLE_CONTROLLER_WORK.md",
+  "currentProofMap": "docs/COLLISION_EXPANDABLE_BRIDGE_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -1571,7 +1571,8 @@
     "docs/benchmarks/collision-search-source-checkpoint.json",
     "docs/benchmarks/collision-representation-source-checkpoint.json",
     "docs/benchmarks/collision-joux-source-checkpoint.json",
-    "docs/benchmarks/collision-expandable-source-checkpoint.json"
+    "docs/benchmarks/collision-expandable-source-checkpoint.json",
+    "docs/benchmarks/collision-bridge-source-checkpoint.json"
   ],
   "freshComponentAxiomEndpoints": 80,
   "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
@@ -2597,5 +2598,46 @@
     "sourceCompilerSeconds": 15.859,
     "prerequisiteCompilerSeconds": 2.078,
     "querySeconds": 4.932
+  },
+  "currentCollisionBridgeLastSourceCheck": {
+    "module": "CollisionTargetCache",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 5.095,
+    "sourceSha256": "c1d966d4e5507084097bbd01660d30d62bf558d0aed8ed35f66f54c4fac2d9a8",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 0,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258"
+    }
+  },
+  "currentR104bBridgeComponent": {
+    "receipt": "docs/benchmarks/collision-bridge-source-checkpoint.json",
+    "endpoints": 43,
+    "modules": 4,
+    "completeR104b2": false,
+    "completedContracts": [
+      "last-write-wins target cache",
+      "rolling preprocessing",
+      "generated bridge/prefix/suffix/final checks",
+      "full expandable compression work",
+      "block-payload storage"
+    ],
+    "remainingContracts": [
+      "generated diamond controller/path/commitment",
+      "complete working-storage/counter/admission handoff"
+    ],
+    "explicitIntersectionDomains": true,
+    "actualAesPopulationLawProved": false,
+    "oneLevelAlwaysExhausts": true,
+    "sourceCompilerSeconds": 21.241,
+    "querySeconds": 5.065
   }
 }

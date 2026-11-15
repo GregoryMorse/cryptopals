@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CollisionTargetCache.lean:33:16: warning: This simp argument is unused:
+  hit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FiniteCrossSearch.lookup, CollisionCacheRepresentation.overwrite, equal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

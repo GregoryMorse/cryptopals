@@ -7,6 +7,22 @@ The stable cards have 34 units; one is checked within the still-open round.
 
 ## Latest checked component and accepted exit
 
+The [target/bridge/suffix package](COLLISION_EXPANDABLE_BRIDGE_WORK.md) now
+passes **43 exact names in four new modules**. It checks last-write-wins
+target indices, the rolling `L-1` pass, cached bridge hits, generated
+`index-1` prefixes, suffix copying, ordinary padding and all final checks.
+Byte distinctness follows from the target/bridge domains. Complete work
+is bounded by `4*k*S+2^k+3*L+S+1`; full completion retains the explicit
+stage and bridge intersections. The exact no-result event contains those
+two search failures. No unconditional AES probability law is claimed.
+Source checks take 21.241 compiler seconds and the fresh query 5.065 seconds.
+
+The source inspection and Lean proof also establish that one level always
+exhausts the second-preimage solver: no eligible bridge index exists.
+Record the native admission fix separately; do not claim the whole 1-12
+solver domain has the engineering guarantee. The block-payload storage
+count also stays distinct from native working-cache/runtime memory.
+
 The [generated expandable-stage package](COLLISION_EXPANDABLE_CONTROLLER_WORK.md)
 now passes **25 exact names in three new modules**. It checks cached
 two-image search, every doubled batch, actual dummy/stage construction,
@@ -17,10 +33,11 @@ or the whole challenge-53 guarantee. New sources take 15.859 compiler
 seconds, two unchanged prerequisites 2.078 seconds, and the query 4.932
 seconds. The exact source/axiom/baseline-cap receipt is retained.
 
-**Immediate next proof:** actual target-table overwrite/index semantics,
-the bridge scan, `index-1` prefix selection, suffix copying, final
-distinctness/verification and complete work. Then finish the generated
-diamond/path controller. These stay inside the same R10.4b.2 unit.
+**Immediate next proof:** generated pairwise diamond/parent tables and
+duplicate-parent rejection, complete saved paths, commitment-before-prefix,
+and exact final length. Couple all precompute/online work and storage to
+that controller, and retain the native counter/admission handoff. This
+stays inside the same R10.4b.2 unit.
 
 The [generated Joux/cascade package](COLLISION_JOUX_CONTROLLER_WORK.md) now
 passes **44 exact names in six new modules**. It generates valid pairs,
@@ -33,9 +50,9 @@ complete compression-work cap. New sources take 31.133 compiler seconds,
 two unchanged prerequisites 5.313 seconds, and the exact-name query 4.960
 seconds. Use the pinned baseline/cap evidence; no native code ran.
 
-Both packages are components within R10.4b.2. Reuse the generated stages
-and continue their target bridge/suffix controller, then the pairwise
-diamond/path controller. Their rejection outcomes and complete work/storage reports
+These packages are components within R10.4b.2. Reuse the generated stages
+and target bridge/suffix controller; finish the pairwise diamond/path
+controller. Its rejection outcomes and complete work/storage reports
 are still required. The work-unit count stays 33 until that whole unit
 passes; no round or allowance is retired here.
 
@@ -59,8 +76,8 @@ the fresh combined build and the published baseline remains 8,691.
 
 ## Next steps, in order
 
-1. **R10.4b.2:** reuse the checked Joux/cascade and expandable-stage
-   controllers; complete the target bridge/suffix and diamond contracts.
+1. **R10.4b.2:** reuse the checked Joux/cascade and full expandable
+   controllers; complete the generated diamond and final storage/handoff contracts.
    Include final padding,
    cached output and all retries, preprocessing, materialization,
    verification and storage. Distinguish final-batch telemetry from total
@@ -90,6 +107,7 @@ Forecast the final deduplicated build at R10.5/R11.1.
 Published baseline stays 8,691 and the complete goal remains active.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_collision_bridge.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_expandable.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_joux.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_representation.py verify

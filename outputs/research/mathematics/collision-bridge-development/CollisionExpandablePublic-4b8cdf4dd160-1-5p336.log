@@ -1,0 +1,38 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:195:10: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 1
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - g - h ≤ -1
+  c ≥ 0
+  c - d + g ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - d + g + h - j ≤ -1
+  a - f ≥ -1
+  4*a - e ≥ 0
+where
+ a := ↑states
+ b := ↑first * ↑(2 ^ rounds)
+ c := ↑levels * ↑(CollisionSearchSchedule.completeBatchCap first (rounds + 1))
+ d := ↑stages✝.calls
+ e := ↑(CollisionSearchSchedule.completeBatchCap first (rounds + 1))
+ f := ↑(CollisionExpandableBridge.search compress encode levels initial stages✝.state (target levels)
+      (CollisionCounterEncoding.candidates 112 states)).calls
+ g := ↑2 ^ levels
+ h := ↑levels * ↑(4 * states)
+ i := ↑((target levels).length - 1)
+ j := ↑(CollisionExpandableBridge.search compress encode levels initial stages✝.state (target levels)
+      (candidates states)).calls
+D:\Source\Repos\cryptopals\lean\CollisionExpandablePublic.lean:194:21: warning: This simp argument is unused:
+  pack
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_append, CollisionCascadePublic.padding_one_block, sameLength]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

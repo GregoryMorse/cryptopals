@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\CollisionTargetChain.lean:82:43: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CollisionTargetChain.lean:144:4: error: Type mismatch: After simplification, term
+  member
+ has type
+  (index, Joux.iterate compress initial (List.take index target)) ∈
+    entries compress minimum 0 initial (List.take (target.length - 1) target)
+but is expected to have type
+  (index, Joux.iterate compress initial (List.take index target)) ∈ targetEntries compress minimum initial target

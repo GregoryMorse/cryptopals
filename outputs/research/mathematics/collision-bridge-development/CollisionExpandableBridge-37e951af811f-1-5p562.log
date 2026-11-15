@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandableBridge.lean:113:37: error: Type mismatch: After simplification, term
+  totalLength
+ has type
+  @Eq ℕ (assemble report.stages index bridge target).length target.length
+but is expected to have type
+  @Eq ℕ (CollisionExpandableSelection.expandTo report.stages (index - 1) ++ [bridge] ++ List.drop index target).length
+    target.length

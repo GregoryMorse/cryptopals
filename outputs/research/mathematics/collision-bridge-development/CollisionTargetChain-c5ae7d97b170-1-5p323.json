@@ -1,0 +1,21 @@
+{
+  "module": "CollisionTargetChain",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 5.323,
+  "sourceSha256": "c5ae7d97b170254afa092e85000ce7cb72c94bb23c0050c61a42e955e5904212",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 8,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+    "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+    "CollisionTargetCache": "c1d966d4e5507084097bbd01660d30d62bf558d0aed8ed35f66f54c4fac2d9a8",
+    "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41"
+  }
+}
