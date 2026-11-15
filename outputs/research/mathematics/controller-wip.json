@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T02:25:42.421158+00:00",
+  "recordedAtUtc": "2026-11-15T02:37:16.854743+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "53ba5625ec79bd6934e4e4b0cf3b890b143530bcf15afa2fae3c80133fa00f07",
+  "planSha256": "235b5e3d053f5d91780e79e3bd5690e4af31e9c8301b0f96c22625f11f245490",
   "completedRounds": [
     "R0",
     "R1",
@@ -2718,13 +2718,13 @@
     "freshCombinedSourceBuild": false
   },
   "currentCollisionReliabilityLastSourceCheck": {
-    "module": "AuditCollisionCounting",
+    "module": "AuditCollisionReliability",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 8.961,
-    "sourceSha256": "0297515c04f985cbc08df8d241099d95e751eeea9441c797bd1a59c107d267d2",
+    "seconds": 9.483,
+    "sourceSha256": "f27133a2984765b3ad107a8d26f300c7e285e8446df03d24a952c01ac669c356",
     "sourceStableDuringCompilation": true,
-    "diagnosticLines": 58,
+    "diagnosticLines": 31,
     "extraCompilerArguments": [
       "-D",
       "exponentiation.threshold=2048"
@@ -2750,14 +2750,15 @@
       "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
       "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
       "CollisionCrossController": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
-      "CollisionSelectionSymmetry": "5a9818b105012a3c30bc1366410323ff9df8802706b86f971d84e70391fb3c44"
+      "CollisionSelectionSymmetry": "5a9818b105012a3c30bc1366410323ff9df8802706b86f971d84e70391fb3c44",
+      "CollisionReliabilityController": "b0bc977252acbf5b6e1d542f1f13be36357fe679f16fd7cfe66dcf888ed450b5"
     }
   },
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
   "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/D: bounded retry controller, disjoint fresh counter ranges and all-attempt work",
+  "currentProbabilityCompletionStep": "R10.4b.3/E: finite retry tree, admitted parent/target counts and complete event allocation",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2774,5 +2775,8 @@
   "currentCollisionCountingReceipt": "docs/benchmarks/collision-counting-source-checkpoint.json",
   "currentCollisionCountingTheorems": 30,
   "completeR104b3StepB": true,
-  "completeR104b3StepC": true
+  "completeR104b3StepC": true,
+  "currentCollisionRetryReceipt": "docs/benchmarks/collision-retry-source-checkpoint.json",
+  "currentCollisionRetryTheorems": 21,
+  "completeR104b3StepD": true
 }

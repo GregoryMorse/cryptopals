@@ -1,0 +1,44 @@
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityController.lean:174:22: error: Type mismatch: After simplification, term
+  hit
+ has type
+  (run start).outcome = some value
+but is expected to have type
+  (match (run start).outcome with
+      | some val => run start
+      | none =>
+        { outcome := (retry run count (start + 1)).outcome,
+          calls := (run start).calls + (retry run count (start + 1)).calls }).outcome =
+    some value
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityController.lean:227:16: error: unsolved goals
+case some
+population : ℕ
+forbidden : Finset (Fin population)
+draw : (Fin population → Fin population) × (Fin population → Fin population)
+triple : Fin population × Fin population × Fin population
+hit :
+  (CollisionCrossController.batches draw.1 draw.2 Fin.val (CollisionSelectionSymmetry.sourceLists population)
+        (CollisionSelectionSymmetry.sourceLists population) (CollisionSearchSchedule.budgets 256 9)).hit =
+    some triple
+⊢ triple.2.2 ∈ forbidden ↔ ∃ value ∈ forbidden, ∃ a a_1, triple = (a, a_1, value)
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityController.lean:271:56: error: unsolved goals
+population : ℕ
+sourceSize : population = 65536
+forbidden : Finset (Fin population)
+draw : (Fin population → Fin population) × (Fin population → Fin population)
+widths :
+  ∀ count ∈ CollisionSearchSchedule.budgets 256 9,
+    (CollisionSelectionSymmetry.sourceLists population count).length = count ∧
+      (CollisionSelectionSymmetry.sourceLists population count).length = count
+work :
+  (CollisionCrossController.batches draw.1 draw.2 Fin.val (CollisionSelectionSymmetry.sourceLists population)
+        (CollisionSelectionSymmetry.sourceLists population) (CollisionSearchSchedule.budgets 256 9)).calls ≤
+    (List.map (fun x => 2 * x) (CollisionSearchSchedule.budgets 256 9)).sum
+⊢ (List.map ((fun x => 2 * x) ∘ fun index => 256 * 2 ^ index) (List.range 9)).sum =
+    (List.map (fun index => 512 * 2 ^ index) (List.range 9)).sum
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityController.lean:272:99: warning: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [CollisionSearchSchedule.completeBatchCap, CollisionSearchSchedule.budgets, List.map_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

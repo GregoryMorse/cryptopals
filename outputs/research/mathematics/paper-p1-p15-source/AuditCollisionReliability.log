@@ -1,0 +1,31 @@
+'Cryptopals.CollisionReliabilityController.retry_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.packed_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.packed_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_counter_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_counter_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_blocks_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_domains_disjoint' does not depend on any axioms
+'Cryptopals.CollisionReliabilityController.source_counter_capacity' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityController.retry_at_first_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_peak_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_bridge_counter_capacity' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityController.source_attempt_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_attempt_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_attempt_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_retry_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityController.scoped_retry_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityController.scoped_retry_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.distinct_attempt_blocks' depends on axioms: [propext, Quot.sound]

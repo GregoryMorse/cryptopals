@@ -15,8 +15,9 @@ the documented 3072 MiB OS cap and contained-import lower-cap baseline.
 [eleven-name budget component](COLLISION_PROBABILITY_BUDGET_WORK.md) now
 passes. The [thirty-name counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
 now proves full-stream cross exhaustion, actual-search symmetry and the
-conditional `1/64` whole-attempt rate. Fresh retries and whole-construction
-composition remain open. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
+conditional `1/64` whole-attempt rate. The [twenty-one-name retry component](COLLISION_RETRY_WORK.md)
+now checks source-coupled fresh retries and complete all-attempt work.
+Whole-construction probability composition and paper acceptance remain open. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
 controllers, complete compression work and explicit payload/dense/sparse
 storage counts pass. Stage/bridge intersections and duplicate-parent
 rejection still require the complete quantitative failure contract; no
