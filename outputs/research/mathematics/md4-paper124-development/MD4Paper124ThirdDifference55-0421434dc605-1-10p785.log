@@ -1,0 +1,16 @@
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:95:2: error: Type mismatch: After simplification, term
+  bit7
+ has type
+  @Eq Bool (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ block)[28] true
+but is expected to have type
+  @Eq Bool (thirdStepInput block)[28] true
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:116:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  thirdStepInput (MD4WordEncoding55.differentialBlock block)
+in the target expression
+  (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ (MD4WordEncoding55.differentialBlock block)).rotateLeft 11 =
+    (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ block).rotateLeft 11 ^^^ 1152
+
+block : WordBlock
+path : MD4Paper124Path55.conditions.all (MD4Path55.holds block) = true
+⊢ (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ (MD4WordEncoding55.differentialBlock block)).rotateLeft 11 =
+    (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ block).rotateLeft 11 ^^^ 1152

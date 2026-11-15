@@ -1,0 +1,502 @@
+{
+  "planOnly": true,
+  "modules": [
+    "MD4Paper124Path55",
+    "MD4Paper124FirstDifference55",
+    "MD4Paper124ThirdDifference55",
+    "MD4Paper124FourthDifference55",
+    "MD4Paper124FifthDifference55",
+    "MD4Paper124SixthDifference55",
+    "MD4Paper124SeventhDifference55",
+    "MD4Paper124EighthDifference55",
+    "MD4Paper124NinthDifference55",
+    "MD4Paper124TenthDifference55",
+    "MD4Paper124EleventhDifference55",
+    "MD4Paper124TwelfthDifference55",
+    "MD4Paper124ThirteenthDifference55",
+    "MD4Paper124FourteenthDifference55",
+    "MD4Paper124FifteenthDifference55",
+    "MD4Paper124SixteenthDifference55",
+    "MD4Paper124SeventeenthDifference55",
+    "MD4Paper124EighteenthDifference55",
+    "MD4Paper124NineteenthDifference55",
+    "MD4Paper124TwentiethDifference55",
+    "MD4Paper124TwentyFirstDifference55",
+    "MD4Paper124TwentySecondDifference55",
+    "MD4Paper124TwentyThirdDifference55",
+    "MD4Paper124TwentyFourthDifference55",
+    "MD4Paper124TwentyFifthDifference55",
+    "MD4Paper124ThirdRound55",
+    "MD4Paper124Collision55"
+  ],
+  "order": [
+    "Hex",
+    "Solution1_2",
+    "MerkleDamgard",
+    "Search",
+    "Solution1_3",
+    "Solution4_30",
+    "Reliability",
+    "Solution7_55",
+    "MD4Generated55",
+    "MD4Path55Core",
+    "MD4Path55First",
+    "MD4Path55Later",
+    "MD4Path55",
+    "MD4PaperTable55",
+    "MD4Path55Paper",
+    "MD4Paper124Path55",
+    "MD4CollisionBridge55",
+    "MD4WordEncoding55",
+    "MD4TailTrace55",
+    "MD4DifferentialSuffix55",
+    "MD4ModificationCore",
+    "MD4StateShift55",
+    "MD4GeneralRepair55",
+    "MD4SecondRound55",
+    "MD4NaitoThird55",
+    "MD4A6Correction55",
+    "MD4SkippedRepair55",
+    "MD4C6Correction55",
+    "MD4C6Bit32Correction55",
+    "MD4WangFirstDifference55",
+    "MD4Paper124FirstDifference55",
+    "MD4WangThirdDifference55",
+    "MD4Paper124ThirdDifference55",
+    "MD4WangFourthDifference55",
+    "MD4Paper124FourthDifference55",
+    "MD4WangFifthDifference55",
+    "MD4Paper124FifthDifference55",
+    "MD4WangSixthDifference55",
+    "MD4Paper124SixthDifference55",
+    "MD4WangSeventhDifference55",
+    "MD4Paper124SeventhDifference55",
+    "MD4WangEighthDifference55",
+    "MD4Paper124EighthDifference55",
+    "MD4WangNinthDifference55",
+    "MD4Paper124NinthDifference55",
+    "MD4WangTenthDifference55",
+    "MD4Paper124TenthDifference55",
+    "MD4WangEleventhDifference55",
+    "MD4Paper124EleventhDifference55",
+    "MD4WangTwelfthDifference55",
+    "MD4Paper124TwelfthDifference55",
+    "MD4WangThirteenthDifference55",
+    "MD4Paper124ThirteenthDifference55",
+    "MD4WangFourteenthDifference55",
+    "MD4Paper124FourteenthDifference55",
+    "MD4WangFifteenthDifference55",
+    "MD4Paper124FifteenthDifference55",
+    "MD4WangSixteenthDifference55",
+    "MD4Paper124SixteenthDifference55",
+    "MD4WangSeventeenthDifference55",
+    "MD4Paper124SeventeenthDifference55",
+    "MD4WangEighteenthDifference55",
+    "MD4Paper124EighteenthDifference55",
+    "MD4WangNineteenthDifference55",
+    "MD4Paper124NineteenthDifference55",
+    "MD4WangTwentiethDifference55",
+    "MD4Paper124TwentiethDifference55",
+    "MD4WangTwentyFirstDifference55",
+    "MD4Paper124TwentyFirstDifference55",
+    "MD4WangTwentySecondDifference55",
+    "MD4Paper124TwentySecondDifference55",
+    "MD4WangTwentyThirdDifference55",
+    "MD4Paper124TwentyThirdDifference55",
+    "MD4WangTwentyFourthDifference55",
+    "MD4Paper124TwentyFourthDifference55",
+    "MD4WangTwentyFifthDifference55",
+    "MD4Paper124TwentyFifthDifference55",
+    "MD4WangThirdRound55",
+    "MD4Paper124ThirdRound55",
+    "MD4WangCollision55",
+    "MD4Paper124Collision55"
+  ],
+  "dependencies": {
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Reliability": [],
+    "Solution7_55": [
+      "Solution4_30",
+      "Reliability"
+    ],
+    "MD4Generated55": [
+      "Solution7_55"
+    ],
+    "MD4Path55Core": [
+      "MD4Generated55"
+    ],
+    "MD4Path55First": [
+      "MD4Path55Core"
+    ],
+    "MD4Path55Later": [
+      "MD4Path55Core"
+    ],
+    "MD4Path55": [
+      "MD4Path55First",
+      "MD4Path55Later"
+    ],
+    "MD4PaperTable55": [
+      "MD4Path55"
+    ],
+    "MD4Path55Paper": [
+      "MD4Path55"
+    ],
+    "MD4Paper124Path55": [
+      "MD4PaperTable55",
+      "MD4Path55Paper"
+    ],
+    "MD4CollisionBridge55": [
+      "Solution4_30"
+    ],
+    "MD4WordEncoding55": [
+      "MD4CollisionBridge55",
+      "Solution7_55"
+    ],
+    "MD4TailTrace55": [
+      "MD4WordEncoding55",
+      "MD4Path55Core"
+    ],
+    "MD4DifferentialSuffix55": [
+      "MD4TailTrace55"
+    ],
+    "MD4ModificationCore": [
+      "Solution7_55"
+    ],
+    "MD4StateShift55": [
+      "MD4ModificationCore"
+    ],
+    "MD4GeneralRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4SecondRound55": [
+      "MD4GeneralRepair55"
+    ],
+    "MD4NaitoThird55": [
+      "MD4ModificationCore",
+      "MD4Path55Core",
+      "MD4SecondRound55"
+    ],
+    "MD4A6Correction55": [
+      "MD4NaitoThird55"
+    ],
+    "MD4SkippedRepair55": [
+      "MD4A6Correction55"
+    ],
+    "MD4C6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4C6Bit32Correction55": [
+      "MD4C6Correction55",
+      "MD4Generated55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4WangFirstDifference55": [
+      "MD4DifferentialSuffix55",
+      "MD4Path55",
+      "MD4NaitoThird55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4Paper124FirstDifference55": [
+      "MD4WangFirstDifference55",
+      "MD4Paper124Path55"
+    ],
+    "MD4WangThirdDifference55": [
+      "MD4WangFirstDifference55"
+    ],
+    "MD4Paper124ThirdDifference55": [
+      "MD4WangThirdDifference55",
+      "MD4Paper124Path55"
+    ],
+    "MD4WangFourthDifference55": [
+      "MD4WangThirdDifference55"
+    ],
+    "MD4Paper124FourthDifference55": [
+      "MD4WangFourthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124FirstDifference55",
+      "MD4Paper124ThirdDifference55"
+    ],
+    "MD4WangFifthDifference55": [
+      "MD4WangFourthDifference55"
+    ],
+    "MD4Paper124FifthDifference55": [
+      "MD4WangFifthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124FourthDifference55"
+    ],
+    "MD4WangSixthDifference55": [
+      "MD4WangFifthDifference55"
+    ],
+    "MD4Paper124SixthDifference55": [
+      "MD4WangSixthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124FirstDifference55",
+      "MD4Paper124FifthDifference55"
+    ],
+    "MD4WangSeventhDifference55": [
+      "MD4WangSixthDifference55"
+    ],
+    "MD4Paper124SeventhDifference55": [
+      "MD4WangSeventhDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124ThirdDifference55",
+      "MD4Paper124SixthDifference55"
+    ],
+    "MD4WangEighthDifference55": [
+      "MD4WangSeventhDifference55"
+    ],
+    "MD4Paper124EighthDifference55": [
+      "MD4WangEighthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124FourthDifference55",
+      "MD4Paper124SeventhDifference55"
+    ],
+    "MD4WangNinthDifference55": [
+      "MD4WangEighthDifference55"
+    ],
+    "MD4Paper124NinthDifference55": [
+      "MD4WangNinthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124SixthDifference55",
+      "MD4Paper124EighthDifference55"
+    ],
+    "MD4WangTenthDifference55": [
+      "MD4WangNinthDifference55"
+    ],
+    "MD4Paper124TenthDifference55": [
+      "MD4WangTenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124SixthDifference55",
+      "MD4Paper124SeventhDifference55",
+      "MD4Paper124EighthDifference55",
+      "MD4Paper124NinthDifference55"
+    ],
+    "MD4WangEleventhDifference55": [
+      "MD4WangTenthDifference55"
+    ],
+    "MD4Paper124EleventhDifference55": [
+      "MD4WangEleventhDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124SeventhDifference55",
+      "MD4Paper124NinthDifference55",
+      "MD4Paper124TenthDifference55"
+    ],
+    "MD4WangTwelfthDifference55": [
+      "MD4WangEleventhDifference55"
+    ],
+    "MD4Paper124TwelfthDifference55": [
+      "MD4WangTwelfthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124EighthDifference55",
+      "MD4Paper124EleventhDifference55"
+    ],
+    "MD4WangThirteenthDifference55": [
+      "MD4WangTwelfthDifference55"
+    ],
+    "MD4Paper124ThirteenthDifference55": [
+      "MD4WangThirteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124NinthDifference55",
+      "MD4Paper124TenthDifference55",
+      "MD4Paper124TwelfthDifference55"
+    ],
+    "MD4WangFourteenthDifference55": [
+      "MD4WangThirteenthDifference55"
+    ],
+    "MD4Paper124FourteenthDifference55": [
+      "MD4WangFourteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TenthDifference55",
+      "MD4Paper124TwelfthDifference55",
+      "MD4Paper124ThirteenthDifference55"
+    ],
+    "MD4WangFifteenthDifference55": [
+      "MD4WangFourteenthDifference55"
+    ],
+    "MD4Paper124FifteenthDifference55": [
+      "MD4WangFifteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124EleventhDifference55",
+      "MD4Paper124ThirteenthDifference55",
+      "MD4Paper124FourteenthDifference55"
+    ],
+    "MD4WangSixteenthDifference55": [
+      "MD4WangFifteenthDifference55"
+    ],
+    "MD4Paper124SixteenthDifference55": [
+      "MD4WangSixteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwelfthDifference55",
+      "MD4Paper124FifteenthDifference55"
+    ],
+    "MD4WangSeventeenthDifference55": [
+      "MD4WangSixteenthDifference55"
+    ],
+    "MD4Paper124SeventeenthDifference55": [
+      "MD4WangSeventeenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124ThirteenthDifference55",
+      "MD4Paper124SixteenthDifference55"
+    ],
+    "MD4WangEighteenthDifference55": [
+      "MD4WangSeventeenthDifference55"
+    ],
+    "MD4Paper124EighteenthDifference55": [
+      "MD4WangEighteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124FourteenthDifference55",
+      "MD4Paper124SeventeenthDifference55"
+    ],
+    "MD4WangNineteenthDifference55": [
+      "MD4WangEighteenthDifference55"
+    ],
+    "MD4Paper124NineteenthDifference55": [
+      "MD4WangNineteenthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124EighteenthDifference55"
+    ],
+    "MD4WangTwentiethDifference55": [
+      "MD4WangNineteenthDifference55"
+    ],
+    "MD4Paper124TwentiethDifference55": [
+      "MD4WangTwentiethDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124SixteenthDifference55",
+      "MD4Paper124NineteenthDifference55"
+    ],
+    "MD4WangTwentyFirstDifference55": [
+      "MD4WangTwentiethDifference55"
+    ],
+    "MD4Paper124TwentyFirstDifference55": [
+      "MD4WangTwentyFirstDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124SeventeenthDifference55",
+      "MD4Paper124TwentiethDifference55"
+    ],
+    "MD4WangTwentySecondDifference55": [
+      "MD4WangTwentyFirstDifference55"
+    ],
+    "MD4Paper124TwentySecondDifference55": [
+      "MD4WangTwentySecondDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwentyFirstDifference55"
+    ],
+    "MD4WangTwentyThirdDifference55": [
+      "MD4WangTwentySecondDifference55"
+    ],
+    "MD4Paper124TwentyThirdDifference55": [
+      "MD4WangTwentyThirdDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwentySecondDifference55"
+    ],
+    "MD4WangTwentyFourthDifference55": [
+      "MD4WangTwentyThirdDifference55"
+    ],
+    "MD4Paper124TwentyFourthDifference55": [
+      "MD4WangTwentyFourthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwentiethDifference55",
+      "MD4Paper124TwentyThirdDifference55"
+    ],
+    "MD4WangTwentyFifthDifference55": [
+      "MD4WangTwentyFourthDifference55"
+    ],
+    "MD4Paper124TwentyFifthDifference55": [
+      "MD4WangTwentyFifthDifference55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwentyFirstDifference55",
+      "MD4Paper124TwentyFourthDifference55"
+    ],
+    "MD4WangThirdRound55": [
+      "MD4WangTwentyFifthDifference55"
+    ],
+    "MD4Paper124ThirdRound55": [
+      "MD4WangThirdRound55",
+      "MD4Paper124Path55",
+      "MD4Paper124TwentyFifthDifference55"
+    ],
+    "MD4WangCollision55": [
+      "MD4WangThirdRound55"
+    ],
+    "MD4Paper124Collision55": [
+      "MD4WangCollision55",
+      "MD4Paper124Path55",
+      "MD4Paper124ThirdRound55"
+    ]
+  },
+  "originalSourceSha256": {
+    "lean/MD4WangFirstDifference55.lean": "41cec4b4a4b4fbdcb4c24b328814a3537c801e9854b450f8136c2c8aec49db09",
+    "lean/MD4WangThirdDifference55.lean": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+    "lean/MD4WangFourthDifference55.lean": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+    "lean/MD4WangFifthDifference55.lean": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+    "lean/MD4WangSixthDifference55.lean": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+    "lean/MD4WangSeventhDifference55.lean": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+    "lean/MD4WangEighthDifference55.lean": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+    "lean/MD4WangNinthDifference55.lean": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+    "lean/MD4WangTenthDifference55.lean": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+    "lean/MD4WangEleventhDifference55.lean": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+    "lean/MD4WangTwelfthDifference55.lean": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+    "lean/MD4WangThirteenthDifference55.lean": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+    "lean/MD4WangFourteenthDifference55.lean": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+    "lean/MD4WangFifteenthDifference55.lean": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+    "lean/MD4WangSixteenthDifference55.lean": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+    "lean/MD4WangSeventeenthDifference55.lean": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+    "lean/MD4WangEighteenthDifference55.lean": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+    "lean/MD4WangNineteenthDifference55.lean": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+    "lean/MD4WangTwentiethDifference55.lean": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+    "lean/MD4WangTwentyFirstDifference55.lean": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+    "lean/MD4WangTwentySecondDifference55.lean": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+    "lean/MD4WangTwentyThirdDifference55.lean": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+    "lean/MD4WangTwentyFourthDifference55.lean": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+    "lean/MD4WangTwentyFifthDifference55.lean": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+    "lean/MD4WangThirdRound55.lean": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+    "lean/MD4WangCollision55.lean": "c34759b813178cd4b830abf340272f02b59848eea52f5246b461928a7215c0a0"
+  },
+  "newSources": {
+    "lean/MD4Paper124Path55.lean": "c53e1822ede555a2fbb61fbc44bc027b65859f07a13610a2b82a3081eacd84b1",
+    "lean/MD4Paper124FirstDifference55.lean": "74fd959a9a719a049423d392bceb6666ddc3befb9eba130b35b072737d23585a",
+    "lean/MD4Paper124ThirdDifference55.lean": "7796a157f1895b0751152b96a9bba25d76f32a197d11d9dcc6eb915647948416",
+    "lean/MD4Paper124FourthDifference55.lean": "e9a684d04b28bf7e323b7ea9e4bfd61dd96ef9c67be6ca17e0ca231ff138178d",
+    "lean/MD4Paper124FifthDifference55.lean": "5f0a59ce7210b46acf506f22fef46bd76f2ec94a2996ba51b32bfd18f3fe2f19",
+    "lean/MD4Paper124SixthDifference55.lean": "ed8502b6d5da6a287140c0cb7881464e30975c26f939092a6833bda42290703d",
+    "lean/MD4Paper124SeventhDifference55.lean": "b95b5858a709b2b8d5192b9a8efcc9079724a0203d35446fae4c91226b404c5a",
+    "lean/MD4Paper124EighthDifference55.lean": "6b7cb18b5b3563da0c6effff83b08d9dc65a497451c6d034473544e67e4a1622",
+    "lean/MD4Paper124NinthDifference55.lean": "844608041e51032e0975de28dc0ead54902deefd9784ebade09f7bf5c43783fe",
+    "lean/MD4Paper124TenthDifference55.lean": "86f4d57d7370854134e402ae7bf0df7665b5ebe9f7e2147bca75ac7869fa75d3",
+    "lean/MD4Paper124EleventhDifference55.lean": "79579795c80518b3ad1c01f169c2e932ab11e6559baf846765a8036a025d8598",
+    "lean/MD4Paper124TwelfthDifference55.lean": "9731ae9f8513f4fb1433193be8e0a2b88332a372bd4653bd7ae0aaed7fe54c49",
+    "lean/MD4Paper124ThirteenthDifference55.lean": "9d4eae1a2663bb2566d9622bc38eb434531a45bc0464b35124d5695eec822bf4",
+    "lean/MD4Paper124FourteenthDifference55.lean": "c87ec8e0c4a2629b6ef83c00fc295059824b4d280c1b509166c3252124f7c43d",
+    "lean/MD4Paper124FifteenthDifference55.lean": "aab766909672b8501b670d2cc8e81029af55ff7e4beadcaba79b39769a5ce1ed",
+    "lean/MD4Paper124SixteenthDifference55.lean": "9eb936852d2040342349fc7672c5eefd8a933b51f2e5d22aa22e740d3d14b66d",
+    "lean/MD4Paper124SeventeenthDifference55.lean": "96491adcfd9530a7a42f036b070d4fec96c94ca2071e606574515a4000733c0d",
+    "lean/MD4Paper124EighteenthDifference55.lean": "a3d448f2d6bb83c3b039d0ac2156a3628f711d813eaf6b98c4714d8b5bf7a8eb",
+    "lean/MD4Paper124NineteenthDifference55.lean": "091e2c4e8db600aec2278b3b3f29baa47a4081032f42318b4d261501650bfe0d",
+    "lean/MD4Paper124TwentiethDifference55.lean": "1fbbf3ec263573a4b3ef079240a9cbe7fabbd2228b3220f7d05463e8bed23640",
+    "lean/MD4Paper124TwentyFirstDifference55.lean": "5ad83a6f761d404e503eed163befbb0d733ea722178104eacb0ee49be7b96224",
+    "lean/MD4Paper124TwentySecondDifference55.lean": "22892976038392176e4a9c85d6b315bbe0e3f33d377b2e07e22e4da738d29706",
+    "lean/MD4Paper124TwentyThirdDifference55.lean": "a007e40c8eb3f60a5c3400fa8eddafac5f3bf97bc40cf5d5fcdb8261b5958431",
+    "lean/MD4Paper124TwentyFourthDifference55.lean": "b74bb95704871d852aab525cff8a53fbae36ad33d27bebb8559034037f59f48a",
+    "lean/MD4Paper124TwentyFifthDifference55.lean": "b934b023d66a4177c6bda8cfe46f6e2b5473b5be3eb0ef61a231bee73410a9b8",
+    "lean/MD4Paper124ThirdRound55.lean": "511de6409e63346c81fb1dbe22621f48eba2bb66d26b1d1e6a55d3022d64b120",
+    "lean/MD4Paper124Collision55.lean": "d0e01dabb4dd62416157c9324360792909b139d2c2372e11998976540f8d9583"
+  },
+  "generatedFrom": "outputs/research/mathematics/md4-paper124-repair-plan.json",
+  "completeR104b4": false,
+  "completeGoal": false
+}

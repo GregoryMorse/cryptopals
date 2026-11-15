@@ -1,0 +1,145 @@
+import MD4WangTwentyFifthDifference55
+import MD4Paper124Path55
+import MD4Paper124TwentyFirstDifference55
+import MD4Paper124TwentyFourthDifference55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 5000000
+set_option maxRecDepth 4096
+
+/-! Weaker corrected-paper path. Public word algebra is reused from
+MD4WangTwentyFifthDifference55; only path-dependent results and private support are rechecked.
+Generated candidates require source/name acceptance. -/
+namespace Cryptopals.MD4Paper124TwentyFifthDifference55
+
+open Cryptopals.MD4TailTrace55
+open Cryptopals.MD4WangTwentyFifthDifference55
+
+abbrev Word := @Cryptopals.MD4WangTwentyFifthDifference55.Word
+
+abbrev WordBlock := @Cryptopals.MD4WangTwentyFifthDifference55.WordBlock
+
+theorem full_path_twenty_fifth_state_differences (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true) :
+    let left := traceAt block 24
+    let right := traceAt
+      (Cryptopals.MD4WordEncoding55.differentialBlock block) 24
+    right[0] = left[0] ^^^ 0xb0000000 ∧
+    right[1] = left[1] ∧
+    right[2] = left[2] ∧
+    right[3] = left[3] := by
+  dsimp only
+  obtain ⟨_, h1, h2, h3⟩ :=
+    Cryptopals.MD4Paper124TwentyFourthDifference55.full_path_twenty_fourth_state_differences
+      block path
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · rw [trace_step_zero, trace_step_zero]
+    exact h3
+  · simpa only [step_word_eq_trace_at
+      (Cryptopals.MD4WordEncoding55.differentialBlock block) 23 (by decide),
+      step_word_eq_trace_at block 23 (by decide)] using
+      Cryptopals.MD4Paper124TwentyFourthDifference55.full_path_twenty_fourth_output_equal
+        block path
+  · rw [trace_step_two, trace_step_two]
+    exact h1
+  · rw [trace_step_three, trace_step_three]
+    exact h2
+
+private theorem a7_state_zero_word (block : WordBlock) :
+    (traceAt block 24)[0] = Cryptopals.MD4Path55.stepWord block 20 := by
+  rw [trace_step_zero block 23, trace_step_three block 22,
+    trace_step_two block 21]
+  exact (step_word_eq_trace_at block 20 (by decide)).symm
+
+theorem full_path_a7_first_word_difference (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true) :
+    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 24)[0] =
+      (traceAt block 24)[0] + 0x90000000 := by
+  rw [a7_state_zero_word, a7_state_zero_word block]
+  exact Cryptopals.MD4Paper124TwentyFirstDifference55.full_path_twenty_first_positive_difference
+    block path
+
+private def a7StepInput (block : WordBlock) : Word :=
+  let state := traceAt block 24
+  state[0] + Cryptopals.MD4ModificationCore.majority
+    state[1] state[2] state[3] + block[2] + 0x5a827999
+
+theorem full_path_a7_input_equal (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true) :
+    a7StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =
+      a7StepInput block := by
+  obtain ⟨_, h1, h2, h3⟩ := Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_twenty_fifth_state_differences block path
+  have first := Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_a7_first_word_difference block path
+  simp only [a7StepInput]
+  rw [first, h1, h2, h3,
+    Cryptopals.MD4WangThirdDifference55.wang_word_two_difference]
+  rw [show (0x90000000 : Word) = -0x70000000 by decide]
+  ring
+
+private theorem a7_step_word_is_rotated_input (block : WordBlock) :
+    Cryptopals.MD4Path55.stepWord block 24 =
+      (a7StepInput block).rotateLeft 3 := by
+  rw [step_word_eq_trace_at block 24 (by decide), trace_at_succ]
+  simp only [show 24 / 16 = 1 by decide,
+    show 24 % 16 = 8 by decide]
+  rw [Cryptopals.MD4ModificationCore.second_round_step_output]
+  simp only [Cryptopals.MD4ModificationCore.forwardSecond,
+    Cryptopals.MD4ModificationCore.forwardWord,
+    Cryptopals.MD4ModificationCore.inputWord,
+    show Cryptopals.MD4.wordIndex 1 8 = 2 by decide,
+    show Cryptopals.MD4.shift 1 8 = 3 by decide]
+  rw [List.getD_eq_getElem block.toList 0 (by simp),
+    Vector.getElem_toList]
+  rfl
+
+theorem full_path_twenty_fifth_output_equal (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true) :
+    Cryptopals.MD4Path55.stepWord
+        (Cryptopals.MD4WordEncoding55.differentialBlock block) 24 =
+      Cryptopals.MD4Path55.stepWord block 24 := by
+  rw [a7_step_word_is_rotated_input,
+    a7_step_word_is_rotated_input block,
+    Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_a7_input_equal block path]
+
+/-- The a7 cancellation reunites all four MD4 state words. -/
+theorem full_path_equal_after_a7 (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true) :
+    traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 25 =
+      traceAt block 25 := by
+  obtain ⟨_, h1, h2, h3⟩ := Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_twenty_fifth_state_differences
+    block path
+  apply Vector.ext
+  intro index within
+  have cases : index = 0 ∨ index = 1 ∨ index = 2 ∨ index = 3 := by omega
+  rcases cases with rfl | rfl | rfl | rfl
+  · rw [trace_step_zero, trace_step_zero]
+    exact h3
+  · simpa only [step_word_eq_trace_at
+      (Cryptopals.MD4WordEncoding55.differentialBlock block) 24 (by decide),
+      step_word_eq_trace_at block 24 (by decide)] using
+      Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_twenty_fifth_output_equal block path
+  · rw [trace_step_two, trace_step_two]
+    exact h1
+  · rw [trace_step_three, trace_step_three]
+    exact h2
+
+theorem full_path_equal_between_25_and_35 (block : WordBlock)
+    (path : Cryptopals.MD4Paper124Path55.conditions.all
+      (Cryptopals.MD4Path55.holds block) = true)
+    (step : Nat) (lower : 25 ≤ step) (upper : step ≤ 35) :
+    traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) step =
+      traceAt block step := by
+  induction step, lower using Nat.le_induction with
+  | base => exact Cryptopals.MD4Paper124TwentyFifthDifference55.full_path_equal_after_a7 block path
+  | succ n h ih =>
+      exact Cryptopals.MD4WangTwentyFifthDifference55.equal_state_survives_middle_step block n (by omega) (by omega)
+        (ih (by omega))
+
+
+end Cryptopals.MD4Paper124TwentyFifthDifference55

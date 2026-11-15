@@ -1,0 +1,100 @@
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:18:55: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:22:40: error: unsolved goals
+block : sorry
+path : MD4Paper124Path55.conditions.all (MD4Path55.holds sorry) = true
+selected : MD4Path55.holds sorry { lhsStep := 0, lhsBit := 6, equal := true, rhsStep := 48, rhsBit := 6 } = true
+bits : BitVec.getLsbD (MD4Path55.stepWord sorry 0) 6 = BitVec.getLsbD MD4.initial[1] 6
+⊢ BitVec.getLsbD (traceAt sorry 2)[2] 6 = BitVec.getLsbD (traceAt sorry 2)[3] 6
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:37:55: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:47:45: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:70:36: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:73:4: error: failed to prove index is valid, possible solutions:
+  - Use `have`-expressions to prove the index is valid
+  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid
+  - Use `a[i]?` notation instead, result is an `Option` type
+  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid
+block : sorry
+state : State := traceAt sorry 2
+⊢ ?m.87 block 2
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:75:45: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:86:51: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:95:50: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:103:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:106:47: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:111:62: error: unsolved goals
+block : sorry
+path : MD4Paper124Path55.conditions.all (MD4Path55.holds sorry) = true
+⊢ (Cryptopals.MD4WangThirdDifference55.thirdStepInput✝ (MD4WordEncoding55.differentialBlock sorry)).rotateLeft 11 =
+    MD4Path55.stepWord sorry 2 ^^^ 1152
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:118:43: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
+D:\Source\Repos\cryptopals\lean\MD4Paper124ThirdDifference55.lean:127:51: error: Ambiguous term
+  WordBlock
+Possible interpretations:
+  MD4WangThirdDifference55.WordBlock : Type
+  
+  MD4WangFirstDifference55.WordBlock : Type
+  
+  MD4TailTrace55.WordBlock : Type
