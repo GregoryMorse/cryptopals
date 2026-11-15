@@ -81,13 +81,31 @@ def render() -> str:
         contracts['completionCampaign']['objective'], '',
         f'The first {len(contracts["completionCampaign"]["mathematicalAcceptanceRounds"])} rounds finish mathematical scope, recovery, probability and',
         'complexity acceptance. The five R11 rounds then register, freshly build and',
-        'publish that same mathematical state. These remain the existing nine',
-        'acceptance rounds; their 26 units are not additional rounds.', '',
+        'publish that same mathematical state. These remain the existing',
+        f'{len(contracts["roundOrder"])} acceptance rounds; their {len(rows)} units are not additional rounds.', '',
         '| Round | Ordered units | Concrete accepted exit |',
         '| --- | --- | --- |',
     ])
     for gate in contracts['completionCampaign']['rounds']:
         lines.append(f'| {gate["round"]} | ' + ', '.join(gate['units']) + ' | ' + gate['exit'] + ' |')
+    lines.extend([
+        '', '## Coverage of the remaining mathematical work', '',
+        'The first row is a known open proof, already isolated from the checked',
+        'one-step results. Other mathematical rows are mandatory source-level',
+        'scope/composition reviews: reuse is expected, but any evidenced missing',
+        'required theorem must be repaired before its gate closes. The last row',
+        'covers verification and publication of the same mathematical sources.', '',
+        '| Obligation | Ordered owner units | Required acceptance |',
+        '| --- | --- | --- |',
+    ])
+    for coverage in contracts['completionCampaign']['remainingCoverage']:
+        lines.append(f'| {coverage["obligation"]} | ' + ', '.join(coverage['units']) + ' | ' + coverage['acceptance'] + ' |')
+    lines.extend([
+        '', '**Accepted theory to reuse:**', '',
+    ])
+    for package in contracts['completionCampaign']['reusePackages']:
+        path = package['receipt']
+        lines.append(f'- {package["scope"]}: [{path}]({path.removeprefix("docs/")}). {package["boundary"]}')
     lines.extend(['', '**Execution discipline:**', ''])
     lines.extend('- ' + rule for rule in contracts['completionCampaign']['executionRules'])
     lines.extend([
@@ -136,7 +154,7 @@ def render() -> str:
                 low, high = repair['focusedHours']
                 lines.extend(['', f'**Remaining repair {repair["id"]} ({repair["status"]}):** {low}–{high} hours are included above; checked rounds are retired.',
                     f'Exact domains, proof route and exit evidence: [{repair["worksheet"]}]({repair["worksheet"].removeprefix("docs/")}).', '',
-                    '| Internal round | State | Required statement | Initial hours |', '| --- | --- | --- | ---: |'])
+                    '| Internal packet | State | Required statement | Initial hours |', '| --- | --- | --- | ---: |'])
                 for packet in repair['rounds']:
                     lo, hi = packet['focusedHours']
                     lines.append(f'| {packet["id"]} | {packet["status"]} | {packet["statement"]} | {lo}–{hi} |')

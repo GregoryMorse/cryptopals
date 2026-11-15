@@ -1,0 +1,109 @@
+import GCM64ComputedScan
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+set_option autoImplicit false
+set_option exponentiation.threshold 4096
+
+/-! Strict rank progress from the actual first accepted computed tweak.
+The old equations are a linear map, not a supplied successful rank trace.
+The candidate-space and correct-observation domain remains explicit. -/
+namespace Cryptopals.GCM64RankRefinement
+
+section General
+
+variable {K V W Q : Type*} [Field K]
+variable [AddCommGroup V] [Module K V] [FiniteDimensional K V]
+variable [AddCommGroup W] [Module K W] [AddCommGroup Q] [Module K Q]
+
+theorem combined_kernel (old : V →ₗ[K] W) (extra : V →ₗ[K] Q) :
+    LinearMap.ker (old.prod extra) = LinearMap.ker old ⊓ LinearMap.ker extra := by
+  ext value
+  change (old value, extra value) = (0, 0) ↔ old value = 0 ∧ extra value = 0
+  constructor
+  · intro equal
+    exact ⟨congrArg Prod.fst equal, congrArg Prod.snd equal⟩
+  · rintro ⟨left, right⟩
+    rw [left, right]
+
+theorem informative_equations_strict_kernel (old : V →ₗ[K] W) (extra : V →ₗ[K] Q)
+    (witness : V) (oldZero : witness ∈ LinearMap.ker old) (detected : extra witness ≠ 0) :
+    LinearMap.ker (old.prod extra) < LinearMap.ker old := by
+  rw [combined_kernel]
+  apply lt_iff_le_not_ge.mpr
+  refine ⟨inf_le_left, ?_⟩
+  intro includes
+  exact detected (includes oldZero).2
+
+theorem informative_equations_lower_nullity (old : V →ₗ[K] W) (extra : V →ₗ[K] Q)
+    (witness : V) (oldZero : witness ∈ LinearMap.ker old) (detected : extra witness ≠ 0) :
+    Module.finrank K (LinearMap.ker (old.prod extra)) < Module.finrank K (LinearMap.ker old) :=
+  Submodule.finrank_lt_finrank_of_lt (informative_equations_strict_kernel old extra witness oldZero detected)
+
+theorem informative_equations_raise_rank (old : V →ₗ[K] W) (extra : V →ₗ[K] Q)
+    (witness : V) (oldZero : witness ∈ LinearMap.ker old) (detected : extra witness ≠ 0) :
+    Module.finrank K (LinearMap.range old) < Module.finrank K (LinearMap.range (old.prod extra)) := by
+  have lower := informative_equations_lower_nullity old extra witness oldZero detected
+  have before := old.finrank_range_add_finrank_ker
+  have after := (old.prod extra).finrank_range_add_finrank_ker
+  omega
+
+theorem correct_equations_preserve_actual (old : V →ₗ[K] W) (extra : V →ₗ[K] Q)
+    (actual : V) (oldZero : actual ∈ LinearMap.ker old) (observation : extra actual = 0) :
+    actual ∈ LinearMap.ker (old.prod extra) := by
+  rw [combined_kernel]
+  exact ⟨oldZero, observation⟩
+
+end General
+
+open GF128Rabin GCM64ComputedWindow GCM64ComputedScan GCM64PackedSignatureEffect
+
+noncomputable def keyEffect (value : Nat) : GCMField →ₗ[ZMod 2] (Fin 32 → ZMod 2) :=
+  LinearMap.pi (fun output => GCM64SourceProgress.wordEffectLinear
+    (GCM64CandidateEffect.editsOfList (GCM64CandidateEffect.selectedBitsFromTweak value)) output)
+
+theorem key_effect_word (value : Nat) (candidate : GF128Bit.Word) (output : Fin 32) :
+    keyEffect value (wordToField candidate) output =
+      GCM64UniversalWordWindow.wordEffect
+        (GCM64CandidateEffect.editsOfList (GCM64CandidateEffect.selectedBitsFromTweak value))
+        candidate output := by
+  exact GCM64SourceProgress.wordEffectLinear_word _ output candidate
+
+theorem source_nonzero_detects_candidate {count : Nat}
+    (rows : Fin count → GF128Bit.Word) (value : Nat) (bounded : value < 2 ^ 2176)
+    (nonzero : sourceRowSignature rows value ≠ 0) :
+    ∃ candidate : Fin count, keyEffect value (wordToField (rows candidate)) ≠ 0 := by
+  obtain ⟨output, candidate, one⟩ := source_signature_has_word_effect rows value bounded nonzero
+  refine ⟨candidate, ?_⟩
+  intro zero
+  have cell := congrFun zero (GCM64HostSignatureRows.highOutput output)
+  rw [key_effect_word, one] at cell
+  exact one_ne_zero cell
+
+theorem computed_tweak_bounded {count : Nat}
+    (rows : Fin count → GF128Bit.Word) (atLeastTwo : 2 ≤ count)
+    (independent : LinearIndependent (ZMod 2) (fun index => wordToField (rows index)))
+    (index : Nat) : tweak rows atLeastTwo independent index < 2 ^ 2176 := by
+  exact GCM64HostGrayAccumulator.host_nat_bounded _
+    (SourceSelectedWindow64.selected_window_bounded rows (kernelVectors rows)
+      (computed_window_has_seventeen atLeastTwo rows independent) (computed_vectors_bounded rows)) index
+
+theorem first_accepted_strict_rank {W : Type*} [AddCommGroup W] [Module (ZMod 2) W]
+    {count : Nat} (rows : Fin count → GF128Bit.Word) (atLeastTwo : 2 ≤ count)
+    (independent : LinearIndependent (ZMod 2) (fun index => wordToField (rows index)))
+    (old : GCMField →ₗ[ZMod 2] W) (candidatesRetained : ∀ index, wordToField (rows index) ∈ LinearMap.ker old)
+    (constraint : BitVec 2176 → BitVec 16)
+    (linear : ∀ left right, constraint (left ^^^ right) = constraint left ^^^ constraint right) :
+    ∃ index, (scan rows atLeastTwo independent constraint).answer = some index ∧
+      (scan rows atLeastTwo independent constraint).queries = index ∧ index ≤ 131071 ∧
+      Module.finrank (ZMod 2) (LinearMap.range old) <
+        Module.finrank (ZMod 2) (LinearMap.range
+          (old.prod (keyEffect (tweak rows atLeastTwo independent index)))) := by
+  letI : Module.Finite (ZMod 2) GCMField := GF128Polynomial.modulus_monic.finite_adjoinRoot
+  obtain ⟨index, result, _, cap, _, signature, calls, _⟩ :=
+    computed_scan_correct rows atLeastTwo independent constraint linear
+  obtain ⟨candidate, detected⟩ := source_nonzero_detects_candidate rows
+    (tweak rows atLeastTwo independent index) (computed_tweak_bounded rows atLeastTwo independent index) signature
+  exact ⟨index, result, calls, cap, informative_equations_raise_rank old _
+    (wordToField (rows candidate)) (candidatesRetained candidate) detected⟩
+
+end Cryptopals.GCM64RankRefinement

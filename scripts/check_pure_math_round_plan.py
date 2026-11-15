@@ -49,6 +49,25 @@ def check_execution_contracts(ids, pending, allowances):
         assert gate['acceptanceEvidence'] and set(gate['acceptanceEvidence']) <= planned
     assert campaign['mathematicalAcceptanceRounds'] == [round_id for round_id in ids if round_id.startswith('R10.')]
     assert campaign['publicationRounds'] == [round_id for round_id in ids if round_id.startswith('R11.')]
+    coverage = campaign['remainingCoverage']
+    assert [row['id'] for row in coverage] == [
+        'computed-controller', 'field-ghash', 'affine-extension', 'factorization-rabin',
+        'fault-arithmetic', 'paper-scope-errata', 'whole-failure', 'curve-complexity',
+        'fresh-verification-release',
+    ]
+    assert set(unit for row in coverage for unit in row['units']) == set(pending)
+    for row in coverage:
+        assert len(row['obligation']) >= 30 and len(row['acceptance']) >= 160
+        assert row['units'] and row['units'] == sorted(row['units'], key=pending.index)
+        for anchor in row['inputAnchors']:
+            assert (ROOT / anchor).is_file()
+    assert len(campaign['reusePackages']) == 4
+    for package in campaign['reusePackages']:
+        path = ROOT / package['receipt']
+        assert sha256(path.read_bytes()).hexdigest() == package['sha256']
+        accepted = json.loads(path.read_text(encoding='utf8'))
+        assert accepted['passed'] and not accepted['completeGoal']
+        assert len(package['boundary']) >= 100
     assert len(campaign['executionRules']) >= 5
     assert all(len(rule) >= 80 for rule in campaign['executionRules'])
     assert campaign['exitReportFields'] == [
@@ -181,6 +200,12 @@ def check_execution_contracts(ids, pending, allowances):
             else:
                 assert packet['status'] == 'pending'
                 pending_repairs.append(packet)
+                procedure = packet['executionSteps']
+                assert len(procedure) >= 5
+                assert [step['step'] for step in procedure] == list(range(1, len(procedure) + 1))
+                assert all(len(step['action']) >= 100 for step in procedure)
+                assert len(packet['validation']) >= 100 and packet['plannedEvidence']
+                assert not protected.intersection(packet['plannedEvidence'])
         remaining = [sum(Decimal(str(packet['focusedHours'][i])) for packet in pending_repairs) for i in range(2)]
         assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))
         assert repair['status'] == ('pending' if pending_repairs else 'checked')

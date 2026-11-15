@@ -18,13 +18,17 @@ population law or tighter literature complexity was inferred.
 Required [R39-R1 repair](GCM_COMPUTED_CONTROLLER_WORK.md): connect the
 computed kernel to the actual paired window, derive first-accepted rank
 progress, then compose the full finite controller and terminal readout.
-Its new 1.25-2.5-hour reserve is included below.
+The seven-window and [35 scan/rank names](GCM_COMPUTED_RANK_WORK.md) pass.
+Only R39-R1.3 remains in the repair, with a 0.5-1-hour conditional reserve.
+Its six mandatory steps cover computed candidate bases, actual driver,
+termination/readout, whole query cap, bad event and exact proof audit.
+Neither checked component closes the parent paper unit.
 
 Execute the remaining queue consecutively:
 
 | Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | ---: |
-| R10.4d | .1 field/packed/rank/affine; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 1.75-3.5 |
+| R10.4d | .1 field/packed/rank/affine; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 1.25-2.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 failure/domain rows; .3 errata | Complete scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity; .2 A6e.2; .3 commit/forecast | Complete complexity acceptance | 0.5-1 |
 | R11.1 | .1 receipts; .2 source/name closure; .3 registration | Build inventory | 0.5-1 |
@@ -33,7 +37,7 @@ Execute the remaining queue consecutively:
 | R11.4 | .1 release; .2 isolated arithmetic evidence; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 ledgers; .2 exact delegated handoffs; .3 publish | Mathematical handoff | 0.5-1 |
 
-The allowance is **5.5-11 focused hours plus build waits**, low confidence
+The allowance is **5-10 focused hours plus build waits**, low confidence
 and conditional on reuse. R10.4c is fully retired. Required new omissions
 get an exact theorem/domain, dependency, bounded repair and reforecast;
 they are never hidden in a scope exclusion or delegated native premise.

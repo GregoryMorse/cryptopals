@@ -1,0 +1,8 @@
+{
+  "module": "GCM64RankRefinement",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4212.496,
+  "peakProcessMemoryMiB": 4162.965
+}

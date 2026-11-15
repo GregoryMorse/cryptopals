@@ -1,0 +1,53 @@
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:29:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ a ≤ 131071
+where
+ a := ↑(BitVec.toNat 0)
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:28:33: warning: This simp argument is unused:
+  BitVec.toNat_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [BitVec.toNat_ofNat, Nat.mod_eq_of_lt within] at decoded
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:45:6: warning: exponent 2176 exceeds the threshold 2048, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:53:44: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (0#?m.119).toNat
+in the target expression
+  sourceRowSignature rows (hostNatTweak (selectedWindow rows vectors enough) index) =
+    sourceRowSignature rows (BitVec.toNat 0)
+
+count free : ℕ
+rows : Fin count → GF128Bit.Word
+vectors : Fin free → ℕ
+enough : (returnedWindow rows vectors).length = 17
+bounded : ∀ (index : Fin free), vectors index < 2 ^ 2176
+index : ℕ
+positive : 0 < index
+cap : index ≤ 131071
+within : index < 2 ^ 17
+emittedBound : hostNatTweak (selectedWindow rows vectors enough) index < 2 ^ 2176
+representation :
+  (selectedTweak (packedBasis (selectedWindow rows vectors enough)) (GCMGray.encode (BitVec.ofNat 17 index))).toNat =
+    hostNatTweak (selectedWindow rows vectors enough) index
+zero : sourceRowSignature rows (hostNatTweak (selectedWindow rows vectors enough) index) = 0
+⊢ sourceRowSignature rows (hostNatTweak (selectedWindow rows vectors enough) index) =
+    sourceRowSignature rows (BitVec.toNat 0)
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:136:6: error(lean.unknownIdentifier): Unknown identifier `GCMLengthExtension.wordEffect`
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:139:90: error: unsolved goals
+count : ℕ
+rows : Fin count → GF128Bit.Word
+value : ℕ
+bounded : value < 2 ^ 2176
+nonzero : sourceRowSignature rows value ≠ 0
+zero : packedRows (GCM64HostSignatureRows.residualRows rows) (BitVec.ofNat 2176 value) = 0
+⊢ BitVec.toNat 0 = 0
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:149:28: warning: exponent 2176 exceeds the threshold 2048, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:151:5: error(lean.unknownIdentifier): Unknown identifier `GCMLengthExtension.candidateEquation`
+D:\Source\Repos\cryptopals\lean\GCM64ComputedScan.lean:143:38: warning: This simp argument is unused:
+  BitVec.toNat_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [packedSignature, zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

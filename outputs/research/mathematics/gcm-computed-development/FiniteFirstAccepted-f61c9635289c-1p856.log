@@ -1,0 +1,16 @@
+D:\Source\Repos\cryptopals\lean\FiniteFirstAccepted.lean:138:32: error: Application type mismatch: The argument
+  result
+has type
+  (search test start fuel).answer = some found
+but is expected to have type
+  some found = some found
+in the application
+  Exists.intro found result
+D:\Source\Repos\cryptopals\lean\FiniteFirstAccepted.lean:143:3: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\FiniteFirstAccepted.lean:142:84: error: unsolved goals
+test : Nat → Bool
+start fuel found witness : Nat
+answer : (search test start fuel).answer = some found
+lower : start ≤ witness
+accepted : test witness = true
+⊢ found ≤ witness

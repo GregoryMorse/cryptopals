@@ -1,0 +1,8 @@
+{
+  "module": "GCM64ComputedScan",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4208.531,
+  "peakProcessMemoryMiB": 4158.258
+}

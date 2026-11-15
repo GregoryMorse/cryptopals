@@ -1,0 +1,8 @@
+{
+  "module": "FiniteFirstAccepted",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 1258.766,
+  "peakProcessMemoryMiB": 1212.703
+}

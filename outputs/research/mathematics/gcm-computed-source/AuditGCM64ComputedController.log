@@ -1,0 +1,55 @@
+'Cryptopals.FiniteFirstAccepted.queries_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.answer_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.answer_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.none_query_count' depends on axioms: [propext]
+'Cryptopals.FiniteFirstAccepted.some_query_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.preceding_rejected' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.finds_of_witness' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.first_accepted_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteFirstAccepted.no_exhaustion_of_witness' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GCM64ComputedScan.source_signature_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64ComputedScan.positive_gray_nonzero' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GCM64ComputedScan.positive_window_signature_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64ComputedScan.every_positive_tweak_informative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64ComputedScan.scan_finds_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64ComputedScan.computed_scan_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64ComputedScan.scan_query_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64ComputedScan.source_signature_has_word_effect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.combined_kernel' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GCM64RankRefinement.informative_equations_strict_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.informative_equations_lower_nullity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.informative_equations_raise_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.correct_equations_preserve_actual' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GCM64RankRefinement.key_effect_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.source_nonzero_detects_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.computed_tweak_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.first_accepted_strict_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.selected_window_from_computed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.selected_window_forced_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.computed_tweak_forced_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.forced_word_effect_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.actual_forced_zero_from_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.actual_constraint_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.full_tag_zero_key_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GCM64RankRefinement.accepted_scan_preserves_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GCM64RankRefinement.first_accepted_preserves_and_progresses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

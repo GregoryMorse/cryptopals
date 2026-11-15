@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T23:21:13.745566+00:00",
+  "recordedAtUtc": "2026-11-15T23:54:25.438982+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4d",
   "nextExecutionRound": "R10.4d",
@@ -64,7 +64,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "752967b02561d005ce49cf501312df882a30bb40545f69f8443a46f228b4216b",
+  "planSha256": "dfa01b247a2025e8299e1e0fba18962e02d8003efae898cab0a05360000274ad",
   "completedRounds": [
     "R0",
     "R1",
@@ -91,10 +91,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/gcm-computed-window-proofs.json",
+  "currentReceipt": "docs/benchmarks/gcm-computed-rank-proofs.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/GCM_COMPUTED_WINDOW_WORK.md",
+  "currentProofMap": "docs/GCM_COMPUTED_RANK_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -466,7 +466,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4d.1/F1/R39-R1.2: reuse the checked seven-name actual computed kernel/window, prove the counted first-accepted finite scan and nonzero-effect/new-equation rank progress, then derive the full finite controller, terminal zero/one-dimensional readout and total query cap. The three-paper scope remains open.",
+  "nextConcreteAction": "R10.4d.1/F1/R39-R1.3: reuse the seven computed-window and 35 first-accepted/rank statements; derive actual successive manual candidate bases, complete counted rank controller, terminal zero/one-dimensional readout and whole query/bad-event bounds. Then finish the three-paper field/affine scope. Follow the complete eight-round/24-unit plan; no parent gate closes at this component.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -494,8 +494,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    5.5,
-    11
+    5,
+    10
   ],
   "forecastScope": "Base remaining audit/publication reuse allowance plus the still-open R1.2/R1.3 reserve of 1.5-3 focused hours; low confidence, builds/waits separate.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1458,7 +1458,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4d.1: R39-R1.1 passes with seven exact names; retire its 0.25-0.5-hour reserve. R39-R1.2/.3 retain 1-2 hours. Eight rounds/24 units/72 actions remain; revised 5.5-11 focused hours plus builds. No parent scope or mathematical round closes at this component.",
+  "planRevision": "R10.4d.1: R39-R1.2 passes with 35 exact names; retire its 0.5-1-hour reserve. R39-R1.3 retains 0.5-1 hour conditional on proof reuse, with six explicit mandatory proof steps. Entire remaining mathematical lane mapped to eight acceptance rounds/24 units/72 primary actions; allowance 5-10 focused hours plus separately forecast builds, low confidence. Parent paper scope, A6e.2 and whole goal remain open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2862,7 +2862,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "a4566259a46bf196a2bef3b1f18d27809559447e3aafad6a40b83b3a4b67e8c8",
+  "executionContractsSha256": "e5aaa54c5c887806dd294b690f8c98c196eb20553bb5c766cbf306b837ad2b8a",
   "currentMathematicalSubstep": "R10.4d.1/F1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -7344,7 +7344,7 @@
   "currentRequiredRepairRound": null,
   "completeR104c2": true,
   "currentGoalTurnNewTheoremDeclarations": 16,
-  "currentDetailedMathematicalAction": "R10.4d.1/F1/R39-R1.2",
+  "currentDetailedMathematicalAction": "R10.4d.1/F1/R39-R1.3",
   "currentProjectiveParityLastSourceCheck": {
     "module": "AuditProjectiveParity",
     "exitCode": 0,
@@ -16909,14 +16909,16 @@
     "actualRankTraceDerived": false
   },
   "currentGcmComputedLastSourceCheck": {
-    "module": "AuditGCM64ComputedWindow",
+    "module": "AuditGCM64ComputedController",
     "exitCode": 0,
-    "compilerSeconds": 18.512,
+    "compilerSeconds": 25.549,
     "memoryCapMiB": 2048,
-    "sourceSha256": "ea532452abff16a3828f116b0495f844203156de90ac56ccfa8fdec4204e671e",
+    "sourceSha256": "bd1c1ab3ed9109773775611c62d5d7e433d8f665100863a015ab540a756bb638",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditGCM64ComputedWindow.lean": "ea532452abff16a3828f116b0495f844203156de90ac56ccfa8fdec4204e671e",
+      "lean/AuditGCM64ComputedController.lean": "bd1c1ab3ed9109773775611c62d5d7e433d8f665100863a015ab540a756bb638",
+      "lean/FiniteFirstAccepted.lean": "d2b3ea78312a75a5b3445023c5113b52ab08646ad7a28a5754bb413861b3c726",
+      "lean/GCM64ComputedScan.lean": "575fb86a00124a122d1e842c7d10f3c7bc4bef5408f9895e11a558d8d8320977",
       "lean/GCM64ComputedWindow.lean": "e2cd4639b41fede2d0c74c23f57c995432824b244c7ad6f428db37635ece6be7",
       "lean/ComputedBinaryKernel.lean": "65ae7b0ee2309e97c00ea27b51c1223ac226747f977a6fc288bb14d5717aceba",
       "lean/BinaryFreeColumns.lean": "cf77570dac058bd1b67f34ea1a9a19bf3e3129063672949d2f489534d33de0e0",
@@ -16980,11 +16982,22 @@
       "lean/GCM64PackedRowProvenance.lean": "24cd91b4b1f298765f13e8966599923fa9fff741da36651c30d364a596b0cc97",
       "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
       "lean/GCM64UniversalCertifiedSelector.lean": "ac658e42c19a2394162cb49af101acd1ac3460978826592f0b006d0822aab838",
-      "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47"
+      "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47",
+      "lean/GCM64RankRefinement.lean": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51"
     },
     "importGraph": {
-      "AuditGCM64ComputedWindow": [
-        "GCM64ComputedWindow"
+      "AuditGCM64ComputedController": [
+        "FiniteFirstAccepted",
+        "GCM64ComputedScan",
+        "GCM64RankRefinement"
+      ],
+      "FiniteFirstAccepted": [
+        "Std",
+        "Lean.Elab.Tactic.Omega"
+      ],
+      "GCM64ComputedScan": [
+        "GCM64ComputedWindow",
+        "FiniteFirstAccepted"
       ],
       "GCM64ComputedWindow": [
         "ComputedBinaryKernel",
@@ -17261,9 +17274,14 @@
       "GCM64CertifiedExplicitWindow": [
         "GCM64ExplicitSpan",
         "GCM64PackedBasisCertificate"
+      ],
+      "GCM64RankRefinement": [
+        "GCM64ComputedScan",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
       ]
     },
     "importedArtifactSha256": {
+      "outputs/research/mathematics/gcm-computed-source/artifacts/FiniteFirstAccepted.olean": "85b0c765f16b75f9233b6060dda7015ae83180b2158680f20d6ee62a91e8a722",
       "lean/.lake/build/lib/lean/GCM65MooreBound.olean": "3a7f79f72b06785273d82e32895a6408dc071d0417f76cd38d4190fd73001970",
       "lean/.lake/build/lib/lean/GCM65SparseCoeff.olean": "ba73efaa21110fbe86795accd38d1ad153ac2da6ba231ee73292b14872c1de52",
       "lean/.lake/build/lib/lean/GCM65MooreInjective.olean": "a1a7f61c8a919b9c60270749cf2e64d004e0ab370b8b949b3ed3cef6a7beb15c",
@@ -17328,23 +17346,25 @@
       "lean/.lake/build/lib/lean/GCM64SourceWindow.olean": "65e896a720d9f4dd6060c4fadaa3ab9b664e4c22254fc93601b722704f4dfc01",
       "lean/.lake/build/lib/lean/SourceSelectedWindow64.olean": "10d73716e3d300ca66b140953bdfa5e58b160758a5454cce215a021ad58b30d6",
       "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64ComputedWindow.olean": "19488da2f30e179d58a5dc817f2409f73e928b662ff8083a9cad217dfa5027b2",
+      "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64ComputedScan.olean": "f86f25321a9fdfcd0baf9542804d05ca1ca7f922416329152de337b68cb264a7",
+      "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64RankRefinement.olean": "f65f376eace2a16db6ab01165dfaf1958625f42af9ea3a5e8c1e3d732c9ddde4",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
     },
-    "setupSha256": "8cbc77123aa3206d030c7d5aa0f8e74409e760b38531c6ccd01d0033f5ec5013",
-    "diagnosticLines": 11,
+    "setupSha256": "29fedf18941901dd1778b8675f595bc48962965b7e26f390aaa02453e302f70a",
+    "diagnosticLines": 55,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditGCM64ComputedWindow.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditGCM64ComputedController.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\AuditGCM64ComputedWindow.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\AuditGCM64ComputedController.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\artifacts\\AuditGCM64ComputedWindow.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\artifacts\\AuditGCM64ComputedController.olean"
     ]
   }
 }

@@ -1,6 +1,6 @@
 # Remaining work, in challenge order
 
-## Current mathematics scope and remaining plan - 2026-11-15
+## Current mathematics scope and remaining plan - 2026-11-16
 
 **R10.4c passes:** the [thirteen-paper scope](GROUP_CURVE_LATTICE_ACCEPTANCE.md)
 accepts all 79 bundles and 1,683 distinct mapped declarations for P25-P36
@@ -20,7 +20,7 @@ separate affine-length extension, then factorization/irreducibility/fault
 arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
 [execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
 rounds / 24 pending units / 72 ordered actions**, from 34 registered units
-and ten checked. **5.5-11 focused hours plus build waits** remain, low
+and ten checked. **5-10 focused hours plus build waits** remain, low
 confidence and conditional on reuse. R10.4c allowances are retired;
 required new mathematics receives bounded repairs and a reforecast.
 
@@ -34,6 +34,15 @@ packet now passes; the remaining first-accepted rank and full-controller
 packets retain 1-2 hours. The parent scope remains open;
 no supplied successful rank trace or certificate substitutes for this proof.
 Earlier notices below are historical.
+
+The [seven-name computed-window](GCM_COMPUTED_WINDOW_WORK.md) and
+[35-name counted scan/rank](GCM_COMPUTED_RANK_WORK.md) packets now pass.
+The complete computed finite controller, terminal readout and whole query
+cap remain R39-R1.3, with six explicit steps and a 0.5-1-hour reserve
+conditional on reuse. This is component progress; the paper unit remains
+open. The whole remaining lane is three mathematical acceptance rounds
+followed by five verification/release rounds, with exact owner units in
+the [coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).
 
 ## Historical mathematical probability, errata and shared-tree checkpoint - 2026-11-15
 

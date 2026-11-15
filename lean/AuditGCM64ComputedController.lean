@@ -1,0 +1,39 @@
+import FiniteFirstAccepted
+import GCM64ComputedScan
+import GCM64RankRefinement
+
+#print axioms Cryptopals.FiniteFirstAccepted.queries_le
+#print axioms Cryptopals.FiniteFirstAccepted.answer_sound
+#print axioms Cryptopals.FiniteFirstAccepted.answer_none_iff
+#print axioms Cryptopals.FiniteFirstAccepted.none_query_count
+#print axioms Cryptopals.FiniteFirstAccepted.some_query_count
+#print axioms Cryptopals.FiniteFirstAccepted.preceding_rejected
+#print axioms Cryptopals.FiniteFirstAccepted.finds_of_witness
+#print axioms Cryptopals.FiniteFirstAccepted.first_accepted_le
+#print axioms Cryptopals.FiniteFirstAccepted.no_exhaustion_of_witness
+#print axioms Cryptopals.GCM64ComputedScan.source_signature_zero
+#print axioms Cryptopals.GCM64ComputedScan.positive_gray_nonzero
+#print axioms Cryptopals.GCM64ComputedScan.positive_window_signature_nonzero
+#print axioms Cryptopals.GCM64ComputedScan.every_positive_tweak_informative
+#print axioms Cryptopals.GCM64ComputedScan.scan_finds_first
+#print axioms Cryptopals.GCM64ComputedScan.computed_scan_correct
+#print axioms Cryptopals.GCM64ComputedScan.scan_query_cap
+#print axioms Cryptopals.GCM64ComputedScan.source_signature_has_word_effect
+#print axioms Cryptopals.GCM64RankRefinement.combined_kernel
+#print axioms Cryptopals.GCM64RankRefinement.informative_equations_strict_kernel
+#print axioms Cryptopals.GCM64RankRefinement.informative_equations_lower_nullity
+#print axioms Cryptopals.GCM64RankRefinement.informative_equations_raise_rank
+#print axioms Cryptopals.GCM64RankRefinement.correct_equations_preserve_actual
+#print axioms Cryptopals.GCM64RankRefinement.key_effect_word
+#print axioms Cryptopals.GCM64RankRefinement.source_nonzero_detects_candidate
+#print axioms Cryptopals.GCM64RankRefinement.computed_tweak_bounded
+#print axioms Cryptopals.GCM64RankRefinement.first_accepted_strict_rank
+#print axioms Cryptopals.GCM64RankRefinement.selected_window_from_computed
+#print axioms Cryptopals.GCM64RankRefinement.selected_window_forced_zero
+#print axioms Cryptopals.GCM64RankRefinement.computed_tweak_forced_zero
+#print axioms Cryptopals.GCM64RankRefinement.forced_word_effect_zero
+#print axioms Cryptopals.GCM64RankRefinement.actual_forced_zero_from_span
+#print axioms Cryptopals.GCM64RankRefinement.actual_constraint_xor
+#print axioms Cryptopals.GCM64RankRefinement.full_tag_zero_key_effect
+#print axioms Cryptopals.GCM64RankRefinement.accepted_scan_preserves_actual
+#print axioms Cryptopals.GCM64RankRefinement.first_accepted_preserves_and_progresses

@@ -1,0 +1,36 @@
+{
+  "module": "FiniteFirstAccepted",
+  "exitCode": 1,
+  "compilerSeconds": 1.856,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "f61c9635289c0218c71d479fb65a8c8ec70e189614dc78bb707bc7a254f093a2",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/FiniteFirstAccepted.lean": "f61c9635289c0218c71d479fb65a8c8ec70e189614dc78bb707bc7a254f093a2"
+  },
+  "importGraph": {
+    "FiniteFirstAccepted": [
+      "Std",
+      "Lean.Elab.Tactic.Omega"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "1991452e24a3fa232ba6aba908c194bb0e74e686356c97c8da4c731b3503208e",
+  "diagnosticLines": 16,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\FiniteFirstAccepted.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\FiniteFirstAccepted.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-computed-source\\artifacts\\FiniteFirstAccepted.olean"
+  ]
+}

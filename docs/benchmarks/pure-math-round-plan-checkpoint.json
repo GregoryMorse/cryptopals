@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    5.5,
-    11.0
+    5.0,
+    10.0
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 8,
@@ -603,11 +603,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T23:21:23.478662+00:00",
+  "recordedAtUtc": "2026-11-15T23:58:35.105835+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4d",
   "statePlanningProjection": {
-    "planSha256": "752967b02561d005ce49cf501312df882a30bb40545f69f8443a46f228b4216b",
+    "planSha256": "dfa01b247a2025e8299e1e0fba18962e02d8003efae898cab0a05360000274ad",
     "nextExecutionRound": "R10.4d",
     "remainingExecutionRounds": 8,
     "executionRoundIds": [
@@ -621,8 +621,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      5.5,
-      11
+      5,
+      10
     ],
     "paperInventoryIds": [
       "P1",
@@ -724,31 +724,31 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "a4566259a46bf196a2bef3b1f18d27809559447e3aafad6a40b83b3a4b67e8c8",
+    "executionContractsSha256": "e5aaa54c5c887806dd294b690f8c98c196eb20553bb5c766cbf306b837ad2b8a",
     "currentMathematicalSubstep": "R10.4d.1/F1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4d.1/F1/R39-R1.2: reuse the checked seven-name actual computed kernel/window, prove the counted first-accepted finite scan and nonzero-effect/new-equation rank progress, then derive the full finite controller, terminal zero/one-dimensional readout and total query cap. The three-paper scope remains open.",
-    "planRevision": "R10.4d.1: R39-R1.1 passes with seven exact names; retire its 0.25-0.5-hour reserve. R39-R1.2/.3 retain 1-2 hours. Eight rounds/24 units/72 actions remain; revised 5.5-11 focused hours plus builds. No parent scope or mathematical round closes at this component.",
+    "nextConcreteAction": "R10.4d.1/F1/R39-R1.3: reuse the seven computed-window and 35 first-accepted/rank statements; derive actual successive manual candidate bases, complete counted rank controller, terminal zero/one-dimensional readout and whole query/bad-event bounds. Then finish the three-paper field/affine scope. Follow the complete eight-round/24-unit plan; no parent gate closes at this component.",
+    "planRevision": "R10.4d.1: R39-R1.2 passes with 35 exact names; retire its 0.5-1-hour reserve. R39-R1.3 retains 0.5-1 hour conditional on proof reuse, with six explicit mandatory proof steps. Entire remaining mathematical lane mapped to eight acceptance rounds/24 units/72 primary actions; allowance 5-10 focused hours plus separately forecast builds, low confidence. Parent paper scope, A6e.2 and whole goal remain open.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4d.1/F1",
     "nextInternalTask": "R10.4d.1/F1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "752967b02561d005ce49cf501312df882a30bb40545f69f8443a46f228b4216b",
-    "docs/PURE_MATH_NEXT.md": "1d33bcb0c0a565fc7c3d345c559b52595f24b87c5bcbc3f5001d2c77a19a5892",
+    "docs/PURE_MATH_ROUNDS.md": "dfa01b247a2025e8299e1e0fba18962e02d8003efae898cab0a05360000274ad",
+    "docs/PURE_MATH_NEXT.md": "cc17d21a0d152d7af147153264504a21128b87efdcd5d4d7b9b36c99badc5058",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "803ca7a51c580cf25f51f4217ed57816bdcae23b36b2f9132c1a18ca6dbf988a",
-    "scripts/render_pure_math_execution_plan.py": "b85f2339f932d78b47ce2483792943c19128787a1f3bce6875a71a066b6a037e",
-    "docs/MATHEMATICAL_GAPS.md": "79aedad110cc92f284c45e1ae4be8cfb6dfb80f9362d1e8e0b0a4ceb902935fb",
-    "docs/REMAINING_GAPS.md": "8ece47bc56bfe349157c96f662126bab599b12f54c7aaab26915b887d213c1d3",
+    "docs/PURE_MATH_EXECUTION.md": "a653f9cb5cc79541179eeca3086380e8d8225a852b49462280f8685aaceffe74",
+    "scripts/render_pure_math_execution_plan.py": "8df68a19211500ec99afff377a91955b3c1abc57b1af3ab62db10258b56d95b8",
+    "docs/MATHEMATICAL_GAPS.md": "30adb4c9ff5956956ed3dc6df85d36783da8f46a0d7684dc444f00543dca8532",
+    "docs/REMAINING_GAPS.md": "7520015779b416c5c93562ecf4a48a8e15859e0a8d8fc63525824726aad8813b",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "ebb7f69cabc31d4e549e67f8a327aaf10bc548254f640e090f6aa9cb9819c8e3",
+    "docs/RESEARCH_PAPERS.md": "b6688a95fcb020d28e5e3bb8b1ceeeca5606c6a3f797abe3a6bb95937b1806ad",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "6c760e2f5eee3445b30d6816f69a0b6b952521045b9261a3e03b7ce4272d41aa",
+    "scripts/check_pure_math_round_plan.py": "b7cfd9e9ad118013ad83b15fa736c06468d5940052048986150ccd7c2b3fbb80",
     "docs/benchmarks/pure-math-work-unit-status.json": "2b02c1c54a5e659866d5fdc81c24f1239ef85b0cf8aaf6fe1315f59b6bbebab9",
-    "docs/benchmarks/pure-math-execution-contracts.json": "a4566259a46bf196a2bef3b1f18d27809559447e3aafad6a40b83b3a4b67e8c8",
+    "docs/benchmarks/pure-math-execution-contracts.json": "e5aaa54c5c887806dd294b690f8c98c196eb20553bb5c766cbf306b837ad2b8a",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -756,17 +756,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/gcm-computed-window-proofs.json": "865a383f8dd288a160ab05f639f545d2979087b63adb5f0490809e38ab6a704f",
-    "docs/GCM_COMPUTED_WINDOW_WORK.md": "9cd37f5627cdeaacb8021244dc63aed6f5d6be8b4a702301ac4bc88c64223f4d"
+    "docs/benchmarks/gcm-computed-rank-proofs.json": "fb386b9922a36c2bb36200d588ff6ce445071fe318f9441e262f00612abc5378",
+    "docs/GCM_COMPUTED_RANK_WORK.md": "2a9a9d89c2ecc0a311c3c8fc519e20f2ab7eae7d4d3920122a2f706af620580b"
   },
-  "sourceCheckpointCommit": "d38f07f90b2d8a8050174593dc6b5d531eb19e02",
+  "sourceCheckpointCommit": "f1ac045070dd17c89cc179fdcc8f4e72b04f2275",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 3,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/gcm-computed-window-proofs.json",
-  "currentMathematicalProofMap": "docs/GCM_COMPUTED_WINDOW_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/gcm-computed-rank-proofs.json",
+  "currentMathematicalProofMap": "docs/GCM_COMPUTED_RANK_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

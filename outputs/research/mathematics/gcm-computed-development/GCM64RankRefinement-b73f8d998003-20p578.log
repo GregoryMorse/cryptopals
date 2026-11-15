@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\GCM64RankRefinement.lean:189:2: error: Type mismatch: After simplification, term
+  have this :=
+    of_eq_true
+      (Eq.trans
+        (congr
+          (congrArg Eq
+            (Eq.trans
+              (Decidable.decide.congr_simp
+                (dotZ (GCM64PackedDependency.candidateEquation (lowOutput output) (BitVec.toNat actual))
+                    (BitVec.ofNat 2176 value) =
+                  1)
+                False (Eq.trans (congrFun' (congrArg Eq dotZero) 1) zero_ne_one._simp_1))
+              (decide_false instDecidableFalse)))
+          (Eq.trans (BitVec.getLsbD_eq_getElem (of_eq_true (Fin.is_lt._simp_1 output)))
+            (BitVec.getElem_zero (of_eq_true (Fin.is_lt._simp_1 output)))))
+        (eq_self false));
+  this
+ has type
+  @Eq Bool
+    (decide
+      (dotZ (GCM64PackedDependency.candidateEquation ⟨↑output, ⋯⟩ (BitVec.toNat actual)) (BitVec.ofNat 2176 value) = 1))
+    (BitVec.getLsbD 0 ↑output)
+but is expected to have type
+  @Eq Bool
+    (decide
+      (dotZ (GCM64PackedDependency.candidateEquation ⟨↑output, ⋯⟩ (BitVec.toNat actual)) (BitVec.ofNat 2176 value) = 1))
+    (BitVec.getLsbD 0 position)

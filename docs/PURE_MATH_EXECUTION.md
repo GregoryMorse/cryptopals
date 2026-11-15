@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 3 | 1.75–3.50 |
+| R10.4d | 3 | 1.25–2.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -59,7 +59,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **24** | **5.5–11 plus build waits** |
+| **Total** | **24** | **5–10 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -75,8 +75,8 @@ Finish the entire remaining mathematical lane in the existing eight acceptance r
 
 The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
-publish that same mathematical state. These remain the existing nine
-acceptance rounds; their 26 units are not additional rounds.
+publish that same mathematical state. These remain the existing
+8 acceptance rounds; their 24 units are not additional rounds.
 
 | Round | Ordered units | Concrete accepted exit |
 | --- | --- | --- |
@@ -89,9 +89,36 @@ acceptance rounds; their 26 units are not additional rounds.
 | R11.4 | R11.4.1, R11.4.2, R11.4.3 | Commit a reproducible release manifest joining the exact fresh mathematical build, the 43/66 ledgers and hash-matched isolated manual/reference arithmetic evidence. |
 | R11.5 | R11.5.1, R11.5.2, R11.5.3 | Publish one consistent final mathematical state and exact delegated-parent handoff, closing the pure-mathematics lane only after all required mathematical gates pass. |
 
+## Coverage of the remaining mathematical work
+
+The first row is a known open proof, already isolated from the checked
+one-step results. Other mathematical rows are mandatory source-level
+scope/composition reviews: reuse is expected, but any evidenced missing
+required theorem must be repaired before its gate closes. The last row
+covers verification and publication of the same mathematical sources.
+
+| Obligation | Ordered owner units | Required acceptance |
+| --- | --- | --- |
+| Full finite binary controller and canonical readout | R10.4d.1 | Finish the known open R39-R1.3 proof: source-computed candidate bases, actual counted driver, strict nullity descent, terminal zero/one-dimensional readout, all observation calls and an empty whole bad event on the correct-observation domain. Seven-window and 35 one-step names are checked; the complete controller is not yet checked. |
+| Field representation, GHASH and complete polynomial candidates | R10.4d.1 | Match field/word/byte conventions, actual manual arithmetic, GHASH polynomial equations, nonce-mask cancellation and complete root candidates to P37-P39 and the relevant specification. Retain zero/multiple roots and distinguish authentication-subkey recovery from recovery of the AES encryption key. |
+| Affine-length extension and final canonical reconstruction | R10.4d.1 | Review the separate challenge-65 affine system, signed-to-canonical interpretation, solver consistency, dimension/uniqueness premises and final readout. Compose its additional observations and failure event with the accepted finite linear-algebra route rather than claiming the challenge-64 result alone covers it. |
+| Complete factorization, multiplicities and irreducibility | R10.4d.2 | Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound. |
+| Required arithmetic trace and prefix completeness | R10.4d.2 | Map exactly the required P41 arithmetic subset: coefficient/operation traces, positive and negative observations, prefix completeness, exceptional arithmetic cases and the mathematical readout or its visible domain. Native fault/oracle interpretation remains delegated; an unproved mathematical enumeration cannot be delegated with it. |
+| Every required paper subset and confirmed or suspected erratum | R10.4d.3, R10.4e.1, R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
+| All 66 mathematical routes and whole failure allocations | R10.4e.2 | Produce exactly 66 challenge rows with manual/reference routes and event, sampling/dependence law, constants, finite cap, union allocation and theorem status. Include wrong, no result, true rejection, calibration rejection, exhaustion and fallback whenever applicable. Require at most 2^-128 under explicit premises, or an empty deterministic bad event. |
+| Classical Schoof and SEA full complexity composition | R10.5.1, R10.5.2 | Reuse accepted original-entry Schoof/SEA constructions, arithmetic prices and R10.2/R10.3 complexity witnesses. Join required paper scopes and all raw-height, field-size, admission, auxiliary-prime and growth premises to close A6e.2. Do not restart closed curve theory or claim an unproved tighter literature exponent. |
+| Fresh combined proof verification and mathematical publication | R10.5.3, R11.1.1, R11.1.2, R11.1.3, R11.2.1, R11.2.2, R11.2.3, R11.3.1, R11.3.2, R11.3.3, R11.4.1, R11.4.2, R11.4.3, R11.5.1, R11.5.2, R11.5.3 | Deduplicate every accepted receipt, source and name; resolve checkout/hash transport and visible assumptions; freeze the actual dependency graph; freshly compile the entire mathematical closure and audit every literal name/standard axiom. Join isolated arithmetic evidence, reconcile all ledgers and publish exact delegated handoffs with no remaining required mathematics hidden in them. |
+
+**Accepted theory to reuse:**
+
+- Wang/Naito path, complete finite work and fallback: [docs/benchmarks/paper-scope-p19-p20.json](benchmarks/paper-scope-p19-p20.json). Reuse the accepted differential/collision and work results on their stated domains. Revisit only an exact missing required premise or contrary source evidence, not paper success averages already classified separately.
+- RC4 conditional population law and complete failure split: [docs/benchmarks/paper-scope-p21-p24.json](benchmarks/paper-scope-p21-p24.json). Keep the user-approved population hypothesis explicit and reuse its conditional whole-failure allocation and pinned evidence. No empirical table becomes an unconditional population theorem and no exhaustive local experiment is scheduled.
+- Classical Schoof, SEA, eta and exact curve domains: [docs/benchmarks/paper-scope-p28-p30a.json](benchmarks/paper-scope-p28-p30a.json). Reuse accepted original-input cardinality, exact fallback, exceptional-fiber, parity and supported complexity results. Remaining work is their required final composition and release verification, unless exact new contrary evidence appears.
+- Groups, signs, signatures, CRT and full-parameter LLL: [docs/benchmarks/paper-scope-p25-p36.json](benchmarks/paper-scope-p25-p36.json). Reuse the 13-paper accepted scope with its explicit group-order, inverse, separation and fresh-data-law boundaries. Quality or a successful fixed fixture alone must not replace the exact readout or a required population premise.
+
 **Execution discipline:**
 
-- Work the fixed mathematical order through complete acceptance gates: lattice/domain/readout, field/rank/factorization, whole failure budgets and errata, complexity, then fresh combined publication. No routine confirmation is needed between units.
+- Work the fixed remaining mathematical order through complete acceptance gates: field/rank/affine/factorization, whole failure budgets and errata, complexity, then fresh combined verification and publication. Closed lattice, group and curve constructions are reused; no routine confirmation is needed between units.
 - Reuse accepted exact-source proofs and primary reviews. R10.4c now accepts all thirteen group/curve/lattice papers; begin the remaining field/rank/affine scope instead of rebuilding unchanged curve or LLL constructions.
 - On an evidenced required omission, state the quantified theorem and domain, missing premise, reusable dependencies and affected gate, then create bounded repair packets with revised hours before acceptance. A review question alone is not evidence of a missing theorem.
 - Keep one active frontier and one owned compiler. Use build waits for independent paper/signature/ledger inspection, preserve checked modules across context changes, and stop a compiler only by exact owned-process identity when cancellation is actually needed.
@@ -114,11 +141,11 @@ steps below do not replace or close the registered acceptance unit.
 
 **F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key. Required repair R39-R1 first connects the computed kernel to the actual window/scan, then derives first-accepted rank progress and the complete finite controller; no successful rank trace replaces those proofs.
 
-Checked component: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/gcm-computed-window-proofs.json).
+Checked component: [docs/benchmarks/gcm-computed-rank-proofs.json](benchmarks/gcm-computed-rank-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
 
-Repair packages already checked: R39R1_1.
-**Next bounded action:** R39-R1.2: prove the actual counted first-accepted bounded scan returns an informative nonzero public effect, preserves the true candidate vector and yields a new independent equation; the complete finite rank controller and terminal readout remain required in R39-R1.3.
+Repair packages already checked: R39R1_1, R39R1_2.
+**Next bounded action:** R39-R1.3: derive the successive actual candidate bases from manual packed elimination, compose the counted finite rank driver and its strict decrease, discharge terminal zero/one-dimensional readout, and prove the complete query bound and whole admitted-domain bad event. Reuse the checked seven-window and 35 first-accepted/rank statements; do not assume a successful trace or oracle-selected basis.
 
 **F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 
@@ -139,7 +166,7 @@ Repair packages already checked: R39R1_1.
 
 **Dependency:** `docs/benchmarks/paper-scope-p25-p36.json`.
 
-**Allowance including named repair:** 1.25–2.5 focused hours.
+**Allowance including named repair:** 0.75–1.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`, `docs/GCM_COMPUTED_CONTROLLER_WORK.md`.
 
@@ -151,16 +178,31 @@ Repair packages already checked: R39R1_1.
 - Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.
 - Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained.
 
-**Remaining repair R39-R1 (pending):** 1–2 hours are included above; checked rounds are retired.
+**Remaining repair R39-R1 (pending):** 0.5–1 hours are included above; checked rounds are retired.
 Exact domains, proof route and exit evidence: [docs/GCM_COMPUTED_CONTROLLER_WORK.md](GCM_COMPUTED_CONTROLLER_WORK.md).
 
-| Internal round | State | Required statement | Initial hours |
+| Internal packet | State | Required statement | Initial hours |
 | --- | --- | --- | ---: |
 | R39-R1.1 | checked | Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate. | 0.25–0.5 |
-| R39-R1.2 | pending | Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace. | 0.5–1 |
+| R39-R1.2 | checked | Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace. | 0.5–1 |
 | R39-R1.3 | pending | Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints. | 0.5–1 |
 
 Checked R39-R1.1: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/gcm-computed-window-proofs.json).
+
+Checked R39-R1.2: [docs/benchmarks/gcm-computed-rank-proofs.json](benchmarks/gcm-computed-rank-proofs.json).
+
+**R39-R1.3: concrete remaining repair steps**
+
+1. Start from the actual accumulated 128-bit packed equation rows. Use CompleteBinaryController and ComputedBinaryKernel to derive the returned candidate vectors, independence, exact kernel span and dimension, then transport their bit coordinates to field words. Do not supply a basis or rank certificate as a successful-run premise.
+2. Define the counted finite driver on those actual row lists. At each active state call the checked computed-window first-accepted scan, append the actual new equations, recompute the manual kernel and prove that the true vector remains and candidate nullity strictly decreases. Preserve the actual returned values and query counter.
+3. Prove termination from the initial dimension bound of 128 without assuming an advancing trace. Cover skipped dimensions, an initially terminal system, the true zero word and both terminal dimensions zero and one. Derive the source-computed probe and canonical readout in the one-dimensional branch.
+4. Sum the performed scans and all other observation calls, including any prelude, fast-window attempts, terminal probe and challenge-65 extension calls. Check the proposed 127*131071+1 cap against the literal driver; retain a larger derived cap if extra branches are present rather than dropping those calls.
+5. Compose the complete deterministic result on the precise correct-linear-observation and input domain and prove the entire wrong-or-no-result event empty there. Keep any native observation interpretation explicit and separate; mathematical candidate generation, rank progress, termination and readout must all be derived.
+6. Compile changed mathematical modules with one owned compiler, then query every new literal name and standard-axiom dependency. Use a new final audit source/evidence namespace so accepted packet-one/two queries and helpers stay immutable; retain hashes, terminal records, resource retries and the joined receipt before accepting the parent repair.
+
+**Repair validation:** Require exact source-result/candidate-basis identities, the full invariant and decreasing driver, both terminal branches, all performed observation calls and the complete admitted-domain bad event. Source-check all new modules and query all new literal names with standard axioms only; verify protected hashes and preserve both accepted component receipts unchanged.
+
+**Planned repair evidence:** `docs/GCM_FINITE_CONTROLLER_WORK.md`, `docs/benchmarks/gcm-finite-controller-proofs.json`.
 
 **Execute in order:**
 
@@ -955,7 +997,7 @@ Checked R39-R1.1: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/g
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/REMAINING_GAPS.md`.
 
-**Precise finish target:** Close and commit only the mathematical workstream after all earlier nine-round acceptance gates and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains.
+**Precise finish target:** Close and commit only the mathematical workstream after all earlier acceptance gates in this eight-round schedule and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains.
 
 **Required mathematical or publication obligations:**
 

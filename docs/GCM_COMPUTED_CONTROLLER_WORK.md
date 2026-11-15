@@ -9,10 +9,13 @@ yet compose that computed producer into the actual returned window.
 `GCM64QueryTrace` also takes rank advancement and per-scan caps as premises.
 Those are precise open composition requirements, not a paper erratum.
 
-**R39-R1.1 passes:** the [seven-name computed-window package](GCM_COMPUTED_WINDOW_WORK.md)
-derives the former certificate premises from actual elimination. Its
-0.25-0.5-hour reserve is retired; R39-R1.2/.3 retain 1-2 hours and the
-parent mathematical control-flow gate remains open.
+**R39-R1.1 and R39-R1.2 pass:** the
+[seven-name computed-window package](GCM_COMPUTED_WINDOW_WORK.md) derives
+the former certificate premises from actual elimination. The
+[35-name scan/rank package](GCM_COMPUTED_RANK_WORK.md) derives the counted
+first accepted informative result, preservation of the true vector and
+strict rank progress. Their reserves are retired. R39-R1.3 retains
+0.5-1 hour conditional on reuse; the complete controller is still open.
 
 ## Domain and acceptance target
 
@@ -42,6 +45,40 @@ and name/axiom evidence passes. A failed proposed dependency route gets an
 explicit reforecast; no probability law or successful rank trace is assumed
 to make the gate pass. Reuse the existing field, elimination, Gray and
 affine proofs by exact hash. Keep the actual first-index and query counts.
+
+## Next packet: R39-R1.3, complete controller
+
+These are ordered proof checkpoints within the existing packet, not
+additional acceptance rounds. The exact machine-readable procedure and
+planned receipt are in the [execution contracts](benchmarks/pure-math-execution-contracts.json).
+
+1. Generate each successive candidate basis from the actual accumulated
+   128-bit packed rows using the manual elimination/kernel producer. Prove
+   its field-word interpretation, independence, exact kernel span and dimension;
+   a supplied basis or rank certificate cannot replace this producer.
+2. Define the counted driver on these row lists. Invoke the checked scan,
+   append the actual equations, recompute candidates, and derive the invariant
+   and strict nullity decrease from the accepted one-step theorem.
+3. Prove termination from dimension at most 128. Cover skipped dimensions,
+   initially terminal inputs, the true zero word and terminal dimensions zero
+   and one. Derive the actual final probe and canonical readout.
+4. Sum every performed observation. Check the proposed `127*131071+1`
+   bound against the actual driver, including any prelude/fast attempts and
+   terminal probe. Account for the separate challenge-65 extension. A larger
+   derived cap is preferable to omitting real calls.
+5. Prove the entire wrong-or-no-result event empty on the stated correct
+   linear-observation/input domain. Candidate generation, rank progress,
+   termination and readout remain mathematical obligations; only native
+   interpretation stays separate.
+6. Source-check and query all new exact names with standard axioms only.
+   Keep accepted packet-one/two audit sources, helpers and evidence immutable;
+   use a separate final audit namespace. Accept the repair only after its
+   complete source/name/query-budget and bad-event evidence passes.
+
+Planned outputs are `GCM_FINITE_CONTROLLER_WORK.md` and
+`benchmarks/gcm-finite-controller-proofs.json`; neither is an accepted
+result yet. If the candidate-basis transport or literal driver needs a new
+dependency beyond the anticipated reuse, reforecast this packet explicitly.
 
 ## Evidence discipline
 
