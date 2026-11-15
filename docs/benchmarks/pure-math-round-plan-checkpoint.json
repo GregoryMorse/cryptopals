@@ -646,11 +646,11 @@
   "nextExecutionTask": "R10.4b.2",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T00:24:05.054842+00:00",
+  "recordedAtUtc": "2026-11-15T00:35:50.912427+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "ff697a9e3ef1bd6e55731e805f4e869ae4eeaae88c3ca751caad551b1b8430fb",
+    "planSha256": "95f47b4a11d6667f88336a7f02bda0cf28ed16208f18029d3e978593508dcf90",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -756,8 +756,8 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "ff697a9e3ef1bd6e55731e805f4e869ae4eeaae88c3ca751caad551b1b8430fb",
-    "docs/PURE_MATH_NEXT.md": "e7b240cea6449df8c071a42dc064e19dbaf7ee82ac85ec9a5ea03d3aa72479b1",
+    "docs/PURE_MATH_ROUNDS.md": "95f47b4a11d6667f88336a7f02bda0cf28ed16208f18029d3e978593508dcf90",
+    "docs/PURE_MATH_NEXT.md": "1b394ec019b2dc01d00a14b53489071f31a2be526ce12782fba1152d289f82c1",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
     "docs/MATHEMATICAL_GAPS.md": "596af71cd7cf4dc9f818fb1c9853add29899f7fd3bba0e76771d214ac25ccfb6",
     "docs/REMAINING_GAPS.md": "9e23aed68aa5ccb29c26ea5b055adbba8041a5c313027a7620a8cfd0210e0d46",
@@ -769,17 +769,17 @@
     "scripts/check_pure_math_round_plan.py": "fdb83a4121c28634d1b33abf5e0028d0bc0c2254522c3888f3cf8248e89b64a9",
     "docs/benchmarks/pure-math-work-unit-status.json": "849de92b351641cb2d6a77c61e666df587c7ecbf72973ec19e1b4667eaebcfa4",
     "outputs/research/mathematics/snapshot_round_plan.py": "a0035a9e216ecf5e525cccaf8757313c5baafb3fa5519a30cfc01991d9df914c",
-    "docs/benchmarks/collision-joux-source-checkpoint.json": "2b71c9d59b175dbdfc82415fbb34ca15f933f2c7a0a00d2e009f3f0a3cdf7f45",
-    "docs/COLLISION_JOUX_CONTROLLER_WORK.md": "e8f9047cb2f7fc0e834e81e4459702c1dc4b8e5d8cb713dad9febd94f1957d23"
+    "docs/benchmarks/collision-expandable-source-checkpoint.json": "9d4d4d1da48c4f18b1adce9775c447deb62ddcaa6987b3c96693df5dc50f713d",
+    "docs/COLLISION_EXPANDABLE_CONTROLLER_WORK.md": "095383dd518fdacae26af67a83dc73542c445ee27d0413c0da96fea26935068a"
   },
-  "sourceCheckpointCommit": "7c35f10a026fff524349078b8f6dc199d7dd1bf3",
+  "sourceCheckpointCommit": "505c961922a1d5b8604a227820b438fa34947beb",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-joux-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COLLISION_JOUX_CONTROLLER_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-expandable-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COLLISION_EXPANDABLE_CONTROLLER_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

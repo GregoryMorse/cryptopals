@@ -1,0 +1,35 @@
+{
+  "modules": [
+    "CollisionCrossController",
+    "CollisionExpandableController",
+    "CollisionExpandableSelection"
+  ],
+  "theoremNames": [
+    "Cryptopals.CollisionCrossController.scan_projection",
+    "Cryptopals.CollisionCrossController.scan_output",
+    "Cryptopals.CollisionCrossController.search_projection",
+    "Cryptopals.CollisionCrossController.search_bound",
+    "Cryptopals.CollisionCrossController.search_sound",
+    "Cryptopals.CollisionCrossController.search_failure_iff",
+    "Cryptopals.CollisionCrossController.search_completes",
+    "Cryptopals.CollisionCrossController.batches_origin",
+    "Cryptopals.CollisionCrossController.batches_failure_iff",
+    "Cryptopals.CollisionCrossController.batches_work_bound",
+    "Cryptopals.CollisionCrossController.doubling_work_bound",
+    "Cryptopals.CollisionExpandableController.counters_length",
+    "Cryptopals.CollisionExpandableController.counters_width",
+    "Cryptopals.CollisionExpandableController.dummy_work_succ",
+    "Cryptopals.CollisionExpandableController.attempt_bound",
+    "Cryptopals.CollisionExpandableController.attempt_sound",
+    "Cryptopals.CollisionExpandableController.build_sound",
+    "Cryptopals.CollisionExpandableController.every_length_reaches",
+    "Cryptopals.CollisionExpandableController.attempt_failure_iff",
+    "Cryptopals.CollisionExpandableController.attempt_completes",
+    "Cryptopals.CollisionExpandableController.build_total_on_intersections",
+    "Cryptopals.CollisionExpandableSelection.choices_count",
+    "Cryptopals.CollisionExpandableSelection.choices_value",
+    "Cryptopals.CollisionExpandableSelection.selected_length",
+    "Cryptopals.CollisionExpandableSelection.generated_expand_to"
+  ],
+  "theorems": 25
+}

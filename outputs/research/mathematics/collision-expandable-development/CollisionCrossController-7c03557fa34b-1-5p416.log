@@ -1,0 +1,121 @@
+D:\Source\Repos\cryptopals\lean\CollisionCrossController.lean:37:13: error: unsolved goals
+case cons.none
+Input Output : Type
+inst✝ : DecidableEq Output
+rightMap : Input → Output
+encode : Output → ℕ
+table : ℕ → Option Input
+current : Input
+rest : List Input
+ih : project (scan rightMap encode table rest) = crossScan rightMap (fun output => table (encode output)) rest
+matched : table (encode (rightMap current)) = none
+hit :
+  (project (scan rightMap encode table rest)).hit = (crossScan rightMap (fun output => table (encode output)) rest).hit
+calls :
+  (project (scan rightMap encode table rest)).calls =
+    (crossScan rightMap (fun output => table (encode output)) rest).calls
+⊢ { hit := Option.map (fun triple => (triple.1, triple.2.1)) (scan rightMap encode table rest).hit,
+      calls := (scan rightMap encode table rest).calls + 1 } =
+    { hit := (project (scan rightMap encode table rest)).hit,
+      calls := (project (scan rightMap encode table rest)).calls + 1 }
+D:\Source\Repos\cryptopals\lean\CollisionCrossController.lean:44:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionCrossController.scan_output`:
+  [DecidableEq Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionCrossController.lean:74:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (project
+      (scan rightMap encode (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts))
+        rights)).hit
+in the target expression
+  {
+      hit :=
+        Option.map (fun triple => (triple.1, triple.2.1))
+          (scan rightMap encode
+              (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)) rights).hit,
+      calls :=
+        lefts.length +
+          (scan rightMap encode
+              (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts))
+              rights).calls } =
+    {
+      hit :=
+        (crossScan rightMap
+            (fun output =>
+              buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)
+                (encode output))
+            rights).hit,
+      calls :=
+        lefts.length +
+          (crossScan rightMap
+              (fun output =>
+                buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)
+                  (encode output))
+              rights).calls }
+
+Input Output : Type
+inst✝ : DecidableEq Output
+leftMap rightMap : Input → Output
+encode : Output → ℕ
+lefts rights : List Input
+same :
+  project
+      (scan rightMap encode (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts))
+        rights) =
+    crossScan rightMap
+      (fun output =>
+        buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+      rights
+hit :
+  (project
+        (scan rightMap encode
+          (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)) rights)).hit =
+    (crossScan rightMap
+        (fun output =>
+          buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+        rights).hit
+calls :
+  (project
+        (scan rightMap encode
+          (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)) rights)).calls =
+    (crossScan rightMap
+        (fun output =>
+          buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+        rights).calls
+⊢ {
+      hit :=
+        Option.map (fun triple => (triple.1, triple.2.1))
+          (scan rightMap encode
+              (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)) rights).hit,
+      calls :=
+        lefts.length +
+          (scan rightMap encode
+              (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts))
+              rights).calls } =
+    {
+      hit :=
+        (crossScan rightMap
+            (fun output =>
+              buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)
+                (encode output))
+            rights).hit,
+      calls :=
+        lefts.length +
+          (crossScan rightMap
+              (fun output =>
+                buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts)
+                  (encode output))
+              rights).calls }
+D:\Source\Repos\cryptopals\lean\CollisionCrossController.lean:128:13: warning: Variable name `triple` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _triple
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\CollisionCrossController.lean:133:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionCrossController.batches_origin`:
+  [DecidableEq Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,82 @@
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:25:19: error: unsolved goals
+case succ
+levels : ℕ
+ih : ∀ (extra : ℕ), (choices levels extra).length = levels
+extra : ℕ
+⊢ (if extra < 2 ^ levels then false :: choices levels extra else true :: choices levels (extra - 2 ^ levels)).length =
+    levels + 1
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:25:37: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [choices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:30:83: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:30:9: error: unsolved goals
+case zero
+extra : ℕ
+inside : extra < 1
+zero : extra = 0
+⊢ value (choices 0 extra) = extra
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:38:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:38:64: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, if_neg lower, value, choices_count, ↓reduceIte, ih (extra - 2 ^ levels) remaining]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:57:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:59:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - 2*b ≤ -3
+  a - b ≤ -2
+where
+ a := ↑extra
+ b := ↑long.length
+ c := ↑rest.length
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:61:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:48:37: warning: This simp argument is unused:
+  choices
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ExpandableFull.selected, zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:57:82: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, if_pos lower, ExpandableFull.selected, Bool.false_eq, List.length_append, shortLength,
+    ih restSized extra lower]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:58:30: warning: This simp argument is unused:
+  shortLength
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, if_pos lower, ExpandableFull.selected, Bool.false_eq, ↓reduceIte, List.length_append,
+    ih restSized extra lower]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionExpandableSelection.lean:61:67: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, if_neg lower, ExpandableFull.selected, ↓reduceIte, List.length_append, longLength,
+    ih restSized (extra - 2 ^ rest.length) remaining]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

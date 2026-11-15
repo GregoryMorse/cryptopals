@@ -1,0 +1,659 @@
+{
+  "recordedAtUtc": "2026-11-15T00:34:37.416760+00:00",
+  "passed": true,
+  "componentOnly": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "CollisionCrossController",
+    "CollisionExpandableController",
+    "CollisionExpandableSelection"
+  ],
+  "theorems": 25,
+  "theoremNames": [
+    "Cryptopals.CollisionCrossController.scan_projection",
+    "Cryptopals.CollisionCrossController.scan_output",
+    "Cryptopals.CollisionCrossController.search_projection",
+    "Cryptopals.CollisionCrossController.search_bound",
+    "Cryptopals.CollisionCrossController.search_sound",
+    "Cryptopals.CollisionCrossController.search_failure_iff",
+    "Cryptopals.CollisionCrossController.search_completes",
+    "Cryptopals.CollisionCrossController.batches_origin",
+    "Cryptopals.CollisionCrossController.batches_failure_iff",
+    "Cryptopals.CollisionCrossController.batches_work_bound",
+    "Cryptopals.CollisionCrossController.doubling_work_bound",
+    "Cryptopals.CollisionExpandableController.counters_length",
+    "Cryptopals.CollisionExpandableController.counters_width",
+    "Cryptopals.CollisionExpandableController.dummy_work_succ",
+    "Cryptopals.CollisionExpandableController.attempt_bound",
+    "Cryptopals.CollisionExpandableController.attempt_sound",
+    "Cryptopals.CollisionExpandableController.build_sound",
+    "Cryptopals.CollisionExpandableController.every_length_reaches",
+    "Cryptopals.CollisionExpandableController.attempt_failure_iff",
+    "Cryptopals.CollisionExpandableController.attempt_completes",
+    "Cryptopals.CollisionExpandableController.build_total_on_intersections",
+    "Cryptopals.CollisionExpandableSelection.choices_count",
+    "Cryptopals.CollisionExpandableSelection.choices_value",
+    "Cryptopals.CollisionExpandableSelection.selected_length",
+    "Cryptopals.CollisionExpandableSelection.generated_expand_to"
+  ],
+  "sourceSha256": {
+    "lean/CollisionCrossController.lean": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+    "lean/CollisionExpandableController.lean": "cfd3c73c41d6cd3005a5ff015a4b0a11ce408875f725581fae41dc2d9d4ba241",
+    "lean/CollisionExpandableSelection.lean": "954ccb5c646db842104a2e64ca93a17115d56d01925caf2b6e9e5518a19a5c9f",
+    "lean/AuditCollisionExpandableController.lean": "e07c4df9858fe9a97e55add9e6b82a36ee4b702bc5f9eac5bbb05b53da1f674b"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/FiniteCollisionSearch.lean": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+    "lean/CollisionCounterEncoding.lean": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+    "lean/FiniteCrossSearch.lean": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "lean/CollisionCacheRepresentation.lean": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+    "lean/CollisionSourceSearch.lean": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+    "lean/CollisionSearchSchedule.lean": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+    "lean/CollisionConstructionCosts.lean": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+    "lean/Solution7_52.lean": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+    "lean/JouxFull.lean": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+    "lean/CollisionJouxController.lean": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+    "lean/CollisionByteMessages.lean": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+    "lean/Solution7_53.lean": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+    "lean/ExpandableFull.lean": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1"
+  },
+  "freshlyCompiledPrerequisites": [
+    "Solution7_53",
+    "ExpandableFull"
+  ],
+  "projectImportGraph": {
+    "ModularArithmetic": [],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Solution5_36": [
+      "ModularArithmetic",
+      "SHA256"
+    ],
+    "FiniteCollisionSearch": [],
+    "CollisionCounterEncoding": [
+      "Solution5_36",
+      "FiniteCollisionSearch"
+    ],
+    "FiniteCrossSearch": [],
+    "CollisionCacheRepresentation": [
+      "FiniteCrossSearch",
+      "FiniteCollisionSearch"
+    ],
+    "CollisionSourceSearch": [
+      "CollisionCounterEncoding",
+      "CollisionCacheRepresentation"
+    ],
+    "CollisionSearchSchedule": [
+      "FiniteCrossSearch"
+    ],
+    "CollisionConstructionCosts": [
+      "CollisionSearchSchedule"
+    ],
+    "CollisionCrossController": [
+      "CollisionSourceSearch",
+      "CollisionConstructionCosts"
+    ],
+    "Solution7_52": [],
+    "JouxFull": [
+      "Solution7_52"
+    ],
+    "CollisionJouxController": [
+      "CollisionSourceSearch",
+      "JouxFull"
+    ],
+    "CollisionByteMessages": [
+      "CollisionJouxController"
+    ],
+    "Solution7_53": [
+      "Solution7_52"
+    ],
+    "ExpandableFull": [
+      "Solution7_53"
+    ],
+    "CollisionExpandableController": [
+      "CollisionCrossController",
+      "CollisionByteMessages",
+      "ExpandableFull"
+    ],
+    "CollisionExpandableSelection": [
+      "CollisionExpandableController"
+    ]
+  },
+  "sourceCompilation": {
+    "Solution7_53": {
+      "module": "Solution7_53",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 0.956,
+      "sourceSha256": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41"
+      }
+    },
+    "ExpandableFull": {
+      "module": "ExpandableFull",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.122,
+      "sourceSha256": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+        "Solution7_53": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063"
+      }
+    },
+    "CollisionCrossController": {
+      "module": "CollisionCrossController",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 5.31,
+      "sourceSha256": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+        "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+        "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+        "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+        "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+        "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+        "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3"
+      }
+    },
+    "CollisionExpandableController": {
+      "module": "CollisionExpandableController",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 5.378,
+      "sourceSha256": "cfd3c73c41d6cd3005a5ff015a4b0a11ce408875f725581fae41dc2d9d4ba241",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+        "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+        "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+        "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+        "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+        "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+        "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+        "CollisionCrossController": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+        "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+        "JouxFull": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+        "CollisionJouxController": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+        "CollisionByteMessages": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+        "Solution7_53": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+        "ExpandableFull": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1"
+      }
+    },
+    "CollisionExpandableSelection": {
+      "module": "CollisionExpandableSelection",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 5.171,
+      "sourceSha256": "954ccb5c646db842104a2e64ca93a17115d56d01925caf2b6e9e5518a19a5c9f",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+        "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+        "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+        "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+        "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+        "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+        "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+        "CollisionCrossController": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+        "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+        "JouxFull": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+        "CollisionJouxController": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+        "CollisionByteMessages": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+        "Solution7_53": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+        "ExpandableFull": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1",
+        "CollisionExpandableController": "cfd3c73c41d6cd3005a5ff015a4b0a11ce408875f725581fae41dc2d9d4ba241"
+      }
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_53.json": "841f9693e321eeb5ca3a0e0c0eba17a812660f5defe3209cfcce7d0afb0ad215",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_53.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_53-windows-memory-2048.json": "07b3ab829872b02dcdb05e0115cea23612a1661ea4b1a5615479931605c340c3",
+    "outputs/research/mathematics/paper-p1-p15-source/ExpandableFull.json": "e03f5358dbda81960a1dd07984009a16e4967dabf149cb8827caff3f0899e845",
+    "outputs/research/mathematics/paper-p1-p15-source/ExpandableFull.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/ExpandableFull-windows-memory-2048.json": "cb4a2102abc75df3edfc5d4383fd2cce68022499a95d121d344049ad19512917",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionCrossController.json": "95607db4344d7a86e2671ea17c063d01b7eefebc7c11ea5f3e652f4462dc769a",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionCrossController.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionCrossController-windows-memory-3072.json": "1e1ea0e4795f373a88aa76e3c6cffdbbcbc0b08a8170784e61e40e6bf9623dd7",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableController.json": "c2b831e468ef8d8ddb5dad8cd3550e8444e62e92035b9413ce963872e5f40623",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableController.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableController-windows-memory-3072.json": "9a9ba02d1036ee64ff09a15e8523ebccbf42a0aa0c904c0f14f2431b670a1fb3",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableSelection.json": "6738e1bbc07e1f76a7553c690e22528c759d74ad076cb7dce82902111cad63fa",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableSelection.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionExpandableSelection-windows-memory-3072.json": "c939cb3ae8ff67db588929f9de37463ec354aeaa3e8de3266ec8a3ae0fe9e8f5",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionExpandableController.json": "1b33b94d6c8f7ffda73703255e99836e7004414ca5eee7c6c984a5280ac65849",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionExpandableController.log": "9e558987c0bc9f5592c5f296e9c9dd0a5eef738e9c1d3a545bd3498c3d8c3a92",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionExpandableController-windows-memory-3072.json": "f04bcd8bc6501b0248c4fa7104c475bb2377a7e8ddec84a2875c002639af46da"
+  },
+  "windowsMemoryEvidence": {
+    "Solution7_53": {
+      "module": "Solution7_53",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 857.258,
+      "peakProcessMemoryMiB": 803.383
+    },
+    "ExpandableFull": {
+      "module": "ExpandableFull",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 882.742,
+      "peakProcessMemoryMiB": 829.398
+    },
+    "CollisionCrossController": {
+      "module": "CollisionCrossController",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2188.023,
+      "peakProcessMemoryMiB": 2135.199
+    },
+    "CollisionExpandableController": {
+      "module": "CollisionExpandableController",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2197.344,
+      "peakProcessMemoryMiB": 2143.484
+    },
+    "CollisionExpandableSelection": {
+      "module": "CollisionExpandableSelection",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2189.199,
+      "peakProcessMemoryMiB": 2135.195
+    }
+  },
+  "sourceCompilerSeconds": 15.859,
+  "prerequisiteCompilerSeconds": 2.078,
+  "exactNameAxiomQuery": {
+    "module": "AuditCollisionExpandableController",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 4.932,
+    "sourceSha256": "e07c4df9858fe9a97e55add9e6b82a36ee4b702bc5f9eac5bbb05b53da1f674b",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 31,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+      "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+      "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+      "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+      "CollisionCrossController": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+      "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+      "JouxFull": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+      "CollisionJouxController": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+      "CollisionByteMessages": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+      "Solution7_53": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+      "ExpandableFull": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1",
+      "CollisionExpandableController": "cfd3c73c41d6cd3005a5ff015a4b0a11ce408875f725581fae41dc2d9d4ba241",
+      "CollisionExpandableSelection": "954ccb5c646db842104a2e64ca93a17115d56d01925caf2b6e9e5518a19a5c9f"
+    }
+  },
+  "exactNameQueryMemory": {
+    "module": "AuditCollisionExpandableController",
+    "exitCode": 0,
+    "windowsJobMemoryCapMiB": 3072,
+    "peakJobMemoryMiB": 2201.32,
+    "peakProcessMemoryMiB": 2149.027
+  },
+  "axiomDependencies": {
+    "Cryptopals.CollisionCrossController.scan_projection": [
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.scan_output": [
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.search_projection": [
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.search_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.search_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.search_failure_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.search_completes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.batches_origin": [
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.batches_failure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.batches_work_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionCrossController.doubling_work_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.counters_length": [
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.counters_width": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.dummy_work_succ": [
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.attempt_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.attempt_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.build_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.every_length_reaches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.attempt_failure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.attempt_completes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableController.build_total_on_intersections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableSelection.choices_count": [
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableSelection.choices_value": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableSelection.selected_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionExpandableSelection.generated_expand_to": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "initialCapBaselineReuse": {
+    "CollisionCrossController": {
+      "initialOsCapMiB": 3072,
+      "exactTarget2048Attempt": false,
+      "containedBaselineModules": [
+        "ModularArithmetic",
+        "Hex",
+        "Solution1_2",
+        "MerkleDamgard",
+        "Search",
+        "Solution1_3",
+        "SHA256",
+        "Solution5_36",
+        "FiniteCollisionSearch",
+        "CollisionCounterEncoding"
+      ],
+      "baselineReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "baselineEvidenceSha256": {
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.json": "2208e972be0ffb96fe1ff2d23e6046656eee547dadf6b9ca0bc827a4e2ff2083",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-windows-memory-2048.json": "c15594817d20e9514ccde53a3b297258bfdc4314413acefe6c78762136e7138b"
+      }
+    },
+    "CollisionExpandableController": {
+      "initialOsCapMiB": 3072,
+      "exactTarget2048Attempt": false,
+      "containedBaselineModules": [
+        "ModularArithmetic",
+        "Hex",
+        "Solution1_2",
+        "MerkleDamgard",
+        "Search",
+        "Solution1_3",
+        "SHA256",
+        "Solution5_36",
+        "FiniteCollisionSearch",
+        "CollisionCounterEncoding"
+      ],
+      "baselineReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "baselineEvidenceSha256": {
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.json": "2208e972be0ffb96fe1ff2d23e6046656eee547dadf6b9ca0bc827a4e2ff2083",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-windows-memory-2048.json": "c15594817d20e9514ccde53a3b297258bfdc4314413acefe6c78762136e7138b"
+      }
+    },
+    "CollisionExpandableSelection": {
+      "initialOsCapMiB": 3072,
+      "exactTarget2048Attempt": false,
+      "containedBaselineModules": [
+        "ModularArithmetic",
+        "Hex",
+        "Solution1_2",
+        "MerkleDamgard",
+        "Search",
+        "Solution1_3",
+        "SHA256",
+        "Solution5_36",
+        "FiniteCollisionSearch",
+        "CollisionCounterEncoding"
+      ],
+      "baselineReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "baselineEvidenceSha256": {
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.json": "2208e972be0ffb96fe1ff2d23e6046656eee547dadf6b9ca0bc827a4e2ff2083",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-windows-memory-2048.json": "c15594817d20e9514ccde53a3b297258bfdc4314413acefe6c78762136e7138b"
+      }
+    },
+    "AuditCollisionExpandableController": {
+      "initialOsCapMiB": 3072,
+      "exactTarget2048Attempt": false,
+      "containedBaselineModules": [
+        "ModularArithmetic",
+        "Hex",
+        "Solution1_2",
+        "MerkleDamgard",
+        "Search",
+        "Solution1_3",
+        "SHA256",
+        "Solution5_36",
+        "FiniteCollisionSearch",
+        "CollisionCounterEncoding"
+      ],
+      "baselineReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "baselineEvidenceSha256": {
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.json": "2208e972be0ffb96fe1ff2d23e6046656eee547dadf6b9ca0bc827a4e2ff2083",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-1-2p998.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+        "outputs/research/mathematics/collision-representation-development/CollisionCounterEncoding-21a3ec5b62aa-windows-memory-2048.json": "c15594817d20e9514ccde53a3b297258bfdc4314413acefe6c78762136e7138b"
+      }
+    }
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/collision-expandable-development/CollisionCrossController-7c03557fa34b-1-5p416.json": "2ddbf1a7457943768413896bc9da5415d6add6e70fb1c22939941737b596aff1",
+    "outputs/research/mathematics/collision-expandable-development/CollisionCrossController-7c03557fa34b-1-5p416.log": "f1959ac1d1da0d64875deb8d5eb4686602b82869ed2d841b4ae3ca3011edb5d3",
+    "outputs/research/mathematics/collision-expandable-development/CollisionCrossController-7c03557fa34b-windows-memory-3072.json": "1d765ff0d28f533ea2a0389a1d430137d84be78ded80f41880a72fdf248ffde7",
+    "outputs/research/mathematics/collision-expandable-development/CollisionCrossController-e71fd5e1a1eb-0-5p26.json": "a6b54976be2fd3291f78835d61f998bd9531e06aadba4b689ac64b8eecb7e9f7",
+    "outputs/research/mathematics/collision-expandable-development/CollisionCrossController-e71fd5e1a1eb-0-5p26.log": "1ec721fe1b91ca3554086308fb5c2ff215a9cc2b538a4373153fe6e5f68f1951",
+    "outputs/research/mathematics/collision-expandable-development/CollisionExpandableSelection-97a77ab19612-1-5p291.json": "e8374ad6c4f4f171f0fc32138afd7078357b1e91510887619545f3c4a685e1cc",
+    "outputs/research/mathematics/collision-expandable-development/CollisionExpandableSelection-97a77ab19612-1-5p291.log": "8c7e98dba2bf2e307f0640ef7062ec87164c1db077b5a3a303708a282f72e161",
+    "outputs/research/mathematics/collision-expandable-development/CollisionExpandableSelection-97a77ab19612-windows-memory-3072.json": "cb28c889b7b91f27c53f4bd73898856e1d9de1fb77137d56d3b278b7929824e3"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_collision_expandable.py": "968f868de707743db69700027e599e18ae786cdc373b46cc3d2f2d369d6c6ed5",
+    "outputs/research/mathematics/run_collision_expandable_source.py": "37b8790ce4f700cf1b06590b77c959c2b729687ad02527e462520028a791691c",
+    "outputs/research/mathematics/run_collision_expandable_with_os_cap.py": "a3b072aa2739afa6f3b16a25dc5c9cbd300bab694d8928650f381d973c19d3ff",
+    "outputs/research/mathematics/collision-expandable-plan.json": "35b8721938113165b9c094ec426d3e58cb625c07b9143f947aaec80157f715ac"
+  },
+  "parentReceiptSha256": {
+    "docs/benchmarks/collision-joux-source-checkpoint.json": "2b71c9d59b175dbdfc82415fbb34ca15f933f2c7a0a00d2e009f3f0a3cdf7f45"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "nativeReferenceSourceSha256": {
+    "Python/Set7/toy_hash.py": "1e4cefc20933aa0bfbf99fc06eba1d0538780bae4586c43b27f0497c064b6895",
+    "Python/Set7/Solution7_52.py": "f1cf8682c7a3967dbc3744a18c63a9f312a3b0e2293c504a02fcdfefa082cd6e",
+    "Python/Set7/Solution7_53.py": "2feffd45cdba21803ec8da9ba3201fe0755b58b298fdf6657e7b5c4f4cbc6e2a",
+    "Python/Set7/Solution7_54.py": "0712d80b4bef3826f27fba79507bd143ed96cdf3b6968bff8fcc6771d1f7860b",
+    "CSharp/Set7/ToyHash.cs": "0860ea8a2057cdaa4d76fb05f5025f3a0f861f9798184a19b025e7ad638a76eb",
+    "CSharp/Set7/Solution7_52.cs": "10b8910942d6dcd25bc74efe7800cc97b82dd74a7865973b402bde8535431aca",
+    "CSharp/Set7/Solution7_53.cs": "a4d1c74aa8f772a33ec90f99000726807cd45a5b76f6bd4d5da6ed82943c09e9",
+    "CSharp/Set7/Solution7_54.cs": "e6c31a85a6ffd24c3ba75ae8a4d904a330cac2338956579253a3a7358a405c55"
+  },
+  "cachedCrossOutputProved": true,
+  "allDoublingBatchesCounted": true,
+  "crossExhaustionCharacterized": true,
+  "generatedExpandableStagesProved": true,
+  "allExpandableLengthsProved": true,
+  "constructiveBinarySelectionProved": true,
+  "completeStageCompressionWorkProved": true,
+  "stageCompletionRequiresExplicitIntersections": true,
+  "actualAesIntersectionLawProved": false,
+  "targetBridgeSuffixControllerProved": false,
+  "fullExpandableProgramProved": false,
+  "algorithmicCorrespondenceOnly": true,
+  "nativeAstOrRuntimeVerified": false,
+  "nativeCounterTelemetryStillRequiresHandoff": true,
+  "completeR104b1": true,
+  "completeR104b2": false,
+  "fullP16P18ConstructionAcceptance": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "remaining": [
+    "Actual target-table/bridge/suffix and final-distinctness/verification controller",
+    "Generated diamond/controller, rejection/path/commitment and complete work report",
+    "P16-P18 full failure-event/law acceptance, then P19-P24 manifest"
+  ],
+  "nextExecutionTask": "R10.4b.2",
+  "sourceCheckpointCommit": "505c961922a1d5b8604a227820b438fa34947beb"
+}

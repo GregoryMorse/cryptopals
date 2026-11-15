@@ -1,0 +1,29 @@
+import CollisionCrossController
+import CollisionExpandableController
+import CollisionExpandableSelection
+
+#print axioms Cryptopals.CollisionCrossController.scan_projection
+#print axioms Cryptopals.CollisionCrossController.scan_output
+#print axioms Cryptopals.CollisionCrossController.search_projection
+#print axioms Cryptopals.CollisionCrossController.search_bound
+#print axioms Cryptopals.CollisionCrossController.search_sound
+#print axioms Cryptopals.CollisionCrossController.search_failure_iff
+#print axioms Cryptopals.CollisionCrossController.search_completes
+#print axioms Cryptopals.CollisionCrossController.batches_origin
+#print axioms Cryptopals.CollisionCrossController.batches_failure_iff
+#print axioms Cryptopals.CollisionCrossController.batches_work_bound
+#print axioms Cryptopals.CollisionCrossController.doubling_work_bound
+#print axioms Cryptopals.CollisionExpandableController.counters_length
+#print axioms Cryptopals.CollisionExpandableController.counters_width
+#print axioms Cryptopals.CollisionExpandableController.dummy_work_succ
+#print axioms Cryptopals.CollisionExpandableController.attempt_bound
+#print axioms Cryptopals.CollisionExpandableController.attempt_sound
+#print axioms Cryptopals.CollisionExpandableController.build_sound
+#print axioms Cryptopals.CollisionExpandableController.every_length_reaches
+#print axioms Cryptopals.CollisionExpandableController.attempt_failure_iff
+#print axioms Cryptopals.CollisionExpandableController.attempt_completes
+#print axioms Cryptopals.CollisionExpandableController.build_total_on_intersections
+#print axioms Cryptopals.CollisionExpandableSelection.choices_count
+#print axioms Cryptopals.CollisionExpandableSelection.choices_value
+#print axioms Cryptopals.CollisionExpandableSelection.selected_length
+#print axioms Cryptopals.CollisionExpandableSelection.generated_expand_to

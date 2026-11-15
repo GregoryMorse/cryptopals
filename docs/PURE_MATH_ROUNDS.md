@@ -507,6 +507,13 @@ contracts 3-5, especially the generated expandable and diamond controllers.
 No work unit, acceptance round or time allowance is retired by this partial
 component. Do not redo its unchanged proofs.
 
+The later [25-name expandable-stage component](COLLISION_EXPANDABLE_CONTROLLER_WORK.md)
+also checks the generated dummy/stage controller, all doubled batches and
+constructive binary length selection. Its completion domain explicitly
+requires image intersections. Continue contract 3's actual target table,
+bridge/suffix and final rejection/work report, then contract 4's diamond.
+The same R10.4b.2 unit and all parent acceptance gates remain open.
+
 The next unit, **R10.4b.2**, has the following concrete proof contracts.
 These are conjuncts of one unit, not additional short execution rounds:
 

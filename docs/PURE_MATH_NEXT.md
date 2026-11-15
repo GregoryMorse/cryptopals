@@ -7,6 +7,21 @@ The stable cards have 34 units; one is checked within the still-open round.
 
 ## Latest checked component and accepted exit
 
+The [generated expandable-stage package](COLLISION_EXPANDABLE_CONTROLLER_WORK.md)
+now passes **25 exact names in three new modules**. It checks cached
+two-image search, every doubled batch, actual dummy/stage construction,
+all reachable lengths and a constructive binary length selector. Attempt
+rejection is exactly missing image intersection; completion retains its
+explicit intersection domain. It does not establish an AES sampling law
+or the whole challenge-53 guarantee. New sources take 15.859 compiler
+seconds, two unchanged prerequisites 2.078 seconds, and the query 4.932
+seconds. The exact source/axiom/baseline-cap receipt is retained.
+
+**Immediate next proof:** actual target-table overwrite/index semantics,
+the bridge scan, `index-1` prefix selection, suffix copying, final
+distinctness/verification and complete work. Then finish the generated
+diamond/path controller. These stay inside the same R10.4b.2 unit.
+
 The [generated Joux/cascade package](COLLISION_JOUX_CONTROLLER_WORK.md) now
 passes **44 exact names in six new modules**. It generates valid pairs,
 preserves the source materialization order and byte distinctness, and
@@ -18,9 +33,9 @@ complete compression-work cap. New sources take 31.133 compiler seconds,
 two unchanged prerequisites 5.313 seconds, and the exact-name query 4.960
 seconds. Use the pinned baseline/cap evidence; no native code ran.
 
-This is a component within R10.4b.2. Continue with the generated expandable
-stages/bridge/suffix controller and then the pairwise diamond/path
-controller. Their rejection outcomes and complete work/storage reports
+Both packages are components within R10.4b.2. Reuse the generated stages
+and continue their target bridge/suffix controller, then the pairwise
+diamond/path controller. Their rejection outcomes and complete work/storage reports
 are still required. The work-unit count stays 33 until that whole unit
 passes; no round or allowance is retired here.
 
@@ -44,8 +59,9 @@ the fresh combined build and the published baseline remains 8,691.
 
 ## Next steps, in order
 
-1. **R10.4b.2:** reuse the checked Joux/cascade controller and complete the
-   expandable and diamond contracts in the card. Include final padding,
+1. **R10.4b.2:** reuse the checked Joux/cascade and expandable-stage
+   controllers; complete the target bridge/suffix and diamond contracts.
+   Include final padding,
    cached output and all retries, preprocessing, materialization,
    verification and storage. Distinguish final-batch telemetry from total
    work. Save coherent checked components and commit without closing the
@@ -74,6 +90,7 @@ Forecast the final deduplicated build at R10.5/R11.1.
 Published baseline stays 8,691 and the complete goal remains active.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_collision_expandable.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_joux.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_representation.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_search.py verify

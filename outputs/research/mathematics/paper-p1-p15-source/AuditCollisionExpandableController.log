@@ -1,0 +1,31 @@
+'Cryptopals.CollisionCrossController.scan_projection' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.scan_output' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.search_projection' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.search_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_completes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.batches_origin' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.batches_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCrossController.batches_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.doubling_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.counters_length' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableController.counters_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.dummy_work_succ' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableController.attempt_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.build_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.every_length_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableController.build_total_on_intersections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableSelection.choices_count' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableSelection.choices_value' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableSelection.selected_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableSelection.generated_expand_to' depends on axioms: [propext, Classical.choice, Quot.sound]
