@@ -4,8 +4,11 @@ P26 digit-lifting repair packages **D1-D3 pass**: 21 universal Lean endpoints
 and matching isolated Python/C# arithmetic checks. The
 [component worksheet](GROUP_PRIME_POWER_WORK.md) leaves **C1.D4**, the complete
 four-paper result/domain map, open inside R10.4c.1. No parent unit closes here.
-The conservative open-gate allowance remains **6.5-14 focused hours plus
+The conservative open-gate allowance remains **7-15 focused hours plus
 build waits**, including the repair reserve; no new round or unit.
+The [P25 walk repair](GROUP_INTERVAL_WALK_WORK.md) now adds explicit
+finite distance/collision/chase mathematics and complete shifted search;
+its 0.5-1-hour reserve is included in that total.
 
 
 ## Current complete mathematics schedule - 2026-11-15
@@ -26,7 +29,7 @@ from those accepted scoped rows is hidden in a native handoff.
 
 Continue curve/sign/lattice and field/linear-map scopes, all 43 paper and
 66 challenge failure/errata rows, complexity acceptance and five publication
-rounds. The **6.5-14-hour** reuse-only allowance is low confidence, excludes
+rounds. The **7-15-hour** reuse-only allowance is low confidence, excludes
 build waits and newly evidenced proofs, and is not measured effort or a
 deadline. New required mathematics gets an exact bounded repair and estimate
 revision. Native/oracle interpretation remains delegated. The baseline is

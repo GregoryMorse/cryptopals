@@ -1,0 +1,80 @@
+{
+  "recordedAtUtc": "2026-11-15T18:04:29.215181+00:00",
+  "pureMathematicsOnly": true,
+  "primaryReviews": [
+    {
+      "paperId": "P25",
+      "url": "https://pages.cs.wisc.edu/~cs812-1/kangaroo.pdf",
+      "version": "Mathematics of Computation 32 (1978), 918-924",
+      "requiredLocations": [
+        "Section 3, pp. 922-923"
+      ],
+      "reviewMethod": "Indexed full primary-paper text.",
+      "finding": "The finite update and accumulated distance are exact. The independent landing and expected-work discussion is explicitly approximate. The full guarantee here uses bounded walk plus deterministic completion."
+    },
+    {
+      "paperId": "P26",
+      "url": "https://ee.stanford.edu/~hellman/publications/28.pdf",
+      "version": "IEEE TIT 24 (1978), 106-110",
+      "requiredLocations": [
+        "Sections III-IV, pp. 108-109, equations 21-39"
+      ],
+      "reviewMethod": "Indexed full author-hosted paper text.",
+      "finding": "The digit projection uses the same order-radix base each round; subtraction of the computed lower digits precedes projection. The complete factor residues reconstruct the canonical exponent modulo the base order."
+    },
+    {
+      "paperId": "P27",
+      "url": "https://iacr.org/archive/pkc2003/25670211/25670211.pdf",
+      "version": "PKC 2003, LNCS 2567, 211-223",
+      "requiredLocations": [
+        "Section 3 Definition 1",
+        "Section 4 Definition 2 and 4.1",
+        "Section 5 countermeasures"
+      ],
+      "reviewMethod": "Indexed full proceedings-paper text; direct IACR request returned 403 before the indexed reference succeeded.",
+      "finding": "Membership is one of four public-validation requirements; infinity exclusion and the subgroup-order test remain separate. The x-coordinate yields both signs. Prime-field short-curve formulas omit the constant coefficient; characteristic-two and other protocols are outside the used subset."
+    },
+    {
+      "paperId": "P31",
+      "url": "https://wstein.org/edu/124/misc/montgomery.pdf",
+      "version": "Mathematics of Computation 48 (1987), 243-264",
+      "requiredLocations": [
+        "Section 10.3.1, pp. 260-261"
+      ],
+      "reviewMethod": "Downloaded original scanned paper; rendered and visually inspected PDF pages 18-20, with required formulas on 19-20.",
+      "pdfSha256": "b176d043d2a19e49a579a04f1701e141a54d8a867df0b12e7a1db873121a2369",
+      "visuallyReviewedPdfPagesOneBased": [
+        18,
+        19,
+        20
+      ],
+      "requiredPrintedPages": [
+        260,
+        261
+      ],
+      "finding": "The unoptimized doubling and differential-addition formulas match the actual program; the adjacent-multiple binary recurrence uses the known difference. Projective nondegeneracy and finite-field infinity decoding need their separate proved domains."
+    },
+    {
+      "paperId": "P31",
+      "url": "https://www.hyperelliptic.org/EFD/g1p/auto-montgom-xz.html",
+      "requiredLocations": [
+        "dbl-1987-m",
+        "dadd-1987-m",
+        "ladd-1987-m"
+      ],
+      "reviewMethod": "Primary formula database text.",
+      "finding": "The database attributes the used formulas to page 261, third/fourth displays. Faster common-subexpression formulas have distinct operation prices."
+    }
+  ],
+  "confirmedNewPaperErrata": [],
+  "temporaryPrimaryAndRenderedEvidenceRemoved": true,
+  "removedEvidenceSha256": {
+    "tmp/pdfs/group-primary-review/montgomery-1987.pdf": "b176d043d2a19e49a579a04f1701e141a54d8a867df0b12e7a1db873121a2369",
+    "tmp/pdfs/group-primary-review/overview.png": "554c11a1dc7596601f6899b7696534824d5ec8414ffd9f8dd0022a9c8c9bab48",
+    "tmp/pdfs/group-primary-review/page-18.png": "b965cfc048f1d5557d35b1562389dcb0fc6c3d8cc1afa2b7cb3dd8d6171e2a9a",
+    "tmp/pdfs/group-primary-review/page-19.png": "31c71336b26d412f7cf7192f57519daf75e09ff4930ad064f7d499f01e26ac77",
+    "tmp/pdfs/group-primary-review/page-20.png": "6806b5d4dba8986d294d95b70c0de4403575c326e6d6556676a67893cd8e61f0",
+    "tmp/pdfs/group-primary-review/text.txt": "3a0e5ce10bca25ea457cbc278a68100ea3b047e2b42411038a035273f5d45604"
+  },
+  "evidenceBoundary": "Hashes identify the reviewed source/copies. Temporary PDFs, extracted text and rendered images were removed; findings and source URLs are retained. No paper is claimed wholly proved by a formula review."
+}

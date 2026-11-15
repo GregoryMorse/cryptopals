@@ -22,6 +22,11 @@ Python/C# arithmetic checks are pinned in the
 The current bounded action is **C1.D4**, the four-paper result/domain map;
 then C2 and C3 finish .1. No parent gate or pending unit closes at a component.
 
+The P25 review also requires the [finite walk/chase repair](GROUP_INTERVAL_WALK_WORK.md),
+K1-K3: the checked-candidate wrapper alone does not establish the walk
+invariant or collision reconstruction. Its 0.5-1-hour reserve raises the
+open unit to 1.75-3.75 hours and the whole queue to 7-15 hours. Counts stay fixed.
+
 **Next: R10.4c.1/C1**, finite group search, coordinates and both signs,
 then the accepted Schoof/SEA/eta scope and lattice-domain review in order.
 
@@ -127,7 +132,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining reuse-only
-allowance is **6.5-14 focused hours plus build waits**, low confidence.
+allowance is **7-15 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -230,7 +235,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4c | 2–5 | Thirteen mappings, signs, orders and lattice domains |
+| R10.4c | 2.5–6 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
@@ -239,7 +244,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **6.5–14 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
+| **Total** | **7–15 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -265,7 +270,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 6.5-14-hour allowance includes the explicit
+compiler run. The current 7-15-hour allowance includes the explicit
 P26 repair reserve. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
@@ -512,7 +517,7 @@ budgets remain explicit. This is not all-paper or full-goal completion.
 
 At that historical exit, only this card's 0.75-1.5-hour allowance was
 retired. The later P16-P18 omission increased the forecast; use the current
-register above rather than the old 32-unit / 6.5-14.5-hour estimate.
+register above rather than the old 32-unit / 7-15.5-hour estimate.
 The complete closed card is retained in the planning history.
 
 ## Closed R10.4b: all nine paper scopes

@@ -1,0 +1,7 @@
+{
+  "module": "AuditIntervalWalkScope",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 4029.559,
+  "peakProcessMemoryMiB": 3983.734
+}

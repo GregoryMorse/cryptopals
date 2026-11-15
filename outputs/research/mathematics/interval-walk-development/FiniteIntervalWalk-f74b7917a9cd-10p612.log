@@ -1,0 +1,54 @@
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:22:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteIntervalWalk.cached_advance_eq`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:27:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteIntervalWalk.advance_invariant`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:44:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteIntervalWalk.walk_distance_monotone`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:51:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteIntervalWalk.walk_distance_le`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:77:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteIntervalWalk.collision_equation`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:99:27: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [accepted] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\FiniteIntervalWalk.lean:166:20: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 1
+  d ≥ 0
+  d - e ≥ 0
+  c ≥ 0
+  c + e ≥ 1
+  b ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a + b - e ≤ 0
+where
+ a := ↑(chase base target jump lower upper limit tame fuel (state.1 * base ^ jump state.1, state.2 + jump state.1)).2
+ b := ↑(jump state.1)
+ c := ↑state.2
+ d := ↑(chase base target jump lower upper limit tame fuel (advance base jump state)).2
+ e := ↑(limit + 1 - state.2)

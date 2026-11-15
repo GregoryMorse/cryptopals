@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 9,
   "remainingWorkUnits": 28,
   "provisionalFocusedHours": [
-    6.5,
-    14
+    7.0,
+    15.0
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -94,14 +94,15 @@
         "docs/benchmarks/paper-scope-p16-p24.json"
       ],
       "focusedHours": [
-        1.25,
-        2.75
+        1.75,
+        3.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/MATHEMATICAL_GAPS.md",
         "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
-        "docs/GROUP_PRIME_POWER_WORK.md"
+        "docs/GROUP_PRIME_POWER_WORK.md",
+        "docs/GROUP_INTERVAL_WALK_WORK.md"
       ],
       "requiredStatements": [
         "Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.",
@@ -1390,8 +1391,39 @@
         "pending": [
           "D4"
         ],
-        "nextAction": "C1.D4: extract the P25/P26/P27/P31 required result/domain rows and exact checked declarations, including the new lifting component, before accepting C1 and proceeding to C2/C3."
-      }
+        "nextAction": "C1.D4/K3: join the 20 checked walk/completion endpoints and 21 checked digit-lifting endpoints into the exact P25/P26/P27/P31 result/domain matrix, then finish C2 and C3 before accepting the unit."
+      },
+      "additionalRequiredRepairs": [
+        {
+          "id": "P25-finite-walk",
+          "status": "component-checked",
+          "worksheet": "docs/GROUP_INTERVAL_WALK_WORK.md",
+          "packages": [
+            "K1",
+            "K2",
+            "K3"
+          ],
+          "focusedHours": [
+            0.5,
+            1.0
+          ],
+          "checkedPackages": [
+            "K1",
+            "K2"
+          ],
+          "pendingPackages": [
+            "K3"
+          ],
+          "receipt": "docs/benchmarks/interval-walk-proofs.json"
+        }
+      ],
+      "checkedPriceComponents": [
+        {
+          "receipt": "docs/benchmarks/interval-walk-proofs.json",
+          "sha256": "58bef86ab1f93eb9f15385d16cfc0a40ff8bcaddfbedf8a51c646f74475f4626",
+          "acceptanceField": "completeK2"
+        }
+      ]
     },
     {
       "id": "C2",

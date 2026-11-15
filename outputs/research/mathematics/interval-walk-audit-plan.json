@@ -1,0 +1,77 @@
+{
+  "modules": [
+    "FiniteIntervalWalk",
+    "CompleteIntervalWalk"
+  ],
+  "auditModule": "AuditIntervalWalkScope",
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalWalk.cached_advance_eq",
+    "Cryptopals.FiniteIntervalWalk.advance_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_monotone",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_le",
+    "Cryptopals.FiniteIntervalWalk.tame_invariant",
+    "Cryptopals.FiniteIntervalWalk.wild_invariant",
+    "Cryptopals.FiniteIntervalWalk.collision_equation",
+    "Cryptopals.FiniteIntervalWalk.candidate_sound",
+    "Cryptopals.FiniteIntervalWalk.candidate_of_collision",
+    "Cryptopals.FiniteIntervalWalk.chase_sound",
+    "Cryptopals.FiniteIntervalWalk.chase_cost_le",
+    "Cryptopals.FiniteIntervalWalk.chase_distance_budget",
+    "Cryptopals.FiniteIntervalWalk.chase_at_collision",
+    "Cryptopals.CompleteIntervalWalk.trial_sound",
+    "Cryptopals.CompleteIntervalWalk.trial_cost_le",
+    "Cryptopals.CompleteIntervalWalk.interval_power_unique",
+    "Cryptopals.CompleteIntervalWalk.solve_sound",
+    "Cryptopals.CompleteIntervalWalk.complete_recovery",
+    "Cryptopals.CompleteIntervalWalk.solve_cost_le"
+  ],
+  "order": [
+    "FiniteIntervalWalk",
+    "BoundedDiscreteLog",
+    "ExecutableBoundedLog",
+    "IncrementalBabyTable",
+    "BoundedSearchBudget",
+    "CompleteIntervalWalk",
+    "AuditIntervalWalkScope"
+  ],
+  "graph": {
+    "AuditIntervalWalkScope": [
+      "FiniteIntervalWalk",
+      "CompleteIntervalWalk"
+    ],
+    "FiniteIntervalWalk": [],
+    "CompleteIntervalWalk": [
+      "FiniteIntervalWalk",
+      "BoundedSearchBudget"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog"
+    ],
+    "BoundedDiscreteLog": []
+  },
+  "sourceSha256": {
+    "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+    "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T17:38:33.227066+00:00",
+  "recordedAtUtc": "2026-11-15T18:04:29.245743+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4c",
   "nextExecutionRound": "R10.4c",
@@ -65,7 +65,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "4dd670d7aef33f160ee6841adfb7911899e6c8ac8a226695a814413ebfa92e92",
+  "planSha256": "1c49f6d62b279c86bfffa088b795525e3d050eeee83b08e490917d74f737d2a8",
   "completedRounds": [
     "R0",
     "R1",
@@ -92,10 +92,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/paper-scope-p16-p24.json",
+  "currentReceipt": "docs/benchmarks/interval-walk-proofs.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/PAPER_SCOPE_P16_P24_WORK.md",
+  "currentProofMap": "docs/GROUP_INTERVAL_WALK_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -467,7 +467,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4c.1/C1.a-prime-power-lifting: execute docs/GROUP_PRIME_POWER_WORK.md D1-D4: prove the base-q digit projection, complete finite lifting loop, manual CRT reconstruction and matching arithmetic routes, then finish P25-P27/P31 scope. The existing square-free specialization is preserved.",
+  "nextConcreteAction": "R10.4c.1/C1.D4.K3: finish the four-paper result/domain map using the 20-name walk and 21-name lifting components, then C2/C3 and acceptance.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -495,8 +495,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    6.5,
-    14
+    7.0,
+    15.0
   ],
   "forecastScope": "Ten remaining acceptance rounds, 32 pending units; 12-26 low-confidence focused hours plus build waits. Includes the bounded arbitrary-prefix input-freshness repair. Reforecast at P16-P18 acceptance.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1459,7 +1459,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-15: R10.4c.1/C1 found the required P26 general prime-power digit-lifting omission. Added the exact D1-D4 repair with 1-2 focused hours inside the existing unit; 9 rounds/28 units remain, now 6.5-14 hours plus build waits. Prior R10.4b is accepted and reused.",
+  "planRevision": "R10.4c.1: finite interval-walk and general prime-power lifting repairs now source/name checked; complete the four-paper map next.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2853,7 +2853,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "0ff6cadf11d085ef55c4bf7187a52289711966a2b6e3f941d3ac6971c3d29667",
+  "executionContractsSha256": "170947d76249f411c6f28ec360f27071ee91c8b5f5865e1dcc26de34a7b47aec",
   "currentMathematicalSubstep": "R10.4c.1/C1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -2872,7 +2872,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "R10.4c.1/C1.D4",
+  "nextInternalMathematicalTask": "R10.4c.1/C1.D4.K3",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2888,7 +2888,7 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4c.1/C1.D4",
+  "nextInternalTask": "R10.4c.1/C1.D4.K3",
   "currentMathematicalNextContract": "Complete the working primary-version/table/example/errata matrix against exact checked theorem declarations and receipt pins, preserving conditional sampling and affine work models. Include all 21 published tables, confirmed algebraic errors and conservative extraction dispositions. English raw/visual checks remain explicitly unavailable, separate from indexed primary-text evidence.",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
@@ -4853,5 +4853,39 @@
   ],
   "currentGroupPrimePowerPendingRepairPackages": [
     "D4"
-  ]
+  ],
+  "currentIntervalWalkLastSourceCheck": {
+    "module": "AuditIntervalWalkScope",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 17.074,
+    "sourceSha256": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a",
+    "compilerSeconds": 17.066,
+    "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+    "sourceStableDuringCompilation": true,
+    "projectDependencySha256": {
+      "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+      "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+      "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+      "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+      "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+      "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+      "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+    },
+    "importedArtifactSha256": {
+      "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+      "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+      "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+      "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+      "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+      "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f"
+    },
+    "setupSha256": "d472b0ba152ec50f7fc9f91b02e8e7a2757ddcbe5d732391d542d13cea2e7a65",
+    "diagnosticLines": 20,
+    "explicitImportClosure": true,
+    "reusedPinnedDependencies": true,
+    "freshDependencyBuild": false
+  },
+  "currentIntervalWalkReceipt": "docs/benchmarks/interval-walk-proofs.json",
+  "currentIntervalWalkComponentAccepted": true
 }

@@ -1,0 +1,7 @@
+{
+  "module": "CompleteIntervalWalk",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 4019.344,
+  "peakProcessMemoryMiB": 3972.406
+}

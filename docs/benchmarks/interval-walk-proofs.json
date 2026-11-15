@@ -1,0 +1,320 @@
+{
+  "recordedAtUtc": "2026-11-15T18:03:25.421532+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "repairId": "P25-finite-walk",
+  "checkedExactNames": 20,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalWalk.cached_advance_eq",
+    "Cryptopals.FiniteIntervalWalk.advance_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_monotone",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_le",
+    "Cryptopals.FiniteIntervalWalk.tame_invariant",
+    "Cryptopals.FiniteIntervalWalk.wild_invariant",
+    "Cryptopals.FiniteIntervalWalk.collision_equation",
+    "Cryptopals.FiniteIntervalWalk.candidate_sound",
+    "Cryptopals.FiniteIntervalWalk.candidate_of_collision",
+    "Cryptopals.FiniteIntervalWalk.chase_sound",
+    "Cryptopals.FiniteIntervalWalk.chase_cost_le",
+    "Cryptopals.FiniteIntervalWalk.chase_distance_budget",
+    "Cryptopals.FiniteIntervalWalk.chase_at_collision",
+    "Cryptopals.CompleteIntervalWalk.trial_sound",
+    "Cryptopals.CompleteIntervalWalk.trial_cost_le",
+    "Cryptopals.CompleteIntervalWalk.interval_power_unique",
+    "Cryptopals.CompleteIntervalWalk.solve_sound",
+    "Cryptopals.CompleteIntervalWalk.complete_recovery",
+    "Cryptopals.CompleteIntervalWalk.solve_cost_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalWalk.cached_advance_eq": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.advance_invariant": [],
+    "Cryptopals.FiniteIntervalWalk.walk_invariant": [],
+    "Cryptopals.FiniteIntervalWalk.walk_distance_monotone": [],
+    "Cryptopals.FiniteIntervalWalk.walk_distance_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.tame_invariant": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.wild_invariant": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.collision_equation": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.candidate_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.candidate_of_collision": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_distance_budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_at_collision": [
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.trial_sound": [
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.trial_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.interval_power_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.solve_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.complete_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.solve_cost_le": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceModules": [
+    "FiniteIntervalWalk",
+    "CompleteIntervalWalk"
+  ],
+  "sourceSha256": {
+    "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+    "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+  },
+  "importGraph": {
+    "AuditIntervalWalkScope": [
+      "FiniteIntervalWalk",
+      "CompleteIntervalWalk"
+    ],
+    "FiniteIntervalWalk": [],
+    "CompleteIntervalWalk": [
+      "FiniteIntervalWalk",
+      "BoundedSearchBudget"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog"
+    ],
+    "BoundedDiscreteLog": []
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  },
+  "containedImportMemoryBaselineSha256": {
+    "docs/benchmarks/group-prime-power-proofs.json": "aa58887682b7816163cb3716dfa2418f378675bcfa668625472e583fda503ae3"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/interval-walk-source/FiniteIntervalWalk.json": "dafa0cb4bde86184e16a9cfc05a3d30244168e49b43b69598867496ce88fbca7",
+    "outputs/research/mathematics/interval-walk-source/FiniteIntervalWalk.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/interval-walk-source/FiniteIntervalWalk-windows-memory-3072.json": "d997ddb3c370308e5dc9fc1baf9b9a9c39cf8e131396ff41529bd36492067341",
+    "outputs/research/mathematics/interval-walk-source/CompleteIntervalWalk.json": "f3a677ec68fe015d1e2d0a7432ce8fd2a12099731b24275611a3aff0a9edc29e",
+    "outputs/research/mathematics/interval-walk-source/CompleteIntervalWalk.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/interval-walk-source/CompleteIntervalWalk-windows-memory-4096.json": "0ec934c0811162f8deae5cff66081b31b2618ccdf9de0e528a22bc16da6e5033",
+    "outputs/research/mathematics/interval-walk-source/AuditIntervalWalkScope.json": "63c5960e88bdd3a59cdecb81c878cb04a8c37d660275408587c4e6d1021e0e50",
+    "outputs/research/mathematics/interval-walk-source/AuditIntervalWalkScope.log": "15ac96912c5c7bc5f474164620f3b57814cbe6edec8dd0da6b3f584bfd9d176d",
+    "outputs/research/mathematics/interval-walk-source/AuditIntervalWalkScope-windows-memory-4096.json": "921e43aca21b31de4d9f2cdfb157d6cbb4abbd032066df5f29dc8dcabfb0fd89"
+  },
+  "sourceChecks": {
+    "FiniteIntervalWalk": {
+      "module": "FiniteIntervalWalk",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.034,
+      "sourceSha256": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+      "compilerSeconds": 10.033,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/CompleteIntervalWalk.lean": "dfb632c493c3dc33bfcc1867bfedf6f261d3504e15798c1e28f6825f5556b6ea",
+        "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+      },
+      "importedArtifactSha256": {},
+      "setupSha256": "a4bb8ea83b8606eaebbb5e75df8a6023bb2bfb756195eb46956ae8cc6b8097e7",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "CompleteIntervalWalk": {
+      "module": "CompleteIntervalWalk",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.039,
+      "sourceSha256": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+      "compilerSeconds": 17.033,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365"
+      },
+      "setupSha256": "1feb01644976d3f486b91ce2117d53524ceb16c7ee8ef2be2ae0f73c8aca324c",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "AuditIntervalWalkScope": {
+      "module": "AuditIntervalWalkScope",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.074,
+      "sourceSha256": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a",
+      "compilerSeconds": 17.066,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f"
+      },
+      "setupSha256": "d472b0ba152ec50f7fc9f91b02e8e7a2757ddcbe5d732391d542d13cea2e7a65",
+      "diagnosticLines": 20,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    }
+  },
+  "windowsMemoryChecks": {
+    "FiniteIntervalWalk": {
+      "module": "FiniteIntervalWalk",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2358.824,
+      "peakProcessMemoryMiB": 2313.07
+    },
+    "CompleteIntervalWalk": {
+      "module": "CompleteIntervalWalk",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4036.207,
+      "peakProcessMemoryMiB": 3989.312
+    },
+    "AuditIntervalWalkScope": {
+      "module": "AuditIntervalWalkScope",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4029.559,
+      "peakProcessMemoryMiB": 3983.734
+    }
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/interval-walk-development/CompleteIntervalWalk-dfb632c493c3-16p971.json": "329edc385e60ee3b9ba25f8bcd9462cc6d744a7a5d8b7e316e7e04b2affe8e92",
+    "outputs/research/mathematics/interval-walk-development/CompleteIntervalWalk-dfb632c493c3-16p971.lean.txt": "dfb632c493c3dc33bfcc1867bfedf6f261d3504e15798c1e28f6825f5556b6ea",
+    "outputs/research/mathematics/interval-walk-development/CompleteIntervalWalk-dfb632c493c3-16p971.log": "7cb4d5624c68fe0fd08efeae6f196700e05c01453d174ece8b03df403488f69d",
+    "outputs/research/mathematics/interval-walk-development/CompleteIntervalWalk-dfb632c493c3-windows-memory-4096.json": "5aac955481fdfcedfffa05e4c15f1bf4e1757af4ad53567f7e9b383b2b69194a",
+    "outputs/research/mathematics/interval-walk-development/FiniteIntervalWalk-f74b7917a9cd-10p612.json": "841d64028d060361ce94de879e4c1d4302b2a527ce865bcb6071aeeb1474aeec",
+    "outputs/research/mathematics/interval-walk-development/FiniteIntervalWalk-f74b7917a9cd-10p612.lean.txt": "f74b7917a9cd3a29698689f5f265d9e0353fb921a3728e6beee94787e88d7405",
+    "outputs/research/mathematics/interval-walk-development/FiniteIntervalWalk-f74b7917a9cd-10p612.log": "d4cbfcf8df097a1f34debfa855589a1d2f520fb795a56dea0aec269d2e2645b9",
+    "outputs/research/mathematics/interval-walk-development/FiniteIntervalWalk-f74b7917a9cd-windows-memory-3072.json": "d976f73b90c67feac98fa39ae4b5a42f40b583ef579caba474c75aa0f3ee841b"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/interval-walk-audit-plan.json": "3081d48db37f6e6451c049889a36678737aa0e6105908d3b7f0bba217849be62",
+    "outputs/research/mathematics/run_interval_walk_source.py": "c6d48061664b6e178cd35fdc8efa4f0b5ca2086f26f6ffd4cfc5369709401c88",
+    "outputs/research/mathematics/run_interval_walk_with_os_cap.py": "28a55bb1d99b1fc9f458b8ad9d3020124e8a6920d60f67aa44c40bfb05e51b69",
+    "outputs/research/mathematics/checkpoint_interval_walk.py": "a22d0bd91023ee5e7fdd7f013d0a5408e0ff0d6910446931380c6540ecc8d546",
+    "docs/GROUP_INTERVAL_WALK_WORK.md": "3c8117998512154a86b8045190fe66f68fb3312122c1a998014f461be1fe6077"
+  },
+  "completenessDomain": "Any commutative group and deterministic jump schedule; target=g^x, lower<=x<=upper and upper-lower<orderOf(g).",
+  "soundnessDomain": "Every returned result, including invalid or non-covering inputs.",
+  "wholeFailure": "Empty on the stated complete-search domain, including a rejected, exhausted or zero-fuel fast path.",
+  "probabilityPremise": null,
+  "randomLandingLawProved": false,
+  "walkUpdateBound": "tameFuel+wildFuel",
+  "bsgsTableProbeIterationBound": "2*(floor(sqrt(upper-lower))+1)",
+  "excludedCostUnits": [
+    "precomputation powering",
+    "inverse arithmetic",
+    "concrete slot probes",
+    "physical time",
+    "native machine memory"
+  ],
+  "nativeSourceChanged": false,
+  "nativeSourceExecuted": false,
+  "freshLiteralNameQuery": true,
+  "freshCombinedSourceBuild": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "completeK1": true,
+  "completeK2": true,
+  "completeK3": false,
+  "completeR104c1": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nextExecutionTask": "R10.4c.1/C1.D4.K3"
+}

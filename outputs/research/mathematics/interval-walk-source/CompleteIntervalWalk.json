@@ -1,0 +1,31 @@
+{
+  "module": "CompleteIntervalWalk",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 17.039,
+  "sourceSha256": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+  "compilerSeconds": 17.033,
+  "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+    "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365"
+  },
+  "setupSha256": "1feb01644976d3f486b91ce2117d53524ceb16c7ee8ef2be2ae0f73c8aca324c",
+  "diagnosticLines": 0,
+  "explicitImportClosure": true,
+  "reusedPinnedDependencies": true,
+  "freshDependencyBuild": false
+}

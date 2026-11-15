@@ -1,0 +1,25 @@
+{
+  "module": "FiniteIntervalWalk",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 10.612,
+  "sourceSha256": "f74b7917a9cd3a29698689f5f265d9e0353fb921a3728e6beee94787e88d7405",
+  "compilerSeconds": 10.612,
+  "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/FiniteIntervalWalk.lean": "f74b7917a9cd3a29698689f5f265d9e0353fb921a3728e6beee94787e88d7405",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/CompleteIntervalWalk.lean": "dfb632c493c3dc33bfcc1867bfedf6f261d3504e15798c1e28f6825f5556b6ea",
+    "lean/AuditIntervalWalkScope.lean": "6ff3783df160b96eab5f9d80e3b0935d7c48660cbf5297288a73aa46bbf9882a"
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "a4bb8ea83b8606eaebbb5e75df8a6023bb2bfb756195eb46956ae8cc6b8097e7",
+  "diagnosticLines": 54,
+  "explicitImportClosure": true,
+  "reusedPinnedDependencies": true,
+  "freshDependencyBuild": false
+}

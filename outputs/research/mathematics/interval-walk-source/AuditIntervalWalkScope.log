@@ -1,0 +1,20 @@
+'Cryptopals.FiniteIntervalWalk.cached_advance_eq' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.advance_invariant' does not depend on any axioms
+'Cryptopals.FiniteIntervalWalk.walk_invariant' does not depend on any axioms
+'Cryptopals.FiniteIntervalWalk.walk_distance_monotone' does not depend on any axioms
+'Cryptopals.FiniteIntervalWalk.walk_distance_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteIntervalWalk.tame_invariant' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.wild_invariant' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.collision_equation' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.candidate_sound' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.candidate_of_collision' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.chase_sound' depends on axioms: [propext]
+'Cryptopals.FiniteIntervalWalk.chase_cost_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteIntervalWalk.chase_distance_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteIntervalWalk.chase_at_collision' depends on axioms: [propext]
+'Cryptopals.CompleteIntervalWalk.trial_sound' depends on axioms: [propext]
+'Cryptopals.CompleteIntervalWalk.trial_cost_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompleteIntervalWalk.interval_power_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteIntervalWalk.solve_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompleteIntervalWalk.complete_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteIntervalWalk.solve_cost_le' depends on axioms: [propext, Quot.sound]

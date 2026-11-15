@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Reuse-only focused hours |
 | --- | ---: | ---: |
-| R10.4c | 4 | 2.00–5.00 |
+| R10.4c | 4 | 2.50–6.00 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **28** | **6.5–14 plus build waits** |
+| **Total** | **28** | **7.0–15.0 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -81,7 +81,7 @@ Checked component: [docs/benchmarks/group-prime-power-proofs.json](benchmarks/gr
 Its exact acceptance field and fingerprint are pinned in the contracts.
 
 Repair packages already checked: D1, D2, D3.
-**Next bounded action:** C1.D4: extract the P25/P26/P27/P31 required result/domain rows and exact checked declarations, including the new lifting component, before accepting C1 and proceeding to C2/C3.
+**Next bounded action:** C1.D4/K3: join the 20 checked walk/completion endpoints and 21 checked digit-lifting endpoints into the exact P25/P26/P27/P31 result/domain matrix, then finish C2 and C3 before accepting the unit.
 
 **C2 (pending):** Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly.
 
@@ -95,9 +95,9 @@ Repair packages already checked: D1, D2, D3.
 
 **Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`.
 
-**Reuse-only allowance:** 1.25–2.75 focused hours.
+**Reuse-only allowance:** 1.75–3.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/GROUP_PRIME_POWER_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/GROUP_PRIME_POWER_WORK.md`, `docs/GROUP_INTERVAL_WALK_WORK.md`.
 
 **Required mathematical or publication obligations:**
 
