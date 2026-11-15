@@ -1,0 +1,15 @@
+{
+  "module": "CollisionPaperErrata",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 6.937,
+  "sourceSha256": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

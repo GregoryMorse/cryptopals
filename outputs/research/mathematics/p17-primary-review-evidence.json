@@ -1,0 +1,20 @@
+{
+  "recordedAtUtc": "2026-11-15T05:21:05.247239+00:00",
+  "paper": "P17",
+  "url": "https://www.schneier.com/wp-content/uploads/2016/02/paper-preimages.pdf",
+  "sha256": "0b1d55647208e9181c4b616c4a4c2d38c754d5431d13d0cf122c64ab507379e4",
+  "pages": 17,
+  "visuallyInspectedOneBasedPdfPages": [
+    7,
+    8,
+    10
+  ],
+  "renderer": "PyMuPDF",
+  "rawPdfDistributedInGit": false,
+  "temporaryPageRendersRemovedAfterInspection": true,
+  "confirmedErrata": [
+    "P17-E1",
+    "P17-E2"
+  ],
+  "intendedOneBasedRepairIsInterpretation": true
+}

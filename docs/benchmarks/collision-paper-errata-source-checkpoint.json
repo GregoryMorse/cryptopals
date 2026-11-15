@@ -1,0 +1,186 @@
+{
+  "recordedAtUtc": "2026-11-15T05:21:09.371492+00:00",
+  "passed": true,
+  "componentOnly": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "CollisionPaperErrata"
+  ],
+  "theorems": 11,
+  "theoremNames": [
+    "Cryptopals.CollisionPaperErrata.first_generated_pair",
+    "Cryptopals.CollisionPaperErrata.second_generated_pair",
+    "Cryptopals.CollisionPaperErrata.chronological_choices",
+    "Cryptopals.CollisionPaperErrata.printed_length_counterexample",
+    "Cryptopals.CollisionPaperErrata.reversed_chain_counterexample",
+    "Cryptopals.CollisionPaperErrata.reversed_choices_not_colliding",
+    "Cryptopals.CollisionPaperErrata.corrected_low_first_example",
+    "Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch",
+    "Cryptopals.CollisionPaperErrata.zero_based_bridge_length_loss",
+    "Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length",
+    "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length"
+  ],
+  "sourceSha256": {
+    "lean/CollisionPaperErrata.lean": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b",
+    "lean/AuditCollisionPaperErrata.lean": "8caf99cec3c632e73be2e6962e57daec6def4ca9ee7af856e5af6fcc834bcbf5"
+  },
+  "prerequisiteSourceSha256": {},
+  "projectImportGraph": {
+    "CollisionPaperErrata": [],
+    "AuditCollisionPaperErrata": [
+      "CollisionPaperErrata"
+    ]
+  },
+  "sourceCompilation": {
+    "CollisionPaperErrata": {
+      "module": "CollisionPaperErrata",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 6.937,
+      "sourceSha256": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {}
+    },
+    "AuditCollisionPaperErrata": {
+      "module": "AuditCollisionPaperErrata",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 6.244,
+      "sourceSha256": "8caf99cec3c632e73be2e6962e57daec6def4ca9ee7af856e5af6fcc834bcbf5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 11,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "CollisionPaperErrata": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "CollisionPaperErrata": {
+      "module": "CollisionPaperErrata",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 1881.402,
+      "peakProcessMemoryMiB": 1828.367
+    },
+    "AuditCollisionPaperErrata": {
+      "module": "AuditCollisionPaperErrata",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 1882.387,
+      "peakProcessMemoryMiB": 1829.629
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionPaperErrata.json": "16ae5b45853bd1801c48e55b7949e45576112b88bed4090fb31f10990ceba8d0",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionPaperErrata.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CollisionPaperErrata-windows-memory-2048.json": "0d486f0eb4347b4c63578f8ec10e47748d3a2ffbffd6d84c9b718dde2ec740cb",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionPaperErrata.json": "64756d62ef43ea4aa144d26b19134637bfb7c1f8bbd1fa4dc49b04ae449b0f3d",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionPaperErrata.log": "ce8e950b822c26adb9c744ed7ff9e9fce8538fc29313f6a4218550c3244039bd",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditCollisionPaperErrata-windows-memory-2048.json": "b3a727a41bbdccb6a410c5a52ad4de54aa205cec93c8d78bf408bcc4748fcf7a"
+  },
+  "axiomDependencies": {
+    "Cryptopals.CollisionPaperErrata.first_generated_pair": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.second_generated_pair": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.chronological_choices": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.printed_length_counterexample": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.reversed_chain_counterexample": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.reversed_choices_not_colliding": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.corrected_low_first_example": [
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.zero_based_bridge_length_loss": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceCompilerSeconds": 6.937,
+  "exactNameQuerySeconds": 6.244,
+  "developmentEvidenceSha256": {},
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_collision_paper_errata.py": "cdc5c277cfcbb699093337ea17d7d153f75ceee8430a0a01c76ba3c01bdb7097",
+    "outputs/research/mathematics/run_collision_paper_source.py": "5385f53280c685a93a6b989ccce99e5a3eb28d7e26b96cebfc7d1f7cdef8f40a",
+    "outputs/research/mathematics/run_collision_paper_with_os_cap.py": "e41c377b876a1afa908c4a88d98cd66a6f4045dd3254896db20eda7505e2d102",
+    "docs/HASH_CONSTRUCTION_ERRATA.md": "3d6b1d8cc6bc566bd68493f7fc4d901eb8035c3ea3470883d68e2a529193bd9e",
+    "outputs/research/mathematics/p17-primary-review-evidence.json": "b9678059df2d2368b035e123dcfcda17536d54646e04fa02d87ad345a3fde5c4"
+  },
+  "parentReceiptSha256": {
+    "docs/benchmarks/collision-request-source-checkpoint.json": "6d9085687c8372d662c22188aaa15fdea71140150e899b4b062888a5ff24fb17",
+    "docs/benchmarks/collision-probability-budget-source-checkpoint.json": "5fae7564e4a7a7cf1073b9f42e4e4fda4443c579de2a4885982f51b8e8938772"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "initialOsCapMiB": 2048,
+  "largerCapRetryUsed": false,
+  "primaryPaperReversedStorageCounterexampleProved": true,
+  "finite256State256BlockCounterexampleProved": true,
+  "generalReversedLowBitLengthMismatchProved": true,
+  "printedBridgeIndexInconsistencyAndCorrectedLengthIdentitiesProved": true,
+  "primaryPdfVisualReviewEvidence": "outputs/research/mathematics/p17-primary-review-evidence.json",
+  "confirmedErrata": [
+    "P17-E1",
+    "P17-E2"
+  ],
+  "intendedOneBasedRepairIsInterpretation": true,
+  "fullP16P18ConstructionAcceptance": false,
+  "completeR104b3": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "freshCombinedSourceBuild": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.3",
+  "nextProofStep": "F: complete required P16-P18 variant/cost audit and consolidated handoff",
+  "remaining": [
+    "F: primary-paper required variant and cost coverage",
+    "F: consolidated result-level probability/errata/assumption manifest and native handoff"
+  ]
+}

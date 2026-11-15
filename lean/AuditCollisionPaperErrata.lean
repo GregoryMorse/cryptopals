@@ -1,0 +1,13 @@
+import CollisionPaperErrata
+
+#print axioms Cryptopals.CollisionPaperErrata.first_generated_pair
+#print axioms Cryptopals.CollisionPaperErrata.second_generated_pair
+#print axioms Cryptopals.CollisionPaperErrata.chronological_choices
+#print axioms Cryptopals.CollisionPaperErrata.printed_length_counterexample
+#print axioms Cryptopals.CollisionPaperErrata.reversed_chain_counterexample
+#print axioms Cryptopals.CollisionPaperErrata.reversed_choices_not_colliding
+#print axioms Cryptopals.CollisionPaperErrata.corrected_low_first_example
+#print axioms Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch
+#print axioms Cryptopals.CollisionPaperErrata.zero_based_bridge_length_loss
+#print axioms Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length
+#print axioms Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length
