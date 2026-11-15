@@ -1,0 +1,51 @@
+import CollisionJouxController
+import CollisionJouxPrefixes
+import CollisionByteMessages
+import CollisionGeneratedSearch
+import CollisionCascadeController
+import CollisionCascadePublic
+
+#print axioms Cryptopals.CollisionJouxController.step_total
+#print axioms Cryptopals.CollisionJouxController.build_total
+#print axioms Cryptopals.CollisionJouxController.returned_invariant
+#print axioms Cryptopals.CollisionJouxController.generated_message_count
+#print axioms Cryptopals.CollisionJouxController.generated_messages_distinct
+#print axioms Cryptopals.CollisionJouxController.generated_message_length
+#print axioms Cryptopals.CollisionJouxController.generated_message_state
+#print axioms Cryptopals.CollisionJouxController.generated_padded_state
+#print axioms Cryptopals.CollisionJouxController.generated_padded_collision
+#print axioms Cryptopals.CollisionJouxPrefixes.final_state_append
+#print axioms Cryptopals.CollisionJouxPrefixes.valid_pairs_append
+#print axioms Cryptopals.CollisionJouxPrefixes.combine_invariant
+#print axioms Cryptopals.CollisionJouxPrefixes.advance_total
+#print axioms Cryptopals.CollisionByteMessages.expand_append
+#print axioms Cryptopals.CollisionByteMessages.expand_cons_map
+#print axioms Cryptopals.CollisionByteMessages.paths_snoc
+#print axioms Cryptopals.CollisionByteMessages.materialize_exact_order
+#print axioms Cryptopals.CollisionByteMessages.flatten_length
+#print axioms Cryptopals.CollisionByteMessages.flatten_injective
+#print axioms Cryptopals.CollisionByteMessages.paths_uniform_width
+#print axioms Cryptopals.CollisionByteMessages.flattened_paths_distinct
+#print axioms Cryptopals.CollisionByteMessages.source_materialization
+#print axioms Cryptopals.CollisionGeneratedSearch.scan_projection
+#print axioms Cryptopals.CollisionGeneratedSearch.scan_bound
+#print axioms Cryptopals.CollisionGeneratedSearch.scan_sound
+#print axioms Cryptopals.CollisionGeneratedSearch.scan_total
+#print axioms Cryptopals.CollisionCascadeController.scores_succ
+#print axioms Cryptopals.CollisionCascadeController.loop_total
+#print axioms Cryptopals.CollisionCascadeController.run_total
+#print axioms Cryptopals.CollisionCascadeController.returned_combined_collision
+#print axioms Cryptopals.CollisionCascadeController.complete_program_work
+#print axioms Cryptopals.CollisionCascadeController.single_padding_digest_work
+#print axioms Cryptopals.CollisionCascadePublic.padding_one_block
+#print axioms Cryptopals.CollisionCascadePublic.padding_block_width
+#print axioms Cryptopals.CollisionCascadePublic.padding_length_field
+#print axioms Cryptopals.CollisionCascadePublic.padding_exact_bytes
+#print axioms Cryptopals.CollisionCascadePublic.domain_byte_exact
+#print axioms Cryptopals.CollisionCascadePublic.sixteen_bit_ceiling
+#print axioms Cryptopals.CollisionCascadePublic.source_controller_total
+#print axioms Cryptopals.CollisionCascadePublic.no_exhaustion
+#print axioms Cryptopals.CollisionCascadePublic.source_combined_collision
+#print axioms Cryptopals.CollisionCascadePublic.source_materialized_messages
+#print axioms Cryptopals.CollisionCascadePublic.source_complete_work
+#print axioms Cryptopals.CollisionCascadePublic.source_failure_empty

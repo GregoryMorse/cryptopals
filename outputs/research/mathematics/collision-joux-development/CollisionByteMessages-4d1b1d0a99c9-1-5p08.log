@@ -1,0 +1,20 @@
+D:\Source\Repos\cryptopals\lean\CollisionByteMessages.lean:25:52: warning: This simp argument is unused:
+  List.map_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expand, List.flatMap_map, List.map_flatMap, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionByteMessages.lean:25:69: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expand, List.flatMap_map, List.map_flatMap, List.map_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionByteMessages.lean:83:12: error: Type mismatch: After simplification, term
+  heads
+ has type
+  head = List.take head.length (other ++ tail.flatten)
+but is expected to have type
+  head = other

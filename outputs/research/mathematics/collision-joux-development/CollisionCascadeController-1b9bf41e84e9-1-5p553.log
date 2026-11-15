@@ -1,0 +1,88 @@
+D:\Source\Repos\cryptopals\lean\CollisionCascadeController.lean:119:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (scan g gEncode next).hit
+in the target expression
+  (CollisionGeneratedSearch.scan g gEncode (JouxFull.paths next.pairs)).hit = some triple
+
+case pos
+State Output : Type
+inst✝³ : Fintype State
+inst✝² : DecidableEq State
+inst✝¹ : Fintype Output
+inst✝ : DecidableEq Output
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+domains : ℕ → Byte
+g : List Block → Output
+gEncode : Output → ℕ
+gInjective : Function.Injective gEncode
+initial : State
+fits : Fintype.card State < 256 ^ 15
+level : ℕ
+previous : CollisionJouxController.Report State
+work : ℕ
+valid : Invariant compress initial level previous
+paid : work ≤ CollisionConstructionCosts.cascadeScores level
+next : CollisionJouxController.Report State
+advanced : CollisionJouxPrefixes.advance compress encode domains level previous = some next
+nextValid : Invariant compress initial (level + 1) next
+right✝ : next.calls ≤ previous.calls + (Fintype.card State + 1)
+nextCount : next.pairs.length = level + 1
+nextDistinct : (JouxFull.paths next.pairs).Nodup
+scans : (scan g gEncode next).calls ≤ 2 ^ (level + 1)
+charged :
+  work + (scan g gEncode next).calls * (next.pairs.length + 1) ≤ CollisionConstructionCosts.cascadeScores (level + 1)
+hit : (scan g gEncode next).hit = none
+ih :
+  ∀ (level : ℕ) (previous : CollisionJouxController.Report State) (work : ℕ),
+    Invariant compress initial level previous →
+      work ≤ CollisionConstructionCosts.cascadeScores level →
+        0 < 0 →
+          Fintype.card Output < 2 ^ (level + 0) →
+            ∃ report,
+              loop compress encode domains g gEncode 0 level previous work = some report ∧
+                Correct compress initial g report ∧
+                  level < report.construction.pairs.length ∧ report.construction.pairs.length ≤ level + 0
+positive : 0 < 0 + 1
+enough : Fintype.card Output < 2 ^ (level + (0 + 1))
+finalEnough : Fintype.card Output < (JouxFull.paths next.pairs).length
+triple : List Block × List Block × Output
+found : (CollisionGeneratedSearch.scan g gEncode (JouxFull.paths next.pairs)).hit = some triple
+⊢ ∃ report,
+    loop compress encode domains g gEncode (0 + 1) level previous work = some report ∧
+      Correct compress initial g report ∧
+        level < report.construction.pairs.length ∧ report.construction.pairs.length ≤ level + (0 + 1)
+D:\Source\Repos\cryptopals\lean\CollisionCascadeController.lean:123:41: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  2*k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  f ≥ 0
+  e - f ≥ 1
+  e - o ≥ 1
+  d ≥ 1
+  c ≥ 0
+  c - m + n ≤ 0
+  b ≥ 0
+  b - c ≥ 0
+  0 ≤ a ≤ 1329227995784915872903807060280344575
+  a + h - i ≥ -1
+where
+ a := ↑(Fintype.card State)
+ b := ↑(CollisionConstructionCosts.cascadeScores level)
+ c := ↑work
+ d := ↑fuel
+ e := ↑2 ^ (level + (fuel + 1))
+ f := ↑(Fintype.card Output)
+ h := ↑previous.calls
+ i := ↑next.calls
+ j := ↑level
+ k := ↑2 ^ level
+ l := ↑(scan g gEncode next).calls
+ m := ↑(CollisionConstructionCosts.cascadeScores (level + 1))
+ n := ↑(scan g gEncode next).calls * ↑(next.pairs.length + 1)
+ o := ↑2 ^ (level + 1 + fuel)

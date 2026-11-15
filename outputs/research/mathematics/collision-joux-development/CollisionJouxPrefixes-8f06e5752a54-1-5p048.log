@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:33:13: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:33:19: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:38:5: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:38:11: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:39:54: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:41:63: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:59:42: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:59:50: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:60:74: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:64:37: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:64:45: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:65:52: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:66:56: error: unexpected token '='; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:70:24: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CollisionJouxPrefixes.lean:71:45: error: unexpected identifier; expected ':'

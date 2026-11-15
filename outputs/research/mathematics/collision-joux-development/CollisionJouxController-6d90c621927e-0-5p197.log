@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\CollisionJouxController.lean:98:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionJouxController.generated_message_count`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionJouxController.lean:103:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionJouxController.generated_messages_distinct`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionJouxController.lean:108:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionJouxController.generated_message_length`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionJouxController.lean:114:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionJouxController.generated_message_state`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -7,6 +7,23 @@ The stable cards have 34 units; one is checked within the still-open round.
 
 ## Latest checked component and accepted exit
 
+The [generated Joux/cascade package](COLLISION_JOUX_CONTROLLER_WORK.md) now
+passes **44 exact names in six new modules**. It generates valid pairs,
+preserves the source materialization order and byte distinctness, and
+proves the level-by-level early-stopping cascade complete by 17 levels on
+the one-byte/two-byte state domain. Wrong output and no output are both
+impossible on that mathematical domain, with no random-function premise.
+All previous scoring passes and final digest checks enter the proved
+complete compression-work cap. New sources take 31.133 compiler seconds,
+two unchanged prerequisites 5.313 seconds, and the exact-name query 4.960
+seconds. Use the pinned baseline/cap evidence; no native code ran.
+
+This is a component within R10.4b.2. Continue with the generated expandable
+stages/bridge/suffix controller and then the pairwise diamond/path
+controller. Their rejection outcomes and complete work/storage reports
+are still required. The work-unit count stays 33 until that whole unit
+passes; no round or allowance is retired here.
+
 The [counter/cache package](COLLISION_REPRESENTATION_WORK.md) now completes
 **R10.4b.1**: 47 names in three modules, zero source diagnostics and a fresh
 full standard-axiom query. Commit: `ab4a5199`. It proves fixed-width counter
@@ -27,11 +44,12 @@ the fresh combined build and the published baseline remains 8,691.
 
 ## Next steps, in order
 
-1. **R10.4b.2:** generate the actual Joux/cascade, expandable and diamond
-   controllers from checked search steps. Prove the five concrete contracts
-   in the card, including final padding, cached output and all retries,
-   preprocessing, materialization, verification and storage. Distinguish
-   final-batch telemetry from total work. Save a checked component and commit.
+1. **R10.4b.2:** reuse the checked Joux/cascade controller and complete the
+   expandable and diamond contracts in the card. Include final padding,
+   cached output and all retries, preprocessing, materialization,
+   verification and storage. Distinguish final-batch telemetry from total
+   work. Save coherent checked components and commit without closing the
+   parent work unit before every conjunct passes.
 2. **R10.4b.3:** compose the P16-P18 results with explicit success domains,
    all exhaustion/rejection events and quantitative trial-law hypotheses.
 3. **R10.4b.4-6:** complete Wang/Naito, conditional RC4 and the nine-ID manifest.
@@ -56,6 +74,7 @@ Forecast the final deduplicated build at R10.5/R11.1.
 Published baseline stays 8,691 and the complete goal remains active.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_collision_joux.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_representation.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_search.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_paper_scope_p1_p15.py verify

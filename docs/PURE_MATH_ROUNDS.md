@@ -499,6 +499,14 @@ Its 47 fresh checked names extend the existing 51; these are disjoint
 components, not a new combined publication count. Do not rebuild them
 unchanged or restart the finite-search repair.
 
+The [44-name Joux/cascade controller component](COLLISION_JOUX_CONTROLLER_WORK.md)
+now checks contracts 1-2 below: generated pairs, exact materialization
+order, distinct bytes, ordinary length padding, early-stopping completion
+and complete cascade compression work. R10.4b.2 remains the frontier for
+contracts 3-5, especially the generated expandable and diamond controllers.
+No work unit, acceptance round or time allowance is retired by this partial
+component. Do not redo its unchanged proofs.
+
 The next unit, **R10.4b.2**, has the following concrete proof contracts.
 These are conjuncts of one unit, not additional short execution rounds:
 

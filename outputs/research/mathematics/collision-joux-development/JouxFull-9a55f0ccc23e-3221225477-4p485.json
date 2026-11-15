@@ -1,0 +1,17 @@
+{
+  "module": "JouxFull",
+  "exitCode": 3221225477,
+  "memoryCapMiB": 2048,
+  "seconds": 4.485,
+  "sourceSha256": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "Solution7_52": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41"
+  }
+}
