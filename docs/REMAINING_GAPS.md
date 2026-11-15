@@ -11,12 +11,18 @@ release and revised conditional tag-budget arithmetic. The separate
 [native/oracle handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
 remains explicit; no unedited native recovery guarantee is claimed.
 
-**Next: R10.4c.2/O1**, Schoof/SEA/eta paper mapping, then lattices and the
+**Next: R10.4c.2/O1/P29-R1.1**, the required projective sign/determinant
+theorem. The [primary-result audit](CURVE_PAPER_SCOPE_WORK.md) maps 26
+bundles / 412 declarations but cannot yet close Proposition 6.3. Its three
+ordered mathematical repair rounds cover sign/determinant, full cycle and
+factor-count parity, and actual guarded Frobenius/fiber transfer. A complete
+proof route and independent 41,952-matrix checks are recorded; finite cases
+do not replace the general proof. Then continue eta/cost acceptance, lattices and the
 remaining field/probability/complexity/publication queue. The
 [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
 cover **9 acceptance rounds / 27 pending units / 81 ordered actions**.
-Their provisional allowance is **5.25-11.25 focused hours plus build waits**,
-conditional on reuse and revised for any evidenced new required mathematics.
+Their provisional allowance is **8.25-17.25 focused hours plus build waits**,
+including the explicit 3-6-hour P29-R1 repair reserve; reforecast after R1.1.
 Published baseline stays 8,691 until R11. The whole goal remains active.
 Earlier notices below are historical.
 

@@ -1,0 +1,126 @@
+{
+  "recordedAtUtc": "2026-11-15T19:30:15.393516+00:00",
+  "pureMathematicsOnly": true,
+  "scope": "R10.4c.2 primary-result and formula review, not acceptance of missing mathematics.",
+  "papers": [
+    {
+      "paperId": "P28",
+      "url": "https://pages.cs.wisc.edu/~cs812-1/Schoof85.pdf",
+      "reviewed": "Sections 2-3; 12-page browser extraction. Direct download returned HTTP 403; no local PDF hash or local visual review is claimed.",
+      "scopeBoundary": "Prime-field point counting; separate square-root application excluded."
+    },
+    {
+      "paperId": "P29",
+      "url": "https://www.mat.uniroma2.it/~schoof/ctg.pdf",
+      "pdfSha256": "5e07827b57df35413dc95dec846daeb76dc2f8d7806a2f2e0f12e33557a8eb65",
+      "pageCount": 36,
+      "visuallyReviewedPdfPagesOneBased": [
+        18,
+        21,
+        22,
+        28,
+        34
+      ],
+      "printedPages": [
+        236,
+        239,
+        240,
+        246,
+        252
+      ],
+      "results": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "7.3",
+        "8.3"
+      ],
+      "findings": [
+        "Theorem 8.3 has a negative exponential kernel-log term; the matrix maps the actual finite recurrence consequence.",
+        "Proposition 6.3 requires the factor-count parity/Legendre-symbol restriction. Existing projective-order candidate retention is not automatically a proof of this named result.",
+        "Ordinary/nonspecial hypotheses in the paper are explicit; unsupported fast cases need deterministic completion."
+      ]
+    },
+    {
+      "paperId": "P30",
+      "url": "https://people.math.harvard.edu/~elkies/modular.pdf",
+      "pdfSha256": "62b2ad1c987bdacb45880b432736e8637485f514c8594f4658127b72450a4c9e",
+      "pageCount": 60,
+      "visuallyReviewedPdfPagesOneBased": [
+        7,
+        18,
+        27,
+        28,
+        30
+      ],
+      "printedPages": [
+        7,
+        18,
+        27,
+        28,
+        30
+      ],
+      "results": [
+        "section 1 prime supply",
+        "section 3 equations 62-74",
+        "section 4 equation 80"
+      ],
+      "findings": [
+        "Inverse-x recurrence (69) and invariant-parameter kernel series are distinct schedules.",
+        "Complete root sums count both signs with the stated factor two; denominator and precision restrictions remain explicit.",
+        "The actual generated equation convention and cyclic-kernel multiplicities must be preserved."
+      ]
+    },
+    {
+      "paperId": "P30a",
+      "url": "https://math.jhu.edu/~savitt/papers/pdfs/newman.pdf",
+      "reviewed": "Browser extraction of Theorem 1.1 and sections 2-4. Direct download returned HTTP 403; no local PDF hash or local visual review is claimed.",
+      "results": [
+        "Theorem 1.1",
+        "Theorem 1.3 comparison",
+        "Proposition 3.8 comparison"
+      ],
+      "findings": [
+        "Both weighted congruences are required. The used weight-zero quotient has a square level factor.",
+        "The source-specific finite-character proof replaces the general multiplier formula; invariance on two unipotents alone is insufficient."
+      ]
+    }
+  ],
+  "supportingVelu": {
+    "originalIssueUrl": "https://gallica.bnf.fr/ark:/12148/bpt6k56191248/f52.item",
+    "freshOriginalFullTextReviewed": false,
+    "boundary": "Original issue previously unavailable. The chosen formulas are compared through P29/P30 and exact algebraic sources; no fresh original-issue audit or erratum claim."
+  },
+  "newRequiredMathematicalRepair": {
+    "id": "P29-R1",
+    "result": "Schoof 1995 Proposition 6.3",
+    "classification": "Required scope-proof gap, not a demonstrated paper error or counterexample to counting correctness.",
+    "statement": "For an ordinary nonspecial prime-field elliptic curve, odd auxiliary ell distinct from p, and complete irreducible factor count s of the classical modular fiber, (-1)^s equals the Legendre symbol (p/ell). Prove an implementation-independent projective-action version first and transfer it on the actual checked fiber domain.",
+    "existingCandidateRetentionDoesNotCloseThisResult": true
+  },
+  "comparisonEvidence": "outputs/research/mathematics/sea-faster-claims.json",
+  "temporaryPrimaryAndRenderedEvidenceRemoved": true,
+  "removedEvidenceSha256": {
+    "tmp/pdfs/curve-paper-scope/elkies97-07.png": "cf0db259a2f2a4b1e1bdff893d10e689421a8357795e0a760fac6cf5e0c72c5d",
+    "tmp/pdfs/curve-paper-scope/elkies97-18.png": "ac4af23bd476a9a5e0faed94448718481e2ee0b83f2cc2d5b4a7bb2a6d5fe800",
+    "tmp/pdfs/curve-paper-scope/elkies97-27.png": "3f5008b00e1adc4dcca9fbdf2e47078129f8eac75ed432e9459f5565cd11e5a9",
+    "tmp/pdfs/curve-paper-scope/elkies97-28.png": "df9955996bf1c031ac4c56d51db90be642abec83bcc3fd1314b64ffa89e4c60a",
+    "tmp/pdfs/curve-paper-scope/elkies97-30.png": "94a7bc1e1d59fddfc6208735a3594dd3c77903e9b70d2dd676a2eb6df523c51b",
+    "tmp/pdfs/curve-paper-scope/elkies97.pdf": "62b2ad1c987bdacb45880b432736e8637485f514c8594f4658127b72450a4c9e",
+    "tmp/pdfs/curve-paper-scope/elkies97.txt": "afc0c7ae5f2424e97b1d126c4d5b1ce046c63b47e12e28d381575d309673e17d",
+    "tmp/pdfs/curve-paper-scope/metadata.json": "3db152511e75a66e6f61bf85761dbc2d17fd4508c98d1e432efea6f5037caf83",
+    "tmp/pdfs/curve-paper-scope/schoof85-05.png": "8b867468413bf5ae663ca0b582082606547c15a3e39f456b6443a397d03bb887",
+    "tmp/pdfs/curve-paper-scope/schoof85-06.png": "3af9bdecf1300151f8dfb9b03ac99204450fcfc91b1f845e27d7399d033c075a",
+    "tmp/pdfs/curve-paper-scope/schoof85-07.png": "1577d27c70362722c7191ac8e8590d2c57822894dd4d80e6e2c5241def1dac1e",
+    "tmp/pdfs/curve-paper-scope/schoof85-08.png": "ac078d7db48b76f25865a00c8680cddd25e721d1d7e3b8f2361dc10d4afb1deb",
+    "tmp/pdfs/curve-paper-scope/schoof85.pdf": "e1419b0215c4b5ec9ef7e70429012d8c4f3a48bbf95bb9b2e1dbec8ea8f5954a",
+    "tmp/pdfs/curve-paper-scope/schoof85.txt": "1194d40fde37049a20498f2c46751ddd65cbf9c122033937b749c727c2faca67",
+    "tmp/pdfs/curve-paper-scope/schoof95-18.png": "d876c5bbd58af50ab16cf1b24170315a5339846c8a228e7c673b8cccfdd05985",
+    "tmp/pdfs/curve-paper-scope/schoof95-21.png": "a0bffe08d935abffc0b7f4edb98104ffef51d566e9533406313cac55bea0f986",
+    "tmp/pdfs/curve-paper-scope/schoof95-22.png": "d386f8a63857b6149d7b6071604be552af0abf869ecb3a98a8802d105c4dd024",
+    "tmp/pdfs/curve-paper-scope/schoof95-28.png": "d9002f7f094749dbbf325c1dcacc1d8042956bb2b046013ba143f53c00f6e75a",
+    "tmp/pdfs/curve-paper-scope/schoof95-34.png": "69b29f21987a7aecd79bf467eb3e598a94a43583b49b65d0ed8a9f017a9bfb34",
+    "tmp/pdfs/curve-paper-scope/schoof95.pdf": "5e07827b57df35413dc95dec846daeb76dc2f8d7806a2f2e0f12e33557a8eb65",
+    "tmp/pdfs/curve-paper-scope/schoof95.txt": "b1a6ccf330b013b790392b72d6e2e47f1836b1499f0e297b4a7c0d2a484e3b72"
+  }
+}

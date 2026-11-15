@@ -1,0 +1,133 @@
+'Cryptopals.SEAEtaCharacterRatio.eta_factor_eq_character_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCharacterRatio.eta_factor_eq_for_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCharacterRatio.gamma0_character_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCharacterRatio.quotient_eq_square_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCharacterRatio.quotient_transform_for_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.character_power_factors_of_modulus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.level_cast_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.modulus_dvd_level_sub_one' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.scaled_matrix_mod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_character_power_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_eta_factor_one_of_character_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_quotient_gamma0_level_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_quotient_gamma0_of_character_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_s_eq_twelve_div_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCongruenceBridge.source_s_mul_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.analytic_power_sum_level_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.fricke_trace_eq_proposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.fricke_trace_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.into_real_gamma0_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.into_real_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.into_real_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.to_real_cosets_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.to_real_cosets_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.to_real_cosets_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCosetTraceBridge.trace_term_of_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.complete_coefficient_abs_summable_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.cusp_pole_removed_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.cusp_pole_removed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.eventually_near_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.every_modular_cusp_pole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.q_div_eq_qParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.q_div_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCuspGrowth.series_value_continuous_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaFiniteGeneratorBridge.extracted_prefix_eq_of_target_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaFiniteGeneratorBridge.finite_extracted_eq_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaFiniteGeneratorBridge.finite_target_eq_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaFiniteGeneratorBridge.source_trace_eq_finite_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaFiniteHostLoop.finite_target_cell_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaFiniteHostLoop.finite_target_cell_eq_target_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.denom_cocycle_sl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_character_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_character_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_character_pow_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_factor_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_factor_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.eta_square_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.factor_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.factor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaMultiplierSquare.factor_pow_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaNewmanConditions.source_nebentypus_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaNewmanConditions.source_newman_mod_twentyfour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaNewmanConditions.source_signed_newman_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaNewmanConditions.source_twentyfour_divisibility' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaParameters.source_s_divisible' depends on axioms: [propext]
+'Cryptopals.SEAEtaParameters.source_s_le_twelve' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaParameters.source_s_minimal' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaParameters.source_s_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaParameters.source_v_pole_identity' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.extracted_j_polynomial_holomorphic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.extracted_j_polynomial_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.series_value_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.source_residual_holomorphic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.source_residual_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.source_residual_series_eq_function_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.source_residual_zero_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPolynomialIdentity.source_trace_eq_extracted_j_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.ST_lower_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.ordinaryRep_bottom_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.ordinaryRep_top_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.ordinary_rep_not_gamma0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.ordinary_reps_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.prime_coset_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.prime_coset_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.prime_coset_cover_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.proposed_coset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.proposed_coset_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.quotient_identity_ne_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaPrimeCosets.quotient_ordinary_reps_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaSourceModularity.source_character_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaSourceModularity.source_eta_factor_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaSourceModularity.source_quotient_gamma0' depends on axioms: [propext, Classical.choice, Quot.sound]

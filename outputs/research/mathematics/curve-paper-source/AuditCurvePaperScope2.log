@@ -1,0 +1,195 @@
+'Cryptopals.SEAAtkinCandidateScan.actual_trace_is_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinCandidateScan.actual_trace_of_line_orbit_is_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinCandidateScan.candidate_has_projective_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinCandidateScan.finite_prime_divisor_test_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinCandidateScan.mem_candidates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinCandidateScan.mem_candidates_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.fast_degree_model_eq_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.fast_degree_return_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.fast_degree_return_root_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.mem_order_list_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.proper_guard_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.proper_guard_iff_prime_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.scan_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.source_degree_return_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.source_degree_return_root_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinDegreeController.source_degree_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.checked_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.checked_fiber_root_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.checked_injective_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.gcd_checked_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.injective_equivariant_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.norm_value_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.one_step_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.separable_equivariant_eta_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.separable_norm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinFiberToTrace.separable_of_derivative_gcd_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinTraceSign59.companion_neg_scalar_power_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinTraceSign59.companion_prime_divisor_test_neg_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAtkinTraceSign59.neg_mem_candidates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAAtkinTraceSign59.scalar_power_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerCompleteMatching59.combinations_modulus' depends on axioms: [propext]
+'Cryptopals.SEAControllerCompleteMatching59.matching_singleton_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerCompleteMatching59.matching_some_contains_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerCompleteMatching59.ready_combinations_modulus' depends on axioms: [propext]
+'Cryptopals.SEAControllerCompleteMatching59.ready_integer_product' depends on axioms: [propext]
+'Cryptopals.SEAControllerCompleteMatching59.sorted_restrictions_perm' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.complete_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.final_state_is_scheduled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.first_resolve_completes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.first_resolve_some_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.initial_empty_resolve_declines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.nonempty_self_inits_tail' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.pending_covers' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.prefix_state_invariant' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refine_ell' does not depend on any axioms
+'Cryptopals.SEAControllerRefinement59.refine_idempotent' depends on axioms: [propext]
+'Cryptopals.SEAControllerRefinement59.refine_selected_ells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refine_selected_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refine_selected_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refine_selected_retains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refine_selected_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerRefinement59.refinement_state_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerRefinement59.schedule_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerResolve59.curve_order_kills_every_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAControllerResolve59.filter_points_retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerResolve59.resolve_singletons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerResolve59.resolve_some_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerResolve59.single_state_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAControllerResolve59.unique_eq_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_log_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_recovered_of_formal_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_recovered_of_log_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesOdeManualSeries.manual_series_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAElkiesOdeManualSeries.manual_series_future_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesOdeManualSeries.manual_series_host_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAElkiesOdeManualSeries.manual_series_ode_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesOdeManualSeries.manual_zmod_matches_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFastCount59.backends_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastCount59.no_wrong_or_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastCount59.recover_order_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastCount59.recover_trace_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastNativeCount59.count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastNativeCount59.matching_points_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastNativeCount59.native_backends_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastNativeCount59.native_failure_probability_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFastNativeCount59.scan_points_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastNativeCount59.zero_budget_completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastReliability59.automatic_controller_schedule_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFastReliability59.engineering_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastReliability59.failure_event_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFastReliability59.failure_probability_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAFieldActualKernelRecovery59.actual_quotient_kernel_recovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFieldActualKernelRecovery59.host_actual_quotient_recovers_cyclic_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFieldActualKernelRecovery59.host_recovers_actual_cyclic_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAFieldActualKernelRecovery59.host_recovers_actual_cyclic_kernel_char_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalAtkinTrace59.canonical_trace_eq_or_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalAtkinTrace59.original_fast_order_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAPrimeActualTrace.actual_atkin_entries_trace_and_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAPrimeActualTrace.actual_frobenius_matrix_trace_eq_cardinality_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularRetry59.accepted_regular_retry_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRetry59.regular_initial_guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.elkies_return_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.elkies_return_some_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.first_some_is_member' does not depend on any axioms
+'Cryptopals.SEARegularRootLoop59.first_some_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.root_return_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.root_return_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.root_return_some_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularRootLoop59.root_scan_completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAUnitGuardedAtkin59.guarded_degree_retains_actual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAUnitGuardedAtkin59.unit_guarded_generated_fast_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

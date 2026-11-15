@@ -1,0 +1,79 @@
+'Cryptopals.SchoofAutomaticSource.canonical_count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofAutomaticSource.count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofAutomaticSource.language_models_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofAuxiliaryPrefix.convert_prefix_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofAuxiliaryPrefix.prefix_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofAuxiliaryPrefix.to_auxiliary_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.base_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.cube_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.divisionPolynomial_canonical' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SchoofDivisionFree.divisionPolynomial_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.divisionPolynomial_eq_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.divisionPolynomial_returned_meaning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofDivisionFree.even_step_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.odd_step_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.prePsiFuel_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionFree.psi2Fourth_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionSource.base_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionSource.divisionPolynomial_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofDivisionSource.divisionPolynomial_degree_guards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofDivisionSource.divisionPolynomial_returned_meaning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofDivisionSource.psiFuel_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralFrobenius.actual_group_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralFrobenius.actual_trace_hasse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralFrobenius.coordinate_characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralFrobenius.short_curve_characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofGeneralSource.collect_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralSource.recover_order_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneralTorsion.division_polynomial_squarefree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofGeneralTorsion.torsion_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneratedRetry.generated_odd_retry_with_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofGeneratedRetry.initial_component_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofGeneratedRetry.initial_component_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofMemoizedResidue59.division_modulus_memo_eq_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofMemoizedResidue59.execute_memo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofMemoizedResidue59.initial_component_memo_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofMemoizedResidue59.residue_memo_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofMemoizedResidue59.residue_memo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOddSourceRetry.cubic_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOddSourceRetry.odd_retry_correct_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofPrimeResidue.residue_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeResidue.short_curve_isElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeResidue.two_nonzero' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.default_prefix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.next_auxiliary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.next_coprime_and_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.next_prime_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.next_prime_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.select_prefix_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofPrimeSearch.trial_prime_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofRetryController.retryTrace_eq_of_geometric_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofRetryController.retryTrace_eq_of_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofRetryController.retryTrace_sound_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofSourceCRT.instructions_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofSourceCRT.recover_bounded_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofSourceCRT.recover_curve_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofTraceReduction.hasse_integer_sqrt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofTraceReduction.hasse_stopping_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofTraceReduction.trace_equation_modulo' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SchoofTraceReduction.zsmul_emod_of_killed' depends on axioms: [propext]

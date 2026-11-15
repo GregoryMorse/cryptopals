@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current: R10.4c.2/O1, Schoof/SEA/eta paper mapping.**
+**Current: R10.4c.2/O1/P29-R1.1, the projective sign/determinant theorem.**
 **9 acceptance rounds / 27 pending units / 81 ordered actions**, out of
 34 registered units; seven units are checked. The [full round plan](PURE_MATH_ROUNDS.md),
 [agent instructions](PURE_MATH_EXECUTION.md), [contracts](benchmarks/pure-math-execution-contracts.json)
@@ -26,7 +26,7 @@ Execute the pending queue consecutively:
 
 | Round | Ordered work | Exit | Reuse-only focused hours |
 | --- | --- | --- | ---: |
-| R10.4c | .2 Schoof/SEA/eta; .3 lattices/readout; .4 join | Thirteen-paper manifest | 0.75-2.25 |
+| R10.4c | .2 Schoof/SEA/eta and P29-R1; .3 lattices/readout; .4 join | Thirteen-paper manifest | 3.75-8.25 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge failure/domain rows; .3 errata | All-scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity/paper composition; .2 A6e.2 acceptance; .3 commit/build forecast | Complete complexity acceptance | 0.5-1 |
@@ -36,17 +36,22 @@ Execute the pending queue consecutively:
 | R11.4 | .1 release completeness; .2 isolated arithmetic/reference receipts; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 consistent ledgers; .2 exact delegated handoffs; .3 final math publication | Mathematical handoff | 0.5-1 |
 
-The allowance is **5.25-11.25 focused hours plus build waits**, low confidence
+The allowance is **8.25-17.25 focused hours plus build waits**, low confidence
 and conditional on reuse. The completed .1 allowance and all its repair
 reserves are retired. An evidenced new omission gets an exact statement,
 domain, bounded repair and revised estimate. Forecast final build waits
 from the deduplicated graph at R10.5/R11.1.
 
-Immediate order: O1 map P28-P30/P30a torsion/Frobenius/exceptional/residue/CRT
-and full original-input entries; O2 trace eta multiplier, both congruences,
-character, exponent, precision and kernel identities; O3 compare actual full
-finite/asymptotic costs and deterministic fallback with conditional paper
-claims. Reuse the closed constructions; rebuild only a changed affected closure.
+Immediate order: the [curve-paper audit and repair](CURVE_PAPER_SCOPE_WORK.md)
+map 26 bundles / 412 declarations, but required Proposition 6.3 remains
+unproved. Its three ordered internal rounds are R1.1 general projective
+sign/determinant, R1.2 complete cycle/factor-count parity including fixed
+points, and R1.3 actual Frobenius/guarded-fiber transfer. The 3-6-hour repair
+reserve is explicit in the revised allowance; reforecast after R1.1.
+A complete algebraic proof route is written and all 41,952 invertible
+matrices over five small fields pass an independent convention check.
+Finite cases are not a general proof. Then finish eta/cost acceptance O2/O3;
+reuse unchanged counter constructions and rebuild only affected sources.
 
 Finish whole acceptance gates in sustained sessions and commit checked
 packages promptly. Keep one owned compiler, Lean 4.35.0-rc3 and unchanged

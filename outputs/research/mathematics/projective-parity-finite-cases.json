@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceSha256": "b473f7796a5f7aef17b06161df2d7f07a3d8b45cbb2daf89f5b3b552e9627f0c",
+  "coordinateSourceSha256": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b",
+  "convention": "none -> (1,0); some r -> (r,-1); coordinate=-x/y; p represents none in this finite checker.",
+  "cases": [
+    {
+      "prime": 3,
+      "invertibleMatrices": 48,
+      "classes": {
+        "scalar": 2,
+        "repeated_eigenvalue": 16,
+        "split": 12,
+        "nonsplit": 18
+      }
+    },
+    {
+      "prime": 5,
+      "invertibleMatrices": 480,
+      "classes": {
+        "scalar": 4,
+        "repeated_eigenvalue": 96,
+        "split": 180,
+        "nonsplit": 200
+      }
+    },
+    {
+      "prime": 7,
+      "invertibleMatrices": 2016,
+      "classes": {
+        "scalar": 6,
+        "repeated_eigenvalue": 288,
+        "split": 840,
+        "nonsplit": 882
+      }
+    },
+    {
+      "prime": 11,
+      "invertibleMatrices": 13200,
+      "classes": {
+        "scalar": 10,
+        "repeated_eigenvalue": 1200,
+        "split": 5940,
+        "nonsplit": 6050
+      }
+    },
+    {
+      "prime": 13,
+      "invertibleMatrices": 26208,
+      "classes": {
+        "scalar": 12,
+        "repeated_eigenvalue": 2016,
+        "split": 12012,
+        "nonsplit": 12168
+      }
+    }
+  ],
+  "totalInvertibleMatrices": 41952,
+  "checked": "All projective permutations, full cycles INCLUDING fixed points, Euler determinant character, and pivot-based Gaussian factorization.",
+  "fixedPointWarning": {
+    "prime": 3,
+    "matrix": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "cycleLengths": [
+      1,
+      3
+    ],
+    "fullCycleCount": 2,
+    "nontrivialCycleCount": 1,
+    "correctSign": 1,
+    "incorrectSignFromNontrivialCycleCount": -1
+  },
+  "generalLeanTheoremProved": false,
+  "modularFiberFactorizationProved": false,
+  "newFailureProbabilityClaim": false,
+  "completeR104c2": false,
+  "completeGoal": false
+}

@@ -129,6 +129,17 @@ def check_execution_contracts(ids, pending, allowances):
     assert pending_internal
     assert contracts['currentUnitTask'] == pending[0]
     assert contracts['currentInternalTask'] == pending[0] + '/' + pending_internal[0]
+    if pending[0] == 'R10.4c.2':
+        repairs = rows[0]['requiredMathematicalRepairs']
+        assert len(repairs) == 1 and repairs[0]['id'] == 'P29-R1'
+        repair = repairs[0]
+        assert repair['status'] == 'pending'
+        assert (ROOT/repair['worksheet']).is_file()
+        assert [packet['id'] for packet in repair['rounds']] == ['R1.1','R1.2','R1.3']
+        assert all(len(packet['statement']) >= 100 for packet in repair['rounds'])
+        assert [sum(Decimal(str(p['focusedHours'][i])) for p in repair['rounds']) for i in range(2)] == [
+            Decimal(str(v)) for v in repair['focusedHours']]
+        assert repair['focusedHours'] == [3,6] and rows[0]['focusedHours'] == [3.25,6.75]
     if 'R10.4c.1' in contracts['completedUnitWorksheets']:
         group_scope = contracts['completedUnitWorksheets']['R10.4c.1']
         assert [step['id'] for step in group_scope] == ['C1','C2','C3']

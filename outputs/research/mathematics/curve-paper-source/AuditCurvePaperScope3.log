@@ -1,0 +1,157 @@
+'Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_eta_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_fiber_separable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_kernel_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAllAcceptedKernelProduct59.all_accepted_kernel_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAAllAcceptedKernelProduct59.all_accepted_subgroups_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexEllipticEtaNorm.finite_generator_eq_elliptic_kernel_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexEllipticEtaNorm.finite_generator_root_iff_elliptic_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexEllipticEtaNorm.indexedEllipticKernelEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexEllipticKernelComplete.all_elliptic_kernel_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexEllipticKernelComplete.cosetEllipticKernelEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexMarkedBasisStabilizer.same_marked_line_eta_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexMarkedBasisStabilizer.same_marked_line_iff_gamma0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAElkiesVeluInvariantDifferentialActual.short_velu_invariant_differential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.assemble_congr_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.assembled_finite_generator_eq_conjugate_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.assembled_trace_eq_conjugate_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.denominators_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.finite_generator_conjugate_is_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.power_sum_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaAnalyticNorm.recover_congr_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCanonicalRegularTarget59.actual_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaCanonicalRegularTarget59.actual_fourth_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCanonicalRegularTarget59.actual_signed_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCanonicalRegularTarget59.generated_signed_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaCanonicalRegularTarget59.locally_actual_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaGeneratedRelation59.actual_conjugate_is_generated_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaGeneratedRelation59.generated_relation_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaGeneratedRelation59.symbolic_recover_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaGeneratedRelation59.trace_polynomial_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaGuardedTransfer59.cleared_identity_divisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaGuardedTransfer59.specialized_rational_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaIntegralNorm59.every_norm_cell_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaIntegralNorm59.every_norm_coefficient_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaIntegralNorm59.full_norm_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.analytic_identity_at_prime_extension_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.analytic_identity_at_specialized_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.complex_embedding_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.complex_embedding_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.complex_localized_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.evaluation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.inverse_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.localized_norm_dvd_of_analytic_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.mapped_inverse_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_top_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.norm_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaLocalizedNorm59.prime_localized_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_fourth_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_serre_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaRegularFourthAnalytic59.generated_regular_fourth_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAEtaRegularFourthAnalytic59.implicit_product_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.accepted_is_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.accepted_kernel_is_cyclic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.accepted_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.recovery_iff_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.small_integer_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.source_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.specialized_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularCyclicKernel59.specialized_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularOriginalKernel59.acceptance_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEARegularOriginalKernel59.accepted_original_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularOriginalKernel59.native_kernel_monic_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularOriginalKernel59.specialized_kernel_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEARegularOriginalKernel59.unscale_is_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAVeluGenericActualTargetCurve.actual_velu_curve_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAVeluGenericActualTargetCurve.actual_velu_curve_coefficients_at_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAVeluGenericActualTargetCurve.actual_velu_curve_eq_root_sum_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAVeluGenericActualTargetCurve.actual_velu_curve_eq_root_sum_target_at_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

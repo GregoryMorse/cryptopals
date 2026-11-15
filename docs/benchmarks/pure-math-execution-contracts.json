@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 9,
   "remainingWorkUnits": 27,
   "provisionalFocusedHours": [
-    5.25,
-    11.25
+    8.25,
+    17.25
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -95,20 +95,22 @@
         "docs/benchmarks/paper-scope-p25-p27-p31.json"
       ],
       "focusedHours": [
-        0.25,
-        0.75
+        3.25,
+        6.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/SCHOOF_COMPLEXITY_WORK.md",
         "docs/SEA_COMPLEXITY_WORK.md",
         "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
-        "docs/SEA_ETA_GENERATOR_WORK.md"
+        "docs/SEA_ETA_GENERATOR_WORK.md",
+        "docs/CURVE_PAPER_SCOPE_WORK.md"
       ],
       "requiredStatements": [
         "Map P28-P30 and P30a classical torsion/Frobenius/exceptional/residue/CRT and full Schoof/SEA completion routes.",
         "Match eta multiplier, both congruences, character, selected exponent, precision and kernel/isogeny identities to checked source results.",
-        "Retain original-input selector/budget domains, deterministic fallback and the supported implementation cost versus stronger conditional paper costs."
+        "Retain original-input selector/budget domains, deterministic fallback and the supported implementation cost versus stronger conditional paper costs.",
+        "Prove the required Proposition 6.3 projective sign/determinant-character and complete factor-count parity consequence on its actual checked fiber domain; order-candidate retention alone is insufficient."
       ],
       "plannedEvidence": [
         "docs/benchmarks/paper-scope-p28-p30a.json"
@@ -116,13 +118,14 @@
       "validation": "Reuse closed curve/eta/complexity receipts by exact hash and compare required primary sections; no unchanged curve rebuild.",
       "rejectClosureIf": [
         "An optimized paper complexity is assigned to a different implemented schedule.",
-        "A prime-type, precision or fallback-completeness premise is suppressed."
+        "A prime-type, precision or fallback-completeness premise is suppressed.",
+        "P29 Proposition 6.3 is only named or replaced by the different discriminant/order-candidate theorem."
       ],
       "status": "pending",
       "executionSteps": [
         {
           "step": 1,
-          "action": "Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts."
+          "action": "Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts. Required repair P29-R1 executes R1.1 general projective sign/determinant, R1.2 full cycle/factor count including fixed points, and R1.3 actual Frobenius/fiber transfer before paper acceptance."
         },
         {
           "step": 2,
@@ -133,7 +136,46 @@
           "action": "Compare deterministic completion and supported full-entry costs with each stronger conditional paper claim; retain prime-type, admission and availability premises and publish the manifest."
         }
       ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "requiredMathematicalRepairs": [
+        {
+          "id": "P29-R1",
+          "worksheet": "docs/CURVE_PAPER_SCOPE_WORK.md",
+          "focusedHours": [
+            3,
+            6
+          ],
+          "status": "pending",
+          "rounds": [
+            {
+              "id": "R1.1",
+              "focusedHours": [
+                1.5,
+                3
+              ],
+              "statement": "Every invertible matrix over every odd prime field acts on the full projective line by a permutation whose sign is the quadratic character of its determinant."
+            },
+            {
+              "id": "R1.2",
+              "focusedHours": [
+                1,
+                2
+              ],
+              "statement": "Include fixed points in the full cycle count, prove sign=(-1)^s on the even-size projective line, and identify actual root-Frobenius cycles with complete irreducible factor count."
+            },
+            {
+              "id": "R1.3",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Substitute the actual determinant p mod ell, torsion action and checked finite-field fiber correspondence, retain all unit/multiplicity domains, and rerun affected source/name checks before accepting the four-paper scope."
+            }
+          ],
+          "sourceAuditReceipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
+          "sourceAuditReceiptSha256": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d"
+        }
+      ]
     },
     {
       "task": "R10.4c.3",
@@ -1288,7 +1330,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4c.2/O1",
-  "currentInternalTaskContract": "docs/PURE_MATH_EXECUTION.md",
+  "currentInternalTaskContract": "docs/CURVE_PAPER_SCOPE_WORK.md",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1320,7 +1362,12 @@
     {
       "id": "O1",
       "status": "pending",
-      "action": "Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain."
+      "action": "Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain. The 26-bundle/412-name source matrix exposes required P29-R1: first prove the general projective-action sign/determinant law, then full-cycle factor parity and the actual guarded Frobenius/fiber transfer. Follow R1.1-R1.3 in docs/CURVE_PAPER_SCOPE_WORK.md; this substep remains pending.",
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
+        "sha256": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d",
+        "acceptanceField": "completeScopeSourceNameAudit"
+      }
     },
     {
       "id": "O2",

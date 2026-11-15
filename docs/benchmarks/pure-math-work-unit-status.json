@@ -62,7 +62,9 @@
     },
     {
       "task": "R10.4c.2",
-      "status": "pending"
+      "status": "pending",
+      "sourceAuditReceipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
+      "requiredMathematicalRepair": "P29-R1"
     },
     {
       "task": "R10.4c.3",

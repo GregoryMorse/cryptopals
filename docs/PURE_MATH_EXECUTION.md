@@ -43,15 +43,15 @@ compiler call, short turn or context boundary. Continue consecutive rounds.
 
 ## Estimates and review risks
 
-The allowances below cover focused audit/edit work **only if existing proofs
-can be reused**. They are low-confidence planning allowances, not measured
-effort or a completion deadline. New required mathematics is not silently
-included. Forecast build waits from the deduplicated graph at R10.5/R11.1.
+The allowances combine base audit/edit work, conditional on proof reuse,
+and explicitly named new-proof reserves. They are low-confidence planning
+allowances, not measured effort or a completion deadline. Unlisted new
+mathematics is not silently included. Forecast build waits at R10.5/R11.1.
 Record compiler seconds, retries and waiting separately.
 
-| Round | Pending units | Reuse-only focused hours |
+| Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4c | 3 | 0.75–2.25 |
+| R10.4c | 3 | 3.75–8.25 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **27** | **5.25–11.25 plus build waits** |
+| **Total** | **27** | **8.25–17.25 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -75,7 +75,10 @@ exact contrary evidence identifies a required omission.
 The current work unit is **R10.4c.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**O1 (pending):** Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain.
+**O1 (pending):** Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain. The 26-bundle/412-name source matrix exposes required P29-R1: first prove the general projective-action sign/determinant law, then full-cycle factor parity and the actual guarded Frobenius/fiber transfer. Follow R1.1-R1.3 in docs/CURVE_PAPER_SCOPE_WORK.md; this substep remains pending.
+
+Checked component: [docs/benchmarks/curve-paper-scope-audit-checkpoint.json](benchmarks/curve-paper-scope-audit-checkpoint.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
 
 **O2 (pending):** Trace the existing eta multiplier, both congruences, character, chosen exponent, precision and kernel/isogeny identities to exact checked declarations, including exceptional and denominator branches.
 
@@ -89,19 +92,29 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`.
 
-**Reuse-only allowance:** 0.25–0.75 focused hours.
+**Allowance including named repair:** 3.25–6.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/SCHOOF_COMPLEXITY_WORK.md`, `docs/SEA_COMPLEXITY_WORK.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/SEA_ETA_GENERATOR_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/SCHOOF_COMPLEXITY_WORK.md`, `docs/SEA_COMPLEXITY_WORK.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/SEA_ETA_GENERATOR_WORK.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`.
 
 **Required mathematical or publication obligations:**
 
 - Map P28-P30 and P30a classical torsion/Frobenius/exceptional/residue/CRT and full Schoof/SEA completion routes.
 - Match eta multiplier, both congruences, character, selected exponent, precision and kernel/isogeny identities to checked source results.
 - Retain original-input selector/budget domains, deterministic fallback and the supported implementation cost versus stronger conditional paper costs.
+- Prove the required Proposition 6.3 projective sign/determinant-character and complete factor-count parity consequence on its actual checked fiber domain; order-candidate retention alone is insufficient.
+
+**Required repair P29-R1 (pending):** 3–6 hours are included above.
+Exact domains, proof route and exit evidence: [docs/CURVE_PAPER_SCOPE_WORK.md](CURVE_PAPER_SCOPE_WORK.md).
+
+| Internal round | Required statement | Hours |
+| --- | --- | ---: |
+| R1.1 | Every invertible matrix over every odd prime field acts on the full projective line by a permutation whose sign is the quadratic character of its determinant. | 1.5–3 |
+| R1.2 | Include fixed points in the full cycle count, prove sign=(-1)^s on the even-size projective line, and identify actual root-Frobenius cycles with complete irreducible factor count. | 1–2 |
+| R1.3 | Substitute the actual determinant p mod ell, torsion action and checked finite-field fiber correspondence, retain all unit/multiplicity domains, and rerun affected source/name checks before accepting the four-paper scope. | 0.5–1 |
 
 **Execute in order:**
 
-1. Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts.
+1. Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts. Required repair P29-R1 executes R1.1 general projective sign/determinant, R1.2 full cycle/factor count including fixed points, and R1.3 actual Frobenius/fiber transfer before paper acceptance.
 2. Check torsion/Frobenius/exceptional residues and CRT, eta multiplier/congruences/character, chosen exponent, precision and kernel identities by exact endpoint.
 3. Compare deterministic completion and supported full-entry costs with each stronger conditional paper claim; retain prime-type, admission and availability premises and publish the manifest.
 
@@ -111,6 +124,7 @@ steps below do not replace or close the registered acceptance unit.
 
 - An optimized paper complexity is assigned to a different implemented schedule.
 - A prime-type, precision or fallback-completeness premise is suppressed.
+- P29 Proposition 6.3 is only named or replaced by the different discriminant/order-candidate theorem.
 
 **Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p28-p30a.json`.
 
@@ -120,7 +134,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4c.2`.
 
-**Reuse-only allowance:** 0.25–1 focused hours.
+**Allowance conditional on reuse:** 0.25–1 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/LLL_POLYNOMIAL_WORK.md`, `docs/LLL_EXPRESSION_WORK.md`, `docs/LATTICE_ARRAY_REFINEMENT.md`.
 
@@ -151,7 +165,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4c.3`.
 
-**Reuse-only allowance:** 0.25–0.5 focused hours.
+**Allowance conditional on reuse:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -183,7 +197,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4c.4`.
 
-**Reuse-only allowance:** 0.25–0.5 focused hours.
+**Allowance conditional on reuse:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`.
 
@@ -214,7 +228,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4d.1`.
 
-**Reuse-only allowance:** 0.25–0.75 focused hours.
+**Allowance conditional on reuse:** 0.25–0.75 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -245,7 +259,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4d.2`.
 
-**Reuse-only allowance:** 0.25–0.25 focused hours.
+**Allowance conditional on reuse:** 0.25–0.25 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -277,7 +291,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4d.3`.
 
-**Reuse-only allowance:** 0.25–0.5 focused hours.
+**Allowance conditional on reuse:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/PAPER_SCOPE_P1_P15_WORK.md`.
 
@@ -307,7 +321,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4e.1`.
 
-**Reuse-only allowance:** 0.25–0.75 focused hours.
+**Allowance conditional on reuse:** 0.25–0.75 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`.
 
@@ -337,7 +351,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4e.2`.
 
-**Reuse-only allowance:** 0.25–0.25 focused hours.
+**Allowance conditional on reuse:** 0.25–0.25 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/CRYPTOPALS_ERRATA.md`, `docs/MD4_ERRATA.md`, `docs/RELIABILITY.md`.
 
@@ -369,7 +383,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.4e.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/SCHOOF_COMPLEXITY_WORK.md`, `docs/SEA_COMPLEXITY_WORK.md`, `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -399,7 +413,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.5.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/MATHEMATICAL_GAPS.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`.
 
@@ -429,7 +443,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.5.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -461,7 +475,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R10.5.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
@@ -491,7 +505,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.1.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `scripts/build_lean_serial.py`, `scripts/check_proof_coverage.py`.
 
@@ -521,7 +535,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.1.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/FORMALIZATION_STATUS.md`.
 
@@ -553,7 +567,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.1.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `.gitattributes`, `scripts/build_lean_serial.py`.
 
@@ -583,7 +597,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.2.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `scripts/check_proof_coverage.py`, `docs/RELIABILITY.md`, `docs/RESEARCH_PAPERS.md`.
 
@@ -613,7 +627,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.2.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `scripts/build_lean_serial.py`.
 
@@ -645,7 +659,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.2.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `scripts/build_lean_serial.py`, `docs/PURE_MATH_ROUNDS.md`.
 
@@ -675,7 +689,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.3.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `scripts/check_proof_coverage.py`, `docs/PURE_MATH_ROUNDS.md`.
 
@@ -705,7 +719,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.3.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/PURE_MATH_ROUNDS.md`.
 
@@ -737,7 +751,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.3.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`.
 
@@ -767,7 +781,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.4.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/FORMALIZATION_STATUS.md`.
 
@@ -797,7 +811,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.4.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `.gitattributes`, `docs/PURE_MATH_ROUNDS.md`.
 
@@ -829,7 +843,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.4.3`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/REMAINING_GAPS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`.
 
@@ -859,7 +873,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.5.1`.
 
-**Reuse-only allowance:** 0.2–0.4 focused hours.
+**Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/MATHEMATICAL_GAPS.md`, `docs/RELIABILITY.md`, `docs/COLLISION_NATIVE_HANDOFF.md`.
 
@@ -889,7 +903,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `R11.5.2`.
 
-**Reuse-only allowance:** 0.1–0.2 focused hours.
+**Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/REMAINING_GAPS.md`.
 

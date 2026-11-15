@@ -55,12 +55,12 @@ def render() -> str:
         '   distinguish reused component checks, receipt unions and candidate inventories',
         '   from a new publication count. The published baseline remains 8,691.', '',
         '## Estimates and review risks', '',
-        'The allowances below cover focused audit/edit work **only if existing proofs',
-        'can be reused**. They are low-confidence planning allowances, not measured',
-        'effort or a completion deadline. New required mathematics is not silently',
-        'included. Forecast build waits from the deduplicated graph at R10.5/R11.1.',
+        'The allowances combine base audit/edit work, conditional on proof reuse,',
+        'and explicitly named new-proof reserves. They are low-confidence planning',
+        'allowances, not measured effort or a completion deadline. Unlisted new',
+        'mathematics is not silently included. Forecast build waits at R10.5/R11.1.',
         'Record compiler seconds, retries and waiting separately.', '',
-        '| Round | Pending units | Reuse-only focused hours |',
+        '| Round | Pending units | Focused hours including named repairs |',
         '| --- | ---: | ---: |',
     ]
     for round_id in contracts['roundOrder']:
@@ -104,10 +104,18 @@ def render() -> str:
             lower, upper = row['focusedHours']
             lines.extend([f'#### {row["task"]}', '',
                 '**Dependency:** ' + ', '.join(f'`{value}`' for value in row['dependsOn']) + '.', '',
-                f'**Reuse-only allowance:** {lower}–{upper} focused hours.', '',
+                f'**Allowance{" including named repair" if row.get("requiredMathematicalRepairs") else " conditional on reuse"}:** {lower}–{upper} focused hours.', '',
                 '**Existing inputs:** ' + ', '.join(f'`{path}`' for path in row['inputAnchors']) + '.', '',
                 '**Required mathematical or publication obligations:**', ''])
             lines.extend('- ' + value for value in row['requiredStatements'])
+            for repair in row.get('requiredMathematicalRepairs', []):
+                low, high = repair['focusedHours']
+                lines.extend(['', f'**Required repair {repair["id"]} ({repair["status"]}):** {low}–{high} hours are included above.',
+                    f'Exact domains, proof route and exit evidence: [{repair["worksheet"]}]({repair["worksheet"].removeprefix("docs/")}).', '',
+                    '| Internal round | Required statement | Hours |', '| --- | --- | ---: |'])
+                for packet in repair['rounds']:
+                    lo, hi = packet['focusedHours']
+                    lines.append(f'| {packet["id"]} | {packet["statement"]} | {lo}–{hi} |')
             lines.extend(['', '**Execute in order:**', ''])
             lines.extend(f'{step["step"]}. {step["action"]}' for step in row['executionSteps'])
             lines.extend(['', '**Validation:** ' + row['validation'], '',
