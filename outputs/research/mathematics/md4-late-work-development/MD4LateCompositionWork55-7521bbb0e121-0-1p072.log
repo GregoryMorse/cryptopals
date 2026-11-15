@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\MD4LateCompositionWork55.lean:65:27: warning: This simp argument is unused:
+  observed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_none, Option.map_none]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4LateCompositionWork55.lean:66:32: warning: This simp argument is unused:
+  observed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,14 @@
+{
+  "kind": "dependency-preflight-rejected",
+  "compilerStarted": false,
+  "dependency": "MD4LateWork55",
+  "dependencySourceSha256": "c97d3a53512090eebe6a2df5fa3b5eafdb8ed9d76ed278f374ccae87bbf09ab0",
+  "description": "The parent failed; the dependent controller refused to start Lean.",
+  "windowsMeasurement": {
+    "module": "MD4PreparationWork55",
+    "exitCode": 1,
+    "windowsJobMemoryCapMiB": 3072,
+    "peakJobMemoryMiB": 43.488,
+    "peakProcessMemoryMiB": 43.488
+  }
+}

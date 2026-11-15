@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\MD4SignedRepairWork55.lean:69:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  0 ≤ a ≤ 11
+  6*a - b ≥ -17
+  6*a - c ≤ -18
+where
+ a := ↑↑start
+ b := ↑(MD4StepLoops55.fold (MD4A5Work55.restoreTarget MD4.initial block) (rewriteWord block ⟨0, ⋯⟩ ⟨↑start, ⋯⟩ word)
+      [⟨↑start + 1, ⋯⟩, ⟨↑start + 2, ⋯⟩, ⟨↑start + 4, ⋯⟩]).forward
+ c := ↑(MD4StepLoops55.fold (MD4A5Work55.restoreTarget MD4.initial block)
+      (rewriteWord block ⟨0, repair._proof_2⟩ ⟨↑start, ⋯⟩ word) (indices start)).forward

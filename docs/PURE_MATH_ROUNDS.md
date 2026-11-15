@@ -1,9 +1,9 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the **complete three-branch B5 schedule** and its
-65-name source/axiom check. Initial/A5, D5 and C5 remain accepted in
-`09c1f47e`, `8793770e` and `fac1f844`. The next unproved schedule is
-**W3.b-late-A6-D6-C6**; W3 and its parent acceptance gate remain open.
+Updated 2026-11-15 after the **complete preparation price producer** and
+its 56-name source/axiom check. Earlier stages remain accepted in
+`09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. The next unproved schedule is
+**W3.c-verifier-schedule**; W3 and its parent acceptance gate remain open.
 The corrected 124-condition MD4 collision is proved in 27 new modules with
 239 exact checked names. W3-W5 remain open. P16-P18 already pass with
 19 required-result bundles and a joined standard-axiom query of 597 exact
@@ -48,13 +48,17 @@ also checks the complete C5-entry result and its 1632/60 step bound. The
 branches and complete initial preparation through C5 at 3282/70 steps.
 The [65-name B5 component](MD4_B5_WORK_COMPONENT.md) now proves all three
 B5 branches and the complete initial pipeline through B5 at 3822/70.
-Late A6/D6/C6 and the verifier still need their price producers.
+The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) now
+proves all remaining modifiers and complete host/executable preparation,
+at most 4352 forward/88 inverse steps for every input. The verifier still
+needs its price producer, followed by the full cost substitution.
 
 The five registered W3 packages have individual source anchors, quantified
 claims, planned evidence and commit boundaries in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages). Their order is
-C5's six branches and B5's three branches (checked), the late stages, the
-verifier, then full cost composition. Three remain pending. These packages refine the existing W3 unit;
+C5's six branches, B5's three branches and complete late/preparation work
+(checked), then the verifier and full cost composition. Two remain pending.
+These packages refine the existing W3 unit;
 they do not inflate the round count or count as accepted proof work.
 
 After that, finish the conditional RC4 review and nine-paper join before

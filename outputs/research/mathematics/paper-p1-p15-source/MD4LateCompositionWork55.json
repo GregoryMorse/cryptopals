@@ -1,0 +1,19 @@
+{
+  "module": "MD4LateCompositionWork55",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.051,
+  "sourceSha256": "65fd8a8a3466e6e58a2928a8f09b17f32edc816fcd02f8c7d10b449bdbb744ae",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+    "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c"
+  }
+}

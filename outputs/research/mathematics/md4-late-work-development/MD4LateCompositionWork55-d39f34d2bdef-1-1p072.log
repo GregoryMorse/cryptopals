@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\MD4LateCompositionWork55.lean:62:36: error: Tactic `rfl` failed: The left-hand side
+  Option.map late (((some value).bind a).bind b)
+is not definitionally equal to the right-hand side
+  (some value).bind fun first => (a first).bind fun next => Option.map late (b next)
+
+case some.none
+α : Type
+a b : α → Option α
+late : α → α
+value : α
+⊢ Option.map late (((some value).bind a).bind b) =
+    (some value).bind fun first => (a first).bind fun next => Option.map late (b next)
+D:\Source\Repos\cryptopals\lean\MD4LateCompositionWork55.lean:62:36: error: Tactic `rfl` failed: The left-hand side
+  Option.map late (((some value).bind a).bind b)
+is not definitionally equal to the right-hand side
+  (some value).bind fun first => (a first).bind fun next => Option.map late (b next)
+
+case some.some
+α : Type
+a b : α → Option α
+late : α → α
+value val✝ : α
+⊢ Option.map late (((some value).bind a).bind b) =
+    (some value).bind fun first => (a first).bind fun next => Option.map late (b next)

@@ -42,14 +42,19 @@ branches and their complete 540/0 bound. Initial preparation through B5
 costs at most 3822 forward/70 inverse steps and returns all three B5
 targets for every input. Every selector/replay rejection path is priced.
 
-Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): late A6/D6/C6 prices,
-then the independent verifier and full cost composition. Reuse the checked
-initial/A5/D5/C5/B5 counters and
+The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) now
+checks all remaining modifiers and the complete preparation program.
+Its result equals the actual host and executable source for every input,
+returns successfully, and costs at most 4352 forward/88 inverse steps.
+The weighted price bound holds for all natural forward/inverse unit prices.
+
+Next, follow [W3.c-W3.d](MD4_PAPER_SCOPE_WORK.md): the independent verifier
+and full cost composition. Reuse all checked preparation counters and
 generic predicate/guard/loop/optional-result interfaces. W3 stays open
 until both complete preparation and verification price producers pass.
 The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
-each have a quantified contract, exact inputs and evidence; C5 and B5 are
-checked, and three packages remain pending.
+each have a quantified contract, exact inputs and evidence; C5, B5 and
+late/preparation work are checked, and two packages remain pending.
 Finish W4/W5 next. No parent unit or round allowance is retired here.
 
 ## Latest acceptance
