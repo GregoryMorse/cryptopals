@@ -668,11 +668,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T08:25:24.818832+00:00",
+  "recordedAtUtc": "2026-11-15T09:14:22.228052+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "b392381b199aeeee1032253efe4cd3b2221d4e1fb80350c20577bb44780fe0e8",
+    "planSha256": "3023fc763f7eaeec4b4e1146729dc010b4768096c2c19ce0092d96a75001e2a9",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -780,38 +780,43 @@
     ],
     "completeR104b2": true,
     "completeR104b3": true,
-    "executionContractsSha256": "86cb98e47b302a79418019e6d5ee883e38839d9b050c344b3b8ba2b485ff0c44"
+    "executionContractsSha256": "0a9ba05c4a892a9debdaf1181ffed570a0f78fd4ad7340be837fdb0dc0ff7176",
+    "currentMathematicalSubstep": "R10.4b.4/W3",
+    "currentUnitCheckedSubsteps": [
+      "W1",
+      "W2"
+    ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "b392381b199aeeee1032253efe4cd3b2221d4e1fb80350c20577bb44780fe0e8",
-    "docs/PURE_MATH_NEXT.md": "4974a3c0b36f5683fbb6403231a6b4fcba392ec0e088ed1d8d7a77e257c9c1ce",
+    "docs/PURE_MATH_ROUNDS.md": "3023fc763f7eaeec4b4e1146729dc010b4768096c2c19ce0092d96a75001e2a9",
+    "docs/PURE_MATH_NEXT.md": "8874e8df174132db9790e4300db01c5b62cc01d246c33cbac166ed57263a4000",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "93a54b4c3254cb3b902a6c5431f0bbe8727c0eeb02db50bbfb2cc27fbe0d575a",
-    "docs/REMAINING_GAPS.md": "3f9671c9c5188b6e820b7975b5c41d8f23b03d23e79bb359dd068d5e1920a437",
+    "docs/MATHEMATICAL_GAPS.md": "e54f04d93487850bdad341a85b6c2cfeffebd4f72d6ccecf0e6e9d1611fb726f",
+    "docs/REMAINING_GAPS.md": "8b5b6bc072f8907b62db2fb15e39683e39026d1a8b0b0e96ddea0ad6e7b1086e",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "8367076781c7f7697c853172e4ddf9218faaf87b611b307de0ab438b32893c9f",
+    "docs/RESEARCH_PAPERS.md": "1ad256a1ed887d688eef879e6430e49ba7e3700abe2f44fb138b7636d625a8e1",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "3a3d09d2b8832c89ded3e133fad7133dc3b40047e395c7bc0d25457f25781b57",
+    "scripts/check_pure_math_round_plan.py": "990272cab185c0d4a23d58c4b1f794b205d200b45320ba92700693a4eaa44708",
     "docs/benchmarks/pure-math-work-unit-status.json": "c0e3651028133d2d61416bcb58ff5b56f647414571f4ed96feeacbfa15ab2821",
-    "docs/benchmarks/pure-math-execution-contracts.json": "86cb98e47b302a79418019e6d5ee883e38839d9b050c344b3b8ba2b485ff0c44",
+    "docs/benchmarks/pure-math-execution-contracts.json": "0a9ba05c4a892a9debdaf1181ffed570a0f78fd4ad7340be837fdb0dc0ff7176",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
-    "docs/MD4_PAPER_SCOPE_WORK.md": "72e17c24ba561c7e5bb755d749c8726e08a22e47225a5b8215e44f756e489f2b",
-    "outputs/research/mathematics/snapshot_round_plan.py": "64730df7e301cce4014eb71e09d1ae09070f5c67a3a64815f59e5f7a881b47f6",
-    "docs/benchmarks/md4-paper-extensions-source-checkpoint.json": "2a92a48a592839f33363f30406cdf640ceb213779a196a995ed75cc21497cbe9",
-    "docs/MD4_PAPER_EXTENSIONS_WORK.md": "d578968e75ea447a3387e43d08feeff37f225ee4e7cff1957e09206244f51233"
+    "docs/MD4_PAPER_SCOPE_WORK.md": "5b96f67460555e679ca3efb5954712087cd46261e6e9e4c469095be99f0402bc",
+    "outputs/research/mathematics/snapshot_round_plan.py": "4714311f0da3317377e25c7f4cde857cb260d169086f1da8e6937c7a38a89de9",
+    "docs/benchmarks/md4-paper124-source-checkpoint.json": "3b72f879957bab87c0d13569314190e5d8ec6fbeff8c223fa74b1bc7a4d5dce1",
+    "docs/MD4_PAPER124_WORK.md": "cc7fbf28f9f1616868891b1c74e9461f68a0760ed0314e21c3b0e79640a2bfc8"
   },
-  "sourceCheckpointCommit": "a92c31295f674c82cb316d6743056b5645b0f4a9",
+  "sourceCheckpointCommit": "84c490181a550b6cbf7a0c944e548d7f74d8208f",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/MD4_PAPER_EXTENSIONS_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/MD4_PAPER124_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

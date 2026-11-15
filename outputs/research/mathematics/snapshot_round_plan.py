@@ -22,6 +22,7 @@ PROJECTION = [
     'completeR104b2',
     'completeR104b3',
     'executionContractsSha256',
+    'currentMathematicalSubstep', 'currentUnitCheckedSubsteps',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -63,6 +64,10 @@ def main() -> None:
     assert state['completedWithinCurrentRoundTasks'] == report['checkedWithinOpenRounds']
     assert state['executionWorkUnitsByRound'] == {row['round']: len(row['workUnitIds']) for row in report['roundContracts']}
     assert state['nextExecutionTask'] == report['nextExecutionTask']
+    contracts = load(ROOT / 'docs/benchmarks/pure-math-execution-contracts.json')
+    assert state['currentMathematicalSubstep'] == contracts['currentInternalTask']
+    assert state['currentUnitCheckedSubsteps'] == [
+        step['id'] for step in contracts['currentUnitSubsteps'] if step['status'] == 'checked']
     projection = {key: state[key] for key in PROJECTION}
     snapshot = load(TARGET) if mode == 'verify' else None
     component_path = state['currentReceipt'] if snapshot is None else snapshot['currentMathematicalComponentReceipt']

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T06:56:09.826059+00:00",
+  "recordedAtUtc": "2026-11-15T09:12:10.797153+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -103,7 +103,10 @@
         "docs/MD4_ERRATA.md",
         "docs/MD4_HOST_REFINEMENT.md",
         "docs/MD4_PAPER_SCOPE_WORK.md",
-        "docs/benchmarks/md4-paper-source-checkpoint.json"
+        "docs/benchmarks/md4-paper-source-checkpoint.json",
+        "docs/MD4_PAPER124_WORK.md",
+        "docs/benchmarks/md4-paper124-source-checkpoint.json",
+        "lean/MD4SearchWork55.lean"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
@@ -121,7 +124,30 @@
         "A corrected condition or trial-law hypothesis is hidden.",
         "The 126-condition implementation theorem is substituted for the corrected 124-condition paper theorem."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Reuse the W1 corpus and W2 corrected-124-condition source/name receipts; preserve the old 126-condition route and all exact hashes."
+        },
+        {
+          "step": 2,
+          "action": "Finish W3 with generic selector/encoding/verification callbacks, prove projection and counted-loop bounds abstractly, then instantiate the actual source through thin adapters."
+        },
+        {
+          "step": 3,
+          "action": "Charge preparation, every tested candidate and edit, failed outer attempts, independent verification and zero-input fallback; attach available primitive/step schedule bounds and label unresolved price assumptions explicitly."
+        },
+        {
+          "step": 4,
+          "action": "Finish W4 by comparing each required primary version, table, interference correction, example and trial law; use algebraic counterexamples for confirmed errata."
+        },
+        {
+          "step": 5,
+          "action": "Create W5 result rows for both paper IDs, compile any precise missing mathematics, audit exact names and premises, and accept only after the complete scope/work/law gate passes."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4b.5",
@@ -153,7 +179,22 @@
         "A cached empirical table is labelled an unconditional population theorem.",
         "No-result or true-candidate rejection is dropped."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Inventory the cached RC4 table and hypothesis receipts against P21-P24; pin the exact data/version and the population inequalities used by parent theorems."
+        },
+        {
+          "step": 2,
+          "action": "Trace true-candidate rejection and wrong-candidate survival/no-result through the actual finite budgets; check their union, calibration rejection and conditional completeness."
+        },
+        {
+          "step": 3,
+          "action": "Check numerical constants and exact theorem names against the accepted sources; publish the four-paper manifest without a fresh population experiment or an unconditional-law claim."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4b.6",
@@ -182,7 +223,22 @@
       "rejectClosureIf": [
         "Any required pure-mathematics result remains open in a submanifest."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load accepted P16-P18, P19-P20 and P21-P24 manifests and reject any unaccepted result subrow."
+        },
+        {
+          "step": 2,
+          "action": "Join exactly nine unique paper IDs; compare shared definitions, event/law allocations, cost units and errata classifications."
+        },
+        {
+          "step": 3,
+          "action": "Validate every evidence pin and delegated follow-up, commit the nine-paper acceptance, and advance directly to R10.4c.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4c.1",
@@ -211,7 +267,22 @@
       "rejectClosureIf": [
         "A sign, point-order, exceptional-coordinate or finite-search premise disappears in composition."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Extract exact finite interval, BSGS, prime-power and CRT contracts for P25-P27/P31 from accepted group/curve receipts."
+        },
+        {
+          "step": 2,
+          "action": "Trace ladder, differential-coordinate and twist conversions through identity, denominator, width and both-sign branches at the actual parent endpoints."
+        },
+        {
+          "step": 3,
+          "action": "Check deterministic completion or the named walk law and finite exhaustion bound; repair a missing pure-math implication before publishing the four-ID manifest."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4c.2",
@@ -243,7 +314,22 @@
         "An optimized paper complexity is assigned to a different implemented schedule.",
         "A prime-type, precision or fallback-completeness premise is suppressed."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Map P28-P30/P30a required sections and results to the accepted full Schoof, SEA, eta, isogeny and original-input parameter receipts."
+        },
+        {
+          "step": 2,
+          "action": "Check torsion/Frobenius/exceptional residues and CRT, eta multiplier/congruences/character, chosen exponent, precision and kernel identities by exact endpoint."
+        },
+        {
+          "step": 3,
+          "action": "Compare deterministic completion and supported full-entry costs with each stronger conditional paper claim; retain prime-type, admission and availability premises and publish the manifest."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4c.3",
@@ -274,7 +360,22 @@
         "LLL quality alone is claimed to imply secret readout.",
         "A distribution or approximation theorem from another algorithm is silently transferred."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Map changed-domain and hidden-number equations to actual order, inverse, generalized-CRT, scaling and secret-vector sign contracts."
+        },
+        {
+          "step": 2,
+          "action": "Trace exact Gram-Schmidt, unimodular updates, rounding and Lovasz swaps into termination and quality for the full stated delta interval."
+        },
+        {
+          "step": 3,
+          "action": "Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4c.4",
@@ -302,7 +403,22 @@
       "rejectClosureIf": [
         "Any required curve, coordinate or lattice statement is only recorded as missing."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load the three accepted curve/group/lattice submanifests and verify all required result subrows."
+        },
+        {
+          "step": 2,
+          "action": "Join exactly thirteen IDs, P25-P36 plus P30a, with consistent signs, ranks, orders, cost units and separation assumptions."
+        },
+        {
+          "step": 3,
+          "action": "Verify source/receipt pins, commit complete curve/lattice scope acceptance, and advance directly to R10.4d.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4d.1",
@@ -332,7 +448,22 @@
         "Authentication-subkey recovery is labelled AES-key recovery.",
         "Rank, nonce or convention assumptions are silently omitted."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Match P37-P39 manual field, AES/GHASH and polynomial encoding conventions to exact accepted arithmetic endpoints."
+        },
+        {
+          "step": 2,
+          "action": "Trace mask cancellation, complete polynomial candidates, packed linearized maps and accumulated equations through forced rows, rank/nullspaces and the affine extension."
+        },
+        {
+          "step": 3,
+          "action": "Check the rank-acquisition law, finite cap and whole bad event including exceptional inputs; publish the three-paper manifest with oracle premises separated."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4d.2",
@@ -362,7 +493,22 @@
         "A probabilistic splitter has no bounded completion allocation.",
         "An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Trace square-free, distinct/equal-degree and trace splitting through multiplicity, zero, inseparability and final factor reconstruction."
+        },
+        {
+          "step": 2,
+          "action": "Check both Rabin irreducibility directions against the actual prime-divisor/remainder loops; retain rejection cases and bounded splitting completion."
+        },
+        {
+          "step": 3,
+          "action": "Map coefficient/limb/flag and negative-observation arithmetic into complete prefix candidates; publish P40/P40a/P41 while retaining the separate host/oracle boundary."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4d.3",
@@ -390,7 +536,22 @@
       "rejectClosureIf": [
         "A required finite-field or linear-algebra proof is moved into the host handoff."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load the accepted field/linear-map and factorization/fault submanifests and verify required exceptional-case rows."
+        },
+        {
+          "step": 2,
+          "action": "Join exactly six IDs, P37-P41 plus P40a, retaining finite completion and every rank/irreducibility premise."
+        },
+        {
+          "step": 3,
+          "action": "Check all evidence pins, commit the six-paper acceptance and exact interpretation handoff, and advance to R10.4e.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4e.1",
@@ -418,7 +579,22 @@
       "rejectClosureIf": [
         "Any required result is absent even though its paper title is listed."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load the four accepted paper manifests and construct the exact 43-ID set P1-P41 plus P30a/P40a."
+        },
+        {
+          "step": 2,
+          "action": "Deduplicate shared results without deleting required subsets; verify each primary version/result, manual route, theorem, domain, law and source pin."
+        },
+        {
+          "step": 3,
+          "action": "Reject missing/duplicate IDs or title-only coverage and publish the all-paper manifest only when every required row passes."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4e.2",
@@ -448,7 +624,22 @@
       "rejectClosureIf": [
         "A finite fixture, library reference or per-attempt bound substitutes for the manual whole-challenge theorem."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Create exactly 66 uniquely numbered challenge rows in order, linking each manual/reference route, paper scope, mathematical domain and accepted evidence."
+        },
+        {
+          "step": 2,
+          "action": "For each randomized route enumerate wrong, none, rejection, calibration, exhaustion and fallback events; record the law, constants, finite cap and exact allocation theorem."
+        },
+        {
+          "step": 3,
+          "action": "Check every whole allocation is at most 2^-128 under its visible premises, or the deterministic bad event is empty; retain unresolved mixed-parent status and publish both ledgers."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.4e.3",
@@ -480,7 +671,22 @@
       "rejectClosureIf": [
         "A suspected typo is published as confirmed or a required missing proof is merely documented as closed."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Compare confirmed and suspected paper/challenge errata with exact primary locations, corrected formulas and mathematical effects."
+        },
+        {
+          "step": 2,
+          "action": "Reconcile paper, challenge and probability ledgers on scope, domain and acceptance status; attach any required missing pure mathematics to a named bounded repair."
+        },
+        {
+          "step": 3,
+          "action": "Validate all ledger pins and commit the complete all-scope acceptance without declaring conditional or delegated claims unconditional."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.5.1",
@@ -510,7 +716,22 @@
       "rejectClosureIf": [
         "A6e.2 relies on a narrower successful fast path or unsupported paper estimate."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load R10.1-R10.4 receipts and the all-scope crosswalk; trace both original-entry finite/asymptotic results to their parameter producers."
+        },
+        {
+          "step": 2,
+          "action": "Inspect parent signatures for input admission, arithmetic model, prime types, distribution and complete cost domains."
+        },
+        {
+          "step": 3,
+          "action": "Compose the supported complexity/paper map while preserving the explicit comparison with stronger conditional paper bounds."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.5.2",
@@ -539,7 +760,22 @@
       "rejectClosureIf": [
         "Any required pure-mathematics row remains unproved or unsupported."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Check all R10 prerequisite acceptance flags and exact source/name/evidence pins against the complexity map."
+        },
+        {
+          "step": 2,
+          "action": "Require every necessary paper/result and probability composition to pass on its stated domain; reject a hidden unproved pure-mathematics obligation."
+        },
+        {
+          "step": 3,
+          "action": "Issue the complete A6e.2 source checkpoint and domain-qualified acceptance while leaving separate delegated parents open."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R10.5.3",
@@ -567,7 +803,22 @@
       "rejectClosureIf": [
         "Build duration is represented as measured when it is only a projection."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Reconcile the complete R10 ledgers and commit the accepted complexity/paper package."
+        },
+        {
+          "step": 2,
+          "action": "Deduplicate unpublished roots and dependency identities, then sum retained per-module times once in serial build order."
+        },
+        {
+          "step": 3,
+          "action": "Publish the measured-evidence build forecast with missing timings and memory retry exposure separated; advance directly to R11.1.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.1.1",
@@ -595,7 +846,22 @@
       "rejectClosureIf": [
         "A required addition predating the latest rounds is omitted or counted twice."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Collect every accepted unpublished mathematical receipt since the published 8691 baseline, including earlier pre-R7 components."
+        },
+        {
+          "step": 2,
+          "action": "Extract exact public names, root modules, definition-only sources, configurations and prerequisite identities."
+        },
+        {
+          "step": 3,
+          "action": "Deduplicate overlaps by exact identity and reject conflicting same-name/source claims before producing the candidate registration."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.1.2",
@@ -623,7 +889,22 @@
       "rejectClosureIf": [
         "Any required source is unreachable or any protected draft is imported."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Compute the transitive mathematical import closure from the candidate roots without invoking global challenge inventory."
+        },
+        {
+          "step": 2,
+          "action": "Include definition-only modules and verify that no protected delegated draft is a root or transitive import."
+        },
+        {
+          "step": 3,
+          "action": "Freeze exact source/configuration hashes and a deterministic serial topological schedule; add no dummy theorem declarations."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.1.3",
@@ -651,7 +932,22 @@
       "rejectClosureIf": [
         "Candidate names are announced as a new source-checked count."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Compare candidate names, roots and dependency graph against every accepted component receipt."
+        },
+        {
+          "step": 2,
+          "action": "Recompute build time from the deduplicated schedule and retained timings, separating unknown module costs and possible cap retries."
+        },
+        {
+          "step": 3,
+          "action": "Commit registration and forecast as a candidate inventory, retaining the existing published checked baseline until R11.3."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.2.1",
@@ -679,7 +975,22 @@
       "rejectClosureIf": [
         "Only current working-tree bytes reproduce the receipt, or normalization invalidates an undisclosed predecessor."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Check current source, configuration and import pins against the candidate registration."
+        },
+        {
+          "step": 2,
+          "action": "Audit Git LF/CRLF transport and reproducible checkout bytes; resolve actual byte changes before scheduling the fresh build."
+        },
+        {
+          "step": 3,
+          "action": "Pin the resulting source state and verify all protected hashes without reading or modifying their contents."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.2.2",
@@ -709,7 +1020,22 @@
       "rejectClosureIf": [
         "A hidden producer or assumed conclusion replaces a promised mathematical result."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Check unique expected names and scan only the registered source closure for placeholders or custom axioms."
+        },
+        {
+          "step": 2,
+          "action": "Extract conditional distribution, admission, rank, separation and arithmetic-model premises from the exact parent endpoints."
+        },
+        {
+          "step": 3,
+          "action": "Publish the explicit assumptions/standard-axiom registry and reject hidden population or native interpretation premises."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.2.3",
@@ -737,7 +1063,22 @@
       "rejectClosureIf": [
         "A queued source or import remains mutable or an untracked target enters the final schedule."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Freeze the verified names, source/configuration hashes, graph and expected axiom-query outputs."
+        },
+        {
+          "step": 2,
+          "action": "Assign serial compiler ownership and a per-closure OS/internal cap policy with retained failure-baseline provenance."
+        },
+        {
+          "step": 3,
+          "action": "Commit preflight and invalidate only the affected dependency closure if subsequent source bytes change."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.3.1",
@@ -765,7 +1106,22 @@
       "rejectClosureIf": [
         "Any scheduled source is skipped, reused as fresh or edited while compiling."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Start the single owned fresh serial build from the frozen preflight graph, including definition-only sources."
+        },
+        {
+          "step": 2,
+          "action": "For every source retain before/after hashes, dependency pins, diagnostics, timing and actual OS/internal memory evidence."
+        },
+        {
+          "step": 3,
+          "action": "Poll the same live process across waits and persist completed work; never start a duplicate build after an observation timeout."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.3.2",
@@ -793,7 +1149,22 @@
       "rejectClosureIf": [
         "An observation timeout is treated as termination or a stale artifact masks a source failure."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Retain each actual failure before a precise repair or justified cap retry, and rebuild its affected dependents."
+        },
+        {
+          "step": 2,
+          "action": "Run the exact literal-name axiom query for every expected theorem, including names reporting no axioms."
+        },
+        {
+          "step": 3,
+          "action": "Reject missing/extra outputs, unexpected diagnostics, nonstandard axioms, stale pins and incomplete process observations."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.3.3",
@@ -821,7 +1192,22 @@
       "rejectClosureIf": [
         "The new total is inferred from component counts or an incomplete final build."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Check terminal pass evidence for every scheduled source and literal expected name against the frozen configuration."
+        },
+        {
+          "step": 2,
+          "action": "Publish complete timings, caps, failures/retries and the deduplicated freshly checked endpoint count."
+        },
+        {
+          "step": 3,
+          "action": "Commit the full fresh receipt; only then replace the 8691 publication baseline and advance to release consistency."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.4.1",
@@ -850,7 +1236,22 @@
       "rejectClosureIf": [
         "Any published mathematical claim points to another unbuilt or unpinned source state."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Compare all source/name/definition and assumption registries to the accepted fresh build state."
+        },
+        {
+          "step": 2,
+          "action": "Require the exact 43-paper and 66-challenge crosswalks to reference that same release and its domain-qualified evidence."
+        },
+        {
+          "step": 3,
+          "action": "Verify every final release receipt/dependency pin and reject a mixture of incompatible source states."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.4.2",
@@ -878,7 +1279,22 @@
       "rejectClosureIf": [
         "Unchanged evidence is called fresh or a protected/global challenge route executes."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Hash-match unchanged isolated Python/C# arithmetic source and checker closures to their accepted evidence."
+        },
+        {
+          "step": 2,
+          "action": "If pure arithmetic changed, run only targeted isolated manual/reference routes; exclude all protected drafts and protocol/global runners."
+        },
+        {
+          "step": 3,
+          "action": "Record reused versus fresh native evidence and the exact delegated adapter/interpretation follow-ups."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.4.3",
@@ -906,7 +1322,22 @@
       "rejectClosureIf": [
         "Release reproduction requires untracked local artifacts or a whole-challenge claim exceeds its premises."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Collect release source/configuration/evidence pins and verify all protected hashes again."
+        },
+        {
+          "step": 2,
+          "action": "Recheck reproducible checkout transport and retained source-only evidence, distinguishing fresh checks from exact-hash reuse."
+        },
+        {
+          "step": 3,
+          "action": "Commit the complete release manifest with no unrelated or protected drafts included."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.5.1",
@@ -938,7 +1369,22 @@
       "rejectClosureIf": [
         "A stale ledger asserts an unconditional or whole-goal closure absent from the release."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Reconcile every current plan, gap, paper, errata, reliability, complexity and formalization ledger to the accepted release."
+        },
+        {
+          "step": 2,
+          "action": "Label earlier notices historical and require current counts, domains and conditional/delegated status to agree."
+        },
+        {
+          "step": 3,
+          "action": "Publish the final consistent ledger projection without rewriting the evidence or conclusions of historical checkpoints."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.5.2",
@@ -968,7 +1414,22 @@
       "rejectClosureIf": [
         "A required mathematical proof is silently reassigned to host work or disappears from the queue."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "For every delegated parent list the exact missing premise/event and the reusable checked mathematics and accepted evidence."
+        },
+        {
+          "step": 2,
+          "action": "Identify manual/native routes and unproved population or host interpretations explicitly, with no new cybersecurity implementation here."
+        },
+        {
+          "step": 3,
+          "action": "Audit the handoff for any hidden required pure-mathematics obligation and keep mathematics open until each such obligation passes."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     },
     {
       "task": "R11.5.3",
@@ -997,7 +1458,22 @@
       "rejectClosureIf": [
         "Any hidden mathematical queue remains or the entire 1-66 goal is marked complete despite delegated requirements."
       ],
-      "status": "pending"
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Check all prior round exits and every required pure-mathematics row against the final handoff receipt."
+        },
+        {
+          "step": 2,
+          "action": "Publish and commit the final mathematical state with exact retained evidence, assumptions and remaining delegated obligations."
+        },
+        {
+          "step": 3,
+          "action": "Close only the completed mathematics workstream; keep the broader 1-66 goal active while separate delegated requirements remain."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
     }
   ],
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
@@ -1006,9 +1482,9 @@
     "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4b.4/W2",
+  "currentInternalTask": "R10.4b.4/W3",
   "currentInternalTaskContract": "docs/MD4_PAPER_SCOPE_WORK.md",
-  "resultWorksheet": "docs/PAPER_SCOPE_P16_P18_WORK.md",
+  "resultWorksheet": "docs/MD4_PAPER_SCOPE_WORK.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
     "docs/benchmarks/collision-paper-errata-source-checkpoint.json",
@@ -1017,11 +1493,62 @@
     "docs/benchmarks/collision-dynamic-source-checkpoint.json",
     "docs/benchmarks/paper-scope-p16-p18.json",
     "docs/benchmarks/md4-paper-source-checkpoint.json",
-    "docs/benchmarks/md4-paper-extensions-source-checkpoint.json"
+    "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
+    "docs/benchmarks/md4-paper124-source-checkpoint.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
     4.5,
     9.5
-  ]
+  ],
+  "currentUnitSubsteps": [
+    {
+      "id": "W1",
+      "status": "checked",
+      "receipt": "docs/benchmarks/md4-paper-source-checkpoint.json",
+      "acceptanceField": "completeW1SourceAndNameCheck",
+      "action": "Reuse the exact 151-source closure and 2041-name corpus checkpoint unchanged."
+    },
+    {
+      "id": "W2",
+      "status": "checked",
+      "receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
+      "acceptanceField": "completeW2",
+      "action": "Reuse the general corrected 124-condition collision and inhabited-path theorem, without source-only a5 shields."
+    },
+    {
+      "id": "W3",
+      "status": "pending",
+      "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
+      "repairSteps": [
+        "Prove result and work projection lemmas for abstract selector, encoder and verifier callbacks; do not unfold the concrete MD4 search circuit in generic proofs.",
+        "Instantiate the existing select_result and host_selection_eq_model endpoints in a thin adapter, preserving the actual reset-based selector.",
+        "Induct over the capped outer scan and zero-input completion, charging every failed attempt and independent verification and proving result equality with the existing complete source.",
+        "Derive preparation and verifier primitive/step prices from existing schedule lemmas where available; record any missing concrete schedule inequality as an exact bounded repair before claiming complete primitive work.",
+        "Compile the full source closure and every new exact name; retain failed draft/cap evidence and distinguish supported units from the unproved three-hash average."
+      ]
+    },
+    {
+      "id": "W4",
+      "status": "pending",
+      "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
+      "repairSteps": [
+        "Hash-pin and classify each cached PDF; finish visual review of Japanese report pages 4-8 after the already inspected pages 1-3.",
+        "Compare condition/modifier/free-bit tables and examples across primary versions; check the suspected printed third-round constant against the manual MD4 definition before classifying it.",
+        "Connect confirmed errors to exact algebraic counterexamples and every success/average claim to an explicit proved or hypothesized law, including dependence and unpriced overhead."
+      ]
+    },
+    {
+      "id": "W5",
+      "status": "pending",
+      "action": "Create exact P19-P20 result/domain/name/receipt/work/law/errata rows; accept only after W1-W4 pass and all required pure mathematics is covered."
+    }
+  ],
+  "executionPolicy": {
+    "scope": "Pure mathematics only; native protocol/oracle interpretation remains delegated.",
+    "continuation": "Finish consecutive acceptance gates in sustained sessions; a helper, compiler call or turn is not a round exit.",
+    "forecast": "Keep open-gate allowances until acceptance; reprice an evidenced new theorem explicitly. Build waits are separate and unmeasured until deduplication.",
+    "unknownProofRule": "State quantified theorem/domain, missing premise, reusable dependencies, affected gate, bounded repair steps and revised estimate before proceeding.",
+    "finalExit": "All 43 paper scopes, exactly 66 challenge dispositions, complete conditional failure allocations, supported cost domains, errata, fresh combined source/name/axiom build and reproducible mathematical handoff."
+  }
 }

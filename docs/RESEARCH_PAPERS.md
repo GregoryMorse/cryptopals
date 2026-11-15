@@ -1,6 +1,32 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current MD4 mathematical paper audit - 2026-11-15
+## Current mathematics schedule and MD4 checkpoint - 2026-11-15
+
+The [complete ordered plan](PURE_MATH_ROUNDS.md) covers **10 acceptance
+rounds / 31 pending units**, with 95 ordered execution actions, exact input
+anchors, mathematical statements, dependencies, outputs, rejection checks,
+commit boundaries and allowances. The machine-checked
+[contracts](benchmarks/pure-math-execution-contracts.json) and
+[status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
+
+**Next: R10.4b.4/W3, complete MD4 work accounting.** W1 and the general
+[corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
+committed in `84c49018` with 27 new source modules and 239 checked names.
+No extra implementation shields are required. Continue W3-W5, conditional
+RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
+66-challenge probability/errata crosswalks, complexity acceptance and five
+release rounds. All required pure mathematics remains in this queue.
+
+The low-confidence open-gate allowance remains **8.5-18.5 focused hours
+plus build waits**, with no retirement for a partial parent gate. New
+required proof work gets a quantified statement and explicit bounded
+repair/estimate revision. Reuse closed receipts and cached RC4 evidence;
+no new exhaustive run is scheduled. Native/oracle interpretation remains
+delegated. A6e.2, publication and the full goal stay open. The published
+baseline is 8691 until R11's fresh combined build. Earlier notices below
+are historical.
+
+## Historical MD4 mathematical paper audit - 2026-11-15
 
 The [MD4 source checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md) checks 151 source
 modules: 144 rebuilt and seven shared sources reused by exact hash. The

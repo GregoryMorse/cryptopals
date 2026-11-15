@@ -1,6 +1,8 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **R10.4b.3 acceptance**. P16-P18 now pass with
+Updated 2026-11-15 after **R10.4b.4/W2 acceptance**, committed in `84c49018`.
+The corrected 124-condition MD4 collision is proved in 27 new modules with
+239 exact checked names. W3-W5 remain open. P16-P18 already pass with
 19 required-result bundles and a joined standard-axiom query of 597 exact
 names in 50 root modules. The actual streaming dynamic source, bounded
 fallback, manual root budgets, complete failure/cost composition and
@@ -18,6 +20,52 @@ existing input files, outputs, validation, rejection conditions and
 individual allowances. Every card below has a commit/resume boundary.
 Continue in order to whole acceptance gates, rather than stopping after
 individual helper lemmas. The plan checker verifies this complete schedule.
+
+## Execution procedure for the entire remaining queue
+
+The ten rows in the acceptance register are the finish sequence. Their
+31 pending unit contracts now each contain **ordered execution steps**,
+existing inputs, exact claims, output paths, rejection conditions and a
+commit boundary. Read the current unit and its inputs; execute its steps,
+validate its full exit, then continue directly to the next unit. Completed
+components remain reusable evidence inside an open parent round.
+
+The current internal sequence is explicit in the contracts and the
+[MD4 worksheet](MD4_PAPER_SCOPE_WORK.md): W1 source closure and W2 corrected
+paper collision pass; W3 complete source-shaped work, W4 primary-version
+and trial-law reconciliation, then W5 P19-P20 acceptance remain. The pinned
+failed W3 draft is diagnostic evidence. Repair it through generic callback
+algebra and a thin concrete adapter, rather than repeatedly unfolding the
+full MD4 selector during generic accounting proofs.
+
+After that, finish the conditional RC4 review and nine-paper join before
+advancing to curve/sign/lattice mathematics, fields/linear maps, all 43
+papers and all 66 challenge dispositions, complete complexity acceptance,
+and the five release rounds. No cybersecurity implementation is added to
+this queue. Required algebra/probability remains here; concrete oracle and
+host interpretation is listed in the exact delegated handoff.
+
+An unknown required pure-mathematics result cannot be closed by a scope
+note. Before further proof work, state its quantified theorem, domain,
+missing premise, reusable dependencies, affected gate and bounded repair
+steps; update the estimate explicitly. At an allowance overrun, preserve
+the evidence and reprice that named repair. Do not weaken the mathematical
+claim or restart an already accepted construction without contrary evidence.
+
+Use one compiler and commit every coherent checked package. Reuse source
+checks by exact hash until the single R11 fresh combined build. Record
+source/compiler time separately from focused work and waits. Use medium
+reasoning for mechanical mapping and transport; reserve deeper work for
+new invariants or inequalities. Keep real progress moving across component
+and context boundaries without requesting routine confirmation.
+
+The final exit requires all 43 paper scopes, exactly 66 challenge rows,
+whole wrong-or-none probability allocations at most `2^-128` under every
+stated law, supported cost domains, confirmed/suspected errata, a fresh
+source/name/standard-axiom receipt and a reproducible handoff. A conditional
+population premise remains visible. It is never relabelled an unconditional
+empirical proof. Close the mathematics workstream only when those exits
+pass; the broader goal remains open for separate delegated obligations.
 
 ## Current position and fixed order
 
@@ -62,10 +110,12 @@ allowance is **8.5-18.5 focused hours plus build waits**, with low
 confidence. P16-P18 acceptance retires exactly its 4.5-9.5-hour reserve
 from the prior 12-26-hour envelope. No other allowance is retired and
 component theorem counts are not percentages complete. The subsequent MD4
-audit found that the general collision theorem assumes two extra source
-shields. Add **1-2 focused hours** to remove those premises and prove the
-corrected 124-condition paper result. This changes the post-P16-P18
-7.5-16.5 envelope to **8.5-18.5**, with no new round or work unit.
+audit found two extra source shields in the old theorem, adding a bounded
+1-2-hour repair reserve. That repair is now checked in the
+[124-condition receipt](MD4_PAPER124_WORK.md). The open .4 gate retains
+its complete allowance until W3-W5 pass; a component theorem count does not
+retire a round budget. The envelope stays **8.5-18.5**, with no new round
+or work unit.
 
 This forecast assumes the later paper audit can reuse the existing
 proofs. An evidenced required omission must get an exact statement,
@@ -169,7 +219,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 3–6.5 | Corrected 124-condition paper-path repair, Wang/Naito, conditional RC4 and nine-paper manifest |
+| R10.4b | 3–6.5 | Complete MD4 work/version acceptance, conditional RC4 and nine-paper manifest |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -493,13 +543,12 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 Follow [the exact W1-W5 worksheet](MD4_PAPER_SCOPE_WORK.md).
 W1's existing-corpus checkpoint checks 151 source modules and 2,041 exact
-names. The four additions to Wang's 122 printed conditions are Naito's
-two necessary corrections and two modifier-only a5 shields. W2 must prove
-the ordinary padded collision from the corrected **124-condition** paper
-path, without those two extra shields; the 126-condition source theorem
-cannot substitute for it. Reuse word algebra and the differential chain,
-then compile/query every changed mathematical dependency. Preserve the
-existing stronger host/source route and its deterministic completion.
+names. W2 is now checked in [27 modules/239 exact names](MD4_PAPER124_WORK.md):
+the corrected **124-condition** path implies distinct messages with equal
+ordinary padded MD4 digests. The two extra a5 source shields are absent;
+the path is inhabited. Existing stronger source/host receipts are unchanged.
+The 239 names and previous 2,064-name query form a disjoint receipt union,
+not a new global publication or fresh joined query. Continue W3, then W4-W5.
 
 Allow **1-2 additional focused hours** for this exact repair. The .4 unit
 therefore retains **2-5 hours**, including its original 1-3-hour audit

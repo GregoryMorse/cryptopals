@@ -42,6 +42,11 @@ def check_execution_contracts(ids, pending, allowances):
         assert all(len(claim) >= 60 for claim in row['requiredStatements'])
         assert row['rejectClosureIf'] and len(row['validation']) >= 60
         assert row['plannedEvidence'] and row['inputAnchors']
+        procedure = row['executionSteps']
+        assert len(procedure) >= 3, (row['task'], 'Missing ordered procedure')
+        assert [step['step'] for step in procedure] == list(range(1, len(procedure) + 1))
+        assert all(len(step['action']) >= 60 for step in procedure)
+        assert len(row['commitBoundary']) >= 80
         assert not protected.intersection(row['inputAnchors'])
         assert not protected.intersection(row['plannedEvidence'])
         for file in row['inputAnchors']:
@@ -83,6 +88,25 @@ def check_execution_contracts(ids, pending, allowances):
     assert contracts['buildWaitHours'] is None
     next_probability = pending_steps[0] if pending_steps else None
     assert contracts['firstUncheckedProbabilitySubstep'] == next_probability
+    internal = contracts['currentUnitSubsteps']
+    assert [step['id'] for step in internal] == ['W1', 'W2', 'W3', 'W4', 'W5']
+    pending_internal = []
+    for step in internal:
+        assert len(step['action']) >= 60
+        if step['status'] == 'checked':
+            assert not pending_internal, 'Skipped unfinished current-unit substep'
+            receipt = json.loads((ROOT / step['receipt']).read_text(encoding='utf8'))
+            assert receipt['passed'] and receipt[step['acceptanceField']] and not receipt['completeGoal']
+        else:
+            assert step['status'] == 'pending' and not step.get('receipt')
+            pending_internal.append(step['id'])
+    assert pending_internal
+    assert contracts['currentInternalTask'] == pending[0] + '/' + pending_internal[0]
+    for step in internal[2:4]:
+        assert len(step['repairSteps']) >= 3
+        assert all(len(action) >= 60 for action in step['repairSteps'])
+    assert all(len(contracts['executionPolicy'][key]) >= 60 for key in [
+        'scope', 'continuation', 'forecast', 'unknownProofRule', 'finalExit'])
     if next_probability is None:
         completed = json.loads((ROOT / 'docs/benchmarks/paper-scope-p16-p18.json').read_text(encoding='utf8'))
         assert completed['passed'] and completed['completeR104b3']
