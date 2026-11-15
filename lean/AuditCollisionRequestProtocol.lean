@@ -1,0 +1,47 @@
+import CollisionRequestProtocol
+import CollisionRequestDiamond
+import CollisionRequestExpandable
+
+#print axioms Cryptopals.CollisionRequestProtocol.prefix_query_count
+#print axioms Cryptopals.CollisionRequestProtocol.prefix_query_blocks
+#print axioms Cryptopals.CollisionRequestProtocol.prefix_query_membership
+#print axioms Cryptopals.CollisionRequestProtocol.prefix_allocation
+#print axioms Cryptopals.CollisionRequestProtocol.distinct_block_domains
+#print axioms Cryptopals.CollisionRequestProtocol.padding_domain
+#print axioms Cryptopals.CollisionRequestProtocol.bridge_not_padding
+#print axioms Cryptopals.CollisionRequestProtocol.bridge_not_offline_counter
+#print axioms Cryptopals.CollisionRequestProtocol.counter_draw_extensional
+#print axioms Cryptopals.CollisionRequestProtocol.scoped_run_extensional
+#print axioms Cryptopals.CollisionRequestProtocol.scoped_choice_extensional
+#print axioms Cryptopals.CollisionRequestProtocol.offline_build_extensional
+#print axioms Cryptopals.CollisionRequestProtocol.reached_context
+#print axioms Cryptopals.CollisionRequestProtocol.fiber_event_bound
+#print axioms Cryptopals.CollisionRequestProtocol.context_fibers_fit
+#print axioms Cryptopals.CollisionRequestProtocol.request_event_bound
+#print axioms Cryptopals.CollisionRequestDiamond.merge_context_bounds
+#print axioms Cryptopals.CollisionRequestDiamond.merge_failure_context
+#print axioms Cryptopals.CollisionRequestDiamond.merge_context_failed
+#print axioms Cryptopals.CollisionRequestDiamond.build_context_bounds
+#print axioms Cryptopals.CollisionRequestDiamond.build_failure_context
+#print axioms Cryptopals.CollisionRequestDiamond.build_context_failed
+#print axioms Cryptopals.CollisionRequestDiamond.build_failure_iff
+#print axioms Cryptopals.CollisionRequestDiamond.actual_context_bounds
+#print axioms Cryptopals.CollisionRequestDiamond.actual_choice_failure_iff
+#print axioms Cryptopals.CollisionRequestDiamond.local_tape_bound
+#print axioms Cryptopals.CollisionRequestDiamond.reached_witness
+#print axioms Cryptopals.CollisionRequestDiamond.request_event_iff
+#print axioms Cryptopals.CollisionRequestDiamond.source_request_bound
+#print axioms Cryptopals.CollisionRequestDiamond.build_failure_covered
+#print axioms Cryptopals.CollisionRequestDiamond.model_request_bound
+#print axioms Cryptopals.CollisionRequestDiamond.build_failure_bound
+#print axioms Cryptopals.CollisionRequestExpandable.context_bounds
+#print axioms Cryptopals.CollisionRequestExpandable.failure_context
+#print axioms Cryptopals.CollisionRequestExpandable.context_failed
+#print axioms Cryptopals.CollisionRequestExpandable.failure_iff
+#print axioms Cryptopals.CollisionRequestExpandable.actual_context_bounds
+#print axioms Cryptopals.CollisionRequestExpandable.actual_choice_failure_iff
+#print axioms Cryptopals.CollisionRequestExpandable.request_event_iff
+#print axioms Cryptopals.CollisionRequestExpandable.source_request_bound
+#print axioms Cryptopals.CollisionRequestExpandable.build_failure_covered
+#print axioms Cryptopals.CollisionRequestExpandable.model_request_bound
+#print axioms Cryptopals.CollisionRequestExpandable.build_failure_bound

@@ -1,0 +1,64 @@
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:135:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidablePred fun sample =>
+    match context sample with
+    | none => false = true
+    | some value => bad value (observe value sample) = true
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:159:31: error: Application type mismatch: The argument
+  Equiv.symm_apply_apply (law value) ⟨↑sample, sample.property.left⟩
+has type
+  (law value).symm ((law value) ⟨↑sample, ⋯⟩) = ⟨↑sample, ⋯⟩
+but is expected to have type
+  (fun parts =>
+        let original := (law value).symm (↑parts.1, parts.2);
+        ⟨↑original, ⋯⟩)
+      ((fun sample => (⟨((law value) ⟨↑sample, ⋯⟩).1, ⋯⟩, ((law value) ⟨↑sample, ⋯⟩).2)) sample) =
+    sample
+in the application
+  congrArg Subtype.val (Equiv.symm_apply_apply (law value) ⟨↑sample, sample.property.left⟩)
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:165:30: error: Application type mismatch: The argument
+  Equiv.apply_symm_apply (law value) (↑parts.1, parts.2)
+has type
+  (law value) ((law value).symm (↑parts.1, parts.2)) = (↑parts.1, parts.2)
+but is expected to have type
+  (fun sample => (⟨((law value) ⟨↑sample, ⋯⟩).1, ⋯⟩, ((law value) ⟨↑sample, ⋯⟩).2))
+      ((fun parts =>
+          let original := (law value).symm (↑parts.1, parts.2);
+          ⟨↑original, ⋯⟩)
+        parts) =
+    parts
+in the application
+  congrArg Prod.snd (Equiv.apply_symm_apply (law value) (↑parts.1, parts.2))
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:198:58: error: unexpected token '/--'; expected ':='
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:215:11: error: unsolved goals
+case none
+Universe Context : Type
+inst✝³ : Fintype Universe
+inst✝² : DecidableEq Context
+context : Universe → Option Context
+Tape Rest : Context → Type
+inst✝¹ : (value : Context) → Fintype (Tape value)
+inst✝ : (value : Context) → Fintype (Rest value)
+observe : (value : Context) → Universe → Tape value
+bad : (value : Context) → Tape value → Bool
+law : (value : Context) → { sample // context sample = some value } ≃ Tape value × Rest value
+coordinates :
+  ∀ (value : Context) (sample : { sample // context sample = some value }),
+    ((law value) sample).1 = observe value ↑sample
+scale : ℕ
+localBound :
+  ∀ value ∈ reachedContexts context, Fintype.card { tape // bad value tape = true } * scale ≤ Fintype.card (Tape value)
+sample : Universe
+member : sample ∈ sorry ()
+reached : context sample = none
+⊢ sample ∈ (reachedContexts context).biUnion (fiberEvent context Tape observe bad)
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:225:103: error(lean.unknownIdentifier): Unknown constant `Finset.sum_mul`
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:215:34: warning: This simp argument is unused:
+  reached
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [requestEvent] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionRequestProtocol.lean:215:20: warning: declaration uses `sorry`

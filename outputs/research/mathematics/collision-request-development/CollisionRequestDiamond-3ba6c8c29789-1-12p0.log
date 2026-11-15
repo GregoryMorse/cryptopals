@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CollisionRequestDiamond.lean:271:24: error: Application type mismatch: The argument
+  reached
+has type
+  actualContext population (compress sample) depth leaves wanted = some context
+but is expected to have type
+  some context = some context
+in the application
+  And.intro reached
+D:\Source\Repos\cryptopals\lean\CollisionRequestDiamond.lean:307:9: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

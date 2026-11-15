@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\CollisionRequestDiamond.lean:235:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Fintype.card
+    { x //
+      (CollisionReliabilityController.retry (CollisionRetryProbability.tapeRun population context.seen.toFinset 23 x) 23
+              0).outcome.isNone =
+        true }
+in the target expression
+  Fintype.card { tape // badTape population context tape = true } * 2 ^ 138 ≤
+    Fintype.card (Fin 23 → CollisionRetryProbability.Sample population)
+
+population : ℕ
+sourceSize : population = 65536
+context : Context (Fin population)
+seenBound : context.seen.toFinset.card ≤ 511
+equal :
+  Fintype.card
+      { x //
+        (CollisionReliabilityController.retry (CollisionRetryProbability.tapeRun population context.seen.toFinset 23 x)
+                23 0).outcome.isNone =
+          true } =
+    Fintype.card
+      { x //
+        (CollisionReliabilityController.retry (CollisionRetryProbability.tapeRun population context.seen.toFinset 23 x)
+              23 0).outcome =
+          none }
+⊢ Fintype.card { tape // badTape population context tape = true } * 2 ^ 138 ≤
+    Fintype.card (Fin 23 → CollisionRetryProbability.Sample population)

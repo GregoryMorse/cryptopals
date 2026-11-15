@@ -1,0 +1,53 @@
+'Cryptopals.CollisionRequestProtocol.prefix_query_count' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.prefix_query_blocks' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.prefix_query_membership' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.prefix_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.distinct_block_domains' does not depend on any axioms
+'Cryptopals.CollisionRequestProtocol.padding_domain' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.bridge_not_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.bridge_not_offline_counter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.counter_draw_extensional' depends on axioms: [Quot.sound]
+'Cryptopals.CollisionRequestProtocol.scoped_run_extensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.scoped_choice_extensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.offline_build_extensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.reached_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.fiber_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.context_fibers_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.request_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_failure_context' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_context_failed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_context_failed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.actual_context_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.actual_choice_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestDiamond.local_tape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.reached_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.request_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.source_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.model_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.failure_context' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.context_failed' depends on axioms: [propext]
+'Cryptopals.CollisionRequestExpandable.failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.actual_context_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.actual_choice_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestExpandable.request_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.source_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.build_failure_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.model_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.build_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

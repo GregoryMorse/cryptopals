@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\CollisionRequestExpandable.lean:54:47: error: unsolved goals
+State : Type
+compress : State → Block → State
+choose : CollisionRetryDiamond.Choice State
+levels : ℕ
+ih :
+  ∀ (level task : ℕ) (initial : State),
+    (CollisionRetryExpandable.build compress choose levels level task initial).outcome = none →
+      ∃ wanted context,
+        buildContext compress choose levels level task initial wanted = some context ∧
+          (choose context.task context.seen context.left context.right).outcome = none
+level task : ℕ
+initial : State
+failed : (CollisionRetryExpandable.build compress choose (levels + 1) level task initial).outcome = none
+hit :
+  (choose task [] initial (Joux.iterate compress initial (CollisionExpandableController.dummy levels level))).outcome =
+    none
+⊢ Joux.iterate compress initial (CollisionExpandableController.dummy levels level) =
+    List.foldl compress initial (CollisionExpandableController.dummy levels level)
