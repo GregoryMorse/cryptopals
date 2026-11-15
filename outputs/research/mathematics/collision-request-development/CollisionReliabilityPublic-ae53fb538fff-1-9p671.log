@@ -1,0 +1,41 @@
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:60:2: error: Type mismatch
+  Iff.symm
+    (indexed_inputs_forall context.candidates (CollisionBridgeProbability.trials population context.targets)
+      context.size ?m.17)
+has type
+  (∀ (index : Fin (CollisionBridgeProbability.trials population context.targets)),
+      ?m.17 (indexedInputs context.candidates (CollisionBridgeProbability.trials population context.targets) ⋯ index)) ↔
+    ∀ block ∈ context.candidates, ?m.17 block
+but is expected to have type
+  decide
+        (∀ (index : Fin (CollisionBridgeProbability.trials population context.targets)),
+          compress context.state
+              (indexedInputs context.candidates (CollisionBridgeProbability.trials population context.targets) ⋯
+                index) ∉
+            context.targets) =
+      true ↔
+    ∀ block ∈ context.candidates, compress context.state block ∉ context.targets
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:59:24: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bridgeBad, bridgeObserved]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:125:73: error: Application type mismatch: The argument
+  Finset.card_union_le
+has type
+  ∀ (s t : Finset ?m.152), (s ∪ t).card ≤ s.card + t.card
+but is expected to have type
+  (offline ∪ online).card ≤ offline.card + online.card
+in the application
+  Nat.mul_le_mul_right (2 ^ 138) Finset.card_union_le
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:133:29: error: Application type mismatch: The argument
+  ?m.331
+has type
+  0 < 1024
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type` in the application
+  Nat.mul_le_mul_left ?m.331
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:140:52: error: failed to prove positivity/nonnegativity/nonzeroness

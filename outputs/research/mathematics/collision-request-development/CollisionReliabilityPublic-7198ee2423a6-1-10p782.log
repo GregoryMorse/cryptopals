@@ -1,0 +1,39 @@
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:214:9: error: unsolved goals
+case none
+Universe : Type
+inst✝ : Fintype Universe
+population : ℕ
+sourceSize : population = 65536
+compress : Universe → Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+size : leaves.length = 2 ^ depth
+prefixBlocks : List Block
+paddingFits : 128 * (prefixBlocks.length + 1 + depth) < 2 ^ 64
+sample : Universe
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 (compress sample) 32 160) depth leaves
+        0).outcome =
+    none
+⊢ ∀ (x : CollisionDiamondController.Diamond (Fin population)),
+    (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 (compress sample) 32#8 160#8) depth
+            leaves 0).outcome =
+        some x →
+      ∃
+        x ∈
+          (herdingPrepared population sourceSize (compress sample) initial depth leaves size prefixBlocks
+              paddingFits).candidates,
+        compress sample
+            (herdingPrepared population sourceSize (compress sample) initial depth leaves size prefixBlocks
+                paddingFits).state
+            x ∈
+          (herdingPrepared population sourceSize (compress sample) initial depth leaves size prefixBlocks
+              paddingFits).targets
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:214:34: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingContext]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,157 @@
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:377:2: error: unsolved goals
+case refine_1
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+result : CollisionDiamondController.Diamond (Fin population) × CollisionHerdingController.Prediction (Fin population)
+returned : herdingRun population compress initial depth leaves prefixBlocks = some result
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some result.1
+revealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+leaf : Fin population
+block : Block
+path : List Block
+found :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    some (leaf, block)
+saved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+shape :
+  result.2 =
+    { revealed := prefixBlocks ++ [block] ++ path,
+      commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+      bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }
+sound : CollisionRetryDiamond.ChoiceSound compress (CollisionRetryDiamond.scopedChoice population 23 compress 32 160)
+member : leaf ∈ leaves
+otherSaved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+count : path.length = depth
+width : CollisionByteMessages.UniformWidth 16 path
+right✝ : Joux.iterate compress leaf path = result.1.root
+otherRevealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+length : result.2.revealed.length = prefixBlocks.length + 1 + depth
+commitment : result.2.commitment = CollisionHerdingController.commitment compress result.1 prefixBlocks.length
+digest :
+  Joux.iterate compress initial (result.2.revealed ++ CollisionHerdingController.padding result.2.revealed.length) =
+    result.2.commitment
+levels : result.1.levels.length = depth
+⊢ { revealed := prefixBlocks ++ [block] ++ path,
+        commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+        bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }.totalBlocks =
+    prefixBlocks.length + 1 + depth
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:378:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case refine_2
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+result : CollisionDiamondController.Diamond (Fin population) × CollisionHerdingController.Prediction (Fin population)
+returned : herdingRun population compress initial depth leaves prefixBlocks = some result
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some result.1
+revealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+leaf : Fin population
+block : Block
+path : List Block
+found :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    some (leaf, block)
+saved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+shape :
+  result.2 =
+    { revealed := prefixBlocks ++ [block] ++ path,
+      commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+      bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }
+sound : CollisionRetryDiamond.ChoiceSound compress (CollisionRetryDiamond.scopedChoice population 23 compress 32 160)
+member : leaf ∈ leaves
+otherSaved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+count : path.length = depth
+width : CollisionByteMessages.UniformWidth 16 path
+right✝ : Joux.iterate compress leaf path = result.1.root
+otherRevealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+length : result.2.revealed.length = prefixBlocks.length + 1 + depth
+commitment : result.2.commitment = CollisionHerdingController.commitment compress result.1 prefixBlocks.length
+digest :
+  Joux.iterate compress initial (result.2.revealed ++ CollisionHerdingController.padding result.2.revealed.length) =
+    result.2.commitment
+levels : result.1.levels.length = depth
+⊢ result.2.revealed = prefixBlocks ++ [result.2.bridgeBlock] ++ path
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:396:2: error: unsolved goals
+case refine_3
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+result : CollisionDiamondController.Diamond (Fin population) × CollisionHerdingController.Prediction (Fin population)
+returned : herdingRun population compress initial depth leaves prefixBlocks = some result
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some result.1
+revealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+leaf : Fin population
+block : Block
+path : List Block
+found :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    some (leaf, block)
+saved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+shape :
+  result.2 =
+    { revealed := prefixBlocks ++ [block] ++ path,
+      commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+      bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }
+sound : CollisionRetryDiamond.ChoiceSound compress (CollisionRetryDiamond.scopedChoice population 23 compress 32 160)
+member : leaf ∈ leaves
+otherSaved : CollisionDiamondPaths.read Fin.val result.1.levels leaf = some (path, result.1.root)
+count : path.length = depth
+width : CollisionByteMessages.UniformWidth 16 path
+right✝ : Joux.iterate compress leaf path = result.1.root
+otherRevealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok result.2
+length : result.2.revealed.length = prefixBlocks.length + 1 + depth
+commitment : result.2.commitment = CollisionHerdingController.commitment compress result.1 prefixBlocks.length
+digest :
+  Joux.iterate compress initial (result.2.revealed ++ CollisionHerdingController.padding result.2.revealed.length) =
+    result.2.commitment
+levels : result.1.levels.length = depth
+⊢ CollisionByteMessages.UniformWidth 16 prefixBlocks →
+    { revealed := prefixBlocks ++ [block] ++ path,
+                commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+                bridgeBlock := block,
+                totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }.revealed.flatten.length =
+        16 * (prefixBlocks.length + 1 + depth) ∧
+      prefixBlocks.flatten <+:
+        { revealed := prefixBlocks ++ [block] ++ path,
+              commitment := CollisionHerdingController.commitment compress result.1 prefixBlocks.length, leaf := leaf,
+              bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + result.1.levels.length }.revealed.flatten

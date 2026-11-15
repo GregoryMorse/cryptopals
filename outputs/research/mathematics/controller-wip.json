@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T04:50:06.071638+00:00",
+  "recordedAtUtc": "2026-11-15T05:08:36.875092+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -2718,13 +2718,13 @@
     "freshCombinedSourceBuild": false
   },
   "currentCollisionReliabilityLastSourceCheck": {
-    "module": "AuditCollisionRequestProtocol",
+    "module": "AuditCollisionProbabilityPublic",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 9.428,
-    "sourceSha256": "25f4c5264db7eeceb4a9a7106d185d8fca32d4c9746d5244173303dbed62016a",
+    "seconds": 9.27,
+    "sourceSha256": "4f49341c8e84129436f88bcc1bf4dc61826d3b4b27e72e5b802a8af6672654d8",
     "sourceStableDuringCompilation": true,
-    "diagnosticLines": 53,
+    "diagnosticLines": 60,
     "extraCompilerArguments": [
       "-D",
       "exponentiation.threshold=2048"
@@ -2782,14 +2782,15 @@
       "CollisionFreshAllocation": "b89c9e89a6d6ed6b1b35a3e38f28d30925a8bf3b6671910e92ec52d4542c93d4",
       "CollisionRequestProtocol": "77cc82048c06d284b9c83e2fdd191f1699a9219c5e4ae81645214d6811757ff6",
       "CollisionRequestDiamond": "64f2eb4ee012a690e6f34ba85f18804bbe0241e64add3e477029d6c6fcff50ae",
-      "CollisionRequestExpandable": "1cacc38ccd28173276ad84b221b767f9b96dfac34694a9dc5c9e771c4b140c2e"
+      "CollisionRequestExpandable": "1cacc38ccd28173276ad84b221b767f9b96dfac34694a9dc5c9e771c4b140c2e",
+      "CollisionReliabilityPublic": "beb0a135aad16ec76733f7981898af6eace4e8ac241b1652282f113ae93d25f3"
     }
   },
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
   "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/E4b-online: actual bridge context and final solver refinement; E4c whole bound",
+  "currentProbabilityCompletionStep": "R10.4b.3/F: primary versions, required variants, costs, errata and native handoff",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2815,13 +2816,13 @@
   "completeR104b3E1": true,
   "completeR104b3E2": true,
   "completeR104b3E3": true,
-  "completeR104b3E4": false,
-  "completeR104b3StepE": false,
-  "wholeConstructionProbabilityConnected": false,
+  "completeR104b3E4": true,
+  "completeR104b3StepE": true,
+  "wholeConstructionProbabilityConnected": true,
   "currentFreshnessRepairContract": {
     "path": "docs/COLLISION_FRESHNESS_REPAIR.md",
     "sha256": "ba3cd8d9085f51d10ef9e08d47f30fd4f7c83312d3896274cee1dea6f95879c4",
-    "checked": false,
+    "checked": true,
     "additionalFocusedHours": [
       0.5,
       1.5
@@ -2839,5 +2840,8 @@
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
   "executionContractsSha256": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600",
-  "currentMathematicalSubstep": "E4b-online.1"
+  "currentMathematicalSubstep": "F",
+  "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
+  "currentCollisionProbabilityTheorems": 32,
+  "actualGeneratedSolverProcessRefinementProved": true
 }

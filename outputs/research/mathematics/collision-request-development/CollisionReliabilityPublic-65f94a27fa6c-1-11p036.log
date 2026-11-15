@@ -1,0 +1,224 @@
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:221:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 (compress sample) 32 160) depth leaves
+      0).outcome
+in the target expression
+  none = some diamond
+
+case none.mpr
+Universe : Type
+inst✝ : Fintype Universe
+population : ℕ
+sourceSize : population = 65536
+compress : Universe → Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+size : leaves.length = 2 ^ depth
+prefixBlocks : List Block
+paddingFits : 128 * (prefixBlocks.length + 1 + depth) < 2 ^ 64
+sample : Universe
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 (compress sample) 32 160) depth leaves
+        0).outcome =
+    none
+diamond : CollisionDiamondController.Diamond (Fin population)
+returned : none = some diamond
+right✝ :
+  (CollisionHerdingController.bridge (compress sample) Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    none
+⊢ ∃ value,
+    herdingContext population sourceSize (compress sample) initial depth leaves size prefixBlocks paddingFits =
+        some value ∧
+      ∀ block ∈ value.candidates, compress sample value.state block ∉ value.targets
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:272:9: error: unsolved goals
+case none
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+result : CollisionDiamondController.Diamond (Fin population) × CollisionHerdingController.Prediction (Fin population)
+returned :
+  (match
+      (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32#8 160#8) depth leaves
+          0).outcome with
+    | none => none
+    | some diamond =>
+      Option.map (fun prediction => (diamond, prediction))
+        (CollisionHerdingController.reveal compress Fin.val initial leaves diamond prefixBlocks
+              (herdingCandidates population leaves prefixBlocks)).outcome.toOption) =
+    some result
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    none
+⊢ none = some result.1 ∧
+    (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+          (herdingCandidates population leaves prefixBlocks)).outcome =
+      Except.ok result.2
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:276:22: error: unsolved goals
+case some.error
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+result : CollisionDiamondController.Diamond (Fin population) × CollisionHerdingController.Prediction (Fin population)
+returned :
+  (match
+      (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32#8 160#8) depth leaves
+          0).outcome with
+    | none => none
+    | some diamond =>
+      Option.map (fun prediction => (diamond, prediction))
+        (match
+          (CollisionHerdingController.reveal compress Fin.val initial leaves diamond prefixBlocks
+              (herdingCandidates population leaves prefixBlocks)).outcome with
+        | Except.ok a => some a
+        | Except.error a => none)) =
+    some result
+diamond : CollisionDiamondController.Diamond (Fin population)
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some diamond
+failure : CollisionHerdingController.Failure
+revealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves diamond prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.error failure
+⊢ some diamond = some result.1 ∧
+    (CollisionHerdingController.reveal compress Fin.val initial leaves result.1 prefixBlocks
+          (herdingCandidates population leaves prefixBlocks)).outcome =
+      Except.ok result.2
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:281:17: error: Application type mismatch: The argument
+  built
+has type
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some diamond
+but is expected to have type
+  some diamond = some (diamond, prediction).1
+in the application
+  And.intro built
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:272:30: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:276:43: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun, revealed, Except.toOption] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:276:50: warning: This simp argument is unused:
+  revealed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun, built, Except.toOption] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:298:39: error: Application type mismatch: The argument
+  found
+has type
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    none
+but is expected to have type
+  none = none
+in the application
+  ⟨rfl, found⟩
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:299:20: error: unsolved goals
+case some.mp.some
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+diamond : CollisionDiamondController.Diamond (Fin population)
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some diamond
+empty :
+  (match
+      (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32#8 160#8) depth leaves
+          0).outcome with
+    | none => none
+    | some diamond =>
+      Option.map (fun prediction => (diamond, prediction))
+        (match
+          (CollisionHerdingController.reveal compress Fin.val initial leaves diamond prefixBlocks
+              (herdingCandidates population leaves prefixBlocks)).outcome with
+        | Except.ok a => some a
+        | Except.error a => none)) =
+    none
+pair : Fin population × Block
+found :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    some pair
+prediction : CollisionHerdingController.Prediction (Fin population)
+revealed :
+  (CollisionHerdingController.reveal compress Fin.val initial leaves diamond prefixBlocks
+        (herdingCandidates population leaves prefixBlocks)).outcome =
+    Except.ok prediction
+right✝ :
+  prediction.revealed.length = prefixBlocks.length + 1 + depth ∧
+    prediction.commitment = CollisionHerdingController.commitment compress diamond prefixBlocks.length ∧
+      Joux.iterate compress initial
+          (prediction.revealed ++ CollisionHerdingController.padding prediction.revealed.length) =
+        prediction.commitment
+⊢ ∃ diamond_1, diamond = diamond_1 ∧ some pair = none
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:304:6: error: unsolved goals
+case some.mpr
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+prefixBlocks : List Block
+diamond : CollisionDiamondController.Diamond (Fin population)
+built :
+  (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32 160) depth leaves
+        0).outcome =
+    some diamond
+failed :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (herdingCandidates population leaves prefixBlocks)).hit =
+    none
+⊢ (match
+      (CollisionRetryDiamond.build (CollisionRetryDiamond.scopedChoice population 23 compress 32#8 160#8) depth leaves
+          0).outcome with
+    | none => none
+    | some diamond => none) =
+    none
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:303:30: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun, revealed, Except.toOption] at empty
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:303:37: warning: This simp argument is unused:
+  revealed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun, built, Except.toOption] at empty
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionReliabilityPublic.lean:305:26: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [herdingRun, CollisionHerdingController.reveal, failed, Except.toOption]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

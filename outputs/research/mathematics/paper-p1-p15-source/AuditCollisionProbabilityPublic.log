@@ -1,0 +1,60 @@
+'Cryptopals.CollisionReliabilityPublic.indexed_input_member' does not depend on any axioms
+'Cryptopals.CollisionReliabilityPublic.indexed_inputs_forall' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.indexed_inputs_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_bad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_model_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.whole_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.count_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.leaf_targets_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_candidate_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_candidate_freshness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_bridge_event_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.wrong_or_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_no_result_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.reveal_returned_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_candidate_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_bridge_domain_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_bridge_event_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.except_output_iff' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityPublic.except_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.retry_expandable_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_run_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_no_result_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
