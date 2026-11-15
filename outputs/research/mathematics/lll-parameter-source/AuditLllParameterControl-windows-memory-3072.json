@@ -1,0 +1,8 @@
+{
+  "module": "AuditLllParameterControl",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2812.09,
+  "peakProcessMemoryMiB": 2765.258
+}

@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:198:14: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 x_1 : ℕ) →
+    (basis : Fin x_0 → Fin x_1 → ℤ) → (LinearIndependent ℚ fun row => rationalize (basis row)) → Result x_0 x_1
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:198:2: error: Type mismatch: After simplification, term
+  finish_execution parameter (initialState basis) (initialized_valid basis independent) 1 le_rfl nonempty
+ has type
+  Execution parameter (initialState basis) 1 (finish parameter (initialState basis) ⋯ 1 ⋯ nonempty).state
+    (finish parameter (initialState basis) ⋯ 1 ⋯ nonempty).iterations
+but is expected to have type
+  Execution parameter (initialState basis) 1 (reduceIndependent parameter basis independent).state
+    (reduceIndependent parameter basis independent).iterations

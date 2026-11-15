@@ -1,0 +1,36 @@
+{
+  "modules": [
+    "LllParameterControl62",
+    "LllParameterTermination62"
+  ],
+  "auditModule": "AuditLllParameterControl",
+  "theoremNames": [
+    "Cryptopals.LllParameterControl62.iteration_preserves_valid",
+    "Cryptopals.LllParameterControl62.iteration_preserves_lattice",
+    "Cryptopals.LllParameterControl62.iteration_index_bounds",
+    "Cryptopals.LllParameterControl62.iteration_preserves_independence",
+    "Cryptopals.LllParameterControl62.failed_test_combined_ratio",
+    "Cryptopals.LllParameterControl62.initial_prefix",
+    "Cryptopals.LllParameterControl62.descending_keeps_prefix",
+    "Cryptopals.LllParameterControl62.passing_extends_prefix",
+    "Cryptopals.LllParameterControl62.swap_retreats_prefix",
+    "Cryptopals.LllParameterControl62.iteration_preserves_prefix",
+    "Cryptopals.LllParameterControl62.exit_is_reduced",
+    "Cryptopals.LllParameterControl62.default_iteration",
+    "Cryptopals.LllParameterTermination62.failed_swap_decreases_potential",
+    "Cryptopals.LllParameterTermination62.iteration_measure_decreases",
+    "Cryptopals.LllParameterTermination62.finish_execution",
+    "Cryptopals.LllParameterTermination62.execution_preserves_valid",
+    "Cryptopals.LllParameterTermination62.execution_preserves_lattice",
+    "Cryptopals.LllParameterTermination62.execution_returns_reduced",
+    "Cryptopals.LllParameterTermination62.execution_iteration_bound",
+    "Cryptopals.LllParameterTermination62.finish_correct",
+    "Cryptopals.LllParameterTermination62.complete_run_exists",
+    "Cryptopals.LllParameterTermination62.reduction_correct",
+    "Cryptopals.LllParameterTermination62.reduction_preserves_independence",
+    "Cryptopals.LllParameterTermination62.reduction_preserves_lattice",
+    "Cryptopals.LllParameterTermination62.reduction_returns_reduced",
+    "Cryptopals.LllParameterTermination62.reduction_iteration_bound",
+    "Cryptopals.LllParameterTermination62.nonempty_source_execution"
+  ]
+}

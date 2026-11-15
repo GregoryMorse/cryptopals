@@ -1,0 +1,257 @@
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:39:15: error: Ambiguous term
+  measure
+Possible interpretations:
+  _root_.measure : (?m.40 → ℕ) → WellFoundedRelation ?m.40
+  
+  LllTermination62.measure : State ?m.40 ?m.41 → ℕ → ℕ
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:40:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 1
+  a - b ≤ -1
+where
+ a := ↑index
+ b := ↑m
+ c := ↑(potential state)
+ d := ↑(LllTermination62.measure (reducePrefix state ⟨index, upper⟩ index ⋯) (index + 1))
+ e := ↑(LllTermination62.measure state index)
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:39:24: warning: This simp argument is unused:
+  same
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [measure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:55:23: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.22 ?m.23
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:57:5: error(lean.invalidField): Invalid field notation: Type of
+  tail
+is not known; cannot resolve field `state`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Aesop.Goal.state`
+  • `Aesop.GoalData.state`
+  • `Aesop.MVarCluster.state`
+  • `Aesop.MVarClusterData.state`
+  • `Aesop.Rapp.state`
+  • `Aesop.RappData.state`
+  • `Lean.PersistentEnvExtensionState.state`
+  • `ProofWidgets.RefreshToken.state`
+  • `ST.Out.state`
+  • `Result.state`
+  • `Lean.Elab.BodyProcessedSnapshot.state`
+  • `Lean.Elab.HeaderProcessedSnapshot.state`
+  • `Lean.ScopedEnvExtension.State.state`
+  • `ProofWidgets.RefreshComponent.AwaitRefreshParams.state`
+  • `ProofWidgets.RefreshComponent.Props.state`
+  • `Lean.Elab.Tactic.EvalTacticFailure.state`
+  • `Lean.Elab.Tactic.Grind.EvalTacticFailure.state`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:57:17: error(lean.invalidField): Invalid field notation: Type of
+  tail
+is not known; cannot resolve field `iterations`
+
+Hint: Consider replacing the field projection `.iterations` with a call to the function `Result.iterations`.
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:59:0: warning: unused termination hints, function is not recursive
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:72:44: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.13 ?m.14
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:73:14: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.18 ?m.19
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:129:6: error: overloaded, errors 
+  129:16 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  of sort `Type` but is expected to have type
+    Type ?u.15
+  of sort `Type (?u.15 + 1)` in the application
+    @_root_.IsReduced parameter
+  
+  129:34 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  but is expected to have type
+    State ?m.16 ?m.17
+  in the application
+    finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:128:18: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.30 ?m.31
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:130:50: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.35 ?m.36
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:132:14: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.40 ?m.41
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:141:17: error(lean.unknownIdentifier): Unknown identifier `finish_correct`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:140:70: error: unsolved goals
+parameter : Parameter
+m n : ℕ
+state : State m n
+valid : Valid state
+index : ℕ
+lower : 1 ≤ index
+upper : index ≤ m
+processed : ReducedBefore parameter state index
+⊢ ∃ finalState steps,
+    Execution parameter state index finalState steps ∧
+      Valid finalState ∧
+        LllParameterControl62.IsReduced parameter finalState ∧ steps ≤ LllTermination62.measure state index
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:147:34: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  State ?m.20 ?m.21
+in the application
+  finish parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:153:6: error: overloaded, errors 
+  153:16 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  of sort `Type` but is expected to have type
+    Type ?u.15
+  of sort `Type (?u.15 + 1)` in the application
+    @_root_.IsReduced parameter
+  
+  153:45 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  but is expected to have type
+    Fin ?m.14 → Fin ?m.15 → ℤ
+  in the application
+    reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:152:29: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.30 → Fin ?m.31 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:154:61: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.35 → Fin ?m.36 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:156:25: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.40 → Fin ?m.41 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:174:70: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.19 → Fin ?m.20 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:175:38: error(lean.unknownIdentifier): Unknown identifier `reduction_correct`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:179:59: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.17 → Fin ?m.18 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:181:9: error(lean.unknownIdentifier): Unknown identifier `reduction_correct`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:185:4: error: overloaded, errors 
+  185:14 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  of sort `Type` but is expected to have type
+    Type ?u.15
+  of sort `Type (?u.15 + 1)` in the application
+    @_root_.IsReduced parameter
+  
+  185:43 Application type mismatch: The argument
+    parameter
+  has type
+    Parameter
+  but is expected to have type
+    Fin ?m.11 → Fin ?m.12 → ℤ
+  in the application
+    reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:186:9: error(lean.unknownIdentifier): Unknown identifier `reduction_correct`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:190:23: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.37 → Fin ?m.38 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:192:9: error(lean.unknownIdentifier): Unknown identifier `reduction_correct`
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:196:66: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.21 → Fin ?m.22 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:197:25: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.26 → Fin ?m.27 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:198:32: error: Application type mismatch: The argument
+  parameter
+has type
+  Parameter
+but is expected to have type
+  Fin ?m.32 → Fin ?m.33 → ℤ
+in the application
+  reduceIndependent parameter
+D:\Source\Repos\cryptopals\lean\LllParameterTermination62.lean:199:4: error(lean.unknownIdentifier): Unknown identifier `finish_execution`

@@ -28,6 +28,14 @@ source passes at -M2048. Measured OS commitment is about 5.5 GiB with
 a 6144 MiB ceiling. Published baseline remains 8,691 until R11.
 Earlier notices below are historical.
 
+P36-R1 is now checked in the [78-name general LLL package](LLL_PARAMETER_THEORY_WORK.md).
+All rational 1/4 < delta < 1 have constructed total execution, a derived
+parameter-dependent halving/iteration bound and full approximation,
+successive-minimum/volume/determinant quality. Exact default state/count
+specialization also passes. The 1.5-3-hour reserve is fully retired.
+No arbitrary-data exposure law follows from these quality results.
+Next: the remaining P32-P36 result/domain/readout crosswalk at R10.4c.3/L1.
+
 ## Historical mathematics schedule and MD4 checkpoint - 2026-11-15
 
 The [complete ordered plan](PURE_MATH_ROUNDS.md) covers **10 acceptance
@@ -4082,6 +4090,14 @@ Arjen K. Lenstra, Hendrik W. Lenstra Jr. and László Lovász,
 (1982), 515–534.
 [Full paper](https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Lovasz/LovaszLenstraLenstrafactor.pdf),
 [institutional preprint record](https://ir.cwi.nl/pub/9304).
+
+The [full-parameter extension](LLL_PARAMETER_THEORY_WORK.md) now proves
+the source-shaped control, total completion, explicit halving/iteration
+bound and all required basis-quality consequences throughout
+`1/4 < delta < 1`, with exact specialization to the default execution.
+All 78 new names pass a fresh joined standard-axiom query. Complete
+source bit-work remains the separately proved default theorem, rather
+than a silently uniform constant over arbitrary parameter encodings.
 
 **Core, 62: the lattice-basis reduction part**, its invariants,
 termination and applicable output/complexity bounds. Factoring

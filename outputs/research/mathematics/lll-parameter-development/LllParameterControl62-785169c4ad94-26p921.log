@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:35:14: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 x_1 : ℕ) → State x_0 x_1 → (index : ℕ) → 1 ≤ index → index < x_0 → State x_0 x_1 × ℕ
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:35:2: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:45:14: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 x_1 : ℕ) → State x_0 x_1 → (index : ℕ) → 1 ≤ index → index < x_0 → State x_0 x_1 × ℕ
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:45:2: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:53:14: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 x_1 : ℕ) → State x_0 x_1 → (index : ℕ) → 1 ≤ index → index < x_0 → State x_0 x_1 × ℕ
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:53:2: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:101:18: error: Tactic `unfold` failed: Local variable `parameter` has no definition
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:141:20: error: Tactic `unfold` failed: Local variable `parameter` has no definition
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:151:14: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 x_1 : ℕ) → State x_0 x_1 → (index : ℕ) → 1 ≤ index → index < x_0 → State x_0 x_1 × ℕ
+D:\Source\Repos\cryptopals\lean\LllParameterControl62.lean:151:2: error: `dsimp` made no progress

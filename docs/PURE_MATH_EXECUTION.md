@@ -75,9 +75,12 @@ exact contrary evidence identifies a required omission.
 The current work unit is **R10.4c.3**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**L1 (pending):** Map P32-P36 changed-domain equations to the actual group orders, modular inverses and generalized CRT, then check the hidden-number scaled embedding and every secret-vector sign against the existing source declarations.
+**L1 (pending):** Complete P32-P36 group-order/inverse/generalized-CRT and hidden-number embedding/sign mapping. The required P36-R1 repair now passes all three packets with 78 new exact names: full-parameter actual control/termination, quantitative iteration and quality, and exact default specialization. Reuse those checked sources and retain the separate fresh-data exposure boundary.
 
-**L2 (pending):** Audit exact Gram-Schmidt, unimodular updates, nearest-integer rounding, Lovasz swaps, finite termination and the stated quality theorem for every delta in the declared interval; retain rank and arithmetic-domain premises.
+Checked component: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
+
+**L2 (pending):** Reuse the full 1/4 < delta < 1 source/quality package and its exact 99/100 specialization. Map Gram-Schmidt, rounding, unimodular updates, Lovasz, termination, the actual parameter-dependent iteration bound and applicable basis-quality results to their primary sections; keep the existing default full bit-work constant and every rank/domain premise explicit.
 
 **L3 (pending):** Trace the actual post-reduction readout candidates and prove completeness under the exact separation or finite-fallback domain. Lattice quality alone is insufficient; publish exact primary-result/declaration mappings before the five-paper scope can close.
 
@@ -89,9 +92,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`, `docs/benchmarks/paper-scope-p28-p30a.json`.
 
-**Allowance conditional on reuse:** 0.25–1 focused hours.
+**Allowance including named repair:** 0.25–1 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/LLL_POLYNOMIAL_WORK.md`, `docs/LLL_EXPRESSION_WORK.md`, `docs/LATTICE_ARRAY_REFINEMENT.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/LLL_POLYNOMIAL_WORK.md`, `docs/LLL_EXPRESSION_WORK.md`, `docs/LATTICE_ARRAY_REFINEMENT.md`, `docs/LLL_PARAMETER_WORK.md`.
 
 **Required mathematical or publication obligations:**
 
@@ -99,10 +102,25 @@ steps below do not replace or close the registered acceptance unit.
 - Match hidden-number equations, scaled embedding, secret-vector signs and actual readout candidates to the reduction.
 - Check exact Gram-Schmidt, unimodular operations, rounding, Lovasz swaps, termination and quality for 1/4 < delta < 1; retain separation or finite fallback for readout.
 
+**Remaining repair P36-R1 (checked):** 0–0 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/LLL_PARAMETER_WORK.md](LLL_PARAMETER_WORK.md).
+
+| Internal round | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| P36-R1.1 | checked | Construct the actual parameterized LLL iteration and processed-prefix invariant, then prove total completion, reducedness and lattice preservation for every independent rectangular integer basis and every rational delta in (1/4,1). | 0.5–1 |
+| P36-R1.2 | checked | Derive a finite delta-dependent halving block and full swap/iteration bound, and prove the general first/all-row, successive-minimum and determinant quality consequences for the actual parameterized reducer without supplied quality or decay premises. | 0.75–1.5 |
+| P36-R1.3 | checked | Prove exact specialization to the existing default 99/100 source execution, source/name-check the full new family, retain its precise parameter-sensitive cost domain, and integrate the repair into all required P36 scope rows before acceptance. | 0.25–0.5 |
+
+Checked P36-R1.1: [docs/benchmarks/lll-parameter-control-proofs.json](benchmarks/lll-parameter-control-proofs.json).
+
+Checked P36-R1.2: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
+
+Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/lll-parameter-full-proofs.json).
+
 **Execute in order:**
 
 1. Map changed-domain and hidden-number equations to actual order, inverse, generalized-CRT, scaling and secret-vector sign contracts.
-2. Trace exact Gram-Schmidt, unimodular updates, rounding and Lovasz swaps into termination and quality for the full stated delta interval.
+2. Reuse the accepted 78-name full-parameter LLL package and exact default-execution specialization. Map each required paper statement to the actual generic or default endpoint, preserving the delta-dependent halving/quality constants and the distinct default complete bit-work model; no unchanged reducer rebuild is needed.
 3. Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises.
 
 **Validation:** Primary-result mapping and exact premise audit; close required finite readout/sign lemmas if an omission is evidenced.

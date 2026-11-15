@@ -50,7 +50,10 @@ Its four new exact names pass the fresh standard-axiom query. The actual
 consumer needs -M3072 after an evidenced -M2048 import-memory failure;
 its measured OS commitment is about 5.5 GiB with a 6144 MiB cap.
 
-Immediate order: map P32-P36 actual group orders/inverses/generalized CRT
+[P36-R1 now passes](LLL_PARAMETER_THEORY_WORK.md) with 78 new exact names:
+actual full-parameter termination, quantitative iteration/quality and
+exact default specialization. Its entire reserve is retired. Default,
+fixed and finite-domain readout proofs remain accepted. Now map P32-P36 actual group orders/inverses/generalized CRT
 and hidden-number embedding signs; inspect exact Gram-Schmidt, rounding,
 unimodular updates, Lovasz swaps, termination and quality; then require
 actual readout completeness under separation or finite fallback. Quality

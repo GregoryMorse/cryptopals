@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T21:22:20.177676+00:00",
+  "recordedAtUtc": "2026-11-15T21:52:41.597997+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -103,7 +103,8 @@
         "docs/RESEARCH_PAPERS.md",
         "docs/LLL_POLYNOMIAL_WORK.md",
         "docs/LLL_EXPRESSION_WORK.md",
-        "docs/LATTICE_ARRAY_REFINEMENT.md"
+        "docs/LATTICE_ARRAY_REFINEMENT.md",
+        "docs/LLL_PARAMETER_WORK.md"
       ],
       "requiredStatements": [
         "Map P32-P36 changed-domain algebra and compatible group orders/inverses/generalized CRT.",
@@ -126,14 +127,71 @@
         },
         {
           "step": 2,
-          "action": "Trace exact Gram-Schmidt, unimodular updates, rounding and Lovasz swaps into termination and quality for the full stated delta interval."
+          "action": "Reuse the accepted 78-name full-parameter LLL package and exact default-execution specialization. Map each required paper statement to the actual generic or default endpoint, preserving the delta-dependent halving/quality constants and the distinct default complete bit-work model; no unchanged reducer rebuild is needed."
         },
         {
           "step": 3,
           "action": "Check actual readout completeness under separation or finite fallback, rather than inferring recovery from lattice quality alone; publish P32-P36 with exact premises."
         }
       ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "requiredMathematicalRepairs": [
+        {
+          "id": "P36-R1",
+          "status": "checked",
+          "worksheet": "docs/LLL_PARAMETER_WORK.md",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1.5,
+            3
+          ],
+          "rounds": [
+            {
+              "id": "P36-R1.1",
+              "status": "checked",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Construct the actual parameterized LLL iteration and processed-prefix invariant, then prove total completion, reducedness and lattice preservation for every independent rectangular integer basis and every rational delta in (1/4,1).",
+              "receipt": "docs/benchmarks/lll-parameter-control-proofs.json",
+              "receiptSha256": "d45ebdf4cc28addc2f65530d496cec15eb4fbec98c05b8a59dffd7a887de3c20",
+              "acceptanceField": "completeP36R1_1"
+            },
+            {
+              "id": "P36-R1.2",
+              "status": "checked",
+              "focusedHours": [
+                0.75,
+                1.5
+              ],
+              "statement": "Derive a finite delta-dependent halving block and full swap/iteration bound, and prove the general first/all-row, successive-minimum and determinant quality consequences for the actual parameterized reducer without supplied quality or decay premises.",
+              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+              "acceptanceField": "completeP36R1_2"
+            },
+            {
+              "id": "P36-R1.3",
+              "status": "checked",
+              "focusedHours": [
+                0.25,
+                0.5
+              ],
+              "statement": "Prove exact specialization to the existing default 99/100 source execution, source/name-check the full new family, retain its precise parameter-sensitive cost domain, and integrate the repair into all required P36 scope rows before acceptance.",
+              "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+              "receiptSha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+              "acceptanceField": "completeP36R1_3"
+            }
+          ]
+        }
+      ],
+      "baseFocusedHours": [
+        0.25,
+        1
+      ]
     },
     {
       "task": "R10.4c.4",
@@ -1266,7 +1324,9 @@
     "docs/benchmarks/interval-walk-proofs.json",
     "docs/benchmarks/group-curve-legacy-name-checkpoint.json",
     "docs/benchmarks/guarded-fiber-factor-parity-proofs.json",
-    "docs/benchmarks/paper-scope-p28-p30a.json"
+    "docs/benchmarks/paper-scope-p28-p30a.json",
+    "docs/benchmarks/lll-parameter-control-proofs.json",
+    "docs/benchmarks/lll-parameter-full-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1277,12 +1337,17 @@
     {
       "id": "L1",
       "status": "pending",
-      "action": "Map P32-P36 changed-domain equations to the actual group orders, modular inverses and generalized CRT, then check the hidden-number scaled embedding and every secret-vector sign against the existing source declarations."
+      "action": "Complete P32-P36 group-order/inverse/generalized-CRT and hidden-number embedding/sign mapping. The required P36-R1 repair now passes all three packets with 78 new exact names: full-parameter actual control/termination, quantitative iteration and quality, and exact default specialization. Reuse those checked sources and retain the separate fresh-data exposure boundary.",
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/lll-parameter-full-proofs.json",
+        "sha256": "434e0189e7cd026664cd48e02f194ed497b081ae3b0d5093cddeacad9ca0b0d8",
+        "acceptanceField": "completeP36R1"
+      }
     },
     {
       "id": "L2",
       "status": "pending",
-      "action": "Audit exact Gram-Schmidt, unimodular updates, nearest-integer rounding, Lovasz swaps, finite termination and the stated quality theorem for every delta in the declared interval; retain rank and arithmetic-domain premises."
+      "action": "Reuse the full 1/4 < delta < 1 source/quality package and its exact 99/100 specialization. Map Gram-Schmidt, rounding, unimodular updates, Lovasz, termination, the actual parameter-dependent iteration bound and applicable basis-quality results to their primary sections; keep the existing default full bit-work constant and every rank/domain premise explicit."
     },
     {
       "id": "L3",

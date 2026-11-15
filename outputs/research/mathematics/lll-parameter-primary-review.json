@@ -1,0 +1,43 @@
+{
+  "recordedAtUtc": "2026-11-15T21:40:59.079606+00:00",
+  "url": "https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Lovasz/LovaszLenstraLenstrafactor.pdf",
+  "downloadSha256": "dabefb8bcfb5dbb8b36a43745081f8ab6f18aadc85b1e252fd7c85abefc5f704",
+  "pdfPages": 20,
+  "visuallyInspectedPdfPages": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "visuallyInspectedScanPrintedLabels": [
+    28,
+    29,
+    30,
+    31,
+    33,
+    34
+  ],
+  "renderedButNotSeparatelyVisuallyInspectedPdfPages": [
+    6
+  ],
+  "extractableText": false,
+  "findings": [
+    "Page label 29 explicitly allows replacing 3/4 by any parameter strictly between 1/4 and 1.",
+    "The Proposition 1.6 remark replaces powers of two in its quality bounds by powers of 4/(4*delta-1).",
+    "Page labels 33-34 derive potential decrease, cursor-step accounting and arithmetic complexity with integer-input bit lengths."
+  ],
+  "scopeBoundary": "Reused exact default source bit work remains distinct from the new general parameter-sensitive iteration and quality statements. No data-exposure probability is inferred.",
+  "temporaryPrimaryAndRenderedEvidenceRemoved": true,
+  "removedEvidenceSha256": {
+    "tmp/pdfs/lattice-primary-review/lll1982-02.png": "827cf92a79aa00a7ecde4fc59a13a318a467fcf0364e6347ae377420fe901012",
+    "tmp/pdfs/lattice-primary-review/lll1982-03.png": "9d51fd65d25b28ae580b8c6bea91b53c547cf3e60de3d602e2a2495f105f62e1",
+    "tmp/pdfs/lattice-primary-review/lll1982-04.png": "760bc2ea1779db7791bedbd3dc5549952e7de1354cb9619e03a78765b6991d3f",
+    "tmp/pdfs/lattice-primary-review/lll1982-05.png": "795c5daa74d93d29d0f0afdf7e728e5d2a8d0ef0b3c9819e18885e548f9302d0",
+    "tmp/pdfs/lattice-primary-review/lll1982-06.png": "bd6fadea6345a3987310512d35bd23044fe73d602f107b976732810a5f4f8ef3",
+    "tmp/pdfs/lattice-primary-review/lll1982-07.png": "1af53b760d720370f30d207b73af556df04f9a7d7b885cc1cbd83519c0841c0a",
+    "tmp/pdfs/lattice-primary-review/lll1982-08.png": "11998c2753af6c313c60684209931178b67f732026716149f150578d7cc7e28f",
+    "tmp/pdfs/lattice-primary-review/lll1982.pdf": "dabefb8bcfb5dbb8b36a43745081f8ab6f18aadc85b1e252fd7c85abefc5f704"
+  }
+}

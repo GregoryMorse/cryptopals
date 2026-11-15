@@ -46,6 +46,16 @@ This is the authoritative **pure mathematics** plan.
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
 The broader 1-66 goal remains active with separate delegated obligations.
 
+**P36-R1 passes:** the [full-parameter LLL package](LLL_PARAMETER_THEORY_WORK.md)
+checks 78 new names in five sources, including all three required packets.
+It constructs total execution for every rational 1/4 < delta < 1, derives
+an explicit halving block and input-height iteration bound, proves
+parameter-dependent successive-minimum/volume/determinant quality, and
+identifies the existing default execution exactly. The new 1.5-3-hour
+reserve is fully retired. This repairs our former proof scope; it is
+not a paper erratum or a fresh-data exposure probability theorem.
+**Next: R10.4c.3/L1**, the remaining P32-P36 result/domain/readout crosswalk.
+
 ## Execution procedure for the entire remaining queue
 
 There are **9 acceptance rounds and 26 pending work units**. Every
@@ -744,7 +754,7 @@ All earlier pending notices within this closed card are historical.
 
 **Dependency:** R10.4b, closed M01–M16/A1–A5 and complete curve-order receipts.
 
-**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`, `docs/FROBENIUS_FACTOR_COUNT_WORK.md`, `docs/GUARDED_FIBER_PARITY_WORK.md`, `docs/CURVE_PAPER_ACCEPTANCE.md`.
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`, `docs/FROBENIUS_FACTOR_COUNT_WORK.md`, `docs/GUARDED_FIBER_PARITY_WORK.md`, `docs/CURVE_PAPER_ACCEPTANCE.md`, `docs/LLL_PARAMETER_WORK.md`.
 
 **Deliverable:** Thirteen result-level mappings for orders, eta modularity, finite search, ladders/twists/signs and lattice quality/readout.
 

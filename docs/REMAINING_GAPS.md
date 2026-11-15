@@ -28,6 +28,14 @@ source passes at -M2048. Measured OS commitment is about 5.5 GiB with
 a 6144 MiB ceiling. Published baseline remains 8,691 until R11.
 Earlier notices below are historical.
 
+P36-R1 is now checked in the [78-name general LLL package](LLL_PARAMETER_THEORY_WORK.md).
+All rational 1/4 < delta < 1 have constructed total execution, a derived
+parameter-dependent halving/iteration bound and full approximation,
+successive-minimum/volume/determinant quality. Exact default state/count
+specialization also passes. The 1.5-3-hour reserve is fully retired.
+No arbitrary-data exposure law follows from these quality results.
+Next: the remaining P32-P36 result/domain/readout crosswalk at R10.4c.3/L1.
+
 ## Historical mathematical probability, errata and shared-tree checkpoint - 2026-11-15
 
 The [32-name whole-event checkpoint](COLLISION_PROBABILITY_WORK.md) closes

@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\LllParameterQuantitative62.lean:17:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  FloorSemiring ℚ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\LllParameterQuantitative62.lean:28:55: error: Application type mismatch: The argument
+  Nat.le_ceil ?m.37
+has type
+  ?m.37 ≤ ↑⌈?m.37⌉₊
+but is expected to have type
+  1 / (1 - parameter.value) ≤ ↑(halvingBlock parameter)
+in the application
+  (div_le_iff₀ (sub_pos.mpr parameter.upper)).mp (Nat.le_ceil ?m.37)
+D:\Source\Repos\cryptopals\lean\LllParameterQuantitative62.lean:33:20: error(lean.unknownIdentifier): Unknown identifier `one_add_mul_sub_le_pow`
+D:\Source\Repos\cryptopals\lean\LllParameterQuantitative62.lean:30:86: error: unsolved goals
+parameter : Parameter
+positive : 0 < parameter.value
+inversePositive : 0 < 1 / parameter.value
+⊢ parameter.value ^ halvingBlock parameter ≤ 1 / 2
+D:\Source\Repos\cryptopals\lean\LllParameterQuantitative62.lean:107:57: error: failed to prove positivity/nonnegativity/nonzeroness

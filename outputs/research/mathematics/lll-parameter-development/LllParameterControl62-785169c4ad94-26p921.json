@@ -1,0 +1,153 @@
+{
+  "module": "LllParameterControl62",
+  "exitCode": 1,
+  "compilerSeconds": 26.921,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "785169c4ad94d61ea09a4c9a1854f2e86ac5a8324fd04083827da4692abe9d3a",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/LllParameterControl62.lean": "785169c4ad94d61ea09a4c9a1854f2e86ac5a8324fd04083827da4692abe9d3a",
+    "lean/LllReducedPrefix62.lean": "3ff2d65790b8bf5fc83b54610c73742e0ddd704c9ac378ffd40259401be4e94e",
+    "lean/LllIteration62.lean": "020e105c7d82a4f3b0bf3ee6eaf54cd0b8068c9654a5ecc7680f05491430a37f",
+    "lean/LllStateReplay62.lean": "5e27bee2bf8f4208b694661c141b2d5f3a12d34a1216f51d475294c3972b5f0f",
+    "lean/LllDescendingReduction62.lean": "c2be5d52cbb6b6ab9abb332b1b78674861420d9d08f7cb4ae0b3254068fa0a58",
+    "lean/LllSizeReduction62.lean": "f34c361d975a3272b267d615a58c4534d90f37ba00044bb4c7470b55bd483d4a",
+    "lean/LllReductionState62.lean": "64509d2a3982887b2bb9600581a916c175407c8d4f40fc7f3947ebd2953686b1",
+    "lean/LllGramSchmidtGuard62.lean": "f46e25d0087e7d10ac5554ac193d9239a56ede60f0e495555e19bb37d3ce56dc",
+    "lean/LllGramSchmidtState62.lean": "cfd18925956ee5b328f6b4d22e03015e50ed8be2674a4d705f02a8893fe792b2",
+    "lean/LllGramSchmidtConstruction62.lean": "69cd7cdc6c7143e265dcb19df2a16bb4ad0c805efd345046541ad74f9ed461e8",
+    "lean/LllOrthogonalProjection62.lean": "572f9d8710c7e07d22b20d9cf665abd87084995bdf7ca246b284b128242f7a9a",
+    "lean/LllProjectionLoop62.lean": "90cc7bf11cdf6ace71b9b831877801f6becd18878dae2d84553b039f0abd3408",
+    "lean/LllGramSchmidtUpdates62.lean": "904d6b710d04dee0471f58ef1e59c3985d4195a900f9a2e0e136e4489db84cd7",
+    "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25",
+    "lean/LllNearestInteger62.lean": "363adc9fb7677e04d85cbee306ffceeda41872301fb5b82fd77a1e130e00c229",
+    "lean/LllRationalNormalization62.lean": "b658e291a7d54135c922f7d206c630e1291b87ce2bb58ecc3fea8e5441f9afd7",
+    "lean/LllRationalPair62.lean": "11aedeb0cec8c4105e309863b51da5e5725797df03e210b2578068dd24fc9ffe",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/LllAdjacentSwap62.lean": "6f658ebb45b2fa97177ed5eef057b701a4ea2c4170be3878fa84a8512b7abaff",
+    "lean/LllSwapReconstruction62.lean": "0eee5f39f1a0905057a9bf3475a815d0db5dd3be3bfc6bc464085593f7eca31d"
+  },
+  "importGraph": {
+    "LllParameterControl62": [
+      "LllReducedPrefix62"
+    ],
+    "LllReducedPrefix62": [
+      "LllIteration62"
+    ],
+    "LllIteration62": [
+      "LllStateReplay62"
+    ],
+    "LllStateReplay62": [
+      "LllDescendingReduction62",
+      "LllAdjacentSwap62"
+    ],
+    "LllDescendingReduction62": [
+      "LllSizeReduction62"
+    ],
+    "LllSizeReduction62": [
+      "LllReductionState62",
+      "LllNearestInteger62"
+    ],
+    "LllReductionState62": [
+      "LllGramSchmidtGuard62",
+      "IntegerLatticeRowOperations",
+      "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+      "Mathlib.Data.Finset.Max"
+    ],
+    "LllGramSchmidtGuard62": [
+      "LllGramSchmidtState62"
+    ],
+    "LllGramSchmidtState62": [
+      "LllGramSchmidtConstruction62"
+    ],
+    "LllGramSchmidtConstruction62": [
+      "LllOrthogonalProjection62",
+      "Mathlib.LinearAlgebra.LinearIndependent.Basic"
+    ],
+    "LllOrthogonalProjection62": [
+      "LllProjectionLoop62",
+      "Mathlib.LinearAlgebra.Span.Basic",
+      "Mathlib.Data.List.Pairwise"
+    ],
+    "LllProjectionLoop62": [
+      "LllGramSchmidtUpdates62",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Tactic.Abel"
+    ],
+    "LllGramSchmidtUpdates62": [
+      "Mathlib.LinearAlgebra.Matrix.DotProduct",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "IntegerLatticeRowOperations": [
+      "Mathlib.LinearAlgebra.Span.Basic",
+      "Mathlib.Tactic.Abel"
+    ],
+    "LllNearestInteger62": [
+      "LllRationalNormalization62",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "LllRationalNormalization62": [
+      "LllRationalPair62",
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Int.GCD",
+      "Mathlib.Data.Rat.Lemmas",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "LllRationalPair62": [
+      "Mathlib.Data.Rat.Cast.Order",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Ring"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "LllAdjacentSwap62": [
+      "LllSwapReconstruction62"
+    ],
+    "LllSwapReconstruction62": [
+      "LllReductionState62"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/LllGramSchmidtUpdates62.olean": "ec363bfe5aaa57694dd65aee3b12e3202d6b599603636b62438d218ab1a7c330",
+    "lean/.lake/build/lib/lean/LllProjectionLoop62.olean": "cc9af84ef11c9b02c420b4f5e2b00a517615fbdf64a53ed5ac7c47722da4f554",
+    "lean/.lake/build/lib/lean/LllOrthogonalProjection62.olean": "85a6930e6051d4106c86bfe4824d5411d026f7774ae5d1fe05c8723a8c5036b7",
+    "lean/.lake/build/lib/lean/LllGramSchmidtConstruction62.olean": "b5c4af78be628b93a2a3014c823bcee5f52e31a5c759f98fe1d26eb791bd6dff",
+    "lean/.lake/build/lib/lean/LllGramSchmidtState62.olean": "af66d740ceacbe01b33abf89dd19058e53563e0911676eed6be44a741daa3fa8",
+    "lean/.lake/build/lib/lean/LllGramSchmidtGuard62.olean": "119fd932468318589d94752fff5025c312f32ebef0bc719718c1d42c35557264",
+    "lean/.lake/build/lib/lean/IntegerLatticeRowOperations.olean": "8ef34555d1e813bd8e0027ac01f0d029f281e715decc5542187e20fc9454d98f",
+    "lean/.lake/build/lib/lean/LllReductionState62.olean": "8727ecd6e5d777fd3332a9915af35cd52722794f7ad17b76a62bf9f2d909931e",
+    "lean/.lake/build/lib/lean/LllRationalPair62.olean": "bc979fa80247a3b90f34fe850f05c40b374f30f1a4885bd4f50f400b94c92fa2",
+    "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "lean/.lake/build/lib/lean/LllRationalNormalization62.olean": "2d5bdf350a6a9c302778821442e3e0a5d86df1e092e6cc997710e8755c33da6a",
+    "lean/.lake/build/lib/lean/LllNearestInteger62.olean": "19cfb3394a942c3a8726488c0ce4d3123352b8709b2343e74243997cc14f26f0",
+    "lean/.lake/build/lib/lean/LllSizeReduction62.olean": "5b5d1e66e65999d1eb7879157af7fc51d3016a765feb30840b246726d99f1530",
+    "lean/.lake/build/lib/lean/LllDescendingReduction62.olean": "9f1decf9c0742821470b62bacfd6dd3bc3ae388a555fb249278c89cab712bdfe",
+    "lean/.lake/build/lib/lean/LllSwapReconstruction62.olean": "dbeb7b9a6cf8403ad568eccaf4de5061838cc7c846aad514ed1d9ea5621abcae",
+    "lean/.lake/build/lib/lean/LllAdjacentSwap62.olean": "1d7a463409f4707270a95868f2aafa68e3fe12479ac38cac8feb8b60f60f9c1e",
+    "lean/.lake/build/lib/lean/LllStateReplay62.olean": "d5db1fe086a7bc99096c6bffea36ff52a3b94c55ffa6429cafd97384240a917e",
+    "lean/.lake/build/lib/lean/LllIteration62.olean": "d291ed6ca7df08987069ddd2ee0897e539662705055ea8cc4e9d5632a872e5b2",
+    "lean/.lake/build/lib/lean/LllReducedPrefix62.olean": "a58e26f91db0b11cdc577cb14001254117d5c52bc499b43aaee44dd3766708f1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "a40e50cfe0db70ce06b2544868fe6a848d03d3f2d0cb04a2ce367497bba07325",
+  "diagnosticLines": 14,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\LllParameterControl62.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lll-parameter-source\\LllParameterControl62.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lll-parameter-source\\artifacts\\LllParameterControl62.olean"
+  ]
+}

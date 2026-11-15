@@ -1,0 +1,53 @@
+'Cryptopals.LllParameterControl62.iteration_preserves_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.iteration_preserves_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterControl62.iteration_index_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.iteration_preserves_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterControl62.failed_test_combined_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.initial_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.descending_keeps_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.passing_extends_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.swap_retreats_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.iteration_preserves_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.exit_is_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterControl62.default_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterTermination62.failed_swap_decreases_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.iteration_measure_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.finish_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterTermination62.execution_preserves_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.execution_preserves_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.execution_returns_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.execution_iteration_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.finish_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterTermination62.complete_run_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterTermination62.reduction_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllParameterTermination62.reduction_preserves_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.reduction_preserves_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.reduction_returns_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.reduction_iteration_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllParameterTermination62.nonempty_source_execution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

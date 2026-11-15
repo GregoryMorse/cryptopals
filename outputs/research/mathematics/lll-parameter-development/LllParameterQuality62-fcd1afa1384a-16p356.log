@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:48:74: error(lean.unknownIdentifier): Unknown identifier `previous`
+
+Note: It is not possible to treat `previous` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:49:16: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:50:86: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:51:18: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:55:58: error(lean.unknownIdentifier): Unknown identifier `previous`
+
+Note: It is not possible to treat `previous` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:73:29: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:74:26: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:75:22: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:78:52: error(lean.unknownIdentifier): Unknown identifier `previous`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:283:23: error(lean.unknownIdentifier): Unknown identifier `prefix_preserves_valid`
+D:\Source\Repos\cryptopals\lean\LllParameterQuality62.lean:283:82: error: `simp` made no progress
