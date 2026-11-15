@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T23:26:16.969457+00:00",
+  "recordedAtUtc": "2026-11-15T00:05:02.734403+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
+  "planSha256": "d6b07f1222d7aebdbcc2f9cd5b97296161d5b7eb0fa3aa8f9a1443e19b72ef6a",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/collision-search-source-checkpoint.json",
-  "sourceCheckpointCommit": "519b1ca6e4e68304ec32fae9e733de25b941d2b4",
+  "currentReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+  "sourceCheckpointCommit": "ab4a5199",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/COLLISION_SEARCH_WORK.md",
+  "currentProofMap": "docs/COLLISION_REPRESENTATION_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -1460,7 +1460,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: R10.4a1 passes 70 exact names/seven modules at 2048 MiB. Complete all-input manual codec roundtrip, caches, maximal oldest ties, malformed decoder and length-channel composition. Next R10.4a2; 12 rounds / 8.75-19 hours plus builds. Parent scope remains open.",
+  "planRevision": "2026-11-15: R10.4b.1 checked in ab4a5199. Ten acceptance rounds, 33 unchecked of 34 registered units, conservative 8.5-18.5 focused hours plus builds; next R10.4b.2 complete construction controllers/work reports.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -1567,7 +1567,9 @@
     "docs/benchmarks/sea-complexity-source-checkpoint.json",
     "docs/benchmarks/foundational-paper-source-checkpoint.json",
     "docs/benchmarks/lzss-program-source-checkpoint.json",
-    "docs/benchmarks/compression-beam-component-source-checkpoint.json"
+    "docs/benchmarks/compression-beam-component-source-checkpoint.json",
+    "docs/benchmarks/collision-search-source-checkpoint.json",
+    "docs/benchmarks/collision-representation-source-checkpoint.json"
   ],
   "freshComponentAxiomEndpoints": 80,
   "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
@@ -1897,7 +1899,7 @@
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
   },
-  "remainingExecutionWorkUnits": 34,
+  "remainingExecutionWorkUnits": 33,
   "executionWorkUnitsByRound": {
     "R10.4b": 6,
     "R10.4c": 4,
@@ -1910,21 +1912,17 @@
     "R11.4": 3,
     "R11.5": 3
   },
-  "nextExecutionTask": "R10.4b.1",
+  "nextExecutionTask": "R10.4b.2",
   "forecastReview": {
-    "reason": "Remaining source admission and full score/trace composition repriced after the checked 110-name component.",
-    "previousFocusedHours": [
-      8.75,
-      19
-    ],
+    "reason": "Counter/cache unit accepted; unreduced conservative round envelope until P16-P18 controllers and completion laws pass.",
     "currentFocusedHours": [
-      9.25,
-      20
+      8.5,
+      18.5
     ],
     "buildWaitsIncluded": false,
     "roundsClosedByPlanReview": 0,
-    "currentAdmissionSerialProjectionSeconds": 5956.36,
-    "projectionIsMeasuredTotal": false
+    "nextReview": "P16-P18 acceptance, then each round exit",
+    "historicalActiveTimeMeasured": false
   },
   "currentR104a2RecoveryLastSourceCheck": {
     "module": "AuditCompressionFullRound",
@@ -2438,5 +2436,47 @@
       "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
       "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
     }
+  },
+  "currentCollisionRepresentationLastSourceCheck": {
+    "module": "AuditCollisionRepresentation",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 5.034,
+    "sourceSha256": "778f1e78cdf9f2b24c6ad72b15dac6877dd032eb56cfd4a156380b235c465997",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 55,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "CollisionCounterEncoding": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "CollisionCacheRepresentation": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+      "CollisionSourceSearch": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093"
+    }
+  },
+  "registeredExecutionWorkUnits": 34,
+  "completedWithinCurrentRoundTasks": [
+    "R10.4b.1"
+  ],
+  "currentR104bRepresentationComponent": {
+    "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+    "endpoints": 47,
+    "modules": 3,
+    "completeR104b1": true,
+    "completeR104b": false,
+    "sourceCompilerSeconds": 22.597,
+    "querySeconds": 5.034
   }
 }

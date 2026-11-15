@@ -107,6 +107,39 @@ def check() -> dict:
         assert all(len(claim.strip()) >= 30 and len(boundary.strip()) >= 30 for _, claim, boundary in rows)
         result_rows.extend(rows)
     assert len(result_rows) == 43
+    # Keep the stable work cards while distinguishing checked work inside an
+    # open round. A component checkpoint does not retire its parent round.
+    status_path = ROOT / 'docs/benchmarks/pure-math-work-unit-status.json'
+    status = json.loads(status_path.read_text(encoding='utf8'))
+    assert status['scope'] == 'pure-mathematics'
+    assert status['roundIds'] == ids
+    assert [row['task'] for row in status['workUnits']] == [row['task'] for row in work_units]
+    checked, pending, seen_pending = [], [], False
+    for row in status['workUnits']:
+        assert row['status'] in ('checked', 'pending'), row['task']
+        if row['status'] == 'checked':
+            assert not seen_pending, ('Skipped unfinished work unit', row['task'])
+            receipt_path = (ROOT / row['receipt']).resolve()
+            assert receipt_path.is_relative_to(ROOT.resolve()) and receipt_path.is_file()
+            receipt = json.loads(receipt_path.read_text(encoding='utf8'))
+            assert receipt['passed'] and receipt[row['acceptanceField']]
+            assert not receipt['completeGoal']
+            checked.append(row['task'])
+        else:
+            seen_pending = True
+            assert not row.get('receipt') and not row.get('acceptanceField')
+            pending.append(row['task'])
+    assert pending and status['nextTask'] == pending[0]
+    assert status['registeredWorkUnits'] == len(work_units)
+    assert status['checkedWorkUnits'] == len(checked)
+    assert status['remainingWorkUnits'] == len(pending)
+    assert f'**{len(pending)} unchecked work units remain' in plan
+    assert f'Next task: **{pending[0]}**' in plan
+    for unit, row in zip(work_units, status['workUnits'], strict=True):
+        unit['status'] = row['status']
+        if row['status'] == 'checked':
+            unit['receipt'] = row['receipt']
+            unit['acceptanceField'] = row['acceptanceField']
     tasks = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[1]
     task_ids = re.findall(r'^\| (E[1-4]|F) \|', tasks, re.M)
     assert task_ids == ['E1', 'E2', 'E3', 'E4', 'F'], 'Current bottleneck work order'
@@ -128,9 +161,11 @@ def check() -> dict:
                 sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
-    stated_units, stated_rounds = map(int, re.search(r'\*\*(\d+) ordered work units inside (\d+) acceptance rounds\*\*', plan).groups())
+    stated_units, stated_rounds, stated_pending = map(int, re.search(
+        r'\*\*(\d+) registered work units inside (\d+) acceptance rounds; (\d+) are unchecked\*\*', plan).groups())
     assert len(work_units) == len({unit['task'] for unit in work_units}) == stated_units
     assert stated_rounds == remaining
+    assert stated_pending == len(pending)
     repairs = ['R10.4a1', 'R10.4a2']
     remaining_repairs = [round_id for round_id in repairs if round_id in ids]
     if 'R10.4a' in ids:
@@ -191,7 +226,9 @@ def check() -> dict:
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,
-                orderedWorkUnits=work_units, remainingExecutionWorkUnits=len(work_units),
+                orderedWorkUnits=work_units, registeredExecutionWorkUnits=len(work_units),
+                checkedWithinOpenRounds=checked, remainingExecutionWorkUnits=len(pending),
+                pendingWorkUnitIds=pending, nextExecutionTask=pending[0],
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
 

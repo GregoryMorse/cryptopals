@@ -8,7 +8,7 @@
     8.5,
     18.5
   ],
-  "inputAnchorFiles": 26,
+  "inputAnchorFiles": 32,
   "explicitExitChecks": 10,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -150,11 +150,17 @@
     {
       "round": "R10.4b",
       "inputAnchors": [
+        "docs/COLLISION_REPRESENTATION_WORK.md",
+        "docs/benchmarks/collision-representation-source-checkpoint.json",
+        "lean/CollisionSourceSearch.lean",
         "docs/COLLISION_SEARCH_WORK.md",
         "docs/benchmarks/collision-search-source-checkpoint.json",
         "lean/FiniteCollisionSearch.lean",
         "lean/FiniteCrossSearch.lean",
         "lean/CollisionConstructionCosts.lean",
+        "lean/JouxFull.lean",
+        "lean/ExpandableFull.lean",
+        "lean/HerdingFull.lean",
         "docs/RESEARCH_PAPERS.md",
         "docs/MD4_ERRATA.md",
         "docs/RC4_BIAS_AUDIT.md",
@@ -359,216 +365,292 @@
     {
       "task": "R10.4b.1",
       "round": "R10.4b",
-      "action": "Prove source-shaped finite collision and bridge search.",
-      "requiredEvidence": "Model cached observations and first-hit stopping; prove soundness, exact rejection and same-state pigeonhole completion. Cross-image and bridge success must have an actual intersection or explicit sampling law."
+      "action": "CHECKED: prove source-shaped finite collision and bridge search.",
+      "requiredEvidence": "The 47-name counter/cache receipt plus the 51-name search receipt check encoding, cache equivalence, soundness, exact rejection and same-state completion. Cross-image success still requires an actual intersection or explicit law.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "acceptanceField": "completeR104b1"
     },
     {
       "task": "R10.4b.2",
       "round": "R10.4b",
-      "action": "Prove complete work and storage accounting.",
-      "requiredEvidence": "Count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and diamond merge. Distinguish final-batch telemetry from total primitive calls and compare the implemented tradeoff with the paper."
+      "action": "Couple complete construction controllers to work/storage accounting.",
+      "requiredEvidence": "Generate the chain/stages/diamond through checked search steps, retaining cached outputs; count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and merge. Prove the contracts below and distinguish final-batch telemetry from total work.",
+      "status": "pending"
     },
     {
       "task": "R10.4b.3",
       "round": "R10.4b",
       "action": "Complete P16-P18 mathematical acceptance.",
-      "requiredEvidence": "Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES."
+      "requiredEvidence": "Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES.",
+      "status": "pending"
     },
     {
       "task": "R10.4b.4",
       "round": "R10.4b",
       "action": "Audit P19-P20 Wang and Naito modifications.",
-      "requiredEvidence": "Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata."
+      "requiredEvidence": "Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata.",
+      "status": "pending"
     },
     {
       "task": "R10.4b.5",
       "round": "R10.4b",
       "action": "Audit P21-P24 and conditional RC4 probability.",
-      "requiredEvidence": "Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence."
+      "requiredEvidence": "Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence.",
+      "status": "pending"
     },
     {
       "task": "R10.4b.6",
       "round": "R10.4b",
       "action": "Validate and commit the nine-ID manifest.",
-      "requiredEvidence": "All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job."
+      "requiredEvidence": "All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job.",
+      "status": "pending"
     },
     {
       "task": "R10.4c.1",
       "round": "R10.4c",
       "action": "Audit P25-P27 and P31 finite search and curve coordinates.",
-      "requiredEvidence": "Map walk/collision laws, complete BSGS/prime-power/CRT, exact group orders, ladder/twist conversions and both signs; retain infinity, denominator and finite search boundaries."
+      "requiredEvidence": "Map walk/collision laws, complete BSGS/prime-power/CRT, exact group orders, ladder/twist conversions and both signs; retain infinity, denominator and finite search boundaries.",
+      "status": "pending"
     },
     {
       "task": "R10.4c.2",
       "round": "R10.4c",
       "action": "Audit P28-P30 plus P30a order algorithms and eta.",
-      "requiredEvidence": "Reuse closed Schoof/SEA/eta receipts, actual original-input budgets and R10.2-R10.3 complexity comparisons. Check required paper sections, congruences, character, precision and deterministic fallback."
+      "requiredEvidence": "Reuse closed Schoof/SEA/eta receipts, actual original-input budgets and R10.2-R10.3 complexity comparisons. Check required paper sections, congruences, character, precision and deterministic fallback.",
+      "status": "pending"
     },
     {
       "task": "R10.4c.3",
       "round": "R10.4c",
       "action": "Audit P32-P36 changed domains and lattice mathematics.",
-      "requiredEvidence": "Match group-order/inverse/CRT premises, hidden-number embedding, secret-vector signs, readout/separation, Gram-Schmidt, unimodular updates, LLL termination and quality. Do not infer readout from quality alone."
+      "requiredEvidence": "Match group-order/inverse/CRT premises, hidden-number embedding, secret-vector signs, readout/separation, Gram-Schmidt, unimodular updates, LLL termination and quality. Do not infer readout from quality alone.",
+      "status": "pending"
     },
     {
       "task": "R10.4c.4",
       "round": "R10.4c",
       "action": "Validate and commit the thirteen-ID manifest.",
-      "requiredEvidence": "All required subsets, signs, ranks, exact domains and supported complexity laws map to checked endpoints; save paper-scope-p25-p36.json. A required missing lemma retains this gate."
+      "requiredEvidence": "All required subsets, signs, ranks, exact domains and supported complexity laws map to checked endpoints; save paper-scope-p25-p36.json. A required missing lemma retains this gate.",
+      "status": "pending"
     },
     {
       "task": "R10.4d.1",
       "round": "R10.4d",
       "action": "Audit P37-P39 finite-field and linear-map mathematics.",
-      "requiredEvidence": "Check AES/GHASH conventions, polynomial candidate completeness, mask cancellation, linearized differences, packed maps, forced rows, accumulated rank and challenge-65 affine extension."
+      "requiredEvidence": "Check AES/GHASH conventions, polynomial candidate completeness, mask cancellation, linearized differences, packed maps, forced rows, accumulated rank and challenge-65 affine extension.",
+      "status": "pending"
     },
     {
       "task": "R10.4d.2",
       "round": "R10.4d",
       "action": "Audit P40, P40a and P41 completion and exceptional cases.",
-      "requiredEvidence": "Check square-free/distinct/equal-degree reconstruction, trace, multiplicities, zero/inseparable inputs, both directions of irreducibility and mathematical fault/coefficient traces. Keep oracle interpretation separate."
+      "requiredEvidence": "Check square-free/distinct/equal-degree reconstruction, trace, multiplicities, zero/inseparable inputs, both directions of irreducibility and mathematical fault/coefficient traces. Keep oracle interpretation separate.",
+      "status": "pending"
     },
     {
       "task": "R10.4d.3",
       "round": "R10.4d",
       "action": "Validate and commit the six-ID manifest.",
-      "requiredEvidence": "Every splitter/fallback has finite completion or a complete probability allocation; save paper-scope-p37-p41.json with exact endpoints and domain/errata evidence."
+      "requiredEvidence": "Every splitter/fallback has finite completion or a complete probability allocation; save paper-scope-p37-p41.json with exact endpoints and domain/errata evidence.",
+      "status": "pending"
     },
     {
       "task": "R10.4e.1",
       "round": "R10.4e",
       "action": "Check the exact union of all paper results.",
-      "requiredEvidence": "Mechanically require P1-P41 plus P30a/P40a exactly once, while retaining multiple required-result subrows per paper and exact source/receipt pins."
+      "requiredEvidence": "Mechanically require P1-P41 plus P30a/P40a exactly once, while retaining multiple required-result subrows per paper and exact source/receipt pins.",
+      "status": "pending"
     },
     {
       "task": "R10.4e.2",
       "round": "R10.4e",
       "action": "Check all 66 challenge dispositions and failure budgets.",
-      "requiredEvidence": "Exactly challenges 1-66: manual route, claim/domain, checked receipt, reference route and paper IDs. Every randomized row links event/law/constants/cap/union data; account for wrong, none, rejection and exhaustion."
+      "requiredEvidence": "Exactly challenges 1-66: manual route, claim/domain, checked receipt, reference route and paper IDs. Every randomized row links event/law/constants/cap/union data; account for wrong, none, rejection and exhaustion.",
+      "status": "pending"
     },
     {
       "task": "R10.4e.3",
       "round": "R10.4e",
       "action": "Reconcile errata and commit the all-scope ledger.",
-      "requiredEvidence": "Confirm versus suspect with source evidence and proof consequences; publish paper-scope-all-43.json. Pure mathematics closes only with its proof; protocol/population interpretation remains a named handoff."
+      "requiredEvidence": "Confirm versus suspect with source evidence and proof consequences; publish paper-scope-all-43.json. Pure mathematics closes only with its proof; protocol/population interpretation remains a named handoff.",
+      "status": "pending"
     },
     {
       "task": "R10.5.1",
       "round": "R10.5",
       "action": "Compose complete complexity and paper acceptance.",
-      "requiredEvidence": "Join both original-entry finite/asymptotic results with all four manifests and the all-scope reliability/errata crosswalk; inspect actual theorem premises."
+      "requiredEvidence": "Join both original-entry finite/asymptotic results with all four manifests and the all-scope reliability/errata crosswalk; inspect actual theorem premises.",
+      "status": "pending"
     },
     {
       "task": "R10.5.2",
       "round": "R10.5",
       "action": "Close A6e.2 only after every required mathematical gate passes.",
-      "requiredEvidence": "Create CURVE_COUNTER_COMPLEXITY_WORK.md and curve-counter-complexity-source-checkpoint.json; no unproved required result or unsupported tighter paper claim is counted as closed."
+      "requiredEvidence": "Create CURVE_COUNTER_COMPLEXITY_WORK.md and curve-counter-complexity-source-checkpoint.json; no unproved required result or unsupported tighter paper claim is counted as closed.",
+      "status": "pending"
     },
     {
       "task": "R10.5.3",
       "round": "R10.5",
       "action": "Commit and forecast the finite release build.",
-      "requiredEvidence": "Reconcile ledgers; enumerate the unpublished root/dependency inventory and predict serial build cost from retained exact-source records, with unknown costs separately listed. Advance to R11.1."
+      "requiredEvidence": "Reconcile ledgers; enumerate the unpublished root/dependency inventory and predict serial build cost from retained exact-source records, with unknown costs separately listed. Advance to R11.1.",
+      "status": "pending"
     },
     {
       "task": "R11.1.1",
       "round": "R11.1",
       "action": "Union all receipts since baseline 8691.",
-      "requiredEvidence": "Include additions predating R7, exact named roots, definition-only roots and shared prerequisites. Inventory by set union, not addition of overlapping receipt counts."
+      "requiredEvidence": "Include additions predating R7, exact named roots, definition-only roots and shared prerequisites. Inventory by set union, not addition of overlapping receipt counts.",
+      "status": "pending"
     },
     {
       "task": "R11.1.2",
       "round": "R11.1",
       "action": "Register the complete mathematical dependency closure.",
-      "requiredEvidence": "Each expected name appears once, every required source is reachable, all six delegated drafts remain excluded, and source/configuration hashes are pinned."
+      "requiredEvidence": "Each expected name appears once, every required source is reachable, all six delegated drafts remain excluded, and source/configuration hashes are pinned.",
+      "status": "pending"
     },
     {
       "task": "R11.1.3",
       "round": "R11.1",
       "action": "Publish and commit the candidate registration.",
-      "requiredEvidence": "Save mathematics-release-registration.json and its map with a deterministic serial build order. Candidate inventory is explicitly not a fresh-build theorem count."
+      "requiredEvidence": "Save mathematics-release-registration.json and its map with a deterministic serial build order. Candidate inventory is explicitly not a fresh-build theorem count.",
+      "status": "pending"
     },
     {
       "task": "R11.2.1",
       "round": "R11.2",
       "action": "Resolve hash and Git checkout transport before building.",
-      "requiredEvidence": "Check receipt pins and imports; fix LF/CRLF normalization where needed and regenerate affected pins. Verify a reproducible checkout state rather than only local working-tree bytes."
+      "requiredEvidence": "Check receipt pins and imports; fix LF/CRLF normalization where needed and regenerate affected pins. Verify a reproducible checkout state rather than only local working-tree bytes.",
+      "status": "pending"
     },
     {
       "task": "R11.2.2",
       "round": "R11.2",
       "action": "Audit the exact assumption and axiom boundary.",
-      "requiredEvidence": "No missing/duplicate names, sorry/admit/custom axioms or hidden producer; every conditional distribution/domain hypothesis is listed. Check protected hashes."
+      "requiredEvidence": "No missing/duplicate names, sorry/admit/custom axioms or hidden producer; every conditional distribution/domain hypothesis is listed. Check protected hashes.",
+      "status": "pending"
     },
     {
       "task": "R11.2.3",
       "round": "R11.2",
       "action": "Freeze and commit the complete build preflight.",
-      "requiredEvidence": "Save mathematics-release-preflight.json with source/config/import/name pins, serial schedule, memory strategy and expected audit outputs. Any later edit invalidates its affected closure."
+      "requiredEvidence": "Save mathematics-release-preflight.json with source/config/import/name pins, serial schedule, memory strategy and expected audit outputs. Any later edit invalidates its affected closure.",
+      "status": "pending"
     },
     {
       "task": "R11.3.1",
       "round": "R11.3",
       "action": "Build the entire frozen mathematical closure fresh.",
-      "requiredEvidence": "One owned local compiler; OS-enforced budget on Windows. Reuse justified cap baselines only as documented. Resume the same process and retain before/after source hashes."
+      "requiredEvidence": "One owned local compiler; OS-enforced budget on Windows. Reuse justified cap baselines only as documented. Resume the same process and retain before/after source hashes.",
+      "status": "pending"
     },
     {
       "task": "R11.3.2",
       "round": "R11.3",
       "action": "Repair actual build failures and audit every literal name.",
-      "requiredEvidence": "Retain failed logs/caps before a source-specific repair or justified retry; rebuild affected dependents. Run the complete expected-name standard-axiom query, including empty-axiom reports."
+      "requiredEvidence": "Retain failed logs/caps before a source-specific repair or justified retry; rebuild affected dependents. Run the complete expected-name standard-axiom query, including empty-axiom reports.",
+      "status": "pending"
     },
     {
       "task": "R11.3.3",
       "round": "R11.3",
       "action": "Publish and commit the complete fresh build receipt.",
-      "requiredEvidence": "All scheduled sources and names pass; timings, caps, retries and hashes retained in mathematics-release-source-checkpoint.json. This alone establishes the new deduplicated checked count."
+      "requiredEvidence": "All scheduled sources and names pass; timings, caps, retries and hashes retained in mathematics-release-source-checkpoint.json. This alone establishes the new deduplicated checked count.",
+      "status": "pending"
     },
     {
       "task": "R11.4.1",
       "round": "R11.4",
       "action": "Check release completeness against the fresh build.",
-      "requiredEvidence": "Registries, configuration, definitions, name lists, assumptions and paper/challenge crosswalk all match the frozen built manifest."
+      "requiredEvidence": "Registries, configuration, definitions, name lists, assumptions and paper/challenge crosswalk all match the frozen built manifest.",
+      "status": "pending"
     },
     {
       "task": "R11.4.2",
       "round": "R11.4",
       "action": "Verify isolated native arithmetic evidence.",
-      "requiredEvidence": "Hash-match the full source/checker closure for unchanged receipts; run only targeted changed pure-arithmetic routes if needed. Never compile/import protected drafts or a global challenge runner."
+      "requiredEvidence": "Hash-match the full source/checker closure for unchanged receipts; run only targeted changed pure-arithmetic routes if needed. Never compile/import protected drafts or a global challenge runner.",
+      "status": "pending"
     },
     {
       "task": "R11.4.3",
       "round": "R11.4",
       "action": "Publish and commit the reproducible release manifest.",
-      "requiredEvidence": "Save mathematics-release-manifest.json, protected hashes and fresh-versus-reused evidence labels. Recheck clean checkout transport; make no unsupported whole-challenge claim."
+      "requiredEvidence": "Save mathematics-release-manifest.json, protected hashes and fresh-versus-reused evidence labels. Recheck clean checkout transport; make no unsupported whole-challenge claim.",
+      "status": "pending"
     },
     {
       "task": "R11.5.1",
       "round": "R11.5",
       "action": "Reconcile every current mathematical/status ledger.",
-      "requiredEvidence": "The same release receipt/count/domain appears in the plan, gap/cost/paper/errata/reliability/formalization ledgers; historical notices remain explicitly historical."
+      "requiredEvidence": "The same release receipt/count/domain appears in the plan, gap/cost/paper/errata/reliability/formalization ledgers; historical notices remain explicitly historical.",
+      "status": "pending"
     },
     {
       "task": "R11.5.2",
       "round": "R11.5",
       "action": "Produce exact delegated-parent handoffs.",
-      "requiredEvidence": "For each parent name the missing premise/event, reusable exact theorem, manual/native route and evidence. No remaining pure-math obligation is silently moved into host work."
+      "requiredEvidence": "For each parent name the missing premise/event, reusable exact theorem, manual/native route and evidence. No remaining pure-math obligation is silently moved into host work.",
+      "status": "pending"
     },
     {
       "task": "R11.5.3",
       "round": "R11.5",
       "action": "Commit and finish only the mathematical workstream.",
-      "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains."
+      "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains.",
+      "status": "pending"
     }
   ],
-  "remainingExecutionWorkUnits": 34,
+  "registeredExecutionWorkUnits": 34,
+  "checkedWithinOpenRounds": [
+    "R10.4b.1"
+  ],
+  "remainingExecutionWorkUnits": 33,
+  "pendingWorkUnitIds": [
+    "R10.4b.2",
+    "R10.4b.3",
+    "R10.4b.4",
+    "R10.4b.5",
+    "R10.4b.6",
+    "R10.4c.1",
+    "R10.4c.2",
+    "R10.4c.3",
+    "R10.4c.4",
+    "R10.4d.1",
+    "R10.4d.2",
+    "R10.4d.3",
+    "R10.4e.1",
+    "R10.4e.2",
+    "R10.4e.3",
+    "R10.5.1",
+    "R10.5.2",
+    "R10.5.3",
+    "R11.1.1",
+    "R11.1.2",
+    "R11.1.3",
+    "R11.2.1",
+    "R11.2.2",
+    "R11.2.3",
+    "R11.3.1",
+    "R11.3.2",
+    "R11.3.3",
+    "R11.4.1",
+    "R11.4.2",
+    "R11.4.3",
+    "R11.5.1",
+    "R11.5.2",
+    "R11.5.3"
+  ],
+  "nextExecutionTask": "R10.4b.2",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T23:29:27.020594+00:00",
+  "recordedAtUtc": "2026-11-15T00:05:21.578843+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
+    "planSha256": "d6b07f1222d7aebdbcc2f9cd5b97296161d5b7eb0fa3aa8f9a1443e19b72ef6a",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -654,7 +736,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 34,
+    "remainingExecutionWorkUnits": 33,
     "executionWorkUnitsByRound": {
       "R10.4b": 6,
       "R10.4c": 4,
@@ -667,32 +749,37 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4b.1"
+    "nextExecutionTask": "R10.4b.2",
+    "registeredExecutionWorkUnits": 34,
+    "completedWithinCurrentRoundTasks": [
+      "R10.4b.1"
+    ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
-    "docs/PURE_MATH_NEXT.md": "0192b0d07e5acb66269ab8ecc4538dec934c79a54439fd621706e26b9c69293f",
+    "docs/PURE_MATH_ROUNDS.md": "d6b07f1222d7aebdbcc2f9cd5b97296161d5b7eb0fa3aa8f9a1443e19b72ef6a",
+    "docs/PURE_MATH_NEXT.md": "0104c70e89a54248a30f439fd176591c07fa4b0b8e1518afd991093c5238bf7b",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "621ce63272a0a68c206dec2492ee7bcd5e18e89997476db6b43c44a9b3d820d7",
-    "docs/REMAINING_GAPS.md": "4946ebfa2e1885f096853c771640ac628a13ecc33a03d1c0499946520520160c",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "a4204e2aa603197bd2a80f3dc5423b9635c5638910bdc265e123a0f3e92a36d7",
-    "docs/RESEARCH_PAPERS.md": "e71569b865a28566117fe6187c41e7952b6800b39b8bbf676676c314e6bf4fc2",
+    "docs/MATHEMATICAL_GAPS.md": "596af71cd7cf4dc9f818fb1c9853add29899f7fd3bba0e76771d214ac25ccfb6",
+    "docs/REMAINING_GAPS.md": "9e23aed68aa5ccb29c26ea5b055adbba8041a5c313027a7620a8cfd0210e0d46",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "13387a15f35e6a8e02ea7082b8c35c49f2100d0e6df3dcef8cb61d6c0c4236b9",
+    "docs/RESEARCH_PAPERS.md": "a6692d521f90da3b30ca81cf25ea32edbdb12b318bb2e34ea312a5a829c6f712",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "71c260bd00e87e371a863944d5a8c952f5e1b9f1c7b3a3ccf7ec40a785a8a22c",
-    "outputs/research/mathematics/snapshot_round_plan.py": "0de310fe428f470c273faecab2bba1450a4523e1e2e06a96a94165186d381f7c",
-    "docs/benchmarks/collision-search-source-checkpoint.json": "99e3cf8ca9d03eb30a098c99ec3372c42f6d9ad3d6ac37a0cdf27eab653315f3",
-    "docs/COLLISION_SEARCH_WORK.md": "d50a31acfabea46462d6de8aef12a805e0f09c7ab974f107abfa452b1c014bd6"
+    "scripts/check_pure_math_round_plan.py": "fdb83a4121c28634d1b33abf5e0028d0bc0c2254522c3888f3cf8248e89b64a9",
+    "docs/benchmarks/pure-math-work-unit-status.json": "849de92b351641cb2d6a77c61e666df587c7ecbf72973ec19e1b4667eaebcfa4",
+    "outputs/research/mathematics/snapshot_round_plan.py": "a0035a9e216ecf5e525cccaf8757313c5baafb3fa5519a30cfc01991d9df914c",
+    "docs/benchmarks/collision-representation-source-checkpoint.json": "d1a8d600fb11357ee0bcc3fbda5721fc6c57ad6d383edaaf3b54f054f5ff8a33",
+    "docs/COLLISION_REPRESENTATION_WORK.md": "10d4b4a25b62c593d9c1742d923155bffe747833040eb9c253162259791182dc"
   },
-  "sourceCheckpointCommit": "0bf1b371e15e2dc70c0ffed2444b042bc1da2b75",
+  "sourceCheckpointCommit": "ab4a5199739d664462cf7ebfe51ffdbd1911b54d",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-search-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COLLISION_SEARCH_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COLLISION_REPRESENTATION_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

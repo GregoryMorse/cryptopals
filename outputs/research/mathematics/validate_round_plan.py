@@ -37,5 +37,13 @@ for file in ['PURE_MATH_ROUNDS','PURE_MATH_NEXT','SEA_CONTROLLER_WORK','SEA_CONT
         if not re.match(r'https?://',link) and not link.startswith('#'):
             assert (path.parent/link.split('#')[0]).exists(),(file,link)
 assert state['liveOwnedProcess'] is None
+status=json.loads((root/'docs/benchmarks/pure-math-work-unit-status.json').read_text(encoding='utf8'))
+assert status['roundIds']==ids
+assert state['registeredExecutionWorkUnits']==status['registeredWorkUnits']
+assert state['remainingExecutionWorkUnits']==status['remainingWorkUnits']
+assert state['completedWithinCurrentRoundTasks']==[row['task'] for row in status['workUnits'] if row['status']=='checked']
+assert state['nextExecutionTask']==status['nextTask']
 print(json.dumps(dict(planRounds=len(ids),paperIds=len(papers),detailedContracts=len(ids),
-    orderedStepsAndNextMatch=True,focusedHours=list(map(float,totals)),localLinksValid=True)))
+    orderedStepsAndNextMatch=True,focusedHours=list(map(float,totals)),localLinksValid=True,
+    registeredWorkUnits=status['registeredWorkUnits'],remainingWorkUnits=status['remainingWorkUnits'],
+    nextTask=status['nextTask'])))

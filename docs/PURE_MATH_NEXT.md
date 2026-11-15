@@ -1,19 +1,24 @@
 # Remaining pure mathematics
 
-**Current round: R10.4b. Next task: R10.4b.1. Ten acceptance rounds and
-34 ordered work units remain.** Follow the [ordered cards](PURE_MATH_ROUNDS.md).
+**Current round: R10.4b. Next task: R10.4b.2. Ten acceptance rounds and
+33 unchecked work units remain.** Follow the [ordered cards](PURE_MATH_ROUNDS.md)
+and [checked/pending register](benchmarks/pure-math-work-unit-status.json).
+The stable cards have 34 units; one is checked within the still-open round.
 
 ## Latest checked component and accepted exit
 
-The [finite-search component](COLLISION_SEARCH_WORK.md) passes 51 names in
-five modules, zero source diagnostics and a fresh full standard-axiom query.
-It covers general cached collision/bridge search, complete work/storage caps
-and the explicit adaptive finite-uniform 128-bit law. It does not yet close
-P16-P18 or R10.4b. Counter-byte/cache correspondence and full construction
-failure-event composition remain. No native code was changed or executed.
-Source checks total 22.240 compiler seconds; the query takes 9.155 seconds.
-Four sources use OS-enforced 2048 MiB; probability/query imports require
-3072 MiB after preserved lower-cap failures. Reuse these exact sources.
+The [counter/cache package](COLLISION_REPRESENTATION_WORK.md) now completes
+**R10.4b.1**: 47 names in three modules, zero source diagnostics and a fresh
+full standard-axiom query. Commit: `ab4a5199`. It proves fixed-width counter
+injection, actual cache/index correspondence, one-byte/two-byte finite
+search completion and return of the cached common output. Source checks
+take 22.597 compiler seconds; the query takes 5.034 seconds. Each uses an
+OS-enforced 3072 MiB retry after a retained 2048 MiB failure; the internal
+flag stays 2048 MiB. All six protected hashes match. No native code ran.
+
+Reuse the earlier [51-name search/cost component](COLLISION_SEARCH_WORK.md).
+Neither package closes P16-P18 or R10.4b: full construction controllers,
+complete source-shaped work reports and failure-event composition remain.
 
 The [P1-P15 audit](PAPER_SCOPE_P1_P15_WORK.md) remains accepted: fifteen
 scopes, 62 bundles and 187 names over a pinned 245-source closure. Its
@@ -22,30 +27,36 @@ the fresh combined build and the published baseline remains 8,691.
 
 ## Next steps, in order
 
-1. **R10.4b.1:** repair the cached finite collision/bridge search mathematics;
-   reuse checked soundness/rejection/pigeonhole results and finish the
-   counter-byte injection/width and cache representation correspondence.
-2. **R10.4b.2:** count all retries, preprocessing, construction, storage and
-   verification. Distinguish final-batch counters from total primitive work.
-3. **R10.4b.3:** compose the P16-P18 results with explicit success domains,
+1. **R10.4b.2:** generate the actual Joux/cascade, expandable and diamond
+   controllers from checked search steps. Prove the five concrete contracts
+   in the card, including final padding, cached output and all retries,
+   preprocessing, materialization, verification and storage. Distinguish
+   final-batch telemetry from total work. Save a checked component and commit.
+2. **R10.4b.3:** compose the P16-P18 results with explicit success domains,
    all exhaustion/rejection events and quantitative trial-law hypotheses.
-4. **R10.4b.4-6:** complete Wang/Naito, conditional RC4 and the nine-ID manifest.
+3. **R10.4b.4-6:** complete Wang/Naito, conditional RC4 and the nine-ID manifest.
    No exhaustive RC4 job. Required missing mathematics keeps the round open.
-5. Continue all subsequent cards in order. The evidenced repair contract is
-   [COLLISION_SEARCH_WORK.md](COLLISION_SEARCH_WORK.md); it adds two work
-   units and 2-4 focused hours, with no new acceptance round.
+4. **R10.4c -> R10.4d:** all thirteen order/eta/coordinates/lattice paper
+   scopes, then all six field/linear-map/factorization/fault scopes.
+5. **R10.4e -> R10.5:** exact 43-paper and 66-challenge crosswalk, complete
+   probability/errata ledger and A6e.2 acceptance.
+6. **R11.1 -> R11.5:** deduplicated inventory, frozen assumptions/hash
+   preflight, fresh combined build, reproducible release and exact handoff.
 
 | Milestone | Remaining rounds | Required exit |
 | --- | ---: | --- |
 | R10 | 5 | Three paper manifests, full probability/errata reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and exact handoff |
 
-The remaining estimate is **8.5-18.5 focused hours plus build waits**,
-assuming reuse of existing proofs. It is not an upper bound on newly
-evidenced mathematics. Forecast the final deduplicated build at R10.5/R11.1.
+The conservative remaining envelope is **8.5-18.5 focused hours plus build
+waits**, assuming reuse of existing proofs. No allowance is retired by the
+component exit. Reforecast after P16-P18 and each accepted round; a newly
+evidenced theorem needs a bounded repair and an explicit estimate change.
+Forecast the final deduplicated build at R10.5/R11.1.
 Published baseline stays 8,691 and the complete goal remains active.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_collision_representation.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_search.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_paper_scope_p1_p15.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify

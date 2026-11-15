@@ -1,31 +1,30 @@
 # Remaining curve-counter cost mathematics
 
-## Current finite-search mathematics checkpoint - 2026-11-15
+## Current counter/cache mathematics checkpoint - 2026-11-15
 
-The [finite-search work map](COLLISION_SEARCH_WORK.md) and
-[checked component](benchmarks/collision-search-source-checkpoint.json)
-add **51 exact Lean names in five modules**, with zero source diagnostics
-and a fresh full standard-axiom query. The component proves cached search,
-exact rejection and pigeonhole completion, complete retry/construction/
-verification/storage caps and an adaptive finite-uniform 128-bit allocation.
-It also proves a source-shaped abstract counterexample to final-batch-only
-telemetry. Source checks take 22.240 compiler seconds; the query takes 9.155.
-Four sources fit 2048 MiB OS caps; probability/query imports need justified
-3072 MiB retries after retained lower-cap failures. No native code ran.
+The [counter/cache work map](COLLISION_REPRESENTATION_WORK.md) and
+[47-name checked receipt](benchmarks/collision-representation-source-checkpoint.json)
+complete R10.4b.1. The backward counter encoding, physical cache/index
+correspondence, finite search completion and cached common output pass
+zero-diagnostic source checks and a fresh standard-axiom query. Source
+compiler time is 22.597 seconds; the query takes 5.034 seconds. Successful
+OS budgets are 3072 MiB after retained 2048 MiB failures. Commit: `ab4a5199`.
+The earlier [51-name search/cost component](COLLISION_SEARCH_WORK.md) and
+[accepted P1-P15 manifest](PAPER_SCOPE_P1_P15_WORK.md) are reused unchanged.
 
-**R10.4b remains open at R10.4b.1.** Finish counter-byte/cache correspondence,
-then full construction and failure-event composition before accepting
-P16-P18. Actual deterministic AES counters have not been assigned the
-uniform-branch law. Native counter/interface changes remain a handoff.
-The accepted [P1-P15 manifest](PAPER_SCOPE_P1_P15_WORK.md) stays valid.
+**Next: R10.4b.2**, full construction controllers and complete work/storage
+reports; then construction failure-event composition. P16-P18 and R10.4b
+remain open. Deterministic truncated-AES counters have no inferred IID law.
+No native code changed or ran; all six protected hashes match.
 
-**10 acceptance rounds / 34 work units remain**, including the evidenced
-two-unit search/cost repair. The revised provisional allowance is
-**8.5-18.5 focused hours plus builds**, adding 2-4 hours for that omission;
-no round or allowance is retired by this component. The
-[ordered plan](PURE_MATH_ROUNDS.md) preserves every task and exit.
-The full goal and A6e.2 remain active, all six protected hashes match,
-and published combined baseline stays 8,691. Earlier notices are historical.
+**10 acceptance rounds / 33 unchecked work units remain**, out of 34
+registered units. The [detailed ordered plan](PURE_MATH_ROUNDS.md) and
+[status register](benchmarks/pure-math-work-unit-status.json) distinguish
+checked components from accepted rounds. The conservative envelope remains
+**8.5-18.5 focused hours plus builds**, pending reforecast after P16-P18;
+no hour allowance is retired by this component. The full goal and A6e.2
+remain active. Published combined baseline stays 8,691; R11 owns the fresh
+combined build. Earlier notices below are historical.
 
 ## Historical detailed remaining-work plan - 2026-11-14
 

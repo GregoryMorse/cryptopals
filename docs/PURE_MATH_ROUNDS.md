@@ -1,6 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the required P16-P18 search/cost omission and its 51-name checked component. This is the authoritative
+Updated 2026-11-15 after the 47-name counter/cache checkpoint completes
+R10.4b.1, extending the checked 51-name search/cost component. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -10,6 +11,11 @@ The complete 1-66 goal remains active, including separate delegated work.
 
 **10 execution rounds remain, in two milestones: R10 -> R11.**
 **R0-R9, R10.1-R10.3, both P15 repairs and R10.4a are source-closed. Next: R10.4b.**
+**33 unchecked work units remain in the ten rounds.** The stable cards
+contain 34 registered units, of which R10.4b.1 is now checked. Next task: **R10.4b.2**.
+The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
+and plan checker enforce the exact order and remaining count. Completion
+of a unit does not close its acceptance round.
 The complete P1-P15 manifest is accepted with 62 result bundles and 187
 exact checked names. Continue the remaining 28 paper entries in their
 fixed order, preserving the accepted domains and conditional laws. The
@@ -158,11 +164,33 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 ### Build waits, aggressive execution and forecast limits
 
-There are **34 ordered work units inside 10 acceptance rounds**. Every
+There are **34 registered work units inside 10 acceptance rounds; 33 are unchecked**. Every
 worksheet has ordered task IDs, exact stop evidence, a resume boundary and
 a commit boundary. The four paper rounds additionally have 43 result-level
 rows. Work units are bounded checkpoints within substantial acceptance
 rounds. Complete consecutive accepted rounds in sustained sessions.
+
+| Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
+| --- | --- | ---: | --- |
+| R10.4b | .2 controllers/work, .3 construction events, .4 Wang/Naito, .5 conditional RC4, .6 nine-paper acceptance | 5 | `paper-scope-p16-p24.json` |
+| R10.4c | .1 finite search/coordinates, .2 Schoof/SEA/eta, .3 lattices/signs, .4 thirteen-paper acceptance | 4 | `paper-scope-p25-p36.json` |
+| R10.4d | .1 fields/linear maps, .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance | 3 | `paper-scope-p37-p41.json` |
+| R10.4e | .1 exact 43-paper union, .2 all 66 challenge dispositions/budgets, .3 errata reconciliation | 3 | `paper-scope-all-43.json` |
+| R10.5 | .1 complexity/paper composition, .2 A6e.2 acceptance, .3 commit/build forecast | 3 | `curve-counter-complexity-source-checkpoint.json` |
+| R11.1 | .1 deduplicated receipt union, .2 full source/name closure, .3 registration | 3 | `mathematics-release-registration.json` |
+| R11.2 | .1 checkout/hash transport, .2 assumptions/axioms, .3 frozen preflight | 3 | `mathematics-release-preflight.json` |
+| R11.3 | .1 fresh serial build, .2 failure repair/exact-name audit, .3 checked build publication | 3 | `mathematics-release-source-checkpoint.json` |
+| R11.4 | .1 release completeness, .2 isolated arithmetic evidence, .3 reproducible manifest | 3 | `mathematics-release-manifest.json` |
+| R11.5 | .1 ledger consistency, .2 exact delegated handoffs, .3 final mathematical publication | 3 | `mathematics-release-handoff.json` |
+| **Total** | Full IDs and acceptance contracts are in the cards below. | **33** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
+
+Execute each row through its complete acceptance gate, then immediately
+continue to the next. Save component receipts and commits while a larger
+gate is open. Do not end an execution round at a helper lemma or a short
+compiler run. The current 8.5-18.5-hour envelope is retained conservatively
+until the P16-P18 construction repair is accepted; it is not reduced by
+theorem count. Update the forecast with measured work/build data at that
+gate and at every later round exit. Record unknown proof work separately.
 
 | Wait | Evidence and planning rule |
 | --- | --- |
@@ -213,8 +241,12 @@ assuming cached profile lengths or prefix survival. The checked eight-name
 MT observation bridge and nineteen-name integer-Newton package also repair
 required P3/P10/P11 mapping gaps within the existing paper work units.
 
-The latest accepted P1-P15 exit leaves **10 rounds / 34 work units / 8.5-18.5
-provisional focused hours plus build waits**. Active historical development
+The latest checked R10.4b.1 component leaves **10 rounds / 33 unchecked
+work units / 8.5-18.5 provisional focused hours plus build waits**.
+Its [47-name exact-source receipt](COLLISION_REPRESENTATION_WORK.md) and
+commit `ab4a5199` establish counter/cache correspondence and source-shaped
+one-byte/two-byte search completion. R10.4b.2 is the next unchecked task.
+Active historical development
 was not measured. The full compression receipt reuses exact-hash component
 source checks and performs a fresh combined axiom query; R11 still owns the
 fresh combined source build and final deduplicated publication.
@@ -399,15 +431,16 @@ references were inspected without execution. Protected challenge-57 source
 interpretation, conditional source/tag laws and broader host recovery
 budgets remain explicit. This is not all-paper or full-goal completion.
 
-Retire only this card's 0.75-1.5-hour allowance. Ten rounds / 32 work units /
-6.5-14.5 provisional focused hours plus builds remain. Next: R10.4b.1.
+At that historical exit, only this card's 0.75-1.5-hour allowance was
+retired. The later P16-P18 omission increased the forecast; use the current
+register above rather than the old 32-unit / 6.5-14.5-hour estimate.
 The complete closed card is retained in the planning history.
 
 ### R10.4b — papers P16–P24, Wang/Naito and RC4
 
 **Dependency:** R10.4a and existing MD4/collision/RC4 proof and evidence receipts.
 
-**Input anchors:** `docs/COLLISION_SEARCH_WORK.md`, `docs/benchmarks/collision-search-source-checkpoint.json`, `lean/FiniteCollisionSearch.lean`, `lean/FiniteCrossSearch.lean`, `lean/CollisionConstructionCosts.lean`, `docs/RESEARCH_PAPERS.md`, `docs/MD4_ERRATA.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
+**Input anchors:** `docs/COLLISION_REPRESENTATION_WORK.md`, `docs/benchmarks/collision-representation-source-checkpoint.json`, `lean/CollisionSourceSearch.lean`, `docs/COLLISION_SEARCH_WORK.md`, `docs/benchmarks/collision-search-source-checkpoint.json`, `lean/FiniteCollisionSearch.lean`, `lean/FiniteCrossSearch.lean`, `lean/CollisionConstructionCosts.lean`, `lean/JouxFull.lean`, `lean/ExpandableFull.lean`, `lean/HerdingFull.lean`, `docs/RESEARCH_PAPERS.md`, `docs/MD4_ERRATA.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
 
 **Deliverable:** Nine result-level mappings including MD4 condition/modification paths and complete amplification/error-event contracts under named trial laws.
 
@@ -442,8 +475,8 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 | Task | Bounded action | Required stop evidence |
 | --- | --- | --- |
-| R10.4b.1 | Prove source-shaped finite collision and bridge search. | Model cached observations and first-hit stopping; prove soundness, exact rejection and same-state pigeonhole completion. Cross-image and bridge success must have an actual intersection or explicit sampling law. |
-| R10.4b.2 | Prove complete work and storage accounting. | Count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and diamond merge. Distinguish final-batch telemetry from total primitive calls and compare the implemented tradeoff with the paper. |
+| R10.4b.1 | CHECKED: prove source-shaped finite collision and bridge search. | The 47-name counter/cache receipt plus the 51-name search receipt check encoding, cache equivalence, soundness, exact rejection and same-state completion. Cross-image success still requires an actual intersection or explicit law. |
+| R10.4b.2 | Couple complete construction controllers to work/storage accounting. | Generate the chain/stages/diamond through checked search steps, retaining cached outputs; count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and merge. Prove the contracts below and distinguish final-batch telemetry from total work. |
 | R10.4b.3 | Complete P16-P18 mathematical acceptance. | Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES. |
 | R10.4b.4 | Audit P19-P20 Wang and Naito modifications. | Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata. |
 | R10.4b.5 | Audit P21-P24 and conditional RC4 probability. | Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence. |
@@ -460,6 +493,59 @@ adding two work units and 2-4 provisional focused hours, with no extra
 acceptance round. See [the exact repair contract](COLLISION_SEARCH_WORK.md).
 The native counter/interface changes remain a separate handoff; all required
 finite-search, failure and work mathematics stays in this workstream.
+
+R10.4b.1 is now accepted by the [counter/cache receipt](COLLISION_REPRESENTATION_WORK.md).
+Its 47 fresh checked names extend the existing 51; these are disjoint
+components, not a new combined publication count. Do not rebuild them
+unchanged or restart the finite-search repair.
+
+The next unit, **R10.4b.2**, has the following concrete proof contracts.
+These are conjuncts of one unit, not additional short execution rounds:
+
+1. **Generated Joux chain:** iterate the checked collision step from the
+   actual current state. Return the cached common output at each step;
+   prove completion, distinct valid 16-byte blocks, level count, the
+   final-state invariant and at most `k*(S_f+1)` compression calls. Derive
+   `2^k` distinct equal-length messages and equal ordinary padded digests.
+   Do not retain an unexplained supplied-valid-pairs premise.
+2. **Concatenated hashes:** model the level-by-level first successful
+   second-hash scan. Prove equal F/G padded outputs, distinct messages,
+   and a deterministic ceiling once `2^k > S_g` on the valid counter
+   domain. Include every earlier scoring pass and final checks. Retain the
+   checked conservative complete-work cap
+   `k*(S_f+1) + k*2^k*(k+1) + (2^k+5)*(k+1)` with its stated schedule.
+3. **Expandable controller:** generate each short/long stage through the
+   two-image search, account for its dummy blocks and carry an exact
+   success-or-rejection invariant. On the explicit intersection domain,
+   prove every length from `k` to `k+2^k-1`, actual target bridge/suffix
+   index, equal final length and ordinary padding. Connect complete work
+   to `4*k*S + 2^k + 3*L + S + 1`, retaining its positive-length,
+   terminal-batch and aligned-padding premises.
+4. **Diamond controller:** generate pairwise levels and actual cached
+   parents; retain duplicate-parent rejection, unique path lookup,
+   commitment before the supplied prefix, bridge placement and exact
+   final length. Separate precomputation/online work and connect their
+   total to `4*S*(2^d-1) + S + 2*P + d + 4`. Distinguish `d*S` dense
+   slots from `2*(2^d-1)` sparse edges; do not assign an optimized paper
+   variant's cost to the implemented pairwise construction.
+5. **Source correspondence and evidence:** the controller report must
+   count every consumed compression result, including discarded batches,
+   preprocessing and verification. Pin unchanged Python/C# references
+   without executing them. Compile the coherent new mathematical sources,
+   run their exact-name standard-axiom query, retain memory failures/caps,
+   and commit. AST/runtime verification and native telemetry edits remain
+   a separate, precisely named handoff.
+
+R10.4b.3 then discharges the remaining **completion-law** contracts:
+enumerate absent intersections, duplicate parents, failed bridges and
+final rejection; prove deterministic completion where available and the
+complete finite probability composition under each explicit law elsewhere.
+Count wrong output and no output together, including all exhaustion and
+rejection. A law with no successful branch cannot satisfy the success gate.
+Do not infer IID output from deterministic truncated-AES counters or a
+successful fixture. An unavailable quantitative law stays a visible
+premise/remaining parent obligation; it cannot be hidden by closing an
+unconditional challenge claim. Accept P16-P18 only with that exact status.
 
 **Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
 

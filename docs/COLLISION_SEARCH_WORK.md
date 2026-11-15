@@ -2,9 +2,10 @@
 
 Status: a **51-name component in five modules is source-checked** in the
 [receipt](benchmarks/collision-search-source-checkpoint.json). The complete
-P16-P18 acceptance remains open at R10.4b.1. The checked
-Joux/expandable/herding composition theorems are reused; counter/cache
-representation and full construction/failure composition remain below.
+P16-P18 acceptance remains open at R10.4b.2. The later
+[47-name counter/cache package](COLLISION_REPRESENTATION_WORK.md) completes
+R10.4b.1. Reuse both checked packages and the Joux/expandable/herding
+algebra; full construction controllers and failure composition remain.
 
 ## Checked component
 
@@ -86,11 +87,11 @@ or edited by this pure-mathematics repair.
 
 ## Exact remaining composition and bounded execution order
 
-The current component models the cached observations and candidate inputs
-explicitly. It does not yet prove the concrete counter-byte injection/width
-and equivalence of the native dense/dictionary cache representation to that
-model. Complete that at R10.4b.1, then compose the actual constructions and
-all failure events at R10.4b.3. Duplicate-parent rejection, absent bridges,
+The original 51-name component models cached observations and candidate
+inputs explicitly. The later 47-name package proves concrete counter-byte
+injection/width and dense/dictionary cache correspondence, completing
+R10.4b.1. Next couple the actual construction controllers and work reports
+at R10.4b.2, then compose all failure events at R10.4b.3. Duplicate-parent rejection, absent bridges,
 finite image intersections and the actual source-law/domain must remain
 visible. No round or allowance is retired by this component checkpoint.
 
@@ -100,9 +101,11 @@ visible. No round or allowance is retired by this component checkpoint.
 | R10.4b.2 | Exact geometric retry schedule and conservative complete construction/work/storage bounds, including postverification and reported-counter distinctions. |
 | R10.4b.3 | Construction/probability composition and accepted P16-P18 scope with every event and law visible. |
 
-The plan keeps ten acceptance rounds and increases 32 work units to 34.
-This required repair adds **2-4 provisional focused hours** to the previous
-allowance; **8.5-18.5 focused hours plus builds** remain. New primary
+The repair increased the stable cards from 32 to 34 work units. One is
+now checked: **ten acceptance rounds and 33 unchecked work units remain**.
+The repair added **2-4 provisional focused hours** to the earlier allowance;
+the conservative envelope remains **8.5-18.5 focused hours plus builds**.
+New primary
 distribution theorems are not silently added. Prefer an OS-enforced 2048
 MiB per compiler; preserve actual failures before justified larger retries.
 No exhaustive RC4 run or protected-source operation is authorized here.

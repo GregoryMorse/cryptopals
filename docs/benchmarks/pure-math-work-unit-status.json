@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "scope": "pure-mathematics",
+  "roundIds": [
+    "R10.4b",
+    "R10.4c",
+    "R10.4d",
+    "R10.4e",
+    "R10.5",
+    "R11.1",
+    "R11.2",
+    "R11.3",
+    "R11.4",
+    "R11.5"
+  ],
+  "registeredWorkUnits": 34,
+  "checkedWorkUnits": 1,
+  "remainingWorkUnits": 33,
+  "nextTask": "R10.4b.2",
+  "workUnits": [
+    {
+      "task": "R10.4b.1",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
+      "acceptanceField": "completeR104b1",
+      "commit": "ab4a5199"
+    },
+    {
+      "task": "R10.4b.2",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.3",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.4",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.5",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.6",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.1",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.2",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.3",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.4",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.1",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.2",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.3",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.1",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.2",
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.3",
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.1",
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.2",
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.3",
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.1",
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.2",
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.3",
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.1",
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.2",
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.3",
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.1",
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.2",
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.3",
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.1",
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.2",
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.3",
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.1",
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.2",
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.3",
+      "status": "pending"
+    }
+  ]
+}

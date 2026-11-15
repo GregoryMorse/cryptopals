@@ -18,6 +18,7 @@ PROJECTION = [
     'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completeR103', 'completedR10ExecutionRounds',
     'completeR104a1', 'completeR104a2', 'completeR104a',
     'remainingExecutionWorkUnits', 'executionWorkUnitsByRound', 'nextExecutionTask',
+    'registeredExecutionWorkUnits', 'completedWithinCurrentRoundTasks',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -26,6 +27,7 @@ PIN_PATHS = [
     'docs/SEA_CONTROLLER_WORK.md', 'docs/CURVE_AUXILIARY_SHARP_WORK.md',
     'docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json',
     'scripts/check_pure_math_round_plan.py',
+    'docs/benchmarks/pure-math-work-unit-status.json',
     'outputs/research/mathematics/snapshot_round_plan.py',
 ]
 
@@ -49,8 +51,10 @@ def main() -> None:
     assert state['executionRoundIds'] == [row['round'] for row in report['roundContracts']]
     assert state['provisionalFocusedHours'] == report['focusedHours']
     assert state['remainingExecutionWorkUnits'] == report['remainingExecutionWorkUnits']
+    assert state['registeredExecutionWorkUnits'] == report['registeredExecutionWorkUnits']
+    assert state['completedWithinCurrentRoundTasks'] == report['checkedWithinOpenRounds']
     assert state['executionWorkUnitsByRound'] == {row['round']: len(row['workUnitIds']) for row in report['roundContracts']}
-    assert state['nextExecutionTask'] in report['roundContracts'][0]['workUnitIds']
+    assert state['nextExecutionTask'] == report['nextExecutionTask']
     projection = {key: state[key] for key in PROJECTION}
     snapshot = load(TARGET) if mode == 'verify' else None
     component_path = state['currentReceipt'] if snapshot is None else snapshot['currentMathematicalComponentReceipt']
