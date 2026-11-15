@@ -1,0 +1,135 @@
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:20:3: error: unexpected token 'prefix'; expected identifier
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:24:5: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:24:11: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:28:23: error: unexpected token ','; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:33:5: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:33:11: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:36:5: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:36:11: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:39:15: error: unexpected token 'prefix'; expected term
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:39:22: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:46:20: error(lean.unknownIdentifier): Unknown identifier `prefix_result`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:45:93: error: unsolved goals
+state : MD4.State
+block : Block
+index : Fin 16
+target : Word
+⊢ (sorry state block index target).value =
+    rewriteWord block ⟨0, forceFirstRoundStep._proof_1⟩ index
+      (recoverFirstWord (firstRoundPrefix state block ↑index)[0] (firstRoundPrefix state block ↑index)[1]
+        (firstRoundPrefix state block ↑index)[2] (firstRoundPrefix state block ↑index)[3] target (MD4.shift 0 ↑index))
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:46:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:50:20: error(lean.unknownIdentifier): Unknown identifier `prefix_forward`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:49:60: error: unsolved goals
+state : MD4.State
+block : Block
+index : Fin 16
+target : Word
+⊢ (sorry state block index target).forward = ↑index
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:54:20: error(lean.unknownIdentifier): Unknown identifier `prefix_inverse`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:53:52: error: unsolved goals
+state : MD4.State
+block : Block
+index : Fin 16
+target : Word
+⊢ (sorry state block index target).inverse = 1
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:54:36: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [force, prefix_inverse]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:58:12: error: unexpected token 'prefix'; expected term
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:58:19: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:59:21: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:60:22: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:72:40: error(lean.unknownIdentifier): Unknown identifier `prefix_result`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:71:59: error: unsolved goals
+block : Block
+index : Fin 16
+ref1 ref2 : ℕ
+target : Word → Word → Word → Word
+⊢ (sorry block index ref1 ref2 target).value =
+    forceFirstRoundStep MD4.initial block index
+      (target (firstRoundPrefix MD4.initial block (↑index + 1))[1] (firstRoundPrefix MD4.initial block ref1)[1]
+        (firstRoundPrefix MD4.initial block ref2)[1])
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:72:26: warning: This simp argument is unused:
+  force_result
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [writeTarget, prefix_result]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:72:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:77:41: error(lean.unknownIdentifier): Unknown identifier `prefix_forward`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:77:26: warning: This simp argument is unused:
+  force_forward
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [writeTarget, prefix_forward]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:83:41: error(lean.unknownIdentifier): Unknown identifier `prefix_inverse`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:82:62: error: unsolved goals
+block : Block
+index : Fin 16
+ref1 ref2 : ℕ
+target : Word → Word → Word → Word
+⊢ (sorry block index ref1 ref2 target).inverse = 1
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:83:26: warning: This simp argument is unused:
+  force_inverse
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [writeTarget, prefix_inverse, Nat.zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:83:57: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [writeTarget, force_inverse, prefix_inverse]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:89:62: error: unsolved goals
+block : Block
+⊢ forceFirstRoundStep MD4.initial block ⟨0, afterA1._proof_1⟩
+      (MD4NaitoPrefix55.a1Target (firstRoundPrefix MD4.initial block (0 + 1))[1]
+        (firstRoundPrefix MD4.initial block 0)[1]) =
+    forceFirstRoundStep MD4.initial block ⟨0, MD4NaitoPrefix55.afterA1._proof_2⟩
+      (MD4NaitoPrefix55.a1Target (firstRoundPrefix MD4.initial block 1)[1] MD4.initial[1])
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:95:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:111:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:116:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:128:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:133:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:145:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:150:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:162:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:167:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:179:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:195:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:200:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:212:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:217:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:229:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:234:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:246:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:262:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:267:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:279:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:284:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:296:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:312:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:317:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:329:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:334:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:346:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:351:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:363:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:379:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:384:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:396:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:401:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:413:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\MD4FirstRoundWork55.lean:418:2: error: No goals to be solved

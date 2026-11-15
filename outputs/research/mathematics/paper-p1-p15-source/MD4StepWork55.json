@@ -1,0 +1,15 @@
+{
+  "module": "MD4StepWork55",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.069,
+  "sourceSha256": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

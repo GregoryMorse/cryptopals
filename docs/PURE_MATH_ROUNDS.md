@@ -37,8 +37,10 @@ and trial-law reconciliation, then W5 P19-P20 acceptance remain. The pinned
 failed W3 draft is historical diagnostic evidence. Generic accounting and
 the direct-field concrete adapter now pass in the
 [34-name component](MD4_FULL_WORK_COMPONENT.md). Continue with the exact
-preparation/verifier schedule-price tasks in the MD4 worksheet; the mixed
-whole-call prices are not yet a complete primitive-step bound.
+preparation/verifier schedule-price tasks in the MD4 worksheet. The
+[60-name first-round/A5 component](MD4_STEP_WORK_COMPONENT.md) now proves
+those complete initial stages. The remaining preparation and verifier
+prices still prevent a complete primitive-step bound.
 
 After that, finish the conditional RC4 review and nine-paper join before
 advancing to curve/sign/lattice mathematics, fields/linear maps, all 43

@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\MD4A5Work55.lean:202:73: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 86
+  0 ≤ a ≤ 25
+where
+ a := ↑(repairA5 block index).forward
+ b := ↑(if false = true then
+      { value := block, forward := 60 + referenceCost index,
+        inverse := (a5 block).inverse + (targetBit block index).inverse }
+    else
+      { value := (repairA5 block index).value, forward := 60 + referenceCost index + (repairA5 block index).forward,
+        inverse := (a5 block).inverse + (targetBit block index).inverse + (repairA5 block index).inverse }).forward
+ c := ↑(referenceCost index)
+D:\Source\Repos\cryptopals\lean\MD4A5Work55.lean:202:32: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [correct, tested, a5_forward, target_forward]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4A5Work55.lean:208:4: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le ℕ instLENat (repairA5 block index).inverse 4
+but is expected to have type
+  @LE.le ℕ instLENat
+    (if false = true then
+        { value := block, forward := (a5 block).forward + (targetBit block index).forward, inverse := 0 }
+      else
+        { value := (repairA5 block index).value,
+          forward := (a5 block).forward + (targetBit block index).forward + (repairA5 block index).forward,
+          inverse := (repairA5 block index).inverse }).inverse
+    4
+INTERNAL PANIC: out of memory

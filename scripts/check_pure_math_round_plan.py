@@ -93,9 +93,9 @@ def check_execution_contracts(ids, pending, allowances):
     pending_internal = []
     for step in internal:
         assert len(step['action']) >= 60
-        if step.get('checkedComponent'):
+        components = ([step['checkedComponent']] if step.get('checkedComponent') else []) + step.get('checkedPriceComponents', [])
+        for component in components:
             from hashlib import sha256
-            component = step['checkedComponent']
             file = ROOT / component['receipt']
             assert sha256(file.read_bytes()).hexdigest() == component['sha256']
             evidence = json.loads(file.read_text(encoding='utf8'))

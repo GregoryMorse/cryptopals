@@ -1,0 +1,274 @@
+{
+  "planOnly": true,
+  "originalSourceSha256": {
+    "lean/MD4FirstLowGuards55.lean": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+    "lean/MD4FirstM14Guards55.lean": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+    "lean/MD4FirstMiddle55.lean": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+    "lean/MD4FirstMiddleTail55.lean": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+    "lean/MD4ModificationCore.lean": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "lean/MD4NaitoPrefix55.lean": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c"
+  },
+  "stages": [
+    {
+      "name": "afterA1",
+      "original": "MD4NaitoPrefix55.afterA1",
+      "previous": null,
+      "operation": [
+        0,
+        0,
+        0,
+        "MD4NaitoPrefix55.a1Target",
+        2
+      ],
+      "forward": 1,
+      "inverse": 1
+    },
+    {
+      "name": "afterD1",
+      "original": "MD4NaitoPrefix55.afterD1",
+      "previous": "afterA1",
+      "operation": [
+        1,
+        1,
+        0,
+        "MD4NaitoPrefix55.d1Target",
+        2
+      ],
+      "forward": 5,
+      "inverse": 2
+    },
+    {
+      "name": "afterC1",
+      "original": "MD4NaitoPrefix55.afterC1",
+      "previous": "afterD1",
+      "operation": [
+        2,
+        2,
+        0,
+        "MD4NaitoPrefix55.c1Target",
+        2
+      ],
+      "forward": 12,
+      "inverse": 3
+    },
+    {
+      "name": "preparedPrefix",
+      "original": "MD4NaitoPrefix55.preparedPrefix",
+      "previous": "afterC1",
+      "operation": [
+        3,
+        0,
+        0,
+        "MD4NaitoPrefix55.b1Target",
+        1
+      ],
+      "forward": 19,
+      "inverse": 4
+    },
+    {
+      "name": "afterA2",
+      "original": "MD4FirstLowGuards55.afterA2",
+      "previous": "preparedPrefix",
+      "operation": [
+        4,
+        4,
+        0,
+        "MD4FirstLowGuards55.a2Target",
+        2
+      ],
+      "forward": 32,
+      "inverse": 5
+    },
+    {
+      "name": "afterD2",
+      "original": "MD4FirstLowGuards55.afterD2",
+      "previous": null,
+      "operation": [
+        5,
+        5,
+        0,
+        "MD4FirstLowGuards55.d2Target",
+        2
+      ],
+      "forward": 16,
+      "inverse": 1
+    },
+    {
+      "name": "afterC2",
+      "original": "MD4FirstLowGuards55.afterC2",
+      "previous": "afterD2",
+      "operation": [
+        6,
+        6,
+        0,
+        "MD4FirstLowGuards55.c2Target",
+        2
+      ],
+      "forward": 35,
+      "inverse": 2
+    },
+    {
+      "name": "preparedLow",
+      "original": "MD4FirstLowGuards55.preparedLow",
+      "previous": "afterC2",
+      "operation": [
+        7,
+        7,
+        0,
+        "MD4FirstLowGuards55.b2Target",
+        2
+      ],
+      "forward": 57,
+      "inverse": 3
+    },
+    {
+      "name": "firstEight",
+      "original": "MD4FirstLowGuards55.firstEight",
+      "previous": "afterA2",
+      "operation": "preparedLow",
+      "forward": 89,
+      "inverse": 8
+    },
+    {
+      "name": "afterA3",
+      "original": "MD4FirstMiddle55.afterA3",
+      "previous": null,
+      "operation": [
+        8,
+        8,
+        0,
+        "MD4FirstMiddle55.a3Target",
+        2
+      ],
+      "forward": 25,
+      "inverse": 1
+    },
+    {
+      "name": "afterD3",
+      "original": "MD4FirstMiddle55.afterD3",
+      "previous": "afterA3",
+      "operation": [
+        9,
+        9,
+        0,
+        "MD4FirstMiddle55.d3Target",
+        2
+      ],
+      "forward": 53,
+      "inverse": 2
+    },
+    {
+      "name": "firstTen",
+      "original": "MD4FirstMiddle55.firstTen",
+      "previous": "firstEight",
+      "operation": "afterD3",
+      "forward": 142,
+      "inverse": 10
+    },
+    {
+      "name": "afterC3",
+      "original": "MD4FirstMiddleTail55.afterC3",
+      "previous": null,
+      "operation": [
+        10,
+        10,
+        0,
+        "MD4FirstMiddleTail55.c3Target",
+        2
+      ],
+      "forward": 31,
+      "inverse": 1
+    },
+    {
+      "name": "afterB3",
+      "original": "MD4FirstMiddleTail55.afterB3",
+      "previous": "afterC3",
+      "operation": [
+        11,
+        11,
+        0,
+        "MD4FirstMiddleTail55.b3Target",
+        2
+      ],
+      "forward": 65,
+      "inverse": 2
+    },
+    {
+      "name": "afterA4",
+      "original": "MD4FirstMiddleTail55.afterA4",
+      "previous": "afterB3",
+      "operation": [
+        12,
+        12,
+        0,
+        "MD4FirstMiddleTail55.a4Target",
+        2
+      ],
+      "forward": 102,
+      "inverse": 3
+    },
+    {
+      "name": "firstThirteen",
+      "original": "MD4FirstMiddleTail55.firstThirteen",
+      "previous": "firstTen",
+      "operation": "afterA4",
+      "forward": 244,
+      "inverse": 13
+    },
+    {
+      "name": "afterD4",
+      "original": "MD4FirstM14Guards55.afterD4",
+      "previous": null,
+      "operation": [
+        13,
+        13,
+        0,
+        "MD4FirstM14Guards55.d4Target",
+        2
+      ],
+      "forward": 40,
+      "inverse": 1
+    },
+    {
+      "name": "afterC4",
+      "original": "MD4FirstM14Guards55.afterC4",
+      "previous": "afterD4",
+      "operation": [
+        14,
+        14,
+        0,
+        "MD4FirstM14Guards55.c4Target",
+        2
+      ],
+      "forward": 83,
+      "inverse": 2
+    },
+    {
+      "name": "preparedM14",
+      "original": "MD4FirstM14Guards55.preparedM14",
+      "previous": "afterC4",
+      "operation": [
+        15,
+        15,
+        14,
+        "MD4FirstM14Guards55.b4Target",
+        3
+      ],
+      "forward": 143,
+      "inverse": 3
+    },
+    {
+      "name": "firstRoundSource",
+      "original": "MD4FirstMiddleTail55.firstRoundSource",
+      "previous": "firstThirteen",
+      "operation": "preparedM14",
+      "forward": 387,
+      "inverse": 16
+    }
+  ],
+  "generatedSourceSha256": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+  "units": "One actual MD4 roundStep or recoverFirstWord call; mask/array/control operations are separate.",
+  "completePreparation": false,
+  "completeW3": false,
+  "completeGoal": false
+}

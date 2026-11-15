@@ -1,0 +1,868 @@
+{
+  "recordedAtUtc": "2026-11-15T10:23:36.653444+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "componentOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "MD4StepWork55",
+    "MD4StepLoops55",
+    "MD4FirstRoundWork55",
+    "MD4A5Work55"
+  ],
+  "theorems": 60,
+  "theoremNames": [
+    "Cryptopals.MD4StepWork55.bind_value",
+    "Cryptopals.MD4StepWork55.bind_forward",
+    "Cryptopals.MD4StepWork55.bind_inverse",
+    "Cryptopals.MD4StepWork55.walk_forward",
+    "Cryptopals.MD4StepWork55.walk_inverse",
+    "Cryptopals.MD4StepWork55.price_of_exact_counts",
+    "Cryptopals.MD4StepLoops55.bind_result",
+    "Cryptopals.MD4StepLoops55.bind_forward_bound",
+    "Cryptopals.MD4StepLoops55.bind_inverse_bound",
+    "Cryptopals.MD4StepLoops55.fold_result",
+    "Cryptopals.MD4StepLoops55.fold_forward",
+    "Cryptopals.MD4StepLoops55.fold_inverse",
+    "Cryptopals.MD4FirstRoundWork55.prefix_result",
+    "Cryptopals.MD4FirstRoundWork55.prefix_forward",
+    "Cryptopals.MD4FirstRoundWork55.prefix_inverse",
+    "Cryptopals.MD4FirstRoundWork55.force_result",
+    "Cryptopals.MD4FirstRoundWork55.force_forward",
+    "Cryptopals.MD4FirstRoundWork55.force_inverse",
+    "Cryptopals.MD4FirstRoundWork55.write_result",
+    "Cryptopals.MD4FirstRoundWork55.write_forward",
+    "Cryptopals.MD4FirstRoundWork55.write_inverse",
+    "Cryptopals.MD4FirstRoundWork55.first_round_result",
+    "Cryptopals.MD4FirstRoundWork55.first_round_forward",
+    "Cryptopals.MD4FirstRoundWork55.first_round_inverse",
+    "Cryptopals.MD4FirstRoundWork55.first_round_unit_steps",
+    "Cryptopals.MD4FirstRoundWork55.first_round_price",
+    "Cryptopals.MD4A5Work55.c4_result",
+    "Cryptopals.MD4A5Work55.c4_forward",
+    "Cryptopals.MD4A5Work55.c4_inverse",
+    "Cryptopals.MD4A5Work55.b4_result",
+    "Cryptopals.MD4A5Work55.b4_forward",
+    "Cryptopals.MD4A5Work55.b4_inverse",
+    "Cryptopals.MD4A5Work55.a5_result",
+    "Cryptopals.MD4A5Work55.a5_forward",
+    "Cryptopals.MD4A5Work55.a5_inverse",
+    "Cryptopals.MD4A5Work55.target_result",
+    "Cryptopals.MD4A5Work55.target_forward",
+    "Cryptopals.MD4A5Work55.target_inverse",
+    "Cryptopals.MD4A5Work55.signed_result",
+    "Cryptopals.MD4A5Work55.signed_forward",
+    "Cryptopals.MD4A5Work55.signed_inverse",
+    "Cryptopals.MD4A5Work55.restore_result",
+    "Cryptopals.MD4A5Work55.restore_forward",
+    "Cryptopals.MD4A5Work55.restore_inverse",
+    "Cryptopals.MD4A5Work55.repair_result",
+    "Cryptopals.MD4A5Work55.repair_forward",
+    "Cryptopals.MD4A5Work55.repair_inverse",
+    "Cryptopals.MD4A5Work55.repair_a5_result",
+    "Cryptopals.MD4A5Work55.repair_a5_forward",
+    "Cryptopals.MD4A5Work55.repair_a5_inverse",
+    "Cryptopals.MD4A5Work55.correct_result",
+    "Cryptopals.MD4A5Work55.correct_forward",
+    "Cryptopals.MD4A5Work55.correct_inverse",
+    "Cryptopals.MD4A5Work55.run_a5_result",
+    "Cryptopals.MD4A5Work55.run_a5_forward",
+    "Cryptopals.MD4A5Work55.run_a5_inverse",
+    "Cryptopals.MD4A5Work55.through_a5_result",
+    "Cryptopals.MD4A5Work55.through_a5_forward",
+    "Cryptopals.MD4A5Work55.through_a5_inverse",
+    "Cryptopals.MD4A5Work55.through_a5_unit_steps"
+  ],
+  "sourceSha256": {
+    "lean/MD4StepWork55.lean": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "lean/MD4StepLoops55.lean": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+    "lean/MD4FirstRoundWork55.lean": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+    "lean/MD4A5Work55.lean": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+    "lean/AuditMD4StepWork55.lean": "46a61f6c2bb9c35610dcd1bfad0d40712141ec9d0143e3c59d5afea0e237b1e7"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution7_55.lean": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "lean/MD4ModificationCore.lean": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "lean/MD4StateShift55.lean": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+    "lean/MD4GeneralRepair55.lean": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+    "lean/MD4SecondRound55.lean": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+    "lean/MD4Generated55.lean": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+    "lean/MD4Path55Core.lean": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+    "lean/MD4NaitoThird55.lean": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+    "lean/MD4A6Correction55.lean": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+    "lean/MD4SkippedRepair55.lean": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+    "lean/MD4C6Correction55.lean": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+    "lean/MD4C6Bit32Correction55.lean": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+    "lean/MD4B5BitCorrection55.lean": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+    "lean/MD4C5M8Correction55.lean": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+    "lean/MD4C5M5Correction55.lean": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+    "lean/MD4C5M6Fallback55.lean": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+    "lean/MD4C5LowLoop55.lean": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+    "lean/MD4C5Bit32Correction55.lean": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+    "lean/MD4C5Bit29Correction55.lean": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+    "lean/MD4D5M1Correction55.lean": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+    "lean/MD4NaitoPrefix55.lean": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+    "lean/MD4PrefixRepair55.lean": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+    "lean/MD4A5Selector55.lean": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+    "lean/MD4D5HighLoop55.lean": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+    "lean/MD4C5M8Loop55.lean": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+    "lean/MD4C5M14Tail55.lean": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+    "lean/MD4C5LowTo28.lean": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+    "lean/MD4TargetBits55.lean": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+    "lean/MD4FirstLowGuards55.lean": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+    "lean/MD4FirstM14Guards55.lean": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+    "lean/MD4A5FullLoop55.lean": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+    "lean/MD4FirstMiddle55.lean": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+    "lean/MD4FirstMiddleTail55.lean": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87"
+  },
+  "projectImportGraph": {
+    "MD4StepWork55": [],
+    "MD4StepLoops55": [
+      "MD4StepWork55"
+    ],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Reliability": [],
+    "Solution7_55": [
+      "Solution4_30",
+      "Reliability"
+    ],
+    "MD4ModificationCore": [
+      "Solution7_55"
+    ],
+    "MD4StateShift55": [
+      "MD4ModificationCore"
+    ],
+    "MD4GeneralRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4SecondRound55": [
+      "MD4GeneralRepair55"
+    ],
+    "MD4Generated55": [
+      "Solution7_55"
+    ],
+    "MD4Path55Core": [
+      "MD4Generated55"
+    ],
+    "MD4NaitoThird55": [
+      "MD4ModificationCore",
+      "MD4Path55Core",
+      "MD4SecondRound55"
+    ],
+    "MD4A6Correction55": [
+      "MD4NaitoThird55"
+    ],
+    "MD4SkippedRepair55": [
+      "MD4A6Correction55"
+    ],
+    "MD4C6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4C6Bit32Correction55": [
+      "MD4C6Correction55",
+      "MD4Generated55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4B5BitCorrection55": [
+      "MD4SecondRound55",
+      "MD4Path55Core",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M8Correction55": [
+      "MD4B5BitCorrection55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4C5M5Correction55": [
+      "MD4C5M8Correction55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M6Fallback55": [
+      "MD4C5M5Correction55"
+    ],
+    "MD4C5LowLoop55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4C5Bit32Correction55": [
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5Bit29Correction55": [
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4D5M1Correction55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4NaitoPrefix55": [
+      "MD4D5M1Correction55"
+    ],
+    "MD4PrefixRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4A5Selector55": [
+      "MD4NaitoPrefix55",
+      "MD4PrefixRepair55"
+    ],
+    "MD4D5HighLoop55": [
+      "MD4A5Selector55",
+      "MD4SecondRound55"
+    ],
+    "MD4C5M8Loop55": [
+      "MD4C5M8Correction55",
+      "MD4D5HighLoop55"
+    ],
+    "MD4C5M14Tail55": [
+      "MD4C5M8Loop55",
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4C5LowTo28": [
+      "MD4C5LowLoop55",
+      "MD4C5Bit29Correction55",
+      "MD4C5M14Tail55"
+    ],
+    "MD4TargetBits55": [
+      "MD4ModificationCore"
+    ],
+    "MD4FirstLowGuards55": [
+      "MD4C5LowTo28",
+      "MD4TargetBits55"
+    ],
+    "MD4FirstM14Guards55": [
+      "MD4FirstLowGuards55"
+    ],
+    "MD4A5FullLoop55": [
+      "MD4FirstM14Guards55"
+    ],
+    "MD4FirstMiddle55": [
+      "MD4A5FullLoop55"
+    ],
+    "MD4FirstMiddleTail55": [
+      "MD4FirstMiddle55"
+    ],
+    "MD4FirstRoundWork55": [
+      "MD4StepWork55",
+      "MD4FirstMiddleTail55"
+    ],
+    "MD4A5Work55": [
+      "MD4FirstRoundWork55",
+      "MD4StepLoops55",
+      "MD4A5FullLoop55"
+    ],
+    "AuditMD4StepWork55": [
+      "MD4StepWork55",
+      "MD4StepLoops55",
+      "MD4FirstRoundWork55",
+      "MD4A5Work55"
+    ]
+  },
+  "sourceCompilation": {
+    "MD4StepWork55": {
+      "module": "MD4StepWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.069,
+      "sourceSha256": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {}
+    },
+    "MD4StepLoops55": {
+      "module": "MD4StepLoops55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.069,
+      "sourceSha256": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8"
+      }
+    },
+    "MD4FirstRoundWork55": {
+      "module": "MD4FirstRoundWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 58.332,
+      "sourceSha256": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87"
+      }
+    },
+    "MD4A5Work55": {
+      "module": "MD4A5Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.219,
+      "sourceSha256": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791"
+      }
+    },
+    "AuditMD4StepWork55": {
+      "module": "AuditMD4StepWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.812,
+      "sourceSha256": "46a61f6c2bb9c35610dcd1bfad0d40712141ec9d0143e3c59d5afea0e237b1e7",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 60,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "MD4StepWork55": {
+      "module": "MD4StepWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 854.594,
+      "peakProcessMemoryMiB": 803.695
+    },
+    "MD4StepLoops55": {
+      "module": "MD4StepLoops55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 853.449,
+      "peakProcessMemoryMiB": 800.379
+    },
+    "MD4FirstRoundWork55": {
+      "module": "MD4FirstRoundWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2306.469,
+      "peakProcessMemoryMiB": 2253.184
+    },
+    "MD4A5Work55": {
+      "module": "MD4A5Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2250.074,
+      "peakProcessMemoryMiB": 2197.285
+    },
+    "AuditMD4StepWork55": {
+      "module": "AuditMD4StepWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2257.629,
+      "peakProcessMemoryMiB": 2204.59
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepWork55.json": "a95c0dbc867fa4da088c0075e25576d260f16b538f909c2083f05b6807e838c5",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepWork55-windows-memory-2048.json": "6d1ceeb64cfda585582e2622db6d8b662a97077a86d448b62ebbe0bf435ea63a",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepLoops55.json": "060c88cca22bb97a1a18ad2c80ec60bff338a3812e616e28928a2b37e642f9ad",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepLoops55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4StepLoops55-windows-memory-2048.json": "e1c5137d01d628ed00ce15ec9b04fb01cb923cfca4e95b798f27b4454281fcb3",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4FirstRoundWork55.json": "aadea11f2b973b4d93002228e110ea286b1b9e13d150c7a6c7aaeaf6fd266a7b",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4FirstRoundWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4FirstRoundWork55-windows-memory-3072.json": "325583635634b3aaf3f5f8f15d3b9902e89ef72caf07c52d7767a42cdcb7999b",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4A5Work55.json": "a324c472b38479e6d7bef2508a5b1612172963616b3bdddcc562ef63ce8f82b0",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4A5Work55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4A5Work55-windows-memory-3072.json": "e3e7b4abb15e75051c82bf09158a9f683be8383f1cfc2b1eab8a4c0839e384e5",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4StepWork55.json": "3e56dedc1cfa6a54e600fb876a6342b851682731365a1b6cb9734dc60236e7fc",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4StepWork55.log": "aec5d4abb65ab3b7964fb88ccf9f88fdd476ea905284ce1c70ff0832e2276608",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4StepWork55-windows-memory-3072.json": "8b2378ada7ea493f6f6f11bc5bffc92fb8d3a4adc192c22d8b4701559ccb17ab"
+  },
+  "axiomDependencies": {
+    "Cryptopals.MD4StepWork55.bind_value": [],
+    "Cryptopals.MD4StepWork55.bind_forward": [],
+    "Cryptopals.MD4StepWork55.bind_inverse": [],
+    "Cryptopals.MD4StepWork55.walk_forward": [
+      "propext"
+    ],
+    "Cryptopals.MD4StepWork55.walk_inverse": [],
+    "Cryptopals.MD4StepWork55.price_of_exact_counts": [
+      "propext"
+    ],
+    "Cryptopals.MD4StepLoops55.bind_result": [],
+    "Cryptopals.MD4StepLoops55.bind_forward_bound": [],
+    "Cryptopals.MD4StepLoops55.bind_inverse_bound": [],
+    "Cryptopals.MD4StepLoops55.fold_result": [
+      "propext"
+    ],
+    "Cryptopals.MD4StepLoops55.fold_forward": [],
+    "Cryptopals.MD4StepLoops55.fold_inverse": [],
+    "Cryptopals.MD4FirstRoundWork55.prefix_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.prefix_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.prefix_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.force_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.force_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.force_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.write_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.write_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.write_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.first_round_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.first_round_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.first_round_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.first_round_unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4FirstRoundWork55.first_round_price": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.c4_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.c4_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.c4_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.b4_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.b4_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.b4_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.a5_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.a5_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.a5_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.target_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.target_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.target_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.signed_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.signed_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.signed_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.restore_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.restore_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.restore_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_a5_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_a5_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.repair_a5_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.correct_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.correct_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.correct_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.run_a5_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.run_a5_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.run_a5_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.through_a5_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.through_a5_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.through_a5_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4A5Work55.through_a5_unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-4a37b1ff976e-1-22p411.json": "f079c67ade11224fbf3a63e7a5dd26bdca35d7223c1334557acff46743bd427d",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-4a37b1ff976e-1-22p411.log": "d239f2922f19716a76b3479e0aeff4501a16b2064953304e14f803a2b324fdd1",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-4a37b1ff976e-source.txt": "4a37b1ff976e1a3aca3d79bc20a2eb60f5ffbf85215333f37d9e68e8805660ae",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-4a37b1ff976e-windows-memory-3072.json": "cd6c3c61d0545146cca9d5b2be0291735408fe688781ed4098dc5a03213ac3a7",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-ca6f404583da-0-13p97.json": "fe6898e3bbff27259931651eeea35c676977ea4b343febb8457f60b8b8bacc97",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-ca6f404583da-0-13p97.log": "b18bdf29bcbd78988a958fed36c1095a33cbc4b2c8e31db2aaad32122b32df8a",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-ca6f404583da-source.txt": "ca6f404583da689e03b2752312877be5ddbccf8ef258c90f9d0a3d4e85f1bc72",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-e37ed19df4e0-1-22p947.json": "85996cfed1a99222bd145d4e507e1f14741f0628002bf518054279be8d0255fe",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-e37ed19df4e0-1-22p947.log": "b10335bce1a8761f0f9c82c95ef9faef64f4e0227b947dc7aaf62af7784ca05d",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-e37ed19df4e0-source.txt": "e37ed19df4e021f1d4f6181bd3bd1b5e544a9339529ab98caae8b9ccd2795c71",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-e37ed19df4e0-windows-memory-3072.json": "4451ac27b79cdf8fcd37c149e199ac202159d3907bf0d42c116e4de302c8b941",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-f58ce174f288-1-22p928.json": "8de13a7439a7b4432a1402720a462373786fc6f00144ab9b8dc31ef20728c174",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-f58ce174f288-1-22p928.log": "7c7942f6d2f4cb2692c4dc8ee8f143f74071529d383ed2106bdff32107cc860a",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-f58ce174f288-source.txt": "f58ce174f28879ddac42d8f91f5c56333d0f671b309f9969d37eea73428e7b71",
+    "outputs/research/mathematics/md4-step-work-development/MD4A5Work55-f58ce174f288-windows-memory-3072.json": "790745f8e6f6b26449aa5077c5d0264c6b190419d983b059cb19a1e1164ca44a",
+    "outputs/research/mathematics/md4-step-work-development/MD4FirstRoundWork55-f08701e3db53-1-9p919.json": "85d42228f1fdac9bfd11f7a821fe91d9e5ae16ac8e75f5a31c33cac4e6d5693c",
+    "outputs/research/mathematics/md4-step-work-development/MD4FirstRoundWork55-f08701e3db53-1-9p919.log": "c6568243646d75c0766495abc2e621b80284235c2772c362d8c574466e2ac0ab",
+    "outputs/research/mathematics/md4-step-work-development/MD4FirstRoundWork55-f08701e3db53-source.txt": "f08701e3db5364f13307a3299b2f2f19f5c6f8d06b46478af7d82d230d91920b",
+    "outputs/research/mathematics/md4-step-work-development/MD4FirstRoundWork55-f08701e3db53-windows-memory-3072.json": "9090a97997af17d419a78cff72222ccf7d994bcdbcd125294fd9ebd45741437f"
+  },
+  "retainedEvidenceSha256": {
+    "docs/MD4_STEP_WORK_COMPONENT.md": "d90d3ff1342d32c0d987d680fffca174fe74dbe9ede1252a355f1e28ea5f142a",
+    "outputs/research/mathematics/md4-step-work-audit-plan.json": "4cc040dd22655a876f14bb3d801059b981b3a0e275cecd89e1115380b6fcc111",
+    "outputs/research/mathematics/checkpoint_md4_step_work.py": "28206ef1931241c6f77ca42a8a1183e0d16df5e15a3125870789d97ad82b5109",
+    "outputs/research/mathematics/run_md4_step_work_source.py": "a2b8629d5c22a82c64febe1a1e196d554e5adad3b1a9ffa421a5e95cf6aa0f80",
+    "outputs/research/mathematics/run_md4_step_work_with_os_cap.py": "28b8b3770a0982558d354fb56f6926e725e90ea19bef98e619bbf38a23213491",
+    "outputs/research/mathematics/prepare_md4_first_round_work.py": "892f9c70f15407796d276cc8ee432ac742cfb81059ec426db86deed935a7b2d3",
+    "outputs/research/mathematics/md4-first-round-work-plan.json": "dda66b12c0752ad0f569218d3b92bfad39d5b7272d38dc2dd1d2721b972c2042"
+  },
+  "sourceCompilerSeconds": 74.689,
+  "exactNameQuerySeconds": 8.812,
+  "parentReceiptSha256": {
+    "docs/benchmarks/md4-full-work-source-checkpoint.json": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "initialLargerCapBaselineReuse": {
+    "failure": "outputs/research/mathematics/md4-paper-development/MD4ModificationCore-e86c9c6ff38d-2048.json",
+    "containedImport": "MD4ModificationCore",
+    "sourceSha256": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "exactTarget2048AttemptClaimed": false
+  },
+  "priorReceiptUnionNames": 2337,
+  "disjointNewNames": 60,
+  "checkedReceiptUnionNames": 2397,
+  "freshJoined2397Query": false,
+  "freshCombinedSourceBuild": false,
+  "correctedPaper124CollisionProved": true,
+  "completeWeightedOuterWorkProved": true,
+  "exactFirstRoundForward": 387,
+  "exactFirstRoundInverse": 16,
+  "allSevenA5BranchesRefined": true,
+  "runA5ForwardCap": 643,
+  "runA5InverseCap": 28,
+  "throughA5ForwardCap": 1030,
+  "throughA5InverseCap": 44,
+  "throughA5UnitStepCap": 1074,
+  "completeInitialWritesAndA5ScheduleProved": true,
+  "completePreparation": false,
+  "fullPrimitiveStepScheduleProved": false,
+  "completeW2": true,
+  "completeW3": false,
+  "completeW4": false,
+  "completeR104b4": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.4",
+  "nextMathematicalObligation": "W3.b: remaining D5, C5, B5 and late preparation prices; W3.c verifier; W3.d complete cost composition; then W4-W5"
+}

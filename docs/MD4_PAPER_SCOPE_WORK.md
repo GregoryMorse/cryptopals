@@ -48,10 +48,17 @@ memory failure. It preserves the actual reset selector and complete source.
 `complete_correct_with_work` joins the distinct ordinary padded collision
 and complete weighted cost in one endpoint.
 
+The [60-name concrete schedule component](MD4_STEP_WORK_COMPONENT.md) now
+proves the complete initial writes at exactly 387 forward/16 inverse steps,
+the seven-bit A5 loop at most 643/28, and their composition at most 1030/44.
+All source results refine the original functions for every input. Reuse
+these counters and generic loop/composition lemmas; do not redo them.
+D5 bit-18/high, C5/B5 and the late A6/D6/C6 stages still need their prices.
+
 The next ordered tasks inside W3 are:
 
 1. **W3.b: preparation schedule.** Instrument the finite preparation stages
-   in `MD4HostEarlyProgram55`/`MD4HostProgram55` and the late sequence in
+   remaining in `MD4HostEarlyProgram55`/`MD4HostProgram55` and the late sequence in
    `MD4ExecutableSource55`. Prove result equality and a complete finite
    forward/inverse-step bound from the actual stage/bit lists. Include
    skip branches, signed repairs and every protected-state replay/guard.

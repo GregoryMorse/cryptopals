@@ -1,0 +1,33 @@
+D:\Source\Repos\cryptopals\lean\MD4A5Work55.lean:199:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+block : Block
+index : ℕ
+bound : (repairA5 block index).forward ≤ 25
+⊢ (have current := a5 block;
+      have target := targetBit block index;
+      if (BitVec.getLsbD current.value index == target.value) = true then
+        { value := block, forward := current.forward + target.forward, inverse := current.inverse + target.inverse }
+      else
+        have after := repairA5 block index;
+        { value := after.value, forward := current.forward + target.forward + after.forward,
+          inverse := current.inverse + target.inverse + after.inverse }).forward ≤
+    85 + referenceCost index
+D:\Source\Repos\cryptopals\lean\MD4A5Work55.lean:206:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+block : Block
+index : ℕ
+bound : (repairA5 block index).inverse ≤ 4
+⊢ (have current := a5 block;
+      have target := targetBit block index;
+      if (BitVec.getLsbD current.value index == target.value) = true then
+        { value := block, forward := current.forward + target.forward, inverse := current.inverse + target.inverse }
+      else
+        have after := repairA5 block index;
+        { value := after.value, forward := current.forward + target.forward + after.forward,
+          inverse := current.inverse + target.inverse + after.inverse }).inverse ≤
+    4
+INTERNAL PANIC: out of memory

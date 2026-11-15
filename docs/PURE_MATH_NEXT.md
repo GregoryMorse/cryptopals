@@ -23,12 +23,17 @@ complete weighted source accounting through failed attempts, verification
 and fallback. It also confirms the Japanese report's printed third-round
 constant error. All eight Japanese pages are visually reviewed.
 
-Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): derive concrete preparation
-and verifier schedule prices, then substitute them into the checked full
-outer bound. P and V still price whole calls, so W3 remains open. Reuse
-the accepted generic/direct-field adapter rather than restart that repair.
+The [60-name concrete preparation component](MD4_STEP_WORK_COMPONENT.md)
+now proves all initial writes and the complete A5 loop: at most 1030
+forward and 44 inverse steps through A5, for every block. These are
+uncached source-shaped word-step units, not CPU instruction counts.
+
+Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): D5 bit-18/high, C5/B5 and
+late A6/D6/C6 prices; then the independent verifier and full cost composition.
+Reuse the proved first-round/A5 counters and generic loop composition.
+W3 remains open until both whole-call prices have complete producers.
 Finish W4 version/trial-law reconciliation and W5 P19-P20 acceptance next.
-The parent .4 unit remains open and no round allowance is retired.
+No parent unit or round allowance is retired at this component checkpoint.
 
 ## Latest acceptance
 
@@ -78,6 +83,7 @@ boundary is not a round exit. Preserve exact remaining statements and any
 live process handle. Do not restart checked constructions or exhaustive RC4.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_md4_step_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_dynamic.py verify
