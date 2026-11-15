@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\CollisionFiniteProcess.lean:60:49: error: Type mismatch
+  add_le_add_right (hazard state admitted) (↑count * epsilon)
+has type
+  ↑count * epsilon + ↑(badChoices Choice step state).card / ↑(Fintype.card (Choice state)) ≤ ↑count * epsilon + epsilon
+but is expected to have type
+  ↑(badChoices Choice step state).card / ↑(Fintype.card (Choice state)) + ↑count * epsilon ≤ epsilon + ↑count * epsilon

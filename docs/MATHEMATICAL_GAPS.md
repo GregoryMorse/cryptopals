@@ -17,7 +17,14 @@ passes. The [thirty-name counting/selection component](COLLISION_UNIFORM_SELECTI
 now proves full-stream cross exhaustion, actual-search symmetry and the
 conditional `1/64` whole-attempt rate. The [twenty-one-name retry component](COLLISION_RETRY_WORK.md)
 now checks source-coupled fresh retries and complete all-attempt work.
-Whole-construction probability composition and paper acceptance remain open. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
+The [fifty-one-name composition component](COLLISION_COMPOSITION_COMPONENTS_WORK.md)
+now checks local retry probabilities, adaptive finite-kernel composition,
+generated retry constructors and occupied-target bridge bounds. E4 must
+still prove the actual generated solver/process refinement before any
+whole-challenge probability claim; paper acceptance also remains open. The
+[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) is E4a;
+its bounded allocator adds 0.5-1.5 hours to the forecast, without a new
+round or a probabilistic rejection event. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
 controllers, complete compression work and explicit payload/dense/sparse
 storage counts pass. Stage/bridge intersections and duplicate-parent
 rejection still require the complete quantitative failure contract; no
@@ -27,7 +34,7 @@ and native reliability follow-up. No native code changed or ran.
 
 **10 acceptance rounds / 32 unchecked work units remain**, out of 34
 registered units. The [ordered plan](PURE_MATH_ROUNDS.md) and status register
-match. The revised low-confidence envelope is **11.5-24.5 focused hours plus
+match. The revised low-confidence envelope is **12-26 focused hours plus
 builds**, adding a 3-6-hour reserve for finite counting, selection symmetry
 and fresh-retry composition. Reforecast at P16-P18 acceptance; no parent
 round closes at this component checkpoint. All six protected hashes match. The full goal and A6e.2 stay

@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\CollisionFiniteProcess.lean:47:23: error: don't know how to synthesize implicit argument `s`
+  @Finset.sum_le_sum (Choice state) ℚ Rat.addCommMonoid Rat.instPreorder
+    (fun choice =>
+      match step state choice with
+      | none => 1
+      | some next => failureProbability Choice step count next)
+    (fun choice => (if (step state choice).isNone = true then 1 else 0) + ↑count * epsilon) ?m.182 Rat.instAddLeftMono
+    fun choice x => pointwise choice
+context:
+State : Type
+Choice : State → Type
+inst✝ : (state : State) → Fintype (Choice state)
+step : (state : State) → Choice state → Option State
+valid : State → Prop
+closed :
+  ∀ (state : State), valid state → ∀ (choice : Choice state) (next : State), step state choice = some next → valid next
+positive : ∀ (state : State), valid state → 0 < Fintype.card (Choice state)
+epsilon : ℚ
+nonnegative : 0 ≤ epsilon
+hazard :
+  ∀ (state : State), valid state → ↑(badChoices Choice step state).card / ↑(Fintype.card (Choice state)) ≤ epsilon
+count : ℕ
+ih : ∀ (state : State), valid state → failureProbability Choice step count state ≤ ↑count * epsilon
+state : State
+admitted : valid state
+countNonnegative : 0 ≤ ↑count
+tailNonnegative : 0 ≤ ↑count * epsilon
+pointwise :
+  ∀ (choice : Choice state),
+    (match step state choice with
+      | none => 1
+      | some next => failureProbability Choice step count next) ≤
+      (if (step state choice).isNone = true then 1 else 0) + ↑count * epsilon
+⊢ Finset (Choice state)
+D:\Source\Repos\cryptopals\lean\CollisionFiniteProcess.lean:47:53: error(lean.inferBinderTypeFailed): Failed to infer binder type
+D:\Source\Repos\cryptopals\lean\CollisionFiniteProcess.lean:47:11: error: failed to infer `have` declaration type

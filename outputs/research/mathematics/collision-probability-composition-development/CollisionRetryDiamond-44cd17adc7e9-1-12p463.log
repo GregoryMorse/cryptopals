@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:302:46: error(lean.invalidField): Invalid field notation: Type of
+  previous
+is not known; cannot resolve field `toFinset`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `List.toFinset`
+  • `Multiset.toFinset`
+  • `Option.toFinset`
+  • `Set.toFinset`
+  • `Set.Finite.toFinset`
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:303:84: error(lean.invalidField): Invalid field notation: Type of
+  previous
+is not known; cannot resolve field `toFinset`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `List.toFinset`
+  • `Multiset.toFinset`
+  • `Option.toFinset`
+  • `Set.toFinset`
+  • `Set.Finite.toFinset`
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:310:8: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:363:59: error: Application type mismatch: The argument
+  built
+has type
+  (build choose depth leaves 0).outcome = some diamond
+but is expected to have type
+  some diamond = some diamond
+in the application
+  And.intro built
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:354:18: warning: This simp argument is unused:
+  built
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

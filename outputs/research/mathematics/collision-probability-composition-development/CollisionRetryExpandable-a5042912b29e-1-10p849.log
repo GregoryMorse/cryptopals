@@ -1,0 +1,106 @@
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:257:89: error: don't know how to synthesize placeholder for argument `bridgeCalls`
+context:
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+choose : CollisionRetryDiamond.Choice State
+sound : CollisionRetryDiamond.ChoiceSound compress choose
+encode : State → ℕ
+injective : Function.Injective encode
+levels : ℕ
+initial : State
+candidates : List Block
+candidateWidth : CollisionByteMessages.UniformWidth 16 candidates
+candidateDomain : ∀ block ∈ candidates, List.head? block = some 112
+report : Expansion State
+built : (build compress choose levels 0 0 initial).outcome = some report
+index : ℕ
+bridge : Block
+found :
+  (CollisionExpandableBridge.search compress encode levels initial report.state
+        (CollisionExpandablePublic.target levels) candidates).hit =
+    some (index, bridge)
+left✝¹ : levels < index
+left✝ : index < (CollisionExpandablePublic.target levels).length
+member : bridge ∈ candidates
+right✝ :
+  compress report.state bridge =
+    Joux.iterate compress initial (List.take index (CollisionExpandablePublic.target levels))
+targetWidth : CollisionByteMessages.UniformWidth 16 (CollisionExpandablePublic.target levels)
+forgedWidth :
+  CollisionByteMessages.UniformWidth 16
+    (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels))
+distinct :
+  (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels)).flatten ≠
+    (CollisionExpandablePublic.target levels).flatten
+sameLength :
+  (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels)).length =
+    (CollisionExpandablePublic.target levels).length
+sameDigest :
+  Joux.iterate compress initial
+      (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels) ++
+        CollisionExpandablePublic.padding
+          (CollisionExpandableBridge.assemble report.stages index bridge
+              (CollisionExpandablePublic.target levels)).length) =
+    Joux.iterate compress initial
+      (CollisionExpandablePublic.target levels ++
+        CollisionExpandablePublic.padding (CollisionExpandablePublic.target levels).length)
+byteLength :
+  (CollisionExpandableBridge.assemble report.stages index bridge
+          (CollisionExpandablePublic.target levels)).flatten.length =
+    (CollisionExpandablePublic.target levels).flatten.length
+result : CollisionExpandablePublic.Result State
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:234:67: error: unsolved goals
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+choose : CollisionRetryDiamond.Choice State
+sound : CollisionRetryDiamond.ChoiceSound compress choose
+encode : State → ℕ
+injective : Function.Injective encode
+levels : ℕ
+initial : State
+candidates : List Block
+candidateWidth : CollisionByteMessages.UniformWidth 16 candidates
+candidateDomain : ∀ block ∈ candidates, List.head? block = some 112
+report : Expansion State
+built : (build compress choose levels 0 0 initial).outcome = some report
+index : ℕ
+bridge : Block
+found :
+  (CollisionExpandableBridge.search compress encode levels initial report.state
+        (CollisionExpandablePublic.target levels) candidates).hit =
+    some (index, bridge)
+left✝¹ : levels < index
+left✝ : index < (CollisionExpandablePublic.target levels).length
+member : bridge ∈ candidates
+right✝ :
+  compress report.state bridge =
+    Joux.iterate compress initial (List.take index (CollisionExpandablePublic.target levels))
+targetWidth : CollisionByteMessages.UniformWidth 16 (CollisionExpandablePublic.target levels)
+forgedWidth :
+  CollisionByteMessages.UniformWidth 16
+    (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels))
+distinct :
+  (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels)).flatten ≠
+    (CollisionExpandablePublic.target levels).flatten
+sameLength :
+  (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels)).length =
+    (CollisionExpandablePublic.target levels).length
+sameDigest :
+  Joux.iterate compress initial
+      (CollisionExpandableBridge.assemble report.stages index bridge (CollisionExpandablePublic.target levels) ++
+        CollisionExpandablePublic.padding
+          (CollisionExpandableBridge.assemble report.stages index bridge
+              (CollisionExpandablePublic.target levels)).length) =
+    Joux.iterate compress initial
+      (CollisionExpandablePublic.target levels ++
+        CollisionExpandablePublic.padding (CollisionExpandablePublic.target levels).length)
+byteLength :
+  (CollisionExpandableBridge.assemble report.stages index bridge
+          (CollisionExpandablePublic.target levels)).flatten.length =
+    (CollisionExpandablePublic.target levels).flatten.length
+⊢ ∃ result,
+    run compress choose encode levels initial candidates = Except.ok result ∧
+      CollisionExpandablePublic.Correct compress initial result

@@ -5,10 +5,10 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    11.5,
-    24.5
+    12.0,
+    26.0
   ],
-  "inputAnchorFiles": 35,
+  "inputAnchorFiles": 40,
   "explicitExitChecks": 10,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -168,7 +168,12 @@
         "docs/MD4_ERRATA.md",
         "docs/RC4_BIAS_AUDIT.md",
         "docs/RELIABILITY.md",
-        "docs/CRYPTOPALS_ERRATA.md"
+        "docs/CRYPTOPALS_ERRATA.md",
+        "docs/COLLISION_COMPOSITION_COMPONENTS_WORK.md",
+        "docs/benchmarks/collision-composition-components-source-checkpoint.json",
+        "lean/CollisionRetryDiamond.lean",
+        "lean/CollisionRetryExpandable.lean",
+        "lean/CollisionFiniteProcess.lean"
       ],
       "exitCheck": "Nine exact-ID mappings and checked probability compositions retain the actual trial laws, MD4 modification conditions and all allocated bad events. RC4 population assumptions remain theorem premises; cached data never becomes an unconditional population proof.",
       "paperIds": [
@@ -651,11 +656,11 @@
   "nextExecutionTask": "R10.4b.3",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T02:37:17.214824+00:00",
+  "recordedAtUtc": "2026-11-15T03:25:46.879376+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "235b5e3d053f5d91780e79e3bd5690e4af31e9c8301b0f96c22625f11f245490",
+    "planSha256": "34ff7c3845237f46f46f8024bea6ea36054a974dd0f08660ab53b1ddb595efa4",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -671,8 +676,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      11.5,
-      24.5
+      12,
+      26
     ],
     "paperInventoryIds": [
       "P1",
@@ -763,13 +768,13 @@
     "completeR104b2": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "235b5e3d053f5d91780e79e3bd5690e4af31e9c8301b0f96c22625f11f245490",
-    "docs/PURE_MATH_NEXT.md": "8e4641f77c3af3915837ca8cd473293e2704d176bfaed161e7d2b3bdb85a21f0",
+    "docs/PURE_MATH_ROUNDS.md": "34ff7c3845237f46f46f8024bea6ea36054a974dd0f08660ab53b1ddb595efa4",
+    "docs/PURE_MATH_NEXT.md": "2aaa6ee7dd13a4c7e425bd10473717b9a54abf4558ea5986615e87f9b89f12f6",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "c98edd8a311005e864e19421af9f5fde3df5ee7df5725249700f854f5e762d28",
-    "docs/REMAINING_GAPS.md": "963e5fdb5f4cbab821472da8a81959391a68aeb3256da9c2a5e7e2334eccc0ef",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "90299e48d75d039735d14998337e4e35315b74a250b117c82bb486433fcd3aac",
-    "docs/RESEARCH_PAPERS.md": "31339b3e9fbb6cc648bc7c823e5c7fcfcde9ce6f2e5d8069c8aba223add50bd4",
+    "docs/MATHEMATICAL_GAPS.md": "ef20a46dba9a9b0876af73fa7eb272168002ce27de3917dae3fa8259ce19fdda",
+    "docs/REMAINING_GAPS.md": "fa88cdbdddcf5fb8ac295b3540f50232883982ad79acb0ef28ba4ea90d91aeec",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "d40604b57ff38fb20d6bb9d3bb2ad3b8fda8c1e41bbffed0ddb57d2c80b5a207",
+    "docs/RESEARCH_PAPERS.md": "a6d2e580f29463be7ee1315b029412ac7a46dbfc256667bdd8ef790ef98ccf18",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
@@ -779,7 +784,7 @@
     "docs/benchmarks/collision-construction-work-source-checkpoint.json": "4cb17cbb47e47e5940227852dbcc63f2ad14a17aee5562dedd37221c2b4204a3",
     "docs/COLLISION_CONSTRUCTION_WORK.md": "71adb2a40622fb55b003535254a4bbd96fdf533a73380e330ca5165520c2070a"
   },
-  "sourceCheckpointCommit": "5d3b50623d9fea5edc94e708e6ad8333e6a2e477",
+  "sourceCheckpointCommit": "d075d2bd5a96dfca96b021ccc25296670c4d651a",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,

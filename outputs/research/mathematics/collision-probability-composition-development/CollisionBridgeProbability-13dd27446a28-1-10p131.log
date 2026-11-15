@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\CollisionBridgeProbability.lean:125:23: error(lean.invalidField): Invalid field `toFinset_card`: The environment does not contain `List.Pairwise.toFinset_card`, so it is not possible to project the field `toFinset_card` from an expression
+  unique
+of type
+  List.Pairwise (fun x1 x2 => x1 ≠ x2) leaves
+D:\Source\Repos\cryptopals\lean\CollisionBridgeProbability.lean:124:67: error: unsolved goals
+population depth : ℕ
+leaves : List (Fin population)
+unique : leaves.Nodup
+size : leaves.length = 2 ^ depth
+⊢ leaves.toFinset.card = 2 ^ depth ∧ 0 < leaves.toFinset.card

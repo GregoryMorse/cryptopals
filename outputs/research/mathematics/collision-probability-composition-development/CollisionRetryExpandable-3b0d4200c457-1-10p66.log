@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:284:38: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.134 = ?m.134
+but is expected to have type
+  (CollisionExpandableBridge.search compress encode levels initial report.state
+        (CollisionExpandablePublic.target levels) candidates).hit =
+    none
+in the application
+  ⟨rfl, rfl⟩

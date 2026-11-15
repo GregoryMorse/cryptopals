@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:44:12: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 : Type) → (x_0 → Block → x_0) → List x_0 → List x_0 → Level x_0 → Prop
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:44:6: error: `simp` made no progress
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:74:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionRetryDiamond.merge_work`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionRetryDiamond.lean:92:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionRetryDiamond.merge_failure_origin`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

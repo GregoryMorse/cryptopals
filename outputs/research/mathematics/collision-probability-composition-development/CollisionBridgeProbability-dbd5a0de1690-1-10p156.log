@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\CollisionBridgeProbability.lean:26:12: error: Function expected at
+  Nat.lt_two_pow_self
+but this term has type
+  ?m.38 < 2 ^ ?m.38
+
+Note: Expected a function because this term is being applied to the argument
+  (levels - 1)
+D:\Source\Repos\cryptopals\lean\CollisionBridgeProbability.lean:69:2: error: Type mismatch: After simplification, term
+  budget
+ has type
+  (population - targets.card) ^ (CollisionProbabilityBudget.blockTrials population targets.card * 138) * 2 ^ 138 ≤
+    population ^ (CollisionProbabilityBudget.blockTrials population targets.card * 138)
+but is expected to have type
+  (population - targets.card) ^ (CollisionProbabilityBudget.blockTrials population targets.card * 138) * 2 ^ 138 ≤
+    Fintype.card (Fin (CollisionProbabilityBudget.blockTrials population targets.card * 138) → Fin population)

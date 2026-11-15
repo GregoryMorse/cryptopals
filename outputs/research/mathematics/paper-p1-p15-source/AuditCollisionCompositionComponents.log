@@ -1,0 +1,65 @@
+'Cryptopals.CollisionRetryProbability.sample_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.tape_retry_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.attempt_failure_count_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_union_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_1024_event_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.allocation_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.engineering_128_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_failure_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_failure_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.built_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_failure_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryDiamond.reveal_on_retry_hit' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.whole_no_prediction_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_failure_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.expand_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.assembly_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.assembly_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.run_returns_on_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.whole_no_result_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_failure_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.occupied_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_index_room' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_target_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.search_failure_iff_occupied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.bridge_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.bridge_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.ceiling_at_most_population' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.trials_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_counter_field' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.candidates_properties' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.leaf_targets_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.diamond_event_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.expandable_event_count' depends on axioms: [propext, Quot.sound]

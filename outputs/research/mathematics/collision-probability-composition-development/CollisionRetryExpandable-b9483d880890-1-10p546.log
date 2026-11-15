@@ -1,0 +1,83 @@
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:284:18: error: Tactic `rfl` failed: The left-hand side
+  Expansion State
+is not definitionally equal to the right-hand side
+  fun report_1 =>
+    report = report_1 ∧
+      (CollisionExpandableBridge.search compress encode levels initial report_1.state
+            (CollisionExpandablePublic.target levels) candidates).hit =
+        none
+
+case some.mp.none
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+choose : CollisionRetryDiamond.Choice State
+sound : CollisionRetryDiamond.ChoiceSound compress choose
+encode : State → ℕ
+injective : Function.Injective encode
+levels : ℕ
+initial : State
+candidates : List Block
+candidateWidth : CollisionByteMessages.UniformWidth 16 candidates
+candidateDomain : ∀ block ∈ candidates, List.head? block = some 112
+report : Expansion State
+built : (build compress choose levels 0 0 initial).outcome = some report
+absent : ¬∃ result, run compress choose encode levels initial candidates = Except.ok result
+found :
+  (CollisionExpandableBridge.search compress encode levels initial report.state
+        (CollisionExpandablePublic.target levels) candidates).hit =
+    none
+⊢ ∃ report_1,
+    report = report_1 ∧
+      (CollisionExpandableBridge.search compress encode levels initial report_1.state
+            (CollisionExpandablePublic.target levels) candidates).hit =
+        none
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:289:6: error: unsolved goals
+case some.mpr
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+choose : CollisionRetryDiamond.Choice State
+sound : CollisionRetryDiamond.ChoiceSound compress choose
+encode : State → ℕ
+injective : Function.Injective encode
+levels : ℕ
+initial : State
+candidates : List Block
+candidateWidth : CollisionByteMessages.UniformWidth 16 candidates
+candidateDomain : ∀ block ∈ candidates, List.head? block = some 112
+report : Expansion State
+built : (build compress choose levels 0 0 initial).outcome = some report
+empty :
+  ∃ report_1,
+    report = report_1 ∧
+      (CollisionExpandableBridge.search compress encode levels initial report_1.state
+            (CollisionExpandablePublic.target levels) candidates).hit =
+        none
+result : CollisionExpandablePublic.Result State
+returned :
+  (match
+      (CollisionExpandableBridge.search compress encode levels initial report.state
+          (CollisionExpandablePublic.target levels) candidates).hit with
+    | none => Except.error CollisionExpandablePublic.Failure.bridge
+    | some (index, block) =>
+      CollisionExpandablePublic.finish compress initial (CollisionExpandablePublic.target levels)
+        (stageReport report (build compress choose levels 0 0 initial).calls) index block
+        (CollisionExpandableBridge.search compress encode levels initial report.state
+            (CollisionExpandablePublic.target levels) candidates).calls) =
+    Except.ok result
+⊢ False
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:279:67: warning: This simp argument is unused:
+  exists_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.some_ne_none, false_or, Option.some.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionRetryExpandable.lean:290:26: warning: This simp argument is unused:
+  empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [run, built] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

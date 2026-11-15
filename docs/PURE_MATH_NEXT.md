@@ -8,13 +8,20 @@ The stable cards contain 34 units; R10.4b.1 and R10.4b.2 now pass.
 Inside R10.4b.3, the [probability-budget component](COLLISION_PROBABILITY_BUDGET_WORK.md)
 adds eleven checked names, and the [counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
 adds thirty. The [retry component](COLLISION_RETRY_WORK.md) adds twenty-one
-more. Steps A-D now pass; the whole paper/law gate remains open.
+more. The [composition components](COLLISION_COMPOSITION_COMPONENTS_WORK.md)
+add fifty-one names across five modules. Steps A-D and E1-E3 now pass;
+the whole paper/law gate remains open.
 Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
 finite stream counts -> selected-parent symmetry -> fresh retry controller
 -> complete bad-event allocation -> primary-paper acceptance. The next
-proof is step E: finite retry-tree counting, admitted parent/target counts,
-and whole-construction/bridge event allocation. Scoped fresh retries and
-all-attempt work now pass. The `241/S` cross-exhaustion, selected-parent `r/S` and
+proof is **E4a: fresh bridge input allocation after an arbitrary prefix**;
+follow the [bounded repair contract](COLLISION_FRESHNESS_REPAIR.md). Then
+complete E4b/E4c generated solver/request-process refinement. Prove the
+actual success/no-result correspondence and request-count bound, discharge
+the reachable hazards with the checked retry/bridge counts, then instantiate
+the whole wrong-or-none theorem. A generic hazard premise alone does not
+close that connection. Scoped fresh retries and all-attempt work pass.
+The `241/S` cross-exhaustion, selected-parent `r/S` and
 source-schedule `1/64` whole-attempt bounds now pass under uniform streams;
 a concrete AES population law has not been inferred.
 
@@ -69,9 +76,10 @@ R11 owns the fresh combined source build; baseline remains 8,691.
 | R10 | 5 | Three paper manifests, full probability/errata reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and exact handoff |
 
-The revised, low-confidence envelope is **11.5-24.5 focused hours plus build waits**.
+The revised, low-confidence envelope is **12-26 focused hours plus build waits**.
 It adds a 3-6-hour reserve for the now-explicit counting/symmetry/retry
-proof connection; no parent-round allowance is retired by this component.
+proof connection and a further 0.5-1.5 hours for arbitrary-prefix input
+freshness; no parent-round allowance is retired by these components.
 The plan gives every pending unit an ordered action and acceptance evidence.
 Reforecast at P16-P18 acceptance and later round exits; a new required theorem needs
 a bounded repair and explicit estimate change. Forecast the final build
@@ -82,6 +90,7 @@ python -X utf8 outputs/research/mathematics/checkpoint_collision_diamond.py veri
 python -X utf8 outputs/research/mathematics/checkpoint_collision_probability_budget.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_counting.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_retry.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_composition.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
