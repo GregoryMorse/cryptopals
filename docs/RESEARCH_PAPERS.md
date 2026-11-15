@@ -2400,6 +2400,11 @@ a fixed truncated-AES compression function merely by citing this paper.
 Use the actual complete search or a stated sampling model. Evidence:
 [JouxFull.lean](../lean/JouxFull.lean),
 [JouxConcrete52.lean](../lean/JouxConcrete52.lean).
+The [shared-tree route](COLLISION_CASCADE_TREE_WORK.md) now checks actual
+prefix reuse, cached second-hash values, first successful generated level,
+all earlier scoring work and deterministic whole completion. It preserves
+the original full-message route. Its query price is proved from the new
+algorithm rather than borrowed from the paper.
 
 ### P17 — Kelsey–Schneier: expandable messages
 
@@ -2414,6 +2419,11 @@ for this construction. Other structural variants and fixed-point
 techniques are context unless the code uses them. Random-compression
 estimates do not prove completion of the concrete toy hash's bounded
 search. Evidence: [ExpandableFull.lean](../lean/ExpandableFull.lean).
+The [whole-event receipt](COLLISION_PROBABILITY_WORK.md) now connects the
+generated retry source and occupied-target bridge to the conditional
+`2^-128` bound. The [paper errata ledger](HASH_CONSTRUCTION_ERRATA.md)
+confirms reversed storage/bit-weight and mixed indexing defects in the
+reviewed author version, with eleven Lean results and visual provenance.
 
 ### P18 — Kelsey–Kohno: herding
 
@@ -2424,17 +2434,23 @@ Nostradamus Attack*, ePrint 2005/281, revised 2006; EUROCRYPT 2006,
 
 **Core, 54:** commit-first diamond, later arbitrary prefix, leaf bridge,
 path reconstruction and exact final length. Cover the precomputation /
-online work tradeoff for the implemented diamond. The remaining
-application scenarios and every theoretical herding variant are context.
+online work tradeoff for the implemented diamond. Include the relevant
+dynamic multi-start construction alongside the fixed-pair baseline;
+its [bounded completion contract](COLLISION_DYNAMIC_DIAMOND_PLAN.md) is
+the remaining F obligation. Other application scenarios and elongated or
+all-layer herding variants are context for the current source routes.
 State which collision/bridge searches are deterministic and which need
 tail bounds. A concrete successful diamond proves a fixture, not a
 uniform success rate. Evidence: [HerdingFull.lean](../lean/HerdingFull.lean).
 
-The [51-name finite-search/cost component](COLLISION_SEARCH_WORK.md) now
-proves general cached search, exact image/bridge rejection, complete retry
-accounting, construction/storage caps and a conditional finite-uniform
-`2^-128` allocation. Counter/cache representation and full construction
-event composition remain open. The native cross-state field counts only
+The [source/work](COLLISION_CONSTRUCTION_WORK.md),
+[actual-request](COLLISION_REQUEST_WORK.md) and
+[whole-event](COLLISION_PROBABILITY_WORK.md) receipts now check the
+counter/cache source, generated constructors, all-attempt work and complete
+conditional `2^-128` failure composition. P16-P18 acceptance stays open at
+the dynamic variant/cost and final scope manifest; see the
+[exact result worksheet](PAPER_SCOPE_P16_P18_WORK.md).
+The native cross-state field counts only
 twice its final batch; the complete geometric cap counts discarded batches
 too. Do not interpret that field as total primitive work. No random-function
 law is thereby established for truncated AES.

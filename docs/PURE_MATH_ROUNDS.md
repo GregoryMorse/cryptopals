@@ -4,12 +4,10 @@ Updated 2026-11-15 after R10.4b.1-R10.4b.2, the eleven-name probability
 budget and thirty-name counting/selection components inside the still-open
 R10.4b.3. The twenty-one-name source-coupled retry component now closes
 step D as well. A further fifty-one-name component now checks E1-E3;
-E4, the generated solver/process refinement, remains open. Its further
-twenty-eight-name fresh-allocation core and forty-three-name actual-request
-component now pass. Actual prefix-query production, offline domain
-noninterference, reached-request correspondence and the conditional offline
-failure bound are checked. The online bridge and complete solver bound
-remain open. This is the authoritative
+E4 and step E now pass in the thirty-two-name whole-event probability
+checkpoint. Eleven further names confirm paper indexing errata, and
+twenty-two check the shared-tree cascade route. F remains open at the
+dynamic diamond variant and final P16-P18 scope/cost acceptance. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -172,7 +170,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 6.5–14 | Remaining P16-P18 online bridge/solver composition and paper variants, Wang/Naito and conditional RC4 mappings |
+| R10.4b | 6.5–14 | Remaining P18 dynamic variant and paper acceptance, Wang/Naito and conditional RC4 mappings |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -599,19 +597,19 @@ they are not unconditional distribution claims about AES.
 | B, CHECKED | Exact uniform finite-stream avoidance and coordinate-agreement counts. | The thirty-name receipt checks finite equivalences, `(S-m)^t`, pair-equality/union counts, prefix/suffix lifting and full-stream cross-exhaustion at most `241/S`. Shared earlier batch prefixes remain the same coordinates. |
 | C, CHECKED | First-hit selected-parent symmetry and duplicate-parent rejection. | The same receipt checks actual indexed cache/scan/search/batches relabeling, equal selection fibers, the `r/S` rejection bound and terminal source-batch coverage. It derives the whole-attempt `1/64` bound for `S=65536`, `r<=511` on uniform streams. |
 | D, CHECKED | A bounded retry controller with fresh disjoint counter ranges. | The twenty-one-name receipt proves first-hit/all-failed semantics, actual source-attempt rejection/collision/work, scoped returned blocks, field/domain injectivity and all-attempt work/logical storage. Conditional output laws remain explicit; native changes are not claimed. |
-| E, NEXT | Whole-construction wrong-or-none bounds. | Compose generated-controller correctness with B-D and A. Allocate every stage/merge, duplicate-parent rejection and online bridge within `2^-128`. Use actual occupied distinct target count; prove it positive on the admitted solver domain. Retain the proved level-1 second-preimage admission exception and include every final guard/rejection. Separate existing source behavior from the proposed retry/budget changes. |
-| F | Accept P16-P18 scopes and evidence. | Pin primary versions/sections, map deterministic Joux/cascade completion and conditional expandable/herding laws to exact endpoints, compare implemented pairwise costs with the paper variant, and check any indexing erratum against the primary formula. Save the full probability receipt and exact native handoff before closing R10.4b.3. |
+| E, CHECKED | Whole-construction wrong-or-none bounds. | The 32-name receipt connects actual offline/online events, every final guard and complete returned-result correctness to `2^-128` under explicit fresh-coordinate laws. Occupied target positivity, prefix/byte properties, the level-1 exception and complete exhaustion are retained. No concrete AES law or native retry change is claimed. |
+| F, NEXT | Accept P16-P18 scopes and evidence. | Primary indexing errata and the shared-tree scoring variant now pass in 11- and 22-name receipts. Finish the actual dynamic diamond variant with safe fallback and complete costs, then the exact primary-result, law, errata and native-handoff manifest. |
 
 The E card has the following fixed internal stopping points. These do not
-add work units or acceptance rounds. The first three now pass in the
-component receipt; the whole E gate remains open.
+add work units or acceptance rounds. All four now pass in their
+component receipts; F remains the parent acceptance gate.
 
 | E checkpoint | Required mathematical exit | Status |
 | --- | --- | --- |
 | E1 | Exact retry-tape no-result count, local `2^-138` bound, and the general adaptive finite-kernel `1024*2^-138 = 2^-128` composition. | CHECKED. The generic hazard premise is explicit. |
 | E2 | Generated retry diamond/expandable constructors, source-coupled chosen blocks, all-attempt work, final validity guards and exact no-result decompositions. | CHECKED. Source choice soundness is discharged by scoped retries. |
 | E3 | Actual occupied-cache event, singleton-safe bridge `2^-138` count, admitted target positivity, source counter range and maximum event counts. | CHECKED. No calibration rejection; retain the level-1 admission exception. |
-| E4 | Define the generated solvers' finite request/process interpretation; prove success/no-result correspondence and request-count bounds; discharge each reachable hazard from E1/E3 and instantiate the whole wrong-or-none theorem. | NEXT. Do not replace this refinement with a supplied no-hidden-failure or per-event-tail assumption. |
+| E4 | Define the generated solvers' finite request/process interpretation; prove success/no-result correspondence and request-count bounds; discharge each reachable hazard from E1/E3 and instantiate the whole wrong-or-none theorem. | CHECKED in the 32-name whole-event receipt. Source events and full correctness are joined; no desired numeric tail is a model premise. |
 
 The [actual-request component](COLLISION_REQUEST_WORK.md), committed in
 `aedb9f6f`, now checks 43 further names. It produces the actual prefix
@@ -622,10 +620,15 @@ retry requests. Its explicit fresh-coordinate model derives
 assume a numeric failure bound. Reuse that component and the checked
 allocator. Do not restart the actual-history or offline refinement proofs.
 
-Finish the following five consecutive steps inside R10.4b.3. They refine
-the existing E4/F contract and do not add acceptance rounds or registered
-work units. Filenames below are planned downstream outputs; existing
-receipt-pinned sources must remain unchanged.
+The following five consecutive steps are inside R10.4b.3. The first four
+now pass in [the whole-event receipt](COLLISION_PROBABILITY_WORK.md), committed
+in `2764dad4`. F also has the [paper-errata](HASH_CONSTRUCTION_ERRATA.md)
+and [shared-tree](COLLISION_CASCADE_TREE_WORK.md) components, committed in
+`bb5e594a` and `58a1ac97`. Finish F from its
+[result worksheet](PAPER_SCOPE_P16_P18_WORK.md) and
+[dynamic diamond contract](COLLISION_DYNAMIC_DIAMOND_PLAN.md), next **F-D1**.
+These steps refine the existing E4/F contract and add no acceptance rounds
+or registered units. Receipt-pinned sources must remain unchanged.
 
 | Step | Exact next mathematical work and acceptance | Provisional focused hours |
 | --- | --- | ---: |
@@ -642,9 +645,11 @@ if primary evidence reveals a new required algorithm or theorem. The
 conditional fresh-output law remains visible; a new concrete AES
 distribution theorem is outside the adopted contract. The bridge local
 tail must be derived, never supplied as a whole-solver hypothesis.
-E4 and F must pass before E or R10.4b.3 closes.
+E4 closes E. F must still pass before R10.4b.3 closes. No parent allowance
+is retired by these component checkpoints; no acceptance round or registered
+work unit was added. The dynamic variant/cost obligation was already in F.
 
-**Execution instruction:** reuse checked A-D and finish E and F consecutively, saving
+**Execution instruction:** reuse checked A-E and finish F consecutively, saving
 coherent checked components and continuing without a routine permission
 request. Compile one source batch at a time. An unsuccessful proof attempt
 must retain the exact remaining statement; it does not create a new round

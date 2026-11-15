@@ -31,6 +31,7 @@ PIN_PATHS = [
     'scripts/check_pure_math_round_plan.py',
     'docs/benchmarks/pure-math-work-unit-status.json',
     'docs/benchmarks/pure-math-execution-contracts.json',
+    'docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md', 'docs/PAPER_SCOPE_P16_P18_WORK.md',
     'outputs/research/mathematics/snapshot_round_plan.py',
 ]
 

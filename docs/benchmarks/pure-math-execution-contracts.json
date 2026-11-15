@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T04:46:59.296656+00:00",
+  "recordedAtUtc": "2026-11-15T05:41:25.717121+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -32,7 +32,11 @@
         0.75,
         1.5
       ],
-      "contract": "Actual bridge context and conditional coordinate counting, positive occupied target and indexed fresh candidate vector; no numeric-tail premise."
+      "contract": "Actual bridge context and conditional coordinate counting, positive occupied target and indexed fresh candidate vector; no numeric-tail premise.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
+      "receiptSha256": "2950c916fdf77eced656be176c33ef9474ac075a2944eee5ed8b8d7d489fc712",
+      "acceptanceField": "completeR104b3E4"
     },
     {
       "id": "E4b-online.2",
@@ -40,7 +44,11 @@
         0.75,
         2
       ],
-      "contract": "Herding actual complete solver event coverage and every returned prediction including prefix, length, commitment and padded digest."
+      "contract": "Herding actual complete solver event coverage and every returned prediction including prefix, length, commitment and padded digest.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
+      "receiptSha256": "2950c916fdf77eced656be176c33ef9474ac075a2944eee5ed8b8d7d489fc712",
+      "acceptanceField": "completeR104b3E4"
     },
     {
       "id": "E4b-online.3",
@@ -48,7 +56,11 @@
         0.75,
         1.5
       ],
-      "contract": "Expandable actual complete solver event coverage and every returned second preimage including distinctness, length and padded digest."
+      "contract": "Expandable actual complete solver event coverage and every returned second preimage including distinctness, length and padded digest.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
+      "receiptSha256": "2950c916fdf77eced656be176c33ef9474ac075a2944eee5ed8b8d7d489fc712",
+      "acceptanceField": "completeR104b3E4"
     },
     {
       "id": "E4c",
@@ -56,7 +68,11 @@
         0.25,
         0.5
       ],
-      "contract": "Exact integer and rational whole wrong-or-none bound <=2^-128 on the named finite uniform fresh-coordinate model."
+      "contract": "Exact integer and rational whole wrong-or-none bound <=2^-128 on the named finite uniform fresh-coordinate model.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
+      "receiptSha256": "2950c916fdf77eced656be176c33ef9474ac075a2944eee5ed8b8d7d489fc712",
+      "acceptanceField": "completeR104b3E4"
     },
     {
       "id": "F",
@@ -64,7 +80,9 @@
         2,
         4
       ],
-      "contract": "Primary P16-P18 versions/sections, required optimized variant decision and any required proof, confirmed/suspected errata, complete native handoff and acceptance receipt."
+      "contract": "Finish the actual dynamic multi-start diamond variant, certified levels, safe fallback event containment and complete cost/primary-result/native-handoff acceptance; shared-tree scoring and indexing errata are checked.",
+      "status": "pending",
+      "nextInternalTask": "F-D1"
     }
   ],
   "workUnits": [
@@ -82,7 +100,12 @@
         "docs/COLLISION_REQUEST_WORK.md",
         "docs/COLLISION_COMPOSITION_COMPONENTS_WORK.md",
         "docs/COLLISION_FRESHNESS_REPAIR.md",
-        "docs/RESEARCH_PAPERS.md"
+        "docs/RESEARCH_PAPERS.md",
+        "docs/COLLISION_PROBABILITY_WORK.md",
+        "docs/HASH_CONSTRUCTION_ERRATA.md",
+        "docs/COLLISION_CASCADE_TREE_WORK.md",
+        "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
+        "docs/PAPER_SCOPE_P16_P18_WORK.md"
       ],
       "requiredStatements": [
         "Transfer the exact occupied-target bridge bad-tape count through the actual reached-context fiber law; target count is positive and all candidate coordinates are source-derived.",
@@ -1015,5 +1038,14 @@
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
     "docs/benchmarks/collision-request-source-checkpoint.json": "6d9085687c8372d662c22188aaa15fdea71140150e899b4b062888a5ff24fb17"
-  }
+  },
+  "firstUncheckedProbabilitySubstep": "F",
+  "currentInternalTask": "F-D1",
+  "currentInternalTaskContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
+  "resultWorksheet": "docs/PAPER_SCOPE_P16_P18_WORK.md",
+  "currentComponentReceipts": [
+    "docs/benchmarks/collision-probability-source-checkpoint.json",
+    "docs/benchmarks/collision-paper-errata-source-checkpoint.json",
+    "docs/benchmarks/collision-cascade-tree-source-checkpoint.json"
+  ]
 }

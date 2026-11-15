@@ -1,14 +1,19 @@
 # Remaining work, in challenge order
 
-## Current mathematical execution plan and request checkpoint - 2026-11-15
+## Current mathematical probability, errata and shared-tree checkpoint - 2026-11-15
 
-The [43-name actual-request checkpoint](COLLISION_REQUEST_WORK.md) is
-checked and committed in `aedb9f6f`. It derives actual prefix-query
-allocation, offline query-domain noninterference, reached-request
-correspondence and the conditional offline failure bound. **Next:
-R10.4b.3/E4b-online.1**, the actual online bridge context and local event
-bound, followed by complete solver correctness and wrong-or-none composition.
-The whole probability/paper gate remains open.
+The [32-name whole-event checkpoint](COLLISION_PROBABILITY_WORK.md) closes
+E4 and step E under explicit fresh-coordinate laws, committed in `2764dad4`.
+It joins actual generated solver correctness, all offline/online failures
+and final guards to the complete `2^-128` bound. Eleven further
+[paper-errata results](HASH_CONSTRUCTION_ERRATA.md) pass in `bb5e594a`, and
+the [22-name shared-tree cascade route](COLLISION_CASCADE_TREE_WORK.md)
+passes in `58a1ac97`. **65 new names are checked in these three disjoint
+components**, without claiming a new combined publication count.
+Next is **R10.4b.3/F-D1**, the actual dynamic diamond matching variant;
+follow its [four bounded tasks](COLLISION_DYNAMIC_DIAMOND_PLAN.md) and
+[result worksheet](PAPER_SCOPE_P16_P18_WORK.md). F and the parent paper
+gate remain open. Existing native implementations are not claimed changed.
 
 The [authoritative round plan](PURE_MATH_ROUNDS.md) now has mechanically
 checked [execution contracts](benchmarks/pure-math-execution-contracts.json)

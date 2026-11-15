@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T05:34:41.331494+00:00",
+  "recordedAtUtc": "2026-11-15T05:41:25.718355+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "40f22bc498f6df2db8a4a769a91b9ac08c9e7d682030c7222991f182f3f82744",
+  "planSha256": "acb736ba840195ff3a9eb0c4bfa9292012b7ffb59cd2f1b629333f5ae73ec278",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
-  "sourceCheckpointCommit": "aedb9f6f",
+  "currentReceipt": "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
+  "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/COLLISION_REQUEST_WORK.md",
+  "currentProofMap": "docs/COLLISION_CASCADE_TREE_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -2810,7 +2810,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600",
+  "executionContractsSha256": "d2f022ae86bc99004acc34d6a03ccd118ba7dc1e1a4992e60d15d5eb5ee220b2",
   "currentMathematicalSubstep": "F/P18-dynamic",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -2822,5 +2822,13 @@
     "P17-E2"
   ],
   "currentCollisionCascadeTreeReceipt": "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
-  "currentCollisionCascadeTreeTheorems": 22
+  "currentCollisionCascadeTreeTheorems": 22,
+  "currentGoalTurnNewCheckedNames": 65,
+  "currentGoalTurnCheckedComponents": {
+    "whole-event": 32,
+    "paper-errata": 11,
+    "shared-tree": 22
+  },
+  "nextInternalMathematicalTask": "F-D1",
+  "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md"
 }

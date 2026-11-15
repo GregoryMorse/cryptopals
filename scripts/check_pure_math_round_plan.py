@@ -61,10 +61,25 @@ def check_execution_contracts(ids, pending, allowances):
     steps = contracts['currentSubsteps']
     assert [step['id'] for step in steps] == ['E4b-online.1', 'E4b-online.2', 'E4b-online.3', 'E4c', 'F']
     assert all(len(step['contract']) >= 80 for step in steps)
+    checked_steps, pending_steps = [], []
+    for step in steps:
+        assert step['status'] in ('checked', 'pending')
+        if step['status'] == 'checked':
+            assert not pending_steps, 'Skipped an unfinished probability substep'
+            from hashlib import sha256
+            file = ROOT / step['receipt']
+            assert sha256(file.read_bytes()).hexdigest() == step['receiptSha256']
+            receipt = json.loads(file.read_text(encoding='utf8'))
+            assert receipt['passed'] and receipt[step['acceptanceField']] and not receipt['completeGoal']
+            checked_steps.append(step['id'])
+        else:
+            assert not step.get('receipt')
+            pending_steps.append(step['id'])
     assert [sum(Decimal(str(step['hours'][i])) for step in steps) for i in range(2)] == [
         Decimal(str(value)) for value in rows[0]['focusedHours']]
     assert contracts['buildWaitHours'] is None
-    return len(rows), len(steps)
+    assert contracts['firstUncheckedProbabilitySubstep'] == pending_steps[0]
+    return len(rows), len(steps), checked_steps, pending_steps[0]
 
 
 def check() -> dict:
@@ -266,7 +281,7 @@ def check() -> dict:
             if not re.match(r'https?://', link) and not link.startswith('#'):
                 assert (path.parent / link.split('#')[0]).exists(), (name, link)
 
-    contract_units, probability_substeps = check_execution_contracts(ids, pending, allowances)
+    contract_units, probability_substeps, checked_steps, next_substep = check_execution_contracts(ids, pending, allowances)
     return dict(passed=True, remainingExecutionRounds=remaining,
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
@@ -290,6 +305,8 @@ def check() -> dict:
                 pendingWorkUnitIds=pending, nextExecutionTask=pending[0],
                 executionContractWorkUnits=contract_units,
                 currentProbabilitySubsteps=probability_substeps,
+                checkedProbabilitySubsteps=checked_steps,
+                firstUncheckedProbabilitySubstep=next_substep,
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
 

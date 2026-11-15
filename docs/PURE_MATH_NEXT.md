@@ -9,21 +9,24 @@ Inside R10.4b.3, the [probability-budget component](COLLISION_PROBABILITY_BUDGET
 adds eleven checked names, and the [counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
 adds thirty. The [retry component](COLLISION_RETRY_WORK.md) adds twenty-one
 more. The [composition components](COLLISION_COMPOSITION_COMPONENTS_WORK.md)
-add fifty-one names across five modules. Steps A-D and E1-E3 now pass;
-the whole paper/law gate remains open.
+add fifty-one names across five modules. The
+[32-name whole-event checkpoint](COLLISION_PROBABILITY_WORK.md) now closes
+**E4 and step E**, committed in `2764dad4`. Both actual generated solvers
+have the complete conditional wrong-or-none bound, including final guards.
+The [eleven-name paper-errata component](HASH_CONSTRUCTION_ERRATA.md) and
+[22-name shared-tree route](COLLISION_CASCADE_TREE_WORK.md) also pass,
+committed in `bb5e594a` and `58a1ac97`. **F remains open.**
 Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
 finite stream counts -> selected-parent symmetry -> fresh retry controller
 -> complete bad-event allocation -> primary-paper acceptance. The next
-proof is **E4b-online.1: actual bridge context and source-derived local event
-bound**. The [forty-three-name actual-request component](COLLISION_REQUEST_WORK.md)
-now passes and is committed in `aedb9f6f`. Actual prefix history/allocation,
-offline-domain noninterference, reached-request correspondence and the
-conditional offline failure bound are checked. Next finish herding solver
-correctness/event coverage, expandable solver correctness/event coverage,
-E4c's complete wrong-or-none bound, and F's primary-paper/variant acceptance.
-These are five fixed steps within the current .3 task. A generic hazard
-premise alone does not close the solver connection. Scoped fresh retries
-and all-attempt work pass.
+proof is **F-D1: actual dynamic multi-start diamond matching**. Follow the
+[four bounded dynamic tasks](COLLISION_DYNAMIC_DIAMOND_PLAN.md) and
+[P16-P18 result worksheet](PAPER_SCOPE_P16_P18_WORK.md). Finish the actual
+cache/pairing algorithm, certified levels, whole-event containment under
+safe fallback, and complete work/primary acceptance. The derived bound
+uses named fresh-coordinate laws, with no desired error-tail premise.
+Do not restart the checked prefix history, offline refinement, whole-event
+composition, indexing errata or shared-tree proofs.
 The `241/S` cross-exhaustion, selected-parent `r/S` and
 source-schedule `1/64` whole-attempt bounds now pass under uniform streams;
 a concrete AES population law has not been inferred.
@@ -100,6 +103,9 @@ python -X utf8 outputs/research/mathematics/checkpoint_collision_retry.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_composition.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_fresh_allocation.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_requests.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_probability.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_paper_errata.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_cascade_tree.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
