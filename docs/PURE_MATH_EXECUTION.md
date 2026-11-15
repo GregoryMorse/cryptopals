@@ -7,8 +7,8 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**10 acceptance rounds / 30 pending units / 90 ordered actions.**
-**Start at R10.4b.5/R1.** Finish each unit before its successor.
+**9 acceptance rounds / 28 pending units / 84 ordered actions.**
+**Start at R10.4c.1/C1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -51,7 +51,6 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Reuse-only focused hours |
 | --- | ---: | ---: |
-| R10.4b | 2 | 1.0–1.50 |
 | R10.4c | 4 | 1.00–3.00 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
@@ -61,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **30** | **6.5–13.5 plus build waits** |
+| **Total** | **28** | **5.5–12 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -73,74 +72,11 @@ exact contrary evidence identifies a required omission.
 
 ## Ordered round instructions
 
-### R10.4b — papers P16–P24, Wang/Naito and RC4
-
-#### R10.4b.5
-
-**Dependency:** `docs/benchmarks/paper-scope-p16-p18.json`, `docs/benchmarks/paper-scope-p19-p20.json`.
-
-**Reuse-only allowance:** 0.5–0.75 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RC4_SCORE_MOMENTS.md`, `docs/RC4_REMEDIATION.md`, `docs/RELIABILITY.md`.
-
-**Required mathematical or publication obligations:**
-
-- Map P21-P24 statements to the actual required z16/z32 population hypothesis, scoring/moment and finite-sample arithmetic.
-- Verify both true-candidate rejection and wrong-candidate survival/exhaustion events; derive their complete wrong-or-none union allocation under the accepted hypothesis.
-- Hash-pin cached data/provenance and distinguish empirical support from a population proof. Calibration rejection is included if that route is claimed.
-
-**Execute in order:**
-
-1. Inventory the cached RC4 table and hypothesis receipts against P21-P24; pin the exact data/version and the population inequalities used by parent theorems.
-2. Trace true-candidate rejection and wrong-candidate survival/no-result through the actual finite budgets; check their union, calibration rejection and conditional completeness.
-3. Check numerical constants and exact theorem names against the accepted sources; publish the four-paper manifest without a fresh population experiment or an unconditional-law claim.
-
-**Validation:** Reuse accepted conditional RC4 proof/data receipts by exact hash and audit the event/budget composition; no new keyspace enumeration or population research.
-
-**Reject closure if:**
-
-- A cached empirical table is labelled an unconditional population theorem.
-- No-result or true-candidate rejection is dropped.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p21-p24.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
-#### R10.4b.6
-
-**Dependency:** `R10.4b.5`.
-
-**Reuse-only allowance:** 0.5–0.75 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/MD4_ERRATA.md`.
-
-**Required mathematical or publication obligations:**
-
-- Join exactly P16-P24 once, preserving every required result subrow and explicit trial law.
-- Require all .3-.5 mathematical acceptance evidence; reconcile confirmed versus suspected errata and exact native follow-ups.
-- Publish the nine-ID manifest and commit it before advancing to the curve/lattice scope.
-
-**Execute in order:**
-
-1. Load accepted P16-P18, P19-P20 and P21-P24 manifests and reject any unaccepted result subrow.
-2. Join exactly nine unique paper IDs; compare shared definitions, event/law allocations, cost units and errata classifications.
-3. Validate every evidence pin and delegated follow-up, commit the nine-paper acceptance, and advance directly to R10.4c.1.
-
-**Validation:** Mechanical exact-ID/source/name/premise validation of the three newly accepted submanifests and a coherent commit.
-
-**Reject closure if:**
-
-- Any required pure-mathematics result remains open in a submanifest.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p16-p24.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
 ### R10.4c — papers P25–P36 plus P30a
 
 #### R10.4c.1
 
-**Dependency:** `R10.4b.6`.
+**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`.
 
 **Reuse-only allowance:** 0.25–0.75 focused hours.
 

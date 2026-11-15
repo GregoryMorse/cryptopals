@@ -1,0 +1,7 @@
+{
+  "module": "RC4KeyScheduleSupport",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 2639.84,
+  "peakProcessMemoryMiB": 2591.809
+}

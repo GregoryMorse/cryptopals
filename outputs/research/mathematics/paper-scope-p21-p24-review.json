@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "paperIds": [
+    "P21",
+    "P22",
+    "P23",
+    "P24"
+  ],
+  "resultBundles": [
+    {
+      "id": "P21-01",
+      "paperId": "P21",
+      "primaryLocation": "4.1 / Algorithm 4",
+      "claim": "All-bin XOR-shift likelihood scoring, displaced-candidate identities, maximal winner and correctness under strict separation.",
+      "domain": "All finite byte histograms and real weight functions; strict separation is explicit when used.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4Likelihood.correct_candidate_score",
+        "Cryptopals.RC4Likelihood.displaced_candidate_score",
+        "Cryptopals.RC4Likelihood.winner_max",
+        "Cryptopals.RC4Likelihood.winner_correct_of_strict_separation"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4Likelihood.correct_candidate_score",
+          "source": "lean/RC4Likelihood.lean",
+          "sourceSha256": "b036d32078075c615d8ae6771323ec705f87a1591afdfb217c7ce539e0f7048f",
+          "line": 20,
+          "exactDeclarationBlock": "theorem correct_candidate_score (counts : Histogram) (logWeights : Byte → ℝ)\n    (plaintext : Byte) :\n    score (shifted counts plaintext) logWeights plaintext =\n      ∑ value : Byte, (counts value : ℝ) * logWeights value := by\n  simp [score, shifted, Fin.xor_assoc (by decide : 256 = 2 ^ 8), Fin.xor_self]",
+          "declarationBlockSha256": "b7eca09f72b30a9c000fd319f4908f90915da3e8de9d2ca2e3b295edb976c401"
+        },
+        {
+          "name": "Cryptopals.RC4Likelihood.displaced_candidate_score",
+          "source": "lean/RC4Likelihood.lean",
+          "sourceSha256": "b036d32078075c615d8ae6771323ec705f87a1591afdfb217c7ce539e0f7048f",
+          "line": 26,
+          "exactDeclarationBlock": "theorem displaced_candidate_score (counts : Histogram) (logWeights : Byte → ℝ)\n    (plaintext candidate : Byte) :\n    score (shifted counts plaintext) logWeights candidate =\n      ∑ value : Byte,\n        (counts (value ^^^ (candidate ^^^ plaintext)) : ℝ) * logWeights value := by\n  simp only [score, shifted, Fin.xor_assoc (by decide : 256 = 2 ^ 8)]\n\n/-- A shift-invariant keystream distribution makes two plaintext bytes\n    statistically identical at this position, regardless of sample count. -/",
+          "declarationBlockSha256": "b28f3243e38eaa5d38f1b621cfde1c07f9ddf7a95337c06ab866523c8e76b36f"
+        },
+        {
+          "name": "Cryptopals.RC4Likelihood.winner_max",
+          "source": "lean/RC4Likelihood.lean",
+          "sourceSha256": "b036d32078075c615d8ae6771323ec705f87a1591afdfb217c7ce539e0f7048f",
+          "line": 88,
+          "exactDeclarationBlock": "theorem winner_max (counts : Histogram) (weights : Byte → ℝ)\n    (candidate : Byte) :\n    score counts weights candidate ≤ score counts weights (winner counts weights) := by\n  exact fold_member_le counts weights (List.finRange 256) 0 candidate (by simp)",
+          "declarationBlockSha256": "9a5ff7a96edc55897d5b275bb60a549999a463719d64930294762017932e0c9e"
+        },
+        {
+          "name": "Cryptopals.RC4Likelihood.winner_correct_of_strict_separation",
+          "source": "lean/RC4Likelihood.lean",
+          "sourceSha256": "b036d32078075c615d8ae6771323ec705f87a1591afdfb217c7ce539e0f7048f",
+          "line": 93,
+          "exactDeclarationBlock": "theorem winner_correct_of_strict_separation\n    (counts : Histogram) (weights : Byte → ℝ) (plaintext : Byte)\n    (separated : ∀ candidate ≠ plaintext,\n      score counts weights candidate < score counts weights plaintext) :\n    winner counts weights = plaintext := by\n  by_contra wrong\n  exact (not_lt_of_ge (winner_max counts weights plaintext))\n    (separated (winner counts weights) wrong)",
+          "declarationBlockSha256": "c6fd7cca4dde9c5dfaa7d9ab8e24e38a18496bd1e0822f266574bf2443879487"
+        }
+      ]
+    },
+    {
+      "id": "P21-02",
+      "paperId": "P21",
+      "primaryLocation": "4.1 likelihood product versus log score",
+      "claim": "The exact integer-product estimator and the all-bin logarithmic score agree through the stated log-product identity.",
+      "domain": "Finite byte histograms and the theorem's positive count/log domains; no floating-point equality is assumed.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4LikelihoodExact.log_score_eq_sum",
+        "Cryptopals.RC4LikelihoodExact.winner_max",
+        "Cryptopals.RC4LikelihoodExact.winner_correct_of_strict_separation"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4LikelihoodExact.log_score_eq_sum",
+          "source": "lean/RC4LikelihoodExact.lean",
+          "sourceSha256": "5da2396bbdb5c2fba296b2b7938b80cc79329fcd1c587bf9e78935e731286d53",
+          "line": 37,
+          "exactDeclarationBlock": "theorem log_score_eq_sum (ciphertextCounts keystreamCounts : Histogram)\n    (candidate : Byte) :\n    Real.log (score ciphertextCounts keystreamCounts candidate : ℝ) =\n      Cryptopals.RC4Likelihood.score ciphertextCounts\n        (fun value => Real.log ((keystreamCounts value + 1 : Nat) : ℝ))\n        candidate := by\n  simp only [score, Cryptopals.RC4Likelihood.score, Nat.cast_prod, Nat.cast_pow]\n  rw [Real.log_prod]\n  · simp only [Real.log_pow, Nat.cast_add, Nat.cast_one]\n  · intro value _\n    positivity",
+          "declarationBlockSha256": "5ee63d4dc5442ee9c49d34753532cc9decaccc55e9dbbbb5751429e25dd07315"
+        },
+        {
+          "name": "Cryptopals.RC4LikelihoodExact.winner_max",
+          "source": "lean/RC4LikelihoodExact.lean",
+          "sourceSha256": "5da2396bbdb5c2fba296b2b7938b80cc79329fcd1c587bf9e78935e731286d53",
+          "line": 49,
+          "exactDeclarationBlock": "theorem winner_max (ciphertextCounts keystreamCounts : Histogram)\n    (candidate : Byte) :\n    score ciphertextCounts keystreamCounts candidate ≤\n      score ciphertextCounts keystreamCounts\n        (winner ciphertextCounts keystreamCounts) := by\n  exact Cryptopals.RC4Estimator.winner_max\n    (score ciphertextCounts keystreamCounts) candidate",
+          "declarationBlockSha256": "d2b2fd8d3ce0c1614ed84e2818116f9b14896a05e918b6fe9a842ca687bebeb9"
+        },
+        {
+          "name": "Cryptopals.RC4LikelihoodExact.winner_correct_of_strict_separation",
+          "source": "lean/RC4LikelihoodExact.lean",
+          "sourceSha256": "5da2396bbdb5c2fba296b2b7938b80cc79329fcd1c587bf9e78935e731286d53",
+          "line": 57,
+          "exactDeclarationBlock": "theorem winner_correct_of_strict_separation\n    (ciphertextCounts keystreamCounts : Histogram) (plaintext : Byte)\n    (separated : ∀ candidate ≠ plaintext,\n      score ciphertextCounts keystreamCounts candidate <\n        score ciphertextCounts keystreamCounts plaintext) :\n    winner ciphertextCounts keystreamCounts = plaintext := by\n  by_contra wrong\n  exact (not_lt_of_ge (winner_max ciphertextCounts keystreamCounts plaintext))\n    (separated (winner ciphertextCounts keystreamCounts) wrong)",
+          "declarationBlockSha256": "565ccde574a50c12eed9e9eb4590a8d8536b4fc327a928ccb1309d35d3f445d5"
+        }
+      ]
+    },
+    {
+      "id": "P21-03",
+      "paperId": "P21",
+      "primaryLocation": "Algorithm 4 implemented with certified integer weights",
+      "claim": "Manual exponentiation, polynomial numerator, rounded weight and score folds equal their mathematical definitions.",
+      "domain": "Every integer base/nonnegative exponent and every finite count histogram in the declared signed-integer model.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4ReferencePowerLoop.power_manual_correct",
+        "Cryptopals.RC4ReferencePowerLoop.eight_term_numerator_eq_model",
+        "Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_certified_model",
+        "Cryptopals.RC4ReferencePowerLoop.score_loop_eq_host"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ReferencePowerLoop.power_manual_correct",
+          "source": "lean/RC4ReferencePowerLoop.lean",
+          "sourceSha256": "29de38dcdaf83f60fc958b0b47a707feadb54c15ba34bea0729ce1032391757b",
+          "line": 45,
+          "exactDeclarationBlock": "theorem power_manual_correct (base : Int) (exponent : Nat) :\n    powerManual base exponent = base ^ exponent := by\n  simpa [powerManual] using power_loop_correct 1 base exponent",
+          "declarationBlockSha256": "fea4b9646068e23970b0c9baf5f3c7f2baa15dc362fdc574ef0d7c01993c0208"
+        },
+        {
+          "name": "Cryptopals.RC4ReferencePowerLoop.eight_term_numerator_eq_model",
+          "source": "lean/RC4ReferencePowerLoop.lean",
+          "sourceSha256": "29de38dcdaf83f60fc958b0b47a707feadb54c15ba34bea0729ce1032391757b",
+          "line": 88,
+          "exactDeclarationBlock": "theorem eight_term_numerator_eq_model (count : Nat) :\n    2 * polynomialLoop ((count : Int) - 137438953472)\n        ((count : Int) + 137438953472) 8 =\n      Cryptopals.RC4ReferenceIntegerModel.polynomialNumerator count := by\n  simp [polynomial_loop_correct,\n    Cryptopals.RC4ReferenceIntegerModel.polynomialNumerator]",
+          "declarationBlockSha256": "216de1361d6ce7be5b5f12df3a2152ac353746c6aca4370f560492be39232bf7"
+        },
+        {
+          "name": "Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_certified_model",
+          "source": "lean/RC4ReferencePowerLoop.lean",
+          "sourceSha256": "29de38dcdaf83f60fc958b0b47a707feadb54c15ba34bea0729ce1032391757b",
+          "line": 110,
+          "exactDeclarationBlock": "theorem loop_weight_eq_certified_model (count : Nat) :\n    loopWeight count = Cryptopals.RC4ReferenceFixedWeight.weight count := by\n  rw [loop_weight_eq_host,\n    Cryptopals.RC4ReferenceIntegerModel.host_weight_eq_model]",
+          "declarationBlockSha256": "01eddf1e989b6a2c296964504020b705f3db78b1b4a087f4af0c64eb15d8036f"
+        },
+        {
+          "name": "Cryptopals.RC4ReferencePowerLoop.score_loop_eq_host",
+          "source": "lean/RC4ReferencePowerLoop.lean",
+          "sourceSha256": "29de38dcdaf83f60fc958b0b47a707feadb54c15ba34bea0729ce1032391757b",
+          "line": 121,
+          "exactDeclarationBlock": "theorem score_loop_eq_host (counts referenceCount : Fin 256 → Nat)\n    (candidate : Fin 256) :\n    scoreLoop counts referenceCount candidate =\n      Cryptopals.RC4ReferenceIntegerModel.hostScore\n        counts referenceCount candidate := by\n  let term : Fin 256 → Int := fun value =>\n    (counts (value ^^^ candidate) : Int) * loopWeight (referenceCount value)\n  have fold_sum : ∀ (items : List (Fin 256)) (acc : Int),\n      items.foldl (fun total value => total + term value) acc =\n        acc + (items.map term).sum := by\n    intro items\n    induction items with\n    | nil => simp\n    | cons head tail ih =>\n        intro acc\n        simp only [List.foldl_cons, List.map_cons, List.sum_cons]\n        rw [ih]\n        ring\n  calc\n    scoreLoop counts referenceCount candidate =\n        ((List.finRange 256).map term).sum := by\n          change (List.finRange 256).foldl\n            (fun acc value => acc + term value) 0 = _\n          simpa using fold_sum (List.finRange 256) 0\n    _ = ∑ value : Fin 256, term value := by\n      rw [← List.sum_toFinset term (List.nodup_finRange 256),\n        List.toFinset_finRange]\n    _ = Cryptopals.RC4ReferenceIntegerModel.hostScore\n        counts referenceCount candidate := by\n          simp only [term, loop_weight_eq_host,\n            Cryptopals.RC4ReferenceIntegerModel.hostScore]",
+          "declarationBlockSha256": "135756f2d57fcc56b9927c9e572bf54bec8686d0a2ad5575d8c94cb907f7c81d"
+        }
+      ]
+    },
+    {
+      "id": "P21-04",
+      "paperId": "P21",
+      "primaryLocation": "Finite winner and observed release margin",
+      "claim": "The first-max scan, runner-up including negative scores, strict margin and certificate agree with the modeled selector.",
+      "domain": "All 256 candidates and exact integer scores, with the reference and sample counts in the literal theorem.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4HostMargin56.manual_winner_eq_model",
+        "Cryptopals.RC4HostMargin56.runner_up_lt_iff",
+        "Cryptopals.RC4HostMargin56.manual_margin_eq_model",
+        "Cryptopals.RC4HostMargin56.margin_guard_iff_certificate"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4HostMargin56.manual_winner_eq_model",
+          "source": "lean/RC4HostMargin56.lean",
+          "sourceSha256": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+          "line": 26,
+          "exactDeclarationBlock": "theorem manual_winner_eq_model (counts reference : Histogram) :\n    manualWinner counts reference = winner counts reference := by\n  rw [manualWinner, winner, loop_score_eq_model]\n  rfl",
+          "declarationBlockSha256": "b37079765ab86e3eeab33cdb826c672d4a7bf11ef474b6f2464f414af95ee366"
+        },
+        {
+          "name": "Cryptopals.RC4HostMargin56.runner_up_lt_iff",
+          "source": "lean/RC4HostMargin56.lean",
+          "sourceSha256": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+          "line": 51,
+          "exactDeclarationBlock": "theorem runner_up_lt_iff (counts reference : Histogram) (selected : Byte) (bound : Int) :\n    runnerUp counts reference selected < bound ↔\n      ∀ rival : Byte, rival ≠ selected → score counts reference rival < bound := by\n  rw [runnerUp, fold_max_lt]\n  constructor\n  · intro bounded rival different\n    apply bounded.2\n    exact List.mem_map.mpr ⟨rival, by simp [different], rfl⟩\n  · intro bounded\n    refine ⟨bounded (otherByte selected) (other_byte_ne selected), ?_⟩\n    intro value member\n    obtain ⟨rival, rivalMember, same⟩ := List.mem_map.mp member\n    rw [← same]\n    exact bounded rival (by simpa using rivalMember)",
+          "declarationBlockSha256": "53c514bc24368322612f3db3a010723f4f93e377c8e6a2da74c2eda4413ec05d"
+        },
+        {
+          "name": "Cryptopals.RC4HostMargin56.manual_margin_eq_model",
+          "source": "lean/RC4HostMargin56.lean",
+          "sourceSha256": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+          "line": 76,
+          "exactDeclarationBlock": "theorem manual_margin_eq_model (counts reference : Histogram) :\n    manualMargin counts reference = margin counts reference (winner counts reference) := by\n  simp only [manualMargin, manual_winner_eq_model, loop_score_eq_model, margin, runnerUp]",
+          "declarationBlockSha256": "5921b3639ecd944430184ed9ab3ad578c95a0e6ffed5559445cf158f58acf3e6"
+        },
+        {
+          "name": "Cryptopals.RC4HostMargin56.margin_guard_iff_certificate",
+          "source": "lean/RC4HostMargin56.lean",
+          "sourceSha256": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+          "line": 80,
+          "exactDeclarationBlock": "theorem margin_guard_iff_certificate (counts reference : Histogram) (n : Nat) (selected : Byte) :\n    2 * (n : Int) * 8193 < margin counts reference selected ↔\n      RC4ReferenceHostDecision.certificate counts reference n selected := by\n  have arithmetic : 2 * (n : Int) * 8193 < margin counts reference selected ↔\n      runnerUp counts reference selected < score counts reference selected - 2 * (n : Int) * 8193 := by\n    unfold margin\n    omega\n  rw [arithmetic, runner_up_lt_iff]\n  unfold RC4ReferenceHostDecision.certificate\n  simp only [score]\n  constructor <;> intro bounded rival different <;>\n    have := bounded rival different <;> omega",
+          "declarationBlockSha256": "299b2b482b3a8017529714e6fd921dbec0e303bec65434dda30dcb20d1e4512a"
+        }
+      ]
+    },
+    {
+      "id": "P21-05",
+      "paperId": "P21",
+      "primaryLocation": "Fresh-key observations and aligned histograms",
+      "claim": "Known-prefix byte extraction and incremental/resumed histogram loops have the exact keystream/ciphertext model.",
+      "domain": "Uniform sixteen-byte key definitions, positions 16/32 and the sixteen-alignment thirty-byte layout.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4MomentCalibrationHost.z16_known_prefix",
+        "Cryptopals.RC4MomentCalibrationHost.z32_known_prefix",
+        "Cryptopals.RC4ReferenceHistogramLoop.tally_resume",
+        "Cryptopals.RC4ReferenceHistogramLoop.tally_ciphertext_eq_alignment"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4MomentCalibrationHost.z16_known_prefix",
+          "source": "lean/RC4MomentCalibrationHost.lean",
+          "sourceSha256": "a8f7e495c75ed9615176db19b644562fd8837f7c47555df0ea22465bb71834b9",
+          "line": 23,
+          "exactDeclarationBlock": "theorem z16_known_prefix (key : Key) :\n    knownPrefixCipher key 15 = RC4Core.keyByte key 15 :=\n  known_prefix_cipher_eq_stream key 15",
+          "declarationBlockSha256": "4345ea71273a758ac6ec3a2b86a9f96d78695af28d02758906ad22f257e758ec"
+        },
+        {
+          "name": "Cryptopals.RC4MomentCalibrationHost.z32_known_prefix",
+          "source": "lean/RC4MomentCalibrationHost.lean",
+          "sourceSha256": "a8f7e495c75ed9615176db19b644562fd8837f7c47555df0ea22465bb71834b9",
+          "line": 27,
+          "exactDeclarationBlock": "theorem z32_known_prefix (key : Key) :\n    knownPrefixCipher key 31 = RC4Core.keyByte key 31 :=\n  known_prefix_cipher_eq_stream key 31",
+          "declarationBlockSha256": "5d41f60740138e155c8d6b5c866ffb1ef90269f41c385a45a6de1cf5fe53da93"
+        },
+        {
+          "name": "Cryptopals.RC4ReferenceHistogramLoop.tally_resume",
+          "source": "lean/RC4ReferenceHistogramLoop.lean",
+          "sourceSha256": "6aebc518b496843eed2eb311b8d26020b1e326390694406a83d14fac7872e18e",
+          "line": 23,
+          "exactDeclarationBlock": "theorem tally_resume (counts : Histogram) (before after : List Byte) :\n    tallyListFrom (tallyListFrom counts before) after =\n      tallyListFrom counts (before ++ after) := by\n  simp [tallyListFrom, List.foldl_append]",
+          "declarationBlockSha256": "fa41af34f379884e7db5155eeba81c1f0acd4371bbdde9a417a4f517643d5ef7"
+        },
+        {
+          "name": "Cryptopals.RC4ReferenceHistogramLoop.tally_ciphertext_eq_alignment",
+          "source": "lean/RC4ReferenceHistogramLoop.lean",
+          "sourceSha256": "6aebc518b496843eed2eb311b8d26020b1e326390694406a83d14fac7872e18e",
+          "line": 66,
+          "exactDeclarationBlock": "theorem tally_ciphertext_eq_alignment {n : Nat}\n    (runs : Fin 16 → Fin n → RC4Core.Key)\n    (cookie : Fin 30 → Byte) (position : Fin 30) :\n    tally (ciphertextObservations runs cookie position) =\n      RC4ReferenceAlignment.ciphertextCounts runs cookie position := by\n  exact tally_eq_histogram _\n\n/-- For a 30-byte cookie the host makes sixteen alignment runs. Its\n    preflight quotient check is sufficient to keep the signed query counter\n    below the signed maximum. -/",
+          "declarationBlockSha256": "44f4eb2afed350d5b6045b915a8d0b2ea1f81589d9a1032d93d95705a4c52919"
+        }
+      ]
+    },
+    {
+      "id": "P21-06",
+      "paperId": "P21",
+      "primaryLocation": "Finite-sample mathematics extending the paper experiment",
+      "claim": "Rational upper weights dominate the affinity term; centered moments and exponential Markov yield exact sample tails.",
+      "domain": "The finite nonnegative law, bounded-weight, normalization and moment premises in each theorem.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMoment.sqrt_le_root_upper",
+        "Cryptopals.RC4ScoreMoment.rounded_weight_dominates",
+        "Cryptopals.RC4ScoreMoment.centered_exponential_moment",
+        "Cryptopals.RC4ScoreMoment.finite_exponential_markov"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMoment.sqrt_le_root_upper",
+          "source": "lean/RC4ScoreMoment.lean",
+          "sourceSha256": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+          "line": 31,
+          "exactDeclarationBlock": "theorem sqrt_le_root_upper (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :\n    Real.sqrt (a/b) ≤ rootUpper a b := by\n  apply Real.sqrt_le_iff.mpr\n  refine ⟨(root_upper_positive a b ha hb).le, ?_⟩\n  have error := root_upper_square_error a b ha hb\n  have nonnegative : 0 ≤ (a-b)^4 / (16*b^2*(a+b)^2) := by positivity\n  linarith",
+          "declarationBlockSha256": "5f42ac224e8475d10e7bed536781d8a32674e2b95e2cc4720c99aac3f0a8d553"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMoment.rounded_weight_dominates",
+          "source": "lean/RC4ScoreMoment.lean",
+          "sourceSha256": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+          "line": 50,
+          "exactDeclarationBlock": "theorem rounded_weight_dominates (a b : Nat) (ha : 0 < a) (hb : 0 < b) :\n    Real.sqrt ((a : ℝ)/(b : ℝ)) ≤ 1 + (roundedWeight a b : ℝ)/(2 : ℝ)^64 := by\n  have positive : 0 < 4*(b : Int)*((a : Int)+b) := by positivity\n  have bound := signed_ceiling_division_dominates\n    ((2 : Int)^64*((a : Int)-b)*((a : Int)+3*b))\n    (4*(b : Int)*((a : Int)+b)) positive\n  have root := sqrt_le_root_upper (a : ℝ) (b : ℝ) (by positivity) (by positivity)\n  have identity : rootUpper (a : ℝ) (b : ℝ) = 1 +\n      ((2 : ℝ)^64*((a : ℝ)-b)*((a : ℝ)+3*b) / (4*(b : ℝ)*((a : ℝ)+b))) / (2 : ℝ)^64 := by\n    unfold rootUpper\n    have bn : (b : ℝ) ≠ 0 := by positivity\n    have sn : (a : ℝ)+b ≠ 0 := by positivity\n    field_simp\n    ring\n  rw [identity] at root\n  conv at bound =>\n    lhs\n    simp only [Int.cast_mul, Int.cast_pow, Int.cast_sub, Int.cast_add,\n      Int.cast_natCast, Int.cast_ofNat]\n  change _ ≤ (roundedWeight a b : ℝ) at bound\n  have scalePositive : (0 : ℝ) ≤ (2 : ℝ)^64 := by positivity\n  exact root.trans (by linarith [div_le_div_of_nonneg_right bound scalePositive])",
+          "declarationBlockSha256": "e14a1204cc7d39ed6fac598ffbf1356ed40e8b6efae117ef0e7cf7f2961565d4"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMoment.centered_exponential_moment",
+          "source": "lean/RC4ScoreMoment.lean",
+          "sourceSha256": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+          "line": 104,
+          "exactDeclarationBlock": "theorem centered_exponential_moment (p f : Byte → ℝ) (b v t : ℝ)\n    (nonnegative : ∀ value, 0 ≤ p value) (normalized : (∑ value : Byte, p value) = 1)\n    (bounded : ∀ value, |f value| ≤ b)\n    (second : mean p (fun value => (f value)^2) ≤ v)\n    (small : |t| * (2*b) ≤ 1) :\n    mean p (fun value => Real.exp (t * (mean p f - f value))) ≤ Real.exp (v*t^2) := by\n  have meanBound := mean_bounds p f b nonnegative normalized bounded\n  have centeredBound (value : Byte) : |t * (mean p f - f value)| ≤ 1 := by\n    rw [abs_mul]\n    have triangle := abs_sub_le (mean p f) 0 (f value)\n    simp only [sub_zero, zero_sub, abs_neg] at triangle\n    exact (mul_le_mul_of_nonneg_left (triangle.trans (by linarith [bounded value]))\n      (abs_nonneg t)).trans small\n  have variance := centered_second_moment p f normalized\n  have centeredZero : mean p (fun value => mean p f - f value) = 0 := by\n    simp only [mean, mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, normalized, one_mul]\n    ring\n  have first : mean p (fun value => Real.exp (t * (mean p f - f value))) ≤\n      1 + v*t^2 := by\n    calc\n      _ ≤ mean p (fun value => 1 + t*(mean p f - f value) + (t*(mean p f - f value))^2) := by\n        exact Finset.sum_le_sum (fun value _ => mul_le_mul_of_nonneg_left\n          (RC4BernoulliTailBudget.exp_le_quadratic _ (centeredBound value)) (nonnegative value))\n      _ = 1 + t*mean p (fun value => mean p f - f value) +\n          t^2*mean p (fun value => (f value - mean p f)^2) := by\n        simp only [mean, mul_add, mul_one, Finset.sum_add_distrib]\n        rw [normalized, Finset.mul_sum, Finset.mul_sum]\n        congr 1\n        · congr 1; apply Finset.sum_congr rfl; intro value _; ring\n        · apply Finset.sum_congr rfl; intro value _; ring\n      _ ≤ 1 + v*t^2 := by rw [centeredZero, variance]; nlinarith [sq_nonneg (mean p f)]\n  exact first.trans (by linarith [Real.add_one_le_exp (v*t^2)])",
+          "declarationBlockSha256": "071e19d53739834d9e0e543e763cfead731abe0a25173e8393689eeac6818ca0"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMoment.finite_exponential_markov",
+          "source": "lean/RC4ScoreMoment.lean",
+          "sourceSha256": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+          "line": 141,
+          "exactDeclarationBlock": "theorem finite_exponential_markov (p f : Byte → ℝ) (n : Nat) (threshold t : ℝ)\n    (nonnegative : ∀ value, 0 ≤ p value) (tilt : 0 ≤ t) :\n    upperBadMass p f n threshold ≤\n      Real.exp (-t*threshold) * (mean p (fun value => Real.exp (t*f value)))^n := by\n  classical\n  have weightPositive (sample : Fin n → Byte) : 0 ≤ sampleWeight p sample :=\n    Finset.prod_nonneg (fun i _ => nonnegative (sample i))\n  have exponentialProduct (sample : Fin n → Byte) :\n      (∏ i : Fin n, Real.exp (t*f (sample i))) =\n        Real.exp (t * ∑ i : Fin n, f (sample i)) := by\n    rw [Finset.mul_sum, Real.exp_sum]\n  calc\n    upperBadMass p f n threshold ≤\n        ∑ sample : Fin n → Byte, Real.exp (-t*threshold) *\n          (sampleWeight p sample * ∏ i : Fin n, Real.exp (t*f (sample i))) := by\n      apply Finset.sum_le_sum\n      intro sample _\n      rw [exponentialProduct]\n      split_ifs with event\n      · have exponent : 0 ≤ -t*threshold + t*(∑ i : Fin n, f (sample i)) :=\n          by nlinarith\n        have larger : 1 ≤ Real.exp (-t*threshold) *\n            Real.exp (t*∑ i : Fin n, f (sample i)) := by\n          rw [← Real.exp_add]\n          exact Real.one_le_exp_iff.mpr exponent\n        nlinarith [mul_nonneg (weightPositive sample) (sub_nonneg.mpr larger)]\n      · exact mul_nonneg (Real.exp_pos _).le\n          (mul_nonneg (weightPositive sample) (Real.exp_pos _).le)\n    _ = Real.exp (-t*threshold) *\n        (mean p (fun value => Real.exp (t*f value)))^n := by\n      rw [← Finset.mul_sum]\n      congr 1\n      simp only [sampleWeight, ← Finset.prod_mul_distrib]\n      exact (Fintype.sum_pow (fun value : Byte => p value * Real.exp (t*f value)) n).symm",
+          "declarationBlockSha256": "522a0ee603f502cfe55f8521e4d7a5298285b794a589a653457cadd5f769415b"
+        }
+      ]
+    },
+    {
+      "id": "P21-07",
+      "paperId": "P21",
+      "primaryLocation": "Selective qualification route, not the full release gate",
+      "claim": "False qualification and accepted-but-wrong/no-certificate have their exact selective bounds.",
+      "domain": "The fixed score weights and fresh uniform-key sampling/product domains in the declarations.",
+      "law": "Fresh IID samples and declared weight/moment hypotheses, as applicable.",
+      "boundary": "This accepted-only event does not include calibration rejection; it is not substituted for the total theorem.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130",
+        "Cryptopals.RC4ScoreMomentAttack.accepted_actual_joint_wrong_or_no_certificate_128"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130",
+          "source": "lean/RC4ScoreMomentJoint.lean",
+          "sourceSha256": "fe13cfd5f8461f38734c5038564d4e70b29197d6f153e7086047626463ca91bf",
+          "line": 104,
+          "exactDeclarationBlock": "theorem uniform_key_score_moment_false_qualification_130\n    {Ω : Type*} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (μ : Measure Ω) [IsProbabilityMeasure μ]\n    (keys : Fin n → Ω → RC4Core.Key) (budget : 100*2^27 ≤ n)\n    (independent : iIndepFun keys μ) (measurable : ∀ i, Measurable (keys i))\n    (uniform : ∀ i key, μ.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (q : Fin 2 → Byte → ℝ) (f : Fin 2 → Fin 255 → Byte → ℝ)\n    (bounded : ∀ position rival value, |f position rival value| ≤ 1/16)\n    (dominates : ∀ position rival value,\n      Real.sqrt (q position (value ^^^ Fin.succ rival) / q position value) ≤\n        1 + f position rival value) :\n    let sample := fun outcome position i => RC4Core.keyByte (keys i outcome)\n      (RC4ReferenceCalibration.outputPosition position)\n    μ.real {outcome | allGuards f n (sample outcome) ∧\n      ∃ position rival, 1-(1/2 : ℝ)^22 < RC4FixedReference.scoreMoment\n        (RC4ReferenceCalibration.uniformKeyPopulation position) (q position) (Fin.succ rival)} ≤\n      (1/2 : ℝ)^130 := by\n  dsimp only\n  rw [← RC4ReferenceSampler.event_mass_eq_measure_real μ]\n  apply all_score_moment_false_qualification_130 _ (fun _ => measureReal_nonneg) _\n    RC4ReferenceCalibration.uniformKeyPopulation q f budget\n    (fun position => RC4UniformBias.byte_probability_nonnegative _)\n    (fun position => RC4UniformBias.byte_probability_normalized _) bounded dominates\n  intro position samples\n  rw [RC4ReferenceSampler.event_mass_eq_measure_real μ]\n  apply RC4ReferenceSampler.product_byte_sequence_law μ _\n    (independent.comp (fun _ key => RC4Core.keyByte key (RC4ReferenceCalibration.outputPosition position))\n      (fun _ => measurable_of_finite _))\n  intro i value\n  exact RC4UniformKeyMeasure.key_byte_law_of_uniform_key μ (keys i) (measurable i)\n    (uniform i) (RC4ReferenceCalibration.outputPosition position) value",
+          "declarationBlockSha256": "6ca0f642791ee0c755a819b4c25ca8b53fc6349583ca214d1892ab23a9f1e75f"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMomentAttack.accepted_actual_joint_wrong_or_no_certificate_128",
+          "source": "lean/RC4ScoreMomentAttack.lean",
+          "sourceSha256": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+          "line": 164,
+          "exactDeclarationBlock": "theorem accepted_actual_joint_wrong_or_no_certificate_128\n    {Reference Attack : Type*} [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Reference] [MeasurableSpace Attack]\n    [MeasurableSingletonClass Reference] [MeasurableSingletonClass Attack]\n    (μR : Measure Reference) [IsProbabilityMeasure μR]\n    (μA : Measure Attack) [IsProbabilityMeasure μA]\n    (keys : Fin n → Reference → RC4Core.Key) (budget : 100*2^27 ≤ n)\n    (calibrationIndependent : iIndepFun keys μR)\n    (calibrationMeasurable : ∀ i, Measurable (keys i))\n    (calibrationUniform : ∀ i key, μR.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (f : Fin 2 → Fin 255 → Byte → ℝ)\n    (bounded : ∀ position rival value, |f position rival value| ≤ 1/16)\n    (dominates : ∀ position rival value,\n      Real.sqrt (referenceLaw position (value ^^^ Fin.succ rival) / referenceLaw position value) ≤\n        1 + f position rival value)\n    (runs : Attack → Fin 16 → Fin samples → RC4Core.Key)\n    (cookie : Fin 30 → Byte)\n    (attackIndependent : ∀ run, iIndepFun (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key, μA.real {outcome | runs outcome run i = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ)) :\n    let draw := fun outcome position i => RC4Core.keyByte (keys i outcome)\n      (RC4ReferenceCalibration.outputPosition position)\n    eventMass (fun pair : Reference × Attack => μR.real {pair.1} * μA.real {pair.2})\n      (fun pair => RC4ScoreMomentJoint.allGuards f n (draw pair.1) ∧\n        ∃ position : Fin 30,\n          RC4ReferenceHostRecovery.selected (runs pair.2) cookie position ≠ cookie position ∨\n            ¬ RC4ReferenceHostDecision.certificate\n              (RC4Likelihood.shifted\n                (RC4SampleHist.histogram (RC4ReferenceAlignment.sampleBytes (runs pair.2) position))\n                (cookie position))\n              (RC4ReferenceNearHostJoint.selectedCount RC4ReferenceHostRecovery.useZ16 position)\n              samples (RC4ReferenceHostRecovery.selected (runs pair.2) cookie position)) ≤\n      (1/2 : ℝ)^128 := by\n  dsimp only\n  let accept : Reference → Prop := fun outcome => RC4ScoreMomentJoint.allGuards f n\n    (fun position i => RC4Core.keyByte (keys i outcome) (RC4ReferenceCalibration.outputPosition position))\n  let good : Reference → Prop := fun _ => ∀ position : Fin 2, ∀ rival : Fin 255,\n    RC4FixedReference.scoreMoment (RC4ReferenceCalibration.uniformKeyPopulation position)\n      (referenceLaw position) (Fin.succ rival) ≤ 1-(1/2 : ℝ)^22\n  let failure : Reference → Attack → Prop := fun _ outcome => ∃ position : Fin 30,\n    RC4ReferenceHostRecovery.selected (runs outcome) cookie position ≠ cookie position ∨\n      ¬ RC4ReferenceHostDecision.certificate\n        (RC4Likelihood.shifted\n          (RC4SampleHist.histogram (RC4ReferenceAlignment.sampleBytes (runs outcome) position))\n          (cookie position))\n        (RC4ReferenceNearHostJoint.selectedCount RC4ReferenceHostRecovery.useZ16 position)\n        samples (RC4ReferenceHostRecovery.selected (runs outcome) cookie position)\n  have falseAcceptance : eventMass (fun outcome => μR.real {outcome})\n      (fun outcome => accept outcome ∧ ¬good outcome) ≤ (1/2 : ℝ)^130 := by\n    have source := RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130\n      μR keys budget calibrationIndependent calibrationMeasurable calibrationUniform\n      referenceLaw f bounded dominates\n    dsimp only at source\n    rw [← RC4ReferenceSampler.event_mass_eq_measure_real μR] at source\n    simpa only [accept, good, not_forall, not_le] using source\n  have attackBound : ∀ reference, accept reference → good reference →\n      eventMass (fun outcome => μA.real {outcome}) (failure reference) ≤ (1/2 : ℝ)^129 := by\n    intro reference _ actualMoments\n    have source := actual_uniform_key_attack_129 μA runs cookie attackIndependent\n      attackMeasurable attackUniform actualMoments\n    rw [← RC4ReferenceSampler.event_mass_eq_measure_real μA] at source\n    exact source\n  have referenceNormalized : (∑ outcome : Reference, μR.real {outcome}) = 1 := by\n    simp\n  have attackNormalized : (∑ outcome : Attack, μA.real {outcome}) = 1 := by\n    simp\n  have combined := RC4ReferenceJointBudget.accepted_failure_le_sum\n    (fun outcome => μR.real {outcome}) (fun outcome => μA.real {outcome}) accept good failure\n    (fun _ => measureReal_nonneg) (fun _ => measureReal_nonneg)\n    referenceNormalized attackNormalized falseAcceptance attackBound (by norm_num)\n  exact combined.trans (by norm_num)",
+          "declarationBlockSha256": "ec6f85b931b5689d81e70eeb6942804aedc70bbf235d0cfcf891eaae9bc4343c"
+        }
+      ]
+    },
+    {
+      "id": "P21-08",
+      "paperId": "P21",
+      "primaryLocation": "Exact operational population premise and guards",
+      "claim": "Integer observed guards equal the real moment guards, and H_RC4 implies every score-moment gap required for recovery.",
+      "domain": "The actual uniform-key output population and fixed table-derived weights; H_RC4 is an explicit premise.",
+      "law": "H_RC4 = Interior at uniformKeyPopulation and normalizedWeights; no empirical pass proves that proposition.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMomentTotal.all_integer_guards_iff",
+        "Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMomentTotal.all_integer_guards_iff",
+          "source": "lean/RC4ScoreMomentTotal.lean",
+          "sourceSha256": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+          "line": 169,
+          "exactDeclarationBlock": "theorem all_integer_guards_iff (sample : Fin 2 → Fin n → Byte) :\n    allIntegerGuards sample ↔ allGuards RC4ScoreMomentReference.normalizedWeights n sample := by\n  simp only [allIntegerGuards, allGuards, integer_histogram_guard_iff]\n  rfl",
+          "declarationBlockSha256": "3b2e42e44030db5c6848ea3f77e313c75a12fb4dfd4b6cbe0992e57f49ef8c7f"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments",
+          "source": "lean/RC4ScoreMomentTotal.lean",
+          "sourceSha256": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+          "line": 174,
+          "exactDeclarationBlock": "theorem interior_implies_actual_moments\n    (interior : H_RC4) :\n    ∀ position : Fin 2, ∀ rival : Fin 255,\n      RC4FixedReference.scoreMoment (RC4ReferenceCalibration.uniformKeyPopulation position)\n        (RC4ScoreMomentAttack.referenceLaw position) (Fin.succ rival) ≤ 1-(1/2 : ℝ)^22 := by\n  intro position rival\n  have radiusPositive : 0 ≤ radius position := by unfold radius; split_ifs <;> positivity\n  have first := interior.first position rival\n  have upper := upper_weights_bound_score_moment\n    (RC4ReferenceCalibration.uniformKeyPopulation position)\n    (RC4ScoreMomentAttack.referenceLaw position) (RC4ScoreMomentReference.normalizedWeights position rival)\n    (Fin.succ rival) (fun value => RC4UniformBias.byte_probability_nonnegative _ value)\n    (RC4UniformBias.byte_probability_normalized _) (RC4ScoreMomentReference.normalized_weights_dominate position rival)\n  linarith\n\n/-- Total failure counts rejection, wrong recovery and a missing certificate.\nThe exact RC4 population interior remains an unproved explicit premise. -/",
+          "declarationBlockSha256": "4c7c5b24ac2e2ef95a7ea9524c72d04b0820b5d4dc1176392a11e38a8f58a1c1"
+        }
+      ]
+    },
+    {
+      "id": "P21-09",
+      "paperId": "P21",
+      "primaryLocation": "Operational calibration rejection",
+      "claim": "Rejection of any of the two-position/255-shift first/second-moment guards is bounded by 2^-130.",
+      "domain": "At least 100*2^29 IID uniform keys; the two bytes within a key can be dependent.",
+      "law": "H_RC4, measurable independent uniform keys and the full finite calibration budget.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMomentTotal.all_rejection_130",
+        "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMomentTotal.all_rejection_130",
+          "source": "lean/RC4ScoreMomentTotal.lean",
+          "sourceSha256": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+          "line": 33,
+          "exactDeclarationBlock": "theorem all_rejection_130 {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℝ) (nonnegative : ∀ outcome, 0 ≤ mass outcome)\n    (sample : Ω → Fin 2 → Fin n → Byte) (p : Fin 2 → Byte → ℝ)\n    (f : Fin 2 → Fin 255 → Byte → ℝ) (budget : minimumSamples ≤ n)\n    (pNonnegative : ∀ position value, 0 ≤ p position value)\n    (normalized : ∀ position, (∑ value : Byte, p position value) = 1)\n    (bounded : ∀ position rival value, |f position rival value| ≤ 1/16)\n    (interior : Interior p f)\n    (marginal : ∀ position values,\n      eventMass mass (fun outcome => sample outcome position = values) =\n        RC4Affinity.sampleWeight (p position) values) :\n    eventMass mass (fun outcome => ¬allGuards f n (sample outcome)) ≤ (1/2 : ℝ)^130 := by\n  let events : (Fin 2 × Fin 255) → Ω → Prop := fun pair outcome =>\n    ¬guardAccepted (f pair.1 pair.2) n ((1/2)^22) (radius pair.1)\n      (varianceCap pair.1) (radius pair.1) (sample outcome pair.1)\n  have one (pair : Fin 2 × Fin 255) : eventMass mass (events pair) ≤ 2*Real.exp (-100) := by\n    have lifted := RC4ScoreMomentJoint.sample_event_pushforward mass\n      (fun outcome => sample outcome pair.1) (p pair.1)\n      (fun values => ¬guardAccepted (f pair.1 pair.2) n ((1/2)^22) (radius pair.1)\n        (varianceCap pair.1) (radius pair.1) values) (marginal pair.1)\n    change eventMass mass (fun outcome => ¬guardAccepted (f pair.1 pair.2) n\n      ((1/2)^22) (radius pair.1) (varianceCap pair.1) (radius pair.1)\n      (sample outcome pair.1)) ≤ 2*Real.exp (-100)\n    rw [lifted]\n    apply le_trans ?_ (row_rejection_100 (p pair.1) (f pair.1 pair.2) n pair.1\n      budget (pNonnegative pair.1) (normalized pair.1) (bounded pair.1 pair.2)\n      (interior.first pair.1 pair.2) (interior.second pair.1 pair.2))\n    unfold rejectedMass\n    apply Finset.sum_le_sum\n    intro values _\n    by_cases h : guardAccepted (f pair.1 pair.2) n ((1/2)^22)\n      (radius pair.1) (varianceCap pair.1) (radius pair.1) values\n    · simp_all\n    · simp_all\n  have included : eventMass mass (fun outcome => ¬allGuards f n (sample outcome)) ≤\n      eventMass mass (fun outcome => ∃ pair, events pair outcome) := by\n    apply event_mass_mono mass nonnegative\n    intro outcome failure\n    obtain ⟨position, rival, failed⟩ := by simpa only [allGuards, not_forall] using failure\n    exact ⟨(position,rival), failed⟩\n  apply (included.trans (event_mass_le_union mass nonnegative events)).trans\n  calc\n    _ ≤ ∑ _pair : Fin 2 × Fin 255, 2*Real.exp (-100) :=\n      Finset.sum_le_sum (fun pair _ => one pair)\n    _ = 1020*Real.exp (-100) := by simp; ring\n    _ ≤ _ := calibration_union_budget_130",
+          "declarationBlockSha256": "eecd6f4469bd90a1ef714f5a9e437ff3da292baaa7fffad6e95681b6e0c6573f"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130",
+          "source": "lean/RC4ScoreMomentTotal.lean",
+          "sourceSha256": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+          "line": 121,
+          "exactDeclarationBlock": "theorem uniform_key_rejection_130\n    {Ω : Type*} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (μ : Measure Ω) [IsProbabilityMeasure μ]\n    (keys : Fin n → Ω → RC4Core.Key) (budget : minimumSamples ≤ n)\n    (independent : iIndepFun keys μ) (measurable : ∀ i, Measurable (keys i))\n    (uniform : ∀ i key, μ.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (interior : H_RC4) :\n    μ.real {outcome | ¬allGuards RC4ScoreMomentReference.normalizedWeights n\n      (fun position i => RC4Core.keyByte (keys i outcome)\n        (RC4ReferenceCalibration.outputPosition position))} ≤ (1/2 : ℝ)^130 := by\n  rw [← RC4ReferenceSampler.event_mass_eq_measure_real μ]\n  apply all_rejection_130 _ (fun _ => measureReal_nonneg) _\n    RC4ReferenceCalibration.uniformKeyPopulation RC4ScoreMomentReference.normalizedWeights\n    budget (fun position => RC4UniformBias.byte_probability_nonnegative _)\n    (fun position => RC4UniformBias.byte_probability_normalized _)\n    RC4ScoreMomentReference.normalized_weights_bounded interior\n  intro position values\n  rw [RC4ReferenceSampler.event_mass_eq_measure_real μ]\n  apply RC4ReferenceSampler.product_byte_sequence_law μ _\n    (independent.comp (fun _ key => RC4Core.keyByte key (RC4ReferenceCalibration.outputPosition position))\n      (fun _ => measurable_of_finite _))\n  intro i value\n  exact RC4UniformKeyMeasure.key_byte_law_of_uniform_key μ (keys i) (measurable i)\n    (uniform i) (RC4ReferenceCalibration.outputPosition position) value",
+          "declarationBlockSha256": "7bbccdc3983d3412cb33528eb853bda441820decc752ffad311454866f118775"
+        }
+      ]
+    },
+    {
+      "id": "P21-10",
+      "paperId": "P21",
+      "primaryLocation": "Whole-cookie wrong or missing-margin tail",
+      "claim": "The union over thirty bytes and 255 rivals bounds wrong winners or absent required margins by 2^-129.",
+      "domain": "Sixteen alignments of 1,016,985,400 queries and the exact weight-error/moment domains.",
+      "law": "The stated per-position sequence law and score-moment bound; no independence between rivals or byte positions is required.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMomentAttack.direct_moment_attack_budget_129",
+        "Cryptopals.RC4ScoreMomentAttack.direct_integer_wrong_or_no_certificate_129"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMomentAttack.direct_moment_attack_budget_129",
+          "source": "lean/RC4ScoreMomentAttack.lean",
+          "sourceSha256": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+          "line": 25,
+          "exactDeclarationBlock": "theorem direct_moment_attack_budget_129 :\n    7650*Real.exp threshold*(1-(1/2 : ℝ)^22)^samples ≤ (1/2 : ℝ)^129 := by\n  apply RC4FixedReferenceTail.aggregate_near_budget_of_exponent\n    129 ((1/2)^22) threshold samples\n  · norm_num\n  · norm_num [threshold, epsilon, samples]",
+          "declarationBlockSha256": "9e43f92d20aab934115f055e4ef8629c7e59152776a1a4066bb2ce27d3193f2e"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMomentAttack.direct_integer_wrong_or_no_certificate_129",
+          "source": "lean/RC4ScoreMomentAttack.lean",
+          "sourceSha256": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+          "line": 57,
+          "exactDeclarationBlock": "theorem direct_integer_wrong_or_no_certificate_129 {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℝ) (nonnegative : ∀ outcome, 0 ≤ mass outcome)\n    (sample : Ω → Fin 30 → Fin samples → Byte) (p q : Fin 30 → Byte → ℝ)\n    (reference : Fin 30 → Byte → Nat) (plaintext : Fin 30 → Byte)\n    (selected : Ω → Fin 30 → Byte)\n    (pNonnegative : ∀ position value, 0 ≤ p position value)\n    (qPositive : ∀ position value, 0 < q position value)\n    (weightError : ∀ position value,\n      |Real.log (q position value) - RC4ReferenceHostMarginBridge.normalizedApproximate\n        (reference position) value| ≤ epsilon)\n    (maximal : ∀ outcome position candidate,\n      RC4ReferenceIntegerModel.hostScore\n        (RC4Likelihood.shifted (RC4SampleHist.histogram (sample outcome position)) (plaintext position))\n        (reference position) candidate ≤\n      RC4ReferenceIntegerModel.hostScore\n        (RC4Likelihood.shifted (RC4SampleHist.histogram (sample outcome position)) (plaintext position))\n        (reference position) (selected outcome position))\n    (moments : ∀ position rival,\n      RC4FixedReference.scoreMoment (p position) (q position) (Fin.succ rival) ≤ 1-(1/2 : ℝ)^22)\n    (marginal : ∀ position values,\n      eventMass mass (fun outcome => sample outcome position = values) =\n        RC4Affinity.sampleWeight (p position) values) :\n    eventMass mass (fun outcome => ∃ position : Fin 30,\n      selected outcome position ≠ plaintext position ∨\n        ¬ RC4ReferenceHostDecision.certificate\n          (RC4Likelihood.shifted (RC4SampleHist.histogram (sample outcome position)) (plaintext position))\n          (reference position) samples (selected outcome position)) ≤ (1/2 : ℝ)^129 := by\n  apply (event_mass_mono mass nonnegative _ _ ?_).trans\n    (near_event_mass_129 mass nonnegative sample p q pNonnegative moments marginal)\n  rintro outcome ⟨position, failure⟩\n  obtain ⟨delta, nonzero, small⟩ := RC4ReferenceHostDecision.wrong_or_no_certificate_covered\n    (RC4SampleHist.histogram (sample outcome position)) (reference position)\n    (plaintext position) (selected outcome position) samples (maximal outcome position) failure\n  have approximate := RC4ReferenceHostMarginBridge.small_host_margin_implies_normalized_margin\n    (RC4SampleHist.histogram (sample outcome position)) (reference position) samples delta\n    (RC4SampleHist.histogram_sum (sample outcome position)) small\n  have near := RC4ReferenceNearMarginBridge.small_true_margin_implies_near_ratio\n    (q position) (RC4ReferenceHostMarginBridge.normalizedApproximate (reference position))\n    epsilon (sample outcome position) delta (qPositive position) (weightError position) approximate\n  obtain ⟨rival, equal⟩ := Fin.exists_succ_eq_of_ne_zero nonzero\n  exact ⟨position, rival, by simpa only [threshold, equal] using near⟩",
+          "declarationBlockSha256": "b403fb49c42130e16fa97a7a9ec80fb9d638d1ac6dd1b9cd0fb35b2caf019e15"
+        }
+      ]
+    },
+    {
+      "id": "P21-11",
+      "paperId": "P21",
+      "primaryLocation": "Complete operational result and union",
+      "claim": "Actual modeled finish != some cookie is calibration rejection or recovery failure, with total mass <=3*2^-130<=2^-128.",
+      "domain": "Every thirty-byte cookie and the finite measurable product sampling model in the parent theorem.",
+      "law": "H_RC4 and independent uniform samples within each alignment; calibration and attack have the stated product law.",
+      "boundary": "Wrong, no release, rejected calibration and missing margin are included. OS/runtime failure is outside the mathematical sampling model.",
+      "theoremNames": [
+        "Cryptopals.RC4HostResult56.recover_failure_iff",
+        "Cryptopals.RC4HostResult56.finish_failure_iff",
+        "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled",
+        "Cryptopals.RC4HostResult56.conditional_finish_failure_128"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4HostResult56.recover_failure_iff",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 77,
+          "exactDeclarationBlock": "theorem recover_failure_iff {Attack : Type*} (runs : Attack → Runs) (cookie : Cookie) (outcome : Attack) :\n    recover (runs outcome) cookie ≠ some cookie ↔\n      RC4ScoreMomentReference.recoveryFailed runs cookie outcome := by\n  rw [ne_eq, recover_eq_correct_iff]\n  simp only [selected_eq_model, counts_eq_model, RC4ScoreMomentReference.recoveryFailed,\n    RC4ReferenceAlignment.ciphertext_counts_eq_shifted,\n    RC4ReferenceAlignment.keystreamCounts, reference]\n  simp only [not_forall, not_and_or]",
+          "declarationBlockSha256": "20839e9dee934ab8ceb6371f8033e719fb85a5b2f0da1cd736b727d56200f802"
+        },
+        {
+          "name": "Cryptopals.RC4HostResult56.finish_failure_iff",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 90,
+          "exactDeclarationBlock": "theorem finish_failure_iff {n : Nat} {Attack : Type*} (calibration : Fin n → Key)\n    (runs : Attack → Runs) (cookie : Cookie) (outcome : Attack) :\n    finish calibration (runs outcome) cookie ≠ some cookie ↔\n      ¬RC4MomentCalibrationDecision.qualified calibration ∨\n        RC4ScoreMomentReference.recoveryFailed runs cookie outcome := by\n  by_cases qualified : RC4MomentCalibrationDecision.qualified calibration\n  · simp only [finish, qualified, ite_true, not_true_eq_false, false_or, recover_failure_iff]\n  · simp [finish, qualified]\n\n/-- Exact physical-query budget for the minimum operational calibration\nand sixteen attack alignments. The cached 2^39 evidence run is separate. -/",
+          "declarationBlockSha256": "39dd70b10a9ef4bfd8e7acb774d4dbbc43f8cabcd2d31d7d049a8741896bb477"
+        },
+        {
+          "name": "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 112,
+          "exactDeclarationBlock": "theorem conditional_finish_failure_130_tripled\n    {Reference Attack : Type*} [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Reference] [MeasurableSpace Attack]\n    [MeasurableSingletonClass Reference] [MeasurableSingletonClass Attack]\n    (μR : Measure Reference) [IsProbabilityMeasure μR]\n    (μA : Measure Attack) [IsProbabilityMeasure μA]\n    {n : Nat} (keys : Fin n → Reference → Key) (budget : RC4ScoreMomentTotalTail.minimumSamples ≤ n)\n    (calibrationIndependent : iIndepFun keys μR)\n    (calibrationMeasurable : ∀ i, Measurable (keys i))\n    (calibrationUniform : ∀ i key, μR.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card Key : ℝ))\n    (runs : Attack → Runs) (cookie : Cookie)\n    (attackIndependent : ∀ run, iIndepFun (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key, μA.real {outcome | runs outcome run i = key} =\n      1 / (Fintype.card Key : ℝ))\n    (hypothesis : RC4ScoreMomentTotal.H_RC4) :\n    RC4AffinityJoint.eventMass (fun pair : Reference × Attack => μR.real {pair.1} * μA.real {pair.2})\n      (fun pair => finish (fun i => keys i pair.1) (runs pair.2) cookie ≠ some cookie) ≤\n        3 * (1/2 : ℝ)^130 := by\n  simpa only [finish_failure_iff, RC4MomentCalibrationDecision.qualified_iff_model _ budget] using\n    RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled μR μA keys budget\n      calibrationIndependent calibrationMeasurable calibrationUniform runs cookie\n      attackIndependent attackMeasurable attackUniform hypothesis",
+          "declarationBlockSha256": "681028510ca174195942e30453d3bff5bbccdbf412ab5e24fa9d3ab40c517b31"
+        },
+        {
+          "name": "Cryptopals.RC4HostResult56.conditional_finish_failure_128",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 137,
+          "exactDeclarationBlock": "theorem conditional_finish_failure_128\n    {Reference Attack : Type*} [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Reference] [MeasurableSpace Attack]\n    [MeasurableSingletonClass Reference] [MeasurableSingletonClass Attack]\n    (μR : Measure Reference) [IsProbabilityMeasure μR]\n    (μA : Measure Attack) [IsProbabilityMeasure μA]\n    {n : Nat} (keys : Fin n → Reference → Key) (budget : RC4ScoreMomentTotalTail.minimumSamples ≤ n)\n    (calibrationIndependent : iIndepFun keys μR)\n    (calibrationMeasurable : ∀ i, Measurable (keys i))\n    (calibrationUniform : ∀ i key, μR.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card Key : ℝ))\n    (runs : Attack → Runs) (cookie : Cookie)\n    (attackIndependent : ∀ run, iIndepFun (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key, μA.real {outcome | runs outcome run i = key} =\n      1 / (Fintype.card Key : ℝ))\n    (hypothesis : RC4ScoreMomentTotal.H_RC4) :\n    RC4AffinityJoint.eventMass (fun pair : Reference × Attack => μR.real {pair.1} * μA.real {pair.2})\n      (fun pair => finish (fun i => keys i pair.1) (runs pair.2) cookie ≠ some cookie) ≤\n        (1/2 : ℝ)^128 := by\n  exact (conditional_finish_failure_130_tripled μR μA keys budget calibrationIndependent\n    calibrationMeasurable calibrationUniform runs cookie attackIndependent attackMeasurable\n    attackUniform hypothesis).trans (by norm_num)",
+          "declarationBlockSha256": "e2b9a0ac465a18dc453aafb27af0be0bb333a93b9f7814076f8b243b5cbf035a"
+        }
+      ]
+    },
+    {
+      "id": "P21-12",
+      "paperId": "P21",
+      "primaryLocation": "Independent empirical support, separate from total recovery",
+      "claim": "A predeclared IID 2^39-key test bounds false certification by 2^-130; its pass-and-later-fail joint event is <=2^-128.",
+      "domain": "Fresh test keys independent of the fixed table and subsequent recovery experiment, with their exact finite budgets.",
+      "law": "Exact fresh-key and product-law premises; no actual-output-law premise in the joint-event theorem.",
+      "boundary": "Validation rejection and posterior truth of H_RC4 are not bounded by that joint event.",
+      "theoremNames": [
+        "Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130",
+        "Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130",
+          "source": "lean/RC4EmpiricalInterior.lean",
+          "sourceSha256": "68ceb66fc4032de9cfca7b62d16282b56fc7cf9701fa9749acc983b180ecf7d9",
+          "line": 297,
+          "exactDeclarationBlock": "theorem uniform_key_integer_guard_false_interior_130\n    {Ω : Type*} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (μ : Measure Ω) [IsProbabilityMeasure μ]\n    (keys : Fin n → Ω → RC4Core.Key) (budget : minimumSamples ≤ n)\n    (independent : iIndepFun keys μ) (measurable : ∀ i, Measurable (keys i))\n    (uniform : ∀ i key, μ.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ)) :\n    let sample := fun outcome position i => RC4Core.keyByte (keys i outcome)\n      (RC4ReferenceCalibration.outputPosition position)\n    μ.real {outcome | allIntegerEvidence n (sample outcome) ∧\n      ¬Interior RC4ReferenceCalibration.uniformKeyPopulation\n        RC4ScoreMomentReference.normalizedWeights} ≤ (1/2 : ℝ)^130 := by\n  dsimp only\n  simpa only [all_integer_evidence_iff] using\n    uniform_key_false_interior_130 μ keys budget independent measurable uniform",
+          "declarationBlockSha256": "ab9f37e2c0b77a61b0b39cacef8d89645a984da204183ced90e770a0b70e4b5e"
+        },
+        {
+          "name": "Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128",
+          "source": "lean/RC4EmpiricalGate.lean",
+          "sourceSha256": "6e629f614d002a75234fa35be16706757799379af00b455f386e50fb2b85f570",
+          "line": 80,
+          "exactDeclarationBlock": "theorem uniform_key_empirical_pass_and_failure_128\n    {Evidence Reference Attack : Type*}\n    [Fintype Evidence] [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Evidence] [MeasurableSpace Reference]\n    [MeasurableSpace Attack]\n    [MeasurableSingletonClass Evidence] [MeasurableSingletonClass Reference]\n    [MeasurableSingletonClass Attack]\n    (μE : MeasureTheory.Measure Evidence) [MeasureTheory.IsProbabilityMeasure μE]\n    (μR : MeasureTheory.Measure Reference) [MeasureTheory.IsProbabilityMeasure μR]\n    (μA : MeasureTheory.Measure Attack) [MeasureTheory.IsProbabilityMeasure μA]\n    (evidenceKeys : Fin nE → Evidence → RC4Core.Key)\n    (evidenceBudget : RC4EmpiricalInterior.minimumSamples ≤ nE)\n    (evidenceIndependent : ProbabilityTheory.iIndepFun evidenceKeys μE)\n    (evidenceMeasurable : ∀ i, Measurable (evidenceKeys i))\n    (evidenceUniform : ∀ i key,\n      μE.real {outcome | evidenceKeys i outcome = key} =\n        1 / (Fintype.card RC4Core.Key : ℝ))\n    (calibrationKeys : Fin nR → Reference → RC4Core.Key)\n    (calibrationBudget : RC4ScoreMomentTotalTail.minimumSamples ≤ nR)\n    (calibrationIndependent : ProbabilityTheory.iIndepFun calibrationKeys μR)\n    (calibrationMeasurable : ∀ i, Measurable (calibrationKeys i))\n    (calibrationUniform : ∀ i key,\n      μR.real {outcome | calibrationKeys i outcome = key} =\n        1 / (Fintype.card RC4Core.Key : ℝ))\n    (runs : Attack → Fin 16 → Fin RC4ScoreMomentAttack.samples → RC4Core.Key)\n    (cookie : Fin 30 → Fin 256)\n    (attackIndependent : ∀ run,\n      ProbabilityTheory.iIndepFun (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key,\n      μA.real {outcome | runs outcome run i = key} =\n        1 / (Fintype.card RC4Core.Key : ℝ)) :\n    eventMass (fun pair : Evidence × (Reference × Attack) =>\n        μE.real {pair.1} * (μR.real {pair.2.1} * μA.real {pair.2.2}))\n      (fun pair =>\n        RC4EmpiricalInterior.allIntegerEvidence nE\n          (fun position i => RC4Core.keyByte (evidenceKeys i pair.1)\n            (RC4ReferenceCalibration.outputPosition position)) ∧\n        (¬RC4ScoreMomentTotal.allIntegerGuards\n          (fun position i => RC4Core.keyByte (calibrationKeys i pair.2.1)\n            (RC4ReferenceCalibration.outputPosition position)) ∨\n          RC4ScoreMomentReference.recoveryFailed runs cookie pair.2.2)) ≤\n        (1/2 : ℝ)^128 := by\n  let H : Prop := RC4ScoreMomentTotal.H_RC4\n  let pass : Evidence → Prop := fun outcome =>\n    RC4EmpiricalInterior.allIntegerEvidence nE\n      (fun position i => RC4Core.keyByte (evidenceKeys i outcome)\n        (RC4ReferenceCalibration.outputPosition position))\n  let failure : Reference × Attack → Prop := fun pair =>\n    ¬RC4ScoreMomentTotal.allIntegerGuards\n      (fun position i => RC4Core.keyByte (calibrationKeys i pair.1)\n        (RC4ReferenceCalibration.outputPosition position)) ∨\n      RC4ScoreMomentReference.recoveryFailed runs cookie pair.2\n  let massE : Evidence → ℝ := fun outcome => μE.real {outcome}\n  let massR : Reference × Attack → ℝ := fun pair =>\n    μR.real {pair.1} * μA.real {pair.2}\n  have normalizedE : (∑ outcome : Evidence, massE outcome) = 1 := by\n    simp [massE]\n  have normalizedR : (∑ pair : Reference × Attack, massR pair) = 1 := by\n    simp only [massR, Fintype.sum_prod_type, ← Finset.mul_sum,\n      ← Finset.sum_mul]\n    simp\n  have falseCertification (h : ¬H) :\n      eventMass massE pass ≤ (1/2 : ℝ)^130 := by\n    have bound := RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130\n      μE evidenceKeys evidenceBudget evidenceIndependent evidenceMeasurable\n      evidenceUniform\n    dsimp only at bound\n    rw [← RC4ReferenceSampler.event_mass_eq_measure_real μE] at bound\n    simpa only [H, pass, massE, h, not_false_eq_true, and_true] using bound\n  have conditionalFailure (h : H) :\n      eventMass massR failure ≤ 3*(1/2 : ℝ)^130 := by\n    exact RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled\n      μR μA calibrationKeys calibrationBudget calibrationIndependent\n      calibrationMeasurable calibrationUniform runs cookie attackIndependent\n      attackMeasurable attackUniform h\n  exact pass_and_fail_128 massE massR\n    (fun _ => MeasureTheory.measureReal_nonneg)\n    (fun pair => mul_nonneg MeasureTheory.measureReal_nonneg\n      MeasureTheory.measureReal_nonneg)\n    normalizedE normalizedR pass failure H falseCertification conditionalFailure",
+          "declarationBlockSha256": "4306513361213389c3458e72a7d18a43bc1557d9cf3fdb20fc25d597ef9913ab"
+        }
+      ]
+    },
+    {
+      "id": "P21-13",
+      "paperId": "P21",
+      "primaryLocation": "Published table arithmetic and moment transport",
+      "claim": "Kernel-checked squared XOR distances certify the reference rows' moment margins and finite empirical interior.",
+      "domain": "The pinned 2^45 observed rows; numerical table laws, not the exact 2^128-key population.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "A source/data hash or table moment proof does not prove IID provenance or actual population accuracy.",
+      "theoremNames": [
+        "Cryptopals.RC4L2Concrete.empirical_reference_interior",
+        "Cryptopals.RC4L2Concrete.z16_reference_first_l2_transfer",
+        "Cryptopals.RC4L2Concrete.z32_reference_second_l2_transfer",
+        "Cryptopals.RC4EmpiricalInterior.paper_table_has_margin"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4L2Concrete.empirical_reference_interior",
+          "source": "lean/RC4L2Concrete.lean",
+          "sourceSha256": "deee5f75a1b22485858bbb23049721ee91d31a895bfd9344acdf28d3794f85ba",
+          "line": 181,
+          "exactDeclarationBlock": "theorem empirical_reference_interior :\n    RC4ScoreMomentTotal.Interior RC4ScoreMomentAttack.referenceLaw\n      normalizedWeights := by\n  constructor\n  · intro position rival\n    fin_cases position\n    · exact z16_reference_first rival\n    · exact z32_reference_first rival\n  · intro position rival\n    fin_cases position\n    · exact z16_reference_second rival\n    · exact z32_reference_second rival",
+          "declarationBlockSha256": "0ed45eeb2eba267b76985f418915135f61c4ecc02b5313ce191a8587eac64c00"
+        },
+        {
+          "name": "Cryptopals.RC4L2Concrete.z16_reference_first_l2_transfer",
+          "source": "lean/RC4L2Concrete.lean",
+          "sourceSha256": "deee5f75a1b22485858bbb23049721ee91d31a895bfd9344acdf28d3794f85ba",
+          "line": 27,
+          "exactDeclarationBlock": "theorem z16_reference_first_l2_transfer (rival : Fin 255) :\n    mean q16 (normalizedWeights 0 rival) ≤\n      -(1/2 : ℝ)^22-2*radius 0 - 1/(2 : ℝ)^25 := by\n  have h := reference_mean_le_l2 z16Count (Fin.succ rival)\n    142334119071 sampleCount\n    (fun value => lt_of_lt_of_le (by norm_num : 0 < 137266888856)\n      (z16_min_count value))\n    (fun value => by exact_mod_cast z16_max_count value)\n    z16Count_total (by norm_num [sampleCount])\n  have lower : (44990980378586695168 : ℝ) ≤ xorL2 z16Count (Fin.succ rival) := by\n    exact_mod_cast (RC4L2Z16.bound (Fin.succ rival) (Fin.succ_ne_zero rival)).1\n  have quotient :\n      -(xorL2 z16Count (Fin.succ rival) : ℝ)/\n        (8*142334119071*(sampleCount : ℝ)) ≤\n      -(44990980378586695168 : ℝ)/\n        (8*142334119071*(sampleCount : ℝ)) :=\n    div_le_div_of_nonneg_right (neg_le_neg lower)\n      (by norm_num [sampleCount])\n  have numeric :\n      -(44990980378586695168 : ℝ)/\n        (8*142334119071*(sampleCount : ℝ)) + 1/(2 : ℝ)^64 ≤\n      -(1/2 : ℝ)^22-2*radius 0 - 1/(2 : ℝ)^25 := by\n    convert RC4L2Numeric.z16_first_l2_transfer using 1; norm_num [radius]\n  have h' : mean q16 (normalizedWeights 0 rival) ≤\n      -(xorL2 z16Count (Fin.succ rival) : ℝ)/\n        (8*142334119071*(sampleCount : ℝ)) + 1/(2 : ℝ)^64 := by\n    simpa only [mean, q16, normalizedWeights, weights, counts, ite_true] using h\n  exact h'.trans ((add_le_add_left quotient _).trans numeric)",
+          "declarationBlockSha256": "78791c40ce131393db502eb2033298bbe2934c1611da62d2f9411ee35cb7c648"
+        },
+        {
+          "name": "Cryptopals.RC4L2Concrete.z32_reference_second_l2_transfer",
+          "source": "lean/RC4L2Concrete.lean",
+          "sourceSha256": "deee5f75a1b22485858bbb23049721ee91d31a895bfd9344acdf28d3794f85ba",
+          "line": 138,
+          "exactDeclarationBlock": "theorem z32_reference_second_l2_transfer (rival : Fin 255) :\n    mean q32 (fun value => (normalizedWeights 1 rival value)^2) ≤\n      varianceCap 1-2*radius 1 - 1/(2 : ℝ)^27 := by\n  have h := reference_second_le_l2 z32Count (Fin.succ rival)\n    137301272674 140732139806 sampleCount\n    (by norm_num)\n    (by norm_num)\n    (fun value => by exact_mod_cast z32_min_count value)\n    (fun value => by exact_mod_cast z32_max_count value)\n    z32Count_total (by norm_num [sampleCount])\n  have upper : (xorL2 z32Count (Fin.succ rival) : ℝ) ≤\n      31596286126408175960 := by\n    exact_mod_cast (RC4L2Z32.bound (Fin.succ rival) (Fin.succ_ne_zero rival)).2\n  have quotient :\n      (shapeCap 137301272674 140732139806)^2*\n        (xorL2 z32Count (Fin.succ rival) : ℝ)/\n          (137301272674*(sampleCount : ℝ)) ≤\n      (shapeCap 137301272674 140732139806)^2*\n        31596286126408175960/\n          (137301272674*(sampleCount : ℝ)) := by\n    exact div_le_div_of_nonneg_right\n      (mul_le_mul_of_nonneg_left upper (sq_nonneg _))\n      (by norm_num [sampleCount])\n  have numeric :\n      (shapeCap 137301272674 140732139806)^2*\n        31596286126408175960/(137301272674*(sampleCount : ℝ)) +\n        2/(2 : ℝ)^64 + 1/(2 : ℝ)^128 ≤\n      varianceCap 1-2*radius 1 - 1/(2 : ℝ)^27 := by\n    convert RC4L2Numeric.z32_second_l2_transfer using 1; norm_num [varianceCap, radius]\n  have h' : mean q32 (fun value => (normalizedWeights 1 rival value)^2) ≤\n      (shapeCap 137301272674 140732139806)^2*\n        (xorL2 z32Count (Fin.succ rival) : ℝ)/\n          (137301272674*(sampleCount : ℝ)) +\n        2/(2 : ℝ)^64 + 1/(2 : ℝ)^128 := by\n    simpa only [mean, q32, normalizedWeights, weights, counts,\n      show (1 : Fin 2) ≠ 0 by decide, ite_false] using h\n  linarith [h', quotient, numeric]",
+          "declarationBlockSha256": "9f91202c8758107ae5a256e831c303ef19f071055bb42857828a4959e2c7fa43"
+        },
+        {
+          "name": "Cryptopals.RC4EmpiricalInterior.paper_table_has_margin",
+          "source": "lean/RC4EmpiricalInterior.lean",
+          "sourceSha256": "68ceb66fc4032de9cfca7b62d16282b56fc7cf9701fa9749acc983b180ecf7d9",
+          "line": 90,
+          "exactDeclarationBlock": "theorem paper_table_has_margin (position : Fin 2) (rival : Fin 255) :\n    mean (RC4ScoreMomentAttack.referenceLaw position)\n      (RC4ScoreMomentReference.normalizedWeights position rival) ≤\n        -firstLimit position-meanSlack position ∧\n    mean (RC4ScoreMomentAttack.referenceLaw position)\n      (fun value => (RC4ScoreMomentReference.normalizedWeights position rival value)^2) ≤\n        secondLimit position-secondSlack := by\n  fin_cases position\n  · constructor\n    · simpa [RC4ScoreMomentAttack.referenceLaw] using z16_strong_first rival\n    · convert RC4L2Concrete.z16_reference_second_l2_transfer rival using 1 <;>\n        norm_num [secondLimit, secondSlack, RC4ScoreMomentAttack.referenceLaw,\n          RC4ScoreMomentTotalTail.radius, RC4ScoreMoment.varianceCap]\n  · constructor\n    · simpa [RC4ScoreMomentAttack.referenceLaw] using z32_strong_first rival\n    · convert RC4L2Concrete.z32_reference_second_l2_transfer rival using 1 <;>\n        norm_num [secondLimit, secondSlack, RC4ScoreMomentAttack.referenceLaw,\n          RC4ScoreMomentTotalTail.radius, RC4ScoreMoment.varianceCap]",
+          "declarationBlockSha256": "bb0777e9683c987236b574833255e3ab7ae8f2206533f2897624f8dba709a1bb"
+        }
+      ]
+    },
+    {
+      "id": "P21-14",
+      "paperId": "P21",
+      "primaryLocation": "Optional exact-keyspace sufficient conditions",
+      "claim": "Exact first/second keyspace sums or two squared-distance inequalities imply the full conditional total bound.",
+      "domain": "All 2^128 keys with the actual repeated-key KSA/PRGA definitions and fixed reference table.",
+      "law": "The exact keyspace inequalities are hypotheses; neither is inferred from observed histograms.",
+      "boundary": "These are sufficient-condition implications, not a completed population census or a new scheduled research task.",
+      "theoremNames": [
+        "Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_total_128",
+        "Cryptopals.RC4L2Transfer.keyspace_distance_implies_total_128"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_total_128",
+          "source": "lean/RC4ScoreMomentKeyspace.lean",
+          "sourceSha256": "3188b86d22ab5e8b983d4616779fad2b0665e78a95b49f561763d20217542721",
+          "line": 95,
+          "exactDeclarationBlock": "theorem keyspace_bounds_imply_total_128\n    {Reference Attack : Type*} [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Reference] [MeasurableSpace Attack]\n    [MeasurableSingletonClass Reference] [MeasurableSingletonClass Attack]\n    (μR : Measure Reference) [IsProbabilityMeasure μR]\n    (μA : Measure Attack) [IsProbabilityMeasure μA]\n    (keys : Fin n → Reference → RC4Core.Key) (budget : minimumSamples ≤ n)\n    (calibrationIndependent : iIndepFun keys μR)\n    (calibrationMeasurable : ∀ i, Measurable (keys i))\n    (calibrationUniform : ∀ i key, μR.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (runs : Attack → Fin 16 → Fin RC4ScoreMomentAttack.samples → RC4Core.Key)\n    (cookie : Fin 30 → Byte)\n    (attackIndependent : ∀ run, iIndepFun (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key, μA.real {outcome | runs outcome run i = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (bounds : KeyspaceInterior) :\n    eventMass (fun pair : Reference × Attack => μR.real {pair.1}*μA.real {pair.2})\n      (fun pair => ¬RC4ScoreMomentTotal.allIntegerGuards (fun position i => RC4Core.keyByte (keys i pair.1)\n        (RC4ReferenceCalibration.outputPosition position)) ∨\n          RC4ScoreMomentReference.recoveryFailed runs cookie pair.2) ≤ (1/2 : ℝ)^128 := by\n  exact conditional_total_wrong_or_rejected_128 μR μA keys budget\n    calibrationIndependent calibrationMeasurable calibrationUniform\n    runs cookie attackIndependent attackMeasurable attackUniform\n    (keyspace_bounds_imply_interior bounds)",
+          "declarationBlockSha256": "6a8282567feb397efde8c74ae95205817849ec94bdafa7aa6bd22c773eceeee8"
+        },
+        {
+          "name": "Cryptopals.RC4L2Transfer.keyspace_distance_implies_total_128",
+          "source": "lean/RC4L2Transfer.lean",
+          "sourceSha256": "99d713633dc5a611cadd2b19e3e07824092650c7eacff4132b050eedd715b247",
+          "line": 225,
+          "exactDeclarationBlock": "theorem keyspace_distance_implies_total_128\n    {Reference Attack : Type*} [Fintype Reference] [Fintype Attack]\n    [MeasurableSpace Reference] [MeasurableSpace Attack]\n    [MeasurableSingletonClass Reference] [MeasurableSingletonClass Attack]\n    (μR : MeasureTheory.Measure Reference) [MeasureTheory.IsProbabilityMeasure μR]\n    (μA : MeasureTheory.Measure Attack) [MeasureTheory.IsProbabilityMeasure μA]\n    (keys : Fin n → Reference → RC4Core.Key) (budget : minimumSamples ≤ n)\n    (calibrationIndependent : ProbabilityTheory.iIndepFun keys μR)\n    (calibrationMeasurable : ∀ i, Measurable (keys i))\n    (calibrationUniform : ∀ i key, μR.real {outcome | keys i outcome = key} =\n      1 / (Fintype.card RC4Core.Key : ℝ))\n    (runs : Attack → Fin 16 → Fin RC4ScoreMomentAttack.samples → RC4Core.Key)\n    (cookie : Fin 30 → Byte)\n    (attackIndependent : ∀ run, ProbabilityTheory.iIndepFun\n      (fun i outcome => runs outcome run i) μA)\n    (attackMeasurable : ∀ run i, Measurable (fun outcome => runs outcome run i))\n    (attackUniform : ∀ run i key,\n      μA.real {outcome | runs outcome run i = key} =\n        1 / (Fintype.card RC4Core.Key : ℝ))\n    (bounds : KeyspaceDistance) :\n    RC4AffinityJoint.eventMass\n      (fun pair : Reference × Attack => μR.real {pair.1}*μA.real {pair.2})\n      (fun pair => ¬RC4ScoreMomentTotal.allIntegerGuards\n        (fun position i => RC4Core.keyByte (keys i pair.1)\n          (RC4ReferenceCalibration.outputPosition position)) ∨\n        RC4ScoreMomentReference.recoveryFailed runs cookie pair.2) ≤\n          (1/2 : ℝ)^128 := by\n  exact conditional_total_wrong_or_rejected_128 μR μA keys budget\n    calibrationIndependent calibrationMeasurable calibrationUniform\n    runs cookie attackIndependent attackMeasurable attackUniform\n    (actual_close_law_implies_interior\n      (keyspace_distance_implies_close_law bounds))",
+          "declarationBlockSha256": "70452ed079bf17db4ac2f814c37dce2423a8e55868598203245d919fcc827534"
+        }
+      ]
+    },
+    {
+      "id": "P21-15",
+      "paperId": "P21",
+      "primaryLocation": "Complete operational query accounting",
+      "claim": "Calibration plus all sixteen alignments uses 69,958,857,600 physical queries and fits signed 64-bit counting.",
+      "domain": "The minimum operational budgets, distinct from the separate 2^39 validation run.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "The exact theorem retains every displayed premise.",
+      "theoremNames": [
+        "Cryptopals.RC4HostResult56.minimum_query_budget",
+        "Cryptopals.RC4HostResult56.minimum_query_counter_safe"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4HostResult56.minimum_query_budget",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 101,
+          "exactDeclarationBlock": "theorem minimum_query_budget :\n    RC4ScoreMomentTotalTail.minimumSamples + 16 * RC4ScoreMomentAttack.samples = 69958857600 := by\n  norm_num [RC4ScoreMomentTotalTail.minimumSamples, RC4ScoreMomentAttack.samples]",
+          "declarationBlockSha256": "5eda29d569a4073e033d50accd13bfb7d259a44b28b88bc61d926905763ea2d1"
+        },
+        {
+          "name": "Cryptopals.RC4HostResult56.minimum_query_counter_safe",
+          "source": "lean/RC4HostResult56.lean",
+          "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+          "line": 105,
+          "exactDeclarationBlock": "theorem minimum_query_counter_safe :\n    RC4ScoreMomentTotalTail.minimumSamples + 16 * RC4ScoreMomentAttack.samples < 2^63 := by\n  rw [minimum_query_budget]\n  norm_num\n\n/-- Source-shaped whole-cookie wrong OR no-release bound. Calibration\nrejection is included. No empirical pass discharges the explicit H_RC4. -/",
+          "declarationBlockSha256": "9cf5050dba83940fb5ddf9c51e1da89296b0a7279fb4571727f1fc1783f999d0"
+        }
+      ]
+    },
+    {
+      "id": "P22-01",
+      "paperId": "P22",
+      "primaryLocation": "Theorem 9 and its final proof simplification, P22-E1",
+      "claim": "Finite-event partition proves the component mixture; its correct simplification includes N*c, and an exact literal illustration refutes the printed simplification.",
+      "domain": "Arbitrary finite rational event masses, nonzero rational N and rational conditional component c.",
+      "law": "The paper's complementary-event uniformity and its conditional path values remain premises.",
+      "boundary": "The visually confirmed algebra erratum does not refute the empirical bias or prove its exact size.",
+      "theoremNames": [
+        "Cryptopals.RC4PaperMixture.partition_event",
+        "Cryptopals.RC4PaperMixture.mixture_of_component_masses",
+        "Cryptopals.RC4PaperMixture.corrected_keylength_mixture",
+        "Cryptopals.RC4PaperMixture.printed_expression_difference",
+        "Cryptopals.RC4PaperMixture.seven_over_N_illustration",
+        "Cryptopals.RC4PaperMixture.printed_formula_conflicts_with_mixture"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4PaperMixture.partition_event",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 19,
+          "exactDeclarationBlock": "theorem partition_event {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℚ) (A B : Ω → Prop) :\n    eventMass mass A = eventMass mass (fun outcome => A outcome ∧ B outcome) +\n      eventMass mass (fun outcome => A outcome ∧ ¬B outcome) := by\n  classical\n  unfold eventMass\n  rw [← Finset.sum_add_distrib]\n  apply Finset.sum_congr rfl\n  intro outcome _\n  by_cases a : A outcome <;> by_cases b : B outcome <;> simp [a, b]\n\n/-- This theorem uses the two component masses as explicit premises. -/",
+          "declarationBlockSha256": "db31a1726e3c947233a3b806dd08822ceb63055a52a6164e0c4716e5221e042a"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.mixture_of_component_masses",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 31,
+          "exactDeclarationBlock": "theorem mixture_of_component_masses {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℚ) (A B : Ω → Prop) (p c q : ℚ)\n    (joint : eventMass mass (fun outcome => A outcome ∧ B outcome) = p*c)\n    (complement : eventMass mass (fun outcome => A outcome ∧ ¬B outcome) = (1-p)*q) :\n    eventMass mass A = p*c+(1-p)*q := by\n  rw [partition_event mass A B, joint, complement]",
+          "declarationBlockSha256": "e51a88a49c851e702fec7aa7e99dbf2563d3bb95e5546db0815f7dfaaa2c7e63"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.corrected_keylength_mixture",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 38,
+          "exactDeclarationBlock": "theorem corrected_keylength_mixture (N c : ℚ) (nonzero : N ≠ 0) :\n    (1/N)*c+(1-1/N)*(1/N) = 1/N+(N*c-1)/N^2 := by\n  field_simp\n  ring",
+          "declarationBlockSha256": "b1af5684813b08d0aa1c03fa9db02eb10c12f8f038c0e547eb57a525e083eadd"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.printed_expression_difference",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 43,
+          "exactDeclarationBlock": "theorem printed_expression_difference (N c : ℚ) (nonzero : N ≠ 0) :\n    ((1/N)*c+(1-1/N)*(1/N)) - (1/N+(c-1)/N^2) = c*(N-1)/N^2 := by\n  field_simp\n  ring\n\n/-- The paper's stated seven-over-N illustration produces its positive\nsix-over-N-squared bias only with the corrected expression. -/",
+          "declarationBlockSha256": "110fd4997c745247f4f9a06b1b46cd3c555f28453ba5d8bf3ab0c84a90d8747b"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.seven_over_N_illustration",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 50,
+          "exactDeclarationBlock": "theorem seven_over_N_illustration :\n    (1/256 : ℚ)*(7/256)+(1-1/256)*(1/256) = 1/256+6/256^2 := by\n  norm_num",
+          "declarationBlockSha256": "4fd8f3b6d843644161bbd127e17e1588e0eeeb76a2b133f58cd773d81c7ca70a"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.printed_formula_conflicts_with_mixture",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 58,
+          "exactDeclarationBlock": "theorem printed_formula_conflicts_with_mixture :\n    (1/256 : ℚ)*(7/256)+(1-1/256)*(1/256) ≠ 1/256+(7/256-1)/256^2 := by\n  norm_num",
+          "declarationBlockSha256": "49604beb80fe879196597f17bcc2ea3477dbea59b628462882154b6ee9bf6a8b"
+        }
+      ]
+    },
+    {
+      "id": "P22-02",
+      "paperId": "P22",
+      "primaryLocation": "Internal-state randomness scope",
+      "claim": "The seventeenth KSA key byte repeats the first, which the first KSA swap index already determines; unequal repeated pairs have conditional probability zero.",
+      "domain": "Every sixteen-byte key and the exact KSA round-key/index definitions.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "This is a model-scope obstruction to fresh-byte arguments, not a proof of a specific output-byte inequality.",
+      "theoremNames": [
+        "Cryptopals.RC4KSARepeatedKey.seventeenth_round_reuses_first",
+        "Cryptopals.RC4KSARepeatedKey.seventeenth_key_determined_by_first_ksa_index",
+        "Cryptopals.RC4KSARepeatedKey.conditional_repeat_probability_one",
+        "Cryptopals.RC4KSARepeatedKey.conditional_unequal_probability_zero"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4KSARepeatedKey.seventeenth_round_reuses_first",
+          "source": "lean/RC4KSARepeatedKey.lean",
+          "sourceSha256": "19ff3a3f23810b001a78feac86edecc3df56b92a9d402f4be5e9e13013bb6e23",
+          "line": 24,
+          "exactDeclarationBlock": "theorem seventeenth_round_reuses_first (key : Key) :\n    roundKey key 16 = roundKey key 0 := by\n  rfl",
+          "declarationBlockSha256": "1247b900bdba82ab5f24bca837f17f04da041469dbf75d11d972441019e41e38"
+        },
+        {
+          "name": "Cryptopals.RC4KSARepeatedKey.seventeenth_key_determined_by_first_ksa_index",
+          "source": "lean/RC4KSARepeatedKey.lean",
+          "sourceSha256": "19ff3a3f23810b001a78feac86edecc3df56b92a9d402f4be5e9e13013bb6e23",
+          "line": 32,
+          "exactDeclarationBlock": "theorem seventeenth_key_determined_by_first_ksa_index (key : Key) :\n    roundKey key 16 = (keySchedule key 1).1 := by\n  rw [seventeenth_round_reuses_first, first_ksa_index_reveals_first_key]",
+          "declarationBlockSha256": "0f87e6c625ecaa0925dba5c96bc3e9b1ef6474bcca6400d509a5ddf472c51b6a"
+        },
+        {
+          "name": "Cryptopals.RC4KSARepeatedKey.conditional_repeat_probability_one",
+          "source": "lean/RC4KSARepeatedKey.lean",
+          "sourceSha256": "19ff3a3f23810b001a78feac86edecc3df56b92a9d402f4be5e9e13013bb6e23",
+          "line": 64,
+          "exactDeclarationBlock": "theorem conditional_repeat_probability_one (value : Byte) :\n    (((Finset.univ : Finset Key).filter fun key =>\n      roundKey key 0 = value ∧ roundKey key 16 = value).card : ℚ) /\n      (((Finset.univ : Finset Key).filter fun key =>\n        roundKey key 0 = value).card : ℚ) = 1 := by\n  have same :\n      ((Finset.univ : Finset Key).filter fun key =>\n        roundKey key 0 = value ∧ roundKey key 16 = value) =\n      ((Finset.univ : Finset Key).filter fun key =>\n        roundKey key 0 = value) := by\n    apply Finset.filter_congr\n    intro key _\n    simp only [seventeenth_round_reuses_first]\n    tauto\n  rw [same]\n  exact div_self (by exact_mod_cast (Nat.ne_of_gt (first_value_count_positive value)))",
+          "declarationBlockSha256": "e7ae52aaac81fdabfc24a26fca84cebff2b9be134ed04af84f970fefbeff8c8a"
+        },
+        {
+          "name": "Cryptopals.RC4KSARepeatedKey.conditional_unequal_probability_zero",
+          "source": "lean/RC4KSARepeatedKey.lean",
+          "sourceSha256": "19ff3a3f23810b001a78feac86edecc3df56b92a9d402f4be5e9e13013bb6e23",
+          "line": 81,
+          "exactDeclarationBlock": "theorem conditional_unequal_probability_zero (first later : Byte)\n    (different : first ≠ later) :\n    (((Finset.univ : Finset Key).filter fun key =>\n      roundKey key 0 = first ∧ roundKey key 16 = later).card : ℚ) /\n      (((Finset.univ : Finset Key).filter fun key =>\n        roundKey key 0 = first).card : ℚ) = 0 := by\n  rw [forbidden_pair_count_zero first later different]\n  simp",
+          "declarationBlockSha256": "64434bcbe2879526b70cc77c6baeb2b4f36c8ee5e8267a50b80e5b1f5fe0d21f"
+        }
+      ]
+    },
+    {
+      "id": "P23-01",
+      "paperId": "P23",
+      "primaryLocation": "Preprint 4/Theorems 10-11; journal Theorems 11-12",
+      "claim": "The event split is exact under stated component masses; published complementary-path approximations are retained as model premises rather than exact population theorems.",
+      "domain": "Key-length multiples including 16 and 32; finite event partition with explicitly supplied component probabilities.",
+      "law": "Random association, uniform complementary paths and earlier approximate state formulas are not supplied with a quantified error term.",
+      "boundary": "No unrelated anomaly algorithm is required; the operational H_RC4 is a separate project hypothesis, not a verbatim paper theorem.",
+      "theoremNames": [
+        "Cryptopals.RC4PaperMixture.partition_event",
+        "Cryptopals.RC4PaperMixture.mixture_of_component_masses"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4PaperMixture.partition_event",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 19,
+          "exactDeclarationBlock": "theorem partition_event {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℚ) (A B : Ω → Prop) :\n    eventMass mass A = eventMass mass (fun outcome => A outcome ∧ B outcome) +\n      eventMass mass (fun outcome => A outcome ∧ ¬B outcome) := by\n  classical\n  unfold eventMass\n  rw [← Finset.sum_add_distrib]\n  apply Finset.sum_congr rfl\n  intro outcome _\n  by_cases a : A outcome <;> by_cases b : B outcome <;> simp [a, b]\n\n/-- This theorem uses the two component masses as explicit premises. -/",
+          "declarationBlockSha256": "db31a1726e3c947233a3b806dd08822ceb63055a52a6164e0c4716e5221e042a"
+        },
+        {
+          "name": "Cryptopals.RC4PaperMixture.mixture_of_component_masses",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 31,
+          "exactDeclarationBlock": "theorem mixture_of_component_masses {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℚ) (A B : Ω → Prop) (p c q : ℚ)\n    (joint : eventMass mass (fun outcome => A outcome ∧ B outcome) = p*c)\n    (complement : eventMass mass (fun outcome => A outcome ∧ ¬B outcome) = (1-p)*q) :\n    eventMass mass A = p*c+(1-p)*q := by\n  rw [partition_event mass A B, joint, complement]",
+          "declarationBlockSha256": "e51a88a49c851e702fec7aa7e99dbf2563d3bb95e5546db0815f7dfaaa2c7e63"
+        }
+      ]
+    },
+    {
+      "id": "P23-02",
+      "paperId": "P23",
+      "primaryLocation": "Uniform-permutation-state transfer scope",
+      "claim": "The actual key-state support has uniform-key probability one but uniform-permutation probability <=2^-1500, including after fixed PRGA steps.",
+      "domain": "All sixteen-byte keys, byte permutations and every fixed number of subsequent PRGA steps.",
+      "law": "Deterministic finite mathematics; no population inference.",
+      "boundary": "A whole-state event gap does not establish a large gap for any particular output-byte marginal.",
+      "theoremNames": [
+        "Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_probability_one",
+        "Cryptopals.RC4KeyScheduleSupport.reachable_support_tiny",
+        "Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap_after"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_probability_one",
+          "source": "lean/RC4KeyScheduleSupport.lean",
+          "sourceSha256": "88022db9ead9813935ab7e793eaadef026e2fc6fd5b640a59b01e8000bb2852f",
+          "line": 31,
+          "exactDeclarationBlock": "theorem uniform_key_reachable_probability_one :\n    (((Finset.univ : Finset Key).filter fun key =>\n      (keySchedule key 256).2 ∈ reachablePermutations).card : ℚ) /\n        (2 : ℚ)^128 = 1 := by\n  rw [all_keys_reachable_count]\n  norm_num",
+          "declarationBlockSha256": "ef8bfc327a3c29f4e4525e9bd9047ec90e223135e1c19477ec5c1db73c58492c"
+        },
+        {
+          "name": "Cryptopals.RC4KeyScheduleSupport.reachable_support_tiny",
+          "source": "lean/RC4KeyScheduleSupport.lean",
+          "sourceSha256": "88022db9ead9813935ab7e793eaadef026e2fc6fd5b640a59b01e8000bb2852f",
+          "line": 51,
+          "exactDeclarationBlock": "theorem reachable_support_tiny :\n    2^1500 * reachablePermutations.card ≤ Nat.factorial 256 := by\n  calc\n    2^1500 * reachablePermutations.card ≤ 2^1500 * 2^128 :=\n      Nat.mul_le_mul_left _ reachable_card_le_keyspace\n    _ = 2^1628 := by rw [← pow_add]\n    _ ≤ Nat.factorial 256 := by decide",
+          "declarationBlockSha256": "ec19f4a583d404d7358ff8184c5b8d91b33799399a14e727a31b5f2a8de353d9"
+        },
+        {
+          "name": "Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap_after",
+          "source": "lean/RC4KeyScheduleSupport.lean",
+          "sourceSha256": "88022db9ead9813935ab7e793eaadef026e2fc6fd5b640a59b01e8000bb2852f",
+          "line": 123,
+          "exactDeclarationBlock": "theorem uniform_permutation_event_gap_after (rounds : Nat) :\n    (1 : ℚ) - (reachableAfter rounds).card / (Nat.factorial 256 : ℚ) ≥\n      1 - (1 : ℚ) / 2^1500 := by\n  exact support_gap (reachableAfter rounds) (reachable_after_support_tiny rounds)",
+          "declarationBlockSha256": "3bb0b748174e25361736804122f6f46f61503c928099039a4477d8a628507c3c"
+        }
+      ]
+    },
+    {
+      "id": "P24-01",
+      "paperId": "P24",
+      "primaryLocation": "Lemma 1, Equation 8, Corollary 1 and model qualification",
+      "claim": "The exact event-partition mathematics is separated from ideal-randomness substitution; the all-bin estimator retains every shift's explicit moment premise.",
+      "domain": "Positions 16/32 in the paper's initial-byte range, plus arbitrary finite histograms/weights for the identifiability boundary.",
+      "law": "The stated zero-bin approximation is supporting evidence. No quantified all-bin/shift error is supplied by that single-bin result.",
+      "boundary": "Do not promote Corollary 1 to a rigorous actual-key all-shift recovery hypothesis or implement unrelated broadcast variants silently.",
+      "theoremNames": [
+        "Cryptopals.RC4PaperMixture.partition_event",
+        "Cryptopals.RC4Likelihood.indistinguishable_of_shift_invariant",
+        "Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments"
+      ],
+      "exactDeclarations": [
+        {
+          "name": "Cryptopals.RC4PaperMixture.partition_event",
+          "source": "lean/RC4PaperMixture.lean",
+          "sourceSha256": "ade333f77474e57c711a8e93048280bd8d0312cd4e8aa41c84591a7459fc052b",
+          "line": 19,
+          "exactDeclarationBlock": "theorem partition_event {Ω : Type*} [Fintype Ω]\n    (mass : Ω → ℚ) (A B : Ω → Prop) :\n    eventMass mass A = eventMass mass (fun outcome => A outcome ∧ B outcome) +\n      eventMass mass (fun outcome => A outcome ∧ ¬B outcome) := by\n  classical\n  unfold eventMass\n  rw [← Finset.sum_add_distrib]\n  apply Finset.sum_congr rfl\n  intro outcome _\n  by_cases a : A outcome <;> by_cases b : B outcome <;> simp [a, b]\n\n/-- This theorem uses the two component masses as explicit premises. -/",
+          "declarationBlockSha256": "db31a1726e3c947233a3b806dd08822ceb63055a52a6164e0c4716e5221e042a"
+        },
+        {
+          "name": "Cryptopals.RC4Likelihood.indistinguishable_of_shift_invariant",
+          "source": "lean/RC4Likelihood.lean",
+          "sourceSha256": "b036d32078075c615d8ae6771323ec705f87a1591afdfb217c7ce539e0f7048f",
+          "line": 35,
+          "exactDeclarationBlock": "theorem indistinguishable_of_shift_invariant\n    (counts : Histogram) (plaintext delta : Byte)\n    (invariant : ∀ value, counts (value ^^^ delta) = counts value) :\n    shifted counts plaintext = shifted counts (plaintext ^^^ delta) := by\n  funext ciphertext\n  simp only [shifted]\n  rw [← Fin.xor_assoc (by decide : 256 = 2 ^ 8) ciphertext plaintext delta]\n  exact (invariant (ciphertext ^^^ plaintext)).symm\n\nnoncomputable def choose (ciphertextCounts : Histogram) (logWeights : Byte → ℝ)\n    (current next : Byte) : Byte :=\n  if score ciphertextCounts logWeights current <\n      score ciphertextCounts logWeights next then next else current\n\nnoncomputable def winner (ciphertextCounts : Histogram) (logWeights : Byte → ℝ) : Byte :=\n  (List.finRange 256).foldl (choose ciphertextCounts logWeights) 0",
+          "declarationBlockSha256": "1414ad281d1ffcf051c68477ac9d49955e67212706b0abefa0b0f5fae4e53b71"
+        },
+        {
+          "name": "Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments",
+          "source": "lean/RC4ScoreMomentTotal.lean",
+          "sourceSha256": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+          "line": 174,
+          "exactDeclarationBlock": "theorem interior_implies_actual_moments\n    (interior : H_RC4) :\n    ∀ position : Fin 2, ∀ rival : Fin 255,\n      RC4FixedReference.scoreMoment (RC4ReferenceCalibration.uniformKeyPopulation position)\n        (RC4ScoreMomentAttack.referenceLaw position) (Fin.succ rival) ≤ 1-(1/2 : ℝ)^22 := by\n  intro position rival\n  have radiusPositive : 0 ≤ radius position := by unfold radius; split_ifs <;> positivity\n  have first := interior.first position rival\n  have upper := upper_weights_bound_score_moment\n    (RC4ReferenceCalibration.uniformKeyPopulation position)\n    (RC4ScoreMomentAttack.referenceLaw position) (RC4ScoreMomentReference.normalizedWeights position rival)\n    (Fin.succ rival) (fun value => RC4UniformBias.byte_probability_nonnegative _ value)\n    (RC4UniformBias.byte_probability_normalized _) (RC4ScoreMomentReference.normalized_weights_dominate position rival)\n  linarith\n\n/-- Total failure counts rejection, wrong recovery and a missing certificate.\nThe exact RC4 population interior remains an unproved explicit premise. -/",
+          "declarationBlockSha256": "4c7c5b24ac2e2ef95a7ea9524c72d04b0820b5d4dc1176392a11e38a8f58a1c1"
+        }
+      ]
+    }
+  ],
+  "resultBundleCount": 20,
+  "mathematicalScopeReviewCompleted": true,
+  "pureMathematicsOnly": true,
+  "populationHypothesis": "Cryptopals.RC4ScoreMomentTotal.H_RC4",
+  "populationHypothesisProved": false,
+  "fullPapersImplementedOrProved": false,
+  "unconditionalTotalRecoveryProved": false,
+  "confirmedErrata": [
+    "P22-E1"
+  ],
+  "primaryMixtureEvidence": "outputs/research/mathematics/rc4-primary-mixture-review.json",
+  "primaryVersions": [
+    {
+      "paperId": "P21",
+      "url": "https://www.isg.rhul.ac.uk/tls/RC4biases.pdf",
+      "version": "Full version 2013-07-08",
+      "review": "Indexed primary PDF text, sections 3.1/4.1/5.1; 31 pages."
+    },
+    {
+      "paperId": "P22",
+      "url": "https://souravsengupta.com/publications/2011_sac.pdf",
+      "version": "Author SAC 2011 PDF",
+      "review": "Indexed primary text plus downloaded 18-page PDF and visual check of PDF page 16."
+    },
+    {
+      "paperId": "P23",
+      "url": "https://eprint.iacr.org/2013/502.pdf",
+      "version": "ePrint 2013/502",
+      "review": "Indexed primary PDF text, section 4 and appendix proofs; direct raw fetch returned 403."
+    },
+    {
+      "paperId": "P23",
+      "url": "https://souravsengupta.com/publications/2015_dcc.pdf",
+      "version": "DCC 77 (2015), 231-253",
+      "review": "Indexed primary chapter text, Theorems 11/12; no visual-page claim."
+    },
+    {
+      "paperId": "P24",
+      "url": "https://souravsengupta.com/publications/2011_fse.pdf",
+      "version": "Author FSE 2011 PDF",
+      "review": "Indexed primary PDF text, Lemma 1/Equation 8/Corollary 1 and explicit approximation discussion; 19 pages."
+    }
+  ],
+  "totalFailure": {
+    "event": "finish != some cookie",
+    "calibrationRejection": "2^-130",
+    "attackWrongOrMissingMargin": "2^-129",
+    "union": "3*2^-130 < 2^-128",
+    "calibrationSamples": 53687091200,
+    "samplesPerAlignment": 1016985400,
+    "alignments": 16,
+    "independentByteOrRivalScoresRequired": false,
+    "validationRejectionBound": null
+  },
+  "completeR104b5": false,
+  "completeGoal": false
+}

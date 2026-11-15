@@ -2605,6 +2605,15 @@ Sourav Sen Gupta, Subhamoy Maitra, Goutam Paul and Santanu Sarkar,
 *Proof of Empirical RC4 Biases and New Key Correlations*, SAC 2011.
 [Author-hosted paper](https://souravsengupta.com/publications/2011_sac.pdf).
 
+**Confirmed local algebra erratum P22-E1:** the primary PDF's Theorem 9
+and its final proof line simplify `c/N+(1-1/N)/N` incorrectly. With `c`
+denoting the displayed conditional probability, the correction is
+`1/N+(N*c-1)/N^2`. The missing factor `N` also explains the conflict with
+the following numerical illustrations. The exact rational identities and
+counterexample are in `RC4PaperMixture`; the random-association premise
+remains a premise after this algebra correction. The visually reviewed
+PDF is pinned in `rc4-primary-mixture-review.json`.
+
 **Core supporting audit, 56:** the key-length-dependent result in
 Theorem 9 and the internal correlations it actually uses. Its displayed
 probability is approximate and the proof sketch assumes a uniform
@@ -2629,6 +2638,14 @@ shift's score mean and second moment for the all-bin recovery algorithm.
 Santanu Sarkar, Sourav Sen Gupta, Goutam Paul and Subhamoy Maitra,
 *Proving TLS-Attack Related Open Biases of RC4*, ePrint 2013/502.
 [Primary paper](https://eprint.iacr.org/2013/502.pdf).
+
+The [author-hosted journal version](https://souravsengupta.com/publications/2015_dcc.pdf),
+*Designs, Codes and Cryptography* 77 (2015), 231–253,
+DOI `10.1007/s10623-014-0003-0`, renumbers the relevant preprint
+Theorems 10/11 as journal Theorems 11/12. The output-bias statement is
+therefore **preprint Theorem 11 / journal Theorem 12**. The latter still
+uses a uniform complementary-event model; version renumbering does not
+remove the unquantified approximation.
 
 **Core supporting audit, 56:** §4, especially Theorems 10/11 and their
 premises, for key-length multiples including z32. The formulas use

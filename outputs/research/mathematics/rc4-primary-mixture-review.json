@@ -1,0 +1,17 @@
+{
+  "primaryUrl": "https://souravsengupta.com/publications/2011_sac.pdf",
+  "rawPdfSha256": "bdd341de0f6b5e15fc9c07d4c20f0c33f5d01a3f0475e29451eafaa27bfb14e7",
+  "pages": 18,
+  "visuallyReviewedPdfPagesOneBased": [
+    16
+  ],
+  "renderSha256": {
+    "sac-page16.png": "2bf31daa7031fd7acc8a147d10c42a2bee009742bb0d8183f34fbcce61ab4822"
+  },
+  "observation": "Theorem 9 and its final proof line print 1/N+(c-1)/N^2, while the preceding mixture is c/N+(1-1/N)/N. Its exact simplification is 1/N+(N*c-1)/N^2. This algebra correction does not establish the random-association premise.",
+  "reviewMode": "Downloaded primary author PDF and visually inspected rendered page; no extraction-only inference.",
+  "paperId": "P22",
+  "erratumId": "P22-E1",
+  "completePaperScope": false,
+  "renderAndReviewCopyRemoved": true
+}

@@ -1,20 +1,19 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T16:18:37.772333+00:00",
+  "recordedAtUtc": "2026-11-15T16:55:15.324938+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4b.5",
-  "remainingAcceptanceRounds": 10,
-  "remainingWorkUnits": 30,
+  "nextTask": "R10.4c.1",
+  "remainingAcceptanceRounds": 9,
+  "remainingWorkUnits": 28,
   "provisionalFocusedHours": [
-    6.5,
-    13.5
+    5.5,
+    12
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
   "roundOrder": [
-    "R10.4b",
     "R10.4c",
     "R10.4d",
     "R10.4e",
@@ -89,102 +88,10 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4b.5",
-      "round": "R10.4b",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p16-p18.json",
-        "docs/benchmarks/paper-scope-p19-p20.json"
-      ],
-      "focusedHours": [
-        0.5,
-        0.75
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/RC4_BIAS_AUDIT.md",
-        "docs/RC4_SCORE_MOMENTS.md",
-        "docs/RC4_REMEDIATION.md",
-        "docs/RELIABILITY.md"
-      ],
-      "requiredStatements": [
-        "Map P21-P24 statements to the actual required z16/z32 population hypothesis, scoring/moment and finite-sample arithmetic.",
-        "Verify both true-candidate rejection and wrong-candidate survival/exhaustion events; derive their complete wrong-or-none union allocation under the accepted hypothesis.",
-        "Hash-pin cached data/provenance and distinguish empirical support from a population proof. Calibration rejection is included if that route is claimed."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p21-p24.json"
-      ],
-      "validation": "Reuse accepted conditional RC4 proof/data receipts by exact hash and audit the event/budget composition; no new keyspace enumeration or population research.",
-      "rejectClosureIf": [
-        "A cached empirical table is labelled an unconditional population theorem.",
-        "No-result or true-candidate rejection is dropped."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Inventory the cached RC4 table and hypothesis receipts against P21-P24; pin the exact data/version and the population inequalities used by parent theorems."
-        },
-        {
-          "step": 2,
-          "action": "Trace true-candidate rejection and wrong-candidate survival/no-result through the actual finite budgets; check their union, calibration rejection and conditional completeness."
-        },
-        {
-          "step": 3,
-          "action": "Check numerical constants and exact theorem names against the accepted sources; publish the four-paper manifest without a fresh population experiment or an unconditional-law claim."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
-    },
-    {
-      "task": "R10.4b.6",
-      "round": "R10.4b",
-      "dependsOn": [
-        "R10.4b.5"
-      ],
-      "focusedHours": [
-        0.5,
-        0.75
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/RELIABILITY.md",
-        "docs/MD4_ERRATA.md"
-      ],
-      "requiredStatements": [
-        "Join exactly P16-P24 once, preserving every required result subrow and explicit trial law.",
-        "Require all .3-.5 mathematical acceptance evidence; reconcile confirmed versus suspected errata and exact native follow-ups.",
-        "Publish the nine-ID manifest and commit it before advancing to the curve/lattice scope."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p16-p24.json"
-      ],
-      "validation": "Mechanical exact-ID/source/name/premise validation of the three newly accepted submanifests and a coherent commit.",
-      "rejectClosureIf": [
-        "Any required pure-mathematics result remains open in a submanifest."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Load accepted P16-P18, P19-P20 and P21-P24 manifests and reject any unaccepted result subrow."
-        },
-        {
-          "step": 2,
-          "action": "Join exactly nine unique paper IDs; compare shared definitions, event/law allocations, cost units and errata classifications."
-        },
-        {
-          "step": 3,
-          "action": "Validate every evidence pin and delegated follow-up, commit the nine-paper acceptance, and advance directly to R10.4c.1."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
-    },
-    {
       "task": "R10.4c.1",
       "round": "R10.4c",
       "dependsOn": [
-        "R10.4b.6"
+        "docs/benchmarks/paper-scope-p16-p24.json"
       ],
       "focusedHours": [
         0.25,
@@ -1419,11 +1326,10 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496",
-    "docs/benchmarks/paper-scope-p19-p20.json": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f"
+    "docs/benchmarks/paper-scope-p16-p24.json": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4b.5/R1",
+  "currentInternalTask": "R10.4c.1/C1",
   "currentInternalTaskContract": "docs/PURE_MATH_EXECUTION.md",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
@@ -1439,7 +1345,9 @@
     "docs/benchmarks/md4-full-work-source-checkpoint.json",
     "docs/benchmarks/md4-step-work-source-checkpoint.json",
     "docs/benchmarks/md4-d5-work-source-checkpoint.json",
-    "docs/benchmarks/paper-scope-p19-p20.json"
+    "docs/benchmarks/paper-scope-p19-p20.json",
+    "docs/benchmarks/paper-scope-p21-p24.json",
+    "docs/benchmarks/paper-scope-p16-p24.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1448,19 +1356,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "R1",
+      "id": "C1",
       "status": "pending",
-      "action": "Map all four RC4 paper subsets to the exact accepted output-law hypothesis, moment/scoring declarations and cached data provenance; retain every population premise."
+      "action": "Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises."
     },
     {
-      "id": "R2",
+      "id": "C2",
       "status": "pending",
-      "action": "Check the exact capped true-candidate rejection and wrong-candidate survival events and their whole wrong-or-none union, including calibration rejection if any accepted route uses it."
+      "action": "Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly."
     },
     {
-      "id": "R3",
+      "id": "C3",
       "status": "pending",
-      "action": "Validate every selected source declaration, numerical certificate, evidence hash and erratum, then accept and commit the four-paper mathematical scope without new RC4 experiments."
+      "action": "Validate all four paper scopes, exact source/name/evidence pins and complete exhaustion domains, repairing an evidenced required mathematical omission before acceptance."
     }
   ],
   "executionPolicy": {
@@ -1547,6 +1455,113 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "receipt": "docs/benchmarks/paper-scope-p19-p20.json",
       "receiptSha256": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f"
+    },
+    "R10.4b.5": {
+      "task": "R10.4b.5",
+      "round": "R10.4b",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p16-p18.json",
+        "docs/benchmarks/paper-scope-p19-p20.json"
+      ],
+      "focusedHours": [
+        0.5,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RC4_BIAS_AUDIT.md",
+        "docs/RC4_SCORE_MOMENTS.md",
+        "docs/RC4_REMEDIATION.md",
+        "docs/RELIABILITY.md"
+      ],
+      "requiredStatements": [
+        "Map P21-P24 statements to the actual required z16/z32 population hypothesis, scoring/moment and finite-sample arithmetic.",
+        "Verify both true-candidate rejection and wrong-candidate survival/exhaustion events; derive their complete wrong-or-none union allocation under the accepted hypothesis.",
+        "Hash-pin cached data/provenance and distinguish empirical support from a population proof. Calibration rejection is included if that route is claimed."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p21-p24.json"
+      ],
+      "validation": "Reuse accepted conditional RC4 proof/data receipts by exact hash and audit the event/budget composition; no new keyspace enumeration or population research.",
+      "rejectClosureIf": [
+        "A cached empirical table is labelled an unconditional population theorem.",
+        "No-result or true-candidate rejection is dropped."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Inventory the cached RC4 table and hypothesis receipts against P21-P24; pin the exact data/version and the population inequalities used by parent theorems."
+        },
+        {
+          "step": 2,
+          "action": "Trace true-candidate rejection and wrong-candidate survival/no-result through the actual finite budgets; check their union, calibration rejection and conditional completeness."
+        },
+        {
+          "step": 3,
+          "action": "Check numerical constants and exact theorem names against the accepted sources; publish the four-paper manifest without a fresh population experiment or an unconditional-law claim."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "receipt": "docs/benchmarks/paper-scope-p21-p24.json",
+      "receiptSha256": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
+      "acceptanceField": "completeR104b5",
+      "additionalAcceptedRepair": {
+        "id": "P22-E1",
+        "registration": "outputs/research/mathematics/rc4-paper-scope-repair.json",
+        "additionalFocusedHours": [
+          0.25,
+          0.5
+        ],
+        "acceptedBy": "docs/benchmarks/paper-scope-p21-p24.json"
+      }
+    },
+    "R10.4b.6": {
+      "task": "R10.4b.6",
+      "round": "R10.4b",
+      "dependsOn": [
+        "R10.4b.5"
+      ],
+      "focusedHours": [
+        0.5,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RELIABILITY.md",
+        "docs/MD4_ERRATA.md"
+      ],
+      "requiredStatements": [
+        "Join exactly P16-P24 once, preserving every required result subrow and explicit trial law.",
+        "Require all .3-.5 mathematical acceptance evidence; reconcile confirmed versus suspected errata and exact native follow-ups.",
+        "Publish the nine-ID manifest and commit it before advancing to the curve/lattice scope."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p16-p24.json"
+      ],
+      "validation": "Mechanical exact-ID/source/name/premise validation of the three newly accepted submanifests and a coherent commit.",
+      "rejectClosureIf": [
+        "Any required pure-mathematics result remains open in a submanifest."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load accepted P16-P18, P19-P20 and P21-P24 manifests and reject any unaccepted result subrow."
+        },
+        {
+          "step": 2,
+          "action": "Join exactly nine unique paper IDs; compare shared definitions, event/law allocations, cost units and errata classifications."
+        },
+        {
+          "step": 3,
+          "action": "Validate every evidence pin and delegated follow-up, commit the nine-paper acceptance, and advance directly to R10.4c.1."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "receipt": "docs/benchmarks/paper-scope-p16-p24.json",
+      "receiptSha256": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1",
+      "acceptanceField": "completeR104b6"
     }
   },
   "completedUnitWorksheets": {
@@ -1807,7 +1822,33 @@
         "receiptSha256": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
         "acceptanceField": "completeW5"
       }
+    ],
+    "R10.4b.5": [
+      {
+        "id": "R1",
+        "status": "checked",
+        "action": "Map all four RC4 paper subsets to the exact accepted output-law hypothesis, moment/scoring declarations and cached data provenance; retain every population premise.",
+        "receipt": "docs/benchmarks/paper-scope-p21-p24.json",
+        "receiptSha256": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
+        "acceptanceField": "completeR1"
+      },
+      {
+        "id": "R2",
+        "status": "checked",
+        "action": "Check the exact capped true-candidate rejection and wrong-candidate survival events and their whole wrong-or-none union, including calibration rejection if any accepted route uses it.",
+        "receipt": "docs/benchmarks/paper-scope-p21-p24.json",
+        "receiptSha256": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
+        "acceptanceField": "completeR2"
+      },
+      {
+        "id": "R3",
+        "status": "checked",
+        "action": "Validate every selected source declaration, numerical certificate, evidence hash and erratum, then accept and commit the four-paper mathematical scope without new RC4 experiments.",
+        "receipt": "docs/benchmarks/paper-scope-p21-p24.json",
+        "receiptSha256": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
+        "acceptanceField": "completeR3"
+      }
     ]
   },
-  "currentUnitTask": "R10.4b.5"
+  "currentUnitTask": "R10.4c.1"
 }

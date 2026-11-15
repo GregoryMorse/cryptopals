@@ -242,16 +242,16 @@ theorem false_interior_130 {Ω : Type*} [Fintype Ω]
         have h : ¬(-firstLimit position < mean (p position) (f position rival)) := by
           intro badMean
           exact noBad ⟨position, rival, Or.inl badMean⟩
-        convert le_of_not_gt h using 1 <;>
-          fin_cases position <;> norm_num [firstLimit, RC4ScoreMomentTotalTail.radius]
+        convert le_of_not_gt h using 1
+        fin_cases position <;> norm_num [firstLimit, RC4ScoreMomentTotalTail.radius]
       · intro position rival
         have h : ¬(secondLimit position < mean (p position)
             (fun value => (f position rival value)^2)) := by
           intro badSecond
           exact noBad ⟨position, rival, Or.inr badSecond⟩
-        convert le_of_not_gt h using 1 <;>
-          fin_cases position <;> norm_num [secondLimit,
-            RC4ScoreMomentTotalTail.radius, RC4ScoreMoment.varianceCap]
+        convert le_of_not_gt h using 1
+        fin_cases position <;> norm_num [secondLimit,
+          RC4ScoreMomentTotalTail.radius, RC4ScoreMoment.varianceCap]
     obtain ⟨position, rival, wrong⟩ := bad
     exact ⟨(position,rival), guards position rival, wrong⟩
   apply (included.trans (event_mass_le_union mass nonnegative events)).trans

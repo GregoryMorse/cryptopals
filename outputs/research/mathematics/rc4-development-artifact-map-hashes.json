@@ -1,0 +1,14 @@
+{
+  "scope": "Redundant temporary import-artifact maps removed after review; exact hashes retained, source checks and logs preserved.",
+  "removed": true,
+  "sha256": {
+    "outputs/research/mathematics/rc4-paper-scope-development/AuditRC4PaperScope-pre-style-repair.setup.json": "ae89aa513af856dfd5afcf1eee0457898855ea4127e1f15e816d2789e534a3de",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4EmpiricalGate-pre-style-repair.setup.json": "7afdf7ee48969f78833fa1bc5f61ff2c1b8f43c70ce69eebe48534f35c4b7de8",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4EmpiricalInterior-pre-style-repair.setup.json": "29aea9270eefafb31c3b3c0dd552c62428241f06286cee7584bc1eb9114a784a",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4LikelihoodExact-5da2396bbdb5-104p789.setup.json": "4bdf31116714fc4d36df4ca4a2d140041213f4105eb3e19dc210b58fa66a95fc",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4LikelihoodExact-5da2396bbdb5-179p368.setup.json": "4bdf31116714fc4d36df4ca4a2d140041213f4105eb3e19dc210b58fa66a95fc",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4LikelihoodExact-5da2396bbdb5-66p2.setup.json": "d4906dd3caae613b6a251fd70ece2f6896cf7d81cc808b073298a7e053818e4f",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4PaperMixture-9f3ebba9c1d6-1p93.setup.json": "f1821472e45920f871fd336758a215ef56f9a2ec5989c5857b10741a47397fb8",
+    "outputs/research/mathematics/rc4-paper-scope-development/RC4PaperMixture-9f3ebba9c1d6-warning.setup.json": "f1821472e45920f871fd336758a215ef56f9a2ec5989c5857b10741a47397fb8"
+  }
+}

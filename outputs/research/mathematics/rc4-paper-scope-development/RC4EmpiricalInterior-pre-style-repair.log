@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\RC4EmpiricalInterior.lean:245:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Source\Repos\cryptopals\lean\RC4EmpiricalInterior.lean:252:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

@@ -22,6 +22,7 @@ PROJECTION = [
     'completeR104b2',
     'completeR104b3',
     'completeR104b4',
+    'completeR104b5', 'completeR104b6', 'completeR104b',
     'executionContractsSha256',
     'currentMathematicalSubstep', 'currentUnitCheckedSubsteps',
     'nextConcreteAction', 'planRevision', 'currentMD4ImmediateNextStep',
@@ -115,6 +116,7 @@ def main() -> None:
             completeR104a1=state.get('completeR104a1', False),
             completeR104a2=state.get('completeR104a2', False),
             completeR104a=state.get('completeR104a', False),
+            completeR104b=state.get('completeR104b', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
@@ -140,6 +142,7 @@ def main() -> None:
         assert snapshot['completeR104a1'] == state.get('completeR104a1', False)
         assert snapshot['completeR104a2'] == state.get('completeR104a2', False)
         assert snapshot['completeR104a'] == state.get('completeR104a', False)
+        assert snapshot['completeR104b'] == state.get('completeR104b', False)
         assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',

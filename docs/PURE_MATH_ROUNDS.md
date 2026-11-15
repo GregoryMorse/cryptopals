@@ -1,17 +1,17 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **R10.4b.4 / Wang-Naito acceptance**.
-W1-W5 pass in the [29-bundle scope receipt](PAPER_SCOPE_P19_P20_WORK.md):
-109 selected exact declarations, all published Naito Tables 1-21,
-14 errata/model dispositions and twelve component receipts covering a
-union of 2,817 checked names. The corrected 124-condition collision,
-complete source/fallback result and supported word-step bound pass.
-Conditional paper laws remain explicit; actual sampling and optimized
-average are not claimed. This is a reused receipt union, not a new global
-query or fresh combined build. The published baseline remains 8,691.
+Updated 2026-11-15 after **R10.4b / all P16-P24 acceptance**.
+The [nine-paper scope](PAPER_SCOPE_P16_P24_WORK.md) accepts 68 result
+bundles, joining 3,679 unique checked names from its three subscopes.
+This is a receipt union, not a fresh combined query or source build.
+RC4's 265-name refreshed audit includes seven new mixture/erratum lemmas;
+the full operational bound is conditional on the explicit `H_RC4` law and
+includes calibration rejection and wrong/no release. All cached arithmetic
+passes with zero new queries. The visually confirmed SAC 2011 algebra
+error P22-E1 is corrected and Lean proved. Published baseline stays 8,691.
 
-**Next: R10.4b.5/R1**, cached conditional RC4 paper/hypothesis review,
-then R10.4b.6's nine-paper join. No exhaustive experiment is scheduled.
+**Next: R10.4c.1/C1**, finite group search, coordinates and both signs,
+then the accepted Schoof/SEA/eta scope and lattice-domain review in order.
 
 This is the authoritative **pure mathematics** plan.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
@@ -20,9 +20,9 @@ The broader 1-66 goal remains active with separate delegated obligations.
 
 ## Execution procedure for the entire remaining queue
 
-There are **10 acceptance rounds and 30 pending work units**. Every
+There are **9 acceptance rounds and 28 pending work units**. Every
 remaining mathematical obligation and final publication check is assigned
-below. The [agent execution plan](PURE_MATH_EXECUTION.md) expands all 30
+below. The [agent execution plan](PURE_MATH_EXECUTION.md) expands all 28
 units in order into their actual statements, inputs, execution steps,
 validation, rejection conditions, outputs and commit boundaries. Its
 machine-readable source is the
@@ -36,7 +36,7 @@ Commit each coherent checked package while retaining the same open frontier
 across context boundaries. Reuse exact-hash evidence; rebuild only a changed
 source's affected closure until R11's single fresh combined build.
 
-The order is conditional RC4 and the nine-paper join; finite groups,
+The remaining order is finite groups,
 coordinates/signs, Schoof/SEA/eta and lattices; fields, factorization and
 linear maps; the exact 43-paper and 66-challenge probability/errata union;
 complete complexity acceptance; then five reproducible publication rounds.
@@ -71,19 +71,19 @@ contracts are retained as history. They no longer occupy the active work
 queue. The full source returns a distinct padded collision with work at
 most `(n+1)*70,785,455` word steps for every finite list, including computed
 fallback, with an empty whole-failure event. Conditional paper averages
-are separate. Do not restart this completed construction to prepare RC4.
+are separate. Do not restart this completed construction during later paper reviews.
 
 ## Current position and fixed order
 
-**10 execution rounds remain, in two milestones: R10 -> R11.**
-**R0-R9, R10.1-R10.3, both P15 repairs and R10.4a are source-closed. Next: R10.4b.**
-**30 unchecked work units remain in the ten rounds.** The stable cards
-contain 34 registered units; R10.4b.1-R10.4b.4 now pass. Next task: **R10.4b.5**.
+**9 execution rounds remain, in two milestones: R10 -> R11.**
+**R0-R9, R10.1-R10.3, both P15 repairs and R10.4a-b are accepted. Next: R10.4c.**
+**28 unchecked work units remain in the nine rounds.** The stable cards
+contain 34 registered units; R10.4b.1-R10.4b.6 now pass. Next task: **R10.4c.1**.
 The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
 and plan checker enforce the exact order and remaining count. Completion
 of a unit does not close its acceptance round.
 The complete P1-P15 manifest is accepted with 62 result bundles and 187
-exact checked names. Continue the remaining 28 paper entries in their
+exact checked names. Continue the remaining 19 paper entries in their
 fixed order, preserving the accepted domains and conditional laws. The
 [complete R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) closes
 **A6e.1 on the stated mathematical domains**, with a fresh full literal-name
@@ -110,13 +110,14 @@ rounds retain their unfinished gate across context boundaries.
 | 1 | R10: supported complexity, every scoped paper, probability composition and errata | A6e.2 and all 43 paper scopes | Result-level paper scope/domain mapping and any precisely evidenced required mathematical omissions; both complexity witnesses and P15 repairs are checked |
 | 2 | R11: fresh combined source/name/axiom/hash audit and handoff | Mathematical publication | Final inventory, registration and build duration |
 
-The fixed base inventory was 30 acceptance exits; ten remain. Both
-additional P15 repair exits pass and C2 is inactive. Accepting Wang/Naito
-retires exactly the completed .4 unit's **2-5-hour** allowance, leaving
-**6.5-13.5 focused hours plus build waits** across the pending contracts.
-This is a low-confidence reuse-only allowance, not measured work or a
-completion deadline. The prior 8.5-18.5-hour envelope is historical.
-No parent round closes merely because this one work unit passed.
+The fixed base inventory was 30 acceptance exits; nine remain. Both
+additional P15 repairs and the P16-P24 round now pass. The former RC4/join
+1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
+an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
+scope acceptance also retire that repair reserve. The remaining reuse-only
+allowance is **5.5-12 focused hours plus build waits**, low confidence.
+It is not measured elapsed work or a completion deadline. Required new
+mathematics must get its own quantified repair and explicit reforecast.
 
 This forecast assumes the later paper audit can reuse the existing
 proofs. An evidenced required omission must get an exact statement,
@@ -179,7 +180,6 @@ composition, followed by the final combined publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4b | P16–P24, including Wang P19, Naito P20 and the accepted conditional RC4 treatment. | Nine mappings, with MD4 conditions/modification paths, claimed trial laws and amplification event splits explicit. Bound wrong-or-none including exhaustion under stated laws. Empirical RC4 laws remain named hypotheses; do not restart exhaustive RC4 or invent a uniform-key theorem. |
 | R10.4c | P25–P36 plus P30a; M01–M16/A1–A5 and Schoof/SEA receipts. | Thirteen mappings covering both order algorithms, eta modularity, ladders/twists/signs, finite group search and lattice quality/readout. No coordinate sign, rank, separation or prime-type premise hidden in a parent claim. |
 | R10.4d | P37–P41 plus P40a; existing polynomial-factorization, packed/binary/affine and fault-arithmetic maps. | Six mappings covering finite-field maps/ranks, complete factorization/irreducibility and required fault mathematics. Keep oracle interpretation and mixed-host recovery delegated. |
 | R10.4e | All 43 scoped paper entries, the challenge errata ledger and the preceding four mapping receipts. | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
@@ -200,18 +200,16 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **10 acceptance rounds, not 10 short agent turns**. Each must
+These are **9 acceptance rounds, not 9 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
-**Execution priority:** all curve mathematics through R10.3 and both P15
-repairs and the P1-P15 manifest are checked. Complete R10.4b's nine-ID
-manifest, continuing with cached conditional RC4, and retain all accepted law/domain distinctions. Finish the next round in
-register order without routine confirmation. A helper or compiler invocation
-is progress; complete its parent acceptance check before advancing. Keep one
-active mathematical frontier and one owned local compiler. Use waits for
-independent inspection; never edit queued sources or their imports.
+**Execution priority:** R10.4b's nine-paper manifest is accepted. Continue
+with R10.4c.1 finite groups/coordinates/signs, then Schoof/SEA/eta and lattice
+scope review. Preserve all accepted domains and laws. Finish consecutive
+units and whole acceptance rounds without routine confirmation. Keep one
+active mathematical frontier and one owned compiler; never edit live imports.
 
 The allowances below cover focused proof/edit/audit work and assume reuse
 of existing proofs. They exclude build waits, inactive C2 and newly evidenced
@@ -220,7 +218,6 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 1–1.5 | Cached conditional RC4 review and nine-paper manifest; MD4 scope is accepted |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -230,11 +227,11 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **6.5–13.5 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
+| **Total** | **5.5–12 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
-There are **34 registered work units inside 10 acceptance rounds; 30 are unchecked**. Every
+There are **34 registered work units in this schedule; 28 are unchecked across 9 remaining acceptance rounds**. Every
 worksheet has ordered task IDs, exact stop evidence, a resume boundary and
 a commit boundary. The four paper rounds additionally have 43 result-level
 rows. Work units are bounded checkpoints within substantial acceptance
@@ -242,7 +239,6 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4b | .5 conditional RC4, .6 nine-paper acceptance | 2 | `paper-scope-p16-p24.json` |
 | R10.4c | .1 finite search/coordinates, .2 Schoof/SEA/eta, .3 lattices/signs, .4 thirteen-paper acceptance | 4 | `paper-scope-p25-p36.json` |
 | R10.4d | .1 fields/linear maps, .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance | 3 | `paper-scope-p37-p41.json` |
 | R10.4e | .1 exact 43-paper union, .2 all 66 challenge dispositions/budgets, .3 errata reconciliation | 3 | `paper-scope-all-43.json` |
@@ -252,13 +248,13 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 | R11.3 | .1 fresh serial build, .2 failure repair/exact-name audit, .3 checked build publication | 3 | `mathematics-release-source-checkpoint.json` |
 | R11.4 | .1 release completeness, .2 isolated arithmetic evidence, .3 reproducible manifest | 3 | `mathematics-release-manifest.json` |
 | R11.5 | .1 ledger consistency, .2 exact delegated handoffs, .3 final mathematical publication | 3 | `mathematics-release-handoff.json` |
-| **Total** | Full IDs and acceptance contracts are in the cards below. | **30** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
+| **Total** | Full IDs and acceptance contracts are in the cards below. | **28** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
 
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 6.5-13.5-hour allowance follows
-P19-P20 acceptance. Update it at each subsequent round exit; unexpected
+compiler run. The current 5.5-12-hour allowance follows
+complete P16-P24 acceptance. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
 context boundaries.
@@ -507,6 +503,12 @@ retired. The later P16-P18 omission increased the forecast; use the current
 register above rather than the old 32-unit / 6.5-14.5-hour estimate.
 The complete closed card is retained in the planning history.
 
+## Closed R10.4b: all nine paper scopes
+
+The [68-bundle manifest](PAPER_SCOPE_P16_P24_WORK.md) passes. The original
+six-unit card below is retained as checked history, outside the remaining
+acceptance register. All current execution begins at R10.4c.1.
+
 ### R10.4b — papers P16–P24, Wang/Naito and RC4
 
 **Dependency:** R10.4a and existing MD4/collision/RC4 proof and evidence receipts.
@@ -562,8 +564,8 @@ retired only now that the full scoped unit passes. Continue at .5.
 | R10.4b.2 | CHECKED: couple complete construction controllers to work/storage accounting. | The 267-name joined receipt checks generated chains/stages/diamond, cached state advancement, all doubled attempts/preprocessing/verification and explicit payload/dense/sparse counts. Native counter/admission follow-up is named separately. |
 | R10.4b.3 | CHECKED: accept all P16-P18 mathematical scopes. | The 19-bundle manifest joins 597 exact names in 50 root modules, including actual dynamic matching, streaming, manual budgets, complete costs, conditional wrong-or-none bounds and primary errata. Concrete AES laws/native ports remain delegated. |
 | R10.4b.4 | CHECKED: accept all required P19-P20 mathematics. | The 29-bundle receipt maps 109 selected exact declarations, all 21 published tables, complete source/work/fallback, conditional laws and 14 errata/model dispositions against twelve checked components. |
-| R10.4b.5 | Audit P21-P24 and conditional RC4 probability. | Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence. |
-| R10.4b.6 | Validate and commit the nine-ID manifest. | All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job. |
+| R10.4b.5 | CHECKED: accept P21-P24 conditional RC4 and supporting mathematics. | Twenty bundles, 265-name audit, seven new P22-E1 mixture/erratum lemmas, cached arithmetic and the complete 3*2^-130 operational failure bound under explicit H_RC4. |
+| R10.4b.6 | CHECKED: accept the exact nine-paper manifest. | All 68 scoped result bundles, probability/cost domains, source/name/receipt pins and errata pass in paper-scope-p16-p24.json; no new RC4 query or global build is claimed. |
 
 The 2026-11-15 inspection found no general search-program or complete-work
 theorems in `JouxFull`, `ExpandableFull` or `HerdingFull`. Their algebraic
@@ -701,12 +703,10 @@ These completed steps used the former .3 planning reserve of
 fresh-coordinate laws remain explicit premises, with no desired numeric
 tail supplied as a whole-solver assumption and no concrete AES law inferred.
 
-**Current execution:** finish R10.4b.5 conditional RC4, then .6 nine-ID
-acceptance. Each retains 0.5-0.75 focused hours, for a remaining R10.4b
-allowance of **1-1.5 hours** plus build waits. This assumes reuse of accepted
-conditional proofs and cached evidence. A required missing mathematical
-statement needs its own bounded repair and revised estimate. No exhaustive
-RC4 run or unrelated curve rebuild belongs here.
+**Accepted exit:** R10.4b.5 and .6 pass in their four-/nine-paper
+receipts. Their reserves, including the separately registered P22-E1
+algebra repair, are retired. The next mathematical task is R10.4c.1.
+All earlier pending notices within this closed card are historical.
 
 **Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
 
@@ -1229,7 +1229,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
   after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
   It checks round order, detailed cards, 43 paper IDs, allowance sums and
   local links plus existing input anchors and explicit exit checks. It also
-  checks all 30 pending detailed execution contracts, consecutive dependencies,
+  checks all 28 pending detailed execution contracts, consecutive dependencies,
   protected-file exclusion, per-unit budget sums and the five current
   completed probability substeps. It
   does not certify mathematical proofs or close a round. Refresh the
@@ -1296,11 +1296,11 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **10 remain in two
+The initial base schedule was 30 execution rounds; **9 remain in two
 milestones** after R7.4a-c, R7.5, the complete R8 milestone, R9.1, R9.2a,
 the complete R9 milestone and R10.1-R10.3, with both additional P15 repairs and the P1-P15 paper audit now closed.
 C1 is retired without activation. C2 is inactive; it adds one
-precisely scoped round, making 11 remaining, only if its recorded trigger
+precisely scoped round, making 10 remaining, only if its recorded trigger
 occurs. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit

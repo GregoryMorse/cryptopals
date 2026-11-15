@@ -236,12 +236,13 @@ def check() -> dict:
     # exact ID partitions in checked manifests. Remaining cards alone are
     # not the complete paper inventory.
     paper_rounds = ['R10.4a', 'R10.4b', 'R10.4c', 'R10.4d']
-    manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json'}
+    manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json', 'R10.4b': 'paper-scope-p16-p24.json'}
+    acceptance_by_round = {'R10.4a': 'completeR104a', 'R10.4b': 'completeR104b'}
     for round_id in paper_rounds:
         if round_id not in ids:
             assert round_id in manifest_by_round, ('Missing closed paper receipt', round_id)
             receipt = json.loads((ROOT / 'docs/benchmarks' / manifest_by_round[round_id]).read_text(encoding='utf8'))
-            assert receipt['passed'] and receipt['completeR104a'] and not receipt['completeGoal']
+            assert receipt['passed'] and receipt[acceptance_by_round[round_id]] and not receipt['completeGoal']
             assert all(row['mathematicalScopeAccepted'] for row in receipt['rows'])
             paper_partition[round_id] = receipt['paperIds']
     paper_partition = {round_id: paper_partition[round_id] for round_id in paper_rounds}
@@ -277,6 +278,14 @@ def check() -> dict:
     assert len(result_rows) == 43
     # Keep the stable work cards while distinguishing checked work inside an
     # open round. A component checkpoint does not retire its parent round.
+    if 'R10.4b' not in ids:
+        # The original six checked units remain in the stable register even
+        # after their parent acceptance round leaves the remaining queue.
+        closed_card, = re.findall(r'^### R10\.4b [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S)
+        closed_units = re.findall(r'^\| (R10\.4b\.[1-6]) \| ([^|\n]+) \| ([^|\n]+) \|$', closed_card, re.M)
+        assert [row[0] for row in closed_units] == ['R10.4b.'+str(i) for i in range(1,7)]
+        work_units = [dict(task=task,round='R10.4b',action=action.strip(),requiredEvidence=evidence.strip())
+            for task,action,evidence in closed_units] + work_units
     status_path = ROOT / 'docs/benchmarks/pure-math-work-unit-status.json'
     status = json.loads(status_path.read_text(encoding='utf8'))
     assert status['scope'] == 'pure-mathematics'
@@ -329,8 +338,8 @@ def check() -> dict:
                 sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
-    stated_units, stated_rounds, stated_pending = map(int, re.search(
-        r'\*\*(\d+) registered work units inside (\d+) acceptance rounds; (\d+) are unchecked\*\*', plan).groups())
+    stated_units, stated_pending, stated_rounds = map(int, re.search(
+        r'\*\*(\d+) registered work units in this schedule; (\d+) are unchecked across (\d+) remaining acceptance rounds\*\*', plan).groups())
     assert len(work_units) == len({unit['task'] for unit in work_units}) == stated_units
     assert stated_rounds == remaining
     assert stated_pending == len(pending)

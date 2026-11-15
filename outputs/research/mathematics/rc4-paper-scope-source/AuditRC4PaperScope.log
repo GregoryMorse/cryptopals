@@ -1,0 +1,361 @@
+'Cryptopals.RC4ScoreMoment.root_upper_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.root_upper_square_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.sqrt_le_root_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.signed_ceiling_division_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.rounded_weight_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.mean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.centered_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.centered_exponential_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.finite_exponential_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.lower_mean_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.second_moment_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.lower_second_moment_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.false_guard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.upper_weights_bound_score_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.row_false_guard_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMoment.calibration_union_budget_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.sample_event_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.all_mean_false_qualification_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.all_score_moment_false_qualification_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.exact_key_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.integer_key_sum_implies_moment_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.integer_weight_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.histogram_integer_linear_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.histogram_integer_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentJoint.integer_histogram_guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentAttack.direct_moment_attack_budget_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentAttack.near_event_mass_129' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentAttack.direct_integer_wrong_or_no_certificate_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentAttack.actual_uniform_key_attack_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentAttack.accepted_actual_joint_wrong_or_no_certificate_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.counts_interval' depends on axioms: [propext]
+'Cryptopals.RC4ScoreMomentReference.bounded_rounded_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.weights_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.normalized_weights_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.reference_law_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.normalized_weights_dominate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.all_integer_guards_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.keyspace_sums_imply_actual_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.actual_integer_guard_accepted_failure_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentReference.exact_keyspace_bounds_imply_recovery_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentTotalTail.upper_mean_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotalTail.squared_upper_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotalTail.rejection_le_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotalTail.row_rejection_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotalTail.row_false_guard_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.all_rejection_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.all_mean_false_qualification_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.integer_histogram_guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.all_integer_guards_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_second_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_total_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.power_loop_correct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.power_manual_correct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.polynomial_loop_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.eight_term_numerator_eq_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_certified_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ReferencePowerLoop.score_loop_eq_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ReferenceHistogramLoop.tally_eq_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4ReferenceHistogramLoop.tally_resume' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4ReferenceHistogramLoop.tally_bin_le_sample_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ReferenceHistogramLoop.tally_ciphertext_eq_alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4ReferenceHistogramLoop.sixteen_run_query_counter_safe' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.known_prefix_cipher_eq_stream' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.z16_known_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.z32_known_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.observed_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.tally_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationHost.tally_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationDecision.tally_eq_sample_histogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4MomentCalibrationDecision.observed_guard_iff_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4MomentCalibrationDecision.qualified_iff_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationDecision.host_rejection_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4MomentCalibrationDecision.host_total_failure_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4HostMargin56.loop_score_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostMargin56.manual_winner_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostMargin56.other_byte_ne' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4HostMargin56.fold_max_lt' depends on axioms: [propext, Quot.sound]
+'Cryptopals.RC4HostMargin56.runner_up_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostMargin56.manual_margin_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostMargin56.margin_guard_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostMargin56.winner_margin_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4FixedTableGuard56.rows_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4FixedTableGuard56.rows_discrete_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4FixedTableGuard56.first_max_eq_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4FixedTableGuard56.fixed_table_host_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.counts_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.selected_eq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.recover_eq_correct_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.recover_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.finish_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.minimum_query_budget' depends on axioms: [propext]
+'Cryptopals.RC4HostResult56.minimum_query_counter_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4HostResult56.conditional_finish_failure_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk00.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk01.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk02.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk03.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk04.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk05.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk06.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk07.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk08.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk09.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0A.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0B.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0C.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0D.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0E.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk0F.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk10.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk11.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk12.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk13.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk14.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk15.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk16.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk17.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk18.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1A.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1B.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1C.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1D.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1E.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16Chunk1F.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z16.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk00.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk01.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk02.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk03.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk04.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk05.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk06.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk07.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk08.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk09.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0A.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0B.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0C.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0D.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0E.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk0F.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk10.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk11.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk12.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk13.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk14.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk15.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk16.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk17.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk18.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1A.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1B.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1C.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1D.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1E.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32Chunk1F.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Z32.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.excess_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.ceiling_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_weight_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.square_of_rounded_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_weight_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.sum_excess_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.sum_excess_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_sum_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.shape_factor_le_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.abs_excess_le_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.weighted_excess_square_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.abs_excess_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Math.rounded_weighted_square_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Bridge.nat_absolute_difference_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Bridge.xor_l2_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Bridge.reference_mean_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2VarianceBridge.reference_second_le_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z16_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z32_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z16_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z32_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z16_first_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z32_first_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z16_second_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Numeric.z32_second_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z16_reference_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z32_reference_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z16_reference_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z32_reference_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.empirical_reference_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z16_reference_first_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z32_reference_first_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z16_reference_second_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Concrete.z32_reference_second_l2_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.mean_transfer_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.reference_law_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.sum_square_le_reference_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.sum_fourth_le_reference_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.reference_first_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.reference_second_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.reference_second_uniform_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.close_law_implies_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.actual_close_law_implies_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.reference_law_as_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.actual_minus_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4L2Transfer.keyspace_distance_implies_close_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4L2Transfer.keyspace_distance_implies_total_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4LikelihoodExact.correct_candidate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4LikelihoodExact.displaced_candidate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4LikelihoodExact.log_score_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4LikelihoodExact.winner_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4LikelihoodExact.winner_correct_of_strict_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.paper_table_has_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.integer_histogram_guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.all_integer_evidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.row_false_interior_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.false_interior_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.uniform_key_false_interior_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4EmpiricalGate.pass_and_fail_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.first_round_key' depends on axioms: [propext]
+'Cryptopals.RC4KSARepeatedKey.seventeenth_round_reuses_first' depends on axioms: [propext]
+'Cryptopals.RC4KSARepeatedKey.first_ksa_index_reveals_first_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.seventeenth_key_determined_by_first_ksa_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.each_first_key_value_occurs' depends on axioms: [propext]
+'Cryptopals.RC4KSARepeatedKey.forbidden_first_seventeenth_pair' depends on axioms: [propext]
+'Cryptopals.RC4KSARepeatedKey.forbidden_pair_count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.first_value_count_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.conditional_repeat_probability_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KSARepeatedKey.conditional_unequal_probability_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.every_key_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.all_keys_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_probability_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.reachable_card_le_keyspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.permutation_space_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.reachable_support_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.every_key_reachable_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_after_probability_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.reachable_after_support_tiny' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4Likelihood.shifted_lookup' depends on axioms: [propext]
+'Cryptopals.RC4Likelihood.correct_candidate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4Likelihood.displaced_candidate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4Likelihood.indistinguishable_of_shift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4Likelihood.winner_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4Likelihood.winner_correct_of_strict_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4PaperMixture.partition_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4PaperMixture.mixture_of_component_masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4PaperMixture.corrected_keylength_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4PaperMixture.printed_expression_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4PaperMixture.seven_over_N_illustration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.RC4PaperMixture.printed_illustration_below_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.RC4PaperMixture.printed_formula_conflicts_with_mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

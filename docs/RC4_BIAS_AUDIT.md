@@ -1,5 +1,17 @@
 # Challenge 56: bias and estimator audit
 
+Current mathematical scope acceptance, 2026-11-15: the
+[four-paper map](RC4_PAPER_SCOPE_WORK.md) and
+`benchmarks/paper-scope-p21-p24.json` pass 20 bundles and a fresh
+265-name standard-axiom query. The full operational bound is conditional
+on explicit H_RC4 and includes calibration rejection and wrong/no release.
+Seven new Lean lemmas correct the visually confirmed SAC 2011 Theorem 9
+mixture error P22-E1. Cached arithmetic is independently rechecked with
+zero new queries. Earlier run-in-progress/open-stage notices below are
+historical; actual population hypotheses and R11 release validation remain
+explicit and unproved by a passing histogram.
+
+
 ## Current conditional gate (2026-10-17)
 
 The user reopened RC4 before further SEA work. The full requirement remains

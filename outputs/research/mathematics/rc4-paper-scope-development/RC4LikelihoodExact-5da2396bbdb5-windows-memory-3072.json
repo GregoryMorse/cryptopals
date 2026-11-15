@@ -1,0 +1,7 @@
+{
+  "module": "RC4LikelihoodExact",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 3072.605,
+  "peakProcessMemoryMiB": 3022.387
+}

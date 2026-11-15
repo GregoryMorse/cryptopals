@@ -1,30 +1,28 @@
 # Remaining work, in challenge order
 
-## Current mathematics schedule and MD4 checkpoint - 2026-11-15
+## Current complete mathematics schedule - 2026-11-15
 
-The [complete ordered plan](PURE_MATH_ROUNDS.md) covers **10 acceptance
-rounds / 31 pending units**, with 95 ordered execution actions, exact input
-anchors, mathematical statements, dependencies, outputs, rejection checks,
-commit boundaries and allowances. The machine-checked
-[contracts](benchmarks/pure-math-execution-contracts.json) and
-[status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
+The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
+cover **9 acceptance rounds / 28 pending units / 84 ordered actions**.
+Each unit names statements, inputs, dependencies, validation, rejection
+checks, outputs, commit boundaries and a reuse-only allowance.
 
-**Next: R10.4b.4/W3, complete MD4 work accounting.** W1 and the general
-[corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
-committed in `84c49018` with 27 new source modules and 239 checked names.
-No extra implementation shields are required. Continue W3-W5, conditional
-RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
-66-challenge probability/errata crosswalks, complexity acceptance and five
-release rounds. All required pure mathematics remains in this queue.
+**Next: R10.4c.1/C1**, finite groups, coordinates and both signs. The
+[nine-paper P16-P24 manifest](PAPER_SCOPE_P16_P24_WORK.md) accepts 68
+result bundles and a 3,679-name checked receipt union. RC4 retains the
+explicit H_RC4 population premise and full operational rejection/wrong/no
+release bound. Its 265-name refreshed audit includes seven new mixture/
+erratum lemmas correcting the visually confirmed P22-E1 missing factor.
+Cached arithmetic passes without a new query. No required pure mathematics
+from those accepted scoped rows is hidden in a native handoff.
 
-The low-confidence open-gate allowance remains **8.5-18.5 focused hours
-plus build waits**, with no retirement for a partial parent gate. New
-required proof work gets a quantified statement and explicit bounded
-repair/estimate revision. Reuse closed receipts and cached RC4 evidence;
-no new exhaustive run is scheduled. Native/oracle interpretation remains
-delegated. A6e.2, publication and the full goal stay open. The published
-baseline is 8691 until R11's fresh combined build. Earlier notices below
-are historical.
+Continue curve/sign/lattice and field/linear-map scopes, all 43 paper and
+66 challenge failure/errata rows, complexity acceptance and five publication
+rounds. The **5.5-12-hour** reuse-only allowance is low confidence, excludes
+build waits and newly evidenced proofs, and is not measured effort or a
+deadline. New required mathematics gets an exact bounded repair and estimate
+revision. Native/oracle interpretation remains delegated. The baseline is
+8,691 until R11; A6e.2 and the full goal stay open. Earlier notices are history.
 
 ## Historical mathematical probability, errata and shared-tree checkpoint - 2026-11-15
 

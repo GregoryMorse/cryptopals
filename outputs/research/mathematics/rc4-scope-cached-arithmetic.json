@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "dataSha256": {
+    "data/rc4_reference_z16_z32.tsv": "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9",
+    "data/rc4_qualified_56/manifest.json": "09895449ed14f44a165d698f0c7054ddec7d7c70b05770003beddeab1f48a2f0",
+    "data/rc4_qualified_56/total-calibration-53687091200.json": "549bb9f900ebb9a3f39103ea052931f8072b3200fae619367fab82a16d0bad2b",
+    "data/rc4_qualified_56/total-calibration-53687091200-result.json": "ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea",
+    "data/rc4_qualified_56/reference-qualified-1016985400-ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea.json": "1c99f1105c3d95480d7eb39768ebb29a3d83f1fbcfbf7721e38ccf0151383d15",
+    "data/rc4_qualified_56/reference-qualified-1016985400-ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea-result.json": "588a0a34d6de96745d78b201450c793c728a1b98946e7bd04bfca4a5954ba6b7",
+    "data/rc4_empirical_2p39/total-calibration-549755813888.json": "876cdae6abc072d81d6b0a4fabdf7d0ae4cc075332559e44d414561f22164ce3",
+    "data/rc4_empirical_2p39/total-calibration-549755813888-result.json": "c9cebad9e5275abf41077051150b4b26de8d17e49c0c0e2a05bdfbc0cc89c6c5"
+  },
+  "arithmeticCheckerSha256": "9b73ce12b3347946aa4aa2cf755566d9da84f15b3de72176dd025509c614490b",
+  "referenceSamplesPerRow": 35184372088832,
+  "observedGuards": [
+    {
+      "kind": "operational-calibration",
+      "samples": 53687091200,
+      "rows": [
+        {
+          "position": 16,
+          "shifts": 255,
+          "firstAndSecondGuardsPassed": true,
+          "minimumFirstIntegerSlack": 663456809546831158275407,
+          "minimumSecondIntegerSlack": 8379694529263397143382679216758509537978140
+        },
+        {
+          "position": 32,
+          "shifts": 255,
+          "firstAndSecondGuardsPassed": true,
+          "minimumFirstIntegerSlack": 175621006483805674119285,
+          "minimumSecondIntegerSlack": 3078433878885935075226132717517971040262206
+        }
+      ],
+      "populationHypothesisProved": false,
+      "entropyOrIndependenceProvedByHistogram": false
+    },
+    {
+      "kind": "independent-empirical",
+      "samples": 549755813888,
+      "rows": [
+        {
+          "position": 16,
+          "shifts": 255,
+          "firstAndSecondGuardsPassed": true,
+          "minimumFirstIntegerSlack": 3154736435667579109628388,
+          "minimumSecondIntegerSlack": 39813539660670454777058576824377639352086038
+        },
+        {
+          "position": 32,
+          "shifts": 255,
+          "firstAndSecondGuardsPassed": true,
+          "minimumFirstIntegerSlack": 108529542362931906342732,
+          "minimumSecondIntegerSlack": 7836705542381550026067171126072497971904612
+        }
+      ],
+      "populationHypothesisProved": false,
+      "entropyOrIndependenceProvedByHistogram": false
+    }
+  ],
+  "attackQueries": 16271766400,
+  "certifiedMargins": 30,
+  "candidateHex": "4245205355524520544f204452494e4b20594f5552204f56414c54494e45",
+  "minimumMargin": 156552856628800597392781355965920,
+  "operationalTotalQueries": 69958857600,
+  "newQueries": 0,
+  "hostOrCipherCodeImported": false,
+  "populationHypothesisProved": false,
+  "actualKeyspaceEnumerated": false,
+  "conditionalTotalFailureBound": "3*2^-130 < 2^-128",
+  "independentValidationRejectionBound": null,
+  "scope": "Exact arithmetic of cached observations; no entropy, independence, population or unconditional recovery proof."
+}

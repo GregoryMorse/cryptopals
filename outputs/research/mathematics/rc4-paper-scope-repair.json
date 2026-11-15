@@ -1,0 +1,25 @@
+{
+  "task": "R10.4b.5",
+  "repairId": "P22-E1",
+  "status": "source-written-pending-kernel-check",
+  "requiredStatement": "For every nonzero rational N and rational conditional probability c, the paper component mixture c/N+(1-1/N)/N equals 1/N+(N*c-1)/N^2; give an exact N=256,c=7/256 counterexample to the printed expression and retain all random-association premises.",
+  "domain": "Finite rational event masses and arbitrary scalar component masses; no actual-RC4 output-law inference.",
+  "source": "lean/RC4PaperMixture.lean",
+  "primaryEvidence": "outputs/research/mathematics/rc4-primary-mixture-review.json",
+  "reusableDependencies": [
+    "Mathlib finite sums",
+    "rational field algebra",
+    "existing conditional recovery receipts"
+  ],
+  "affectedGate": "P22 scope row inside R10.4b.5",
+  "additionalFocusedHours": [
+    0.25,
+    0.5
+  ],
+  "orderedRepairSteps": [
+    "Prove finite-event partition and its conditional mixture algebra.",
+    "Kernel-check the corrected factor and literal numeric counterexample.",
+    "Register visually confirmed P22-E1 separately from unproved sampling assumptions and accept it in the four-paper scope."
+  ],
+  "completeGoal": false
+}
