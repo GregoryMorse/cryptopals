@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current round: R10.4b. Next task: R10.4b.4/W4, primary-version and trial-law reconciliation.**
+**Current round: R10.4b. Next task: R10.4b.4/W4.b, version/table/example/errata matrix.**
 **10 acceptance rounds / 31 unchecked units remain**, out of 34 registered.
 The [round-by-round plan](PURE_MATH_ROUNDS.md),
 [31 detailed execution contracts](benchmarks/pure-math-execution-contracts.json)
@@ -63,9 +63,19 @@ operations and conditional paper-average claims remain separately labelled.
 The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
 each have a quantified contract, exact inputs and evidence; C5, B5,
 late/preparation, verifier and complete cost composition are all checked.
-Next, finish W4's primary-version/table/correction/example and explicit
-trial-law matrix, then W5's complete P19-P20 acceptance. Reuse all checked
-cost producers. No parent unit or round allowance is retired here.
+The [15-name paper-law component](MD4_PAPER_LAWS_WORK.md) now proves the
+conditional measure tails, finite weighted expected extra count at most
+three, and conditional affine expected-work bound. It keeps both the
+sampling law and paper work-price premise explicit. No actual related-MD4
+sampling law is asserted.
+
+Next, finish the [working primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md)
+with exact checked declaration/receipt rows for every recipe, correction,
+example and law, then reconcile confirmed/suspected errata and complete
+W5's P19-P20 acceptance. The published appendix has Tables 9-21, including
+the final high-c6 recipe. English raw/visual availability is separately
+labelled. Reuse all checked cost and law producers. No parent unit or
+round allowance is retired here.
 
 ## Latest acceptance
 
@@ -118,6 +128,7 @@ live process handle. Do not restart checked constructions or exhaustive RC4.
 python -X utf8 outputs/research/mathematics/checkpoint_md4_d5_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_verifier_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_complete_schedule.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_md4_paper_laws.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_step_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify

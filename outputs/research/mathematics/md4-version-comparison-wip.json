@@ -1,0 +1,43 @@
+{
+  "recordedAtUtc": "2026-11-15T15:44:14.858003+00:00",
+  "status": "working-primary-version-comparison-not-accepted",
+  "pureMathematicsOnly": true,
+  "currentWangPdf": "tmp/pdfs/wang-md4-eurocrypt2005.pdf",
+  "currentWangPdfSha256": "0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4",
+  "reviewedPages": [
+    9,
+    15,
+    16
+  ],
+  "renderSha256": {
+    "page-15.png": "feef86615bc2fcee5b473c44ab421fc67816b6338d6b17045b1f66510c42cd19",
+    "page-16.png": "5095018cb140832713750b0e0e20170831ed86f111ec1000fe13a789c7ec23aa",
+    "page-9.png": "dc997d21d6b3cdf4888ddb74b2b319ebce3f7e730c489ad94dfe07ae2185ca9f"
+  },
+  "observations": [
+    "Table 2 d3/m9 rotation is 11; Table 5 uses the correct 7.",
+    "Table 6 matches the retained 122-condition transcription, including a3,22=1."
+  ],
+  "priorPrimaryEvidence": [
+    "outputs/research/mathematics/md4-primary-review-evidence.json",
+    "outputs/research/mathematics/md4-cached-primary-review-evidence.json"
+  ],
+  "shortEnglishPrimaryUrl": "https://eprint.iacr.org/2005/151.pdf",
+  "shortEnglishPrimaryPages": 5,
+  "shortEnglishReviewMode": "indexed primary PDF text; raw download HTTP 403 and screenshots unavailable",
+  "publishedPrimaryDoi": "https://doi.org/10.1007/11734727_12",
+  "publishedPrimaryPages": "129-145",
+  "publishedPrimaryTextUrl": "https://www.nzdr.ru/data/media/biblio/kolxoz/Cs/CsLn/I/Information%20Security%20and%20Cryptology%20-%20ICISC%202005%2C%208%20conf.%28LNCS3935%2C%20Springer%2C%202006%29%28ISBN%203540333541%29%28469s%29.pdf",
+  "publishedPrimaryReviewMode": "indexed full primary proceedings chapter text; fresh raw PDF and visual pages unavailable",
+  "publishedChapterTableRange": [
+    1,
+    21
+  ],
+  "rawEnglishPdfSha256": null,
+  "rawPublishedChapterSha256": null,
+  "completeEnglishVisualReview": false,
+  "completeW4": false,
+  "completeR104b4": false,
+  "ownReviewRendersRemoved": true,
+  "preexistingPdfCachesPreserved": true
+}

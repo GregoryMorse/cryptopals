@@ -1,0 +1,10 @@
+{
+  "baselineSource": "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-source.txt",
+  "baselineSourceSha256": "1a2cd5a0c0874db9ea33fd4c16ae97102c3c389edc6a90683836fcc8e5635260",
+  "sameFinalImportHeader": true,
+  "importHeaderSha256": "e57942d486c39203104c3779880df42ade5476ed801364504333571162ffc921",
+  "failedImportArtifactExists": true,
+  "failedImportArtifactBytes": 893360,
+  "failedImportArtifactSha256": "6e1d72090dd1458c5bcbc0ef9976409ebb9e770328ab0cae772ad7d76b32d53c",
+  "reason": "2048 MiB OS job reached its cap while reading an existing Mathlib import; reuse the exact contained-import baseline at 3072 MiB. Final source adds two affine-work lemmas without changing imports."
+}

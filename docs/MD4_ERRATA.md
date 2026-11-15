@@ -78,6 +78,15 @@ The primary PDF's SHA-256 is
 this finding applies to those version bytes, not automatically to the
 short English or published ICISC version.
 
+The current W4 comparison separately finds the same literal constant in
+the indexed primary ICISC chapter, section 2, printed page 131. Its raw
+PDF and visual pages remain unavailable, so this is a primary-text
+occurrence, not a second visual confirmation. The short English summary
+does not specify the MD4 round constants. The
+[version matrix](MD4_PRIMARY_VERSION_REVIEW.md) records these evidence
+types and keeps other extraction ambiguities out of the confirmed-print
+errata list. The same four algebraic constant counterexamples apply.
+
 The [checked work/errata component](MD4_FULL_WORK_COMPONENT.md) includes
 four exact results in `MD4PaperVersionErrata55`: equality with the fourth
 IV word, inequality with the actual constant, the correct zero-state and
@@ -486,6 +495,15 @@ transports the required `b2` shield through `a5/d5/c5/b5/a6` and verifies
 the checked signed `d6` branch. The source-order `c6` stage remains open.
 
 ## Probability and complexity qualifications
+
+The [15-name law/expectation component](MD4_PAPER_LAWS_WORK.md) now proves
+the conditional probability statements on failure-prefix events of any
+probability measure, as well as the finite weighted expected additional
+count and work bounds. A `3/4` history-wise contraction gives at most
+three expected **additional** modified trials after the initial candidate.
+The expected-work result also requires its affine price premise and an
+overhead below 33 for a strict three-hash bound. No actual MD4 population
+law or implementation average is silently asserted by those theorems.
 
 The inverse m6 fallback now covers the selector conflict identified in
 Naito's `7/8` calculation for c5,26. The generator still rejects candidates

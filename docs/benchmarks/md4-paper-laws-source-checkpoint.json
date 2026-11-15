@@ -1,0 +1,317 @@
+{
+  "recordedAtUtc": "2026-11-15T15:37:08.856257+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "componentOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "MD4PaperTrialLaws55"
+  ],
+  "theorems": 15,
+  "theoremNames": [
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_mass_tail",
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_prefix_tail",
+    "Cryptopals.MD4PaperTrialLaws55.budget_ratio",
+    "Cryptopals.MD4PaperTrialLaws55.wang_ratio_4282",
+    "Cryptopals.MD4PaperTrialLaws55.naito_ratio_309",
+    "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282",
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_309",
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner",
+    "Cryptopals.MD4PaperTrialLaws55.geometric_extra_sum",
+    "Cryptopals.MD4PaperTrialLaws55.capped_extra_mass_sum",
+    "Cryptopals.MD4PaperTrialLaws55.count_indicator_sum",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_bound",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_less_three"
+  ],
+  "sourceSha256": {
+    "lean/MD4PaperTrialLaws55.lean": "e7cad3a536386b64f51939a8420c3b53cf8921eb7161f6a41aa061c83e7c1eb3",
+    "lean/AuditMD4PaperTrialLaws55.lean": "d47624612068ae04b26ab391f66ba18db9c36d97f0164e67daa39f080c8c2de3"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution7_55.lean": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "lean/MD4Probability55.lean": "66c5f8315a7bf75fbd4097180ef95accfb334c4b7a791cd92a499c86c2831da0"
+  },
+  "projectImportGraph": {
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Reliability": [],
+    "Solution7_55": [
+      "Solution4_30",
+      "Reliability"
+    ],
+    "MD4Probability55": [
+      "Solution7_55"
+    ],
+    "MD4PaperTrialLaws55": [
+      "MD4Probability55"
+    ],
+    "AuditMD4PaperTrialLaws55": [
+      "MD4PaperTrialLaws55"
+    ]
+  },
+  "sourceCompilation": {
+    "MD4PaperTrialLaws55": {
+      "module": "MD4PaperTrialLaws55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.872,
+      "sourceSha256": "e7cad3a536386b64f51939a8420c3b53cf8921eb7161f6a41aa061c83e7c1eb3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4Probability55": "66c5f8315a7bf75fbd4097180ef95accfb334c4b7a791cd92a499c86c2831da0"
+      }
+    },
+    "AuditMD4PaperTrialLaws55": {
+      "module": "AuditMD4PaperTrialLaws55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.023,
+      "sourceSha256": "d47624612068ae04b26ab391f66ba18db9c36d97f0164e67daa39f080c8c2de3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 19,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4Probability55": "66c5f8315a7bf75fbd4097180ef95accfb334c4b7a791cd92a499c86c2831da0",
+        "MD4PaperTrialLaws55": "e7cad3a536386b64f51939a8420c3b53cf8921eb7161f6a41aa061c83e7c1eb3"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "MD4PaperTrialLaws55": {
+      "module": "MD4PaperTrialLaws55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2863.359,
+      "peakProcessMemoryMiB": 2810.586
+    },
+    "AuditMD4PaperTrialLaws55": {
+      "module": "AuditMD4PaperTrialLaws55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2862.648,
+      "peakProcessMemoryMiB": 2809.957
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MD4PaperTrialLaws55.json": "50332d0beeb297ac2572b625d3d2b068d6e0b30c42c0f2595280b1af2cccd788",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4PaperTrialLaws55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4PaperTrialLaws55-windows-memory-3072.json": "e75c531dab3c2c2ed09d42d2e278a4d432dca54b1280e278a64b31d7ef05f32e",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4PaperTrialLaws55.json": "d411f1ee6008389d95e641aee05e50ca2301f7919cb0697ea0eb01da98afd1ca",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4PaperTrialLaws55.log": "092779b19d913e375c56f7bd16c6acf28764916cb89f0b20def9e934e12fc7da",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4PaperTrialLaws55-windows-memory-3072.json": "81997053ddd92f71343d65a9224f2012bf3b4aa01d5f3e4b697f0d5d64f7e73e"
+  },
+  "axiomDependencies": {
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_mass_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_prefix_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.budget_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.wang_ratio_4282": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.naito_ratio_309": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_309": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.geometric_extra_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.capped_extra_mass_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.count_indicator_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_less_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/md4-paper-laws-development/AuditMD4PaperTrialLaws55-before-affine-cost-check.json": "40b98ff460b98ecfcdfd2fa4c131a95538e3dead2be6a26eb9df75c808b67e8d",
+    "outputs/research/mathematics/md4-paper-laws-development/AuditMD4PaperTrialLaws55-before-affine-cost-memory.json": "540e0f32feac92025fa97e4fcc0cfb02041951aa32b5f58d6973462699108e1e",
+    "outputs/research/mathematics/md4-paper-laws-development/AuditMD4PaperTrialLaws55-before-affine-cost-source.txt": "a93ee9c2d3ffe5a4bc049cd49dc68c9d19e127b25767cd62d575658862d10218",
+    "outputs/research/mathematics/md4-paper-laws-development/AuditMD4PaperTrialLaws55-before-affine-cost.log": "07f850cf1d315f1c7c667c2932b79addbe29342d4a7ab93724a6d2d59f082a48",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-1-1p25.json": "089be405b817836bf1568d9b2c1760c124f398f95308c7323c1911887bca2455",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-1-1p25.log": "a009f5ef8504c1b8ede3ab4420f20be4b74005bc73519c2383484b935c03fddc",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-source.txt": "1a2cd5a0c0874db9ea33fd4c16ae97102c3c389edc6a90683836fcc8e5635260",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-windows-memory-2048.json": "cc506d6c7381fcdb8d4ef0ae077fe1f262647a991abf0154c47bdcbe28666bbc",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-before-affine-cost-check.json": "3df6c694b38347aa6ee69490bb5c9bad78abfb2edd68cc12fe66531fb3965651",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-before-affine-cost-memory.json": "b4ec7e0a3f35aff5deac326390041dbfb630c695f5cf7b0187596389f7f4c12d",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-before-affine-cost-source.txt": "1a2cd5a0c0874db9ea33fd4c16ae97102c3c389edc6a90683836fcc8e5635260",
+    "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-before-affine-cost.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "retainedEvidenceSha256": {
+    "docs/MD4_PAPER_LAWS_WORK.md": "a7a5efcb049e557bb12c67ef9e3d6995bf0f4d187a77af3429e1f21cefbae724",
+    "outputs/research/mathematics/md4-paper-laws-audit-plan.json": "237b316ba0f2ca4bcedff37201b1adbe00647f0739a86b488a23ab628b820d25",
+    "outputs/research/mathematics/md4-paper-laws-import-baseline.json": "bade5239899670c812a862fb4c55077fc9fe1b7b3378d6c2d8bbbe3e4facae4a",
+    "outputs/research/mathematics/checkpoint_md4_paper_laws.py": "94719a66461be45a1a999fc298271a4384e84e42a4b4c245d23e137049d6f997",
+    "outputs/research/mathematics/run_md4_paper_laws_source.py": "7f140bbbc001409cbf6674751a53a11faee5812f88c4c9869c0c84119071a81c",
+    "outputs/research/mathematics/run_md4_paper_laws_with_os_cap.py": "5ba2435fd28dce9e9ed0d39f2da49058131c4cc257d279f4f808672f8c4fe533"
+  },
+  "sourceCompilerSeconds": 14.872,
+  "exactNameQuerySeconds": 12.023,
+  "parentReceiptSha256": {
+    "docs/benchmarks/md4-complete-schedule-source-checkpoint.json": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+    "docs/benchmarks/md4-paper-source-checkpoint.json": "fc637e4ac1e1cd18a4d2bc85155c928dfa24c7b310f0e55a4a8b3f3e3b477a5c"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "initialLargerCapBaselineReuse": {
+    "baselineSource": "outputs/research/mathematics/md4-paper-laws-development/MD4PaperTrialLaws55-1a2cd5a0c087-source.txt",
+    "baselineSourceSha256": "1a2cd5a0c0874db9ea33fd4c16ae97102c3c389edc6a90683836fcc8e5635260",
+    "sameFinalImportHeader": true,
+    "importHeaderSha256": "e57942d486c39203104c3779880df42ade5476ed801364504333571162ffc921",
+    "failedImportArtifactExists": true,
+    "failedImportArtifactBytes": 893360,
+    "failedImportArtifactSha256": "6e1d72090dd1458c5bcbc0ef9976409ebb9e770328ab0cae772ad7d76b32d53c",
+    "reason": "2048 MiB OS job reached its cap while reading an existing Mathlib import; reuse the exact contained-import baseline at 3072 MiB. Final source adds two affine-work lemmas without changing imports."
+  },
+  "priorReceiptUnionNames": 2802,
+  "disjointNewNames": 15,
+  "checkedReceiptUnionNames": 2817,
+  "freshJoined2817Query": false,
+  "freshCombinedSourceBuild": false,
+  "conditionalPaperLawsProved": true,
+  "finiteWeightedTailIdentityProved": true,
+  "finiteExpectedAdditionalTrialBoundProved": true,
+  "expectedAdditionalTrialCap": 3,
+  "conditionalExpectedPaperWorkProved": true,
+  "expectedPaperBasePrice": 87,
+  "pricePerAdditionalTrial": 8,
+  "expectedPaperBasePlusTrialsCap": 111,
+  "strictThreeHashRequiresOverheadBelow": 33,
+  "wangFailureNumerator": 1003,
+  "wangFailureDenominator": 1024,
+  "wangRetryCount": 4282,
+  "naitoFailureNumerator": 3,
+  "naitoFailureDenominator": 4,
+  "naitoRetryCount": 309,
+  "naitoInnerCandidateChecks": 524288,
+  "probabilityMeasureHypothesesExplicit": true,
+  "conditionalContractionHypothesesExplicit": true,
+  "independenceRequired": false,
+  "actualMD4SamplingLawProved": false,
+  "actualPaperOptimizedAverageProved": false,
+  "completeW3": true,
+  "completeW4": false,
+  "completeR104b4": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.4",
+  "nextMathematicalObligation": "W4: finish primary-version/table/example/errata matrix; W5: exact P19-P20 acceptance"
+}

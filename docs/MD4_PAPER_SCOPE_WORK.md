@@ -142,6 +142,22 @@ allowance stays retained until W4/W5 acceptance; no round or unit is retired.
 
 ## W4: primary-version and probability review
 
+The quantified probability bridge now passes in the
+[15-name paper-law component](MD4_PAPER_LAWS_WORK.md): for any probability
+measure and consecutive failure-prefix events starting at the whole sample
+space, a per-stage mass contraction by `1003/1024` or `3/4` implies the
+4282- or 309-check `2^-128` bound. The same `3/4` law must imply an expected
+number of additional modified trials at most three in every finite cap.
+The finite weighted tail-sum identity, geometric bound and expected
+additional count at most three are checked. The affine expected-work
+theorem retains its explicit price and overhead premises. Existing exact
+retry arithmetic and fair-bit enumerations are inputs. This is a checked
+W4 law/expectation transport inside the retained allowance, not a claim
+that actual MD4 bits satisfy the law. The
+[working primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md) remains
+pending complete declaration/receipt and errata rows; cover the published
+appendix through Table 21 and keep unavailable raw/visual evidence explicit.
+
 Existing primary evidence retains the Wang Table 2 rotation typo, Table 6
 transcription and English Naito b2/b1 selector-guard counterexample. The
 paper ledger is 48+26+13+24=111 before unspecified overhead; strictly less

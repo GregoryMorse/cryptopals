@@ -1,0 +1,48 @@
+{
+  "modules": [
+    "MD4PaperTrialLaws55"
+  ],
+  "theoremNames": [
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_mass_tail",
+    "Cryptopals.MD4PaperTrialLaws55.adaptive_prefix_tail",
+    "Cryptopals.MD4PaperTrialLaws55.budget_ratio",
+    "Cryptopals.MD4PaperTrialLaws55.wang_ratio_4282",
+    "Cryptopals.MD4PaperTrialLaws55.naito_ratio_309",
+    "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282",
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_309",
+    "Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner",
+    "Cryptopals.MD4PaperTrialLaws55.geometric_extra_sum",
+    "Cryptopals.MD4PaperTrialLaws55.capped_extra_mass_sum",
+    "Cryptopals.MD4PaperTrialLaws55.count_indicator_sum",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_bound",
+    "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_less_three"
+  ],
+  "order": [
+    "Hex",
+    "Solution1_2",
+    "MerkleDamgard",
+    "Search",
+    "Solution1_3",
+    "Solution4_30",
+    "Reliability",
+    "Solution7_55",
+    "MD4Probability55",
+    "MD4PaperTrialLaws55",
+    "AuditMD4PaperTrialLaws55"
+  ],
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution7_55.lean": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "lean/MD4Probability55.lean": "66c5f8315a7bf75fbd4097180ef95accfb334c4b7a791cd92a499c86c2831da0",
+    "lean/MD4PaperTrialLaws55.lean": "e7cad3a536386b64f51939a8420c3b53cf8921eb7161f6a41aa061c83e7c1eb3",
+    "lean/AuditMD4PaperTrialLaws55.lean": "d47624612068ae04b26ab391f66ba18db9c36d97f0164e67daa39f080c8c2de3"
+  }
+}

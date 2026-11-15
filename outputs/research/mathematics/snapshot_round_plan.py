@@ -38,6 +38,8 @@ PIN_PATHS = [
     'docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md', 'docs/PAPER_SCOPE_P16_P18_WORK.md',
     'docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md',
     'docs/MD4_PAPER_SCOPE_WORK.md',
+    'docs/MD4_PRIMARY_VERSION_REVIEW.md',
+    'outputs/research/mathematics/md4-version-comparison-wip.json',
     'outputs/research/mathematics/snapshot_round_plan.py',
 ]
 

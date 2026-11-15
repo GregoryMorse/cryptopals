@@ -1,0 +1,15 @@
+'Cryptopals.MD4PaperTrialLaws55.adaptive_mass_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.adaptive_prefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.budget_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.wang_ratio_4282' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.naito_ratio_309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.naito_conditional_309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.geometric_extra_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.capped_extra_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.count_indicator_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

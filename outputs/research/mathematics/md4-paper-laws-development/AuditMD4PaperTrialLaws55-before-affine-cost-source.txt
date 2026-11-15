@@ -1,0 +1,15 @@
+import MD4PaperTrialLaws55
+
+#print axioms Cryptopals.MD4PaperTrialLaws55.adaptive_mass_tail
+#print axioms Cryptopals.MD4PaperTrialLaws55.adaptive_prefix_tail
+#print axioms Cryptopals.MD4PaperTrialLaws55.budget_ratio
+#print axioms Cryptopals.MD4PaperTrialLaws55.wang_ratio_4282
+#print axioms Cryptopals.MD4PaperTrialLaws55.naito_ratio_309
+#print axioms Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282
+#print axioms Cryptopals.MD4PaperTrialLaws55.naito_conditional_309
+#print axioms Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner
+#print axioms Cryptopals.MD4PaperTrialLaws55.geometric_extra_sum
+#print axioms Cryptopals.MD4PaperTrialLaws55.capped_extra_mass_sum
+#print axioms Cryptopals.MD4PaperTrialLaws55.count_indicator_sum
+#print axioms Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum
+#print axioms Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound

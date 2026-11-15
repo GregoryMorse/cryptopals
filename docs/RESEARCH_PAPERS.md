@@ -9,10 +9,15 @@ commit boundaries and allowances. The machine-checked
 [contracts](benchmarks/pure-math-execution-contracts.json) and
 [status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
 
-**Next: R10.4b.4/W3, complete MD4 work accounting.** W1 and the general
+**Next: R10.4b.4/W4.b, version/table/example/errata matrix.** W1 and the general
 [corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
 committed in `84c49018` with 27 new source modules and 239 checked names.
-No extra implementation shields are required. Continue W3-W5, conditional
+No extra implementation shields are required. W3's complete measured
+source/cost composition passes in [55 names](MD4_COMPLETE_SCHEDULE_WORK.md),
+committed in `2066bec1`. The [15-name law component](MD4_PAPER_LAWS_WORK.md)
+also proves conditional measure tails and finite expected-count/work
+transport, preserving explicit law and price premises. Complete the
+[primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md), then W5, conditional
 RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
 66-challenge probability/errata crosswalks, complexity acceptance and five
 release rounds. All required pure mathematics remains in this queue.

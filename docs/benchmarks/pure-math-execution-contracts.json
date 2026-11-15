@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T15:08:18.785935+00:00",
+  "recordedAtUtc": "2026-11-15T15:46:55.876001+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -115,7 +115,11 @@
         "docs/benchmarks/md4-d5-work-source-checkpoint.json",
         "lean/MD4HostC5Replay55.lean",
         "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
-        "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
+        "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+        "docs/MD4_PAPER_LAWS_WORK.md",
+        "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+        "docs/MD4_PRIMARY_VERSION_REVIEW.md",
+        "outputs/research/mathematics/md4-version-comparison-wip.json"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
@@ -1744,9 +1748,19 @@
       "status": "pending",
       "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
       "repairSteps": [
-        "Reuse the hash-pinned eight-page Japanese visual review and cached-file classifications; finish the independent short-English/published-ICISC version/result comparison.",
-        "Compare condition/modifier/free-bit tables and worked examples across required primary versions; reuse the already checked Japanese third-round-constant counterexamples and reconcile which versions contain that confirmed erratum.",
-        "Connect confirmed errors to exact algebraic counterexamples and every success/average claim to an explicit proved or hypothesized law, including dependence and unpriced overhead."
+        "Reuse the 15-name checked conditional probability/expectation component: measure-valued failure-prefix contractions, exact 4282/309/2^19 tails, finite weighted expected extra count at most three and conditional affine expected work; all distribution and price hypotheses remain explicit.",
+        "Reuse both hash-pinned primary review records and the new current-Wang visual comparison; use the working version matrix to map all required English/Japanese/published sections and all 21 published tables to exact checked declarations and domains.",
+        "Reconcile condition/modifier/free-bit tables and worked compression/full-digest words. Keep raw-PDF/visual availability separate from indexed primary-text review, and do not repeat unavailable download attempts or invent version hashes.",
+        "Connect confirmed errors to algebraic counterexamples and classify the remaining published extraction ambiguities conservatively; only accept W4 after every required matrix row, law, example and erratum disposition is checked."
+      ],
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+        "sha256": "c08473bad7bc4910265a32fed578174d8c64a72bf843d7db5b15940af9bde4c7",
+        "acceptanceField": "conditionalPaperLawsProved"
+      },
+      "remainingSubtasks": [
+        "W4.b-version-table-example-matrix",
+        "W4.c-confirmed-suspected-errata-join"
       ]
     },
     {

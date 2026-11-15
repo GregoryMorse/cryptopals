@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T15:08:18.788711+00:00",
+  "recordedAtUtc": "2026-11-15T15:46:55.878805+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "304c26dcde5dd165facde6c6165dd6ff0e9daff66f041947667ed23375c3a902",
+  "planSha256": "1b54e84bd11263c5ecad480aa839ec273ac17f7d874c88763761c025a3fe1415",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
+  "currentProofMap": "docs/MD4_PAPER_LAWS_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -468,7 +468,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4b.4/W4: reconcile each required Wang/Naito primary version, table, interference correction, worked example and trial law. Reuse the complete source/cost and corrected-124-condition receipts; retain explicit fair-bit/dependence hypotheses, complete failure events and confirmed/suspected errata. Then finish W5 P19-P20 acceptance before conditional RC4.",
+  "nextConcreteAction": "R10.4b.4/W4.b-version-matrix: attach exact checked declaration/receipt/domain rows to all required Wang/Naito recipes, corrections, worked examples and laws in docs/MD4_PRIMARY_VERSION_REVIEW.md, including published Tables 9-21. Reuse the 15-name conditional law/expectation receipt, retain raw/visual evidence qualifications and reconcile confirmed/suspected errata before W4/W5 acceptance.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1460,7 +1460,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-15: R10.4b.4/W3 accepted in 55 exact new names: actual selector prices, complete measured source, distinct padded collision, all-attempt/fallback bound (n+1)*70,785,455 and an empty whole failure event. Next R10.4b.4/W4, then W5. Ten acceptance rounds/31 units remain; all five W3 packages pass. Parent allowance 8.5-18.5 focused hours plus build waits stays retained.",
+  "planRevision": "2026-11-15: R10.4b.4/W4 conditional laws/expectations pass in 15 exact names: measure tails for 4282/309/2^19 checks, weighted finite tail identity, expected extra count at most three and conditional affine expected work. Current-Wang tables 2/5/6 visually match the earlier transcription; primary version matrix is retained as incomplete. Next R10.4b.4/W4.b-version-matrix. Ten rounds/31 units and the full 8.5-18.5-hour allowance plus build waits remain.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2851,7 +2851,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "c28c1dc1285d23c9e47931bac054f3ce164abfe5f21d57048ce0fb8bfa983fdf",
+  "executionContractsSha256": "1e724c37d21b47b22b1930db2d10f93518435b3f258f8364f9c46e034cb88b5a",
   "currentMathematicalSubstep": "R10.4b.4/W4",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -2870,7 +2870,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "R10.4b.4/W4",
+  "nextInternalMathematicalTask": "R10.4b.4/W4.b-version-matrix",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2886,8 +2886,8 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4b.4/W4",
-  "currentMathematicalNextContract": "Complete W4 primary-version/table/correction/example and trial-law reconciliation for Wang/Naito, preserving version hashes, exact endpoints and explicit distribution/dependence hypotheses. W1-W3, all 124-condition collision and complete supported source/cost proofs are accepted; only W4/W5 can close R10.4b.4.",
+  "nextInternalTask": "R10.4b.4/W4.b-version-matrix",
+  "currentMathematicalNextContract": "Complete the working primary-version/table/example/errata matrix against exact checked theorem declarations and receipt pins, preserving conditional sampling and affine work models. Include all 21 published tables, confirmed algebraic errors and conservative extraction dispositions. English raw/visual checks remain explicitly unavailable, separate from indexed primary-text evidence.",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
     "exitCode": 0,
@@ -3174,7 +3174,7 @@
   ],
   "currentMD4Paper124Receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
   "currentMD4Paper124CheckedNames": 239,
-  "currentMD4CheckedReceiptUnionNames": 2802,
+  "currentMD4CheckedReceiptUnionNames": 2817,
   "currentMD4FreshJoined2303Query": false,
   "currentMathematicalProgressCommit": "09c1f47e",
   "currentMD4FullWorkLastSourceCheck": {
@@ -4323,5 +4323,40 @@
   "currentMD4CompleteW3Proved": true,
   "currentMD4PerAttemptUnitStepCap": 70785455,
   "currentMD4MeasuredWholeFailureEventEmpty": true,
-  "currentMD4FreshJoined2802Query": false
+  "currentMD4FreshJoined2802Query": false,
+  "currentMD4PaperLawsLastSourceCheck": {
+    "module": "AuditMD4PaperTrialLaws55",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 12.023,
+    "sourceSha256": "d47624612068ae04b26ab391f66ba18db9c36d97f0164e67daa39f080c8c2de3",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 19,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+      "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+      "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+      "MD4Probability55": "66c5f8315a7bf75fbd4097180ef95accfb334c4b7a791cd92a499c86c2831da0",
+      "MD4PaperTrialLaws55": "e7cad3a536386b64f51939a8420c3b53cf8921eb7161f6a41aa061c83e7c1eb3"
+    }
+  },
+  "currentMD4PaperLawsReceipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+  "currentMD4PaperLawsCheckedNames": 15,
+  "currentMD4ConditionalPaperLawsProved": true,
+  "currentMD4FiniteExpectedExtraTrialBoundProved": true,
+  "currentMD4ActualSamplingLawProved": false,
+  "currentMD4ActualOptimizedAverageProved": false,
+  "currentMD4PrimaryVersionWorkingMap": "docs/MD4_PRIMARY_VERSION_REVIEW.md",
+  "currentMD4PrimaryVersionWorkingEvidence": "outputs/research/mathematics/md4-version-comparison-wip.json",
+  "currentMD4FreshJoined2817Query": false
 }

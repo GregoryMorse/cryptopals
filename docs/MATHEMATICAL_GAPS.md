@@ -9,7 +9,7 @@ commit boundaries and allowances. The machine-checked
 [contracts](benchmarks/pure-math-execution-contracts.json) and
 [status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
 
-**Next: R10.4b.4/W4, primary-version and trial-law reconciliation.** W1 and the general
+**Next: R10.4b.4/W4.b, version/table/example/errata matrix.** W1 and the general
 [corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
 committed in `84c49018` with 27 new source modules and 239 checked names.
 No extra implementation shields are required. W3 now passes; continue W4-W5, conditional
@@ -39,7 +39,13 @@ closes W3: actual selector operation prices, exact whole source result,
 collision correctness and at most `(n+1)*70,785,455` unit word steps for
 every finite input list. Failed attempts and the computed fallback are
 included; the complete wrong-or-no-result event is empty. W4/W5 and the
-parent paper acceptance gate remain open.
+parent paper acceptance gate remain open. The
+[15-name paper-law component](MD4_PAPER_LAWS_WORK.md) now proves the
+conditional measure tails and finite expected-count/work transport, with
+the actual sampling and affine paper-price premises explicit. Complete
+the result-level [primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md)
+before W4/W5 acceptance; it includes all 21 published tables and separates
+the unavailable English raw/visual checks from indexed primary text.
 
 The low-confidence open-gate allowance remains **8.5-18.5 focused hours
 plus build waits**, with no retirement for a partial parent gate. New

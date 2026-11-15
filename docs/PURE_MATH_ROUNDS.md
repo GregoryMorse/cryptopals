@@ -1,9 +1,10 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **complete measured MD4 source/cost composition**
-and its 55-name source/axiom check. Preparation and earlier stages remain accepted in
+Updated 2026-11-15 after the **15-name conditional paper-law/expectation check**.
+The 55-name complete measured MD4 source/cost composition is accepted in
+`2066bec1`. Preparation and earlier stages remain accepted in
 `09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. **W3 is checked.**
-Next: **R10.4b.4/W4**, primary-version and trial-law reconciliation;
+Next: **R10.4b.4/W4.b**, primary-version/table/example/errata matrix;
 the parent paper acceptance gate remains open.
 The corrected 124-condition MD4 collision is proved in 27 new modules with
 239 exact checked names. W4-W5 remain open. P16-P18 already pass with
@@ -37,7 +38,11 @@ components remain reusable evidence inside an open parent round.
 The current internal sequence is explicit in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md): W1 source closure and W2 corrected
 paper collision and W3 complete source-shaped word-step work pass; W4 primary-version
-and trial-law reconciliation, then W5 P19-P20 acceptance remain. The pinned
+and trial-law reconciliation, then W5 P19-P20 acceptance remain. W4's
+conditional measure and finite expected-count/work transport now passes
+in the [15-name component](MD4_PAPER_LAWS_WORK.md); the
+[working version matrix](MD4_PRIMARY_VERSION_REVIEW.md) still needs its
+complete result-level declaration/receipt and errata join. The pinned
 failed W3 draft is historical diagnostic evidence. Generic accounting and
 the direct-field concrete adapter now pass in the
 [34-name component](MD4_FULL_WORK_COMPONENT.md). Continue with the exact
@@ -111,10 +116,14 @@ tail checks prove the actual 43/1/73 schedule units. Complete preparation
 measured program and the accepted weighted reference budget. Reuse this
 receipt instead of reopening the completed source/cost construction.
 
-1. **W4:** finish the Wang/Naito version/table/correction/example matrix.
+1. **W4.b:** finish the Wang/Naito version/table/correction/example matrix.
    Map each probability to its exact event and stated sampling/dependence
    law. Keep conditional paper averages separate from the proved complete
    finite implementation budget and deterministic fallback guarantee.
+   Reuse the checked conditional measure tails, finite weighted tail-sum
+   identity, expected extra count at most three, and conditional expected
+   work bound. Do not reopen that law transport. Include all published
+   appendix Tables 9-21, with every recipe's actual guard/domain.
 2. **W5:** validate and commit every required P19-P20 result row, exact
    name, premise, erratum and receipt before accepting R10.4b.4.
 3. **R10.4b.5-.6:** reconcile the accepted cached RC4 hypothesis and full
