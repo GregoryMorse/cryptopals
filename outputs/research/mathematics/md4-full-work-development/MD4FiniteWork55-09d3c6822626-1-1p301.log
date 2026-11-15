@@ -1,0 +1,71 @@
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:182:9: error: unsolved goals
+case none
+Input Bytes : Type
+attempt : Input → Report Bytes
+select : Input → Option (Nat × Bytes)
+same : ∀ (input : Input), (attempt input).result = select input
+fallback : Input
+inputs : List Input
+returned : (scan attempt inputs 1).result = none
+⊢ (match (scan attempt inputs 1).result with
+      | some val => scan attempt inputs 1
+      | none =>
+        { result := Option.map (fun result => (inputs.length + 1, result.snd)) (select fallback),
+          work := (scan attempt inputs 1).work + (attempt fallback).work }).result =
+    Option.map (fun result => (inputs.length + 1, result.snd)) (select fallback)
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:183:19: error: Tactic `rfl` failed: The left-hand side
+  (have earlier := scan attempt inputs 1;
+    match earlier.result with
+    | some val => earlier
+    | none =>
+      have last := attempt fallback;
+      { result := Option.map (fun result => (inputs.length + 1, result.snd)) last.result,
+        work := earlier.work + last.work }).result
+is not definitionally equal to the right-hand side
+  match some result with
+  | some result => some result
+  | none => Option.map (fun result => (inputs.length + 1, result.snd)) (select fallback)
+
+case some
+Input Bytes : Type
+attempt : Input → Report Bytes
+select : Input → Option (Nat × Bytes)
+same : ∀ (input : Input), (attempt input).result = select input
+fallback : Input
+inputs : List Input
+result : Nat × Bytes
+returned : (scan attempt inputs 1).result = some result
+⊢ (have earlier := scan attempt inputs 1;
+      match earlier.result with
+      | some val => earlier
+      | none =>
+        have last := attempt fallback;
+        { result := Option.map (fun result => (inputs.length + 1, result.snd)) last.result,
+          work := earlier.work + last.work }).result =
+    match some result with
+    | some result => some result
+    | none => Option.map (fun result => (inputs.length + 1, result.snd)) (select fallback)
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:192:12: error: Type mismatch: After simplification, term
+  Nat.add_le_add earlier last
+ has type
+  (scan attempt inputs 1).work + (attempt fallback).work ≤ inputs.length * cap + cap
+but is expected to have type
+  (match (scan attempt inputs 1).result with
+      | some val => scan attempt inputs 1
+      | none =>
+        { result := Option.map (fun result => (inputs.length + 1, result.snd)) (attempt fallback).result,
+          work := (scan attempt inputs 1).work + (attempt fallback).work }).work ≤
+    inputs.length * cap + cap
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:195:25: error: Application type mismatch: The argument
+  earlier
+has type
+  (scan attempt inputs 1).work ≤ inputs.length * cap
+but is expected to have type
+  (match (scan attempt inputs 1).result with
+      | some val => scan attempt inputs 1
+      | none =>
+        { result := Option.map (fun result => (inputs.length + 1, result.snd)) (attempt fallback).result,
+          work := (scan attempt inputs 1).work + (attempt fallback).work }).work ≤
+    inputs.length * cap
+in the application
+  Nat.le_trans earlier

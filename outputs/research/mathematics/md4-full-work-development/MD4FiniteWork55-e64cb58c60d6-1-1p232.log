@@ -1,0 +1,61 @@
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:68:27: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  editBound block
+of type
+  (select block).edits.le (editsPerTrial * (select block).trials)
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:145:24: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  current
+of type `(attempt input).work.le cap`
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:168:5: error: unexpected token 'prefix'; expected '(', ':=', 'rec', '|' or term
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:168:12: error: unexpected token ':='; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:170:20: error: unexpected token '|'; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:182:9: error: unsolved goals
+case none
+Input Bytes : Type
+attempt : Input → Report Bytes
+select : Input → Option (Nat × Bytes)
+same : ∀ (input : Input), (attempt input).result = select input
+fallback : Input
+inputs : List Input
+returned : (scan attempt inputs 1).result = none
+⊢ sorry.result = Option.map (fun result => (inputs.length + 1, result.snd)) (select fallback)
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:182:23: warning: This simp argument is unused:
+  same
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:188:7: error: unexpected token 'prefix'; expected '(', ':=', '|' or term
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:188:7: error: Missing cases:
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:187:75: error: unsolved goals
+Input Bytes : Type
+attempt : Input → Report Bytes
+cap : Nat
+bounded : ∀ (input : Input), (attempt input).work ≤ cap
+fallback : Input
+inputs : List Input
+⊢ (complete attempt fallback inputs).work ≤ (inputs.length + 1) * cap
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:188:13: error: unexpected token ':='; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:192:77: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:200:88: error: unsolved goals
+Input Bytes : Type
+attempt : Input → Report Bytes
+fallback : Input
+inputs : List Input
+failed : (scan attempt inputs 1).result = none
+⊢ sorry.work = (List.map (fun input => (attempt input).work) inputs).sum + (attempt fallback).work
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:201:23: warning: This simp argument is unused:
+  failed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [complete, scan_failure_work attempt inputs 1 failed]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:201:31: warning: This simp argument is unused:
+  scan_failure_work attempt inputs 1 failed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [complete, failed]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MD4FiniteWork55.lean:201:13: warning: declaration uses `sorry`

@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\MD4CompleteWork55.lean:115:2: error: Type mismatch
+  congrArg
+    (fun earlier =>
+      match earlier with
+      | some result => some result
+      | none => Option.map (fun result => (inputs.length + 1, result.2)) (select fallback))
+    (counted_eq_host select inputs 1)
+has type
+  (match MD4FiniteWork55.counted select inputs 1 with
+    | some result => some result
+    | none => Option.map (fun result => (inputs.length + 1, result.2)) (select fallback)) =
+    match MD4HostRetry55.countedSearchWith select inputs 1 with
+    | some result => some result
+    | none => Option.map (fun result => (inputs.length + 1, result.2)) (select fallback)
+but is expected to have type
+  (match MD4FiniteWork55.counted select inputs 1 with
+    | some result => some result
+    | none => Option.map (fun result => (inputs.length + 1, result.2)) (select fallback)) =
+    match MD4HostRetry55.countedSearchWith select inputs 1 with
+    | some result => some result
+    | none => Option.map (fun result => (inputs.length + 1, result.2)) (select fallback)

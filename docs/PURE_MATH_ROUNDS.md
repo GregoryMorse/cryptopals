@@ -34,9 +34,11 @@ The current internal sequence is explicit in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md): W1 source closure and W2 corrected
 paper collision pass; W3 complete source-shaped work, W4 primary-version
 and trial-law reconciliation, then W5 P19-P20 acceptance remain. The pinned
-failed W3 draft is diagnostic evidence. Repair it through generic callback
-algebra and a thin concrete adapter, rather than repeatedly unfolding the
-full MD4 selector during generic accounting proofs.
+failed W3 draft is historical diagnostic evidence. Generic accounting and
+the direct-field concrete adapter now pass in the
+[34-name component](MD4_FULL_WORK_COMPONENT.md). Continue with the exact
+preparation/verifier schedule-price tasks in the MD4 worksheet; the mixed
+whole-call prices are not yet a complete primitive-step bound.
 
 After that, finish the conditional RC4 review and nine-paper join before
 advancing to curve/sign/lattice mathematics, fields/linear maps, all 43

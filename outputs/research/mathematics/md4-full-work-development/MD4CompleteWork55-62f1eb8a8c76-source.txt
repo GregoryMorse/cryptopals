@@ -1,0 +1,49 @@
+import MD4FiniteWork55
+import MD4SearchWork55
+import MD4HostComplete55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 2000000
+
+/-! Complete source-shaped accounting in named API units. Generic report
+algebra is proved without importing MD4. The thin adapter below instantiates
+the actual selector, byte encoder, independent verifier and zero fallback.
+Preparation/verification prices refer to whole calls, not CPU instructions. -/
+namespace Cryptopals.MD4CompleteWork55
+
+open MD4SourceByteBridge55
+abbrev Bytes := MD4HostComplete55.Bytes
+abbrev Block := MD4HostProgram55.Block
+abbrev Prices := MD4FiniteWork55.Prices
+abbrev Report := MD4FiniteWork55.Report Bytes
+
+attribute [local irreducible] MD4SearchWork55.select MD4HostProgram55.program
+  MD4NaitoSearch55.selectCandidate MD4HostSelector55.hostSelection
+  MD4HostComplete55.independentCheck
+
+def rawFrom (prices : Prices) (source : Option Block) : Report :=
+  MD4FiniteWork55.rawFields (fun block => (MD4SearchWork55.select block).result)
+    (fun block => (MD4SearchWork55.select block).trials)
+    (fun block => (MD4SearchWork55.select block).edits) encode prices source
+
+theorem raw_from_result (prices : Prices) (source : Option Block) :
+    (rawFrom prices source).result =
+      (source.bind MD4HostSelector55.hostSelection).map (fun result => (result.1, encode result.2)) :=
+  MD4FiniteWork55.raw_fields_result
+    (fun block => (MD4SearchWork55.select block).result) MD4HostSelector55.hostSelection
+    (fun block => (MD4SearchWork55.select block).trials)
+    (fun block => (MD4SearchWork55.select block).edits) encode
+    (fun block => (MD4SearchWork55.select_result block).trans
+      (MD4HostSelector55.host_selection_eq_model block).symm) prices source
+
+def raw (prices : Prices) (input : Bytes) : Report :=
+  rawFrom prices (MD4HostProgram55.program (decode input))
+
+theorem raw_result (prices : Prices) (input : Bytes) :
+    (raw prices input).result = MD4HostComplete55.rawBytes input :=
+  raw_from_result prices (MD4HostProgram55.program (decode input))
+
+run_cmd Lean.logInfo "after-raw-projection"
+
+end Cryptopals.MD4CompleteWork55

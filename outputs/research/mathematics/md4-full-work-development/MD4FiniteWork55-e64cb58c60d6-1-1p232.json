@@ -1,0 +1,15 @@
+{
+  "module": "MD4FiniteWork55",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.232,
+  "sourceSha256": "e64cb58c60d69885b14bddc8c4decb76710c1f626fca16375b61edfeb9983460",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 61,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

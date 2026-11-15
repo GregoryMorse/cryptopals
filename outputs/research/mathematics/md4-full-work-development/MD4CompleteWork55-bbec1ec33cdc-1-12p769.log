@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\MD4CompleteWork55.lean:117:71: error: Invalid projection: Type of
+  result
+is not known; cannot resolve projection `2`

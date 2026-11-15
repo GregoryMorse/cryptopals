@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\MD4CompleteWork55.lean:115:2: error: Tactic `rfl` failed: The left-hand side
+  match MD4HostRetry55.countedSearchWith MD4HostComplete55.verifiedBytes inputs 1 with
+  | some result => some result
+  | none =>
+    Option.map (fun result => (inputs.length + 1, result.2)) (MD4HostComplete55.verifiedBytes MD4HostRetry55.zeroBytes)
+is not definitionally equal to the right-hand side
+  match MD4HostRetry55.countedSearchWith MD4HostComplete55.verifiedBytes inputs 1 with
+  | some result => some result
+  | none =>
+    Option.map (fun result => (inputs.length + 1, result.2)) (MD4HostComplete55.verifiedBytes MD4HostRetry55.zeroBytes)
+
+prices : Prices
+inputs : List Bytes
+⊢ (match MD4HostRetry55.countedSearchWith MD4HostComplete55.verifiedBytes inputs 1 with
+    | some result => some result
+    | none =>
+      Option.map (fun result => (inputs.length + 1, result.2))
+        (MD4HostComplete55.verifiedBytes MD4HostRetry55.zeroBytes)) =
+    match MD4HostRetry55.countedSearchWith MD4HostComplete55.verifiedBytes inputs 1 with
+    | some result => some result
+    | none =>
+      Option.map (fun result => (inputs.length + 1, result.2))
+        (MD4HostComplete55.verifiedBytes MD4HostRetry55.zeroBytes)

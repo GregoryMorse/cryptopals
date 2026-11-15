@@ -18,11 +18,16 @@ without the two source-only a5 shields. W1's 151-source/2041-name check and
 the 23-name table/guard/selector extension remain accepted. The new receipt
 union has 2303 disjoint names; no fresh combined query is claimed.
 
-Follow [W3-W5](MD4_PAPER_SCOPE_WORK.md) in order: generic callback work
-projection, concrete source adapter, all-attempt/fallback accounting and
-supported schedule prices; then primary-version/trial-law reconciliation
-and exact P19-P20 acceptance. The actual Japanese primary is cached; two
-other cached files are website printouts. Preserve these distinctions.
+The [34-name work/errata component](MD4_FULL_WORK_COMPONENT.md) now checks
+complete weighted source accounting through failed attempts, verification
+and fallback. It also confirms the Japanese report's printed third-round
+constant error. All eight Japanese pages are visually reviewed.
+
+Next, follow [W3.b-W3.d](MD4_PAPER_SCOPE_WORK.md): derive concrete preparation
+and verifier schedule prices, then substitute them into the checked full
+outer bound. P and V still price whole calls, so W3 remains open. Reuse
+the accepted generic/direct-field adapter rather than restart that repair.
+Finish W4 version/trial-law reconciliation and W5 P19-P20 acceptance next.
 The parent .4 unit remains open and no round allowance is retired.
 
 ## Latest acceptance
@@ -73,6 +78,7 @@ boundary is not a round exit. Preserve exact remaining statements and any
 live process handle. Do not restart checked constructions or exhaustive RC4.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_dynamic.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_paper_scope_p16_p18.py verify

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T09:12:10.797153+00:00",
+  "recordedAtUtc": "2026-11-15T09:48:36.703253+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -106,7 +106,9 @@
         "docs/benchmarks/md4-paper-source-checkpoint.json",
         "docs/MD4_PAPER124_WORK.md",
         "docs/benchmarks/md4-paper124-source-checkpoint.json",
-        "lean/MD4SearchWork55.lean"
+        "lean/MD4SearchWork55.lean",
+        "docs/MD4_FULL_WORK_COMPONENT.md",
+        "docs/benchmarks/md4-full-work-source-checkpoint.json"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
@@ -132,11 +134,11 @@
         },
         {
           "step": 2,
-          "action": "Finish W3 with generic selector/encoding/verification callbacks, prove projection and counted-loop bounds abstractly, then instantiate the actual source through thin adapters."
+          "action": "Reuse checked generic/direct-field accounting and prove concrete preparation/verifier schedule-price producers; preserve the actual reset selector and every guard/replay branch."
         },
         {
           "step": 3,
-          "action": "Charge preparation, every tested candidate and edit, failed outer attempts, independent verification and zero-input fallback; attach available primitive/step schedule bounds and label unresolved price assumptions explicitly."
+          "action": "Substitute complete preparation/verifier prices into the accepted all-attempt/fallback bound, keeping primitive/step, other-operation and whole-call units explicit."
         },
         {
           "step": 4,
@@ -1494,7 +1496,8 @@
     "docs/benchmarks/paper-scope-p16-p18.json",
     "docs/benchmarks/md4-paper-source-checkpoint.json",
     "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
-    "docs/benchmarks/md4-paper124-source-checkpoint.json"
+    "docs/benchmarks/md4-paper124-source-checkpoint.json",
+    "docs/benchmarks/md4-full-work-source-checkpoint.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1521,11 +1524,25 @@
       "status": "pending",
       "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
       "repairSteps": [
-        "Prove result and work projection lemmas for abstract selector, encoder and verifier callbacks; do not unfold the concrete MD4 search circuit in generic proofs.",
-        "Instantiate the existing select_result and host_selection_eq_model endpoints in a thin adapter, preserving the actual reset-based selector.",
-        "Induct over the capped outer scan and zero-input completion, charging every failed attempt and independent verification and proving result equality with the existing complete source.",
-        "Derive preparation and verifier primitive/step prices from existing schedule lemmas where available; record any missing concrete schedule inequality as an exact bounded repair before claiming complete primitive work.",
-        "Compile the full source closure and every new exact name; retain failed draft/cap evidence and distinguish supported units from the unproved three-hash average."
+        "Reuse the checked generic/direct-field adapter and complete all-attempt weighted accounting; do not restart the old failed record-projection repair.",
+        "Prove preparation result refinement and complete finite forward/inverse-step schedule prices from the actual early/late stage lists, including skipped and replay/guard branches.",
+        "Prove verifier schedule prices for stepWord/holds/allConditions and both complete padded digests, including exceptional indices and short-circuit bounds; separate other operation units.",
+        "Substitute the proved preparation/verifier prices into the complete weighted report and join correctness and all failed attempts plus zero-input fallback.",
+        "Compile all changed sources and query every new exact endpoint before accepting the complete W3 primitive/step-price obligation; retain explicit model/average-law boundaries."
+      ],
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/md4-full-work-source-checkpoint.json",
+        "sha256": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2",
+        "acceptanceField": "completeWeightedOuterWorkProved"
+      },
+      "remainingSubtasks": [
+        "W3.b-preparation-schedule",
+        "W3.c-verifier-schedule",
+        "W3.d-full-cost-composition"
+      ],
+      "remainingFocusedHoursWithinExistingAllowance": [
+        1,
+        2
       ]
     },
     {
@@ -1533,7 +1550,7 @@
       "status": "pending",
       "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
       "repairSteps": [
-        "Hash-pin and classify each cached PDF; finish visual review of Japanese report pages 4-8 after the already inspected pages 1-3.",
+        "Reuse the hash-pinned eight-page Japanese visual review and cached-file classifications; finish the independent short-English/published-ICISC version/result comparison.",
         "Compare condition/modifier/free-bit tables and examples across primary versions; check the suspected printed third-round constant against the manual MD4 definition before classifying it.",
         "Connect confirmed errors to exact algebraic counterexamples and every success/average claim to an explicit proved or hypothesized law, including dependence and unpriced overhead."
       ]

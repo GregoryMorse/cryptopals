@@ -1,0 +1,46 @@
+import MD4FiniteWork55
+import MD4SearchWork55
+import MD4HostComplete55
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 2000000
+
+/-! Complete source-shaped accounting in named API units. Generic report
+algebra is proved without importing MD4. The thin adapter below instantiates
+the actual selector, byte encoder, independent verifier and zero fallback.
+Preparation/verification prices refer to whole calls, not CPU instructions. -/
+namespace Cryptopals.MD4CompleteWork55
+
+open MD4SourceByteBridge55
+abbrev Bytes := MD4HostComplete55.Bytes
+abbrev Block := MD4HostProgram55.Block
+abbrev Prices := MD4FiniteWork55.Prices
+abbrev Report := MD4FiniteWork55.Report Bytes
+
+attribute [local irreducible] MD4SearchWork55.select MD4HostProgram55.program
+  MD4NaitoSearch55.selectCandidate MD4HostSelector55.hostSelection
+  MD4HostComplete55.independentCheck
+
+def selection (block : Block) : MD4FiniteWork55.Selection Block :=
+  let selected := MD4SearchWork55.select block
+  ⟨selected.result, selected.trials, selected.edits⟩
+
+theorem selection_result (block : Block) :
+    (selection block).result = MD4HostSelector55.hostSelection block := by
+  dsimp only [selection]
+  exact (MD4SearchWork55.select_result block).trans
+    (MD4HostSelector55.host_selection_eq_model block).symm
+
+theorem selection_trials (block : Block) : (selection block).trials ≤ 2 ^ 19 - 1 := by
+  dsimp only [selection]
+  exact MD4SearchWork55.select_trials block
+
+theorem selection_edits (block : Block) :
+    (selection block).edits ≤ 19 * (selection block).trials := by
+  dsimp only [selection]
+  exact MD4SearchWork55.select_edits block
+
+run_cmd Lean.logInfo "after-selector-projections"
+
+end Cryptopals.MD4CompleteWork55

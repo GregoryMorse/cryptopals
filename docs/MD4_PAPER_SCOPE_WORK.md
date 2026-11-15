@@ -10,7 +10,7 @@ Native implementation/global challenge runners stay outside this workstream.
 | --- | --- | --- |
 | W1 | Checked: existing differential, correction, selector, verifier and deterministic-completion closure. | [151-source checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md): 144 rebuilt, seven shared exact-hash sources reused; 2041 existing names, standard axioms only. |
 | W2 | Checked: corrected paper path without the two source-only a5 shields. | [27-source/239-name checkpoint](MD4_PAPER124_WORK.md), committed in `84c49018`. Every 16-word block satisfying the 122 printed conditions plus Naito's two fixes yields distinct manually encoded messages with equal ordinary padded MD4 digests. |
-| W3 | Pending: couple actual reset-based selection and capped outer completion to complete finite work. | Source-equivalent reports charge preparation, every candidate/edit, failed attempt, independent verifier and zero-input fallback. Distinguish full API-call prices, primitive/step schedule bounds and the conditional paper average. |
+| W3 | Weighted source accounting checked; complete primitive/step prices still pending. | Source-equivalent reports charge preparation, every candidate/edit, failed attempt, independent verifier and zero-input fallback. Distinguish full API-call prices, primitive/step schedule bounds and the conditional paper average. |
 | W4 | Pending: reconcile every required primary version, correction and trial law. | Exact version/page/table mapping, confirmed algebraic errata, worked examples and explicit unproved fair-bit/related-trial laws. Classify cached website printouts separately from actual papers. |
 | W5 | Pending: publish the exact P19-P20 result matrix and acceptance. | Every required result has domain, exact names, source/receipt hashes, cost units, trial law and errata. W1-W4 must pass; only then advance to R10.4b.5. |
 
@@ -34,39 +34,51 @@ The old 126-condition source theorem and deterministic completion remain
 unchanged. No fixture or stronger-domain theorem substitutes for the
 accepted corrected-paper implication.
 
-## W3: ordered complete-work repair
+## W3: weighted accounting checked; concrete schedule prices next
 
-The pinned full candidate is
-`outputs/research/mathematics/drafts/MD4CompleteWork55-full.lean`.
-Its first concrete raw-result refinement exhausted compiler memory; the
-definition-only isolation passed. Retained OS 3072/4096 failures and
-internal -M2048 exhaustion are diagnostic evidence, not an accepted proof.
-Do not edit the pinned draft or repeat the same expensive unfolding.
+The [34-name work/errata component](MD4_FULL_WORK_COMPONENT.md) now checks
+complete result equality, all failed attempts, independent verification,
+fallback work and the complete weighted bound. The old pinned unsuccessful
+draft remains historical evidence. Do not reimplement its accounting.
 
-1. Copy the candidate into a fresh working source. Parameterize selector,
-   encoder and verifier callbacks so generic accounting does not unfold
-   the concrete MD4 circuit. Prove raw-result projection abstractly.
-2. Use `MD4SearchWork55.select_result` and the host selector equivalence
-   in a thin concrete adapter. Preserve reset semantics, selected candidate
-   order, full failed-test count and incremental-edit count.
-3. Prove independent-verifier projection and capped outer-scan induction,
-   including every failed outer attempt and the final zero-input attempt.
-   Join result equality with the already checked complete source.
-4. Prove the complete weighted finite-work bound. Attach concrete finite
-   preparation and verifier schedule bounds where available. If a necessary
-   primitive/step inequality is missing, state and price that exact repair
-   before claiming full primitive work. An opaque API weight alone does not
-   prove an elementary instruction bound.
-5. Compile the changed closure, check all new literal names/standard axioms
-   and issue an exact-source component receipt. Label units explicitly;
-   never infer the paper's average three-hash claim from a weighted API bound.
+The accepted generic report algebra passes without importing MD4. The
+concrete adapter passes the selector's existing result/trial/edit fields
+directly, avoiding the extra record projection that caused the earlier
+memory failure. It preserves the actual reset selector and complete source.
+`complete_correct_with_work` joins the distinct ordinary padded collision
+and complete weighted cost in one endpoint.
 
-The [23-name selector checkpoint](MD4_PAPER_EXTENSIONS_WORK.md) is reusable:
-it counts actual indexed trials, all tail tests and selected edits. Its
-selection-only schedule price deliberately excludes preparation, full
-verification and non-step work. The existing source's deterministic
-zero-input completion makes wrong/no-answer events empty for every finite
-random prefix; that is separate from the papers' average-work model.
+The next ordered tasks inside W3 are:
+
+1. **W3.b: preparation schedule.** Instrument the finite preparation stages
+   in `MD4HostEarlyProgram55`/`MD4HostProgram55` and the late sequence in
+   `MD4ExecutableSource55`. Prove result equality and a complete finite
+   forward/inverse-step bound from the actual stage/bit lists. Include
+   skip branches, signed repairs and every protected-state replay/guard.
+   Reuse the proved stage equations; do not assume the desired final price.
+2. **W3.c: verifier schedule.** Instrument `MD4Path55.stepWord`/`holds`,
+   the complete condition-list check and the independent padded-digest
+   verifier. Count prefix folds from their actual indices, short-circuit
+   branches conservatively, and both complete digests of 64-byte messages.
+   Separate forward/inverse steps from other operations and byte/control
+   costs. Derive an explicit finite price rather than assign V by fiat.
+3. **W3.d: full cost composition.** Substitute those two proved schedule
+   prices into the accepted complete weighted report, join every failed
+   attempt and the zero-input fallback, compile the changed source closure
+   and query every new exact endpoint. Only then accept the complete W3
+   primitive/step-price obligation and advance to W4/W5 acceptance.
+
+The checked selector schedule gives C=43, H=73 and E=1, hence complete
+mixed work at most `(n+1)*(P+V+73+135*(2^19-1))`. P and V still denote whole
+preparation and verifier prices. This is not a complete primitive-step
+bound until the next two price producers pass. No average three-hash or
+concrete population claim follows from the formula. Actual source
+completion retains its zero wrong/no-answer probability independently.
+
+Allow 1-2 focused hours for these named price/composition tasks within the
+retained .4 audit allowance, with low confidence; this is not measured
+elapsed effort. An evidenced additional missing schedule gets an explicit
+statement and repricing before proceeding. No round or unit is retired.
 
 ## W4: primary-version and probability review
 
@@ -79,10 +91,11 @@ term nor the empirical/fair-bit law may disappear from the final mapping.
 The repository cache now provides the actual scanned eight-page Japanese
 report, `tmp/pdfs/naito-md4-technical-report.pdf`, SHA-256
 `7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4`.
-Pages 1-3 have been visually inspected. Review pages 4-8 next: modification
-and free-bit tables, corrections, examples and work/probability claims.
-The suspected printed third-round additive constant on page 3 needs an
-explicit comparison with the manual MD4 definition before classification.
+All eight pages have now been visually inspected. The retained review
+evidence identifies modification/free-bit tables, corrections, examples
+and work/probability claims. Four new checked erratum endpoints confirm
+that page 3 prints the fourth IV word as the third-round constant. The
+full cross-version/result mapping and trial-law acceptance remain open.
 
 The cached 18-page Wang PDF has SHA-256
 `0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4`;

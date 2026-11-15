@@ -68,6 +68,23 @@ supply that premise.
 
 ## Independently verified paper errors
 
+### Japanese report, printed page 359: the third-round constant is an IV word
+
+The actual eight-page scanned report, PDF page 3, first line of the left
+column, prints third-round `t = 0x10325476`. This is MD4's fourth initial
+state word. The third-round additive constant is `0x6ed9eba1`.
+The primary PDF's SHA-256 is
+`7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4`;
+this finding applies to those version bytes, not automatically to the
+short English or published ICISC version.
+
+The [checked work/errata component](MD4_FULL_WORK_COMPONENT.md) includes
+four exact results in `MD4PaperVersionErrata55`: equality with the fourth
+IV word, inequality with the actual constant, the correct zero-state and
+zero-word third-round update, and a counterexample using the printed
+constant. The manual MD4 definition supplies the correct update directly;
+no library hash implementation is used for this correction.
+
 ### Naito English section 2.2: the c2 shield uses b1, not b2
 
 The [five-page English ePrint](https://eprint.iacr.org/2005/151.pdf),

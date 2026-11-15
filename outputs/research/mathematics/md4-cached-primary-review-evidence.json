@@ -1,0 +1,115 @@
+{
+  "recordedDate": "2026-11-15",
+  "pureMathematicsOnly": true,
+  "cachedFiles": [
+    {
+      "path": "tmp/pdfs/naito-md4-technical-report.pdf",
+      "sha256": "7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4",
+      "bytes": 908947,
+      "pages": 8,
+      "kind": "actual-paper"
+    },
+    {
+      "path": "tmp/pdfs/wang-md4-eurocrypt2005.pdf",
+      "sha256": "0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4",
+      "bytes": 160208,
+      "pages": 18,
+      "kind": "actual-paper"
+    },
+    {
+      "path": "tmp/pdfs/naito-md4-eprint-2005-151.pdf",
+      "sha256": "87c7db767a279cbe6a39dd414f75d4587862564bfeaefc71b1ad60ffb42f337d",
+      "bytes": 14137,
+      "pages": 3,
+      "kind": "website-printout-not-full-paper"
+    },
+    {
+      "path": "tmp/pdfs/naito-md4-icisc2005.pdf",
+      "sha256": "3a1b33a6a241a29504c4933d4b8b16f2ba2613410cafb384be7003756ed66654",
+      "bytes": 247087,
+      "pages": 13,
+      "kind": "website-printout-not-full-paper"
+    }
+  ],
+  "japaneseVisualReviewPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "printedPages": [
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364
+  ],
+  "observations": [
+    {
+      "pdfPage": 3,
+      "printedPage": 359,
+      "location": "MD4 description, first line of left column",
+      "printed": "third-round t=0x10325476",
+      "status": "confirmed visually and by the four source/name-checked MD4PaperVersionErrata55 results",
+      "manualDefinition": "lean/Solution4_30.lean roundStep uses 0x6ed9eba1; 0x10325476 is initial d0",
+      "proofModule": "lean/MD4PaperVersionErrata55.lean"
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 360,
+      "location": "Table 1 c5,27 modification",
+      "observed": "c2 extra equality is a2,18=b1,18; compare short-English b2 prose separately"
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 361,
+      "location": "Section 4.1.1 and Tables 2-3",
+      "observed": "d5/c5 interference, fair-bit 7/8 and 3/4 factors; m14 carry issue needs existing word-level errata endpoints"
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 362,
+      "location": "Table 4, Tables 5-6 and Section 4.3.1",
+      "observed": "c5,29 replacement, missing a6,30=0 and b4,32=c4,32, product 21/1024"
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 363,
+      "location": "Table 7 and Section 5.2",
+      "observed": "printed d4,i+19=0 conflicts with selector-shield algebra; 19 selected m11 bits and 2^19 related candidates; independence not established by enumeration"
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 364,
+      "location": "Table 8, work analysis and conclusion",
+      "observed": "worked M/M-prime/M-star collision, 48+26+13+24 plus unspecified extra steps; paper-model average is not a complete source worst-case bound"
+    }
+  ],
+  "priorReviewEvidence": "outputs/research/mathematics/md4-primary-review-evidence.json",
+  "priorReviewSupersededOnlyForJapaneseCacheAvailability": true,
+  "allRequiredVersionComparisonsComplete": false,
+  "primaryInputsPreserved": true,
+  "preexistingRendersPreserved": true,
+  "ownRendersRemoved": true,
+  "ownRenderDirectory": "outputs/research/mathematics/md4-japanese-primary-review",
+  "completeW4": false,
+  "completeR104b4": false,
+  "reviewedRenderSha256": {
+    "page-1.png": "6ae1caa317f84650367818763089a5bd229181b06208a270b41d991a69914f01",
+    "page-2.png": "d0c50ba26956676b473c78fc4c85f55b56c7054de7a08381e3e1e4f2a6883d94",
+    "page-3.png": "5546c222af5d13b0a375fb9b490b6182ae572a54f567573018f39ef09923f8c7",
+    "page-4.png": "5010b4820e39631b501ffbe8781a6d22a34bc8d634d4b2f07cba498bf4f7ad07",
+    "page-5.png": "be8d9c14df3ed3d272fa8f5b9180248b1533460768d75416c7198883c54741c8",
+    "page-6.png": "82fb6c9a34e1715e4d6cfaa16c2a8b8612504cc89fd6adfd502af73e493d68a3",
+    "page-7.png": "e96464f075d142a95e5400c0d3b0bb29e24176552681f941b6dc981fa4363c0e",
+    "page-8.png": "1b7e30b94db434c5000fb7c0fb082cf8aa91e2d344265f3b6b4c207fc76b64d5"
+  },
+  "renderEvidence": "The eight review renders were removed after visual inspection; the original cached paper and all preexisting renders are preserved."
+}

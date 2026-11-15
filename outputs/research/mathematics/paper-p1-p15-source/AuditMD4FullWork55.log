@@ -1,0 +1,36 @@
+'Cryptopals.MD4FiniteWork55.raw_from_result' depends on axioms: [propext]
+'Cryptopals.MD4FiniteWork55.raw_fields_result' depends on axioms: [propext]
+'Cryptopals.MD4FiniteWork55.raw_from_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4FiniteWork55.raw_fields_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4FiniteWork55.verify_result' does not depend on any axioms
+'Cryptopals.MD4FiniteWork55.verify_work' does not depend on any axioms
+'Cryptopals.MD4FiniteWork55.verify_rejection_charged' depends on axioms: [propext]
+'Cryptopals.MD4FiniteWork55.scan_result' does not depend on any axioms
+'Cryptopals.MD4FiniteWork55.scan_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4FiniteWork55.scan_failure_work' does not depend on any axioms
+'Cryptopals.MD4FiniteWork55.complete_result' depends on axioms: [propext]
+'Cryptopals.MD4FiniteWork55.complete_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4FiniteWork55.complete_fallback_work' depends on axioms: [propext]
+'Cryptopals.MD4CompleteWork55.raw_from_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.raw_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.attempt_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.raw_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.attempt_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.counted_eq_host' does not depend on any axioms
+'Cryptopals.MD4CompleteWork55.scan_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.scan_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.scan_failure_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.completed_eq_host' does not depend on any axioms
+'Cryptopals.MD4CompleteWork55.complete_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.complete_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.complete_fallback_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.complete_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.complete_correct_with_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.MD4CompleteWork55.selection_schedule_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4CompleteWork55.complete_selection_schedule_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.MD4PaperVersionErrata55.printed_constant_is_fourth_iv_word' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4PaperVersionErrata55.printed_constant_differs_from_md4' does not depend on any axioms
+'Cryptopals.MD4PaperVersionErrata55.actual_zero_input_third_step' depends on axioms: [propext, Quot.sound]
+'Cryptopals.MD4PaperVersionErrata55.printed_constant_changes_third_step' depends on axioms: [propext, Quot.sound]
