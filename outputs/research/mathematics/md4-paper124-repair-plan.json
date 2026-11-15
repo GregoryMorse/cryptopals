@@ -1,0 +1,2487 @@
+{
+  "planOnly": true,
+  "mathematicsScope": "R10.4b.4/W2",
+  "inputSpecification": "Cryptopals.MD4PaperTable55.corrected",
+  "target": "For every 16-word block satisfying corrected.all(holds block), prove distinct little-endian byte messages with equal ordinary padded MD4 digests.",
+  "sourceOnlyPremisesToRemove": [
+    "a5,20=b4,20",
+    "a5,22=b4,22"
+  ],
+  "reuse": "Keep non-path word algebra and existing 126-condition source route unchanged; generalize only the path-dependent chain/extractors.",
+  "moduleOrder": [
+    "MD4WangFirstDifference55",
+    "MD4WangThirdDifference55",
+    "MD4WangFourthDifference55",
+    "MD4WangFifthDifference55",
+    "MD4WangSixthDifference55",
+    "MD4WangSeventhDifference55",
+    "MD4WangEighthDifference55",
+    "MD4WangNinthDifference55",
+    "MD4WangTenthDifference55",
+    "MD4WangEleventhDifference55",
+    "MD4WangTwelfthDifference55",
+    "MD4WangThirteenthDifference55",
+    "MD4WangFourteenthDifference55",
+    "MD4WangFifteenthDifference55",
+    "MD4WangSixteenthDifference55",
+    "MD4WangSeventeenthDifference55",
+    "MD4WangEighteenthDifference55",
+    "MD4WangNineteenthDifference55",
+    "MD4WangTwentiethDifference55",
+    "MD4WangTwentyFirstDifference55",
+    "MD4WangTwentySecondDifference55",
+    "MD4WangTwentyThirdDifference55",
+    "MD4WangTwentyFourthDifference55",
+    "MD4WangTwentyFifthDifference55",
+    "MD4WangThirdRound55",
+    "MD4WangCollision55"
+  ],
+  "pathDependentDeclarations": [
+    {
+      "module": "MD4WangFirstDifference55",
+      "name": "Cryptopals.MD4WangFirstDifference55.full_path_sets_d1_bit_six_zero",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFirstDifference55.lean",
+      "sourceSha256": "41cec4b4a4b4fbdcb4c24b328814a3537c801e9854b450f8136c2c8aec49db09",
+      "header": "theorem full_path_sets_d1_bit_six_zero (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 1).getLsbD 6 = false",
+      "headerSha256": "83a415df1652f34ad02b8ef64acc1ef08c5100bb970195092f545fc728c1122a"
+    },
+    {
+      "module": "MD4WangFirstDifference55",
+      "name": "Cryptopals.MD4WangFirstDifference55.full_path_first_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFirstDifference55.lean",
+      "sourceSha256": "41cec4b4a4b4fbdcb4c24b328814a3537c801e9854b450f8136c2c8aec49db09",
+      "header": "theorem full_path_first_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 1 =\n      Cryptopals.MD4Path55.stepWord block 1 + 0x00000040",
+      "headerSha256": "a6b541df6f860d71a06bac58fd8aa72749fecb1462ab5c0072b93717fbea1b6c"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.path_matches_third_step_selector_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem path_matches_third_step_selector_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 2)[2].getLsbD 6 =\n      (traceAt block 2)[3].getLsbD 6",
+      "headerSha256": "bc8a7d3b7ed7b89c45b76f199122f51f3a13407831206d722532cec490e89e4b"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.path_matches_third_step_selector_mask",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem path_matches_third_step_selector_mask (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 2)[2] &&& (0x00000040 : BitVec 32) =\n      (traceAt block 2)[3] &&& (0x00000040 : BitVec 32)",
+      "headerSha256": "683fee2eefe3d819ef6fbebfc1ed85401fa18cfc2a93ac1bac37dbfacc289b3c"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.third_step_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem third_step_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "73f35f156e446daa70bb8d48a7d92714005e629bd17d6526286c4dc12f436f40"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_sets_c1_bit_seven",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_sets_c1_bit_seven (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 2).getLsbD 7 = true",
+      "headerSha256": "a33a7c6def7772af282db2175ddc3e07f7959bd8a2ffebd7d0a7d66b2a229f17"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_sets_third_input_bit_28",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_sets_third_input_bit_28 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (thirdStepInput block).getLsbD 28 = true",
+      "headerSha256": "fdb7cc3245da4663b4dee4be19ca976f264c98503bd9988d8ec143bdbe495939"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_third_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_third_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    thirdStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      thirdStepInput block + 0x70000000",
+      "headerSha256": "39a7be7d025f15b1e40a7287a8e1323b78e95a0fae312fd0a0a469fb671e9413"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_third_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_third_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 2 =\n      Cryptopals.MD4Path55.stepWord block 2 ^^^ 0x00000480",
+      "headerSha256": "ad33a1d45a3b4fe024553225e89af2070067569fca997c715fe168b361ed01c4"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_sets_c1_bit_ten",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_sets_c1_bit_ten (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 2).getLsbD 10 = false",
+      "headerSha256": "01c53ef1ff180010359ca6c6fba03d51b45a5191684792bc091d2ca363ca0270"
+    },
+    {
+      "module": "MD4WangThirdDifference55",
+      "name": "Cryptopals.MD4WangThirdDifference55.full_path_third_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdDifference55.lean",
+      "sourceSha256": "4a59d509430b632cee8a770979a72e2dcc6e321abd5cd1ee9f94b6cf41c6c15d",
+      "header": "theorem full_path_third_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 2 =\n      Cryptopals.MD4Path55.stepWord block 2 - 0x00000080 + 0x00000400",
+      "headerSha256": "93b2275f9b1f54468da1f20d7814c341ea9e98d3ed754599a10ffb526a46dc65"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_d1_matches_a1_bit_seven",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_d1_matches_a1_bit_seven (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 1).getLsbD 7 =\n      (Cryptopals.MD4Path55.stepWord block 0).getLsbD 7",
+      "headerSha256": "0aaf2e752bf5f33a3742f9fb7cb5aec71ae4fe6818c9bf313bc174aa3ee67261"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_d1_matches_a1_bit_ten",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_d1_matches_a1_bit_ten (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 1).getLsbD 10 =\n      (Cryptopals.MD4Path55.stepWord block 0).getLsbD 10",
+      "headerSha256": "3f4269267a945f2b876b1154a70c68809d84a9751df99e8317621a6307f7e531"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_selector_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_selector_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 3)[2] &&& (0x00000480 : Word) =\n      (traceAt block 3)[3] &&& (0x00000480 : Word)",
+      "headerSha256": "b697526b6c87a3057df1ce5704db0c938243e50647a132318d8eaafe2fab921d"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_c1_bit_six",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_c1_bit_six (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 3)[1].getLsbD 6 = true",
+      "headerSha256": "a18b78c95495da37d4b19b6806b25db8ffec42c4d1aa9fe1a18d8b96d9bbe284"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_data_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_data_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 3)[1] &&& (0x00000040 : Word) = 0x00000040",
+      "headerSha256": "13dec511f2b769764d94902ab68720a335f4dc409cd4d22e88812cc0137d770f"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "7180003cb4912b64f40f477f0a15132af5d4734560d2302b082474e9160994f1"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "f2204c96ebcbf4357eda3577df81079df2cb81269fb4bee3b523c63aa09e011e"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_choice_bit_six_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_choice_bit_six_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4ModificationCore.choose\n      (traceAt block 3)[1] (traceAt block 3)[2]\n      (traceAt block 3)[3]).getLsbD 6 = false",
+      "headerSha256": "2d6901e06738885b1167c6f3ee9b00431586e6a36b66f34448d22f7521a408c3"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    fourthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      fourthStepInput block + 0x00000040",
+      "headerSha256": "d1609afe189a5d74501407716b1ae1c55e4e399536187bac0d34531f3cc53b80"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_sets_b1_bit_25_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_sets_b1_bit_25_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 3).getLsbD 25 = false",
+      "headerSha256": "63919ae064963d85da6187af1de599ed4eddc8b7a8e6eef2b73558f6e696675c"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_input_bit_six_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_input_bit_six_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (fourthStepInput block).getLsbD 6 = false",
+      "headerSha256": "e265c1265f8a07d2736c069dc87ccc72782ad4861e4f3dc0193fd7833df0b109"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 3 =\n      Cryptopals.MD4Path55.stepWord block 3 ^^^ 0x02000000",
+      "headerSha256": "6d529265227664f5a6c26e1e8f59ccee581e740b9388720d8ace211b5f58ac88"
+    },
+    {
+      "module": "MD4WangFourthDifference55",
+      "name": "Cryptopals.MD4WangFourthDifference55.full_path_fourth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourthDifference55.lean",
+      "sourceSha256": "b8330725bba208e8a15fd56abb1b69228cb829b4605c6b5189ad6f3714efcb22",
+      "header": "theorem full_path_fourth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 3 =\n      Cryptopals.MD4Path55.stepWord block 3 + 0x02000000",
+      "headerSha256": "a2ddaabe3c9f4627c98cd6f5d33235b7a70e406c3d0aeba6bdec1c4c10ee8fbd"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_c1_matches_d1_bit_25",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_c1_matches_d1_bit_25 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 2).getLsbD 25 =\n      (Cryptopals.MD4Path55.stepWord block 1).getLsbD 25",
+      "headerSha256": "020b58d3cd20612127695d35a997dac9872952daeae101d7196266bff57c8bf0"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_b1_bit_six_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_b1_bit_six_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 3).getLsbD 6 = true",
+      "headerSha256": "97751d75961295147e9f0291a370dd10b99aa3872184d1b711424e4268d84e3e"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_b1_bit_seven_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_b1_bit_seven_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 3).getLsbD 7 = false",
+      "headerSha256": "80e4849bd30e470556ba8cd23fa9b4bda335a1d842a4e8e3284037f69960e5f0"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_b1_bit_ten_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_b1_bit_ten_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 3).getLsbD 10 = false",
+      "headerSha256": "5d0bfa7b7caa811aebefa449b8bac8b8df734798df8a66d540a53b80fcd4e68d"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_selector_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_selector_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 4)[2] &&& (0x02000000 : Word) =\n      (traceAt block 4)[3] &&& (0x02000000 : Word)",
+      "headerSha256": "b40d7cf257e1784d7c6b13df2042bd89170933d3d94dedb6aca51db9ab6cfaf4"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_second_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_second_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 4)[1] &&& (0x00000480 : Word) = 0",
+      "headerSha256": "578cc28cba428f2de4b5133dc5ed2f20f67abacf2b8a9eb76e1cc589eca1eb18"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_third_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_third_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 4)[1] &&& (0x00000040 : Word) = 0x00000040",
+      "headerSha256": "917b2bc1687223a95e2c4d1b09034c9333e91a1ae586e85c90a06af66303d819"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "07ac2e1d8db50a79f37b6faf1b83ace0b7b83c76481b3b2d29870b237243c9bb"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "095975dcdd31244f95b7fe99189d4d8f50c7b2caf5ac0264a17f62e63481b653"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    fifthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      fifthStepInput block",
+      "headerSha256": "88321eda23fea8e9418c8bf164e9dad97e20a126ba6f63126dca731310256b1e"
+    },
+    {
+      "module": "MD4WangFifthDifference55",
+      "name": "Cryptopals.MD4WangFifthDifference55.full_path_fifth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifthDifference55.lean",
+      "sourceSha256": "5b4754c210409e9d11ba7094e10ad4f05a1646a013fce1494d5887dfb02f17a2",
+      "header": "theorem full_path_fifth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 4 =\n      Cryptopals.MD4Path55.stepWord block 4",
+      "headerSha256": "8ca74ec74a234538950fd36d58a309de6faffcfde555e333df1caa2391f8d2cd"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_a2_bit_seven_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_a2_bit_seven_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 4).getLsbD 7 = true",
+      "headerSha256": "80c91997b20a78d450e4f0409545fe42fc1640db800c224abd36e174cdcda293"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_a2_bit_ten_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_a2_bit_ten_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 4).getLsbD 10 = true",
+      "headerSha256": "6851e423cf057c9d729c5b3d261c05f407792193ffd65aefd05d42edf4a51e0f"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_a2_bit_25_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_a2_bit_25_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 4).getLsbD 25 = false",
+      "headerSha256": "0d64392e9c78434f60c0ebf71e344bcbc8aea2319cf835873daa7779d9b5c2ad"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_second_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_second_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 5)[1] &&& (0x02000000 : Word) = 0",
+      "headerSha256": "5523217e55ca9d7476eeaaa88c4db4bb8806e9c4eef86877f3a9f7a08b23a624"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_third_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_third_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 5)[1] &&& (0x00000480 : Word) = 0x00000480",
+      "headerSha256": "27decc740e281081ffb0c7281c42259c4b3ef3ae6f7745091b90f0ccd3a4aceb"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "4bc48a5640590cb5251189b6c4aa6d858cb0784f667cdeffd9a5414f1177379d"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "864c2fecb1ff68c702bba27cd403d4e020297e79e5008715a4a134e2d7147cc2"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_state_zero_bit_six_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_state_zero_bit_six_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 5)[0].getLsbD 6 = false",
+      "headerSha256": "b495a77decf5238aa0d36f10ec3be5c3e65d640249b27c3cbfc46c4eae8ae67d"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    sixthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      sixthStepInput block + 0x00000040",
+      "headerSha256": "2d89268f9e04a28337419291201b7b76262e9d9bbafe6fa9126c0f9171c8010c"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sets_d2_bit_13_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sets_d2_bit_13_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 13 = false",
+      "headerSha256": "b855d0abd17933be6057f605b3edb79f8f9ec07718128cf336bb63c4d5d97fdf"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_input_bit_six_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_input_bit_six_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (sixthStepInput block).getLsbD 6 = false",
+      "headerSha256": "cc07f69294ee6f93f54861355de4b98930c0ec6389d1ffac3b43ac9d4872da93"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 5 =\n      Cryptopals.MD4Path55.stepWord block 5 ^^^ 0x00002000",
+      "headerSha256": "2aff804a5f382e19c3fd8c81e39faefd1dd516c8e461aed296678857d48d83f7"
+    },
+    {
+      "module": "MD4WangSixthDifference55",
+      "name": "Cryptopals.MD4WangSixthDifference55.full_path_sixth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixthDifference55.lean",
+      "sourceSha256": "80d2081b47ffdce0624f284fa2b7d4f8bf31ec259cce49cb10158d72890765ee",
+      "header": "theorem full_path_sixth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 5 =\n      Cryptopals.MD4Path55.stepWord block 5 + 0x00002000",
+      "headerSha256": "48daf7a00dac39abf6a9722f239129f9163958f896a6dfbde2414089f76d6d9f"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_a2_matches_b1_bit_13",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_a2_matches_b1_bit_13 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 4).getLsbD 13 =\n      (Cryptopals.MD4Path55.stepWord block 3).getLsbD 13",
+      "headerSha256": "aca5c9ced7f81a9b3150676138954f5663c9666378e33ef1cc99bcd1551fcfbb"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_d2_bit_25_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_d2_bit_25_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 25 = true",
+      "headerSha256": "b5d76e8b89d1d328f76cf656dae3c02ec25765e703238e0a94f0e6d21e2470fc"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_selector_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_selector_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 6)[2] &&& (0x00002000 : Word) =\n      (traceAt block 6)[3] &&& (0x00002000 : Word)",
+      "headerSha256": "171aeb257ede9c5995129b772e666d7104d80e807c65bcbada9f5359eb4ba80e"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_third_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_third_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 6)[1] &&& (0x02000000 : Word) = 0x02000000",
+      "headerSha256": "32e0e08b061569b9aee12876ddbcb57e829709336760127f20b04bf39c9929af"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "dca11760b737e9525ecfc1e0961d37f5d9f45ced7b568a47bda29109070f1000"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "cf784c35d1e5f54e07a78f2009e7be463ac5ac939ef72899c8d4c6323f638b7c"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_state_zero_signed",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_state_zero_signed (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt\n      (Cryptopals.MD4WordEncoding55.differentialBlock block) 6)[0] =\n      (traceAt block 6)[0] - 0x00000080 + 0x00000400",
+      "headerSha256": "e3a47548c577fad1787373df20c96bcac58d20ab515b812bf5ca74309c9b9a20"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_input_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_input_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    seventhStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      seventhStepInput block - 0x00000080 + 0x00000400",
+      "headerSha256": "91117c1d5db60d9bf20131347c887b8c0a808224bc49d904026404ced09b0f91"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_c2_borrow_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_c2_borrow_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 18 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 20 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 21 = false",
+      "headerSha256": "704efd29c17f3c477f854da03687193b8ebff1adb1fa733a223772201448f939"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_input_borrow_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_input_borrow_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (seventhStepInput block).getLsbD 7 = false \u2227\n    (seventhStepInput block).getLsbD 8 = false \u2227\n    (seventhStepInput block).getLsbD 9 = true \u2227\n    (seventhStepInput block).getLsbD 10 = false",
+      "headerSha256": "ecf7bea76205a7f8d05a7fe9d8b6854c4d8c3088d0482b7d3c341b720f204356"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 6 =\n      Cryptopals.MD4Path55.stepWord block 6 ^^^ 0x003c0000",
+      "headerSha256": "7009615f6fd1ab6490c89ba620eaf473286765f8970b543d65fa6b0127886a71"
+    },
+    {
+      "module": "MD4WangSeventhDifference55",
+      "name": "Cryptopals.MD4WangSeventhDifference55.full_path_seventh_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventhDifference55.lean",
+      "sourceSha256": "c8a9e697283c4b7ce4e69d7bbc79b6d4172a9d3b19b15475ca097262f241b6f1",
+      "header": "theorem full_path_seventh_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 6 =\n      Cryptopals.MD4Path55.stepWord block 6 - 0x00040000 + 0x00200000",
+      "headerSha256": "eaec1ed02494d122d18ea314615306e7ff335a1fa994eb9f642c63a4f143fb7c"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_d2_matches_a2_high_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_d2_matches_a2_high_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 18 =\n        (Cryptopals.MD4Path55.stepWord block 4).getLsbD 18 \u2227\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 19 =\n        (Cryptopals.MD4Path55.stepWord block 4).getLsbD 19 \u2227\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 20 =\n        (Cryptopals.MD4Path55.stepWord block 4).getLsbD 20 \u2227\n    (Cryptopals.MD4Path55.stepWord block 5).getLsbD 21 =\n        (Cryptopals.MD4Path55.stepWord block 4).getLsbD 21",
+      "headerSha256": "d72d542a9f595ec6d0260712a634578b59166cb4d76b79f60cd3e92e1b168ac3"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_selector_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_selector_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 7)[2] &&& (0x003c0000 : Word) =\n      (traceAt block 7)[3] &&& (0x003c0000 : Word)",
+      "headerSha256": "a6941b9047c995334897488dc42d19a54ac22abcabf924fc5bdf24a946f14036"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_c2_bit_13_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_c2_bit_13_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 13 = false",
+      "headerSha256": "95644017f6a58f952f519d340b516f234561dfb45fa9adda14a18760904a912d"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_second_guard",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_second_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 7)[1] &&& (0x00002000 : Word) = 0",
+      "headerSha256": "694f0b067eab2a3384d3886b26e41097ccd1722ad3c809c9d41a67b8ab840386"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "5acc12c5aec92d8d3ea52b4e8090524c0fcb176440f54cd95e0ba4b85cdde4a1"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "4741a9d3320604da9a613fb02ae4ed61e2ab8de11a02f1152e138c3189fe59cb"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_state_zero_bit_25_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_state_zero_bit_25_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 7)[0].getLsbD 25 = false",
+      "headerSha256": "8e182c566bf46f8ff9b62d9adaa64f45a312d7cf64f4e79d72dc2643813f9521"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    eighthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      eighthStepInput block + 0x02000000",
+      "headerSha256": "bd0b169f1b8031e9a951635de24395f10be36ba9682c81b53fa516f6815251b0"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_b2_carry_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_b2_carry_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 12 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 13 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 14 = false",
+      "headerSha256": "55f4491d302e1c6feb5aed0223544c1ae6af859bed9452bf9887e31ee4d142c0"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_input_carry_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_input_carry_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (eighthStepInput block).getLsbD 25 = true \u2227\n    (eighthStepInput block).getLsbD 26 = true \u2227\n    (eighthStepInput block).getLsbD 27 = false",
+      "headerSha256": "32f4998f38abb1c1e77a208e040e54b7bf77238239d89348d0db180beb854ce1"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 7 =\n      Cryptopals.MD4Path55.stepWord block 7 ^^^ 0x00007000",
+      "headerSha256": "b0e58062ff15785a383804e7ed00cfd0f68b76ba103b155bdb8fb1dc49885777"
+    },
+    {
+      "module": "MD4WangEighthDifference55",
+      "name": "Cryptopals.MD4WangEighthDifference55.full_path_eighth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighthDifference55.lean",
+      "sourceSha256": "1e445349aedee1e42dcc0e65c2663ec266a9c79c96ff75cfec0521cacd727b15",
+      "header": "theorem full_path_eighth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 7 =\n      Cryptopals.MD4Path55.stepWord block 7 + 0x00001000",
+      "headerSha256": "041bbeaf4dcc90c8ed081989bb346b6a4a6070ed82e39dc389f50fa5f578d0e8"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_b2_high_bits_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_b2_high_bits_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 18 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 20 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 21 = false",
+      "headerSha256": "d2c62cee6575c8715971563c7bc0bc2ffe99a551941ee8c26bf02681388b04ee"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_c2_matches_d2_bits_12_and_14",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_c2_matches_d2_bits_12_and_14 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 12 =\n        (Cryptopals.MD4Path55.stepWord block 5).getLsbD 12 \u2227\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 14 =\n        (Cryptopals.MD4Path55.stepWord block 5).getLsbD 14",
+      "headerSha256": "ff1c5b1741ce8d7dd6e2cfef49a5b378ee074cb3e4aeee55cbf56cab3f35c5f8"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "982978b759ab4a306666429fd199d2a244f7bd6790f1474986215e270e4f0e00"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "71f526e3fed55dd6423ef9fded9d2776365244d5d8e552ee0dbc88838a45af89"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_choice_bit_13_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_choice_bit_13_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4ModificationCore.choose\n      (traceAt block 8)[1] (traceAt block 8)[2]\n      (traceAt block 8)[3]).getLsbD 13 = false",
+      "headerSha256": "be45aa57010a5bb25afb481a1cebff6d4d67928b1ce9d6c78999512badfc06b2"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    ninthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      ninthStepInput block + 0x00002000",
+      "headerSha256": "b040b0d553b424b85e0237b5e20bb6924b9a584973292d0750eb071db1219e85"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_a3_bit_16_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_a3_bit_16_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 16 = false",
+      "headerSha256": "ca6c10487f3b8465721a94cd2aea25e4b2cb68b83d74b1229dddcdde26658a02"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_input_bit_13_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_input_bit_13_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (ninthStepInput block).getLsbD 13 = false",
+      "headerSha256": "ee34c1ac4727123c8dbf5e366ea19e4c8c8c98b84ba6d8fd2b0cc775b83bae5a"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 8 =\n      Cryptopals.MD4Path55.stepWord block 8 ^^^ 0x00010000",
+      "headerSha256": "798d2c3893e9bea8dd82ec8757ec4fbeb89dbc96313ccbf68b24b56057974e3d"
+    },
+    {
+      "module": "MD4WangNinthDifference55",
+      "name": "Cryptopals.MD4WangNinthDifference55.full_path_ninth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNinthDifference55.lean",
+      "sourceSha256": "adcacb9ffff05499e22c4a0ddb57a2f81214b36e1c2b908a63449eae537cf05a",
+      "header": "theorem full_path_ninth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 8 =\n      Cryptopals.MD4Path55.stepWord block 8 + 0x00010000",
+      "headerSha256": "61b00c47cacad5971635863ebf4251aa66bd91c7f31d48cebd036377b699346e"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_selector_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_selector_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 12 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 13 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 14 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 18 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 20 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 21 = true",
+      "headerSha256": "68a7afaf3d51b4c37d903045d6d752dc613f0821ed68d8222134dd567cb6f7b2"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_selector_same16",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_selector_same16 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 7).getLsbD 16 =\n    (Cryptopals.MD4Path55.stepWord block 6).getLsbD 16",
+      "headerSha256": "2baecde79cce274d955b50ad63e3669893f45864d89f5061e1f5b757ec027fee"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "953818b6f3de5cfee2bda6708c615ceecac8ea78a5373c4ec5e1f7f62f5f2b6e"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "690026dee6a982a0ad29efa8fa49a1fec25f031e4f365b2d040598229b8413df"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_choice_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_choice_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let f",
+      "headerSha256": "4855e07688d767539c01c417b1e93ba80d8008776d2e293219e97d7242f1b696"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_choice_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_choice_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "7257f5932b91c59e292fe9fe5cf0d83fe0ce1b9aecc22538a4afb30f55bcc920"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_d2_bit_13_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_d2_bit_13_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt block 9)[0].getLsbD 13 = false",
+      "headerSha256": "16121c0e47f8ef3ec38e048b4ab865ad0ae946646f078a27ac18fd7a3477f0ad"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    tenthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      tenthStepInput block + 0x00003000 - 0x00040000",
+      "headerSha256": "acf08cc0f28811b2b8c3e162ac44fdc357db1460acf75a035b60fa3c163beeb1"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_output_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_output_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 20 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 21 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 22 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 25 = true",
+      "headerSha256": "dea4ea1574a8c5b347e1630f7d9422218430ae5d00ddfbe8b4c5cda1cc41c1ec"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_input_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_input_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (tenthStepInput block).getLsbD 12 = false \u2227\n    (tenthStepInput block).getLsbD 13 = true \u2227\n    (tenthStepInput block).getLsbD 14 = true \u2227\n    (tenthStepInput block).getLsbD 15 = false \u2227\n    (tenthStepInput block).getLsbD 18 = true",
+      "headerSha256": "7a2f2e8d6cc3e7c153c7ed021f23eca6247245fbf825cfbace7f5825c9231050"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 9 =\n      Cryptopals.MD4Path55.stepWord block 9 ^^^ 0x02780000",
+      "headerSha256": "a9088adb569d9a5ae7621092958bf0f9325d37b19ea943f81a2689c45fb56045"
+    },
+    {
+      "module": "MD4WangTenthDifference55",
+      "name": "Cryptopals.MD4WangTenthDifference55.full_path_tenth_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTenthDifference55.lean",
+      "sourceSha256": "b90307be74736d291e563081f68088af6a498b7381ad0e24b166851ed8395dfb",
+      "header": "theorem full_path_tenth_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 9 =\n      Cryptopals.MD4Path55.stepWord block 9 +\n        0x00080000 + 0x00100000 - 0x02000000",
+      "headerSha256": "cbf03c396c4494df0b44256bb3c45f5135d76f774c94b3e6c6cafa7534f0092b"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "f66df3ca300f06e61942f753d60bfbd477d8986be2c9440f947ca3ff15d4feb3"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_d3_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_d3_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 12 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 13 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 14 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 16 = false",
+      "headerSha256": "da0521f8be6eb2a95adf29364a97dabe537b18cbf56f3e592d48a20e68516ab3"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_equal_selector_data",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_equal_selector_data (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 22 =\n      (Cryptopals.MD4Path55.stepWord block 7).getLsbD 22 \u2227\n    (Cryptopals.MD4Path55.stepWord block 8).getLsbD 25 =\n      (Cryptopals.MD4Path55.stepWord block 7).getLsbD 25",
+      "headerSha256": "029c99ee1bb20651e304eaa3a15967a49822d2b073c9dd0456a9dc5ef7bbc408"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "8a397b5c437ce3686e73897f05f6f3bddc42a3e7cd6fe21832e9bf7a731db016"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_choice_bit_21_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_choice_bit_21_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4ModificationCore.choose\n      (traceAt block 10)[1] (traceAt block 10)[2]\n      (traceAt block 10)[3]).getLsbD 21 = true",
+      "headerSha256": "05e7b63e521c6dcca1bdcd48f45472cc64be41a2893952bef8b4d4b1fcef8352"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_choice_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_choice_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "8c6ff5b0b70ca98ea48aed19536a5ae4311bb026300d15263b454ebd256bf795"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_first_word_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_first_word_signed_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 10)[0] =\n      (traceAt block 10)[0] - 0x00040000 + 0x00200000",
+      "headerSha256": "ca15630f276d509ee08a91564e92771cb2c3f57240e4da071a01756c75a0e1b0"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    eleventhStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      eleventhStepInput block - 0x00040000",
+      "headerSha256": "362bde12e03f4fde101b49ba5730ecd82dcc89583b708e9fb66f19790da7f613"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_c3_bit_29_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_c3_bit_29_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 29 = true",
+      "headerSha256": "6dbbebf4eef3a4238e49fadfe019997e5d0d7255dd6ed3262a8da0d5eb7f4ac1"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_input_bit_18_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_input_bit_18_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (eleventhStepInput block).getLsbD 18 = true",
+      "headerSha256": "77c8f4471a2b9b8eab5c5ba2e2570bc40c44bef9249c032efe552be579f3e0e8"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 10 =\n      Cryptopals.MD4Path55.stepWord block 10 ^^^ 0x20000000",
+      "headerSha256": "a4356791663e362ec8e77b778ca0afaa5e1af0f60a73326226731fe431d68785"
+    },
+    {
+      "module": "MD4WangEleventhDifference55",
+      "name": "Cryptopals.MD4WangEleventhDifference55.full_path_eleventh_negative_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEleventhDifference55.lean",
+      "sourceSha256": "d59c9757a126e2be7a8fc44546d79f3c196f41b139c00f580e06fd3f00ed4177",
+      "header": "theorem full_path_eleventh_negative_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 10 =\n      Cryptopals.MD4Path55.stepWord block 10 - 0x20000000",
+      "headerSha256": "9424d74f3e4333bc63f1315887a1c6f3f7aeb62a8ba8ff461198d9afe1534228"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "0b4be34b10da0fc1b861c3dbea83ec2e51806423ba76650cf15974fe2ade8bd6"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_c3_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_c3_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 16 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 20 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 21 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 22 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 25 = false",
+      "headerSha256": "d168191592a04e8397b71282d3e26516f9aeba3900725f664932bdbea5a42c1b"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_d3_a3_same29",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_d3_a3_same29 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 9).getLsbD 29 =\n      (Cryptopals.MD4Path55.stepWord block 8).getLsbD 29",
+      "headerSha256": "c8e66d36272a81110b4dec62ad6ea93e64f36bc7ad8ae8c422eec2b600fb8a0e"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "01cdeabf4009e53e044a5d19e31719b909b38ca91536cb14812d50f57ec63c59"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_first_word_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_first_word_positive_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 11)[0] =\n      (traceAt block 11)[0] + 0x00001000",
+      "headerSha256": "6dc7f07eb0b8da61c5f36c7104536a98a3282763893b75bdae69a4f1e419b550"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    twelfthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      twelfthStepInput block + 0x00001000",
+      "headerSha256": "8cce56bb2ac84bb315f8df6f136fbd857b6b4450d1df376fd8cbb695f6d2f1d1"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_b3_bit_31_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_b3_bit_31_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 31 = false",
+      "headerSha256": "f083db116fcb3129ed99cf30c3adec4978086f24f0204bab466557059234a463"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_input_bit_12_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_input_bit_12_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (twelfthStepInput block).getLsbD 12 = false",
+      "headerSha256": "66076468ce0d3368f03a996046ebecf5707dce4c00c505c3e65def90525eb397"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 11 =\n      Cryptopals.MD4Path55.stepWord block 11 ^^^ 0x80000000",
+      "headerSha256": "69b63cf9be4b7eb8c96f9c1cf0c9b07ebd016d7a2cfa65c0a34612ef9496dad3"
+    },
+    {
+      "module": "MD4WangTwelfthDifference55",
+      "name": "Cryptopals.MD4WangTwelfthDifference55.full_path_twelfth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwelfthDifference55.lean",
+      "sourceSha256": "3058b57000d88fec8ad35ec7cd2ff6dbf419df2c13f91f0049bf2d81eab77ca9",
+      "header": "theorem full_path_twelfth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 11 =\n      Cryptopals.MD4Path55.stepWord block 11 + 0x80000000",
+      "headerSha256": "4f66a604018fb45333c6772c573a05cdbe07c794bf17d3e4ebc20ec945f9f02d"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "745be63c6b41a64205387264d53c93ab435a7ccb6cc47d1b82882a9b983eb6ca"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_b3_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_b3_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 19 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 20 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 21 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 25 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 29 = false",
+      "headerSha256": "f4f52a292cb0229125a86221c73554b3b358fa5907cc17fae5fd9523e1d207f8"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_b3_bit_22_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_b3_bit_22_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 11).getLsbD 22 = false",
+      "headerSha256": "80e67223bc3ec3f8258ab2f455656c4baac5670a6b5054b100356ee17212dec2"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_c3_d3_same31",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_c3_d3_same31 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 10).getLsbD 31 =\n      (Cryptopals.MD4Path55.stepWord block 9).getLsbD 31",
+      "headerSha256": "4f709026a8ed4197c4825edbad4ed555904a1f2da83dc2a1675795373736eb4a"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "0ee8590bc34b97e2dbf7287d272917029d9c6eaf8f72bc3511de969300922116"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_choice_bits_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_choice_bits_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let f",
+      "headerSha256": "7478c1eafe7cf2580dc2e6b82f6045b9391cdaf7931e235b6889e5236a857d35"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_choice_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_choice_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "05e11ab99545b02b2258f32a1e4b9bacdc010c9384fd2e4862f89ff5f4e60e59"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_first_word_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_first_word_positive_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 12)[0] =\n      (traceAt block 12)[0] + 0x00010000",
+      "headerSha256": "96d19302c91ab36a28a044422cb042e2f15026e1947ee99d849ebdfffd056622"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    thirteenthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      thirteenthStepInput block + 0x00080000 + 0x00400000",
+      "headerSha256": "461f439bf83d8c363ed315773513f42f3c225b6768f27e7c8ececeb20c8cf9f8"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_a4_bits_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_a4_bits_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 22 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 25 = false",
+      "headerSha256": "599b34c042a5958af7246c6f556cd0753c11b5fc994ee6f01a9fd03d5cd73b4d"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_input_bits_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_input_bits_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (thirteenthStepInput block).getLsbD 19 = false \u2227\n    (thirteenthStepInput block).getLsbD 22 = false",
+      "headerSha256": "c3d26f71721e802a50194a00949204c34ca34413ef40308b35c3024a7ba76302"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 12 =\n      Cryptopals.MD4Path55.stepWord block 12 ^^^ 0x02400000",
+      "headerSha256": "c82b35a497840acbae2263157f0744057853b7982ba0a00dc00518fae5c890f8"
+    },
+    {
+      "module": "MD4WangThirteenthDifference55",
+      "name": "Cryptopals.MD4WangThirteenthDifference55.full_path_thirteenth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirteenthDifference55.lean",
+      "sourceSha256": "4fcd192a3cee0a3e0a3f8e7464d222d4e56b3020cd6cc9905b2a6e2ec502f606",
+      "header": "theorem full_path_thirteenth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 12 =\n      Cryptopals.MD4Path55.stepWord block 12 +\n        0x00400000 + 0x02000000",
+      "headerSha256": "655c0918da6873c2a91416b9bc5591b189092ae66bff8eb8bb2a29fb5cedac1f"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "60a4b9f7c0fc2fa11b4d9cff90b43f6924e15664c891eeb2f126f447685d770c"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_a4_high_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_a4_high_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 29 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 31 = false",
+      "headerSha256": "7622a9dfc65abeb910d693a55daaa5a01ce7f62132d1483d9fca414b440e17ed"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "379b1950ae58589730ba9587a35e74fbc97cb83c731db7f61916a7d9c8ba833a"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_choice_bit_25_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_choice_bit_25_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4ModificationCore.choose\n      (traceAt block 13)[1] (traceAt block 13)[2]\n      (traceAt block 13)[3]).getLsbD 25 = false",
+      "headerSha256": "8d57cc6805c5aa57d06178b71e7c29701696199c0b4757688f4622446d29acd6"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_choice_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_choice_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "0c5d416629d349f8c8f167c2601e82028d6afa69191f0cc4bc41257d2155a97f"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_first_word_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_first_word_signed_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 13)[0] =\n      (traceAt block 13)[0] + 0x00080000 + 0x00100000 -\n        0x02000000",
+      "headerSha256": "41df382a44744a4be4964ca28835342041fd5661ac898f62c1a10796111165e0"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    fourteenthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      fourteenthStepInput block + 0x00080000 + 0x00100000",
+      "headerSha256": "c150495a495a3eea5a0ed3a07a4e54e99ca0a1479e5089f27f64e36cf04cf984"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_d4_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_d4_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 26 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 28 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 29 = false",
+      "headerSha256": "d64fa3ed550fa79e2617fa67de184048b5392667228259c89d136e45ffb20acf"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_input_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_input_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (fourteenthStepInput block).getLsbD 19 = true \u2227\n    (fourteenthStepInput block).getLsbD 21 = true \u2227\n    (fourteenthStepInput block).getLsbD 22 = false",
+      "headerSha256": "6a6d68342f6d177b8d8846621521f93fa82793f8453dcd0a2b14816bece06444"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 13 =\n      Cryptopals.MD4Path55.stepWord block 13 ^^^ 0x34000000",
+      "headerSha256": "2ada6dffe3085cd807334a339709517158b83a65db0d253723fac5839bf612ba"
+    },
+    {
+      "module": "MD4WangFourteenthDifference55",
+      "name": "Cryptopals.MD4WangFourteenthDifference55.full_path_fourteenth_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFourteenthDifference55.lean",
+      "sourceSha256": "6806f635224266d3b058d3cc7d8095f8dec71e6240c4888a734603911d737e84",
+      "header": "theorem full_path_fourteenth_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 13 =\n      Cryptopals.MD4Path55.stepWord block 13 -\n        0x04000000 + 0x10000000",
+      "headerSha256": "15c315bd979a5854de154f85878d38269c5370f6cdf3ccfa622cc5493a886ee8"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "6a9313f5024a9aba82f3e52a75508ec2563b25969782a4dfa776f92a86ab70bb"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_d4_shields",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_d4_shields (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 22 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 25 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 13).getLsbD 31 = true",
+      "headerSha256": "4b2b145f725fd84568fb71b4611ad5f04c4d404c6e8b3ab381f9ba640b18d16c"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_a4_b3_same_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_a4_b3_same_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 26 =\n      (Cryptopals.MD4Path55.stepWord block 11).getLsbD 26 \u2227\n    (Cryptopals.MD4Path55.stepWord block 12).getLsbD 28 =\n      (Cryptopals.MD4Path55.stepWord block 11).getLsbD 28",
+      "headerSha256": "0074d175bd664cd891a8b950d7df7a715efe8ca42e56572692a9f9449d6046c2"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_choice_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_choice_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "24b5a36526307706597d4a10611bf856f394a9962f4e6dc0ba92aac2456e7b00"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_choice_bit_29_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_choice_bit_29_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4ModificationCore.choose\n      (traceAt block 14)[1] (traceAt block 14)[2]\n      (traceAt block 14)[3]).getLsbD 29 = false",
+      "headerSha256": "d4175834685f9016853109c28c134993aeebb69cc214a97125554b3395b3a11e"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_choice_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_choice_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "69ed36ca98c16312879c1ac70159d34a73d2541ddf4ba8d868a4566fc4c181e3"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_first_word_negative_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_first_word_negative_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 14)[0] =\n      (traceAt block 14)[0] - 0x20000000",
+      "headerSha256": "ba254dda7216d4d8eaa8a35edf2c535ce760210dce1d40bcd2520b3cb5f27760"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    fifteenthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      fifteenthStepInput block",
+      "headerSha256": "01f652d9b2e04fe74f3cfee1922566b426f7a4567978e8182da708ba5ec9811a"
+    },
+    {
+      "module": "MD4WangFifteenthDifference55",
+      "name": "Cryptopals.MD4WangFifteenthDifference55.full_path_fifteenth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangFifteenthDifference55.lean",
+      "sourceSha256": "569643a116f51c81d248992eb610d3dd4c823ff37ab4ca00fe7f533d5cd89416",
+      "header": "theorem full_path_fifteenth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 14 =\n      Cryptopals.MD4Path55.stepWord block 14",
+      "headerSha256": "223ed4e1d1a9b727baf80f7162c6e9411af1b72593e8760448b2b95b5ddd2789"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "adeb8056ec3db3fee25aa1c0dc6cff1f0f136ecb82008fe2e116272d7fdd6c1d"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_c4_guards",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_c4_guards (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 14).getLsbD 22 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 14).getLsbD 25 = true \u2227\n    (Cryptopals.MD4Path55.stepWord block 14).getLsbD 26 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 14).getLsbD 28 = false \u2227\n    (Cryptopals.MD4Path55.stepWord block 14).getLsbD 29 = false",
+      "headerSha256": "825a8913a824b1c4589ff397471ac7f92a0a703fbf366d52519865716ec0fb7d"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_choice_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_choice_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "9e14d19b06afad063959642416df1514a43d603a18e7e0bc32d3f01cd98a03d6"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_first_word_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_first_word_positive_difference\n    (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 15)[0] =\n      (traceAt block 15)[0] + 0x80000000",
+      "headerSha256": "148cd5023642a44c34aed66a988b196c2cb9a8374ce2de6ec7ce3e241cbaaf1b"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    sixteenthStepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      sixteenthStepInput block + 0x80000000",
+      "headerSha256": "812c3022dafed0c1d65167fbcc04304d1e18f882592377798e5bfe406f9fa6e2"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_b4_bit_18_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_b4_bit_18_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (Cryptopals.MD4Path55.stepWord block 15).getLsbD 18 = false",
+      "headerSha256": "fb6da8200f9c5a15a95ed51acc6a5c002129015a726057ccac139ee6e0099430"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 15 =\n      Cryptopals.MD4Path55.stepWord block 15 ^^^ 0x00040000",
+      "headerSha256": "b0f6a92ad95c59e6e678560c3ecbd4ea7df821cc8d7d49996e2f7001976dce97"
+    },
+    {
+      "module": "MD4WangSixteenthDifference55",
+      "name": "Cryptopals.MD4WangSixteenthDifference55.full_path_sixteenth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSixteenthDifference55.lean",
+      "sourceSha256": "8ec30a19010584fcf24116bb7e305107eb6c5c97e2751c39e030055bf3ac4a22",
+      "header": "theorem full_path_sixteenth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 15 =\n      Cryptopals.MD4Path55.stepWord block 15 + 0x00040000",
+      "headerSha256": "713eb132a45392335d829b835feb8ba9bfb93d81e0364f855d89c214f713cb28"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_second_round_entry_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_second_round_entry_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "fe51f961716db158b1401198be29f1c9f8cf1582b0663a8df2d94aa268a3bf09"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.entry_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "private theorem entry_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.firstConditions5) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "b2314781b0efc6697e385e3641fa7530e95a4f0fa3e742fcff033acc09f1eb83"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_majority_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_majority_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "1a7eb04ad7c9a9882bbd0e4761f3a93af0a8a910c5c84776b10c99ca1a50a01f"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_majority_bits_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_majority_bits_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let state",
+      "headerSha256": "2a8e4351e3aee4aa1bb046baad7172a832b5d48ee1f4910d1d62877015731874"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_majority_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_majority_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "027a51d905184db8da9e53672b4e0348dabf6eba9fe9743c28aa0571705cd3e8"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_first_word_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_first_word_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 16)[0] =\n      (traceAt block 16)[0] + 0x02400000",
+      "headerSha256": "4efaef0034bb0cb3c712f5b49611343328ae9be4dd3e928733d40ec3e2e7d129"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    a5StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      a5StepInput block + 0xee400000",
+      "headerSha256": "81c43ae72a32851f8da219b642368acee470859830cf65e27cf850f41d635f8b"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_a5_input_high_bits_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_a5_input_high_bits_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (a5StepInput block).getLsbD 25 = true \u2227\n    (a5StepInput block).getLsbD 28 = true",
+      "headerSha256": "d847587a9d8e6ec53f93ac6cd3c2c2f38c72bdd25477096c72a9da9e95ee8eb2"
+    },
+    {
+      "module": "MD4WangSeventeenthDifference55",
+      "name": "Cryptopals.MD4WangSeventeenthDifference55.full_path_seventeenth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangSeventeenthDifference55.lean",
+      "sourceSha256": "54561bda28bba2af535b724e1516f50ec56286249a15c27452192871883f8d8b",
+      "header": "theorem full_path_seventeenth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 16 =\n      Cryptopals.MD4Path55.stepWord block 16 + 0x72000000",
+      "headerSha256": "a39bc842c340eef592efad50cf94967079bfd8cc2eaa5f6aefb4f1118d29eace"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions0) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "a9ce070328e6be17933f35757bf7371c99f628addd66ea97384db66c624e1f67"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_a5_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_a5_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 16 =\n      Cryptopals.MD4Path55.stepWord block 16 ^^^ 0x96000000",
+      "headerSha256": "beb5ed652610ccb5d53aa7d91d633bfc4dc751e03402b616d3fc081e9e57cd95"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_eighteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_eighteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "a8bea9f5c0777bf2e84d45ed2ba6149a7b16dff1f6677404529f2e5c6472054b"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.path_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "private theorem path_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.allConditions) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "3201de9d3afe9672d9568127aef2ec1e6713cc3de76dc05e0d4892b560e7a8cc"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_d5_majority_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_d5_majority_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "f48843c3b9e3a127163fde5002c17819ac19c944acbc852b6c212f37e28e8276"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_d5_majority_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_d5_majority_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let state",
+      "headerSha256": "a38afd15f43c3ff4faa0d52a0b4fc6b158ed77b118aecccaafd893a0e7059302"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_d5_majority_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_d5_majority_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "56030ca5a7f1f086cf42cbe642918f9af739f900d36d785c4bfe036231009652"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_d5_first_word_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_d5_first_word_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 17)[0] =\n      (traceAt block 17)[0] - 0x04000000 + 0x10000000",
+      "headerSha256": "f0d785bf63bc935e45f7c894acf8496fd227dc386c986025bec39f0b063398e4"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_d5_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_d5_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    d5StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      d5StepInput block",
+      "headerSha256": "0edeee2971cbfc21941fc7414c745151f32f593cc5e459dc934e6140762634ee"
+    },
+    {
+      "module": "MD4WangEighteenthDifference55",
+      "name": "Cryptopals.MD4WangEighteenthDifference55.full_path_eighteenth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangEighteenthDifference55.lean",
+      "sourceSha256": "96b5e8fab3a98c11eb3a4ed6b40a03108f8d5dd202a8faea21ec2d617dc51c2a",
+      "header": "theorem full_path_eighteenth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 17 =\n      Cryptopals.MD4Path55.stepWord block 17",
+      "headerSha256": "7677344b0f5430f3dcc9e31cc8c0bb001b55a1532d47f4862a0c81f85275a2b7"
+    },
+    {
+      "module": "MD4WangNineteenthDifference55",
+      "name": "Cryptopals.MD4WangNineteenthDifference55.full_path_nineteenth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNineteenthDifference55.lean",
+      "sourceSha256": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+      "header": "theorem full_path_nineteenth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "218d85cdc84e095fb9dc645e2e48c512a6a52b7bc0853620228c0e95c34995e7"
+    },
+    {
+      "module": "MD4WangNineteenthDifference55",
+      "name": "Cryptopals.MD4WangNineteenthDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangNineteenthDifference55.lean",
+      "sourceSha256": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions0) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "a9ce070328e6be17933f35757bf7371c99f628addd66ea97384db66c624e1f67"
+    },
+    {
+      "module": "MD4WangNineteenthDifference55",
+      "name": "Cryptopals.MD4WangNineteenthDifference55.full_path_c5_majority_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNineteenthDifference55.lean",
+      "sourceSha256": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+      "header": "theorem full_path_c5_majority_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "8f87d4382e04c9e78b91184de66fd04434b1260b4a8d1c41314e67b595100c23"
+    },
+    {
+      "module": "MD4WangNineteenthDifference55",
+      "name": "Cryptopals.MD4WangNineteenthDifference55.full_path_c5_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNineteenthDifference55.lean",
+      "sourceSha256": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+      "header": "theorem full_path_c5_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    c5StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      c5StepInput block",
+      "headerSha256": "bb79901abff9298ec306cf787c8f66bd428229c84079b606a7aa114729ce5a25"
+    },
+    {
+      "module": "MD4WangNineteenthDifference55",
+      "name": "Cryptopals.MD4WangNineteenthDifference55.full_path_nineteenth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangNineteenthDifference55.lean",
+      "sourceSha256": "eaeba54b6cbc1e8bbb8b6246a2954ec01b5b085dbdd386153dc9b547915e3058",
+      "header": "theorem full_path_nineteenth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 18 =\n      Cryptopals.MD4Path55.stepWord block 18",
+      "headerSha256": "12b99a866ac73730e146ec901ceb49c48f723e9d4cf57671b53b0b9750fa49bd"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_twentieth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_twentieth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "776e6200ff2ca3927db9746754e351846f39311c777b6b863ed820ad52f074fb"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions0) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "a9ce070328e6be17933f35757bf7371c99f628addd66ea97384db66c624e1f67"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_b5_majority_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_b5_majority_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "7422d65b23a8a8464afc18daae5728916488c55f4e007a9a1889bef2b5242346"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_b5_first_word_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_b5_first_word_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 19)[0] =\n      (traceAt block 19)[0] + 0x00040000",
+      "headerSha256": "44ae7ef6392f7bf1463756a92d0b80a9306656cfb9de1330f99f52dab1118951"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_b5_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_b5_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    b5StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      b5StepInput block + 0x00030000",
+      "headerSha256": "454646151cfb7e6379791b448d45499b808c9edc7fb9acef5e98c0bd84f2b183"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_b5_input_bit_18_clear",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_b5_input_bit_18_clear (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (b5StepInput block).getLsbD 18 = false",
+      "headerSha256": "0126eb837ca1f2e369685d1f361879fb88016219a1472c1825f5dbedcfec93e2"
+    },
+    {
+      "module": "MD4WangTwentiethDifference55",
+      "name": "Cryptopals.MD4WangTwentiethDifference55.full_path_twentieth_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentiethDifference55.lean",
+      "sourceSha256": "150301f73ac737ba8de03e9564bdf4ea871df0b1e948f31b733d7555ece8fc2c",
+      "header": "theorem full_path_twentieth_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 19 =\n      Cryptopals.MD4Path55.stepWord block 19 + 0x60000000",
+      "headerSha256": "7e2d37828814d85a78fe6847a3bcfe528d0ff798c8c296e66a6407af668a3ea9"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions1) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "4792b0573b791f27529d68973da6adfa35b7c2ced6a01804267ca941e11f0e92"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_b5_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_b5_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 19 =\n      Cryptopals.MD4Path55.stepWord block 19 ^^^ 0xa0000000",
+      "headerSha256": "39608b775e6df55e36e51c0ee3900585e202826c682dea59e75407ed333109a7"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_twenty_first_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_twenty_first_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "92fa81a5bca90f3565d73f7fc7d363e3434827459670d11ae5e2c6cc3ee6fd1f"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_a6_majority_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_a6_majority_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "3ebfa5c21eeba916f68faca946eb72f6a911a16e68c1f87c34c1b05d31e9c2e0"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_a6_first_word_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_a6_first_word_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 20)[0] =\n      (traceAt block 20)[0] + 0x72000000",
+      "headerSha256": "03d2b631709b6a0d1449d845a0a24b359bc16a2b5e83b1552240a5740d75f3ff"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_a6_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_a6_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    a6StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      a6StepInput block + 0xf2000000",
+      "headerSha256": "1d90be1a14d91d2ca929fc16c13d3eebf2a5278ed42408caff852176d3ca7ae4"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_a6_input_high_bits_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_a6_input_high_bits_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (a6StepInput block).getLsbD 25 = true \u2227\n    (a6StepInput block).getLsbD 28 = true",
+      "headerSha256": "d00afceba41921cbe172ef874c0b98f148a4fa7db39cc3d4b6ed6a3bc0e6b4db"
+    },
+    {
+      "module": "MD4WangTwentyFirstDifference55",
+      "name": "Cryptopals.MD4WangTwentyFirstDifference55.full_path_twenty_first_positive_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFirstDifference55.lean",
+      "sourceSha256": "380b9142e7804f506007736c6c72ecf929ca624a07be6c4106756e1047b1f871",
+      "header": "theorem full_path_twenty_first_positive_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 20 =\n      Cryptopals.MD4Path55.stepWord block 20 + 0x90000000",
+      "headerSha256": "3900c7d93bb6e56459475aae5963177319a82d80e6a061c80fce4817f0b17290"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions1) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "4792b0573b791f27529d68973da6adfa35b7c2ced6a01804267ca941e11f0e92"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.full_path_a6_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "theorem full_path_a6_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 20 =\n      Cryptopals.MD4Path55.stepWord block 20 ^^^ 0xb0000000",
+      "headerSha256": "af89f2f0f326e7d414f884f3276526585ff7e65f3fc5f5031104a869254239ba"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.full_path_twenty_second_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "theorem full_path_twenty_second_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "0cd56e0295c77a3082c7c9162d76e96b345ced45eb4c8d759b3663e43b24ee3e"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.full_path_d6_majority_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "theorem full_path_d6_majority_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "894388711e9bffe2aaf89ee595fd89355533f482c4268a484cb0a0344b5e366c"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.full_path_d6_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "theorem full_path_d6_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    d6StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      d6StepInput block",
+      "headerSha256": "778b5027f28dcf0708b1e56961e4443043adb49b7b678aee351253806a9f5cef"
+    },
+    {
+      "module": "MD4WangTwentySecondDifference55",
+      "name": "Cryptopals.MD4WangTwentySecondDifference55.full_path_twenty_second_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentySecondDifference55.lean",
+      "sourceSha256": "e9a060405cef638e4f27c4bc4c3225ceb7d89812aa6572c3a40a8392dbbbf2b5",
+      "header": "theorem full_path_twenty_second_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 21 =\n      Cryptopals.MD4Path55.stepWord block 21",
+      "headerSha256": "0017828f90cf11d95a6e662f68abb7ed528dc5ac3fb8d88e2358cca35d3c94a0"
+    },
+    {
+      "module": "MD4WangTwentyThirdDifference55",
+      "name": "Cryptopals.MD4WangTwentyThirdDifference55.full_path_twenty_third_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyThirdDifference55.lean",
+      "sourceSha256": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+      "header": "theorem full_path_twenty_third_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "1fe46cf5492567b7305f7b9f80743f8bd49890858bcc865548c052e8c8483f30"
+    },
+    {
+      "module": "MD4WangTwentyThirdDifference55",
+      "name": "Cryptopals.MD4WangTwentyThirdDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangTwentyThirdDifference55.lean",
+      "sourceSha256": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions1) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "4792b0573b791f27529d68973da6adfa35b7c2ced6a01804267ca941e11f0e92"
+    },
+    {
+      "module": "MD4WangTwentyThirdDifference55",
+      "name": "Cryptopals.MD4WangTwentyThirdDifference55.full_path_c6_majority_unchanged",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyThirdDifference55.lean",
+      "sourceSha256": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+      "header": "theorem full_path_c6_majority_unchanged (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "ffdb4a305a18e246c94d1dfd6b65d3b81189fff635fe007af73c0860ba67f054"
+    },
+    {
+      "module": "MD4WangTwentyThirdDifference55",
+      "name": "Cryptopals.MD4WangTwentyThirdDifference55.full_path_c6_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyThirdDifference55.lean",
+      "sourceSha256": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+      "header": "theorem full_path_c6_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    c6StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      c6StepInput block",
+      "headerSha256": "6d32b8ae26e2c47b06d163c972d63eab355667ef5f477ce768a67e235b7cdc5a"
+    },
+    {
+      "module": "MD4WangTwentyThirdDifference55",
+      "name": "Cryptopals.MD4WangTwentyThirdDifference55.full_path_twenty_third_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyThirdDifference55.lean",
+      "sourceSha256": "a55606ab182566687ec79cefe57b8becd43ce0f57075afd2aa8c8fe571825bb9",
+      "header": "theorem full_path_twenty_third_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 22 =\n      Cryptopals.MD4Path55.stepWord block 22",
+      "headerSha256": "68145a62c573d727c89c82b967d6178402e790017761e9cd44e3602d6d134537"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_twenty_fourth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_twenty_fourth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "e335dc5dc9e095e6e2f296fff3220d9d432d1765601d42e24821d2d5b802be98"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.later_guard",
+      "private": true,
+      "genericConditionExtractor": true,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "private theorem later_guard (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (condition : Cryptopals.MD4Path55.BitCondition)\n    (member : condition \u2208 Cryptopals.MD4Path55.laterConditions1) :\n    Cryptopals.MD4Path55.holds block condition = true",
+      "headerSha256": "4792b0573b791f27529d68973da6adfa35b7c2ced6a01804267ca941e11f0e92"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_b6_majority_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_b6_majority_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "4dc935f47c4aaeb0baae8021fdb46c3c980f740b8cc9693806b8ae91d0a167b0"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_b6_majority_bits",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_b6_majority_bits (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let state",
+      "headerSha256": "c39223dcc1886df356422f09b7236aada740160938d201d9c3bc75e1725747b1"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_b6_majority_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_b6_majority_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "69d96a140f96d29507dc61a2f22ba7ca213f85e8a68202f08cdd50a72ed55b18"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_b6_first_word_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_b6_first_word_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 23)[0] =\n      (traceAt block 23)[0] + 0x60000000",
+      "headerSha256": "2f8028802cf24776847a7f2935ac740e4e5edd87d742c0fe292be234caf7ced9"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_b6_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_b6_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    b6StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      b6StepInput block",
+      "headerSha256": "179376bb9a1f73bd8c0dd06690ee45f87c4e1e3ff87d54df1aa0aba1869b0ec4"
+    },
+    {
+      "module": "MD4WangTwentyFourthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFourthDifference55.full_path_twenty_fourth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFourthDifference55.lean",
+      "sourceSha256": "06e504eaef4921a8e8d6e9478ab67a04173ecda78324a5ea48d461601ea03d95",
+      "header": "theorem full_path_twenty_fourth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 23 =\n      Cryptopals.MD4Path55.stepWord block 23",
+      "headerSha256": "4321091ce77c479f4f50a528f8ce5edc32706b068261afe5e4cab990aaaa759a"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_twenty_fifth_state_differences",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_twenty_fifth_state_differences (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "e28f5d2156cc8cb6f75466aa6017e86ddbde0ec72558a589aeafbd1ce5c839d7"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_a7_first_word_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_a7_first_word_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 24)[0] =\n      (traceAt block 24)[0] + 0x90000000",
+      "headerSha256": "c27d44c6938ba37baf7048a450a09524cafae0161331507db7e28c5dfe985cab"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_a7_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_a7_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    a7StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      a7StepInput block",
+      "headerSha256": "fb669dd5b97f9d2959e85802207cfc3a45d74f2100be0dadfa41b6a17bbd31c3"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_twenty_fifth_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_twenty_fifth_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 24 =\n      Cryptopals.MD4Path55.stepWord block 24",
+      "headerSha256": "159462c7c66d44c04e1d85eedd95092d8a90b14c29d8d31abdb6925d608f86ff"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_equal_after_a7",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_equal_after_a7 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 25 =\n      traceAt block 25",
+      "headerSha256": "824d4b12a86fc7493a706cd4cf787011888ac0b2e383cf30dbc8db6d0ee66e4a"
+    },
+    {
+      "module": "MD4WangTwentyFifthDifference55",
+      "name": "Cryptopals.MD4WangTwentyFifthDifference55.full_path_equal_between_25_and_35",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangTwentyFifthDifference55.lean",
+      "sourceSha256": "5bdc385c5de622a69a4955abb33b8f553ff7f6f8b8cb1763dbf20ae77030ea9e",
+      "header": "theorem full_path_equal_between_25_and_35 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true)\n    (step : Nat) (lower : 25 \u2264 step) (upper : step \u2264 35) :\n    traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) step =\n      traceAt block step",
+      "headerSha256": "59c1645c2ca859e016d5ab8b9ab0d86c878d2cecdd8c36f8a6e47136779f22d8"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b9_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b9_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    b9StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      b9StepInput block - 0x00010000",
+      "headerSha256": "47ce11d46dd9e8c8da739a418b0e924224dbe9fa3d1687a111280277233c48f6"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b9_input_bit_16_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b9_input_bit_16_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (b9StepInput block).getLsbD 16 = true",
+      "headerSha256": "de9bd55786c08cce6ac4b885401568f8f876d639dfc37227531b93331abbff58"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b9_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b9_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 35 =\n      Cryptopals.MD4Path55.stepWord block 35 ^^^ 0x80000000",
+      "headerSha256": "10429e7551b499992b1b41429b9672c8e9e1ac333d16ff6348bde3844a132503"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b9_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b9_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 35 =\n      Cryptopals.MD4Path55.stepWord block 35 + 0x80000000",
+      "headerSha256": "be2410ee0a494b8f6442478ec9edd417e2fa605231e0f9bc9f41a0d96f285762"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_state_after_b9",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_state_after_b9 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "2ac281045c96094c62314c83cd543b0c876a39be58c8bdbb35554977c7a88bd3"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a10_input_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a10_input_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    a10StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      a10StepInput block - 0x10000000",
+      "headerSha256": "31aa52849e7f786eaeb78f5af36e25d2398b5f048cf1514dda3bb1f9d5d556d7"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a10_input_bit_28_set",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a10_input_bit_28_set (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    (a10StepInput block).getLsbD 28 = true",
+      "headerSha256": "7e18d1fb5caea7fb66bf5cdc52087a357600c2adb6e92724eba755bfb9c733a5"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a10_output_toggle",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a10_output_toggle (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 36 =\n      Cryptopals.MD4Path55.stepWord block 36 ^^^ 0x80000000",
+      "headerSha256": "752efb5efc845e869eaad45e701b7bbbbca416649bd8a8d4dcbd912706cb0312"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a10_signed_difference",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a10_signed_difference (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 36 =\n      Cryptopals.MD4Path55.stepWord block 36 + 0x80000000",
+      "headerSha256": "39e6599783df84997ea929f242dbaeda223e19214e585f037d116140d81328cf"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_state_after_a10",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_state_after_a10 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "56ea5a33cafa99a4f3854864faeee6d356e2281cfedc0038e825394eb969bcb6"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_d10_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_d10_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    d10StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      d10StepInput block",
+      "headerSha256": "65a413f872d485e3fe5efa82db519f404addbe97ca95bbf855a0792c1b187ee2"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_d10_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_d10_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 37 =\n      Cryptopals.MD4Path55.stepWord block 37",
+      "headerSha256": "c377732af6915d93503a778fee5e01a09114b85e9b2d9d0b7dfd120e814f1b82"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_state_after_d10",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_state_after_d10 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "11c422a044f91ecea28fece5d3da860c26c0c54ec3a5b5b72d505ab80065e091"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_c10_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_c10_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    c10StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      c10StepInput block",
+      "headerSha256": "fc510104f071a82e914700a88e32923f0e34fa05d0b0805eaaa80162b672c32e"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_c10_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_c10_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 38 =\n      Cryptopals.MD4Path55.stepWord block 38",
+      "headerSha256": "7705787db2650d663cc11778682da53e28d5d3b9702966cd68164227b37fcb95"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_state_after_c10",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_state_after_c10 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "63a5358745d2d0dab966a0ce0c85b30f8a1e07bf491e49d2b74fa28e405381c5"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b10_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b10_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    b10StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      b10StepInput block",
+      "headerSha256": "5178910f05ac7fc27dab3bf42b27a980903b594c1872488493f1572cd21af2d8"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_b10_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_b10_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 39 =\n      Cryptopals.MD4Path55.stepWord block 39",
+      "headerSha256": "7cb70f66c962a0d6891fb3d87da99ecac6038addc35d715b8dc9eeeed98da57d"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_state_after_b10",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_state_after_b10 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    let left",
+      "headerSha256": "295757fad5901829cafb34dd9b0603007e454d17f6e8904b170c97cc14287ae4"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a11_input_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a11_input_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    a11StepInput (Cryptopals.MD4WordEncoding55.differentialBlock block) =\n      a11StepInput block",
+      "headerSha256": "00258553a44278c672810c1085942586f76de7ae6cb9db729031f16b5250d3f5"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_a11_output_equal",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_a11_output_equal (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4Path55.stepWord\n        (Cryptopals.MD4WordEncoding55.differentialBlock block) 40 =\n      Cryptopals.MD4Path55.stepWord block 40",
+      "headerSha256": "0d61c9e0cf03083aa6e7f1e6d5ba5691b2c03ee35456154b4bfa78190e406f61"
+    },
+    {
+      "module": "MD4WangThirdRound55",
+      "name": "Cryptopals.MD4WangThirdRound55.full_path_equal_after_a11",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangThirdRound55.lean",
+      "sourceSha256": "7b2e8e3eed77a10f93b5063f85b6e21f8e20b78e980e4a6b9a84aa3f81fadc3e",
+      "header": "theorem full_path_equal_after_a11 (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    traceAt block 41 =\n      traceAt (Cryptopals.MD4WordEncoding55.differentialBlock block) 41",
+      "headerSha256": "b90146ff3f09b2521fee08628b14c79a2525d846d2ccd9ce009d86877bb43a19"
+    },
+    {
+      "module": "MD4WangCollision55",
+      "name": "Cryptopals.MD4WangCollision55.full_path_implies_digest_collision",
+      "private": false,
+      "genericConditionExtractor": false,
+      "source": "lean/MD4WangCollision55.lean",
+      "sourceSha256": "c34759b813178cd4b830abf340272f02b59848eea52f5246b461928a7215c0a0",
+      "header": "theorem full_path_implies_digest_collision (block : WordBlock)\n    (path : Cryptopals.MD4Path55.allConditions.all\n      (Cryptopals.MD4Path55.holds block) = true) :\n    Cryptopals.MD4.digest (Cryptopals.MD4Collision.message block.toList) =\n      Cryptopals.MD4.digest (Cryptopals.MD4Collision.message\n        (Cryptopals.MD4Collision.applyWangDifferential block.toList))",
+      "headerSha256": "de3ea8811fa470b89e945179ae3da2678edeaa9b49600186ff99a4884797f3d7"
+    }
+  ],
+  "publicCount": 235,
+  "privateCount": 9,
+  "genericExtractorCount": 9,
+  "proofAccepted": false,
+  "completeR104b4": false,
+  "completeGoal": false
+}

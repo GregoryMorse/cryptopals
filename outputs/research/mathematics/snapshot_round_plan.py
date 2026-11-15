@@ -34,6 +34,7 @@ PIN_PATHS = [
     'docs/benchmarks/pure-math-execution-contracts.json',
     'docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md', 'docs/PAPER_SCOPE_P16_P18_WORK.md',
     'docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md',
+    'docs/MD4_PAPER_SCOPE_WORK.md',
     'outputs/research/mathematics/snapshot_round_plan.py',
 ]
 

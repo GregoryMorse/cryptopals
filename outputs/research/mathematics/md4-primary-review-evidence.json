@@ -1,0 +1,59 @@
+{
+  "primaryPaper": "P19",
+  "canonicalUrl": "https://www.iacr.org/archive/eurocrypt2005/34940001/34940001.pdf",
+  "publisherUrl": "https://link.springer.com/content/pdf/10.1007/11426639_1.pdf",
+  "retrievalUrl": "https://md5collisions.s3.amazonaws.com/CryptanalysisOftheHashFunctionsMD4andRIPEMD.pdf",
+  "rawPdfSha256": "351741d8a4f46a4779b7c46b6a10788ffe3cc1d8ecc42f7aa814c86dfa98dbbb",
+  "pages": 18,
+  "inspectedPdfPagesOneBased": [
+    9,
+    15,
+    16
+  ],
+  "inspectedDetails": [
+    "Table 2 rotation and Tables 1/3",
+    "Table 5 complete MD4 differential/rotation schedule",
+    "Table 6 all 122 conditions"
+  ],
+  "additionalCrop": "Table 6 a3 row confirms bit 22 equals 1",
+  "transcription": "outputs/research/mathematics/p19-table6-transcription.json",
+  "transcriptionSha256": "0e574d7847b6971dfffc3185b007f6f88edaad51cb43ff9e5242741a73bf2461",
+  "renderedEvidenceSha256": {
+    "wang-page-15.png": "639165895ef9bf661f2242f7f7281dcd824d1e50ec5f2cd7af61c7ef7e208242",
+    "wang-page-16.png": "f6863b49b33e67d4746352b67a6f680a6a01b99c99cef6aa1474ec0a2fd86d00",
+    "wang-page-9.png": "82241d2e0899b4ef233162ee133848fc25b34ef8d10c47ea1f5dc7c4baf6998c",
+    "wang-table6-middle.png": "584d5ae9e05f03e41e82bc357015d4f1821c1fac9a8315abcd9c2e74fc520f66"
+  },
+  "renderedEvidenceRemovedAfterReview": true,
+  "rawPdfNotDistributedInGit": true,
+  "primaryEnglishNaito": {
+    "url": "https://eprint.iacr.org/2005/151.pdf",
+    "reviewMode": "Primary PDF parsed text; fresh raw download and visual render unavailable",
+    "reviewedSections": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "Table 5"
+    ],
+    "rawPdfSha256": null
+  },
+  "primaryJapaneseNaito": {
+    "url": "https://ipsj.ixsq.nii.ac.jp/record/44758/files/IPSJ-CSEC05030050.pdf",
+    "freshRetrieval": "503; full new byte/visual comparison not completed",
+    "rawPdfSha256": null
+  },
+  "publishedEnglishNaito": {
+    "doi": "https://doi.org/10.1007/11734727_12",
+    "reviewMode": "Publisher metadata and primary chapter text in indexed proceedings; no raw/visual check",
+    "reviewedSections": [
+      "4",
+      "5",
+      "6",
+      "Table 7",
+      "Appendix"
+    ],
+    "rawPdfSha256": null
+  },
+  "completeR104b4": false,
+  "completeGoal": false
+}

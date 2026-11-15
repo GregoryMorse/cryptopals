@@ -1,0 +1,26 @@
+{
+  "module": "MD4B5Concrete55",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.406,
+  "sourceSha256": "b3aa4a44356d28bd3e696a0664f7c15a91f73f186fea293365d4521a160debb0",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+    "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff"
+  }
+}

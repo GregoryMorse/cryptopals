@@ -58,10 +58,14 @@ rounds retain their unfinished gate across context boundaries.
 
 The fixed base inventory was 30 acceptance exits; ten remain. Both
 additional P15 repair exits pass and C2 is inactive. The remaining
-allowance is **7.5-16.5 focused hours plus build waits**, with low
+allowance is **8.5-18.5 focused hours plus build waits**, with low
 confidence. P16-P18 acceptance retires exactly its 4.5-9.5-hour reserve
 from the prior 12-26-hour envelope. No other allowance is retired and
-component theorem counts are not percentages complete.
+component theorem counts are not percentages complete. The subsequent MD4
+audit found that the general collision theorem assumes two extra source
+shields. Add **1-2 focused hours** to remove those premises and prove the
+corrected 124-condition paper result. This changes the post-P16-P18
+7.5-16.5 envelope to **8.5-18.5**, with no new round or work unit.
 
 This forecast assumes the later paper audit can reuse the existing
 proofs. An evidenced required omission must get an exact statement,
@@ -165,7 +169,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 2–4.5 | Wang/Naito, accepted conditional RC4 and nine-paper manifest |
+| R10.4b | 3–6.5 | Corrected 124-condition paper-path repair, Wang/Naito, conditional RC4 and nine-paper manifest |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -175,7 +179,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **7.5–16.5 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
+| **Total** | **8.5–18.5 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -202,7 +206,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 7.5-16.5-hour allowance was reviewed at
+compiler run. The current 8.5-18.5-hour allowance was reviewed at
 P16-P18 acceptance. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
@@ -485,6 +489,25 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    do not restart exhaustive RC4 or claim samples prove an unconditional
    uniform-key law. Audit the conditional event split and cached evidence.
 
+#### Corrected paper-path repair inside R10.4b.4
+
+Follow [the exact W1-W5 worksheet](MD4_PAPER_SCOPE_WORK.md).
+W1's existing-corpus checkpoint checks 151 source modules and 2,041 exact
+names. The four additions to Wang's 122 printed conditions are Naito's
+two necessary corrections and two modifier-only a5 shields. W2 must prove
+the ordinary padded collision from the corrected **124-condition** paper
+path, without those two extra shields; the 126-condition source theorem
+cannot substitute for it. Reuse word algebra and the differential chain,
+then compile/query every changed mathematical dependency. Preserve the
+existing stronger host/source route and its deterministic completion.
+
+Allow **1-2 additional focused hours** for this exact repair. The .4 unit
+therefore retains **2-5 hours**, including its original 1-3-hour audit
+allowance. W3 attaches complete counted-search/work reports; W4 reconciles
+primary versions, errata and explicit trial laws; W5 accepts the exact
+P19-P20 result matrix. No missing mathematical proof is delegated to native
+work, and no paper gate closes merely by recording this gap.
+
 #### Ordered execution worksheet
 
 **Work units:** 6. Complete these within the acceptance round; they are not separate short turns.
@@ -494,7 +517,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 | R10.4b.1 | CHECKED: prove source-shaped finite collision and bridge search. | The 47-name counter/cache receipt plus the 51-name search receipt check encoding, cache equivalence, soundness, exact rejection and same-state completion. Cross-image success still requires an actual intersection or explicit law. |
 | R10.4b.2 | CHECKED: couple complete construction controllers to work/storage accounting. | The 267-name joined receipt checks generated chains/stages/diamond, cached state advancement, all doubled attempts/preprocessing/verification and explicit payload/dense/sparse counts. Native counter/admission follow-up is named separately. |
 | R10.4b.3 | CHECKED: accept all P16-P18 mathematical scopes. | The 19-bundle manifest joins 597 exact names in 50 root modules, including actual dynamic matching, streaming, manual budgets, complete costs, conditional wrong-or-none bounds and primary errata. Concrete AES laws/native ports remain delegated. |
-| R10.4b.4 | Audit P19-P20 Wang and Naito modifications. | Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata. |
+| R10.4b.4 | Audit P19-P20 and repair the corrected paper path. | Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata. |
 | R10.4b.5 | Audit P21-P24 and conditional RC4 probability. | Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence. |
 | R10.4b.6 | Validate and commit the nine-ID manifest. | All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job. |
 
@@ -636,7 +659,8 @@ tail supplied as a whole-solver assumption and no concrete AES law inferred.
 
 **Current execution:** continue R10.4b.4 Wang/Naito, then .5 conditional
 RC4 and .6 nine-ID acceptance. Allow 1-3, 0.5-0.75 and 0.5-0.75 focused
-hours respectively: **2-4.5 hours** for the remaining R10.4b work, plus
+hours respectively before the added paper-path repair. With its 1-2-hour
+allowance, retain **3-6.5 hours** for the remaining R10.4b work, plus
 build waits. This assumes reuse; an evidenced missing pure-math statement
 needs its own bounded estimate. No exhaustive RC4 or unrelated curve rebuild.
 

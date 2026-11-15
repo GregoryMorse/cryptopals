@@ -1,0 +1,26 @@
+{
+  "module": "MD4PrefixRepair55",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.051,
+  "sourceSha256": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 1,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a"
+  }
+}

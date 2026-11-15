@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\MD4SearchWork55.lean:54:39: warning: This simp argument is unused:
+  List.filterMap_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [found]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

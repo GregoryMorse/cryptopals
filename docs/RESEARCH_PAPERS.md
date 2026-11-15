@@ -1,27 +1,30 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current P16-P18 mathematical acceptance - 2026-11-15
+## Current MD4 mathematical paper audit - 2026-11-15
 
-The [accepted P16-P18 manifest](PAPER_SCOPE_P16_P18_WORK.md) closes
-**R10.4b.3** with 19 required-result bundles and a fresh joined exact-name
-query of **597 names in 50 root modules**. Exact-hash component source
-checks are reused. Dynamic cache/matching, certified levels, streaming,
-manual integer-Newton budgets, continued matching plus safe fallback and
-complete wrong-or-none containment now pass. The conditional whole bound
-is at most 2^-128; concrete truncated-AES sampling laws remain explicit
-premises. Nominal query costs do not assert matching completion within one
-quantum. Confirmed P17 indexing errata and the native handoff are retained.
+The [MD4 source checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md) checks 151 source
+modules: 144 rebuilt and seven shared sources reused by exact hash. The
+joined query checks **2,041 existing exact public names**, with standard
+axioms only. It covers the implemented differential/modifier/selector,
+manual bytes, independent padded-digest verification and deterministic
+zero-input completion. This is a focused corpus check, not a new global
+publication count or P19-P20 paper acceptance.
 
-**Next: R10.4b.4 Wang/Naito**, then conditional RC4 and the nine-ID manifest.
-**10 acceptance rounds / 31 unchecked work units remain**, out of 34
-registered units. The [round plan](PURE_MATH_ROUNDS.md) and detailed
-execution contracts contain every remaining mathematical obligation.
-The revised low-confidence allowance is **7.5-16.5 focused hours plus
-build waits**, retiring only the accepted P16-P18 unit's 4.5-9.5-hour
-reserve. This is a planning allowance, not measured time or a deadline.
-A6e.2, the whole goal and delegated native changes remain open. Published
-combined baseline stays 8,691; R11 owns the fresh combined source build.
-All six protected hashes remain unchanged. Earlier notices are historical.
+The [exact W1-W5 worksheet](MD4_PAPER_SCOPE_WORK.md) records the remaining
+math. The existing collision theorem takes all 126 implemented conditions.
+The corrected paper theorem must use Wang's 122 conditions plus Naito's
+two fixes, without the two extra a5 source shields. This precise repair
+adds 1-2 hours to the post-P16-P18 allowance. The remaining envelope is
+**8.5-18.5 focused hours plus build waits**, with low confidence and unknown
+proof repairs tracked explicitly. **10 acceptance rounds / 31 pending
+units remain**. No unit is retired by this source checkpoint.
+
+P16-P18 stay accepted with 19 bundles/597 exact names. Continue R10.4b.4,
+then conditional RC4 and the nine-ID manifest, following the
+[full round plan](PURE_MATH_ROUNDS.md). Native implementation remains
+separate. A6e.2 and the complete goal stay open. R11 owns the final fresh
+combined build; published baseline remains 8,691. Earlier notices below
+are historical.
 
 ## Historical manual-codec exit and mathematics plan - 2026-11-14
 
@@ -2490,14 +2493,22 @@ establish independence of those candidates or the required conditional
 bound for all guarded host inputs. The reported average step-equivalent
 cost is not a worst-case machine-time guarantee.
 
-Current evidence: [MD4WangTotalSearch55.lean](../lean/MD4WangTotalSearch55.lean)
-proves the modeled solver completes after every finite random prefix:
-the same modifier on the zero block supplies a checked collision.
-Thus modeled exhaustion is zero without claiming a random-source
-probability theorem. The arbitrary-input Python/C# source refinement
-remains a boundary, despite substantial three-way parity checks.
-Keep modifier/path correctness and the actual fresh-block distribution
-as separate theorem obligations. See [reliability](RELIABILITY.md).
+Current evidence: [MD4HostComplete55.lean](../lean/MD4HostComplete55.lean)
+proves the algorithmically refined source returns a distinct ordinary
+padded-digest collision after every finite supplied random prefix, including
+the same modifier's deterministic zero-input completion. Its modeled
+wrong-or-none event is empty. The general host-to-model refinement is
+closed under the [recorded algorithmic scope](MD4_HOST_REFINEMENT.md);
+this is not AST/compiler or physical-resource verification. Fresh-block
+population laws and the paper's optimized average cost remain separate.
+
+The [current paper audit](MD4_PAPER_SCOPE_WORK.md) does not substitute the
+126-condition implementation theorem for the corrected 124-condition paper
+implication. It also distinguishes the published
+[ICISC chapter](https://doi.org/10.1007/11734727_12), primary parsed-text
+comparisons and unavailable fresh raw/visual version checks. Keep
+modifier/path correctness, source completion, actual distribution and
+average work as separate claims. See [reliability](RELIABILITY.md).
 
 ### P21 — AlFardan et al.: single-byte RC4 recovery
 

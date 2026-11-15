@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 10,
   "remainingWorkUnits": 31,
   "provisionalFocusedHours": [
-    7.5,
-    16.5
+    8.5,
+    18.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-and-audit allowance after accepted P16-P18 exit; new evidenced proof repairs and final build waits are not measured.",
@@ -95,18 +95,21 @@
         "docs/benchmarks/paper-scope-p16-p18.json"
       ],
       "focusedHours": [
-        1,
-        3
+        2,
+        5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/MD4_ERRATA.md",
-        "docs/MD4_HOST_REFINEMENT.md"
+        "docs/MD4_HOST_REFINEMENT.md",
+        "docs/MD4_PAPER_SCOPE_WORK.md",
+        "docs/benchmarks/md4-paper-source-checkpoint.json"
       ],
       "requiredStatements": [
         "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
         "Link the actual final distinct-block/padded-digest collision and complete primitive/step-equivalent work to checked endpoints.",
-        "For each accepted trial law, derive the finite repetition count and whole failure allocation; classify published numerical success laws as proved or explicit hypotheses."
+        "For each accepted trial law, derive the finite repetition count and whole failure allocation; classify published numerical success laws as proved or explicit hypotheses.",
+        "Prove the corrected 124-condition paper path implies a distinct ordinary padded MD4 collision, without the two source-only a5,20/a5,22 shielding premises."
       ],
       "plannedEvidence": [
         "docs/benchmarks/paper-scope-p19-p20.json",
@@ -115,7 +118,8 @@
       "validation": "Primary-paper formula/table comparison plus exact-name/import/source receipt checks; compile only an evidenced missing mathematical result.",
       "rejectClosureIf": [
         "An observed fixture is substituted for a general differential-path theorem.",
-        "A corrected condition or trial-law hypothesis is hidden."
+        "A corrected condition or trial-law hypothesis is hidden.",
+        "The 126-condition implementation theorem is substituted for the corrected 124-condition paper theorem."
       ],
       "status": "pending"
     },
@@ -1002,8 +1006,8 @@
     "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4b.4",
-  "currentInternalTaskContract": "docs/PURE_MATH_ROUNDS.md",
+  "currentInternalTask": "R10.4b.4/W2",
+  "currentInternalTaskContract": "docs/MD4_PAPER_SCOPE_WORK.md",
   "resultWorksheet": "docs/PAPER_SCOPE_P16_P18_WORK.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1011,7 +1015,9 @@
     "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
     "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
     "docs/benchmarks/collision-dynamic-source-checkpoint.json",
-    "docs/benchmarks/paper-scope-p16-p18.json"
+    "docs/benchmarks/paper-scope-p16-p18.json",
+    "docs/benchmarks/md4-paper-source-checkpoint.json",
+    "docs/benchmarks/md4-paper-extensions-source-checkpoint.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [

@@ -40,7 +40,7 @@ These are findings in Naito et al., rather than new claims by this repository.
 |---|---|---|
 | Wang sufficient conditions | `a6,30 = 0` is missing | The differential requires the bit to change from 0 to 1. Add the condition. |
 | Wang sufficient conditions | `b4,32 = c4,32` is missing | It prevents the `a5,32` change from changing `G(a5,b4,c4)` at bit 32. Add the equality. |
-| Wang modification of `d5,19` and `c5,26` | Correcting `d5,19` can destroy `a2,17 = b2,17`, which the `c5,26` correction uses | The fallback correction through `c2` and `m6` gives total success `1/2 + 1/4 + 1/8 = 7/8`. |
+| Wang modification of `d5,19` and `c5,26` | Correcting `d5,19` can destroy `a2,17 = b1,17`, which the `c5,26` correction uses | The fallback correction through `c2` and `m6` gives total success `1/2 + 1/4 + 1/8 = 7/8` in the stated fair-bit model. The short English prose's `b2` is a separate subscript error, below. |
 | Wang modifications of `c5,32` and `c6,32` | Applying both modifications can destroy the extra condition `c2,23 = 0` | Naito changes the `c5,32` method; Wang's combined path succeeds with factor `3/4`. |
 | Wang modification of `c5,29` | It changes `d2,20`, breaking `d2,20 = a2,20` | The printed approach is ineffective in half the cases; Naito replaces it. |
 
@@ -67,6 +67,23 @@ probability after each rejected candidate; the paper's range alone does not
 supply that premise.
 
 ## Independently verified paper errors
+
+### Naito English section 2.2: the c2 shield uses b1, not b2
+
+The [five-page English ePrint](https://eprint.iacr.org/2005/151.pdf),
+section 2.2 on PDF page 3, repeatedly names `a2,17 = b2,17` in its prose.
+Its own Table 3 instead uses `a2,17 = b1,17`. The latter is the guard for
+`F(d2,a2,b1)`: changing its selector `d2` is harmless exactly when `a2=b1`.
+The value `b2` is not an input to this Boolean operation.
+
+The [checked table/errata component](MD4_PAPER_EXTENSIONS_WORK.md)
+proves `c2_selector_independent_iff` and
+`english_b2_shield_counterexample` in `MD4PaperCorrections55`.
+For example, `a2=b2=0` and `b1=1` satisfy the prose equality while toggling
+`d2` changes F. This corrects the prose's selector shield; it does not
+claim a whole-word carry or probability theorem from that single bit.
+The primary parsed-text comparison is recorded separately from unavailable
+fresh raw/visual retrievals in the review evidence.
 
 ### Wang Table 2, row 10: rotation 11 should be 7
 
@@ -479,11 +496,15 @@ numerators at most three out of four give the same bound. Independence is
 therefore unnecessary once that per-attempt premise is proved.
 Runtime code hashes both messages and never returns an unverified collision.
 
-The paper's “three MD4 computations” is step-equivalent work accounting: one
-ordinary evaluation plus 26, 13 and 24 step modifications, totaling about three
-48-step MD4 compression computations. It is not a portable wall-clock upper
-bound for every implementation, and the detailed round-three candidate search
-shares intermediate work rather than performing `2^19` complete hashes.
+The paper's “three MD4 computations” is step-equivalent average-work
+accounting. The published [ICISC version](https://doi.org/10.1007/11734727_12),
+section 6 on printed pages 140-141, includes an unspecified additional-steps
+term. One ordinary evaluation plus 26, 13 and 24 steps totals **111 before
+that term**. The checked `complete_paper_ledger` proves that a strict
+three-times-48 bound requires overhead below 33; the nonstrict bound permits
+33. This arithmetic does not prove the paper's average-work assumptions or
+bound its unspecified overhead. The reported estimate is not a portable
+wall-clock bound, and the related-trial search shares intermediate work.
 
 ## Representation traps
 

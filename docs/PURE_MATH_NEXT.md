@@ -1,12 +1,24 @@
 # Remaining pure mathematics
 
-**Current round: R10.4b. Next task: R10.4b.4 Wang/Naito.**
+**Current round: R10.4b. Next task: R10.4b.4/W2, corrected MD4 paper path.**
 **10 acceptance rounds / 31 unchecked units remain**, out of 34 registered.
 The [round-by-round plan](PURE_MATH_ROUNDS.md),
 [31 detailed execution contracts](benchmarks/pure-math-execution-contracts.json)
 and [checked register](benchmarks/pure-math-work-unit-status.json) agree.
 Each contract names exact statements, existing inputs, dependencies,
 outputs, validation, rejection conditions and a focused-work allowance.
+
+## Current MD4 mathematics
+
+The [source corpus checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md) checks 151
+modules (144 rebuilt, seven shared sources reused) and 2,041 existing exact
+names with standard axioms only. Follow [W1-W5](MD4_PAPER_SCOPE_WORK.md).
+The outstanding W2 result must remove the two source-only a5 shields from
+the collision theorem, using Wang's 122 conditions plus Naito's two fixes.
+The 126-condition implementation result and deterministic zero-failure
+completion remain valid. Complete W3 work accounting and W4 primary-version
+review before issuing the P19-P20 acceptance. No unit is retired yet.
+The precise W2 repair adds 1-2 hours to the prior 7.5-16.5 allowance.
 
 ## Latest acceptance
 
@@ -32,7 +44,7 @@ ports/admission/counter changes separate from this mathematical acceptance.
 
 | Round | Remaining detailed tasks | Acceptance gate | Focused hours |
 | --- | --- | --- | ---: |
-| R10.4b | .4 Wang/Naito formulas, modifications, final collision and trial laws; .5 RC4 cached hypothesis and complete event split; .6 join all nine papers. | P16-P24 manifest | 2-4.5 |
+| R10.4b | .4 corrected 124-condition paper path, Wang/Naito formulas/work/trial laws; .5 RC4 cached hypothesis and complete event split; .6 join all nine papers. | P16-P24 manifest | 3-6.5 |
 | R10.4c | .1 finite group search, ladders/twists/both signs; .2 Schoof/SEA/eta and supported costs; .3 changed domains, HNP/LLL/readout; .4 thirteen-paper acceptance. | P25-P36 plus P30a manifest | 1-3 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization, irreducibility and fault arithmetic; .3 six-paper acceptance. | P37-P41 plus P40a manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge rows with whole failure allocations; .3 confirmed/suspected errata reconciliation. | All-paper/challenge/probability ledger | 0.75-1.5 |
@@ -43,7 +55,7 @@ ports/admission/counter changes separate from this mathematical acceptance.
 | R11.4 | .1 release consistency; .2 isolated arithmetic/reference evidence; .3 reproducible manifest. | Release manifest | 0.5-1 |
 | R11.5 | .1 reconcile ledgers; .2 exact delegated handoffs; .3 final mathematical publication and commit. | Mathematical handoff | 0.5-1 |
 
-The remaining allowance is **7.5-16.5 focused hours plus build waits**,
+The remaining allowance is **8.5-18.5 focused hours plus build waits**,
 with low confidence. It assumes reuse of the existing proofs. P16-P18
 acceptance retires only its former 4.5-9.5-hour reserve. A new required
 missing result gets an exact statement, dependency, bounded repair and
