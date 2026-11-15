@@ -77,6 +77,25 @@ def render() -> str:
         'the user-approved population hypothesis and cached evidence; no exhaustive',
         'experiment is scheduled. Closed Schoof/SEA constructions are reused unless',
         'exact contrary evidence identifies a required omission.', '',
+        '## Completion campaign', '',
+        contracts['completionCampaign']['objective'], '',
+        'The first four rounds finish mathematical scope, recovery, probability and',
+        'complexity acceptance. The five R11 rounds then register, freshly build and',
+        'publish that same mathematical state. These remain the existing nine',
+        'acceptance rounds; their 26 units are not additional rounds.', '',
+        '| Round | Ordered units | Concrete accepted exit |',
+        '| --- | --- | --- |',
+    ])
+    for gate in contracts['completionCampaign']['rounds']:
+        lines.append(f'| {gate["round"]} | ' + ', '.join(gate['units']) + ' | ' + gate['exit'] + ' |')
+    lines.extend(['', '**Execution discipline:**', ''])
+    lines.extend('- ' + rule for rule in contracts['completionCampaign']['executionRules'])
+    lines.extend([
+        '', '**At every complete round exit report:** ' + ', '.join(contracts['completionCampaign']['exitReportFields']) + '.', '',
+        'The focused-hour allowance above is conditional on reusing the current',
+        'proofs. It excludes newly evidenced missing theorems and the final build.',
+        'Do not report it as a completion deadline. Required new mathematics gets',
+        'a named, quantified repair at its current gate; accepted work stays accepted.', '',
         '## Current component and next action', '',
         f'The current work unit is **{contracts["currentUnitTask"]}**. Its internal',
         'steps below do not replace or close the registered acceptance unit.', '',
@@ -98,6 +117,10 @@ def render() -> str:
     lines.extend(['## Ordered round instructions', ''])
     for round_id in contracts['roundOrder']:
         lines.extend([f'### {round_id} — {titles[round_id]}', ''])
+        gate = next(gate for gate in contracts['completionCampaign']['rounds'] if gate['round'] == round_id)
+        lines.extend(['**Whole-round finish target:** ' + gate['exit'], '', '**Questions that must be resolved before acceptance:**', ''])
+        lines.extend('- ' + question for question in gate['proofQuestions'])
+        lines.append('')
         for row in rows:
             if row['round'] != round_id:
                 continue
@@ -106,6 +129,7 @@ def render() -> str:
                 '**Dependency:** ' + ', '.join(f'`{value}`' for value in row['dependsOn']) + '.', '',
                 f'**Allowance{" including named repair" if row.get("requiredMathematicalRepairs") else " conditional on reuse"}:** {lower}–{upper} focused hours.', '',
                 '**Existing inputs:** ' + ', '.join(f'`{path}`' for path in row['inputAnchors']) + '.', '',
+                '**Precise finish target:** ' + row['finishTarget'], '',
                 '**Required mathematical or publication obligations:**', ''])
             lines.extend('- ' + value for value in row['requiredStatements'])
             for repair in row.get('requiredMathematicalRepairs', []):

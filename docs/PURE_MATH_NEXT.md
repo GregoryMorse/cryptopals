@@ -6,6 +6,14 @@
 [agent instructions](PURE_MATH_EXECUTION.md), [contracts](benchmarks/pure-math-execution-contracts.json)
 and [status register](benchmarks/pure-math-work-unit-status.json) agree.
 
+The [completion campaign](PURE_MATH_EXECUTION.md#completion-campaign) covers
+all nine rounds and gives every pending unit a precise finish target.
+The first four rounds finish scope/probability/complexity acceptance; the
+five R11 rounds finish the fresh build and mathematical publication.
+Continue consecutive acceptance gates without routine confirmation.
+The checked 78-name LLL component is preserved; its five-paper parent
+scope remains open. This planning review closes no proof gate.
+
 The [P25/P26/P27/P31 acceptance](GROUP_CURVE_PAPER_SCOPE_WORK.md) maps
 24 bundles to 154 exact declarations. All required repairs pass: general
 digit lifting (21 names), actual finite interval walks (20), and universal

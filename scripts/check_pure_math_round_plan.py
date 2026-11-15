@@ -23,6 +23,36 @@ def check_execution_contracts(ids, pending, allowances):
     assert [row['task'] for row in rows] == pending
     assert contracts['remainingWorkUnits'] == len(rows)
     assert contracts['nextTask'] == pending[0]
+    campaign = contracts['completionCampaign']
+    assert campaign['scope'] == 'pure-mathematics'
+    assert campaign['planningOnly'] and not campaign['acceptsAnyProofGate']
+    assert campaign['basedOnReceipt'] == 'docs/benchmarks/lll-parameter-full-proofs.json'
+    from hashlib import sha256
+    evidence_path = ROOT / campaign['basedOnReceipt']
+    assert sha256(evidence_path.read_bytes()).hexdigest() == campaign['basedOnReceiptSha256']
+    evidence = json.loads(evidence_path.read_text(encoding='utf8'))
+    assert evidence['passed'] and evidence['completeP36R1'] and not evidence['completeGoal']
+    assert campaign['currentTask'] == contracts['currentInternalTask']
+    assert [gate['round'] for gate in campaign['rounds']] == ids
+    assert [unit for gate in campaign['rounds'] for unit in gate['units']] == pending
+    for gate in campaign['rounds']:
+        selected = [row for row in rows if row['round'] == gate['round']]
+        assert gate['units'] == [row['task'] for row in selected]
+        assert len(gate['exit']) >= 100
+        assert len(gate['proofQuestions']) >= 2
+        assert all(len(question) >= 80 for question in gate['proofQuestions'])
+        planned = {file for row in selected for file in row['plannedEvidence']}
+        assert gate['acceptanceEvidence'] and set(gate['acceptanceEvidence']) <= planned
+    assert campaign['mathematicalAcceptanceRounds'] == [round_id for round_id in ids if round_id.startswith('R10.')]
+    assert campaign['publicationRounds'] == [round_id for round_id in ids if round_id.startswith('R11.')]
+    assert len(campaign['executionRules']) >= 5
+    assert all(len(rule) >= 80 for rule in campaign['executionRules'])
+    assert campaign['exitReportFields'] == [
+        'closed round and exact accepted statement', 'receipt and commit',
+        'remaining assumptions and delegated premises', 'next unit and first action',
+        'rounds and units remaining', 'revised focused allowance',
+        'measured build time and remaining build forecast',
+    ]
     protected = {
         'CSharp/Set8/Solution8_57.cs', 'Python/Set8/Solution8_57.py',
         'docs/benchmarks/subgroup57-host-routes.json',
@@ -31,6 +61,7 @@ def check_execution_contracts(ids, pending, allowances):
     }
     for index, row in enumerate(rows):
         assert row['status'] == 'pending'
+        assert len(row['finishTarget']) >= 140
         assert row['round'] == row['task'].rsplit('.', 1)[0]
         if index:
             assert row['dependsOn'] == [rows[index - 1]['task']]
@@ -500,6 +531,8 @@ def check() -> dict:
                 checkedWithinOpenRounds=checked, remainingExecutionWorkUnits=len(pending),
                 pendingWorkUnitIds=pending, nextExecutionTask=pending[0],
                 executionContractWorkUnits=contract_units,
+                completionCampaignRounds=remaining,
+                preciseFinishTargets=contract_units,
                 currentProbabilitySubsteps=probability_substeps,
                 checkedProbabilitySubsteps=checked_steps,
                 firstUncheckedProbabilitySubstep=next_substep,

@@ -1,6 +1,8 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **R10.4c.2 Schoof/SEA/eta acceptance**.
+Updated 2026-11-15 after the **78-name full-parameter LLL checkpoint** and
+the complete remaining-work planning review. This planning review accepts
+no additional mathematical gate.
 The [four-paper scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) accepts **24 result
 bundles / 154 mapped exact declarations** on their stated domains. All
 three required repairs pass: general prime-power lifting (21 names),
@@ -57,6 +59,32 @@ not a paper erratum or a fresh-data exposure probability theorem.
 **Next: R10.4c.3/L1**, the remaining P32-P36 result/domain/readout crosswalk.
 
 ## Execution procedure for the entire remaining queue
+
+The [completion campaign](PURE_MATH_EXECUTION.md#completion-campaign) now
+specifies a concrete accepted exit and two mandatory mathematical/evidence
+questions for each of the nine remaining rounds. All **26 unit cards** have
+a precise finish target, ordered actions, inputs, validation, rejection
+conditions and planned evidence. The machine checker enforces complete
+round/unit coverage and the unchanged order.
+
+Execute the first four rounds as one sustained mathematics push: eight
+scope/probability units, then three complexity-composition units. Follow
+with fifteen registration/build/publication units in R11. Do not pause for
+routine confirmation or replace a whole-round exit with a short turn.
+Commit checked components while retaining the unfinished parent gate.
+The existing **5-10.5 focused-hour allowance plus build waits** remains a
+low-confidence reuse estimate; newly evidenced theorems get bounded repair
+packets and an explicit reforecast. No deadline is inferred from that sum.
+
+The immediate R10.4c.3 audit must distinguish actual group orders/inverses,
+scaled-witness signs, the exact output row, canonical public-key-check
+injectivity and their checked source/name provenance. The actual public
+check has a separate consumer in `ConcreteLll62PublicCheck`; inspect its
+evidence before accepting it. The fixed fixture and sufficient separated
+domains cannot silently stand in for a fresh-data recovery law. After this,
+the next proof risks are packed-row/rank/affine completeness, total
+factorization/Rabin exceptional cases and the whole 66-challenge bad-event
+union. These are review targets, not newly established missing theorems.
 
 There are **9 acceptance rounds and 26 pending work units**. Every
 remaining mathematical obligation and final publication check is assigned
@@ -121,7 +149,7 @@ The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
 and plan checker enforce the exact order and remaining count. Completion
 of a unit does not close its acceptance round.
 The complete P1-P15 manifest is accepted with 62 result bundles and 187
-exact checked names. Continue the remaining 15 paper entries in their
+exact checked names. Continue the remaining 11 paper entries in their
 fixed order, preserving the accepted domains and conditional laws. The
 [complete R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) closes
 **A6e.1 on the stated mathematical domains**, with a fresh full literal-name

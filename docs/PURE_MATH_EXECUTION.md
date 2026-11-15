@@ -70,6 +70,45 @@ the user-approved population hypothesis and cached evidence; no exhaustive
 experiment is scheduled. Closed Schoof/SEA constructions are reused unless
 exact contrary evidence identifies a required omission.
 
+## Completion campaign
+
+Finish the entire remaining mathematical lane in the existing nine acceptance rounds: eight remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 26 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.
+
+The first four rounds finish mathematical scope, recovery, probability and
+complexity acceptance. The five R11 rounds then register, freshly build and
+publish that same mathematical state. These remain the existing nine
+acceptance rounds; their 26 units are not additional rounds.
+
+| Round | Ordered units | Concrete accepted exit |
+| --- | --- | --- |
+| R10.4c | R10.4c.3, R10.4c.4 | Accept the remaining five-paper lattice/domain/readout scope and the exact thirteen-paper group/curve/lattice join, retaining every sign, order, separation and distribution premise. |
+| R10.4d | R10.4d.1, R10.4d.2, R10.4d.3 | Accept all six field, GCM, linear-algebra, factorization, irreducibility and fault-arithmetic paper scopes with their complete exceptional-input and finite-completion mathematics. |
+| R10.4e | R10.4e.1, R10.4e.2, R10.4e.3 | Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises. |
+| R10.5 | R10.5.1, R10.5.2, R10.5.3 | Accept the complete A6e.2 complexity/paper composition on the supported classical and SEA domains, commit R10 and forecast the deduplicated final build from retained measurements. |
+| R11.1 | R11.1.1, R11.1.2, R11.1.3 | Commit a complete candidate inventory of every unpublished mathematical name, source and import, with a deduplicated serial build schedule and a measured-evidence-based forecast. |
+| R11.2 | R11.2.1, R11.2.2, R11.2.3 | Commit a frozen preflight that validates actual checkout/hash transport, every source/import/name and every premise/axiom before paying for the complete fresh source build. |
+| R11.3 | R11.3.1, R11.3.2, R11.3.3 | Commit a fresh combined source/name/standard-axiom receipt for every frozen mathematical module and expected declaration, then publish the actual deduplicated checked count. |
+| R11.4 | R11.4.1, R11.4.2, R11.4.3 | Commit a reproducible release manifest joining the exact fresh mathematical build, the 43/66 ledgers and hash-matched isolated manual/reference arithmetic evidence. |
+| R11.5 | R11.5.1, R11.5.2, R11.5.3 | Publish one consistent final mathematical state and exact delegated-parent handoff, closing the pure-mathematics lane only after all required mathematical gates pass. |
+
+**Execution discipline:**
+
+- Work the fixed mathematical order through complete acceptance gates: lattice/domain/readout, field/rank/factorization, whole failure budgets and errata, complexity, then fresh combined publication. No routine confirmation is needed between units.
+- Reuse accepted exact-source proofs and primary-paper reviews. For the current lattice gate, the 78-name general-parameter LLL repair is complete; inspect missing scope/readout provenance instead of rebuilding its unchanged reducer.
+- On an evidenced required omission, state the quantified theorem and domain, missing premise, reusable dependencies and affected gate, then create bounded repair packets with revised hours before acceptance. A review question alone is not evidence of a missing theorem.
+- Keep one active frontier and one owned compiler. Use build waits for independent paper/signature/ledger inspection, preserve checked modules across context changes, and stop a compiler only by exact owned-process identity when cancellation is actually needed.
+- Prefer 2048 MiB, using retained exact failure/import evidence for a larger justified cap. Avoid exhaustive RC4 enumeration and expensive literal transcripts when a proved algorithmic statement and explicit probability model already meet the accepted route.
+- Commit each coherent checked component and each full accepted gate promptly. At intermediate checkpoints retain the parent round and its remaining allowance; do not count a short turn, helper lemma or compiler invocation as a completed round.
+- Separate proof scope from software integration: this lane must finish every required mathematical theorem, while native protocol/oracle interpretations remain exact delegated premises. Never import, edit, stage or execute the six protected delegated drafts.
+- Keep conditional population and separation hypotheses visible. Statistical data supports a population premise; it is not an unconditional 2^-128 theorem, and a per-trial or fixed-fixture result cannot silently become a whole-challenge guarantee.
+
+**At every complete round exit report:** closed round and exact accepted statement, receipt and commit, remaining assumptions and delegated premises, next unit and first action, rounds and units remaining, revised focused allowance, measured build time and remaining build forecast.
+
+The focused-hour allowance above is conditional on reusing the current
+proofs. It excludes newly evidenced missing theorems and the final build.
+Do not report it as a completion deadline. Required new mathematics gets
+a named, quantified repair at its current gate; accepted work stays accepted.
+
 ## Current component and next action
 
 The current work unit is **R10.4c.3**. Its internal
@@ -88,6 +127,13 @@ Its exact acceptance field and fingerprint are pinned in the contracts.
 
 ### R10.4c — papers P25–P36 plus P30a
 
+**Whole-round finish target:** Accept the remaining five-paper lattice/domain/readout scope and the exact thirteen-paper group/curve/lattice join, retaining every sign, order, separation and distribution premise.
+
+**Questions that must be resolved before acceptance:**
+
+- Do the changed-domain signatures use valid inverses, exact compatible point orders and a complete generalized-CRT/local-exponent construction, rather than only a successful verification example?
+- Does the actual challenge-62 row extractor discharge its canonical prime-order public-key check, and is each fixed-fixture, separated-domain or fresh-data success claim supported by the corresponding theorem rather than LLL quality alone?
+
 #### R10.4c.3
 
 **Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`, `docs/benchmarks/paper-scope-p28-p30a.json`.
@@ -95,6 +141,8 @@ Its exact acceptance field and fingerprint are pinned in the contracts.
 **Allowance including named repair:** 0.25–1 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/LLL_POLYNOMIAL_WORK.md`, `docs/LLL_EXPRESSION_WORK.md`, `docs/LATTICE_ARRAY_REFINEMENT.md`, `docs/LLL_PARAMETER_WORK.md`.
+
+**Precise finish target:** Map every required P32-P36 result to its precise Lean endpoint and source/name evidence. For challenge 61 discharge order, inverse and generalized-CRT conditions. For challenge 62 check the actual scaled witness, sign, output row and canonical prime-order public check; distinguish the fixed fixture, a sufficient separation domain and a fresh-data probability theorem. Reuse the checked full-parameter LLL family.
 
 **Required mathematical or publication obligations:**
 
@@ -142,6 +190,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
+**Precise finish target:** Join exactly thirteen paper IDs, P25-P36 and P30a, from the three accepted submanifests. Every required result must retain its proved domain, source/name provenance and failure law; the join must reject a missing mathematical result even when its paper title is present.
+
 **Required mathematical or publication obligations:**
 
 - Join exactly P25-P36 plus P30a, thirteen unique IDs and every required result subrow.
@@ -166,6 +216,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R10.4d — papers P37–P41 plus P40a
 
+**Whole-round finish target:** Accept all six field, GCM, linear-algebra, factorization, irreducibility and fault-arithmetic paper scopes with their complete exceptional-input and finite-completion mathematics.
+
+**Questions that must be resolved before acceptance:**
+
+- Do the actual packed rows, binary elimination, nullspaces, forced constraints and affine-length extension imply the claimed readout, with any rank-acquisition law and finite query budget explicitly preserved?
+- Do the manual factorization and Rabin source loops prove every required prime-divisor/factor/multiplicity case, including characteristic-two inseparability and deterministic fallback, while P41 arithmetic remains distinct from native oracle meaning?
+
 #### R10.4d.1
 
 **Dependency:** `R10.4c.4`.
@@ -173,6 +230,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`.
+
+**Precise finish target:** For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation.
 
 **Required mathematical or publication obligations:**
 
@@ -205,6 +264,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
+**Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics.
+
 **Required mathematical or publication obligations:**
 
 - Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.
@@ -236,6 +297,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
+**Precise finish target:** Accept exactly six paper IDs, P37-P41 and P40a, only when each required field, factorization, rank and arithmetic result has checked source/name evidence and its exceptional cases are covered. List the separate native interpretation premises without moving a missing mathematical proof there.
+
 **Required mathematical or publication obligations:**
 
 - Join exactly P37-P41 plus P40a and every required result subrow.
@@ -260,6 +323,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R10.4e — all-paper, errata and reliability reconciliation
 
+**Whole-round finish target:** Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises.
+
+**Questions that must be resolved before acceptance:**
+
+- Does each stochastic parent count every applicable wrong/no-answer, true-candidate rejection, calibration, exhaustion and fallback event under the actual sampling/dependence law and finite cap?
+- Do deterministic rows prove an empty bad event on the admitted domain, and do all paper subsets, conditional hypotheses, manual/reference routes and primary-version errata agree across the complete ledgers?
+
 #### R10.4e.1
 
 **Dependency:** `R10.4d.3`.
@@ -267,6 +337,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/PAPER_SCOPE_P1_P15_WORK.md`.
+
+**Precise finish target:** Verify the disjoint paper partition 15+9+13+6 gives exactly P1-P41 plus P30a/P40a, with every required result subset and version/section mapped. A title-only row, duplicate ID, unsupported scope exclusion or missing source/premise pin fails this gate.
 
 **Required mathematical or publication obligations:**
 
@@ -298,6 +370,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`.
 
+**Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
+
 **Required mathematical or publication obligations:**
 
 - Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.
@@ -328,6 +402,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/CRYPTOPALS_ERRATA.md`, `docs/MD4_ERRATA.md`, `docs/RELIABILITY.md`.
 
+**Precise finish target:** Reconcile every paper/challenge erratum with the exact primary version, formula, effect, corrected result and confirmed-or-suspected status. The 43-paper, 66-challenge and probability ledgers must agree, and an unresolved required mathematical row prevents all-scope acceptance.
+
 **Required mathematical or publication obligations:**
 
 - Reconcile paper and challenge errata independently, with primary evidence, corrected formula, effect and confirmed/suspected classification.
@@ -352,6 +428,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R10.5 — complete complexity/paper exit
 
+**Whole-round finish target:** Accept the complete A6e.2 complexity/paper composition on the supported classical and SEA domains, commit R10 and forecast the deduplicated final build from retained measurements.
+
+**Questions that must be resolved before acceptance:**
+
+- Do the actual original-entry endpoints consume the proved arithmetic model and all required paper results with raw height, field bits, prime-type, admission and auxiliary-growth premises intact?
+- Does the implementation-versus-paper comparison avoid importing a tighter exponent or useful-prime-availability theorem that has not been proved for this source, and is final build waiting separately forecast?
+
 #### R10.5.1
 
 **Dependency:** `R10.4e.3`.
@@ -359,6 +442,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/SCHOOF_COMPLEXITY_WORK.md`, `docs/SEA_COMPLEXITY_WORK.md`, `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
+
+**Precise finish target:** Compose the actual classical Schoof and SEA original-entry cost endpoints with the complete paper/domain map. Preserve field size, signed input height, admission, auxiliary-prime type, arithmetic costs and growth premises; do not silently replace the proved implementation exponent by a tighter literature claim.
 
 **Required mathematical or publication obligations:**
 
@@ -390,6 +475,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/MATHEMATICAL_GAPS.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`.
 
+**Precise finish target:** Close A6e.2 only when every R10.1-R10.4 predecessor, required paper subset and supported complexity endpoint has accepted exact-source evidence. Keep distribution and entry-domain premises explicit and reject a closure based only on documenting an unproved required mathematical statement.
+
 **Required mathematical or publication obligations:**
 
 - Require all R10.1-R10.4 mathematical gates and exact evidence before accepting A6e.2.
@@ -420,6 +507,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/MATHEMATICAL_GAPS.md`.
 
+**Precise finish target:** Commit the accepted R10 state and derive a final-build forecast from deduplicated source dependencies and retained exact-module timings. Report uncovered modules and memory-retry exposure separately; overlapping component theorem counts must never be added as a fresh publication count.
+
 **Required mathematical or publication obligations:**
 
 - Commit the complete R10 acceptance and reconcile current ledgers.
@@ -444,6 +533,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R11.1 — register accumulated mathematical sources
 
+**Whole-round finish target:** Commit a complete candidate inventory of every unpublished mathematical name, source and import, with a deduplicated serial build schedule and a measured-evidence-based forecast.
+
+**Questions that must be resolved before acceptance:**
+
+- Does the inventory include pre-R7 unpublished additions, all component names and definition-only modules without adding overlapping counts or inventing dummy theorem declarations?
+- Is every mathematical dependency reachable and pinned, are all protected delegated drafts excluded even transitively, and are unknown-cost sources distinguished from measured modules?
+
 #### R11.1.1
 
 **Dependency:** `R10.5.3`.
@@ -451,6 +547,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/MATHEMATICAL_GAPS.md`.
+
+**Precise finish target:** Collect every unpublished accepted mathematical component, including additions predating R7, and form an exact theorem-name union above the published 8691 baseline. Include definition-only sources and report any missing receipt, root or provenance before registration can pass.
 
 **Required mathematical or publication obligations:**
 
@@ -482,6 +580,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `scripts/build_lean_serial.py`, `scripts/check_proof_coverage.py`.
 
+**Precise finish target:** Construct the complete import closure of the registered mathematical roots and a deterministic serial topological schedule. Every expected name must be reachable, definition-only modules must be included, and no protected delegated draft may occur as a root or transitive dependency.
+
 **Required mathematical or publication obligations:**
 
 - Compute the full mathematical root/dependency closure and deterministic serial topological order.
@@ -512,6 +612,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/FORMALIZATION_STATUS.md`.
 
+**Precise finish target:** Publish and commit the frozen candidate names, source/configuration hashes, dependency graph and updated build forecast. Label this as registration, with no new checked publication total until the complete fresh source and exact-name audit passes.
+
 **Required mathematical or publication obligations:**
 
 - Publish the candidate name/root/dependency inventory and build schedule.
@@ -536,6 +638,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R11.2 — unique inventory and complete proof boundary
 
+**Whole-round finish target:** Commit a frozen preflight that validates actual checkout/hash transport, every source/import/name and every premise/axiom before paying for the complete fresh source build.
+
+**Questions that must be resolved before acceptance:**
+
+- Do Git blob, working checkout and receipt hashes reproduce after LF/CRLF normalization without overwriting user work, and do all six protected hashes remain unchanged?
+- Are all expected names unique and placeholder-free, all conditional laws/domains visible at their parent endpoint, and every selected Lean/OS cap supported by retained evidence?
+
 #### R11.2.1
 
 **Dependency:** `R11.1.3`.
@@ -543,6 +652,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `.gitattributes`, `scripts/build_lean_serial.py`.
+
+**Precise finish target:** Verify actual receipt, source, configuration, Git-blob and checkout bytes before compiling. Resolve LF/CRLF transport without overwriting unrelated work, regenerate only affected pins, and prove the six protected draft hashes are unchanged.
 
 **Required mathematical or publication obligations:**
 
@@ -574,6 +685,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `scripts/check_proof_coverage.py`, `docs/RELIABILITY.md`, `docs/RESEARCH_PAPERS.md`.
 
+**Precise finish target:** Audit the precise registered closure for placeholders, custom axioms, missing/duplicate names and concealed parent premises. Record each conditional distribution, admission, rank, separation and arithmetic-model assumption alongside the exact endpoint that consumes it.
+
 **Required mathematical or publication obligations:**
 
 - Require all expected names once and scan the exact source closure for placeholders or custom axioms.
@@ -604,6 +717,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `scripts/build_lean_serial.py`.
 
+**Precise finish target:** Freeze the complete preflight manifest and serial schedule only after every name, hash, import and premise check passes. Record the per-closure Lean and OS memory caps and retained justification; later source/configuration edits invalidate exactly their affected dependents.
+
 **Required mathematical or publication obligations:**
 
 - Freeze names, source/configuration hashes, dependency graph and expected audit outputs.
@@ -628,6 +743,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R11.3 — fresh complete mathematical source audit
 
+**Whole-round finish target:** Commit a fresh combined source/name/standard-axiom receipt for every frozen mathematical module and expected declaration, then publish the actual deduplicated checked count.
+
+**Questions that must be resolved before acceptance:**
+
+- Was every scheduled source freshly compiled with isolated artifacts and a terminal result, including definition-only modules, rather than accepted from a cached component artifact?
+- Do literal-name and standard-axiom queries cover the whole expected set, with precise affected-closure repairs, complete timing/cap/retry evidence and no stale dependency pins?
+
 #### R11.3.1
 
 **Dependency:** `R11.2.3`.
@@ -635,6 +757,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `scripts/build_lean_serial.py`, `docs/PURE_MATH_ROUNDS.md`.
+
+**Precise finish target:** Freshly compile every scheduled mathematical source, including definition-only modules, against the frozen toolchain/configuration and isolated new artifacts. Keep one owned compiler, OS and Lean caps, exact before/after hashes and terminal process results; do not substitute earlier component receipts.
 
 **Required mathematical or publication obligations:**
 
@@ -666,6 +790,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `scripts/check_proof_coverage.py`, `docs/PURE_MATH_ROUNDS.md`.
 
+**Precise finish target:** Repair only evidenced source/build failures and rebuild their affected closure, retaining failed records and memory evidence. Query every expected literal declaration and its complete standard-axiom dependency report; missing names, stale artifacts or incomplete process observation fail acceptance.
+
 **Required mathematical or publication obligations:**
 
 - Retain actual failure/cap logs before precise source repair or justified larger-cap retry; rebuild affected dependents.
@@ -696,6 +822,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/PURE_MATH_ROUNDS.md`.
 
+**Precise finish target:** Publish a deduplicated checked count only after every scheduled source, expected literal name and axiom report passes in the fresh build. Commit the complete exact-source receipt, with compiler times, peaks, caps and retries, before replacing the published 8691 baseline.
+
 **Required mathematical or publication obligations:**
 
 - Require every scheduled source and exact expected name to pass with the retained hashes/configuration.
@@ -720,6 +848,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R11.4 — release checks and reproducible evidence
 
+**Whole-round finish target:** Commit a reproducible release manifest joining the exact fresh mathematical build, the 43/66 ledgers and hash-matched isolated manual/reference arithmetic evidence.
+
+**Questions that must be resolved before acceptance:**
+
+- Do source/configuration/assumption registries and all paper/challenge rows point to the same built state, with every dependency and evidence pin included?
+- Do unchanged native arithmetic receipts hash-match their whole source/checker closure, and are any changed arithmetic checks isolated from protected drafts and global protocol runners?
+
 #### R11.4.1
 
 **Dependency:** `R11.3.3`.
@@ -727,6 +862,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/FORMALIZATION_STATUS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`.
+
+**Precise finish target:** Require the fresh source receipt, names, assumptions, toolchain, definitions, 43-paper map and 66-challenge map to describe the same frozen built state. All release dependencies and evidence pins must be present and reproducible.
 
 **Required mathematical or publication obligations:**
 
@@ -758,6 +895,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/FORMALIZATION_STATUS.md`.
 
+**Precise finish target:** Reuse isolated Python/C# manual and reference arithmetic receipts only if their entire source/checker closure still hash-matches. Changed pure arithmetic receives targeted isolated checks; do not import protected drafts, execute a global protocol runner or represent delegated native recovery as verified mathematics.
+
 **Required mathematical or publication obligations:**
 
 - Hash-match the complete unchanged Python/C# arithmetic source/checker closures to their accepted isolated receipts.
@@ -788,6 +927,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `.gitattributes`, `docs/PURE_MATH_ROUNDS.md`.
 
+**Precise finish target:** Commit a complete reproducible mathematical release manifest containing exact fresh-versus-reused evidence labels, protected hashes and checkout-transport verification. Stage only an explicit owned whitelist and exclude credentials, compiled artifacts and delegated drafts.
+
 **Required mathematical or publication obligations:**
 
 - Publish release pins, protected hashes and explicit fresh-versus-reused evidence labels.
@@ -812,6 +953,13 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 ### R11.5 — consistent final mathematical handoff
 
+**Whole-round finish target:** Publish one consistent final mathematical state and exact delegated-parent handoff, closing the pure-mathematics lane only after all required mathematical gates pass.
+
+**Questions that must be resolved before acceptance:**
+
+- Do every current plan/gap/paper/errata/reliability/cost/formalization ledger and the complete release agree on counts, domains, conditional status and exact accepted evidence?
+- Does every delegated parent identify the missing population/interpretation premise and reusable theorem explicitly, with no required pure mathematics hidden there and no premature completion of the broader goal?
+
 #### R11.5.1
 
 **Dependency:** `R11.4.3`.
@@ -819,6 +967,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/REMAINING_GAPS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`.
+
+**Precise finish target:** Make every current plan, gap, cost, research-paper, errata, reliability and formalization ledger agree with the accepted release count, mathematical domains and conditional status. Preserve historical notices as historical evidence rather than rewriting their prior conclusions.
 
 **Required mathematical or publication obligations:**
 
@@ -850,6 +1000,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 
 **Existing inputs:** `docs/MATHEMATICAL_GAPS.md`, `docs/RELIABILITY.md`, `docs/COLLISION_NATIVE_HANDOFF.md`.
 
+**Precise finish target:** For every delegated parent identify the exact missing interpretation/population premise or event, reusable theorem, manual/native route and retained evidence. Inspect all 66 rows and reject a handoff that conceals any remaining required pure-mathematical proof.
+
 **Required mathematical or publication obligations:**
 
 - For each delegated parent list the exact missing premise/event, reusable theorem, manual/native route and accepted evidence.
@@ -879,6 +1031,8 @@ Checked P36-R1.3: [docs/benchmarks/lll-parameter-full-proofs.json](benchmarks/ll
 **Allowance conditional on reuse:** 0.1–0.2 focused hours.
 
 **Existing inputs:** `docs/PURE_MATH_ROUNDS.md`, `docs/REMAINING_GAPS.md`.
+
+**Precise finish target:** Close and commit only the mathematical workstream after all earlier nine-round acceptance gates and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains.
 
 **Required mathematical or publication obligations:**
 
