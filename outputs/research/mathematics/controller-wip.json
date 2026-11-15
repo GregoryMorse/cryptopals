@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "acb736ba840195ff3a9eb0c4bfa9292012b7ffb59cd2f1b629333f5ae73ec278",
+  "planSha256": "43033940a88da37953f2de206f1165a1530245335127d93dd9182874a771cb70",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/collision-dynamic-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/paper-scope-p16-p18.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/COLLISION_DYNAMIC_WORK.md",
+  "currentProofMap": "docs/PAPER_SCOPE_P16_P18_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -496,8 +496,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    12,
-    26
+    7.5,
+    16.5
   ],
   "forecastScope": "Ten remaining acceptance rounds, 32 pending units; 12-26 low-confidence focused hours plus build waits. Includes the bounded arbitrary-prefix input-freshness repair. Reforecast at P16-P18 acceptance.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1903,7 +1903,7 @@
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
   },
-  "remainingExecutionWorkUnits": 32,
+  "remainingExecutionWorkUnits": 31,
   "executionWorkUnitsByRound": {
     "R10.4b": 6,
     "R10.4c": 4,
@@ -1916,7 +1916,7 @@
     "R11.4": 3,
     "R11.5": 3
   },
-  "nextExecutionTask": "R10.4b.3",
+  "nextExecutionTask": "R10.4b.4",
   "forecastReview": {
     "reason": "Checked E1-E3 components expose the need to exclude bridge inputs already queried by an arbitrary prefix; add 0.5-1.5 hours for bounded fresh allocation/field room.",
     "currentFocusedHours": [
@@ -2474,7 +2474,8 @@
   "registeredExecutionWorkUnits": 34,
   "completedWithinCurrentRoundTasks": [
     "R10.4b.1",
-    "R10.4b.2"
+    "R10.4b.2",
+    "R10.4b.3"
   ],
   "currentR104bRepresentationComponent": {
     "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
@@ -2800,8 +2801,8 @@
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
-  "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/F-D4: final primary-result manifest and native handoff",
+  "completeR104b3": true,
+  "currentProbabilityCompletionStep": "Accepted: R10.4b.3 P16-P18; next R10.4b.4 Wang/Naito",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2850,8 +2851,8 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "d2f022ae86bc99004acc34d6a03ccd118ba7dc1e1a4992e60d15d5eb5ee220b2",
-  "currentMathematicalSubstep": "F-D4",
+  "executionContractsSha256": "8c278c472da228e7beca0d73cf4f214d551eef6fcd29ce7a38081e252ae20612",
+  "currentMathematicalSubstep": "R10.4b.4",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
   "actualGeneratedSolverProcessRefinementProved": true,
@@ -2880,5 +2881,11 @@
   "currentDynamicNewTheorems": 33,
   "currentDynamicJoinedNames": 597,
   "currentDynamicStreamingSourceAccepted": true,
-  "currentDynamicWholeBoundAccepted": true
+  "currentDynamicWholeBoundAccepted": true,
+  "currentP16P18Manifest": "docs/benchmarks/paper-scope-p16-p18.json",
+  "currentP16P18ResultBundles": 19,
+  "currentP16P18ExactNames": 597,
+  "currentP16P18RootModules": 50,
+  "nextInternalTask": "R10.4b.4",
+  "currentMathematicalNextContract": "Map P19/P20 primary differential conditions, modification paths, final collision and complete finite trial-law allocation; reuse checked endpoints."
 }

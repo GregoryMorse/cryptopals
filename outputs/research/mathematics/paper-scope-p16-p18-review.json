@@ -1,0 +1,339 @@
+{
+  "paperIds": [
+    "P16",
+    "P17",
+    "P18"
+  ],
+  "papers": [
+    {
+      "paperId": "P16",
+      "primaryVersion": "CRYPTO 2004 publisher version, printed pages 306-316",
+      "primaryUrl": "https://link.springer.com/content/pdf/10.1007/978-3-540-28628-8_19.pdf",
+      "sections": [
+        "3",
+        "4.1"
+      ],
+      "outsideAdoptedScope": [
+        "Other named hash designs",
+        "Multi-hash preimage extensions"
+      ],
+      "rawPdfHashAvailable": false
+    },
+    {
+      "paperId": "P17",
+      "primaryVersion": "Author-hosted 17-page version",
+      "primaryUrl": "https://www.schneier.com/wp-content/uploads/2016/02/paper-preimages.pdf",
+      "sections": [
+        "3.2",
+        "4.2"
+      ],
+      "outsideAdoptedScope": [
+        "Fixed-point variant",
+        "Restricted-message variants"
+      ],
+      "rawPdfHashAvailable": true,
+      "rawPdfSha256": "0b1d55647208e9181c4b616c4a4c2d38c754d5431d13d0cf122c64ab507379e4",
+      "visualProvenance": "outputs/research/mathematics/p17-primary-review-evidence.json"
+    },
+    {
+      "paperId": "P18",
+      "primaryVersion": "Reviewed 18-page NIST-hosted version",
+      "primaryUrl": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=150629",
+      "sections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "outsideAdoptedScope": [
+        "Application scenarios",
+        "Elongated diamond",
+        "All-layer herding"
+      ],
+      "rawPdfHashAvailable": false
+    }
+  ],
+  "resultBundles": [
+    {
+      "id": "P16-1",
+      "paperId": "P16",
+      "claim": "Manual finite cache/counter search, exact computed common outputs and whole geometric work.",
+      "modules": [
+        "FiniteCollisionSearch",
+        "CollisionCacheRepresentation",
+        "CollisionCounterEncoding",
+        "CollisionSourceSearch",
+        "CollisionSearchSchedule",
+        "CollisionGeneratedSearch"
+      ],
+      "domain": "Admitted one-byte/two-byte output state spaces; explicit fixed-width counter field and injective physical indices.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P16-2",
+      "paperId": "P16",
+      "claim": "Actual generated binary chain, all 2^k paths, exact materialization order, distinct equal-length bytes and equal padded final states.",
+      "modules": [
+        "CollisionJouxController",
+        "CollisionJouxPrefixes",
+        "CollisionByteMessages"
+      ],
+      "domain": "Generated valid pairs and uniform 16-byte blocks; actual source total-search admission.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P16-3",
+      "paperId": "P16",
+      "claim": "Original full-message concatenated-hash scorer and first successful generated level; all earlier scoring work retained.",
+      "modules": [
+        "CollisionCascadeController",
+        "CollisionCascadePublic"
+      ],
+      "domain": "Manual one-byte first hash and two-byte second hash, ordinary aligned padding, completion by source 17-level ceiling.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P16-4",
+      "paperId": "P16",
+      "claim": "Actual shared-prefix scoring/cache, generated order, sound scan and deterministic complete collision.",
+      "modules": [
+        "CollisionCascadeTree"
+      ],
+      "domain": "The same generated source cascade domain; both hashes checked against the actual returned distinct messages.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P16-5",
+      "paperId": "P16",
+      "claim": "Complete all-stage search/scoring/final verification, materialized blocks and byte payload/logical records.",
+      "modules": [
+        "CollisionConstructionCosts",
+        "CollisionConstructionStorage"
+      ],
+      "domain": "Exact finite parameters and widths in each theorem; independent and shared-prefix routes have distinct prices.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Explicit compression-query, block, byte and logical-slot units; no physical heap or wall-clock claim.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P17-1",
+      "paperId": "P17",
+      "claim": "Generated descending-weight stages and retries, correct forward state chaining, actual failure origins and all-attempt work.",
+      "modules": [
+        "CollisionCrossController",
+        "FiniteCrossSearch",
+        "CollisionExpandableController",
+        "CollisionRetryExpandable"
+      ],
+      "domain": "Actual finite source search schedules; source population 65536 and per-stage counters admitted.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P17-2",
+      "paperId": "P17",
+      "claim": "Manual bit selector reaches every permitted length and state in the generated expandable family.",
+      "modules": [
+        "CollisionExpandableSelection"
+      ],
+      "domain": "Forward stored descending weights; permitted interval k through k+2^k-1 with source stage witnesses.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P17-3",
+      "paperId": "P17",
+      "claim": "Actual rolling target states, last-index cache, occupied target intersection and bridge hit/exhaustion correspondence.",
+      "modules": [
+        "CollisionTargetChain",
+        "CollisionTargetCache",
+        "CollisionExpandableBridge"
+      ],
+      "domain": "Processed-block indices, actual candidate vector and positive occupied target count; duplicate targets count once.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P17-4",
+      "paperId": "P17",
+      "claim": "Complete source assembly is distinct from target, has equal block/byte length and ordinary padded digest; one-level domain exception proved.",
+      "modules": [
+        "CollisionExpandablePublic"
+      ],
+      "domain": "Source complete solver domain 2<=k<=12, target 2^k blocks and theorem padding/width/field admission. The current k=1 route always exhausts.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P17-5",
+      "paperId": "P17",
+      "claim": "Derive retry/bridge integer counts, reached request coverage and complete wrong-or-none probability <=2^-128, including final guards.",
+      "modules": [
+        "CollisionUniformCounting",
+        "CollisionSelectionSymmetry",
+        "CollisionRetryProbability",
+        "CollisionFiniteProcess",
+        "CollisionRequestExpandable",
+        "CollisionBridgeProbability",
+        "CollisionReliabilityPublic"
+      ],
+      "domain": "Source population 65536; 23 scoped retries; 2<=k<=12; occupied bridge budget ceil(S/m)*138; all source admission/padding premises.",
+      "law": "Explicit conditional fresh-coordinate fiber bijections and actual output agreement; no numerical-tail field. Not proved for concrete truncated AES.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "1023*2^-138 offline plus 2^-138 online, no independence between these two events and no native guarantee."
+    },
+    {
+      "id": "P17-6",
+      "paperId": "P17",
+      "claim": "Kernel-checked reversed storage/bit-weight and chaining counterexamples, general length mismatch and corrected suffix identities.",
+      "modules": [
+        "CollisionPaperErrata"
+      ],
+      "domain": "Reviewed author version sections 3.2/4.2, PDF pages 7,8,10. Finite countermodel has 256 states/symbols; general positive-index identities.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "Confirmed inconsistency is distinguished from an interpretation of the intended one-based repair; no false concrete hash counterexample."
+    },
+    {
+      "id": "P18-1",
+      "paperId": "P18",
+      "claim": "Actual pairwise levels, duplicate-parent handling, all retry attempts and source-generated certified diamond.",
+      "modules": [
+        "CollisionDiamondMerge",
+        "CollisionDiamondController",
+        "CollisionDiamondFailure",
+        "CollisionRetryDiamond"
+      ],
+      "domain": "Source power-of-two leaves and shape/field admission; used parent rejection is counted.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P18-2",
+      "paperId": "P18",
+      "claim": "Actual sparse indexed edge reads, complete saved path, commit-first root and later-prefix reveal, byte prefix and padded digest.",
+      "modules": [
+        "CollisionDiamondEdges",
+        "CollisionDiamondPaths",
+        "CollisionHerdingController",
+        "CollisionHerdingPublic"
+      ],
+      "domain": "Admitted uniform-width later prefix and leaf domain; final length/commitment fixed before prefix content; path depth equals returned level count.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P18-3",
+      "paperId": "P18",
+      "claim": "Actual multi-start cache/matching, no reactivation, conserved active/paired partition, unique parents, canonical levels and recursive diamond certificate.",
+      "modules": [
+        "CollisionDynamicDiamond",
+        "CollisionDynamicBuild"
+      ],
+      "domain": "Distinct admitted current nodes, domain 192 packed task/round/slot field. Admission failure rejects fast route and preserves fallback eligibility.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P18-4",
+      "paperId": "P18",
+      "claim": "Executable one-round-at-a-time loop refines full finite schedule work/state, stops on empty active list and builds the certified levels.",
+      "modules": [
+        "CollisionDynamicStreaming"
+      ],
+      "domain": "Finite stride/per-line schedule; future rounds are a proof specification, not eagerly built by the executable consumer.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Exact consumed compression queries and logical work state; no general host heap theorem.",
+      "boundary": "No concrete cryptographic distribution or native runtime claim."
+    },
+    {
+      "id": "P18-5",
+      "paperId": "P18",
+      "claim": "Actual manual integer-Newton root computes budgets and ceiling properties; prove rounded scaling, field admission, source maximum and nominal query cap.",
+      "modules": [
+        "IntegerNewtonRoot",
+        "CollisionDynamicHerding"
+      ],
+      "domain": "q(m)=ceil(sqrt(ceil(2*S/m))); max=ceil(sqrt(2*S)); S=65536 gives 363; depth<=10 for source counter admission.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "The proved nominal attempted-query price does not prove completion within one quantum or the paper intuitive expected matching estimate."
+    },
+    {
+      "id": "P18-6",
+      "paperId": "P18",
+      "claim": "Actual continuing dynamic route plus pairwise fallback, full returned correctness and pointwise wrong-or-none containment for the same leaf targets/candidates.",
+      "modules": [
+        "CollisionDynamicHerding"
+      ],
+      "domain": "Every compression function and fixed later prefix for event containment; fast success may have a different committed root than fallback.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "No assumed valid-pairs oracle, supplied final-correctness premise or numerical fast-matching-tail law. Each route checks its own prior commitment."
+    },
+    {
+      "id": "P18-7",
+      "paperId": "P18",
+      "claim": "Actual reached offline and online histories, manual prefix-excluding fresh allocator, full source wrong-or-none probability and transfer to continuing default.",
+      "modules": [
+        "CollisionSearchProbability",
+        "CollisionProbabilityBudget",
+        "CollisionFreshAllocation",
+        "CollisionReliabilityController",
+        "CollisionRequestProtocol",
+        "CollisionRequestDiamond",
+        "CollisionReliabilityPublic",
+        "CollisionDynamicHerding"
+      ],
+      "domain": "S=65536; depth<=10; 2^depth leaves; bit-length padding fits 64 bits; 23 retries and occupied bridge budget ceil(S/m)*138.",
+      "law": "Explicit conditional fresh-coordinate fiber bijections and actual output agreement; no numerical-tail field. Not proved for concrete truncated AES.",
+      "costUnits": "Compression queries; payload/logical storage where explicitly stated.",
+      "boundary": "Whole bound <=2^-128 includes rejection/exhaustion/final checks. Concrete sampling law remains explicit; dynamic route adds no new numerical law."
+    },
+    {
+      "id": "P18-8",
+      "paperId": "P18",
+      "claim": "Complete query cap includes failed fast levels, executed fallback, commitment publication/recomputation, prefix processing, probes and final checks.",
+      "modules": [
+        "CollisionDynamicBuild",
+        "CollisionDynamicHerding",
+        "CollisionConstructionCosts",
+        "CollisionConstructionStorage"
+      ],
+      "domain": "Nominal quantum price <=4*(ceil(sqrt(2*S*2^d))+2^d). Continuing price+2*S=S*2^(d+1); fallback M(d)*23*(4*S); online 2P+actualCandidates+d+4.",
+      "law": "None: deterministic source theorem.",
+      "costUnits": "Compression queries and separately stated logical slot/byte payload counts; cache comparisons, root preparation and physical heap excluded.",
+      "boundary": "Finite conservative cap is not expected cost, matching completion at nominal cap or a proved wall-clock speedup."
+    }
+  ],
+  "mathematicalScopeReviewCompleted": true,
+  "nativeCodeExecuted": false,
+  "offlineFailureAllocation": "1023 * 2^-138",
+  "onlineFailureAllocation": "2^-138",
+  "wholeWrongOrNoneBound": "2^-128",
+  "calibrationUsed": false,
+  "concreteAESLawProved": false,
+  "nominalFastCompletionLawClaimed": false,
+  "probabilityAndLawBoundary": {
+    "event": "Incorrect returned result or no result, including constructor/bridge exhaustion and every final guard.",
+    "offline": "At most 1023 * 2^-138 under the actual reached-request fresh-coordinate law.",
+    "online": "At most 2^-138 under the actual bridge-context fresh-coordinate law.",
+    "whole": "At most 2^-128 by integer union allocation, without offline/online independence.",
+    "dynamic": "Pointwise failure subset transfers the same whole bound; no fast numeric-tail assumption.",
+    "native": "Required ports/conditional concrete-law interpretation remain delegated; this accepts mathematical scopes only."
+  }
+}

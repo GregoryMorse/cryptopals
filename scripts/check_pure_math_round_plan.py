@@ -75,11 +75,19 @@ def check_execution_contracts(ids, pending, allowances):
         else:
             assert not step.get('receipt')
             pending_steps.append(step['id'])
+    # Keep the completed probability worksheet as history after its unit
+    # leaves the pending queue; do not compare it with the next unit's price.
+    assert contracts['probabilityCompletionTask'] == 'R10.4b.3'
     assert [sum(Decimal(str(step['hours'][i])) for step in steps) for i in range(2)] == [
-        Decimal(str(value)) for value in rows[0]['focusedHours']]
+        Decimal(str(value)) for value in contracts['probabilityCompletionAllowance']]
     assert contracts['buildWaitHours'] is None
-    assert contracts['firstUncheckedProbabilitySubstep'] == pending_steps[0]
-    return len(rows), len(steps), checked_steps, pending_steps[0]
+    next_probability = pending_steps[0] if pending_steps else None
+    assert contracts['firstUncheckedProbabilitySubstep'] == next_probability
+    if next_probability is None:
+        completed = json.loads((ROOT / 'docs/benchmarks/paper-scope-p16-p18.json').read_text(encoding='utf8'))
+        assert completed['passed'] and completed['completeR104b3']
+        assert 'R10.4b.3' not in pending
+    return len(rows), len(steps), checked_steps, next_probability
 
 
 def check() -> dict:

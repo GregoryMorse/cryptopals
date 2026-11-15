@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    12.0,
-    26.0
+    7.5,
+    16.5
   ],
   "inputAnchorFiles": 40,
   "explicitExitChecks": 10,
@@ -391,9 +391,11 @@
     {
       "task": "R10.4b.3",
       "round": "R10.4b",
-      "action": "Complete P16-P18 mathematical acceptance.",
-      "requiredEvidence": "Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES.",
-      "status": "pending"
+      "action": "CHECKED: accept all P16-P18 mathematical scopes.",
+      "requiredEvidence": "The 19-bundle manifest joins 597 exact names in 50 root modules, including actual dynamic matching, streaming, manual budgets, complete costs, conditional wrong-or-none bounds and primary errata. Concrete AES laws/native ports remain delegated.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p16-p18.json",
+      "acceptanceField": "completeR104b3"
     },
     {
       "task": "R10.4b.4",
@@ -616,11 +618,11 @@
   "registeredExecutionWorkUnits": 34,
   "checkedWithinOpenRounds": [
     "R10.4b.1",
-    "R10.4b.2"
+    "R10.4b.2",
+    "R10.4b.3"
   ],
-  "remainingExecutionWorkUnits": 32,
+  "remainingExecutionWorkUnits": 31,
   "pendingWorkUnitIds": [
-    "R10.4b.3",
     "R10.4b.4",
     "R10.4b.5",
     "R10.4b.6",
@@ -653,23 +655,24 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4b.3",
-  "executionContractWorkUnits": 32,
+  "nextExecutionTask": "R10.4b.4",
+  "executionContractWorkUnits": 31,
   "currentProbabilitySubsteps": 5,
   "checkedProbabilitySubsteps": [
     "E4b-online.1",
     "E4b-online.2",
     "E4b-online.3",
-    "E4c"
+    "E4c",
+    "F"
   ],
-  "firstUncheckedProbabilitySubstep": "F",
+  "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T05:41:29.724383+00:00",
+  "recordedAtUtc": "2026-11-15T06:59:11.033329+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "acb736ba840195ff3a9eb0c4bfa9292012b7ffb59cd2f1b629333f5ae73ec278",
+    "planSha256": "43033940a88da37953f2de206f1165a1530245335127d93dd9182874a771cb70",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -685,8 +688,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      12,
-      26
+      7.5,
+      16.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -755,7 +758,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 32,
+    "remainingExecutionWorkUnits": 31,
     "executionWorkUnitsByRound": {
       "R10.4b": 6,
       "R10.4c": 4,
@@ -768,43 +771,45 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4b.3",
+    "nextExecutionTask": "R10.4b.4",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
       "R10.4b.1",
-      "R10.4b.2"
+      "R10.4b.2",
+      "R10.4b.3"
     ],
     "completeR104b2": true,
-    "executionContractsSha256": "d2f022ae86bc99004acc34d6a03ccd118ba7dc1e1a4992e60d15d5eb5ee220b2"
+    "completeR104b3": true,
+    "executionContractsSha256": "8c278c472da228e7beca0d73cf4f214d551eef6fcd29ce7a38081e252ae20612"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "acb736ba840195ff3a9eb0c4bfa9292012b7ffb59cd2f1b629333f5ae73ec278",
-    "docs/PURE_MATH_NEXT.md": "e8f61333cc993807de60f3d5e2d55a6cad0b706ca452f5c08d509dd84f4337e8",
+    "docs/PURE_MATH_ROUNDS.md": "43033940a88da37953f2de206f1165a1530245335127d93dd9182874a771cb70",
+    "docs/PURE_MATH_NEXT.md": "31d3c16108f2e70b38836d9b2a911f778ecbd12f6d9500046c6c4b79967e2faa",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
     "docs/MATHEMATICAL_GAPS.md": "93a54b4c3254cb3b902a6c5431f0bbe8727c0eeb02db50bbfb2cc27fbe0d575a",
     "docs/REMAINING_GAPS.md": "3f9671c9c5188b6e820b7975b5c41d8f23b03d23e79bb359dd068d5e1920a437",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "d977d99b7c7253bf25d4e74d8199253f4d85926ef8ba674b8f3985cc5f01fc4d",
+    "docs/RESEARCH_PAPERS.md": "5de0d5811ced8f18caeee0726a44814c4f565318c476f38398211954a37e8796",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "45892d3af1ddaf37dd787b32397c0d1bfba2d2bc041e9554f99c96307c9c4122",
-    "docs/benchmarks/pure-math-work-unit-status.json": "7306ccda1cd0bf15a226b936199fcf623ab7a6a0704912bd0d165f67e1fcc47c",
-    "docs/benchmarks/pure-math-execution-contracts.json": "d2f022ae86bc99004acc34d6a03ccd118ba7dc1e1a4992e60d15d5eb5ee220b2",
-    "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "b02a0941ab42860eabc18463ed87409ddb36482f0bb12bea2e376074c83d9217",
-    "docs/PAPER_SCOPE_P16_P18_WORK.md": "128e6fa09831ee654ae8c2e63a6235738374f793a2143962715fb9238f601584",
-    "outputs/research/mathematics/snapshot_round_plan.py": "e1ffa723737677b73f70afde613c12d683a4d92522b51a8cf46ffd1b1a3a8715",
-    "docs/benchmarks/collision-cascade-tree-source-checkpoint.json": "884fda7a41a200955e1142f53149e9a54f50ac164e0da7ad4c1a5c684ae5f479",
-    "docs/COLLISION_CASCADE_TREE_WORK.md": "182e6e4dcf2e2c3e218bd2ab8dd8da9d4ccd49a3ebf395a4bc5acf48558ad931"
+    "scripts/check_pure_math_round_plan.py": "3a3d09d2b8832c89ded3e133fad7133dc3b40047e395c7bc0d25457f25781b57",
+    "docs/benchmarks/pure-math-work-unit-status.json": "c0e3651028133d2d61416bcb58ff5b56f647414571f4ed96feeacbfa15ab2821",
+    "docs/benchmarks/pure-math-execution-contracts.json": "8c278c472da228e7beca0d73cf4f214d551eef6fcd29ce7a38081e252ae20612",
+    "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
+    "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
+    "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
+    "outputs/research/mathematics/snapshot_round_plan.py": "ac0e30737052e5b5cd978d171b92a384009e6cbf163bf4ea07989ae007993c65",
+    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
   },
-  "sourceCheckpointCommit": "58a1ac9731bb6ce159af06929c3742d70d868e11",
+  "sourceCheckpointCommit": "383bddebe932eb66115b047f2a6e4082f2968153",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COLLISION_CASCADE_TREE_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p16-p18.json",
+  "currentMathematicalProofMap": "docs/PAPER_SCOPE_P16_P18_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

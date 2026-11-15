@@ -14,9 +14,9 @@
     "R11.5"
   ],
   "registeredWorkUnits": 34,
-  "checkedWorkUnits": 2,
-  "remainingWorkUnits": 32,
-  "nextTask": "R10.4b.3",
+  "checkedWorkUnits": 3,
+  "remainingWorkUnits": 31,
+  "nextTask": "R10.4b.4",
   "workUnits": [
     {
       "task": "R10.4b.1",
@@ -33,7 +33,9 @@
     },
     {
       "task": "R10.4b.3",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p16-p18.json",
+      "acceptanceField": "completeR104b3"
     },
     {
       "task": "R10.4b.4",

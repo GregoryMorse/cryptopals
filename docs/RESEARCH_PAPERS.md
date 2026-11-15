@@ -1,46 +1,27 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current construction/work mathematics checkpoint - 2026-11-15
+## Current P16-P18 mathematical acceptance - 2026-11-15
 
-The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
-[checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)
-close **R10.4b.2**. A fresh joined standard-axiom query checks **267 exact
-names in 29 modules**, including 57 new diamond/path/herding/storage
-results. All new source builds have zero diagnostics; prior sources and
-evidence are reused by exact hash. New source compiler time is 42.143
-seconds; the joined query is 6.602 seconds, peaking at 2364.770 MiB with
-the documented 3072 MiB OS cap and contained-import lower-cap baseline.
+The [accepted P16-P18 manifest](PAPER_SCOPE_P16_P18_WORK.md) closes
+**R10.4b.3** with 19 required-result bundles and a fresh joined exact-name
+query of **597 names in 50 root modules**. Exact-hash component source
+checks are reused. Dynamic cache/matching, certified levels, streaming,
+manual integer-Newton budgets, continued matching plus safe fallback and
+complete wrong-or-none containment now pass. The conditional whole bound
+is at most 2^-128; concrete truncated-AES sampling laws remain explicit
+premises. Nominal query costs do not assert matching completion within one
+quantum. Confirmed P17 indexing errata and the native handoff are retained.
 
-**Next: R10.4b.3**, the full P16-P18 paper/event/law acceptance. The
-[eleven-name budget component](COLLISION_PROBABILITY_BUDGET_WORK.md) now
-passes. The [thirty-name counting/selection component](COLLISION_UNIFORM_SELECTION_WORK.md)
-now proves full-stream cross exhaustion, actual-search symmetry and the
-conditional `1/64` whole-attempt rate. The [twenty-one-name retry component](COLLISION_RETRY_WORK.md)
-now checks source-coupled fresh retries and complete all-attempt work.
-The [fifty-one-name composition component](COLLISION_COMPOSITION_COMPONENTS_WORK.md)
-now checks local retry probabilities, adaptive finite-kernel composition,
-generated retry constructors and occupied-target bridge bounds. E4 must
-still prove the actual generated solver/process refinement before any
-whole-challenge probability claim; paper acceptance also remains open. The
-[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) now
-has a twenty-eight-name checked manual allocator core. E4b must still
-produce the actual query history and its count domain, then establish
-solver/process correspondence. No parent round closes here. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
-controllers, complete compression work and explicit payload/dense/sparse
-storage counts pass. Stage/bridge intersections and duplicate-parent
-rejection still require the complete quantitative failure contract; no
-concrete AES/IID law has been inferred. The [native handoff](COLLISION_NATIVE_HANDOFF.md)
-records total-counter scopes, the proved one-level solver admission issue
-and native reliability follow-up. No native code changed or ran.
-
-**10 acceptance rounds / 32 unchecked work units remain**, out of 34
-registered units. The [ordered plan](PURE_MATH_ROUNDS.md) and status register
-match. The revised low-confidence envelope is **12-26 focused hours plus
-builds**, adding a 3-6-hour reserve for finite counting, selection symmetry
-and fresh-retry composition. Reforecast at P16-P18 acceptance; no parent
-round closes at this component checkpoint. All six protected hashes match. The full goal and A6e.2 stay
-active; published combined baseline stays 8,691. R11 owns the fresh
-combined source build. Earlier notices below are historical.
+**Next: R10.4b.4 Wang/Naito**, then conditional RC4 and the nine-ID manifest.
+**10 acceptance rounds / 31 unchecked work units remain**, out of 34
+registered units. The [round plan](PURE_MATH_ROUNDS.md) and detailed
+execution contracts contain every remaining mathematical obligation.
+The revised low-confidence allowance is **7.5-16.5 focused hours plus
+build waits**, retiring only the accepted P16-P18 unit's 4.5-9.5-hour
+reserve. This is a planning allowance, not measured time or a deadline.
+A6e.2, the whole goal and delegated native changes remain open. Published
+combined baseline stays 8,691; R11 owns the fresh combined source build.
+All six protected hashes remain unchanged. Earlier notices are historical.
 
 ## Historical manual-codec exit and mathematics plan - 2026-11-14
 
@@ -2436,8 +2417,13 @@ Nostradamus Attack*, ePrint 2005/281, revised 2006; EUROCRYPT 2006,
 path reconstruction and exact final length. Cover the precomputation /
 online work tradeoff for the implemented diamond. Include the relevant
 dynamic multi-start construction alongside the fixed-pair baseline;
-its [bounded completion contract](COLLISION_DYNAMIC_DIAMOND_PLAN.md) is
-the remaining F obligation. Other application scenarios and elongated or
+its [bounded completion contract](COLLISION_DYNAMIC_DIAMOND_PLAN.md) now
+passes in the [accepted P16-P18 manifest](PAPER_SCOPE_P16_P18_WORK.md).
+The actual streaming default continues matching and uses safe pairwise
+fallback. Verified manual integer-Newton budgets supply a separate nominal
+quantum with proved attempted-query cost; completion within that quantum
+and the paper's intuitive expected matching estimate are not claimed.
+Other application scenarios and elongated or
 all-layer herding variants are context for the current source routes.
 State which collision/bridge searches are deterministic and which need
 tail bounds. A concrete successful diamond proves a fixture, not a
@@ -2447,9 +2433,14 @@ The [source/work](COLLISION_CONSTRUCTION_WORK.md),
 [actual-request](COLLISION_REQUEST_WORK.md) and
 [whole-event](COLLISION_PROBABILITY_WORK.md) receipts now check the
 counter/cache source, generated constructors, all-attempt work and complete
-conditional `2^-128` failure composition. P16-P18 acceptance stays open at
-the dynamic variant/cost and final scope manifest; see the
-[exact result worksheet](PAPER_SCOPE_P16_P18_WORK.md).
+conditional `2^-128` failure composition. The
+[accepted result manifest](PAPER_SCOPE_P16_P18_WORK.md) joins 597 exact names
+in 50 root modules and closes R10.4b.3, including dynamic source correctness,
+whole-event containment, full costs and primary-version/errata scope.
+This is mathematical acceptance under explicit sampling laws; concrete
+truncated-AES laws and native ports remain delegated. The
+[updated native handoff](COLLISION_PROBABILITY_NATIVE_HANDOFF.md) records
+both scoring routes, continued matching, retries, admission and accounting.
 The native cross-state field counts only
 twice its final batch; the complete geometric cap counts discarded batches
 too. Do not interpret that field as total primitive work. No random-function

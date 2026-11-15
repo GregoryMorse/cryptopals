@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T05:41:25.717121+00:00",
+  "recordedAtUtc": "2026-11-15T06:56:09.826059+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4b.3",
+  "nextTask": "R10.4b.4",
   "remainingAcceptanceRounds": 10,
-  "remainingWorkUnits": 32,
+  "remainingWorkUnits": 31,
   "provisionalFocusedHours": [
-    12,
-    26
+    7.5,
+    16.5
   ],
   "buildWaitHours": null,
-  "forecastConfidence": "low until P16-P18 acceptance; not measured work or a deadline",
+  "forecastConfidence": "Low: reuse-and-audit allowance after accepted P16-P18 exit; new evidenced proof repairs and final build waits are not measured.",
   "roundOrder": [
     "R10.4b",
     "R10.4c",
@@ -81,56 +81,18 @@
         4
       ],
       "contract": "Finish the actual dynamic multi-start diamond variant, certified levels, safe fallback event containment and complete cost/primary-result/native-handoff acceptance; shared-tree scoring and indexing errata are checked.",
-      "status": "pending",
-      "nextInternalTask": "F-D1"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p16-p18.json",
+      "receiptSha256": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496",
+      "acceptanceField": "completeR104b3"
     }
   ],
   "workUnits": [
     {
-      "task": "R10.4b.3",
-      "round": "R10.4b",
-      "dependsOn": [
-        "docs/benchmarks/collision-request-source-checkpoint.json"
-      ],
-      "focusedHours": [
-        4.5,
-        9.5
-      ],
-      "inputAnchors": [
-        "docs/COLLISION_REQUEST_WORK.md",
-        "docs/COLLISION_COMPOSITION_COMPONENTS_WORK.md",
-        "docs/COLLISION_FRESHNESS_REPAIR.md",
-        "docs/RESEARCH_PAPERS.md",
-        "docs/COLLISION_PROBABILITY_WORK.md",
-        "docs/HASH_CONSTRUCTION_ERRATA.md",
-        "docs/COLLISION_CASCADE_TREE_WORK.md",
-        "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
-        "docs/PAPER_SCOPE_P16_P18_WORK.md"
-      ],
-      "requiredStatements": [
-        "Transfer the exact occupied-target bridge bad-tape count through the actual reached-context fiber law; target count is positive and all candidate coordinates are source-derived.",
-        "For each complete retry solver, prove actual no-result is covered by offline request exhaustion or the reached online bridge event; every returned result satisfies message, length, prefix/distinctness and padded-digest requirements.",
-        "Derive bad_count*2^128 <= sample_space_count from offline bad_count*2^138 <= 1023*sample_space_count and bridge bad_count*2^138 <= sample_space_count. State the fresh-coordinate law as a premise, never a numeric failure bound.",
-        "Accept the exact required primary P16-P18 sections and algorithm variants. Compare pairwise and optimized diamond costs; prove any required missing variant before acceptance. Check suspected indexing errata visually against the primary formula."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/collision-probability-source-checkpoint.json",
-        "docs/benchmarks/paper-scope-p16-p18.json",
-        "docs/COLLISION_PROBABILITY_WORK.md"
-      ],
-      "validation": "Fresh serial Lean source checks and literal-name standard-axiom audit, followed by version/section/result-level primary-paper mapping; hash-match accepted components.",
-      "rejectClosureIf": [
-        "A desired whole-solver tail or no-hidden-failure condition is merely assumed.",
-        "An online, final-guard, rejection or exhaustion event is omitted.",
-        "A required optimized construction or primary-paper result is only described as absent."
-      ],
-      "status": "pending"
-    },
-    {
       "task": "R10.4b.4",
       "round": "R10.4b",
       "dependsOn": [
-        "R10.4b.3"
+        "docs/benchmarks/paper-scope-p16-p18.json"
       ],
       "focusedHours": [
         1,
@@ -1037,15 +999,23 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/collision-request-source-checkpoint.json": "6d9085687c8372d662c22188aaa15fdea71140150e899b4b062888a5ff24fb17"
+    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
   },
-  "firstUncheckedProbabilitySubstep": "F",
-  "currentInternalTask": "F-D1",
-  "currentInternalTaskContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
+  "firstUncheckedProbabilitySubstep": null,
+  "currentInternalTask": "R10.4b.4",
+  "currentInternalTaskContract": "docs/PURE_MATH_ROUNDS.md",
   "resultWorksheet": "docs/PAPER_SCOPE_P16_P18_WORK.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
     "docs/benchmarks/collision-paper-errata-source-checkpoint.json",
-    "docs/benchmarks/collision-cascade-tree-source-checkpoint.json"
+    "docs/benchmarks/collision-cascade-tree-source-checkpoint.json",
+    "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
+    "docs/benchmarks/collision-dynamic-source-checkpoint.json",
+    "docs/benchmarks/paper-scope-p16-p18.json"
+  ],
+  "probabilityCompletionTask": "R10.4b.3",
+  "probabilityCompletionAllowance": [
+    4.5,
+    9.5
   ]
 }

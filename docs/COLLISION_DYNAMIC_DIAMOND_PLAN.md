@@ -1,6 +1,12 @@
 # R10.4b.3/F: dynamic diamond completion contract
 
-**Next mathematical task: F-D1.** E4's whole conditional failure bounds,
+**Status: F-D1-F-D4 accepted in the P16-P18 manifest.** The
+[34-name core](COLLISION_DYNAMIC_CORE_WORK.md) and
+[33-name streaming/fallback component](COLLISION_DYNAMIC_WORK.md) supply
+the source proofs; the [accepted manifest](PAPER_SCOPE_P16_P18_WORK.md)
+closes the version/result/cost/handoff gate. Next: **R10.4b.4**.
+The contracts below are retained as acceptance history.
+E4's whole conditional failure bounds,
 the eleven paper-errata results and P16's shared-tree route are checked.
 The [primary paper](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=150629),
 section 2, PDF pages 6-7, dynamically matches starting states during its
