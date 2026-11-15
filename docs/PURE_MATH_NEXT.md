@@ -14,13 +14,16 @@ the whole paper/law gate remains open.
 Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
 finite stream counts -> selected-parent symmetry -> fresh retry controller
 -> complete bad-event allocation -> primary-paper acceptance. The next
-proof is **E4b: actual query-history producer and generated solver/process
-refinement**. The [twenty-eight-name fresh-allocation core](COLLISION_FRESHNESS_REPAIR.md)
-now passes on its stated history domain. Produce that domain and the
-actual success/no-result correspondence and request-count bound, discharge
-the reachable hazards with the checked retry/bridge counts, then instantiate
-the whole wrong-or-none theorem. A generic hazard premise alone does not
-close that connection. Scoped fresh retries and all-attempt work pass.
+proof is **E4b-online.1: actual bridge context and source-derived local event
+bound**. The [forty-three-name actual-request component](COLLISION_REQUEST_WORK.md)
+now passes and is committed in `aedb9f6f`. Actual prefix history/allocation,
+offline-domain noninterference, reached-request correspondence and the
+conditional offline failure bound are checked. Next finish herding solver
+correctness/event coverage, expandable solver correctness/event coverage,
+E4c's complete wrong-or-none bound, and F's primary-paper/variant acceptance.
+These are five fixed steps within the current .3 task. A generic hazard
+premise alone does not close the solver connection. Scoped fresh retries
+and all-attempt work pass.
 The `241/S` cross-exhaustion, selected-parent `r/S` and
 source-schedule `1/64` whole-attempt bounds now pass under uniform streams;
 a concrete AES population law has not been inferred.
@@ -81,6 +84,10 @@ It adds a 3-6-hour reserve for the now-explicit counting/symmetry/retry
 proof connection and a further 0.5-1.5 hours for arbitrary-prefix input
 freshness; no parent-round allowance is retired by these components.
 The plan gives every pending unit an ordered action and acceptance evidence.
+The [execution contracts](benchmarks/pure-math-execution-contracts.json)
+add exact statements, dependencies, existing inputs, planned receipts,
+validation, rejection conditions and individual allowances for all 32
+pending units. The checker enforces the complete round-by-round schedule.
 Reforecast at P16-P18 acceptance and later round exits; a new required theorem needs
 a bounded repair and explicit estimate change. Forecast the final build
 at R10.5/R11.1. The whole goal remains active.
@@ -92,6 +99,7 @@ python -X utf8 outputs/research/mathematics/checkpoint_collision_counting.py ver
 python -X utf8 outputs/research/mathematics/checkpoint_collision_retry.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_composition.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_fresh_allocation.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_requests.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

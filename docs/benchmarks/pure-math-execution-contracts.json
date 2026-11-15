@@ -1,0 +1,1019 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-11-15T04:46:59.296656+00:00",
+  "scope": "pure-mathematics",
+  "status": "planned-not-accepted",
+  "plan": "docs/PURE_MATH_ROUNDS.md",
+  "nextTask": "R10.4b.3",
+  "remainingAcceptanceRounds": 10,
+  "remainingWorkUnits": 32,
+  "provisionalFocusedHours": [
+    12,
+    26
+  ],
+  "buildWaitHours": null,
+  "forecastConfidence": "low until P16-P18 acceptance; not measured work or a deadline",
+  "roundOrder": [
+    "R10.4b",
+    "R10.4c",
+    "R10.4d",
+    "R10.4e",
+    "R10.5",
+    "R11.1",
+    "R11.2",
+    "R11.3",
+    "R11.4",
+    "R11.5"
+  ],
+  "currentSubsteps": [
+    {
+      "id": "E4b-online.1",
+      "hours": [
+        0.75,
+        1.5
+      ],
+      "contract": "Actual bridge context and conditional coordinate counting, positive occupied target and indexed fresh candidate vector; no numeric-tail premise."
+    },
+    {
+      "id": "E4b-online.2",
+      "hours": [
+        0.75,
+        2
+      ],
+      "contract": "Herding actual complete solver event coverage and every returned prediction including prefix, length, commitment and padded digest."
+    },
+    {
+      "id": "E4b-online.3",
+      "hours": [
+        0.75,
+        1.5
+      ],
+      "contract": "Expandable actual complete solver event coverage and every returned second preimage including distinctness, length and padded digest."
+    },
+    {
+      "id": "E4c",
+      "hours": [
+        0.25,
+        0.5
+      ],
+      "contract": "Exact integer and rational whole wrong-or-none bound <=2^-128 on the named finite uniform fresh-coordinate model."
+    },
+    {
+      "id": "F",
+      "hours": [
+        2,
+        4
+      ],
+      "contract": "Primary P16-P18 versions/sections, required optimized variant decision and any required proof, confirmed/suspected errata, complete native handoff and acceptance receipt."
+    }
+  ],
+  "workUnits": [
+    {
+      "task": "R10.4b.3",
+      "round": "R10.4b",
+      "dependsOn": [
+        "docs/benchmarks/collision-request-source-checkpoint.json"
+      ],
+      "focusedHours": [
+        4.5,
+        9.5
+      ],
+      "inputAnchors": [
+        "docs/COLLISION_REQUEST_WORK.md",
+        "docs/COLLISION_COMPOSITION_COMPONENTS_WORK.md",
+        "docs/COLLISION_FRESHNESS_REPAIR.md",
+        "docs/RESEARCH_PAPERS.md"
+      ],
+      "requiredStatements": [
+        "Transfer the exact occupied-target bridge bad-tape count through the actual reached-context fiber law; target count is positive and all candidate coordinates are source-derived.",
+        "For each complete retry solver, prove actual no-result is covered by offline request exhaustion or the reached online bridge event; every returned result satisfies message, length, prefix/distinctness and padded-digest requirements.",
+        "Derive bad_count*2^128 <= sample_space_count from offline bad_count*2^138 <= 1023*sample_space_count and bridge bad_count*2^138 <= sample_space_count. State the fresh-coordinate law as a premise, never a numeric failure bound.",
+        "Accept the exact required primary P16-P18 sections and algorithm variants. Compare pairwise and optimized diamond costs; prove any required missing variant before acceptance. Check suspected indexing errata visually against the primary formula."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/collision-probability-source-checkpoint.json",
+        "docs/benchmarks/paper-scope-p16-p18.json",
+        "docs/COLLISION_PROBABILITY_WORK.md"
+      ],
+      "validation": "Fresh serial Lean source checks and literal-name standard-axiom audit, followed by version/section/result-level primary-paper mapping; hash-match accepted components.",
+      "rejectClosureIf": [
+        "A desired whole-solver tail or no-hidden-failure condition is merely assumed.",
+        "An online, final-guard, rejection or exhaustion event is omitted.",
+        "A required optimized construction or primary-paper result is only described as absent."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.4",
+      "round": "R10.4b",
+      "dependsOn": [
+        "R10.4b.3"
+      ],
+      "focusedHours": [
+        1,
+        3
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MD4_ERRATA.md",
+        "docs/MD4_HOST_REFINEMENT.md"
+      ],
+      "requiredStatements": [
+        "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
+        "Link the actual final distinct-block/padded-digest collision and complete primitive/step-equivalent work to checked endpoints.",
+        "For each accepted trial law, derive the finite repetition count and whole failure allocation; classify published numerical success laws as proved or explicit hypotheses."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p19-p20.json",
+        "docs/MD4_ERRATA.md"
+      ],
+      "validation": "Primary-paper formula/table comparison plus exact-name/import/source receipt checks; compile only an evidenced missing mathematical result.",
+      "rejectClosureIf": [
+        "An observed fixture is substituted for a general differential-path theorem.",
+        "A corrected condition or trial-law hypothesis is hidden."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.5",
+      "round": "R10.4b",
+      "dependsOn": [
+        "R10.4b.4"
+      ],
+      "focusedHours": [
+        0.5,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RC4_BIAS_AUDIT.md",
+        "docs/RC4_SCORE_MOMENTS.md",
+        "docs/RC4_REMEDIATION.md",
+        "docs/RELIABILITY.md"
+      ],
+      "requiredStatements": [
+        "Map P21-P24 statements to the actual required z16/z32 population hypothesis, scoring/moment and finite-sample arithmetic.",
+        "Verify both true-candidate rejection and wrong-candidate survival/exhaustion events; derive their complete wrong-or-none union allocation under the accepted hypothesis.",
+        "Hash-pin cached data/provenance and distinguish empirical support from a population proof. Calibration rejection is included if that route is claimed."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p21-p24.json"
+      ],
+      "validation": "Reuse accepted conditional RC4 proof/data receipts by exact hash and audit the event/budget composition; no new keyspace enumeration or population research.",
+      "rejectClosureIf": [
+        "A cached empirical table is labelled an unconditional population theorem.",
+        "No-result or true-candidate rejection is dropped."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4b.6",
+      "round": "R10.4b",
+      "dependsOn": [
+        "R10.4b.5"
+      ],
+      "focusedHours": [
+        0.5,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RELIABILITY.md",
+        "docs/MD4_ERRATA.md"
+      ],
+      "requiredStatements": [
+        "Join exactly P16-P24 once, preserving every required result subrow and explicit trial law.",
+        "Require all .3-.5 mathematical acceptance evidence; reconcile confirmed versus suspected errata and exact native follow-ups.",
+        "Publish the nine-ID manifest and commit it before advancing to the curve/lattice scope."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p16-p24.json"
+      ],
+      "validation": "Mechanical exact-ID/source/name/premise validation of the three newly accepted submanifests and a coherent commit.",
+      "rejectClosureIf": [
+        "Any required pure-mathematics result remains open in a submanifest."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.1",
+      "round": "R10.4c",
+      "dependsOn": [
+        "R10.4b.6"
+      ],
+      "focusedHours": [
+        0.25,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/CURVE_COUNTER_PARAMETERS_WORK.md"
+      ],
+      "requiredStatements": [
+        "Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.",
+        "Map ladder/differential/twist conversions and both signs, retaining identity, denominator and bit-width boundaries.",
+        "Use finite completion or the exact walk law plus its bounded exhaustion allocation; pin the actual parent theorem premises."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p25-p27-p31.json"
+      ],
+      "validation": "Exact result-to-theorem/source mapping and primary-section comparison; targeted proof repair only for a witnessed required omission.",
+      "rejectClosureIf": [
+        "A sign, point-order, exceptional-coordinate or finite-search premise disappears in composition."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.2",
+      "round": "R10.4c",
+      "dependsOn": [
+        "R10.4c.1"
+      ],
+      "focusedHours": [
+        0.25,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/SCHOOF_COMPLEXITY_WORK.md",
+        "docs/SEA_COMPLEXITY_WORK.md",
+        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
+        "docs/SEA_ETA_GENERATOR_WORK.md"
+      ],
+      "requiredStatements": [
+        "Map P28-P30 and P30a classical torsion/Frobenius/exceptional/residue/CRT and full Schoof/SEA completion routes.",
+        "Match eta multiplier, both congruences, character, selected exponent, precision and kernel/isogeny identities to checked source results.",
+        "Retain original-input selector/budget domains, deterministic fallback and the supported implementation cost versus stronger conditional paper costs."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p28-p30a.json"
+      ],
+      "validation": "Reuse closed curve/eta/complexity receipts by exact hash and compare required primary sections; no unchanged curve rebuild.",
+      "rejectClosureIf": [
+        "An optimized paper complexity is assigned to a different implemented schedule.",
+        "A prime-type, precision or fallback-completeness premise is suppressed."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.3",
+      "round": "R10.4c",
+      "dependsOn": [
+        "R10.4c.2"
+      ],
+      "focusedHours": [
+        0.25,
+        1
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/LLL_POLYNOMIAL_WORK.md",
+        "docs/LLL_EXPRESSION_WORK.md",
+        "docs/LATTICE_ARRAY_REFINEMENT.md"
+      ],
+      "requiredStatements": [
+        "Map P32-P36 changed-domain algebra and compatible group orders/inverses/generalized CRT.",
+        "Match hidden-number equations, scaled embedding, secret-vector signs and actual readout candidates to the reduction.",
+        "Check exact Gram-Schmidt, unimodular operations, rounding, Lovasz swaps, termination and quality for 1/4 < delta < 1; retain separation or finite fallback for readout."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p32-p36.json"
+      ],
+      "validation": "Primary-result mapping and exact premise audit; close required finite readout/sign lemmas if an omission is evidenced.",
+      "rejectClosureIf": [
+        "LLL quality alone is claimed to imply secret readout.",
+        "A distribution or approximation theorem from another algorithm is silently transferred."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4c.4",
+      "round": "R10.4c",
+      "dependsOn": [
+        "R10.4c.3"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Join exactly P25-P36 plus P30a, thirteen unique IDs and every required result subrow.",
+        "Reconcile all sign, rank, separation, order and arithmetic-cost assumptions against the submanifests.",
+        "Commit the accepted thirteen-ID manifest and advance to field/linear-map mathematics."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json"
+      ],
+      "validation": "Mechanical submanifest coverage and source/premise pin verification, then commit.",
+      "rejectClosureIf": [
+        "Any required curve, coordinate or lattice statement is only recorded as missing."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.1",
+      "round": "R10.4d",
+      "dependsOn": [
+        "R10.4c.4"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/AFFINE_ARITHMETIC_WORK.md",
+        "docs/AFFINE_SIGNED_INPUTS.md"
+      ],
+      "requiredStatements": [
+        "Map P37-P39 manual field/AES/GHASH polynomial encoding, mask cancellation and complete polynomial candidates.",
+        "Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.",
+        "Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p37-p39.json"
+      ],
+      "validation": "Exact theorem/source/domain mappings and arithmetic convention checks; repair a missing linear-algebra composition if found.",
+      "rejectClosureIf": [
+        "Authentication-subkey recovery is labelled AES-key recovery.",
+        "Rank, nonce or convention assumptions are silently omitted."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.2",
+      "round": "R10.4d",
+      "dependsOn": [
+        "R10.4d.1"
+      ],
+      "focusedHours": [
+        0.25,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.",
+        "Check both directions of Rabin irreducibility and the source loop over every required prime divisor and cached remainder.",
+        "Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p40-p41.json"
+      ],
+      "validation": "Primary-result and exact finite-loop proof audit; include deterministic fallback or full splitter-exhaustion probability.",
+      "rejectClosureIf": [
+        "A probabilistic splitter has no bounded completion allocation.",
+        "An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4d.3",
+      "round": "R10.4d",
+      "dependsOn": [
+        "R10.4d.2"
+      ],
+      "focusedHours": [
+        0.25,
+        0.25
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Join exactly P37-P41 plus P40a and every required result subrow.",
+        "Check all irreducibility/factorization, rank and fault-math exceptional cases and finite completion claims.",
+        "Publish and commit the six-ID manifest with an exact delegated interpretation handoff."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p37-p41.json"
+      ],
+      "validation": "Mechanical six-ID coverage and checked submanifest/source/premise pins, then commit.",
+      "rejectClosureIf": [
+        "A required finite-field or linear-algebra proof is moved into the host handoff."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.1",
+      "round": "R10.4e",
+      "dependsOn": [
+        "R10.4d.3"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/PAPER_SCOPE_P1_P15_WORK.md"
+      ],
+      "requiredStatements": [
+        "Union the four accepted manifests to exactly P1-P41 plus P30a/P40a, 43 unique IDs.",
+        "Preserve all required subsets per paper, exact primary version/section/result, theorem/source pins and law/domain.",
+        "Check shared specifications/dependencies separately so title coverage cannot hide a missing mathematical result."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "validation": "Exact set-union, duplicate/missing-result and hash checks of all four accepted manifests.",
+      "rejectClosureIf": [
+        "Any required result is absent even though its paper title is listed."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.2",
+      "round": "R10.4e",
+      "dependsOn": [
+        "R10.4e.1"
+      ],
+      "focusedHours": [
+        0.25,
+        0.75
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RELIABILITY.md",
+        "docs/FORMALIZATION_STATUS.md"
+      ],
+      "requiredStatements": [
+        "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
+        "For every randomized claim give whole bad event, quantitative law, constants, complete cap, union allocation and conditional/delegated status.",
+        "Require total allocated failure <= 2^-128, including wrong, none, rejection, calibration, exhaustion and fallback failure; deterministic rows prove the bad event empty on their domain."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/challenge-mathematics-1-66.json",
+        "docs/benchmarks/mathematical-probability-ledger.json"
+      ],
+      "validation": "Exact challenge-ID and manual/reference coverage plus symbolic/numeric budget verification tied to checked theorem signatures.",
+      "rejectClosureIf": [
+        "A finite fixture, library reference or per-attempt bound substitutes for the manual whole-challenge theorem."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.4e.3",
+      "round": "R10.4e",
+      "dependsOn": [
+        "R10.4e.2"
+      ],
+      "focusedHours": [
+        0.25,
+        0.25
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/CRYPTOPALS_ERRATA.md",
+        "docs/MD4_ERRATA.md",
+        "docs/RELIABILITY.md"
+      ],
+      "requiredStatements": [
+        "Reconcile paper and challenge errata independently, with primary evidence, corrected formula, effect and confirmed/suspected classification.",
+        "Ensure the all-paper, challenge and probability ledgers use the same scope/domain/status.",
+        "Commit the complete all-scope ledger; an evidenced new omission gets an explicit bounded repair rather than false closure."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/CRYPTOPALS_ERRATA.md",
+        "docs/MD4_ERRATA.md"
+      ],
+      "validation": "Cross-ledger consistency, exact evidence links and accepted manifest checks, then commit.",
+      "rejectClosureIf": [
+        "A suspected typo is published as confirmed or a required missing proof is merely documented as closed."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.1",
+      "round": "R10.5",
+      "dependsOn": [
+        "R10.4e.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/SCHOOF_COMPLEXITY_WORK.md",
+        "docs/SEA_COMPLEXITY_WORK.md",
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Compose both original-entry finite/asymptotic theorems with the accepted four paper manifests and all-scope crosswalk.",
+        "Inspect actual parent theorem signatures for input admission, arithmetic model, prime types, cost and distribution premises.",
+        "Preserve the implementation-versus-paper comparison without strengthening supported costs."
+      ],
+      "plannedEvidence": [
+        "docs/CURVE_COUNTER_COMPLEXITY_WORK.md"
+      ],
+      "validation": "Proof/premise graph composition with targeted new source checking only where a new theorem is required.",
+      "rejectClosureIf": [
+        "A6e.2 relies on a narrower successful fast path or unsupported paper estimate."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.2",
+      "round": "R10.5",
+      "dependsOn": [
+        "R10.5.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/SCHOOF_COUNTER_COST_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Require all R10.1-R10.4 mathematical gates and exact evidence before accepting A6e.2.",
+        "Publish the complete complexity/paper map and source checkpoint with explicit supported domains.",
+        "Leave any delegated parent requirement open; no required pure mathematics is deferred implicitly."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/curve-counter-complexity-source-checkpoint.json",
+        "docs/CURVE_COUNTER_COMPLEXITY_WORK.md"
+      ],
+      "validation": "Acceptance checker requires every predecessor receipt, source/premise pin and required paper/result row.",
+      "rejectClosureIf": [
+        "Any required pure-mathematics row remains unproved or unsupported."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R10.5.3",
+      "round": "R10.5",
+      "dependsOn": [
+        "R10.5.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Commit the complete R10 acceptance and reconcile current ledgers.",
+        "Deduplicate unpublished roots/dependencies and estimate the final serial build from retained exact-source timings.",
+        "List unknown-cost modules and memory retry exposure separately; advance immediately to R11.1."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-build-forecast.json"
+      ],
+      "validation": "Exact-source timing projection and coherent acceptance commit; no theorem count inferred from overlapping sums.",
+      "rejectClosureIf": [
+        "Build duration is represented as measured when it is only a projection."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.1",
+      "round": "R11.1",
+      "dependsOn": [
+        "R10.5.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/FORMALIZATION_STATUS.md",
+        "docs/MATHEMATICAL_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Union all accepted mathematical receipts since the 8691 published baseline, including pre-R7 additions.",
+        "Extract exact theorem names, root modules, definition-only sources and shared prerequisites.",
+        "Deduplicate by name/source identity instead of adding overlapping receipt counts."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-registration.json"
+      ],
+      "validation": "Deterministic receipt discovery constrained by scope, exact name union and missing-root report.",
+      "rejectClosureIf": [
+        "A required addition predating the latest rounds is omitted or counted twice."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.2",
+      "round": "R11.1",
+      "dependsOn": [
+        "R11.1.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "scripts/build_lean_serial.py",
+        "scripts/check_proof_coverage.py"
+      ],
+      "requiredStatements": [
+        "Compute the full mathematical root/dependency closure and deterministic serial topological order.",
+        "Include definition-only modules without inventing dummy theorem names.",
+        "Exclude every protected delegated source from roots and transitive imports; pin source/configuration."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-registration.json"
+      ],
+      "validation": "Dependency-closure and exact name/root reachability checks without compiling or executing protected drafts.",
+      "rejectClosureIf": [
+        "Any required source is unreachable or any protected draft is imported."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.1.3",
+      "round": "R11.1",
+      "dependsOn": [
+        "R11.1.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "docs/FORMALIZATION_STATUS.md"
+      ],
+      "requiredStatements": [
+        "Publish the candidate name/root/dependency inventory and build schedule.",
+        "Update the build forecast from the exact deduplicated graph and known per-module timings.",
+        "Commit registration, explicitly distinguishing candidate inventory from a fresh checked publication count."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-registration.json"
+      ],
+      "validation": "Complete registration checker and commit of the finite frozen candidate graph.",
+      "rejectClosureIf": [
+        "Candidate names are announced as a new source-checked count."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.1",
+      "round": "R11.2",
+      "dependsOn": [
+        "R11.1.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        ".gitattributes",
+        "scripts/build_lean_serial.py"
+      ],
+      "requiredStatements": [
+        "Check receipt/source/configuration pins and every import against the candidate inventory.",
+        "Resolve LF/CRLF checkout transport before paying for the fresh build; regenerate only pins whose bytes actually change.",
+        "Verify reproducible Git checkout bytes and preserve all protected drafts unchanged."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-preflight.json"
+      ],
+      "validation": "Git blob/checkout normalization and source/configuration hash comparisons; no broad reset or overwrite.",
+      "rejectClosureIf": [
+        "Only current working-tree bytes reproduce the receipt, or normalization invalidates an undisclosed predecessor."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.2",
+      "round": "R11.2",
+      "dependsOn": [
+        "R11.2.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "scripts/check_proof_coverage.py",
+        "docs/RELIABILITY.md",
+        "docs/RESEARCH_PAPERS.md"
+      ],
+      "requiredStatements": [
+        "Require all expected names once and scan the exact source closure for placeholders or custom axioms.",
+        "List every conditional distribution, admission, rank, separation and arithmetic-model premise at its parent endpoint.",
+        "Verify the protected-source hashes and expected standard-axiom boundary."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-preflight.json",
+        "docs/benchmarks/mathematics-release-assumptions.json"
+      ],
+      "validation": "Exact-name/source scan and theorem-signature/axiom registry comparison; no unapproved assumptions are concealed.",
+      "rejectClosureIf": [
+        "A hidden producer or assumed conclusion replaces a promised mathematical result."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.2.3",
+      "round": "R11.2",
+      "dependsOn": [
+        "R11.2.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "scripts/build_lean_serial.py"
+      ],
+      "requiredStatements": [
+        "Freeze names, source/configuration hashes, dependency graph and expected audit outputs.",
+        "Specify one-owned-compiler schedule and per-closure cap strategy with retained baseline evidence.",
+        "Commit the preflight; later edits invalidate and rebuild precisely their affected closure."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-preflight.json"
+      ],
+      "validation": "All registration/preflight invariants pass before any final build starts; commit the frozen manifest.",
+      "rejectClosureIf": [
+        "A queued source or import remains mutable or an untracked target enters the final schedule."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.1",
+      "round": "R11.3",
+      "dependsOn": [
+        "R11.2.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "scripts/build_lean_serial.py",
+        "docs/PURE_MATH_ROUNDS.md"
+      ],
+      "requiredStatements": [
+        "Compile every source in the frozen mathematical closure fresh, including definition-only files.",
+        "Enforce the OS memory cap as well as Lean internal cap, serially; retain exact before/after hashes and compiler results.",
+        "Resume the same live process after waits and retain all completed modules instead of launching duplicate work."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-source-checkpoint.json"
+      ],
+      "validation": "Fresh isolated build records for every scheduled source; a component receipt or preexisting artifact is not a fresh build.",
+      "rejectClosureIf": [
+        "Any scheduled source is skipped, reused as fresh or edited while compiling."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.2",
+      "round": "R11.3",
+      "dependsOn": [
+        "R11.3.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "scripts/check_proof_coverage.py",
+        "docs/PURE_MATH_ROUNDS.md"
+      ],
+      "requiredStatements": [
+        "Retain actual failure/cap logs before precise source repair or justified larger-cap retry; rebuild affected dependents.",
+        "Query every literal expected theorem name, accepting standard axioms only and retaining empty-axiom reports.",
+        "Reject unexpected diagnostics, missing names, stale dependency pins and incomplete process observations."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-source-checkpoint.json"
+      ],
+      "validation": "Complete exact-name standard-axiom audit against the frozen/revised source closure and terminal build records.",
+      "rejectClosureIf": [
+        "An observation timeout is treated as termination or a stale artifact masks a source failure."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.3.3",
+      "round": "R11.3",
+      "dependsOn": [
+        "R11.3.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        "docs/FORMALIZATION_STATUS.md",
+        "docs/PURE_MATH_ROUNDS.md"
+      ],
+      "requiredStatements": [
+        "Require every scheduled source and exact expected name to pass with the retained hashes/configuration.",
+        "Publish full timings, memory caps, failures/retries and the deduplicated checked endpoint count.",
+        "Commit the fresh source receipt; only this gate replaces the 8691 published baseline."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-source-checkpoint.json"
+      ],
+      "validation": "Complete build/name/evidence coverage checker and exact-source coherent commit.",
+      "rejectClosureIf": [
+        "The new total is inferred from component counts or an incomplete final build."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.1",
+      "round": "R11.4",
+      "dependsOn": [
+        "R11.3.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/FORMALIZATION_STATUS.md",
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RELIABILITY.md"
+      ],
+      "requiredStatements": [
+        "Match registries, source/definition lists, names, assumptions and toolchain configuration to the fresh build.",
+        "Require the 43-paper and 66-challenge crosswalks to reference that same built state.",
+        "Check every final release dependency and receipt pin is included."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-manifest.json"
+      ],
+      "validation": "Fresh-build manifest completeness and cross-ledger exact-source comparisons.",
+      "rejectClosureIf": [
+        "Any published mathematical claim points to another unbuilt or unpinned source state."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.2",
+      "round": "R11.4",
+      "dependsOn": [
+        "R11.4.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "docs/FORMALIZATION_STATUS.md"
+      ],
+      "requiredStatements": [
+        "Hash-match the complete unchanged Python/C# arithmetic source/checker closures to their accepted isolated receipts.",
+        "If pure arithmetic changed, run only the targeted isolated routes and verify all manual/reference alternatives.",
+        "Never import/compile protected drafts or a global protocol runner; report delegated native follow-ups exactly."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-native-evidence.json"
+      ],
+      "validation": "Exact hash-matched receipt reuse, or targeted changed pure-arithmetic checks with recorded provenance.",
+      "rejectClosureIf": [
+        "Unchanged evidence is called fresh or a protected/global challenge route executes."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.4.3",
+      "round": "R11.4",
+      "dependsOn": [
+        "R11.4.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        ".gitattributes",
+        "docs/PURE_MATH_ROUNDS.md"
+      ],
+      "requiredStatements": [
+        "Publish release pins, protected hashes and explicit fresh-versus-reused evidence labels.",
+        "Recheck reproducible checkout transport and source-only evidence completeness.",
+        "Commit the release manifest without delegated drafts or unrelated files."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-manifest.json"
+      ],
+      "validation": "Reproducible release checker, exact staging whitelist and coherent commit.",
+      "rejectClosureIf": [
+        "Release reproduction requires untracked local artifacts or a whole-challenge claim exceeds its premises."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.1",
+      "round": "R11.5",
+      "dependsOn": [
+        "R11.4.3"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/REMAINING_GAPS.md",
+        "docs/RESEARCH_PAPERS.md",
+        "docs/RELIABILITY.md",
+        "docs/FORMALIZATION_STATUS.md"
+      ],
+      "requiredStatements": [
+        "Reconcile every current plan/gap/cost/paper/errata/reliability/formalization ledger to the same accepted release.",
+        "Keep historical notices labelled historical rather than silently changing their evidence.",
+        "Require the final count, domain and conditional/delegated status to agree everywhere."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-handoff.json"
+      ],
+      "validation": "Mechanical ledger/reference/count consistency checks against the fresh release receipt.",
+      "rejectClosureIf": [
+        "A stale ledger asserts an unconditional or whole-goal closure absent from the release."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.2",
+      "round": "R11.5",
+      "dependsOn": [
+        "R11.5.1"
+      ],
+      "focusedHours": [
+        0.2,
+        0.4
+      ],
+      "inputAnchors": [
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/RELIABILITY.md",
+        "docs/COLLISION_NATIVE_HANDOFF.md"
+      ],
+      "requiredStatements": [
+        "For each delegated parent list the exact missing premise/event, reusable theorem, manual/native route and accepted evidence.",
+        "Keep unproved concrete population/host interpretation distinct from the proved conditional mathematics.",
+        "Confirm no remaining required pure-mathematics item is hidden in a delegated handoff."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-handoff.json",
+        "docs/MATHEMATICS_FINAL_HANDOFF.md"
+      ],
+      "validation": "Parent-by-parent handoff audit against the 66-challenge crosswalk and every open mathematical gate.",
+      "rejectClosureIf": [
+        "A required mathematical proof is silently reassigned to host work or disappears from the queue."
+      ],
+      "status": "pending"
+    },
+    {
+      "task": "R11.5.3",
+      "round": "R11.5",
+      "dependsOn": [
+        "R11.5.2"
+      ],
+      "focusedHours": [
+        0.1,
+        0.2
+      ],
+      "inputAnchors": [
+        "docs/PURE_MATH_ROUNDS.md",
+        "docs/REMAINING_GAPS.md"
+      ],
+      "requiredStatements": [
+        "Publish and commit the exact final mathematical state and retained evidence.",
+        "Close only the mathematical workstream after every prior acceptance gate and pure-math row passes.",
+        "Keep the full 1-66 goal active while any separate delegated parent obligation remains; report those obligations plainly."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/mathematics-release-handoff.json",
+        "docs/MATHEMATICS_FINAL_HANDOFF.md"
+      ],
+      "validation": "Complete predecessor/closure check, protected-hash verification and final mathematical publication commit.",
+      "rejectClosureIf": [
+        "Any hidden mathematical queue remains or the entire 1-66 goal is marked complete despite delegated requirements."
+      ],
+      "status": "pending"
+    }
+  ],
+  "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
+  "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
+  "acceptedPrerequisites": {
+    "docs/benchmarks/collision-request-source-checkpoint.json": "6d9085687c8372d662c22188aaa15fdea71140150e899b4b062888a5ff24fb17"
+  }
+}

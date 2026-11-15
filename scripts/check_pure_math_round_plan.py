@@ -9,6 +9,64 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def check_execution_contracts(ids, pending, allowances):
+    path = ROOT / 'docs/benchmarks/pure-math-execution-contracts.json'
+    contracts = json.loads(path.read_text(encoding='utf8'))
+    assert contracts['scope'] == 'pure-mathematics'
+    assert contracts['status'] == 'planned-not-accepted'
+    assert contracts['roundOrder'] == ids
+    assert contracts['remainingAcceptanceRounds'] == len(ids)
+    rows = contracts['workUnits']
+    assert [row['task'] for row in rows] == pending
+    assert contracts['remainingWorkUnits'] == len(rows)
+    assert contracts['nextTask'] == pending[0]
+    protected = {
+        'CSharp/Set8/Solution8_57.cs', 'Python/Set8/Solution8_57.py',
+        'docs/benchmarks/subgroup57-host-routes.json',
+        'scripts/check_subgroup57_routes.py', 'tests/test_set8.py',
+        'lean/SubgroupHost57.lean',
+    }
+    for index, row in enumerate(rows):
+        assert row['status'] == 'pending'
+        assert row['round'] == row['task'].rsplit('.', 1)[0]
+        if index:
+            assert row['dependsOn'] == [rows[index - 1]['task']]
+        else:
+            assert row['dependsOn'] == list(contracts['acceptedPrerequisites'])
+            for file, expected in contracts['acceptedPrerequisites'].items():
+                from hashlib import sha256
+                assert sha256((ROOT / file).read_bytes()).hexdigest() == expected
+                receipt = json.loads((ROOT / file).read_text(encoding='utf8'))
+                assert receipt['passed'] and not receipt['completeGoal']
+        assert len(row['requiredStatements']) >= 3
+        assert all(len(claim) >= 60 for claim in row['requiredStatements'])
+        assert row['rejectClosureIf'] and len(row['validation']) >= 60
+        assert row['plannedEvidence'] and row['inputAnchors']
+        assert not protected.intersection(row['inputAnchors'])
+        assert not protected.intersection(row['plannedEvidence'])
+        for file in row['inputAnchors']:
+            resolved = (ROOT / file).resolve()
+            assert resolved.is_relative_to(ROOT.resolve()) and resolved.is_file()
+        for file in row['plannedEvidence']:
+            assert (ROOT / file).resolve().is_relative_to(ROOT.resolve())
+        lower, upper = map(lambda value: Decimal(str(value)), row['focusedHours'])
+        assert 0 < lower <= upper
+    for round_id, allowance in zip(ids, allowances, strict=True):
+        selected = [row for row in rows if row['round'] == round_id]
+        assert selected, round_id
+        total = [sum(Decimal(str(row['focusedHours'][i])) for row in selected) for i in range(2)]
+        assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
+    total = [sum(Decimal(str(row['focusedHours'][i])) for row in rows) for i in range(2)]
+    assert total == [Decimal(str(value)) for value in contracts['provisionalFocusedHours']]
+    steps = contracts['currentSubsteps']
+    assert [step['id'] for step in steps] == ['E4b-online.1', 'E4b-online.2', 'E4b-online.3', 'E4c', 'F']
+    assert all(len(step['contract']) >= 80 for step in steps)
+    assert [sum(Decimal(str(step['hours'][i])) for step in steps) for i in range(2)] == [
+        Decimal(str(value)) for value in rows[0]['focusedHours']]
+    assert contracts['buildWaitHours'] is None
+    return len(rows), len(steps)
+
+
 def check() -> dict:
     plan = (ROOT / 'docs/PURE_MATH_ROUNDS.md').read_text(encoding='utf8')
     papers = (ROOT / 'docs/RESEARCH_PAPERS.md').read_text(encoding='utf8')
@@ -208,6 +266,7 @@ def check() -> dict:
             if not re.match(r'https?://', link) and not link.startswith('#'):
                 assert (path.parent / link.split('#')[0]).exists(), (name, link)
 
+    contract_units, probability_substeps = check_execution_contracts(ids, pending, allowances)
     return dict(passed=True, remainingExecutionRounds=remaining,
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
@@ -229,6 +288,8 @@ def check() -> dict:
                 orderedWorkUnits=work_units, registeredExecutionWorkUnits=len(work_units),
                 checkedWithinOpenRounds=checked, remainingExecutionWorkUnits=len(pending),
                 pendingWorkUnitIds=pending, nextExecutionTask=pending[0],
+                executionContractWorkUnits=contract_units,
+                currentProbabilitySubsteps=probability_substeps,
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
 

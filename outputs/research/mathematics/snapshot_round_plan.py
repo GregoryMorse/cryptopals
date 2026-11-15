@@ -20,6 +20,7 @@ PROJECTION = [
     'remainingExecutionWorkUnits', 'executionWorkUnitsByRound', 'nextExecutionTask',
     'registeredExecutionWorkUnits', 'completedWithinCurrentRoundTasks',
     'completeR104b2',
+    'executionContractsSha256',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -29,6 +30,7 @@ PIN_PATHS = [
     'docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json',
     'scripts/check_pure_math_round_plan.py',
     'docs/benchmarks/pure-math-work-unit-status.json',
+    'docs/benchmarks/pure-math-execution-contracts.json',
     'outputs/research/mathematics/snapshot_round_plan.py',
 ]
 
@@ -48,6 +50,7 @@ def main() -> None:
     report = check()
     state = load(STATE_PATH)
     assert state['planSha256'] == digest('docs/PURE_MATH_ROUNDS.md')
+    assert state['executionContractsSha256'] == digest('docs/benchmarks/pure-math-execution-contracts.json')
     assert state['remainingExecutionRounds'] == report['remainingExecutionRounds']
     assert state['executionRoundIds'] == [row['round'] for row in report['roundContracts']]
     assert state['provisionalFocusedHours'] == report['focusedHours']

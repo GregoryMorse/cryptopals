@@ -1,6 +1,26 @@
 # Remaining work, in challenge order
 
-## Current construction/work mathematics checkpoint - 2026-11-15
+## Current mathematical execution plan and request checkpoint - 2026-11-15
+
+The [43-name actual-request checkpoint](COLLISION_REQUEST_WORK.md) is
+checked and committed in `aedb9f6f`. It derives actual prefix-query
+allocation, offline query-domain noninterference, reached-request
+correspondence and the conditional offline failure bound. **Next:
+R10.4b.3/E4b-online.1**, the actual online bridge context and local event
+bound, followed by complete solver correctness and wrong-or-none composition.
+The whole probability/paper gate remains open.
+
+The [authoritative round plan](PURE_MATH_ROUNDS.md) now has mechanically
+checked [execution contracts](benchmarks/pure-math-execution-contracts.json)
+for **all 32 pending units in ten acceptance rounds**. Each has exact
+statements, dependencies, existing inputs, planned evidence, validation,
+closure rejection conditions and an allowance. Five bounded steps finish
+the current .3 gate. The low-confidence envelope remains **12-26 focused
+hours plus separately unmeasured build waits**. Reforecast at P16-P18
+acceptance and each later round exit. Planning is not proof acceptance;
+A6e.2 and the whole 1-66 goal stay open. Earlier notices are historical.
+
+## Historical construction/work mathematics checkpoint - 2026-11-15
 
 The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
 [checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)

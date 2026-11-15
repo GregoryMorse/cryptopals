@@ -654,13 +654,15 @@
     "R11.5.3"
   ],
   "nextExecutionTask": "R10.4b.3",
+  "executionContractWorkUnits": 32,
+  "currentProbabilitySubsteps": 5,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T03:44:27.725944+00:00",
+  "recordedAtUtc": "2026-11-15T04:50:10.028125+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
+    "planSha256": "40f22bc498f6df2db8a4a769a91b9ac08c9e7d682030c7222991f182f3f82744",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -765,33 +767,35 @@
       "R10.4b.1",
       "R10.4b.2"
     ],
-    "completeR104b2": true
+    "completeR104b2": true,
+    "executionContractsSha256": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
-    "docs/PURE_MATH_NEXT.md": "06f5cf2aa28ee82976720c2fb7b19fd0ddce591fc4b863c995d576ae112e632a",
+    "docs/PURE_MATH_ROUNDS.md": "40f22bc498f6df2db8a4a769a91b9ac08c9e7d682030c7222991f182f3f82744",
+    "docs/PURE_MATH_NEXT.md": "39ace3635f49b7b41369470a9d45751f790c7cc3e69c7cc60df3f784df8c68c5",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
     "docs/MATHEMATICAL_GAPS.md": "93a54b4c3254cb3b902a6c5431f0bbe8727c0eeb02db50bbfb2cc27fbe0d575a",
-    "docs/REMAINING_GAPS.md": "8682a38d9a4435f9231680c4873a4cebc40d47dc650b5890361efa8d424ba5ae",
+    "docs/REMAINING_GAPS.md": "a7bed4457d6c3502eca95d20920032fecd45d342d479eebce3b32c702f6a83d3",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "d5fa30fd7063a7c90d5d9eabd32cb4b29e928fa519b552a28f622945a5c31995",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "fdb83a4121c28634d1b33abf5e0028d0bc0c2254522c3888f3cf8248e89b64a9",
+    "scripts/check_pure_math_round_plan.py": "3b3b0d9f5cb2239a6a7730100c07f10aaf647e1f2f4dd2e1a95ec4a56ad0ee64",
     "docs/benchmarks/pure-math-work-unit-status.json": "7306ccda1cd0bf15a226b936199fcf623ab7a6a0704912bd0d165f67e1fcc47c",
-    "outputs/research/mathematics/snapshot_round_plan.py": "3b05456fc1be7f46706563f4d729b214526f7ce01a0d2a0013b402d7e9f84749",
-    "docs/benchmarks/collision-construction-work-source-checkpoint.json": "4cb17cbb47e47e5940227852dbcc63f2ad14a17aee5562dedd37221c2b4204a3",
-    "docs/COLLISION_CONSTRUCTION_WORK.md": "71adb2a40622fb55b003535254a4bbd96fdf533a73380e330ca5165520c2070a"
+    "docs/benchmarks/pure-math-execution-contracts.json": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600",
+    "outputs/research/mathematics/snapshot_round_plan.py": "bd5f20d997facf30e8bd2736734d709427866b3eac94de3ba6e3d685d4f69c95",
+    "docs/benchmarks/collision-request-source-checkpoint.json": "6d9085687c8372d662c22188aaa15fdea71140150e899b4b062888a5ff24fb17",
+    "docs/COLLISION_REQUEST_WORK.md": "a42dc93c311eb4bd4db32cd4498675344f4529ae2ed6a57eb0a39858be711399"
   },
-  "sourceCheckpointCommit": "777c45b6624dcace367ce86bc03aa14aa8152c94",
+  "sourceCheckpointCommit": "aedb9f6f18a670cf8a78cc19bd0c1089dad4fb74",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-construction-work-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COLLISION_CONSTRUCTION_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COLLISION_REQUEST_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

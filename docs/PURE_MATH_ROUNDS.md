@@ -5,12 +5,23 @@ budget and thirty-name counting/selection components inside the still-open
 R10.4b.3. The twenty-one-name source-coupled retry component now closes
 step D as well. A further fifty-one-name component now checks E1-E3;
 E4, the generated solver/process refinement, remains open. Its further
-twenty-eight-name fresh-allocation core now passes on the stated history
-domain; E4b must produce that history and its count. This is the authoritative
+twenty-eight-name fresh-allocation core and forty-three-name actual-request
+component now pass. Actual prefix-query production, offline domain
+noninterference, reached-request correspondence and the conditional offline
+failure bound are checked. The online bridge and complete solver bound
+remain open. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
 The complete 1-66 goal remains active, including separate delegated work.
+
+The [execution contracts](benchmarks/pure-math-execution-contracts.json)
+now specify **all 32 pending work units**, including their dependency,
+existing input files, exact statements to discharge, planned evidence,
+validation method, closure rejection conditions and per-unit allowance.
+The plan checker verifies their order, coverage and allowance sums against
+the ten round cards. These are planned contracts, not accepted results.
+Execute from the first pending contract; do not repeat the planning pass.
 
 ## Current position and fixed order
 
@@ -161,7 +172,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 6.5–14 | Remaining P16-P18 process refinement/fresh-input allocation, Wang/Naito and conditional RC4 mappings |
+| R10.4b | 6.5–14 | Remaining P16-P18 online bridge/solver composition and paper variants, Wang/Naito and conditional RC4 mappings |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -602,17 +613,36 @@ component receipt; the whole E gate remains open.
 | E3 | Actual occupied-cache event, singleton-safe bridge `2^-138` count, admitted target positivity, source counter range and maximum event counts. | CHECKED. No calibration rejection; retain the level-1 admission exception. |
 | E4 | Define the generated solvers' finite request/process interpretation; prove success/no-result correspondence and request-count bounds; discharge each reachable hazard from E1/E3 and instantiate the whole wrong-or-none theorem. | NEXT. Do not replace this refinement with a supplied no-hidden-failure or per-event-tail assumption. |
 
-E4's process contract is in the component map. The
-[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) now has a
-checked twenty-eight-name allocator core. Reuse it; execute E4b actual
-query-history producer/process refinement -> E4c hazard discharge/composition.
-Its count-domain premise must be produced by the generated solver, not
-silently supplied as a whole-solver assumption.
-Reserve 2-4.5 focused hours plus build waits, including the additional
-0.5-1.5-hour allocator allowance. The conditional
-fresh-output law remains visible; proving a new concrete AES distribution
-theorem is not part of this connection. E4 and F must pass before E or
-R10.4b.3 closes.
+The [actual-request component](COLLISION_REQUEST_WORK.md), committed in
+`aedb9f6f`, now checks 43 further names. It produces the actual prefix
+queries and their admitted allocation, proves offline domain
+noninterference, and refines both offline constructor failures to reached
+retry requests. Its explicit fresh-coordinate model derives
+`offline_failure_count * 2^138 <= 1023 * sample_space_count`; it does not
+assume a numeric failure bound. Reuse that component and the checked
+allocator. Do not restart the actual-history or offline refinement proofs.
+
+Finish the following five consecutive steps inside R10.4b.3. They refine
+the existing E4/F contract and do not add acceptance rounds or registered
+work units. Filenames below are planned downstream outputs; existing
+receipt-pinned sources must remain unchanged.
+
+| Step | Exact next mathematical work and acceptance | Provisional focused hours |
+| --- | --- | ---: |
+| E4b-online.1 | Define the actual occupied-target bridge context and its observed output vector. Derive positive target count, computed candidate count and local failure count through the reached-context fiber law. Export source-derived fresh input properties. | 0.75-1.5 |
+| E4b-online.2 | Couple the complete herding solver to offline and reached online failure events. Prove every returned prediction preserves the supplied prefix, correct total length, prior commitment and ordinary padded digest. | 0.75-2 |
+| E4b-online.3 | Couple the complete expandable solver to the same event split. Prove every returned second preimage is distinct, has the target length and ordinary padded digest; retain the level-1 admission exception. | 0.75-1.5 |
+| E4c | Prove the complete wrong-or-none integer and rational bounds: `(1023+1)*2^-138 = 2^-128`, with every final rejection and exhaustion covered and the named fresh-coordinate laws explicit. | 0.25-0.5 |
+| F | Verify primary P16-P18 versions/sections and required variants, including whether an optimized diamond construction is required. Prove any required missing variant; check suspected indexing errata against the primary formula. Publish the full probability/paper acceptance and exact native handoff. | 2-4 |
+
+These allowances sum to the retained **4.5-9.5-hour** .3 reserve; they are
+not measured remaining proof times or a deadline. No component theorem
+count retires that reserve. Reforecast at the P16-P18 exit, or immediately
+if primary evidence reveals a new required algorithm or theorem. The
+conditional fresh-output law remains visible; a new concrete AES
+distribution theorem is outside the adopted contract. The bridge local
+tail must be derived, never supplied as a whole-solver hypothesis.
+E4 and F must pass before E or R10.4b.3 closes.
 
 **Execution instruction:** reuse checked A-D and finish E and F consecutively, saving
 coherent checked components and continuing without a routine permission
@@ -1149,7 +1179,10 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 - Run the [standalone plan checker](../scripts/check_pure_math_round_plan.py)
   after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
   It checks round order, detailed cards, 43 paper IDs, allowance sums and
-  local links plus existing input anchors and explicit exit checks; it
+  local links plus existing input anchors and explicit exit checks. It also
+  checks all 32 detailed execution contracts, consecutive dependencies,
+  protected-file exclusion, per-unit budget sums and the five current
+  substeps. It
   does not certify mathematical proofs or close a round. Refresh the
   [checked plan snapshot](benchmarks/pure-math-round-plan-checkpoint.json)
   after a schedule change and verify its pins with

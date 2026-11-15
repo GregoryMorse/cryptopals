@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T04:43:12.437650+00:00",
+  "recordedAtUtc": "2026-11-15T04:50:06.071638+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
+  "planSha256": "40f22bc498f6df2db8a4a769a91b9ac08c9e7d682030c7222991f182f3f82744",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/collision-construction-work-source-checkpoint.json",
-  "sourceCheckpointCommit": "2e2a6fa1",
+  "currentReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
+  "sourceCheckpointCommit": "aedb9f6f",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/COLLISION_CONSTRUCTION_WORK.md",
+  "currentProofMap": "docs/COLLISION_REQUEST_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -2837,5 +2837,7 @@
   "actualGeneratedHistoryProducerProved": true,
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
-  "actualGeneratedOfflineRequestRefinementProved": true
+  "actualGeneratedOfflineRequestRefinementProved": true,
+  "executionContractsSha256": "9363e1a40a0d8d45a7237e4de4e9378f1fbcc530b33991095f9ea735719bf600",
+  "currentMathematicalSubstep": "E4b-online.1"
 }
