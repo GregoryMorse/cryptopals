@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:28:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le Nat instLENat
+    (MD4StepLoops55.fold
+        (fun state index =>
+          { value := MD4.roundStep state (index / 16) (index % 16) block, forward := 1, inverse := 0 })
+        MD4.initial (List.range count)).forward
+    count
+but is expected to have type
+  @LE.le Nat instLENat (rounds block count).forward count
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:35:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le Nat instLENat
+    (MD4StepLoops55.fold
+        (fun state index =>
+          { value := MD4.roundStep state (index / 16) (index % 16) block, forward := 1, inverse := 0 })
+        MD4.initial (List.range count)).inverse
+    0
+but is expected to have type
+  @LE.le Nat instLENat (rounds block count).inverse 0
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:126:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le Nat instLENat (MD4VerifierControlWork55.scan (check block) MD4Path55.allConditions).inverse 0
+but is expected to have type
+  @LE.le Nat instLENat (run block).inverse 0

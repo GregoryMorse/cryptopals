@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T14:00:50.447968+00:00",
+  "recordedAtUtc": "2026-11-15T14:26:32.175646+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -1533,8 +1533,8 @@
       "repairSteps": [
         "Reuse the checked generic/direct-field adapter and complete all-attempt weighted accounting; do not restart the old failed record-projection repair.",
         "Reuse the complete host/executable preparation price producer: 4352 forward/88 inverse MD4 steps for every initial block, successful return and arbitrary natural step-rate bounds. Do not reopen its checked signed/skipped repair theory, six C5 branches, three B5 branches or late source schedules.",
-        "Prove verifier schedule prices for stepWord/holds/allConditions and both complete padded digests, including exceptional indices and short-circuit bounds; separate other operation units.",
-        "Substitute the proved preparation/verifier prices into the complete weighted report and join correctness and all failed attempts plus zero-input fallback.",
+        "Reuse the complete source-equivalent verifier price producer: 2197 forward/no inverse steps for every candidate, including the exact 126-condition scan, exceptional indices and both padded digests. Preserve its rejection paths and separate non-step units.",
+        "Derive the actual selector fixed/per-bit/tail schedule prices, then substitute preparation 4440 and verifier 2197 unit-step caps into the complete weighted report; retain all failed outer attempts and zero-input fallback.",
         "Compile all changed sources and query every new exact endpoint before accepting the complete W3 primitive/step-price obligation; retain explicit model/average-law boundaries."
       ],
       "checkedComponent": {
@@ -1543,7 +1543,6 @@
         "acceptanceField": "completeWeightedOuterWorkProved"
       },
       "remainingSubtasks": [
-        "W3.c-verifier-schedule",
         "W3.d-full-cost-composition"
       ],
       "remainingFocusedHoursWithinExistingAllowance": [
@@ -1575,6 +1574,11 @@
           "receipt": "docs/benchmarks/md4-late-work-source-checkpoint.json",
           "sha256": "aa14577cdcfda09ea9dc4fe856f752a6295ec744e720ef235b3b4daf1bed9255",
           "acceptanceField": "completePreparation"
+        },
+        {
+          "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
+          "sha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
+          "acceptanceField": "completeVerifierScheduleProved"
         }
       ],
       "schedulePackets": [
@@ -1653,7 +1657,7 @@
         },
         {
           "id": "W3.c-verifier-schedule",
-          "status": "pending",
+          "status": "checked",
           "dependsOn": [
             "W3.b-late-A6-D6-C6"
           ],
@@ -1669,7 +1673,10 @@
             "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
           ],
           "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+          "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
+          "receiptSha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
+          "acceptanceField": "completeVerifierScheduleProved"
         },
         {
           "id": "W3.d-full-cost-composition",
@@ -1683,7 +1690,11 @@
             "lean/MD4SearchWork55.lean",
             "docs/MD4_FULL_WORK_COMPONENT.md",
             "docs/MD4_STEP_WORK_COMPONENT.md",
-            "docs/MD4_D5_WORK_COMPONENT.md"
+            "docs/MD4_D5_WORK_COMPONENT.md",
+            "lean/MD4NaitoThird55.lean",
+            "lean/MD4PreparationWork55.lean",
+            "lean/MD4IndependentWork55.lean",
+            "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
           ],
           "requiredStatement": "For every finite outer input list, instantiate MD4CompleteWork55.complete_selection_schedule_bound with independently proved complete preparation and verification prices. Check that every selector term uses compatible units, retaining separate non-step costs. Join the same report with distinct ordinary padded collision correctness, all failed outer attempts and the zero-input fallback; no cached collision, average-case success assumption or unpriced whole-call parameter may replace these producers.",
           "plannedEvidence": [
@@ -1691,7 +1702,29 @@
             "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
           ],
           "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+          "executionSteps": [
+            {
+              "step": 1,
+              "action": "Instrument naitoIncrementalCandidate and its actual selected-bit fold; derive the fixed prefix/inverse-repair contribution and per-bit forward-step contribution for every block and bit list."
+            },
+            {
+              "step": 2,
+              "action": "Instrument both actual tail prefix reads at indices 35 and 36, including short-circuit rejection; derive the complete tail-test cap and preserve the reset-based selector source result."
+            },
+            {
+              "step": 3,
+              "action": "Prove the complete selector report is bounded using the existing finite trial/edit-count theorems. Check the proposed 43/73/1 units from the source counters rather than their old price definition."
+            },
+            {
+              "step": 4,
+              "action": "Compose proved preparation 4440 and verifier 2197 unit-step caps with that selector budget over every finite outer list and the zero-input fallback. Join distinct ordinary padded collision correctness and retain separate non-step operations."
+            },
+            {
+              "step": 5,
+              "action": "Compile each new source, query every literal endpoint and pin all unchanged dependencies. Accept W3 only when its full source/cost theorem and result/counter correspondence pass, then continue W4/W5 without reopening accepted components."
+            }
+          ]
         }
       ]
     },
@@ -1716,6 +1749,7 @@
     "continuation": "Finish consecutive acceptance gates in sustained sessions; a helper, compiler call or turn is not a round exit.",
     "forecast": "Keep open-gate allowances until acceptance; reprice an evidenced new theorem explicitly. Build waits are separate and unmeasured until deduplication.",
     "unknownProofRule": "State quantified theorem/domain, missing premise, reusable dependencies, affected gate, bounded repair steps and revised estimate before proceeding.",
-    "finalExit": "All 43 paper scopes, exactly 66 challenge dispositions, complete conditional failure allocations, supported cost domains, errata, fresh combined source/name/axiom build and reproducible mathematical handoff."
+    "finalExit": "All 43 paper scopes, exactly 66 challenge dispositions, complete conditional failure allocations, supported cost domains, errata, fresh combined source/name/axiom build and reproducible mathematical handoff.",
+    "roundSizing": "An acceptance round is its complete registered exit, not a short agent turn. Execute consecutive contracts and commit coherent components while a parent remains open; retain the same frontier across context boundaries."
   }
 }

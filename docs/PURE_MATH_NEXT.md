@@ -48,13 +48,19 @@ Its result equals the actual host and executable source for every input,
 returns successfully, and costs at most 4352 forward/88 inverse steps.
 The weighted price bound holds for all natural forward/inverse unit prices.
 
-Next, follow [W3.c-W3.d](MD4_PAPER_SCOPE_WORK.md): the independent verifier
-and full cost composition. Reuse all checked preparation counters and
-generic predicate/guard/loop/optional-result interfaces. W3 stays open
-until both complete preparation and verification price producers pass.
+The [48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now
+proves exact independent-check results for every candidate, with at most
+2197 forward/no inverse steps: 2005 for the actual path list and 192 for
+both complete padded digests. All early rejection paths are retained.
+
+Next, follow [W3.d](MD4_PAPER_SCOPE_WORK.md): prove the selector's actual
+43/73/1 schedule units and substitute both complete price producers into
+the all-attempt/fallback bound. Reuse all checked preparation and verifier
+counters and the generic predicate/guard/loop/optional-result interfaces.
+W3 stays open until that full cost composition passes.
 The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
-each have a quantified contract, exact inputs and evidence; C5, B5 and
-late/preparation work are checked, and two packages remain pending.
+each have a quantified contract, exact inputs and evidence; C5, B5,
+late/preparation and verifier work are checked, and one package remains pending.
 Finish W4/W5 next. No parent unit or round allowance is retired here.
 
 ## Latest acceptance
@@ -106,6 +112,7 @@ live process handle. Do not restart checked constructions or exhaustive RC4.
 
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_md4_d5_work.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_md4_verifier_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_step_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_full_work.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_md4_paper124.py verify

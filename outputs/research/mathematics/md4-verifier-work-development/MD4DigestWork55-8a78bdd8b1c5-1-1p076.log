@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\MD4DigestWork55.lean:89:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le Nat instLENat (process MD4.initial (paddedBlocks false (Vector.toList message))).forward (2 * 48)
+but is expected to have type
+  @LE.le Nat instLENat (digest (Vector.toList message)).forward 96

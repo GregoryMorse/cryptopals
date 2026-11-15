@@ -67,7 +67,10 @@ every initial block. The [56-name late/preparation component](MD4_LATE_WORK_COMP
 also passes. Complete preparation now costs at most 4352 forward/88
 inverse steps, with source equality and successful return for every block.
 The weighted bound holds for all natural step prices. W3.b is complete;
-the independent verifier and full cost substitution remain open.
+the [48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now also
+passes. Its complete source-equivalent independent check costs at most
+2197 forward/no inverse steps for every candidate. Full cost substitution
+and verification of the selector's remaining schedule units remain open.
 
 The next ordered tasks inside W3 are:
 
@@ -81,12 +84,13 @@ The next ordered tasks inside W3 are:
    generic truth/guard/loop/optional-result interfaces and source-aligned
    word-read lemmas; do not expand whole decidability circuits or assume
    the desired final price.
-2. **W3.c: verifier schedule.** Instrument `MD4Path55.stepWord`/`holds`,
-   the complete condition-list check and the independent padded-digest
-   verifier. Count prefix folds from their actual indices, short-circuit
-   branches conservatively, and both complete digests of 64-byte messages.
-   Separate forward/inverse steps from other operations and byte/control
-   costs. Derive an explicit finite price rather than assign V by fiat.
+2. **W3.c: verifier schedule, checked.** The actual `stepWord`/`holds`
+   condition scan costs at most 2005 forward steps. Each complete padded
+   digest of a 64-byte message costs 96, giving a complete verifier bound
+   of 2197 forward/no inverse steps. Exceptional indices 48/49 and both
+   short-circuit conjunctions are preserved. The source result holds for
+   every candidate, without acceptance premises. Other operations and
+   byte/control costs remain separate units.
 3. **W3.d: full cost composition.** Substitute those two proved schedule
    prices into the accepted complete weighted report, join every failed
    attempt and the zero-input fallback, compile the changed source closure
@@ -97,7 +101,8 @@ The checked selector schedule gives C=43, H=73 and E=1, hence complete
 mixed work at most `(n+1)*(P+V+73+135*(2^19-1))`. P and V still denote whole
 preparation and verifier prices. The preparation producer now supplies
 4352 forward/88 inverse steps, or 4440 unit steps; the verifier producer
-and substitution into this formula remain open. This is not a complete
+now supplies 2197 forward/no inverse steps. Their substitution and the
+selector-unit derivation remain open. This is not a complete
 primitive-step bound until those tasks pass. No average three-hash or
 concrete population claim follows from the formula. Actual source
 completion retains its zero wrong/no-answer probability independently.
@@ -109,16 +114,16 @@ its stated domain, explicit finite forward/inverse bounds, checked source
 and exact-name/standard-axiom evidence. Count every executed guard,
 correction, replay and failed optional-result branch. Commit a coherent
 checked package before proceeding, while retaining W3's open status until
-the final composition passes. C5, B5 and late/preparation evidence is accepted; the other two
-packages below remain planned. The machine-readable contracts contain
-the matching five package IDs and all three exact accepted receipt hashes.
+the final composition passes. C5, B5, late/preparation and verifier evidence is accepted; the final
+package below remains planned. The machine-readable contracts contain
+the matching five package IDs and all four exact accepted receipt hashes.
 
 | Package, in order | Exact claim and existing input | Planned checked package |
 | --- | --- | --- |
 | W3.b-C5-six-branches | Checked: `MD4HostEarlyProgram55.c5` refinement on every block, host order 25, 26, 28, 29, 30, 31, all guard/edit/replay paths and a complete 1650/10 chain bound; initial pipeline through C5 at most 3282/70. | [91-name proof map](MD4_C5_WORK_COMPONENT.md) and `benchmarks/md4-c5-work-source-checkpoint.json` |
 | W3.b-B5-three-branches | Checked: `MD4HostEarlyProgram55.b5` refinement on every block, host order 28, 29, 31, all guard/edit/replay paths and a complete 540/0 chain bound; initial preparation through B5 at most 3822/70. The actual edits use no inverse step. | [65-name proof map](MD4_B5_WORK_COMPONENT.md) and `benchmarks/md4-b5-work-source-checkpoint.json` |
 | W3.b-late-A6-D6-C6 | Checked: all three A6 branches, D6, both low-C6 branches and high C6 at 530/18; full host/executable preparation at most 4352/88, with successful return and arbitrary natural step-price bounds. The actual guard-free source is preserved. | [56-name proof map](MD4_LATE_WORK_COMPONENT.md) and `benchmarks/md4-late-work-source-checkpoint.json` |
-| W3.c-verifier-schedule | Refine the actual path/condition and independent digest checks. Derive complete finite bounds from actual indices and both padded digests, including short-circuit cases; keep bit/byte/control units distinct from MD4 steps. | `MD4_VERIFIER_WORK_COMPONENT.md` and `benchmarks/md4-verifier-work-source-checkpoint.json` |
+| W3.c-verifier-schedule | Checked: exact actual path/condition and independent padded-digest results for every candidate, including exceptional indices and short-circuit cases; path 2005/0, each complete digest 96/0, entire verifier 2197/0. Bit/byte/control units remain distinct. | [48-name proof map](MD4_VERIFIER_WORK_COMPONENT.md) and `benchmarks/md4-verifier-work-source-checkpoint.json` |
 | W3.d-full-cost-composition | Substitute the proved preparation/verifier prices into `MD4CompleteWork55.complete_selection_schedule_bound`, after checking the units of every selector term. Join collision correctness, all failed attempts and zero-input fallback for every finite input list. | `MD4_COMPLETE_SCHEDULE_WORK.md` and `benchmarks/md4-complete-schedule-source-checkpoint.json` |
 
 Do not replace universal source correspondence with successful fixtures,

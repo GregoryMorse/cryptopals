@@ -1,9 +1,9 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the **complete preparation price producer** and
-its 56-name source/axiom check. Earlier stages remain accepted in
+Updated 2026-11-15 after the **complete independent verifier price producer**
+and its 48-name source/axiom check. Preparation and earlier stages remain accepted in
 `09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. The next unproved schedule is
-**W3.c-verifier-schedule**; W3 and its parent acceptance gate remain open.
+**W3.d-full-cost-composition**; W3 and its parent acceptance gate remain open.
 The corrected 124-condition MD4 collision is proved in 27 new modules with
 239 exact checked names. W3-W5 remain open. P16-P18 already pass with
 19 required-result bundles and a joined standard-axiom query of 597 exact
@@ -50,14 +50,17 @@ The [65-name B5 component](MD4_B5_WORK_COMPONENT.md) now proves all three
 B5 branches and the complete initial pipeline through B5 at 3822/70.
 The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) now
 proves all remaining modifiers and complete host/executable preparation,
-at most 4352 forward/88 inverse steps for every input. The verifier still
-needs its price producer, followed by the full cost substitution.
+at most 4352 forward/88 inverse steps for every input. The
+[48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now proves
+the exact independent-check result and its complete 2197/0 price for every
+candidate, including both padded digests and all early rejections. The
+remaining schedule package is full selector-unit and cost composition.
 
 The five registered W3 packages have individual source anchors, quantified
 claims, planned evidence and commit boundaries in the contracts and the
 [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages). Their order is
 C5's six branches, B5's three branches and complete late/preparation work
-(checked), then the verifier and full cost composition. Two remain pending.
+(checked), the verifier (checked), then full cost composition. One remains pending.
 These packages refine the existing W3 unit;
 they do not inflate the round count or count as accepted proof work.
 
@@ -89,6 +92,30 @@ source/name/standard-axiom receipt and a reproducible handoff. A conditional
 population premise remains visible. It is never relabelled an unconditional
 empirical proof. Close the mathematics workstream only when those exits
 pass; the broader goal remains open for separate delegated obligations.
+
+### Immediate execution after the verifier checkpoint
+
+Finish these acceptance obligations consecutively inside R10.4b.4:
+
+1. **W3.d:** derive the actual selector's fixed construction, per-bit edit
+   and tail-check prices from their counted implementations. Check the
+   proposed 43/1/73 step units rather than treating the old price definition
+   as their proof. Combine them with preparation 4440 and verification
+   2197 unit steps; retain the actual failed-attempt and fallback schedule.
+2. **W4:** finish the Wang/Naito version/table/correction/example matrix.
+   Map each probability to its exact event and stated sampling/dependence
+   law. Keep conditional paper averages separate from the proved complete
+   finite implementation budget and deterministic fallback guarantee.
+3. **W5:** validate and commit every required P19-P20 result row, exact
+   name, premise, erratum and receipt before accepting R10.4b.4.
+4. **R10.4b.5-.6:** reconcile the accepted cached RC4 hypothesis and full
+   failure-event split, then join all nine P16-P24 paper scopes. Reuse the
+   accepted numerical evidence; no exhaustive RC4 rerun belongs here.
+
+After the round's nine-paper manifest passes, follow R10.4c through R11.5
+in the acceptance register. The 31 contracts below remain the complete
+remaining queue; these internal steps add no rounds or work units. Every
+round ends with its acceptance artifact and commit, not a helper count.
 
 ## Current position and fixed order
 

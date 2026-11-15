@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\MD4IndependentWork55.lean:52:75: error: Invalid simp theorem: Expected a proposition, but found
+  (x_0 : Type) → x_0 → Report x_0
+D:\Source\Repos\cryptopals\lean\MD4IndependentWork55.lean:53:26: error(lean.unknownIdentifier): Unknown identifier `decide_and`
+D:\Source\Repos\cryptopals\lean\MD4IndependentWork55.lean:51:84: error: unsolved goals
+candidate : Bytes
+⊢ ((MD4StepWork55.pure (decide (Vector.toList candidate ≠ Vector.toList (partnerBytes candidate)))).value &&
+      decide (MD4.digest (Vector.toList candidate) = MD4.digest (Vector.toList (partnerBytes candidate)))) =
+    decide
+      (Vector.toList candidate ≠ Vector.toList (partnerBytes candidate) ∧
+        MD4.digest (Vector.toList candidate) = MD4.digest (Vector.toList (partnerBytes candidate)))

@@ -1,0 +1,68 @@
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:28:50: error(lean.unknownIdentifier): Unknown constant `List.sum_replicate`
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:28:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  (MD4StepLoops55.fold
+        (fun state index =>
+          { value := MD4.roundStep state (index / 16) (index % 16) block, forward := 1, inverse := 0 })
+        MD4.initial (List.range count)).forward ≤
+    (List.replicate count 1).sum
+but is expected to have type
+  (rounds block count).forward ≤ count
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:35:31: error(lean.unknownIdentifier): Unknown constant `List.sum_replicate`
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:35:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  (MD4StepLoops55.fold
+        (fun state index =>
+          { value := MD4.roundStep state (index / 16) (index % 16) block, forward := 1, inverse := 0 })
+        MD4.initial (List.range count)).inverse ≤
+    (List.replicate (List.range count).length 0).sum
+but is expected to have type
+  (rounds block count).inverse ≤ 0
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:80:12: error: Tactic `rfl` failed: The left-hand side
+  BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit ==
+    (if condition.rhsStep = 49 then MD4StepWork55.pure false
+      else MD4BooleanWork55.test (word block condition.rhsStep) fun value => value.getLsbD condition.rhsBit).value
+is not definitionally equal to the right-hand side
+  BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit ==
+    if condition.rhsStep = 49 then false
+    else BitVec.getLsbD (MD4Path55.stepWord block condition.rhsStep) condition.rhsBit
+
+case isTrue
+block : Block
+condition : MD4Path55.BitCondition
+h✝ : condition.equal = true
+⊢ (BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit ==
+      (if condition.rhsStep = 49 then MD4StepWork55.pure false
+        else MD4BooleanWork55.test (word block condition.rhsStep) fun value => value.getLsbD condition.rhsBit).value) =
+    (BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit ==
+      if condition.rhsStep = 49 then false
+      else BitVec.getLsbD (MD4Path55.stepWord block condition.rhsStep) condition.rhsBit)
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:80:12: error: Tactic `rfl` failed: The left-hand side
+  BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit !=
+    (if condition.rhsStep = 49 then MD4StepWork55.pure false
+      else MD4BooleanWork55.test (word block condition.rhsStep) fun value => value.getLsbD condition.rhsBit).value
+is not definitionally equal to the right-hand side
+  BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit !=
+    if condition.rhsStep = 49 then false
+    else BitVec.getLsbD (MD4Path55.stepWord block condition.rhsStep) condition.rhsBit
+
+case isFalse
+block : Block
+condition : MD4Path55.BitCondition
+h✝ : ¬condition.equal = true
+⊢ (BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit !=
+      (if condition.rhsStep = 49 then MD4StepWork55.pure false
+        else MD4BooleanWork55.test (word block condition.rhsStep) fun value => value.getLsbD condition.rhsBit).value) =
+    (BitVec.getLsbD (MD4Path55.stepWord block condition.lhsStep) condition.lhsBit !=
+      if condition.rhsStep = 49 then false
+      else BitVec.getLsbD (MD4Path55.stepWord block condition.rhsStep) condition.rhsBit)
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:119:31: error(lean.unknownIdentifier): Unknown constant `List.sum_replicate`
+D:\Source\Repos\cryptopals\lean\MD4PathWork55.lean:119:2: error: Type mismatch: After simplification, term
+  bound
+ has type
+  @LE.le Nat instLENat (MD4VerifierControlWork55.scan (check block) MD4Path55.allConditions).inverse
+    (List.replicate MD4Path55.allConditions.length 0).sum
+but is expected to have type
+  @LE.le Nat instLENat (run block).inverse 0

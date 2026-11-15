@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\MD4VerifierControlWork55.lean:13:12: error: Tactic `rfl` failed: The left-hand side
+  (List.replicate 0 value).sum
+is not definitionally equal to the right-hand side
+  0 * value
+
+case zero
+value : Nat
+⊢ (List.replicate 0 value).sum = 0 * value
