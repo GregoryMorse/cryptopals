@@ -1,0 +1,25 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:210:38: error: Expected type must not contain metavariables
+  0 < ?m.121
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:281:69: error: Application type mismatch: The argument
+  remaining
+has type
+  CollisionDynamicBuild.price (maximum population) (perLine population) rest (2 ^ rest) ≤
+    4 * (perLine population (2 ^ rest) * 2 ^ rest)
+but is expected to have type
+  min (maximum population) (perLine population (2 * nodes)) * (2 * nodes) +
+      CollisionDynamicBuild.price (maximum population) (perLine population) rest nodes ≤
+    4 * (perLine population nodes * nodes)
+in the application
+  Nat.add_le_add ?m.471 remaining
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:279:39: error: Application type mismatch: The argument
+  Nat.add_le_add (Nat.mul_le_mul_right ?m.463 (Nat.min_le_right ?m.464 ?m.465))
+    (Nat.mul_le_mul_right ?m.468 (Nat.min_le_right ?m.469 ?m.470))
+has type
+  min ?m.464 ?m.465 * ?m.463 + min ?m.469 ?m.470 * ?m.468 ≤ ?m.465 * ?m.463 + ?m.470 * ?m.468
+but is expected to have type
+  min (maximum population) (perLine population (4 * nodes)) * (4 * nodes) ≤
+    perLine population (4 * nodes) * (4 * nodes) + perLine population (2 * nodes) * (2 * nodes)
+in the application
+  Nat.add_le_add
+    (Nat.add_le_add (Nat.mul_le_mul_right ?m.463 (Nat.min_le_right ?m.464 ?m.465))
+      (Nat.mul_le_mul_right ?m.468 (Nat.min_le_right ?m.469 ?m.470)))

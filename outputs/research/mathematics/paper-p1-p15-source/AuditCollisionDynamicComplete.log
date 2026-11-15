@@ -1,0 +1,753 @@
+'Cryptopals.FiniteCollisionSearch.prior_match_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.prior_match_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.scan_calls_bound' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.scan_failure_calls' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.failed_avoids_cache' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.failed_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.complete_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.map_nodup_of_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.pigeonhole_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteCrossSearch.lookup_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.lookup_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.scan_calls_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.scan_failure_calls' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.scan_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.scan_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_calls_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_completes_on_intersection' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.bridge_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.disjoint_images_can_exhaust' does not depend on any axioms
+'Cryptopals.CollisionSearchSchedule.budgets_succ' depends on axioms: [propext]
+'Cryptopals.CollisionSearchSchedule.exact_geometric_sum' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.exact_all_batch_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.all_batches_within_four_final' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.all_batches_within_four_maximum' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.sum_pointwise_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.cache_slots_bound' does not depend on any axioms
+'Cryptopals.CollisionSearchSchedule.final_batch_telemetry_can_undercount' does not depend on any axioms
+'Cryptopals.CollisionConstructionCosts.sum_uniform_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_cross_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.cascade_all_levels_score_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_cascade_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.cascade_materialized_blocks' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_expandable_dummy_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.expandable_all_stage_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_expandable_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_diamond_pair_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_sparse_diamond_edges' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.dense_diamond_storage' depends on axioms: [propext]
+'Cryptopals.CollisionConstructionCosts.complete_herding_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.aligned_toy_padding' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchProbability.uniform_path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSearchProbability.adaptive_failure_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.no_success_exhausts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSearchProbability.population_block_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.amplified_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.adaptive_union_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.engineering_128_trial_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.engineering_128_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_length' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_succ' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_decode' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.block_width' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.block_domain' does not depend on any axioms
+'Cryptopals.CollisionCounterEncoding.checked_block_rejects' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.checked_block_valid' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.block_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_count' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.candidates_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_checked' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.manual_state_space_fits' does not depend on any axioms
+'Cryptopals.CollisionCounterEncoding.counter_search_completes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionCounterEncoding.manual_same_state_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.occupied_entry_retained' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.built_cache_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.empty_built_cache_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.indexed_lookup_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.indexed_cache_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.byte_index_range' does not depend on any axioms
+'Cryptopals.CollisionCacheRepresentation.byte_index_injective' does not depend on any axioms
+'Cryptopals.CollisionCacheRepresentation.pair_index_range' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.pair_index_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.history_match_eq_lookup' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.overwritten_lookup' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.same_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.empty_same_scan_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.cross_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.built_cross_scan_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_completes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_same_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.empty_indexed_same_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.byte_output_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSourceSearch.pair_output_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_counter_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.one_byte_source_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.two_byte_source_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_bridge_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.native_same_scan_projection' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.native_hit_output' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.native_counter_step_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.step_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.build_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.returned_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.generated_message_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.generated_messages_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionJouxController.generated_message_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.generated_message_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.generated_padded_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxController.generated_padded_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionJouxPrefixes.final_state_append' does not depend on any axioms
+'Cryptopals.CollisionJouxPrefixes.valid_pairs_append' depends on axioms: [propext]
+'Cryptopals.CollisionJouxPrefixes.combine_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionJouxPrefixes.advance_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionByteMessages.expand_append' depends on axioms: [propext]
+'Cryptopals.CollisionByteMessages.expand_cons_map' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.paths_snoc' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.materialize_exact_order' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.flatten_length' depends on axioms: [propext]
+'Cryptopals.CollisionByteMessages.flatten_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.paths_uniform_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.flattened_paths_distinct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionByteMessages.source_materialization' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionGeneratedSearch.scan_projection' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionGeneratedSearch.scan_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionGeneratedSearch.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionGeneratedSearch.scan_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeController.scores_succ' depends on axioms: [propext]
+'Cryptopals.CollisionCascadeController.loop_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeController.run_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeController.returned_combined_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionCascadeController.complete_program_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeController.single_padding_digest_work' depends on axioms: [propext]
+'Cryptopals.CollisionCascadePublic.padding_one_block' does not depend on any axioms
+'Cryptopals.CollisionCascadePublic.padding_block_width' depends on axioms: [propext]
+'Cryptopals.CollisionCascadePublic.padding_length_field' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadePublic.padding_exact_bytes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadePublic.domain_byte_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadePublic.sixteen_bit_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadePublic.source_controller_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadePublic.no_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadePublic.source_combined_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadePublic.source_materialized_messages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionCascadePublic.source_complete_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadePublic.source_failure_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCrossController.scan_projection' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.scan_output' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.search_projection' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.search_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.search_completes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.batches_origin' depends on axioms: [propext]
+'Cryptopals.CollisionCrossController.batches_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCrossController.batches_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCrossController.doubling_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.counters_length' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableController.counters_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.dummy_work_succ' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableController.attempt_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.build_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableController.every_length_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableController.attempt_completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableController.build_total_on_intersections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandableSelection.choices_count' depends on axioms: [propext]
+'Cryptopals.CollisionExpandableSelection.choices_value' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableSelection.selected_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableSelection.generated_expand_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionTargetCache.lookup_append' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetCache.built_last_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetCache.empty_last_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetCache.last_lookup_member' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetCache.last_lookup_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetCache.indexed_last_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetChain.walk_calls' depends on axioms: [propext]
+'Cryptopals.CollisionTargetChain.walk_state' depends on axioms: [propext]
+'Cryptopals.CollisionTargetChain.walk_table' depends on axioms: [propext]
+'Cryptopals.CollisionTargetChain.entries_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetChain.entries_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionTargetChain.prepare_calls' depends on axioms: [propext]
+'Cryptopals.CollisionTargetChain.prepare_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionTargetChain.target_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionTargetChain.empty_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.search_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.search_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.search_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.search_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.search_completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.empty_targets_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.assembly_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.selected_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandableBridge.assembly_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.target_count' depends on axioms: [propext]
+'Cryptopals.CollisionExpandablePublic.target_domain' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.bridge_domain' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.finish_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.assembly_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.run_returns_on_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.complete_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.one_level_always_exhausts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandablePublic.target_padding_field' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.no_result_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.only_construction_or_bridge_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionExpandablePublic.total_on_intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.well_sized_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.generated_block_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.manual_admission' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.manual_result_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.manual_complete_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionExpandablePublic.manual_one_level_exhausts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionDiamondMerge.attempt_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondMerge.attempt_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondMerge.merge_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondMerge.merge_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.read_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.read_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.read_total' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.read_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.physical_keys_unique' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondEdges.edge_count' depends on axioms: [propext]
+'Cryptopals.CollisionDiamondEdges.physical_keys_bounded' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondController.build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondController.merges_succ' depends on axioms: [propext]
+'Cryptopals.CollisionDiamondController.complete_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDiamondFailure.parent_flag_matches' depends on axioms: [propext]
+'Cryptopals.CollisionDiamondFailure.parent_flag_append' depends on axioms: [propext]
+'Cryptopals.CollisionDiamondFailure.merge_shape_requires_odd' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondFailure.build_shape_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.read_length' depends on axioms: [propext]
+'Cryptopals.CollisionDiamondPaths.certified_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.generated_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.generated_read_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.certified_physical_keys_unique' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.certified_sparse_edges' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDiamondPaths.dense_level_slots' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.bridge_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.bridge_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.bridge_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.bridge_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.bridge_completes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.reveal_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.reveal_on_generated_hit' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingController.no_prediction_iff_bridge_failure' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.leaf_bytes' does not depend on any axioms
+'Cryptopals.CollisionHerdingPublic.leaf_index' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.leaves_count' depends on axioms: [propext]
+'Cryptopals.CollisionHerdingPublic.leaves_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_offline_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_physical_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_sparse_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_dense_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_generated_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.price_composition' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_complete_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_shape_failure_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_prediction' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.source_online_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionHerdingPublic.constant_map_duplicate_parent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionStorage.uniform_sum' depends on axioms: [propext]
+'Cryptopals.CollisionConstructionStorage.pair_payload_bytes' depends on axioms: [propext]
+'Cryptopals.CollisionConstructionStorage.source_cascade_materialized_bytes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionConstructionStorage.stage_payload_bytes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionStorage.source_expandable_payload_bytes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionStorage.certified_edge_widths' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionStorage.source_diamond_payload_bytes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionStorage.logical_diamond_array_slots' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.block_covers_population' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.block_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.good_choice_block_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.ceiling_block_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.event_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.block_union_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.adaptive_bridge_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.power_rate_union_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.adaptive_retry_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.bridge_128_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionProbabilityBudget.source_16bit_retry_budget' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionUniformCounting.complement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.avoidance_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.deleted_coordinate_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.agreement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.repeated_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.product_event_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.separated_right_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.cross_exhaustion_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.cross_exhaustion_scaled_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_right_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.prefix_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionUniformCounting.full_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_full_cross_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionUniformCounting.source_square_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.selection_fibers_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.all_fibers_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.rejected_selection_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.rejected_selection_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.relabeled_cache_query' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.scan_relabel' depends on axioms: [Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.search_relabel' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.batches_relabel' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_select_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_rejection_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.sampled_exhaustion_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.attempt_failure_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.source_attempt_rate6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.source_terminal_coverage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSelectionSymmetry.manual_attempt_rate6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.packed_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.packed_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_counter_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_counter_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_blocks_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.fresh_domains_disjoint' does not depend on any axioms
+'Cryptopals.CollisionReliabilityController.source_counter_capacity' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityController.retry_at_first_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.retry_peak_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_bridge_counter_capacity' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityController.source_attempt_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_attempt_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_attempt_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.source_retry_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityController.scoped_retry_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityController.scoped_retry_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityController.distinct_attempt_blocks' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryProbability.sample_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.tape_retry_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.attempt_failure_count_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_union_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_1024_event_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryProbability.retry_23_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.allocation_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFiniteProcess.engineering_128_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.merge_failure_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.build_failure_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.built_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.scoped_choice_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.source_build_failure_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRetryDiamond.reveal_on_retry_hit' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryDiamond.whole_no_prediction_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_certified' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.build_failure_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.expand_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.assembly_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.assembly_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.run_returns_on_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.whole_no_result_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRetryExpandable.source_build_failure_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.occupied_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_index_room' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_target_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.search_failure_iff_occupied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionBridgeProbability.bridge_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.bridge_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.ceiling_at_most_population' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.trials_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.source_counter_field' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.candidates_properties' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.leaf_targets_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.diamond_event_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionBridgeProbability.expandable_event_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_width_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.forbidden_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.query_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.prefix_count_from_padding' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.source_room_numeric' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.source_field_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.member_correct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.member_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.member_boolean' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.manual_indices_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.preparation_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_distinct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_membership' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_all_distinct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_all_membership' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_all_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.manual_blocks_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.manual_blocks_guarantees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.source_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.prefix_query_count' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.prefix_query_blocks' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.prefix_query_membership' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.prefix_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.distinct_block_domains' does not depend on any axioms
+'Cryptopals.CollisionRequestProtocol.padding_domain' depends on axioms: [propext]
+'Cryptopals.CollisionRequestProtocol.bridge_not_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.bridge_not_offline_counter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.counter_draw_extensional' depends on axioms: [Quot.sound]
+'Cryptopals.CollisionRequestProtocol.scoped_run_extensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.scoped_choice_extensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.offline_build_extensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestProtocol.reached_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.fiber_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.context_fibers_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestProtocol.request_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_failure_context' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.merge_context_failed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_context_failed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.actual_context_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.actual_choice_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestDiamond.local_tape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.reached_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.request_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.source_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.model_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestDiamond.build_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.context_bounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.failure_context' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.context_failed' depends on axioms: [propext]
+'Cryptopals.CollisionRequestExpandable.failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.actual_context_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.actual_choice_failure_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionRequestExpandable.request_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.source_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.build_failure_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.model_request_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionRequestExpandable.build_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.indexed_input_member' does not depend on any axioms
+'Cryptopals.CollisionReliabilityPublic.indexed_inputs_forall' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.indexed_inputs_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_bad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.bridge_model_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.whole_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.count_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.leaf_targets_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_candidate_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_candidate_freshness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_bridge_event_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.wrong_or_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_no_result_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.reveal_returned_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.herding_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_candidate_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_bridge_domain_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_bridge_event_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.except_output_iff' depends on axioms: [propext]
+'Cryptopals.CollisionReliabilityPublic.except_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.retry_expandable_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_run_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_no_result_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionReliabilityPublic.expandable_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionPaperErrata.first_generated_pair' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.second_generated_pair' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.chronological_choices' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.printed_length_counterexample' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.reversed_chain_counterexample' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.reversed_choices_not_colliding' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.corrected_low_first_example' depends on axioms: [propext]
+'Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionPaperErrata.zero_based_bridge_length_loss' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.evaluate_values' depends on axioms: [propext]
+'Cryptopals.CollisionCascadeTree.evaluate_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.evaluate_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.score_values' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.score_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.score_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.source_score_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.zip_graph' depends on axioms: [propext]
+'Cryptopals.CollisionCascadeTree.cached_graph' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.cached_distinct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.scan_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.total_cost_succ' depends on axioms: [propext]
+'Cryptopals.CollisionCascadeTree.total_cost_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.total_cost_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.loop_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.run_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.returned_combined_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.complete_query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.final_verification_calls' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCascadeTree.run_returned_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCascadeTree.whole_failure_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.lookup_sound' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.lookup_complete' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.start_valid' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.remember_valid' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.remove_two_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.join_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.step_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.step_calls' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.inactive_step' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.step_active_subset' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.drive_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.drive_calls' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.drive_active_subset' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.no_reactivation' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicDiamond.conserved_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.active_unique' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.edge_keys_unique' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.logical_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.query_origin' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.query_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.query_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.query_source' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.query_field' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.level_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicDiamond.level_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.canonicalize_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.canonicalize_total' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicBuild.merge_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.merge_returns_when_matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.merge_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.merge_work_uniform' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.build_work_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicBuild.build_work_uniform' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.step_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.stopped_lower' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.iterate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.iterate_rounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.initial_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.bit_exit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.compute_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.compute_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.cube_route_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.checked_rejects' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.checked_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.pending_flatMap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.drive_append' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicStreaming.drive_empty' depends on axioms: [propext]
+'Cryptopals.CollisionDynamicStreaming.loop_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.level_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.merge_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.build_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicStreaming.build_work_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.offline_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.fallback_success_preserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionDynamicHerding.offline_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.certified_reveal_on_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.run_returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.baseline_success_preserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionDynamicHerding.per_line_within_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.per_line_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.ceiling_div_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.per_line_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.per_line_query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.source_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.quantum_admitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.default_admitted' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.continuous_price' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.fast_price_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.fast_query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.complete_query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.default_complete_query_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionDynamicHerding.failure_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.failure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionDynamicHerding.default_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

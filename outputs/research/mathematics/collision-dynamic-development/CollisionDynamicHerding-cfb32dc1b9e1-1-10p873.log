@@ -1,0 +1,69 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:194:19: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:194:15: error: unsolved goals
+population nodes factor : ℕ
+positiveNodes : 0 < nodes
+positiveFactor : 0 < factor
+bounded : factor ≤ 4
+covers : 2 * population ≤ perLine population (factor * nodes) ^ 2 * (factor * nodes)
+⊢ perLine population (factor * nodes) ^ 2 * (4 * nodes) = (2 * perLine population (factor * nodes)) ^ 2 * nodes
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:187:74: error: unsolved goals
+population nodes factor : ℕ
+positiveNodes : 0 < nodes
+positiveFactor : 0 < factor
+bounded : factor ≤ 4
+covers : 2 * population ≤ perLine population (factor * nodes) ^ 2 * (factor * nodes)
+enough : 2 * population ≤ (2 * perLine population (factor * nodes)) ^ 2 * nodes
+⊢ perLine population nodes ≤ 2 * perLine population (factor * nodes)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:219:32: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:206:4: error: 'change' tactic failed, pattern
+  quotient ≤ perLine population nodes ^ 2
+is not definitionally equal to target
+  quotient ≤ IntegerNewtonRoot.ceiling quotient 2 ^ 2 ∧
+    (IntegerNewtonRoot.ceiling quotient 2 = 0 ∨ (IntegerNewtonRoot.ceiling quotient 2 - 1) ^ 2 < quotient)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:210:36: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 1
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑population
+ b := ↑nodes
+ c := ↑(CollisionProbabilityBudget.blockTrials (2 * population) nodes)
+ d := ↑(IntegerNewtonRoot.ceiling quotient 2 ^ 2)
+ e := ↑(perLine population nodes)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:218:89: error: unsolved goals
+population nodes : ℕ
+positivePopulation : 0 < population
+positiveNodes : 0 < nodes
+quotient : ℕ := CollisionProbabilityBudget.blockTrials (2 * population) nodes
+positiveQuotient : 0 < CollisionProbabilityBudget.blockTrials (2 * population) nodes
+bounds :
+  quotient ≤ IntegerNewtonRoot.ceiling quotient 2 ^ 2 ∧
+    (IntegerNewtonRoot.ceiling quotient 2 = 0 ∨ (IntegerNewtonRoot.ceiling quotient 2 - 1) ^ 2 < quotient)
+positiveRoot : 0 < perLine population nodes
+lower : (perLine population nodes - 1) ^ 2 < quotient
+floor : quotient * nodes ≤ 2 * population + nodes - 1
+minimal : (quotient - 1) * nodes < 2 * population
+previous : (perLine population nodes - 1) ^ 2 * nodes < 2 * population
+scaled : (perLine population nodes - 1) ^ 2 * nodes * nodes < 2 * population * nodes
+⊢ ((perLine population nodes - 1) * nodes) ^ 2 = (perLine population nodes - 1) ^ 2 * nodes * nodes
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:199:103: error: unsolved goals
+population nodes : ℕ
+positivePopulation : 0 < population
+positiveNodes : 0 < nodes
+quotient : ℕ := CollisionProbabilityBudget.blockTrials (2 * population) nodes
+positiveQuotient : 0 < CollisionProbabilityBudget.blockTrials (2 * population) nodes
+bounds :
+  quotient ≤ IntegerNewtonRoot.ceiling quotient 2 ^ 2 ∧
+    (IntegerNewtonRoot.ceiling quotient 2 = 0 ∨ (IntegerNewtonRoot.ceiling quotient 2 - 1) ^ 2 < quotient)
+positiveRoot : 0 < perLine population nodes
+lower : (perLine population nodes - 1) ^ 2 < quotient
+floor : quotient * nodes ≤ 2 * population + nodes - 1
+minimal : (quotient - 1) * nodes < 2 * population
+previous : (perLine population nodes - 1) ^ 2 * nodes < 2 * population
+scaled : (perLine population nodes - 1) ^ 2 * nodes * nodes < 2 * population * nodes
+square : ((perLine population nodes - 1) * nodes) ^ 2 < 2 * population * nodes
+⊢ perLine population nodes * nodes ≤ IntegerNewtonRoot.ceiling (2 * population * nodes) 2 + nodes

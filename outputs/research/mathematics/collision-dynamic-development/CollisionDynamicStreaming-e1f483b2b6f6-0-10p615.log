@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicStreaming.lean:22:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicStreaming.pending_flatMap`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

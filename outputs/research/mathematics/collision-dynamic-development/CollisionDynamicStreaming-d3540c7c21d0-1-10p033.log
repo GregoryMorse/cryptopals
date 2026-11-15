@@ -1,0 +1,45 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicStreaming.lean:30:12: error(lean.unknownIdentifier): Unknown constant `List.flatMap_congr_left`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicStreaming.lean:31:12: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CollisionDynamicStreaming.lean:28:105: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pending, List.range_succ_eq_map, List.flatMap_cons, List.flatMap_map, Nat.add_zero, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicStreaming.lean:108:18: error: unsolved goals
+case succ
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+population stride : ℕ
+perLine : ℕ → ℕ
+depth : ℕ
+ih :
+  ∀ (task : ℕ) (current : List State),
+    build compress population stride perLine depth task current =
+      CollisionDynamicBuild.build compress population stride perLine depth task current
+task : ℕ
+current : List State
+⊢ (match (CollisionDynamicBuild.merge compress population stride perLine task current).outcome with
+    | none =>
+      { outcome := none, calls := (CollisionDynamicBuild.merge compress population stride perLine task current).calls }
+    | some next =>
+      {
+        outcome :=
+          Option.map (fun diamond => { root := diamond.root, levels := next :: diamond.levels })
+            (CollisionDynamicBuild.build compress population stride perLine depth (task + 1) next.parents).outcome,
+        calls :=
+          (CollisionDynamicBuild.merge compress population stride perLine task current).calls +
+            (CollisionDynamicBuild.build compress population stride perLine depth (task + 1) next.parents).calls }) =
+    match (CollisionDynamicBuild.merge compress population stride perLine task current).outcome with
+    | none =>
+      { outcome := none, calls := (CollisionDynamicBuild.merge compress population stride perLine task current).calls }
+    | some next =>
+      {
+        outcome :=
+          Option.map (fun diamond => { root := diamond.root, levels := next :: diamond.levels })
+            (CollisionDynamicBuild.build compress population stride perLine depth (task + 1) next.parents).outcome,
+        calls :=
+          (CollisionDynamicBuild.merge compress population stride perLine task current).calls +
+            (CollisionDynamicBuild.build compress population stride perLine depth (task + 1) next.parents).calls }

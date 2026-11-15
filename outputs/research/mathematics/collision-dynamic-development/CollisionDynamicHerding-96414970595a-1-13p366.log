@@ -1,0 +1,73 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:83:2: error: unsolved goals
+case refine_1
+population : ℕ
+compress : Fin population → Block → Fin population
+initial : Fin population
+depth : ℕ
+leaves : List (Fin population)
+diamond : Diamond (Fin population)
+count : diamond.levels.length = depth
+certified : Certified compress leaves diamond.levels diamond.root
+prefixBlocks : List Block
+leaf : Fin population
+block : Block
+found :
+  (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+        (CollisionReliabilityPublic.herdingCandidates population leaves prefixBlocks)).hit =
+    some (leaf, block)
+member : leaf ∈ leaves
+candidate : block ∈ CollisionReliabilityPublic.herdingCandidates population leaves prefixBlocks
+bridgeHit : compress (Joux.iterate compress initial prefixBlocks) block = leaf
+path : List Block
+saved : CollisionDiamondPaths.read Fin.val diamond.levels leaf = some (path, diamond.root)
+length : path.length = diamond.levels.length
+width : CollisionByteMessages.UniformWidth 16 path
+reaches : Joux.iterate compress leaf path = diamond.root
+messageLength : (prefixBlocks ++ [block] ++ path).length = prefixBlocks.length + 1 + diamond.levels.length
+messageState : Joux.iterate compress initial (prefixBlocks ++ [block] ++ path) = diamond.root
+digest :
+  Joux.iterate compress initial
+      (prefixBlocks ++ [block] ++ path ++ CollisionHerdingController.padding (prefixBlocks ++ [block] ++ path).length) =
+    CollisionHerdingController.commitment compress diamond prefixBlocks.length
+prediction : CollisionHerdingController.Prediction (Fin population) :=
+  { revealed := prefixBlocks ++ [block] ++ path,
+    commitment := CollisionHerdingController.commitment compress diamond prefixBlocks.length, leaf := leaf,
+    bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + diamond.levels.length }
+⊢ (if
+          ¬Joux.iterate compress initial
+                (prefixBlocks ++ [block] ++ path ++
+                  CollisionHerdingController.padding (prefixBlocks.length + 1 + diamond.levels.length)) =
+              CollisionHerdingController.commitment compress diamond prefixBlocks.length then
+        { outcome := Except.error CollisionHerdingController.Failure.digest,
+          calls :=
+            prefixBlocks.length +
+                (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+                    (CollisionReliabilityPublic.herdingCandidates population leaves prefixBlocks)).calls +
+              (prefixBlocks ++ [block] ++ path ++
+                  CollisionHerdingController.padding (prefixBlocks.length + 1 + diamond.levels.length)).length }
+      else
+        {
+          outcome :=
+            Except.ok
+              { revealed := prefixBlocks ++ [block] ++ path,
+                commitment := CollisionHerdingController.commitment compress diamond prefixBlocks.length, leaf := leaf,
+                bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + diamond.levels.length },
+          calls :=
+            prefixBlocks.length +
+                (CollisionHerdingController.bridge compress Fin.val initial prefixBlocks leaves
+                    (CollisionReliabilityPublic.herdingCandidates population leaves prefixBlocks)).calls +
+              (prefixBlocks ++ [block] ++ path ++
+                  CollisionHerdingController.padding
+                    (prefixBlocks.length + 1 + diamond.levels.length)).length }).outcome =
+    Except.ok
+      { revealed := prefixBlocks ++ [block] ++ path,
+        commitment := CollisionHerdingController.commitment compress diamond prefixBlocks.length, leaf := leaf,
+        bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + diamond.levels.length }
+D:\Source\Repos\cryptopals\lean\CollisionDynamicHerding.lean:84:21: warning: This simp argument is unused:
+  digest
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [CollisionHerdingController.reveal, found, saved, ne_eq, not_true_eq_false, messageLength,
+    ↓reduceIte, prediction]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
