@@ -1,0 +1,7 @@
+{
+  "module": "AuditCollisionDynamicBuild",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2352.758,
+  "peakProcessMemoryMiB": 2299.223
+}

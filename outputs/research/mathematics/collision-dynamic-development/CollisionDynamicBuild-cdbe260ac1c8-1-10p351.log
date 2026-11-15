@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:101:95: error: unsolved goals
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+population stride : ℕ
+perLine : ℕ → ℕ
+task : ℕ
+current : List State
+allowed : Admitted population stride task current
+completed : (level compress population stride task (min stride (perLine current.length)) current).active = []
+pool : Work State := level compress population stride task (min stride (perLine current.length)) current
+valid : Valid compress current (level compress population stride task (min stride (perLine current.length)) current)
+covers : ∀ child ∈ current, child ∈ List.map Prod.fst pool.edges
+ordered : List (State × Block × State)
+saved :
+  canonicalize (level compress population stride task (min stride (perLine current.length)) current).edges current =
+    some ordered
+⊢ some
+      { parents := (level compress population stride task (min stride (perLine current.length)) current).parents,
+        edges := ordered } =
+    some { parents := pool.parents, edges := ordered }

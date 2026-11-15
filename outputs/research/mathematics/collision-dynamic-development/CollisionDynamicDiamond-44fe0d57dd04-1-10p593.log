@@ -1,0 +1,116 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:58:62: error: unexpected identifier; expected '}'
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:87:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicDiamond.start_valid`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:90:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicDiamond.remember_valid`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:104:53: error: Function expected at
+  List.mem_erase_of_ne (Ne.symm different)
+but this term has type
+  other ∈ List.erase ?m.31 child ↔ other ∈ ?m.31
+
+Note: Expected a function because this term is being applied to the argument
+  second
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:108:27: error: Application type mismatch: The argument
+  List.Perm.cons child secondPermutation
+has type
+  (child :: other :: (current.erase child).erase other).Perm (child :: current.erase child)
+but is expected to have type
+  current.Perm ?m.75
+in the application
+  List.Perm.trans firstPermutation (List.Perm.cons child secondPermutation)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:109:21: error: Function expected at
+  List.perm_append_comm
+but this term has type
+  (?m.86 ++ ?m.87).Perm (?m.87 ++ ?m.86)
+
+Note: Expected a function because this term is being applied to the argument
+  _
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:118:4: error: Type mismatch
+  List.nodup_cons.mpr ⟨fresh, valid.parentsUnique⟩
+has type
+  (output :: work.parents).Nodup
+but is expected to have type
+  (join child other block previous output work).parents.Nodup
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:120:4: error: Type mismatch: After simplification, term
+  List.Perm.trans valid.partition moved
+ has type
+  original.Perm ((work.active.erase child).erase other ++ child :: other :: List.map Prod.fst work.edges)
+but is expected to have type
+  original.Perm ((work.active.erase child).erase other ++ List.map Prod.fst work.edges)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:125:28: error: Application type mismatch: The argument
+  member
+has type
+  edge ∈ (join child other block previous output work).edges
+but is expected to have type
+  ?m.97 ∈ ?m.95 :: ?m.96
+in the application
+  List.mem_cons.mp member
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:133:34: error: Application type mismatch: The argument
+  Nat.le_succ ?m.118
+has type
+  ?m.118 ≤ Nat.succ ?m.118
+but is expected to have type
+  work.calls ≤ work.calls
+in the application
+  LE.le.trans valid.cacheBudget (Nat.le_succ ?m.118)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:121:21: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [join]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:163:4: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+child : State
+block : Block
+work : Work State
+h✝ : child ∈ work.active
+⊢ (have output := compress child block;
+      if output ∈ work.parents then
+        { active := work.active, parents := work.parents, edges := work.edges, cache := work.cache,
+          calls := work.calls + 1 }
+      else
+        match lookup output work.cache with
+        | none => remember child block output work
+        | some (other, previous) =>
+          if other = child ∨ other ∉ work.active then remember child block output work
+          else join child other block previous output work).calls ≤
+    work.calls + 1
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:201:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - 2*c ≥ 1
+  a ≥ 0
+  a + b ≥ 0
+where
+ a := ↑work.active.length
+ b := ↑work.edges.length
+ c := ↑work.parents.length
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:203:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicDiamond.active_unique`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:208:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicDiamond.edge_keys_unique`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

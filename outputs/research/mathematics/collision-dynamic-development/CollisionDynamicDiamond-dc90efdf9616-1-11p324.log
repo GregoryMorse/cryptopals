@@ -1,0 +1,29 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:217:54: warning: `HasSubset.Subset.trans` has been deprecated: Use `LE.le.trans` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} [inst : Preorder α] {a b c : α}, a ≤ b → b ≤ c → a ≤ c
+instead of
+  ∀ {α : Type u_1} [UsesSetNotationForOrder α] [inst : Preorder α] {a b c : α}, a ⊆ b → b ⊆ c → a ⊆ c
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.trans` to `LE.le.trans x`).
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:217:12: error: Invalid field notation: Function `HasSubset.Subset.trans` does not have a usable parameter of type `Subset ...` for which to substitute
+  ih (step compress query.1 query.2 work)
+
+Note: Such a parameter must be explicit, or implicit with a unique name, to be used by field notation
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:258:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDynamicDiamond.query_origin`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicDiamond.lean:270:12: error: Tactic `rfl` failed: The left-hand side
+  (queries population stride task 0 current).length
+is not definitionally equal to the right-hand side
+  0 * current.length
+
+case zero
+State : Type
+inst✝ : DecidableEq State
+population stride task : ℕ
+current : List State
+⊢ (queries population stride task 0 current).length = 0 * current.length

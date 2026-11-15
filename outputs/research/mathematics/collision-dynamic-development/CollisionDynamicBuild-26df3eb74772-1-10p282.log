@@ -1,0 +1,90 @@
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:77:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:80:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:93:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:95:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:110:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:110:36: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:101:95: error: unsolved goals
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+population stride : ℕ
+perLine : ℕ → ℕ
+task : ℕ
+current : List State
+allowed : Admitted population stride task current
+completed : (level compress population stride task (min stride (perLine current.length)) current).active = []
+pool : Work State := level compress population stride task (min stride (perLine current.length)) current
+valid : Valid compress current (level compress population stride task (min stride (perLine current.length)) current)
+covers : ∀ child ∈ current, child ∈ List.map Prod.fst pool.edges
+ordered : List (State × Block × State)
+saved : canonicalize pool.edges current = some ordered
+⊢ Option.map
+      (fun ordered =>
+        { parents := (level compress population stride task (min stride (perLine current.length)) current).parents,
+          edges := ordered })
+      (canonicalize (level compress population stride task (min stride (perLine current.length)) current).edges
+        current) =
+    some { parents := pool.parents, edges := ordered }
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:110:54: warning: This simp argument is unused:
+  saved
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [merge, if_pos allowed, if_pos completed, Option.map_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:110:61: warning: This simp argument is unused:
+  Option.map_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [merge, if_pos allowed, if_pos completed, saved]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:116:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:117:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:125:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:197:21: error: typeclass instance problem is stuck
+  Preorder ?m.44
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Preorder` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:198:41: error: Type mismatch
+  le_refl ?m.88
+has type
+  ?m.88 ≤ ?m.88
+but is expected to have type
+  (build compress population stride perLine 0 task [root]).calls ≤ 0 * (stride * population)
+D:\Source\Repos\cryptopals\lean\CollisionDynamicBuild.lean:198:41: error: Type mismatch
+  le_refl ?m.88
+has type
+  ?m.88 ≤ ?m.88
+but is expected to have type
+  (build compress population stride perLine 0 task (root :: head✝ :: tail✝)).calls ≤ 0 * (stride * population)

@@ -1,0 +1,37 @@
+import CollisionDynamicDiamond
+import CollisionDynamicBuild
+
+#print axioms Cryptopals.CollisionDynamicDiamond.lookup_sound
+#print axioms Cryptopals.CollisionDynamicDiamond.lookup_complete
+#print axioms Cryptopals.CollisionDynamicDiamond.start_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.remember_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.remove_two_permutation
+#print axioms Cryptopals.CollisionDynamicDiamond.join_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.step_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.step_calls
+#print axioms Cryptopals.CollisionDynamicDiamond.inactive_step
+#print axioms Cryptopals.CollisionDynamicDiamond.step_active_subset
+#print axioms Cryptopals.CollisionDynamicDiamond.drive_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.drive_calls
+#print axioms Cryptopals.CollisionDynamicDiamond.drive_active_subset
+#print axioms Cryptopals.CollisionDynamicDiamond.no_reactivation
+#print axioms Cryptopals.CollisionDynamicDiamond.conserved_count
+#print axioms Cryptopals.CollisionDynamicDiamond.active_unique
+#print axioms Cryptopals.CollisionDynamicDiamond.edge_keys_unique
+#print axioms Cryptopals.CollisionDynamicDiamond.logical_storage
+#print axioms Cryptopals.CollisionDynamicDiamond.query_origin
+#print axioms Cryptopals.CollisionDynamicDiamond.query_count
+#print axioms Cryptopals.CollisionDynamicDiamond.query_width
+#print axioms Cryptopals.CollisionDynamicDiamond.query_source
+#print axioms Cryptopals.CollisionDynamicDiamond.query_field
+#print axioms Cryptopals.CollisionDynamicDiamond.level_valid
+#print axioms Cryptopals.CollisionDynamicDiamond.level_work
+#print axioms Cryptopals.CollisionDynamicBuild.canonicalize_sound
+#print axioms Cryptopals.CollisionDynamicBuild.canonicalize_total
+#print axioms Cryptopals.CollisionDynamicBuild.merge_sound
+#print axioms Cryptopals.CollisionDynamicBuild.merge_returns_when_matched
+#print axioms Cryptopals.CollisionDynamicBuild.merge_work
+#print axioms Cryptopals.CollisionDynamicBuild.merge_work_uniform
+#print axioms Cryptopals.CollisionDynamicBuild.build_certified
+#print axioms Cryptopals.CollisionDynamicBuild.build_work_price
+#print axioms Cryptopals.CollisionDynamicBuild.build_work_uniform
