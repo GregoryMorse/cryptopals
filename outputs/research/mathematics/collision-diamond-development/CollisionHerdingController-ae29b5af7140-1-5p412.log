@@ -1,0 +1,9 @@
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:118:76: error: Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression
+  pair
+has type `List Byte` which is not a one-constructor inductive type.
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:118:83: error: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  pairPath
+has type `State` which does not have the necessary form.
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:118:94: error: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  pairPath
+has type `State` which does not have the necessary form.

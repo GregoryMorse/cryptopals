@@ -1,0 +1,115 @@
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:112:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+initial : State
+leaves : List State
+diamond : Diamond State
+prefixBlocks candidates : List Block
+bound : (bridge compress encode initial prefixBlocks leaves candidates).calls ≤ candidates.length
+⊢ (have published := commitment compress diamond prefixBlocks.length;
+      have bridgeRun := bridge compress encode initial prefixBlocks leaves candidates;
+      have prefixWork := prefixBlocks.length + bridgeRun.calls;
+      match bridgeRun.hit with
+      | none => { outcome := Except.error Failure.bridge, calls := prefixWork }
+      | some (leaf, block) =>
+        match CollisionDiamondPaths.read encode diamond.levels leaf with
+        | none => { outcome := Except.error Failure.path, calls := prefixWork }
+        | some (path, last) =>
+          if last ≠ diamond.root then { outcome := Except.error Failure.root, calls := prefixWork }
+          else
+            have message := prefixBlocks ++ [block] ++ path;
+            have total := prefixBlocks.length + 1 + diamond.levels.length;
+            if message.length ≠ total then { outcome := Except.error Failure.length, calls := prefixWork }
+            else
+              have checked := Joux.iterate compress initial (message ++ padding message.length);
+              have work := prefixWork + (message ++ padding message.length).length;
+              if checked ≠ published then { outcome := Except.error Failure.digest, calls := work }
+              else
+                {
+                  outcome :=
+                    Except.ok
+                      { revealed := message, commitment := published, leaf := leaf, bridgeBlock := block,
+                        totalBlocks := total },
+                  calls := work }).calls ≤
+    2 * prefixBlocks.length + candidates.length + diamond.levels.length + 2
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:152:2: error: unsolved goals
+case refine_1
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+first rounds depth level : ℕ
+initial : State
+leaves : List State
+diamond : Diamond State
+built : (CollisionDiamondController.build compress encode first rounds depth level leaves).outcome = Except.ok diamond
+prefixBlocks candidates : List Block
+leaf : State
+block : Block
+found : (bridge compress encode initial prefixBlocks leaves candidates).hit = some (leaf, block)
+member : leaf ∈ leaves
+left✝¹ : block ∈ candidates
+bridgeHit : compress (Joux.iterate compress initial prefixBlocks) block = leaf
+path : List Block
+saved : CollisionDiamondPaths.read encode diamond.levels leaf = some (path, diamond.root)
+length : path.length = depth
+left✝ : CollisionByteMessages.UniformWidth 16 path
+reaches : Joux.iterate compress leaf path = diamond.root
+levelCount : diamond.levels.length = depth
+messageLength : (prefixBlocks ++ [block] ++ path).length = prefixBlocks.length + 1 + diamond.levels.length
+messageState : Joux.iterate compress initial (prefixBlocks ++ [block] ++ path) = diamond.root
+digestEqual :
+  Joux.iterate compress initial (prefixBlocks ++ [block] ++ path ++ padding (prefixBlocks ++ [block] ++ path).length) =
+    commitment compress diamond prefixBlocks.length
+⊢ (if False then
+        { outcome := Except.error Failure.root,
+          calls := prefixBlocks.length + (bridge compress encode initial prefixBlocks leaves candidates).calls }
+      else
+        if False then
+          { outcome := Except.error Failure.length,
+            calls := prefixBlocks.length + (bridge compress encode initial prefixBlocks leaves candidates).calls }
+        else
+          if
+              ¬Joux.iterate compress initial
+                    (prefixBlocks ++ [block] ++ path ++ padding (prefixBlocks.length + 1 + diamond.levels.length)) =
+                  commitment compress diamond prefixBlocks.length then
+            { outcome := Except.error Failure.digest,
+              calls :=
+                prefixBlocks.length + (bridge compress encode initial prefixBlocks leaves candidates).calls +
+                  (prefixBlocks ++ [block] ++ path ++
+                      padding (prefixBlocks.length + 1 + diamond.levels.length)).length }
+          else
+            {
+              outcome :=
+                Except.ok
+                  { revealed := prefixBlocks ++ [block] ++ path,
+                    commitment := commitment compress diamond prefixBlocks.length, leaf := leaf, bridgeBlock := block,
+                    totalBlocks := prefixBlocks.length + 1 + diamond.levels.length },
+              calls :=
+                prefixBlocks.length + (bridge compress encode initial prefixBlocks leaves candidates).calls +
+                  (prefixBlocks ++ [block] ++ path ++
+                      padding (prefixBlocks.length + 1 + diamond.levels.length)).length }).outcome =
+    Except.ok
+      { revealed := prefixBlocks ++ [block] ++ path, commitment := commitment compress diamond prefixBlocks.length,
+        leaf := leaf, bridgeBlock := block, totalBlocks := prefixBlocks.length + 1 + diamond.levels.length }
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:152:63: warning: This simp argument is unused:
+  ite_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reveal, found, saved, ne_eq, not_true_eq_false, messageLength, digestEqual]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionHerdingController.lean:153:21: warning: This simp argument is unused:
+  digestEqual
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reveal, found, saved, ne_eq, not_true_eq_false, ite_eq_right, messageLength]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

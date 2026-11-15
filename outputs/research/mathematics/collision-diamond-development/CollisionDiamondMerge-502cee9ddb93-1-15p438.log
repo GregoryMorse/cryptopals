@@ -1,0 +1,34 @@
+D:\Source\Repos\cryptopals\lean\CollisionDiamondMerge.lean:97:28: error: unsolved goals
+case neg.error
+State : Type
+inst✝ : DecidableEq State
+compress : State → Block → State
+encode : State → ℕ
+injective : Function.Injective encode
+first rounds level : ℕ
+left right : State
+rest : List State
+ih :
+  ∀ (seen : List State) (output : Level State),
+    (merge compress encode first rounds level rest seen).outcome = Except.ok output →
+      Invariant compress rest seen output
+a✝ :
+  ∀ (y : State) (seen : List State) (output : Level State),
+    (merge compress encode first rounds level (y :: rest) seen).outcome = Except.ok output →
+      Invariant compress (y :: rest) seen output
+seen : List State
+output : Level State
+leftBlock rightBlock : Block
+parent : State
+hit : (attempt compress encode first rounds level left right).hit = some (leftBlock, rightBlock, parent)
+duplicate : parent ∉ seen
+failure : Failure
+tail : (merge compress encode first rounds level rest (parent :: seen)).outcome = Except.error failure
+returned :
+  Except.map
+      (fun output =>
+        { parents := parent :: output.parents,
+          edges := (left, leftBlock, parent) :: (right, rightBlock, parent) :: output.edges })
+      (Except.error failure) =
+    Except.ok output
+⊢ Invariant compress (left :: right :: rest) seen output

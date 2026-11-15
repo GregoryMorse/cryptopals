@@ -1,30 +1,31 @@
 # Mathematics-first work queue
 
-## Current counter/cache mathematics checkpoint - 2026-11-15
+## Current construction/work mathematics checkpoint - 2026-11-15
 
-The [counter/cache work map](COLLISION_REPRESENTATION_WORK.md) and
-[47-name checked receipt](benchmarks/collision-representation-source-checkpoint.json)
-complete R10.4b.1. The backward counter encoding, physical cache/index
-correspondence, finite search completion and cached common output pass
-zero-diagnostic source checks and a fresh standard-axiom query. Source
-compiler time is 22.597 seconds; the query takes 5.034 seconds. Successful
-OS budgets are 3072 MiB after retained 2048 MiB failures. Commit: `ab4a5199`.
-The earlier [51-name search/cost component](COLLISION_SEARCH_WORK.md) and
-[accepted P1-P15 manifest](PAPER_SCOPE_P1_P15_WORK.md) are reused unchanged.
+The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
+[checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)
+close **R10.4b.2**. A fresh joined standard-axiom query checks **267 exact
+names in 29 modules**, including 57 new diamond/path/herding/storage
+results. All new source builds have zero diagnostics; prior sources and
+evidence are reused by exact hash. New source compiler time is 42.143
+seconds; the joined query is 6.602 seconds, peaking at 2364.770 MiB with
+the documented 3072 MiB OS cap and contained-import lower-cap baseline.
 
-**Next: R10.4b.2**, full construction controllers and complete work/storage
-reports; then construction failure-event composition. P16-P18 and R10.4b
-remain open. Deterministic truncated-AES counters have no inferred IID law.
-No native code changed or ran; all six protected hashes match.
+**Next: R10.4b.3**, the full P16-P18 paper/event/law acceptance. Generated
+controllers, complete compression work and explicit payload/dense/sparse
+storage counts pass. Stage/bridge intersections and duplicate-parent
+rejection still require the complete quantitative failure contract; no
+concrete AES/IID law has been inferred. The [native handoff](COLLISION_NATIVE_HANDOFF.md)
+records total-counter scopes, the proved one-level solver admission issue
+and native reliability follow-up. No native code changed or ran.
 
-**10 acceptance rounds / 33 unchecked work units remain**, out of 34
-registered units. The [detailed ordered plan](PURE_MATH_ROUNDS.md) and
-[status register](benchmarks/pure-math-work-unit-status.json) distinguish
-checked components from accepted rounds. The conservative envelope remains
-**8.5-18.5 focused hours plus builds**, pending reforecast after P16-P18;
-no hour allowance is retired by this component. The full goal and A6e.2
-remain active. Published combined baseline stays 8,691; R11 owns the fresh
-combined build. Earlier notices below are historical.
+**10 acceptance rounds / 32 unchecked work units remain**, out of 34
+registered units. The [ordered plan](PURE_MATH_ROUNDS.md) and status register
+match. The unreduced conservative envelope is **8.5-18.5 focused hours plus
+builds**, pending P16-P18 acceptance review. No parent-round allowance is
+retired here. All six protected hashes match. The full goal and A6e.2 stay
+active; published combined baseline stays 8,691. R11 owns the fresh
+combined source build. Earlier notices below are historical.
 
 ## Historical detailed remaining-work plan - 2026-11-14
 

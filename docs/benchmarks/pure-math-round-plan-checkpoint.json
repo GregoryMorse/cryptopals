@@ -8,7 +8,7 @@
     8.5,
     18.5
   ],
-  "inputAnchorFiles": 32,
+  "inputAnchorFiles": 35,
   "explicitExitChecks": 10,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -150,6 +150,9 @@
     {
       "round": "R10.4b",
       "inputAnchors": [
+        "docs/COLLISION_CONSTRUCTION_WORK.md",
+        "docs/benchmarks/collision-construction-work-source-checkpoint.json",
+        "docs/COLLISION_NATIVE_HANDOFF.md",
         "docs/COLLISION_REPRESENTATION_WORK.md",
         "docs/benchmarks/collision-representation-source-checkpoint.json",
         "lean/CollisionSourceSearch.lean",
@@ -374,9 +377,11 @@
     {
       "task": "R10.4b.2",
       "round": "R10.4b",
-      "action": "Couple complete construction controllers to work/storage accounting.",
-      "requiredEvidence": "Generate the chain/stages/diamond through checked search steps, retaining cached outputs; count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and merge. Prove the contracts below and distinguish final-batch telemetry from total work.",
-      "status": "pending"
+      "action": "CHECKED: couple complete construction controllers to work/storage accounting.",
+      "requiredEvidence": "The 267-name joined receipt checks generated chains/stages/diamond, cached state advancement, all doubled attempts/preprocessing/verification and explicit payload/dense/sparse counts. Native counter/admission follow-up is named separately.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-construction-work-source-checkpoint.json",
+      "acceptanceField": "completeR104b2"
     },
     {
       "task": "R10.4b.3",
@@ -605,11 +610,11 @@
   ],
   "registeredExecutionWorkUnits": 34,
   "checkedWithinOpenRounds": [
-    "R10.4b.1"
+    "R10.4b.1",
+    "R10.4b.2"
   ],
-  "remainingExecutionWorkUnits": 33,
+  "remainingExecutionWorkUnits": 32,
   "pendingWorkUnitIds": [
-    "R10.4b.2",
     "R10.4b.3",
     "R10.4b.4",
     "R10.4b.5",
@@ -643,14 +648,14 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4b.2",
+  "nextExecutionTask": "R10.4b.3",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T01:00:19.524961+00:00",
+  "recordedAtUtc": "2026-11-15T01:36:57.416006+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "c9e4f90fdd4ddc22dee915c61ea620e6857630794684a88c139d347132a6818d",
+    "planSha256": "b53e41895319b91afbc86022d157317dc91a6e2b44aee4d7c10bdfcfd34af177",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -736,7 +741,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 33,
+    "remainingExecutionWorkUnits": 32,
     "executionWorkUnitsByRound": {
       "R10.4b": 6,
       "R10.4c": 4,
@@ -749,37 +754,39 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4b.2",
+    "nextExecutionTask": "R10.4b.3",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
-      "R10.4b.1"
-    ]
+      "R10.4b.1",
+      "R10.4b.2"
+    ],
+    "completeR104b2": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "c9e4f90fdd4ddc22dee915c61ea620e6857630794684a88c139d347132a6818d",
-    "docs/PURE_MATH_NEXT.md": "d3b1c2f75ed0c9d29a91a56240312b7567aa193828ba56a6352b17e904534150",
+    "docs/PURE_MATH_ROUNDS.md": "b53e41895319b91afbc86022d157317dc91a6e2b44aee4d7c10bdfcfd34af177",
+    "docs/PURE_MATH_NEXT.md": "16fb048b2e516dc7bbcfaea69dcc582283ae399be3c8a7c115262038f2de11b7",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "596af71cd7cf4dc9f818fb1c9853add29899f7fd3bba0e76771d214ac25ccfb6",
-    "docs/REMAINING_GAPS.md": "9e23aed68aa5ccb29c26ea5b055adbba8041a5c313027a7620a8cfd0210e0d46",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "13387a15f35e6a8e02ea7082b8c35c49f2100d0e6df3dcef8cb61d6c0c4236b9",
-    "docs/RESEARCH_PAPERS.md": "a6692d521f90da3b30ca81cf25ea32edbdb12b318bb2e34ea312a5a829c6f712",
+    "docs/MATHEMATICAL_GAPS.md": "adf638149527db3c74038bc2afd952a20977346548c473db92bfc6720e185148",
+    "docs/REMAINING_GAPS.md": "dc0b6152f389c9e70ff07688dae1d18c8bf6d64eeac9c8c1234c7c1d44c0f1cb",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "a6b073113d6edd8b9b74e4e7486c2687f275258158eb0b6b76dcc4ffc056b0e9",
+    "docs/RESEARCH_PAPERS.md": "e3f78fc2c518057cfd14da18d542c2cbeb99e607b62cf2c914f4825ad5e8fbfe",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "fdb83a4121c28634d1b33abf5e0028d0bc0c2254522c3888f3cf8248e89b64a9",
-    "docs/benchmarks/pure-math-work-unit-status.json": "849de92b351641cb2d6a77c61e666df587c7ecbf72973ec19e1b4667eaebcfa4",
-    "outputs/research/mathematics/snapshot_round_plan.py": "a0035a9e216ecf5e525cccaf8757313c5baafb3fa5519a30cfc01991d9df914c",
-    "docs/benchmarks/collision-bridge-source-checkpoint.json": "b64c48103d6555f354f7f709b81f18bf2593cf3e0a145982f3c29f1db9448fc9",
-    "docs/COLLISION_EXPANDABLE_BRIDGE_WORK.md": "f7c82345d3a28321ea7baaffd3a3cab312f359e0c0cdb7128cec6a4a380edbaf"
+    "docs/benchmarks/pure-math-work-unit-status.json": "7306ccda1cd0bf15a226b936199fcf623ab7a6a0704912bd0d165f67e1fcc47c",
+    "outputs/research/mathematics/snapshot_round_plan.py": "3b05456fc1be7f46706563f4d729b214526f7ce01a0d2a0013b402d7e9f84749",
+    "docs/benchmarks/collision-construction-work-source-checkpoint.json": "4cb17cbb47e47e5940227852dbcc63f2ad14a17aee5562dedd37221c2b4204a3",
+    "docs/COLLISION_CONSTRUCTION_WORK.md": "71adb2a40622fb55b003535254a4bbd96fdf533a73380e330ca5165520c2070a"
   },
-  "sourceCheckpointCommit": "3837886cbec24a572e343f7a93b1d137affdb466",
+  "sourceCheckpointCommit": "2e2a6fa1245d2f21db850ffe9b241e3ab692841b",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-bridge-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COLLISION_EXPANDABLE_BRIDGE_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-construction-work-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COLLISION_CONSTRUCTION_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

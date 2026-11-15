@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\CollisionHerdingPublic.lean:27:84: error: Function expected at
+  List.nodup_range
+but this term has type
+  (List.range ?m.22).Nodup
+
+Note: Expected a function because this term is being applied to the argument
+  _
+D:\Source\Repos\cryptopals\lean\CollisionHerdingPublic.lean:126:44: error: failed to synthesize
+  Decidable
+    ((CollisionDiamondController.build (fun x x_1 => 0) Fin.val 1 1 2 0 [0, 1, 2, 3]).outcome =
+        Except.error Failure.duplicateParent ∧
+      (CollisionDiamondController.build (fun x x_1 => 0) Fin.val 1 1 2 0 [0, 1, 2, 3]).calls = 4)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

@@ -19,6 +19,7 @@ PROJECTION = [
     'completeR104a1', 'completeR104a2', 'completeR104a',
     'remainingExecutionWorkUnits', 'executionWorkUnitsByRound', 'nextExecutionTask',
     'registeredExecutionWorkUnits', 'completedWithinCurrentRoundTasks',
+    'completeR104b2',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',

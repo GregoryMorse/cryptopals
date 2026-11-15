@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\CollisionDiamondPaths.lean:26:33: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [found.1.symm]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

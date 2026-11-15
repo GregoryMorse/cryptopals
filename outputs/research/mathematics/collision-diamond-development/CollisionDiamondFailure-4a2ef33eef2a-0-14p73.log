@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CollisionDiamondFailure.lean:25:38: warning: This simp argument is unused:
+  equal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [parentFlags, different, Ne.symm equal, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

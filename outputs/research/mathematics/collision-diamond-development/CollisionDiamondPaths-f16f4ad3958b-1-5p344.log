@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\CollisionDiamondPaths.lean:75:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionDiamondPaths.certified_physical_keys_unique`:
+  [DecidableEq State]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq State] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionDiamondPaths.lean:113:23: error: unsolved goals
+case cons
+State : Type
+states : ℕ
+level : Level State
+rest : List (Level State)
+ih : (List.map (fun x => (List.replicate states none).length) rest).sum = rest.length * states
+⊢ states + (List.map (fun x => states) rest).sum = rest.length * states + states
+D:\Source\Repos\cryptopals\lean\CollisionDiamondPaths.lean:114:21: error: unexpected identifier; expected command

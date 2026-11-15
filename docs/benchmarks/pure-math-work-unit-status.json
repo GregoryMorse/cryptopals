@@ -14,9 +14,9 @@
     "R11.5"
   ],
   "registeredWorkUnits": 34,
-  "checkedWorkUnits": 1,
-  "remainingWorkUnits": 33,
-  "nextTask": "R10.4b.2",
+  "checkedWorkUnits": 2,
+  "remainingWorkUnits": 32,
+  "nextTask": "R10.4b.3",
   "workUnits": [
     {
       "task": "R10.4b.1",
@@ -27,7 +27,9 @@
     },
     {
       "task": "R10.4b.2",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/collision-construction-work-source-checkpoint.json",
+      "acceptanceField": "completeR104b2"
     },
     {
       "task": "R10.4b.3",

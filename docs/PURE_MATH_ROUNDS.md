@@ -11,8 +11,8 @@ The complete 1-66 goal remains active, including separate delegated work.
 
 **10 execution rounds remain, in two milestones: R10 -> R11.**
 **R0-R9, R10.1-R10.3, both P15 repairs and R10.4a are source-closed. Next: R10.4b.**
-**33 unchecked work units remain in the ten rounds.** The stable cards
-contain 34 registered units, of which R10.4b.1 is now checked. Next task: **R10.4b.2**.
+**32 unchecked work units remain in the ten rounds.** The stable cards
+contain 34 registered units; R10.4b.1 and R10.4b.2 now pass. Next task: **R10.4b.3**.
 The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
 and plan checker enforce the exact order and remaining count. Completion
 of a unit does not close its acceptance round.
@@ -164,7 +164,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 ### Build waits, aggressive execution and forecast limits
 
-There are **34 registered work units inside 10 acceptance rounds; 33 are unchecked**. Every
+There are **34 registered work units inside 10 acceptance rounds; 32 are unchecked**. Every
 worksheet has ordered task IDs, exact stop evidence, a resume boundary and
 a commit boundary. The four paper rounds additionally have 43 result-level
 rows. Work units are bounded checkpoints within substantial acceptance
@@ -172,7 +172,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4b | .2 controllers/work, .3 construction events, .4 Wang/Naito, .5 conditional RC4, .6 nine-paper acceptance | 5 | `paper-scope-p16-p24.json` |
+| R10.4b | .3 construction events, .4 Wang/Naito, .5 conditional RC4, .6 nine-paper acceptance | 4 | `paper-scope-p16-p24.json` |
 | R10.4c | .1 finite search/coordinates, .2 Schoof/SEA/eta, .3 lattices/signs, .4 thirteen-paper acceptance | 4 | `paper-scope-p25-p36.json` |
 | R10.4d | .1 fields/linear maps, .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance | 3 | `paper-scope-p37-p41.json` |
 | R10.4e | .1 exact 43-paper union, .2 all 66 challenge dispositions/budgets, .3 errata reconciliation | 3 | `paper-scope-all-43.json` |
@@ -182,7 +182,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 | R11.3 | .1 fresh serial build, .2 failure repair/exact-name audit, .3 checked build publication | 3 | `mathematics-release-source-checkpoint.json` |
 | R11.4 | .1 release completeness, .2 isolated arithmetic evidence, .3 reproducible manifest | 3 | `mathematics-release-manifest.json` |
 | R11.5 | .1 ledger consistency, .2 exact delegated handoffs, .3 final mathematical publication | 3 | `mathematics-release-handoff.json` |
-| **Total** | Full IDs and acceptance contracts are in the cards below. | **33** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
+| **Total** | Full IDs and acceptance contracts are in the cards below. | **32** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
 
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
@@ -241,15 +241,15 @@ assuming cached profile lengths or prefix survival. The checked eight-name
 MT observation bridge and nineteen-name integer-Newton package also repair
 required P3/P10/P11 mapping gaps within the existing paper work units.
 
-The latest checked R10.4b.1 component leaves **10 rounds / 33 unchecked
-work units / 8.5-18.5 provisional focused hours plus build waits**.
-Its [47-name exact-source receipt](COLLISION_REPRESENTATION_WORK.md) and
-commit `ab4a5199` establish counter/cache correspondence and source-shaped
-one-byte/two-byte search completion. R10.4b.2 is the next unchecked task.
-Active historical development
-was not measured. The full compression receipt reuses exact-hash component
-source checks and performs a fresh combined axiom query; R11 still owns the
-fresh combined source build and final deduplicated publication.
+The accepted R10.4b.2 work unit leaves **10 rounds / 32 unchecked work
+units / 8.5-18.5 provisional focused hours plus build waits**. Its
+[267-name joined audit](COLLISION_CONSTRUCTION_WORK.md) connects all generated
+controllers to complete finite work and explicit storage counts. The new
+57-name package supplies diamond/parent/path generation and later-prefix
+herding, including failed work. Next: R10.4b.3, the complete P16-P18
+event/law and paper acceptance. No parent-round allowance is retired by
+this work-unit exit. Historical active work was not measured. R11 still
+owns the fresh combined source build and final deduplicated publication.
 
 Keep field bits, raw signed height, verification terms, effective matching
 limit, raw matching-input width, admission rounds and sampler cap explicit.
@@ -440,7 +440,7 @@ The complete closed card is retained in the planning history.
 
 **Dependency:** R10.4a and existing MD4/collision/RC4 proof and evidence receipts.
 
-**Input anchors:** `docs/COLLISION_REPRESENTATION_WORK.md`, `docs/benchmarks/collision-representation-source-checkpoint.json`, `lean/CollisionSourceSearch.lean`, `docs/COLLISION_SEARCH_WORK.md`, `docs/benchmarks/collision-search-source-checkpoint.json`, `lean/FiniteCollisionSearch.lean`, `lean/FiniteCrossSearch.lean`, `lean/CollisionConstructionCosts.lean`, `lean/JouxFull.lean`, `lean/ExpandableFull.lean`, `lean/HerdingFull.lean`, `docs/RESEARCH_PAPERS.md`, `docs/MD4_ERRATA.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
+**Input anchors:** `docs/COLLISION_CONSTRUCTION_WORK.md`, `docs/benchmarks/collision-construction-work-source-checkpoint.json`, `docs/COLLISION_NATIVE_HANDOFF.md`, `docs/COLLISION_REPRESENTATION_WORK.md`, `docs/benchmarks/collision-representation-source-checkpoint.json`, `lean/CollisionSourceSearch.lean`, `docs/COLLISION_SEARCH_WORK.md`, `docs/benchmarks/collision-search-source-checkpoint.json`, `lean/FiniteCollisionSearch.lean`, `lean/FiniteCrossSearch.lean`, `lean/CollisionConstructionCosts.lean`, `lean/JouxFull.lean`, `lean/ExpandableFull.lean`, `lean/HerdingFull.lean`, `docs/RESEARCH_PAPERS.md`, `docs/MD4_ERRATA.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
 
 **Deliverable:** Nine result-level mappings including MD4 condition/modification paths and complete amplification/error-event contracts under named trial laws.
 
@@ -476,7 +476,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 | Task | Bounded action | Required stop evidence |
 | --- | --- | --- |
 | R10.4b.1 | CHECKED: prove source-shaped finite collision and bridge search. | The 47-name counter/cache receipt plus the 51-name search receipt check encoding, cache equivalence, soundness, exact rejection and same-state completion. Cross-image success still requires an actual intersection or explicit law. |
-| R10.4b.2 | Couple complete construction controllers to work/storage accounting. | Generate the chain/stages/diamond through checked search steps, retaining cached outputs; count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and merge. Prove the contracts below and distinguish final-batch telemetry from total work. |
+| R10.4b.2 | CHECKED: couple complete construction controllers to work/storage accounting. | The 267-name joined receipt checks generated chains/stages/diamond, cached state advancement, all doubled attempts/preprocessing/verification and explicit payload/dense/sparse counts. Native counter/admission follow-up is named separately. |
 | R10.4b.3 | Complete P16-P18 mathematical acceptance. | Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES. |
 | R10.4b.4 | Audit P19-P20 Wang and Naito modifications. | Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata. |
 | R10.4b.5 | Audit P21-P24 and conditional RC4 probability. | Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence. |
@@ -499,31 +499,17 @@ Its 47 fresh checked names extend the existing 51; these are disjoint
 components, not a new combined publication count. Do not rebuild them
 unchanged or restart the finite-search repair.
 
-The [44-name Joux/cascade controller component](COLLISION_JOUX_CONTROLLER_WORK.md)
-now checks contracts 1-2 below: generated pairs, exact materialization
-order, distinct bytes, ordinary length padding, early-stopping completion
-and complete cascade compression work. R10.4b.2 remains the frontier for
-contracts 3-5, especially the generated expandable and diamond controllers.
-No work unit, acceptance round or time allowance is retired by this partial
-component. Do not redo its unchanged proofs.
+The [accepted 267-name construction/work receipt](COLLISION_CONSTRUCTION_WORK.md)
+now joins the 44-name Joux/cascade, 25-name stage, 43-name target/bridge and
+57-name diamond/storage packages with the earlier search/counter theory.
+All five contracts below pass on their stated mathematical domains. The
+[native handoff](COLLISION_NATIVE_HANDOFF.md) preserves the partial-counter
+and one-level solver admission issues. Native AST/runtime/heap verification
+is outside that mathematical acceptance. Next: R10.4b.3; do not redo
+unchanged checked construction proofs.
 
-The later [25-name expandable-stage component](COLLISION_EXPANDABLE_CONTROLLER_WORK.md)
-also checks the generated dummy/stage controller, all doubled batches and
-constructive binary length selection. Its completion domain explicitly
-requires image intersections. Continue contract 3's actual target table,
-bridge/suffix and final rejection/work report, then contract 4's diamond.
-The same R10.4b.2 unit and all parent acceptance gates remain open.
-
-The [43-name target/bridge/suffix component](COLLISION_EXPANDABLE_BRIDGE_WORK.md)
-now checks the rest of contract 3's controller, byte distinctness, final
-checks, complete compression work and the generated block payload count.
-Its full completion domain retains stage/bridge intersections. A proved
-one-level solver exhaustion is a native admission handoff, not a paper
-erratum. Next: contract 4's generated diamond, followed by the remaining
-working-storage/counter handoff; R10.4b.2 is still open.
-
-The next unit, **R10.4b.2**, has the following concrete proof contracts.
-These are conjuncts of one unit, not additional short execution rounds:
+The following are the **checked R10.4b.2 contracts**, retained as its exact
+acceptance scope, not a new pending work list:
 
 1. **Generated Joux chain:** iterate the checked collision step from the
    actual current state. Return the cached common output at each step;
