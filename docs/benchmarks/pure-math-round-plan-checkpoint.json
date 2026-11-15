@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    8.5,
-    18.5
+    6.5,
+    13.5
   ],
   "inputAnchorFiles": 40,
   "explicitExitChecks": 10,
@@ -400,9 +400,11 @@
     {
       "task": "R10.4b.4",
       "round": "R10.4b",
-      "action": "Audit P19-P20 and repair the corrected paper path.",
-      "requiredEvidence": "Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata.",
-      "status": "pending"
+      "action": "CHECKED: accept all required P19-P20 mathematics.",
+      "requiredEvidence": "The 29-bundle receipt maps 109 selected exact declarations, all 21 published tables, complete source/work/fallback, conditional laws and 14 errata/model dispositions against twelve checked components.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p19-p20.json",
+      "acceptanceField": "completeR104b4"
     },
     {
       "task": "R10.4b.5",
@@ -619,11 +621,11 @@
   "checkedWithinOpenRounds": [
     "R10.4b.1",
     "R10.4b.2",
-    "R10.4b.3"
+    "R10.4b.3",
+    "R10.4b.4"
   ],
-  "remainingExecutionWorkUnits": 31,
+  "remainingExecutionWorkUnits": 30,
   "pendingWorkUnitIds": [
-    "R10.4b.4",
     "R10.4b.5",
     "R10.4b.6",
     "R10.4c.1",
@@ -655,8 +657,8 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4b.4",
-  "executionContractWorkUnits": 31,
+  "nextExecutionTask": "R10.4b.5",
+  "executionContractWorkUnits": 30,
   "currentProbabilitySubsteps": 5,
   "checkedProbabilitySubsteps": [
     "E4b-online.1",
@@ -668,11 +670,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T15:46:56.477738+00:00",
+  "recordedAtUtc": "2026-11-15T16:19:59.851791+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "1b54e84bd11263c5ecad480aa839ec273ac17f7d874c88763761c025a3fe1415",
+    "planSha256": "4e7f709f8a6c178793b46c0f9f13db849870fe9e5ab4f9e7e350be6317208fe8",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -688,8 +690,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      8.5,
-      18.5
+      6.5,
+      13.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -758,7 +760,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 31,
+    "remainingExecutionWorkUnits": 30,
     "executionWorkUnitsByRound": {
       "R10.4b": 6,
       "R10.4c": 4,
@@ -771,60 +773,60 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4b.4",
+    "nextExecutionTask": "R10.4b.5",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
       "R10.4b.1",
       "R10.4b.2",
-      "R10.4b.3"
+      "R10.4b.3",
+      "R10.4b.4"
     ],
     "completeR104b2": true,
     "completeR104b3": true,
-    "executionContractsSha256": "1e724c37d21b47b22b1930db2d10f93518435b3f258f8364f9c46e034cb88b5a",
-    "currentMathematicalSubstep": "R10.4b.4/W4",
-    "currentUnitCheckedSubsteps": [
-      "W1",
-      "W2",
-      "W3"
-    ],
-    "nextConcreteAction": "R10.4b.4/W4.b-version-matrix: attach exact checked declaration/receipt/domain rows to all required Wang/Naito recipes, corrections, worked examples and laws in docs/MD4_PRIMARY_VERSION_REVIEW.md, including published Tables 9-21. Reuse the 15-name conditional law/expectation receipt, retain raw/visual evidence qualifications and reconcile confirmed/suspected errata before W4/W5 acceptance.",
-    "planRevision": "2026-11-15: R10.4b.4/W4 conditional laws/expectations pass in 15 exact names: measure tails for 4282/309/2^19 checks, weighted finite tail identity, expected extra count at most three and conditional affine expected work. Current-Wang tables 2/5/6 visually match the earlier transcription; primary version matrix is retained as incomplete. Next R10.4b.4/W4.b-version-matrix. Ten rounds/31 units and the full 8.5-18.5-hour allowance plus build waits remain.",
-    "currentMD4ImmediateNextStep": "R10.4b.4/W3.c-verifier-schedule, then W3.d full cost composition and W4/W5 acceptance.",
-    "nextInternalMathematicalTask": "R10.4b.4/W4.b-version-matrix",
-    "nextInternalTask": "R10.4b.4/W4.b-version-matrix"
+    "completeR104b4": true,
+    "executionContractsSha256": "a8a008300ed994758942d6a5218f74f3089630c231e50303d5b00d144646419a",
+    "currentMathematicalSubstep": "R10.4b.5/R1",
+    "currentUnitCheckedSubsteps": [],
+    "nextConcreteAction": "R10.4b.5/R1: map P21-P24 to exact accepted RC4 population hypotheses, scoring/moment declarations and cached-table provenance. Continue R2 whole-failure event split and R3 acceptance, then .6 nine-paper join. No new experiments.",
+    "planRevision": "2026-11-15: R10.4b.4/W1-W5 accepted: 29 bundles/109 selected declarations, all 21 published Naito tables and 14 errata/model dispositions, reusing twelve receipts with 2817 unique checked names. Next R10.4b.5/R1. The complete remaining plan has 10 rounds/30 units/90 ordered actions; reuse-only allowance 6.5-13.5 focused hours plus build waits. Full goal remains active.",
+    "currentMD4ImmediateNextStep": "accepted; reuse P19-P20 scope; next R10.4b.5/R1",
+    "nextInternalMathematicalTask": "R10.4b.5/R1",
+    "nextInternalTask": "R10.4b.5/R1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "1b54e84bd11263c5ecad480aa839ec273ac17f7d874c88763761c025a3fe1415",
-    "docs/PURE_MATH_NEXT.md": "6c36726c721fb98dea279fbb2c8acb36caebd9b12e955d518a9f1dc4662bef08",
+    "docs/PURE_MATH_ROUNDS.md": "4e7f709f8a6c178793b46c0f9f13db849870fe9e5ab4f9e7e350be6317208fe8",
+    "docs/PURE_MATH_NEXT.md": "6b01e82f2ff73fe5a8fb492ac8d25e16d82693578f344da3cc0ca62e682bbd72",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "8585c0b09060b486a1b12f109475cac6c4bc9479ac33ca8716bbb60b5f2e8a4f",
+    "docs/PURE_MATH_EXECUTION.md": "24e08c71bac03563dcabd94bef98bad1f4bb1c739dd781e75b3a31be4a46c6d6",
+    "scripts/render_pure_math_execution_plan.py": "56df69c46ceb80000099a54e4c14ced97f34e13fb0d835f64dba6cd5e763197b",
+    "docs/MATHEMATICAL_GAPS.md": "0400ddf4b0a043c6fc9d1ffd3d605354a6e8e55f91e711165ee1c49dfd69a6e9",
     "docs/REMAINING_GAPS.md": "8b5b6bc072f8907b62db2fb15e39683e39026d1a8b0b0e96ddea0ad6e7b1086e",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "743a19884a3751e0c751356eb694f24a38bcaa9f6d4342731fabc42220105488",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "97984e6d35cf27a681d3b575b9d82616446c5cef6339d3ebe83bbb5fa6443308",
-    "docs/benchmarks/pure-math-work-unit-status.json": "c0e3651028133d2d61416bcb58ff5b56f647414571f4ed96feeacbfa15ab2821",
-    "docs/benchmarks/pure-math-execution-contracts.json": "1e724c37d21b47b22b1930db2d10f93518435b3f258f8364f9c46e034cb88b5a",
+    "scripts/check_pure_math_round_plan.py": "e71f843262637ee8f0ee418fa43fb813cce63384080a262c27f59450ce1c4ec6",
+    "docs/benchmarks/pure-math-work-unit-status.json": "04cfc9a04e0c634d2bf06c03cf0d0b25830f04982ae8ff7203407cea58448534",
+    "docs/benchmarks/pure-math-execution-contracts.json": "a8a008300ed994758942d6a5218f74f3089630c231e50303d5b00d144646419a",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
-    "docs/MD4_PAPER_SCOPE_WORK.md": "eb8ba2891402d6b0f8edb7232864de2c55c66b21dbf4b7dd829520e022d52806",
-    "docs/MD4_PRIMARY_VERSION_REVIEW.md": "f22e1f5558d5701c3ed9487c00d399f4308b60314bfef32e9d01fa0b3dba81bc",
+    "docs/MD4_PAPER_SCOPE_WORK.md": "0d578f68bbd3e992d5768b2ceac0506b109709c5767eb55c21d8f82b4ec231be",
+    "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
-    "outputs/research/mathematics/snapshot_round_plan.py": "fca6de0b5daaa66a83a4daea7d4e7c3059740edd5b313c944d18cbe3e8b481f1",
-    "docs/benchmarks/md4-paper-laws-source-checkpoint.json": "c08473bad7bc4910265a32fed578174d8c64a72bf843d7db5b15940af9bde4c7",
-    "docs/MD4_PAPER_LAWS_WORK.md": "a7a5efcb049e557bb12c67ef9e3d6995bf0f4d187a77af3429e1f21cefbae724"
+    "outputs/research/mathematics/snapshot_round_plan.py": "25b9c498ff7d38bce15a89ff8fe6716c40ad51179d8374e9ac3cc07a6d7ad960",
+    "docs/benchmarks/paper-scope-p19-p20.json": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
+    "docs/PAPER_SCOPE_P19_P20_WORK.md": "1c9b3f413081f034533c698a9f0c62d47731f1bf967966cfc365f43ba9f9b0d4"
   },
-  "sourceCheckpointCommit": "2066bec15bc29debf77af690a5369e0b11c7659f",
+  "sourceCheckpointCommit": "16949f3a186e14cc222a0e3edf164d15c0560b75",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/MD4_PAPER_LAWS_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p19-p20.json",
+  "currentMathematicalProofMap": "docs/PAPER_SCOPE_P19_P20_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

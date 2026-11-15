@@ -1,0 +1,123 @@
+"""Render the complete pending mathematical contracts as readable instructions."""
+from decimal import Decimal
+import json
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+TARGET = ROOT / 'docs/PURE_MATH_EXECUTION.md'
+
+
+def render() -> str:
+    contracts = json.loads((ROOT / 'docs/benchmarks/pure-math-execution-contracts.json').read_text(encoding='utf8'))
+    rows = contracts['workUnits']
+    plan = (ROOT / contracts['plan']).read_text(encoding='utf8')
+    titles = dict(re.findall(r'^### (R\d[^ ]*) [—–-] ([^\n]+)', plan, re.M))
+    action_count = sum(len(row['executionSteps']) for row in rows)
+    lines = [
+        '# Complete remaining mathematics: agent execution instructions', '',
+        'This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).',
+        'The [round plan](PURE_MATH_ROUNDS.md) defines the acceptance register; the',
+        '[status register](benchmarks/pure-math-work-unit-status.json) preserves completed units.',
+        'This schedule covers the entire pending pure-mathematics and publication lane,',
+        'including required repairs discovered while checking a paper subset. It does',
+        'not authorize native protocol/oracle work or new population-law research.', '',
+        f'**{len(contracts["roundOrder"])} acceptance rounds / {len(rows)} pending units / {action_count} ordered actions.**',
+        f'**Start at {contracts["currentInternalTask"]}.** Finish each unit before its successor.',
+        'A round ends at its accepted artifact and commit, not at a helper lemma,',
+        'compiler call, short turn or context boundary. Continue consecutive rounds.', '',
+        '## Fixed operating rules', '',
+        '1. Read the current contract and its existing input anchors. Check the live-process',
+        '   controller before compiling. Reuse accepted exact-source receipts; do not',
+        '   rediscover or rebuild unchanged constructions.',
+        '2. Inspect actual theorem signatures, including every domain, guard and law.',
+        '   A general claim needs a general theorem, not just a successful fixture.',
+        '   Mathematical algorithm refinement is required; AST/compiler verification is not.',
+        '3. Keep manual proof routes and efficient library/reference routes distinct.',
+        '   Retain and check both routes in the authorized isolated arithmetic evidence.',
+        '4. For each stochastic claim retain its whole bad event, sampling/dependence',
+        '   law, constants, finite cap and union allocation. Include rejection, no answer,',
+        '   calibration, exhaustion and fallback failures whenever applicable. Require',
+        '   total failure at most 2^-128 under visible premises. A deterministic source',
+        '   instead proves its bad event empty on the admitted domain.',
+        '5. An evidenced missing required result gets a quantified theorem/domain, missing',
+        '   premise, reusable dependencies, affected gate, bounded repair and revised',
+        '   allowance. Repair it before acceptance. Do not hide it in a scope exclusion',
+        '   or delegate required pure mathematics as native interpretation.',
+        '6. Use Lean 4.35.0-rc3 and one owned compiler. Prefer 2048 MiB; retain failure',
+        '   or identical-import baseline evidence before a justified larger cap. Never',
+        '   edit a live compiler\'s source/import closure. Observe process termination.',
+        '7. Commit each coherent checked package and every complete acceptance gate.',
+        '   Resume the same frontier after context loss; preserve exact evidence and',
+        '   unfinished statements. Do not include protected delegated drafts.',
+        '8. The final fresh combined source/name/axiom build belongs to R11. Until then,',
+        '   distinguish reused component checks, receipt unions and candidate inventories',
+        '   from a new publication count. The published baseline remains 8,691.', '',
+        '## Estimates and review risks', '',
+        'The allowances below cover focused audit/edit work **only if existing proofs',
+        'can be reused**. They are low-confidence planning allowances, not measured',
+        'effort or a completion deadline. New required mathematics is not silently',
+        'included. Forecast build waits from the deduplicated graph at R10.5/R11.1.',
+        'Record compiler seconds, retries and waiting separately.', '',
+        '| Round | Pending units | Reuse-only focused hours |',
+        '| --- | ---: | ---: |',
+    ]
+    for round_id in contracts['roundOrder']:
+        selected = [row for row in rows if row['round'] == round_id]
+        hours = [sum(Decimal(str(row['focusedHours'][i])) for row in selected) for i in range(2)]
+        lines.append(f'| {round_id} | {len(selected)} | {hours[0]:g}–{hours[1]:g} |')
+    hours = contracts['provisionalFocusedHours']
+    lines.extend([
+        f'| **Total** | **{len(rows)}** | **{hours[0]}–{hours[1]} plus build waits** |', '',
+        'The highest review risks are a missing RC4 failure event; hidden sign, order',
+        'or lattice separation premises; finite-field rank/factorization exceptional',
+        'cases; and a challenge-level union that omits an applicable failure event.',
+        'Those trigger a named repair, never a weakened acceptance target. RC4 keeps',
+        'the user-approved population hypothesis and cached evidence; no exhaustive',
+        'experiment is scheduled. Closed Schoof/SEA constructions are reused unless',
+        'exact contrary evidence identifies a required omission.', '',
+        '## Ordered round instructions', '',
+    ])
+    for round_id in contracts['roundOrder']:
+        lines.extend([f'### {round_id} — {titles[round_id]}', ''])
+        for row in rows:
+            if row['round'] != round_id:
+                continue
+            lower, upper = row['focusedHours']
+            lines.extend([f'#### {row["task"]}', '',
+                '**Dependency:** ' + ', '.join(f'`{value}`' for value in row['dependsOn']) + '.', '',
+                f'**Reuse-only allowance:** {lower}–{upper} focused hours.', '',
+                '**Existing inputs:** ' + ', '.join(f'`{path}`' for path in row['inputAnchors']) + '.', '',
+                '**Required mathematical or publication obligations:**', ''])
+            lines.extend('- ' + value for value in row['requiredStatements'])
+            lines.extend(['', '**Execute in order:**', ''])
+            lines.extend(f'{step["step"]}. {step["action"]}' for step in row['executionSteps'])
+            lines.extend(['', '**Validation:** ' + row['validation'], '',
+                '**Reject closure if:**', ''])
+            lines.extend('- ' + value for value in row['rejectClosureIf'])
+            lines.extend(['', '**Planned output, not yet accepted:** ' + ', '.join(f'`{path}`' for path in row['plannedEvidence']) + '.', '',
+                '**Commit/continuation:** ' + row['commitBoundary'], ''])
+    lines.extend([
+        '## Final exit and truthful handoff', '',
+        'Close the mathematical workstream only after the 43-paper scope ledger,',
+        'exactly 66 challenge rows, whole-failure allocations, supported cost domains,',
+        'errata, fresh combined source/name/standard-axiom build and reproducible',
+        'release/handoff all pass. Conditional hypotheses stay visible. The broader',
+        '1-66 goal remains active if separately delegated parent obligations remain.', '',
+        'To verify this schedule and the synchronized plan:', '', '```text',
+        'python -X utf8 scripts/render_pure_math_execution_plan.py verify',
+        'python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify',
+        'python -X utf8 outputs/research/mathematics/validate_round_plan.py', '```', '',
+    ])
+    return '\n'.join(lines)
+
+
+if __name__ == '__main__':
+    assert sys.argv[1:] in (['write'], ['verify'])
+    result = render()
+    if sys.argv[1] == 'write':
+        TARGET.write_text(result, encoding='utf8')
+    else:
+        assert TARGET.read_text(encoding='utf8') == result
+    print(json.dumps(dict(passed=True, mode=sys.argv[1], plan=str(TARGET.relative_to(ROOT)))))

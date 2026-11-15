@@ -12,6 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 def check_execution_contracts(ids, pending, allowances):
     path = ROOT / 'docs/benchmarks/pure-math-execution-contracts.json'
     contracts = json.loads(path.read_text(encoding='utf8'))
+    import runpy
+    render = runpy.run_path(str(ROOT / 'scripts/render_pure_math_execution_plan.py'))['render']
+    assert (ROOT / 'docs/PURE_MATH_EXECUTION.md').read_text(encoding='utf8') == render()
     assert contracts['scope'] == 'pure-mathematics'
     assert contracts['status'] == 'planned-not-accepted'
     assert contracts['roundOrder'] == ids
@@ -88,31 +91,48 @@ def check_execution_contracts(ids, pending, allowances):
     assert contracts['buildWaitHours'] is None
     next_probability = pending_steps[0] if pending_steps else None
     assert contracts['firstUncheckedProbabilitySubstep'] == next_probability
+    def validate_internal_steps(steps):
+        pending_internal = []
+        assert len({step['id'] for step in steps}) == len(steps)
+        for step in steps:
+            assert len(step['action']) >= 60
+            components = ([step['checkedComponent']] if step.get('checkedComponent') else []) + step.get('checkedPriceComponents', [])
+            for component in components:
+                from hashlib import sha256
+                file = ROOT / component['receipt']
+                assert sha256(file.read_bytes()).hexdigest() == component['sha256']
+                evidence = json.loads(file.read_text(encoding='utf8'))
+                assert evidence['passed'] and evidence[component['acceptanceField']] and not evidence['completeGoal']
+            if step['status'] == 'checked':
+                assert not pending_internal, 'Skipped unfinished internal substep'
+                from hashlib import sha256
+                path = ROOT / step['receipt']
+                if step.get('receiptSha256'):
+                    assert sha256(path.read_bytes()).hexdigest() == step['receiptSha256']
+                receipt = json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt[step['acceptanceField']] and not receipt['completeGoal']
+            else:
+                assert step['status'] == 'pending' and not step.get('receipt')
+                pending_internal.append(step['id'])
+        return pending_internal
+
     internal = contracts['currentUnitSubsteps']
-    assert [step['id'] for step in internal] == ['W1', 'W2', 'W3', 'W4', 'W5']
-    pending_internal = []
-    for step in internal:
-        assert len(step['action']) >= 60
-        components = ([step['checkedComponent']] if step.get('checkedComponent') else []) + step.get('checkedPriceComponents', [])
-        for component in components:
-            from hashlib import sha256
-            file = ROOT / component['receipt']
-            assert sha256(file.read_bytes()).hexdigest() == component['sha256']
-            evidence = json.loads(file.read_text(encoding='utf8'))
-            assert evidence['passed'] and evidence[component['acceptanceField']] and not evidence['completeGoal']
-        if step['status'] == 'checked':
-            assert not pending_internal, 'Skipped unfinished current-unit substep'
-            receipt = json.loads((ROOT / step['receipt']).read_text(encoding='utf8'))
-            assert receipt['passed'] and receipt[step['acceptanceField']] and not receipt['completeGoal']
-        else:
-            assert step['status'] == 'pending' and not step.get('receipt')
-            pending_internal.append(step['id'])
+    pending_internal = validate_internal_steps(internal)
     assert pending_internal
+    assert contracts['currentUnitTask'] == pending[0]
     assert contracts['currentInternalTask'] == pending[0] + '/' + pending_internal[0]
-    for step in internal[2:4]:
+    # Preserve the completed MD4 worksheet independently of the current
+    # unit, just as the completed probability worksheet is retained above.
+    md4 = contracts['completedUnitWorksheets']['R10.4b.4']
+    assert [step['id'] for step in md4] == ['W1', 'W2', 'W3', 'W4', 'W5']
+    assert not validate_internal_steps(md4)
+    accepted_md4 = json.loads((ROOT / 'docs/benchmarks/paper-scope-p19-p20.json').read_text(encoding='utf8'))
+    assert accepted_md4['passed'] and accepted_md4['completeR104b4'] and not accepted_md4['completeGoal']
+    assert 'R10.4b.4' not in pending
+    for step in md4[2:4]:
         assert len(step['repairSteps']) >= 3
         assert all(len(action) >= 60 for action in step['repairSteps'])
-    schedule = internal[2]['schedulePackets']
+    schedule = md4[2]['schedulePackets']
     assert [packet['id'] for packet in schedule] == plan_schedule_ids()
     assert len(schedule) == 5
     worksheet = (ROOT / 'docs/MD4_PAPER_SCOPE_WORK.md').read_text(encoding='utf8')
@@ -140,7 +160,7 @@ def check_execution_contracts(ids, pending, allowances):
             assert resolved.is_relative_to(ROOT.resolve()) and resolved.is_file()
         for file in packet['plannedEvidence']:
             assert (ROOT / file).resolve().is_relative_to(ROOT.resolve())
-    assert pending_schedule == internal[2]['remainingSubtasks']
+    assert pending_schedule == md4[2]['remainingSubtasks']
     assert all(len(contracts['executionPolicy'][key]) >= 60 for key in [
         'scope', 'continuation', 'forecast', 'unknownProofRule', 'finalExit'])
     if next_probability is None:

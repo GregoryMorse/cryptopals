@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T15:46:55.876001+00:00",
+  "recordedAtUtc": "2026-11-15T16:18:37.772333+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4b.4",
+  "nextTask": "R10.4b.5",
   "remainingAcceptanceRounds": 10,
-  "remainingWorkUnits": 31,
+  "remainingWorkUnits": 30,
   "provisionalFocusedHours": [
-    8.5,
-    18.5
+    6.5,
+    13.5
   ],
   "buildWaitHours": null,
-  "forecastConfidence": "Low: reuse-and-audit allowance after accepted P16-P18 exit; new evidenced proof repairs and final build waits are not measured.",
+  "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
   "roundOrder": [
     "R10.4b",
     "R10.4c",
@@ -89,84 +89,11 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4b.4",
-      "round": "R10.4b",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p16-p18.json"
-      ],
-      "focusedHours": [
-        2,
-        5
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/MD4_ERRATA.md",
-        "docs/MD4_HOST_REFINEMENT.md",
-        "docs/MD4_PAPER_SCOPE_WORK.md",
-        "docs/benchmarks/md4-paper-source-checkpoint.json",
-        "docs/MD4_PAPER124_WORK.md",
-        "docs/benchmarks/md4-paper124-source-checkpoint.json",
-        "lean/MD4SearchWork55.lean",
-        "docs/MD4_FULL_WORK_COMPONENT.md",
-        "docs/benchmarks/md4-full-work-source-checkpoint.json",
-        "docs/MD4_STEP_WORK_COMPONENT.md",
-        "docs/benchmarks/md4-step-work-source-checkpoint.json",
-        "docs/MD4_D5_WORK_COMPONENT.md",
-        "docs/benchmarks/md4-d5-work-source-checkpoint.json",
-        "lean/MD4HostC5Replay55.lean",
-        "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
-        "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
-        "docs/MD4_PAPER_LAWS_WORK.md",
-        "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
-        "docs/MD4_PRIMARY_VERSION_REVIEW.md",
-        "outputs/research/mathematics/md4-version-comparison-wip.json"
-      ],
-      "requiredStatements": [
-        "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
-        "Link the actual final distinct-block/padded-digest collision and complete primitive/step-equivalent work to checked endpoints.",
-        "For each accepted trial law, derive the finite repetition count and whole failure allocation; classify published numerical success laws as proved or explicit hypotheses.",
-        "Prove the corrected 124-condition paper path implies a distinct ordinary padded MD4 collision, without the two source-only a5,20/a5,22 shielding premises."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p19-p20.json",
-        "docs/MD4_ERRATA.md"
-      ],
-      "validation": "Primary-paper formula/table comparison plus exact-name/import/source receipt checks; compile only an evidenced missing mathematical result.",
-      "rejectClosureIf": [
-        "An observed fixture is substituted for a general differential-path theorem.",
-        "A corrected condition or trial-law hypothesis is hidden.",
-        "The 126-condition implementation theorem is substituted for the corrected 124-condition paper theorem."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Reuse the W1 corpus and W2 corrected-124-condition source/name receipts; preserve the old 126-condition route and all exact hashes."
-        },
-        {
-          "step": 2,
-          "action": "Reuse checked generic/direct-field accounting and prove concrete preparation/verifier schedule-price producers; preserve the actual reset selector and every guard/replay branch."
-        },
-        {
-          "step": 3,
-          "action": "Substitute complete preparation/verifier prices into the accepted all-attempt/fallback bound, keeping primitive/step, other-operation and whole-call units explicit."
-        },
-        {
-          "step": 4,
-          "action": "Finish W4 by comparing each required primary version, table, interference correction, example and trial law; use algebraic counterexamples for confirmed errata."
-        },
-        {
-          "step": 5,
-          "action": "Create W5 result rows for both paper IDs, compile any precise missing mathematics, audit exact names and premises, and accept only after the complete scope/work/law gate passes."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
-    },
-    {
       "task": "R10.4b.5",
       "round": "R10.4b",
       "dependsOn": [
-        "R10.4b.4"
+        "docs/benchmarks/paper-scope-p16-p18.json",
+        "docs/benchmarks/paper-scope-p19-p20.json"
       ],
       "focusedHours": [
         0.5,
@@ -1492,12 +1419,13 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496"
+    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496",
+    "docs/benchmarks/paper-scope-p19-p20.json": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4b.4/W4",
-  "currentInternalTaskContract": "docs/MD4_PAPER_SCOPE_WORK.md",
-  "resultWorksheet": "docs/MD4_PAPER_SCOPE_WORK.md",
+  "currentInternalTask": "R10.4b.5/R1",
+  "currentInternalTaskContract": "docs/PURE_MATH_EXECUTION.md",
+  "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
     "docs/benchmarks/collision-paper-errata-source-checkpoint.json",
@@ -1510,7 +1438,8 @@
     "docs/benchmarks/md4-paper124-source-checkpoint.json",
     "docs/benchmarks/md4-full-work-source-checkpoint.json",
     "docs/benchmarks/md4-step-work-source-checkpoint.json",
-    "docs/benchmarks/md4-d5-work-source-checkpoint.json"
+    "docs/benchmarks/md4-d5-work-source-checkpoint.json",
+    "docs/benchmarks/paper-scope-p19-p20.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1519,254 +1448,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "W1",
-      "status": "checked",
-      "receipt": "docs/benchmarks/md4-paper-source-checkpoint.json",
-      "acceptanceField": "completeW1SourceAndNameCheck",
-      "action": "Reuse the exact 151-source closure and 2041-name corpus checkpoint unchanged."
-    },
-    {
-      "id": "W2",
-      "status": "checked",
-      "receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
-      "acceptanceField": "completeW2",
-      "action": "Reuse the general corrected 124-condition collision and inhabited-path theorem, without source-only a5 shields."
-    },
-    {
-      "id": "W3",
-      "status": "checked",
-      "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
-      "repairSteps": [
-        "Reuse the checked generic/direct-field weighted reference accounting and complete all-attempt/fallback source correspondence; the old failed record-projection draft stays historical.",
-        "Reuse complete preparation and independent verification price producers with exact source results, all reached rejection branches and the proved 4352/88 and 2197/0 caps.",
-        "Reuse the 55-name complete measured source/cost receipt: actual incremental trials, complete reset selector and derived 43/73/1 unit prices, including all finite scan and short-circuit cases.",
-        "Reuse the measured complete result/collision and (n+1)*70,785,455 unit word-step theorem, including every failed attempt and computed zero-input fallback; the whole wrong-or-no-result event is empty.",
-        "W3 is accepted on its explicit word-step model with standard axioms only. Do not reopen these source/cost components while completing W4 primary-version/trial-law review and W5 scope acceptance."
-      ],
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/md4-full-work-source-checkpoint.json",
-        "sha256": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2",
-        "acceptanceField": "completeWeightedOuterWorkProved"
-      },
-      "remainingSubtasks": [],
-      "remainingFocusedHoursWithinExistingAllowance": [
-        0,
-        0
-      ],
-      "checkedPriceComponents": [
-        {
-          "receipt": "docs/benchmarks/md4-step-work-source-checkpoint.json",
-          "sha256": "f26943b0a7e699b85a6253cdfdd1cb66a60d33fb41e28131ed82072fd46f53ac",
-          "acceptanceField": "completeInitialWritesAndA5ScheduleProved"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-d5-work-source-checkpoint.json",
-          "sha256": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
-          "acceptanceField": "completeThroughD5ScheduleProved"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
-          "sha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
-          "acceptanceField": "completeThroughC5ScheduleProved"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-b5-work-source-checkpoint.json",
-          "sha256": "9a0d65dfc56618974c90aed68ec60bd86be93815ae2c42603ebf99feca40e3dd",
-          "acceptanceField": "completeThroughB5ScheduleProved"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-late-work-source-checkpoint.json",
-          "sha256": "aa14577cdcfda09ea9dc4fe856f752a6295ec744e720ef235b3b4daf1bed9255",
-          "acceptanceField": "completePreparation"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
-          "sha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
-          "acceptanceField": "completeVerifierScheduleProved"
-        },
-        {
-          "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
-          "sha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
-          "acceptanceField": "completeWordStepScheduleProved"
-        }
-      ],
-      "schedulePackets": [
-        {
-          "id": "W3.b-C5-six-branches",
-          "status": "checked",
-          "dependsOn": [
-            "checked-through-D5"
-          ],
-          "inputAnchors": [
-            "lean/MD4HostC5Replay55.lean",
-            "lean/MD4HostEarlyProgram55.lean",
-            "lean/MD4D5Bit18Work55.lean",
-            "lean/MD4BooleanWork55.lean",
-            "lean/MD4OptionWork55.lean"
-          ],
-          "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.c5 on that same block. Follow host branches 25, 26, 28, 29, 30, 31 in exactly that order. Derive finite forward/inverse caps from all actual guard reads, signed edits, repairs and post-replays; bound skip, ready-rejection and post-rejection paths and the optional-result chain, without assuming the requested price.",
-          "plannedEvidence": [
-            "docs/MD4_C5_WORK_COMPONENT.md",
-            "docs/benchmarks/md4-c5-work-source-checkpoint.json"
-          ],
-          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
-          "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
-          "receiptSha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
-          "acceptanceField": "completeThroughC5ScheduleProved"
-        },
-        {
-          "id": "W3.b-B5-three-branches",
-          "status": "checked",
-          "dependsOn": [
-            "W3.b-C5-six-branches"
-          ],
-          "inputAnchors": [
-            "lean/MD4HostB5Replay55.lean",
-            "lean/MD4HostEarlyProgram55.lean",
-            "lean/MD4A5Work55.lean",
-            "lean/MD4BooleanWork55.lean"
-          ],
-          "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.b5 on that same block. Preserve the host branch order 28, 29, 31, every prefix read and signed repair, each inverse restoration, and all replay/postcheck decisions. Prove explicit finite forward/inverse bounds for each branch and their complete short-circuit composition, including rejected results.",
-          "plannedEvidence": [
-            "docs/MD4_B5_WORK_COMPONENT.md",
-            "docs/benchmarks/md4-b5-work-source-checkpoint.json"
-          ],
-          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
-          "receipt": "docs/benchmarks/md4-b5-work-source-checkpoint.json",
-          "receiptSha256": "9a0d65dfc56618974c90aed68ec60bd86be93815ae2c42603ebf99feca40e3dd",
-          "acceptanceField": "completeThroughB5ScheduleProved"
-        },
-        {
-          "id": "W3.b-late-A6-D6-C6",
-          "status": "checked",
-          "dependsOn": [
-            "W3.b-B5-three-branches"
-          ],
-          "inputAnchors": [
-            "lean/MD4ExecutableSource55.lean",
-            "lean/MD4HostProgram55.lean",
-            "lean/MD4A6Ordered55.lean",
-            "lean/MD4D6Ordered55.lean",
-            "lean/MD4C6Ordered55.lean",
-            "lean/MD4C6HighOrdered55.lean",
-            "lean/MD4BeforeC5Work55.lean"
-          ],
-          "requiredStatement": "For every block, prove a source-equivalent finite-price report for MD4ExecutableSource55.hostLate: three A6 steps, D6, two low-C6 steps and high C6. Follow the actual guard-free late host route, retaining the proved shield domain when relating it to checked alternatives. Compose with the complete C5-entry/C5/B5 reports to obtain MD4HostProgram55.program and explicit full preparation caps for every initial block.",
-          "plannedEvidence": [
-            "docs/MD4_LATE_WORK_COMPONENT.md",
-            "docs/benchmarks/md4-late-work-source-checkpoint.json"
-          ],
-          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
-          "receipt": "docs/benchmarks/md4-late-work-source-checkpoint.json",
-          "receiptSha256": "aa14577cdcfda09ea9dc4fe856f752a6295ec744e720ef235b3b4daf1bed9255",
-          "acceptanceField": "completePreparation"
-        },
-        {
-          "id": "W3.c-verifier-schedule",
-          "status": "checked",
-          "dependsOn": [
-            "W3.b-late-A6-D6-C6"
-          ],
-          "inputAnchors": [
-            "lean/MD4Path55Core.lean",
-            "lean/MD4HostProgram55.lean",
-            "lean/MD4CompleteWork55.lean",
-            "lean/Solution4_30.lean"
-          ],
-          "requiredStatement": "For every input in the declared mathematical representation domain, prove counted result equality for the actual stepWord/holds/condition-list checks and the independent padded-digest verifier. Derive explicit finite bounds from the reached indices, exceptional cases and short-circuit paths, including both complete padded digests of 64-byte messages. Separate forward/inverse steps from byte, bit, array and control work; do not assign the missing verifier price as a premise.",
-          "plannedEvidence": [
-            "docs/MD4_VERIFIER_WORK_COMPONENT.md",
-            "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
-          ],
-          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
-          "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
-          "receiptSha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
-          "acceptanceField": "completeVerifierScheduleProved"
-        },
-        {
-          "id": "W3.d-full-cost-composition",
-          "status": "checked",
-          "dependsOn": [
-            "W3.c-verifier-schedule"
-          ],
-          "inputAnchors": [
-            "lean/MD4CompleteWork55.lean",
-            "lean/MD4FiniteWork55.lean",
-            "lean/MD4SearchWork55.lean",
-            "docs/MD4_FULL_WORK_COMPONENT.md",
-            "docs/MD4_STEP_WORK_COMPONENT.md",
-            "docs/MD4_D5_WORK_COMPONENT.md",
-            "lean/MD4NaitoThird55.lean",
-            "lean/MD4PreparationWork55.lean",
-            "lean/MD4IndependentWork55.lean",
-            "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
-          ],
-          "requiredStatement": "For every finite outer input list, instantiate MD4CompleteWork55.complete_selection_schedule_bound with independently proved complete preparation and verification prices. Check that every selector term uses compatible units, retaining separate non-step costs. Join the same report with distinct ordinary padded collision correctness, all failed outer attempts and the zero-input fallback; no cached collision, average-case success assumption or unpriced whole-call parameter may replace these producers.",
-          "plannedEvidence": [
-            "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
-            "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
-          ],
-          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
-          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
-          "executionSteps": [
-            {
-              "step": 1,
-              "action": "Instrument naitoIncrementalCandidate and its actual selected-bit fold; derive the fixed prefix/inverse-repair contribution and per-bit forward-step contribution for every block and bit list."
-            },
-            {
-              "step": 2,
-              "action": "Instrument both actual tail prefix reads at indices 35 and 36, including short-circuit rejection; derive the complete tail-test cap and preserve the reset-based selector source result."
-            },
-            {
-              "step": 3,
-              "action": "Prove the complete selector report is bounded using the existing finite trial/edit-count theorems. Check the proposed 43/73/1 units from the source counters rather than their old price definition."
-            },
-            {
-              "step": 4,
-              "action": "Compose proved preparation 4440 and verifier 2197 unit-step caps with that selector budget over every finite outer list and the zero-input fallback. Join distinct ordinary padded collision correctness and retain separate non-step operations."
-            },
-            {
-              "step": 5,
-              "action": "Compile each new source, query every literal endpoint and pin all unchanged dependencies. Accept W3 only when its full source/cost theorem and result/counter correspondence pass, then continue W4/W5 without reopening accepted components."
-            }
-          ],
-          "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
-          "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
-          "acceptanceField": "completeWordStepScheduleProved"
-        }
-      ],
-      "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
-      "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
-      "acceptanceField": "completeW3"
-    },
-    {
-      "id": "W4",
+      "id": "R1",
       "status": "pending",
-      "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
-      "repairSteps": [
-        "Reuse the 15-name checked conditional probability/expectation component: measure-valued failure-prefix contractions, exact 4282/309/2^19 tails, finite weighted expected extra count at most three and conditional affine expected work; all distribution and price hypotheses remain explicit.",
-        "Reuse both hash-pinned primary review records and the new current-Wang visual comparison; use the working version matrix to map all required English/Japanese/published sections and all 21 published tables to exact checked declarations and domains.",
-        "Reconcile condition/modifier/free-bit tables and worked compression/full-digest words. Keep raw-PDF/visual availability separate from indexed primary-text review, and do not repeat unavailable download attempts or invent version hashes.",
-        "Connect confirmed errors to algebraic counterexamples and classify the remaining published extraction ambiguities conservatively; only accept W4 after every required matrix row, law, example and erratum disposition is checked."
-      ],
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
-        "sha256": "c08473bad7bc4910265a32fed578174d8c64a72bf843d7db5b15940af9bde4c7",
-        "acceptanceField": "conditionalPaperLawsProved"
-      },
-      "remainingSubtasks": [
-        "W4.b-version-table-example-matrix",
-        "W4.c-confirmed-suspected-errata-join"
-      ]
+      "action": "Map all four RC4 paper subsets to the exact accepted output-law hypothesis, moment/scoring declarations and cached data provenance; retain every population premise."
     },
     {
-      "id": "W5",
+      "id": "R2",
       "status": "pending",
-      "action": "Create exact P19-P20 result/domain/name/receipt/work/law/errata rows; accept only after W1-W4 pass and all required pure mathematics is covered."
+      "action": "Check the exact capped true-candidate rejection and wrong-candidate survival events and their whole wrong-or-none union, including calibration rejection if any accepted route uses it."
+    },
+    {
+      "id": "R3",
+      "status": "pending",
+      "action": "Validate every selected source declaration, numerical certificate, evidence hash and erratum, then accept and commit the four-paper mathematical scope without new RC4 experiments."
     }
   ],
   "executionPolicy": {
@@ -1776,5 +1470,344 @@
     "unknownProofRule": "State quantified theorem/domain, missing premise, reusable dependencies, affected gate, bounded repair steps and revised estimate before proceeding.",
     "finalExit": "All 43 paper scopes, exactly 66 challenge dispositions, complete conditional failure allocations, supported cost domains, errata, fresh combined source/name/axiom build and reproducible mathematical handoff.",
     "roundSizing": "An acceptance round is its complete registered exit, not a short agent turn. Execute consecutive contracts and commit coherent components while a parent remains open; retain the same frontier across context boundaries."
-  }
+  },
+  "completedWorkUnitContracts": {
+    "R10.4b.4": {
+      "task": "R10.4b.4",
+      "round": "R10.4b",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p16-p18.json"
+      ],
+      "focusedHours": [
+        2,
+        5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MD4_ERRATA.md",
+        "docs/MD4_HOST_REFINEMENT.md",
+        "docs/MD4_PAPER_SCOPE_WORK.md",
+        "docs/benchmarks/md4-paper-source-checkpoint.json",
+        "docs/MD4_PAPER124_WORK.md",
+        "docs/benchmarks/md4-paper124-source-checkpoint.json",
+        "lean/MD4SearchWork55.lean",
+        "docs/MD4_FULL_WORK_COMPONENT.md",
+        "docs/benchmarks/md4-full-work-source-checkpoint.json",
+        "docs/MD4_STEP_WORK_COMPONENT.md",
+        "docs/benchmarks/md4-step-work-source-checkpoint.json",
+        "docs/MD4_D5_WORK_COMPONENT.md",
+        "docs/benchmarks/md4-d5-work-source-checkpoint.json",
+        "lean/MD4HostC5Replay55.lean",
+        "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
+        "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+        "docs/MD4_PAPER_LAWS_WORK.md",
+        "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+        "docs/MD4_PRIMARY_VERSION_REVIEW.md",
+        "outputs/research/mathematics/md4-version-comparison-wip.json"
+      ],
+      "requiredStatements": [
+        "Map Wang and both relevant Naito versions by exact differential condition, single-/multistep modification and interference/correction formula.",
+        "Link the actual final distinct-block/padded-digest collision and complete primitive/step-equivalent work to checked endpoints.",
+        "For each accepted trial law, derive the finite repetition count and whole failure allocation; classify published numerical success laws as proved or explicit hypotheses.",
+        "Prove the corrected 124-condition paper path implies a distinct ordinary padded MD4 collision, without the two source-only a5,20/a5,22 shielding premises."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p19-p20.json",
+        "docs/MD4_ERRATA.md"
+      ],
+      "validation": "Primary-paper formula/table comparison plus exact-name/import/source receipt checks; compile only an evidenced missing mathematical result.",
+      "rejectClosureIf": [
+        "An observed fixture is substituted for a general differential-path theorem.",
+        "A corrected condition or trial-law hypothesis is hidden.",
+        "The 126-condition implementation theorem is substituted for the corrected 124-condition paper theorem."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Reuse the W1 corpus and W2 corrected-124-condition source/name receipts; preserve the old 126-condition route and all exact hashes."
+        },
+        {
+          "step": 2,
+          "action": "Reuse checked generic/direct-field accounting and prove concrete preparation/verifier schedule-price producers; preserve the actual reset selector and every guard/replay branch."
+        },
+        {
+          "step": 3,
+          "action": "Substitute complete preparation/verifier prices into the accepted all-attempt/fallback bound, keeping primitive/step, other-operation and whole-call units explicit."
+        },
+        {
+          "step": 4,
+          "action": "Finish W4 by comparing each required primary version, table, interference correction, example and trial law; use algebraic counterexamples for confirmed errata."
+        },
+        {
+          "step": 5,
+          "action": "Create W5 result rows for both paper IDs, compile any precise missing mathematics, audit exact names and premises, and accept only after the complete scope/work/law gate passes."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "receipt": "docs/benchmarks/paper-scope-p19-p20.json",
+      "receiptSha256": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f"
+    }
+  },
+  "completedUnitWorksheets": {
+    "R10.4b.4": [
+      {
+        "id": "W1",
+        "status": "checked",
+        "receipt": "docs/benchmarks/md4-paper-source-checkpoint.json",
+        "acceptanceField": "completeW1SourceAndNameCheck",
+        "action": "Reuse the exact 151-source closure and 2041-name corpus checkpoint unchanged."
+      },
+      {
+        "id": "W2",
+        "status": "checked",
+        "receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
+        "acceptanceField": "completeW2",
+        "action": "Reuse the general corrected 124-condition collision and inhabited-path theorem, without source-only a5 shields."
+      },
+      {
+        "id": "W3",
+        "status": "checked",
+        "action": "Prove complete source-equivalent weighted reports and actual finite schedule bounds through verification, all failed outer attempts and fallback; distinguish API units, primitive prices and conditional paper averages.",
+        "repairSteps": [
+          "Reuse the checked generic/direct-field weighted reference accounting and complete all-attempt/fallback source correspondence; the old failed record-projection draft stays historical.",
+          "Reuse complete preparation and independent verification price producers with exact source results, all reached rejection branches and the proved 4352/88 and 2197/0 caps.",
+          "Reuse the 55-name complete measured source/cost receipt: actual incremental trials, complete reset selector and derived 43/73/1 unit prices, including all finite scan and short-circuit cases.",
+          "Reuse the measured complete result/collision and (n+1)*70,785,455 unit word-step theorem, including every failed attempt and computed zero-input fallback; the whole wrong-or-no-result event is empty.",
+          "W3 is accepted on its explicit word-step model with standard axioms only. Do not reopen these source/cost components while completing W4 primary-version/trial-law review and W5 scope acceptance."
+        ],
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/md4-full-work-source-checkpoint.json",
+          "sha256": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2",
+          "acceptanceField": "completeWeightedOuterWorkProved"
+        },
+        "remainingSubtasks": [],
+        "remainingFocusedHoursWithinExistingAllowance": [
+          0,
+          0
+        ],
+        "checkedPriceComponents": [
+          {
+            "receipt": "docs/benchmarks/md4-step-work-source-checkpoint.json",
+            "sha256": "f26943b0a7e699b85a6253cdfdd1cb66a60d33fb41e28131ed82072fd46f53ac",
+            "acceptanceField": "completeInitialWritesAndA5ScheduleProved"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-d5-work-source-checkpoint.json",
+            "sha256": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
+            "acceptanceField": "completeThroughD5ScheduleProved"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
+            "sha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
+            "acceptanceField": "completeThroughC5ScheduleProved"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-b5-work-source-checkpoint.json",
+            "sha256": "9a0d65dfc56618974c90aed68ec60bd86be93815ae2c42603ebf99feca40e3dd",
+            "acceptanceField": "completeThroughB5ScheduleProved"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-late-work-source-checkpoint.json",
+            "sha256": "aa14577cdcfda09ea9dc4fe856f752a6295ec744e720ef235b3b4daf1bed9255",
+            "acceptanceField": "completePreparation"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
+            "sha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
+            "acceptanceField": "completeVerifierScheduleProved"
+          },
+          {
+            "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+            "sha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+            "acceptanceField": "completeWordStepScheduleProved"
+          }
+        ],
+        "schedulePackets": [
+          {
+            "id": "W3.b-C5-six-branches",
+            "status": "checked",
+            "dependsOn": [
+              "checked-through-D5"
+            ],
+            "inputAnchors": [
+              "lean/MD4HostC5Replay55.lean",
+              "lean/MD4HostEarlyProgram55.lean",
+              "lean/MD4D5Bit18Work55.lean",
+              "lean/MD4BooleanWork55.lean",
+              "lean/MD4OptionWork55.lean"
+            ],
+            "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.c5 on that same block. Follow host branches 25, 26, 28, 29, 30, 31 in exactly that order. Derive finite forward/inverse caps from all actual guard reads, signed edits, repairs and post-replays; bound skip, ready-rejection and post-rejection paths and the optional-result chain, without assuming the requested price.",
+            "plannedEvidence": [
+              "docs/MD4_C5_WORK_COMPONENT.md",
+              "docs/benchmarks/md4-c5-work-source-checkpoint.json"
+            ],
+            "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+            "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+            "receipt": "docs/benchmarks/md4-c5-work-source-checkpoint.json",
+            "receiptSha256": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
+            "acceptanceField": "completeThroughC5ScheduleProved"
+          },
+          {
+            "id": "W3.b-B5-three-branches",
+            "status": "checked",
+            "dependsOn": [
+              "W3.b-C5-six-branches"
+            ],
+            "inputAnchors": [
+              "lean/MD4HostB5Replay55.lean",
+              "lean/MD4HostEarlyProgram55.lean",
+              "lean/MD4A5Work55.lean",
+              "lean/MD4BooleanWork55.lean"
+            ],
+            "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.b5 on that same block. Preserve the host branch order 28, 29, 31, every prefix read and signed repair, each inverse restoration, and all replay/postcheck decisions. Prove explicit finite forward/inverse bounds for each branch and their complete short-circuit composition, including rejected results.",
+            "plannedEvidence": [
+              "docs/MD4_B5_WORK_COMPONENT.md",
+              "docs/benchmarks/md4-b5-work-source-checkpoint.json"
+            ],
+            "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+            "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+            "receipt": "docs/benchmarks/md4-b5-work-source-checkpoint.json",
+            "receiptSha256": "9a0d65dfc56618974c90aed68ec60bd86be93815ae2c42603ebf99feca40e3dd",
+            "acceptanceField": "completeThroughB5ScheduleProved"
+          },
+          {
+            "id": "W3.b-late-A6-D6-C6",
+            "status": "checked",
+            "dependsOn": [
+              "W3.b-B5-three-branches"
+            ],
+            "inputAnchors": [
+              "lean/MD4ExecutableSource55.lean",
+              "lean/MD4HostProgram55.lean",
+              "lean/MD4A6Ordered55.lean",
+              "lean/MD4D6Ordered55.lean",
+              "lean/MD4C6Ordered55.lean",
+              "lean/MD4C6HighOrdered55.lean",
+              "lean/MD4BeforeC5Work55.lean"
+            ],
+            "requiredStatement": "For every block, prove a source-equivalent finite-price report for MD4ExecutableSource55.hostLate: three A6 steps, D6, two low-C6 steps and high C6. Follow the actual guard-free late host route, retaining the proved shield domain when relating it to checked alternatives. Compose with the complete C5-entry/C5/B5 reports to obtain MD4HostProgram55.program and explicit full preparation caps for every initial block.",
+            "plannedEvidence": [
+              "docs/MD4_LATE_WORK_COMPONENT.md",
+              "docs/benchmarks/md4-late-work-source-checkpoint.json"
+            ],
+            "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+            "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+            "receipt": "docs/benchmarks/md4-late-work-source-checkpoint.json",
+            "receiptSha256": "aa14577cdcfda09ea9dc4fe856f752a6295ec744e720ef235b3b4daf1bed9255",
+            "acceptanceField": "completePreparation"
+          },
+          {
+            "id": "W3.c-verifier-schedule",
+            "status": "checked",
+            "dependsOn": [
+              "W3.b-late-A6-D6-C6"
+            ],
+            "inputAnchors": [
+              "lean/MD4Path55Core.lean",
+              "lean/MD4HostProgram55.lean",
+              "lean/MD4CompleteWork55.lean",
+              "lean/Solution4_30.lean"
+            ],
+            "requiredStatement": "For every input in the declared mathematical representation domain, prove counted result equality for the actual stepWord/holds/condition-list checks and the independent padded-digest verifier. Derive explicit finite bounds from the reached indices, exceptional cases and short-circuit paths, including both complete padded digests of 64-byte messages. Separate forward/inverse steps from byte, bit, array and control work; do not assign the missing verifier price as a premise.",
+            "plannedEvidence": [
+              "docs/MD4_VERIFIER_WORK_COMPONENT.md",
+              "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
+            ],
+            "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+            "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+            "receipt": "docs/benchmarks/md4-verifier-work-source-checkpoint.json",
+            "receiptSha256": "b061540db513b36500068153059f06ac633c2c684879f58bc6e4cd8e5198f7df",
+            "acceptanceField": "completeVerifierScheduleProved"
+          },
+          {
+            "id": "W3.d-full-cost-composition",
+            "status": "checked",
+            "dependsOn": [
+              "W3.c-verifier-schedule"
+            ],
+            "inputAnchors": [
+              "lean/MD4CompleteWork55.lean",
+              "lean/MD4FiniteWork55.lean",
+              "lean/MD4SearchWork55.lean",
+              "docs/MD4_FULL_WORK_COMPONENT.md",
+              "docs/MD4_STEP_WORK_COMPONENT.md",
+              "docs/MD4_D5_WORK_COMPONENT.md",
+              "lean/MD4NaitoThird55.lean",
+              "lean/MD4PreparationWork55.lean",
+              "lean/MD4IndependentWork55.lean",
+              "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
+            ],
+            "requiredStatement": "For every finite outer input list, instantiate MD4CompleteWork55.complete_selection_schedule_bound with independently proved complete preparation and verification prices. Check that every selector term uses compatible units, retaining separate non-step costs. Join the same report with distinct ordinary padded collision correctness, all failed outer attempts and the zero-input fallback; no cached collision, average-case success assumption or unpriced whole-call parameter may replace these producers.",
+            "plannedEvidence": [
+              "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
+              "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
+            ],
+            "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+            "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass.",
+            "executionSteps": [
+              {
+                "step": 1,
+                "action": "Instrument naitoIncrementalCandidate and its actual selected-bit fold; derive the fixed prefix/inverse-repair contribution and per-bit forward-step contribution for every block and bit list."
+              },
+              {
+                "step": 2,
+                "action": "Instrument both actual tail prefix reads at indices 35 and 36, including short-circuit rejection; derive the complete tail-test cap and preserve the reset-based selector source result."
+              },
+              {
+                "step": 3,
+                "action": "Prove the complete selector report is bounded using the existing finite trial/edit-count theorems. Check the proposed 43/73/1 units from the source counters rather than their old price definition."
+              },
+              {
+                "step": 4,
+                "action": "Compose proved preparation 4440 and verifier 2197 unit-step caps with that selector budget over every finite outer list and the zero-input fallback. Join distinct ordinary padded collision correctness and retain separate non-step operations."
+              },
+              {
+                "step": 5,
+                "action": "Compile each new source, query every literal endpoint and pin all unchanged dependencies. Accept W3 only when its full source/cost theorem and result/counter correspondence pass, then continue W4/W5 without reopening accepted components."
+              }
+            ],
+            "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+            "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+            "acceptanceField": "completeWordStepScheduleProved"
+          }
+        ],
+        "receipt": "docs/benchmarks/md4-complete-schedule-source-checkpoint.json",
+        "receiptSha256": "4e2e1a337ee0416d95b6efe2a356213c50442a47d2369febdf9c39861c0ab0f8",
+        "acceptanceField": "completeW3"
+      },
+      {
+        "id": "W4",
+        "status": "checked",
+        "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
+        "repairSteps": [
+          "Reuse the 15-name checked conditional probability/expectation component: measure-valued failure-prefix contractions, exact 4282/309/2^19 tails, finite weighted expected extra count at most three and conditional affine expected work; all distribution and price hypotheses remain explicit.",
+          "Reuse both hash-pinned primary review records and the new current-Wang visual comparison; use the working version matrix to map all required English/Japanese/published sections and all 21 published tables to exact checked declarations and domains.",
+          "Reconcile condition/modifier/free-bit tables and worked compression/full-digest words. Keep raw-PDF/visual availability separate from indexed primary-text review, and do not repeat unavailable download attempts or invent version hashes.",
+          "Connect confirmed errors to algebraic counterexamples and classify the remaining published extraction ambiguities conservatively; only accept W4 after every required matrix row, law, example and erratum disposition is checked."
+        ],
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+          "sha256": "c08473bad7bc4910265a32fed578174d8c64a72bf843d7db5b15940af9bde4c7",
+          "acceptanceField": "conditionalPaperLawsProved"
+        },
+        "remainingSubtasks": [
+          "W4.b-version-table-example-matrix",
+          "W4.c-confirmed-suspected-errata-join"
+        ],
+        "receipt": "docs/benchmarks/paper-scope-p19-p20.json",
+        "receiptSha256": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
+        "acceptanceField": "completeW4"
+      },
+      {
+        "id": "W5",
+        "status": "checked",
+        "action": "Create exact P19-P20 result/domain/name/receipt/work/law/errata rows; accept only after W1-W4 pass and all required pure mathematics is covered.",
+        "receipt": "docs/benchmarks/paper-scope-p19-p20.json",
+        "receiptSha256": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
+        "acceptanceField": "completeW5"
+      }
+    ]
+  },
+  "currentUnitTask": "R10.4b.5"
 }

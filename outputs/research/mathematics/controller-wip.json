@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T15:46:55.878805+00:00",
+  "recordedAtUtc": "2026-11-15T16:18:37.777381+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "1b54e84bd11263c5ecad480aa839ec273ac17f7d874c88763761c025a3fe1415",
+  "planSha256": "4e7f709f8a6c178793b46c0f9f13db849870fe9e5ab4f9e7e350be6317208fe8",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/md4-paper-laws-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/paper-scope-p19-p20.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/MD4_PAPER_LAWS_WORK.md",
+  "currentProofMap": "docs/PAPER_SCOPE_P19_P20_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -468,7 +468,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4b.4/W4.b-version-matrix: attach exact checked declaration/receipt/domain rows to all required Wang/Naito recipes, corrections, worked examples and laws in docs/MD4_PRIMARY_VERSION_REVIEW.md, including published Tables 9-21. Reuse the 15-name conditional law/expectation receipt, retain raw/visual evidence qualifications and reconcile confirmed/suspected errata before W4/W5 acceptance.",
+  "nextConcreteAction": "R10.4b.5/R1: map P21-P24 to exact accepted RC4 population hypotheses, scoring/moment declarations and cached-table provenance. Continue R2 whole-failure event split and R3 acceptance, then .6 nine-paper join. No new experiments.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -496,8 +496,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    8.5,
-    18.5
+    6.5,
+    13.5
   ],
   "forecastScope": "Ten remaining acceptance rounds, 32 pending units; 12-26 low-confidence focused hours plus build waits. Includes the bounded arbitrary-prefix input-freshness repair. Reforecast at P16-P18 acceptance.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1460,7 +1460,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-15: R10.4b.4/W4 conditional laws/expectations pass in 15 exact names: measure tails for 4282/309/2^19 checks, weighted finite tail identity, expected extra count at most three and conditional affine expected work. Current-Wang tables 2/5/6 visually match the earlier transcription; primary version matrix is retained as incomplete. Next R10.4b.4/W4.b-version-matrix. Ten rounds/31 units and the full 8.5-18.5-hour allowance plus build waits remain.",
+  "planRevision": "2026-11-15: R10.4b.4/W1-W5 accepted: 29 bundles/109 selected declarations, all 21 published Naito tables and 14 errata/model dispositions, reusing twelve receipts with 2817 unique checked names. Next R10.4b.5/R1. The complete remaining plan has 10 rounds/30 units/90 ordered actions; reuse-only allowance 6.5-13.5 focused hours plus build waits. Full goal remains active.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -1903,7 +1903,7 @@
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
   },
-  "remainingExecutionWorkUnits": 31,
+  "remainingExecutionWorkUnits": 30,
   "executionWorkUnitsByRound": {
     "R10.4b": 6,
     "R10.4c": 4,
@@ -1916,7 +1916,7 @@
     "R11.4": 3,
     "R11.5": 3
   },
-  "nextExecutionTask": "R10.4b.4",
+  "nextExecutionTask": "R10.4b.5",
   "forecastReview": {
     "reason": "Checked E1-E3 components expose the need to exclude bridge inputs already queried by an arbitrary prefix; add 0.5-1.5 hours for bounded fresh allocation/field room.",
     "currentFocusedHours": [
@@ -2475,7 +2475,8 @@
   "completedWithinCurrentRoundTasks": [
     "R10.4b.1",
     "R10.4b.2",
-    "R10.4b.3"
+    "R10.4b.3",
+    "R10.4b.4"
   ],
   "currentR104bRepresentationComponent": {
     "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
@@ -2851,8 +2852,8 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "1e724c37d21b47b22b1930db2d10f93518435b3f258f8364f9c46e034cb88b5a",
-  "currentMathematicalSubstep": "R10.4b.4/W4",
+  "executionContractsSha256": "a8a008300ed994758942d6a5218f74f3089630c231e50303d5b00d144646419a",
+  "currentMathematicalSubstep": "R10.4b.5/R1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
   "actualGeneratedSolverProcessRefinementProved": true,
@@ -2870,7 +2871,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "R10.4b.4/W4.b-version-matrix",
+  "nextInternalMathematicalTask": "R10.4b.5/R1",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2886,7 +2887,7 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4b.4/W4.b-version-matrix",
+  "nextInternalTask": "R10.4b.5/R1",
   "currentMathematicalNextContract": "Complete the working primary-version/table/example/errata matrix against exact checked theorem declarations and receipt pins, preserving conditional sampling and affine work models. Include all 21 published tables, confirmed algebraic errors and conservative extraction dispositions. English raw/visual checks remain explicitly unavailable, separate from indexed primary-text evidence.",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
@@ -3067,7 +3068,7 @@
   "currentMD4PaperExtensionsReceipt": "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
   "currentMD4JoinedNames": 2064,
   "currentMD4NewCheckedNames": 23,
-  "currentMD4ImmediateNextStep": "R10.4b.4/W3.c-verifier-schedule, then W3.d full cost composition and W4/W5 acceptance.",
+  "currentMD4ImmediateNextStep": "accepted; reuse P19-P20 scope; next R10.4b.5/R1",
   "currentMD4WorkWrapperStatus": "Checked source-equivalent full weighted accounting. Complete primitive preparation/verifier prices remain open.",
   "currentMD4PaperFrontier": "R10.4b.4/W3.b: complete initial/A5/D5 source schedules checked through C5 entry; C5/B5/late prices remain open.",
   "currentMD4Paper124LastSourceCheck": {
@@ -3167,11 +3168,7 @@
       "MD4Paper124Collision55": "d0e01dabb4dd62416157c9324360792909b139d2c2372e11998976540f8d9583"
     }
   },
-  "currentUnitCheckedSubsteps": [
-    "W1",
-    "W2",
-    "W3"
-  ],
+  "currentUnitCheckedSubsteps": [],
   "currentMD4Paper124Receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
   "currentMD4Paper124CheckedNames": 239,
   "currentMD4CheckedReceiptUnionNames": 2817,
@@ -4358,5 +4355,12 @@
   "currentMD4ActualOptimizedAverageProved": false,
   "currentMD4PrimaryVersionWorkingMap": "docs/MD4_PRIMARY_VERSION_REVIEW.md",
   "currentMD4PrimaryVersionWorkingEvidence": "outputs/research/mathematics/md4-version-comparison-wip.json",
-  "currentMD4FreshJoined2817Query": false
+  "currentMD4FreshJoined2817Query": false,
+  "completeR104b4": true,
+  "currentMD4ScopeReceipt": "docs/benchmarks/paper-scope-p19-p20.json",
+  "currentMD4ScopeAccepted": true,
+  "currentMD4ScopeResultBundles": 29,
+  "currentMD4ScopeMappedExactNames": 109,
+  "currentMD4CompleteW4": true,
+  "currentMD4CompleteW5": true
 }

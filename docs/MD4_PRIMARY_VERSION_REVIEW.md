@@ -1,9 +1,11 @@
-# Wang/Naito primary-version comparison: working matrix
+# Wang/Naito primary-version comparison
 
-**W4 remains open.** The conditional probability/expectation transport is
-checked in the [15-name component](MD4_PAPER_LAWS_WORK.md). This matrix
-records primary evidence and the remaining version/table/name acceptance;
-it is not the final P19-P20 scope receipt.
+**W4/W5 are accepted on the stated mathematical domains** in the
+[P19-P20 scope receipt](benchmarks/paper-scope-p19-p20.json).
+The [scope map](PAPER_SCOPE_P19_P20_WORK.md) joins 29 result bundles,
+109 selected exact endpoints and twelve component receipts whose checked
+name union is 2,817. The primary evidence below retains its original
+review modes and limits. No fresh joined query or full build is claimed.
 
 ## Version identities and review limits
 
@@ -74,15 +76,23 @@ The [conditional law proofs](MD4_PAPER_LAWS_WORK.md) state the stronger
 history-wise contraction needed for the displayed repetition bound. They
 do not infer it from marginal quarter-success observations.
 
-## Remaining W4/W5 acceptance
+## Checked W4/W5 acceptance
 
-1. Attach exact checked declaration/receipt rows to every recipe family,
-   correction, example and law in this matrix, with its guard/domain.
-2. Reconcile confirmed errors and unresolved extraction questions in the
-   final errata register without claiming unavailable English visual checks.
-3. Accept W4 only after that result-level matrix is checked; issue W5's
-   P19-P20 scope receipt afterward. Preserve the corrected 124-condition
-   theorem, complete source/cost receipt, explicit laws and honest cost models.
+1. The scope receipt attaches exact declaration blocks and checked receipt
+   references to every recipe family, correction, example and law, with
+   its guard/domain. Its published-chapter map covers Tables 1-21.
+2. Fourteen dispositions separate confirmed local errors, author-reported
+   corrections, four unresolved extraction questions and two explicit model
+   limitations. Unavailable English visual checks remain unavailable.
+3. The corrected 124-condition theorem, complete source/cost receipt and
+   conditional trial/expectation laws pass. W4/W5 close this scoped unit;
+   actual sampling laws and optimized averages are not promoted to theorems.
+
+The receipt's input/output correspondence uses the explicit
+`sourceProgram initial = some prepared` result. Unlinked existential
+stage-witness statements alone are not counted as source reachability.
+Every selected declaration is recorded with its entire type and proof
+block, preventing a `let :=` inside a type from truncating the statement.
 
 The new Wang review renders are removed after inspection. Their hashes,
 reviewed pages and observations remain in the working evidence; the

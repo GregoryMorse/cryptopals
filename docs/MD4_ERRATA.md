@@ -1,5 +1,14 @@
 # Wang and Naito MD4 notes and errata
 
+Current mathematical scope acceptance: the
+[P19-P20 receipt](benchmarks/paper-scope-p19-p20.json) joins all required
+modifier/collision results, the complete supported source work, explicit
+paper laws and 14 version-specific errata/model dispositions. The
+[primary matrix](MD4_PRIMARY_VERSION_REVIEW.md) includes the full published
+chapter through Table 21. Four extraction/layout observations remain
+unconfirmed; they are not added to the confirmed print-error list. Older
+open-stage notices below describe their historical checkpoints.
+
 The current solver no longer relies on the paper's idealized `1/4` success
 probability for termination. After capped random trials, it runs the same
 Wang/Naito algorithm on an all-zero input block. Lean proves that source's

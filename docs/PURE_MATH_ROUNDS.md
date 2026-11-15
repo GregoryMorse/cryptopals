@@ -1,146 +1,84 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after the **15-name conditional paper-law/expectation check**.
-The 55-name complete measured MD4 source/cost composition is accepted in
-`2066bec1`. Preparation and earlier stages remain accepted in
-`09c1f47e`, `8793770e`, `fac1f844` and `0c58b71d`. **W3 is checked.**
-Next: **R10.4b.4/W4.b**, primary-version/table/example/errata matrix;
-the parent paper acceptance gate remains open.
-The corrected 124-condition MD4 collision is proved in 27 new modules with
-239 exact checked names. W4-W5 remain open. P16-P18 already pass with
-19 required-result bundles and a joined standard-axiom query of 597 exact
-names in 50 root modules. The actual streaming dynamic source, bounded
-fallback, manual root budgets, complete failure/cost composition and
-confirmed indexing errata are checked. Reuse the accepted manifest; do
-not reopen this completed construction gate without exact contrary evidence.
+Updated 2026-11-15 after **R10.4b.4 / Wang-Naito acceptance**.
+W1-W5 pass in the [29-bundle scope receipt](PAPER_SCOPE_P19_P20_WORK.md):
+109 selected exact declarations, all published Naito Tables 1-21,
+14 errata/model dispositions and twelve component receipts covering a
+union of 2,817 checked names. The corrected 124-condition collision,
+complete source/fallback result and supported word-step bound pass.
+Conditional paper laws remain explicit; actual sampling and optimized
+average are not claimed. This is a reused receipt union, not a new global
+query or fresh combined build. The published baseline remains 8,691.
+
+**Next: R10.4b.5/R1**, cached conditional RC4 paper/hypothesis review,
+then R10.4b.6's nine-paper join. No exhaustive experiment is scheduled.
 
 This is the authoritative **pure mathematics** plan.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
-The full 1-66 goal stays active with delegated implementation obligations.
-
-The [execution contracts](benchmarks/pure-math-execution-contracts.json)
-specify **all 31 pending work units**: exact statements, dependencies,
-existing input files, outputs, validation, rejection conditions and
-individual allowances. Every card below has a commit/resume boundary.
-Continue in order to whole acceptance gates, rather than stopping after
-individual helper lemmas. The plan checker verifies this complete schedule.
+The broader 1-66 goal remains active with separate delegated obligations.
 
 ## Execution procedure for the entire remaining queue
 
-The ten rows in the acceptance register are the finish sequence. Their
-31 pending unit contracts now each contain **ordered execution steps**,
-existing inputs, exact claims, output paths, rejection conditions and a
-commit boundary. Read the current unit and its inputs; execute its steps,
-validate its full exit, then continue directly to the next unit. Completed
-components remain reusable evidence inside an open parent round.
+There are **10 acceptance rounds and 30 pending work units**. Every
+remaining mathematical obligation and final publication check is assigned
+below. The [agent execution plan](PURE_MATH_EXECUTION.md) expands all 30
+units in order into their actual statements, inputs, execution steps,
+validation, rejection conditions, outputs and commit boundaries. Its
+machine-readable source is the
+[execution contracts](benchmarks/pure-math-execution-contracts.json).
+The plan checker verifies counts, order, dependencies and allowance sums;
+it does not certify mathematical proofs.
 
-The current internal sequence is explicit in the contracts and the
-[MD4 worksheet](MD4_PAPER_SCOPE_WORK.md): W1 source closure and W2 corrected
-paper collision and W3 complete source-shaped word-step work pass; W4 primary-version
-and trial-law reconciliation, then W5 P19-P20 acceptance remain. W4's
-conditional measure and finite expected-count/work transport now passes
-in the [15-name component](MD4_PAPER_LAWS_WORK.md); the
-[working version matrix](MD4_PRIMARY_VERSION_REVIEW.md) still needs its
-complete result-level declaration/receipt and errata join. The pinned
-failed W3 draft is historical diagnostic evidence. Generic accounting and
-the direct-field concrete adapter now pass in the
-[34-name component](MD4_FULL_WORK_COMPONENT.md). Continue with the exact
-preparation/verifier schedule-price tasks in the MD4 worksheet. The
-[60-name first-round/A5 component](MD4_STEP_WORK_COMPONENT.md) now proves
-those complete initial stages. The [90-name D5 component](MD4_D5_WORK_COMPONENT.md)
-also checks the complete C5-entry result and its 1632/60 step bound. The
-[91-name C5 component](MD4_C5_WORK_COMPONENT.md) now proves all six C5
-branches and complete initial preparation through C5 at 3282/70 steps.
-The [65-name B5 component](MD4_B5_WORK_COMPONENT.md) now proves all three
-B5 branches and the complete initial pipeline through B5 at 3822/70.
-The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) now
-proves all remaining modifiers and complete host/executable preparation,
-at most 4352 forward/88 inverse steps for every input. The
-[48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) now proves
-the exact independent-check result and its complete 2197/0 price for every
-candidate, including both padded digests and all early rejections. The
-remaining cost composition now passes in the
-[55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md).
-For every finite list, the measured program has the exact host result,
-a distinct padded-digest collision and at most `(n+1)*70,785,455` unit
-word steps, including every failed attempt and the computed fallback.
-Its whole wrong-or-no-result event is empty. W3 is checked on this
-supported operation model; paper-average and non-step costs stay distinct.
+Execute consecutive units through complete acceptance gates. One round
+means its full accepted artifact, not a short agent turn or a helper lemma.
+Commit each coherent checked package while retaining the same open frontier
+across context boundaries. Reuse exact-hash evidence; rebuild only a changed
+source's affected closure until R11's single fresh combined build.
 
-The five registered W3 packages have individual source anchors, quantified
-claims, planned evidence and commit boundaries in the contracts and the
-[MD4 worksheet](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages). Their order is
-C5's six branches, B5's three branches and complete late/preparation work
-(checked), the verifier (checked), then full cost composition (checked).
-No W3 package remains pending; continue with W4/W5 paper acceptance.
-These packages refine the existing W3 unit;
-they do not inflate the round count or count as accepted proof work.
+The order is conditional RC4 and the nine-paper join; finite groups,
+coordinates/signs, Schoof/SEA/eta and lattices; fields, factorization and
+linear maps; the exact 43-paper and 66-challenge probability/errata union;
+complete complexity acceptance; then five reproducible publication rounds.
+The mathematical parent claims retain their actual admission, rank,
+separation, distribution and cost premises. Native/oracle interpretation
+remains in the explicit delegated handoff.
 
-After that, finish the conditional RC4 review and nine-paper join before
-advancing to curve/sign/lattice mathematics, fields/linear maps, all 43
-papers and all 66 challenge dispositions, complete complexity acceptance,
-and the five release rounds. No cybersecurity implementation is added to
-this queue. Required algebra/probability remains here; concrete oracle and
-host interpretation is listed in the exact delegated handoff.
+For each accepted stochastic route, identify the whole bad event, trial
+law, constants, finite cap and union allocation. Count wrong, no answer,
+true-candidate rejection, calibration rejection, exhaustion and failed
+fallback whenever they apply. Total failure must be at most `2^-128`
+under the stated premises. For a deterministic route, prove the bad event
+empty on its actual domain. Empirical data supports a population hypothesis;
+it does not turn that premise into an unconditional theorem.
 
-An unknown required pure-mathematics result cannot be closed by a scope
-note. Before further proof work, state its quantified theorem, domain,
-missing premise, reusable dependencies, affected gate and bounded repair
-steps; update the estimate explicitly. At an allowance overrun, preserve
-the evidence and reprice that named repair. Do not weaken the mathematical
-claim or restart an already accepted construction without contrary evidence.
+An evidenced required mathematical omission gets a quantified statement,
+domain, missing premise, reusable dependencies, affected gate, bounded
+repair steps and revised allowance before work continues. A scope note
+cannot close it. Do not reopen accepted constructions without exact
+contrary evidence or silently add an open research problem to an audit.
 
-Use one compiler and commit every coherent checked package. Reuse source
-checks by exact hash until the single R11 fresh combined build. Record
-source/compiler time separately from focused work and waits. Use medium
-reasoning for mechanical mapping and transport; reserve deeper work for
-new invariants or inequalities. Keep real progress moving across component
-and context boundaries without requesting routine confirmation.
+Use Lean 4.35.0-rc3 and one owned compiler; never edit its live source/import
+closure. Prefer 2048 MiB, with retained failure or identical-import evidence
+before a larger cap. Memory is a convenience, not a weakened acceptance
+criterion. Separate compiler time, waiting time and unmeasured focused work.
+Use medium reasoning for mechanical mapping/transport and deeper analysis
+for new invariants. No subagents, new exports or global native runners are
+part of this mathematical plan.
 
-The final exit requires all 43 paper scopes, exactly 66 challenge rows,
-whole wrong-or-none probability allocations at most `2^-128` under every
-stated law, supported cost domains, confirmed/suspected errata, a fresh
-source/name/standard-axiom receipt and a reproducible handoff. A conditional
-population premise remains visible. It is never relabelled an unconditional
-empirical proof. Close the mathematics workstream only when those exits
-pass; the broader goal remains open for separate delegated obligations.
-
-### Immediate execution after complete cost acceptance
-
-Finish these acceptance obligations consecutively inside R10.4b.4:
-
-W3.d is checked: source-refined trial construction, per-bit edits and
-tail checks prove the actual 43/1/73 schedule units. Complete preparation
-4440 and verification 2197 are substituted into both the independently
-measured program and the accepted weighted reference budget. Reuse this
-receipt instead of reopening the completed source/cost construction.
-
-1. **W4.b:** finish the Wang/Naito version/table/correction/example matrix.
-   Map each probability to its exact event and stated sampling/dependence
-   law. Keep conditional paper averages separate from the proved complete
-   finite implementation budget and deterministic fallback guarantee.
-   Reuse the checked conditional measure tails, finite weighted tail-sum
-   identity, expected extra count at most three, and conditional expected
-   work bound. Do not reopen that law transport. Include all published
-   appendix Tables 9-21, with every recipe's actual guard/domain.
-2. **W5:** validate and commit every required P19-P20 result row, exact
-   name, premise, erratum and receipt before accepting R10.4b.4.
-3. **R10.4b.5-.6:** reconcile the accepted cached RC4 hypothesis and full
-   failure-event split, then join all nine P16-P24 paper scopes. Reuse the
-   accepted numerical evidence; no exhaustive RC4 rerun belongs here.
-
-After the round's nine-paper manifest passes, follow R10.4c through R11.5
-in the acceptance register. The 31 contracts below remain the complete
-remaining queue; these internal steps add no rounds or work units. Every
-round ends with its acceptance artifact and commit, not a helper count.
+The completed [MD4 worksheet](MD4_PAPER_SCOPE_WORK.md) and its W1-W5
+contracts are retained as history. They no longer occupy the active work
+queue. The full source returns a distinct padded collision with work at
+most `(n+1)*70,785,455` word steps for every finite list, including computed
+fallback, with an empty whole-failure event. Conditional paper averages
+are separate. Do not restart this completed construction to prepare RC4.
 
 ## Current position and fixed order
 
 **10 execution rounds remain, in two milestones: R10 -> R11.**
 **R0-R9, R10.1-R10.3, both P15 repairs and R10.4a are source-closed. Next: R10.4b.**
-**31 unchecked work units remain in the ten rounds.** The stable cards
-contain 34 registered units; R10.4b.1-R10.4b.3 now pass. Next task: **R10.4b.4**.
+**30 unchecked work units remain in the ten rounds.** The stable cards
+contain 34 registered units; R10.4b.1-R10.4b.4 now pass. Next task: **R10.4b.5**.
 The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
 and plan checker enforce the exact order and remaining count. Completion
 of a unit does not close its acceptance round.
@@ -173,17 +111,12 @@ rounds retain their unfinished gate across context boundaries.
 | 2 | R11: fresh combined source/name/axiom/hash audit and handoff | Mathematical publication | Final inventory, registration and build duration |
 
 The fixed base inventory was 30 acceptance exits; ten remain. Both
-additional P15 repair exits pass and C2 is inactive. The remaining
-allowance is **8.5-18.5 focused hours plus build waits**, with low
-confidence. P16-P18 acceptance retires exactly its 4.5-9.5-hour reserve
-from the prior 12-26-hour envelope. No other allowance is retired and
-component theorem counts are not percentages complete. The subsequent MD4
-audit found two extra source shields in the old theorem, adding a bounded
-1-2-hour repair reserve. That repair is now checked in the
-[124-condition receipt](MD4_PAPER124_WORK.md). The open .4 gate retains
-its complete allowance until W3-W5 pass; a component theorem count does not
-retire a round budget. The envelope stays **8.5-18.5**, with no new round
-or work unit.
+additional P15 repair exits pass and C2 is inactive. Accepting Wang/Naito
+retires exactly the completed .4 unit's **2-5-hour** allowance, leaving
+**6.5-13.5 focused hours plus build waits** across the pending contracts.
+This is a low-confidence reuse-only allowance, not measured work or a
+completion deadline. The prior 8.5-18.5-hour envelope is historical.
+No parent round closes merely because this one work unit passed.
 
 This forecast assumes the later paper audit can reuse the existing
 proofs. An evidenced required omission must get an exact statement,
@@ -274,7 +207,7 @@ its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
 **Execution priority:** all curve mathematics through R10.3 and both P15
 repairs and the P1-P15 manifest are checked. Complete R10.4b's nine-ID
-manifest, continuing with Wang/Naito, and retain all accepted law/domain distinctions. Finish the next round in
+manifest, continuing with cached conditional RC4, and retain all accepted law/domain distinctions. Finish the next round in
 register order without routine confirmation. A helper or compiler invocation
 is progress; complete its parent acceptance check before advancing. Keep one
 active mathematical frontier and one owned local compiler. Use waits for
@@ -287,7 +220,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4b | 3–6.5 | Complete MD4 work/version acceptance, conditional RC4 and nine-paper manifest |
+| R10.4b | 1–1.5 | Cached conditional RC4 review and nine-paper manifest; MD4 scope is accepted |
 | R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
@@ -297,11 +230,11 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **8.5–18.5 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
+| **Total** | **6.5–13.5 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
-There are **34 registered work units inside 10 acceptance rounds; 31 are unchecked**. Every
+There are **34 registered work units inside 10 acceptance rounds; 30 are unchecked**. Every
 worksheet has ordered task IDs, exact stop evidence, a resume boundary and
 a commit boundary. The four paper rounds additionally have 43 result-level
 rows. Work units are bounded checkpoints within substantial acceptance
@@ -309,7 +242,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4b | .4 Wang/Naito, .5 conditional RC4, .6 nine-paper acceptance | 3 | `paper-scope-p16-p24.json` |
+| R10.4b | .5 conditional RC4, .6 nine-paper acceptance | 2 | `paper-scope-p16-p24.json` |
 | R10.4c | .1 finite search/coordinates, .2 Schoof/SEA/eta, .3 lattices/signs, .4 thirteen-paper acceptance | 4 | `paper-scope-p25-p36.json` |
 | R10.4d | .1 fields/linear maps, .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance | 3 | `paper-scope-p37-p41.json` |
 | R10.4e | .1 exact 43-paper union, .2 all 66 challenge dispositions/budgets, .3 errata reconciliation | 3 | `paper-scope-all-43.json` |
@@ -319,13 +252,13 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 | R11.3 | .1 fresh serial build, .2 failure repair/exact-name audit, .3 checked build publication | 3 | `mathematics-release-source-checkpoint.json` |
 | R11.4 | .1 release completeness, .2 isolated arithmetic evidence, .3 reproducible manifest | 3 | `mathematics-release-manifest.json` |
 | R11.5 | .1 ledger consistency, .2 exact delegated handoffs, .3 final mathematical publication | 3 | `mathematics-release-handoff.json` |
-| **Total** | Full IDs and acceptance contracts are in the cards below. | **31** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
+| **Total** | Full IDs and acceptance contracts are in the cards below. | **30** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
 
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 8.5-18.5-hour allowance was reviewed at
-P16-P18 acceptance. Update it at each subsequent round exit; unexpected
+compiler run. The current 6.5-13.5-hour allowance follows
+P19-P20 acceptance. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
 context boundaries.
@@ -607,23 +540,17 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    do not restart exhaustive RC4 or claim samples prove an unconditional
    uniform-key law. Audit the conditional event split and cached evidence.
 
-#### Corrected paper-path repair inside R10.4b.4
+#### Accepted Wang/Naito work inside R10.4b.4
 
-Follow [the exact W1-W5 worksheet](MD4_PAPER_SCOPE_WORK.md).
-W1's existing-corpus checkpoint checks 151 source modules and 2,041 exact
-names. W2 is now checked in [27 modules/239 exact names](MD4_PAPER124_WORK.md):
-the corrected **124-condition** path implies distinct messages with equal
-ordinary padded MD4 digests. The two extra a5 source shields are absent;
-the path is inhabited. Existing stronger source/host receipts are unchanged.
-The 239 names and previous 2,064-name query form a disjoint receipt union,
-not a new global publication or fresh joined query. Continue W3, then W4-W5.
-
-Allow **1-2 additional focused hours** for this exact repair. The .4 unit
-therefore retains **2-5 hours**, including its original 1-3-hour audit
-allowance. W3 attaches complete counted-search/work reports; W4 reconciles
-primary versions, errata and explicit trial laws; W5 accepts the exact
-P19-P20 result matrix. No missing mathematical proof is delegated to native
-work, and no paper gate closes merely by recording this gap.
+The [W1-W5 worksheet](MD4_PAPER_SCOPE_WORK.md) is fully checked in the
+[P19-P20 scope receipt](PAPER_SCOPE_P19_P20_WORK.md). It includes the
+corrected 124-condition implication without source-only shields; every
+required modification/carry/selector family; all published appendix
+Tables 9-21; complete source/cost/fallback results; conditional probability
+and finite expectation transport; primary versions, examples and errata.
+The twelve component receipts cover 2,817 unique names; no fresh joined
+query or global publication is claimed. Its former 2-5-hour allowance is
+retired only now that the full scoped unit passes. Continue at .5.
 
 #### Ordered execution worksheet
 
@@ -634,7 +561,7 @@ work, and no paper gate closes merely by recording this gap.
 | R10.4b.1 | CHECKED: prove source-shaped finite collision and bridge search. | The 47-name counter/cache receipt plus the 51-name search receipt check encoding, cache equivalence, soundness, exact rejection and same-state completion. Cross-image success still requires an actual intersection or explicit law. |
 | R10.4b.2 | CHECKED: couple complete construction controllers to work/storage accounting. | The 267-name joined receipt checks generated chains/stages/diamond, cached state advancement, all doubled attempts/preprocessing/verification and explicit payload/dense/sparse counts. Native counter/admission follow-up is named separately. |
 | R10.4b.3 | CHECKED: accept all P16-P18 mathematical scopes. | The 19-bundle manifest joins 597 exact names in 50 root modules, including actual dynamic matching, streaming, manual budgets, complete costs, conditional wrong-or-none bounds and primary errata. Concrete AES laws/native ports remain delegated. |
-| R10.4b.4 | Audit P19-P20 and repair the corrected paper path. | Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata. |
+| R10.4b.4 | CHECKED: accept all required P19-P20 mathematics. | The 29-bundle receipt maps 109 selected exact declarations, all 21 published tables, complete source/work/fallback, conditional laws and 14 errata/model dispositions against twelve checked components. |
 | R10.4b.5 | Audit P21-P24 and conditional RC4 probability. | Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence. |
 | R10.4b.6 | Validate and commit the nine-ID manifest. | All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job. |
 
@@ -774,12 +701,12 @@ These completed steps used the former .3 planning reserve of
 fresh-coordinate laws remain explicit premises, with no desired numeric
 tail supplied as a whole-solver assumption and no concrete AES law inferred.
 
-**Current execution:** continue R10.4b.4 Wang/Naito, then .5 conditional
-RC4 and .6 nine-ID acceptance. Allow 1-3, 0.5-0.75 and 0.5-0.75 focused
-hours respectively before the added paper-path repair. With its 1-2-hour
-allowance, retain **3-6.5 hours** for the remaining R10.4b work, plus
-build waits. This assumes reuse; an evidenced missing pure-math statement
-needs its own bounded estimate. No exhaustive RC4 or unrelated curve rebuild.
+**Current execution:** finish R10.4b.5 conditional RC4, then .6 nine-ID
+acceptance. Each retains 0.5-0.75 focused hours, for a remaining R10.4b
+allowance of **1-1.5 hours** plus build waits. This assumes reuse of accepted
+conditional proofs and cached evidence. A required missing mathematical
+statement needs its own bounded repair and revised estimate. No exhaustive
+RC4 run or unrelated curve rebuild belongs here.
 
 **Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
 
@@ -1302,7 +1229,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
   after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
   It checks round order, detailed cards, 43 paper IDs, allowance sums and
   local links plus existing input anchors and explicit exit checks. It also
-  checks all 31 pending detailed execution contracts, consecutive dependencies,
+  checks all 30 pending detailed execution contracts, consecutive dependencies,
   protected-file exclusion, per-unit budget sums and the five current
   completed probability substeps. It
   does not certify mathematical proofs or close a round. Refresh the

@@ -1,18 +1,20 @@
 # R10.4b.4: Wang/Naito mathematical acceptance
 
-**Open parent gate; W1-W3 accepted. Next: W4.** The corrected paper
-collision uses only the 124 required conditions and complete supported
-word-step accounting passes. Primary-version/trial-law reconciliation and
-the P19-P20 result matrix remain. No acceptance manifest for the whole paper scope is issued yet.
-Native implementation/global challenge runners stay outside this workstream.
+**W1-W5 and this scoped unit are accepted** in the
+[29-bundle receipt](PAPER_SCOPE_P19_P20_WORK.md). The complete corrected
+path/source/work/law/version matrix passes, including all published
+Tables 1-21. This worksheet retains the construction history and exact
+source anchors. No full-paper or actual-sampling claim is added.
+Next: R10.4b.5/R1 conditional RC4; the broader R10.4b gate remains open.
+Native implementation/global challenge runners stay outside this lane.
 
 | Step | Status and exact work | Acceptance evidence |
 | --- | --- | --- |
 | W1 | Checked: existing differential, correction, selector, verifier and deterministic-completion closure. | [151-source checkpoint](MD4_PAPER_SOURCE_CHECKPOINT.md): 144 rebuilt, seven shared exact-hash sources reused; 2041 existing names, standard axioms only. |
 | W2 | Checked: corrected paper path without the two source-only a5 shields. | [27-source/239-name checkpoint](MD4_PAPER124_WORK.md), committed in `84c49018`. Every 16-word block satisfying the 122 printed conditions plus Naito's two fixes yields distinct manually encoded messages with equal ordinary padded MD4 digests. |
 | W3 | Checked: complete source-equivalent word-step accounting, selector prices, every failed attempt and computed fallback. | [55-name complete schedule](MD4_COMPLETE_SCHEDULE_WORK.md): exact full source result, collision correctness, at most `(n+1)*70,785,455` unit word steps and an empty whole wrong-or-no-result event. Distinguish non-step costs and conditional paper averages. |
-| W4 | Pending: reconcile every required primary version, correction and trial law. | Exact version/page/table mapping, confirmed algebraic errata, worked examples and explicit unproved fair-bit/related-trial laws. Classify cached website printouts separately from actual papers. |
-| W5 | Pending: publish the exact P19-P20 result matrix and acceptance. | Every required result has domain, exact names, source/receipt hashes, cost units, trial law and errata. W1-W4 must pass; only then advance to R10.4b.5. |
+| W4 | Checked: required primary versions, corrections, examples and trial laws. | All 21 published tables, exact declaration/guard/domain rows and 14 errata/model dispositions; raw/visual retrieval limits remain explicit. |
+| W5 | Checked: exact P19-P20 mathematical scope accepted. | The 29-bundle receipt verifies twelve component receipts, a union of 2817 checked names and 109 selected declarations; next is R10.4b.5. |
 
 ## Accepted corrected-paper domain
 
@@ -117,7 +119,7 @@ and exact-name/standard-axiom evidence. Count every executed guard,
 correction, replay and failed optional-result branch. Commit a coherent
 checked package before proceeding. All five packages now pass, including
 the full composition. The machine-readable contracts contain the matching
-five package IDs and all five exact accepted receipt hashes. W4/W5 remain open.
+five package IDs and all five exact accepted receipt hashes. W4/W5 subsequently pass in the accepted scope receipt.
 
 | Package, in order | Exact claim and existing input | Planned checked package |
 | --- | --- | --- |
@@ -137,72 +139,43 @@ the next composition. A source edit invalidates only
 its exact affected dependency closure, not every earlier component.
 
 The named price/composition tasks now pass. Their former 1-2-hour internal
-allowance is historical, not measured elapsed effort. The parent .4
-allowance stays retained until W4/W5 acceptance; no round or unit is retired.
+allowance is historical, not measured elapsed effort. That allowance is historical; the full .4 scope now passes and its
+2-5-hour parent allowance is retired without retiring the open round.
 
-## W4: primary-version and probability review
+## W4-W5: accepted primary-version, law and result matrix
 
-The quantified probability bridge now passes in the
-[15-name paper-law component](MD4_PAPER_LAWS_WORK.md): for any probability
-measure and consecutive failure-prefix events starting at the whole sample
-space, a per-stage mass contraction by `1003/1024` or `3/4` implies the
-4282- or 309-check `2^-128` bound. The same `3/4` law must imply an expected
-number of additional modified trials at most three in every finite cap.
-The finite weighted tail-sum identity, geometric bound and expected
-additional count at most three are checked. The affine expected-work
-theorem retains its explicit price and overhead premises. Existing exact
-retry arithmetic and fair-bit enumerations are inputs. This is a checked
-W4 law/expectation transport inside the retained allowance, not a claim
-that actual MD4 bits satisfy the law. The
-[working primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md) remains
-pending complete declaration/receipt and errata rows; cover the published
-appendix through Table 21 and keep unavailable raw/visual evidence explicit.
+The [scope map](PAPER_SCOPE_P19_P20_WORK.md),
+[primary comparison](MD4_PRIMARY_VERSION_REVIEW.md) and
+[accepted receipt](benchmarks/paper-scope-p19-p20.json) finish this unit.
+All 29 required result bundles have exact declaration blocks and checked
+receipt references; the complete published chapter maps Tables 1-21.
+Fourteen dispositions distinguish confirmed algebraic errors, the authors'
+corrections, four unresolved extraction/layout questions and model limits.
 
-Existing primary evidence retains the Wang Table 2 rotation typo, Table 6
-transcription and English Naito b2/b1 selector-guard counterexample. The
-paper ledger is 48+26+13+24=111 before unspecified overhead; strictly less
-than three 48-step evaluations requires overhead<33. Neither the omitted
-term nor the empirical/fair-bit law may disappear from the final mapping.
+The conditional 4282/309/2^19-check tails, finite expected additional count
+at most three and explicit affine expected-work theorem pass. Actual
+sampling/independence and optimized work averages are not proved. The
+complete mathematical source instead has an empty whole wrong-or-none
+event for every finite input list, including computed fallback. No
+missing actual population theorem is needed for that deterministic result.
 
-The repository cache now provides the actual scanned eight-page Japanese
-report, `tmp/pdfs/naito-md4-technical-report.pdf`, SHA-256
-`7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4`.
-All eight pages have now been visually inspected. The retained review
-evidence identifies modification/free-bit tables, corrections, examples
-and work/probability claims. Four new checked erratum endpoints confirm
-that page 3 prints the fourth IV word as the third-round constant. The
-full cross-version/result mapping and trial-law acceptance remain open.
-Reuse this confirmed constant erratum and its checked counterexamples;
-the remaining review must reconcile its occurrence across versions,
-rather than repeat the completed Japanese-page inspection.
+Input reachability uses the explicit sourceProgram result equality, not
+intermediate existential stage witnesses alone. The 124-condition path
+does not contain the two modifier-only shields. Local recipe guards,
+compression versus padded digest and supported step versus other costs
+remain separate. English indexed-primary review is labelled honestly;
+missing raw/visual evidence is not fabricated. Review-created renders
+were removed after inspection; retained evidence records their hashes.
 
-The cached 18-page Wang PDF has SHA-256
-`0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4`;
-its bytes differ from the already retained publisher-mirror version.
-Record each version independently. The cached files named English eprint
-and ICISC are website printouts, not the complete short/long papers.
-Existing parsed primary-text evidence and raw/visual availability remain
-separately labelled. Preserve preexisting cache files and renders.
+All twelve component receipts are reused by exact source/configuration/
+evidence hashes, with standard axioms only. Their name union is 2817;
+there is no fresh combined query or publication count here. Reuse this
+accepted closure unless exact contrary evidence or source changes occur.
 
-For each paper law record the event, sampling/dependence premise, exact
-constant, finite trial count, exhaustion and whole union allocation.
-Keep the finite fair-bit 21/1024 calculation and conditional 309-trial bound
-separate from actual source completion. A distribution hypothesis is
-visible in theorem signatures and the final ledger.
-
-## W5: exact scope acceptance and continuation
-
-Produce `docs/benchmarks/paper-scope-p19-p20.json` only after all required
-rows pass. Include versions/sections/tables, corrected formulas, general
-collision/modification endpoints, complete supported work, explicit trial
-laws and confirmed/suspected errata. Check every source/name/receipt pin.
-Commit acceptance and continue immediately to conditional RC4, then the
-nine-paper join. Do not reopen accepted components without exact contrary
-evidence or mark the parent complete at a helper checkpoint.
-
-The .4 gate retains its 2-5-hour open-gate allowance until acceptance,
-including the completed bounded W2 repair. The full ten-round/31-unit plan
-retains 8.5-18.5 focused hours plus separately forecast build waits, with
-low confidence. These are allowances, not measured effort or a deadline.
-New required mathematics gets an explicit statement and estimate revision.
-Keep one owned compiler and preserve frozen imports while it runs.
+The former .4 allowance of 2-5 focused hours is now retired. The next
+unit is R10.4b.5 conditional RC4, then .6's nine-paper join. The entire
+remaining queue has 10 acceptance rounds / 30 pending units with a
+low-confidence 6.5-13.5-hour reuse-only allowance plus build waits.
+These are allowances, not measured effort. Required new mathematics gets
+an explicit statement, bounded repair and revised estimate. Keep one
+owned compiler and frozen imports; no new exhaustive RC4 experiment.

@@ -21,6 +21,7 @@ PROJECTION = [
     'registeredExecutionWorkUnits', 'completedWithinCurrentRoundTasks',
     'completeR104b2',
     'completeR104b3',
+    'completeR104b4',
     'executionContractsSha256',
     'currentMathematicalSubstep', 'currentUnitCheckedSubsteps',
     'nextConcreteAction', 'planRevision', 'currentMD4ImmediateNextStep',
@@ -28,6 +29,7 @@ PROJECTION = [
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
+    'docs/PURE_MATH_EXECUTION.md', 'scripts/render_pure_math_execution_plan.py',
     'docs/MATHEMATICAL_GAPS.md', 'docs/REMAINING_GAPS.md',
     'docs/SCHOOF_COUNTER_COST_GAPS.md', 'docs/RESEARCH_PAPERS.md',
     'docs/SEA_CONTROLLER_WORK.md', 'docs/CURVE_AUXILIARY_SHARP_WORK.md',

@@ -1,60 +1,37 @@
 # Mathematics-first work queue
 
-## Current mathematics schedule and MD4 checkpoint - 2026-11-15
+## Current complete mathematics schedule - 2026-11-15
 
-The [complete ordered plan](PURE_MATH_ROUNDS.md) covers **10 acceptance
-rounds / 31 pending units**, with 95 ordered execution actions, exact input
-anchors, mathematical statements, dependencies, outputs, rejection checks,
-commit boundaries and allowances. The machine-checked
+The [round plan](PURE_MATH_ROUNDS.md) and
+[detailed agent instructions](PURE_MATH_EXECUTION.md) assign the entire
+remaining mathematical/publication lane to **10 acceptance rounds,
+30 pending units and 90 ordered actions**. Every unit has its statement,
+existing inputs, dependencies, execution procedure, validation, rejection
+conditions, planned output, allowance and commit boundary. The
 [contracts](benchmarks/pure-math-execution-contracts.json) and
-[status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
+[status register](benchmarks/pure-math-work-unit-status.json) are checked.
 
-**Next: R10.4b.4/W4.b, version/table/example/errata matrix.** W1 and the general
-[corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
-committed in `84c49018` with 27 new source modules and 239 checked names.
-No extra implementation shields are required. W3 now passes; continue W4-W5, conditional
-RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
-66-challenge probability/errata crosswalks, complexity acceptance and five
-release rounds. All required pure mathematics remains in this queue.
+**Next: R10.4b.5/R1.** Wang/Naito W1-W5 now pass in the
+[29-bundle P19-P20 receipt](PAPER_SCOPE_P19_P20_WORK.md), including the
+corrected 124-condition collision, all modifier/shortcut families, full
+source/work/fallback, conditional laws, all 21 published tables and exact
+errata dispositions. Its twelve component receipts have 2,817 unique
+checked names; this is not a fresh joined/global query. No required pure
+mathematics from this accepted scope is deferred to native work.
 
-The initial/A5 and D5 schedules now add 150 checked results, committed in
-`09c1f47e` and `8793770e`. Complete preparation through D5 has a proved
-1632-forward/60-inverse bound. The [91-name C5 component](MD4_C5_WORK_COMPONENT.md)
-also passes: all six branches, source equality and complete initial
-preparation through C5 at 3282 forward/70 inverse steps. The next unproved
-package is now primary-version/trial-law review. The [65-name B5 component](MD4_B5_WORK_COMPONENT.md)
-also passes, with full initial preparation through B5 bounded by 3822
-forward/70 inverse steps and all three B5 targets for every initial block.
-The [56-name late/preparation component](MD4_LATE_WORK_COMPONENT.md) also
-passes: full host/executable preparation, successful return for every
-block and a complete 4352-forward/88-inverse price, including arbitrary
-natural step rates. All five registered W3 packages have detailed
-[contracts and acceptance evidence plans](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages).
-C5, B5 and complete preparation are checked. The
-[48-name verifier component](MD4_VERIFIER_WORK_COMPONENT.md) also passes:
-the complete independent check refines the source for every candidate and
-costs at most 2197 forward/no inverse steps, including both padded digests.
-The [55-name complete schedule component](MD4_COMPLETE_SCHEDULE_WORK.md)
-closes W3: actual selector operation prices, exact whole source result,
-collision correctness and at most `(n+1)*70,785,455` unit word steps for
-every finite input list. Failed attempts and the computed fallback are
-included; the complete wrong-or-no-result event is empty. W4/W5 and the
-parent paper acceptance gate remain open. The
-[15-name paper-law component](MD4_PAPER_LAWS_WORK.md) now proves the
-conditional measure tails and finite expected-count/work transport, with
-the actual sampling and affine paper-price premises explicit. Complete
-the result-level [primary-version matrix](MD4_PRIMARY_VERSION_REVIEW.md)
-before W4/W5 acceptance; it includes all 21 published tables and separates
-the unavailable English raw/visual checks from indexed primary text.
+Continue conditional RC4 and the nine-paper join, then curve/sign/lattice
+and field/linear-map paper scopes, all 43 papers and all 66 challenge
+failure/errata rows, complexity acceptance and five publication rounds.
+Native/oracle interpretation stays delegated. A named distribution premise
+remains conditional; cached empirical data is supporting evidence.
 
-The low-confidence open-gate allowance remains **8.5-18.5 focused hours
-plus build waits**, with no retirement for a partial parent gate. New
-required proof work gets a quantified statement and explicit bounded
-repair/estimate revision. Reuse closed receipts and cached RC4 evidence;
-no new exhaustive run is scheduled. Native/oracle interpretation remains
-delegated. A6e.2, publication and the full goal stay open. The published
-baseline is 8691 until R11's fresh combined build. Earlier notices below
-are historical.
+The **6.5-13.5-hour** remaining reuse-only focused allowance excludes
+unmeasured build waits and newly evidenced required proofs. Confidence is
+low. Accepting .4 retires its complete former 2-5-hour allowance. New proof
+work gets a quantified statement, affected gate, bounded repair and explicit
+estimate revision. No exhaustive RC4 rerun is scheduled. The published
+baseline is 8,691 until the final combined build; A6e.2 and the full goal
+remain open. Earlier notices below are historical.
 
 ## Historical construction/work mathematics checkpoint - 2026-11-15
 
