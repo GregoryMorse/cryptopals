@@ -1,0 +1,18 @@
+{
+  "module": "CollisionCacheRepresentation",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 7.397,
+  "sourceSha256": "5d4fdd7065be7d96137907a530cefd70976fa0c57d8ad05e631f9be41a7e6cb0",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 1,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673"
+  }
+}

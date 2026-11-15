@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\CollisionCacheRepresentation.lean:46:68: error: Application type mismatch: The argument
+  injective
+has type
+  Function.Injective encode
+but is expected to have type
+  encode saved = encode key → saved = key
+in the application
+  Iff.intro injective
+D:\Source\Repos\cryptopals\lean\CollisionCacheRepresentation.lean:99:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionCacheRepresentation.overwritten_lookup`:
+  [DecidableEq Input]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Input] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionCacheRepresentation.lean:135:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (current, compress current).1
+in the target expression
+  current ∈ rest
+
+case inl
+Input Output : Type
+inst✝¹ : DecidableEq Output
+inst✝ : DecidableEq Input
+compress : Input → Output
+current : Input
+rest : List Input
+ih :
+  ∀ (table : Output → Option Input) (seen : List (Input × Output)),
+    (∀ (key : Output), table key = FiniteCrossSearch.lookup key seen) →
+      (∀ entry ∈ seen, ∀ current ∈ rest, entry.1 ≠ current) →
+        rest.Nodup → sameScan compress table rest = FiniteCollisionSearch.scan compress seen rest
+table : Output → Option Input
+seen : List (Input × Output)
+reads : ∀ (key : Output), table key = FiniteCrossSearch.lookup key seen
+fresh : ∀ entry ∈ seen, ∀ current_1 ∈ current :: rest, entry.1 ≠ current_1
+distinct : (current :: rest).Nodup
+headFresh : ∀ entry ∈ seen, entry.1 ≠ current
+tailDistinct : rest.Nodup
+value : Input
+later : value ∈ rest
+member : (current, compress current) ∈ (current, compress current) :: seen
+equal : (current, compress current).1 = value
+⊢ current ∈ rest

@@ -1,0 +1,75 @@
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:31:6: error: Type mismatch: After simplification, term
+  equal
+ has type
+  @Eq (Option Input)
+    (buildCache (fun x => none)
+      (List.map ((fun entry => (entry.1, encode entry.2)) ∘ fun value => (value, leftMap value)) lefts) (encode output))
+    (FiniteCrossSearch.lookup output (List.map (fun value => (value, leftMap value)) lefts))
+but is expected to have type
+  @Eq (Option Input)
+    (buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+    (FiniteCrossSearch.lookup output (List.map (fun value => (value, leftMap value)) lefts))
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:33:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  crossScan rightMap
+    (fun output =>
+      buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+    rights
+in the target expression
+  (have table := buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts);
+    have result := crossScan rightMap (fun output => table (encode output)) rights;
+    { hit := result.hit, calls := lefts.length + result.calls }) =
+    have result := FiniteCrossSearch.scan rightMap (List.map (fun left => (left, leftMap left)) lefts) rights;
+    { hit := result.hit, calls := lefts.length + result.calls }
+
+Input Output Key : Type
+inst✝¹ : DecidableEq Output
+inst✝ : DecidableEq Key
+encode : Output → Key
+injective : Function.Injective encode
+leftMap rightMap : Input → Output
+lefts rights : List Input
+same :
+  crossScan rightMap
+      (fun output =>
+        buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts) (encode output))
+      rights =
+    FiniteCrossSearch.scan rightMap (List.map (fun value => (value, leftMap value)) lefts) rights
+⊢ (have table := buildCache (fun x => none) (List.map (fun value => (value, encode (leftMap value))) lefts);
+    have result := crossScan rightMap (fun output => table (encode output)) rights;
+    { hit := result.hit, calls := lefts.length + result.calls }) =
+    have result := FiniteCrossSearch.scan rightMap (List.map (fun left => (left, leftMap left)) lefts) rights;
+    { hit := result.hit, calls := lefts.length + result.calls }
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:77:34: warning: This simp argument is unused:
+  reads
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [overwrite, equal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:97:27: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (BitVec 8)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:99:27: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (BitVec 8 × BitVec 8)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:126:38: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (BitVec 8)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:138:38: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (BitVec 8 × BitVec 8)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:154:6: error: Type mismatch: After simplification, term
+  equal
+ has type
+  @Eq (Option Output)
+    (buildCache (fun x => none)
+      (List.map ((fun entry => (entry.1, encode entry.2)) ∘ fun target => (target, target)) targets) (encode output))
+    (FiniteCrossSearch.lookup output (List.map (fun target => (target, target)) targets))
+but is expected to have type
+  @Eq (Option Output)
+    (buildCache (fun x => none) (List.map (fun target => (target, encode target)) targets) (encode output))
+    (FiniteCrossSearch.lookup output (List.map (fun target => (target, target)) targets))

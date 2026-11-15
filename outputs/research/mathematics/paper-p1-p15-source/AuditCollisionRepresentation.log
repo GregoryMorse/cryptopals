@@ -1,0 +1,55 @@
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_length' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_succ' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_decode' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.fixed_bytes_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.block_width' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.block_domain' does not depend on any axioms
+'Cryptopals.CollisionCounterEncoding.checked_block_rejects' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.checked_block_valid' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.block_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_count' depends on axioms: [propext]
+'Cryptopals.CollisionCounterEncoding.candidates_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_checked' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.candidates_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCounterEncoding.manual_state_space_fits' does not depend on any axioms
+'Cryptopals.CollisionCounterEncoding.counter_search_completes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionCounterEncoding.manual_same_state_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.occupied_entry_retained' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.built_cache_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.empty_built_cache_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.indexed_lookup_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.indexed_cache_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.byte_index_range' does not depend on any axioms
+'Cryptopals.CollisionCacheRepresentation.byte_index_injective' does not depend on any axioms
+'Cryptopals.CollisionCacheRepresentation.pair_index_range' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.pair_index_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.history_match_eq_lookup' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.overwritten_lookup' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.same_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.empty_same_scan_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionCacheRepresentation.cross_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionCacheRepresentation.built_cross_scan_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_search_completes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_same_scan_equivalent' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.empty_indexed_same_equivalent' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.byte_output_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSourceSearch.pair_output_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_counter_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.one_byte_source_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.two_byte_source_search_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSourceSearch.indexed_bridge_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSourceSearch.native_same_scan_projection' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.native_hit_output' depends on axioms: [propext]
+'Cryptopals.CollisionSourceSearch.native_counter_step_total' depends on axioms: [propext, Classical.choice, Quot.sound]

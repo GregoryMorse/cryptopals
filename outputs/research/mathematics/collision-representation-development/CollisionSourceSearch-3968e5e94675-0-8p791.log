@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:102:10: warning: This simp argument is unused:
+  BitVec.toNat_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt value.isLt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:102:30: warning: This simp argument is unused:
+  Nat.mod_eq_of_lt value.isLt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.toNat_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:105:10: warning: This simp argument is unused:
+  BitVec.toNat_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt value.isLt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:105:30: warning: This simp argument is unused:
+  Nat.mod_eq_of_lt value.isLt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.toNat_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

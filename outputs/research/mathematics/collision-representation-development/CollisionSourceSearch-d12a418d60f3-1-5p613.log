@@ -1,0 +1,97 @@
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:207:13: error: unsolved goals
+case cons.none
+Input Output Key : Type
+inst✝² : DecidableEq Output
+inst✝¹ : DecidableEq Key
+inst✝ : DecidableEq Input
+compress : Input → Output
+encode : Output → Key
+current : Input
+rest : List Input
+ih :
+  ∀ (table : Key → Option Input),
+    project (nativeSameScan compress encode table rest) = sameScan (fun input => encode (compress input)) table rest
+table : Key → Option Input
+tailSame :
+  project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest) =
+    sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current) rest
+observed : table (encode (compress current)) = none
+hit :
+  (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).collision =
+    (sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current)
+        rest).collision
+count :
+  (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).calls =
+    (sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current) rest).calls
+⊢ {
+      collision :=
+        Option.map (fun triple => (triple.1, triple.2.1))
+          (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest).hit,
+      calls := (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest).calls + 1 } =
+    {
+      collision :=
+        (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).collision,
+      calls :=
+        (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).calls +
+          1 }
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:215:10: error: unsolved goals
+case pos
+Input Output Key : Type
+inst✝² : DecidableEq Output
+inst✝¹ : DecidableEq Key
+inst✝ : DecidableEq Input
+compress : Input → Output
+encode : Output → Key
+current : Input
+rest : List Input
+ih :
+  ∀ (table : Key → Option Input),
+    project (nativeSameScan compress encode table rest) = sameScan (fun input => encode (compress input)) table rest
+table : Key → Option Input
+tailSame :
+  project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest) =
+    sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current) rest
+earlier : Input
+observed : table (encode (compress current)) = some earlier
+equal : earlier = current
+hit :
+  (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).collision =
+    (sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current)
+        rest).collision
+count :
+  (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).calls =
+    (sameScan (fun input => encode (compress input)) (overwrite table (encode (compress current)) current) rest).calls
+⊢ {
+      collision :=
+        Option.map (fun triple => (triple.1, triple.2.1))
+          (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest).hit,
+      calls := (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest).calls + 1 } =
+    {
+      collision :=
+        (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).collision,
+      calls :=
+        (project (nativeSameScan compress encode (overwrite table (encode (compress current)) current) rest)).calls +
+          1 }
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:222:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CollisionSourceSearch.native_hit_output`:
+  [DecidableEq Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:269:74: error(lean.unknownIdentifier): Unknown identifier `left`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:269:79: error(lean.unknownIdentifier): Unknown identifier `right`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:271:14: error(lean.unknownIdentifier): Unknown identifier `left`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:271:20: error(lean.unknownIdentifier): Unknown identifier `right`
+D:\Source\Repos\cryptopals\lean\CollisionSourceSearch.lean:273:12: error: invalid `▸` notation, expected result type of cast is 
+  (nativeSameScan compress encode (fun x => none)
+        (CollisionCounterEncoding.candidates domain (Fintype.card Value))).calls ≤
+    Fintype.card Value + 1
+however, the equality 
+  calls
+of type 
+  (project
+        (nativeSameScan compress encode (fun x => none)
+          (CollisionCounterEncoding.candidates domain (Fintype.card Value)))).calls =
+    (sameScan (fun input => encode (compress input)) (fun x => none)
+        (CollisionCounterEncoding.candidates domain (Fintype.card Value))).calls
+does not contain the expected result type on either the left or the right hand side
