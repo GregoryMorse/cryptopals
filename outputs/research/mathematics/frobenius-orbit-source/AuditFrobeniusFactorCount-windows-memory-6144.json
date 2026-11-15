@@ -1,0 +1,8 @@
+{
+  "module": "AuditFrobeniusFactorCount",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4019.699,
+  "peakProcessMemoryMiB": 3972.16
+}

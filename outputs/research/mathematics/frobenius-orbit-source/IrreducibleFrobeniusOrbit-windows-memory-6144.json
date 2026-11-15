@@ -1,0 +1,8 @@
+{
+  "module": "IrreducibleFrobeniusOrbit",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4026.551,
+  "peakProcessMemoryMiB": 3978.746
+}

@@ -151,6 +151,13 @@ def check_execution_contracts(ids, pending, allowances):
             else:
                 assert packet['status'] == 'pending'
                 pending_repairs.append(packet)
+                if packet.get('executionSteps'):
+                    steps = packet['executionSteps']
+                    assert len(steps) >= 4
+                    assert [step['step'] for step in steps] == list(range(1, len(steps) + 1))
+                    assert all(len(step['action']) >= 100 for step in steps)
+                    assert len(packet['validation']) >= 100 and packet['plannedEvidence']
+                    assert not protected.intersection(packet['plannedEvidence'])
         assert bool(pending_repairs) == (repair['status'] == 'pending')
         remaining = [sum(Decimal(str(p['focusedHours'][i])) for p in pending_repairs) for i in range(2)]
         assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))

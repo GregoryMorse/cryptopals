@@ -1,0 +1,15 @@
+import IrreducibleFrobeniusOrbit
+import PermutationOrbitCount
+import FrobeniusFactorCount
+
+#print axioms Cryptopals.IrreducibleFrobeniusOrbit.iterate_preserves_root
+#print axioms Cryptopals.IrreducibleFrobeniusOrbit.orbit_injective
+#print axioms Cryptopals.IrreducibleFrobeniusOrbit.roots_one_orbit
+#print axioms Cryptopals.PermutationOrbitCount.same_cycle_component
+#print axioms Cryptopals.PermutationOrbitCount.component_surjective
+#print axioms Cryptopals.PermutationOrbitCount.orbit_card
+#print axioms Cryptopals.FrobeniusFactorCount.frobenius_injective
+#print axioms Cryptopals.FrobeniusFactorCount.rootPermutation_apply
+#print axioms Cryptopals.FrobeniusFactorCount.rootPermutation_pow
+#print axioms Cryptopals.FrobeniusFactorCount.factor_same_cycle
+#print axioms Cryptopals.FrobeniusFactorCount.factor_count

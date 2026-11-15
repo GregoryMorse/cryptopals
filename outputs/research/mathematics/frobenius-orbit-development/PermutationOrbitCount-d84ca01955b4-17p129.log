@@ -1,0 +1,81 @@
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:26:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:26:40: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:27:6: error: Type mismatch
+  Perm.SameCycle.eq_of_left h hx
+has type
+  x = y
+but is expected to have type
+  ⟨x, hx⟩ = ⟨y, hy⟩
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:29:28: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:29:40: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:33:53: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:33:65: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:33:30: error: Type mismatch: After simplification, term
+  h
+ has type
+  ⟨x, hx⟩ = ⟨y, hy⟩
+but is expected to have type
+  x = y
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:36:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:36:40: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:37:28: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:37:40: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:40:29: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:40:41: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:26:67: warning: This simp argument is unused:
+  Subtype.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [component, dif_pos hx, dif_pos hy, Sum.inr.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:47:35: error: unsolved goals
+T : Type u_1
+inst✝¹ : Fintype T
+inst✝ : DecidableEq T
+sigma : Perm T
+fixed : ↑(fixedPoints ⇑sigma)
+⊢ (if h : sigma ↑fixed = ↑fixed then Sum.inr ⟨↑fixed, h⟩ else Sum.inl ⟨sigma.cycleOf ↑fixed, ⋯⟩) = Sum.inr fixed
+D:\Source\Repos\cryptopals\lean\PermutationOrbitCount.lean:47:55: warning: This simp argument is unused:
+  fixed.property
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [component]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

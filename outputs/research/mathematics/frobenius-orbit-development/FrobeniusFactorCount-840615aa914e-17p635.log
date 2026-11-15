@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\FrobeniusFactorCount.lean:15:2: error: Type mismatch: After simplification, term
+  RingHom.injective (FiniteField.frobeniusAlgHom F K).toRingHom
+ has type
+  @Injective K K ⇑(FiniteField.frobeniusAlgHom F K).toRingHom
+but is expected to have type
+  @Injective K K fun x => x ^ Fintype.card F
+D:\Source\Repos\cryptopals\lean\FrobeniusFactorCount.lean:67:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq ↑(fiber.rootSet K)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

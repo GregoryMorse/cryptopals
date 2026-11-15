@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:22:11: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Algebra F ℕ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:22:4: error: 'change' tactic failed, pattern
+  Eq.{1} ((aeval (?m.92 ^ Fintype.card F)) f) 0
+is not definitionally equal to target
+  Eq.{u_2 + 1} ((aeval ((FiniteField.frobeniusAlgHom F K) ((fun z => z ^ Nat.card F)^[n] x))) f) 0
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:51:4: error: Type mismatch: After simplification, term
+  ncard_rootSet_le f K
+ has type
+  @LE.le ℕ instLENat (f.rootSet K).encard.toNat f.natDegree
+but is expected to have type
+  @LE.le ℕ instLENat (Nat.card ↑(f.rootSet K)) f.natDegree

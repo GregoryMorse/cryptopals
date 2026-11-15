@@ -1,0 +1,21 @@
+{
+  "modules": [
+    "IrreducibleFrobeniusOrbit",
+    "PermutationOrbitCount",
+    "FrobeniusFactorCount"
+  ],
+  "auditModule": "AuditFrobeniusFactorCount",
+  "theoremNames": [
+    "Cryptopals.IrreducibleFrobeniusOrbit.iterate_preserves_root",
+    "Cryptopals.IrreducibleFrobeniusOrbit.orbit_injective",
+    "Cryptopals.IrreducibleFrobeniusOrbit.roots_one_orbit",
+    "Cryptopals.PermutationOrbitCount.same_cycle_component",
+    "Cryptopals.PermutationOrbitCount.component_surjective",
+    "Cryptopals.PermutationOrbitCount.orbit_card",
+    "Cryptopals.FrobeniusFactorCount.frobenius_injective",
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_apply",
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_pow",
+    "Cryptopals.FrobeniusFactorCount.factor_same_cycle",
+    "Cryptopals.FrobeniusFactorCount.factor_count"
+  ]
+}

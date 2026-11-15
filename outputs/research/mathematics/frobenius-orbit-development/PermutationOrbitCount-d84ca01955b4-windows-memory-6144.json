@@ -1,0 +1,8 @@
+{
+  "module": "PermutationOrbitCount",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4021.672,
+  "peakProcessMemoryMiB": 3974.121
+}

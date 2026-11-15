@@ -1,0 +1,59 @@
+{
+  "module": "IrreducibleFrobeniusOrbit",
+  "exitCode": 0,
+  "compilerSeconds": 16.509,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/IrreducibleFrobeniusOrbit.lean": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+    "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+    "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+    "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c"
+  },
+  "importGraph": {
+    "IrreducibleFrobeniusOrbit": [
+      "FrobeniusFactorCycles"
+    ],
+    "FrobeniusFactorCycles": [
+      "SEAAtkinFiberOrbit"
+    ],
+    "SEAAtkinFiberOrbit": [
+      "SEAAtkinFactorDegree",
+      "Mathlib.Dynamics.PeriodicPts.Lemmas",
+      "Mathlib.Tactic"
+    ],
+    "SEAAtkinFactorDegree": [
+      "Mathlib.FieldTheory.Finite.Extension",
+      "Mathlib.Tactic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/SEAAtkinFactorDegree.olean": "27eb076d9919710f5d4beda279d749d7b1802585cf992c7c6bf625a8f9ffcd75",
+    "lean/.lake/build/lib/lean/SEAAtkinFiberOrbit.olean": "cceebfa9b5c1db9ce4a3d42a2c6fd944c95348a9a449959940dfccdafc5c8ee1",
+    "outputs/research/mathematics/projective-parity-source/artifacts/FrobeniusFactorCycles.olean": "f2130a0cd9140f7246054f5d445bbedf63429ea5e4e744e6745eb526ff3bbbb9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean": "57ec19fe9a0528566e62ff38b8ed5117a58a8ed77ab8f34a5cb507de154e7501",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.server": "1006a67410dc74614ec73dbb77a1cf4f34e605356ce4262984039270fb1c415b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.private": "0776685fdf825a5b3dacc509cc3ded5cf4e0df8037c0fc7d46ea64e6cbcec313",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean": "c963f26e5985f6c5f20bdacb23661657a100246e14bef1ae568c36288831fbc9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.server": "193da6fc3dd92c612b7d0a97435f6fc9ada393b75e6d63aba52af4d8c5f56d9d",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.private": "603927a2b8dc6a6d35cc202b5c4f7f7cd0ceb5613d91d1b9ad8f2bffeb320b73",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673"
+  },
+  "setupSha256": "98aded1017c679bb50ad2e51e98d8e688031727fcc8861d0bd304c1fb5053231",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\IrreducibleFrobeniusOrbit.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\IrreducibleFrobeniusOrbit.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\artifacts\\IrreducibleFrobeniusOrbit.olean"
+  ]
+}

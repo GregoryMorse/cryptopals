@@ -1,0 +1,687 @@
+{
+  "recordedAtUtc": "2026-11-15T20:56:46.692201+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "theoremNames": [
+    "Cryptopals.IrreducibleFrobeniusOrbit.iterate_preserves_root",
+    "Cryptopals.IrreducibleFrobeniusOrbit.orbit_injective",
+    "Cryptopals.IrreducibleFrobeniusOrbit.roots_one_orbit",
+    "Cryptopals.PermutationOrbitCount.same_cycle_component",
+    "Cryptopals.PermutationOrbitCount.component_surjective",
+    "Cryptopals.PermutationOrbitCount.orbit_card",
+    "Cryptopals.FrobeniusFactorCount.frobenius_injective",
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_apply",
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_pow",
+    "Cryptopals.FrobeniusFactorCount.factor_same_cycle",
+    "Cryptopals.FrobeniusFactorCount.factor_count"
+  ],
+  "checkedExactNames": 11,
+  "sourceModules": [
+    "IrreducibleFrobeniusOrbit",
+    "PermutationOrbitCount",
+    "FrobeniusFactorCount"
+  ],
+  "sourceSha256": {
+    "lean/IrreducibleFrobeniusOrbit.lean": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+    "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+    "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+    "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c",
+    "lean/PermutationOrbitCount.lean": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+    "lean/ProjectiveCycleParity.lean": "06ec839dee5e6a44bcc832175b47bfc68f95c05ac1c080f7cd9a3baa690fa1bd",
+    "lean/ProjectiveDeterminantSign.lean": "621a047a9ba36bfad5e8fda7a366d9c6d31e8c657a2bbc049ef4c5b5c22e620e",
+    "lean/FiniteFieldScalingSign.lean": "4439d9fa91f1f43f9eb49b8b0dbe5663092762a2815621f77e0beb4c777fb122",
+    "lean/ProjectiveMatrixAction.lean": "b3757ea2c59f3ac718765acdea36a8544c2a2b93ef9448837e03b8aee27f74c2",
+    "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+    "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+    "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b",
+    "lean/FrobeniusFactorCount.lean": "3ede5f3c4a3c7a70180e2c5e1ddf4d664c6be045c2531da9f6d42df50f53d2d3",
+    "lean/AuditFrobeniusFactorCount.lean": "cad040fabc37ee896ade134ab267a42fe594033e79ceb133283b8db55f993d57"
+  },
+  "axiomDependencies": {
+    "Cryptopals.IrreducibleFrobeniusOrbit.iterate_preserves_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IrreducibleFrobeniusOrbit.orbit_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IrreducibleFrobeniusOrbit.roots_one_orbit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PermutationOrbitCount.same_cycle_component": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PermutationOrbitCount.component_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PermutationOrbitCount.orbit_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FrobeniusFactorCount.frobenius_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FrobeniusFactorCount.rootPermutation_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FrobeniusFactorCount.factor_same_cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FrobeniusFactorCount.factor_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceChecks": {
+    "IrreducibleFrobeniusOrbit": {
+      "module": "IrreducibleFrobeniusOrbit",
+      "exitCode": 0,
+      "compilerSeconds": 16.509,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/IrreducibleFrobeniusOrbit.lean": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+        "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+        "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+        "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c"
+      },
+      "importGraph": {
+        "IrreducibleFrobeniusOrbit": [
+          "FrobeniusFactorCycles"
+        ],
+        "FrobeniusFactorCycles": [
+          "SEAAtkinFiberOrbit"
+        ],
+        "SEAAtkinFiberOrbit": [
+          "SEAAtkinFactorDegree",
+          "Mathlib.Dynamics.PeriodicPts.Lemmas",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinFactorDegree": [
+          "Mathlib.FieldTheory.Finite.Extension",
+          "Mathlib.Tactic"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/SEAAtkinFactorDegree.olean": "27eb076d9919710f5d4beda279d749d7b1802585cf992c7c6bf625a8f9ffcd75",
+        "lean/.lake/build/lib/lean/SEAAtkinFiberOrbit.olean": "cceebfa9b5c1db9ce4a3d42a2c6fd944c95348a9a449959940dfccdafc5c8ee1",
+        "outputs/research/mathematics/projective-parity-source/artifacts/FrobeniusFactorCycles.olean": "f2130a0cd9140f7246054f5d445bbedf63429ea5e4e744e6745eb526ff3bbbb9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean": "57ec19fe9a0528566e62ff38b8ed5117a58a8ed77ab8f34a5cb507de154e7501",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.server": "1006a67410dc74614ec73dbb77a1cf4f34e605356ce4262984039270fb1c415b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.private": "0776685fdf825a5b3dacc509cc3ded5cf4e0df8037c0fc7d46ea64e6cbcec313",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean": "c963f26e5985f6c5f20bdacb23661657a100246e14bef1ae568c36288831fbc9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.server": "193da6fc3dd92c612b7d0a97435f6fc9ada393b75e6d63aba52af4d8c5f56d9d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.private": "603927a2b8dc6a6d35cc202b5c4f7f7cd0ceb5613d91d1b9ad8f2bffeb320b73",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673"
+      },
+      "setupSha256": "98aded1017c679bb50ad2e51e98d8e688031727fcc8861d0bd304c1fb5053231",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\IrreducibleFrobeniusOrbit.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\IrreducibleFrobeniusOrbit.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\artifacts\\IrreducibleFrobeniusOrbit.olean"
+      ]
+    },
+    "PermutationOrbitCount": {
+      "module": "PermutationOrbitCount",
+      "exitCode": 0,
+      "compilerSeconds": 17.57,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/PermutationOrbitCount.lean": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+        "lean/ProjectiveCycleParity.lean": "06ec839dee5e6a44bcc832175b47bfc68f95c05ac1c080f7cd9a3baa690fa1bd",
+        "lean/ProjectiveDeterminantSign.lean": "621a047a9ba36bfad5e8fda7a366d9c6d31e8c657a2bbc049ef4c5b5c22e620e",
+        "lean/FiniteFieldScalingSign.lean": "4439d9fa91f1f43f9eb49b8b0dbe5663092762a2815621f77e0beb4c777fb122",
+        "lean/ProjectiveMatrixAction.lean": "b3757ea2c59f3ac718765acdea36a8544c2a2b93ef9448837e03b8aee27f74c2",
+        "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+        "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+        "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b"
+      },
+      "importGraph": {
+        "PermutationOrbitCount": [
+          "ProjectiveCycleParity"
+        ],
+        "ProjectiveCycleParity": [
+          "ProjectiveDeterminantSign",
+          "Mathlib.GroupTheory.Perm.Cycle.Type"
+        ],
+        "ProjectiveDeterminantSign": [
+          "FiniteFieldScalingSign",
+          "ProjectiveMatrixAction"
+        ],
+        "FiniteFieldScalingSign": [
+          "Mathlib.LinearAlgebra.Vandermonde",
+          "Mathlib.NumberTheory.LegendreSymbol.Basic",
+          "Mathlib.GroupTheory.Perm.Sign",
+          "Mathlib.Algebra.GroupWithZero.Units.Equiv",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Lean.Elab.Tactic.Omega"
+        ],
+        "ProjectiveMatrixAction": [
+          "SEAAtkinProjectiveCoordinate",
+          "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+        ],
+        "SEAAtkinProjectiveCoordinate": [
+          "SEAAtkinCompanion",
+          "SEAPrimeProjectiveLines",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinCompanion": [
+          "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+          "Mathlib.Tactic"
+        ],
+        "SEAPrimeProjectiveLines": [
+          "Mathlib.Tactic"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/projective-parity-source/artifacts/FiniteFieldScalingSign.olean": "e0af67c21b12ac471fb4ee49617e2c846f3ba1e171fa40945b4db8f5f941c189",
+        "lean/.lake/build/lib/lean/SEAAtkinCompanion.olean": "45d3cbebe8d0e0b54cfb7605649d90064e6a24a9ace32e91dbe9defa3a774f9a",
+        "lean/.lake/build/lib/lean/SEAPrimeProjectiveLines.olean": "df25c8f9985d5e36ebdc50ba69da2a365b2705c6dcbf392ccc3eee6d36eba827",
+        "lean/.lake/build/lib/lean/SEAAtkinProjectiveCoordinate.olean": "9e1d9cac9f87a3bbcb7474f4f9deba4861299cc5534585c8eb5c443081513a59",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveMatrixAction.olean": "6038b5e974e42efbdf7c141d04cb704eab2638f218174a432eba292a80fa61e6",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveDeterminantSign.olean": "3b4d379bb85fc7847de5d1a08194a9b12d4ea9deb22477a9c3f819be96a49c69",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveCycleParity.olean": "f45a9b5f97f84cc6e7803eae894958203fbf905a241ee5cb7ba1a0f28063e48e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean": "7c36a3bc611adf52c17b8a876a062dcd61caf39d4b6f1e6c6720fbb75e5acc5b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.server": "6e56745690728c1b7adcd40027f7540c4f7bf6598eefbf4aed2f19b948f00bec",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.private": "d62ade48641fa1046f52271a39931e1197edc4f2c3e3a8ade6e4b5d1fcb65c73",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean": "17d227ae7497c1b86a378ec7c510cf68257a7fea8dc23a0baba8f1ff8e83b994",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.server": "f4b4445751762f7076b63026af0f3f913235f271b7216e6f5e9befe45b0183c2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.private": "c0b1e9159f3c61199e1bcbf0e524ddc46f5847551b686bec35a1e49964e0b4b9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean": "55ff45521dc48828c4ec2c1ab5be4e6c8b0f51277c856a066cb4e618b0d9e8e5",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.server": "5d223da72a8840d84cc76bff76952b973330967ce043af9314f96ef5f82ceab8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.private": "45e64d9bd1d8b7d2b4f3d60e1d8d4021c065bd6aa913ce479cce575f8372a26d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean": "d9710daeecf29ebed8dcef715e3ec391d0a6307cee61b64efc8efaedd2124b60",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server": "3f5edabfb252033d18c07c1bac493d43d1b7dd3b0a2dfb71b6b391aa5bcec666",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private": "ee4d6facf03280bff74bc2e61c6d40077cf3e5b6966ca6f83b8478a4848bb322",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean": "020414fd100d709bec9e14068fae1b2bb19c0214c1da9a1c40d332be3eb3eecf",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.server": "bceb5b8ae9de37903a0407c3d880be246eced78c976490e2e85d75877c8448ee",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.private": "b5fd3f67ba5454227fdd6ce712700fa3af704802c574ebd7648d4e9ab8f2e3ba",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean": "c36ce96bfc8adcc84d2fb813f21b0155397d029dca8bce2c2371af459edfb4d1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.server": "1953a19588ee519e5fe822237227c55fb625ba892df094f0c7a19c979c769ffd",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.private": "e7841b70d0a42ee11e3d2ff245e5bb1e59c70bf3761fcff12c6030c3f3b705da",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean": "3b4a19909ffae40485e1a8f562850d54081c328ee44206857a42b537d036cb45",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.server": "0b7610d2c2cb81e1054cd50b437ec97362777da9de25fbd88773e3ac8d1406a1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.private": "0400439333f2513e03247ceea2595667695cec69eb2d8c2390d5eb0e160c156e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean": "2e6bd36e449bc1f8a34c4f1ce0eab868f6805038826a27104aa41e63ef4f7791",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.server": "b45fd2d68c2b8888b1a6c449b97fe54b37dc45adebdedb8990de1eb377ab7d0b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.private": "c1f634ba778611e46564f156601d851c0827178cab70d981101fda9041f7f5b8"
+      },
+      "setupSha256": "7779e3bbc9948d913cb9edd0749d451d358722016246f26d839705e534d2bf7f",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\PermutationOrbitCount.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\PermutationOrbitCount.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\artifacts\\PermutationOrbitCount.olean"
+      ]
+    },
+    "FrobeniusFactorCount": {
+      "module": "FrobeniusFactorCount",
+      "exitCode": 0,
+      "compilerSeconds": 17.878,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "3ede5f3c4a3c7a70180e2c5e1ddf4d664c6be045c2531da9f6d42df50f53d2d3",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/FrobeniusFactorCount.lean": "3ede5f3c4a3c7a70180e2c5e1ddf4d664c6be045c2531da9f6d42df50f53d2d3",
+        "lean/IrreducibleFrobeniusOrbit.lean": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+        "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+        "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+        "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c",
+        "lean/PermutationOrbitCount.lean": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+        "lean/ProjectiveCycleParity.lean": "06ec839dee5e6a44bcc832175b47bfc68f95c05ac1c080f7cd9a3baa690fa1bd",
+        "lean/ProjectiveDeterminantSign.lean": "621a047a9ba36bfad5e8fda7a366d9c6d31e8c657a2bbc049ef4c5b5c22e620e",
+        "lean/FiniteFieldScalingSign.lean": "4439d9fa91f1f43f9eb49b8b0dbe5663092762a2815621f77e0beb4c777fb122",
+        "lean/ProjectiveMatrixAction.lean": "b3757ea2c59f3ac718765acdea36a8544c2a2b93ef9448837e03b8aee27f74c2",
+        "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+        "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+        "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b"
+      },
+      "importGraph": {
+        "FrobeniusFactorCount": [
+          "IrreducibleFrobeniusOrbit",
+          "PermutationOrbitCount"
+        ],
+        "IrreducibleFrobeniusOrbit": [
+          "FrobeniusFactorCycles"
+        ],
+        "FrobeniusFactorCycles": [
+          "SEAAtkinFiberOrbit"
+        ],
+        "SEAAtkinFiberOrbit": [
+          "SEAAtkinFactorDegree",
+          "Mathlib.Dynamics.PeriodicPts.Lemmas",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinFactorDegree": [
+          "Mathlib.FieldTheory.Finite.Extension",
+          "Mathlib.Tactic"
+        ],
+        "PermutationOrbitCount": [
+          "ProjectiveCycleParity"
+        ],
+        "ProjectiveCycleParity": [
+          "ProjectiveDeterminantSign",
+          "Mathlib.GroupTheory.Perm.Cycle.Type"
+        ],
+        "ProjectiveDeterminantSign": [
+          "FiniteFieldScalingSign",
+          "ProjectiveMatrixAction"
+        ],
+        "FiniteFieldScalingSign": [
+          "Mathlib.LinearAlgebra.Vandermonde",
+          "Mathlib.NumberTheory.LegendreSymbol.Basic",
+          "Mathlib.GroupTheory.Perm.Sign",
+          "Mathlib.Algebra.GroupWithZero.Units.Equiv",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Lean.Elab.Tactic.Omega"
+        ],
+        "ProjectiveMatrixAction": [
+          "SEAAtkinProjectiveCoordinate",
+          "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+        ],
+        "SEAAtkinProjectiveCoordinate": [
+          "SEAAtkinCompanion",
+          "SEAPrimeProjectiveLines",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinCompanion": [
+          "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+          "Mathlib.Tactic"
+        ],
+        "SEAPrimeProjectiveLines": [
+          "Mathlib.Tactic"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/SEAAtkinFactorDegree.olean": "27eb076d9919710f5d4beda279d749d7b1802585cf992c7c6bf625a8f9ffcd75",
+        "lean/.lake/build/lib/lean/SEAAtkinFiberOrbit.olean": "cceebfa9b5c1db9ce4a3d42a2c6fd944c95348a9a449959940dfccdafc5c8ee1",
+        "outputs/research/mathematics/projective-parity-source/artifacts/FrobeniusFactorCycles.olean": "f2130a0cd9140f7246054f5d445bbedf63429ea5e4e744e6745eb526ff3bbbb9",
+        "outputs/research/mathematics/frobenius-orbit-source/artifacts/IrreducibleFrobeniusOrbit.olean": "ad1855a42e0bccd0346437a75965eb8a5f112dc1dabc2f6bfbe96506cd2eecf4",
+        "outputs/research/mathematics/projective-parity-source/artifacts/FiniteFieldScalingSign.olean": "e0af67c21b12ac471fb4ee49617e2c846f3ba1e171fa40945b4db8f5f941c189",
+        "lean/.lake/build/lib/lean/SEAAtkinCompanion.olean": "45d3cbebe8d0e0b54cfb7605649d90064e6a24a9ace32e91dbe9defa3a774f9a",
+        "lean/.lake/build/lib/lean/SEAPrimeProjectiveLines.olean": "df25c8f9985d5e36ebdc50ba69da2a365b2705c6dcbf392ccc3eee6d36eba827",
+        "lean/.lake/build/lib/lean/SEAAtkinProjectiveCoordinate.olean": "9e1d9cac9f87a3bbcb7474f4f9deba4861299cc5534585c8eb5c443081513a59",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveMatrixAction.olean": "6038b5e974e42efbdf7c141d04cb704eab2638f218174a432eba292a80fa61e6",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveDeterminantSign.olean": "3b4d379bb85fc7847de5d1a08194a9b12d4ea9deb22477a9c3f819be96a49c69",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveCycleParity.olean": "f45a9b5f97f84cc6e7803eae894958203fbf905a241ee5cb7ba1a0f28063e48e",
+        "outputs/research/mathematics/frobenius-orbit-source/artifacts/PermutationOrbitCount.olean": "9840cdd088aa8959eae798f08afb0007ea328e1d490198300020b0eb6b127bd7",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean": "57ec19fe9a0528566e62ff38b8ed5117a58a8ed77ab8f34a5cb507de154e7501",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.server": "1006a67410dc74614ec73dbb77a1cf4f34e605356ce4262984039270fb1c415b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.private": "0776685fdf825a5b3dacc509cc3ded5cf4e0df8037c0fc7d46ea64e6cbcec313",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean": "2e6bd36e449bc1f8a34c4f1ce0eab868f6805038826a27104aa41e63ef4f7791",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.server": "b45fd2d68c2b8888b1a6c449b97fe54b37dc45adebdedb8990de1eb377ab7d0b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.private": "c1f634ba778611e46564f156601d851c0827178cab70d981101fda9041f7f5b8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean": "55ff45521dc48828c4ec2c1ab5be4e6c8b0f51277c856a066cb4e618b0d9e8e5",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.server": "5d223da72a8840d84cc76bff76952b973330967ce043af9314f96ef5f82ceab8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.private": "45e64d9bd1d8b7d2b4f3d60e1d8d4021c065bd6aa913ce479cce575f8372a26d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean": "c36ce96bfc8adcc84d2fb813f21b0155397d029dca8bce2c2371af459edfb4d1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.server": "1953a19588ee519e5fe822237227c55fb625ba892df094f0c7a19c979c769ffd",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.private": "e7841b70d0a42ee11e3d2ff245e5bb1e59c70bf3761fcff12c6030c3f3b705da",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean": "3b4a19909ffae40485e1a8f562850d54081c328ee44206857a42b537d036cb45",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.server": "0b7610d2c2cb81e1054cd50b437ec97362777da9de25fbd88773e3ac8d1406a1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.private": "0400439333f2513e03247ceea2595667695cec69eb2d8c2390d5eb0e160c156e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean": "d9710daeecf29ebed8dcef715e3ec391d0a6307cee61b64efc8efaedd2124b60",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server": "3f5edabfb252033d18c07c1bac493d43d1b7dd3b0a2dfb71b6b391aa5bcec666",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private": "ee4d6facf03280bff74bc2e61c6d40077cf3e5b6966ca6f83b8478a4848bb322",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean": "020414fd100d709bec9e14068fae1b2bb19c0214c1da9a1c40d332be3eb3eecf",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.server": "bceb5b8ae9de37903a0407c3d880be246eced78c976490e2e85d75877c8448ee",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.private": "b5fd3f67ba5454227fdd6ce712700fa3af704802c574ebd7648d4e9ab8f2e3ba",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean": "17d227ae7497c1b86a378ec7c510cf68257a7fea8dc23a0baba8f1ff8e83b994",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.server": "f4b4445751762f7076b63026af0f3f913235f271b7216e6f5e9befe45b0183c2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.private": "c0b1e9159f3c61199e1bcbf0e524ddc46f5847551b686bec35a1e49964e0b4b9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean": "7c36a3bc611adf52c17b8a876a062dcd61caf39d4b6f1e6c6720fbb75e5acc5b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.server": "6e56745690728c1b7adcd40027f7540c4f7bf6598eefbf4aed2f19b948f00bec",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.private": "d62ade48641fa1046f52271a39931e1197edc4f2c3e3a8ade6e4b5d1fcb65c73",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean": "c963f26e5985f6c5f20bdacb23661657a100246e14bef1ae568c36288831fbc9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.server": "193da6fc3dd92c612b7d0a97435f6fc9ada393b75e6d63aba52af4d8c5f56d9d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.private": "603927a2b8dc6a6d35cc202b5c4f7f7cd0ceb5613d91d1b9ad8f2bffeb320b73"
+      },
+      "setupSha256": "aaf211be2450b36f7e6e3c8af0e29ba115e1ada2ef40906df52112a12faa2ce1",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\FrobeniusFactorCount.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\FrobeniusFactorCount.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\artifacts\\FrobeniusFactorCount.olean"
+      ]
+    },
+    "AuditFrobeniusFactorCount": {
+      "module": "AuditFrobeniusFactorCount",
+      "exitCode": 0,
+      "compilerSeconds": 17.137,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "cad040fabc37ee896ade134ab267a42fe594033e79ceb133283b8db55f993d57",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditFrobeniusFactorCount.lean": "cad040fabc37ee896ade134ab267a42fe594033e79ceb133283b8db55f993d57",
+        "lean/IrreducibleFrobeniusOrbit.lean": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+        "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+        "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+        "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c",
+        "lean/PermutationOrbitCount.lean": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+        "lean/ProjectiveCycleParity.lean": "06ec839dee5e6a44bcc832175b47bfc68f95c05ac1c080f7cd9a3baa690fa1bd",
+        "lean/ProjectiveDeterminantSign.lean": "621a047a9ba36bfad5e8fda7a366d9c6d31e8c657a2bbc049ef4c5b5c22e620e",
+        "lean/FiniteFieldScalingSign.lean": "4439d9fa91f1f43f9eb49b8b0dbe5663092762a2815621f77e0beb4c777fb122",
+        "lean/ProjectiveMatrixAction.lean": "b3757ea2c59f3ac718765acdea36a8544c2a2b93ef9448837e03b8aee27f74c2",
+        "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+        "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+        "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b",
+        "lean/FrobeniusFactorCount.lean": "3ede5f3c4a3c7a70180e2c5e1ddf4d664c6be045c2531da9f6d42df50f53d2d3"
+      },
+      "importGraph": {
+        "AuditFrobeniusFactorCount": [
+          "IrreducibleFrobeniusOrbit",
+          "PermutationOrbitCount",
+          "FrobeniusFactorCount"
+        ],
+        "IrreducibleFrobeniusOrbit": [
+          "FrobeniusFactorCycles"
+        ],
+        "FrobeniusFactorCycles": [
+          "SEAAtkinFiberOrbit"
+        ],
+        "SEAAtkinFiberOrbit": [
+          "SEAAtkinFactorDegree",
+          "Mathlib.Dynamics.PeriodicPts.Lemmas",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinFactorDegree": [
+          "Mathlib.FieldTheory.Finite.Extension",
+          "Mathlib.Tactic"
+        ],
+        "PermutationOrbitCount": [
+          "ProjectiveCycleParity"
+        ],
+        "ProjectiveCycleParity": [
+          "ProjectiveDeterminantSign",
+          "Mathlib.GroupTheory.Perm.Cycle.Type"
+        ],
+        "ProjectiveDeterminantSign": [
+          "FiniteFieldScalingSign",
+          "ProjectiveMatrixAction"
+        ],
+        "FiniteFieldScalingSign": [
+          "Mathlib.LinearAlgebra.Vandermonde",
+          "Mathlib.NumberTheory.LegendreSymbol.Basic",
+          "Mathlib.GroupTheory.Perm.Sign",
+          "Mathlib.Algebra.GroupWithZero.Units.Equiv",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Lean.Elab.Tactic.Omega"
+        ],
+        "ProjectiveMatrixAction": [
+          "SEAAtkinProjectiveCoordinate",
+          "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+        ],
+        "SEAAtkinProjectiveCoordinate": [
+          "SEAAtkinCompanion",
+          "SEAPrimeProjectiveLines",
+          "Mathlib.Tactic"
+        ],
+        "SEAAtkinCompanion": [
+          "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+          "Mathlib.Tactic"
+        ],
+        "SEAPrimeProjectiveLines": [
+          "Mathlib.Tactic"
+        ],
+        "FrobeniusFactorCount": [
+          "IrreducibleFrobeniusOrbit",
+          "PermutationOrbitCount"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/SEAAtkinFactorDegree.olean": "27eb076d9919710f5d4beda279d749d7b1802585cf992c7c6bf625a8f9ffcd75",
+        "lean/.lake/build/lib/lean/SEAAtkinFiberOrbit.olean": "cceebfa9b5c1db9ce4a3d42a2c6fd944c95348a9a449959940dfccdafc5c8ee1",
+        "outputs/research/mathematics/projective-parity-source/artifacts/FrobeniusFactorCycles.olean": "f2130a0cd9140f7246054f5d445bbedf63429ea5e4e744e6745eb526ff3bbbb9",
+        "outputs/research/mathematics/frobenius-orbit-source/artifacts/IrreducibleFrobeniusOrbit.olean": "ad1855a42e0bccd0346437a75965eb8a5f112dc1dabc2f6bfbe96506cd2eecf4",
+        "outputs/research/mathematics/projective-parity-source/artifacts/FiniteFieldScalingSign.olean": "e0af67c21b12ac471fb4ee49617e2c846f3ba1e171fa40945b4db8f5f941c189",
+        "lean/.lake/build/lib/lean/SEAAtkinCompanion.olean": "45d3cbebe8d0e0b54cfb7605649d90064e6a24a9ace32e91dbe9defa3a774f9a",
+        "lean/.lake/build/lib/lean/SEAPrimeProjectiveLines.olean": "df25c8f9985d5e36ebdc50ba69da2a365b2705c6dcbf392ccc3eee6d36eba827",
+        "lean/.lake/build/lib/lean/SEAAtkinProjectiveCoordinate.olean": "9e1d9cac9f87a3bbcb7474f4f9deba4861299cc5534585c8eb5c443081513a59",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveMatrixAction.olean": "6038b5e974e42efbdf7c141d04cb704eab2638f218174a432eba292a80fa61e6",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveDeterminantSign.olean": "3b4d379bb85fc7847de5d1a08194a9b12d4ea9deb22477a9c3f819be96a49c69",
+        "outputs/research/mathematics/projective-parity-source/artifacts/ProjectiveCycleParity.olean": "f45a9b5f97f84cc6e7803eae894958203fbf905a241ee5cb7ba1a0f28063e48e",
+        "outputs/research/mathematics/frobenius-orbit-source/artifacts/PermutationOrbitCount.olean": "9840cdd088aa8959eae798f08afb0007ea328e1d490198300020b0eb6b127bd7",
+        "outputs/research/mathematics/frobenius-orbit-source/artifacts/FrobeniusFactorCount.olean": "591eb11d989d874d25b265208fac115406f99bb034aacc3fde2836fd5eb94bc0",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean": "c36ce96bfc8adcc84d2fb813f21b0155397d029dca8bce2c2371af459edfb4d1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.server": "1953a19588ee519e5fe822237227c55fb625ba892df094f0c7a19c979c769ffd",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GroupWithZero/Units/Equiv.olean.private": "e7841b70d0a42ee11e3d2ff245e5bb1e59c70bf3761fcff12c6030c3f3b705da",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean": "57ec19fe9a0528566e62ff38b8ed5117a58a8ed77ab8f34a5cb507de154e7501",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.server": "1006a67410dc74614ec73dbb77a1cf4f34e605356ce4262984039270fb1c415b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Dynamics/PeriodicPts/Lemmas.olean.private": "0776685fdf825a5b3dacc509cc3ded5cf4e0df8037c0fc7d46ea64e6cbcec313",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean": "55ff45521dc48828c4ec2c1ab5be4e6c8b0f51277c856a066cb4e618b0d9e8e5",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.server": "5d223da72a8840d84cc76bff76952b973330967ce043af9314f96ef5f82ceab8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/LegendreSymbol/Basic.olean.private": "45e64d9bd1d8b7d2b4f3d60e1d8d4021c065bd6aa913ce479cce575f8372a26d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean": "3b4a19909ffae40485e1a8f562850d54081c328ee44206857a42b537d036cb45",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.server": "0b7610d2c2cb81e1054cd50b437ec97362777da9de25fbd88773e3ac8d1406a1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Intervals.olean.private": "0400439333f2513e03247ceea2595667695cec69eb2d8c2390d5eb0e160c156e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean": "17d227ae7497c1b86a378ec7c510cf68257a7fea8dc23a0baba8f1ff8e83b994",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.server": "f4b4445751762f7076b63026af0f3f913235f271b7216e6f5e9befe45b0183c2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Type.olean.private": "c0b1e9159f3c61199e1bcbf0e524ddc46f5847551b686bec35a1e49964e0b4b9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean": "d9710daeecf29ebed8dcef715e3ec391d0a6307cee61b64efc8efaedd2124b60",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server": "3f5edabfb252033d18c07c1bac493d43d1b7dd3b0a2dfb71b6b391aa5bcec666",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private": "ee4d6facf03280bff74bc2e61c6d40077cf3e5b6966ca6f83b8478a4848bb322",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean": "020414fd100d709bec9e14068fae1b2bb19c0214c1da9a1c40d332be3eb3eecf",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.server": "bceb5b8ae9de37903a0407c3d880be246eced78c976490e2e85d75877c8448ee",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.olean.private": "b5fd3f67ba5454227fdd6ce712700fa3af704802c574ebd7648d4e9ab8f2e3ba",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean": "c963f26e5985f6c5f20bdacb23661657a100246e14bef1ae568c36288831fbc9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.server": "193da6fc3dd92c612b7d0a97435f6fc9ada393b75e6d63aba52af4d8c5f56d9d",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Extension.olean.private": "603927a2b8dc6a6d35cc202b5c4f7f7cd0ceb5613d91d1b9ad8f2bffeb320b73",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean": "2e6bd36e449bc1f8a34c4f1ce0eab868f6805038826a27104aa41e63ef4f7791",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.server": "b45fd2d68c2b8888b1a6c449b97fe54b37dc45adebdedb8990de1eb377ab7d0b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Vandermonde.olean.private": "c1f634ba778611e46564f156601d851c0827178cab70d981101fda9041f7f5b8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean": "7c36a3bc611adf52c17b8a876a062dcd61caf39d4b6f1e6c6720fbb75e5acc5b",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.server": "6e56745690728c1b7adcd40027f7540c4f7bf6598eefbf4aed2f19b948f00bec",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean.private": "d62ade48641fa1046f52271a39931e1197edc4f2c3e3a8ade6e4b5d1fcb65c73"
+      },
+      "setupSha256": "f8db00f66dc024b1e09195dfc85f61f56277dd364559c4c9e33a7abf794852ab",
+      "diagnosticLines": 11,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditFrobeniusFactorCount.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\AuditFrobeniusFactorCount.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\frobenius-orbit-source\\artifacts\\AuditFrobeniusFactorCount.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "IrreducibleFrobeniusOrbit": {
+      "module": "IrreducibleFrobeniusOrbit",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4026.551,
+      "peakProcessMemoryMiB": 3978.746
+    },
+    "PermutationOrbitCount": {
+      "module": "PermutationOrbitCount",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4029.852,
+      "peakProcessMemoryMiB": 3981.531
+    },
+    "FrobeniusFactorCount": {
+      "module": "FrobeniusFactorCount",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4032.422,
+      "peakProcessMemoryMiB": 3984.195
+    },
+    "AuditFrobeniusFactorCount": {
+      "module": "AuditFrobeniusFactorCount",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4019.699,
+      "peakProcessMemoryMiB": 3972.16
+    }
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/FrobeniusFactorCycles.lean": "232ba4f4967f7555dc4ecf68a540d7218839af0d3c86da8e717ac8c8cb3a0048",
+    "lean/SEAAtkinFiberOrbit.lean": "0dacfef821e60d1e79c5a87fe4a4291d6bd97aad4f3074fda66bebf84f604770",
+    "lean/SEAAtkinFactorDegree.lean": "6043889da9973310c6dc14f9338009a919067c695fd174cac6f8eea0f5d8f21c",
+    "lean/ProjectiveCycleParity.lean": "06ec839dee5e6a44bcc832175b47bfc68f95c05ac1c080f7cd9a3baa690fa1bd",
+    "lean/ProjectiveDeterminantSign.lean": "621a047a9ba36bfad5e8fda7a366d9c6d31e8c657a2bbc049ef4c5b5c22e620e",
+    "lean/FiniteFieldScalingSign.lean": "4439d9fa91f1f43f9eb49b8b0dbe5663092762a2815621f77e0beb4c777fb122",
+    "lean/ProjectiveMatrixAction.lean": "b3757ea2c59f3ac718765acdea36a8544c2a2b93ef9448837e03b8aee27f74c2",
+    "lean/SEAAtkinProjectiveCoordinate.lean": "f6c75f7985e47e9eea22b895c423a2a49857f3d97cf51b5db19eb9123e5817a6",
+    "lean/SEAAtkinCompanion.lean": "0913e7fa5384b26490ebfe85ce8de064bed2c1cb83c863865d67fcb61a6cf026",
+    "lean/SEAPrimeProjectiveLines.lean": "5344a13ee4d49640380b6787ea5b8972a0fa1d1358d7454a959ea89ea7b2854b"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217",
+    "docs/benchmarks/curve-paper-scope-audit-checkpoint.json": "bcbe13176b03af652fda8f112691914d8c35e9c7ff0dd61472552e2181cf1d1d",
+    "docs/benchmarks/projective-parity-proofs.json": "ba84dd721d9700e5314e4b20d06b18ed5142caa8a8a9589a9bce277eca1cad1a"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/frobenius-orbit-source/IrreducibleFrobeniusOrbit.json": "9ebbd3ed071baa817aee6c8466da9aed1e87c0d05a78648d4f7a84f6640621cb",
+    "outputs/research/mathematics/frobenius-orbit-source/IrreducibleFrobeniusOrbit.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/frobenius-orbit-source/IrreducibleFrobeniusOrbit.lean.txt": "ed544c65b1d0441cb99604c6d4615a40e0db0569ba6dd0dc30f656c1b3a153f4",
+    "outputs/research/mathematics/frobenius-orbit-source/IrreducibleFrobeniusOrbit-windows-memory-6144.json": "a9c1f229a579a55d23af56c5e540df556e08b5a5ed01f34d96c1c6e6f25286fd",
+    "outputs/research/mathematics/frobenius-orbit-source/PermutationOrbitCount.json": "37901ca5823a8000beb5fc524e14880835bc30d713c6a575e8e0af7af1a58b6e",
+    "outputs/research/mathematics/frobenius-orbit-source/PermutationOrbitCount.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/frobenius-orbit-source/PermutationOrbitCount.lean.txt": "fdc5e41ccf8c72e65b6790c9ed66c71d55407b49b7b2ff24de2afdb09ccae7a7",
+    "outputs/research/mathematics/frobenius-orbit-source/PermutationOrbitCount-windows-memory-6144.json": "58fab40aeddcce5452c1bdf4bcf3903e02d9ad1a98d8c3845748ebabbc2c13d0",
+    "outputs/research/mathematics/frobenius-orbit-source/FrobeniusFactorCount.json": "44f2c9f8d9b9a34154b589b78584d40cd39f211c2bb0a32d6ff718987d746997",
+    "outputs/research/mathematics/frobenius-orbit-source/FrobeniusFactorCount.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/frobenius-orbit-source/FrobeniusFactorCount.lean.txt": "3ede5f3c4a3c7a70180e2c5e1ddf4d664c6be045c2531da9f6d42df50f53d2d3",
+    "outputs/research/mathematics/frobenius-orbit-source/FrobeniusFactorCount-windows-memory-6144.json": "3a8a62562300699e9e2076b3d021f22046958808c904855326e59ec34d92402c",
+    "outputs/research/mathematics/frobenius-orbit-source/AuditFrobeniusFactorCount.json": "f14db533acf6bfc9fd730c71830e35e9436bc9cc1e9a3351e580ce05e0b0c452",
+    "outputs/research/mathematics/frobenius-orbit-source/AuditFrobeniusFactorCount.log": "16d1fe1015bb5e727cda622643bbe17e8f1ff7ed7e0f78b0527871fbd5a1a48c",
+    "outputs/research/mathematics/frobenius-orbit-source/AuditFrobeniusFactorCount.lean.txt": "cad040fabc37ee896ade134ab267a42fe594033e79ceb133283b8db55f993d57",
+    "outputs/research/mathematics/frobenius-orbit-source/AuditFrobeniusFactorCount-windows-memory-6144.json": "0ecca48cd2c6b078128de66390a280b6489c3e7df52fce90a00429d704d193e4",
+    "outputs/research/mathematics/projective-parity-source/FiniteFieldScalingSign-windows-memory-2048.json": "d062f9a69c09420ebba6e7e8dc8e531b367c9bfe4d159427149781bf0284dad8",
+    "outputs/research/mathematics/projective-parity-source/ProjectiveMatrixAction-windows-memory-2048.json": "013393c380707bbaf9cb5a3850bf982661dc8afc532b1896bed35a96070998fb",
+    "outputs/research/mathematics/projective-parity-source/ProjectiveMatrixAction-windows-memory-4096.json": "22d0eb43b53dae1467747ad7bd7973b584e91930b6ea0396362ebe75b1d4fd8f"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/frobenius-orbit-development/FrobeniusFactorCount-840615aa914e-17p635.json": "c1a406e465db9b7ae70ad9eaba1235357486f6bdb343d78346992ec9db36ab50",
+    "outputs/research/mathematics/frobenius-orbit-development/FrobeniusFactorCount-840615aa914e-17p635.lean.txt": "840615aa914ef394d209bd4f855c288b16cc662979520ea8ffa7380bfbdac18e",
+    "outputs/research/mathematics/frobenius-orbit-development/FrobeniusFactorCount-840615aa914e-17p635.log": "0ba2beb590fbb3c300c21fa3e5c25ab096ff35e258969b655d2b218a49a11883",
+    "outputs/research/mathematics/frobenius-orbit-development/FrobeniusFactorCount-840615aa914e-windows-memory-6144.json": "d7ac3d5c7691c80cdc63cb094f4d9d39c158b71b2a43382e3c920a3703f559d5",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-afc72b4b1536-17p673.json": "69ce5439f9e39f164512baea5f7b401ef5f035cb89f3736e167b19504960373e",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-afc72b4b1536-17p673.lean.txt": "afc72b4b1536363af02ea3692321649bb3e86b437a9c54ce027938d64af3a576",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-afc72b4b1536-17p673.log": "cb0fa299ed308d310ea45257cdbf48c85889e09f89f64fb22a00272098d76c3d",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-afc72b4b1536-windows-memory-6144.json": "0be6248aa3402545069ecbcaa0b46bfdd16c6b0e85f98fc74a0c4169274d0022",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-feabcd63e8a5-17p478.json": "c21f4a370299dae0ecc355f2274c6e6eb98263faedae9f33f9d92d958595a513",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-feabcd63e8a5-17p478.lean.txt": "feabcd63e8a59c2d9e5f18be4be951559a050acfd4e2d723275de8e076f3535d",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-feabcd63e8a5-17p478.log": "3a63398071ecfcfe7f4d46d57e36b3495d48056fcf0218ebdb2c03dcd3aed538",
+    "outputs/research/mathematics/frobenius-orbit-development/IrreducibleFrobeniusOrbit-feabcd63e8a5-windows-memory-6144.json": "6793507ddc0dfe9ecb86a1dcb609cd8fdfac9154280a0628da6fcf502cc11c75",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d84ca01955b4-17p129.json": "9a440d5257bd1be1d605a919add18f9917ef3ad4a12e1d03728007cc30c47a0a",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d84ca01955b4-17p129.lean.txt": "d84ca01955b42a2dbbe928cbd6e4c78ba4b4bc41c0d1855a9145185fbe2c08a0",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d84ca01955b4-17p129.log": "5febddd673139f0d8382420367f7feb7d5fa9e6872a357f9b9df9014cec0f0b1",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d84ca01955b4-windows-memory-6144.json": "4d50df8befef909ed95dc09860b1204fc82403e1ebfa314c5621f8c8261de4c1",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d96f6a0b8206-17p382.json": "9e332bac0357d4cde91ded2e32246e3f6f9f76e98b3ba43347af99b2bdd57898",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d96f6a0b8206-17p382.lean.txt": "d96f6a0b82065b8191d4d34e54ebd66f7992d8c43dabaeb8847a099f1f5db573",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d96f6a0b8206-17p382.log": "10542b8944f53e41dd4302d86cd27fb8d17269e2642e54caae091b9b744954bb",
+    "outputs/research/mathematics/frobenius-orbit-development/PermutationOrbitCount-d96f6a0b8206-windows-memory-6144.json": "c26cc9997a44ac0d3293dc2f014b7965e667aae9fa749ccf0f78b50400dddca4"
+  },
+  "containedImportMemoryExceptionReceiptSha256": "ba84dd721d9700e5314e4b20d06b18ed5142caa8a8a9589a9bce277eca1cad1a",
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/frobenius-orbit-audit-plan.json": "cfd2ca9b47d729df946e4e2bf9b96170d16a8432f35485b060770c4dc3af4f19",
+    "outputs/research/mathematics/run_frobenius_orbit_source.py": "d41936c7824910c56392affbb15eb6a07c2399e3c562f253db728ea203d787a0",
+    "outputs/research/mathematics/run_frobenius_orbit_with_os_cap.py": "e7b82a90e363f77716c07d306562fa041c5fa9cec61380f7c215cee23eccd1bd",
+    "outputs/research/mathematics/checkpoint_frobenius_orbit.py": "f08139e2b4512dbd9a6723bb0a0736708f5416222c258cbbb3a0dbfcbc93e5cf",
+    "docs/FROBENIUS_FACTOR_COUNT_WORK.md": "0bb48fda4ba347ee2e9dfb0d9d74461025fb388db3ccfdd55fb025fce419b4f2"
+  },
+  "finalSourceCompilerSeconds": 51.957,
+  "finalExactNameQueryCompilerSeconds": 17.137,
+  "generalDomains": "Any finite base field, any extension field, complete pairwise-coprime irreducible factor product, each factor with a root in the extension. Every full cycle including fixed points; empty product included.",
+  "noSampledOrTablePremise": true,
+  "actualSourceCoordinateActionProved": true,
+  "completeR1_1": true,
+  "completeCycleParityCore": true,
+  "completeLocalFactorRootFacts": true,
+  "completeR1_2": true,
+  "completeR1_3": false,
+  "completeP29R1": false,
+  "completeR104c2": false,
+  "actualFactorCountIdentificationProved": true,
+  "actualGuardedFiberConsumerProved": false,
+  "freshLiteralNameQuery": true,
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextMathematicalAction": "P29-R1.3: construct actual guarded eta/kernel/projective equivariance, substitute the actual determinant p mod ell, and supply complete factorization premises before four-paper acceptance.",
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "completeMathematics": false,
+  "completeGoal": false
+}

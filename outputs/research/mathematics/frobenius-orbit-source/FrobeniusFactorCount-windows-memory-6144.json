@@ -1,0 +1,8 @@
+{
+  "module": "FrobeniusFactorCount",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4032.422,
+  "peakProcessMemoryMiB": 3984.195
+}

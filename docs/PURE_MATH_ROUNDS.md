@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-15 after **P29-R1.1 general projective parity acceptance**.
+Updated 2026-11-15 after **P29-R1.2 complete factor/Frobenius-cycle acceptance**.
 The [four-paper scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) accepts **24 result
 bundles / 154 mapped exact declarations** on their stated domains. All
 three required repairs pass: general prime-power lifting (21 names),
@@ -17,21 +17,30 @@ observation, and the revised 1,418,038-comparison union arithmetic retains
 its explicit 256-bit wrong-tag law. The native observation adapter and its
 parent integration remain in the [exact handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff).
 
-**P29-R1.1 passes:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
-checks 45 new exact theorem names in five modules, including the full-cycle
-core and local irreducible-factor facts. The actual GL2 action has sign
-Legendre(det) for every odd prime and every invertible matrix. No sampled
-law or matrix table is a premise.
+**P29-R1.1 and R1.2 pass:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
+checks 45 names; the [complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md)
+checks 11 new names. One irreducible factor is proved to be one full
+Frobenius orbit. The complete coprime factor count equals the actual root
+permutation's full cycle count, including all fixed points. No table,
+sampled law, supplied transitivity or supplied count is a premise.
 
-**Next: R10.4c.2/O1/P29-R1.2**, identify complete irreducible factors with
-all Frobenius cycles, then supply the actual guarded eta/kernel consumer
-in R1.3. The 26-bundle/412-name primary matrix stays open until that full
-Proposition 6.3 interpretation and eta/cost acceptance pass. Nine acceptance
-rounds, 27 pending units and 81 ordered actions remain. Retire only R1.1's
-1.5-3-hour reserve; **6.75-14.25 focused hours plus build waits** remain,
-including the still-open R1.2/R1.3 reserve of 1.5-3 hours. These are
-low-confidence planning allowances, not measured effort or a deadline.
+**Next: R10.4c.2/O1/P29-R1.3.** Construct the actual guarded
+eta/kernel/torsion-line/projective equivalence, prove Frobenius equivariance,
+substitute determinant `p mod ell`, and supply the factorization domain.
+The four-paper scope, A6e.2 and whole goal remain open. The [primary audit](CURVE_PAPER_SCOPE_WORK.md)
+and first parity worksheet remain unchanged historical evidence.
+The earlier [P25/P26/P27/P31 scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) remains
+accepted at 24 bundles / 154 declarations. Its separate [native sign-observation handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
+remains explicit.
 
+The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
+cover **9 acceptance rounds / 27 pending units / 81 ordered actions**,
+plus four concrete steps for the current R1.3 repair. Retire R1.2's
+1-2-hour reserve: **5.75-12.25 focused hours plus build waits** remain,
+low confidence, including R1.3's 0.5-1-hour reserve. This is conditional
+on reuse, not a deadline; reforecast any evidenced new proof obligation.
+All new checks use Lean -M2048 with measured larger OS headroom where
+needed. Published baseline stays 8,691 until R11.
 This is the authoritative **pure mathematics** plan.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -134,7 +143,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, including the explicit P29-R1 proof reserve,
-is **6.75-14.25 focused hours plus build waits**, low confidence.
+is **5.75-12.25 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -237,7 +246,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4c | 2.25–5.25 | Thirteen mappings and the explicit P29-R1 parity repair |
+| R10.4c | 1.25–3.25 | Thirteen mappings and the explicit P29-R1 parity repair |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
@@ -246,7 +255,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **6.75–14.25 plus build waits** | Low confidence; base reuse allowance plus named P29-R1 reserve; build waits forecast after deduplication |
+| **Total** | **5.75–12.25 plus build waits** | Low confidence; base reuse allowance plus named P29-R1 reserve; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -272,7 +281,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 6.75-14.25-hour allowance retains only the unfinished P29-R1 repair reserve after R1.1 and retires the accepted
+compiler run. The current 5.75-12.25-hour allowance retains only the unfinished P29-R1 repair reserve after R1.1/R1.2 and retires the accepted
 P25/P26/P31 unit and all its repair reserves. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
@@ -735,7 +744,7 @@ All earlier pending notices within this closed card are historical.
 
 **Dependency:** R10.4b, closed M01–M16/A1–A5 and complete curve-order receipts.
 
-**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`.
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`, `docs/FROBENIUS_FACTOR_COUNT_WORK.md`.
 
 **Deliverable:** Thirteen result-level mappings for orders, eta modularity, finite search, ladders/twists/signs and lattice quality/readout.
 
@@ -765,19 +774,30 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 #### Required P29-R1 repair inside R10.4c.2
 
-The [current proof and repair worksheet](PROJECTIVE_PARITY_WORK.md) accepts
-R1.1's general projective sign/determinant theorem in a 45-name source-closed
-package. It also checks full-cycle parity and local irreducible root-period
-and coprime-factor partition facts. R1.2 still must identify each actual
-factor with one whole Frobenius orbit and the complete factor count with
-all cycles, including fixed points. R1.3 then supplies the actual guarded
-eta/kernel correspondence and determinant before paper acceptance.
+The [general projective sign proof](PROJECTIVE_PARITY_WORK.md) accepts
+R1.1 with 45 exact names. The [complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md)
+accepts R1.2 with 11 new names: every irreducible factor is one whole
+Frobenius orbit and the complete coprime factor count equals all cycles,
+including fixed points of the literal root permutation.
 
-The original 3-6-hour repair reserve retires only R1.1's 1.5-3 allowance;
-1.5-3 hours plus builds remain for R1.2/R1.3, low confidence. The primary
-[source/name audit](CURVE_PAPER_SCOPE_WORK.md) is retained unchanged as
-history. R10.4c.2 and A6e.2 remain open. This is a required proof repair,
-not a demonstrated paper erratum or a counterexample to complete counting.
+Only R1.3's **0.5-1 focused hour reserve plus builds** remains, low
+confidence and conditional on reusing the accepted actual constructions.
+Execute its four ordered steps in the generated instructions:
+
+1. Construct the actual all-accepted eta-root/kernel/torsion-line/projective
+   equivalence using the existing kernel bijection and actual torsion basis.
+2. Prove that this equivalence intertwines the literal root Frobenius with
+   the actual torsion matrix action, using kernel naturality and uniqueness.
+3. Substitute the actual determinant `p mod ell` and supply the complete
+   coprime irreducible factor product and root-existence premises.
+4. Compose factor count with projective parity, source/name-check the
+   affected consumer, then complete the O2 eta and O3 supported-cost audit.
+
+Retain every unit, separability and characteristic guard. An assumed
+correspondence, assumed equivariance or assumed factor count cannot close
+the consumer. The primary [source/name audit](CURVE_PAPER_SCOPE_WORK.md)
+remains historical. R10.4c.2 and A6e.2 remain open. This is a required
+proof repair, not a demonstrated paper erratum or failed curve count.
 
 #### Ordered execution worksheet
 

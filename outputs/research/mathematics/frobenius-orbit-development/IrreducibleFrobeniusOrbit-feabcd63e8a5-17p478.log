@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:14:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:19:4: error: 'change' tactic failed, pattern
+  (aeval ((FiniteField.frobeniusAlgHom F K) ?m.57)) f = 0
+is not definitionally equal to target
+  (aeval ((fun z => z ^ Nat.card F)^[n] x ^ Nat.card F)) f = 0
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:48:60: error(lean.unknownIdentifier): Unknown constant `Set.ncard_eq_nat_card`
+D:\Source\Repos\cryptopals\lean\IrreducibleFrobeniusOrbit.lean:48:4: error: Type mismatch: After simplification, term
+  ncard_rootSet_le f K
+ has type
+  @LE.le ℕ instLENat (f.rootSet K).ncard f.natDegree
+but is expected to have type
+  @LE.le ℕ instLENat (Nat.card ↑(f.rootSet K)) f.natDegree

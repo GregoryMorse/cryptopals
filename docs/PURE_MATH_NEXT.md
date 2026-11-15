@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current: R10.4c.2/O1/P29-R1.2, the factor-count/Frobenius-orbit identification.**
+**Current: R10.4c.2/O1/P29-R1.3, the actual guarded fiber consumer.**
 **9 acceptance rounds / 27 pending units / 81 ordered actions**, out of
 34 registered units; seven units are checked. The [full round plan](PURE_MATH_ROUNDS.md),
 [agent instructions](PURE_MATH_EXECUTION.md), [contracts](benchmarks/pure-math-execution-contracts.json)
@@ -26,7 +26,7 @@ Execute the pending queue consecutively:
 
 | Round | Ordered work | Exit | Reuse-only focused hours |
 | --- | --- | --- | ---: |
-| R10.4c | .2 Schoof/SEA/eta and P29-R1; .3 lattices/readout; .4 join | Thirteen-paper manifest | 2.25-5.25 |
+| R10.4c | .2 Schoof/SEA/eta and P29-R1; .3 lattices/readout; .4 join | Thirteen-paper manifest | 1.25-3.25 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge failure/domain rows; .3 errata | All-scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity/paper composition; .2 A6e.2 acceptance; .3 commit/build forecast | Complete complexity acceptance | 0.5-1 |
@@ -36,26 +36,27 @@ Execute the pending queue consecutively:
 | R11.4 | .1 release completeness; .2 isolated arithmetic/reference receipts; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 consistent ledgers; .2 exact delegated handoffs; .3 final math publication | Mathematical handoff | 0.5-1 |
 
-The allowance is **6.75-14.25 focused hours plus build waits**, low confidence
+The allowance is **5.75-12.25 focused hours plus build waits**, low confidence
 and conditional on reuse. The completed .1 allowance and all its repair
 reserves are retired. An evidenced new omission gets an exact statement,
 domain, bounded repair and revised estimate. Forecast final build waits
 from the deduplicated graph at R10.5/R11.1.
 
-Immediate order: reuse the [45-name general projective parity proof](PROJECTIVE_PARITY_WORK.md).
-R1.1 is checked for every odd prime and every invertible matrix. Full-cycle
-parity, exact irreducible-root periods and unique coprime-factor root
-membership are also checked. R1.2 must still show that one factor is one
-whole Frobenius orbit and identify the complete factor count with all
-cycles, including fixed points. R1.3 must construct the actual guarded
-eta/kernel consumer and determinant, then finish O2/O3 acceptance.
+Immediate order: reuse the [45-name general projective parity proof](PROJECTIVE_PARITY_WORK.md)
+and the [11-name complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md).
+R1.1 and R1.2 are checked: one factor is one whole orbit, and the complete
+coprime factor count equals the literal root permutation's full cycle count,
+including fixed points. Follow R1.3's four concrete steps in the generated
+instructions: actual correspondence, Frobenius equivariance, determinant
+and factorization domain, then parent composition and exact source/name
+checks. Finish O2/O3 before accepting the four-paper scope.
 
-Retire R1.1's 1.5-3-hour reserve. The still-open R1.2/R1.3 reserve is 1.5-3
-hours plus builds, included above, low confidence; reforecast after R1.2.
+Retire R1.2's 1-2-hour reserve. Only R1.3's 0.5-1-hour reserve plus builds
+remains inside the allowance above, low confidence and conditional on reuse.
 The [26-bundle/412-name primary audit](CURVE_PAPER_SCOPE_WORK.md) is retained
-unchanged as history. Its candidate retention and finite checks alone do
-not close the remaining factor/fiber interpretation. Reuse unchanged
-counter constructions and rebuild only affected sources.
+unchanged as history. Reuse unchanged counter constructions and rebuild
+only affected sources. Reforecast precisely if R1.3 exposes a new required
+mathematical obligation; do not weaken its parent contract.
 
 Finish whole acceptance gates in sustained sessions and commit checked
 packages promptly. Keep one owned compiler, Lean 4.35.0-rc3 and unchanged

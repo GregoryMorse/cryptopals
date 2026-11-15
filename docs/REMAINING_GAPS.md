@@ -2,27 +2,30 @@
 
 ## Current mathematics scope and remaining plan - 2026-11-15
 
-**P29-R1.1 passes:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
-checks 45 new exact names in five modules. The actual projective matrix
-permutation has sign Legendre(det) over every odd prime field, including
-scalar, repeated-eigenvalue, split and nonsplit cases. Full-cycle parity,
-exact irreducible-root periods and coprime-factor root partition are also
-checked. No finite matrix table or sampled population law is a premise.
+**P29-R1.1 and R1.2 pass:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
+checks 45 names; the [complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md)
+checks 11 new names. One irreducible factor is proved to be one full
+Frobenius orbit. The complete coprime factor count equals the actual root
+permutation's full cycle count, including all fixed points. No table,
+sampled law, supplied transitivity or supplied count is a premise.
 
-**Next: R10.4c.2/O1/P29-R1.2.** Identify complete factors with all Frobenius
-cycles, then construct the actual guarded eta/kernel consumer in R1.3.
+**Next: R10.4c.2/O1/P29-R1.3.** Construct the actual guarded
+eta/kernel/torsion-line/projective equivalence, prove Frobenius equivariance,
+substitute determinant `p mod ell`, and supply the factorization domain.
 The four-paper scope, A6e.2 and whole goal remain open. The [primary audit](CURVE_PAPER_SCOPE_WORK.md)
-is retained as history; its old pending statements precede this new proof.
+and first parity worksheet remain unchanged historical evidence.
 The earlier [P25/P26/P27/P31 scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) remains
 accepted at 24 bundles / 154 declarations. Its separate [native sign-observation handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
 remains explicit.
 
 The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
-cover **9 acceptance rounds / 27 pending units / 81 ordered actions**.
-Retire only R1.1's 1.5-3-hour allowance: **6.75-14.25 focused hours plus
-build waits** remain, low confidence, including the unfinished 1.5-3-hour
-R1.2/R1.3 reserve. All final checks use Lean -M2048 with measured larger
-OS headroom where needed. Published baseline stays 8,691 until R11.
+cover **9 acceptance rounds / 27 pending units / 81 ordered actions**,
+plus four concrete steps for the current R1.3 repair. Retire R1.2's
+1-2-hour reserve: **5.75-12.25 focused hours plus build waits** remain,
+low confidence, including R1.3's 0.5-1-hour reserve. This is conditional
+on reuse, not a deadline; reforecast any evidenced new proof obligation.
+All new checks use Lean -M2048 with measured larger OS headroom where
+needed. Published baseline stays 8,691 until R11.
 Earlier notices below are historical.
 
 ## Historical mathematical probability, errata and shared-tree checkpoint - 2026-11-15
