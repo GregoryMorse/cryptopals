@@ -1,0 +1,7 @@
+{
+  "module": "CollisionFreshAllocation",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2317.656,
+  "peakProcessMemoryMiB": 2263.582
+}

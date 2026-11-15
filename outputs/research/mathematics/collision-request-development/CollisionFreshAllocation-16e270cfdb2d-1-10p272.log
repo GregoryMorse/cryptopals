@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:25:2: error: Function expected at
+  List.Pairwise.take (List.Nodup.filter ?m.4 List.nodup_range)
+but this term has type
+  List.Pairwise (fun x1 x2 => x1 ≠ x2) (List.take ?m.9 (List.filter ?m.4 (List.range ?m.2)))
+
+Note: Expected a function because this term is being applied to the argument
+  _

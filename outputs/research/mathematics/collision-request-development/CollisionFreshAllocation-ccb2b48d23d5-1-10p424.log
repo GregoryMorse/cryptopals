@@ -1,0 +1,26 @@
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:163:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Finset.toList', which is 'noncomputable'
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:169:13: error: trying to realize `_private.Lean.Environment.0.Lean.Environment.RealizeConstKey` value but `enableRealizationsForConst` must be called for 'Cryptopals.CollisionFreshAllocation.manualIndices' first
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:169:72: error(lean.unknownIdentifier): Unknown constant `Bool.not_decide`
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:168:79: error: unsolved goals
+domain : Byte
+forbidden : Finset Block
+needed : ℕ
+⊢ manualIndices domain forbidden needed =
+    List.take needed
+      (List.filter (fun index => decide (CollisionCounterEncoding.block domain index ∉ forbidden))
+        (List.range (forbidden.card + needed)))
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:169:37: warning: This simp argument is unused:
+  member_boolean
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [manualIndices, indices, Finset.mem_toList, Bool.not_decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:169:53: warning: This simp argument is unused:
+  Finset.mem_toList
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [manualIndices, indices, member_boolean, Bool.not_decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CollisionFreshAllocation.lean:171:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Finset.toList', which is 'noncomputable'

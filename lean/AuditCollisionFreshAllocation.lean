@@ -1,0 +1,30 @@
+import CollisionFreshAllocation
+
+#print axioms Cryptopals.CollisionFreshAllocation.indices_fresh
+#print axioms Cryptopals.CollisionFreshAllocation.indices_bound
+#print axioms Cryptopals.CollisionFreshAllocation.indices_distinct
+#print axioms Cryptopals.CollisionFreshAllocation.indices_count
+#print axioms Cryptopals.CollisionFreshAllocation.blocks_count
+#print axioms Cryptopals.CollisionFreshAllocation.blocks_distinct
+#print axioms Cryptopals.CollisionFreshAllocation.blocks_fresh
+#print axioms Cryptopals.CollisionFreshAllocation.blocks_width_domain
+#print axioms Cryptopals.CollisionFreshAllocation.forbidden_count
+#print axioms Cryptopals.CollisionFreshAllocation.query_fresh
+#print axioms Cryptopals.CollisionFreshAllocation.prefix_count_from_padding
+#print axioms Cryptopals.CollisionFreshAllocation.source_room_numeric
+#print axioms Cryptopals.CollisionFreshAllocation.source_field_room
+#print axioms Cryptopals.CollisionFreshAllocation.member_correct
+#print axioms Cryptopals.CollisionFreshAllocation.member_work
+#print axioms Cryptopals.CollisionFreshAllocation.member_boolean
+#print axioms Cryptopals.CollisionFreshAllocation.manual_indices_equivalent
+#print axioms Cryptopals.CollisionFreshAllocation.preparation_work
+#print axioms Cryptopals.CollisionFreshAllocation.remember_distinct
+#print axioms Cryptopals.CollisionFreshAllocation.remember_membership
+#print axioms Cryptopals.CollisionFreshAllocation.remember_length
+#print axioms Cryptopals.CollisionFreshAllocation.remember_all_distinct
+#print axioms Cryptopals.CollisionFreshAllocation.remember_all_membership
+#print axioms Cryptopals.CollisionFreshAllocation.remember_all_length
+#print axioms Cryptopals.CollisionFreshAllocation.manual_blocks_equivalent
+#print axioms Cryptopals.CollisionFreshAllocation.remember_work
+#print axioms Cryptopals.CollisionFreshAllocation.manual_blocks_guarantees
+#print axioms Cryptopals.CollisionFreshAllocation.source_allocation

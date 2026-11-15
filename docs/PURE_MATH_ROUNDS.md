@@ -4,7 +4,9 @@ Updated 2026-11-15 after R10.4b.1-R10.4b.2, the eleven-name probability
 budget and thirty-name counting/selection components inside the still-open
 R10.4b.3. The twenty-one-name source-coupled retry component now closes
 step D as well. A further fifty-one-name component now checks E1-E3;
-E4, the generated solver/process refinement, remains open. This is the authoritative
+E4, the generated solver/process refinement, remains open. Its further
+twenty-eight-name fresh-allocation core now passes on the stated history
+domain; E4b must produce that history and its count. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -601,9 +603,11 @@ component receipt; the whole E gate remains open.
 | E4 | Define the generated solvers' finite request/process interpretation; prove success/no-result correspondence and request-count bounds; discharge each reachable hazard from E1/E3 and instantiate the whole wrong-or-none theorem. | NEXT. Do not replace this refinement with a supplied no-hidden-failure or per-event-tail assumption. |
 
 E4's process contract is in the component map. The
-[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) additionally
-requires a bounded allocator skipping previously queried inputs. Execute
-E4a allocation -> E4b process refinement -> E4c hazard discharge/composition.
+[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) now has a
+checked twenty-eight-name allocator core. Reuse it; execute E4b actual
+query-history producer/process refinement -> E4c hazard discharge/composition.
+Its count-domain premise must be produced by the generated solver, not
+silently supplied as a whole-solver assumption.
 Reserve 2-4.5 focused hours plus build waits, including the additional
 0.5-1.5-hour allocator allowance. The conditional
 fresh-output law remains visible; proving a new concrete AES distribution

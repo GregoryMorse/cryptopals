@@ -1,0 +1,7 @@
+{
+  "module": "AuditCollisionFreshAllocation",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2354.312,
+  "peakProcessMemoryMiB": 2300.957
+}

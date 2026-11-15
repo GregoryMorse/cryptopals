@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T03:25:46.522372+00:00",
+  "recordedAtUtc": "2026-11-15T03:44:25.174454+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "34ff7c3845237f46f46f8024bea6ea36054a974dd0f08660ab53b1ddb595efa4",
+  "planSha256": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
   "completedRounds": [
     "R0",
     "R1",
@@ -2718,13 +2718,13 @@
     "freshCombinedSourceBuild": false
   },
   "currentCollisionReliabilityLastSourceCheck": {
-    "module": "AuditCollisionCompositionComponents",
+    "module": "AuditCollisionFreshAllocation",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 9.089,
-    "sourceSha256": "a9b18478520db17ed07b62f0e14fc08891ebfa44e0fe0fb7f620032c81af00ba",
+    "seconds": 8.753,
+    "sourceSha256": "96d3bb56c57fce350d30e3a4706c9d3389898154bec7f10c997df2a462135eb6",
     "sourceStableDuringCompilation": true,
-    "diagnosticLines": 65,
+    "diagnosticLines": 34,
     "extraCompilerArguments": [
       "-D",
       "exponentiation.threshold=2048"
@@ -2778,14 +2778,15 @@
       "CollisionExpandableBridge": "09c56aea1daa589ea95a7cc417b0d8b3bc067e85055df619ccebfe873b89e683",
       "CollisionExpandablePublic": "f8a6fad73d64058f20cc1b5c8a8592e3a551dafb8d3cb80323487d742a02a47e",
       "CollisionRetryExpandable": "cbf7e660a0e5ea60a803f0da6c3adae7808252b82f19561cbd20b79c8f17b6c7",
-      "CollisionBridgeProbability": "31a035d769aa9932549af268a62bcb7a9559bb1ff32a5b6f7e89c85542677a6b"
+      "CollisionBridgeProbability": "31a035d769aa9932549af268a62bcb7a9559bb1ff32a5b6f7e89c85542677a6b",
+      "CollisionFreshAllocation": "b89c9e89a6d6ed6b1b35a3e38f28d30925a8bf3b6671910e92ec52d4542c93d4"
     }
   },
   "currentProbabilityBudgetComponentReceipt": "docs/benchmarks/collision-probability-budget-source-checkpoint.json",
   "currentProbabilityBudgetComponentTheorems": 11,
   "currentProbabilityBudgetComponentAccepted": true,
   "completeR104b3": false,
-  "currentProbabilityCompletionStep": "R10.4b.3/E4a: bounded fresh bridge allocation excluding the full prior query set; then E4b/E4c process refinement/composition",
+  "currentProbabilityCompletionStep": "R10.4b.3/E4b: actual generated query history/count producer and solver/process refinement; then E4c whole bound",
   "probabilityCompletionForecastRevision": {
     "previousFocusedHours": [
       8.5,
@@ -2816,13 +2817,19 @@
   "wholeConstructionProbabilityConnected": false,
   "currentFreshnessRepairContract": {
     "path": "docs/COLLISION_FRESHNESS_REPAIR.md",
-    "sha256": "ced86324d15c9a97d32696df6a8be95be889b19b20d1ffb67405f2e72fed2d86",
+    "sha256": "ba3cd8d9085f51d10ef9e08d47f30fd4f7c83312d3896274cee1dea6f95879c4",
     "checked": false,
     "additionalFocusedHours": [
       0.5,
       1.5
     ],
     "newAcceptanceRounds": 0,
-    "newWorkUnits": 0
-  }
+    "newWorkUnits": 0,
+    "checkedAllocatorCore": true,
+    "actualGeneratedHistoryProducerProved": false
+  },
+  "currentFreshAllocationReceipt": "docs/benchmarks/collision-fresh-allocation-source-checkpoint.json",
+  "currentFreshAllocationTheorems": 28,
+  "completeR104b3E4aCore": true,
+  "actualGeneratedHistoryProducerProved": false
 }

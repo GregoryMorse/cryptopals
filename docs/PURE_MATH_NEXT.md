@@ -14,9 +14,9 @@ the whole paper/law gate remains open.
 Follow the [detailed completion worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet):
 finite stream counts -> selected-parent symmetry -> fresh retry controller
 -> complete bad-event allocation -> primary-paper acceptance. The next
-proof is **E4a: fresh bridge input allocation after an arbitrary prefix**;
-follow the [bounded repair contract](COLLISION_FRESHNESS_REPAIR.md). Then
-complete E4b/E4c generated solver/request-process refinement. Prove the
+proof is **E4b: actual query-history producer and generated solver/process
+refinement**. The [twenty-eight-name fresh-allocation core](COLLISION_FRESHNESS_REPAIR.md)
+now passes on its stated history domain. Produce that domain and the
 actual success/no-result correspondence and request-count bound, discharge
 the reachable hazards with the checked retry/bridge counts, then instantiate
 the whole wrong-or-none theorem. A generic hazard premise alone does not
@@ -91,6 +91,7 @@ python -X utf8 outputs/research/mathematics/checkpoint_collision_probability_bud
 python -X utf8 outputs/research/mathematics/checkpoint_collision_counting.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_retry.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_collision_composition.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_collision_fresh_allocation.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

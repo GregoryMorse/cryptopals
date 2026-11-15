@@ -1,0 +1,34 @@
+'Cryptopals.CollisionFreshAllocation.indices_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.indices_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.blocks_width_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.forbidden_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.query_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.prefix_count_from_padding' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.source_room_numeric' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.source_field_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.member_correct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.member_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.member_boolean' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.manual_indices_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.preparation_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_distinct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_membership' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_all_distinct' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_all_membership' depends on axioms: [propext]
+'Cryptopals.CollisionFreshAllocation.remember_all_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.manual_blocks_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.remember_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionFreshAllocation.manual_blocks_guarantees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionFreshAllocation.source_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]

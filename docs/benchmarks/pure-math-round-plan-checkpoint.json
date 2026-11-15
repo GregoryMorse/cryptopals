@@ -656,11 +656,11 @@
   "nextExecutionTask": "R10.4b.3",
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T03:25:46.879376+00:00",
+  "recordedAtUtc": "2026-11-15T03:44:27.725944+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "34ff7c3845237f46f46f8024bea6ea36054a974dd0f08660ab53b1ddb595efa4",
+    "planSha256": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -768,13 +768,13 @@
     "completeR104b2": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "34ff7c3845237f46f46f8024bea6ea36054a974dd0f08660ab53b1ddb595efa4",
-    "docs/PURE_MATH_NEXT.md": "2aaa6ee7dd13a4c7e425bd10473717b9a54abf4558ea5986615e87f9b89f12f6",
+    "docs/PURE_MATH_ROUNDS.md": "3267a0ee66169ab52451c8ca76919be20f16beddbd986a71eea342b1a23151d1",
+    "docs/PURE_MATH_NEXT.md": "06f5cf2aa28ee82976720c2fb7b19fd0ddce591fc4b863c995d576ae112e632a",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "ef20a46dba9a9b0876af73fa7eb272168002ce27de3917dae3fa8259ce19fdda",
-    "docs/REMAINING_GAPS.md": "fa88cdbdddcf5fb8ac295b3540f50232883982ad79acb0ef28ba4ea90d91aeec",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "d40604b57ff38fb20d6bb9d3bb2ad3b8fda8c1e41bbffed0ddb57d2c80b5a207",
-    "docs/RESEARCH_PAPERS.md": "a6d2e580f29463be7ee1315b029412ac7a46dbfc256667bdd8ef790ef98ccf18",
+    "docs/MATHEMATICAL_GAPS.md": "93a54b4c3254cb3b902a6c5431f0bbe8727c0eeb02db50bbfb2cc27fbe0d575a",
+    "docs/REMAINING_GAPS.md": "8682a38d9a4435f9231680c4873a4cebc40d47dc650b5890361efa8d424ba5ae",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
+    "docs/RESEARCH_PAPERS.md": "d5fa30fd7063a7c90d5d9eabd32cb4b29e928fa519b552a28f622945a5c31995",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
@@ -784,7 +784,7 @@
     "docs/benchmarks/collision-construction-work-source-checkpoint.json": "4cb17cbb47e47e5940227852dbcc63f2ad14a17aee5562dedd37221c2b4204a3",
     "docs/COLLISION_CONSTRUCTION_WORK.md": "71adb2a40622fb55b003535254a4bbd96fdf533a73380e330ca5165520c2070a"
   },
-  "sourceCheckpointCommit": "d075d2bd5a96dfca96b021ccc25296670c4d651a",
+  "sourceCheckpointCommit": "777c45b6624dcace367ce86bc03aa14aa8152c94",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,

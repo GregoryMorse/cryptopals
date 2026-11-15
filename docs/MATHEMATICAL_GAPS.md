@@ -22,9 +22,10 @@ now checks local retry probabilities, adaptive finite-kernel composition,
 generated retry constructors and occupied-target bridge bounds. E4 must
 still prove the actual generated solver/process refinement before any
 whole-challenge probability claim; paper acceptance also remains open. The
-[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) is E4a;
-its bounded allocator adds 0.5-1.5 hours to the forecast, without a new
-round or a probabilistic rejection event. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
+[arbitrary-prefix freshness repair](COLLISION_FRESHNESS_REPAIR.md) now
+has a twenty-eight-name checked manual allocator core. E4b must still
+produce the actual query history and its count domain, then establish
+solver/process correspondence. No parent round closes here. Follow the [detailed worksheet](PURE_MATH_ROUNDS.md#r104b3-probability-completion-worksheet). Generated
 controllers, complete compression work and explicit payload/dense/sparse
 storage counts pass. Stage/bridge intersections and duplicate-parent
 rejection still require the complete quantitative failure contract; no
