@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PartialStop",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4033.855,
+  "peakProcessMemoryMiB": 3981.203
+}

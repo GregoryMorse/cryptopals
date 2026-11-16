@@ -1,0 +1,50 @@
+{
+  "module": "Rsa39PrimeBands",
+  "exitCode": 0,
+  "compilerSeconds": 9.858,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "db174767636aa691c5860712f37d6c49c8ebb75e0c8611acdf0b0e41ee925809",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39PrimeBands.lean": "db174767636aa691c5860712f37d6c49c8ebb75e0c8611acdf0b0e41ee925809",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+  },
+  "importGraph": {
+    "Rsa39PrimeBands": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/ExponentialBounds.olean": "d7d81a46eb0852b7d21368f22be8f024fda6633ec2dacb5cc396ad6c366f86df",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/ExponentialBounds.olean.server": "ca9ec0ea2aade49580d5bb9d6e90d8f85e2a5b115cfd26e2f3bae0d1533b44ce",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/ExponentialBounds.olean.private": "bc990c1f06dd46958e5efb735780bed222c235c7d122b44c2c64b0bfc71a187f"
+  },
+  "setupSha256": "9d82c9bb75a6c1ee9da1cb0dd1baec0934c3bb1bda79bf367b9b12152300ef1c",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39PrimeBands.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39PrimeBands.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39PrimeBands.olean"
+  ]
+}

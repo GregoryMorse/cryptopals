@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39KeyWitnessSlots",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4066.328,
+  "peakProcessMemoryMiB": 4014.27
+}

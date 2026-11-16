@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39KeyController",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4075.629,
+  "peakProcessMemoryMiB": 4022.75
+}

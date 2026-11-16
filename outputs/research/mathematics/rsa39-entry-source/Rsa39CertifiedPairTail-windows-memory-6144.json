@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39CertifiedPairTail",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4038.52,
+  "peakProcessMemoryMiB": 3984.902
+}

@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39AdaptiveSampler",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4028.027,
+  "peakProcessMemoryMiB": 3974.246
+}

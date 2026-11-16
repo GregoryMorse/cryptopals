@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PairReadyTrace",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4043.031,
+  "peakProcessMemoryMiB": 3991.188
+}

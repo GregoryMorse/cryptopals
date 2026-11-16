@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongFactorCrt",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4542.281,
+  "peakProcessMemoryMiB": 4490.949
+}

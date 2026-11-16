@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39ByteChunks",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 2091.445,
+  "peakProcessMemoryMiB": 2039.789
+}

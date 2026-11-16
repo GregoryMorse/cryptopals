@@ -1,0 +1,130 @@
+{
+  "module": "Rsa39StrongMonier",
+  "exitCode": 1,
+  "compilerSeconds": 2.271,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "09405fbe0bc66f8f483dbce155ee0bcedfff14c7435f3754c41e41b72b7fa872",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39StrongMonier.lean": "09405fbe0bc66f8f483dbce155ee0bcedfff14c7435f3754c41e41b72b7fa872",
+    "lean/Rsa39StrongFactorSum.lean": "ef4bcbc0a84d2358d66ca3427c18b6c473c5762e1e8a5bfdc5c3c5d5407e2af2",
+    "lean/Rsa39StrongFactorCrt.lean": "cf7171fdf31e71e012bc063f57795b0e18456e94f3a86fb8b818b60149ea018b",
+    "lean/Rsa39StrongLocalCutoff.lean": "a97df2c8d8c801af51f61b0e78ee15dcc4199a1d1feb1099bee5919cace407f8",
+    "lean/Rsa39StrongInvolution.lean": "b10031945ade3720f71183997c2bae08681d083d3c46beb34da9f12e72d1ab30",
+    "lean/Rsa39StrongCrt.lean": "5e623c5658c8fa8b6d88792a9a828b8b84a6c14118adc107196a994aa0ecc833",
+    "lean/Rsa39StrongGroupSource.lean": "c1b50e968250e4dbddc8d05af93e6814de10ef2d8612f0d92e4822cc94471803",
+    "lean/Rsa39StrongUnitBridge.lean": "b93ee94dd402acae85c75383e97ec76ad20a5f627aebcd8a388488467c7ce3a3",
+    "lean/Rsa39PrimeWitnessCompleteness.lean": "f4c06c980800825dc583b83f5289caaaa50c70a397f7f86394a5581a8565acf7",
+    "lean/Rsa39MillerRabinSource.lean": "da0ab8249c0e3fad172089587922ce2bd5d8afe3c554cdf3308d3a4e9551ccb9",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Rsa39WitnessTable.lean": "3e457be8f30b30ac886118d3d5d0a1165a3f1feb85b47508034e167fe3ace13b",
+    "lean/Rsa39StrongRoots.lean": "f808703cb31e0c03a0395ef6b08ddbf8f76f5a0e7f67b3bbf46c5a63db6b8cb5"
+  },
+  "importGraph": {
+    "Rsa39StrongMonier": [
+      "Rsa39StrongFactorSum",
+      "Mathlib.Algebra.BigOperators.ModEq",
+      "Mathlib.Data.Finset.Lattice.Fold"
+    ],
+    "Rsa39StrongFactorSum": [
+      "Rsa39StrongFactorCrt"
+    ],
+    "Rsa39StrongFactorCrt": [
+      "Rsa39StrongLocalCutoff",
+      "Mathlib.Data.Nat.GCD.BigOperators"
+    ],
+    "Rsa39StrongLocalCutoff": [
+      "Rsa39StrongInvolution",
+      "Mathlib.Data.Nat.Factorization.Basic"
+    ],
+    "Rsa39StrongInvolution": [
+      "Rsa39StrongCrt"
+    ],
+    "Rsa39StrongCrt": [
+      "Rsa39StrongGroupSource",
+      "Mathlib.RingTheory.ZMod.UnitsCyclic",
+      "Mathlib.Algebra.Group.Prod"
+    ],
+    "Rsa39StrongGroupSource": [
+      "Rsa39StrongUnitBridge",
+      "Rsa39StrongRoots"
+    ],
+    "Rsa39StrongUnitBridge": [
+      "Rsa39PrimeWitnessCompleteness",
+      "Rsa39WitnessTable",
+      "Mathlib.Algebra.Group.Commute.Units"
+    ],
+    "Rsa39PrimeWitnessCompleteness": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.FieldTheory.Finite.Basic"
+    ],
+    "Rsa39MillerRabinSource": [
+      "ModularArithmetic",
+      "Rsa39PrimeBudget"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ],
+    "Rsa39WitnessTable": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39StrongRoots": [
+      "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Tactic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "lean/.lake/build/lib/lean/Rsa39MillerRabinSource.olean": "a8e473b27a67c67a54b5b99cccbde076705d4ce291e2fb0c8375f06364c3b1b8",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PrimeWitnessCompleteness.olean": "25a3f014e209b8e8d07fa67cfc8ead01103ae09b676d45591d999531c438dc5c",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39WitnessTable.olean": "6f96c46d3b1f14467833b27dc26b714f7715ad073ead9650d935817946b0b9bf",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongUnitBridge.olean": "9a95cc1a5ae3c8c622a98fb25fb2702eac5809cd38d104ed192914682ae697bd",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongRoots.olean": "264da5338adb547476d7483fd17d5c5d4f89c461643ea3efa885e496781ea391",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongGroupSource.olean": "d573c64305c51fbf72f74b1c7695cc5e4f12904b942dd45c04a8f7c217bb0811",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongCrt.olean": "553cd42c4e172b65dd07dc46c8a93af553a4db5ea1a1ff6d8b7df6c4b9f460ad",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongInvolution.olean": "b14ea2ed65a9879380341eb10697e054955368358b9cd729554773436a3ed26e",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongLocalCutoff.olean": "f901ff35698678a15f9429b11b78bad48b20783ec1e5681136d1a17ab39b68e8",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongFactorCrt.olean": "3da90f9060c636248da149fa9aec62572ec21eafa6ec351689d6cbb2eb503dd4",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StrongFactorSum.olean": "5035592da63eb8d1670bf9d1f4ae01f68e17c046250b835d051bc96b8ea48ec4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Lattice/Fold.olean": "4feb7ca9924bcc6aad654c65dde9b0d61403cb22b4e1d493b54dbc998bec039a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Lattice/Fold.olean.server": "6e0a251258e6adac46b8ccd80aa76548084fc7f8147f4583dd07ac5950bda039",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Lattice/Fold.olean.private": "4b1883e0c377e5ca48afbb578df535efba4f50b245e4740256a80a407e9bbaa4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/ModEq.olean": "904246ae39f276a9183ead47f256da5b4b549caea5ea28ea247828aa73068d3a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/ModEq.olean.server": "5331daa2930ad5efbe66abb0f28822b4cf748f9265f429ebba63046e2099b1c5",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/ModEq.olean.private": "2d9fe8a39a992efd7c7b7bd57e247c6df25e1b9c8f89f4c6c185c371bf1859fb"
+  },
+  "setupSha256": "f0934d0805a836c550b265fb8208522c2251edd6259d1b9bb47ac919cb037b98",
+  "diagnosticLines": 1,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39StrongMonier.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39StrongMonier.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39StrongMonier.olean"
+  ]
+}

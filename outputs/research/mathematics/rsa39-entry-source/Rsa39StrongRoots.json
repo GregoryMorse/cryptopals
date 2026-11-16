@@ -1,0 +1,51 @@
+{
+  "module": "Rsa39StrongRoots",
+  "exitCode": 0,
+  "compilerSeconds": 30.807,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "f808703cb31e0c03a0395ef6b08ddbf8f76f5a0e7f67b3bbf46c5a63db6b8cb5",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39StrongRoots.lean": "f808703cb31e0c03a0395ef6b08ddbf8f76f5a0e7f67b3bbf46c5a63db6b8cb5"
+  },
+  "importGraph": {
+    "Rsa39StrongRoots": [
+      "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Tactic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/SpecificGroups/Cyclic.olean": "cbd758907781be88c0938ec679ec507e5d54cf752ddc9c21733779d737db9ced",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/SpecificGroups/Cyclic.olean.server": "6bd81cd3ee2cf638a085e4659a53748d378ac762f68aed2e69ba3ebca41c58f9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/SpecificGroups/Cyclic.olean.private": "6ac2f3a86120d31127419b4c0ee91b46458fd06e4130f2a09427899fa2626936",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean": "9bb920af1e3bab6a90923a90e9e734e052a02ac2c3260dd831ffd16d13ba7844",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.server": "a5f60a9d498d7a379f734b6f5520be15f81d61b4cd2854b225f3aace64a65d6a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.private": "68c1395349fae086242cb4e7840161f19bd989d5f2ecdbf6299a9e423d17e1ba",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "9e87337dae564f6df054b68cbf7c5907cf6adfc7dba9332efee85fe0e808c7e4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.server": "f3050b00ef7400492953c3c8a94b942d0f2d73989b7cf235ac782662ead0bbc4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.private": "2eab9c06302470d9e00eb1423bd8b5fbc5f94025f24511b3076ada1129418f69",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Index.olean": "9d0d1439db7ee45a4d70d0e0bee377ce91c77e5cce46a81b8e1fd1aacb4b113a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Index.olean.server": "51e7d679bf0607421a76c5cf985eaeb84f0066ad3ec22d3b86c852832b78f194",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Index.olean.private": "6682dd5b681dd3b617c5c62142b5b9495b258f05abb020737e948f7b096cf300"
+  },
+  "setupSha256": "460731381adbb5d6111c334e131148ae6306483200dfec8f902570284795b741",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39StrongRoots.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39StrongRoots.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39StrongRoots.olean"
+  ]
+}

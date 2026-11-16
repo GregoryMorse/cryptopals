@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PrimeCapCoverage",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4055.434,
+  "peakProcessMemoryMiB": 4001.043
+}

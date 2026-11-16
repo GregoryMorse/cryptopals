@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39EventBudget",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3731.977,
+  "peakProcessMemoryMiB": 3678.129
+}

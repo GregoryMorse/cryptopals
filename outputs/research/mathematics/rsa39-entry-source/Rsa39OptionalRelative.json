@@ -1,0 +1,46 @@
+{
+  "module": "Rsa39OptionalRelative",
+  "exitCode": 0,
+  "compilerSeconds": 9.124,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "ae6354de867c14968e5d7851f0199644a27bfb4fc8147f249993bd76c1b12166",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39OptionalRelative.lean": "ae6354de867c14968e5d7851f0199644a27bfb4fc8147f249993bd76c1b12166",
+    "lean/Rsa39StoppedRelative.lean": "9295985853feaae398dea1fe43aa693e8d9a0d36fd61a0f867b43074d7f36216",
+    "lean/Rsa39FreshOffset.lean": "09d20be06be1c04077d6a6f92c2356fcbba1f0b66b79cf861bbc876ac1875bbf"
+  },
+  "importGraph": {
+    "Rsa39OptionalRelative": [
+      "Rsa39StoppedRelative"
+    ],
+    "Rsa39StoppedRelative": [
+      "Rsa39FreshOffset"
+    ],
+    "Rsa39FreshOffset": [
+      "Mathlib.Probability.Independence.Basic",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Finset.Interval",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FreshOffset.olean": "8c079a78c39260a1906c244231a92dc6ad688323928fcf861ff0bf2f3c556c91",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39StoppedRelative.olean": "a7bb06e9869ed7078cfea1a76b7d677de5a9896659621acb962cea8912efeb4e"
+  },
+  "setupSha256": "017d2a8b7019ec695d5fe920a26a0173868cb7b31f44847cf0c8eabfdf3b5090",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39OptionalRelative.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39OptionalRelative.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39OptionalRelative.olean"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "module": "Rsa39ByteChunks",
+  "exitCode": 0,
+  "compilerSeconds": 6.061,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "94614124a1b7e50783b36281249f8b008108d44ea8e6236b5958fe91041bf95b",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39ByteChunks.lean": "94614124a1b7e50783b36281249f8b008108d44ea8e6236b5958fe91041bf95b"
+  },
+  "importGraph": {
+    "Rsa39ByteChunks": [
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Interval/Finset/Nat.olean": "88b0e22147f12c24a4b54a159e2cef1f37fc53d773a15fe38be7f43a74dc186b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Interval/Finset/Nat.olean.server": "8ea7457a50ce95cbb269cfb66106930f8fd2045a00806f897c4ea68f876e67a6",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Interval/Finset/Nat.olean.private": "ceec221171028e50053ff419178c4523259f07329436cc9a06439a01370e377e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean": "fea5eaca861ddea699acf6ad93141423e70b445ce9d8e56c7dc9296d892315b1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.server": "a750f96ea12ab2196632767fe38b4865269784ba030f9586ed81d575adbc2587",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.private": "651c67bb83b8be7814419d5667a6d65e1baf96300b253086651ce77f10f1e53a"
+  },
+  "setupSha256": "be0f5eacf04c387c9d039fc1eca3a7765c7baa096675a942d6dbbe2779a99e11",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39ByteChunks.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39ByteChunks.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39ByteChunks.olean"
+  ]
+}

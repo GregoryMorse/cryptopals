@@ -1,0 +1,114 @@
+{
+  "module": "Timing32WideBytes",
+  "exitCode": 0,
+  "compilerSeconds": 9.271,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "5c5cd1924e31805b09bbb2ef1d62cd24880e27d7f4b82ffcdcaa00e6d139864d",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Timing32WideBytes.lean": "5c5cd1924e31805b09bbb2ef1d62cd24880e27d7f4b82ffcdcaa00e6d139864d",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab"
+  },
+  "importGraph": {
+    "Timing32WideBytes": [
+      "Timing32WideWord",
+      "Timing32FixtureEntropy",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32WideWord": [
+      "Timing32UniformWord",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32UniformWord": [
+      "Timing32NoiseBudget",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Int.CardIntervalMod",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "Timing32NoiseBudget": [
+      "Timing32FiniteTail",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Tactic.GCongr",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FiniteTail": [
+      "Timing32JitterCount"
+    ],
+    "Timing32JitterCount": [
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Data.Finset.Sigma",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FixtureEntropy": [
+      "SHA256"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32JitterCount.olean": "9ac93ab963af14008f65544c4329043ca3d1db6bad62bbe91c50d8404dc7f590",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FiniteTail.olean": "1fdff4670ef9e787394b7d50a80d289aeef84858bf163dc349c7d3675fef4bdc",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32NoiseBudget.olean": "d3b3e565308fa35368da6df43ccbec35633d17b1e114eef5ffd2ee5af32781b2",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32UniformWord.olean": "baa29ed57caea07bdd704c0a0303f005eacb6068a3b619fa2e96d680df282690",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32WideWord.olean": "7ddc4012f25a7470254a62f39324b568bc03446fc03a6d14e642caa0113b0a88",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FixtureEntropy.olean": "2630357b98f501829858a46ecb247361fe59fce1d4447ab861a46264f2b90fdb",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean": "946b08739e954ba30374eaba5fcd940cc07573a89fd1e7d67efa871759d0a0b3",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.server": "179b4acff9c6801b893185ef4effc0a33aa9d9aa9ecc65f024c9e92c1ad1b57c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.private": "c282c4b51b580bdf893b8728cda8ce4b4acfe3a12145335589120b7e91984c09"
+  },
+  "setupSha256": "c7d591effe0575bb521df530630d0b921ab3eae0f53ca9f2c52f93daa0638582",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Timing32WideBytes.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Timing32WideBytes.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Timing32WideBytes.olean"
+  ]
+}

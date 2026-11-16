@@ -1,0 +1,47 @@
+{
+  "module": "Rsa39FirstPrimeLaw",
+  "exitCode": 0,
+  "compilerSeconds": 5.88,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca"
+  },
+  "importGraph": {
+    "Rsa39FirstPrimeLaw": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/OfFn.olean": "45cb20f16145a0ba20a1afc61de9ce8e7527e75d98c2d4079e9c67c979447187",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/OfFn.olean.server": "02002a22e4a181345a01df1d08fb876c3afc0daa97267095d5c0d6a71c7db7ed",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/OfFn.olean.private": "32f971243b15e4f7df30216d752c1411119c9aace3224f49a2342c78b29321a8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "9e87337dae564f6df054b68cbf7c5907cf6adfc7dba9332efee85fe0e808c7e4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.server": "f3050b00ef7400492953c3c8a94b942d0f2d73989b7cf235ac782662ead0bbc4",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.private": "2eab9c06302470d9e00eb1423bd8b5fbc5f94025f24511b3076ada1129418f69",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean": "b99ba3f1cd86e5dc7e70af257b55f6d74377e3ba670feced1beb907f2993fcad",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.server": "f85bad44461df9adc1a394452a17c7020a4553caf69932b51d0ce0dc3c7d66ad",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.private": "94eac3406f069f417363f1fe88eb16f1070e29dd2753fb138bec48bcf4d8c007",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean": "2fa8f9f352251c1998c0c37759f3121163cd58b149c6c6d801cd523e66e5b1b8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean.server": "220a57e0a18e1ce4b64e31daf91cfff50a6b77e3e85ae9114d4d96b877b6b219",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean.private": "b487a15925daa0d53cd6cc8f1d095252e7b5edd73ce63fd995f91618ddf21697"
+  },
+  "setupSha256": "45572cc4b57d81f818110f8eeb8afb66790c134785d13ea94fd0a6e67dd7eb2f",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39FirstPrimeLaw.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39FirstPrimeLaw.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39FirstPrimeLaw.olean"
+  ]
+}

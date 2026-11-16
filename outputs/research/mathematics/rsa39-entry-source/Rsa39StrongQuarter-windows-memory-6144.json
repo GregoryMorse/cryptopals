@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongQuarter",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4599.891,
+  "peakProcessMemoryMiB": 4548.293
+}

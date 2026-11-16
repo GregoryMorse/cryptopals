@@ -1,0 +1,56 @@
+{
+  "module": "Rsa39PairPopulation",
+  "exitCode": 0,
+  "compilerSeconds": 8.343,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "75bf53ecec2ef267e8c6d4e8d03658bf44ad569468508915d3a47b2d86d52cf8",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39PairPopulation.lean": "75bf53ecec2ef267e8c6d4e8d03658bf44ad569468508915d3a47b2d86d52cf8",
+    "lean/Rsa39PrimeBands.lean": "db174767636aa691c5860712f37d6c49c8ebb75e0c8611acdf0b0e41ee925809",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+  },
+  "importGraph": {
+    "Rsa39PairPopulation": [
+      "Rsa39PrimeBands",
+      "Mathlib.Data.Finset.Prod"
+    ],
+    "Rsa39PrimeBands": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PrimeBands.olean": "201221036f5eca2d87736dd75b94b9df78d54b7fc6210e0f5d8a502b57b92f5b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Prod.olean": "ce3e336549857125854adbd32c1f2175001e71bb83e860b79decb2d70d2cc811",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Prod.olean.server": "f7c19ef914abe0def5ca7d3157cf832561c11390ecf99ecec45aa3e11040ca1f",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Prod.olean.private": "2176fb2d72d0b9b40e5cd0f8c98a7854342e3f7919754e5c76f024979e8cfa46"
+  },
+  "setupSha256": "b0dce2885267049ec2a9945d1e54775432d38c8f3ec8934cbc8937e092d0e22c",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39PairPopulation.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39PairPopulation.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39PairPopulation.olean"
+  ]
+}

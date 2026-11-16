@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39WitnessTable",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 2048.172,
+  "peakProcessMemoryMiB": 1998.121
+}

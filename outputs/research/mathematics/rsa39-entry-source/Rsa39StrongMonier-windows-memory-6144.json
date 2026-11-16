@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongMonier",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4564.516,
+  "peakProcessMemoryMiB": 4513.641
+}

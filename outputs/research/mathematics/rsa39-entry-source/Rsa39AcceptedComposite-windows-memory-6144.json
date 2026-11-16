@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39AcceptedComposite",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4087.656,
+  "peakProcessMemoryMiB": 4032.984
+}

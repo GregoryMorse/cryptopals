@@ -1,0 +1,1145 @@
+{
+  "recordedAtUtc": "2026-11-16T15:13:30.091573+00:00",
+  "registrationSha256": "04476e1d340716c0a38d0c562510901b32077c5af40e3fe72fe240da3288fb1b",
+  "resourceProfileSha256": "88e5f6a11ac2bdccfd0aaa9ae4b45ffd9fe7e87b0b0e52a4957f5163fe16aa5e",
+  "status": "complete",
+  "supervisorPid": 41640,
+  "completed": [
+    "Rsa39PrimeWitnessCompleteness",
+    "Rsa39WitnessTable",
+    "Rsa39StrongUnitBridge",
+    "Rsa39StrongRoots",
+    "Rsa39StrongGroupSource",
+    "Rsa39StrongCrt",
+    "Rsa39StrongInvolution",
+    "Rsa39StrongLocalCutoff",
+    "Rsa39StrongFactorCrt",
+    "Rsa39StrongFactorSum",
+    "Rsa39StrongMonier",
+    "Rsa39StrongCountBound",
+    "Rsa39StrongQuarter",
+    "Rsa39SamplerMap",
+    "Timing32WideBytes",
+    "Rsa39ByteSampler",
+    "Rsa39ByteFoldEquiv",
+    "Rsa39SourceCursor",
+    "Rsa39FreshOffset",
+    "Rsa39AdaptiveCursorTrace",
+    "Rsa39FirstPrimeLaw",
+    "Rsa39BoundedSampler",
+    "Rsa39PrimeBands",
+    "Rsa39PairPopulation",
+    "Rsa39SourcePairLaw",
+    "Rsa39SourceLoops",
+    "Rsa39FailureEvents",
+    "Rsa39TotalProbability",
+    "Rsa39EventBudget",
+    "Rsa39ScheduledTrace",
+    "Rsa39SamplerCallSchedule",
+    "Rsa39PairRetryLaw",
+    "Rsa39AdaptiveTail",
+    "Rsa39AdaptiveSampler",
+    "Rsa39GeneralSampler",
+    "Rsa39CandidateController",
+    "Rsa39PrimeController",
+    "Rsa39KeyController",
+    "Rsa39PhaseShape",
+    "Rsa39ExecutionOrder",
+    "Rsa39ObservedAbort",
+    "Rsa39AnswerPrefix",
+    "Rsa39AnswerSegment",
+    "Rsa39MillerRabinHost",
+    "Rsa39WitnessLog",
+    "Rsa39KeyWitnessLog",
+    "Rsa39ByteChunks",
+    "Rsa39SourceRawTable",
+    "Rsa39CursorTable",
+    "Rsa39CursorFraction",
+    "Rsa39SourceRawLaw",
+    "Rsa39CursorOsLaw",
+    "Rsa39PartialStop",
+    "Rsa39SlotSelector",
+    "Rsa39KeyWitnessTransition",
+    "Rsa39KeyWitnessSlots",
+    "Rsa39WitnessRun",
+    "Rsa39WitnessOrigin",
+    "Rsa39PairReadyTrace",
+    "Rsa39ReportedWitnessRun",
+    "Rsa39ReportedPassingSlots",
+    "Rsa39FirstAcceptedLabel",
+    "Rsa39CursorOutput",
+    "Rsa39StoppedRelative",
+    "Rsa39CursorOutputLaw",
+    "Rsa39SourceWitnessStep",
+    "Rsa39OptionalRelative",
+    "Rsa39OptionalWitness",
+    "Rsa39WitnessPrefixTail",
+    "Rsa39OptionalWitnessPrefixTail",
+    "Rsa39PassingPrefixEvent",
+    "Rsa39SelectedSlotOrder",
+    "Rsa39PassingPrefixCausal",
+    "Rsa39SelectedCallCausal",
+    "Rsa39CandidateOutput",
+    "Rsa39SelectedOutputLaw",
+    "Rsa39CandidateOutputLaw",
+    "Rsa39CandidatePrefixEvent",
+    "Rsa39CandidatePrefixCausal",
+    "Rsa39CandidatePrefixLaw",
+    "Rsa39PrimeSearchProgress",
+    "Rsa39KeySearchProgress",
+    "Rsa39PrimeCapCoverage",
+    "Rsa39QuarterSelected",
+    "Rsa39QuarterPrefixLaw",
+    "Rsa39FalsePrimeUnion",
+    "Rsa39AcceptedComposite",
+    "Rsa39CompositeRun",
+    "Rsa39SecondFinalOrigin",
+    "Rsa39SelectedOutputRatio",
+    "Rsa39OptionalRatio",
+    "Rsa39StoppedOutputRatio",
+    "Rsa39CoreSubsetLaw",
+    "Rsa39FirstHitLaw",
+    "Rsa39FirstHitCausal",
+    "Rsa39PairDomination",
+    "Rsa39FirstHitPairLaw",
+    "Rsa39PairHistoryEvent",
+    "Rsa39SourceFirstHit",
+    "Rsa39CertifiedBadPairs",
+    "Rsa39PairRetryOutcome",
+    "Rsa39PairSearchProgress",
+    "Rsa39PairHistoryCausal",
+    "Rsa39PairHistoryLaw",
+    "Rsa39CertifiedPairTail",
+    "Rsa39PairCapCoverage",
+    "Rsa39StoppedPhase",
+    "Rsa39ReportedKeySound",
+    "Rsa39ReportedFaultUnion",
+    "Rsa39RecheckComposite",
+    "Rsa39RecheckAbort",
+    "Rsa39AllAbortCoverage",
+    "Rsa39SourceClassificationFault",
+    "Rsa39SourceTotalFailure",
+    "Rsa39SourceGuarantee"
+  ],
+  "attempts": [
+    {
+      "module": "Rsa39PrimeWitnessCompleteness",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 103.892,
+      "peakJobMemoryMiB": 2048.125
+    },
+    {
+      "module": "Rsa39PrimeWitnessCompleteness",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 72.059,
+      "peakJobMemoryMiB": 3073.918
+    },
+    {
+      "module": "Rsa39PrimeWitnessCompleteness",
+      "osCapMiB": 4096,
+      "exitCode": 0,
+      "compilerSeconds": 7.925,
+      "peakJobMemoryMiB": 3126.066
+    },
+    {
+      "module": "Rsa39WitnessTable",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.521,
+      "peakJobMemoryMiB": 2048.172
+    },
+    {
+      "module": "Rsa39WitnessTable",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 21.125,
+      "peakJobMemoryMiB": 3072.441
+    },
+    {
+      "module": "Rsa39WitnessTable",
+      "osCapMiB": 4096,
+      "exitCode": 0,
+      "compilerSeconds": 40.803,
+      "peakJobMemoryMiB": 4036.371
+    },
+    {
+      "module": "Rsa39StrongUnitBridge",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.51,
+      "peakJobMemoryMiB": 2048.082
+    },
+    {
+      "module": "Rsa39StrongUnitBridge",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.275,
+      "peakJobMemoryMiB": 3072.066
+    },
+    {
+      "module": "Rsa39StrongUnitBridge",
+      "osCapMiB": 4096,
+      "exitCode": 0,
+      "compilerSeconds": 9.84,
+      "peakJobMemoryMiB": 4016.488
+    },
+    {
+      "module": "Rsa39StrongRoots",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.749,
+      "peakJobMemoryMiB": 2048.117
+    },
+    {
+      "module": "Rsa39StrongRoots",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 6.072,
+      "peakJobMemoryMiB": 3072.184
+    },
+    {
+      "module": "Rsa39StrongRoots",
+      "osCapMiB": 4096,
+      "exitCode": 0,
+      "compilerSeconds": 30.807,
+      "peakJobMemoryMiB": 4042.168
+    },
+    {
+      "module": "Rsa39StrongGroupSource",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.581,
+      "peakJobMemoryMiB": 2048.203
+    },
+    {
+      "module": "Rsa39StrongGroupSource",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.174,
+      "peakJobMemoryMiB": 3072.449
+    },
+    {
+      "module": "Rsa39StrongGroupSource",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.883,
+      "peakJobMemoryMiB": 4096.941
+    },
+    {
+      "module": "Rsa39StrongGroupSource",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.342,
+      "peakJobMemoryMiB": 4543.188
+    },
+    {
+      "module": "Rsa39StrongCrt",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.474,
+      "peakJobMemoryMiB": 2048.145
+    },
+    {
+      "module": "Rsa39StrongCrt",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.232,
+      "peakJobMemoryMiB": 3072.047
+    },
+    {
+      "module": "Rsa39StrongCrt",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.821,
+      "peakJobMemoryMiB": 4096.172
+    },
+    {
+      "module": "Rsa39StrongCrt",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.073,
+      "peakJobMemoryMiB": 4540.867
+    },
+    {
+      "module": "Rsa39StrongInvolution",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.5,
+      "peakJobMemoryMiB": 2048.312
+    },
+    {
+      "module": "Rsa39StrongInvolution",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.25,
+      "peakJobMemoryMiB": 3072.469
+    },
+    {
+      "module": "Rsa39StrongInvolution",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.889,
+      "peakJobMemoryMiB": 4096.566
+    },
+    {
+      "module": "Rsa39StrongInvolution",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.237,
+      "peakJobMemoryMiB": 4548.617
+    },
+    {
+      "module": "Rsa39StrongLocalCutoff",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.481,
+      "peakJobMemoryMiB": 2048.145
+    },
+    {
+      "module": "Rsa39StrongLocalCutoff",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.202,
+      "peakJobMemoryMiB": 3072.012
+    },
+    {
+      "module": "Rsa39StrongLocalCutoff",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.982,
+      "peakJobMemoryMiB": 4096.367
+    },
+    {
+      "module": "Rsa39StrongLocalCutoff",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.659,
+      "peakJobMemoryMiB": 4554.055
+    },
+    {
+      "module": "Rsa39StrongFactorCrt",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.662,
+      "peakJobMemoryMiB": 2048.562
+    },
+    {
+      "module": "Rsa39StrongFactorCrt",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.248,
+      "peakJobMemoryMiB": 3072.082
+    },
+    {
+      "module": "Rsa39StrongFactorCrt",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 3.48,
+      "peakJobMemoryMiB": 4096.996
+    },
+    {
+      "module": "Rsa39StrongFactorCrt",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 30.258,
+      "peakJobMemoryMiB": 4542.281
+    },
+    {
+      "module": "Rsa39StrongFactorSum",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.55,
+      "peakJobMemoryMiB": 2048.141
+    },
+    {
+      "module": "Rsa39StrongFactorSum",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.365,
+      "peakJobMemoryMiB": 3072.031
+    },
+    {
+      "module": "Rsa39StrongFactorSum",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.892,
+      "peakJobMemoryMiB": 4096.98
+    },
+    {
+      "module": "Rsa39StrongFactorSum",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.462,
+      "peakJobMemoryMiB": 4551.629
+    },
+    {
+      "module": "Rsa39StrongMonier",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.569,
+      "peakJobMemoryMiB": 2048.152
+    },
+    {
+      "module": "Rsa39StrongMonier",
+      "osCapMiB": 3072,
+      "exitCode": 1,
+      "compilerSeconds": 2.271,
+      "peakJobMemoryMiB": 3072.043
+    },
+    {
+      "module": "Rsa39StrongMonier",
+      "osCapMiB": 4096,
+      "exitCode": 1,
+      "compilerSeconds": 2.863,
+      "peakJobMemoryMiB": 4096.652
+    },
+    {
+      "module": "Rsa39StrongMonier",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.444,
+      "peakJobMemoryMiB": 4564.516
+    },
+    {
+      "module": "Rsa39StrongCountBound",
+      "osCapMiB": 2048,
+      "exitCode": 1,
+      "compilerSeconds": 1.562,
+      "peakJobMemoryMiB": 2048.582
+    },
+    {
+      "module": "Rsa39StrongCountBound",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 11.539,
+      "peakJobMemoryMiB": 4564.293
+    },
+    {
+      "module": "Rsa39StrongQuarter",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 14.698,
+      "peakJobMemoryMiB": 4599.891
+    },
+    {
+      "module": "Rsa39SamplerMap",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 6.232,
+      "peakJobMemoryMiB": 2381.539
+    },
+    {
+      "module": "Timing32WideBytes",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.271,
+      "peakJobMemoryMiB": 3492.18
+    },
+    {
+      "module": "Rsa39ByteSampler",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.177,
+      "peakJobMemoryMiB": 3531.539
+    },
+    {
+      "module": "Rsa39ByteFoldEquiv",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.159,
+      "peakJobMemoryMiB": 3536.863
+    },
+    {
+      "module": "Rsa39SourceCursor",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.021,
+      "peakJobMemoryMiB": 3531.156
+    },
+    {
+      "module": "Rsa39FreshOffset",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.602,
+      "peakJobMemoryMiB": 3860.102
+    },
+    {
+      "module": "Rsa39AdaptiveCursorTrace",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.168,
+      "peakJobMemoryMiB": 4026.699
+    },
+    {
+      "module": "Rsa39FirstPrimeLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 5.88,
+      "peakJobMemoryMiB": 2084.547
+    },
+    {
+      "module": "Rsa39BoundedSampler",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.376,
+      "peakJobMemoryMiB": 3535.965
+    },
+    {
+      "module": "Rsa39PrimeBands",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.858,
+      "peakJobMemoryMiB": 3505.691
+    },
+    {
+      "module": "Rsa39PairPopulation",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.343,
+      "peakJobMemoryMiB": 3434.938
+    },
+    {
+      "module": "Rsa39SourcePairLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 7.871,
+      "peakJobMemoryMiB": 3414.594
+    },
+    {
+      "module": "Rsa39SourceLoops",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.699,
+      "peakJobMemoryMiB": 3755.734
+    },
+    {
+      "module": "Rsa39FailureEvents",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.19,
+      "peakJobMemoryMiB": 3745.727
+    },
+    {
+      "module": "Rsa39TotalProbability",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.037,
+      "peakJobMemoryMiB": 3726.566
+    },
+    {
+      "module": "Rsa39EventBudget",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.152,
+      "peakJobMemoryMiB": 3731.977
+    },
+    {
+      "module": "Rsa39ScheduledTrace",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.481,
+      "peakJobMemoryMiB": 3763.898
+    },
+    {
+      "module": "Rsa39SamplerCallSchedule",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.695,
+      "peakJobMemoryMiB": 3781.461
+    },
+    {
+      "module": "Rsa39PairRetryLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.187,
+      "peakJobMemoryMiB": 4056.078
+    },
+    {
+      "module": "Rsa39AdaptiveTail",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.374,
+      "peakJobMemoryMiB": 4061.902
+    },
+    {
+      "module": "Rsa39AdaptiveSampler",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.302,
+      "peakJobMemoryMiB": 4028.027
+    },
+    {
+      "module": "Rsa39GeneralSampler",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.201,
+      "peakJobMemoryMiB": 4073.207
+    },
+    {
+      "module": "Rsa39CandidateController",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.716,
+      "peakJobMemoryMiB": 4068.461
+    },
+    {
+      "module": "Rsa39PrimeController",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.849,
+      "peakJobMemoryMiB": 4044.168
+    },
+    {
+      "module": "Rsa39KeyController",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.154,
+      "peakJobMemoryMiB": 4075.629
+    },
+    {
+      "module": "Rsa39PhaseShape",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.783,
+      "peakJobMemoryMiB": 4052.746
+    },
+    {
+      "module": "Rsa39ExecutionOrder",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.108,
+      "peakJobMemoryMiB": 4097.363
+    },
+    {
+      "module": "Rsa39ObservedAbort",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.666,
+      "peakJobMemoryMiB": 4059.258
+    },
+    {
+      "module": "Rsa39AnswerPrefix",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.624,
+      "peakJobMemoryMiB": 4044.188
+    },
+    {
+      "module": "Rsa39AnswerSegment",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.857,
+      "peakJobMemoryMiB": 4035.953
+    },
+    {
+      "module": "Rsa39MillerRabinHost",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.883,
+      "peakJobMemoryMiB": 4061.09
+    },
+    {
+      "module": "Rsa39WitnessLog",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.884,
+      "peakJobMemoryMiB": 4054.527
+    },
+    {
+      "module": "Rsa39KeyWitnessLog",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.278,
+      "peakJobMemoryMiB": 4067.055
+    },
+    {
+      "module": "Rsa39ByteChunks",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 6.061,
+      "peakJobMemoryMiB": 2091.445
+    },
+    {
+      "module": "Rsa39SourceRawTable",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.712,
+      "peakJobMemoryMiB": 3498.555
+    },
+    {
+      "module": "Rsa39CursorTable",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.192,
+      "peakJobMemoryMiB": 3487.918
+    },
+    {
+      "module": "Rsa39CursorFraction",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.314,
+      "peakJobMemoryMiB": 4038.469
+    },
+    {
+      "module": "Rsa39SourceRawLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.081,
+      "peakJobMemoryMiB": 4010.887
+    },
+    {
+      "module": "Rsa39CursorOsLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.355,
+      "peakJobMemoryMiB": 4029.617
+    },
+    {
+      "module": "Rsa39PartialStop",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.132,
+      "peakJobMemoryMiB": 4033.855
+    },
+    {
+      "module": "Rsa39SlotSelector",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.461,
+      "peakJobMemoryMiB": 4078.383
+    },
+    {
+      "module": "Rsa39KeyWitnessTransition",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.709,
+      "peakJobMemoryMiB": 4103.949
+    },
+    {
+      "module": "Rsa39KeyWitnessSlots",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.714,
+      "peakJobMemoryMiB": 4066.328
+    },
+    {
+      "module": "Rsa39WitnessRun",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.358,
+      "peakJobMemoryMiB": 4130.777
+    },
+    {
+      "module": "Rsa39WitnessOrigin",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.944,
+      "peakJobMemoryMiB": 4092.613
+    },
+    {
+      "module": "Rsa39PairReadyTrace",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.79,
+      "peakJobMemoryMiB": 4043.031
+    },
+    {
+      "module": "Rsa39ReportedWitnessRun",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.365,
+      "peakJobMemoryMiB": 4102.605
+    },
+    {
+      "module": "Rsa39ReportedPassingSlots",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.551,
+      "peakJobMemoryMiB": 4061.953
+    },
+    {
+      "module": "Rsa39FirstAcceptedLabel",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.445,
+      "peakJobMemoryMiB": 4062.734
+    },
+    {
+      "module": "Rsa39CursorOutput",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.755,
+      "peakJobMemoryMiB": 4030.836
+    },
+    {
+      "module": "Rsa39StoppedRelative",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.62,
+      "peakJobMemoryMiB": 3846.422
+    },
+    {
+      "module": "Rsa39CursorOutputLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.309,
+      "peakJobMemoryMiB": 4038.082
+    },
+    {
+      "module": "Rsa39SourceWitnessStep",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.997,
+      "peakJobMemoryMiB": 4058.859
+    },
+    {
+      "module": "Rsa39OptionalRelative",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.124,
+      "peakJobMemoryMiB": 3847.566
+    },
+    {
+      "module": "Rsa39OptionalWitness",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.476,
+      "peakJobMemoryMiB": 4048.277
+    },
+    {
+      "module": "Rsa39WitnessPrefixTail",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.249,
+      "peakJobMemoryMiB": 4032.258
+    },
+    {
+      "module": "Rsa39OptionalWitnessPrefixTail",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.142,
+      "peakJobMemoryMiB": 4029.633
+    },
+    {
+      "module": "Rsa39PassingPrefixEvent",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.039,
+      "peakJobMemoryMiB": 4063.02
+    },
+    {
+      "module": "Rsa39SelectedSlotOrder",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.773,
+      "peakJobMemoryMiB": 4040.695
+    },
+    {
+      "module": "Rsa39PassingPrefixCausal",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.838,
+      "peakJobMemoryMiB": 4072.023
+    },
+    {
+      "module": "Rsa39SelectedCallCausal",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.082,
+      "peakJobMemoryMiB": 4044.605
+    },
+    {
+      "module": "Rsa39CandidateOutput",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.372,
+      "peakJobMemoryMiB": 4066.891
+    },
+    {
+      "module": "Rsa39SelectedOutputLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.029,
+      "peakJobMemoryMiB": 4052.434
+    },
+    {
+      "module": "Rsa39CandidateOutputLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.253,
+      "peakJobMemoryMiB": 4081.324
+    },
+    {
+      "module": "Rsa39CandidatePrefixEvent",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.975,
+      "peakJobMemoryMiB": 4050.598
+    },
+    {
+      "module": "Rsa39CandidatePrefixCausal",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.778,
+      "peakJobMemoryMiB": 4046.023
+    },
+    {
+      "module": "Rsa39CandidatePrefixLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.023,
+      "peakJobMemoryMiB": 4044.918
+    },
+    {
+      "module": "Rsa39PrimeSearchProgress",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.385,
+      "peakJobMemoryMiB": 4070.887
+    },
+    {
+      "module": "Rsa39KeySearchProgress",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.395,
+      "peakJobMemoryMiB": 4076.879
+    },
+    {
+      "module": "Rsa39PrimeCapCoverage",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.724,
+      "peakJobMemoryMiB": 4055.434
+    },
+    {
+      "module": "Rsa39QuarterSelected",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.927,
+      "peakJobMemoryMiB": 4070.758
+    },
+    {
+      "module": "Rsa39QuarterPrefixLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.849,
+      "peakJobMemoryMiB": 4069.988
+    },
+    {
+      "module": "Rsa39FalsePrimeUnion",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.637,
+      "peakJobMemoryMiB": 4051.531
+    },
+    {
+      "module": "Rsa39AcceptedComposite",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.906,
+      "peakJobMemoryMiB": 4087.656
+    },
+    {
+      "module": "Rsa39CompositeRun",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.697,
+      "peakJobMemoryMiB": 4048.539
+    },
+    {
+      "module": "Rsa39SecondFinalOrigin",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.106,
+      "peakJobMemoryMiB": 4060.414
+    },
+    {
+      "module": "Rsa39SelectedOutputRatio",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.43,
+      "peakJobMemoryMiB": 4051.457
+    },
+    {
+      "module": "Rsa39OptionalRatio",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.213,
+      "peakJobMemoryMiB": 3850.988
+    },
+    {
+      "module": "Rsa39StoppedOutputRatio",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.572,
+      "peakJobMemoryMiB": 4030.016
+    },
+    {
+      "module": "Rsa39CoreSubsetLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.026,
+      "peakJobMemoryMiB": 4073.688
+    },
+    {
+      "module": "Rsa39FirstHitLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.832,
+      "peakJobMemoryMiB": 4059.66
+    },
+    {
+      "module": "Rsa39FirstHitCausal",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.31,
+      "peakJobMemoryMiB": 4063.777
+    },
+    {
+      "module": "Rsa39PairDomination",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.119,
+      "peakJobMemoryMiB": 4053.699
+    },
+    {
+      "module": "Rsa39FirstHitPairLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.02,
+      "peakJobMemoryMiB": 4049.176
+    },
+    {
+      "module": "Rsa39PairHistoryEvent",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.127,
+      "peakJobMemoryMiB": 4048.824
+    },
+    {
+      "module": "Rsa39SourceFirstHit",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.106,
+      "peakJobMemoryMiB": 4086.16
+    },
+    {
+      "module": "Rsa39CertifiedBadPairs",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.992,
+      "peakJobMemoryMiB": 4067.926
+    },
+    {
+      "module": "Rsa39PairRetryOutcome",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.899,
+      "peakJobMemoryMiB": 4064.293
+    },
+    {
+      "module": "Rsa39PairSearchProgress",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.211,
+      "peakJobMemoryMiB": 4074.551
+    },
+    {
+      "module": "Rsa39PairHistoryCausal",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.061,
+      "peakJobMemoryMiB": 4049.766
+    },
+    {
+      "module": "Rsa39PairHistoryLaw",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.997,
+      "peakJobMemoryMiB": 4042.613
+    },
+    {
+      "module": "Rsa39CertifiedPairTail",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.293,
+      "peakJobMemoryMiB": 4038.52
+    },
+    {
+      "module": "Rsa39PairCapCoverage",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.995,
+      "peakJobMemoryMiB": 4069.613
+    },
+    {
+      "module": "Rsa39StoppedPhase",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.104,
+      "peakJobMemoryMiB": 4062.348
+    },
+    {
+      "module": "Rsa39ReportedKeySound",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 10.232,
+      "peakJobMemoryMiB": 4055.719
+    },
+    {
+      "module": "Rsa39ReportedFaultUnion",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.915,
+      "peakJobMemoryMiB": 4039.973
+    },
+    {
+      "module": "Rsa39RecheckComposite",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 8.757,
+      "peakJobMemoryMiB": 4034.906
+    },
+    {
+      "module": "Rsa39RecheckAbort",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.473,
+      "peakJobMemoryMiB": 4062.355
+    },
+    {
+      "module": "Rsa39AllAbortCoverage",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.108,
+      "peakJobMemoryMiB": 4051.48
+    },
+    {
+      "module": "Rsa39SourceClassificationFault",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.592,
+      "peakJobMemoryMiB": 4053.176
+    },
+    {
+      "module": "Rsa39SourceTotalFailure",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 9.942,
+      "peakJobMemoryMiB": 4069.367
+    },
+    {
+      "module": "Rsa39SourceGuarantee",
+      "osCapMiB": 6144,
+      "exitCode": 0,
+      "compilerSeconds": 13.664,
+      "peakJobMemoryMiB": 4594.223
+    }
+  ],
+  "currentModule": null,
+  "total": 115,
+  "completeGoal": false,
+  "finishedAtUtc": "2026-11-16T15:31:21.693410+00:00"
+}

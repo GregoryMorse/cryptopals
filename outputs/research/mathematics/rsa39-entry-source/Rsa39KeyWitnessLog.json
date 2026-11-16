@@ -1,0 +1,349 @@
+{
+  "module": "Rsa39KeyWitnessLog",
+  "exitCode": 0,
+  "compilerSeconds": 9.278,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "7dcca39eec4e2ed4cbfc86ffb9489126f5b6834c8d92bcb1074d38a58626345f",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39KeyWitnessLog.lean": "7dcca39eec4e2ed4cbfc86ffb9489126f5b6834c8d92bcb1074d38a58626345f",
+    "lean/Rsa39WitnessLog.lean": "c29e569c917a3bae21b0a60fd642feddf89d580e9f7ce548e44a4ce83d1bac5c",
+    "lean/Rsa39MillerRabinHost.lean": "94e219a57bdce95293dcb9829adb9462e771ff535d8b882917842decccd75db0",
+    "lean/Rsa39PrimeController.lean": "c9b39e8b5e27c78ea93ff064014e60ba43b31715001f1b82d1fb8e9e07e34455",
+    "lean/Rsa39CandidateController.lean": "08e932006e33488d6c1fe9d497c1abba92dc731d796a6a21797af7bde850d856",
+    "lean/Rsa39AdaptiveCursorTrace.lean": "9a57d695dff131cfe1c1ee0c190940779a588783047e983477c873dad5ab6f6e",
+    "lean/Rsa39SourceCursor.lean": "eb483a5519c53950b0b7ed385b99d1230b054e186cea1d7e634b9f529b515b33",
+    "lean/Rsa39ByteFoldEquiv.lean": "2494d154f1b8f1392a7d9bcf9fdec4315f3a04a8d8ab073870d14734d8a065e7",
+    "lean/Rsa39ByteSampler.lean": "0c969051f7441eeca8f502df505fc64751be2ffe29f48af765b68a715e621d38",
+    "lean/Rsa39SamplerMap.lean": "4fb5a788c3043b3e6063b13a2d903311ae9ac7151dc971e8c6b4a293727c4aa2",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Timing32WideBytes.lean": "5c5cd1924e31805b09bbb2ef1d62cd24880e27d7f4b82ffcdcaa00e6d139864d",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Rsa39FreshOffset.lean": "09d20be06be1c04077d6a6f92c2356fcbba1f0b66b79cf861bbc876ac1875bbf",
+    "lean/Rsa39GeneralSampler.lean": "09601457a7424821af9253e36f79416a8fd40771dab4a088a12124345ebf6c94",
+    "lean/Rsa39AdaptiveSampler.lean": "226715cd086e6853f102e198adc776e37bb0301b7ed7b68b804a4205c146b869",
+    "lean/Rsa39AdaptiveTail.lean": "cc5dc8f494bc7e8baa10c10c4e352b213a5639257a5930c5d09000eea3800ab2",
+    "lean/Rsa39PairRetryLaw.lean": "48aa7cf6ec3caf4776b9d28024884fabf3a518e0cd3d893ae3945a563715ad5d",
+    "lean/Rsa39SamplerCallSchedule.lean": "dcda09f5a1473b876ced321af61355b058c76cda74375f6a71a14691710c7296",
+    "lean/Rsa39ScheduledTrace.lean": "1302d802afa86fe2ec5a782bc7d0b7c3826463fd63f200bfb4b058caa6f106ba",
+    "lean/Rsa39EventBudget.lean": "8512aa19b3a38d581ddb83ac96abfb69becd0bea6c77511770eeb067619b688f",
+    "lean/Rsa39TotalProbability.lean": "702a930458f7dcb86875a3a0ff7dcca634ae988a4b8d1a62c28f963183562d45",
+    "lean/Rsa39FailureEvents.lean": "341ccc349b5dcb76f22861e48d288c8cf140e10278d9243f4d5bd24a90fd497d",
+    "lean/Rsa39SourceLoops.lean": "a906b872696a95e700512a976e17e5395fa080d7696388e4a78777706fca8f85",
+    "lean/Rsa39BoundedSampler.lean": "3cb7277f788dbc50b48bd4157f57b35779cab5c3c0bd2b589dde27dbd0a528c6",
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+    "lean/Rsa39SourcePairLaw.lean": "a985c9294b76dc16ce67bce4fb9f0b82a9924b8b02ab3511f3685df61360d1cb",
+    "lean/Rsa39PairPopulation.lean": "75bf53ecec2ef267e8c6d4e8d03658bf44ad569468508915d3a47b2d86d52cf8",
+    "lean/Rsa39PrimeBands.lean": "db174767636aa691c5860712f37d6c49c8ebb75e0c8611acdf0b0e41ee925809",
+    "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/Rsa39WitnessTable.lean": "3e457be8f30b30ac886118d3d5d0a1165a3f1feb85b47508034e167fe3ace13b",
+    "lean/Rsa39MillerRabinSource.lean": "da0ab8249c0e3fad172089587922ce2bd5d8afe3c554cdf3308d3a4e9551ccb9",
+    "lean/Rsa39PrimeWitnessCompleteness.lean": "f4c06c980800825dc583b83f5289caaaa50c70a397f7f86394a5581a8565acf7",
+    "lean/Rsa39KeyController.lean": "5ebda20fb28dd5f8eddf31503b514a0d6124b57cd5d1995b456aa471cb7a53cf"
+  },
+  "importGraph": {
+    "Rsa39KeyWitnessLog": [
+      "Rsa39WitnessLog",
+      "Rsa39KeyController"
+    ],
+    "Rsa39WitnessLog": [
+      "Rsa39MillerRabinHost"
+    ],
+    "Rsa39MillerRabinHost": [
+      "Rsa39PrimeController",
+      "Rsa39WitnessTable",
+      "Rsa39PrimeWitnessCompleteness"
+    ],
+    "Rsa39PrimeController": [
+      "Rsa39CandidateController"
+    ],
+    "Rsa39CandidateController": [
+      "Rsa39AdaptiveCursorTrace",
+      "Rsa39GeneralSampler",
+      "Rsa39SamplerCallSchedule"
+    ],
+    "Rsa39AdaptiveCursorTrace": [
+      "Rsa39SourceCursor",
+      "Rsa39FreshOffset"
+    ],
+    "Rsa39SourceCursor": [
+      "Rsa39ByteFoldEquiv"
+    ],
+    "Rsa39ByteFoldEquiv": [
+      "Rsa39ByteSampler",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.Fin.Rev",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Probability.UniformOn"
+    ],
+    "Rsa39ByteSampler": [
+      "Rsa39SamplerMap",
+      "Timing32WideBytes",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Rsa39SamplerMap": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ],
+    "Timing32WideBytes": [
+      "Timing32WideWord",
+      "Timing32FixtureEntropy",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32WideWord": [
+      "Timing32UniformWord",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32UniformWord": [
+      "Timing32NoiseBudget",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Int.CardIntervalMod",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "Timing32NoiseBudget": [
+      "Timing32FiniteTail",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Tactic.GCongr",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FiniteTail": [
+      "Timing32JitterCount"
+    ],
+    "Timing32JitterCount": [
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Data.Finset.Sigma",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FixtureEntropy": [
+      "SHA256"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "Rsa39FreshOffset": [
+      "Mathlib.Probability.Independence.Basic",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Finset.Interval",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39GeneralSampler": [
+      "Rsa39AdaptiveSampler",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39AdaptiveSampler": [
+      "Rsa39AdaptiveTail",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39AdaptiveTail": [
+      "Rsa39PairRetryLaw",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39PairRetryLaw": [
+      "Rsa39SamplerCallSchedule",
+      "Rsa39SourcePairLaw",
+      "Rsa39PrimeBudget",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39SamplerCallSchedule": [
+      "Rsa39ScheduledTrace"
+    ],
+    "Rsa39ScheduledTrace": [
+      "Rsa39EventBudget"
+    ],
+    "Rsa39EventBudget": [
+      "Rsa39TotalProbability",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39TotalProbability": [
+      "Rsa39FailureEvents",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39FailureEvents": [
+      "Rsa39SourceLoops"
+    ],
+    "Rsa39SourceLoops": [
+      "Rsa39BoundedSampler",
+      "Rsa39SourcePairLaw",
+      "RSAProductPrime"
+    ],
+    "Rsa39BoundedSampler": [
+      "Rsa39ByteSampler",
+      "Rsa39FirstPrimeLaw",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Rsa39FirstPrimeLaw": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "Rsa39SourcePairLaw": [
+      "Rsa39PairPopulation",
+      "Rsa39FirstPrimeLaw"
+    ],
+    "Rsa39PairPopulation": [
+      "Rsa39PrimeBands",
+      "Mathlib.Data.Finset.Prod"
+    ],
+    "Rsa39PrimeBands": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "RSAProductPrime": [
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.Nat.ModEq",
+      "Solution5_39",
+      "Solution5_36"
+    ],
+    "Solution5_39": [
+      "ModularArithmetic"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Solution5_36": [
+      "ModularArithmetic",
+      "SHA256"
+    ],
+    "Rsa39WitnessTable": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39MillerRabinSource": [
+      "ModularArithmetic",
+      "Rsa39PrimeBudget"
+    ],
+    "Rsa39PrimeWitnessCompleteness": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.FieldTheory.Finite.Basic"
+    ],
+    "Rsa39KeyController": [
+      "Rsa39PrimeController"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SamplerMap.olean": "60b2b0226e54ffffbd70e27b29b4be8613a0490413eab327c31903ca65f55996",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32JitterCount.olean": "9ac93ab963af14008f65544c4329043ca3d1db6bad62bbe91c50d8404dc7f590",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FiniteTail.olean": "1fdff4670ef9e787394b7d50a80d289aeef84858bf163dc349c7d3675fef4bdc",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32NoiseBudget.olean": "d3b3e565308fa35368da6df43ccbec35633d17b1e114eef5ffd2ee5af32781b2",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32UniformWord.olean": "baa29ed57caea07bdd704c0a0303f005eacb6068a3b619fa2e96d680df282690",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32WideWord.olean": "7ddc4012f25a7470254a62f39324b568bc03446fc03a6d14e642caa0113b0a88",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FixtureEntropy.olean": "2630357b98f501829858a46ecb247361fe59fce1d4447ab861a46264f2b90fdb",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Timing32WideBytes.olean": "c15f04dce43bab0e23c3b7c5184f881d2879aceac3439106a9fc45a806757e3d",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39ByteSampler.olean": "88e23ff592fc9b17951f3fa126f39ab9d5eb5c8ebf15fa3bb29d0b0081cace96",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39ByteFoldEquiv.olean": "e8a53cafebdb1058330c0694a8a36e757131ede7ba7f0251bac36afd29fb2dd9",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SourceCursor.olean": "36f03e542da95b8b289645ba10edf8344041f3822cfbc4479800439dfe29339b",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FreshOffset.olean": "8c079a78c39260a1906c244231a92dc6ad688323928fcf861ff0bf2f3c556c91",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39AdaptiveCursorTrace.olean": "0c1c1dd5bc9a5f67247261ca84db040d9642a30abaf0cac7ecad5fc3379657fc",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FirstPrimeLaw.olean": "73cf86c84e93a7fa7459be5db477793fe980dd7487bc4ff9c521266ad4f79fe1",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39BoundedSampler.olean": "79c01410633bd5fd6c15a06cf85d05c10fb0372e97d95d96ceb4f2d8da81f843",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PrimeBands.olean": "201221036f5eca2d87736dd75b94b9df78d54b7fc6210e0f5d8a502b57b92f5b",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PairPopulation.olean": "9053a0b394f931064ffab437866beb52b6f28afb5bf6c5e16c982e3966ea49c2",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SourcePairLaw.olean": "88470af75f78154ed1ff3bed45e7e0762a1de67e0626cb4fd627d9a343cb8a70",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_39.olean": "c477138fff309152d991a014afd6c95cf864717b003725bf28386ef52b1639aa",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/RSAProductPrime.olean": "819237093b17f2fa533664fac663a5e6ccb82dfbe22cf22a778bb5fa0ab53b0a",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SourceLoops.olean": "387b4a165506b086d1623bb0dfa0f32dcca3198634a72b2515854a74334aacb8",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FailureEvents.olean": "1c02a74b754dfe63d856559b2c4ff9f34960b833d55fc0c28e3e8e69cdc2bf79",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39TotalProbability.olean": "2c27f2fc0e2ecd9ded8cb404f669214534791cf6294a960f9f30da86f39f2ff3",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39EventBudget.olean": "cc2ceee94e5ad03516c798b072afdba83326f244578bd3e5e4d47cbd9fc705b3",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39ScheduledTrace.olean": "9f2cdc2d322fd096df573fae8aaffa0368099bcaf1cac0f48e2a275df6c259ac",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SamplerCallSchedule.olean": "e93d63bc9138f27584167f9464099624679ac24d18452037283927cf95698f5b",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PairRetryLaw.olean": "69139cfa6686154bb2b8096d51d899daaf02909a6f3883dff15789d73bead69b",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39AdaptiveTail.olean": "3c5cd32f29b540138a38c9da82229dceb806ac2333a7ee0fee066423098bbc57",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39AdaptiveSampler.olean": "8b94c59f813a23955042fe5f20213735e9569b3af0e784efa9e6438974660610",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39GeneralSampler.olean": "e9be5518dd22f7759c33d537a902e15eba97ea3da7086c7e47bae27871772e55",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39CandidateController.olean": "181f2a1203332c218a15c7d43afd3c9717be7d938169353fa9f64e9c5b0fdfc8",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PrimeController.olean": "15deb6528a2094232c691a19f9b9364c3d7b0b1b5149fae5fbc6c4029742414a",
+    "lean/.lake/build/lib/lean/Rsa39MillerRabinSource.olean": "a8e473b27a67c67a54b5b99cccbde076705d4ce291e2fb0c8375f06364c3b1b8",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39WitnessTable.olean": "6f96c46d3b1f14467833b27dc26b714f7715ad073ead9650d935817946b0b9bf",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39PrimeWitnessCompleteness.olean": "25a3f014e209b8e8d07fa67cfc8ead01103ae09b676d45591d999531c438dc5c",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39MillerRabinHost.olean": "fa9f84ae8383390d4d80b76e7613bf22abcc2c5d1549917c241f55ff0ccd4a71",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39WitnessLog.olean": "6070dbaacbdbda0573bae16920c18eb1f4553875a001c12b8f5dea344288c0fa",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39KeyController.olean": "9c2a726f3af93c62ef917afe9bed97153ad0615382cbce6991c15cd2a0a223d8"
+  },
+  "setupSha256": "467cd3c4b2bf2e6bceaa0d17b9a0bb84321b2c3666c064aed17e6c80c9ed9e67",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39KeyWitnessLog.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39KeyWitnessLog.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39KeyWitnessLog.olean"
+  ]
+}

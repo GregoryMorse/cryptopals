@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StoppedPhase",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4062.348,
+  "peakProcessMemoryMiB": 4008.836
+}

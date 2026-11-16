@@ -1,0 +1,69 @@
+{
+  "module": "Rsa39WitnessTable",
+  "exitCode": 1,
+  "compilerSeconds": 21.125,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "3e457be8f30b30ac886118d3d5d0a1165a3f1feb85b47508034e167fe3ace13b",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39WitnessTable.lean": "3e457be8f30b30ac886118d3d5d0a1165a3f1feb85b47508034e167fe3ace13b",
+    "lean/Rsa39MillerRabinSource.lean": "da0ab8249c0e3fad172089587922ce2bd5d8afe3c554cdf3308d3a4e9551ccb9",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+  },
+  "importGraph": {
+    "Rsa39WitnessTable": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39MillerRabinSource": [
+      "ModularArithmetic",
+      "Rsa39PrimeBudget"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "lean/.lake/build/lib/lean/Rsa39MillerRabinSource.olean": "a8e473b27a67c67a54b5b99cccbde076705d4ce291e2fb0c8375f06364c3b1b8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean": "dd3b934b3113391b796300a46dc8fd70b651d27e30b5243f80ba7ab11965187f",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.server": "80b08f46940e450ea234211f5fb5f68cdf0444b2efe39bc86a6d37f022ec3052",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.private": "7e35f808114ef5e3662fd40115cc8dc159e81f9b488dd373e893ce8139996b91",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean": "9bb920af1e3bab6a90923a90e9e734e052a02ac2c3260dd831ffd16d13ba7844",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.server": "a5f60a9d498d7a379f734b6f5520be15f81d61b4cd2854b225f3aace64a65d6a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.private": "68c1395349fae086242cb4e7840161f19bd989d5f2ecdbf6299a9e423d17e1ba",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean": "d3003d4e69f9e190c437e9ac6417a13ceaf2633f190bfce4402a9a9cc872baf2",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean.server": "08c79990ff5c8064ac6ecf2d94637faa48a946a17c415571110a43538b8cfc85",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean.private": "de0919491c1d699d8b10052b35d8c47794a1b4e463f48f4f101c41e04c3acb68"
+  },
+  "setupSha256": "e898736ede29ffddf1e7810dcebdd6b8012634cbf110a46241992f25db92f439",
+  "diagnosticLines": 1,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39WitnessTable.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39WitnessTable.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39WitnessTable.olean"
+  ]
+}

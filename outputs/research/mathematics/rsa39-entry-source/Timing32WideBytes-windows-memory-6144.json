@@ -1,0 +1,8 @@
+{
+  "module": "Timing32WideBytes",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3492.18,
+  "peakProcessMemoryMiB": 3440.207
+}

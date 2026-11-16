@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39ByteFoldEquiv",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3536.863,
+  "peakProcessMemoryMiB": 3482.184
+}

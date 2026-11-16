@@ -1,0 +1,1087 @@
+{
+  "recordedAtUtc": "2026-11-16T15:03:50.445521+00:00",
+  "scope": "pure-mathematics-source-verification",
+  "status": "registered-not-accepted",
+  "root": "Rsa39SourceGuarantee",
+  "sourceSha256": {
+    "lean/Rsa39SourceGuarantee.lean": "3f9cfc20012146b77a98cb27cde59f9dd00e416d88ecfbe1d64342340b1a05f4",
+    "lean/Rsa39StrongQuarter.lean": "f1927bfe534aaf2be8c395ebe632aa1143c071079d4436c0695844ac913a1a8b",
+    "lean/Rsa39StrongCountBound.lean": "058ddc06063ded982c90a33f7dd76303fbf9bcc1a74a80a2d16f72b71d6a8d6b",
+    "lean/Rsa39StrongMonier.lean": "09405fbe0bc66f8f483dbce155ee0bcedfff14c7435f3754c41e41b72b7fa872",
+    "lean/Rsa39StrongFactorSum.lean": "ef4bcbc0a84d2358d66ca3427c18b6c473c5762e1e8a5bfdc5c3c5d5407e2af2",
+    "lean/Rsa39StrongFactorCrt.lean": "cf7171fdf31e71e012bc063f57795b0e18456e94f3a86fb8b818b60149ea018b",
+    "lean/Rsa39StrongLocalCutoff.lean": "a97df2c8d8c801af51f61b0e78ee15dcc4199a1d1feb1099bee5919cace407f8",
+    "lean/Rsa39StrongInvolution.lean": "b10031945ade3720f71183997c2bae08681d083d3c46beb34da9f12e72d1ab30",
+    "lean/Rsa39StrongCrt.lean": "5e623c5658c8fa8b6d88792a9a828b8b84a6c14118adc107196a994aa0ecc833",
+    "lean/Rsa39StrongGroupSource.lean": "c1b50e968250e4dbddc8d05af93e6814de10ef2d8612f0d92e4822cc94471803",
+    "lean/Rsa39StrongUnitBridge.lean": "b93ee94dd402acae85c75383e97ec76ad20a5f627aebcd8a388488467c7ce3a3",
+    "lean/Rsa39PrimeWitnessCompleteness.lean": "f4c06c980800825dc583b83f5289caaaa50c70a397f7f86394a5581a8565acf7",
+    "lean/Rsa39MillerRabinSource.lean": "da0ab8249c0e3fad172089587922ce2bd5d8afe3c554cdf3308d3a4e9551ccb9",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Rsa39WitnessTable.lean": "3e457be8f30b30ac886118d3d5d0a1165a3f1feb85b47508034e167fe3ace13b",
+    "lean/Rsa39StrongRoots.lean": "f808703cb31e0c03a0395ef6b08ddbf8f76f5a0e7f67b3bbf46c5a63db6b8cb5",
+    "lean/Rsa39SourceTotalFailure.lean": "6c25a78281d4bf039a4df69ccb47d8e02bde4688901128fec6f94e6b6d21253a",
+    "lean/Rsa39StoppedPhase.lean": "e37b3fadddf600744d3658b8d7c368ab30efab5ebbd66f51de76ddc23d8fef83",
+    "lean/Rsa39PhaseShape.lean": "57af37765ff415004cbc396da77cb21082df2a73d8deaee669a3d0866bc72ba0",
+    "lean/Rsa39KeyController.lean": "5ebda20fb28dd5f8eddf31503b514a0d6124b57cd5d1995b456aa471cb7a53cf",
+    "lean/Rsa39PrimeController.lean": "c9b39e8b5e27c78ea93ff064014e60ba43b31715001f1b82d1fb8e9e07e34455",
+    "lean/Rsa39CandidateController.lean": "08e932006e33488d6c1fe9d497c1abba92dc731d796a6a21797af7bde850d856",
+    "lean/Rsa39AdaptiveCursorTrace.lean": "9a57d695dff131cfe1c1ee0c190940779a588783047e983477c873dad5ab6f6e",
+    "lean/Rsa39SourceCursor.lean": "eb483a5519c53950b0b7ed385b99d1230b054e186cea1d7e634b9f529b515b33",
+    "lean/Rsa39ByteFoldEquiv.lean": "2494d154f1b8f1392a7d9bcf9fdec4315f3a04a8d8ab073870d14734d8a065e7",
+    "lean/Rsa39ByteSampler.lean": "0c969051f7441eeca8f502df505fc64751be2ffe29f48af765b68a715e621d38",
+    "lean/Rsa39SamplerMap.lean": "4fb5a788c3043b3e6063b13a2d903311ae9ac7151dc971e8c6b4a293727c4aa2",
+    "lean/Timing32WideBytes.lean": "5c5cd1924e31805b09bbb2ef1d62cd24880e27d7f4b82ffcdcaa00e6d139864d",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Rsa39FreshOffset.lean": "09d20be06be1c04077d6a6f92c2356fcbba1f0b66b79cf861bbc876ac1875bbf",
+    "lean/Rsa39GeneralSampler.lean": "09601457a7424821af9253e36f79416a8fd40771dab4a088a12124345ebf6c94",
+    "lean/Rsa39AdaptiveSampler.lean": "226715cd086e6853f102e198adc776e37bb0301b7ed7b68b804a4205c146b869",
+    "lean/Rsa39AdaptiveTail.lean": "cc5dc8f494bc7e8baa10c10c4e352b213a5639257a5930c5d09000eea3800ab2",
+    "lean/Rsa39PairRetryLaw.lean": "48aa7cf6ec3caf4776b9d28024884fabf3a518e0cd3d893ae3945a563715ad5d",
+    "lean/Rsa39SamplerCallSchedule.lean": "dcda09f5a1473b876ced321af61355b058c76cda74375f6a71a14691710c7296",
+    "lean/Rsa39ScheduledTrace.lean": "1302d802afa86fe2ec5a782bc7d0b7c3826463fd63f200bfb4b058caa6f106ba",
+    "lean/Rsa39EventBudget.lean": "8512aa19b3a38d581ddb83ac96abfb69becd0bea6c77511770eeb067619b688f",
+    "lean/Rsa39TotalProbability.lean": "702a930458f7dcb86875a3a0ff7dcca634ae988a4b8d1a62c28f963183562d45",
+    "lean/Rsa39FailureEvents.lean": "341ccc349b5dcb76f22861e48d288c8cf140e10278d9243f4d5bd24a90fd497d",
+    "lean/Rsa39SourceLoops.lean": "a906b872696a95e700512a976e17e5395fa080d7696388e4a78777706fca8f85",
+    "lean/Rsa39BoundedSampler.lean": "3cb7277f788dbc50b48bd4157f57b35779cab5c3c0bd2b589dde27dbd0a528c6",
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+    "lean/Rsa39SourcePairLaw.lean": "a985c9294b76dc16ce67bce4fb9f0b82a9924b8b02ab3511f3685df61360d1cb",
+    "lean/Rsa39PairPopulation.lean": "75bf53ecec2ef267e8c6d4e8d03658bf44ad569468508915d3a47b2d86d52cf8",
+    "lean/Rsa39PrimeBands.lean": "db174767636aa691c5860712f37d6c49c8ebb75e0c8611acdf0b0e41ee925809",
+    "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/Rsa39PrimeCapCoverage.lean": "68589b133a1e7fab2f2956af19149b25b95021997c1cd48570389a1f6d0a3521",
+    "lean/Rsa39KeySearchProgress.lean": "9b0632a26b911010d7a5be8ad174e490a66a5944d03c0d7cf9daf26459879e26",
+    "lean/Rsa39PrimeSearchProgress.lean": "0b1b64c0608e9a77fc7b283308f33211cf0cdec9a238806050f29aaa16cd497f",
+    "lean/Rsa39CandidatePrefixLaw.lean": "200ee08eb649482ab6eb9db34a47db5e792a16e3ddee6ca1109c39aaf0691299",
+    "lean/Rsa39CandidatePrefixCausal.lean": "ffbfd080f0edb102017d1117c712cc1f44d7bd5c44288d146b120c51bd96e710",
+    "lean/Rsa39SelectedCallCausal.lean": "24007464fe67484388f0ff635d405f4495eec088ffbb4fd1da4c52ce05165ad0",
+    "lean/Rsa39PassingPrefixCausal.lean": "7b0dd7773305ff99eaea9245e30b2c2f8cc9f861cc6fcf4e88faf4af0810881a",
+    "lean/Rsa39PassingPrefixEvent.lean": "91376c68125d829af30911d512cdb2a97d184a84d1d8f98fcc7e67fd280316f9",
+    "lean/Rsa39ReportedPassingSlots.lean": "3b8b952a2e8f84874a9c75ebb26f368d9e2d51a955e5e7b079691001c3f7917b",
+    "lean/Rsa39ReportedWitnessRun.lean": "65c0b2e7d25b56c22bf43df6232efe2cc8a4b1a3c1fc9d0229397bf1e80d62db",
+    "lean/Rsa39AnswerSegment.lean": "d5f07d59b1f850cc3df6682c79e03790b6f4c86623e34f17a53e42f8d17d55a1",
+    "lean/Rsa39AnswerPrefix.lean": "b9d284469cf647f04b8f34f1a77c0e725b78a3285d9c09e522c2579fffad2da7",
+    "lean/Rsa39ObservedAbort.lean": "49b12775db53481a7c4c6b79aaac4a2d3d83bf2e3e37d9d6573eb3261ed5335e",
+    "lean/Rsa39ExecutionOrder.lean": "bd7617aec72d0ce2dc8f03731c352f072fe8c9d0130b4ab56b54fc6b27feff88",
+    "lean/Rsa39WitnessOrigin.lean": "ea253fad189b1d9453603d1403bb36c10c42a61d739edce3d58b9b977a71a05b",
+    "lean/Rsa39WitnessRun.lean": "afe2824634ed8ff2d612f0a5cc11ada9da26a502ad3fdfe66f3f0ea1480d4acb",
+    "lean/Rsa39KeyWitnessSlots.lean": "ece4385373562835084cc553426f39481b530c541b47f41e5ca8454360ed6d12",
+    "lean/Rsa39KeyWitnessLog.lean": "7dcca39eec4e2ed4cbfc86ffb9489126f5b6834c8d92bcb1074d38a58626345f",
+    "lean/Rsa39WitnessLog.lean": "c29e569c917a3bae21b0a60fd642feddf89d580e9f7ce548e44a4ce83d1bac5c",
+    "lean/Rsa39MillerRabinHost.lean": "94e219a57bdce95293dcb9829adb9462e771ff535d8b882917842decccd75db0",
+    "lean/Rsa39KeyWitnessTransition.lean": "589c104f72c6c688d05adc25398dc89e6a90cd2b97fb7b24086ec4bddfd77aa0",
+    "lean/Rsa39SlotSelector.lean": "9e7c18029360af89e4821a0f21c3899cac3db336f7a9d544136d0266b14d4c54",
+    "lean/Rsa39PartialStop.lean": "2752bee6078a238aba8c41edf1c48c0449ceaeaa9382d3d60c16f36cb1e5c2e3",
+    "lean/Rsa39CursorOsLaw.lean": "a677cf3628834ab39f895aaceafedadd82aaeb62da7dde27be06b47f51a8af7f",
+    "lean/Rsa39CursorFraction.lean": "9a035bf2cb6af1e26e59fd2174a34bba70e97e26e02f0983ac5ffbf31a5fc397",
+    "lean/Rsa39CursorTable.lean": "af9c1b8337086ecab48590022f6b970b6fc0f61dac9628dd5da3efcf83f99738",
+    "lean/Rsa39SourceRawTable.lean": "bf364af955e6542b58d1bebfc516f33cfa47ada646fb3460dbb4a4fbfa9951bf",
+    "lean/Rsa39ByteChunks.lean": "94614124a1b7e50783b36281249f8b008108d44ea8e6236b5958fe91041bf95b",
+    "lean/Rsa39SourceRawLaw.lean": "860d3f09013a2256a09ac8196050206c4e2dd85b8f03c7d0dd996c6211f3e10c",
+    "lean/Rsa39PairReadyTrace.lean": "a5d5a66b9c66810bb457fb0b16c48bcb4a96888729bb9ea88cfbf16b4c885fe7",
+    "lean/Rsa39SourceWitnessStep.lean": "98b8eac031ccbbd035b445bfc7ccba9aaf471d7edf1fd1d8e7b8d2359125f20a",
+    "lean/Rsa39CursorOutputLaw.lean": "5a5f965bf59048884c4cbc6edf1f00f329be8ac9f4730940e68c56c7e8720846",
+    "lean/Rsa39CursorOutput.lean": "6b75dc93e840bcd421adcb583228e24f017b3af8f3d901b641fb6a83fdd04b64",
+    "lean/Rsa39FirstAcceptedLabel.lean": "96e79f86b52c24f50ec4de10ebe3764cb85529a44ec75258a47217ecca55d99c",
+    "lean/Rsa39StoppedRelative.lean": "9295985853feaae398dea1fe43aa693e8d9a0d36fd61a0f867b43074d7f36216",
+    "lean/Rsa39OptionalWitnessPrefixTail.lean": "3d4a9f6e5fa0e48ba0cae3e2e6ed99c4c7618ab1ec57985552b66b92f364b72b",
+    "lean/Rsa39OptionalWitness.lean": "01332728a4ac291bd00ab771b89695eb699be23734322c59d0aa419e2f2a82ed",
+    "lean/Rsa39OptionalRelative.lean": "ae6354de867c14968e5d7851f0199644a27bfb4fc8147f249993bd76c1b12166",
+    "lean/Rsa39WitnessPrefixTail.lean": "37ed93ffa687f8944e196eceb87dc230e7880108331cdf88a2320dcd080ebe0f",
+    "lean/Rsa39SelectedSlotOrder.lean": "37848c82b061a6db6c5ede6d9765fd11eafb4c19569fb97ac04f80eca398163f",
+    "lean/Rsa39CandidatePrefixEvent.lean": "5206b7c15c115efd307ea76a80c6d33bc72d01bca6dbe31900e87f235e5879a3",
+    "lean/Rsa39CandidateOutputLaw.lean": "c96345a04d40e1d2252d16121663066b3e9fb2f6e728904e69d2f661dccc5b88",
+    "lean/Rsa39SelectedOutputLaw.lean": "ea3354ca6a9d4978bd70a19d280935f662b1ee2cefc760dd7200dc7b7037d85c",
+    "lean/Rsa39CandidateOutput.lean": "3797044f9a2196e0821461f253fc456101e16b91e0c1eb99ee1b9050f19aa973",
+    "lean/Rsa39PairCapCoverage.lean": "f318031b6656b76b6ff4727ace8d9ef58b6975335566cb326ba67db5027fb754",
+    "lean/Rsa39PairSearchProgress.lean": "077911d971e00cd0d4ed8d3ed31842bcddf29338b3f6807d4007ef95b8af1e5e",
+    "lean/Rsa39PairRetryOutcome.lean": "e353bab1a50382aa8707fee54491d62f7cf8dcc081b3c28b6139eb44f8a26100",
+    "lean/Rsa39SecondFinalOrigin.lean": "5c8d70558abf37db164b761d42133c6d1331d52bacb65aa91bcc019533097226",
+    "lean/Rsa39CompositeRun.lean": "769c333d9f308450dc4de3bb0620167af0c576985c4a62e505819e02c4d36da6",
+    "lean/Rsa39AcceptedComposite.lean": "6042549dc1b2120577e0f60be5f4913e04326d0693717203dad678b7acdb5252",
+    "lean/Rsa39FalsePrimeUnion.lean": "474a4cdf6605f57da9281c0740b202db31aad7006b4d33bd1c1826841ba70571",
+    "lean/Rsa39QuarterPrefixLaw.lean": "7d77e6bfb1776d2a572861393165b3720eed80e7f5cdd67dec22ee95965b9185",
+    "lean/Rsa39QuarterSelected.lean": "17e420199ff402e3ebdf33ecabac2e5b18df99cd7eed4b8a2e15e02d1efa4b34",
+    "lean/Rsa39SourceFirstHit.lean": "8d54384bd1500193b91cf37e0b4f6357d8748fa45625f5a2c7583af710d9fb8f",
+    "lean/Rsa39PairHistoryEvent.lean": "701b84eacfe18db4b658be710c42a4946c03f6964858e807c5dce6de76f2c4fe",
+    "lean/Rsa39FirstHitPairLaw.lean": "fba4341f8f63475006b8427fc4868bf089e82309e8628c89f0279e439db7c230",
+    "lean/Rsa39FirstHitCausal.lean": "6dd490874b7f832c9328a40f24f292ca738867fb07ef5bc69f89d5a2ab6d2499",
+    "lean/Rsa39FirstHitLaw.lean": "bfe9101e8ddf451a77bb15db20fec938717171e107bb8a2feded0dd8a326d431",
+    "lean/Rsa39CoreSubsetLaw.lean": "29362531d6655d8f3a268565fa4979e6651521a8c3294f5f23f3d848c3816e5b",
+    "lean/Rsa39StoppedOutputRatio.lean": "3ff4976ec0af940f05a8076765532db93771d5aa8ebe6d54be210fd83972599a",
+    "lean/Rsa39SelectedOutputRatio.lean": "603751f99f767f0ebaa9ca6fcf0f496ba7a87099aa91df1b8310196fef6edb63",
+    "lean/Rsa39OptionalRatio.lean": "0e90d18354adc04e4d4d1ce8607d5d6d4b57128f777e400b84c2cd0568554c88",
+    "lean/Rsa39PairDomination.lean": "015730cee91bf9069788e8451f09e7dc8380e1f6c237caa02a545deb5d1de2dc",
+    "lean/Rsa39CertifiedBadPairs.lean": "9d6b8c774bd542885ee061bcf236cb159fdf50c34bc145b4f71bf8b03e14d006",
+    "lean/Rsa39CertifiedPairTail.lean": "c42f5aa45f384b1856fc040ef417d8cef56a59e34d48290e791ad8897aa7eaa4",
+    "lean/Rsa39PairHistoryLaw.lean": "72fa56d64c3c4bfe5fa682b8d35d6ec7a14c47b818d306619708e7f842c5d6f9",
+    "lean/Rsa39PairHistoryCausal.lean": "97e53dabe2d1253747ff3ec87e9b19836a23e0090ec32bfebb446bc138dff8c1",
+    "lean/Rsa39AllAbortCoverage.lean": "339d7458c8bbef4fc561f1b942600043c8572d80462a6f71b72db6a69957099d",
+    "lean/Rsa39RecheckAbort.lean": "731201abda7e1c1dc12a54bbf598726cdcf48c7197b64f74d3590193f50afb82",
+    "lean/Rsa39RecheckComposite.lean": "ca88f3f014929b296fbd6e6df8110a6bdaa211bd03627ea0f126c39086741ac4",
+    "lean/Rsa39ReportedFaultUnion.lean": "55f6c2ff536216f81c076d51f5fb8db49367aa804ac4687eb00927f688e717f0",
+    "lean/Rsa39ReportedKeySound.lean": "42ef62d9346a6e0ce50d33992fd593c638988155098262a6028c28882a16e9f5",
+    "lean/Rsa39SourceClassificationFault.lean": "88c742d80617e556803f6ed43ef96661c0d36f36c5a81aa524c3a3058dea9c10"
+  },
+  "importGraph": {
+    "Rsa39SourceGuarantee": [
+      "Rsa39StrongQuarter",
+      "Rsa39SourceTotalFailure"
+    ],
+    "Rsa39StrongQuarter": [
+      "Rsa39StrongCountBound"
+    ],
+    "Rsa39StrongCountBound": [
+      "Rsa39StrongMonier"
+    ],
+    "Rsa39StrongMonier": [
+      "Rsa39StrongFactorSum",
+      "Mathlib.Algebra.BigOperators.ModEq",
+      "Mathlib.Data.Finset.Lattice.Fold"
+    ],
+    "Rsa39StrongFactorSum": [
+      "Rsa39StrongFactorCrt"
+    ],
+    "Rsa39StrongFactorCrt": [
+      "Rsa39StrongLocalCutoff",
+      "Mathlib.Data.Nat.GCD.BigOperators"
+    ],
+    "Rsa39StrongLocalCutoff": [
+      "Rsa39StrongInvolution",
+      "Mathlib.Data.Nat.Factorization.Basic"
+    ],
+    "Rsa39StrongInvolution": [
+      "Rsa39StrongCrt"
+    ],
+    "Rsa39StrongCrt": [
+      "Rsa39StrongGroupSource",
+      "Mathlib.RingTheory.ZMod.UnitsCyclic",
+      "Mathlib.Algebra.Group.Prod"
+    ],
+    "Rsa39StrongGroupSource": [
+      "Rsa39StrongUnitBridge",
+      "Rsa39StrongRoots"
+    ],
+    "Rsa39StrongUnitBridge": [
+      "Rsa39PrimeWitnessCompleteness",
+      "Rsa39WitnessTable",
+      "Mathlib.Algebra.Group.Commute.Units"
+    ],
+    "Rsa39PrimeWitnessCompleteness": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.FieldTheory.Finite.Basic"
+    ],
+    "Rsa39MillerRabinSource": [
+      "ModularArithmetic",
+      "Rsa39PrimeBudget"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ],
+    "Rsa39WitnessTable": [
+      "Rsa39MillerRabinSource",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39StrongRoots": [
+      "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Tactic"
+    ],
+    "Rsa39SourceTotalFailure": [
+      "Rsa39StoppedPhase",
+      "Rsa39AllAbortCoverage",
+      "Rsa39SourceClassificationFault"
+    ],
+    "Rsa39StoppedPhase": [
+      "Rsa39PhaseShape",
+      "Rsa39PrimeCapCoverage",
+      "Rsa39PairCapCoverage"
+    ],
+    "Rsa39PhaseShape": [
+      "Rsa39KeyController"
+    ],
+    "Rsa39KeyController": [
+      "Rsa39PrimeController"
+    ],
+    "Rsa39PrimeController": [
+      "Rsa39CandidateController"
+    ],
+    "Rsa39CandidateController": [
+      "Rsa39AdaptiveCursorTrace",
+      "Rsa39GeneralSampler",
+      "Rsa39SamplerCallSchedule"
+    ],
+    "Rsa39AdaptiveCursorTrace": [
+      "Rsa39SourceCursor",
+      "Rsa39FreshOffset"
+    ],
+    "Rsa39SourceCursor": [
+      "Rsa39ByteFoldEquiv"
+    ],
+    "Rsa39ByteFoldEquiv": [
+      "Rsa39ByteSampler",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.Fin.Rev",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Probability.UniformOn"
+    ],
+    "Rsa39ByteSampler": [
+      "Rsa39SamplerMap",
+      "Timing32WideBytes",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Rsa39SamplerMap": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "Timing32WideBytes": [
+      "Timing32WideWord",
+      "Timing32FixtureEntropy",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32WideWord": [
+      "Timing32UniformWord",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32UniformWord": [
+      "Timing32NoiseBudget",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Int.CardIntervalMod",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "Timing32NoiseBudget": [
+      "Timing32FiniteTail",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Tactic.GCongr",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FiniteTail": [
+      "Timing32JitterCount"
+    ],
+    "Timing32JitterCount": [
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Data.Finset.Sigma",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FixtureEntropy": [
+      "SHA256"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "Rsa39FreshOffset": [
+      "Mathlib.Probability.Independence.Basic",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Finset.Interval",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39GeneralSampler": [
+      "Rsa39AdaptiveSampler",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw"
+    ],
+    "Rsa39AdaptiveSampler": [
+      "Rsa39AdaptiveTail",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39AdaptiveTail": [
+      "Rsa39PairRetryLaw",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39PairRetryLaw": [
+      "Rsa39SamplerCallSchedule",
+      "Rsa39SourcePairLaw",
+      "Rsa39PrimeBudget",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ],
+    "Rsa39SamplerCallSchedule": [
+      "Rsa39ScheduledTrace"
+    ],
+    "Rsa39ScheduledTrace": [
+      "Rsa39EventBudget"
+    ],
+    "Rsa39EventBudget": [
+      "Rsa39TotalProbability",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39TotalProbability": [
+      "Rsa39FailureEvents",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Rsa39FailureEvents": [
+      "Rsa39SourceLoops"
+    ],
+    "Rsa39SourceLoops": [
+      "Rsa39BoundedSampler",
+      "Rsa39SourcePairLaw",
+      "RSAProductPrime"
+    ],
+    "Rsa39BoundedSampler": [
+      "Rsa39ByteSampler",
+      "Rsa39FirstPrimeLaw",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Rsa39FirstPrimeLaw": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "Rsa39SourcePairLaw": [
+      "Rsa39PairPopulation",
+      "Rsa39FirstPrimeLaw"
+    ],
+    "Rsa39PairPopulation": [
+      "Rsa39PrimeBands",
+      "Mathlib.Data.Finset.Prod"
+    ],
+    "Rsa39PrimeBands": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "RSAProductPrime": [
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.Nat.ModEq",
+      "Solution5_39",
+      "Solution5_36"
+    ],
+    "Solution5_39": [
+      "ModularArithmetic"
+    ],
+    "Solution5_36": [
+      "ModularArithmetic",
+      "SHA256"
+    ],
+    "Rsa39PrimeCapCoverage": [
+      "Rsa39KeySearchProgress"
+    ],
+    "Rsa39KeySearchProgress": [
+      "Rsa39PrimeSearchProgress"
+    ],
+    "Rsa39PrimeSearchProgress": [
+      "Rsa39CandidatePrefixLaw",
+      "Rsa39MillerRabinHost"
+    ],
+    "Rsa39CandidatePrefixLaw": [
+      "Rsa39CandidatePrefixCausal",
+      "Rsa39AdaptiveTail"
+    ],
+    "Rsa39CandidatePrefixCausal": [
+      "Rsa39SelectedCallCausal",
+      "Rsa39CandidatePrefixEvent"
+    ],
+    "Rsa39SelectedCallCausal": [
+      "Rsa39PassingPrefixCausal"
+    ],
+    "Rsa39PassingPrefixCausal": [
+      "Rsa39PassingPrefixEvent",
+      "Rsa39SelectedSlotOrder"
+    ],
+    "Rsa39PassingPrefixEvent": [
+      "Rsa39ReportedPassingSlots",
+      "Rsa39SourceWitnessStep",
+      "Rsa39OptionalWitnessPrefixTail"
+    ],
+    "Rsa39ReportedPassingSlots": [
+      "Rsa39ReportedWitnessRun"
+    ],
+    "Rsa39ReportedWitnessRun": [
+      "Rsa39AnswerSegment",
+      "Rsa39WitnessOrigin",
+      "Rsa39PairReadyTrace"
+    ],
+    "Rsa39AnswerSegment": [
+      "Rsa39AnswerPrefix"
+    ],
+    "Rsa39AnswerPrefix": [
+      "Rsa39ObservedAbort"
+    ],
+    "Rsa39ObservedAbort": [
+      "Rsa39ExecutionOrder"
+    ],
+    "Rsa39ExecutionOrder": [
+      "Rsa39KeyController"
+    ],
+    "Rsa39WitnessOrigin": [
+      "Rsa39WitnessRun",
+      "Rsa39AnswerPrefix"
+    ],
+    "Rsa39WitnessRun": [
+      "Rsa39KeyWitnessSlots"
+    ],
+    "Rsa39KeyWitnessSlots": [
+      "Rsa39KeyWitnessLog",
+      "Rsa39KeyWitnessTransition"
+    ],
+    "Rsa39KeyWitnessLog": [
+      "Rsa39WitnessLog",
+      "Rsa39KeyController"
+    ],
+    "Rsa39WitnessLog": [
+      "Rsa39MillerRabinHost"
+    ],
+    "Rsa39MillerRabinHost": [
+      "Rsa39PrimeController",
+      "Rsa39WitnessTable",
+      "Rsa39PrimeWitnessCompleteness"
+    ],
+    "Rsa39KeyWitnessTransition": [
+      "Rsa39SlotSelector",
+      "Rsa39MillerRabinHost"
+    ],
+    "Rsa39SlotSelector": [
+      "Rsa39ObservedAbort",
+      "Rsa39PartialStop"
+    ],
+    "Rsa39PartialStop": [
+      "Rsa39CursorOsLaw"
+    ],
+    "Rsa39CursorOsLaw": [
+      "Rsa39CursorFraction",
+      "Rsa39SourceRawLaw"
+    ],
+    "Rsa39CursorFraction": [
+      "Rsa39CursorTable",
+      "Rsa39GeneralSampler"
+    ],
+    "Rsa39CursorTable": [
+      "Rsa39SourceCursor",
+      "Rsa39SourceRawTable"
+    ],
+    "Rsa39SourceRawTable": [
+      "Rsa39ByteChunks",
+      "Rsa39ByteFoldEquiv"
+    ],
+    "Rsa39ByteChunks": [
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "Rsa39SourceRawLaw": [
+      "Rsa39FreshOffset",
+      "Rsa39SourceRawTable"
+    ],
+    "Rsa39PairReadyTrace": [
+      "Rsa39KeyWitnessLog"
+    ],
+    "Rsa39SourceWitnessStep": [
+      "Rsa39CursorOutputLaw",
+      "Rsa39MillerRabinHost",
+      "Rsa39KeyController"
+    ],
+    "Rsa39CursorOutputLaw": [
+      "Rsa39CursorOutput",
+      "Rsa39SourceRawLaw",
+      "Rsa39StoppedRelative"
+    ],
+    "Rsa39CursorOutput": [
+      "Rsa39CursorTable",
+      "Rsa39FirstAcceptedLabel"
+    ],
+    "Rsa39FirstAcceptedLabel": [
+      "Rsa39FirstPrimeLaw",
+      "Rsa39ByteSampler",
+      "Rsa39WitnessTable",
+      "Mathlib.Probability.UniformOn"
+    ],
+    "Rsa39StoppedRelative": [
+      "Rsa39FreshOffset"
+    ],
+    "Rsa39OptionalWitnessPrefixTail": [
+      "Rsa39OptionalWitness",
+      "Rsa39WitnessPrefixTail"
+    ],
+    "Rsa39OptionalWitness": [
+      "Rsa39OptionalRelative",
+      "Rsa39SourceWitnessStep"
+    ],
+    "Rsa39OptionalRelative": [
+      "Rsa39StoppedRelative"
+    ],
+    "Rsa39WitnessPrefixTail": [
+      "Rsa39CursorOutputLaw",
+      "Rsa39AdaptiveTail"
+    ],
+    "Rsa39SelectedSlotOrder": [
+      "Rsa39SlotSelector",
+      "Rsa39ExecutionOrder",
+      "Rsa39MillerRabinSource"
+    ],
+    "Rsa39CandidatePrefixEvent": [
+      "Rsa39CandidateOutputLaw",
+      "Rsa39PassingPrefixEvent"
+    ],
+    "Rsa39CandidateOutputLaw": [
+      "Rsa39SelectedOutputLaw"
+    ],
+    "Rsa39SelectedOutputLaw": [
+      "Rsa39CandidateOutput",
+      "Rsa39OptionalRelative"
+    ],
+    "Rsa39CandidateOutput": [
+      "Rsa39CursorOutputLaw",
+      "Rsa39PrimeBands",
+      "Rsa39KeyController",
+      "Rsa39BoundedSampler"
+    ],
+    "Rsa39PairCapCoverage": [
+      "Rsa39PairSearchProgress",
+      "Rsa39CertifiedPairTail"
+    ],
+    "Rsa39PairSearchProgress": [
+      "Rsa39PairRetryOutcome"
+    ],
+    "Rsa39PairRetryOutcome": [
+      "Rsa39SecondFinalOrigin",
+      "Rsa39SourceFirstHit",
+      "Rsa39CertifiedBadPairs"
+    ],
+    "Rsa39SecondFinalOrigin": [
+      "Rsa39CompositeRun"
+    ],
+    "Rsa39CompositeRun": [
+      "Rsa39AcceptedComposite"
+    ],
+    "Rsa39AcceptedComposite": [
+      "Rsa39FalsePrimeUnion"
+    ],
+    "Rsa39FalsePrimeUnion": [
+      "Rsa39QuarterPrefixLaw",
+      "Rsa39ReportedPassingSlots"
+    ],
+    "Rsa39QuarterPrefixLaw": [
+      "Rsa39QuarterSelected",
+      "Rsa39OptionalWitness",
+      "Rsa39WitnessPrefixTail"
+    ],
+    "Rsa39QuarterSelected": [
+      "Rsa39PassingPrefixCausal"
+    ],
+    "Rsa39SourceFirstHit": [
+      "Rsa39KeySearchProgress",
+      "Rsa39ReportedWitnessRun",
+      "Rsa39PairHistoryEvent"
+    ],
+    "Rsa39PairHistoryEvent": [
+      "Rsa39FirstHitPairLaw"
+    ],
+    "Rsa39FirstHitPairLaw": [
+      "Rsa39FirstHitCausal",
+      "Rsa39PairDomination"
+    ],
+    "Rsa39FirstHitCausal": [
+      "Rsa39FirstHitLaw",
+      "Rsa39SelectedCallCausal"
+    ],
+    "Rsa39FirstHitLaw": [
+      "Rsa39CoreSubsetLaw"
+    ],
+    "Rsa39CoreSubsetLaw": [
+      "Rsa39StoppedOutputRatio",
+      "Rsa39CandidatePrefixCausal"
+    ],
+    "Rsa39StoppedOutputRatio": [
+      "Rsa39SelectedOutputRatio",
+      "Rsa39OptionalRatio"
+    ],
+    "Rsa39SelectedOutputRatio": [
+      "Rsa39SelectedOutputLaw"
+    ],
+    "Rsa39OptionalRatio": [
+      "Rsa39OptionalRelative"
+    ],
+    "Rsa39PairDomination": [
+      "Rsa39FirstHitLaw",
+      "Rsa39SourcePairLaw"
+    ],
+    "Rsa39CertifiedBadPairs": [
+      "Rsa39PairDomination",
+      "Rsa39KeyController"
+    ],
+    "Rsa39CertifiedPairTail": [
+      "Rsa39PairHistoryLaw",
+      "Rsa39CertifiedBadPairs"
+    ],
+    "Rsa39PairHistoryLaw": [
+      "Rsa39PairHistoryCausal",
+      "Rsa39AdaptiveTail"
+    ],
+    "Rsa39PairHistoryCausal": [
+      "Rsa39PairHistoryEvent"
+    ],
+    "Rsa39AllAbortCoverage": [
+      "Rsa39PhaseShape",
+      "Rsa39RecheckAbort",
+      "Rsa39CompositeRun"
+    ],
+    "Rsa39RecheckAbort": [
+      "Rsa39AcceptedComposite",
+      "Rsa39RecheckComposite"
+    ],
+    "Rsa39RecheckComposite": [
+      "Rsa39ReportedFaultUnion",
+      "Rsa39MillerRabinHost"
+    ],
+    "Rsa39ReportedFaultUnion": [
+      "Rsa39ReportedKeySound",
+      "Rsa39SlotSelector"
+    ],
+    "Rsa39ReportedKeySound": [
+      "Rsa39FalsePrimeUnion",
+      "Rsa39PairReadyTrace",
+      "Rsa39MillerRabinHost",
+      "Rsa39SourceLoops"
+    ],
+    "Rsa39SourceClassificationFault": [
+      "Rsa39RecheckAbort"
+    ]
+  },
+  "completeLocalOrder": [
+    "ModularArithmetic",
+    "Reliability",
+    "Rsa39PrimeBudget",
+    "Rsa39MillerRabinSource",
+    "Rsa39PrimeWitnessCompleteness",
+    "Rsa39WitnessTable",
+    "Rsa39StrongUnitBridge",
+    "Rsa39StrongRoots",
+    "Rsa39StrongGroupSource",
+    "Rsa39StrongCrt",
+    "Rsa39StrongInvolution",
+    "Rsa39StrongLocalCutoff",
+    "Rsa39StrongFactorCrt",
+    "Rsa39StrongFactorSum",
+    "Rsa39StrongMonier",
+    "Rsa39StrongCountBound",
+    "Rsa39StrongQuarter",
+    "Rsa39SamplerMap",
+    "Timing32JitterCount",
+    "Timing32FiniteTail",
+    "Timing32NoiseBudget",
+    "Timing32UniformWord",
+    "Timing32WideWord",
+    "Hex",
+    "Solution1_2",
+    "MerkleDamgard",
+    "Search",
+    "Solution1_3",
+    "SHA256",
+    "Timing32FixtureEntropy",
+    "Timing32WideBytes",
+    "Rsa39ByteSampler",
+    "Rsa39ByteFoldEquiv",
+    "Rsa39SourceCursor",
+    "Rsa39FreshOffset",
+    "Rsa39AdaptiveCursorTrace",
+    "Rsa39FirstPrimeLaw",
+    "Rsa39BoundedSampler",
+    "Rsa39PrimeBands",
+    "Rsa39PairPopulation",
+    "Rsa39SourcePairLaw",
+    "Solution5_39",
+    "Solution5_36",
+    "RSAProductPrime",
+    "Rsa39SourceLoops",
+    "Rsa39FailureEvents",
+    "Rsa39TotalProbability",
+    "Rsa39EventBudget",
+    "Rsa39ScheduledTrace",
+    "Rsa39SamplerCallSchedule",
+    "Rsa39PairRetryLaw",
+    "Rsa39AdaptiveTail",
+    "Rsa39AdaptiveSampler",
+    "Rsa39GeneralSampler",
+    "Rsa39CandidateController",
+    "Rsa39PrimeController",
+    "Rsa39KeyController",
+    "Rsa39PhaseShape",
+    "Rsa39ExecutionOrder",
+    "Rsa39ObservedAbort",
+    "Rsa39AnswerPrefix",
+    "Rsa39AnswerSegment",
+    "Rsa39MillerRabinHost",
+    "Rsa39WitnessLog",
+    "Rsa39KeyWitnessLog",
+    "Rsa39ByteChunks",
+    "Rsa39SourceRawTable",
+    "Rsa39CursorTable",
+    "Rsa39CursorFraction",
+    "Rsa39SourceRawLaw",
+    "Rsa39CursorOsLaw",
+    "Rsa39PartialStop",
+    "Rsa39SlotSelector",
+    "Rsa39KeyWitnessTransition",
+    "Rsa39KeyWitnessSlots",
+    "Rsa39WitnessRun",
+    "Rsa39WitnessOrigin",
+    "Rsa39PairReadyTrace",
+    "Rsa39ReportedWitnessRun",
+    "Rsa39ReportedPassingSlots",
+    "Rsa39FirstAcceptedLabel",
+    "Rsa39CursorOutput",
+    "Rsa39StoppedRelative",
+    "Rsa39CursorOutputLaw",
+    "Rsa39SourceWitnessStep",
+    "Rsa39OptionalRelative",
+    "Rsa39OptionalWitness",
+    "Rsa39WitnessPrefixTail",
+    "Rsa39OptionalWitnessPrefixTail",
+    "Rsa39PassingPrefixEvent",
+    "Rsa39SelectedSlotOrder",
+    "Rsa39PassingPrefixCausal",
+    "Rsa39SelectedCallCausal",
+    "Rsa39CandidateOutput",
+    "Rsa39SelectedOutputLaw",
+    "Rsa39CandidateOutputLaw",
+    "Rsa39CandidatePrefixEvent",
+    "Rsa39CandidatePrefixCausal",
+    "Rsa39CandidatePrefixLaw",
+    "Rsa39PrimeSearchProgress",
+    "Rsa39KeySearchProgress",
+    "Rsa39PrimeCapCoverage",
+    "Rsa39QuarterSelected",
+    "Rsa39QuarterPrefixLaw",
+    "Rsa39FalsePrimeUnion",
+    "Rsa39AcceptedComposite",
+    "Rsa39CompositeRun",
+    "Rsa39SecondFinalOrigin",
+    "Rsa39SelectedOutputRatio",
+    "Rsa39OptionalRatio",
+    "Rsa39StoppedOutputRatio",
+    "Rsa39CoreSubsetLaw",
+    "Rsa39FirstHitLaw",
+    "Rsa39FirstHitCausal",
+    "Rsa39PairDomination",
+    "Rsa39FirstHitPairLaw",
+    "Rsa39PairHistoryEvent",
+    "Rsa39SourceFirstHit",
+    "Rsa39CertifiedBadPairs",
+    "Rsa39PairRetryOutcome",
+    "Rsa39PairSearchProgress",
+    "Rsa39PairHistoryCausal",
+    "Rsa39PairHistoryLaw",
+    "Rsa39CertifiedPairTail",
+    "Rsa39PairCapCoverage",
+    "Rsa39StoppedPhase",
+    "Rsa39ReportedKeySound",
+    "Rsa39ReportedFaultUnion",
+    "Rsa39RecheckComposite",
+    "Rsa39RecheckAbort",
+    "Rsa39AllAbortCoverage",
+    "Rsa39SourceClassificationFault",
+    "Rsa39SourceTotalFailure",
+    "Rsa39SourceGuarantee"
+  ],
+  "missingExactSourceOrder": [
+    "Rsa39PrimeWitnessCompleteness",
+    "Rsa39WitnessTable",
+    "Rsa39StrongUnitBridge",
+    "Rsa39StrongRoots",
+    "Rsa39StrongGroupSource",
+    "Rsa39StrongCrt",
+    "Rsa39StrongInvolution",
+    "Rsa39StrongLocalCutoff",
+    "Rsa39StrongFactorCrt",
+    "Rsa39StrongFactorSum",
+    "Rsa39StrongMonier",
+    "Rsa39StrongCountBound",
+    "Rsa39StrongQuarter",
+    "Rsa39SamplerMap",
+    "Timing32WideBytes",
+    "Rsa39ByteSampler",
+    "Rsa39ByteFoldEquiv",
+    "Rsa39SourceCursor",
+    "Rsa39FreshOffset",
+    "Rsa39AdaptiveCursorTrace",
+    "Rsa39FirstPrimeLaw",
+    "Rsa39BoundedSampler",
+    "Rsa39PrimeBands",
+    "Rsa39PairPopulation",
+    "Rsa39SourcePairLaw",
+    "Rsa39SourceLoops",
+    "Rsa39FailureEvents",
+    "Rsa39TotalProbability",
+    "Rsa39EventBudget",
+    "Rsa39ScheduledTrace",
+    "Rsa39SamplerCallSchedule",
+    "Rsa39PairRetryLaw",
+    "Rsa39AdaptiveTail",
+    "Rsa39AdaptiveSampler",
+    "Rsa39GeneralSampler",
+    "Rsa39CandidateController",
+    "Rsa39PrimeController",
+    "Rsa39KeyController",
+    "Rsa39PhaseShape",
+    "Rsa39ExecutionOrder",
+    "Rsa39ObservedAbort",
+    "Rsa39AnswerPrefix",
+    "Rsa39AnswerSegment",
+    "Rsa39MillerRabinHost",
+    "Rsa39WitnessLog",
+    "Rsa39KeyWitnessLog",
+    "Rsa39ByteChunks",
+    "Rsa39SourceRawTable",
+    "Rsa39CursorTable",
+    "Rsa39CursorFraction",
+    "Rsa39SourceRawLaw",
+    "Rsa39CursorOsLaw",
+    "Rsa39PartialStop",
+    "Rsa39SlotSelector",
+    "Rsa39KeyWitnessTransition",
+    "Rsa39KeyWitnessSlots",
+    "Rsa39WitnessRun",
+    "Rsa39WitnessOrigin",
+    "Rsa39PairReadyTrace",
+    "Rsa39ReportedWitnessRun",
+    "Rsa39ReportedPassingSlots",
+    "Rsa39FirstAcceptedLabel",
+    "Rsa39CursorOutput",
+    "Rsa39StoppedRelative",
+    "Rsa39CursorOutputLaw",
+    "Rsa39SourceWitnessStep",
+    "Rsa39OptionalRelative",
+    "Rsa39OptionalWitness",
+    "Rsa39WitnessPrefixTail",
+    "Rsa39OptionalWitnessPrefixTail",
+    "Rsa39PassingPrefixEvent",
+    "Rsa39SelectedSlotOrder",
+    "Rsa39PassingPrefixCausal",
+    "Rsa39SelectedCallCausal",
+    "Rsa39CandidateOutput",
+    "Rsa39SelectedOutputLaw",
+    "Rsa39CandidateOutputLaw",
+    "Rsa39CandidatePrefixEvent",
+    "Rsa39CandidatePrefixCausal",
+    "Rsa39CandidatePrefixLaw",
+    "Rsa39PrimeSearchProgress",
+    "Rsa39KeySearchProgress",
+    "Rsa39PrimeCapCoverage",
+    "Rsa39QuarterSelected",
+    "Rsa39QuarterPrefixLaw",
+    "Rsa39FalsePrimeUnion",
+    "Rsa39AcceptedComposite",
+    "Rsa39CompositeRun",
+    "Rsa39SecondFinalOrigin",
+    "Rsa39SelectedOutputRatio",
+    "Rsa39OptionalRatio",
+    "Rsa39StoppedOutputRatio",
+    "Rsa39CoreSubsetLaw",
+    "Rsa39FirstHitLaw",
+    "Rsa39FirstHitCausal",
+    "Rsa39PairDomination",
+    "Rsa39FirstHitPairLaw",
+    "Rsa39PairHistoryEvent",
+    "Rsa39SourceFirstHit",
+    "Rsa39CertifiedBadPairs",
+    "Rsa39PairRetryOutcome",
+    "Rsa39PairSearchProgress",
+    "Rsa39PairHistoryCausal",
+    "Rsa39PairHistoryLaw",
+    "Rsa39CertifiedPairTail",
+    "Rsa39PairCapCoverage",
+    "Rsa39StoppedPhase",
+    "Rsa39ReportedKeySound",
+    "Rsa39ReportedFaultUnion",
+    "Rsa39RecheckComposite",
+    "Rsa39RecheckAbort",
+    "Rsa39AllAbortCoverage",
+    "Rsa39SourceClassificationFault",
+    "Rsa39SourceTotalFailure",
+    "Rsa39SourceGuarantee"
+  ],
+  "localSources": 134,
+  "requiredFreshSources": 115,
+  "allowedModules": [
+    "Rsa39PrimeWitnessCompleteness",
+    "Rsa39WitnessTable",
+    "Rsa39StrongUnitBridge",
+    "Rsa39StrongRoots",
+    "Rsa39StrongGroupSource",
+    "Rsa39StrongCrt",
+    "Rsa39StrongInvolution",
+    "Rsa39StrongLocalCutoff",
+    "Rsa39StrongFactorCrt",
+    "Rsa39StrongFactorSum",
+    "Rsa39StrongMonier",
+    "Rsa39StrongCountBound",
+    "Rsa39StrongQuarter",
+    "Rsa39SamplerMap",
+    "Timing32WideBytes",
+    "Rsa39ByteSampler",
+    "Rsa39ByteFoldEquiv",
+    "Rsa39SourceCursor",
+    "Rsa39FreshOffset",
+    "Rsa39AdaptiveCursorTrace",
+    "Rsa39FirstPrimeLaw",
+    "Rsa39BoundedSampler",
+    "Rsa39PrimeBands",
+    "Rsa39PairPopulation",
+    "Rsa39SourcePairLaw",
+    "Rsa39SourceLoops",
+    "Rsa39FailureEvents",
+    "Rsa39TotalProbability",
+    "Rsa39EventBudget",
+    "Rsa39ScheduledTrace",
+    "Rsa39SamplerCallSchedule",
+    "Rsa39PairRetryLaw",
+    "Rsa39AdaptiveTail",
+    "Rsa39AdaptiveSampler",
+    "Rsa39GeneralSampler",
+    "Rsa39CandidateController",
+    "Rsa39PrimeController",
+    "Rsa39KeyController",
+    "Rsa39PhaseShape",
+    "Rsa39ExecutionOrder",
+    "Rsa39ObservedAbort",
+    "Rsa39AnswerPrefix",
+    "Rsa39AnswerSegment",
+    "Rsa39MillerRabinHost",
+    "Rsa39WitnessLog",
+    "Rsa39KeyWitnessLog",
+    "Rsa39ByteChunks",
+    "Rsa39SourceRawTable",
+    "Rsa39CursorTable",
+    "Rsa39CursorFraction",
+    "Rsa39SourceRawLaw",
+    "Rsa39CursorOsLaw",
+    "Rsa39PartialStop",
+    "Rsa39SlotSelector",
+    "Rsa39KeyWitnessTransition",
+    "Rsa39KeyWitnessSlots",
+    "Rsa39WitnessRun",
+    "Rsa39WitnessOrigin",
+    "Rsa39PairReadyTrace",
+    "Rsa39ReportedWitnessRun",
+    "Rsa39ReportedPassingSlots",
+    "Rsa39FirstAcceptedLabel",
+    "Rsa39CursorOutput",
+    "Rsa39StoppedRelative",
+    "Rsa39CursorOutputLaw",
+    "Rsa39SourceWitnessStep",
+    "Rsa39OptionalRelative",
+    "Rsa39OptionalWitness",
+    "Rsa39WitnessPrefixTail",
+    "Rsa39OptionalWitnessPrefixTail",
+    "Rsa39PassingPrefixEvent",
+    "Rsa39SelectedSlotOrder",
+    "Rsa39PassingPrefixCausal",
+    "Rsa39SelectedCallCausal",
+    "Rsa39CandidateOutput",
+    "Rsa39SelectedOutputLaw",
+    "Rsa39CandidateOutputLaw",
+    "Rsa39CandidatePrefixEvent",
+    "Rsa39CandidatePrefixCausal",
+    "Rsa39CandidatePrefixLaw",
+    "Rsa39PrimeSearchProgress",
+    "Rsa39KeySearchProgress",
+    "Rsa39PrimeCapCoverage",
+    "Rsa39QuarterSelected",
+    "Rsa39QuarterPrefixLaw",
+    "Rsa39FalsePrimeUnion",
+    "Rsa39AcceptedComposite",
+    "Rsa39CompositeRun",
+    "Rsa39SecondFinalOrigin",
+    "Rsa39SelectedOutputRatio",
+    "Rsa39OptionalRatio",
+    "Rsa39StoppedOutputRatio",
+    "Rsa39CoreSubsetLaw",
+    "Rsa39FirstHitLaw",
+    "Rsa39FirstHitCausal",
+    "Rsa39PairDomination",
+    "Rsa39FirstHitPairLaw",
+    "Rsa39PairHistoryEvent",
+    "Rsa39SourceFirstHit",
+    "Rsa39CertifiedBadPairs",
+    "Rsa39PairRetryOutcome",
+    "Rsa39PairSearchProgress",
+    "Rsa39PairHistoryCausal",
+    "Rsa39PairHistoryLaw",
+    "Rsa39CertifiedPairTail",
+    "Rsa39PairCapCoverage",
+    "Rsa39StoppedPhase",
+    "Rsa39ReportedKeySound",
+    "Rsa39ReportedFaultUnion",
+    "Rsa39RecheckComposite",
+    "Rsa39RecheckAbort",
+    "Rsa39AllAbortCoverage",
+    "Rsa39SourceClassificationFault",
+    "Rsa39SourceTotalFailure",
+    "Rsa39SourceGuarantee",
+    "RSAEntry",
+    "RSAProbabilityEntry",
+    "AuditRSAEntry",
+    "AuditRSAProbabilityEntry"
+  ],
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "oneOwnedCompiler": true,
+  "completeGoal": false
+}

@@ -1,0 +1,6 @@
+{
+  "intentionalSupervisorReconfiguration": true,
+  "stoppedBeforeCompiler": true,
+  "module": "Rsa39StrongCountBound",
+  "reason": "Stop before the next compiler; retain the current source result and reconfigure cap policy."
+}

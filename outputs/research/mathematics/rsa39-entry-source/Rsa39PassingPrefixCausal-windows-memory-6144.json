@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PassingPrefixCausal",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4072.023,
+  "peakProcessMemoryMiB": 4019.672
+}

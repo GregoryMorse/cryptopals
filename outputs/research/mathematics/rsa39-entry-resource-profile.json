@@ -1,0 +1,19 @@
+{
+  "recordedAtUtc": "2026-11-16T15:13:18.937646+00:00",
+  "scope": "registered RSA probability import family",
+  "osCapsToTry": [
+    6144
+  ],
+  "internalCapMiB": 2048,
+  "justification": "Repeated measured import-allocation failures at 2048,3072 and4096 MiB; completed unchanged family sources peak up to4564.516 MiB. Use one6144 MiB envelope for the remaining frozen closure instead of repeating known insufficient budgets. This changes resources, never theorem premises.",
+  "lowerCapFailureEvidenceSha256": {
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongCrt-5e623c5658c8-2e43e00315e0-internal-2048-windows-memory-4096.json": "4703e52d0ec7896d0addc7fed592e67b710fb45cc469cab1370c191d2750db1a",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongFactorCrt-cf7171fdf31e-762c82d077ca-internal-2048-windows-memory-4096.json": "31cf09aecb5218709c7e98302949d0470d6aee06f086f45d0e691d712877508f",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongFactorSum-ef4bcbc0a84d-e7e76506f062-internal-2048-windows-memory-4096.json": "e9173c38aacaf517fd7a7b9af37705f064a1c4e9a0e66ec1de5a4c4800427fc8",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongGroupSource-c1b50e968250-5327da438074-internal-2048-windows-memory-4096.json": "ddf16d87187272003bc3756ec75f3951837959fccb84e43220d414d5bfd4387b",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongInvolution-b10031945ade-2065094f0ad5-internal-2048-windows-memory-4096.json": "d45ac1ebe70dac81f5c758cbc362bede6563332c286ff3fc6d67c0dfd1db5fd2",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongLocalCutoff-a97df2c8d8c8-de7c3f1de60e-internal-2048-windows-memory-4096.json": "c2a5545a4f6446c2d5cfde66166243ef643965d14e4735789e63ff72ea6b8fe4",
+    "outputs/research/mathematics/rsa39-entry-development/Rsa39StrongMonier-09405fbe0bc6-f0934d0805a8-internal-2048-windows-memory-4096.json": "3386105ebd0fbbb67616da546fd2cb0b5ae7647df567ed0f69f25d2124764815"
+  },
+  "oneOwnedCompiler": true
+}

@@ -1,0 +1,51 @@
+{
+  "module": "Rsa39FreshOffset",
+  "exitCode": 0,
+  "compilerSeconds": 10.602,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "09d20be06be1c04077d6a6f92c2356fcbba1f0b66b79cf861bbc876ac1875bbf",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39FreshOffset.lean": "09d20be06be1c04077d6a6f92c2356fcbba1f0b66b79cf861bbc876ac1875bbf"
+  },
+  "importGraph": {
+    "Rsa39FreshOffset": [
+      "Mathlib.Probability.Independence.Basic",
+      "Mathlib.Probability.HasLaw",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Finset.Interval",
+      "Mathlib.MeasureTheory.Measure.Real"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Interval.olean": "5da111d7436ca6817782368aec5a78475a68497da07aeabfec174a26b48f662e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Interval.olean.server": "31cb06b7464ff1429ce38caba44b473e209a606aaf4e11d8665e3d5039af813d",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Interval.olean.private": "54ef1b495403c9ea55e0aafcfbf74d466e76be035927d27f337cb95ed111c865",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean": "dd3b934b3113391b796300a46dc8fd70b651d27e30b5243f80ba7ab11965187f",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.server": "80b08f46940e450ea234211f5fb5f68cdf0444b2efe39bc86a6d37f022ec3052",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.private": "7e35f808114ef5e3662fd40115cc8dc159e81f9b488dd373e893ce8139996b91",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Real.olean": "6b1bb72ccd8d63d5f291d99f0a832ef13f9b06f926f15e19275be77b25631c41",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Real.olean.server": "a9a4db0b7d58ec8060fc83b6806f3134c7d0f200af1fd92083b62bc476e26a3a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Real.olean.private": "7ecc1f54918fb53f51b0b79f98521926c38eef11540f1222629a87f1b52a2ca5",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/Independence/Basic.olean": "bd07a78a3d9b554fa56b77243be8ca7fa953ed49b38f9a14cb332a82117635e0",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/Independence/Basic.olean.server": "4100d1080ca4105df558eb7096a8c98a7a19f290595edaf4762a5b577765603e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/Independence/Basic.olean.private": "7dcd88bd33ebdd794d02256ec5c3314679cc6932ce8a8a2204a8b5876fa9cedb",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean": "d3003d4e69f9e190c437e9ac6417a13ceaf2633f190bfce4402a9a9cc872baf2",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean.server": "08c79990ff5c8064ac6ecf2d94637faa48a946a17c415571110a43538b8cfc85",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/HasLaw.olean.private": "de0919491c1d699d8b10052b35d8c47794a1b4e463f48f4f101c41e04c3acb68"
+  },
+  "setupSha256": "2744a6e477345dd32783f199153d94171518df6129c321816c7648ec262d2817",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39FreshOffset.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39FreshOffset.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39FreshOffset.olean"
+  ]
+}

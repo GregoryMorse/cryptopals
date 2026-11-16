@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39KeyWitnessTransition",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4103.949,
+  "peakProcessMemoryMiB": 4050.543
+}

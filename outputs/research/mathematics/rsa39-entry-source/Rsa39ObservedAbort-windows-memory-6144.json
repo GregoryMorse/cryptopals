@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39ObservedAbort",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4059.258,
+  "peakProcessMemoryMiB": 4004.621
+}

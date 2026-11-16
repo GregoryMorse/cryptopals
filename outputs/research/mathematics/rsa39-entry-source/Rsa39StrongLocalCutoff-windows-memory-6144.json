@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongLocalCutoff",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4554.055,
+  "peakProcessMemoryMiB": 4502.508
+}

@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39CandidateOutput",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4066.891,
+  "peakProcessMemoryMiB": 4013.445
+}

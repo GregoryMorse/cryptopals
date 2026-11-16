@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39FailureEvents",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3745.727,
+  "peakProcessMemoryMiB": 3693.035
+}

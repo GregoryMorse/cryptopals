@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongCountBound",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4564.293,
+  "peakProcessMemoryMiB": 4512.918
+}

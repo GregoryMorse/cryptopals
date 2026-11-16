@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39SlotSelector",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4078.383,
+  "peakProcessMemoryMiB": 4024.941
+}

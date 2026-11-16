@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PairRetryOutcome",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4064.293,
+  "peakProcessMemoryMiB": 4012.102
+}

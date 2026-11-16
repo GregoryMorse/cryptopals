@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongGroupSource",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4543.188,
+  "peakProcessMemoryMiB": 4491.375
+}

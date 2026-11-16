@@ -1,0 +1,8 @@
+{
+  "module": "RSAEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 3073.914,
+  "peakProcessMemoryMiB": 3020.613
+}

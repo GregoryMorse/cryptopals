@@ -1,0 +1,160 @@
+{
+  "module": "Rsa39ByteFoldEquiv",
+  "exitCode": 0,
+  "compilerSeconds": 8.159,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "2494d154f1b8f1392a7d9bcf9fdec4315f3a04a8d8ab073870d14734d8a065e7",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Rsa39ByteFoldEquiv.lean": "2494d154f1b8f1392a7d9bcf9fdec4315f3a04a8d8ab073870d14734d8a065e7",
+    "lean/Rsa39ByteSampler.lean": "0c969051f7441eeca8f502df505fc64751be2ffe29f48af765b68a715e621d38",
+    "lean/Rsa39SamplerMap.lean": "4fb5a788c3043b3e6063b13a2d903311ae9ac7151dc971e8c6b4a293727c4aa2",
+    "lean/Rsa39PrimeBudget.lean": "b28cee7bc9cf90881cfbccd6b3a07cc3d4fd0a420e6f2074877b6bae41df55fe",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Timing32WideBytes.lean": "5c5cd1924e31805b09bbb2ef1d62cd24880e27d7f4b82ffcdcaa00e6d139864d",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab"
+  },
+  "importGraph": {
+    "Rsa39ByteFoldEquiv": [
+      "Rsa39ByteSampler",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.Fin.Rev",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Probability.UniformOn"
+    ],
+    "Rsa39ByteSampler": [
+      "Rsa39SamplerMap",
+      "Timing32WideBytes",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Rsa39SamplerMap": [
+      "Rsa39PrimeBudget",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "Rsa39PrimeBudget": [
+      "Reliability",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "Reliability": [
+      "Std"
+    ],
+    "Timing32WideBytes": [
+      "Timing32WideWord",
+      "Timing32FixtureEntropy",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32WideWord": [
+      "Timing32UniformWord",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Timing32UniformWord": [
+      "Timing32NoiseBudget",
+      "Mathlib.Probability.UniformOn",
+      "Mathlib.Data.Int.CardIntervalMod",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "Timing32NoiseBudget": [
+      "Timing32FiniteTail",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Tactic.GCongr",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FiniteTail": [
+      "Timing32JitterCount"
+    ],
+    "Timing32JitterCount": [
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Data.Finset.Sigma",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "Timing32FixtureEntropy": [
+      "SHA256"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/build/lib/lean/Rsa39PrimeBudget.olean": "72c2bec7696ce8db972ec17118ada8b2db4b1c408b594ed4242f20acd3f4881e",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39SamplerMap.olean": "60b2b0226e54ffffbd70e27b29b4be8613a0490413eab327c31903ca65f55996",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32JitterCount.olean": "9ac93ab963af14008f65544c4329043ca3d1db6bad62bbe91c50d8404dc7f590",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FiniteTail.olean": "1fdff4670ef9e787394b7d50a80d289aeef84858bf163dc349c7d3675fef4bdc",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32NoiseBudget.olean": "d3b3e565308fa35368da6df43ccbec35633d17b1e114eef5ffd2ee5af32781b2",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32UniformWord.olean": "baa29ed57caea07bdd704c0a0303f005eacb6068a3b619fa2e96d680df282690",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32WideWord.olean": "7ddc4012f25a7470254a62f39324b568bc03446fc03a6d14e642caa0113b0a88",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Timing32FixtureEntropy.olean": "2630357b98f501829858a46ecb247361fe59fce1d4447ab861a46264f2b90fdb",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Timing32WideBytes.olean": "c15f04dce43bab0e23c3b7c5184f881d2879aceac3439106a9fc45a806757e3d",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39ByteSampler.olean": "88e23ff592fc9b17951f3fa126f39ab9d5eb5c8ebf15fa3bb29d0b0081cace96",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fin/Rev.olean": "6484a9bcfdb3e6b544cdea0fe333c37d1f364d2e1b79d099cd08bd8b2144df55",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fin/Rev.olean.server": "f301713ad1a826c9e037be231930885f3ae1f9e1de72153faabe643576096c74",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fin/Rev.olean.private": "d2c4f6e759830807adcb4659bf20ab2cfe244eef007c3fc8e32aabbfa45dd422",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Size.olean": "08c7b9aefddf9309212c7b32ff711e0e902ccee766caf526f979a7c5bc58cb2b",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Size.olean.server": "494714ae4c1b937ca8a66dcaf93ad5882c242d329323890657cde35a8086ccea",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Size.olean.private": "1500368f5c1fa6738ae6c6e2e558802a58419ac29a991932987287a02f7af4d0",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean": "dd3b934b3113391b796300a46dc8fd70b651d27e30b5243f80ba7ab11965187f",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.server": "80b08f46940e450ea234211f5fb5f68cdf0444b2efe39bc86a6d37f022ec3052",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Probability/UniformOn.olean.private": "7e35f808114ef5e3662fd40115cc8dc159e81f9b488dd373e893ce8139996b91",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean": "bd800e4ff3290d7541ddd3a53662a4e6448803e62abfbc670eb04fbdd3302479",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean.server": "642a92d72b8583a93ad7bf20f8097da3972f9f91980a3d26b197e1d22fe068b6",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean.private": "f26653c23892b8613974846cf518808610d3213ddb01dd8fd5f44f15c21c8370"
+  },
+  "setupSha256": "01c1a772d51e46f63cdce2434245747c2a2fe4e0d753e88d7888c9244a07d553",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Rsa39ByteFoldEquiv.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\Rsa39ByteFoldEquiv.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\rsa39-entry-source\\artifacts\\Rsa39ByteFoldEquiv.olean"
+  ]
+}

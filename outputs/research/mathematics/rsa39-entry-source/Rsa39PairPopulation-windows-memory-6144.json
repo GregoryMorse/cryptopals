@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39PairPopulation",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3434.938,
+  "peakProcessMemoryMiB": 3381.34
+}

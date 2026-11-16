@@ -1,0 +1,8 @@
+{
+  "module": "RSAProbabilityEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4591.5,
+  "peakProcessMemoryMiB": 4536.395
+}

@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StoppedRelative",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3846.422,
+  "peakProcessMemoryMiB": 3793.445
+}

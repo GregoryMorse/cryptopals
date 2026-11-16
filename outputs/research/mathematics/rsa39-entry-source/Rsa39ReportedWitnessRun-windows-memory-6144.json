@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39ReportedWitnessRun",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4102.605,
+  "peakProcessMemoryMiB": 4047.336
+}

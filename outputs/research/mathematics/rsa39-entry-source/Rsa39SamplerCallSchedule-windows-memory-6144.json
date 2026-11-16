@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39SamplerCallSchedule",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3781.461,
+  "peakProcessMemoryMiB": 3728.34
+}

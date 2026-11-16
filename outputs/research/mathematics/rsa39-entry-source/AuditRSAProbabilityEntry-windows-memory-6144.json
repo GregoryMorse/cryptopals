@@ -1,0 +1,8 @@
+{
+  "module": "AuditRSAProbabilityEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4670.648,
+  "peakProcessMemoryMiB": 4616.734
+}

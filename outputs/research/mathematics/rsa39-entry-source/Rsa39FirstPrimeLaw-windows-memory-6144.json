@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39FirstPrimeLaw",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 2084.547,
+  "peakProcessMemoryMiB": 2031.965
+}

@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39StrongUnitBridge",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 2048.082,
+  "peakProcessMemoryMiB": 1997.863
+}

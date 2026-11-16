@@ -1,0 +1,8 @@
+{
+  "module": "Rsa39MillerRabinHost",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4061.09,
+  "peakProcessMemoryMiB": 4006.402
+}
