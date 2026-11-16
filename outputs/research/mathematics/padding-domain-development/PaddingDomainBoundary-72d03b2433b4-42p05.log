@@ -1,0 +1,31 @@
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:23:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:41:30: warning: Possibly looping simp theorem: `Int.neg_emod_eq_sub_emod`
+
+Note: Possibly caused by: `Int.sub_emod`, `Int.emod_self`, `Int.zero_sub`, and `Int.emod_emod`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:41:4: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:63:2: error: failed to synthesize
+  Decidable
+    (327679 % 2 = 1 ∧
+      3 * 65536 < 327679 ∧
+        327679 = 11 * 29789 ∧
+          Nat.gcd 131072 327679 = 1 ∧
+            Nat.gcd 196607 327679 = 1 ∧
+              PrefixAccepted 131072 327679 65536 ∧ PrefixAccepted 196607 327679 65536 ∧ 131072 ≠ 196607)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:79:32: error: failed to synthesize
+  Decidable (PrefixAccepted 131072 327679 65536)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\PaddingDomainBoundary.lean:81:32: error: failed to synthesize
+  Decidable (PrefixAccepted 196607 327679 65536)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

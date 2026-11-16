@@ -1,0 +1,53 @@
+{
+  "module": "PaddingDomainBoundary",
+  "exitCode": 1,
+  "compilerSeconds": 42.05,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "72d03b2433b472b12e97d3d4e8981790f897e8799689552f8591ee457473bfb9",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/PaddingDomainBoundary.lean": "72d03b2433b472b12e97d3d4e8981790f897e8799689552f8591ee457473bfb9",
+    "lean/PaddingOracleHistory.lean": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+  },
+  "importGraph": {
+    "PaddingDomainBoundary": [
+      "PaddingOracleHistory",
+      "ModularArithmetic"
+    ],
+    "PaddingOracleHistory": [
+      "Solution6_47"
+    ],
+    "Solution6_47": [
+      "PaddingIntervals"
+    ],
+    "PaddingIntervals": [
+      "Std"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingIntervals.olean": "f14392343d664f6bfc8dfb5439e497f9e322025a03292b6bc4f6a9351526cd75",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_47.olean": "e58672c4075da290cbf60fc2944f356c9a92c1efe50840d3f0fd5bdb0c17b139",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHistory.olean": "a26da136d1d2eae0fb8906c1bd9ca780496ea9a03f435284fd51a5ee9ff73d0a",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf"
+  },
+  "setupSha256": "8693973b71dc312dc2f34e3a0ab083e9acde3744a23596113e092f01965d0262",
+  "diagnosticLines": 31,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\PaddingDomainBoundary.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-domain-source\\PaddingDomainBoundary.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-domain-source\\artifacts\\PaddingDomainBoundary.olean"
+  ]
+}

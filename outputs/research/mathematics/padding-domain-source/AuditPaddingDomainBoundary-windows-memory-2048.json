@@ -1,0 +1,8 @@
+{
+  "module": "AuditPaddingDomainBoundary",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 845.539,
+  "peakProcessMemoryMiB": 792.52
+}
