@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:351:21: error(lean.invalidField): Invalid field `trans_lt`: The environment does not contain `Function.trans_lt`, so it is not possible to project the field `trans_lt` from an expression
+  triangle
+of type
+  ∀ (c : ℤ),
+    |extend (evaluate 0 known) digit * 32 ^ (count + 1) - c| ≤
+      |extend (evaluate 0 known) digit * 32 ^ (count + 1) - 16 * ↑(index % 2) * 32 ^ count| +
+        |16 * ↑(index % 2) * 32 ^ count - c|

@@ -1,0 +1,8 @@
+{
+  "module": "P256ProducerMeter",
+  "exitCode": 3221226505,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4902.965,
+  "peakProcessMemoryMiB": 4847.383
+}

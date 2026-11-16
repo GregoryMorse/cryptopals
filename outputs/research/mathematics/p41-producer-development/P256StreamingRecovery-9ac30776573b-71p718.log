@@ -1,0 +1,113 @@
+D:\Source\Repos\cryptopals\lean\P256StreamingRecovery.lean:120:8: error: Tactic `rfl` failed: The left-hand side
+  { key := key✝, stages := 1,
+    attempts := (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+    oracleQueries := (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+    publicTests := (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+is not definitionally equal to the right-hand side
+  match (P256SignedRecovery.step order budget source check state known accumulator).decision with
+  | Decision.stop key =>
+    { key := key, stages := 1,
+      attempts := (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+      oracleQueries := (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+      publicTests := (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+  | Decision.proceed nextState nextKnown nextValue =>
+    { key := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).key,
+      stages := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).stages + 1,
+      attempts :=
+        (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).attempts +
+          (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+      oracleQueries :=
+        (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).oracleQueries +
+          (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+      publicTests :=
+        (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).publicTests +
+          (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+
+case h_1
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+check : ℕ → Bool
+fuel : ℕ
+ih :
+  ∀ (state : S) (known : List ℤ) (accumulator : ℤ),
+    run order budget source check fuel state known accumulator =
+      P256SignedRecovery.run order budget source check fuel state known accumulator
+state : S
+known : List ℤ
+accumulator : ℤ
+x✝ : Decision S
+key✝ : Option ℕ
+heq✝ : (P256SignedRecovery.step order budget source check state known accumulator).decision = Decision.stop key✝
+⊢ { key := key✝, stages := 1,
+      attempts := (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+      oracleQueries := (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+      publicTests := (P256SignedRecovery.step order budget source check state known accumulator).publicTests } =
+    match (P256SignedRecovery.step order budget source check state known accumulator).decision with
+    | Decision.stop key =>
+      { key := key, stages := 1,
+        attempts := (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+        oracleQueries := (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+        publicTests := (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+    | Decision.proceed nextState nextKnown nextValue =>
+      { key := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).key,
+        stages := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).stages + 1,
+        attempts :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).attempts +
+            (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+        oracleQueries :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).oracleQueries +
+            (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+        publicTests :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).publicTests +
+            (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+D:\Source\Repos\cryptopals\lean\P256StreamingRecovery.lean:121:6: error: unsolved goals
+case h_2
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+check : ℕ → Bool
+fuel : ℕ
+ih :
+  ∀ (state : S) (known : List ℤ) (accumulator : ℤ),
+    run order budget source check fuel state known accumulator =
+      P256SignedRecovery.run order budget source check fuel state known accumulator
+state : S
+known : List ℤ
+accumulator : ℤ
+x✝ : Decision S
+nextState✝ : S
+nextKnown✝ : List ℤ
+nextValue✝ : ℤ
+heq✝ :
+  (P256SignedRecovery.step order budget source check state known accumulator).decision =
+    Decision.proceed nextState✝ nextKnown✝ nextValue✝
+⊢ { key := (P256SignedRecovery.run order budget source check fuel nextState✝ nextKnown✝ nextValue✝).key,
+      stages := (P256SignedRecovery.run order budget source check fuel nextState✝ nextKnown✝ nextValue✝).stages + 1,
+      attempts :=
+        (P256SignedRecovery.run order budget source check fuel nextState✝ nextKnown✝ nextValue✝).attempts +
+          (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+      oracleQueries :=
+        (P256SignedRecovery.run order budget source check fuel nextState✝ nextKnown✝ nextValue✝).oracleQueries +
+          (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+      publicTests :=
+        (P256SignedRecovery.run order budget source check fuel nextState✝ nextKnown✝ nextValue✝).publicTests +
+          (P256SignedRecovery.step order budget source check state known accumulator).publicTests } =
+    match (P256SignedRecovery.step order budget source check state known accumulator).decision with
+    | Decision.stop key =>
+      { key := key, stages := 1,
+        attempts := (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+        oracleQueries := (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+        publicTests := (P256SignedRecovery.step order budget source check state known accumulator).publicTests }
+    | Decision.proceed nextState nextKnown nextValue =>
+      { key := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).key,
+        stages := (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).stages + 1,
+        attempts :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).attempts +
+            (P256SignedRecovery.step order budget source check state known accumulator).attempts,
+        oracleQueries :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).oracleQueries +
+            (P256SignedRecovery.step order budget source check state known accumulator).oracleQueries,
+        publicTests :=
+          (P256SignedRecovery.run order budget source check fuel nextState nextKnown nextValue).publicTests +
+            (P256SignedRecovery.step order budget source check state known accumulator).publicTests }

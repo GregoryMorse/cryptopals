@@ -1,0 +1,8 @@
+{
+  "module": "P256ProducerStorage",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4965.062,
+  "peakProcessMemoryMiB": 4907.742
+}

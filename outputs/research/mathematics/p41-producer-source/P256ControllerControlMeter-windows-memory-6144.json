@@ -1,0 +1,8 @@
+{
+  "module": "P256ControllerControlMeter",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4049.844,
+  "peakProcessMemoryMiB": 3998.332
+}

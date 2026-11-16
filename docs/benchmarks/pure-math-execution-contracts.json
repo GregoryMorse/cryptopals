@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 8,
   "remainingWorkUnits": 23,
   "provisionalFocusedHours": [
-    6.25,
-    12.5
+    4.25,
+    8.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -93,8 +93,8 @@
         "docs/benchmarks/paper-scope-p37-p39.json"
       ],
       "focusedHours": [
-        2.25,
-        4.75
+        0.25,
+        0.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -102,7 +102,9 @@
         "docs/MATHEMATICAL_GAPS.md",
         "docs/P41_PAPER_SCOPE_WORK.md",
         "docs/P41_LEGACY_MATH_WORK.md",
-        "docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md"
+        "docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md",
+        "docs/P256_SIGNED_PRODUCER_WORK.md",
+        "docs/benchmarks/p41-recovery-budget-math-proofs.json"
       ],
       "requiredStatements": [
         "Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.",
@@ -165,15 +167,15 @@
       "requiredMathematicalRepairs": [
         {
           "id": "P41-R",
-          "status": "pending",
+          "status": "checked",
           "worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
           "focusedHours": [
-            2,
-            4
+            0,
+            0
           ],
           "initialFocusedHours": [
-            7,
-            16
+            8,
+            18
           ],
           "evidence": "The checked signed recoding and computed-domain scalar group theorems do not prove the historical adaptive signed-digit recovery; existing FaultOracle prefix and completion theorems are binary. The research scope expressly requires the historical extension.",
           "rounds": [
@@ -255,10 +257,10 @@
             },
             {
               "id": "P41-R3",
-              "status": "pending",
+              "status": "checked",
               "focusedHours": [
-                2,
-                4
+                3,
+                6
               ],
               "statement": "For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate.",
               "executionSteps": [
@@ -288,20 +290,158 @@
                 },
                 {
                   "step": 4,
-                  "action": "Finish the actual bounded producer arithmetic and storage composition: define one attempt including unavailable/rejected proposals; price its prediction bits and raw/reference point operations; price the independent 256-step manual public verifier; join all of these to the counted controller. Use the four precise remaining tasks in docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md. Quantitative population laws stay explicit, and no native protocol experiment or hidden unbounded callback closes this mathematics.",
-                  "status": "pending"
+                  "action": "R10.4d.2/P3/P41-R3.4C.1: repair the draft representative coverage before accepting producer work. Prove the signed-path edge intervals and value injectivity, then carry-aware minimum completions for every canonical true prefix. The old zero-padded family misses +16 (visible 511=[16,-1]); quantitative hypotheses cannot mask that defect. Follow the bounded C1-C3 repair, update the 104/3432 caps, then finish all producer/work, storage and joined-audit gates. No native protocol execution. Complete the existing explicit arithmetic/storage work after this coverage repair; the original 2-4-hour reserve plus this 1-2-hour addition gives 3-6 focused hours, low confidence.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad",
+                  "acceptanceField": "completeP41R3"
                 },
                 {
                   "step": 5,
                   "action": "Reuse the checked 51-name whole-failure probability component, source-check every new producer/work theorem, audit exact names and standard axioms, then join complete probability, work and domain evidence before issuing p41-recovery-budget-math-proofs.json and accepting P41-R3. A probability-only receipt does not accept its remaining work gate.",
-                  "status": "pending"
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad",
+                  "acceptanceField": "completeP41R3"
                 }
               ],
               "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
               "plannedEvidence": [
                 "docs/benchmarks/p41-recovery-budget-math-proofs.json"
-              ]
+              ],
+              "originalFocusedHours": [
+                2,
+                4
+              ],
+              "representativeCoverageRepair": {
+                "id": "P41-R3.4C",
+                "status": "checked",
+                "focusedHours": [
+                  1,
+                  2
+                ],
+                "worksheet": "docs/P256_SIGNED_PRODUCER_WORK.md",
+                "evidence": "The unchecked zero-padded family has no representative for a true first label +16. For example visible(511)=[16,-1], while every 16*32^r has a different first visible label. An impossible false-exclusion hypothesis must not mask this source bug.",
+                "statement": "For every canonical scalar and every nonempty true signed prefix, prove that the carry-aware minimum completion is nonnegative, no greater than that scalar, has the same source prefix, and appears in the finite representative family. Then transfer all finite counts and typed source/work endpoints to that corrected program.",
+                "steps": [
+                  {
+                    "id": "C1",
+                    "hours": [
+                      0.3,
+                      0.6
+                    ],
+                    "action": "Prove exact edge intervals, boundary recovery and equal-length source-path value injectivity, with the literal Booth recoding guards."
+                  },
+                  {
+                    "id": "C2",
+                    "hours": [
+                      0.5,
+                      1
+                    ],
+                    "action": "Construct the minimum suffix for each boundary state, prove its path, value, order-domain and source-prefix coverage, including zero remaining windows and leading-zero padding."
+                  },
+                  {
+                    "id": "C3",
+                    "hours": [
+                      0.2,
+                      0.4
+                    ],
+                    "action": "Replace zero-only padding by both carry-aware minima at each alignment. Prove full-prefix coverage, then restrict sampling to proper nonfinal prefixes because public readout already handles completed words. Prove nonfinal target coverage, +16 and scalar-one regressions, and update the 104/3432 source/work caps before the joined audit."
+                  }
+                ],
+                "plannedEvidence": [
+                  "lean/P256SignedPathValue.lean",
+                  "lean/P256RepresentativeCoverage.lean",
+                  "docs/benchmarks/p41-recovery-budget-math-proofs.json"
+                ],
+                "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad"
+              },
+              "remainingProducerPackages": [
+                {
+                  "id": "P41-R3.S",
+                  "title": "Reachable-state and retained-storage domain",
+                  "hours": [
+                    0.5,
+                    1
+                  ],
+                  "exit": "For the actual streaming controller, prove every reached prefix, digit, representative arithmetic input and counter stays in its stated finite domain. Prove nonfinal true-prefix coverage and bound the logical retained payload; distinguish kernel scratch, external streams and OS memory.",
+                  "action": "Finish P256ProducerStorage: connect public-completion rejection to a nonempty true suffix, prove the carry-aware minimum arithmetic width, retain both complete and proper-prefix families, and connect SafePrefixes/CounterSafe to the initial entry.",
+                  "validation": "Compile the final source with pinned imports and no diagnostics. Inspect all quantified domains and zero/empty/carry cases; reject a payload claim for arbitrary callback state or a domain bound not used by the priced source.",
+                  "evidence": [
+                    "lean/P256ProducerStorage.lean",
+                    "outputs/research/mathematics/p41-producer-source/P256ProducerStorage.json"
+                  ],
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad"
+                },
+                {
+                  "id": "P41-R3.W",
+                  "title": "Actual streaming work and conditional recovery join",
+                  "hours": [
+                    0.5,
+                    1
+                  ],
+                  "exit": "Prove the value-preserving streaming source/controller report equals the accepted reference report, and charge actual reached proposal, filter, public-readout and control branches. Join no-wrong soundness and whole wrong-or-none probability under the exact adaptive law.",
+                  "action": "Finish P256ProducerRecoveryWork over the corrected bounded source; derive work from actual attempts and reports, retain invalid seed attempts and uninformative replies, and expose reachable-domain support without assuming a successful scan or correct prefix as a runtime input.",
+                  "validation": "Compile all changed dependents, compare full reports rather than only returned keys, and inspect the exact AlongLaw hypothesis and all exhaustion/rejection branches. Conditional population assumptions must remain visible and cannot replace arithmetic coverage.",
+                  "evidence": [
+                    "lean/P256StreamingRecovery.lean",
+                    "lean/P256ProducerRecoveryWork.lean",
+                    "outputs/research/mathematics/p41-producer-source/P256ProducerRecoveryWork.json"
+                  ],
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad"
+                },
+                {
+                  "id": "P41-R3.P",
+                  "title": "Expanded finite arithmetic prices",
+                  "hours": [
+                    0.25,
+                    0.5
+                  ],
+                  "exit": "Instantiate the complete bounded producer/control/public-check schedules with explicit arithmetic-call prices and finite input widths, including rejected proposals, manual references and raw table transfers. State precisely the weighted-kernel model, rather than claiming CPU cycles or host ABI verification.",
+                  "action": "Compile P256ProducerPriceExpansion and inspect every price field against its actual finite loop. Preserve the corrected 104 representatives per label, 3432 comparisons per proposal, 52 stages and 1717 public tests, and include the alignment/prefix checks and candidate filtering.",
+                  "validation": "Require zero source diagnostics and algebraic bounds from actual counted reports. Reject any omitted reached branch, unexplained arbitrary source-price callback, unbounded arithmetic input or imported paper exponent unsupported by these source costs.",
+                  "evidence": [
+                    "lean/P256ProducerMeter.lean",
+                    "lean/P256ProducerPriceExpansion.lean",
+                    "outputs/research/mathematics/p41-producer-source/P256ProducerPriceExpansion.json"
+                  ],
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad"
+                },
+                {
+                  "id": "P41-R3.A",
+                  "title": "Joined source, names, axioms and acceptance receipt",
+                  "hours": [
+                    0.75,
+                    1.5
+                  ],
+                  "exit": "Accept P41-R3 only after all corrected producer, coverage, storage, actual-work and probability endpoints have exact source/import pins, fresh literal-name/standard-axiom checks and a complete domain/work map. The probability-only receipt and development source checks do not close this gate.",
+                  "action": "Regenerate the deduplicated joined query from all final producer theorems plus the 51 accepted probability names, include definition-only imports, build the immutable checker/manifest and full receipt, synchronize the exact frontier and commit only the owned source/evidence whitelist.",
+                  "validation": "Verify every source snapshot and dependency hash, all expected names and standard axioms, zero diagnostics, protected-file hashes, retained failed attempts and resource evidence. Leave whole P41, R10.4d and the 1-66 goal open until their separate parent joins pass.",
+                  "evidence": [
+                    "lean/AuditP41ProducerWork.lean",
+                    "docs/P256_SIGNED_PRODUCER_WORK.md",
+                    "docs/benchmarks/p41-recovery-budget-math-proofs.json"
+                  ],
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+                  "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad"
+                }
+              ],
+              "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+              "receiptSha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad",
+              "acceptanceField": "completeP41R3"
             }
+          ],
+          "originalInitialFocusedHours": [
+            7,
+            16
           ]
         }
       ]
@@ -1304,7 +1444,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4d.2/P3",
-  "currentInternalTaskContract": "R10.4d.2/P3: P41-R1/R2 and the 51-name R3 probability component pass. The actual manual controller now has whole wrong-or-no-answer <= 2^-128 under explicit adaptive per-call laws. Continue P41-R3.4: define one bounded producer attempt and compose rejected-proposal, prediction, independent manual public-verifier, arithmetic and retained-state/storage prices. The population laws remain hypotheses; do not hide required work in a callback or native handoff.",
+  "currentInternalTaskContract": "R10.4d.2/P3/P41-result-map: finish F1-F5 by mapping every required original/result endpoint and domain to the accepted legacy, uniform-pair, R1, R2 and complete R3 receipts. Preserve explicit adaptive population laws and native interpretation boundaries; then issue paper-scope-p40-p41.json and continue to the six-paper join. All historical-recovery proof rounds and coverage C1-C3 are checked; no proof reserve remains.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1363,7 +1503,7 @@
     {
       "id": "P3",
       "status": "pending",
-      "action": "R10.4d.2/P3: P41-R1/R2 and the 51-name R3 probability component pass. The actual manual controller now has whole wrong-or-no-answer <= 2^-128 under explicit adaptive per-call laws. Continue P41-R3.4: define one bounded producer attempt and compose rejected-proposal, prediction, independent manual public-verifier, arithmetic and retained-state/storage prices. The population laws remain hypotheses; do not hide required work in a callback or native handoff.",
+      "action": "R10.4d.2/P3/P41-result-map: finish F1-F5 by mapping every required original/result endpoint and domain to the accepted legacy, uniform-pair, R1, R2 and complete R3 receipts. Preserve explicit adaptive population laws and native interpretation boundaries; then issue paper-scope-p40-p41.json and continue to the six-paper join. All historical-recovery proof rounds and coverage C1-C3 are checked; no proof reserve remains.",
       "checkedComponent": {
         "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
         "sha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
@@ -1389,6 +1529,11 @@
           "receipt": "docs/benchmarks/p41-signed-reliability-events-proofs.json",
           "sha256": "ea96d84fcf9a83580be3add1dd9582d448fc3bf4678aaecaaca0a4c58cdd9c52",
           "acceptanceField": "completeP41R3Probability"
+        },
+        {
+          "receipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+          "sha256": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad",
+          "acceptanceField": "completeP41R3"
         }
       ]
     }
@@ -2598,7 +2743,7 @@
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
     "currentTask": "R10.4d.2/P3",
-    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1/R2 and R3 probability steps 1-3 are checked; one internal proof round with two detailed repair actions remains inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
+    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1/R2/R3, all coverage corrections and complete producer/work/probability are checked. Next finish P41 result mapping and the six-paper join, then the complete 43-paper/66-challenge/errata union, complexity composition and five reproducible R11 rounds. Continue through accepted artifacts and commits; short turns are not round exits.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
       "R10.4e",

@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:124:74: error(lean.unknownIdentifier): Unknown constant `List.cons_nil`
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:126:77: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  32 * evaluate 0 known + digit
+in the target expression
+  (extend (evaluate 0 known) digit).toNat = scalar
+
+scalar : ℕ
+canonical : scalar < order
+check : ℕ → Bool
+accepts : check scalar = true
+known : List ℤ
+digit : ℤ
+rest : List ℤ
+word : visible scalar = known ++ digit :: rest
+included : digit ∈ stageCandidates order known (evaluate 0 known)
+absent : (findPublic check (evaluate 0 known) (stageCandidates order known (evaluate 0 known))).key = none
+empty : rest = []
+numeric : 32 * evaluate 0 known + digit = ↑scalar
+shape : visible scalar = known ++ [digit]
+⊢ (extend (evaluate 0 known) digit).toNat = scalar
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:340:30: error: failed to prove positivity/nonnegativity/nonzeroness
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:345:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  index / 2
+in the target expression
+  |P256RepresentativeCoverage.minimumValue (extend (evaluate 0 known) digit) (index % 2) (count + 1)| < 2 ^ 521
+
+case succ
+known : List ℤ
+digit : ℤ
+index : ℕ
+bounded : Bounded known
+digitBound : -16 ≤ digit ∧ digit ≤ 16
+slots : known.length ≤ 52
+indexBound : index < 104
+shiftBound : index / 2 < 52
+count : ℕ
+remaining : index / 2 = count + 1
+centre : |extend (evaluate 0 known) digit * 32 ^ (count + 1)| < 2 ^ 520
+bit : ↑index % 2 ≤ 1
+countBound : count ≤ 51
+powerBound : 32 ^ count ≤ 32 ^ 51
+adjustment : |16 * (↑index % 2) * 32 ^ count| < 2 ^ 520
+⊢ |P256RepresentativeCoverage.minimumValue (extend (evaluate 0 known) digit) (index % 2) (count + 1)| < 2 ^ 521

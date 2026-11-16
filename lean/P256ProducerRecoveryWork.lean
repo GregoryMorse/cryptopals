@@ -1,5 +1,6 @@
 import P256ProducerMeter
 import P256StreamingRecovery
+import P256ProducerStorage
 import P256SignedReliabilityGroup
 
 set_option autoImplicit false
@@ -16,6 +17,15 @@ open P256ProducerMeter (Prices attemptPrice)
 
 abbrev Seeds := Nat → Fin limbModulus
 abbrev Reply := Nat → Nat → P256PointAlgebra.Point Nat → Bool
+
+theorem available_proposal_is_known_log (mode : Mode) (seeds : Seeds) (reply : Reply)
+    (counter : Nat) (known : List Int)
+    (available : (P256BoundedPattern.packet mode seeds reply counter known).available = true) :
+    P256ScalarGroupPrimitives.Rep (coefficient : Field) (P256KnownLogProposal.rawPoint (seeds counter).val)
+      (((seeds counter).val : Int) • generator) := by
+  rw [P256BoundedPattern.packet_availability] at available
+  exact P256KnownLogProposal.raw_point_represents (seeds counter).val
+    ((P256KnownLogProposal.valid_seed_iff _).1 available).2
 
 def scanWork (mode : Mode) (prices : Prices) (seeds : Seeds) (reply : Reply) (known : List Int) :
     Nat → Nat → List Int → Nat
@@ -52,10 +62,11 @@ theorem step_work_le_actual_attempts (mode : Mode) (prices : Prices) (seeds : Se
     (order budget : Nat) (check : Nat → Bool) (state : Nat) (known : List Int) (accumulator : Int) :
     stepWork mode prices seeds reply order budget check state known accumulator ≤
       (step order budget (P256BoundedPattern.source mode seeds reply) check state known accumulator).attempts * attemptPrice prices := by
-  unfold stepWork step
-  split
-  · exact Nat.zero_le _
-  · exact scan_work_le_actual_attempts mode prices seeds reply known budget state (stageCandidates order known accumulator)
+  cases found : (findPublic check accumulator (stageCandidates order known accumulator)).key with
+  | none =>
+      simpa only [stepWork, step, found, stageScan] using
+        scan_work_le_actual_attempts mode prices seeds reply known budget state (stageCandidates order known accumulator)
+  | some key => simp only [stepWork, step, found]; exact Nat.zero_le _
 
 def runWork (mode : Mode) (prices : Prices) (seeds : Seeds) (reply : Reply)
     (order budget : Nat) (check : Nat → Bool) : Nat → Nat → List Int → Int → Nat
@@ -76,12 +87,11 @@ theorem run_work_le_actual_attempts (mode : Mode) (prices : Prices) (seeds : See
   | zero => exact Nat.zero_le _
   | succ fuel ih =>
       have here := step_work_le_actual_attempts mode prices seeds reply order budget check state known accumulator
-      simp only [runWork, run]
-      split
-      · exact here
-      · rename_i nextState nextKnown nextValue _
+      cases decision : (step order budget (P256BoundedPattern.source mode seeds reply) check state known accumulator).decision with
+      | stop key => simpa only [runWork, run, decision] using here
+      | proceed nextState nextKnown nextValue =>
         have later := ih nextState nextKnown nextValue
-        simpa only [Nat.add_mul, Nat.add_comm] using Nat.add_le_add here later
+        simpa only [runWork, run, decision, Nat.add_mul, Nat.add_comm] using Nat.add_le_add here later
 
 def publicCheck (point : curve.Point) : Nat → Bool :=
   P256SignedPublicCheck.manualTest (AffineCanonicalCoordinates.pointCoordinates prime point)
@@ -109,9 +119,9 @@ theorem recover_work_le_actual_attempts (mode : Mode) (prices : Prices) (seeds :
   rw [P256StreamingRecovery.recover_exact]
   unfold recover
   cases zero : publicCheck point 0
-  · simp only [zero, Bool.false_eq_true, ↓reduceIte]
+  · simp only [Bool.false_eq_true, ↓reduceIte]
     exact run_work_le_actual_attempts mode prices seeds reply order budget (publicCheck point) 52 0 [] 0
-  · simp only [zero, ↓reduceIte, Nat.zero_mul]; exact le_rfl
+  · simp only [↓reduceIte, Nat.zero_mul]; exact le_rfl
 
 def totalWork (mode : Mode) (prices : Prices) (seeds : Seeds) (reply : Reply)
     (budget : Nat) (point : curve.Point) (publicPrice controllerPrice setupPrice : Nat) : Nat :=
@@ -134,6 +144,16 @@ theorem complete_work_bound (mode : Mode) (prices : Prices) (seeds : Seeds) (rep
   nlinarith [Nat.mul_le_mul_right (attemptPrice prices) counts.2.1,
     Nat.mul_le_mul_right publicPrice counts.2.2.2,
     Nat.mul_le_mul_right controllerPrice counts.1]
+
+theorem initial_supported_domain (mode : Mode) (seeds : Seeds) (reply : Reply)
+    (budget : Nat) (point : curve.Point) :
+    P256ProducerStorage.SafePrefixes order budget (P256BoundedPattern.source mode seeds reply)
+      (publicCheck point) 52 0 [] 0 ∧
+    P256ProducerStorage.CounterSafe mode seeds reply order budget (publicCheck point)
+      (52 * budget) 52 0 [] 0 :=
+  ⟨P256ProducerStorage.initial_prefixes_safe order budget (P256BoundedPattern.source mode seeds reply)
+      (publicCheck point) 0,
+    P256ProducerStorage.initial_counters_safe mode seeds reply order budget (publicCheck point)⟩
 
 theorem streaming_no_wrong (mode : Mode) (seeds : Seeds) (reply : Reply)
     (budget secret : Nat) (point : curve.Point) (canonical : secret < order)

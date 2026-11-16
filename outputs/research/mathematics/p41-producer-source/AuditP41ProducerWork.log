@@ -1,0 +1,289 @@
+'Cryptopals.P256SignedScanPrefix.scan_short' depends on axioms: [propext]
+'Cryptopals.P256SignedScanPrefix.scan_add' depends on axioms: [propext]
+'Cryptopals.P256SignedScanPrefix.scan_prefix_candidates' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.scan_one_more' depends on axioms: [propext]
+'Cryptopals.P256SignedScanPrefix.retained_zero' does not depend on any axioms
+'Cryptopals.P256SignedScanPrefix.retained_step' depends on axioms: [propext]
+'Cryptopals.P256SignedScanPrefix.rejects_at_iff_first_loss' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.lost_iff_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.two_distinct_members_force_running' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.survival_step' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.survival_nested' depends on axioms: [propext]
+'Cryptopals.P256SignedScanPrefix.distinction_excludes_next_survival' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedScanPrefix.distinction_requires_available_attempt' does not depend on any axioms
+'Cryptopals.P256SignedFailureEvents.bad_scan_iff_not_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedFailureEvents.local_bad_iff_bad_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedFailureEvents.bad_scan_has_call_or_rival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedFailureEvents.unresolved_rival_consumes_all_attempts' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedFailureEvents.good_along_cons' depends on axioms: [propext]
+'Cryptopals.P256SignedFailureEvents.bad_data_has_first_bad_stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedFailureEvents.first_bad_stage_requires_bad_data' depends on axioms: [propext]
+'Cryptopals.P256SignedFailureEvents.bad_data_iff_first_bad_stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.survival_set_nested' depends on axioms: [propext]
+'Cryptopals.P256SignedAdaptiveProbability.distinction_set_subset' does not depend on any axioms
+'Cryptopals.P256SignedAdaptiveProbability.distinction_set_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.finite_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.survival_step_from_masses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.survival_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.true_loss_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.bad_scan_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveProbability.bad_data_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.included_along_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.canonical_word_included' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.singleton_implies_local_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.local_bad_requires_bad_scan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.local_bad_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedAdaptiveRecovery.good_data_from_adaptive_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.ratio_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.ratio_below_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.one_block_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.blocks_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.full_attempt_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.exclusion_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.rivalry_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.whole_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityBudget.no_error_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.wrong_return_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.failure_event_is_no_answer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.whole_failure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.whole_engineering_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.no_answer_engineering_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedReliabilityGroup.exact_retention_engineering_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256KnownLogProposal.encode_bounded' depends on axioms: [propext]
+'Cryptopals.P256KnownLogProposal.encode_raw_bound' depends on axioms: [propext]
+'Cryptopals.P256KnownLogProposal.encode_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256KnownLogProposal.encode_point_bounded' depends on axioms: [propext]
+'Cryptopals.P256KnownLogProposal.encode_point_import' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256KnownLogProposal.raw_point_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256KnownLogProposal.probe_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256KnownLogProposal.probe_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256KnownLogProposal.raw_input_is_bounded_for_every_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256KnownLogProposal.valid_seed_iff' depends on axioms: [propext]
+'Cryptopals.P256KnownLogProposal.zero_seed_rejected' depends on axioms: [propext]
+'Cryptopals.P256KnownLogProposal.oversized_seed_rejected' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ManualObservationProgram.imported_is_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualObservationProgram.divided_same_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualObservationProgram.full_compare_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualObservationProgram.reference_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ManualObservationProgram.compare_run_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualObservationProgram.predict_full_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.same_x_iff_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.divided_same_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.x_compare_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.x_compare_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.compare_run_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.predict_x_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ManualXObservation.predict_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerJacobianScalarMeter.point_exact' depends on axioms: [propext]
+'Cryptopals.IntegerJacobianScalarMeter.doubles_exact' depends on axioms: [propext]
+'Cryptopals.IntegerJacobianScalarMeter.additions_bound' does not depend on any axioms
+'Cryptopals.IntegerJacobianScalarMeter.complete_kernel_call_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerJacobianScalarMeter.weighted_work_bound' depends on axioms: [propext]
+'Cryptopals.IntegerJacobianScalarMeter.fixed_256_work' depends on axioms: [propext]
+'Cryptopals.IntegerJacobianScalarMeter.fixed_256_kernel_calls' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedPathValue.edge_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedPathValue.edge_fixed_output_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedPathValue.edge_recovers_input_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedPathValue.path_snoc' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256SignedPathValue.evaluate_snoc' depends on axioms: [propext]
+'Cryptopals.P256SignedPathValue.equal_length_path_value_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256SignedPathValue.evaluate_affine' depends on axioms: [propext]
+'Cryptopals.P256SignedPathValue.nonempty_path_value_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedPathValue.zero_start_path_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256SignedPathValue.zero_padding_path' does not depend on any axioms
+'Cryptopals.P256SignedPathValue.evaluate_zero_padding' depends on axioms: [propext]
+'Cryptopals.P256SignedPathValue.minimum_edge' depends on axioms: [propext]
+'Cryptopals.P256SignedPathValue.visible_511_regression' depends on axioms: [propext]
+'Cryptopals.P256SignedPathValue.visible_496_regression' depends on axioms: [propext]
+'Cryptopals.P256RepresentativeCoverage.completion_length' depends on axioms: [propext]
+'Cryptopals.P256RepresentativeCoverage.evaluate_completion' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256RepresentativeCoverage.completion_path' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256RepresentativeCoverage.completion_is_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256RepresentativeCoverage.take_completion' depends on axioms: [propext]
+'Cryptopals.P256RepresentativeCoverage.trim_completion_nonzero' depends on axioms: [propext]
+'Cryptopals.P256RepresentativeCoverage.trim_zero_prefix' depends on axioms: [propext]
+'Cryptopals.P256RepresentativeCoverage.complete_path_realises_source_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256RepresentativeCoverage.every_true_prefix_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256BoundedPattern.representative_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.representative_has_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.representatives_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.representatives_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.representatives_have_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.target_representatives_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.target_representative_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256BoundedPattern.target_representatives_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.target_representatives_nonfinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256BoundedPattern.pattern_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.lookup_built_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.empty_pattern_is_false' depends on axioms: [propext]
+'Cryptopals.P256BoundedPattern.label_bit_is_finite_simulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256BoundedPattern.packet_bits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.packet_availability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.observation_availability' depends on axioms: [propext]
+'Cryptopals.P256BoundedPattern.source_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256BoundedPattern.invalid_seed_is_one_skipped_attempt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256BoundedPattern.false_reply_preserves_every_label' depends on axioms: [propext]
+'Cryptopals.P256StreamingRecovery.loop_exact' depends on axioms: [propext]
+'Cryptopals.P256StreamingRecovery.scan_exact' depends on axioms: [propext]
+'Cryptopals.P256StreamingRecovery.scan_attempt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256StreamingRecovery.scan_query_bound' depends on axioms: [propext]
+'Cryptopals.P256StreamingRecovery.scan_candidate_bound' depends on axioms: [propext]
+'Cryptopals.P256StreamingRecovery.step_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256StreamingRecovery.run_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256StreamingRecovery.recover_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256StreamingRecovery.recover_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ControllerControlMeter.next_bits_at_most_two' depends on axioms: [propext]
+'Cryptopals.P256ControllerControlMeter.apply_word_window_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ControllerControlMeter.label_list_window_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ControllerControlMeter.stage_windows_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ControllerControlMeter.filtering_steps_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ControllerControlMeter.remaining_stage_steps_bounded' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ProducerMeter.any_answer' depends on axioms: [propext]
+'Cryptopals.P256ProducerMeter.any_comparisons' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ProducerMeter.build_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerMeter.build_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerMeter.packet_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerMeter.packet_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerMeter.one_attempt_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.true_prefix_representative_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.true_prefix_has_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.nonfinal_true_prefix_has_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.empty_family_excludes_true_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.carried_first_label_regression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.empty_target_family_excludes_nonfinal_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.carried_target_regression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.completed_one_is_not_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.queried_true_prefix_has_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.alphabet_digit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.stage_digit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.label_encoding_six_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.step_preserves_bounded_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.run_prefixes_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.initial_prefixes_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.evaluate_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.initial_evaluate_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.prefix_260_bit_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.scan_counter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.streaming_scan_counter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.step_proceed_counter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.run_counters_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.initial_counters_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.aligned_prefix_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.minimum_completion_521_bit_magnitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.controller_payload_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ProducerStorage.configured_counter_fits_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerStorage.raw_prediction_output_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerStorage.raw_cross_product_widths' depends on axioms: [propext]
+'Cryptopals.P256ProducerRecoveryWork.available_proposal_is_known_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.scan_work_le_actual_attempts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.step_work_le_actual_attempts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.run_work_le_actual_attempts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.streaming_result_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.recover_work_le_actual_attempts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.complete_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.initial_supported_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.streaming_no_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerRecoveryWork.streaming_whole_failure_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerPriceExpansion.literal_raw_price' depends on axioms: [propext]
+'Cryptopals.P256ProducerPriceExpansion.manual_scalar_price_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ProducerPriceExpansion.expanded_attempt_price' depends on axioms: [propext]
+'Cryptopals.P256ProducerPriceExpansion.finite_controller_window_checks' does not depend on any axioms
+'Cryptopals.P256ProducerPriceExpansion.linear_budget_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ProducerPriceExpansion.raw_instruction_call_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ProducerPriceExpansion.raw_table_copy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\P256RepresentativeCoverage.lean:53:6: error: linarith failed to find a contradiction
+case cons
+head : List ℤ
+boundary : ℕ
+digit : ℤ
+rest : List ℤ
+afterHead : P256SignedCompatibility.Path boundary (digit :: rest) 0
+lower : -16 * ↑boundary * 32 ^ rest.length ≤ evaluate 0 (digit :: rest)
+a✝ :
+  evaluate (32 ^ head.length * 0 + evaluate 0 head) (digit :: rest) <
+    (32 ^ head.length * 0 + evaluate 0 head) * 32 ^ (rest.length + 1) - 16 * ↑boundary * 32 ^ rest.length
+⊢ False
+failed
+D:\Source\Repos\cryptopals\lean\P256RepresentativeCoverage.lean:126:23: error: Invalid simp theorem: Expected a proposition, but found
+  ℕ → List ℤ → ℕ → Prop
+D:\Source\Repos\cryptopals\lean\P256RepresentativeCoverage.lean:126:4: error: Type mismatch: After simplification, term
+  afterHead
+ has type
+  P256SignedCompatibility.Path boundary [] 0
+but is expected to have type
+  boundary = 0
+D:\Source\Repos\cryptopals\lean\P256RepresentativeCoverage.lean:139:41: error(lean.unknownIdentifier): Unknown constant `List.length_pos.mpr`

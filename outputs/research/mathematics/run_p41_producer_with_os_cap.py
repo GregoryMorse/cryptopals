@@ -19,7 +19,7 @@ assert cap_mib in (2048, 3072, 4096, 6144)
 module = sys.argv[1]
 internal_cap = int(sys.argv[3]) if len(sys.argv) > 3 else 2048
 assert internal_cap in (2048,3072,4096)
-assert module in ['P256KnownLogProposal', 'P256ManualObservationProgram', 'P256ManualXObservation', 'IntegerJacobianScalarMeter', 'P256BoundedPattern', 'P256ProducerMeter', 'P256ProducerRecoveryWork', 'P256StreamingRecovery', 'P256ProducerStorage', 'P256ProducerPriceExpansion', 'AuditP41ProducerWork']
+assert module in ['P256KnownLogProposal', 'P256ManualObservationProgram', 'P256ManualXObservation', 'IntegerJacobianScalarMeter', 'P256BoundedPattern', 'P256ProducerMeter', 'P256ProducerRecoveryWork', 'P256StreamingRecovery', 'P256ProducerStorage', 'P256ProducerPriceExpansion', 'P256ControllerControlMeter', 'P256SignedPathValue', 'P256RepresentativeCoverage', 'AuditP41ProducerWork']
 sys.argv = [sys.argv[0], module, str(internal_cap)]
 
 

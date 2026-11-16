@@ -1,0 +1,8 @@
+{
+  "module": "P256RepresentativeCoverage",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4048.379,
+  "peakProcessMemoryMiB": 3996.922
+}

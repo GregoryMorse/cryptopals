@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedPathValue",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4072.305,
+  "peakProcessMemoryMiB": 4020.633
+}

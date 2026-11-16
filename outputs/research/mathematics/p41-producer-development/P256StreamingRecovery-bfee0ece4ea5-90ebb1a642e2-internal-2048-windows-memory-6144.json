@@ -1,0 +1,8 @@
+{
+  "module": "P256StreamingRecovery",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4032.879,
+  "peakProcessMemoryMiB": 3980.113
+}

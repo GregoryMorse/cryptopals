@@ -1,0 +1,64 @@
+D:\Source\Repos\cryptopals\lean\P256StreamingRecovery.lean:44:45: warning: This simp argument is unused:
+  Nat.add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [loop, P256SignedCandidateScan.scan, short, current, ih, available, Nat.add_assoc, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256StreamingRecovery.lean:93:83: error: unsolved goals
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+check : ℕ → Bool
+state : S
+known : List ℤ
+accumulator : ℤ
+⊢ (match (findPublic check accumulator (stageCandidates order known accumulator)).key with
+    | some key =>
+      { decision := Decision.stop (some key), attempts := 0, oracleQueries := 0,
+        publicTests := (findPublic check accumulator (stageCandidates order known accumulator)).tests }
+    | none =>
+      {
+        decision :=
+          match
+            (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                (stageCandidates order known accumulator)).candidates with
+          | [digit] =>
+            Decision.proceed
+              (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                  (stageCandidates order known accumulator)).state
+              (known ++ [digit]) (extend accumulator digit)
+          | x => Decision.stop none,
+        attempts :=
+          (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                (stageCandidates order known accumulator)).observations.length,
+        oracleQueries :=
+          (List.filter (fun observation => observation.available)
+              (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                  (stageCandidates order known accumulator)).observations).length,
+        publicTests := (findPublic check accumulator (stageCandidates order known accumulator)).tests }) =
+    match (findPublic check accumulator (stageCandidates order known accumulator)).key with
+    | some key =>
+      { decision := Decision.stop (some key), attempts := 0, oracleQueries := 0,
+        publicTests := (findPublic check accumulator (stageCandidates order known accumulator)).tests }
+    | none =>
+      {
+        decision :=
+          match
+            (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                (stageCandidates order known accumulator)).candidates with
+          | [digit] =>
+            Decision.proceed
+              (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                  (stageCandidates order known accumulator)).state
+              (known ++ [digit]) (extend accumulator digit)
+          | x => Decision.stop none,
+        attempts :=
+          (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                (stageCandidates order known accumulator)).observations.length,
+        oracleQueries :=
+          (List.filter (fun observation => observation.available)
+              (P256SignedCandidateScan.scan (fun current => source current known) budget state
+                  (stageCandidates order known accumulator)).observations).length,
+        publicTests := (findPublic check accumulator (stageCandidates order known accumulator)).tests }
+D:\Source\Repos\cryptopals\lean\P256StreamingRecovery.lean:118:16: error: `simp` made no progress

@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\P256ProducerRecoveryWork.lean:122:15: warning: This simp argument is unused:
+  zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256ProducerRecoveryWork.lean:124:15: warning: This simp argument is unused:
+  zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [↓reduceIte, Nat.zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

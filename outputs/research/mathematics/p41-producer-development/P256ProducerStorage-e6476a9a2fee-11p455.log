@@ -1,0 +1,70 @@
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:49:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:49:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:60:41: error: unexpected token 'prefix'; expected rcasesPat
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:60:48: error: unexpected token ','; expected ':'
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:62:91: error: unexpected token '⟩'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:69:41: error: unexpected token 'prefix'; expected rcasesPat
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:69:48: error: unexpected token ','; expected ':'
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:75:86: error: unexpected token '⟩'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:184:22: error(lean.unknownIdentifier): Unknown identifier `abs_add`
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:202:66: error: unsolved goals
+case ha
+word : List ℤ
+bounded : Bounded word
+slots : word.length ≤ 52
+⊢ 1 ≤ 32
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:225:40: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (scan (fun current => P256BoundedPattern.source ?mode ?seeds ?reply current ?known) ?fuel ?state ?candidates).state
+in the target expression
+  (have reference :=
+        scan (fun current => P256BoundedPattern.source mode seeds reply current known) fuel state candidates;
+      { state := reference.state, candidates := reference.candidates, attempts := reference.observations.length,
+        queries := (List.filter (fun observation => observation.available) reference.observations).length }).state ≤
+    state + fuel
+
+mode : Mode
+seeds : ℕ → Fin limbModulus
+reply : ℕ → ℕ → P256PointAlgebra.Point ℕ → Bool
+known : List ℤ
+fuel state : ℕ
+candidates : List ℤ
+⊢ (have reference :=
+        scan (fun current => P256BoundedPattern.source mode seeds reply current known) fuel state candidates;
+      { state := reference.state, candidates := reference.candidates, attempts := reference.observations.length,
+        queries := (List.filter (fun observation => observation.available) reference.observations).length }).state ≤
+    state + fuel
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:287:81: error: unsolved goals
+case ha
+known : List ℤ
+digit : ℤ
+shift : ℕ
+bounded : Bounded known
+digitBound : -16 ≤ digit ∧ digit ≤ 16
+slots : known.length ≤ 52
+shiftBound : shift < 52
+allDigits : Bounded (known ++ [digit])
+extended : evaluate 0 (known ++ [digit]) = extend (evaluate 0 known) digit
+prefixBound : |extend (evaluate 0 known) digit| < 32 ^ (known ++ [digit]).length
+length : (known ++ [digit]).length ≤ 53
+⊢ 1 ≤ 32
+D:\Source\Repos\cryptopals\lean\P256ProducerStorage.lean:290:60: error: unsolved goals
+case ha
+known : List ℤ
+digit : ℤ
+shift : ℕ
+bounded : Bounded known
+digitBound : -16 ≤ digit ∧ digit ≤ 16
+slots : known.length ≤ 52
+shiftBound : shift < 52
+allDigits : Bounded (known ++ [digit])
+extended : evaluate 0 (known ++ [digit]) = extend (evaluate 0 known) digit
+prefixBound : |extend (evaluate 0 known) digit| < 32 ^ (known ++ [digit]).length
+prefixPower : 32 ^ (known ++ [digit]).length ≤ 32 ^ 53
+smaller : shift ≤ 51
+⊢ 1 ≤ 32

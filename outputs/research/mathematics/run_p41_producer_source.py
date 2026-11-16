@@ -19,7 +19,7 @@ ACCEPTED_WORK = [BASE/'p41-reliability-source', BASE/'p41-signed-source', BASE/'
 DEVELOPMENT = BASE/'p41-producer-development'
 MODULE = sys.argv[1]
 CAP = int(sys.argv[2]) if len(sys.argv)>2 else 2048
-assert MODULE in ['P256KnownLogProposal', 'P256ManualObservationProgram', 'P256ManualXObservation', 'IntegerJacobianScalarMeter', 'P256BoundedPattern', 'P256ProducerMeter', 'P256ProducerRecoveryWork', 'P256StreamingRecovery', 'P256ProducerStorage', 'P256ProducerPriceExpansion', 'AuditP41ProducerWork']
+assert MODULE in ['P256KnownLogProposal', 'P256ManualObservationProgram', 'P256ManualXObservation', 'IntegerJacobianScalarMeter', 'P256BoundedPattern', 'P256ProducerMeter', 'P256ProducerRecoveryWork', 'P256StreamingRecovery', 'P256ProducerStorage', 'P256ProducerPriceExpansion', 'P256ControllerControlMeter', 'P256SignedPathValue', 'P256RepresentativeCoverage', 'AuditP41ProducerWork']
 assert CAP in [2048,3072,4096]
 TOOL = Path('C:/Users/Gregory/.elan/toolchains/leanprover--lean4---v4.35.0-rc3/bin/lean.exe')
 

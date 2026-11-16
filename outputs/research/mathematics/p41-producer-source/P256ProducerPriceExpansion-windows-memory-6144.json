@@ -1,0 +1,8 @@
+{
+  "module": "P256ProducerPriceExpansion",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4944.074,
+  "peakProcessMemoryMiB": 4886.875
+}

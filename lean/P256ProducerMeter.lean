@@ -42,12 +42,12 @@ structure PatternResult where
   bits : List Bool
   comparisons : Nat
 
-def build (input : P256PointAlgebra.Point Nat) (multiplier : Nat) (known : List Int) :
+def build (mode : Mode) (input : P256PointAlgebra.Point Nat) (multiplier : Nat) (known : List Int) :
     List Nat → PatternResult
   | [] => ⟨[], 0⟩
   | index :: rest =>
       let current := any (P256ManualXObservation.predict mode input multiplier)
-        (representatives known ((index : Int) - 16))
+        (targetRepresentatives known ((index : Int) - 16))
       let later := build mode input multiplier known rest
       ⟨current.answer :: later.bits, current.comparisons + later.comparisons⟩
 
@@ -61,12 +61,12 @@ theorem build_bits (input : P256PointAlgebra.Point Nat) (multiplier : Nat)
 
 theorem build_comparisons (input : P256PointAlgebra.Point Nat) (multiplier : Nat)
     (known : List Int) (indices : List Nat) :
-    (build mode input multiplier known indices).comparisons ≤ indices.length * 52 := by
+    (build mode input multiplier known indices).comparisons ≤ indices.length * 104 := by
   induction indices with
   | nil => exact le_rfl
   | cons index rest ih =>
       have current := (any_comparisons (P256ManualXObservation.predict mode input multiplier)
-        (representatives known ((index : Int) - 16))).trans (representatives_bound known _)
+        (targetRepresentatives known ((index : Int) - 16))).trans (target_representatives_bound known _)
       simp only [build, List.length_cons]
       nlinarith
 
@@ -84,28 +84,28 @@ def packet (seeds : Nat → Fin limbModulus)
   if validSeed seed then
     let input := rawPoint seed
     let pattern := build mode input seed known (List.range 33)
-    ⟨⟨pattern.bits, reply counter seed input, true⟩, pattern.comparisons, 1, 33, 1716, 1⟩
+    ⟨⟨pattern.bits, reply counter seed input, true⟩, pattern.comparisons, 1, 33, 3432, 1⟩
   else ⟨⟨[], false, false⟩, 0, 0, 0, 0, 0⟩
 
 theorem packet_value (seeds : Nat → Fin limbModulus)
     (reply : Nat → Nat → P256PointAlgebra.Point Nat → Bool) (counter : Nat) (known : List Int) :
     (packet mode seeds reply counter known).packet = P256BoundedPattern.packet mode seeds reply counter known := by
-  unfold packet P256BoundedPattern.packet
-  split
-  · simp only [build_bits, buildPattern]
-  · rfl
+  cases accepted : validSeed (seeds counter).val <;>
+    simp only [packet, P256BoundedPattern.packet, accepted, Bool.false_eq_true, ↓reduceIte,
+      build_bits, buildPattern]
 
 theorem packet_counts (seeds : Nat → Fin limbModulus)
     (reply : Nat → Nat → P256PointAlgebra.Point Nat → Bool) (counter : Nat) (known : List Int) :
     let result := packet mode seeds reply counter known
-    result.comparisons ≤ 1716 ∧ result.proposals ≤ 1 ∧ result.labels ≤ 33 ∧
-      result.alignments ≤ 1716 ∧ result.queries ≤ 1 := by
-  unfold packet
-  split
-  · have bound := build_comparisons mode _ _ known (List.range 33)
+    result.comparisons ≤ 3432 ∧ result.proposals ≤ 1 ∧ result.labels ≤ 33 ∧
+      result.alignments ≤ 3432 ∧ result.queries ≤ 1 := by
+  cases accepted : validSeed (seeds counter).val <;>
+    simp only [packet, accepted, Bool.false_eq_true, ↓reduceIte]
+  · exact ⟨by decide, by decide, by decide, by decide, by decide⟩
+  · have bound := build_comparisons mode (rawPoint (seeds counter).val)
+      (seeds counter).val known (List.range 33)
     simp only [List.length_range] at bound
     exact ⟨bound, le_rfl, le_rfl, le_rfl, le_rfl⟩
-  · exact ⟨by decide, by decide, by decide, by decide, by decide⟩
 
 structure Prices where
   seedReadAndRange : Nat
@@ -113,6 +113,7 @@ structure Prices where
   pointEncoding : Nat
   rawScalar : Nat
   rawTableCopies : Nat
+  rawApiBoundary : Nat
   referenceReduction : Nat
   projectiveComparison : Nat
   representativePreparation : Nat
@@ -122,16 +123,16 @@ structure Prices where
 
 def work (prices : Prices) (result : PacketResult) : Nat :=
   prices.seedReadAndRange + prices.candidateFiltering + result.proposals * (prices.manualScalar + prices.pointEncoding) +
-    result.comparisons * (prices.rawScalar + prices.rawTableCopies + prices.referenceReduction +
+    result.comparisons * (prices.rawScalar + prices.rawTableCopies + prices.rawApiBoundary + prices.referenceReduction +
       prices.manualScalar + prices.pointEncoding + prices.projectiveComparison) +
     result.alignments * prices.representativePreparation + result.labels * prices.labelStorage +
     result.queries * prices.externalReply
 
 def attemptPrice (prices : Prices) : Nat :=
   prices.seedReadAndRange + prices.candidateFiltering + prices.manualScalar + prices.pointEncoding +
-    1716 * (prices.rawScalar + prices.rawTableCopies + prices.referenceReduction +
+    3432 * (prices.rawScalar + prices.rawTableCopies + prices.rawApiBoundary + prices.referenceReduction +
       prices.manualScalar + prices.pointEncoding + prices.projectiveComparison) +
-    1716 * prices.representativePreparation + 33 * prices.labelStorage + prices.externalReply
+    3432 * prices.representativePreparation + 33 * prices.labelStorage + prices.externalReply
 
 theorem one_attempt_work (prices : Prices) (seeds : Nat → Fin limbModulus)
     (reply : Nat → Nat → P256PointAlgebra.Point Nat → Bool) (counter : Nat) (known : List Int) :
@@ -139,7 +140,7 @@ theorem one_attempt_work (prices : Prices) (seeds : Nat → Fin limbModulus)
   obtain ⟨comparisons, proposals, labels, alignments, queries⟩ := packet_counts mode seeds reply counter known
   unfold work attemptPrice
   nlinarith [Nat.mul_le_mul_right
-      (prices.rawScalar + prices.rawTableCopies + prices.referenceReduction +
+      (prices.rawScalar + prices.rawTableCopies + prices.rawApiBoundary + prices.referenceReduction +
         prices.manualScalar + prices.pointEncoding + prices.projectiveComparison) comparisons,
     Nat.mul_le_mul_right (prices.manualScalar + prices.pointEncoding) proposals,
     Nat.mul_le_mul_right prices.representativePreparation alignments,

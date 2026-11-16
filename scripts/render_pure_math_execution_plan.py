@@ -198,6 +198,28 @@ def render() -> str:
                                 lines.append(f'   Evidence: [{path}]({path.removeprefix("docs/")}).')
                         lines.extend(['', '**Repair validation:** ' + packet['validation'], '',
                             '**Planned repair evidence:** ' + ', '.join(f'`{path}`' for path in packet['plannedEvidence']) + '.'])
+                    coverage = packet.get('representativeCoverageRepair')
+                    if coverage and packet['status'] != 'checked':
+                        lines.extend(['', f'**{coverage["id"]}: bounded coverage correction**', '',
+                            coverage['statement'], '',
+                            '| Step | Required exit | Hours already included |',
+                            '| --- | --- | ---: |'])
+                        for step in coverage['steps']:
+                            lo, hi = step['hours']
+                            lines.append(f'| {coverage["id"]}.{step["id"]} | {step["action"]} | {lo}–{hi} |')
+                        lines.extend(['', 'Source checks are development evidence until the joined literal-name and',
+                            'standard-axiom audit accepts the complete correction. No reserve is retired early.', ''])
+                    packages = packet.get('remainingProducerPackages', [])
+                    if packages and packet['status'] != 'checked':
+                        lines.extend(['', '**After coverage: finish these packages in order within the original producer/work reserve.**', '',
+                            'These are subdivisions of steps 4–5, not additional acceptance rounds or extra hours.', ''])
+                        for package in packages:
+                            lo, hi = package['hours']
+                            lines.extend([f'**{package["id"]} — {package["title"]} ({lo}–{hi} focused hours).**', '',
+                                '**Exact exit:** ' + package['exit'], '',
+                                '**Execution:** ' + package['action'], '',
+                                '**Validation:** ' + package['validation'], '',
+                                '**Evidence:** ' + ', '.join(f'`{path}`' for path in package['evidence']) + '.', ''])
             lines.extend(['', '**Execute in order:**', ''])
             lines.extend(f'{step["step"]}. {step["action"]}' for step in row['executionSteps'])
             lines.extend(['', '**Validation:** ' + row['validation'], '',

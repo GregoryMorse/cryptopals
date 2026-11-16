@@ -1,5 +1,43 @@
 # Mathematics-first work queue
 
+## Current P41-R3 acceptance and remaining schedule - 2026-11-16
+
+[The complete R3 component](P256_SIGNED_PRODUCER_WORK.md) accepts **193 exact
+names**, including **142 new producer/work results** and the 51 previously
+accepted probability names. Its 592-source closure, all fourteen source/query
+checks and the standard-axiom audit pass. The signed-boundary correction,
+proper-prefix pool, streaming report, complete actual work and finite
+arithmetic/storage domains are checked. The 3-6-hour reserve is retired.
+
+**Next: R10.4d.2/P3/P41-result-map**, F1-F5, then the six-paper join.
+The [complete schedule](PURE_MATH_EXECUTION.md) has **8 acceptance rounds,
+23 pending units and 69 primary actions**: three scope/complexity rounds,
+then five registration/build/release rounds. The allowance is **4.25-8.5
+focused hours plus build waits**, low confidence and conditional on reuse.
+Every unit has exact dependencies, ordered actions, acceptance/rejection
+criteria, evidence and a commit boundary. No new required proof is silently
+included; an evidenced omission gets a bounded repair and revised forecast.
+
+The whole-failure guarantee retains explicit adaptive population premises;
+no unconditional physical law, native implementation check or fresh combined
+publication is claimed. Earlier notices below describe prior checkpoints.
+
+## Historical coverage-repair registration - 2026-11-16
+
+The unaccepted producer draft has a representative-coverage defect at +16:
+`visible(511)=[16,-1]`, while zero-padded numeric prefixes do not represent
+that first source label. [P41-R3.4C](P256_SIGNED_PRODUCER_WORK.md#coverage-repair-p41-r34c)
+registers three precise mathematical steps: path-value uniqueness, canonical
+minimum completion, and corrected source/work caps with true-prefix coverage.
+The prior conditional 51-name probability theorem remains valid, but does
+not establish its hypotheses for an inadequate producer.
+
+At registration the next step was C1, then C2/C3 and the producer/work join. The
+repair adds 1-2 focused hours; the complete allowance is 7.25-14.5 hours plus
+builds, low confidence. Eight rounds and 23 units remain. No paper erratum
+or native implementation change is claimed. Earlier notices are historical
+where superseded by this repair.
+
 ## Current P41-R3 probability acceptance - 2026-11-16
 
 [The actual-output probability component passes](P256_SIGNED_RELIABILITY_EVENTS_WORK.md):

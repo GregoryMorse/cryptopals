@@ -144,12 +144,13 @@ soundness and explicit conditions still required for bounded completeness.
 
 ### P41-R3: whole recovery event, finite budget and work
 
-**Probability component checked:** [51 new declarations](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
-prove the actual manual controller's whole wrong-or-no-answer bound under
-explicit adaptive per-call laws, including true-label elimination and scan
-exhaustion. Steps 1-3 below pass. **Next: step 4**, the bounded producer's
-arithmetic/storage/work composition, followed by the full R3 receipt.
-The probability-only checkpoint does not accept that remaining work gate.
+**Complete R3 accepted:** [193 exact declarations](P256_SIGNED_PRODUCER_WORK.md),
+including 142 new producer/work names and the earlier 51 probability names,
+pass over a 592-source closure. The full/proper-prefix coverage correction,
+actual bounded source and streaming report, reached-branch costs, finite
+arithmetic/storage domains and conditional whole-failure bound all pass.
+C1-C3 and all five actions below are checked; the 3-6-hour reserve is retired.
+No quantitative hypothesis substitutes for structural program coverage.
 
 **Domain:** R2's actual controller and every adaptive history it can reach.
 Specify the sampling law and quantitative candidate-separation/observation
@@ -183,21 +184,26 @@ visible conditional premise; do not present sampled evidence as proof of it.
 
 **Exit:** `p41-recovery-budget-math-proofs.json`, then the P41 result map
 inside `paper-scope-p40-p41.json`. Conditional laws remain visible.
-**Allowance:** 2-4 focused hours, low confidence, plus compiler waits.
+**Allowance:** 3-6 focused hours, low confidence, plus compiler waits.
 
 ## Revised complete campaign
 
-There are **eight outer acceptance rounds / 23 pending units**, including
-these **three newly registered mathematical proof rounds**. P41-R1 and R2 are checked; their initial 2-6-hour and 3-6-hour reserves are retired. The remaining
-P41-R3 reserve is **2-4 focused hours**. Adding it to the remaining
-reuse-based work gives **6.25-12.5 focused hours plus separately forecast
-build waits**, with low confidence. This is a planning allowance, not a deadline. Reforecast after
-R3; a concrete required omission must receive its own bounded statement
-before it changes scope. Retire each accepted round's reserve immediately.
+There are **eight outer acceptance rounds / 23 pending units**. All three
+internal P41 historical-recovery proof rounds are checked. Their initial
+allowances are retained as history; **no P41 proof reserve remains**.
+The remaining reuse-based allowance is **4.25-8.5 focused hours plus build
+waits**, low confidence. It is not measured effort or a deadline.
 
-After R3: finish P41's exact result map, join the six papers, check the
-43-paper and 66-challenge ledgers, finish complexity composition, and carry
-the existing R11 registration/build/release rounds to their specified exits.
-The [generated execution plan](PURE_MATH_EXECUTION.md) contains all outer
-unit cards. Reuse closed Wang/Naito, conditional RC4, Schoof/SEA and lattice
-results unless a specific required omission is evidenced.
+Next finish P41 F1-F5 against the exact legacy, uniform-pair, R1, R2 and
+complete R3 receipts; record every original/result endpoint, domain,
+quantitative population law and native interpretation boundary in
+`paper-scope-p40-p41.json`. Then accept the six-paper union, reconcile all
+43 paper and 66 challenge rows with complete failure allocations and errata,
+finish A6e.2 complexity composition, and execute R11 registration, preflight,
+fresh combined source/name/axiom build, release and handoff.
+
+The [generated instructions](PURE_MATH_EXECUTION.md) give all 23 unit cards
+and the eight complete acceptance exits. Reuse unchanged proofs and inspect
+actual signatures. A missing required theorem needs an exact quantified
+statement and bounded repair before expanding scope; do not reopen accepted
+theory merely because its containing ledger remains unfinished.

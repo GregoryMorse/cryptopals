@@ -1,0 +1,20 @@
+D:\Source\Repos\cryptopals\lean\P256SignedPathValue.lean:83:8: error: unsolved goals
+case nil
+accumulator : ℤ
+⊢ accumulator = accumulator + 0
+D:\Source\Repos\cryptopals\lean\P256SignedPathValue.lean:85:6: error: 'change' tactic failed, pattern
+  evaluate (32 * accumulator + digit) rest = 32 ^ (rest.length + 1) * accumulator + evaluate digit rest
+is not definitionally equal to target
+  evaluate accumulator (digit :: rest) = 32 ^ (digit :: rest).length * accumulator + evaluate 0 (digit :: rest)
+D:\Source\Repos\cryptopals\lean\P256SignedPathValue.lean:83:68: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate, List.length_nil, pow_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedPathValue.lean:114:6: error: 'change' tactic failed, pattern
+  ?m.272 ≤ evaluate digit (next :: later) ∧ evaluate digit (next :: later) ≤ ?m.278
+is not definitionally equal to target
+  -16 * ↑incoming * 32 ^ (next :: later).length ≤ evaluate 0 (digit :: next :: later) ∧
+    evaluate 0 (digit :: next :: later) ≤ (16 - 16 * ↑incoming) * 32 ^ (next :: later).length - 1

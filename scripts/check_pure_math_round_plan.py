@@ -303,6 +303,33 @@ def check_execution_contracts(ids, pending, allowances):
             assert all(len(packet['statement']) >= 160 for packet in extra['rounds'])
             pending_repairs = []
             for packet in extra['rounds']:
+                coverage = packet.get('representativeCoverageRepair')
+                if coverage:
+                    assert coverage['id'] == 'P41-R3.4C'
+                    assert coverage['status'] in ('pending', 'checked')
+                    assert [step['id'] for step in coverage['steps']] == ['C1', 'C2', 'C3']
+                    assert len(coverage['statement']) >= 160 and (ROOT / coverage['worksheet']).is_file()
+                    for column in range(2):
+                        assert sum(Decimal(str(step['hours'][column])) for step in coverage['steps']) == Decimal(str(coverage['focusedHours'][column]))
+                        assert Decimal(str(packet['focusedHours'][column])) == Decimal(str(packet['originalFocusedHours'][column])) + Decimal(str(coverage['focusedHours'][column]))
+                    assert not protected.intersection(coverage['plannedEvidence'])
+                    if coverage['status'] == 'checked':
+                        evidence_path = ROOT / coverage['receipt']
+                        assert sha256(evidence_path.read_bytes()).hexdigest() == coverage['receiptSha256']
+                        evidence = json.loads(evidence_path.read_text(encoding='utf8'))
+                        assert evidence['passed'] and evidence['completeRepresentativeCoverage']
+                    else:
+                        assert packet['status'] == 'pending'
+                packages = packet.get('remainingProducerPackages', [])
+                if packages:
+                    assert packet['id'] == 'P41-R3'
+                    assert [part['id'] for part in packages] == ['P41-R3.S', 'P41-R3.W', 'P41-R3.P', 'P41-R3.A']
+                    for column in range(2):
+                        assert sum(Decimal(str(part['hours'][column])) for part in packages) == Decimal(str(packet['originalFocusedHours'][column]))
+                    for part in packages:
+                        assert len(part['exit']) >= 140 and len(part['action']) >= 100
+                        assert len(part['validation']) >= 100 and part['evidence']
+                        assert not protected.intersection(part['evidence'])
                 if packet['status'] == 'checked':
                     assert not pending_repairs, 'Skipped an unfinished historical-recovery proof round'
                     file = ROOT / packet['receipt']

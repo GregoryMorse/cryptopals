@@ -1,0 +1,103 @@
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:51:25: error: Application type mismatch: The argument
+  mode
+has type
+  Mode
+but is expected to have type
+  P256PointAlgebra.Point ℕ
+in the application
+  build mode
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:52:25: error(lean.invalidField): Invalid field notation: Type of
+  later
+is not known; cannot resolve field `bits`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Nat.bits`
+  • `Packet.bits`
+  • `PatternResult.bits`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:52:59: error(lean.invalidField): Invalid field notation: Type of
+  later
+is not known; cannot resolve field `comparisons`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `AnyResult.comparisons`
+  • `PatternResult.comparisons`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:59:11: error: Tactic `rfl` failed: The left-hand side
+  (build mode input multiplier known []).bits
+is not definitionally equal to the right-hand side
+  List.map (fun index => labelBit mode input multiplier known (↑index - 16)) []
+
+case nil
+mode : Mode
+input : P256PointAlgebra.Point ℕ
+multiplier : ℕ
+known : List ℤ
+⊢ (build mode input multiplier known []).bits =
+    List.map (fun index => labelBit mode input multiplier known (↑index - 16)) []
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:60:23: error: unsolved goals
+case cons
+mode : Mode
+input : P256PointAlgebra.Point ℕ
+multiplier : ℕ
+known : List ℤ
+index : ℕ
+rest : List ℕ
+ih :
+  (build mode input multiplier known rest).bits =
+    List.map (fun index => labelBit mode input multiplier known (↑index - 16)) rest
+⊢ (sorry mode input multiplier known (index :: rest)).bits =
+    (representatives known (↑index - 16)).any (predict mode input multiplier) ::
+      List.map (fun index => (representatives known (↑index - 16)).any (predict mode input multiplier)) rest
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:60:37: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:60:44: warning: This simp argument is unused:
+  any_answer
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [build, ih, List.map_cons, labelBit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:60:56: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [build, any_answer, List.map_cons, labelBit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:66:17: error: typeclass instance problem is stuck
+  Preorder ?m.20
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Preorder` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:71:6: error: linarith failed to find a contradiction
+case cons
+mode : Mode
+input : P256PointAlgebra.Point ℕ
+multiplier : ℕ
+known : List ℤ
+index : ℕ
+rest : List ℕ
+ih : (build mode input multiplier known rest).comparisons ≤ rest.length * 52
+current : (any (predict mode input multiplier) (representatives known (↑index - 16))).comparisons ≤ 52
+a✝ : (rest.length + 1) * 52 < (sorry mode input multiplier known (index :: rest)).comparisons
+⊢ False
+failed
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:70:17: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:105:43: error: don't know how to synthesize placeholder for argument `multiplier`
+context:
+mode : Mode
+seeds : ℕ → Fin limbModulus
+reply : ℕ → ℕ → P256PointAlgebra.Point ℕ → Bool
+counter : ℕ
+known : List ℤ
+accepted : validSeed ↑(seeds counter) = true
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:105:41: error: don't know how to synthesize placeholder for argument `input`
+context:
+mode : Mode
+seeds : ℕ → Fin limbModulus
+reply : ℕ → ℕ → P256PointAlgebra.Point ℕ → Bool
+counter : ℕ
+known : List ℤ
+accepted : validSeed ↑(seeds counter) = true
+⊢ P256PointAlgebra.Point ℕ
+D:\Source\Repos\cryptopals\lean\P256ProducerMeter.lean:105:9: error: failed to infer `have` declaration type

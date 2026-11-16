@@ -1,12 +1,12 @@
 {
   "module": "P256BoundedPattern",
   "exitCode": 0,
-  "compilerSeconds": 54.052,
+  "compilerSeconds": 44.759,
   "memoryCapMiB": 3072,
-  "sourceSha256": "283c733c870b60fb0c0dd2c9c467e35df1e74a32ac605ec6b6972bbda71d1f1f",
+  "sourceSha256": "dc00d11ef170d671825e5911e7d6312fefd73fbea9aad28289e3fc490733182d",
   "sourceStableDuringCompilation": true,
   "projectDependencySha256": {
-    "lean/P256BoundedPattern.lean": "283c733c870b60fb0c0dd2c9c467e35df1e74a32ac605ec6b6972bbda71d1f1f",
+    "lean/P256BoundedPattern.lean": "dc00d11ef170d671825e5911e7d6312fefd73fbea9aad28289e3fc490733182d",
     "lean/P256ManualXObservation.lean": "9008f38fe5f754d2e7fa0d839ffb77c30fd2c4c69f2be8cda8a9cefec7e9c68c",
     "lean/P256ManualObservationProgram.lean": "58440053321d0ae54f204c5b6f01d499926b481e4a96062236fefa759c679fc3",
     "lean/P256KnownLogProposal.lean": "1486b74cc3b9efbf50eeedeef14a4d0c888ba1bd0251c40d5909cc7368a4ebab",
@@ -577,12 +577,15 @@
     "lean/P256SignedRecovery.lean": "d3e209652797ea95ced0dbaf8931f465175ca65bcbae2f09bfb5a70b94669446",
     "lean/P256SignedCandidateScan.lean": "8a0414d68628b673f0e451ea16125ff02001bc168353b587d67fdf520e741497",
     "lean/P256SignedSequence.lean": "86f5e708adc61efb8617e5057b5c6682070f78ab5555ce33ecdbf4a7846f4719",
-    "lean/P256SignedCompatibility.lean": "3659b6d9ef3aefd7329d0086bb7e7180dc4fe27ebf2f5407c494b02865732401"
+    "lean/P256SignedCompatibility.lean": "3659b6d9ef3aefd7329d0086bb7e7180dc4fe27ebf2f5407c494b02865732401",
+    "lean/P256RepresentativeCoverage.lean": "f4dbaa77b192c8341cbab38826bce857ba0c79286f7d462509b06013b5e7d827",
+    "lean/P256SignedPathValue.lean": "2c66a526ae4d84b0e515247c1ff1131459e1ab3839db294bbcf9c7e2f777a62e"
   },
   "importGraph": {
     "P256BoundedPattern": [
       "P256ManualXObservation",
-      "P256SignedObservationPolicy"
+      "P256SignedObservationPolicy",
+      "P256RepresentativeCoverage"
     ],
     "P256ManualXObservation": [
       "P256ManualObservationProgram"
@@ -3346,6 +3349,12 @@
     ],
     "P256SignedCompatibility": [
       "P256SignedSequence"
+    ],
+    "P256RepresentativeCoverage": [
+      "P256SignedPathValue"
+    ],
+    "P256SignedPathValue": [
+      "P256SignedCompatibility"
     ]
   },
   "importedArtifactSha256": {
@@ -4678,12 +4687,14 @@
     "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedRecoveryWord.olean": "32d757a76c9d39e59746ea9a4cbe46ed4be34a43c5d02c5519447e2319f5fceb",
     "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedRecoveryGroup.olean": "b48c68f7571fba239f6f41ad7d24dd626e05c3840c8794688b4179fcdff74c6e",
     "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedObservationPolicy.olean": "3916c4658b32ed0c908542358f9e4fbedb25ed35c1ad7ec74a203b6039b33ed9",
+    "outputs/research/mathematics/p41-producer-source/artifacts/P256SignedPathValue.olean": "ffd2ce18ac144e07f716d337a140fba3b57cd020d9c13201fac373d8166608cd",
+    "outputs/research/mathematics/p41-producer-source/artifacts/P256RepresentativeCoverage.olean": "24fd24889f8555ec66b943ac9578ab8e5129802dd01d279c35b4704715340dfe",
     "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
     "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
     "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
   },
-  "setupSha256": "b8ecbc7bd62cd51c997f733e6a9a20606dd556f3d9376c350d5c6082cc1f4dd9",
-  "diagnosticLines": 7,
+  "setupSha256": "8de188b08821b00daa096154487385147153c8ab20740b27085f2cd9bd22e7da",
+  "diagnosticLines": 0,
   "command": [
     "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
     "-M",

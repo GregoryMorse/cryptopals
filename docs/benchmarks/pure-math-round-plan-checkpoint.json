@@ -1,16 +1,14 @@
 {
   "passed": true,
   "remainingExecutionRounds": 8,
-  "remainingInternalProofRounds": [
-    "P41-R3"
-  ],
-  "additionalDetailedRepairActions": 2,
+  "remainingInternalProofRounds": [],
+  "additionalDetailedRepairActions": 0,
   "detailedWorkCards": 8,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    6.25,
-    12.5
+    4.25,
+    8.5
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 8,
@@ -648,11 +646,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-16T07:06:40.981242+00:00",
+  "recordedAtUtc": "2026-11-16T10:04:12.846539+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4d",
   "statePlanningProjection": {
-    "planSha256": "cbc2d7deb4461526434deb4c681baae7c9d6a9df7aae380cb1ecf73c55baff45",
+    "planSha256": "1bccbd3a8ac1d350c571030566cae20135af843c54ffb7adb24eeca4e2d17f33",
     "nextExecutionRound": "R10.4d",
     "remainingExecutionRounds": 8,
     "executionRoundIds": [
@@ -666,8 +664,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      6.25,
-      12.5
+      4.25,
+      8.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -770,34 +768,34 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "352790727a7b14ba7094d4ad4c0cce5d73703dc1fcd386ce813449eac2029b8a",
+    "executionContractsSha256": "f35aa125075bfd737ff2e5c23a0c49f0b29d87e6231c51f344b21637289e8695",
     "currentMathematicalSubstep": "R10.4d.2/P3",
     "currentUnitCheckedSubsteps": [
       "P1",
       "P2"
     ],
-    "nextConcreteAction": "R10.4d.2/P3/P41-R3.4: reuse the checked 51-name actual-output adaptive probability component. Finish one bounded producer attempt, including failed proposals and prediction bits; price its raw/reference arithmetic and the independent 256-step manual public verifier; prove retained-state/storage bounds and compose complete controller work. Then issue the full P41-R3 receipt. Quantitative per-call laws remain explicit premises; no native protocol execution or hidden unbounded callback.",
-    "planRevision": "R10.4d.2: P41-R1/R2 and the 51-name R3 probability component pass. R3 steps 1-3 are checked; next P41-R3.4 producer arithmetic/storage/work, then final acceptance. Eight outer rounds, 23 units, one internal proof round and two detailed repair actions remain. The 2-4-hour R3 reserve is retained until its parent gate closes.",
+    "nextConcreteAction": "R10.4d.2/P3/P41-result-map: finish F1-F5 by mapping every required original/result endpoint and domain to the accepted legacy, uniform-pair, R1, R2 and complete R3 receipts. Preserve explicit adaptive population laws and native interpretation boundaries; then issue paper-scope-p40-p41.json and continue to the six-paper join. All historical-recovery proof rounds and coverage C1-C3 are checked; no proof reserve remains.",
+    "planRevision": "R10.4d.2: complete 193-name P41-R3 receipt accepts 142 new producer/work results, earlier 51 probability names and C1-C3 over 592 sources. All P41-R reserves retired; 8 rounds/23 units remain with 4.25-8.5 focused hours plus builds, low confidence. Next P41 F1-F5 result map, then six-paper union.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4d.2/P3",
     "nextInternalTask": "R10.4d.2/P3"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "cbc2d7deb4461526434deb4c681baae7c9d6a9df7aae380cb1ecf73c55baff45",
-    "docs/PURE_MATH_NEXT.md": "09c753543e75ea8000aab6e99b897b2fee9d0da555bc65d077b65a9fa1515c09",
+    "docs/PURE_MATH_ROUNDS.md": "1bccbd3a8ac1d350c571030566cae20135af843c54ffb7adb24eeca4e2d17f33",
+    "docs/PURE_MATH_NEXT.md": "88fde8703b94d57c315cc6cf33b8b0daab83171b1221da518148162e1321f601",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "19ec46152e59f47639642d300e5a283cecb089e2dca66def4b6348edfc60399e",
-    "scripts/render_pure_math_execution_plan.py": "235b3b9fb1214708c8c3413ae519840dc9910a00178bedd59db13bd306fbfb19",
-    "docs/MATHEMATICAL_GAPS.md": "684ad4c21d168b12faded58b8537c407e0737797848d476887c4394012e89b1f",
-    "docs/REMAINING_GAPS.md": "8ec8698c8387321d42a6c0e2fa22868db601111d24d1dd3da3fcec15b10c5a4c",
+    "docs/PURE_MATH_EXECUTION.md": "f165aa8a3fd93abb8423521cf3f0129d1cf0fb59130176fdbb8c475912392b2e",
+    "scripts/render_pure_math_execution_plan.py": "3a6c890b0127328c6df0912ca09cb7583a3044f91e3d65078208a822f0ada660",
+    "docs/MATHEMATICAL_GAPS.md": "79b61c28df0241d93d48254ca41bd11aca5e435866160b61085957d3a25006d0",
+    "docs/REMAINING_GAPS.md": "96ee2cb3315a1055bb04cb5340d6d3140da1916dda1bd8c58606a82b72efdefc",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "5641c62d7bcdbcb436703ae775a1702abd7376c1b0252dbb0d8408fefa5a176d",
+    "docs/RESEARCH_PAPERS.md": "9b6515c1f12f7cb971e32f731dbc6d8f34335688ea1933904ce96641ab4fa21a",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "4ea53285a11716e11e2ec89ac1e38c165867237b3e630f0ed438ee3b4c605b01",
+    "scripts/check_pure_math_round_plan.py": "a1733c4a1ae95654ae65de187430b0abefafbc35943b33ab587af7725fb4532f",
     "docs/benchmarks/pure-math-work-unit-status.json": "30fe061be633b1fbba1b3c2e6d62c24d3dc302aa73631c0aa789bee66781c730",
-    "docs/benchmarks/pure-math-execution-contracts.json": "352790727a7b14ba7094d4ad4c0cce5d73703dc1fcd386ce813449eac2029b8a",
+    "docs/benchmarks/pure-math-execution-contracts.json": "f35aa125075bfd737ff2e5c23a0c49f0b29d87e6231c51f344b21637289e8695",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -805,17 +803,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/p41-signed-reliability-events-proofs.json": "ea96d84fcf9a83580be3add1dd9582d448fc3bf4678aaecaaca0a4c58cdd9c52",
-    "docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md": "adf60acf3fd544dc45f7ebd90fecb226dd3e8e738a6ed3f3bd0a013d9da8d9af"
+    "docs/benchmarks/p41-recovery-budget-math-proofs.json": "7520a7d980c83ddacd572a154a0fbd6c9ee4ad4b17939413ece2a11c37eb00ad",
+    "docs/P256_SIGNED_PRODUCER_WORK.md": "718492de964318ed7707db56c00227098aac28a7bdd214c2f7f01d664e3bd38a"
   },
-  "sourceCheckpointCommit": "74ca794c6000f0b8d312243e5c244bec18769bc7",
+  "sourceCheckpointCommit": "1195853dcd453e0244a8f89af843e4bef0552427",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 3,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/p41-signed-reliability-events-proofs.json",
-  "currentMathematicalProofMap": "docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+  "currentMathematicalProofMap": "docs/P256_SIGNED_PRODUCER_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

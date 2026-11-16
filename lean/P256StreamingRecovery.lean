@@ -41,7 +41,7 @@ theorem loop_exact {S : Type*} (next : S → Observation × S)
         | mk observation nextState =>
             cases available : observation.available <;>
               simp [loop, P256SignedCandidateScan.scan, short, current, ih, available,
-                Nat.add_assoc, Nat.add_comm, Nat.add_left_comm]
+                Nat.add_assoc, Nat.add_comm]
 
 def scan {S : Type*} (next : S → Observation × S)
     (fuel : Nat) (state : S) (candidates : List Int) : ScanResult S :=
@@ -92,6 +92,7 @@ theorem step_exact {S : Type*} (order budget : Nat)
     step order budget source check state known accumulator =
       P256SignedRecovery.step order budget source check state known accumulator := by
   simp only [step, P256SignedRecovery.step, scan_exact, P256SignedRecovery.stageScan]
+  rfl
 
 def run {S : Type*} (order budget : Nat)
     (source : S → List Int → Observation × S) (check : Nat → Bool) :
@@ -115,7 +116,7 @@ theorem run_exact {S : Type*} (order budget : Nat)
   | zero => rfl
   | succ fuel ih =>
       simp only [run, P256SignedRecovery.run, step_exact]
-      split <;> simp only [ih]
+      cases decision : (P256SignedRecovery.step order budget source check state known accumulator).decision <;> simp_all
 
 def recover {S : Type*} (order budget : Nat)
     (source : S → List Int → Observation × S) (check : Nat → Bool) (state : S) : Report :=
