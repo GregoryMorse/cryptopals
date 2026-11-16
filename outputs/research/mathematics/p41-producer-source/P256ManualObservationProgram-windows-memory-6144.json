@@ -1,0 +1,8 @@
+{
+  "module": "P256ManualObservationProgram",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4930.008,
+  "peakProcessMemoryMiB": 4872.914
+}

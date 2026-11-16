@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:128:63: warning: This simp argument is unused:
+  present
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [↓reduceIte, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

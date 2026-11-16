@@ -1,0 +1,8 @@
+{
+  "module": "P256BoundedPattern",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4932.91,
+  "peakProcessMemoryMiB": 4876.027
+}

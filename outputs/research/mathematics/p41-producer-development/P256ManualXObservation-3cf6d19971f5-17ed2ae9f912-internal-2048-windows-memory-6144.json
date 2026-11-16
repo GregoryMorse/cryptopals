@@ -1,0 +1,8 @@
+{
+  "module": "P256ManualXObservation",
+  "exitCode": 3221226505,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4909.895,
+  "peakProcessMemoryMiB": 4853.758
+}

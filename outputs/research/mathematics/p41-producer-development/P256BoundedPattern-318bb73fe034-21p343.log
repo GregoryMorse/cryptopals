@@ -1,0 +1,54 @@
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:28:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have value := extend (evaluate 0 known) digit * 32 ^ shift;
+    if 0 ≤ value ∧ value < ↑order then
+      have scalar := value.toNat;
+      if (List.take (known.length + 1) (visible scalar) == known ++ [digit]) = true then some scalar else none
+    else none) =
+    some scalar
+of `returned`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+known : List ℤ
+digit : ℤ
+shift scalar : ℕ
+returned :
+  (have value := extend (evaluate 0 known) digit * 32 ^ shift;
+    if 0 ≤ value ∧ value < ↑order then
+      have scalar := value.toNat;
+      if (List.take (known.length + 1) (visible scalar) == known ++ [digit]) = true then some scalar else none
+    else none) =
+    some scalar
+⊢ scalar < order
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:42:14: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:42:21: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:44:55: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:50:49: error: Function expected at
+  List.length_range
+but this term has type
+  (List.range ?m.16).length = ?m.16
+
+Note: Expected a function because this term is being applied to the argument
+  52
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:85:23: warning: This simp argument is unused:
+  position
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lookup, range, buildPattern, within]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256BoundedPattern.lean:120:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+mode : Mode
+seeds : ℕ → Fin limbModulus
+reply : ℕ → ℕ → P256PointAlgebra.Point ℕ → Bool
+counter : ℕ
+known : List ℤ
+⊢ (have seed := ↑(seeds counter);
+        if validSeed seed = true then
+          have input := rawPoint seed;
+          { bits := buildPattern mode input seed known, answer := reply counter seed input, available := true }
+        else { bits := [], answer := false, available := false }).bits.length ≤
+    33

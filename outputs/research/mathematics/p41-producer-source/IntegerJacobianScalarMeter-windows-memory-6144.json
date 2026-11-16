@@ -1,0 +1,8 @@
+{
+  "module": "IntegerJacobianScalarMeter",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4067.832,
+  "peakProcessMemoryMiB": 4015.164
+}
