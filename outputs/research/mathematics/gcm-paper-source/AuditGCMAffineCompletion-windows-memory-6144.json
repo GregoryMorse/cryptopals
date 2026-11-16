@@ -1,0 +1,8 @@
+{
+  "module": "AuditGCMAffineCompletion",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4218.488,
+  "peakProcessMemoryMiB": 4166.449
+}

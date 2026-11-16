@@ -28,25 +28,23 @@ All final source/query checks here use Lean -M2048. Larger OS envelopes
 have retained lower-cap evidence; the measured peak is about 4.51 GiB.
 Protected drafts are unchanged and no native protocol runner was executed.
 A6e.2, final combined publication and the whole goal remain open.
-A required [computed-controller repair](GCM_COMPUTED_CONTROLLER_WORK.md)
-initially added 1.25-2.5 hours. Its seven-name computed kernel/window
-packet now passes; the remaining first-accepted rank and full-controller
-packets retain 1-2 hours. The parent scope remains open;
-no supplied successful rank trace or certificate substitutes for this proof.
-Earlier notices below are historical.
+Both required GCM composition repairs are checked. The
+[148-name fixed/optimized controller](GCM_FINITE_CONTROLLER_WORK.md)
+derives actual candidate states, rank progress, suffix/canonical-kernel
+equivalence, terminal readout, the 16,646,018-query cap and an empty whole
+bad event. The [29-name affine completion](GCM_AFFINE_COMPLETION_WORK.md)
+adds the actual retained nonzero accepted edit, affine cancellation on all
+field words, both additional observations and the 16,646,020-query complete
+composition. Both final sources have zero diagnostics and the new exact-name
+standard-axiom query passes. R39-R1 and R39-R2 reserves are retired.
 
-The [seven-name computed-window](GCM_COMPUTED_WINDOW_WORK.md) and
-[35-name counted scan/rank](GCM_COMPUTED_RANK_WORK.md) packets now pass.
-The [complete 148-name controller repair](GCM_FINITE_CONTROLLER_WORK.md)
-now passes, adding 65 checked optimized-window/selector/controller statements.
-Both routes derive actual candidate states, terminal readout, suffix and
-canonical-kernel equivalence, the 16,646,018-query cap and an empty whole
-bad event on correct observations. R39-R1 and its reserve are retired.
-Continue F1 field/byte/GHASH and complete-candidate scope, then the separate
-affine extension; the containing paper unit remains open. This is component progress; the paper unit remains
-open. The whole remaining lane is three mathematical acceptance rounds
-followed by five verification/release rounds, with exact owner units in
-the [coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).
+Continue F1's exact field/byte/manual-AES/GHASH and complete polynomial
+candidate mapping. The separate affine paper subset reuses the accepted
+composition. P37-P39 and the containing six-paper unit remain pending.
+The full remaining lane has three mathematical acceptance rounds followed
+by five verification/release rounds, with exact owner units in the
+[coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).
+Earlier notices below are historical.
 
 ## Historical mathematics schedule and MD4 checkpoint - 2026-11-15
 

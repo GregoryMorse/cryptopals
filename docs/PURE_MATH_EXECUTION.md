@@ -139,16 +139,26 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4d.1**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**F1 (pending):** Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction.
+**F1 (pending):** Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction. R39-R2 is also accepted: reuse its 29 checked retained-edit/affine-completion declarations while continuing the exact field and complete-candidate scope mapping.
 
 Checked component: [docs/benchmarks/gcm-finite-controller-proofs.json](benchmarks/gcm-finite-controller-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
 
 **F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 
-**F3 (pending):** Map the separate challenge-65 affine-length extension and canonical final readout, discharge required finite composition gaps if evidenced, then publish the exact P37-P39 source/domain/result scope.
+**F3 (pending):** Reuse accepted R39-R2: actual computed affine equations cancel all seventeen forced coordinates for every field word; retained nonzero accepted edit, complete selection/readout, extra-query cap and empty whole bad event are checked. Map the separate challenge-65 scope alongside the P37-P39 field/byte and complete-candidate results before paper acceptance.
+
+Checked component: [docs/benchmarks/gcm-affine-completion-proofs.json](benchmarks/gcm-affine-completion-proofs.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
 
 ## Ordered round instructions
+
+## Required affine completion repair
+
+**R39-R2 (checked):** Derive the actual retained nonzero accepted edit with unchanged report/counts, extend the computed affine basis equations to all field words, and compose challenge-65 affine/fallback selection, both extra queries and an empty whole bad event without a successful-trace or affine-acceptance premise.
+
+Detailed packets: [docs/GCM_AFFINE_COMPLETION_WORK.md](GCM_AFFINE_COMPLETION_WORK.md).
+Remaining focused allowance: 0–0 hours; already included above.
 
 ### R10.4d — papers P37–P41 plus P40a
 

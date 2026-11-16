@@ -1,0 +1,40 @@
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:23:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [affineTweak, accepted, Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:95:4: error: unsolved goals
+case false.refine_1
+actual : GF128Bit.Word
+affineObserve observe : ℕ → Bool
+correct : Correct actual observe
+affineCorrect : AffineCorrect actual affineObserve
+key : (GCM64RetainedEdit.recover observe).report.answer = some actual
+nonzero : (GCM64RetainedEdit.recover observe).lastEdit ≠ 0
+bounded : (GCM64RetainedEdit.recover observe).lastEdit < 2 ^ 2176
+accepted : observe (GCM64RetainedEdit.recover observe).lastEdit = true
+affineAnswer : affineObserve affineTweak = false
+⊢ some
+      { key := actual, useAffine := false,
+        edit := if false = true then affineTweak else (GCM64RetainedEdit.recover observe).lastEdit } =
+    some { key := actual, useAffine := false, edit := (GCM64RetainedEdit.recover observe).lastEdit }
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:96:18: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:100:18: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:118:6: error: Type mismatch: After simplification, term
+  valid.right.right
+ has type
+  if false = true then BitVec.setWidth 32 (affineResidual actual selection.edit) = 0
+  else selection.edit ≠ 0 ∧ observe selection.edit = true
+but is expected to have type
+  selection.edit ≠ 0 ∧ observe selection.edit = true
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:119:4: error: Type mismatch: After simplification, term
+  checks.left
+ has type
+  selection.edit ≠ 0
+but is expected to have type
+  if false = true then originalBytes ≠ extendedBytes else selection.edit ≠ 0

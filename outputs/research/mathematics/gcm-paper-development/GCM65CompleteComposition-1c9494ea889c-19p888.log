@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:63:8: error: `simp` made no progress
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:69:2: error: 'change' tactic failed, pattern
+  (fieldBasis.coord ?m.14) (wordToField (GF128Bit.blockToField 33554368) * wordToField actual) = ?m.23
+is not definitionally equal to target
+  (lengthLinear row) (wordToField actual) =
+    lowCoordinate row (GF128Bit.multiply (GF128Bit.blockToField 33554368) actual)

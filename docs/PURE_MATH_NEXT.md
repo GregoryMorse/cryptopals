@@ -21,7 +21,10 @@ optimized statements. Actual suffix/canonical-kernel composition, terminal
 readout, the 16,646,018-query cap and the empty whole bad event now pass.
 Its reserve is retired. Continue F1's exact field/byte/GHASH conventions,
 mask cancellation and complete polynomial candidates, then the affine scope.
-The containing paper unit remains pending.
+The containing paper unit remains pending. [R39-R2](GCM_AFFINE_COMPLETION_WORK.md) also passes its 29-name
+source/standard-axiom audit, including affine forced rows for every field
+word, the actual retained edit and the 16,646,020-query complete composition.
+Its repair reserve is retired; the paper unit remains pending.
 
 Execute the remaining queue consecutively:
 

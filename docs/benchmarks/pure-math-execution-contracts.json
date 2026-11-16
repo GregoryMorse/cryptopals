@@ -224,7 +224,28 @@
             }
           ]
         }
-      ]
+      ],
+      "affineCompletionRepair": {
+        "id": "R39-R2",
+        "status": "checked",
+        "worksheet": "docs/GCM_AFFINE_COMPLETION_WORK.md",
+        "focusedHours": [
+          0,
+          0
+        ],
+        "initialFocusedHours": [
+          0.5,
+          1.25
+        ],
+        "packets": [
+          "R39-R2.1",
+          "R39-R2.2"
+        ],
+        "plannedEvidence": "docs/benchmarks/gcm-affine-completion-proofs.json",
+        "statement": "Derive the actual retained nonzero accepted edit with unchanged report/counts, extend the computed affine basis equations to all field words, and compose challenge-65 affine/fallback selection, both extra queries and an empty whole bad event without a successful-trace or affine-acceptance premise.",
+        "receiptSha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
+        "acceptanceField": "completeR39R2"
+      }
     },
     {
       "task": "R10.4d.2",
@@ -1310,7 +1331,7 @@
     {
       "id": "F1",
       "status": "pending",
-      "action": "Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction.",
+      "action": "Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction. R39-R2 is also accepted: reuse its 29 checked retained-edit/affine-completion declarations while continuing the exact field and complete-candidate scope mapping.",
       "checkedComponent": {
         "receipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
         "sha256": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
@@ -1325,7 +1346,12 @@
     {
       "id": "F3",
       "status": "pending",
-      "action": "Map the separate challenge-65 affine-length extension and canonical final readout, discharge required finite composition gaps if evidenced, then publish the exact P37-P39 source/domain/result scope."
+      "action": "Reuse accepted R39-R2: actual computed affine equations cancel all seventeen forced coordinates for every field word; retained nonzero accepted edit, complete selection/readout, extra-query cap and empty whole bad event are checked. Map the separate challenge-65 scope alongside the P37-P39 field/byte and complete-candidate results before paper acceptance.",
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/gcm-affine-completion-proofs.json",
+        "sha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
+        "acceptanceField": "completeR39R2"
+      }
     }
   ],
   "executionPolicy": {

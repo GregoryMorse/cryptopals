@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:63:14: error: typeclass instance problem is stuck
+  SMulCommClass ?m.84 ?m.85 ?m.85
+
+Note: Lean will not try to resolve this typeclass instance problem because the first, second, third, fourth, and fifth type arguments to `SMulCommClass` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:65:8: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:70:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:71:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:69:2: warning: Unused tactic linter: `change
+  fieldBasis.coord _ (wordToField (GF128Bit.blockToField 0x1FFFFC0) * wordToField actual) = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:70:2: warning: Unused tactic linter: `rw [← word_multiply_refines_field, fieldCoordinate_eq_wordBit]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:71:2: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

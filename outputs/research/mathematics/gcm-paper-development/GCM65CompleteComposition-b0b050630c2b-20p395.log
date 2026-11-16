@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:61:19: error: unsolved goals
+row : Fin 17
+m✝ : ZMod 2
+x✝ : GCMField
+⊢ ((AdjoinRoot.of GF128Polynomial.modulus) m✝ = (AdjoinRoot.of GF128Polynomial.modulus) (?m.48 m✝) ∨ x✝ = 0) ∨
+    wordToField (GF128Bit.blockToField 33554368#128) = 0
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:66:2: error: 'change' tactic failed, pattern
+  (fieldBasis.coord ?m.14) (wordToField (GF128Bit.blockToField 33554368) * wordToField actual) = ?m.23
+is not definitionally equal to target
+  (lengthLinear row) (wordToField actual) =
+    lowCoordinate row (GF128Bit.multiply (GF128Bit.blockToField 33554368) actual)

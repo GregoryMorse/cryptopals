@@ -1,0 +1,51 @@
+{
+  "scope": "pure-mathematics",
+  "modules": [
+    "GCM64RetainedEdit",
+    "GCM65CompleteComposition"
+  ],
+  "auditModule": "AuditGCMAffineCompletion",
+  "theoremNames": [
+    "Cryptopals.GCM64RetainedEdit.run_report",
+    "Cryptopals.GCM64RetainedEdit.scan_edit_valid",
+    "Cryptopals.GCM64RetainedEdit.run_preserves_edit",
+    "Cryptopals.GCM64RetainedEdit.active_run_has_edit",
+    "Cryptopals.GCM64RetainedEdit.empty_count",
+    "Cryptopals.GCM64RetainedEdit.recover_report",
+    "Cryptopals.GCM64RetainedEdit.recover_correct",
+    "Cryptopals.GCM64RetainedEdit.recover_query_cap",
+    "Cryptopals.GCM64RetainedEdit.recover_round_cap",
+    "Cryptopals.GCM64RetainedEdit.recover_valid_edit",
+    "Cryptopals.GCM64RetainedEdit.recover_edit_zero_effect",
+    "Cryptopals.GCM64RetainedEdit.whole_bad_event_empty",
+    "Cryptopals.GCM65CompleteComposition.affine_solved",
+    "Cryptopals.GCM65CompleteComposition.affine_bounded",
+    "Cryptopals.GCM65CompleteComposition.affine_equations",
+    "Cryptopals.GCM65CompleteComposition.affine_unique",
+    "Cryptopals.GCM65CompleteComposition.affine_byte_target",
+    "Cryptopals.GCM65CompleteComposition.lengthLinear_word",
+    "Cryptopals.GCM65CompleteComposition.residualLinear_word",
+    "Cryptopals.GCM65CompleteComposition.affine_residual_linear_zero",
+    "Cryptopals.GCM65CompleteComposition.affine_forced_rows",
+    "Cryptopals.GCM65CompleteComposition.extended_length_fresh",
+    "Cryptopals.GCM65CompleteComposition.selectResult_correct",
+    "Cryptopals.GCM65CompleteComposition.solveAt_correct",
+    "Cryptopals.GCM65CompleteComposition.solve_correct",
+    "Cryptopals.GCM65CompleteComposition.solve_query_count",
+    "Cryptopals.GCM65CompleteComposition.solve_query_cap",
+    "Cryptopals.GCM65CompleteComposition.selected_result_fresh",
+    "Cryptopals.GCM65CompleteComposition.whole_bad_event_empty"
+  ],
+  "baselineReceipts": [
+    "docs/benchmarks/mathematics-first-proofs.json",
+    "docs/benchmarks/gcm-finite-controller-proofs.json",
+    "docs/benchmarks/affine-solver-proofs.json",
+    "docs/benchmarks/complete-polynomial-proofs.json"
+  ],
+  "worksheet": "docs/GCM_AFFINE_COMPLETION_WORK.md",
+  "sourceSha256": {
+    "lean/GCM64RetainedEdit.lean": "970998dcd759f051df415d20fb17bb8fdf122f7d97a45e367fce505e51c56d4f",
+    "lean/GCM65CompleteComposition.lean": "bfe1d4e1342f5f2f7378579bf88242e152a01f6256750a1633c99e90b2253e42",
+    "lean/AuditGCMAffineCompletion.lean": "c31948f08669cce8f41b5348dc70a77d9115937ee3929d57737ea40432599d29"
+  }
+}

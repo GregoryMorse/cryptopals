@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:59:82: error: unexpected identifier; expected '}'
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:65:8: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:70:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:71:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:69:2: warning: Unused tactic linter: `change
+  fieldBasis.coord _ (wordToField (GF128Bit.blockToField 0x1FFFFC0) * wordToField actual) = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:70:2: warning: Unused tactic linter: `rw [← word_multiply_refines_field, fieldCoordinate_eq_wordBit]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\GCM65CompleteComposition.lean:71:2: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

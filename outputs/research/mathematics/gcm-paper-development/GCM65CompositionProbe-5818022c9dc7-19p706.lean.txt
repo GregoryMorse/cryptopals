@@ -1,0 +1,89 @@
+import GCM64RetainedEdit
+import PackedAffineLength65
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option maxHeartbeats 1000000
+set_option exponentiation.threshold 4096
+
+/-! The separate affine-length route followed by same-word optimized
+recovery, a final fallback check and selection of the accepted result.
+Both observation interpretations are visible; no affine success is assumed. -/
+namespace Cryptopals.GCM65CompleteComposition
+
+open GF128Rabin GCMLengthExtension
+open GCM64CandidateBasis GCM64TerminalReadout
+open PackedAffineUnique65 PackedAffineLength65
+
+@[irreducible] def affineTweak : Nat :=
+  (PackedAffineSolver.solve 2176 matrix (values lengthTarget)).getD 0
+
+theorem affine_solved :
+    PackedAffineSolver.solve 2176 matrix (values lengthTarget) = some affineTweak := by
+  obtain ⟨value, accepted, _, _⟩ := computed_unique lengthTarget
+  simp only [affineTweak, accepted, Option.getD_some]
+
+theorem affine_bounded : affineTweak < 2 ^ 2176 :=
+  PackedAffineSolver.accepted_bounded 2176 matrix (values lengthTarget) affineTweak affine_solved
+
+theorem affine_equations : packedRowMap (decode affineTweak) = lengthTarget :=
+  accepted_edits lengthTarget affineTweak affine_solved
+
+theorem affine_unique (edits : Fin 17 → GF128Bit.Word)
+    (solves : packedRowMap edits = lengthTarget) : edits = decode affineTweak :=
+  packedRowMap_bijective.1 (solves.trans affine_equations.symm)
+
+theorem affine_byte_target (full : List (List UInt8)) (half : List UInt8)
+    (halfLength : half.length = 8) (fullLength : ∀ block ∈ full, block.length = 16)
+    (output : Fin 17) (input : Fin 128) :
+    packedRowMap (decode affineTweak) output input =
+      lowCoordinate output (byteDifference pythonBlockToField (inputBitWord input) full half
+        officialOldLengthBytes officialNewLengthBytes) ∧
+    packedRowMap (decode affineTweak) output input =
+      lowCoordinate output (byteDifference csharpBlockToField (inputBitWord input) full half
+        officialOldLengthBytes officialNewLengthBytes) := by
+  rw [affine_equations, python_length_target full half halfLength fullLength,
+    csharp_length_target full half halfLength fullLength]
+  exact ⟨rfl, rfl⟩
+
+def affineResidual (actual : GF128Bit.Word) (edit : Nat) : GF128Bit.Word :=
+  sourceWordMap (decode edit) actual ^^^
+    GF128Bit.multiply (GF128Bit.blockToField 0x1FFFFC0) actual
+
+def AffineCorrect (actual : GF128Bit.Word) (observe : Nat → Bool) : Prop :=
+  ∀ edit, edit < 2 ^ 2176 →
+    (observe edit = true ↔ (affineResidual actual edit).setWidth 32 = 0)
+
+structure Selection where
+  key : GF128Bit.Word
+  useAffine : Bool
+  edit : Nat
+
+structure Report where
+  answer : Option Selection
+  queries : Nat
+
+/-- Both routes issue the affine query, recover the word on the full-size
+baseline and check its retained fallback edit. Affine success changes only
+which already accepted result is returned. -/
+def solve (affineObserve observe : Nat → Bool) : Report :=
+  let affine := affineObserve affineTweak
+  let recovered := GCM64RetainedEdit.recover observe
+  ⟨if observe recovered.lastEdit then
+      recovered.report.answer.map (fun key =>
+        ⟨key, affine, if affine then affineTweak else recovered.lastEdit⟩)
+    else none,
+    recovered.report.queries + 2⟩
+
+def Valid (actual : GF128Bit.Word) (observe : Nat → Bool) (selection : Selection) : Prop :=
+  selection.key = actual ∧ selection.edit < 2 ^ 2176 ∧
+    if selection.useAffine then (affineResidual actual selection.edit).setWidth 32 = 0
+    else selection.edit ≠ 0 ∧ observe selection.edit = true
+
+def originalBytes : Nat := 16 * 2 ^ 17 - 8
+def extendedBytes : Nat := 16 * 2 ^ 17
+
+theorem extended_length_fresh : originalBytes ≠ extendedBytes := by decide +kernel
+
+
+end Cryptopals.GCM65CompleteComposition

@@ -133,6 +133,14 @@ def render() -> str:
                 '**Next bounded action:** ' + progress['nextAction'], '',
             ])
     lines.extend(['## Ordered round instructions', ''])
+    affine = rows[0].get('affineCompletionRepair')
+    if affine:
+        lines.extend([
+            '## Required affine completion repair', '',
+            f'**{affine["id"]} ({affine["status"]}):** {affine["statement"]}', '',
+            f'Detailed packets: [{affine["worksheet"]}]({affine["worksheet"].removeprefix("docs/")}).',
+            f'Remaining focused allowance: {affine["focusedHours"][0]}–{affine["focusedHours"][1]} hours; already included above.', '',
+        ])
     for round_id in contracts['roundOrder']:
         lines.extend([f'### {round_id} — {titles[round_id]}', ''])
         gate = next(gate for gate in contracts['completionCampaign']['rounds'] if gate['round'] == round_id)

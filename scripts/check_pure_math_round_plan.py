@@ -209,7 +209,23 @@ def check_execution_contracts(ids, pending, allowances):
         remaining = [sum(Decimal(str(packet['focusedHours'][i])) for packet in pending_repairs) for i in range(2)]
         assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))
         assert repair['status'] == ('pending' if pending_repairs else 'checked')
-        assert [Decimal(str(rows[0]['baseFocusedHours'][i]))+remaining[i] for i in range(2)] == list(map(lambda v:Decimal(str(v)),rows[0]['focusedHours']))
+        affine = rows[0].get('affineCompletionRepair')
+        extra = [Decimal(0), Decimal(0)]
+        if affine:
+            assert affine['id'] == 'R39-R2' and (ROOT / affine['worksheet']).is_file()
+            assert affine['packets'] == ['R39-R2.1', 'R39-R2.2']
+            assert len(affine['statement']) >= 160
+            if affine['status'] == 'checked':
+                evidence = ROOT / affine['plannedEvidence']
+                assert sha256(evidence.read_bytes()).hexdigest() == affine['receiptSha256']
+                accepted = json.loads(evidence.read_text(encoding='utf8'))
+                assert accepted['passed'] and accepted['completeR39R2'] and not accepted['completeGoal']
+                assert affine['focusedHours'] == [0, 0]
+            else:
+                assert affine['status'] == 'pending'
+                assert affine['focusedHours'] == affine['initialFocusedHours']
+            extra = [Decimal(str(v)) for v in affine['focusedHours']]
+        assert [Decimal(str(rows[0]['baseFocusedHours'][i]))+remaining[i]+extra[i] for i in range(2)] == list(map(lambda v:Decimal(str(v)),rows[0]['focusedHours']))
     if pending[0] == 'R10.4c.2':
         repairs = rows[0]['requiredMathematicalRepairs']
         assert len(repairs) == 1 and repairs[0]['id'] == 'P29-R1'

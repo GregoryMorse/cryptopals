@@ -1,0 +1,8 @@
+{
+  "module": "GCM65CompositionProbe",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4460.41,
+  "peakProcessMemoryMiB": 4407.496
+}

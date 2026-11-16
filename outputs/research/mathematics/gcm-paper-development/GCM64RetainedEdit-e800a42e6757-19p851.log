@@ -1,0 +1,5 @@
+D:\Source\Repos\cryptopals\lean\GCM64RetainedEdit.lean:62:40: error: Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression
+  sound.right.right
+has type
+  (observe (emitted window index) && improves window index) = true
+which has no fields.

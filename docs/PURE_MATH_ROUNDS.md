@@ -32,6 +32,12 @@ empty whole bad event on correct linear observations. The entire R39-R1
 reserve is retired; continue F1's field/byte/GHASH and complete-candidate
 scope before the separate affine review. No paper unit closes here.
 
+The [R39-R2 composition](GCM_AFFINE_COMPLETION_WORK.md) now passes both
+packets and its 29-name source/standard-axiom audit: actual retained nonzero
+accepted edit, affine cancellation on every field word, both extra
+observations and an empty whole bad event. Its 0.5-1.25-hour reserve is
+retired. Continue the field conventions and complete-candidate scope audit.
+
 ## Finish campaign: eight ordered rounds
 
 This is the complete remaining mathematical lane: **three mathematical
