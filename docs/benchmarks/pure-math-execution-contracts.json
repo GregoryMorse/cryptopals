@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T15:41:08.534017+00:00",
+  "recordedAtUtc": "2026-11-16T16:21:17.797851+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    19.5,
-    54.5
+    18.5,
+    52.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        15.5,
-        43.5
+        14.5,
+        41.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -113,7 +113,10 @@
         "docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md",
         "docs/CHALLENGE_SET5_SRP_MATHEMATICS.md",
         "docs/CHALLENGE_SET5_RSA_WORK.md",
-        "docs/CHALLENGE_SET5_RSA_MATHEMATICS.md"
+        "docs/CHALLENGE_SET5_RSA_MATHEMATICS.md",
+        "docs/CHALLENGE_SET6_SIGNATURE_WORK.md",
+        "docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md",
+        "docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -146,8 +149,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        15.5,
-        43.5
+        14.5,
+        41.5
       ],
       "requiredMathematicalRepairs": [
         {
@@ -733,7 +736,17 @@
           ],
           "status": "pending",
           "acceptsByPlanning": false,
-          "requiredExit": "Complete interval/integer arithmetic, signature predicates and all bounded search events. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Complete interval/integer arithmetic, signature predicates and all bounded search events. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "acceptedSubrangeIds": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "acceptedSubcomponentReceiptSha256": {
+            "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f"
+          }
         },
         {
           "id": "D1.7",
@@ -1761,7 +1774,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: first 40 ordered mathematical rows and F00-F05 are checked. Execute F06 at Challenge 41, then continue in order through 66 with exact accepted paper results and complete whole-failure events.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 45 ordered mathematical rows and F00-F06 are checked. Execute F07 at Challenge 46, then continue in order through 66 with complete returned results, finite work and whole-failure events.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1808,7 +1821,10 @@
     "docs/benchmarks/challenge-finish-f04.json",
     "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json",
     "docs/benchmarks/challenge-finish-f05.json",
-    "docs/benchmarks/challenge-prefix-33-40.json"
+    "docs/benchmarks/challenge-prefix-33-40.json",
+    "docs/benchmarks/challenge-finish-f06.json",
+    "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+    "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1819,7 +1835,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: preserve first 40 accepted rows. Execute F06 for complete integer/signature readout 41-45, then F07-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing."
+      "action": "R10.4e.2/D1: preserve first 45 accepted rows. Execute F07 for complete parity and padding interval mathematics 46-48, then F08-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing."
     },
     {
       "id": "D2",
@@ -3650,6 +3666,11 @@
             "receipt": "docs/benchmarks/challenge-prefix-33-40.json",
             "sha256": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf",
             "acceptanceField": "completeFifthEightMathematicalDispositions"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-finish-f06.json",
+            "sha256": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
+            "acceptanceField": "completeF06MathematicalDispositions"
           }
         ]
       },
@@ -3950,6 +3971,6 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "Working budget: 19.5-54.5 focused hours, summed explicitly from the 23 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
+  "estimateBasis": "Working budget: 18.5-52.5 focused hours, summed explicitly from the 22 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
   "finishRoundSchedule": "docs/benchmarks/mathematics-finish-rounds.json"
 }

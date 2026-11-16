@@ -110,14 +110,14 @@
     37,
     38,
     39,
-    40
-  ],
-  "remainingChallengeIds": [
+    40,
     41,
     42,
     43,
     44,
-    45,
+    45
+  ],
+  "remainingChallengeIds": [
     46,
     47,
     48,
@@ -140,7 +140,7 @@
     65,
     66
   ],
-  "nextChallenge": 41,
+  "nextChallenge": 46,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
     "docs/benchmarks/challenge-prefix-09-16.json": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
@@ -149,7 +149,8 @@
     "docs/benchmarks/challenge-prefix-33-40.json": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf",
     "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
     "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac",
-    "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9"
+    "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9",
+    "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -406,7 +407,26 @@
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
     "lean/RSAProbabilityEntry.lean": "017dba683101c008e2164f5a9beb3af309c430227bcea95aac894b5c3dd98dc9",
     "lean/AuditRSAEntry.lean": "7147f1d8be0aca672c0e2fb5e437311cab850193a2357bc5b75e97d454474144",
-    "lean/AuditRSAProbabilityEntry.lean": "16fb59963383270b31df24d21a1c37544aa93d60a964a59274918b5b267b66c7"
+    "lean/AuditRSAProbabilityEntry.lean": "16fb59963383270b31df24d21a1c37544aa93d60a964a59274918b5b267b66c7",
+    "lean/RSABlindingPrime.lean": "b6e4858f21ecca34d4d1a24db3ef7bacdf0042fdc5b99dd0f28a471f937ff23d",
+    "lean/Solution6_41.lean": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+    "lean/Solution6_44.lean": "90f5d19ce7ca21c0ca2f9c636f959fa2baeba662e17fc9f907ba9f64f322b6fa",
+    "lean/Solution6_43.lean": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "lean/DSAAlgebra.lean": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+    "lean/DSAConcrete44.lean": "fb76e69ebda762080217067e36e760d72e3ba2013b2ceabbca4155ecba778a58",
+    "lean/DSAConcrete43.lean": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+    "lean/RsaBlindingEntry.lean": "7bafb89b2fd4b38ac595d286633341e1e6ca6a606dd32af89c10ef7a6d10344d",
+    "lean/SignatureWindowEntry.lean": "b986f9a2e2cf04a70d820e75c589c8b4af207c45b724e4b59cb0b4493d3b9b3f",
+    "lean/SignatureCubeConstruction.lean": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+    "lean/SignatureForgeryConcrete.lean": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "lean/Solution6_42.lean": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+    "lean/NonceSearchEntry.lean": "a722e8e4efc666533701b25ed3109cba046b160a62e22e29caa6e5f03b68832a",
+    "lean/DsaParameterEntry.lean": "1e1c4eb858d1ddf29955863d1b92b0db3f62a761ae670182783ebaba7c2f7ae7",
+    "lean/Solution6_45.lean": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+    "lean/AuditSignatureEntry.lean": "349c6264492b705d212e7a3a0018f70d50d9ea455032825051acfa6d4763cf89",
+    "lean/DSAConcrete45.lean": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+    "lean/SignatureBytesEntry.lean": "830201e3ec40f31e19556702e483ab2e9ef43363b6c63d6673f66ceabbfa6b63",
+    "lean/AuditSignatureBytesEntry.lean": "b5f0e99394cc76de2b293415bdcaebb7cbaa3d18e8e01979b243bce2caa44db8"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -500,7 +520,17 @@
     "Python/Set5/Solution5_39.py": "4d47ef2b854ec1a268fd5eeaa4fba4c628f9c644934c98c08f1d86633ef079a3",
     "CSharp/Set5/Solution5_39.cs": "373ec28dacf129f308c6379f8c2096835ee6e6fb6698f4eeca0c4cacb54d7287",
     "Python/Set5/Solution5_40.py": "7240b1b4de020404f9573c50feede6b40d07d2da37376cffba96971434d05818",
-    "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20"
+    "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
+    "Python/Set6/Solution6_41.py": "b6bc0ea7fb47e90b9748cc178868ff2a9c335714a678b14bb48dbf8265e20b31",
+    "CSharp/Set6/Solution6_41.cs": "80efe8b53780bbb4cad459a6c4b1e298e2dd788e310714348b2cac6f3f2171d0",
+    "Python/Set6/Solution6_42.py": "f71e4e92272b6381f5c49ec1b5544642a418d6a4ecbcae43a82dabdbee135c84",
+    "CSharp/Set6/Solution6_42.cs": "91666a270f2dfc7d73da40fb4faa6d0d4ef0d7ea8b5a208485893dc725ead36e",
+    "Python/Set6/Solution6_43.py": "57779de96809a4498a9208c98d2307f556268d9135181ef110ff85f1c6a314ea",
+    "CSharp/Set6/Solution6_43.cs": "2b017098e9b4f7d29d7a15e0c0c456685b4f73eae39e8f24b0d53d92d405e370",
+    "Python/Set6/Solution6_44.py": "526f4741b982343ad3f261e01128cc5de7e72bb873d2c48fa64fbc30aaa44e6b",
+    "CSharp/Set6/Solution6_44.cs": "074a89da5b68542ab89270a1c172e7effbf48ffea7c64926cf9955d71e10107e",
+    "Python/Set6/Solution6_45.py": "a04ae51a95436e5d376c86d54e8261453a8fc76f6fb0ea18723310e8f874a94d",
+    "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f"
   },
   "completeR104e2": false,
   "all66MathematicalRowsPresent": false,
@@ -2735,6 +2765,302 @@
       "wholeBadEvent": "Cryptopals.RSAEntry.Bad40",
       "emptyWholeBadEventTheorem": "Cryptopals.RSAEntry.no_bad_40",
       "nativeEvidence": "Source route signatures and hashes only; no protocol execution or AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 41,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete fixed-public-multiplier optional RSA observation and exact byte readout, with derived all-residue algebra and explicit replay-pair separation.",
+      "domain": [
+        "Distinct admitted odd primes greater than 2, message integer below their product, public exponent coprime to the totient, and valid native byte width.",
+        "The public-input client chooses multiplier 2 internally. The actual two SHA-256 replay fingerprints must differ; this pair-separation premise is explicit and is not implied by distinct ciphertexts.",
+        "The cache initially contains the original ciphertext fingerprint. Arbitrary replay histories, hash collisions and native random-multiplier retries are not claimed to have an unconditional bound. Zero-message blinding remains an explicit exception."
+      ],
+      "researchPaperIds": [
+        "P9"
+      ],
+      "specificationIds": [],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_41.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_41.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_41.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_41.cs",
+          "entry": "Solve"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_41.py",
+        "CSharp": "CSharp/Set6/Solution6_41.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.RsaBlindingEntry.complete_observation",
+        "Cryptopals.RsaBlindingEntry.complete_hashed_observation",
+        "Cryptopals.RsaBlindingEntry.doubling_has_no_nonzero_fixed_point",
+        "Cryptopals.RsaBlindingEntry.doubled_ciphertext_fresh",
+        "Cryptopals.RsaBlindingEntry.zero_blinding_exception",
+        "Cryptopals.RsaBlindingEntry.no_bad_41_fixed"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+      "proofReceiptSha256": "ab1d539c13cf775077c6b54d3532e1261362c908dee5f64e7340eea95b27d335",
+      "wholeBadEvent": "Cryptopals.RsaBlindingEntry.Bad41Fixed",
+      "emptyWholeBadEventTheorem": "Cryptopals.RsaBlindingEntry.no_bad_41_fixed",
+      "nativeEvidence": "Binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "hashedReplayPairSeparationUnconditionalClaimed": false
+    },
+    {
+      "challenge": 42,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Computed Newton ceiling and derived rounding room; complete actual 128-byte prefix reconstruction for every supported digest tail, plus strict outside-window rejection.",
+      "domain": [
+        "General prefix domain: header*scale <= bound^3, 3*bound^2 < scale and (header+1)*scale <= modulus, with scale=256^tailWidth.",
+        "The complete 1024-bit specialization derives these bounds for every byte header [0,1] ++ tail of length 39, an 89-byte suffix and modulus >= 2^1023. It proves the actual manual modular-power result decodes into the exact 128-byte header-plus-suffix block.",
+        "Displayed lax prefix and strict-block predicates; no universal ASN.1-parser claim. Existing SHA-1/DigestInfo and strict-rejection certificates are retained."
+      ],
+      "researchPaperIds": [
+        "P11"
+      ],
+      "specificationIds": [],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_42.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_42.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_42.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_42.cs",
+          "entry": "Solve"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_42.py",
+        "CSharp": "CSharp/Set6/Solution6_42.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.SignatureWindowEntry.ceiling_window",
+        "Cryptopals.SignatureWindowEntry.construct_complete",
+        "Cryptopals.SignatureWindowEntry.strict_outside_rejected",
+        "Cryptopals.SignatureWindowEntry.complete_1024_prefix",
+        "Cryptopals.SignatureBytesEntry.decode_fixed_bytes",
+        "Cryptopals.SignatureBytesEntry.window_byte_prefix",
+        "Cryptopals.SignatureBytesEntry.returned_manual_byte_prefix",
+        "Cryptopals.SignatureBytesEntry.no_bad_42",
+        "Cryptopals.SignatureBytesEntry.no_bad_1024",
+        "Cryptopals.SignatureBytesEntry.returned_128_byte_prefix",
+        "Cryptopals.SignatureCubeConstruction.constructed_strict_rejected"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json",
+      "proofReceiptSha256": "282f7820847040b58c3e6a4826141923857cb79da979b2c6cbcc865b0324e622",
+      "wholeBadEvent": "Cryptopals.SignatureBytesEntry.Bad42",
+      "emptyWholeBadEventTheorem": "Cryptopals.SignatureBytesEntry.no_bad_42",
+      "nativeEvidence": "Binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 43,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete positive bounded-nonce candidate enumeration and correct first-key readout from exact generator order; all candidates are constructed from public observations.",
+      "domain": [
+        "Canonical private key in 0..q-1, q>1, gcd(r,q)=1, a positive signing nonce <= the supplied limit, the signing equation and matching public observations.",
+        "Exact order q of the admitted generator implies public-key separation. The finite client constructs its own candidates and receives no correct nonce/key as runtime input.",
+        "All matching candidates are retained. Correct first-key readout uses the proved exact-order separation bridge. Arbitrary nonces outside the finite input interval and invalid DSA parameters are outside this admission."
+      ],
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S9"
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_43.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_43.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_43.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_43.cs",
+          "entry": "Solve"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_43.py",
+        "CSharp": "CSharp/Set6/Solution6_43.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.NonceSearchEntry.signed_inverse_correct",
+        "Cryptopals.NonceSearchEntry.separated_of_exact_order",
+        "Cryptopals.NonceSearchEntry.nonce_candidates_iff",
+        "Cryptopals.NonceSearchEntry.nonce_candidate_complete",
+        "Cryptopals.NonceSearchEntry.nonce_finite_work",
+        "Cryptopals.NonceSearchEntry.nonce_first_key",
+        "Cryptopals.NonceSearchEntry.no_bad_43"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+      "proofReceiptSha256": "ab1d539c13cf775077c6b54d3532e1261362c908dee5f64e7340eea95b27d335",
+      "wholeBadEvent": "Cryptopals.NonceSearchEntry.Bad43",
+      "emptyWholeBadEventTheorem": "Cryptopals.NonceSearchEntry.no_bad_43",
+      "nativeEvidence": "Binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "firstKeyUniquenessRequiresExactGeneratorOrder": true
+    },
+    {
+      "challenge": 44,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete ordered-record pair enumeration, signed inverse nonce/private reconstruction and correct first-key readout, with exact finite pair work.",
+      "domain": [
+        "At least one ordered pair of input record positions has equal r, an in-range positive common nonce, both signing equations and unit r and signed s-difference.",
+        "Exact generator order q, canonical private-key range and matching public observations; the client enumerates every pair rather than receiving the colliding pair as a runtime hint.",
+        "Equal signatures and nonunit differences are explicitly rejected. The whole finite enumeration has exactly n(n-1)/2 pairs and never assumes a successful chosen pair."
+      ],
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S9"
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_44.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_44.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_44.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_44.cs",
+          "entry": "Solve"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_44.py",
+        "CSharp": "CSharp/Set6/Solution6_44.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.NonceSearchEntry.pair_count",
+        "Cryptopals.NonceSearchEntry.pair_at_positions",
+        "Cryptopals.NonceSearchEntry.repeated_candidate_correct",
+        "Cryptopals.NonceSearchEntry.repeated_complete",
+        "Cryptopals.NonceSearchEntry.repeated_finite_work",
+        "Cryptopals.NonceSearchEntry.repeated_first_key",
+        "Cryptopals.NonceSearchEntry.equal_s_rejected",
+        "Cryptopals.NonceSearchEntry.nonunit_difference_rejected",
+        "Cryptopals.NonceSearchEntry.no_bad_44"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+      "proofReceiptSha256": "ab1d539c13cf775077c6b54d3532e1261362c908dee5f64e7340eea95b27d335",
+      "wholeBadEvent": "Cryptopals.NonceSearchEntry.Bad44",
+      "emptyWholeBadEventTheorem": "Cryptopals.NonceSearchEntry.no_bad_44",
+      "nativeEvidence": "Binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "firstKeyUniquenessRequiresExactGeneratorOrder": true
+    },
+    {
+      "challenge": 45,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Guarded computed r/s/inverse construction verifies for every hash, with exact zero-generator acceptance and strict rejection boundaries.",
+      "domain": [
+        "p,q>1, z<q, gcd(z,q)=1, computed r>0 and computed s coprime to q; all are visible arithmetic construction guards.",
+        "The returned computed magic pair verifies for every hash under the p+1 generator model. The zero generator accepts exactly when its first exponent is positive in the displayed lax model.",
+        "Strict signature validation rejects r=0; strict generator validation rejects 0 and p+1. No universal acceptance with a zero first exponent or arbitrary invalid z is claimed."
+      ],
+      "researchPaperIds": [
+        "P12"
+      ],
+      "specificationIds": [
+        "S9"
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_45.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_45.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_45.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_45.cs",
+          "entry": "Solve"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_45.py",
+        "CSharp": "CSharp/Set6/Solution6_45.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.DsaParameterEntry.magic_signed_equation",
+        "Cryptopals.DsaParameterEntry.magic_exponent",
+        "Cryptopals.DsaParameterEntry.complete_magic_verification",
+        "Cryptopals.DsaParameterEntry.construct_complete",
+        "Cryptopals.DsaParameterEntry.returned_magic_verifies",
+        "Cryptopals.DsaParameterEntry.zero_case_exact",
+        "Cryptopals.DsaParameterEntry.zero_r_strictly_rejected",
+        "Cryptopals.DsaParameterEntry.no_bad_45"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+      "proofReceiptSha256": "ab1d539c13cf775077c6b54d3532e1261362c908dee5f64e7340eea95b27d335",
+      "wholeBadEvent": "Cryptopals.DsaParameterEntry.Bad45",
+      "emptyWholeBadEventTheorem": "Cryptopals.DsaParameterEntry.no_bad_45",
+      "nativeEvidence": "Binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
       "nativeReferenceReleaseCheckOpen": true,
       "literalAstOrCompilerVerificationClaimed": false,
       "outsideDomainProbabilityClaimed": false,

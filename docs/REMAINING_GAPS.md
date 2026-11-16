@@ -1,6 +1,26 @@
 # Remaining work, in challenge order
 
-## Current first-40 mathematical acceptance and detailed finish plan - 2026-11-16
+## Current first-45 mathematical acceptance - 2026-11-16
+
+[F06 is accepted](CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md): complete manual
+RSA observation/readout, computed Newton prefix construction, actual 128-byte
+prefix decoding, full bounded nonce and ordered-pair enumeration, and both
+parameter cases. The exact-name queries check 156 names and 52 new theorems.
+The accepted entry union is 1827 distinct names / 274 sources, with 42 empty
+whole events and three explicit allocations under their stated laws.
+
+**First 45 rows accepted; 21 remain. Next F07 / Challenge 46.** The
+[detailed plan](MATHEMATICS_FINISH_ROUNDS.md) has 22 pending substantive rounds,
+inside seven acceptance gates/twenty parent units. Remaining working budgets
+sum to 18.5-52.5 conditional focused hours plus measured build waits. Exact
+fingerprint separation, generator order and other displayed domain premises
+are retained. Missing pure mathematics is repaired before advancement.
+All internal caps remain 2048 MiB; largest final F06 Job peak 3543.730 MiB,
+with justified 4096 MiB envelope/failure evidence. No native protocol source
+changed or ran. The combined baseline 8691 and full release remain open.
+Earlier notices below are historical.
+
+## Historical first-40 mathematical acceptance and detailed finish plan - 2026-11-16
 
 [F05 is accepted](CHALLENGE_SET5_RSA_MATHEMATICS.md): complete all-residue
 manual RSA, fixed-width byte readout, reduced-CRT/actual-Newton broadcast

@@ -1,12 +1,12 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-11-16. **23 execution rounds remain; next F06.**
+Updated 2026-11-16. **22 execution rounds remain; next F07.**
 
 This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.
 
-The 23 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F05 and ordered rows 1-40 are checked; 26 challenge rows remain. Every challenge 55-66 retains its dedicated full-result round. Numbered checkpoints belong to their round and do not create extra acceptance rounds.
+The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-45 are checked; 21 challenge rows remain. Every challenge 55-66 retains its dedicated full-result round. Numbered checkpoints belong to their round and do not create extra acceptance rounds.
 
-F05 checks 989 distinct exact names and adds 20 theorems. Its 119 fresh source/query checks include 115 previously unreceipted old probability modules. The accepted entry union has 1676 distinct names and 255 sources: 37 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Published combined baseline stays 8691 until F26.
+F06 checks 156 exact names and adds 52 theorems, including the full fixed-width byte-prefix bridge. Its ten fresh source/query checks include three previously unreceipted old sources. The accepted entry union has 1827 distinct names and 274 sources: 42 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Published combined baseline stays 8691 until F26.
 
 ## Execution and completion rules
 
@@ -21,11 +21,11 @@ F05 checks 989 distinct exact names and adds 20 theorems. Its 119 fresh source/q
 
 ## Estimate and critical path
 
-Working budget: 19.5-54.5 focused hours, summed explicitly from the 23 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.
+Working budget: 18.5-52.5 focused hours, summed explicitly from the 22 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.
 
-F06-F09 finish challenge rows 41-54; F10-F21 give 55-66 one complete mathematical round each; F22 reconciles paper/challenge errata; F23 closes supported Schoof/SEA complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory rather than re-proving it. Ordered challenge acceptance never jumps an open row.
+F07-F09 finish challenge rows 46-54; F10-F21 give 55-66 one complete mathematical round each; F22 reconciles paper/challenge errata; F23 closes supported Schoof/SEA complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory rather than re-proving it. Ordered challenge acceptance never jumps an open row.
 
-**Measured current checkpoint:** F05 retained 119 successful fresh source/query checks and all failed attempts. Largest final Windows Job peak 4670.648 MiB; all Lean internal caps were 2048 MiB. A 6144 MiB process envelope was justified by recorded 2048/3072/4096 MiB import failures. This is measured resource evidence, not an estimate for later rounds.
+**Measured current checkpoint:** F06 retained ten successful fresh source/query checks and all failed attempts. Largest final Windows Job peak 3543.730 MiB; all Lean internal caps were 2048 MiB. A 4096 MiB process envelope was justified by recorded 2048/3072 MiB import failures. The 150-name arithmetic and six-name byte-prefix receipts are separate immutable components.
 
 ## Sustained execution batches
 
@@ -33,7 +33,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 | Push | Consecutive rounds | Accepted exit |
 | --- | --- | --- |
-| B1 | F06, F07, F08, F09 | Accept complete challenge mathematics 41-54 with every full failure event and finite cap. |
+| B1 | F07, F08, F09 | Accept complete challenge mathematics 46-54 with every full failure event and finite cap; F06/41-45 is already accepted. |
 | B2 | F10, F11, F12, F13 | Accept 55-58, retaining Wang/Naito corrections, explicit H_RC4 and complete group/log readout. |
 | B3 | F14, F15, F16, F17 | Accept 59-62: both original-input curve counters, all signs, both key-selection variants and justified lattice extraction. |
 | B4 | F18, F19, F20, F21 | Accept 63-66 and all 66 ordered challenge mathematics/probability rows. |
@@ -49,7 +49,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F03](#f03) | Group exponentiation and manipulated-public-value mathematics (33-35) | R10.4e.2 | checked | accepted |
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | checked | accepted |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | checked | accepted |
-| [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | pending | 1–2 |
+| [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | checked | accepted |
 | [F07](#f07) | Complete parity and padding interval mathematics; accept 41-48 (46-48) | R10.4e.2 | pending | 1–3 |
 | [F08](#f08) | Complete MAC algebra and compression-length recovery mathematics (49-51) | R10.4e.2 | pending | 1–2 |
 | [F09](#f09) | Complete multicollision, expandable-message and diamond composition; accept 49-54 (52-54) | R10.4e.2 | pending | 1–3 |
@@ -266,12 +266,6 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F06.3:** Derive complete finite candidate sets, accepted-result soundness and existence under the stated admission; include random blinding retries, collisions or exhaustion in any claimed probability allocation.
 4. **F06.4:** Write five ordered rows with full deterministic or conditional failure claims and exact evidence, keeping library reference routes and native format interpretation visible.
 
-**Working budget:** 1–2 focused hours, conditional on accepted theory reuse. Build waiting is separate.
-
-**Principal review risk:** Parser/rounding boundaries, noninvertible denominators and nonce-candidate completeness must be visible in the returned-result theorem.
-
-**Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
-
 **Reject acceptance if:**
 
 - A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
@@ -280,6 +274,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Evidence:** `docs/benchmarks/challenge-finish-f06.json`.
 
 **Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+
+**Accepted component:** docs/benchmarks/challenge-finish-f06.json (`completeF06MathematicalDispositions`).
 
 
 ## F07
@@ -290,7 +286,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.
 
-**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`.
+**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`.
 
 **Numbered checkpoints:**
 

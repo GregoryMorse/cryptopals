@@ -14,9 +14,9 @@ A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
 The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the
-remaining challenge work into 23 ordered execution rounds inside these
+remaining challenge work into 22 ordered execution rounds inside these
 seven acceptance gates. Every challenge 55-66 has a dedicated round.
-Next substantive round: F06. Checked components retain their own receipts.
+Next substantive round: F07. Checked components retain their own receipts.
 
 ## Fixed operating rules
 
@@ -57,14 +57,14 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4e | 2 | 16.0–45.0 |
+| R10.4e | 2 | 15.0–43.0 |
 | R10.5 | 3 | 1.0–3.0 |
 | R11.1 | 3 | 0.5–1.0 |
 | R11.2 | 3 | 0.5–1.5 |
 | R11.3 | 3 | 0.5–1.5 |
 | R11.4 | 3 | 0.5–1.5 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **20** | **19.5–54.5 plus build waits** |
+| **Total** | **20** | **18.5–52.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -146,7 +146,7 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**D1 (pending):** R10.4e.2/D1: preserve first 40 accepted rows. Execute F06 for complete integer/signature readout 41-45, then F07-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing.
+**D1 (pending):** R10.4e.2/D1: preserve first 45 accepted rows. Execute F07 for complete parity and padding interval mathematics 46-48, then F08-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing.
 
 **D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
@@ -167,9 +167,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-all-43.json`.
 
-**Allowance including named repair:** 15.5–43.5 focused hours.
+**Allowance including named repair:** 14.5–41.5 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 

@@ -1,33 +1,31 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after F05 acceptance.
+Updated 2026-11-16 after F06 acceptance.
 
-**Current: F06 / R10.4e.2/D1, Challenge 41. Forty ordered mathematical
-rows are accepted; 26 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **23 pending execution rounds** inside seven acceptance gates and twenty
-parent units. Five complete challenge passes (1-40) are checked. Every
-challenge 55-66 has its own full-result round with numbered checkpoints,
-reused evidence, rejection conditions and a concrete accepted artifact.
+**Current: F07 / R10.4e.2/D1, Challenge 46. Forty-five ordered mathematical
+rows are accepted; 21 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **22 pending execution rounds** inside seven acceptance gates and twenty
+parent units. Five complete passes and the 41-45 subrange are checked.
+Every challenge 55-66 retains its own full-result round and numbered checkpoints.
 
-[F05 RSA/broadcast mathematics](CHALLENGE_SET5_RSA_MATHEMATICS.md) is accepted.
-The exact-name queries check 989 distinct names, including 20 new theorems.
-There are 119 fresh source/query checks, including 115 old probability sources
-that previously lacked exact-source receipts. The accepted entry union now
-has **1676 distinct names and 255 sources**: 37 empty whole events, one finite
-uniform token allocation and two conditional measure allocations. The RSA
-whole bound includes wrong keys and no key; IID source bytes and the published
-prime-distribution estimate remain explicit hypotheses.
+[F06 signature/integer mathematics](CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md)
+is accepted with 52 new theorems across 156 exact queried names. Ten fresh
+source/query checks include the previously unreceipted blinding and repeated
+nonce sources. The [byte-prefix bridge](CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md)
+proves the actual 128-byte verifier block, not only an integer window.
+The accepted entry union now has **1827 distinct names and 274 sources**:
+42 empty whole events, one finite-uniform token allocation and two conditional
+measure allocations. Replay-pair fingerprint separation and exact generator
+order remain explicit mathematical domain premises; no unsupported physical
+or concrete population guarantee is inferred.
 
-All Lean internal caps remain 2048 MiB. The largest final Windows Job peak
-was 4670.648 MiB, with the justified 6144 MiB envelope and all lower-cap
-failures retained. No native protocol source was changed or executed.
-The combined published baseline remains 8691 until the full fresh build.
-
-The detailed round budgets sum to **19.5-54.5 focused hours plus build waits**,
-conditional on accepted theory reuse and low confidence. This supersedes
-the optimistic 5-10-hour blanket allowance. It is a working budget, not a
-deadline or a claim that unknown new research is already priced. Every
-required new theorem gets an exact statement, bounded repair and reforecast.
+All internal Lean caps remain 2048 MiB. Largest final F06 Job peak was
+3543.730 MiB; the 4096 MiB envelope and lower-cap failures are retained.
+No native protocol source was changed or run. The combined published baseline
+remains 8691 until the full fresh build. The detailed round budgets now sum
+to **18.5-52.5 focused hours plus build waits**, conditional on accepted theory
+reuse and low confidence. This working budget is not a deadline; required new
+mathematics receives a bounded repair and reforecast at the same frontier.
 
 ## Finish campaign: seven ordered rounds
 
@@ -62,7 +60,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 19.5-54.5 focused hours conditional on
+**Forecast:** the remaining allowance is 18.5-52.5 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -84,7 +82,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **19.5-54.5 focused-hour allowance plus build waits** remains a
+The existing **18.5-52.5 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -186,7 +184,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **19.5-54.5 focused hours plus build waits**, low confidence.
+is **18.5-52.5 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -251,7 +249,7 @@ composition, followed by the final combined publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4e | 16.0–45.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
+| R10.4e | 15.0–43.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
 | R10.5 | 1.0–3.0 | Close A6e.2; asymptotics map/receipt, consistent paper/errata/cost ledgers and commit. No required paper row can be closed merely by documenting a missing proof. |
 | R11.1 | 0.5–1.0 | Complete registration manifest of roots, exact endpoints and dependency closure. Definition-only files compiled without dummy theorems; delegated drafts excluded. |
 | R11.2 | 0.5–1.5 | Unique names, no placeholders/custom axioms, consistent hashes/configuration and explicit assumptions; preflight the combined build graph before paying for it. |
@@ -286,14 +284,14 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 16.0–45.0 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 15.0–43.0 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 1.0–3.0 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1.0 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1.5 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1.5 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1.5 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1.0 | All ledgers and exact delegated handoff |
-| **Total** | **19.5–54.5 plus build waits** | Low confidence and conditional on reuse; all entry reserves retired; build waits forecast after deduplication |
+| **Total** | **18.5–52.5 plus build waits** | Low confidence and conditional on reuse; all entry reserves retired; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -305,7 +303,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4e | 16.0–45.0 | 2 | `paper-scope-all-43.json` |
+| R10.4e | 15.0–43.0 | 2 | `paper-scope-all-43.json` |
 | R10.5 | 1.0–3.0 | 3 | `curve-counter-complexity-source-checkpoint.json` |
 | R11.1 | 0.5–1.0 | 3 | `mathematics-release-registration.json` |
 | R11.2 | 0.5–1.5 | 3 | `mathematics-release-preflight.json` |
@@ -1317,7 +1315,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
   after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
   It checks round order, detailed cards, 43 paper IDs, allowance sums and
   local links plus existing input anchors and explicit exit checks. It also
-  checks all 23 pending detailed execution contracts, consecutive dependencies,
+  checks all 22 pending detailed execution contracts, consecutive dependencies,
   protected-file exclusion, per-unit budget sums and the five current
   completed probability substeps. It
   does not certify mathematical proofs or close a round. Refresh the

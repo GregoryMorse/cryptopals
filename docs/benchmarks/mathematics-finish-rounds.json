@@ -6,8 +6,8 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "The 23 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F05 and ordered rows 1-40 are checked; 26 challenge rows remain. Every challenge 55-66 retains its dedicated full-result round. Numbered checkpoints belong to their round and do not create extra acceptance rounds.",
-  "currentEvidence": "F05 checks 989 distinct exact names and adds 20 theorems. Its 119 fresh source/query checks include 115 previously unreceipted old probability modules. The accepted entry union has 1676 distinct names and 255 sources: 37 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Published combined baseline stays 8691 until F26.",
+  "countingRule": "The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-45 are checked; 21 challenge rows remain. Every challenge 55-66 retains its dedicated full-result round. Numbered checkpoints belong to their round and do not create extra acceptance rounds.",
+  "currentEvidence": "F06 checks 156 exact names and adds 52 theorems, including the full fixed-width byte-prefix bridge. Its ten fresh source/query checks include three previously unreceipted old sources. The accepted entry union has 1827 distinct names and 274 sources: 42 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Published combined baseline stays 8691 until F26.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -18,8 +18,8 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
-  "estimate": "Working budget: 19.5-54.5 focused hours, summed explicitly from the 23 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
-  "criticalPath": "F06-F09 finish challenge rows 41-54; F10-F21 give 55-66 one complete mathematical round each; F22 reconciles paper/challenge errata; F23 closes supported Schoof/SEA complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory rather than re-proving it. Ordered challenge acceptance never jumps an open row.",
+  "estimate": "Working budget: 18.5-52.5 focused hours, summed explicitly from the 22 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
+  "criticalPath": "F07-F09 finish challenge rows 46-54; F10-F21 give 55-66 one complete mathematical round each; F22 reconciles paper/challenge errata; F23 closes supported Schoof/SEA complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory rather than re-proving it. Ordered challenge acceptance never jumps an open row.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -91,10 +91,15 @@
     37,
     38,
     39,
-    40
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
   ],
-  "nextRound": "F06",
-  "remainingExecutionRounds": 23,
+  "nextRound": "F07",
+  "remainingExecutionRounds": 22,
   "reusedEvidenceSha256": {
     "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
@@ -115,7 +120,10 @@
     "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac",
     "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json": "9d1b239d15a8d4f53ceb7c0cda50cbf8e78c33ff558b3c90fc792b4f987182d2",
     "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9",
-    "docs/benchmarks/challenge-prefix-33-40.json": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf"
+    "docs/benchmarks/challenge-prefix-33-40.json": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf",
+    "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
+    "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json": "ab1d539c13cf775077c6b54d3532e1261362c908dee5f64e7340eea95b27d335",
+    "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json": "282f7820847040b58c3e6a4826141923857cb79da979b2c6cbcc865b0324e622"
   },
   "rounds": [
     {
@@ -402,7 +410,7 @@
     {
       "id": "F06",
       "title": "Integer and signature equations with complete finite selection (41-45)",
-      "status": "pending",
+      "status": "checked",
       "challenges": [
         41,
         42,
@@ -447,7 +455,11 @@
         "F06.2",
         "F06.3",
         "F06.4"
-      ]
+      ],
+      "receipt": "docs/benchmarks/challenge-finish-f06.json",
+      "receiptSha256": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
+      "acceptanceField": "completeF06MathematicalDispositions",
+      "acceptedByteBridgeReceipt": "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json"
     },
     {
       "id": "F07",
@@ -472,7 +484,10 @@
         "Accept the complete 41-48 component with manual/reference dispositions and exact source/name evidence after all earlier rows in the pass are closed."
       ],
       "inputEvidence": [
-        "docs/benchmarks/paper-scope-p1-p15.json"
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/challenge-finish-f06.json",
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+        "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -1532,21 +1547,20 @@
     }
   ],
   "provisionalFocusedHours": [
-    19.5,
-    54.5
+    18.5,
+    52.5
   ],
-  "measuredCheckpoint": "F05 retained 119 successful fresh source/query checks and all failed attempts. Largest final Windows Job peak 4670.648 MiB; all Lean internal caps were 2048 MiB. A 6144 MiB process envelope was justified by recorded 2048/3072/4096 MiB import failures. This is measured resource evidence, not an estimate for later rounds.",
+  "measuredCheckpoint": "F06 retained ten successful fresh source/query checks and all failed attempts. Largest final Windows Job peak 3543.730 MiB; all Lean internal caps were 2048 MiB. A 4096 MiB process envelope was justified by recorded 2048/3072 MiB import failures. The 150-name arithmetic and six-name byte-prefix receipts are separate immutable components.",
   "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
   "executionBatches": [
     {
       "id": "B1",
       "rounds": [
-        "F06",
         "F07",
         "F08",
         "F09"
       ],
-      "exit": "Accept complete challenge mathematics 41-54 with every full failure event and finite cap."
+      "exit": "Accept complete challenge mathematics 46-54 with every full failure event and finite cap; F06/41-45 is already accepted."
     },
     {
       "id": "B2",
