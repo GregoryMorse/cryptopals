@@ -1,5 +1,12 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**P41-R1 is checked:** [50 new observation-mathematics declarations](P256_OBSERVATION_MATH_WORK.md)
+now cover the complete raw API, full/x-only sign semantics, signed steps and
+finite certificates with exact coverage. P41-R2 signed candidate/region
+coverage and P41-R3 whole failure/work remain open. The current [plan](PURE_MATH_ROUNDS.md)
+has a 9.25-18.5 focused-hour allowance plus builds, low confidence. P41 paper
+acceptance is not claimed; preceding notices below are historical.
+
 **Current P41 review:** [233 legacy declarations](P41_LEGACY_MATH_WORK.md)
 are checked, including partial/empty-prefix binary completion. Historical
 signed recovery still needs [three explicit mathematical proof rounds](P41_PAPER_SCOPE_WORK.md):

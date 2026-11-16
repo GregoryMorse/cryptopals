@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\P256ObservationCoordinates.lean:28:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ObservationCoordinates.full_match_iff`:
+  [CharP F prime]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP F prime] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ObservationCoordinates.lean:71:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ObservationCoordinates.x_negate`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ObservationCoordinates.lean:114:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ObservationCoordinates.represented_x_match_iff`:
+  [CharP F prime]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP F prime] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ObservationCoordinates.lean:118:2: warning: Unused tactic linter: `change xCoordinate (normalize raw) = _ ↔ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

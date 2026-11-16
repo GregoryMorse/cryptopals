@@ -65,6 +65,11 @@ existing acceptance gates; they do not alter the 23 pending outer units.
 
 ### P41-R1: observable arithmetic relation
 
+**Checked:** the [50-name observation map](P256_OBSERVATION_MATH_WORK.md)
+passes source, literal-name and standard-axiom checks. Remaining reserve: zero.
+The initial 2-6-hour allowance below is retained for history. Finite scalar-
+family coverage stays explicit; R2 must derive the adaptive region coverage.
+
 **Domain:** every canonical scalar `0 <= k < n` for the proved P-256 base
 order `n`, a bounded raw point input, and the actual 52-window scalar
 function. Preserve infinity, zero scalar, signed control aliases, all reached
@@ -168,11 +173,11 @@ inside `paper-scope-p40-p41.json`. Conditional laws remain visible.
 ## Revised complete campaign
 
 There are **eight outer acceptance rounds / 23 pending units**, including
-these **three newly registered mathematical proof rounds**. The new reserve
-is **7-16 focused hours**. Adding it to the remaining reuse-based work gives
-**11.25-24.5 focused hours plus separately forecast build waits**, with low
-confidence. This is a planning allowance, not a deadline. Reforecast after
-R1; a concrete required omission must receive its own bounded statement
+these **three newly registered mathematical proof rounds**. P41-R1 is checked and its initial 2-6-hour reserve is retired. The remaining
+P41-R2/R3 reserve is **5-10 focused hours**. Adding it to the remaining
+reuse-based work gives **9.25-18.5 focused hours plus separately forecast
+build waits**, with low confidence. This is a planning allowance, not a deadline. Reforecast after
+R2; a concrete required omission must receive its own bounded statement
 before it changes scope. Retire each accepted round's reserve immediately.
 
 After R3: finish P41's exact result map, join the six papers, check the

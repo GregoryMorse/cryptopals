@@ -1,0 +1,8 @@
+{
+  "module": "AuditP41Observation",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4123.211,
+  "peakProcessMemoryMiB": 4071.117
+}

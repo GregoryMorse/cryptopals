@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T03:57:51.880389+00:00",
+  "recordedAtUtc": "2026-11-16T04:33:39.600774+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 8,
   "remainingWorkUnits": 23,
   "provisionalFocusedHours": [
-    11.25,
-    24.5
+    9.25,
+    18.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -93,8 +93,8 @@
         "docs/benchmarks/paper-scope-p37-p39.json"
       ],
       "focusedHours": [
-        7.25,
-        16.75
+        5.25,
+        10.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -167,8 +167,8 @@
           "status": "pending",
           "worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
           "focusedHours": [
-            7,
-            16
+            5,
+            10
           ],
           "initialFocusedHours": [
             7,
@@ -178,7 +178,7 @@
           "rounds": [
             {
               "id": "P41-R1",
-              "status": "pending",
+              "status": "checked",
               "focusedHours": [
                 2,
                 6
@@ -209,7 +209,10 @@
               "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
               "plannedEvidence": [
                 "docs/benchmarks/p41-observation-math-proofs.json"
-              ]
+              ],
+              "receipt": "docs/benchmarks/p41-observation-math-proofs.json",
+              "receiptSha256": "699acf3b7dc62f8be327aab85a41a5cefe601dd085e23a665490298ab940267f",
+              "acceptanceField": "completeP41R1"
             },
             {
               "id": "P41-R2",
@@ -1280,7 +1283,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4d.2/P3",
-  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.",
+  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1339,7 +1342,7 @@
     {
       "id": "P3",
       "status": "pending",
-      "action": "R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.",
+      "action": "R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.",
       "checkedComponent": {
         "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
         "sha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
@@ -1350,6 +1353,11 @@
           "receipt": "docs/benchmarks/p41-legacy-math-proofs.json",
           "sha256": "f216d4c17248cc95face98d8112a762fc5d0f6e28e9a0a926d83a362697d90ff",
           "acceptanceField": "completeP41LegacyComponent"
+        },
+        {
+          "receipt": "docs/benchmarks/p41-observation-math-proofs.json",
+          "sha256": "699acf3b7dc62f8be327aab85a41a5cefe601dd085e23a665490298ab940267f",
+          "acceptanceField": "completeP41R1"
         }
       ]
     }
@@ -2559,7 +2567,7 @@
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
     "currentTask": "R10.4d.2/P3",
-    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions, including three registered historical-recovery mathematical proof rounds with fifteen detailed actions inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
+    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. Of the three registered historical-recovery proof rounds, P41-R1 is checked; P41-R2/R3 and ten detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
       "R10.4e",

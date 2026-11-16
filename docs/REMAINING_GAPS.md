@@ -1,6 +1,26 @@
 # Remaining work, in challenge order
 
-## Current P41 mathematical review and complete execution plan - 2026-11-16
+## Current P41-R1 acceptance - 2026-11-16
+
+[P41-R1 passes](P256_OBSERVATION_MATH_WORK.md): **50 new declarations**,
+three source checks without diagnostics, and a joined standard-axiom audit
+cover the actual raw API normalization, full/x-only comparison, exact sign
+ambiguity, known-log response equality, signed transitions and finite
+certificate checks. Rejection and infinity stay distinct; flags and local
+field errors do not imply observable failure. A finite certificate retains
+its exact scalar-family coverage guard.
+
+**Next: P41-R2**, the actual signed candidate controller, initial/leading-zero
+alternatives and derived region coverage; then P41-R3, whole failure/work.
+Eight outer acceptance rounds and 23 pending units remain, including **two
+internal proof rounds / ten detailed repair actions**. The remaining reserve
+is 5-10 focused hours; total allowance is **9.25-18.5 focused hours plus build
+waits**, low confidence. The [complete plan](PURE_MATH_ROUNDS.md) and generated
+[agent instructions](PURE_MATH_EXECUTION.md) agree. P41, A6e.2 and the full
+goal remain open; published combined baseline stays 8,691. Older notices
+below are historical where superseded by this acceptance.
+
+## Historical P41 review and complete execution plan - 2026-11-16
 
 The [233-name P41 legacy component](P41_LEGACY_MATH_WORK.md) passes four
 fresh source checks and an exact standard-axiom query. The existing binary

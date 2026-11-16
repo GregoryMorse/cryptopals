@@ -1,0 +1,42 @@
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:28:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ScalarObservation.full_agreement_iff`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:39:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ScalarObservation.rejected_never_full_agrees`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:42:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ScalarObservation.rejected_never_x_agrees`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:45:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ScalarObservation.returned_infinity_full_agrees`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:49:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256ScalarObservation.returned_infinity_x_agrees`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:110:2: error: Type mismatch: After simplification, term
+  congrArg some represented
+ has type
+  @Eq (Option (Option (F × F))) (some (SchoofProjective.affine (imported output)))
+    (some (AffinePointArithmetic.encode (↑scalar • P)))
+but is expected to have type
+  @Eq (Option (AffinePointArithmetic.Raw F)) (some (P256ObservationCoordinates.normalize output))
+    (some (AffinePointArithmetic.encode (↑scalar • P)))
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:137:62: error: failed to synthesize
+  Decidable (unpack 0 = P256ScalarZero.zeroScalar)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

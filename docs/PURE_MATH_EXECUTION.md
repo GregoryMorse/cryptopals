@@ -8,7 +8,7 @@ including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
 **8 acceptance rounds / 23 pending units / 69 ordered actions.**
-**Included proof repairs: 3 internal rounds / 15 additional detailed actions.**
+**Included proof repairs: 2 internal rounds / 10 additional detailed actions.**
 **Start at R10.4d.2/P3.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
@@ -52,7 +52,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 2 | 7.50–17.00 |
+| R10.4d | 2 | 5.50–11.00 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **23** | **11.25–24.5 plus build waits** |
+| **Total** | **23** | **9.25–18.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,7 +72,7 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions, including three registered historical-recovery mathematical proof rounds with fifteen detailed actions inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
+Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. Of the three registered historical-recovery proof rounds, P41-R1 is checked; P41-R2/R3 and ten detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
 
 The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
@@ -147,7 +147,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
 
-**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.
+**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.
 
 Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
@@ -174,7 +174,7 @@ Remaining reserve: 0–0 focused hours, included above.
 
 **Dependency:** `docs/benchmarks/paper-scope-p37-p39.json`.
 
-**Allowance including named repair:** 7.25–16.75 focused hours.
+**Allowance including named repair:** 5.25–10.75 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`.
 
@@ -187,26 +187,16 @@ Remaining reserve: 0–0 focused hours, included above.
 - Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate.
 - Complete the required historical observation, signed-candidate/prefix and whole-failure mathematics in P41-R1 through P41-R3, without relabelling missing mathematics as a native-only handoff.
 
-**Remaining repair P41-R (pending):** 7–16 hours are included above; checked rounds are retired.
+**Remaining repair P41-R (pending):** 5–10 hours are included above; checked rounds are retired.
 Exact domains, proof route and exit evidence: [docs/P41_PAPER_SCOPE_WORK.md](P41_PAPER_SCOPE_WORK.md).
 
 | Internal packet | State | Required statement | Initial hours |
 | --- | --- | --- | ---: |
-| P41-R1 | pending | For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement. | 2–6 |
+| P41-R1 | checked | For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement. | 2–6 |
 | P41-R2 | pending | For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton. | 3–6 |
 | P41-R3 | pending | For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate. | 2–4 |
 
-**P41-R1: concrete remaining repair steps**
-
-1. Reuse the exact carry, word, point, scalar and base-order receipts; extract the actual raw-function and geometric-check signatures and all zero, infinity and range guards before defining any new observation relation.
-2. Define mathematical raw-output comparison, including invalid raw coordinates, zero and infinity; prove its normalization and represented-group meaning on the exact admitted domain without assuming vulnerable outputs are correct.
-3. Compose signed table selection, zero digits and actual raw transitions using checked source arithmetic; preserve the vulnerable result separately from a reference-correctness check and retain every reached word bound.
-4. Establish the precise candidate-observation implication consumed by the signed controller; if a deterministic implication fails, retain its counterexample and false-positive event rather than assuming early errors never cancel.
-5. Source-check and audit every new declaration, then publish the exact observation domain and all residual population or protocol-interpretation premises; commit this complete mathematical component before advancing.
-
-**Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
-
-**Planned repair evidence:** `docs/benchmarks/p41-observation-math-proofs.json`.
+Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p41-observation-math-proofs.json).
 
 **P41-R2: concrete remaining repair steps**
 

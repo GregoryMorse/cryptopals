@@ -1,0 +1,8 @@
+{
+  "module": "P256ObservationCertificate",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4103.652,
+  "peakProcessMemoryMiB": 4051.941
+}

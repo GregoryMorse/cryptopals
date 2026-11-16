@@ -1,0 +1,8 @@
+{
+  "module": "P256ObservationCoordinates",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4118.133,
+  "peakProcessMemoryMiB": 4065.914
+}

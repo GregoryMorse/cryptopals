@@ -1,0 +1,874 @@
+{
+  "modules": [
+    "P256ObservationCoordinates",
+    "P256ScalarObservation",
+    "P256ObservationCertificate"
+  ],
+  "auditModule": "AuditP41Observation",
+  "theoremNames": [
+    "Cryptopals.P256ObservationCoordinates.full_match_iff",
+    "Cryptopals.P256ObservationCoordinates.full_match_group_iff",
+    "Cryptopals.P256ObservationCoordinates.normalize_infinity_iff",
+    "Cryptopals.P256ObservationCoordinates.normalize_finite",
+    "Cryptopals.P256ObservationCoordinates.raw_infinity_matches",
+    "Cryptopals.P256ObservationCoordinates.invalid_representation_does_not_match",
+    "Cryptopals.P256ObservationCoordinates.full_match_implies_x_match",
+    "Cryptopals.P256ObservationCoordinates.x_negate",
+    "Cryptopals.P256ObservationCoordinates.encoded_x_negate",
+    "Cryptopals.P256ObservationCoordinates.encoded_x_equal_iff",
+    "Cryptopals.P256ObservationCoordinates.represented_x_match_iff",
+    "Cryptopals.P256ObservationCoordinates.represented_full_match_iff",
+    "Cryptopals.P256ObservationCoordinates.negative_is_x_indistinguishable",
+    "Cryptopals.P256ObservationCoordinates.nontrivial_negative_fails_full_match",
+    "Cryptopals.P256ScalarObservation.full_agreement_iff",
+    "Cryptopals.P256ScalarObservation.full_implies_x_agreement",
+    "Cryptopals.P256ScalarObservation.rejected_never_full_agrees",
+    "Cryptopals.P256ScalarObservation.rejected_never_x_agrees",
+    "Cryptopals.P256ScalarObservation.returned_infinity_full_agrees",
+    "Cryptopals.P256ScalarObservation.returned_infinity_x_agrees",
+    "Cryptopals.P256ScalarObservation.normalized_run_exact",
+    "Cryptopals.P256ScalarObservation.normalized_run_rejection_iff",
+    "Cryptopals.P256ScalarObservation.full_run_agreement_iff",
+    "Cryptopals.P256ScalarObservation.x_run_agreement_iff",
+    "Cryptopals.P256ScalarObservation.finite_x_comparison_ignores_ordinate",
+    "Cryptopals.P256ScalarObservation.finite_full_comparison_detects_ordinate",
+    "Cryptopals.P256ScalarObservation.known_log_expected_value",
+    "Cryptopals.P256ScalarObservation.known_log_full_comparison_exact",
+    "Cryptopals.P256ScalarObservation.known_log_x_comparison_exact",
+    "Cryptopals.P256ScalarObservation.checked_full_agreement",
+    "Cryptopals.P256ScalarObservation.checked_x_agreement",
+    "Cryptopals.P256ScalarObservation.observed_full_failure_requires_failed_check",
+    "Cryptopals.P256ScalarObservation.scalar_zero_normalizes_to_infinity",
+    "Cryptopals.P256ScalarObservation.infinity_input_normalizes_to_infinity",
+    "Cryptopals.P256ScalarObservation.known_log_full_observation",
+    "Cryptopals.P256ScalarObservation.checked_signed_step_observation",
+    "Cryptopals.P256ObservationCertificate.normalize_equal_of_residues",
+    "Cryptopals.P256ObservationCertificate.subtraction_ordinate_normalizes_identically",
+    "Cryptopals.P256ObservationCertificate.triggered_subtraction_need_not_change_observation",
+    "Cryptopals.P256ObservationCertificate.divergent_infinity_ordinate_is_unobservable",
+    "Cryptopals.P256ObservationCertificate.check_pattern_iff",
+    "Cryptopals.P256ObservationCertificate.survivor_membership_iff",
+    "Cryptopals.P256ObservationCertificate.checked_pattern_retains_actual_label",
+    "Cryptopals.P256ObservationCertificate.accepted_response_excludes_certified_false_label",
+    "Cryptopals.P256ObservationCertificate.rejected_response_excludes_certified_true_label",
+    "Cryptopals.P256ObservationCertificate.shared_full_response_eq_simulation",
+    "Cryptopals.P256ObservationCertificate.shared_x_response_eq_simulation",
+    "Cryptopals.P256ObservationCertificate.probe_scalar_domain",
+    "Cryptopals.P256ObservationCertificate.full_checked_pattern_retains_actual_label",
+    "Cryptopals.P256ObservationCertificate.x_checked_pattern_retains_actual_label"
+  ],
+  "declarationModules": {
+    "Cryptopals.P256ObservationCoordinates.full_match_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.full_match_group_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.normalize_infinity_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.normalize_finite": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.raw_infinity_matches": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.invalid_representation_does_not_match": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.full_match_implies_x_match": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.x_negate": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.encoded_x_negate": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.encoded_x_equal_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.represented_x_match_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.represented_full_match_iff": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.negative_is_x_indistinguishable": "P256ObservationCoordinates",
+    "Cryptopals.P256ObservationCoordinates.nontrivial_negative_fails_full_match": "P256ObservationCoordinates",
+    "Cryptopals.P256ScalarObservation.full_agreement_iff": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.full_implies_x_agreement": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.rejected_never_full_agrees": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.rejected_never_x_agrees": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.returned_infinity_full_agrees": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.returned_infinity_x_agrees": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.normalized_run_exact": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.normalized_run_rejection_iff": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.full_run_agreement_iff": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.x_run_agreement_iff": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.finite_x_comparison_ignores_ordinate": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.finite_full_comparison_detects_ordinate": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.known_log_expected_value": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.known_log_full_comparison_exact": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.known_log_x_comparison_exact": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.checked_full_agreement": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.checked_x_agreement": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.observed_full_failure_requires_failed_check": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.scalar_zero_normalizes_to_infinity": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.infinity_input_normalizes_to_infinity": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.known_log_full_observation": "P256ScalarObservation",
+    "Cryptopals.P256ScalarObservation.checked_signed_step_observation": "P256ScalarObservation",
+    "Cryptopals.P256ObservationCertificate.normalize_equal_of_residues": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.subtraction_ordinate_normalizes_identically": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.triggered_subtraction_need_not_change_observation": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.divergent_infinity_ordinate_is_unobservable": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.check_pattern_iff": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.survivor_membership_iff": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.checked_pattern_retains_actual_label": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.accepted_response_excludes_certified_false_label": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.rejected_response_excludes_certified_true_label": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.shared_full_response_eq_simulation": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.shared_x_response_eq_simulation": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.probe_scalar_domain": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.full_checked_pattern_retains_actual_label": "P256ObservationCertificate",
+    "Cryptopals.P256ObservationCertificate.x_checked_pattern_retains_actual_label": "P256ObservationCertificate"
+  },
+  "sourceSha256": {
+    "lean/AuditP41Observation.lean": "4c8e26a6d5f2c96f3ef920c6daa99c8e0d3c3f5d5adad3c17eb7432a0c6746c8",
+    "lean/P256ObservationCoordinates.lean": "565611aade1c113549e40fef4a24c8d5a64d89e23b6dc7203f6457aeb6de73f0",
+    "lean/P256ScalarGroupPrimitives.lean": "1d6351a4886fd29ad694c90870ff58652ce83a1de9e8cdef4a1813be70f98a3e",
+    "lean/P256ScalarRaw.lean": "f76b7aa167f0b127d2fa46688bbe60306676e7a3b2d7f3fbf2c1bb871634bad7",
+    "lean/P256ScalarSource.lean": "698c723b16eb949bf61ec46c9cd7e5cdeff97fe6c7c91726b10e2abf69da96d8",
+    "lean/P256ScalarAlgebra.lean": "1d2d3b02c4e653d652ea5e813483ddda72c7d5d3a68d01c48b5cc82137376e89",
+    "lean/P256WindowBooth.lean": "682ab5d38f376134b5815c025b2f2195ff2a0657388369e2a05079621ec6373f",
+    "lean/P256WindowWords.lean": "c26d2af4530551b621e63772e8618d0c0c6e5b4323a45003151848fde9218c18",
+    "lean/P256WindowArithmetic.lean": "79b0bb7f63bd33f903b128433e42147bd7e09ac5812f0bdbae85228f660d5c5b",
+    "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+    "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/P256ScalarSelection.lean": "7d94ce795b7b8ac2c5d761d8e97fbad22e2ed35c5198fcba80e610e13877c1ff",
+    "lean/P256SelectTable.lean": "c29664aa5adeb6afc464429dc935932152c11d9d0cf08fd6b6ae683e1cc08656",
+    "lean/P256SelectComplete.lean": "8269324f3960ecbfb20155b7380fe924b9aff428084aa47d3804b3f2e6b186d9",
+    "lean/P256SelectStores.lean": "b4771612b1fa865b13942f716ba5ac1d7c420913d0e17900536ccaacf1cbb6bc",
+    "lean/P256SelectLoop.lean": "59f960c1746dda147a43efede23e5b88980b5734cb3dbbdf98eecf7862a65287",
+    "lean/P256SelectStep.lean": "c177b77a084cbf9a7de1f10102457b70e4a38f4803f98386f55844bca7d2eb31",
+    "lean/P256SelectHeader.lean": "70fce24b623b2a5e5cc30fa99aff0d12153fe05d0ad1c54b820e459a701666b9",
+    "lean/P256SelectInvariant.lean": "68738e437d51de8b1cc89cec8fd457738dc630e59259bf25c9a1205cde81ec17",
+    "lean/P256SelectProgram.lean": "591252e7faf62d3b257d5688bf3da497cd28c691766e309fc704ae55d6b1b27d",
+    "lean/P256SelectMachine.lean": "5cedb20e5bd18ee3117ed495e9058a595755476704e2a56e67c3f827a93d084a",
+    "lean/P256SelectLane.lean": "cd39bdbac8afc78cdcbdcf269e3084930830882b204e3159e68dec18f7a77434",
+    "lean/P256SimdLane.lean": "875ce9657598088f5056e08d5e7d78ba9b5abd5c5083d51016bff8b77891335e",
+    "lean/P256VectorCopy.lean": "42ea03561fa07cf060c10ecc4cd0bfc48bb02d35e2c3c55cfd03158c5cbc3a11",
+    "lean/P256PointTransfers.lean": "898894710411356a29f5a61dba21bd571d4a3f7e861d47c15087cc0331050d8e",
+    "lean/P256PointCalls.lean": "390864524e2727d2bafccd628b831ca98ed36c0700be920ab16f5117d4e12035",
+    "lean/P256RawPointOps.lean": "70b63326739ac395c6f3216c44be4c6040b28d62cff6d8c9e35b21bba70c6313",
+    "lean/P256PointAlgebra.lean": "2a57d8b900676f1432aa467da14682308e9166ab05bbde4a858a0f56d5b95741",
+    "lean/P256PointPrimitiveAPI.lean": "96aabe1d7628c385eca29e3ec59794eb6b2088190282c0cbac28875a4559e560",
+    "lean/P256InlineCorrect.lean": "9eb57b9a4679a604d5c69f80204ff0c68f80119bb723024e0aa0397f64e8ddf3",
+    "lean/P256InlineLimb.lean": "d8264b9f95eb85c1dfec7e39c6e2040f26b0d285202c3d7022ecf44fd99297e9",
+    "lean/P256InlinePrograms.lean": "a0d81facf2d7b5a3725b876a79382eb816a09707ffbdd7523e566a335d52074d",
+    "lean/WordRegisterMachine.lean": "c97380e74461a900e156f5b1c579fdc569669fcd58dbecba8609793be5af5db4",
+    "lean/WordMultiplyAccumulate.lean": "16fb64ed858009f8cfcc88861c5ef7e1908be8768ec46dc191d40baf87b7f4de",
+    "lean/WordRegisterSelectReuse.lean": "9a65b53939c048fece5c2b35f2b666a2c9ca121b4ba49ef42b502f27b038f648",
+    "lean/P256InternalMulTail.lean": "85cd90f7414eb7d365dff7a554c603aad17e749af9fa6dab9588b47bc0ced374",
+    "lean/P256InternalMulFolds.lean": "b12d00b631f518a67bfe1e302f2570b8a7e285d706d799de01954ec196809917",
+    "lean/P256InternalMulProduct.lean": "561d76469e321d6cacde43f849a1efac1c5b24db21150a327cc6218d04c2fc4f",
+    "lean/P256InternalMulRowArithmetic.lean": "61b8cf0ec85728a716482f0781213a2bfb8ced97bdd193b4404e7c3b7276d08e",
+    "lean/P256InternalMulRows.lean": "b96ee0c4cb0732b8a706e7397b918ccf5c4dbf210ca4ebc75ec3fc014994db84",
+    "lean/P256InternalMulProgram.lean": "3440e0c3e9df13cea336c790554a216a45786eac994210161c1552c22bdd6a64",
+    "lean/WordRegisterMac.lean": "54f3a21f504f11541aca1304514215be69902226adc087453cd41dffa75be4c8",
+    "lean/P256MontgomeryProduct.lean": "7b30891d12cde89eabdb4988f9d3b7aa68f253450363b3ca5272c9840301569d",
+    "lean/P256MontgomeryFinish.lean": "8cd48c212685ecff371f9d59006983173d47e11cc501d4b085bb338bbb21c9ce",
+    "lean/P256MontgomeryFold.lean": "80ec9b6c0d0ebeb6e9b9c4fe846fe24ea0563c7247899100cf82db6c5dfdf7f3",
+    "lean/LimbSourceLayout.lean": "e7569826c96a44d582f9922223862c82d2450ded449cb954a302b0fbf9bca223",
+    "lean/LimbArrayLoops.lean": "f2e85fcf1907d3ce7d41a277c941d331ade6f3fd8954376f2c83fda17a19edd5",
+    "lean/LimbWordArithmetic.lean": "d3013bb70b1513621e5803c93d0ccb645f0a1c8d335fb2136dbc84f878fa4d7f",
+    "lean/WordMontgomeryReduction.lean": "340deb1a871b34f39cf019e5c59e336b8bb6a917c146e911ac60e307ce6ea6dd",
+    "lean/WordStateIteration.lean": "19d037dfb1e2ebd43cebbff8fa2c9f0162f64f7b1f29316ec1f841ddbdc41c3a",
+    "lean/WordMontgomerySelector.lean": "0216a1b5f14c4471fbb3dd23eafcefe58846af938efbecccb0d1f2ef7f11b796",
+    "lean/WordMontgomeryHigh.lean": "816c7a7260fcfb0dbaa7e8a82f29fc4acb610b1e937a5c427e27a4e990815c1c",
+    "lean/WordSchoolbookProduct.lean": "960a10e7e92a45a47bdddda5c2065bb612d213134fd3a0622160005f92ef120f",
+    "lean/WordRegisterFold.lean": "6a3c3e650daecf7ca4d1d055e51c7950662f79b002f8648414662467cca0bbd1",
+    "lean/WordRegisterFrame.lean": "9936be2cb8897cd3b50e5f7640a1c2dfe083abe4375b5a8ddc0c50c4e348d571",
+    "lean/WordRegisterSubtract.lean": "e341e918ef517f1363527ae6c39758764dc761dd3408d76adbafde0f83b62352",
+    "lean/WordRegisterViews.lean": "c7950e124884edaf21b2951bb355767157856f50ec8d5747274c7e7d0824c7c1",
+    "lean/WordRegisterRenaming.lean": "18bad1fba86ce96b49863957154ef0d720075bc08394f8fd56a4a6d45dc3f8f9",
+    "lean/WordSquareCrosses.lean": "cf1b1c2c276d62540efd50e47c1c4836c091bf1de1ed6c0e8200a2972f1c6e19",
+    "lean/P256RawAddition.lean": "c9a06aa9b2c342c4e163787847652e47ca8fc4ec15eb0a59b2c6226e5a4d6579",
+    "lean/WordRawSelector.lean": "992418430486d2d94f89330bcc9f10015d9272010f67b0cb2ecb0886986cf13d",
+    "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+    "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+    "lean/P256InternalMulCorrect.lean": "ff4b6288fb0ef2842d2b473eb38a5e5820ce3cc43cef92175ce284bfee1f5cde",
+    "lean/P256InternalMulReduction.lean": "282184cea093a928ef0acadf5f7bdd80a0410ce6e8cac8df36fc520c2edd1712",
+    "lean/WordRegisterBounds.lean": "3beadfb5937243990e73da5ca25dd96f027ae77afd37542c2e2e82c59e28776d",
+    "lean/P256MontgomeryBoundary.lean": "2564e7e7abf0d984a68685dab0d819be9d17a682d3292d167d6151f6288be8af",
+    "lean/P256HalfLimb.lean": "2c5093af1b9e4caee4b750bded3523ed05f02dcbfc12a642881af13c183ec887",
+    "lean/P256HalfProgram.lean": "6a30097f110fe535bf02f6d31b1f9a37f1a279e8c67a150b2c0aa6901ee7554e",
+    "lean/WordRegisterControl.lean": "da444ce887c3aa3b7d0a21732fe5dffa8ff4d25c4cfe056d2410eee98a79a6c8",
+    "lean/P256HalfWords.lean": "ec4266978f05a6d50a9fd89652e40b5a0ee20d66880df8647b82313586ab016b",
+    "lean/P256NegLimb.lean": "12063beccc9ab3c390229815fd191ea083bb2be2a6f5ca357b3422c62bd5535f",
+    "lean/P256NegProgram.lean": "f417e8276bb27802815501a2e722872e7ebd5e41cd8cf591f55e2baecb3767c5",
+    "lean/P256SubLimb.lean": "37ff65c8f13cbf292513220ed8588ca03341167837d6ef02675a069c319860e9",
+    "lean/P256SubProgram.lean": "d9252fa04ae6efb5cb77015c9492121f67b742b5f2869c2c2ae7dcf9be22c9eb",
+    "lean/P256RawSubtractionWords.lean": "14250cd2cb3b7d6f12d9656e9cf4f13bdb7b983b537034af2e87dd6f6ab5cf95",
+    "lean/P256RawSubtraction.lean": "7eda47129ff11479be502191dea90493aab6f14fe9763abf724cc6685485311a",
+    "lean/LimbSubtractionCompletion.lean": "9614cd79d4d7c2a0589e7a329e358ef277e98ac23b00939024393e3751f466f8",
+    "lean/P256SquareCorrect.lean": "7681b4af40770de59ff04128227e500e5b391e296be49a8e30006b2e60b476b8",
+    "lean/P256SquareSource.lean": "756e82fe83c699841a9157fb0a5c90c7808a5f55d20d68ec06636d1088be3a15",
+    "lean/P256SquareReductions.lean": "d356bea59a8d800424a643fd4bb351408de0f17075fad4d15e163faae8ef2dfd",
+    "lean/P256SquareProducts.lean": "8db44785c6fab9aa38af0ff8878d629753658de3efb9af2f7e2216d5199af68a",
+    "lean/P256SquareDiagonalPrograms.lean": "671fef98db2dc191a6a20dab07330939500466ba8ea3e4e0eb878d6bdf1822a4",
+    "lean/P256SquareCrossPrograms.lean": "95c42b2c65a721c8f9f8db206af662c5f8bf5778618172d90321ce949f70e471",
+    "lean/P256InternalSquareProgram.lean": "9d5f861bcdafd07c625abb5895ef5ee2963adf9cc8aec254c11c4c21030e6943",
+    "lean/P256PublicSquareProgram.lean": "22e308b411d7ac88ef35967d1af89131bb1399300b732b745e12bae9395125f8",
+    "lean/WordRegisterDiagonal.lean": "9e8c908806f1e6669caa3ac613a0319a8d5b972d4e419fe439772aa7afdd4322",
+    "lean/WordSquareDiagonal.lean": "b099f42694691e1c0f62fead5ca18a1bc41495d695e81c847a56f9b493915ed6",
+    "lean/WordSquareDouble.lean": "6e2bad30bbb94f60a889f8daf76c0342704f704e2a8b332168b4da96928ab4b0",
+    "lean/P256SquareDoublePrograms.lean": "ef8cab4dc9841455053107575a99cbc65d2885efd2e87e15ea6e0e3a7908d836",
+    "lean/P256SquareRenamings.lean": "e37f0b398afe305730a207d5333708e4487ca81e811a634a9284ab6f4624067f",
+    "lean/P256SquareTails.lean": "b8a935267088a700f1223a137d20d9889df8a9f7c735b92c8052ea66a40cf4be",
+    "lean/P256PointSchedule.lean": "9c18d116a6933fd5f4ba437c6167a48e962160b50f22a803db96811b4ab86f26",
+    "lean/P256TableLayout.lean": "863bcb8162dedbf72390207ea0a07460e2c1d678ad74836c5f160276a3fc90de",
+    "lean/P256TableRaw.lean": "e21729300c9c6bc6566c0057ffecffec05d9e520fdb0bd8bb054ae5254677fcc",
+    "lean/P256TableSource.lean": "e5ba4d9778baa5d4016ea23c984e3691629ddf584e195b626526932974d23877",
+    "lean/P256TableProgram.lean": "a3eb9923eafaa2ef6f357532efb5439f0a2f7b7e64e2b99bc43c16b03bb7057c",
+    "lean/P256TableMachine.lean": "5b580a808fa582b34f6f6ce49d7173a6daed05fac13d31630b1374ac74fa0d48",
+    "lean/P256TableAlgebra.lean": "96b63fe141240af01ae21b316d7034a751d95e4c50ba8ed0a1f0fa49c693de1f",
+    "lean/P256PointScheduleBounds.lean": "b1d43c30ce5d2fa4ab753449d40a753a4da8b2ce588918bf8f96a9bafaed29eb",
+    "lean/P256AddCorrect.lean": "d39aa4493008674e5d89266b6ca884ba8712c201b1420795daa913f7cadf30ff",
+    "lean/P256AddSource.lean": "c77b9ec73276fb0b021fcf5d78e74ac4339d6e9e090368bb15068a37c52df0b8",
+    "lean/P256AddProgram.lean": "a4049d33f404d711bdf672e9562b1dd53b77e5ced5545dc40bb1511952deefde",
+    "lean/P256AddAlgebra.lean": "eaea5565e8778748888d18e5c6fcea2182ed4ef81c87e48269bbc2ee5e387e2e",
+    "lean/P256AddGeometry.lean": "fb5402ce5bd189e9b0bebe14d1600e32b8fb7580f7032cae70027226b2a5b717",
+    "lean/P256AddField.lean": "c01266f3fb1f02981866f9ddd6680367874359641a0b6ad10b6cfdeee4cfcd45",
+    "lean/P256AddRaw.lean": "0773aaccd1b5477289e99e964365c4d7d87569adeaf406fe589ca818c3d14ee3",
+    "lean/P256DoubleField.lean": "2c46529469e23445b49f1686835698846bce76de193e846b614bd9009336b04d",
+    "lean/P256FieldPrimitives.lean": "3cba0bcc05fad61817b4bdc898054d4caa65a6a51f6029141bff84aa8d47def2",
+    "lean/P256DoubleGeometry.lean": "8e41a7b03063e821cae67924fee20707d916ab26df719bee64bf8b25ce559da2",
+    "lean/JacobianGroupArithmetic.lean": "36a9e29cd6c1170de5bc85e0535982830394f315620dffbe224a39892794055b",
+    "lean/SchoofProjective.lean": "e652d50308e8ab3006ac3cfbf719bceae805c125585f5c43eda7bb3b3b0a165c",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/P256DoublePrefixes.lean": "584eb3e18a70624e440eabe67b74f0c4362ce50e3fe7e49ab98d49032f4210fb",
+    "lean/P256DoubleSource.lean": "433b5240a324b65104ee1667a398ecd021c2e4a5c77686a40419f5df2ee76880",
+    "lean/P256DoubleProgram.lean": "e889f03bafc37cd0a12ca42bd899568b7ae1ea6964e3fa912103ac09dab7ec0e",
+    "lean/P256DoubleCorrect.lean": "d9ec0e1ab2cf1780aaf5c0f747088807727e849d8e8c437a5520465e44280ff7",
+    "lean/P256FieldPrime.lean": "05b2cdc67adca862a3dc7049898841bca07d8b688bfbf4658cc54f890b821559",
+    "lean/P256TableComplete.lean": "df277c14cb1ab2628b0e67eea73b5bf037b6e427d7e12d4de620df00af343d6d",
+    "lean/P256TableGroup.lean": "1195096c7929bac04d9483b199103d936eb0e5bba746377de1b36e48285652bb",
+    "lean/P256TableGroupStep.lean": "7cbbd32e2601c6233abc9e6cf694185e9c86fa9e553def1d58bea37f1742ddbf",
+    "lean/P256TableRange.lean": "9b448cb7f3f725fdf788aeb3c2b0a17e0ca0ec9d84978328d78eb67b782a9718",
+    "lean/P256TableOrder.lean": "4d4719977c60daa667f32f6780d0fff292c76ea4f295cc7ad913f329be4a7514",
+    "lean/JacobianRepresentedDomain.lean": "710d21fda03000aea8932729397452cb5769f392f2433d2a8d7bf38faf1c9bc8",
+    "lean/P256AddGroup.lean": "0c33e979d329d8f0695ed871999fa6ef05ccc40ee46bbbcf014336ee4f59a33d",
+    "lean/P256TableArrayBounds.lean": "5b3a0bcca56ba79c67d7d2a43cbe13a6ee7f3418a4bb6c0be12eccf81a5954da",
+    "lean/P256TableArray.lean": "24bd679cfea7255bcfd54c5f0425cb6dc142ccaca9acb5469c6c49fbe05dfb45",
+    "lean/P256StandaloneNegRaw.lean": "f879af50d0addf5f8e64a91f0abb9321be195971bf066e55ca9c1754060ded77",
+    "lean/P256StandaloneNegProgram.lean": "d72fa9e00c3bbd47aa7caaaf1a7893db49731aee544c30bc30a09cd431f3a227",
+    "lean/P256StandaloneNegMachine.lean": "53c785ab59ac11e33befd16e726cce38eccad07b55d1b1ce6530c9d35454487f",
+    "lean/P256MoveCorrect.lean": "fc23b80bf67e6ecc2a89255a1b23f2d6eca1a7b23a30eddf04df4e759146b54a",
+    "lean/P256MoveProgram.lean": "c7c08fba5e08a7185a0f12b6b6391c78df09f69621c5aafbe2a1b25d9231816e",
+    "lean/P256MoveMachine.lean": "d04b715a1072be8233f326e4f7b65b30981ad31a8e2dd46183eea298f66cc5be",
+    "lean/P256StandaloneNegField.lean": "3e13fcf7a37f2430502a5c9997d8f05b213dc81d0e30667bdd514b5299ad3fb7",
+    "lean/P256ScalarObservation.lean": "a7057d0026351b45b688b5e7407593bf7fd30f0128878f5f8648cdd8612eb7ab",
+    "lean/P256ScalarGroupComplete.lean": "bb76301927be0e01bc98f3a2fe0a06ee1671ea680934b4e48050998dd7e065e9",
+    "lean/P256ScalarGroupLoop.lean": "229652400372d382263d34370dde5a7054eea3284b789013e3c9e505c28ba228",
+    "lean/P256ScalarStepDomain.lean": "cf6ae0011f404da771263174086b42eec55c5e8d4a1b76c24d26de70c97dab29",
+    "lean/P256ScalarGeometry.lean": "5fb0750ed413bac4a4c0ebb68c1294a910a8a1e1a70f3a77581bf67fe6938673",
+    "lean/P256ScalarIntegerBounds.lean": "46ba4189084cccad6857ae1b67f8490892719a8b5826635faf8dbbe9febfe4b0",
+    "lean/P256ScalarAbstractGroup.lean": "30310d03f62818c9d7cdb457af57a503bfe17bdffd4fb5d28e97162ee401042c",
+    "lean/P256ScalarCoefficientLoop.lean": "933f0ae66c40b68763fe6368806b38016b8843e9bccbaa5e6fe777f4654cbd7f",
+    "lean/P256ScalarCoefficientStep.lean": "076e5251a21dcf7edb285432fe042faaca6002a00ab3b55e1c44ca12946dac60",
+    "lean/P256ScalarHorner.lean": "36f8d4b184e17a9607dd39e5d01252078bc849e2c004003726e8b8dfce3601f8",
+    "lean/P256ScalarFlags.lean": "99a66be0640f862eb9e92b4237032c5d6b55445764c915be2d582c0cd7764026",
+    "lean/P256ScalarTableLookup.lean": "c54f292d8aea3b47c772b6f730b25e884dcf70cc661a05ccc93fe965c26edfc3",
+    "lean/P256ScalarTableGroup.lean": "4d9ca152691af6a1b2b1e728bb8a994841fbc6f881cc003f6472fc4c86f0dcae",
+    "lean/P256ScalarInfinityLoop.lean": "5e627da1c5628738b1ddcf3395b1a268a924f87a7fd99e4bcd76372d0a1b0414",
+    "lean/P256ScalarInfinity.lean": "cb8e1f27257e36103bfc650bda36e2fa8d7c5f1936fb5c0b38344fe19ea40e42",
+    "lean/P256ScalarComplete.lean": "7d21f4e999110d671bf57ee3f9c44b4f4d446cc6584aa8c07c7a5dcdcfab55e2",
+    "lean/P256ScalarZero.lean": "a56d01263b79e725fe6cc5b1ca7275a2dfb3640ee85cb7f4b9d32bac6f55c75e",
+    "lean/P256ObservationCertificate.lean": "b551fa1568615f3cd7ef85f8983445b48fdacc404c55a32dc4aa1fe5ce0c2fd2"
+  },
+  "importGraph": {
+    "AuditP41Observation": [
+      "P256ObservationCoordinates",
+      "P256ScalarObservation",
+      "P256ObservationCertificate"
+    ],
+    "P256ObservationCoordinates": [
+      "P256ScalarGroupPrimitives"
+    ],
+    "P256ScalarGroupPrimitives": [
+      "P256ScalarRaw",
+      "P256StandaloneNegField"
+    ],
+    "P256ScalarRaw": [
+      "P256ScalarSource",
+      "P256ScalarSelection",
+      "P256StandaloneNegRaw",
+      "P256MoveCorrect"
+    ],
+    "P256ScalarSource": [
+      "P256ScalarAlgebra"
+    ],
+    "P256ScalarAlgebra": [
+      "P256WindowBooth"
+    ],
+    "P256WindowBooth": [
+      "P256WindowWords"
+    ],
+    "P256WindowWords": [
+      "P256WindowArithmetic"
+    ],
+    "P256WindowArithmetic": [
+      "P256Booth",
+      "P256CarryLimb"
+    ],
+    "P256Booth": [],
+    "P256CarryLimb": [
+      "P256CarryFault"
+    ],
+    "P256CarryFault": [],
+    "P256ScalarSelection": [
+      "P256SelectTable"
+    ],
+    "P256SelectTable": [
+      "P256SelectComplete",
+      "P256TableComplete"
+    ],
+    "P256SelectComplete": [
+      "P256SelectStores"
+    ],
+    "P256SelectStores": [
+      "P256SelectLoop",
+      "P256TableLayout"
+    ],
+    "P256SelectLoop": [
+      "P256SelectStep"
+    ],
+    "P256SelectStep": [
+      "P256SelectHeader"
+    ],
+    "P256SelectHeader": [
+      "P256SelectInvariant"
+    ],
+    "P256SelectInvariant": [
+      "P256SelectProgram"
+    ],
+    "P256SelectProgram": [
+      "P256SelectMachine"
+    ],
+    "P256SelectMachine": [
+      "P256SelectLane"
+    ],
+    "P256SelectLane": [
+      "P256SimdLane"
+    ],
+    "P256SimdLane": [
+      "P256VectorCopy"
+    ],
+    "P256VectorCopy": [
+      "P256PointTransfers"
+    ],
+    "P256PointTransfers": [
+      "P256PointCalls"
+    ],
+    "P256PointCalls": [
+      "P256RawPointOps",
+      "P256PointSchedule"
+    ],
+    "P256RawPointOps": [
+      "P256PointAlgebra",
+      "P256PointPrimitiveAPI",
+      "P256SquareCorrect"
+    ],
+    "P256PointAlgebra": [],
+    "P256PointPrimitiveAPI": [
+      "P256InlineCorrect",
+      "P256HalfLimb",
+      "P256NegLimb"
+    ],
+    "P256InlineCorrect": [
+      "P256InlineLimb",
+      "P256RawAddition",
+      "P256InternalMulCorrect"
+    ],
+    "P256InlineLimb": [
+      "P256InlinePrograms",
+      "WordRegisterSelectReuse"
+    ],
+    "P256InlinePrograms": [
+      "WordRegisterMachine"
+    ],
+    "WordRegisterMachine": [
+      "WordMultiplyAccumulate"
+    ],
+    "WordMultiplyAccumulate": [],
+    "WordRegisterSelectReuse": [
+      "P256InternalMulTail",
+      "WordRegisterViews"
+    ],
+    "P256InternalMulTail": [
+      "P256InternalMulFolds",
+      "WordRegisterSubtract"
+    ],
+    "P256InternalMulFolds": [
+      "P256InternalMulProduct",
+      "WordRegisterFold",
+      "WordRegisterFrame"
+    ],
+    "P256InternalMulProduct": [
+      "P256InternalMulRowArithmetic"
+    ],
+    "P256InternalMulRowArithmetic": [
+      "P256InternalMulRows"
+    ],
+    "P256InternalMulRows": [
+      "P256InternalMulProgram",
+      "WordRegisterMac",
+      "P256MontgomeryProduct"
+    ],
+    "P256InternalMulProgram": [
+      "WordRegisterMachine"
+    ],
+    "WordRegisterMac": [
+      "WordRegisterMachine"
+    ],
+    "P256MontgomeryProduct": [
+      "P256MontgomeryFinish",
+      "WordSchoolbookProduct"
+    ],
+    "P256MontgomeryFinish": [
+      "P256MontgomeryFold",
+      "WordMontgomerySelector",
+      "WordMontgomeryHigh"
+    ],
+    "P256MontgomeryFold": [
+      "LimbSourceLayout",
+      "WordMontgomeryReduction",
+      "WordStateIteration"
+    ],
+    "LimbSourceLayout": [
+      "LimbArrayLoops"
+    ],
+    "LimbArrayLoops": [
+      "LimbWordArithmetic"
+    ],
+    "LimbWordArithmetic": [
+      "P256CarryLimb"
+    ],
+    "WordMontgomeryReduction": [
+      "WordMultiplyAccumulate"
+    ],
+    "WordStateIteration": [
+      "WordMontgomeryReduction"
+    ],
+    "WordMontgomerySelector": [
+      "WordMontgomeryReduction"
+    ],
+    "WordMontgomeryHigh": [
+      "WordMontgomeryReduction"
+    ],
+    "WordSchoolbookProduct": [
+      "WordMultiplyAccumulate"
+    ],
+    "WordRegisterFold": [
+      "P256MontgomeryFold",
+      "WordRegisterMachine"
+    ],
+    "WordRegisterFrame": [
+      "WordRegisterMachine"
+    ],
+    "WordRegisterSubtract": [
+      "WordRegisterFrame",
+      "P256CarryLimb"
+    ],
+    "WordRegisterViews": [
+      "WordRegisterRenaming",
+      "WordRegisterFrame",
+      "WordSquareCrosses"
+    ],
+    "WordRegisterRenaming": [
+      "WordRegisterMachine"
+    ],
+    "WordSquareCrosses": [
+      "WordRegisterMac",
+      "P256CarryLimb"
+    ],
+    "P256RawAddition": [
+      "WordRawSelector",
+      "P256MontgomeryFinish",
+      "P256InlineDouble"
+    ],
+    "WordRawSelector": [
+      "WordMontgomerySelector"
+    ],
+    "P256InlineDouble": [
+      "P256Assembly"
+    ],
+    "P256Assembly": [
+      "P256CarryFault"
+    ],
+    "P256InternalMulCorrect": [
+      "P256InternalMulReduction",
+      "P256InternalMulTail",
+      "WordRegisterBounds",
+      "P256MontgomeryBoundary"
+    ],
+    "P256InternalMulReduction": [
+      "P256InternalMulFolds"
+    ],
+    "WordRegisterBounds": [
+      "WordRegisterMachine"
+    ],
+    "P256MontgomeryBoundary": [
+      "P256MontgomeryProduct"
+    ],
+    "P256HalfLimb": [
+      "P256HalfProgram",
+      "P256HalfWords",
+      "WordRegisterViews",
+      "WordRegisterSubtract"
+    ],
+    "P256HalfProgram": [
+      "WordRegisterControl"
+    ],
+    "WordRegisterControl": [
+      "WordRegisterBounds"
+    ],
+    "P256HalfWords": [
+      "P256CarryLimb"
+    ],
+    "P256NegLimb": [
+      "P256NegProgram",
+      "P256SubLimb"
+    ],
+    "P256NegProgram": [
+      "WordRegisterControl"
+    ],
+    "P256SubLimb": [
+      "P256SubProgram",
+      "P256RawSubtractionWords",
+      "WordRegisterViews",
+      "WordRegisterSubtract"
+    ],
+    "P256SubProgram": [
+      "WordRegisterControl"
+    ],
+    "P256RawSubtractionWords": [
+      "P256RawSubtraction",
+      "LimbSubtractionCompletion"
+    ],
+    "P256RawSubtraction": [
+      "P256Assembly"
+    ],
+    "LimbSubtractionCompletion": [
+      "LimbSourceLayout"
+    ],
+    "P256SquareCorrect": [
+      "P256SquareSource",
+      "WordRegisterBounds"
+    ],
+    "P256SquareSource": [
+      "P256SquareReductions",
+      "P256SquareTails"
+    ],
+    "P256SquareReductions": [
+      "P256SquareProducts",
+      "P256InternalMulReduction"
+    ],
+    "P256SquareProducts": [
+      "P256SquareDiagonalPrograms",
+      "P256SquareDoublePrograms"
+    ],
+    "P256SquareDiagonalPrograms": [
+      "P256SquareCrossPrograms",
+      "WordRegisterDiagonal"
+    ],
+    "P256SquareCrossPrograms": [
+      "P256InternalSquareProgram",
+      "P256PublicSquareProgram",
+      "WordRegisterViews"
+    ],
+    "P256InternalSquareProgram": [
+      "WordRegisterMachine"
+    ],
+    "P256PublicSquareProgram": [
+      "WordRegisterMachine"
+    ],
+    "WordRegisterDiagonal": [
+      "WordSquareDiagonal",
+      "WordRegisterViews"
+    ],
+    "WordSquareDiagonal": [
+      "WordSquareDouble",
+      "P256MontgomeryProduct"
+    ],
+    "WordSquareDouble": [
+      "WordSquareCrosses"
+    ],
+    "P256SquareDoublePrograms": [
+      "P256SquareRenamings",
+      "P256SquareCrossPrograms",
+      "WordSquareDouble"
+    ],
+    "P256SquareRenamings": [
+      "WordRegisterRenaming"
+    ],
+    "P256SquareTails": [
+      "P256InternalSquareProgram",
+      "P256PublicSquareProgram",
+      "P256SquareRenamings",
+      "WordRegisterSelectReuse"
+    ],
+    "P256PointSchedule": [
+      "P256PointAlgebra"
+    ],
+    "P256TableLayout": [
+      "P256TableRaw"
+    ],
+    "P256TableRaw": [
+      "P256TableSource",
+      "P256AddCorrect",
+      "P256DoublePrefixes"
+    ],
+    "P256TableSource": [
+      "P256TableProgram"
+    ],
+    "P256TableProgram": [
+      "P256TableMachine"
+    ],
+    "P256TableMachine": [
+      "P256TableAlgebra",
+      "P256PointScheduleBounds"
+    ],
+    "P256TableAlgebra": [],
+    "P256PointScheduleBounds": [
+      "P256PointSchedule"
+    ],
+    "P256AddCorrect": [
+      "P256AddSource",
+      "P256AddGeometry",
+      "P256DoublePrefixes",
+      "P256DoubleCorrect",
+      "P256FieldPrime"
+    ],
+    "P256AddSource": [
+      "P256AddProgram",
+      "P256AddAlgebra",
+      "P256PointScheduleBounds"
+    ],
+    "P256AddProgram": [
+      "P256PointSchedule",
+      "P256VectorCopy"
+    ],
+    "P256AddAlgebra": [
+      "P256PointAlgebra"
+    ],
+    "P256AddGeometry": [
+      "P256AddField",
+      "P256DoubleGeometry"
+    ],
+    "P256AddField": [
+      "P256AddRaw",
+      "P256DoubleField"
+    ],
+    "P256AddRaw": [
+      "P256AddAlgebra",
+      "P256RawPointOps"
+    ],
+    "P256DoubleField": [
+      "P256FieldPrimitives"
+    ],
+    "P256FieldPrimitives": [
+      "P256RawPointOps"
+    ],
+    "P256DoubleGeometry": [
+      "P256DoubleField",
+      "JacobianGroupArithmetic"
+    ],
+    "JacobianGroupArithmetic": [
+      "SchoofProjective",
+      "AffinePointArithmetic"
+    ],
+    "SchoofProjective": [],
+    "AffinePointArithmetic": [
+      "ConcreteCurve"
+    ],
+    "ConcreteCurve": [
+      "PrattField"
+    ],
+    "PrattField": [],
+    "P256DoublePrefixes": [
+      "P256DoubleSource",
+      "P256PointTransfers",
+      "P256PointScheduleBounds"
+    ],
+    "P256DoubleSource": [
+      "P256DoubleProgram"
+    ],
+    "P256DoubleProgram": [
+      "P256PointSchedule"
+    ],
+    "P256DoubleCorrect": [
+      "P256DoubleSource",
+      "P256DoubleGeometry"
+    ],
+    "P256FieldPrime": [
+      "PrattField",
+      "P256CarryFault"
+    ],
+    "P256TableComplete": [
+      "P256TableGroup",
+      "P256TableArrayBounds"
+    ],
+    "P256TableGroup": [
+      "P256TableGroupStep"
+    ],
+    "P256TableGroupStep": [
+      "P256TableRange",
+      "P256TableOrder",
+      "JacobianRepresentedDomain",
+      "P256AddGroup"
+    ],
+    "P256TableRange": [
+      "P256TableRaw"
+    ],
+    "P256TableOrder": [],
+    "JacobianRepresentedDomain": [
+      "P256AddGeometry"
+    ],
+    "P256AddGroup": [
+      "P256AddCorrect"
+    ],
+    "P256TableArrayBounds": [
+      "P256TableArray"
+    ],
+    "P256TableArray": [
+      "P256TableLayout"
+    ],
+    "P256StandaloneNegRaw": [
+      "P256StandaloneNegProgram",
+      "P256WindowWords",
+      "WordRegisterSubtract",
+      "WordRegisterViews"
+    ],
+    "P256StandaloneNegProgram": [
+      "P256StandaloneNegMachine"
+    ],
+    "P256StandaloneNegMachine": [
+      "WordRegisterControl",
+      "P256CarryLimb"
+    ],
+    "P256MoveCorrect": [
+      "P256MoveProgram",
+      "P256SelectStores",
+      "P256SelectHeader"
+    ],
+    "P256MoveProgram": [
+      "P256MoveMachine"
+    ],
+    "P256MoveMachine": [
+      "P256SelectMachine"
+    ],
+    "P256StandaloneNegField": [
+      "P256StandaloneNegRaw",
+      "P256FieldPrimitives"
+    ],
+    "P256ScalarObservation": [
+      "P256ObservationCoordinates",
+      "P256ScalarGroupComplete"
+    ],
+    "P256ScalarGroupComplete": [
+      "P256ScalarGroupLoop",
+      "P256ScalarTableLookup",
+      "P256ScalarInfinityLoop",
+      "P256ScalarComplete"
+    ],
+    "P256ScalarGroupLoop": [
+      "P256ScalarStepDomain"
+    ],
+    "P256ScalarStepDomain": [
+      "P256ScalarGeometry",
+      "P256ScalarIntegerBounds",
+      "P256ScalarAbstractGroup"
+    ],
+    "P256ScalarGeometry": [
+      "P256ScalarGroupPrimitives"
+    ],
+    "P256ScalarIntegerBounds": [
+      "P256ScalarRaw",
+      "P256StandaloneNegField"
+    ],
+    "P256ScalarAbstractGroup": [
+      "P256ScalarCoefficientLoop"
+    ],
+    "P256ScalarCoefficientLoop": [
+      "P256ScalarCoefficientStep"
+    ],
+    "P256ScalarCoefficientStep": [
+      "P256ScalarHorner",
+      "P256ScalarFlags"
+    ],
+    "P256ScalarHorner": [
+      "P256Booth"
+    ],
+    "P256ScalarFlags": [
+      "P256ScalarSource",
+      "P256SimdLane"
+    ],
+    "P256ScalarTableLookup": [
+      "P256ScalarTableGroup"
+    ],
+    "P256ScalarTableGroup": [
+      "P256ScalarGeometry",
+      "P256TableRange",
+      "P256TableComplete"
+    ],
+    "P256ScalarInfinityLoop": [
+      "P256ScalarInfinity"
+    ],
+    "P256ScalarInfinity": [
+      "P256ScalarGroupPrimitives",
+      "P256ScalarIntegerBounds"
+    ],
+    "P256ScalarComplete": [
+      "P256ScalarRaw",
+      "P256ScalarZero"
+    ],
+    "P256ScalarZero": [
+      "P256ScalarRaw"
+    ],
+    "P256ObservationCertificate": [
+      "P256ScalarObservation",
+      "P256InlineDouble"
+    ]
+  },
+  "baselineReceipts": [
+    "docs/benchmarks/mathematics-first-proofs.json",
+    "docs/benchmarks/p41-legacy-math-proofs.json",
+    "docs/benchmarks/paper-scope-p1-p15.json"
+  ],
+  "windowsMemoryCapsMiB": {
+    "P256ObservationCoordinates": 6144,
+    "P256ScalarObservation": 6144,
+    "P256ObservationCertificate": 6144,
+    "AuditP41Observation": 6144
+  },
+  "scopeContract": {
+    "id": "P41-R1",
+    "status": "pending",
+    "focusedHours": [
+      2,
+      6
+    ],
+    "statement": "For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement.",
+    "executionSteps": [
+      {
+        "step": 1,
+        "action": "Reuse the exact carry, word, point, scalar and base-order receipts; extract the actual raw-function and geometric-check signatures and all zero, infinity and range guards before defining any new observation relation."
+      },
+      {
+        "step": 2,
+        "action": "Define mathematical raw-output comparison, including invalid raw coordinates, zero and infinity; prove its normalization and represented-group meaning on the exact admitted domain without assuming vulnerable outputs are correct."
+      },
+      {
+        "step": 3,
+        "action": "Compose signed table selection, zero digits and actual raw transitions using checked source arithmetic; preserve the vulnerable result separately from a reference-correctness check and retain every reached word bound."
+      },
+      {
+        "step": 4,
+        "action": "Establish the precise candidate-observation implication consumed by the signed controller; if a deterministic implication fails, retain its counterexample and false-positive event rather than assuming early errors never cancel."
+      },
+      {
+        "step": 5,
+        "action": "Source-check and audit every new declaration, then publish the exact observation domain and all residual population or protocol-interpretation premises; commit this complete mathematical component before advancing."
+      }
+    ],
+    "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
+    "plannedEvidence": [
+      "docs/benchmarks/p41-observation-math-proofs.json"
+    ]
+  },
+  "pureMathematicsOnly": true,
+  "nativeProjectionBindingRequired": true,
+  "finiteCertificateRegionCoverageExplicit": true,
+  "unprovedSuffixStabilityLawIntroduced": false
+}

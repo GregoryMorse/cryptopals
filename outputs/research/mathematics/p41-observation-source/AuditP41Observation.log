@@ -1,0 +1,94 @@
+'Cryptopals.P256ObservationCoordinates.full_match_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.full_match_group_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.normalize_infinity_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCoordinates.normalize_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.raw_infinity_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.invalid_representation_does_not_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCoordinates.full_match_implies_x_match' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.x_negate' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.encoded_x_negate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.encoded_x_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCoordinates.represented_x_match_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCoordinates.represented_full_match_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCoordinates.negative_is_x_indistinguishable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCoordinates.nontrivial_negative_fails_full_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.full_agreement_iff' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.full_implies_x_agreement' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.rejected_never_full_agrees' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.rejected_never_x_agrees' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.returned_infinity_full_agrees' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.returned_infinity_x_agrees' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.normalized_run_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.normalized_run_rejection_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.full_run_agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.x_run_agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.finite_x_comparison_ignores_ordinate' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.finite_full_comparison_detects_ordinate' depends on axioms: [propext]
+'Cryptopals.P256ScalarObservation.known_log_expected_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.known_log_full_comparison_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.known_log_x_comparison_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.checked_full_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.checked_x_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.observed_full_failure_requires_failed_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.scalar_zero_normalizes_to_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.infinity_input_normalizes_to_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ScalarObservation.known_log_full_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ScalarObservation.checked_signed_step_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.normalize_equal_of_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.subtraction_ordinate_normalizes_identically' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.triggered_subtraction_need_not_change_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.divergent_infinity_ordinate_is_unobservable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.check_pattern_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ObservationCertificate.survivor_membership_iff' depends on axioms: [propext]
+'Cryptopals.P256ObservationCertificate.checked_pattern_retains_actual_label' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256ObservationCertificate.accepted_response_excludes_certified_false_label' depends on axioms: [propext,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.rejected_response_excludes_certified_true_label' depends on axioms: [propext,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.shared_full_response_eq_simulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.shared_x_response_eq_simulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.probe_scalar_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256ObservationCertificate.full_checked_pattern_retains_actual_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256ObservationCertificate.x_checked_pattern_retains_actual_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

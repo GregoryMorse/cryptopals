@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:139:52: error: Ambiguous term
+  normalize
+Possible interpretations:
+  _root_.normalize : ?m.62 → ?m.62
+  
+  P256ObservationCoordinates.normalize : Point ℕ → AffinePointArithmetic.Raw ?m.62
+D:\Source\Repos\cryptopals\lean\P256ScalarObservation.lean:139:2: error: Type mismatch: After simplification, term
+  congrArg some represented
+ has type
+  @Eq (Option (Option (F × F))) (some (SchoofProjective.affine (imported output)))
+    (some (AffinePointArithmetic.encode (↑scalar • P)))
+but is expected to have type
+  @Eq (Option (AffinePointArithmetic.Raw F)) (some (P256ObservationCoordinates.normalize output))
+    (some (AffinePointArithmetic.encode (↑scalar • P)))

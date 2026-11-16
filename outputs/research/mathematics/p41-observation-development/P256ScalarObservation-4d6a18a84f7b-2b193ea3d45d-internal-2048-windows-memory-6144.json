@@ -1,0 +1,8 @@
+{
+  "module": "P256ScalarObservation",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4111.598,
+  "peakProcessMemoryMiB": 4059.473
+}
