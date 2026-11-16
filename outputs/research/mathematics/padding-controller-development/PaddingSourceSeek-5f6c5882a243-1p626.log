@@ -1,0 +1,33 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSeek.lean:37:12: error: Tactic `rfl` failed: No `[refl]` lemma registered for relation
+  LE.le
+
+Hint: Add the `[refl]` attribute to reflexivity lemmas for `LE.le` to use this tactic
+
+case zero
+interval : Interval
+modulus b first : Int
+⊢ (seek interval modulus b first 0).windows ≤ (seek interval modulus b first 0).windows
+D:\Source\Repos\cryptopals\lean\PaddingSourceSeek.lean:87:37: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d - e ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := current.first
+ c := current.last
+ d := value
+ e := match none with
+| none => current.last
+| some hit => hit - 1
+D:\Source\Repos\cryptopals\lean\PaddingSourceSeek.lean:96:8: error(lean.unknownIdentifier): Unknown constant `List.sum_eq_zero.mpr`
+D:\Source\Repos\cryptopals\lean\PaddingSourceSeek.lean:124:19: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Int.NonNeg.trans`, so it is not possible to project the field `trans` from an expression
+  limits.left
+of type
+  (milestoneMultiplier interval.fst first modulus -
+      ceilDiv (2 * b + milestoneQuotient interval.fst first * modulus) interval.snd).NonNeg
+D:\Source\Repos\cryptopals\lean\PaddingSourceSeek.lean:131:11: error: Type mismatch: After simplification, term
+  tailShape
+ has type
+  SingleShape modulus b interval next hit bands
+but is expected to have type
+  SingleShape modulus b interval first hit bands

@@ -1,0 +1,189 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:36:40: error(lean.unknownIdentifier): Unknown constant `Nat.min_zero_left`
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:37:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case zero
+oracle : Int → Bool
+last first : Int
+⊢ 0 = min 0 (last - first + 1).toNat ∧ ∀ (value : Int), first ≤ value → value < first + ↑0 → oracle value = false
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:49:45: error: Application type mismatch: The argument
+  accepted
+has type
+  oracle first = true
+but is expected to have type
+  True
+in the application
+  And.intro accepted
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:55:19: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -2
+where
+ a := ↑fuel
+ b := ↑(scan oracle (first + 1) last fuel).calls
+ c := ↑{ answer := (scan oracle (first + 1) last fuel).answer,
+      calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:58:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (scan oracle (first + 1) last fuel).answer
+in the target expression
+  match none with
+  | some hit =>
+    first ≤ hit ∧
+      hit ≤ last ∧
+        oracle hit = true ∧
+          { answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls = (hit - first + 1).toNat ∧
+            ∀ (value : Int), first ≤ value → value < hit → oracle value = false
+  | none =>
+    { answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+        min (fuel + 1) (last - first + 1).toNat ∧
+      ∀ (value : Int),
+        first ≤ value →
+          value < first + ↑{ answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls →
+            oracle value = false
+
+case neg.none
+oracle : Int → Bool
+last : Int
+fuel : Nat
+ih : ∀ (first : Int), Spec oracle first last fuel (scan oracle first last fuel)
+first : Int
+empty accepted : ¬False
+rejected : True
+within : (scan oracle (first + 1) last fuel).calls ≤ fuel
+detail :
+  match none with
+  | some hit =>
+    first + 1 ≤ hit ∧
+      hit ≤ last ∧
+        oracle hit = true ∧
+          (scan oracle (first + 1) last fuel).calls = (hit - (first + 1) + 1).toNat ∧
+            ∀ (value : Int), first + 1 ≤ value → value < hit → oracle value = false
+  | none =>
+    (scan oracle (first + 1) last fuel).calls = min fuel (last - (first + 1) + 1).toNat ∧
+      ∀ (value : Int),
+        first + 1 ≤ value → value < first + 1 + ↑(scan oracle (first + 1) last fuel).calls → oracle value = false
+next : (scan oracle (first + 1) last fuel).answer = none
+⊢ match none with
+  | some hit =>
+    first ≤ hit ∧
+      hit ≤ last ∧
+        oracle hit = true ∧
+          { answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls = (hit - first + 1).toNat ∧
+            ∀ (value : Int), first ≤ value → value < hit → oracle value = false
+  | none =>
+    { answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+        min (fuel + 1) (last - first + 1).toNat ∧
+      ∀ (value : Int),
+        first ≤ value →
+          value < first + ↑{ answer := none, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls →
+            oracle value = false
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:69:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (scan oracle (first + 1) last fuel).answer
+in the target expression
+  match some hit with
+  | some hit_1 =>
+    first ≤ hit_1 ∧
+      hit_1 ≤ last ∧
+        oracle hit_1 = true ∧
+          { answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+              (hit_1 - first + 1).toNat ∧
+            ∀ (value : Int), first ≤ value → value < hit_1 → oracle value = false
+  | none =>
+    { answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+        min (fuel + 1) (last - first + 1).toNat ∧
+      ∀ (value : Int),
+        first ≤ value →
+          value < first + ↑{ answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls →
+            oracle value = false
+
+case neg.some
+oracle : Int → Bool
+last : Int
+fuel : Nat
+ih : ∀ (first : Int), Spec oracle first last fuel (scan oracle first last fuel)
+first : Int
+empty accepted : ¬False
+rejected : True
+within : (scan oracle (first + 1) last fuel).calls ≤ fuel
+hit : Int
+detail :
+  match some hit with
+  | some hit =>
+    first + 1 ≤ hit ∧
+      hit ≤ last ∧
+        oracle hit = true ∧
+          (scan oracle (first + 1) last fuel).calls = (hit - (first + 1) + 1).toNat ∧
+            ∀ (value : Int), first + 1 ≤ value → value < hit → oracle value = false
+  | none =>
+    (scan oracle (first + 1) last fuel).calls = min fuel (last - (first + 1) + 1).toNat ∧
+      ∀ (value : Int),
+        first + 1 ≤ value → value < first + 1 + ↑(scan oracle (first + 1) last fuel).calls → oracle value = false
+next : (scan oracle (first + 1) last fuel).answer = some hit
+⊢ match some hit with
+  | some hit_1 =>
+    first ≤ hit_1 ∧
+      hit_1 ≤ last ∧
+        oracle hit_1 = true ∧
+          { answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+              (hit_1 - first + 1).toNat ∧
+            ∀ (value : Int), first ≤ value → value < hit_1 → oracle value = false
+  | none =>
+    { answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls =
+        min (fuel + 1) (last - first + 1).toNat ∧
+      ∀ (value : Int),
+        first ≤ value →
+          value < first + ↑{ answer := some hit, calls := (scan oracle (first + 1) last fuel).calls + 1 }.calls →
+            oracle value = false
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:36:59: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scan, Spec, Nat.le_refl, Nat.min_zero_left, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:119:46: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  c - d ≥ 0
+  a - b ≤ 0
+  a - b + c ≥ 1
+  a - b + c - d ≥ 1
+where
+ a := value
+ b := last
+ c := if last - first + 1 ≤ 0 then 0 else last - first + 1
+ d := ↑fuel
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:116:72: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [BandResponses, observedBand, result, Option.isSome_none, rejectedEnd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:135:141: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b - c ≥ 1
+  a ≥ 0
+  a ≥ 1
+where
+ a := ↑(scan oracle first last fuel).calls
+ b := first
+ c := last
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:135:78: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bandQueries, observedBand, result, Option.isSome_none, rejectedEnd, Option.toList_none,
+    List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceScan.lean:147:55: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [observedBand, absent, Option.isSome_none]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

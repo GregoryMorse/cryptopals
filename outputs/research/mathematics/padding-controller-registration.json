@@ -1,0 +1,24 @@
+{
+  "recordedAtUtc": "2026-11-16T17:06:05.817239+00:00",
+  "pureMathematicsOnly": true,
+  "status": "registered-not-accepted",
+  "round": "F07",
+  "checkpoint": "R47-C1",
+  "allowedModules": [
+    "PaddingSourceScan",
+    "PaddingSourceSeek",
+    "PaddingSourceSingle",
+    "PaddingSourceController",
+    "AuditPaddingSourceController",
+    "AuditPaddingSourceSearch"
+  ],
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "completeGoal": false
+}

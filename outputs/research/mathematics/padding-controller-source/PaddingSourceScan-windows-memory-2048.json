@@ -1,0 +1,8 @@
+{
+  "module": "PaddingSourceScan",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 893.695,
+  "peakProcessMemoryMiB": 841.406
+}
