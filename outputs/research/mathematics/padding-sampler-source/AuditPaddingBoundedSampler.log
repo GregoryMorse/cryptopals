@@ -1,0 +1,23 @@
+'Cryptopals.UniformBelowSource.used_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.answer_in_range' does not depend on any axioms
+'Cryptopals.UniformBelowSource.answer_is_source_word' does not depend on any axioms
+'Cryptopals.UniformBelowSource.found_consumes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.none_iff_all_rejected' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.none_uses_all' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.accepted_prefix' does not depend on any axioms
+'Cryptopals.UniformBelowSource.rejected_prefix' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.capped_words_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowSource.capped_none_uses_all_attempts' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowCounting.source_first_good' depends on axioms: [propext]
+'Cryptopals.UniformBelowCounting.table_words_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowCounting.table_none_uses_all' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowCounting.table_some_iff' depends on axioms: [propext]
+'Cryptopals.UniformBelowCounting.value_event_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.accepted_words_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.value_event_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.success_event_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.success_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.table_none_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.UniformBelowCounting.exhaustion_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.source_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UniformBelowCounting.source_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

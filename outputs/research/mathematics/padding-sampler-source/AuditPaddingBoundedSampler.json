@@ -1,0 +1,78 @@
+{
+  "module": "AuditPaddingBoundedSampler",
+  "exitCode": 0,
+  "compilerSeconds": 18.264,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "88953f721d80da83b971108afda86aae9a15c1a73fb21d2d1be382099e613655",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/AuditPaddingBoundedSampler.lean": "88953f721d80da83b971108afda86aae9a15c1a73fb21d2d1be382099e613655",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/UniformBelowCounting.lean": "c7be94f0aeedd4c27e4cd1d2d5ad51ecbbe0c85d3626c7294c1ce42adc0185a7",
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+    "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+  },
+  "importGraph": {
+    "AuditPaddingBoundedSampler": [
+      "UniformBelowSource",
+      "UniformBelowCounting"
+    ],
+    "UniformBelowSource": [
+      "Std"
+    ],
+    "UniformBelowCounting": [
+      "UniformBelowSource",
+      "Rsa39FirstPrimeLaw",
+      "CollisionUniformCounting",
+      "Mathlib.Algebra.BigOperators.Ring.Finset"
+    ],
+    "Rsa39FirstPrimeLaw": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "CollisionUniformCounting": [
+      "CollisionProbabilityBudget",
+      "Mathlib.Data.Finset.Prod"
+    ],
+    "CollisionProbabilityBudget": [
+      "CollisionSearchProbability"
+    ],
+    "CollisionSearchProbability": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.Order.Ring.Pow",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Data.Rat.Cast.Order"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FirstPrimeLaw.olean": "73cf86c84e93a7fa7459be5db477793fe980dd7487bc4ff9c521266ad4f79fe1",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+    "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555"
+  },
+  "setupSha256": "aa131f2f93befda8dbe6d0158889d80ffd7191a84269851a5d1f6727edb8bae9",
+  "diagnosticLines": 23,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingBoundedSampler.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\AuditPaddingBoundedSampler.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\artifacts\\AuditPaddingBoundedSampler.olean"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "module": "UniformBelowCounting",
+  "exitCode": 1,
+  "compilerSeconds": 52.349,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "5d7cc0e71e6e37e2696b82fdfc759e3e42d046ad5d6fb822bfc8c73ae5d02722",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/UniformBelowCounting.lean": "5d7cc0e71e6e37e2696b82fdfc759e3e42d046ad5d6fb822bfc8c73ae5d02722",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+    "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+  },
+  "importGraph": {
+    "UniformBelowCounting": [
+      "UniformBelowSource",
+      "Rsa39FirstPrimeLaw",
+      "CollisionUniformCounting",
+      "Mathlib.Algebra.BigOperators.Ring.Finset"
+    ],
+    "UniformBelowSource": [
+      "Std"
+    ],
+    "Rsa39FirstPrimeLaw": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "CollisionUniformCounting": [
+      "CollisionProbabilityBudget",
+      "Mathlib.Data.Finset.Prod"
+    ],
+    "CollisionProbabilityBudget": [
+      "CollisionSearchProbability"
+    ],
+    "CollisionSearchProbability": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.Order.Ring.Pow",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Data.Rat.Cast.Order"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FirstPrimeLaw.olean": "73cf86c84e93a7fa7459be5db477793fe980dd7487bc4ff9c521266ad4f79fe1",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean": "8b2b8dd1e995cefad5109c968b6c3a916117ba73afa4429758e1dfa307dfb923",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean.server": "8ff5d5d62e91204c6ac760c9239c8059a5ba3de55bb0d17f7f2691ff75af1ef3",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean.private": "4beb4556aaa5bebddda4a0935b3b72a86f3b092ff10464fcab4ad3c230ceb934"
+  },
+  "setupSha256": "54bc7c9ff9bf12d00ef9de357dcf62c782bcdbe0f1404a1c4ec2ffd70ea13f5f",
+  "diagnosticLines": 43,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\UniformBelowCounting.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\UniformBelowCounting.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\artifacts\\UniformBelowCounting.olean"
+  ]
+}

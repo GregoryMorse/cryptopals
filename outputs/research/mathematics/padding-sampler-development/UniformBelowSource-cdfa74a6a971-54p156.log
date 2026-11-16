@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\UniformBelowSource.lean:72:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑bound
+ b := ↑word
+D:\Source\Repos\cryptopals\lean\UniformBelowSource.lean:74:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑word
+ b := ↑bound
+D:\Source\Repos\cryptopals\lean\UniformBelowSource.lean:107:2: error: Type mismatch: After simplification, term
+  count
+ has type
+  @Eq Nat (sample bound (List.take attempts words)).used attempts
+but is expected to have type
+  @Eq Nat (capped bound attempts words).used attempts

@@ -1,0 +1,8 @@
+{
+  "module": "UniformBelowCounting",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2299.312,
+  "peakProcessMemoryMiB": 2248.047
+}

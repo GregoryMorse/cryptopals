@@ -1,0 +1,8 @@
+{
+  "module": "UniformBelowSource",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 869.535,
+  "peakProcessMemoryMiB": 815.602
+}

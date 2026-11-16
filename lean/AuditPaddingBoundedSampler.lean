@@ -1,0 +1,28 @@
+import UniformBelowSource
+import UniformBelowCounting
+
+set_option Elab.async false
+
+#print axioms Cryptopals.UniformBelowSource.used_le
+#print axioms Cryptopals.UniformBelowSource.answer_in_range
+#print axioms Cryptopals.UniformBelowSource.answer_is_source_word
+#print axioms Cryptopals.UniformBelowSource.found_consumes
+#print axioms Cryptopals.UniformBelowSource.none_iff_all_rejected
+#print axioms Cryptopals.UniformBelowSource.none_uses_all
+#print axioms Cryptopals.UniformBelowSource.accepted_prefix
+#print axioms Cryptopals.UniformBelowSource.rejected_prefix
+#print axioms Cryptopals.UniformBelowSource.capped_words_le
+#print axioms Cryptopals.UniformBelowSource.capped_none_uses_all_attempts
+#print axioms Cryptopals.UniformBelowCounting.source_first_good
+#print axioms Cryptopals.UniformBelowCounting.table_words_le
+#print axioms Cryptopals.UniformBelowCounting.table_none_uses_all
+#print axioms Cryptopals.UniformBelowCounting.table_some_iff
+#print axioms Cryptopals.UniformBelowCounting.value_event_eq
+#print axioms Cryptopals.UniformBelowCounting.accepted_words_card
+#print axioms Cryptopals.UniformBelowCounting.value_event_card
+#print axioms Cryptopals.UniformBelowCounting.success_event_eq
+#print axioms Cryptopals.UniformBelowCounting.success_count
+#print axioms Cryptopals.UniformBelowCounting.table_none_iff
+#print axioms Cryptopals.UniformBelowCounting.exhaustion_count
+#print axioms Cryptopals.UniformBelowCounting.source_partition
+#print axioms Cryptopals.UniformBelowCounting.source_mass

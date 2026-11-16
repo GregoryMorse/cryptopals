@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:32:2: error: Type mismatch: After simplification, term
+  used_le bound (List.map Fin.val (List.ofFn words))
+ has type
+  @LE.le ℕ instLENat (sample bound (List.map Fin.val (List.ofFn words))).used attempts
+but is expected to have type
+  @LE.le ℕ instLENat (tableSample bound space attempts words).used attempts
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:38:2: error: Type mismatch: After simplification, term
+  none_uses_all bound (List.map Fin.val (List.ofFn words)) absent
+ has type
+  @Eq ℕ (sample bound (List.map Fin.val (List.ofFn words))).used attempts
+but is expected to have type
+  @Eq ℕ (tableSample bound space attempts words).used attempts
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:54:4: error: Type mismatch
+  Iff.symm Fin.ext_iff
+has type
+  @Eq ℕ ↑?m.58 ↑?m.59 ↔ ?m.58 = ?m.59
+but is expected to have type
+  @Eq ℕ ↑word ↑value ↔ word = embed bound space within value
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:94:4: error: Type mismatch: After simplification, term
+  value.isLt
+ has type
+  ↑value < bound
+but is expected to have type
+  decide (↑value < bound) = true
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:95:4: error: Type mismatch: After simplification, term
+  positive
+ has type
+  0 < bound
+but is expected to have type
+  decide (0 < bound) = true
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:98:89: error: unsolved goals
+bound space attempts : ℕ
+words : Fin attempts → Fin space
+⊢ Option.map Fin.val (firstGood (acceptedWord bound space) (List.ofFn words)) ≠ none ↔
+    firstGood (acceptedWord bound space) (List.ofFn words) ≠ none
+D:\Source\Repos\cryptopals\lean\UniformBelowCounting.lean:102:36: warning: This simp argument is unused:
+  Option.map_eq_none_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [succeeded, successEvent, Finset.mem_filter, Finset.mem_univ, true_and, tableSample,
+    source_first_good]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

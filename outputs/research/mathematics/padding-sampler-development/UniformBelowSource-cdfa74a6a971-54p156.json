@@ -1,0 +1,31 @@
+{
+  "module": "UniformBelowSource",
+  "exitCode": 1,
+  "compilerSeconds": 54.156,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "cdfa74a6a971831ada8a6f19c1b0c6a15d3c8b81ae1e432b53dbf3131f63ab8d",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/UniformBelowSource.lean": "cdfa74a6a971831ada8a6f19c1b0c6a15d3c8b81ae1e432b53dbf3131f63ab8d"
+  },
+  "importGraph": {
+    "UniformBelowSource": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "57148b576c478809c73183be8f68fa1e6da2f4fefbf54bc7595a68d00a834795",
+  "diagnosticLines": 22,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\UniformBelowSource.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\UniformBelowSource.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\artifacts\\UniformBelowSource.olean"
+  ]
+}
