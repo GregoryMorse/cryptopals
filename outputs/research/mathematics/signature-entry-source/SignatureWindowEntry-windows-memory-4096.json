@@ -1,0 +1,8 @@
+{
+  "module": "SignatureWindowEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3150.324,
+  "peakProcessMemoryMiB": 3098.691
+}

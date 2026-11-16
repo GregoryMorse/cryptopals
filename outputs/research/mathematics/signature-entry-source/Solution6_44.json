@@ -1,0 +1,42 @@
+{
+  "module": "Solution6_44",
+  "exitCode": 0,
+  "compilerSeconds": 1.281,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "90f5d19ce7ca21c0ca2f9c636f959fa2baeba662e17fc9f907ba9f64f322b6fa",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Solution6_44.lean": "90f5d19ce7ca21c0ca2f9c636f959fa2baeba662e17fc9f907ba9f64f322b6fa",
+    "lean/Solution6_43.lean": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "lean/DSAAlgebra.lean": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1"
+  },
+  "importGraph": {
+    "Solution6_44": [
+      "Solution6_43"
+    ],
+    "Solution6_43": [
+      "DSAAlgebra"
+    ],
+    "DSAAlgebra": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/DSAAlgebra.olean": "55b0328729c77a610ef098824667493751ff82d90d7be149b0a85d95f8ed2e8b",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_43.olean": "413544fca9f1f0ab7ce46bbea4177189f230804c5bf2b709550178274ddc2a10"
+  },
+  "setupSha256": "0007a16a2805f015a9316fd02b54136ff8c6d3360374d6419f2ac3f900241b36",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Solution6_44.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\Solution6_44.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\artifacts\\Solution6_44.olean"
+  ]
+}

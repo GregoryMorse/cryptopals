@@ -1,0 +1,29 @@
+D:\Source\Repos\cryptopals\lean\RsaBlindingEntry.lean:50:4: error: Type mismatch: After simplification, term
+  fixed
+ has type
+  (message + message) % modulus = message
+but is expected to have type
+  message + message ≡ message [MOD modulus]
+D:\Source\Repos\cryptopals\lean\RsaBlindingEntry.lean:68:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  powMod (blind (powMod message exponent (p * q)) 2 exponent (p * q)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat
+    (p * q)
+in the target expression
+  powMod (blind (powMod message exponent (p * q)) 2 exponent (p * q)) d (p * q) =
+    powMod (powMod message exponent (p * q)) d (p * q)
+
+p q exponent message : ℕ
+hp : Nat.Prime p
+hq : Nat.Prime q
+distinct : p ≠ q
+positive : 0 < message
+inside : message < p * q
+twoInside : 2 < p * q
+coprime : exponent.gcd ((p - 1) * (q - 1)) = 1
+d : ℕ := RSAEntry.privateExponent p q exponent
+original : powMod (powMod message exponent (p * q)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat (p * q) = message
+twice : powMod (powMod 2 exponent (p * q)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat (p * q) = 2
+same : blind (powMod message exponent (p * q)) 2 exponent (p * q) = powMod message exponent (p * q)
+decrypted :
+  powMod (blind (powMod message exponent (p * q)) 2 exponent (p * q)) d (p * q) =
+    powMod (powMod message exponent (p * q)) d (p * q)
+⊢ False

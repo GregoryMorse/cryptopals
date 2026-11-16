@@ -1,0 +1,45 @@
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:52:12: error: Type mismatch: After simplification, term
+  same
+ has type
+  generator ^ left % p = generator ^ right % p
+but is expected to have type
+  generator ^ left ≡ generator ^ right [MOD p]
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:77:5: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:77:11: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:81:30: error: unexpected token '⟩'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:89:5: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:89:11: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:113:5: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:113:11: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:116:134: error: unexpected token ')'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:121:114: error: unexpected identifier; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:158:15: error: failed to prove index is valid, possible solutions:
+  - Use `have`-expressions to prove the index is valid
+  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid
+  - Use `a[i]?` notation instead, result is an `Option` type
+  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid
+first : Observation
+rest : List Observation
+ih : ∀ (i j : ℕ) (hi : i < rest.length) (hj : j < rest.length), i < j → (rest[i], rest[j]) ∈ allPairs rest
+hi : 0 < (first :: rest).length
+j : ℕ
+hj : j + 1 < (first :: rest).length
+ordered : 0 < j + 1
+⊢ j < rest.length
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:158:45: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 1
+  a - b ≥ 2
+where
+ a := ↑(first :: rest).length
+ b := ↑j
+ c := ↑rest.length
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:206:55: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:206:61: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:216:68: error: unexpected token '⟩'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:226:5: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:226:11: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\NonceSearchEntry.lean:235:77: error: unexpected identifier; expected 'lemma'

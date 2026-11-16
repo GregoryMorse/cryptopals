@@ -1,0 +1,8 @@
+{
+  "module": "RsaBlindingEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3112.516,
+  "peakProcessMemoryMiB": 3059.723
+}

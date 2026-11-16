@@ -1,0 +1,8 @@
+{
+  "module": "NonceSearchEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3141.371,
+  "peakProcessMemoryMiB": 3089.562
+}

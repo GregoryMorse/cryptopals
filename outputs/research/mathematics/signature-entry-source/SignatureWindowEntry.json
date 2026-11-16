@@ -1,0 +1,203 @@
+{
+  "module": "SignatureWindowEntry",
+  "exitCode": 0,
+  "compilerSeconds": 9.604,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "b986f9a2e2cf04a70d820e75c589c8b4af207c45b724e4b59cb0b4493d3b9b3f",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/SignatureWindowEntry.lean": "b986f9a2e2cf04a70d820e75c589c8b4af207c45b724e4b59cb0b4493d3b9b3f",
+    "lean/SignatureCubeConstruction.lean": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+    "lean/IntegerNewtonRoot.lean": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+    "lean/IntegerRoots.lean": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "lean/SignatureForgeryConcrete.lean": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "lean/Solution6_42.lean": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/RSAEntry.lean": "f8931c82bb5cf9845095020a2ff10c78ccfc6f8df6239beae6616fe489eb3410",
+    "lean/RSACrtManual.lean": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+    "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "lean/Solution5_40.lean": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "lean/IntegerNewtonBroadcast.lean": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
+    "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+    "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "lean/EuclidInverseWork.lean": "065a66d302426147d7ee58bcef62d455bc16f35fb9156e45183909d490a5bc96",
+    "lean/EuclidInverseTrace.lean": "9e18325ec3697c0c5763d74c4c8acc0c523fb9295e479a001d2c165d57fd3b6c",
+    "lean/EuclidCoefficientInvariant.lean": "c92a46898caa5b449e5c3ed71638927939b06708d2e6126751d60bf2e67aa6c5",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+  },
+  "importGraph": {
+    "SignatureWindowEntry": [
+      "SignatureCubeConstruction",
+      "RSAEntry"
+    ],
+    "SignatureCubeConstruction": [
+      "IntegerNewtonRoot",
+      "SignatureForgeryConcrete"
+    ],
+    "IntegerNewtonRoot": [
+      "Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas",
+      "Mathlib.Data.Nat.Size",
+      "IntegerRoots"
+    ],
+    "IntegerRoots": [
+      "Std"
+    ],
+    "SignatureForgeryConcrete": [
+      "Solution6_42",
+      "Solution4_28",
+      "Solution5_36"
+    ],
+    "Solution6_42": [
+      "IntegerRoots"
+    ],
+    "Solution4_28": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "Solution5_36": [
+      "ModularArithmetic",
+      "SHA256"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "RSAEntry": [
+      "RSACrtManual",
+      "IntegerNewtonBroadcast",
+      "GroupEntry",
+      "EuclidInverseWork"
+    ],
+    "RSACrtManual": [
+      "RSAProductPrime",
+      "Solution5_40"
+    ],
+    "RSAProductPrime": [
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.Nat.ModEq",
+      "Solution5_39",
+      "Solution5_36"
+    ],
+    "Solution5_39": [
+      "ModularArithmetic"
+    ],
+    "Solution5_40": [
+      "Solution5_39",
+      "IntegerRoots"
+    ],
+    "IntegerNewtonBroadcast": [
+      "IntegerNewtonRoot",
+      "Solution5_40"
+    ],
+    "GroupEntry": [
+      "Solution5_35"
+    ],
+    "Solution5_35": [
+      "Solution5_34"
+    ],
+    "Solution5_34": [
+      "Solution5_33"
+    ],
+    "Solution5_33": [
+      "ModularArithmetic"
+    ],
+    "EuclidInverseWork": [
+      "EuclidInverseTrace"
+    ],
+    "EuclidInverseTrace": [
+      "EuclidCoefficientInvariant"
+    ],
+    "EuclidCoefficientInvariant": [
+      "EuclideanWorkBound",
+      "Mathlib.Tactic.Ring"
+    ],
+    "EuclideanWorkBound": [
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/IntegerRoots.olean": "d0a5a4764f8458b01038bbf373f0d56d299cfd2ed72ea2f3cda74166be09dc6f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/IntegerNewtonRoot.olean": "725931de4be95bb39848e432eea77e6b54d52b56f842847b265eee7c2e0c415c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_42.olean": "7e956b2e9680d315d99d4799cb21ed999ea93ad39bd496021524b7f342924f50",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_28.olean": "7fce6df9c4cca7c60844c73b9f33ddc830dc6c3769145a9c31b78af3270ab625",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SignatureForgeryConcrete.olean": "04672c81d385ee5cdd9d8c39af5721cfcb8d2ea4633516dde0f6d1828902d41d",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SignatureCubeConstruction.olean": "c96a7507a5aff07dab857b0cbb9cbdc5a5547f2bceae6b6781fdbd2767bc6e2b",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_39.olean": "c477138fff309152d991a014afd6c95cf864717b003725bf28386ef52b1639aa",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/RSAProductPrime.olean": "819237093b17f2fa533664fac663a5e6ccb82dfbe22cf22a778bb5fa0ab53b0a",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_40.olean": "135b947edc1fc5fdcfa87cc4d89acbecdda6b05c286f1d483e36fd20ea3690ac",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/RSACrtManual.olean": "1d763137ba9476af8367e6285c13e57439ffddcab81a80b0fdebfe777a897c20",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/IntegerNewtonBroadcast.olean": "ca03e16c0d133a1ee8d4febf56d519a2916dffae9f9c45ca27d9e93389a0d085",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_33.olean": "d6195d3e3923059256bf9968fb6890a3007924547d39b487073ae6ec7c3c9474",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_34.olean": "9b86830806d92c728c5e804b05f5bb223634670c1fb4a3c2ccc4993ebacf5441",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_35.olean": "4e37ad9260a8cf7c18230dc0d18da444cdc28b78f7f39f241fb28d6bfe8b8d6b",
+    "outputs/research/mathematics/challenge-set5-source/artifacts/GroupEntry.olean": "c03cde1c9019e6299de108b65ae3bb7b6cee702ece9c66556b9253045a910ce7",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "lean/.lake/build/lib/lean/EuclideanWorkBound.olean": "419458dca4fa3af6ebcde271f1ff1f0f6df89259bf83dda7c2f240380c2127e0",
+    "lean/.lake/build/lib/lean/EuclidCoefficientInvariant.olean": "ba31b736ffe2fa5dc160b61315021933f29af7164ba7efb68429edec3395222c",
+    "lean/.lake/build/lib/lean/EuclidInverseTrace.olean": "7a5239b4dbdf3fec608792c86877daa4db20053f7ce266ea05afd7a4fe0c3462",
+    "lean/.lake/build/lib/lean/EuclidInverseWork.olean": "1479ec8b22d614f78f73c201a9d6f6ff154c3fef35ef465a74887ae0f77dddcc",
+    "outputs/research/mathematics/rsa39-entry-source/artifacts/RSAEntry.olean": "e77f122b33cf0f43fadb77623fb082582bf69c7cff9330b047c2175315608f39"
+  },
+  "setupSha256": "34006757b24dc4bf38f35bba62ae625009910d39ac63746e2502bc3bc17b008c",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\SignatureWindowEntry.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\SignatureWindowEntry.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\artifacts\\SignatureWindowEntry.olean"
+  ]
+}

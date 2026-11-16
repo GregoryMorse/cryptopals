@@ -1,0 +1,8 @@
+{
+  "module": "DsaParameterEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3115.809,
+  "peakProcessMemoryMiB": 3064.625
+}

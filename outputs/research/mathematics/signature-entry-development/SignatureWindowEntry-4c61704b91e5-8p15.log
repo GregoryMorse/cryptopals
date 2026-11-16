@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\SignatureWindowEntry.lean:10:2: error: linarith failed to find a contradiction
+root : ℕ
+a✝ : root ^ 3 + 3 * (root + 1) ^ 2 < (root + 1) ^ 3
+⊢ False
+failed
+D:\Source\Repos\cryptopals\lean\SignatureWindowEntry.lean:50:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have root := ceiling (header * scale) 3;
+    if root < modulus ∧ header * scale ≤ root ^ 3 % modulus ∧ root ^ 3 % modulus < (header + 1) * scale then some root
+    else none) =
+    some root
+of `found`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+header scale modulus root : ℕ
+found :
+  (have root := ceiling (header * scale) 3;
+    if root < modulus ∧ header * scale ≤ root ^ 3 % modulus ∧ root ^ 3 % modulus < (header + 1) * scale then some root
+    else none) =
+    some root
+⊢ root < modulus ∧ PrefixWindow header scale (root ^ 3 % modulus)
+D:\Source\Repos\cryptopals\lean\SignatureWindowEntry.lean:103:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

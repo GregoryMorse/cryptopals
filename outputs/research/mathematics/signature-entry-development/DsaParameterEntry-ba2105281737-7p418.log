@@ -1,0 +1,53 @@
+D:\Source\Repos\cryptopals\lean\DsaParameterEntry.lean:25:6: error: Tactic `rfl` failed: equality lhs
+  z % q % q * (inverseNat z q % q % q * (magicR p q publicKey z % q % q) % q % q) % q
+is not definitionally equal to rhs
+  magicR p q publicKey z % q % q * (z % q % q * (inverseNat z q % q % q) % q % q) % q
+
+p q publicKey z : ℕ
+large : 1 < q
+unit : z.Coprime q
+inverse : z * inverseNat z q % q = 1
+inside : powMod publicKey z p % q < q
+⊢ z % q % q * (inverseNat z q % q % q * (magicR p q publicKey z % q % q) % q % q) % q =
+    magicR p q publicKey z % q % q * (z % q % q * (inverseNat z q % q % q) % q % q) % q
+D:\Source\Repos\cryptopals\lean\DsaParameterEntry.lean:27:58: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  powMod publicKey z p % q % q
+in the target expression
+  magicR p q publicKey z % q = magicR p q publicKey z
+
+p q publicKey z : ℕ
+large : 1 < q
+unit : z.Coprime q
+inverse : z * inverseNat z q % q = 1
+inside : powMod publicKey z p % q < q
+⊢ magicR p q publicKey z % q = magicR p q publicKey z
+D:\Source\Repos\cryptopals\lean\DsaParameterEntry.lean:38:6: error: Tactic `rfl` failed: equality lhs
+  inverseNat (magicS p q publicKey z) q % q % q * (z % q % q * (magicS p q publicKey z % q % q) % q % q) % q
+is not definitionally equal to rhs
+  z % q % q * (inverseNat (magicS p q publicKey z) q % q % q * (magicS p q publicKey z % q % q) % q % q) % q
+
+p q publicKey z : ℕ
+large : 1 < q
+inside : z < q
+zUnit : z.Coprime q
+sUnit : (magicS p q publicKey z).Coprime q
+equation : magicS p q publicKey z * z % q = magicR p q publicKey z
+inverse : magicS p q publicKey z * inverseNat (magicS p q publicKey z) q % q = 1
+⊢ inverseNat (magicS p q publicKey z) q % q % q * (z % q % q * (magicS p q publicKey z % q % q) % q % q) % q =
+    z % q % q * (inverseNat (magicS p q publicKey z) q % q % q * (magicS p q publicKey z % q % q) % q % q) % q
+D:\Source\Repos\cryptopals\lean\DsaParameterEntry.lean:60:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have r := magicR p q publicKey z;
+    have s := magicS p q publicKey z;
+    if 1 < p ∧ 1 < q ∧ z < q ∧ z.Coprime q ∧ 0 < r ∧ s.Coprime q then some (r, s) else none) =
+    some (r, s)
+of `found`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+p q publicKey z hash r s : ℕ
+found :
+  (have r := magicR p q publicKey z;
+    have s := magicS p q publicKey z;
+    if 1 < p ∧ 1 < q ∧ z < q ∧ z.Coprime q ∧ 0 < r ∧ s.Coprime q then some (r, s) else none) =
+    some (r, s)
+⊢ verifierValue p q (p + 1) publicKey (hash * inverseNat s q % q) (r * inverseNat s q % q) = r

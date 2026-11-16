@@ -1,0 +1,94 @@
+{
+  "module": "DSAConcrete44",
+  "exitCode": 0,
+  "compilerSeconds": 4.211,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "fb76e69ebda762080217067e36e760d72e3ba2013b2ceabbca4155ecba778a58",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/DSAConcrete44.lean": "fb76e69ebda762080217067e36e760d72e3ba2013b2ceabbca4155ecba778a58",
+    "lean/Solution6_44.lean": "90f5d19ce7ca21c0ca2f9c636f959fa2baeba662e17fc9f907ba9f64f322b6fa",
+    "lean/Solution6_43.lean": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "lean/DSAAlgebra.lean": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+    "lean/DSAConcrete43.lean": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+  },
+  "importGraph": {
+    "DSAConcrete44": [
+      "Solution6_44",
+      "DSAConcrete43"
+    ],
+    "Solution6_44": [
+      "Solution6_43"
+    ],
+    "Solution6_43": [
+      "DSAAlgebra"
+    ],
+    "DSAAlgebra": [
+      "Std"
+    ],
+    "DSAConcrete43": [
+      "Solution6_43",
+      "Solution4_28",
+      "ModularArithmetic"
+    ],
+    "Solution4_28": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/DSAAlgebra.olean": "55b0328729c77a610ef098824667493751ff82d90d7be149b0a85d95f8ed2e8b",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_43.olean": "413544fca9f1f0ab7ce46bbea4177189f230804c5bf2b709550178274ddc2a10",
+    "outputs/research/mathematics/signature-entry-source/artifacts/Solution6_44.olean": "fb8df7e83608a3cebc62285ece969d851d162b813b4359c96853f3a0dcb4bfe8",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_28.olean": "7fce6df9c4cca7c60844c73b9f33ddc830dc6c3769145a9c31b78af3270ab625",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/DSAConcrete43.olean": "7a717ece336d271af5b40d4f66ce754ad795a4c8458248c84d68580f85a81253"
+  },
+  "setupSha256": "e094478893a245cd88feb6d90ae5ec56513f6a40a6721e74cec3eda742393c51",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\DSAConcrete44.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\DSAConcrete44.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\signature-entry-source\\artifacts\\DSAConcrete44.olean"
+  ]
+}
