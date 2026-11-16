@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedObservationPolicy",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4927.684,
+  "peakProcessMemoryMiB": 4872.387
+}

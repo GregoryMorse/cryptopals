@@ -1,5 +1,15 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**P41-R2 is checked:** [124 new signed-controller results](P256_SIGNED_RECOVERY_WORK.md)
+cover actual signed words/carries, zero/sign ambiguities, independent manual
+public verification, arbitrary-data no-wrong-key soundness, conditional
+completion and complete controller counts. The 569-source closure includes
+public imports. P41-R3 still owns quantitative availability, progress,
+false-exclusion and producer-work composition; no whole probability bound
+or P41 paper acceptance is claimed. The [remaining plan](PURE_MATH_ROUNDS.md)
+allows 6.25-12.5 focused hours plus builds, low confidence. Older notices
+are historical where superseded by this checkpoint.
+
 **P41-R1 is checked:** [50 new observation-mathematics declarations](P256_OBSERVATION_MATH_WORK.md)
 now cover the complete raw API, full/x-only sign semantics, signed steps and
 finite certificates with exact coverage. P41-R2 signed candidate/region

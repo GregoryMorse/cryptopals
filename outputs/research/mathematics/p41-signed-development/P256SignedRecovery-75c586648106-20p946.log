@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\P256SignedRecovery.lean:120:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [same]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\P256SignedRecovery.lean:131:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [found, Option.some.injEq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\P256SignedRecovery.lean:142:57: error: unsolved goals
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+check : ℕ → Bool
+state : S
+known : List ℤ
+accumulator digit : ℤ
+absent : (findPublic check accumulator (stageScan order budget source state known accumulator).candidates).key = none
+singleton : (stageScan order budget source state known accumulator).candidates = [digit]
+⊢ (match (findPublic check accumulator [digit]).key with
+    | some key => Decision.stop (some key)
+    | none =>
+      Decision.proceed (stageScan order budget source state known accumulator).state (known ++ [digit])
+        (extend accumulator digit)) =
+    Decision.proceed (stageScan order budget source state known accumulator).state (known ++ [digit])
+      (extend accumulator digit)
+D:\Source\Repos\cryptopals\lean\P256SignedRecovery.lean:143:19: warning: This simp argument is unused:
+  absent
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [step, singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

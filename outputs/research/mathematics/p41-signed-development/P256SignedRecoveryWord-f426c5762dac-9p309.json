@@ -1,0 +1,66 @@
+{
+  "module": "P256SignedRecoveryWord",
+  "exitCode": 0,
+  "compilerSeconds": 9.309,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "f426c5762dac3aca33a61fa144862622488c4176080e0368aef2d93c7526c3fb",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/P256SignedRecoveryWord.lean": "f426c5762dac3aca33a61fa144862622488c4176080e0368aef2d93c7526c3fb",
+    "lean/P256SignedRecovery.lean": "3db2a7283156bf337d9ce0959f2fc6c3c8563a6bf0364cbcbd8f7746c38518c9",
+    "lean/P256SignedCandidateScan.lean": "8a0414d68628b673f0e451ea16125ff02001bc168353b587d67fdf520e741497",
+    "lean/P256SignedSequence.lean": "86f5e708adc61efb8617e5057b5c6682070f78ab5555ce33ecdbf4a7846f4719",
+    "lean/P256ScalarHorner.lean": "36f8d4b184e17a9607dd39e5d01252078bc849e2c004003726e8b8dfce3601f8",
+    "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+    "lean/P256SignedCompatibility.lean": "3659b6d9ef3aefd7329d0086bb7e7180dc4fe27ebf2f5407c494b02865732401"
+  },
+  "importGraph": {
+    "P256SignedRecoveryWord": [
+      "P256SignedRecovery"
+    ],
+    "P256SignedRecovery": [
+      "P256SignedCandidateScan",
+      "P256SignedCompatibility"
+    ],
+    "P256SignedCandidateScan": [
+      "P256SignedSequence"
+    ],
+    "P256SignedSequence": [
+      "P256ScalarHorner"
+    ],
+    "P256ScalarHorner": [
+      "P256Booth"
+    ],
+    "P256Booth": [
+      "Mathlib.Tactic"
+    ],
+    "P256SignedCompatibility": [
+      "P256SignedSequence"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/P256Booth.olean": "4c0c97a8776a8dcae5ff97ddeb877aa7c88b3509502a182486f39b8befb95304",
+    "lean/.lake/build/lib/lean/P256ScalarHorner.olean": "f281f34584b3329b7b530fbb742d2db96ffe034e15b164c0cda236cb81a50e5d",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedSequence.olean": "3c6799877764762090d58f8ef59deffd5918ee54e137794a67eae3588e91b011",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedCandidateScan.olean": "9ad39db7f7207bdf7653302707737e53d6734075a4c6852ba8ae96d451728b32",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedCompatibility.olean": "d87b20780748c8484d7aa35011e0b1a948318f6740f6a58ebfe759671d8834dd",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedRecovery.olean": "4c25e7e19883755fb79048c36dac2198992027d188a82df484550fc5b6a0b651",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "43c3824e9b6480c5c3c49fc6521ad0141e9804d836ee250f79c8973c87cffdd8",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\P256SignedRecoveryWord.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-signed-source\\P256SignedRecoveryWord.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-signed-source\\artifacts\\P256SignedRecoveryWord.olean"
+  ]
+}

@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\P256SignedCompatibility.lean:55:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedCompatibility.lean:94:36: warning: This simp argument is unused:
+  shape
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

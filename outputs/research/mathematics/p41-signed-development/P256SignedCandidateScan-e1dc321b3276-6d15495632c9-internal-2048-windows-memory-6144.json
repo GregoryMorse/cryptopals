@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedCandidateScan",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4056.695,
+  "peakProcessMemoryMiB": 4005.066
+}

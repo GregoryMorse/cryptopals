@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedPublicCheck",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4909.309,
+  "peakProcessMemoryMiB": 4854.289
+}

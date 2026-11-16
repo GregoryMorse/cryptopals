@@ -8,7 +8,7 @@ including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
 **8 acceptance rounds / 23 pending units / 69 ordered actions.**
-**Included proof repairs: 2 internal rounds / 10 additional detailed actions.**
+**Included proof repairs: 1 internal rounds / 5 additional detailed actions.**
 **Start at R10.4d.2/P3.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
@@ -52,7 +52,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 2 | 5.50–11.00 |
+| R10.4d | 2 | 2.50–5.00 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **23** | **9.25–18.5 plus build waits** |
+| **Total** | **23** | **6.25–12.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,7 +72,7 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. Of the three registered historical-recovery proof rounds, P41-R1 is checked; P41-R2/R3 and ten detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
+Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1 and P41-R2 are checked; P41-R3 and five detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
 
 The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
@@ -147,7 +147,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
 
-**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.
+**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1, legacy arithmetic, P41-R1 and the 124-name P41-R2 signed controller pass. Complete P41-R3 on the actual manual standardRecover output: whole no-answer event, adaptive availability/progress/false-exclusion laws, exact integer allocation and producer arithmetic work. Do not turn a primitive-pair rate or benchmark into a per-history guarantee.
 
 Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
@@ -174,7 +174,7 @@ Remaining reserve: 0–0 focused hours, included above.
 
 **Dependency:** `docs/benchmarks/paper-scope-p37-p39.json`.
 
-**Allowance including named repair:** 5.25–10.75 focused hours.
+**Allowance including named repair:** 2.25–4.75 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`.
 
@@ -187,28 +187,18 @@ Remaining reserve: 0–0 focused hours, included above.
 - Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate.
 - Complete the required historical observation, signed-candidate/prefix and whole-failure mathematics in P41-R1 through P41-R3, without relabelling missing mathematics as a native-only handoff.
 
-**Remaining repair P41-R (pending):** 5–10 hours are included above; checked rounds are retired.
+**Remaining repair P41-R (pending):** 2–4 hours are included above; checked rounds are retired.
 Exact domains, proof route and exit evidence: [docs/P41_PAPER_SCOPE_WORK.md](P41_PAPER_SCOPE_WORK.md).
 
 | Internal packet | State | Required statement | Initial hours |
 | --- | --- | --- | ---: |
 | P41-R1 | checked | For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement. | 2–6 |
-| P41-R2 | pending | For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton. | 3–6 |
+| P41-R2 | checked | For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton. | 3–6 |
 | P41-R3 | pending | For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate. | 2–4 |
 
 Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p41-observation-math-proofs.json).
 
-**P41-R2: concrete remaining repair steps**
-
-1. Derive admissible signed digits and cross-window carry restrictions from checked radix-32 reconstruction, including both signs, zero, top and low boundaries, and canonical scalars with leading zero windows.
-2. Define actual finite candidate updates and prove preservation of the true candidate using R1 observation semantics, retaining inconsistent observations, every rejection branch and the precise remaining population premises.
-3. Resolve initial-window ambiguity and runs of zero windows by keeping mathematically possible alternatives until valid observations distinguish them; do not force an unsupported nonzero leading digit or independent-window law.
-4. Prove whole-controller invariants, finite termination and canonical public-scalar uniqueness; give an explicit unresolved or no-answer result on exhaustion without hiding an exhaustive 256-bit scalar search in fallback.
-5. Derive actual branch, state and work bounds, source-check the complete controller, query every new exact name and standard axiom, and commit its exact soundness and still-conditional completion statement.
-
-**Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
-
-**Planned repair evidence:** `docs/benchmarks/p41-signed-recovery-math-proofs.json`.
+Checked P41-R2: [docs/benchmarks/p41-signed-recovery-math-proofs.json](benchmarks/p41-signed-recovery-math-proofs.json).
 
 **P41-R3: concrete remaining repair steps**
 
@@ -529,7 +519,7 @@ Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p4
 
 **Allowance conditional on reuse:** 0.2–0.4 focused hours.
 
-**Existing inputs:** `scripts/build_lean_serial.py`, `scripts/check_proof_coverage.py`.
+**Existing inputs:** `scripts/build_lean_serial.py`, `scripts/check_proof_coverage.py`, `docs/P256_SIGNED_RECOVERY_WORK.md`.
 
 **Precise finish target:** Construct the complete import closure of the registered mathematical roots and a deterministic serial topological schedule. Every expected name must be reachable, definition-only modules must be included, and no protected delegated draft may occur as a root or transitive dependency.
 
@@ -538,11 +528,12 @@ Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p4
 - Compute the full mathematical root/dependency closure and deterministic serial topological order.
 - Include definition-only modules without inventing dummy theorem names.
 - Exclude every protected delegated source from roots and transitive imports; pin source/configuration.
+- Include ordinary and public import headers in the full project closure; compare the parsed header edges with source-check records and reject unsupported or omitted import syntax.
 
 **Execute in order:**
 
 1. Compute the transitive mathematical import closure from the candidate roots without invoking global challenge inventory.
-2. Include definition-only modules and verify that no protected delegated draft is a root or transitive import.
+2. Include definition-only modules and verify that no protected delegated draft is a root or transitive import. Include public import dependencies such as the pinned Hasse/TauCeti closure, and compare every header edge with the source-check graph.
 3. Freeze exact source/configuration hashes and a deterministic serial topological schedule; add no dummy theorem declarations.
 
 **Validation:** Dependency-closure and exact name/root reachability checks without compiling or executing protected drafts.
@@ -643,6 +634,7 @@ Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p4
 - Require all expected names once and scan the exact source closure for placeholders or custom axioms.
 - List every conditional distribution, admission, rank, separation and arithmetic-model premise at its parent endpoint.
 - Verify the protected-source hashes and expected standard-axiom boundary.
+- Preserve the exact same-source internal-memory exception for the concrete P256 signed group join, and verify public import closure before the fresh combined build.
 
 **Execute in order:**
 

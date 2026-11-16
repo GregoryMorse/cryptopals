@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\P256SignedRecoveryWord.lean:74:6: error: Tactic `apply` failed: could not unify the conclusion of `(alphabet_initial_iff digit).mpr`
+  digit ∈ alphabet 0
+with the goal
+  digit ∈ alphabet accumulator
+
+Note: The full type of `(alphabet_initial_iff digit).mpr` is
+  1 ≤ digit ∧ digit ≤ 16 → digit ∈ alphabet 0
+
+case pos
+order secret : ℕ
+accumulator digit : ℤ
+rest : List ℤ
+canonical : secret < order
+bounded : Bounded (digit :: rest)
+whole : evaluate accumulator (digit :: rest) = ↑secret
+start : 1 ≤ accumulator ∨ accumulator = 0 ∧ 1 ≤ digit
+headBounds : -16 ≤ digit ∧ digit ≤ 16
+positive : 1 ≤ extend accumulator digit
+below : 32 * accumulator + digit ≤ ↑secret
+zero : accumulator = 0
+⊢ digit ∈ alphabet accumulator
+D:\Source\Repos\cryptopals\lean\P256SignedRecoveryWord.lean:81:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 1
+  d ≥ 1
+  -16 ≤ c ≤ 16
+  b ≥ 0
+  b - c - 32*e ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - d ≤ 0
+where
+ a := ↑order
+ b := evaluate accumulator (digit :: rest)
+ c := digit
+ d := extend accumulator digit
+ e := accumulator
+D:\Source\Repos\cryptopals\lean\P256SignedRecoveryWord.lean:138:16: error: Type mismatch: After simplification, term
+  whole
+ has type
+  @Eq ℤ (32 * accumulator + digit) ↑secret
+but is expected to have type
+  @Eq ℤ (extend accumulator digit) ↑secret

@@ -107,6 +107,11 @@ sources. Native protocol-error interpretation stays delegated.
 
 ### P41-R2: complete signed candidate and prefix mathematics
 
+**Checked:** the [124-name signed controller map](P256_SIGNED_RECOVERY_WORK.md)
+passes eight fresh source checks and the joined standard-axiom audit. The
+3-6-hour reserve is retired. No global probability or producer-work gate
+is closed by this component.
+
 **Domain:** all canonical scalars, including zero and scalars with leading
 zero windows; exact radix-32/Booth compatibility, negative digits, both
 signs, zero digits and the top/low boundary windows. Use R1's exact
@@ -173,11 +178,11 @@ inside `paper-scope-p40-p41.json`. Conditional laws remain visible.
 ## Revised complete campaign
 
 There are **eight outer acceptance rounds / 23 pending units**, including
-these **three newly registered mathematical proof rounds**. P41-R1 is checked and its initial 2-6-hour reserve is retired. The remaining
-P41-R2/R3 reserve is **5-10 focused hours**. Adding it to the remaining
-reuse-based work gives **9.25-18.5 focused hours plus separately forecast
+these **three newly registered mathematical proof rounds**. P41-R1 and R2 are checked; their initial 2-6-hour and 3-6-hour reserves are retired. The remaining
+P41-R3 reserve is **2-4 focused hours**. Adding it to the remaining
+reuse-based work gives **6.25-12.5 focused hours plus separately forecast
 build waits**, with low confidence. This is a planning allowance, not a deadline. Reforecast after
-R2; a concrete required omission must receive its own bounded statement
+R3; a concrete required omission must receive its own bounded statement
 before it changes scope. Retire each accepted round's reserve immediately.
 
 After R3: finish P41's exact result map, join the six papers, check the

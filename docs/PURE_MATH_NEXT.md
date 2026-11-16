@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current: R10.4d.2/P3, next P41-R2 signed candidate/region coverage.**
+**Current: R10.4d.2/P3, next P41-R3 whole-failure and producer-work composition.**
 **8 acceptance rounds / 23 pending units / 69 ordered actions** remain,
 from 34 registered units with eleven checked. The [round plan](PURE_MATH_ROUNDS.md),
 [execution instructions](PURE_MATH_EXECUTION.md) and exact status/contracts agree.
@@ -16,7 +16,7 @@ This is not R11's fresh combined source publication; baseline stays 8,691.
 
 | Round | Remaining ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | ---: |
-| R10.4d | .2 P41-R1/R2/R3 historical-recovery mathematics; .3 join; .1 checked | Six-paper manifest | 5.5-11 |
+| R10.4d | .2 P41-R1/R2/R3 historical-recovery mathematics; .3 join; .1 checked | Six-paper manifest | 2.5-5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 failure/domain rows; .3 errata | Complete scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity; .2 A6e.2; .3 commit/forecast | Complete complexity acceptance | 0.5-1 |
 | R11.1 | .1 receipts; .2 source/name closure; .3 registration | Build inventory | 0.5-1 |
@@ -25,8 +25,8 @@ This is not R11's fresh combined source publication; baseline stays 8,691.
 | R11.4 | .1 release; .2 isolated arithmetic evidence; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 ledgers; .2 exact delegated handoffs; .3 publish | Mathematical handoff | 0.5-1 |
 
-The allowance is **9.25-18.5 focused hours plus build waits**, low confidence.
-It includes 5-10 hours for the two remaining P41 proof rounds and
+The allowance is **6.25-12.5 focused hours plus build waits**, low confidence.
+It includes 2-4 hours for the one remaining P41 proof round and
 4.25-8.5 hours for the remaining reuse-based work. Completed R39 repair reserves and R10.4d.1's
 base allowance are retired. Quantify and reprice required new omissions;
 never hide required mathematics in a native handoff or scope exclusion.
@@ -35,11 +35,11 @@ The [233-name legacy component](P41_LEGACY_MATH_WORK.md) passes, including
 the actual partial/empty-prefix manual fallback on the 32-bit domain.
 Historical signed observation and recovery remain required mathematics.
 P41-R1 now passes [50 new checked names](P256_OBSERVATION_MATH_WORK.md).
-Continue [P41-R2 and R3](P41_PAPER_SCOPE_WORK.md#p41-r1-observable-arithmetic-relation)
-in order: complete signed candidates/region coverage (3-6 hours), then
-the whole failure/work budget (2-4 hours). Each has five
-ordered actions and a checked-commit exit. They are inside the existing
-eight acceptance gates; R1 is checked and two substantial proof rounds remain.
+P41-R2 also passes [124 new checked names](P256_SIGNED_RECOVERY_WORK.md).
+Continue [P41-R3](P41_PAPER_SCOPE_WORK.md#p41-r3-whole-recovery-event-finite-budget-and-work)
+for the whole failure/work budget (2-4 hours). Its five ordered actions
+finish at a checked-commit exit. It is inside the existing eight acceptance
+gates; R1/R2 are checked and one substantial proof round remains.
 
 P1/P2 are accepted in [the 387-name map](FACTORIZATION_PAPER_SCOPE_WORK.md).
 [P41-C1](P256_UNIFORM_PAIR_COUNT_WORK.md) also passes seventeen new

@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\P256SignedRecoveryGroup.lean:37:8: error: Type mismatch: After simplification, term
+  within
+ has type
+  candidate < order
+but is expected to have type
+  candidate ∈ Set.Iio order
+D:\Source\Repos\cryptopals\lean\P256SignedRecoveryGroup.lean:38:8: error: Type mismatch: After simplification, term
+  canonical
+ has type
+  secret < order
+but is expected to have type
+  secret ∈ Set.Iio order

@@ -1,6 +1,33 @@
 # Mathematics-first work queue
 
-## Current P41-R1 acceptance - 2026-11-16
+## Current P41-R2 acceptance - 2026-11-16
+
+[P41-R2 passes](P256_SIGNED_RECOVERY_WORK.md): **124 new declarations** in
+eight modules and a joined standard-axiom audit. The actual signed controller
+starts without a known prefix, covers leading/internal zeros and both signs,
+uses the exact two-state overlap guard, and tests bounded completions before
+point production. Its independent manual full-point verifier proves no
+wrong returned scalar for arbitrary observations. Completeness follows from
+an explicit recorded-data event; no successful scan is assumed.
+
+The whole counts are 52 stages, at most 33 candidates, 52*m producer
+attempts, no more oracle queries than attempts, and 1,717 public tests.
+Failed clear-only replies preserve candidates and still count as queries.
+All 569 project sources, including public-import Hasse dependencies, are
+pinned. One concrete group join needs -M3072 after its retained identical-
+source -M2048 memory failure; the others and the joined query use -M2048.
+
+**Next: P41-R3**, the actual whole no-answer event, adaptive quantitative
+laws, exact integer allocation and producer arithmetic/work. This remains
+mathematics in this lane. Native producer/controller adapters are separate.
+The [complete plan](PURE_MATH_ROUNDS.md) has eight outer acceptance rounds,
+23 pending units and **one internal proof round / five detailed repair
+actions** remaining. The allowance is **6.25-12.5 focused hours plus build
+waits**, low confidence, including the remaining 2-4-hour R3 reserve.
+P41, A6e.2 and the full goal stay open; the combined baseline stays 8,691.
+Older notices below are historical where superseded by this acceptance.
+
+## Historical P41-R1 acceptance - 2026-11-16
 
 [P41-R1 passes](P256_OBSERVATION_MATH_WORK.md): **50 new declarations**,
 three source checks without diagnostics, and a joined standard-axiom audit

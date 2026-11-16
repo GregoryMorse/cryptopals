@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\P256SignedSequence.lean:61:42: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  digits shifted (count + 1)
+in the target expression
+  P256ScalarHorner.digit shifted (count + 1) :: P256ScalarHorner.digit shifted count :: digits shifted count =
+    P256ScalarHorner.digit shifted (count + 1) :: (digits (shifted / 32) count ++ [P256ScalarHorner.digit shifted 0])
+
+case succ
+shifted count : ℕ
+ih : digits shifted (count + 1) = digits (shifted / 32) count ++ [P256ScalarHorner.digit shifted 0]
+⊢ P256ScalarHorner.digit shifted (count + 1) :: P256ScalarHorner.digit shifted count :: digits shifted count =
+    P256ScalarHorner.digit shifted (count + 1) :: (digits (shifted / 32) count ++ [P256ScalarHorner.digit shifted 0])
+D:\Source\Repos\cryptopals\lean\P256SignedSequence.lean:125:47: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.13 ∈ ?m.13 :: ?m.14
+
+Note: Expected a function because this term is being applied to the argument
+  _

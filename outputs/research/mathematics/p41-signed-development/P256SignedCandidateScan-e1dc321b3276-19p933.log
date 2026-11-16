@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:36:14: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:36:22: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:37:11: error: unexpected token '='; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:40:12: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:40:18: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:40:52: error: unexpected token '+'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:42:30: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:42:38: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:43:18: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:43:66: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:43:88: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:134:18: error: Application type mismatch: The argument
+  ((scan_membership next fuel state candidates digit).mp remains).right
+has type
+  ∀ observation ∈ (scan next fuel state candidates).observations, observation.Agrees digit
+but is expected to have type
+  observation.Agrees digit
+in the application
+  different ((scan_membership next fuel state candidates digit).mp remains).right
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:168:53: error(lean.unknownIdentifier): Unknown identifier `alphabet`
+
+Note: It is not possible to treat `alphabet` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:169:13: error(lean.unknownIdentifier): Unknown identifier `alphabet`
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:178:28: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:178:34: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:178:65: error: unexpected token '≠'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:179:27: error: unexpected token '↔'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:187:24: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:187:32: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:187:56: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:188:24: error: unexpected token '='; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:190:24: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:190:32: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:190:56: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:191:24: error: unexpected token '='; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:197:45: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:197:51: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:198:35: error: unexpected token '↔'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:198:61: error: unexpected token '∧'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:199:23: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:199:45: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:202:40: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:202:48: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:202:80: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:203:58: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:205:40: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:205:48: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:205:80: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:206:44: error: unexpected token ')'; expected ':'

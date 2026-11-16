@@ -1,0 +1,8 @@
+{
+  "module": "AuditP41SignedRecovery",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4945.832,
+  "peakProcessMemoryMiB": 4888.77
+}

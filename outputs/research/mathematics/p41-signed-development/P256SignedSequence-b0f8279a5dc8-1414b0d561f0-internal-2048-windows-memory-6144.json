@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedSequence",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4042.758,
+  "peakProcessMemoryMiB": 3991.582
+}

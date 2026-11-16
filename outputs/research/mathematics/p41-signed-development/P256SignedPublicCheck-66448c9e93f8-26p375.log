@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\P256SignedPublicCheck.lean:45:4: error: Type mismatch: After simplification, term
+  nat_cast_eq_iff (left.x * right.z ^ 2) (right.x * left.z ^ 2)
+ has type
+  ↑(left.x * right.z ^ 2) = ↑(right.x * left.z ^ 2) ↔ left.x * right.z ^ 2 % prime = right.x * left.z ^ 2 % prime
+but is expected to have type
+  ↑left.x * ↑right.z ^ 2 = ↑right.x * ↑left.z ^ 2 ↔ left.x * right.z ^ 2 % prime = right.x * left.z ^ 2 % prime
+D:\Source\Repos\cryptopals\lean\P256SignedPublicCheck.lean:48:4: error: Type mismatch: After simplification, term
+  nat_cast_eq_iff (left.y * right.z ^ 3) (right.y * left.z ^ 3)
+ has type
+  ↑(left.y * right.z ^ 3) = ↑(right.y * left.z ^ 3) ↔ left.y * right.z ^ 3 % prime = right.y * left.z ^ 3 % prime
+but is expected to have type
+  ↑left.y * ↑right.z ^ 3 = ↑right.y * ↑left.z ^ 3 ↔ left.y * right.z ^ 3 % prime = right.y * left.z ^ 3 % prime
+D:\Source\Repos\cryptopals\lean\P256SignedPublicCheck.lean:67:37: warning: This simp argument is unused:
+  shape
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftCoordinates, JacobianBatchDecode.importPoint, AffineCanonicalCoordinates.importCoordinates,
+    JacobianGroupArithmetic.lift, SchoofProjective.infinity]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedPublicCheck.lean:71:31: warning: This simp argument is unused:
+  shape
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftCoordinates, JacobianBatchDecode.importPoint, AffineCanonicalCoordinates.importCoordinates,
+    JacobianGroupArithmetic.lift]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedPublicCheck.lean:91:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲

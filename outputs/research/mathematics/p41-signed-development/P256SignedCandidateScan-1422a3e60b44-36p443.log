@@ -1,0 +1,59 @@
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:172:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≤ -1
+where
+ a := index
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:175:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ a ≤ 16
+where
+ a := digit
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:169:49: warning: This simp argument is unused:
+  List.mem_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [alphabet, ↓reduceIte, List.mem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:183:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≤ -1
+  a ≤ -1
+where
+ a := index
+ b := accumulator
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:185:44: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≤ -1
+  -16 ≤ a ≤ 16
+where
+ a := digit
+ b := accumulator
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:180:58: warning: This simp argument is unused:
+  List.mem_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [alphabet, nonzero, ↓reduceIte, List.mem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:193:11: error: Function expected at
+  List.nodup_range
+but this term has type
+  (List.range ?m.17).Nodup
+
+Note: Expected a function because this term is being applied to the argument
+  16
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:195:11: error: Function expected at
+  List.nodup_range
+but this term has type
+  (List.range ?m.22).Nodup
+
+Note: Expected a function because this term is being applied to the argument
+  33
+D:\Source\Repos\cryptopals\lean\P256SignedCandidateScan.lean:200:20: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [admissible]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

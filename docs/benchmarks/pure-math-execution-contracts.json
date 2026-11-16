@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T04:33:39.600774+00:00",
+  "recordedAtUtc": "2026-11-16T06:23:23.865105+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 8,
   "remainingWorkUnits": 23,
   "provisionalFocusedHours": [
-    9.25,
-    18.5
+    6.25,
+    12.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -93,8 +93,8 @@
         "docs/benchmarks/paper-scope-p37-p39.json"
       ],
       "focusedHours": [
-        5.25,
-        10.75
+        2.25,
+        4.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -167,8 +167,8 @@
           "status": "pending",
           "worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
           "focusedHours": [
-            5,
-            10
+            2,
+            4
           ],
           "initialFocusedHours": [
             7,
@@ -216,7 +216,7 @@
             },
             {
               "id": "P41-R2",
-              "status": "pending",
+              "status": "checked",
               "focusedHours": [
                 3,
                 6
@@ -247,7 +247,10 @@
               "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
               "plannedEvidence": [
                 "docs/benchmarks/p41-signed-recovery-math-proofs.json"
-              ]
+              ],
+              "receipt": "docs/benchmarks/p41-signed-recovery-math-proofs.json",
+              "receiptSha256": "df30e89f94a2cbb01f81934ab6fc1a82088d71f0bba55a9a93300f2996d0dccc",
+              "acceptanceField": "completeP41R2"
             },
             {
               "id": "P41-R3",
@@ -661,12 +664,14 @@
       ],
       "inputAnchors": [
         "scripts/build_lean_serial.py",
-        "scripts/check_proof_coverage.py"
+        "scripts/check_proof_coverage.py",
+        "docs/P256_SIGNED_RECOVERY_WORK.md"
       ],
       "requiredStatements": [
         "Compute the full mathematical root/dependency closure and deterministic serial topological order.",
         "Include definition-only modules without inventing dummy theorem names.",
-        "Exclude every protected delegated source from roots and transitive imports; pin source/configuration."
+        "Exclude every protected delegated source from roots and transitive imports; pin source/configuration.",
+        "Include ordinary and public import headers in the full project closure; compare the parsed header edges with source-check records and reject unsupported or omitted import syntax."
       ],
       "plannedEvidence": [
         "docs/benchmarks/mathematics-release-registration.json"
@@ -683,7 +688,7 @@
         },
         {
           "step": 2,
-          "action": "Include definition-only modules and verify that no protected delegated draft is a root or transitive import."
+          "action": "Include definition-only modules and verify that no protected delegated draft is a root or transitive import. Include public import dependencies such as the pinned Hasse/TauCeti closure, and compare every header edge with the source-check graph."
         },
         {
           "step": 3,
@@ -799,7 +804,8 @@
       "requiredStatements": [
         "Require all expected names once and scan the exact source closure for placeholders or custom axioms.",
         "List every conditional distribution, admission, rank, separation and arithmetic-model premise at its parent endpoint.",
-        "Verify the protected-source hashes and expected standard-axiom boundary."
+        "Verify the protected-source hashes and expected standard-axiom boundary.",
+        "Preserve the exact same-source internal-memory exception for the concrete P256 signed group join, and verify public import closure before the fresh combined build."
       ],
       "plannedEvidence": [
         "docs/benchmarks/mathematics-release-preflight.json",
@@ -1283,7 +1289,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4d.2/P3",
-  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.",
+  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a, P41-C1, legacy arithmetic, P41-R1 and the 124-name P41-R2 signed controller pass. Complete P41-R3 on the actual manual standardRecover output: whole no-answer event, adaptive availability/progress/false-exclusion laws, exact integer allocation and producer arithmetic work. Do not turn a primitive-pair rate or benchmark into a per-history guarantee.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1342,7 +1348,7 @@
     {
       "id": "P3",
       "status": "pending",
-      "action": "R10.4d.2/P3: P40/P40a, P41-C1, the legacy component and P41-R1 pass. Complete P41-R2 actual signed candidates, initial/zero-window alternatives and region coverage, then P41-R3 whole failure/work. The checked finite observation certificate covers only its supplied scalar family; do not assume every unseen suffix has the same outcome.",
+      "action": "R10.4d.2/P3: P40/P40a, P41-C1, legacy arithmetic, P41-R1 and the 124-name P41-R2 signed controller pass. Complete P41-R3 on the actual manual standardRecover output: whole no-answer event, adaptive availability/progress/false-exclusion laws, exact integer allocation and producer arithmetic work. Do not turn a primitive-pair rate or benchmark into a per-history guarantee.",
       "checkedComponent": {
         "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
         "sha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
@@ -1358,6 +1364,11 @@
           "receipt": "docs/benchmarks/p41-observation-math-proofs.json",
           "sha256": "699acf3b7dc62f8be327aab85a41a5cefe601dd085e23a665490298ab940267f",
           "acceptanceField": "completeP41R1"
+        },
+        {
+          "receipt": "docs/benchmarks/p41-signed-recovery-math-proofs.json",
+          "sha256": "df30e89f94a2cbb01f81934ab6fc1a82088d71f0bba55a9a93300f2996d0dccc",
+          "acceptanceField": "completeP41R2"
         }
       ]
     }
@@ -2567,7 +2578,7 @@
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
     "currentTask": "R10.4d.2/P3",
-    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. Of the three registered historical-recovery proof rounds, P41-R1 is checked; P41-R2/R3 and ten detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
+    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1 and P41-R2 are checked; P41-R3 and five detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
       "R10.4e",

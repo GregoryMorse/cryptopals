@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedRecoveryGroup",
+  "exitCode": 3221226505,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4917.602,
+  "peakProcessMemoryMiB": 4860.508
+}
