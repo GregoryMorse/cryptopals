@@ -1,0 +1,8 @@
+{
+  "module": "AuditSrpEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 847.398,
+  "peakProcessMemoryMiB": 794.223
+}

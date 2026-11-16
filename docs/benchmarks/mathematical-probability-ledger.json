@@ -105,12 +105,12 @@
     32,
     33,
     34,
-    35
-  ],
-  "remainingChallengeIds": [
+    35,
     36,
     37,
-    38,
+    38
+  ],
+  "remainingChallengeIds": [
     39,
     40,
     41,
@@ -140,13 +140,14 @@
     65,
     66
   ],
-  "nextChallenge": 36,
+  "nextChallenge": 39,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
     "docs/benchmarks/challenge-prefix-09-16.json": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
     "docs/benchmarks/challenge-prefix-17-24.json": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
     "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351",
-    "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
+    "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+    "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -264,7 +265,12 @@
     "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
     "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
     "lean/GroupFailureLedger.lean": "8de6481c377d356450ce29f4662e68e47b2922389ef5aa1008eb99ed83ae588c",
-    "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7"
+    "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+    "lean/SrpEntry.lean": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+    "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+    "lean/AuditSrpEntry.lean": "d285212b6f6b622acbe5afa9443e2907c11b53c84eae5dcbc354585a7a521f1f"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -348,7 +354,13 @@
     "Python/Set5/Solution5_34.py": "a9e8ea940699a2995d8d874a2176a254e661cb56be21babaa1a894960ea0972e",
     "CSharp/Set5/Solution5_34.cs": "4cf5d7fd7573864b33bf7d4947c290cfce8d7e733354e7de756e876e0213fc03",
     "Python/Set5/Solution5_35.py": "391af40b9afeacf28d0f0c9b6c68b11bccc0b6fc82f89ab1dc0a22624bd3ee8d",
-    "CSharp/Set5/Solution5_35.cs": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061"
+    "CSharp/Set5/Solution5_35.cs": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061",
+    "Python/Set5/Solution5_36.py": "314c09bb16d536967e1807904103041203855ec8cdff3c6b173bf26ec9d1e9cf",
+    "CSharp/Set5/Solution5_36.cs": "e0fe3b8dfe877d3a9d9aa792c0395512e805a2e7d45f4c18471a9e2abf505c1c",
+    "Python/Set5/Solution5_37.py": "d069a213d820707b19bad1560124a24f5e0f37968ccfdc5795a98e2180bf0171",
+    "CSharp/Set5/Solution5_37.cs": "c65059fb69dfada11f3018f0b14bf8ec0c0777bb284230e485f8166ae4cd89b6",
+    "Python/Set5/Solution5_38.py": "ce409497df1e1de036b54b9b8007aa4c5135367b0617167e59db75d66af198ce",
+    "CSharp/Set5/Solution5_38.cs": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee"
   },
   "completeR104e2": false,
   "all66MathematicalRowsPresent": false,
@@ -1591,6 +1603,106 @@
       "boundCoversWrongAndAbsentOutputs": true,
       "proofReceipt": "docs/benchmarks/challenge-set5-group-entry-math-proofs.json",
       "proofReceiptSha256": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 36,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.SrpEntry.Bad36",
+      "emptyEventTheorem": "Cryptopals.SrpEntry.no_bad_36",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "Positive modulus; honest verifier/public/challenge construction from the stated salt and password bytes.",
+        "The theorem proves exact constructed transcript and one-use verifier behavior. Independent input-generation/admission or native runtime failure laws are not silently asserted."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json",
+      "proofReceiptSha256": "2cfbd0ded520ed280590aa9f9adb56e6a98d3833f0d11a5b994e2e2bfe25f1ed",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 37,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.SrpEntry.Bad37",
+      "emptyEventTheorem": "Cryptopals.SrpEntry.no_bad_37",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "Positive server exponent and an admitted positive modulus; the supplied public value is a multiple of the modulus.",
+        "Exact manual SHA-256/HMAC proof construction; native begin/session/validation interpretation remains a release handoff."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json",
+      "proofReceiptSha256": "2cfbd0ded520ed280590aa9f9adb56e6a98d3833f0d11a5b994e2e2bfe25f1ed",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 38,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.SrpEntry.Bad38",
+      "emptyEventTheorem": "Cryptopals.SrpEntry.no_bad_38",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "The true password is in the finite supplied dictionary and the captured proof is the stated client transcript.",
+        "Return every matching word; equal transcript candidates are retained. Unique head readout additionally requires that every matching supplied word equals the true password.",
+        "Finite byte inputs and manual hash/encoding constructions; no collision-resistance or arbitrary password-population law is assumed."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json",
+      "proofReceiptSha256": "2cfbd0ded520ed280590aa9f9adb56e6a98d3833f0d11a5b994e2e2bfe25f1ed",
       "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
     }
   ]

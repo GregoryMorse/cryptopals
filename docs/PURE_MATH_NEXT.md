@@ -1,38 +1,25 @@
 # Remaining pure mathematics
 
-**F03/G33 accepted:** [complete group mathematics for 33-35](CHALLENGE_SET5_GROUP_MATHEMATICS.md).
-The first **35 ordered rows are accepted; 31 remain**. The fresh 63-name query
-adds 34 theorems; entry receipt union: 708 distinct names and 116 sources.
-All three checks pass at 2048 MiB (largest final Job peak 887.203 MiB).
-The G33 reserve is retired. **Next F04 / Challenge 36**, with **25 pending
-execution rounds** and a conditional **5-10-hour allowance plus build waits**.
-Earlier Set 4 details below remain accepted inputs; their frontier is superseded.
+**Current: F05 / R10.4e.2/D1, Challenge 39. Thirty-eight ordered mathematical
+rows are accepted; 28 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **24 pending execution rounds** inside seven acceptance gates and twenty
+parent units. Four full challenge passes and the 33-38 subrange are checked.
+Every challenge 55-66 retains its dedicated detailed round.
 
-**Current: F04 / R10.4e.2/D1, Challenge 36.** Thirty-five ordered mathematical
-rows are accepted; 31 remain. Four of ten ordered passes are checked.
-The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md) has **25 pending
-execution rounds**, nested within seven acceptance gates and twenty parent
-units. Every challenge 55-66 retains a dedicated round with exact actions,
-dependencies, rejection checks, evidence and a commit boundary.
+[F03 group mathematics](CHALLENGE_SET5_GROUP_MATHEMATICS.md) and
+[F04 verifier/dictionary mathematics](CHALLENGE_SET5_SRP_MATHEMATICS.md) are
+accepted after Set 4. F04 checks 54 exact names and adds 11 theorems. The
+accepted entry receipt union now has **747 distinct names and 121 sources**,
+with 36 empty whole events, one finite-uniform token allocation and one
+complete conditional timing measure bound. This is not a fresh combined
+publication; the published baseline remains 8691 until R11 passes.
 
-[Set 4 is accepted](CHALLENGE_SET4_MATHEMATICS.md). Its joined source receipt
-checks 159 exact names, including 65 new theorems. The accepted entry receipt
-union is 645 distinct names and 109 sources. There are 30 empty whole events,
-one finite-uniform token allocation and one complete measure-valued timing
-allocation. Their oracle, data and distribution domains remain explicit;
-this is not R11's fresh combined publication.
-
-All S1-S4 entry-proof reserves are retired. Callback-only chunked recovery,
-two-observation key recovery, actual public-state hash-extension search and
-public-length timing composition are complete. The noisy timing profile has
-1025 paired samples, one pass, a 10496001-query cap and a full wrong-or-none/
-sampler-rejection bound at most 2^-128 under the displayed law. Faster legacy
-profiles and native/physical-law follow-ups remain separate.
-
-All internal Lean caps stay 2048 MiB. The D31 elementary sources/query use
-a justified 3072 MiB Job envelope; probability sources/query use 4096 MiB
-after retained lower-cap failures. Largest final Job peak: 4081.750 MiB.
-D25/D29 stay within 2048 MiB. No native protocol source changed or ran.
+Both new F04 source checks pass at 2048 MiB internal and Windows Job caps;
+largest final Job peak 867.586 MiB. All registered reserves are retired.
+The remaining allowance is **5-10 focused hours plus build waits**, conditional
+on reuse and low confidence. A required new theorem gets a bounded repair
+and reforecast. Native/runtime/population interpretations remain explicit;
+no native protocol source was changed or run.
 
 | Order | Acceptance gate | Remaining exit | Conditional focused hours |
 | --- | --- | --- | ---: |
@@ -44,16 +31,10 @@ D25/D29 stay within 2048 MiB. No native protocol source changed or ran.
 | 6 | R11.4 | Reproducible release and isolated arithmetic evidence | 0.5-1 |
 | 7 | R11.5 | Reconciled ledgers and exact mathematical handoff | 0.5-1 |
 
-Remaining allowance: **5-10 focused hours plus build waits**, conditional on
-reuse and low confidence. It is not measured effort or a completion promise.
-A required new theorem receives a precise bounded repair and reforecast;
-no missing mathematics may be hidden in a native handoff. Final build waits
-are forecast after dependency deduplication. Published baseline stays 8691.
-
 ## First concrete actions
 
-1. Execute F04 for verifier and complete dictionary mathematics in 36-38,
-   then continue through 66 in order. Reuse the accepted first-35 rows and
+1. Execute F05 for manual inverse/RSA admission and exact CRT/root
+   reconstruction in 39-40, then continue through 66. Reuse the first-38 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

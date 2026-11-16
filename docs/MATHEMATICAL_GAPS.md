@@ -1,6 +1,25 @@
 # Mathematics-first work queue
 
-## Current first-35 mathematical acceptance - 2026-11-16
+## Current first-38 mathematical acceptance - 2026-11-16
+
+[F04 is accepted](CHALLENGE_SET5_SRP_MATHEMATICS.md): exact constructed proof
+agreement and acceptance, consumed attempts, replay rejection, zero-value
+proofs and complete dictionary matching with finite work bounds. The fresh
+54-name query adds 11 theorems. Both source checks pass at 2048 MiB caps,
+with largest final Job peak 867.586 MiB. Collision/equivalent candidates
+remain visible; unique password readout requires its displayed uniqueness
+premise. No native protocol source changed or ran.
+
+First **38 ordered rows accepted; 28 remain**. Entry receipt union: 747 names
+and 121 sources, with 36 empty whole events and two explicit nonempty
+allocations on their stated laws. The [finish plan](MATHEMATICS_FINISH_ROUNDS.md)
+has **24 pending execution rounds** inside seven acceptance gates/twenty units.
+Next F05 at Challenge 39. All reserves are retired; conditional allowance
+5-10 focused hours plus build waits. Full 66-row, complexity, errata and
+fresh-release gates remain open; published combined baseline stays 8691.
+Earlier notices below are historical.
+
+## Historical first-35 mathematical acceptance - 2026-11-16
 
 [F03/G33 is accepted](CHALLENGE_SET5_GROUP_MATHEMATICS.md): complete counted
 halving, honest agreement, zero-value cases, exact candidate sets and public

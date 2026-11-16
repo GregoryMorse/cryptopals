@@ -1,0 +1,8 @@
+{
+  "module": "SrpEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 867.586,
+  "peakProcessMemoryMiB": 814.676
+}

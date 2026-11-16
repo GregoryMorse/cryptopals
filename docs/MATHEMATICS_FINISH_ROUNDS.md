@@ -1,12 +1,12 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-11-16. **25 execution rounds remain; next F04.**
+Updated 2026-11-16. **24 execution rounds remain; next F05.**
 
 This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.
 
-The 25 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units. F00-F03 and ordered rows 1-35 are checked; 31 ordered rows remain. The 33-40 pass is partly accepted through its F03 component; every challenge 55-66 retains a dedicated round.
+The 24 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units. F00-F04 and ordered rows 1-38 are checked; 28 ordered rows remain. The 33-40 pass is accepted through its F03/F04 components, with 39-40 still open. Every challenge 55-66 retains a dedicated round.
 
-F03 adds 34 theorems in a fresh 63-name query, all at 2048 MiB caps (largest final Job peak 887.203 MiB). The accepted entry union has 708 distinct names and 116 sources. There are 33 empty whole events, one finite-uniform token allocation and one complete conditional timing measure bound. Published combined baseline stays 8691 until F26 fresh publication.
+F04 adds 11 theorems in a fresh 54-name query, all at 2048 MiB caps (largest final Job peak 867.586 MiB). The accepted entry union has 747 distinct names and 121 sources. There are 36 empty whole events, one finite-uniform token allocation and one complete conditional timing measure bound. Published combined baseline stays 8691 until F26 fresh publication.
 
 ## Execution and completion rules
 
@@ -23,7 +23,7 @@ F03 adds 34 theorems in a fresh 63-name query, all at 2048 MiB caps (largest fin
 
 Existing parent allowance: 5-10 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. All registered entry-proof reserves, including G33, are retired after their accepted joins. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.
 
-F00-F03 and ordered rows 1-35 are accepted. F04-F09 finish 36-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory and reopen only for precise contrary evidence.
+F00-F04 and ordered rows 1-38 are accepted. F05-F09 finish 39-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory and reopen only for precise contrary evidence.
 
 ## Ordered queue
 
@@ -33,7 +33,7 @@ F00-F03 and ordered rows 1-35 are accepted. F04-F09 finish 36-54; F10-F21 give e
 | [F01](#f01) | Public-state hash-extension construction and complete finite search (28-30) | R10.4e.2 | checked |
 | [F02](#f02) | Public-length timing models and accept all eight Set 4 rows (31-32) | R10.4e.2 | checked |
 | [F03](#f03) | Group exponentiation and manipulated-public-value mathematics (33-35) | R10.4e.2 | checked |
-| [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | pending |
+| [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | checked |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | pending |
 | [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | pending |
 | [F07](#f07) | Complete parity and padding interval mathematics; accept 41-48 (46-48) | R10.4e.2 | pending |
@@ -202,6 +202,8 @@ F00-F03 and ordered rows 1-35 are accepted. F04-F09 finish 36-54; F10-F21 give e
 **Evidence:** `docs/benchmarks/challenge-finish-f04.json`.
 
 **Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+
+**Accepted component:** docs/benchmarks/challenge-finish-f04.json (`completeF04MathematicalDispositions`).
 
 
 ## F05

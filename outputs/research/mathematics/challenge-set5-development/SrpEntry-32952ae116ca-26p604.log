@@ -1,0 +1,35 @@
+D:\Source\Repos\cryptopals\lean\SrpEntry.lean:117:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  2*e - f ≥ -2
+  d ≥ 0
+  c ≥ 0
+  2*c - d ≥ -2
+  b ≥ 0
+  a ≥ 0
+  a + c + e ≥ -3
+  2*a - b ≥ -2
+  2*a + 2*c + 2*e - g ≤ -7
+where
+ a := ↑(passwordExponent salt word).log2
+ b := ↑(GroupEntry.countedPower generator (passwordExponent salt word) modulus).snd
+ c := ↑u.log2
+ d := ↑(GroupEntry.countedPower (powMod generator (passwordExponent salt word) modulus) u modulus).snd
+ e := ↑bob.log2
+ f := ↑(GroupEntry.countedPower (publicA * powMod (powMod generator (passwordExponent salt word) modulus) u modulus) bob
+      modulus).snd
+ g := ↑(have x := passwordExponent salt word;
+  have v := powMod generator x modulus;
+  have vu := powMod v u modulus;
+  (GroupEntry.countedPower generator x modulus).snd + (GroupEntry.countedPower v u modulus).snd +
+    (GroupEntry.countedPower (publicA * vu) bob modulus).snd)
+D:\Source\Repos\cryptopals\lean\SrpEntry.lean:132:5: error: unexpected token 'matches'; expected '(', ':=', 'rec', '|' or term
+D:\Source\Repos\cryptopals\lean\SrpEntry.lean:138:8: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\SrpEntry.lean:139:55: warning: Variable name `inside` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inside
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

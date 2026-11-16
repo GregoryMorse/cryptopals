@@ -110,7 +110,8 @@
         "docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md",
         "docs/CHALLENGE_SET4_MATHEMATICS.md",
         "docs/CHALLENGE_SET5_GROUP_WORK.md",
-        "docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md"
+        "docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md",
+        "docs/CHALLENGE_SET5_SRP_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -700,10 +701,14 @@
           "acceptedSubrangeIds": [
             33,
             34,
-            35
+            35,
+            36,
+            37,
+            38
           ],
           "acceptedSubcomponentReceiptSha256": {
-            "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
+            "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+            "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac"
           }
         },
         {
@@ -1748,7 +1753,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: first 35 ordered mathematical rows and F03/G33 are checked. Execute F04 at Challenge36, then continue through66 in order using accepted exact-source paper results.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 38 ordered mathematical rows and F03-F04 are checked. Execute F05 at Challenge 39, then continue through 66 using exact accepted paper results.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1790,7 +1795,9 @@
     "docs/benchmarks/challenge-set4-entry-math-proofs.json",
     "docs/benchmarks/challenge-prefix-25-32.json",
     "docs/benchmarks/challenge-set5-group-entry-math-proofs.json",
-    "docs/benchmarks/challenge-finish-f03.json"
+    "docs/benchmarks/challenge-finish-f03.json",
+    "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json",
+    "docs/benchmarks/challenge-finish-f04.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1801,7 +1808,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: preserve the first 35 accepted rows. Complete F04 verifier/dictionary mathematics for36-38, then F05 modular inverse/CRT/root reconstruction for39-40 and the remaining finish rounds."
+      "action": "R10.4e.2/D1: preserve first 38 accepted rows. Execute F05 manual modular inverse/RSA admission and exact CRT/root reconstruction for 39-40, then complete the remaining finish rounds in order."
     },
     {
       "id": "D2",

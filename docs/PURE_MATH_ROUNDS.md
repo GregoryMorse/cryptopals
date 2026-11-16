@@ -1,45 +1,27 @@
 # Remaining mathematics: execution rounds
 
-**F03/G33 accepted:** [complete group mathematics for 33-35](CHALLENGE_SET5_GROUP_MATHEMATICS.md).
-The first **35 ordered rows are accepted; 31 remain**. The fresh 63-name query
-adds 34 theorems; entry receipt union: 708 distinct names and 116 sources.
-All three checks pass at 2048 MiB (largest final Job peak 887.203 MiB).
-The G33 reserve is retired. **Next F04 / Challenge 36**, with **25 pending
-execution rounds** and a conditional **5-10-hour allowance plus build waits**.
-Earlier Set 4 details below remain accepted inputs; their frontier is superseded.
+Updated 2026-11-16 after F04 acceptance.
 
-Updated 2026-11-16 after **complete Set 4 mathematical acceptance**.
+**Current: F05 / R10.4e.2/D1, Challenge 39. Thirty-eight ordered mathematical
+rows are accepted; 28 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **24 pending execution rounds** inside seven acceptance gates and twenty
+parent units. Four full challenge passes and the 33-38 subrange are checked.
+Every challenge 55-66 retains its dedicated detailed round.
 
-**Current: F04 / R10.4e.2/D1, Challenge 36. Thirty-five ordered mathematical
-rows are accepted; 31 remain.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **25 pending substantive execution rounds**, inside the existing seven
-acceptance gates, twenty parent units and sixty primary actions. Every
-advanced challenge 55-66 has a dedicated round; four of ten ordered passes
-are checked. The detailed legacy registration below retains earlier evidence.
+[F03 group mathematics](CHALLENGE_SET5_GROUP_MATHEMATICS.md) and
+[F04 verifier/dictionary mathematics](CHALLENGE_SET5_SRP_MATHEMATICS.md) are
+accepted after Set 4. F04 checks 54 exact names and adds 11 theorems. The
+accepted entry receipt union now has **747 distinct names and 121 sources**,
+with 36 empty whole events, one finite-uniform token allocation and one
+complete conditional timing measure bound. This is not a fresh combined
+publication; the published baseline remains 8691 until R11 passes.
 
-[Set 1](CHALLENGE_SET1_MATHEMATICS.md), [Set 2](CHALLENGE_SET2_MATHEMATICS.md),
-[Set 3](CHALLENGE_SET3_MATHEMATICS.md) and [Set 4](CHALLENGE_SET4_MATHEMATICS.md)
-have exact accepted mathematical/domain dispositions. The Set 4 query checks
-159 names, including 65 new theorems. The entry receipt union has **645
-distinct names and 109 sources**, including thirty empty whole events, one
-finite-uniform allocation and one complete measure-valued timing allocation.
-The all-43 paper scope remains accepted. This is not a fresh combined build.
-
-All S1-S4 entry repairs and their reserves are retired. The full noisy timing
-bound counts sampler rejection and wrong/absent output under its measurable,
-independent finite-uniform source-word law; physical network and seeded-fixture
-interpretation remain explicit separate work. Legacy fast profiles stay visible.
-No native protocol source changed or ran; protected hashes remain unchanged.
-
-Internal Lean caps remain 2048 MiB. D25/D29 stay within 2048 MiB Job envelopes;
-D31 elementary checks use justified 3072 MiB, probability checks 4096 MiB after
-retained lower-cap failures. Largest final Job peak: 4081.750 MiB. Source,
-failure, snapshot and import-identity evidence is retained.
-
-The remaining **5-10 focused-hour allowance plus build waits** is conditional
-on reuse and low confidence. A newly evidenced required theorem receives a
-bounded repair and explicit reforecast. Build waits are forecast after source
-deduplication. Published combined baseline remains **8691** until R11 passes.
+Both new F04 source checks pass at 2048 MiB internal and Windows Job caps;
+largest final Job peak 867.586 MiB. All registered reserves are retired.
+The remaining allowance is **5-10 focused hours plus build waits**, conditional
+on reuse and low confidence. A required new theorem gets a bounded repair
+and reforecast. Native/runtime/population interpretations remain explicit;
+no native protocol source was changed or run.
 
 ## Finish campaign: seven ordered rounds
 

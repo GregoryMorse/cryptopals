@@ -1,0 +1,829 @@
+{
+  "recordedAtUtc": "2026-11-16T14:49:16.895344+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.ModularArithmetic.powMod_eq",
+    "Cryptopals.ModularArithmetic.powMod_bound",
+    "Cryptopals.ModularArithmetic.reduced_base",
+    "Cryptopals.ModularArithmetic.nested_power",
+    "Cryptopals.ModularArithmetic.power_add",
+    "Cryptopals.ModularArithmetic.product_power",
+    "Cryptopals.ModularArithmetic.zero_positive_power",
+    "Cryptopals.ModularArithmetic.modulus_positive_power",
+    "Cryptopals.ModularArithmetic.multiple_positive_power",
+    "Cryptopals.ModularArithmetic.one_power",
+    "Cryptopals.SHA256.expansion_length",
+    "Cryptopals.SHA256.hash_length",
+    "Cryptopals.SHA256.hmac_length",
+    "Cryptopals.SHA256.abc_known_answer",
+    "Cryptopals.SHA256.rfc4231_case1",
+    "Cryptopals.SRP.subtraction_cancels",
+    "Cryptopals.SRP.removes_verifier_term",
+    "Cryptopals.SRP.server_secret_exponent",
+    "Cryptopals.SRP.agreement",
+    "Cryptopals.SRP.proof_agreement",
+    "Cryptopals.SRP.decodeInteger_append_digit",
+    "Cryptopals.SRP.decode_encode_integer",
+    "Cryptopals.SRP.concrete_proof_agreement",
+    "Cryptopals.SRP.consumes_failed_attempt",
+    "Cryptopals.SRP.rejects_replay",
+    "Cryptopals.SRP.small_vector",
+    "Cryptopals.ZeroKeySRP.multiple_secret_zero",
+    "Cryptopals.ZeroKeySRP.password_free_proof",
+    "Cryptopals.ZeroKeySRP.concrete_password_free_proof",
+    "Cryptopals.ZeroKeySRP.hardened_rejects_multiples",
+    "Cryptopals.ZeroKeySRP.squared_modulus_is_a_multiple",
+    "Cryptopals.DictionarySRP.correct_guess_reconstructs",
+    "Cryptopals.DictionarySRP.chosen_one_simplifies",
+    "Cryptopals.DictionarySRP.returned_guesses_match",
+    "Cryptopals.DictionarySRP.password_in_dictionary_found",
+    "Cryptopals.DictionarySRP.concrete_password_found",
+    "Cryptopals.DictionarySRP.concrete_returned_matches",
+    "Cryptopals.DictionarySRP.collisions_retained",
+    "Cryptopals.FiniteSearch.mem_matching",
+    "Cryptopals.FiniteSearch.matching_sound",
+    "Cryptopals.FiniteSearch.matching_complete",
+    "Cryptopals.FiniteSearch.first_match_sound",
+    "Cryptopals.FiniteSearch.unique_first_match",
+    "Cryptopals.SrpEntry.honest_proofs_equal",
+    "Cryptopals.SrpEntry.honest_once_accepted",
+    "Cryptopals.SrpEntry.no_bad_36",
+    "Cryptopals.SrpEntry.no_bad_37",
+    "Cryptopals.SrpEntry.concrete_dictionary_iff",
+    "Cryptopals.SrpEntry.concrete_dictionary_length",
+    "Cryptopals.SrpEntry.concrete_dictionary_nonempty",
+    "Cryptopals.SrpEntry.unique_dictionary_readout",
+    "Cryptopals.SrpEntry.dictionary_word_work",
+    "Cryptopals.SrpEntry.dictionary_total_work",
+    "Cryptopals.SrpEntry.no_bad_38"
+  ],
+  "checkedExactNames": 54,
+  "newProofNames": [
+    "Cryptopals.SrpEntry.honest_proofs_equal",
+    "Cryptopals.SrpEntry.honest_once_accepted",
+    "Cryptopals.SrpEntry.no_bad_36",
+    "Cryptopals.SrpEntry.no_bad_37",
+    "Cryptopals.SrpEntry.concrete_dictionary_iff",
+    "Cryptopals.SrpEntry.concrete_dictionary_length",
+    "Cryptopals.SrpEntry.concrete_dictionary_nonempty",
+    "Cryptopals.SrpEntry.unique_dictionary_readout",
+    "Cryptopals.SrpEntry.dictionary_word_work",
+    "Cryptopals.SrpEntry.dictionary_total_work",
+    "Cryptopals.SrpEntry.no_bad_38"
+  ],
+  "newProofDeclarations": 11,
+  "checkedReceiptUnionNames": 747,
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_3Certificate.lean": "0082826804cffa69c26bc3958dab8888aaf1fa4b42fdf437d88544459e304f7f",
+    "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+    "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+    "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+    "lean/AuditSet1.lean": "3db9111bd27ad39ba8427fc08253d164535547dd385c437cbf8280643ed951e6",
+    "lean/AuditSet1Entry.lean": "ecaa009f7de7069a80095503be7ae850da168eab815272dbe996baa7fb2981c5",
+    "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+    "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+    "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+    "lean/AuditRepeatingXorSearch.lean": "ed21ddd2bd1185f20797583338386f0b430d0d626376f443c8c931e6206e413f",
+    "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+    "lean/AuditSet1ChallengeLedger.lean": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Solution2_11.lean": "c99884688329b15344612e5134e688c02e1ae9ce56016fc10894b22b90e4373c",
+    "lean/Solution2_12.lean": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "lean/Solution2_13.lean": "a90b23d1b57aa4dc3f07c433ca270dcec994eb946d7fa0f1a1122254c5c98009",
+    "lean/Solution2_15.lean": "3ad58ee0ecb3f8e6e30ebf74cc51a61f45403ccc9caa7d530df1f19545f50f90",
+    "lean/Solution2_14.lean": "0ee1f0dd143f0586605129e12dbabec15f09ee889defbe58d1a271660939c298",
+    "lean/Solution2_16.lean": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+    "lean/AuditSet2.lean": "3e5b7267f0dc1ae22879e978d362582de465b3a3733f6b0f1145bdc05e858ace",
+    "lean/EcbOracleDiscovery.lean": "0f0d8995ec54f82fe326d288ecdfea5ab6c647bb1114f8f65f88d3e70f08b068",
+    "lean/Set2ChallengeLedger.lean": "58456d3ba2c63c259f4170fcc50623183c3d6a1bd094666905eb2600e9a4bc07",
+    "lean/AuditSet2ChallengeLedger.lean": "313b73e9c6e4cf5315759e8879718cfe2457c46275f7250946c937028316c867",
+    "lean/PaddingOracleEntry.lean": "da997280c506532d2dced23315bd2501ab7791aeaf437ec04932f09d49edd766",
+    "lean/Solution3_17.lean": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+    "lean/CTRTableRecovery.lean": "95c007e068cbc789d93cbe1e16dfb79cd95d044e355b36a775618a0658a19a0c",
+    "lean/Solution3_20.lean": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+    "lean/Solution3_19.lean": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+    "lean/Solution3_18.lean": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "lean/TokenUniformBound.lean": "6922954abd9b4d845c7ddd50c9a21ff11e6cc3ac5d9a1a6a48b1d710951c01c6",
+    "lean/Solution3_24.lean": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "lean/Solution3_22.lean": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "lean/Set3ChallengeLedger.lean": "1b01007b9e48795449de2535d790f01f91cf0df21753b357a7e80b1be91ed65b",
+    "lean/MTCloneObservation.lean": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+    "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "lean/AuditSet3ChallengeLedger.lean": "60ca7eb23a29a7bf9474e4802870eb821eec2d17cb728953f86cf6e88406f59b",
+    "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c",
+    "lean/Solution4_25.lean": "353155fe9dd627a2c4017c17ad74bba47cca350ebb5fa92f9abf7a399b553f4b",
+    "lean/Solution4_26.lean": "78576ba1b702fd9f52e46a744fb7748f238fb15a4ad5e12c76083626dba12f76",
+    "lean/Solution4_27.lean": "42a3b7de693211e44c27cc221e0f0bf53f178e0f8875e2ac7c9af87aa9a2e19e",
+    "lean/StreamEditEntry.lean": "62f8ed580bbab894667e54e3c670749baadc4f8f4bc9122f00209349f4773c0e",
+    "lean/IVKeyEntry.lean": "0298bdaf00dc783c76501507d8d206b0788bd5d5f5a605ad73100c76dee4d8ff",
+    "lean/AuditSet4EntryD25.lean": "50c5c6bf939343ca33173fa76312cf3b639b3939142d351fbf088c7348aca9ef",
+    "lean/LengthExtensionEntry.lean": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+    "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/AuditSet4EntryD29.lean": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8",
+    "lean/TimingEntry.lean": "d525a260d590be0b14785342318a4d5796eed22d72a35aa7b875b32a0b4c5585",
+    "lean/Solution4_31.lean": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+    "lean/Solution4_32.lean": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+    "lean/TimingProbabilityEntry.lean": "ea00d96d0a7a90d37534ee5b7c11d01cb10bc37eac7a06d9af35b6f5972cf2b5",
+    "lean/Timing32SourceHost.lean": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+    "lean/Timing32SourceDecision.lean": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+    "lean/Timing32SourceMedian.lean": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+    "lean/Timing32SourceWideBudget.lean": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+    "lean/Timing32SourceCandidateUnion.lean": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+    "lean/Timing32SourceShuffleMix.lean": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+    "lean/Timing32SourceStreamSplit.lean": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+    "lean/Timing32SourceBadRounds.lean": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+    "lean/Timing32AtomBernoulli.lean": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+    "lean/Timing32SourceRoundAtoms.lean": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+    "lean/Timing32SourceAtomLaw.lean": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+    "lean/Timing32PairBridge.lean": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32SourcePair.lean": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+    "lean/Timing32SourceDistribution.lean": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+    "lean/Timing32SourceCursors.lean": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+    "lean/Timing32FullSchedule.lean": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32WideProduct.lean": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+    "lean/Timing32SourceStreams.lean": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+    "lean/Timing32SourceProduct.lean": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+    "lean/Timing32BinomialLaw.lean": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+    "lean/Timing32BinomialBridge.lean": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+    "lean/Timing32BinomialTail.lean": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+    "lean/Timing32SourceOrder.lean": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+    "lean/Timing32ShuffleUniform.lean": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+    "lean/Timing32ShuffleNoiseLaw.lean": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+    "lean/Timing32SourceShuffleNoise.lean": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+    "lean/Timing32ShuffleInvariant.lean": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/Timing32MedianBridge.lean": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+    "lean/Timing32SourceSignal.lean": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+    "lean/Timing32SourcePrefix.lean": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+    "lean/Set4ChallengeLedger.lean": "0338f8b27d39bd17d36d2093d360801615675f2b0e09e4cd3ad065f0fe5ab7de",
+    "lean/AuditSet4ChallengeLedger.lean": "451d41d187c5aaf2fbf5d2da142d831a254eca809200294d0ff8567cf5d267a0",
+    "lean/AuditSet4ProbabilityLedger.lean": "19f478f489a607a1dc6ed07fbf460af4852dbf0814db844f50b0a355dd0d4ed3",
+    "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+    "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/GroupFailureLedger.lean": "8de6481c377d356450ce29f4662e68e47b2922389ef5aa1008eb99ed83ae588c",
+    "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+    "lean/SrpEntry.lean": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+    "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+    "lean/AuditSrpEntry.lean": "d285212b6f6b622acbe5afa9443e2907c11b53c84eae5dcbc354585a7a521f1f"
+  },
+  "sourceChecks": {
+    "SrpEntry": {
+      "module": "SrpEntry",
+      "exitCode": 0,
+      "compilerSeconds": 1.261,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/SrpEntry.lean": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+        "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+        "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+        "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+        "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+        "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+        "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1"
+      },
+      "importGraph": {
+        "SrpEntry": [
+          "Solution5_37",
+          "Solution5_38",
+          "GroupEntry"
+        ],
+        "Solution5_37": [
+          "Solution5_36"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "Solution5_38": [
+          "Solution5_36",
+          "FiniteSearch"
+        ],
+        "FiniteSearch": [
+          "Std"
+        ],
+        "GroupEntry": [
+          "Solution5_35"
+        ],
+        "Solution5_35": [
+          "Solution5_34"
+        ],
+        "Solution5_34": [
+          "Solution5_33"
+        ],
+        "Solution5_33": [
+          "ModularArithmetic"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_37.olean": "172e3b1f13498631907fbcf90e6f0a39209a8498f2bb13bf95aa41f2a003600c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/FiniteSearch.olean": "70d1fa2b1fed06687bef9e5ff75e1d46b7292c912bb20401a9f6286c0d6b86ad",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_38.olean": "121d2f1d7170d5e1547346a6490e1b765c87e280d3608d651b1e786b520a80f1",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_33.olean": "d6195d3e3923059256bf9968fb6890a3007924547d39b487073ae6ec7c3c9474",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_34.olean": "9b86830806d92c728c5e804b05f5bb223634670c1fb4a3c2ccc4993ebacf5441",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_35.olean": "4e37ad9260a8cf7c18230dc0d18da444cdc28b78f7f39f241fb28d6bfe8b8d6b",
+        "outputs/research/mathematics/challenge-set5-source/artifacts/GroupEntry.olean": "c03cde1c9019e6299de108b65ae3bb7b6cee702ece9c66556b9253045a910ce7"
+      },
+      "setupSha256": "66928157e00c68dbeb714662bfbc5920268a4eaad175d406f4c768e71cc80643",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\SrpEntry.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\SrpEntry.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\artifacts\\SrpEntry.olean"
+      ]
+    },
+    "AuditSrpEntry": {
+      "module": "AuditSrpEntry",
+      "exitCode": 0,
+      "compilerSeconds": 1.174,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "d285212b6f6b622acbe5afa9443e2907c11b53c84eae5dcbc354585a7a521f1f",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditSrpEntry.lean": "d285212b6f6b622acbe5afa9443e2907c11b53c84eae5dcbc354585a7a521f1f",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+        "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+        "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+        "lean/SrpEntry.lean": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+        "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+        "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+        "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+        "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1"
+      },
+      "importGraph": {
+        "AuditSrpEntry": [
+          "ModularArithmetic",
+          "SHA256",
+          "Solution5_36",
+          "Solution5_37",
+          "Solution5_38",
+          "FiniteSearch",
+          "SrpEntry"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "Solution5_37": [
+          "Solution5_36"
+        ],
+        "Solution5_38": [
+          "Solution5_36",
+          "FiniteSearch"
+        ],
+        "FiniteSearch": [
+          "Std"
+        ],
+        "SrpEntry": [
+          "Solution5_37",
+          "Solution5_38",
+          "GroupEntry"
+        ],
+        "GroupEntry": [
+          "Solution5_35"
+        ],
+        "Solution5_35": [
+          "Solution5_34"
+        ],
+        "Solution5_34": [
+          "Solution5_33"
+        ],
+        "Solution5_33": [
+          "ModularArithmetic"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_37.olean": "172e3b1f13498631907fbcf90e6f0a39209a8498f2bb13bf95aa41f2a003600c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/FiniteSearch.olean": "70d1fa2b1fed06687bef9e5ff75e1d46b7292c912bb20401a9f6286c0d6b86ad",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_38.olean": "121d2f1d7170d5e1547346a6490e1b765c87e280d3608d651b1e786b520a80f1",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_33.olean": "d6195d3e3923059256bf9968fb6890a3007924547d39b487073ae6ec7c3c9474",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_34.olean": "9b86830806d92c728c5e804b05f5bb223634670c1fb4a3c2ccc4993ebacf5441",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_35.olean": "4e37ad9260a8cf7c18230dc0d18da444cdc28b78f7f39f241fb28d6bfe8b8d6b",
+        "outputs/research/mathematics/challenge-set5-source/artifacts/GroupEntry.olean": "c03cde1c9019e6299de108b65ae3bb7b6cee702ece9c66556b9253045a910ce7",
+        "outputs/research/mathematics/challenge-set5-source/artifacts/SrpEntry.olean": "f1c302c9a238bcd3997dc8922eaf15527a2c0bca353f687025795898a3517b20"
+      },
+      "setupSha256": "72fbdcf47fa273828009a90cde50c79aa0b453eba22835747f3a585c9eacac3c",
+      "diagnosticLines": 54,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditSrpEntry.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\AuditSrpEntry.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\artifacts\\AuditSrpEntry.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "SrpEntry": {
+      "module": "SrpEntry",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 867.586,
+      "peakProcessMemoryMiB": 814.676
+    },
+    "AuditSrpEntry": {
+      "module": "AuditSrpEntry",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 847.398,
+      "peakProcessMemoryMiB": 794.223
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/challenge-set5-source/SrpEntry.json": "071df25b5a6190c747395033086bc66db96b087dbfd06fdda1d02b463d41ed65",
+    "outputs/research/mathematics/challenge-set5-source/SrpEntry.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-set5-source/SrpEntry.lean.txt": "00326bf2b1eb35c6189917aafd3568ca1d4424d567322e4e0e606b00faa4af9e",
+    "outputs/research/mathematics/challenge-set5-source/SrpEntry-windows-memory-2048.json": "8b63eddc62bd7aba5e31c50297b1413bc69761bf89d42fb17b3541b7b05ce687",
+    "outputs/research/mathematics/challenge-set5-source/AuditSrpEntry.json": "b61ccfb8d0da2eccf627cf79b2731b69d811ac663df78c2a345497624efe4d84",
+    "outputs/research/mathematics/challenge-set5-source/AuditSrpEntry.log": "3b43351e38e30505a646b6a55443e5f62c20fd667eda6fef1a0f0678fdb653f9",
+    "outputs/research/mathematics/challenge-set5-source/AuditSrpEntry.lean.txt": "d285212b6f6b622acbe5afa9443e2907c11b53c84eae5dcbc354585a7a521f1f",
+    "outputs/research/mathematics/challenge-set5-source/AuditSrpEntry-windows-memory-2048.json": "9c3ff136b357e9d6411c69d0b9a793f7fec89b22e1c86b1a56e52b5c1c1d401b"
+  },
+  "reusedExactSourceChecks": {
+    "ModularArithmetic": {
+      "module": "ModularArithmetic",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SHA256": {
+      "module": "SHA256",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.402,
+      "sourceSha256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_36": {
+      "module": "Solution5_36",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.151,
+      "sourceSha256": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_37": {
+      "module": "Solution5_37",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.049,
+      "sourceSha256": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_38": {
+      "module": "Solution5_38",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.079,
+      "sourceSha256": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "FiniteSearch": {
+      "module": "FiniteSearch",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.053,
+      "sourceSha256": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    }
+  },
+  "reusedSourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/ModularArithmetic.json": "340f1f506dcc45046c94aa352bb7fd1580fce7b506aa90725714a91e4bd29019",
+    "outputs/research/mathematics/paper-p1-p15-source/ModularArithmetic.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SHA256.json": "1555af19f9b6623c79cd86da28ab71c18514e9cdda7fccd85080e64888f27356",
+    "outputs/research/mathematics/paper-p1-p15-source/SHA256.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_36.json": "2dc70cace337e6692f08cfc9ed15efd2e6c1b060b091d42247823b586391f673",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_36.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_37.json": "1f12f455b3e6d9261d8e07a9aefe1eb5d124948b338a744d1103660ba10b08ba",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_37.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_38.json": "413fcbe72ea2d2d59637d948ba3e97eb0ad362b19cd1a8253c6bdb1b9202d39c",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_38.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/FiniteSearch.json": "9fb9d021d02d5cf04fd26adcc0f2515c13f67624553cab641bf1ab5da42c0833",
+    "outputs/research/mathematics/paper-p1-p15-source/FiniteSearch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "reusedModulesWithoutStandaloneWindowsRecord": [
+    "ModularArithmetic",
+    "SHA256",
+    "Solution5_36",
+    "Solution5_37",
+    "Solution5_38",
+    "FiniteSearch"
+  ],
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/challenge-set5-development/SrpEntry-32952ae116ca-26p604.json": "88ce9e160329d67f3062f7caaeb26e176cf18c5a2063163ca078bd5f7a4a0c01",
+    "outputs/research/mathematics/challenge-set5-development/SrpEntry-32952ae116ca-26p604.lean.txt": "32952ae116cabfbc91bfb6c56889c79994b306351d27cf1f69fa3146fb8f403d",
+    "outputs/research/mathematics/challenge-set5-development/SrpEntry-32952ae116ca-26p604.log": "01dcec313e4c79e3177bf06f8fafc95fbd951d1393ab59cb585d03bd3aedc932",
+    "outputs/research/mathematics/challenge-set5-development/SrpEntry-32952ae116ca-66928157e00c-internal-2048-windows-memory-2048.json": "c0012a00daf94142e86a637b5e2c3d642fac520851b73981de56a9742349daae"
+  },
+  "axiomDependencies": {
+    "Cryptopals.ModularArithmetic.powMod_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.powMod_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.reduced_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.nested_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.power_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.product_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.zero_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.modulus_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.multiple_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.one_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA256.expansion_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA256.hash_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA256.hmac_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA256.abc_known_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA256.rfc4231_case1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.subtraction_cancels": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.removes_verifier_term": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.server_secret_exponent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.agreement": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.proof_agreement": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.decodeInteger_append_digit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.decode_encode_integer": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.concrete_proof_agreement": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SRP.consumes_failed_attempt": [],
+    "Cryptopals.SRP.rejects_replay": [
+      "propext"
+    ],
+    "Cryptopals.SRP.small_vector": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ZeroKeySRP.multiple_secret_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ZeroKeySRP.password_free_proof": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ZeroKeySRP.concrete_password_free_proof": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ZeroKeySRP.hardened_rejects_multiples": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ZeroKeySRP.squared_modulus_is_a_multiple": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.correct_guess_reconstructs": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.chosen_one_simplifies": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.returned_guesses_match": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.password_in_dictionary_found": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.concrete_password_found": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.concrete_returned_matches": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DictionarySRP.collisions_retained": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSearch.mem_matching": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSearch.matching_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSearch.matching_complete": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSearch.first_match_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSearch.unique_first_match": [
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.honest_proofs_equal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.honest_once_accepted": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.no_bad_36": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.no_bad_37": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.concrete_dictionary_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.concrete_dictionary_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.concrete_dictionary_nonempty": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.unique_dictionary_readout": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.dictionary_word_work": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.dictionary_total_work": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SrpEntry.no_bad_38": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_challenge_srp_entry.py": "d87881f7e71c23a332992034f545180bcbec57ef56923d313f0103448111df9f",
+    "outputs/research/mathematics/run_challenge_set5_srp_source.py": "f92cc2785221be87600f36f141d6fbd21687b0c9b7d4580e7d4d1156b6c46439",
+    "outputs/research/mathematics/run_challenge_set5_srp_with_os_cap.py": "caddd5a832508808dc605c7517a7d4860e5d1925d5dddd80cd98ca9ba252cbe5",
+    "docs/CHALLENGE_SET5_SRP_MATHEMATICS.md": "554f09358f0f8b321ba7642e9f4d56139717e038c104bb2a451ae1d3358fbadc"
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/challenge-set5-group-entry-math-proofs.json": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8"
+  },
+  "completeF04Sources": true,
+  "completeHonestConstructedProofAndSingleUse": true,
+  "completeZeroValueManualProof": true,
+  "completeDictionaryMatchingAndInRangePassword": true,
+  "dictionaryFiniteWorkProved": true,
+  "singletonReadoutRequiresVisibleUniqueness": true,
+  "threeWholeBadEventsEmpty": true,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nextTask": "R10.4e.2/D1/F05/39"
+}
