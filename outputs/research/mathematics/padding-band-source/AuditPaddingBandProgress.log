@@ -1,0 +1,8 @@
+'Cryptopals.PaddingBandProgress.quotient_milestone_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingBandProgress.multiplier_milestone_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingBandProgress.milestone_residue' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingBandProgress.milestone_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingBandProgress.nonempty_band_within_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingBandProgress.nonempty_band_within_three_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingBandProgress.quotient_window_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingBandProgress.all_empty_window_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

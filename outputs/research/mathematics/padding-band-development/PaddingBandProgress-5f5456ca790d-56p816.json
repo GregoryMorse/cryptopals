@@ -1,0 +1,52 @@
+{
+  "module": "PaddingBandProgress",
+  "exitCode": 1,
+  "compilerSeconds": 56.816,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "5f5456ca790d8b3274887ff8c903eb5a955efd5408927b964bfcdcba5c5b43b6",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/PaddingBandProgress.lean": "5f5456ca790d8b3274887ff8c903eb5a955efd5408927b964bfcdcba5c5b43b6",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingOracleHistory.lean": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de"
+  },
+  "importGraph": {
+    "PaddingBandProgress": [
+      "PaddingOracleHostRefine"
+    ],
+    "PaddingOracleHostRefine": [
+      "PaddingOracleHistory"
+    ],
+    "PaddingOracleHistory": [
+      "Solution6_47"
+    ],
+    "Solution6_47": [
+      "PaddingIntervals"
+    ],
+    "PaddingIntervals": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingIntervals.olean": "f14392343d664f6bfc8dfb5439e497f9e322025a03292b6bc4f6a9351526cd75",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_47.olean": "e58672c4075da290cbf60fc2944f356c9a92c1efe50840d3f0fd5bdb0c17b139",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHistory.olean": "a26da136d1d2eae0fb8906c1bd9ca780496ea9a03f435284fd51a5ee9ff73d0a",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHostRefine.olean": "4ef608cfb60f5cf8d0328db0ea4d311714d07cc5dd05c5c1428d54ed52c1e5e3"
+  },
+  "setupSha256": "9b25f483d70421b4de5b0d3e746e3da6797b4ea54bac279739bb9480c4cb22a4",
+  "diagnosticLines": 7,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\PaddingBandProgress.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-band-source\\PaddingBandProgress.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-band-source\\artifacts\\PaddingBandProgress.olean"
+  ]
+}
