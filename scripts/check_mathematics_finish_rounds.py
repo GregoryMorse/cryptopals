@@ -98,6 +98,13 @@ def check():
             assert component['checkedExactNames'] == partial['checkedExactNames']
             if partial['acceptanceField'] == 'completePaddingSearchPrimitives':
                 assert not component['completeR47C1']
+            elif partial['acceptanceField'] == 'acceptedPartialC2MathematicsOnly':
+                assert component['completeR47C1'] and not component['completeR47C2']
+                assert component['exactUniformQuerySeparationCount']
+                assert component['exactAllRivalUniformSource129BitCountBound']
+                assert component['exactSamplerExhaustion129BitCountBound']
+                assert not component['wholeAlgorithm128BitFailureBoundProved']
+                assert not component['operationalFallbackImplementedOrCertified']
             else:
                 assert partial['acceptanceField'] == 'completeR47C1' and component['completeR47C1']
                 assert not component['completeR47C2'] and not component['completeR47C3']
@@ -113,6 +120,13 @@ def check():
                 component_ids.update(component['acceptedChallengeIds'])
             assert set(row['acceptedSubrangeIds'])==component_ids
             assert component_ids<=set(data['acceptedOrderedChallengeIds'])
+        if row.get('remainingC2Tasks'):
+            tasks = row['remainingC2Tasks']
+            assert [task['id'] for task in tasks] == ['R47-C2-SOURCE', 'R47-C2-SAMPLER', 'R47-C2-JOIN']
+            assert all(task['status'] == 'pending' and len(task['statement']) >= 160 for task in tasks)
+            repair = next(item for item in contracts['workUnits'][0]['requiredMathematicalRepairs']
+                          if item['id'] == 'R47-controller-completion')
+            assert repair['rounds'][0]['mathematicalPackages'][1]['remainingMathematicalTasks'] == tasks
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
     assert len(pending_obligations) == len(set(pending_obligations))

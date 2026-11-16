@@ -1,6 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after complete R47-C1 source-controller acceptance.
+Updated 2026-11-16 after complete C1 acceptance and the checked C2 quantitative
+search/separation/count checkpoint.
 
 **Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
@@ -48,6 +49,16 @@ It derives its own execution, counts all pending/initial calls, has no artificia
 geometry failure on admitted reachable states and proves conforming no-result
 uses the entire query budget. R47-C2 convergence/full exhaustion and R47-C3
 RSA/blinding/bytes remain pending. Challenges 47-48 and F07 remain open.
+
+The [C2 quantitative checkpoint](PADDING47_QUANTITATIVE_WORK.md) adds 55
+checked declarations: finite source searches, exact wide-domain and uniform
+separation geometry, and 129-bit all-rival/sampler count bounds. It accepts
+no whole challenge or pending obligation. Execute **C2-SOURCE, C2-SAMPLER,
+C2-JOIN** in order: actual bounded controller/readout/work, the accepted
+manual sampler law, then complete event/budget composition. Explicit random
+interval refinement may fragment exponentially; count certificates alone
+are insufficient for an operational fallback. The remaining source/work
+bridge is explicit and unestimated until its algorithmic route is established.
 
 ## Finish campaign: seven ordered rounds
 

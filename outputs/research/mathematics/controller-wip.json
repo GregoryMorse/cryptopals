@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "7891d3a7ca9aaf7fe26fb9f007b3e63550a2a69597232b9bf6f17a41d79c1ba2",
+  "planSha256": "6e85f02fb1757b046b394287fb7cc61ad9575ccda9f718528cbeeec786937d26",
   "completedRounds": [
     "R0",
     "R1",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2: derive the actual convergence/full-query-exhaustion bound for the checked public callback controller on the selected byte-width/key/message domain. Justify the finite cap and real dependence law; then compose R47-C3 RSA/blinding/bytes before accepting 47-48.",
+  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2-SOURCE: reuse the checked 55-name quantitative checkpoint to prove an actual bounded controller/readout with justified time/space work. Random global multiplier interval fragmentation is not certified. Then prove C2-SAMPLER accepted conditional uniformity and C2-JOIN whole source-event <=2^-128 composition; C3 follows. Start further proofs in new isolated work/development directories.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2 remains the first open parent. R47-C1 is now checked (40 new declarations, 57-name audit), retiring its extra 0.75-2-hour allowance. F07-T1/T2 are checked; 67 of 69 obligations remain pending inside the same 22 substantive rounds. R47-C2 then C3 remain open, first 46 ordered rows unchanged; current allowance 19.75-55.5 plus builds.",
+  "planRevision": "R10.4e.2 remains the first open parent. C1 is checked; C2 now has 55 checked finite-search/identifiability/separation/count declarations in 46ff1a43. C2-SOURCE, C2-SAMPLER and C2-JOIN remain pending. Numerical all-rival and rejection-count allocations are not an accepted efficient fallback or whole failure theorem. First 46 rows unchanged; 67 pending obligations in 22 rounds; conditional allowance remains 19.75-55.5 plus builds and explicit unestimated source/work bridge.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "5e44b8060dbb71214dd2e35b3b4f644dcb6c892a4d14f70cb06a433602c4d9c0",
+  "executionContractsSha256": "dd22e5a0b6395c43c247acb4c4bf841b61f3b5cff4013875204c52a396f26ccb",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -37607,7 +37607,7 @@
       "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-domain-source\\artifacts\\AuditPaddingDomainBoundary.olean"
     ]
   },
-  "currentF07RepairCheckpoint": "R47-C2",
+  "currentF07RepairCheckpoint": "R47-C2-SOURCE",
   "currentPaddingDomainBoundaryReceipt": "docs/benchmarks/padding-domain-boundary-math-proofs.json",
   "currentPaddingBandLastSourceCheck": {
     "module": "AuditPaddingBandProgress",

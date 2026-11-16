@@ -1,6 +1,28 @@
 # Remaining work, in challenge order
 
-## Current: complete C1 source controller; next convergence - 2026-11-16
+## Current: checked C2 quantitative mathematics; source/work bridge open - 2026-11-16
+
+[The quantitative checkpoint](PADDING47_QUANTITATIVE_WORK.md) adds 55 checked
+Lean declarations: complete finite next-source searches, wide-domain oracle
+identifiability, exact three-quarter prefix overlap and uniform separation,
+plus all-rival and sampler-exhaustion 129-bit finite-source count allocations.
+The source/audit checks are committed in `46ff1a43`; exact failures, snapshots
+and memory evidence are retained. Four Std roots fit 2048 MiB Jobs; Mathlib
+budget/audit roots use internal 2048 MiB and justified 3072 MiB Jobs, largest
+final peak 2357.418 MiB.
+
+First **46 mathematical rows remain accepted; 20 remain**. C1 is checked;
+C2 and C3 remain open. C2 now has three precise remaining tasks: the actual
+bounded controller/readout and full computation cost, the accepted bounded
+sampler law, then whole-event composition. Uniform-multiplier query counts
+do not price potentially enormous interval fragmentation. No practical
+fallback or whole-challenge 2^-128 guarantee is accepted by this checkpoint.
+
+The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md) still has 22 substantive
+rounds and 67 pending obligations out of 69. Native protocol and protected
+files are unchanged. Earlier notices below are historical.
+
+## Historical: complete C1 source controller; next convergence - 2026-11-16
 
 [R47-C1 is checked](PADDING47_SOURCE_CONTROLLER_WORK.md): the public-input
 callback controller constructs its own execution and interval updates, counts

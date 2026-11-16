@@ -58,6 +58,10 @@ def render():
             lines.extend('- `' + item['receipt'] + '` (' + str(item['checkedExactNames']) +
                          ' exact names; `' + item['acceptanceField'] + '`).'
                          for item in row['checkedPartialEvidence'])
+        if row.get('remainingC2Tasks'):
+            lines.extend(['', '**Remaining C2 tasks, executed in order:**', ''])
+            lines.extend('- **' + task['id'] + ' (' + task['status'] + '):** ' + task['statement']
+                         for task in row['remainingC2Tasks'])
         if row['status'] == 'pending':
             low, high = row['planningFocusedHours']
             lines.extend(['', f'**Working budget:** {low:g}–{high:g} focused hours, conditional on accepted theory reuse. Build waiting is separate.', '',

@@ -46,6 +46,17 @@ geometry failure on admitted reachable states and proves conforming no-result
 uses the entire query budget. R47-C2 convergence/full exhaustion and R47-C3
 RSA/blinding/bytes remain pending. Challenges 47-48 and F07 remain open.
 
+The [C2 quantitative checkpoint](PADDING47_QUANTITATIVE_WORK.md) adds 55
+checked declarations: actual finite next-search completion, wide-domain
+identifiability, exact uniform separation of every wrong candidate, and
+129-bit all-rival/sampler count allocations. The first-46 entry union remains
+unchanged; this is dependency evidence, not another accepted challenge.
+Next execute **C2-SOURCE, C2-SAMPLER, C2-JOIN**: bound the actual controller's
+readout and computation, prove the manual sampler's accepted law, then join
+the complete source events. Uniform random multipliers may fragment explicit
+intervals badly; their query-count theorem alone certifies no practical
+fallback or whole-challenge failure bound.
+
 [Historical evidence replay](PADDING47_EVIDENCE_REPLAY.md) validates the
 receipt-owned archive entries. The old scan/seek metadata-regeneration command
 sees later C1 files and fails its final archive-list comparison; all original
@@ -63,7 +74,9 @@ pinned evidence remains unchanged and passes the pinned-evidence checker.
 
 ## First concrete actions
 
-1. Execute F07/R47-C2 for actual convergence and full exhaustion of the checked complete controller, then R47-C3 original-input composition in 47-48, then continue through 66. Reuse the first-46 rows and
+1. Execute F07/R47-C2-SOURCE, SAMPLER and JOIN using the checked quantitative
+   checkpoint, then R47-C3 original-input composition in 47-48 and continue
+   through 66. Reuse the first-46 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

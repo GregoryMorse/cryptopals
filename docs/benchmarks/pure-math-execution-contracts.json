@@ -123,7 +123,9 @@
         "docs/benchmarks/padding-search-primitives-math-proofs.json",
         "docs/PADDING47_SEARCH_PRIMITIVES.md",
         "docs/benchmarks/padding-controller47-entry-math-proofs.json",
-        "docs/PADDING47_SOURCE_CONTROLLER_WORK.md"
+        "docs/PADDING47_SOURCE_CONTROLLER_WORK.md",
+        "docs/benchmarks/padding-search-completion-math-proofs.json",
+        "docs/PADDING47_QUANTITATIVE_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -683,7 +685,30 @@
                     2.5
                   ],
                   "status": "pending",
-                  "action": "Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint."
+                  "action": "Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint.",
+                  "acceptedPartialCheckpoint": {
+                    "receipt": "docs/benchmarks/padding-search-completion-math-proofs.json",
+                    "receiptSha256": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6",
+                    "acceptanceField": "acceptedPartialC2MathematicsOnly",
+                    "wholeC2Accepted": false
+                  },
+                  "remainingMathematicalTasks": [
+                    {
+                      "id": "R47-C2-SOURCE",
+                      "status": "pending",
+                      "statement": "Prove the actual bounded controller/readout and full time/space bound on the chosen configuration. The checked uniform separation count does not justify explicit random-multiplier interval refinement, which can fragment exponentially. Preserve the optimized route; no exponential candidate enumeration or supplied successful trace may close this source/work bridge."
+                    },
+                    {
+                      "id": "R47-C2-SAMPLER",
+                      "status": "pending",
+                      "statement": "Prove the bounded manual first-acceptance sampler has the exact accepted conditional uniform law and independent finite source-block composition. Include all rejected words, sampler exhaustion and consumed-word bounds, using the checked 129-bit exhaustion allocation rather than presuming a successful sampler."
+                    },
+                    {
+                      "id": "R47-C2-JOIN",
+                      "status": "pending",
+                      "statement": "Connect the actual returned-result and no-result source events to the checked all-rival and sampler events. Compose both 129-bit allocations into the whole <=2^-128 failure theorem and justify the complete query, word, time and space configuration before C3 RSA/blinding/nonunit/byte composition."
+                    }
+                  ]
                 },
                 {
                   "id": "R47-C3",
@@ -704,7 +729,8 @@
               "acceptedDependencyReceiptSha256": {
                 "docs/benchmarks/padding-domain-boundary-math-proofs.json": "bc1fef0c9b4ab3a97c67dd422e54e1f54bbb87666278046a102788ff25d26c4d",
                 "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907",
-                "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a"
+                "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
+                "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6"
               },
               "nextCheckpoint": "R47-C1: callback source controller; reuse the complete finite empty-band milestone rather than re-proving it."
             }
@@ -1885,7 +1911,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: first 46 ordered rows remain accepted. R47-C1 is checked by the complete callback-controller receipt (40 new declarations, 57 exact-name query). Execute R47-C2 actual convergence/full exhaustion on the admitted byte-width/configuration, then R47-C3 RSA/blinding/bytes. C1 does not accept challenge 47 or 48. The detailed finish schedule has 69 obligations, two checked and 67 pending.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 46 rows and R47-C1 remain accepted. C2 now has a 55-name finite-search/geometry/count checkpoint, including exact 1/262144 uniform separation, all-rival 129-bit count allocation and bounded sampler exhaustion allocation. Execute C2-SOURCE, C2-SAMPLER and C2-JOIN; source/readout work and the accepted sampling law are still unproved. No practical fallback, two-million-query cap, full C2 theorem or 47-48 row is accepted. There remain 67 of 69 obligations in 22 rounds.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1941,7 +1967,8 @@
     "docs/benchmarks/padding-domain-boundary-math-proofs.json",
     "docs/benchmarks/padding-band-progress-math-proofs.json",
     "docs/benchmarks/padding-search-primitives-math-proofs.json",
-    "docs/benchmarks/padding-controller47-entry-math-proofs.json"
+    "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+    "docs/benchmarks/padding-search-completion-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
