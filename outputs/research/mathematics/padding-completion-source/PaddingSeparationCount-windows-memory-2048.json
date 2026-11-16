@@ -1,0 +1,8 @@
+{
+  "module": "PaddingSeparationCount",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 913.656,
+  "peakProcessMemoryMiB": 861.102
+}

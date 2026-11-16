@@ -1,0 +1,38 @@
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:9:26: warning: Variable name `wide` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _wide
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:45:41: warning: Variable name `wide` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _wide
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:66:5: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:132:54: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (PrefixAccepted (value * multiplier) modulus b)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:138:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - 3*c ≤ -1
+  a - 2*c ≥ 0
+where
+ a := value
+ c := b
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:137:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:137:39: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [overlap, List.mem_filter, intRange_mem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:140:8: warning: declaration uses `sorry`

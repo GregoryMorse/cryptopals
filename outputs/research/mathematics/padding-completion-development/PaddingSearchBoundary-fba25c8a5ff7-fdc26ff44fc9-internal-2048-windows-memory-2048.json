@@ -1,0 +1,8 @@
+{
+  "module": "PaddingSearchBoundary",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 891.719,
+  "peakProcessMemoryMiB": 839.617
+}

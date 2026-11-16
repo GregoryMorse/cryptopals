@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\PaddingUniformBudget.lean:107:67: error: Tactic `rfl` failed: The left-hand side
+  129 + trials.size
+is not definitionally equal to the right-hand side
+  1 * samplerAttempts trials
+
+population wordSpace trials : ℕ
+within : population ≤ wordSpace
+half : wordSpace ≤ 2 * population
+⊢ 129 + trials.size ≤ 1 * samplerAttempts trials
+D:\Source\Repos\cryptopals\lean\PaddingUniformBudget.lean:113:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

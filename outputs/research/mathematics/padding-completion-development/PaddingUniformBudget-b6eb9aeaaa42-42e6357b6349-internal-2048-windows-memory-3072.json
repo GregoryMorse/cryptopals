@@ -1,0 +1,8 @@
+{
+  "module": "PaddingUniformBudget",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2330.371,
+  "peakProcessMemoryMiB": 2278.75
+}

@@ -1,0 +1,51 @@
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:198:2: error: unsolved goals
+case mp
+value multiplier modulus b : Int
+accepted : PrefixAccepted (value * multiplier) modulus b
+member : (2 * b ≤ value ∧ value ≤ 3 * b - 1) ∧ False
+⊢ False
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:210:22: error: unsolved goals
+case cons.false
+predicate : Int → Bool
+head : Int
+rest : List Int
+ih : (List.filter predicate rest).length + (List.filter (fun value => !predicate value) rest).length = rest.length
+result : predicate head = false
+⊢ (List.filter predicate rest).length + ((List.filter (fun value => !predicate value) rest).length + 1) =
+    rest.length + 1
+
+case cons.true
+predicate : Int → Bool
+head : Int
+rest : List Int
+ih : (List.filter predicate rest).length + (List.filter (fun value => !predicate value) rest).length = rest.length
+result : predicate head = true
+⊢ (List.filter predicate rest).length + (1 + (List.filter (fun value => !predicate value) rest).length) =
+    rest.length + 1
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:211:44: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [result, ih, Nat.add_assoc, Nat.add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:211:70: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.filter_cons, result, Nat.add_assoc, Nat.add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:211:89: warning: This simp argument is unused:
+  Nat.add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.filter_cons, result, ih, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:252:5: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

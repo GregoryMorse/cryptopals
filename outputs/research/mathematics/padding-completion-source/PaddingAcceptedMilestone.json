@@ -1,0 +1,127 @@
+{
+  "module": "PaddingAcceptedMilestone",
+  "exitCode": 0,
+  "compilerSeconds": 1.65,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+    "lean/PaddingSourceController.lean": "73e300456b341a8c63dd190add8fa7cd6cf45fc42d7ea71903be2dbda47124c8",
+    "lean/PaddingSourceSingle.lean": "b8a998dab29b4024887ea1f601f98bbc5221f0596763d76d4a06717435d153ca",
+    "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
+    "lean/PaddingBandProgress.lean": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingOracleHistory.lean": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingSourceScan.lean": "65e9969c7f403dc852e2ebb9b00bc7cdcbb6b078f3caac6d72894d9ff219fe0f",
+    "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/Solution6_48.lean": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "lean/Solution6_41.lean": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+    "lean/Solution5_40.lean": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/IntegerRoots.lean": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795"
+  },
+  "importGraph": {
+    "PaddingAcceptedMilestone": [
+      "PaddingSourceController"
+    ],
+    "PaddingSourceController": [
+      "PaddingSourceSingle"
+    ],
+    "PaddingSourceSingle": [
+      "PaddingSourceSeek"
+    ],
+    "PaddingSourceSeek": [
+      "PaddingBandProgress",
+      "PaddingSourceScan"
+    ],
+    "PaddingBandProgress": [
+      "PaddingOracleHostRefine"
+    ],
+    "PaddingOracleHostRefine": [
+      "PaddingOracleHistory"
+    ],
+    "PaddingOracleHistory": [
+      "Solution6_47"
+    ],
+    "Solution6_47": [
+      "PaddingIntervals"
+    ],
+    "PaddingIntervals": [
+      "Std"
+    ],
+    "PaddingSourceScan": [
+      "PaddingOracleSourceTrace"
+    ],
+    "PaddingOracleSourceTrace": [
+      "PaddingOracleHostMerge",
+      "PaddingOracleSearchGap"
+    ],
+    "PaddingOracleHostMerge": [
+      "PaddingOracleHostRefine",
+      "Solution6_48"
+    ],
+    "Solution6_48": [
+      "Solution6_47",
+      "Solution6_41"
+    ],
+    "Solution6_41": [
+      "Solution5_40"
+    ],
+    "Solution5_40": [
+      "Solution5_39",
+      "IntegerRoots"
+    ],
+    "Solution5_39": [
+      "ModularArithmetic"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "IntegerRoots": [
+      "Std"
+    ],
+    "PaddingOracleSearchGap": [
+      "PaddingOracleHostRefine"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingIntervals.olean": "f14392343d664f6bfc8dfb5439e497f9e322025a03292b6bc4f6a9351526cd75",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_47.olean": "e58672c4075da290cbf60fc2944f356c9a92c1efe50840d3f0fd5bdb0c17b139",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHistory.olean": "a26da136d1d2eae0fb8906c1bd9ca780496ea9a03f435284fd51a5ee9ff73d0a",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHostRefine.olean": "4ef608cfb60f5cf8d0328db0ea4d311714d07cc5dd05c5c1428d54ed52c1e5e3",
+    "outputs/research/mathematics/padding-band-source/artifacts/PaddingBandProgress.olean": "fb9773829eb938c62a3740ea9bafba76819cf6d48df219939aba6365c51bc838",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_39.olean": "c477138fff309152d991a014afd6c95cf864717b003725bf28386ef52b1639aa",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/IntegerRoots.olean": "d0a5a4764f8458b01038bbf373f0d56d299cfd2ed72ea2f3cda74166be09dc6f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_40.olean": "135b947edc1fc5fdcfa87cc4d89acbecdda6b05c286f1d483e36fd20ea3690ac",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_41.olean": "4b29a7f22b77c034e1acf3fea96fd88ac4d19f6f823828e86ff54ced94575ec7",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution6_48.olean": "59dbea9a205c08473d3bfa7751f1a138f299b395edd7d710fc59589fbefbf5cf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleHostMerge.olean": "30058749d665e56466423934e57f440499fb0eb0e0a0ff5cb082bd279a270207",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleSearchGap.olean": "925de853dea4bed106839345850a7952c76c244bbf4db6c5e81fb396ad82d8f7",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleSourceTrace.olean": "65ae572a6c47de3b3ceb63d2c897d6c99486f92bbb083bd234bfbe68ce39eb3a",
+    "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceScan.olean": "50a68af14d3290e9c14071b28ed9c95c78b6436601db88a4160f1646e16bef7b",
+    "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSeek.olean": "5beea7e8e1b1b0c6ee6dcc89c10b4140b7190d792af8521c1ee166eae0cce2cf",
+    "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSingle.olean": "6c0359dd84ea559ca2de82297d42720b40c95f3f274ef84e8109606faf1cda9c",
+    "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3"
+  },
+  "setupSha256": "7645d51afa19556e654697e20c60c0f0d0848c25b4e8306e801c532805d902d9",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\PaddingAcceptedMilestone.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\PaddingAcceptedMilestone.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\artifacts\\PaddingAcceptedMilestone.olean"
+  ]
+}

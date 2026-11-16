@@ -1,0 +1,69 @@
+'Cryptopals.PaddingAcceptedMilestone.milestone_accepted' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingAcceptedMilestone.accepted_milestone_in_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingAcceptedMilestone.accepted_milestone_quotient_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingAcceptedMilestone.empty_chain_before_target' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingAcceptedMilestone.seek_before_target' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.scan_reaches_hit' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.search_reaches_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.window_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.single_search_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.congruent_one_accepted' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.linear_search_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.choice_search_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSingleCompletion.choice_produces_source_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingSearchBoundary.adjacent_residue' depends on axioms: [propext]
+'Cryptopals.PaddingSearchBoundary.accepted_adjacent_no_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.consecutive_residue_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.consecutive_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.refined_single_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.refined_singleton_if_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_modulus_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_message_conforming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_unit_witness' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_gap_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_gap_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_long_rejection_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.edge_full_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.pair_multiplier_near_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.reflected_multiplier' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSearchBoundary.prefix_inclusion_forces_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingSearchBoundary.inverse_query_residue' depends on axioms: [propext]
+'Cryptopals.PaddingSearchBoundary.full_positive_period_identifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingSeparationCount.addition_gap_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.modular_gap_forbids_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.small_multiplier_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.negative_one_rejects' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSeparationCount.forbidden_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.int_range_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.overlap_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.overlap_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.overlap_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.rejected_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.filter_partition' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSeparationCount.overlap_rejected_partition' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSeparationCount.query_rival_residue' depends on axioms: [propext]
+'Cryptopals.PaddingSeparationCount.inverse_ratio_identifies' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingSeparationCount.rejected_preimages_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.rejected_preimages_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingSeparationCount.uniform_query_separation_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingSeparationCount.byte_width_separation_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingUniformBudget.good_queries_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingUniformBudget.good_queries_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingUniformBudget.recovery_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingUniformBudget.sampler_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingUniformBudget.fallback_query_caps' depends on axioms: [propext, Quot.sound]
+'Cryptopals.PaddingUniformBudget.all_rivals_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\PaddingSearchBoundary.lean:14:5: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSearchBoundary.lean:147:11: error: Tactic `unfold` failed to unfold `edgeModulus` in
+  edgeMessage b * remainder ≤ edgeMessage b * stride - edgeMessage b

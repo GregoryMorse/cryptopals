@@ -37668,14 +37668,19 @@
   },
   "currentPaddingBandProgressReceipt": "docs/benchmarks/padding-band-progress-math-proofs.json",
   "currentPaddingControllerLastSourceCheck": {
-    "module": "AuditPaddingSourceController",
+    "module": "AuditPaddingSearchCompletion",
     "exitCode": 0,
-    "compilerSeconds": 1.616,
+    "compilerSeconds": 6.77,
     "memoryCapMiB": 2048,
-    "sourceSha256": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
+    "sourceSha256": "cb9d6a710b19c4055108a1cc27f7ea58e4b1b8740e74c32e852b0d1d9c74dc30",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditPaddingSourceController.lean": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
+      "lean/AuditPaddingSearchCompletion.lean": "cb9d6a710b19c4055108a1cc27f7ea58e4b1b8740e74c32e852b0d1d9c74dc30",
+      "lean/PaddingUniformBudget.lean": "4f3ffa9f9bd6af8836447ea0aceb52e358e8b350d4e64db33849b2f77f496bd8",
+      "lean/PaddingSeparationCount.lean": "83461b4c123f5fa1ad0228e32b89150d04063572030406af5ea9d28b92161a21",
+      "lean/PaddingSearchBoundary.lean": "b4d5fc15b680df0281807d37fa79ef31104c5db83acde444b128012cb89d7373",
+      "lean/PaddingSingleCompletion.lean": "b315967fb2e6f1c3eb9d2072b300595abb8b0b1b65e410a649871c7ed84f92f8",
+      "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
       "lean/PaddingSourceController.lean": "73e300456b341a8c63dd190add8fa7cd6cf45fc42d7ea71903be2dbda47124c8",
       "lean/PaddingSourceSingle.lean": "b8a998dab29b4024887ea1f601f98bbc5221f0596763d76d4a06717435d153ca",
       "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
@@ -37693,10 +37698,30 @@
       "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
       "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
       "lean/IntegerRoots.lean": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
-      "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795"
+      "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+      "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+      "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+      "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
     },
     "importGraph": {
-      "AuditPaddingSourceController": [
+      "AuditPaddingSearchCompletion": [
+        "PaddingUniformBudget"
+      ],
+      "PaddingUniformBudget": [
+        "PaddingSeparationCount",
+        "CollisionUniformCounting",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "PaddingSeparationCount": [
+        "PaddingSearchBoundary"
+      ],
+      "PaddingSearchBoundary": [
+        "PaddingSingleCompletion"
+      ],
+      "PaddingSingleCompletion": [
+        "PaddingAcceptedMilestone"
+      ],
+      "PaddingAcceptedMilestone": [
         "PaddingSourceController"
       ],
       "PaddingSourceController": [
@@ -37757,6 +37782,24 @@
       ],
       "PaddingOracleSearchGap": [
         "PaddingOracleHostRefine"
+      ],
+      "CollisionUniformCounting": [
+        "CollisionProbabilityBudget",
+        "Mathlib.Data.Finset.Prod"
+      ],
+      "CollisionProbabilityBudget": [
+        "CollisionSearchProbability"
+      ],
+      "CollisionSearchProbability": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Algebra.Order.Ring.Pow",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Nat.Size",
+        "Mathlib.Data.Rat.Cast.Order"
       ]
     },
     "importedArtifactSha256": {
@@ -37777,21 +37820,29 @@
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceScan.olean": "50a68af14d3290e9c14071b28ed9c95c78b6436601db88a4160f1646e16bef7b",
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSeek.olean": "5beea7e8e1b1b0c6ee6dcc89c10b4140b7190d792af8521c1ee166eae0cce2cf",
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSingle.olean": "6c0359dd84ea559ca2de82297d42720b40c95f3f274ef84e8109606faf1cda9c",
-      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3"
+      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3",
+      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingAcceptedMilestone.olean": "41fb896a803df30a5a43987d55e7bfcca5da21edc968695cd6b617efbb537768",
+      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSingleCompletion.olean": "7cc3a4fc4576e016e6b2e95974ced79fccfa7c8ecb445ad737bcaf4e80af9f92",
+      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSearchBoundary.olean": "9b34d3d9c962875767a62528b29f1b222aedc99442bcd9a58683190856824565",
+      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSeparationCount.olean": "6b0261b02a3310623cf365f4794a90116a3a322c852d0047b4e938a44baadb0c",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingUniformBudget.olean": "20b9cdb22176749b6824c1c8eb7f21c7977032b6350fa60b30c56d3181a500b0"
     },
-    "setupSha256": "8a18f279f6848f6b385dc1eaefd21a263aa2e83f1cd66499c4e3d2fa0ed653d2",
-    "diagnosticLines": 59,
+    "setupSha256": "5c8b748cbe2e0a142776c71bb1e4ed6a6c1fa300ef47c1d15788a9811429b582",
+    "diagnosticLines": 69,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSourceController.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSearchCompletion.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\AuditPaddingSourceController.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\AuditPaddingSearchCompletion.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\artifacts\\AuditPaddingSourceController.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\artifacts\\AuditPaddingSearchCompletion.olean"
     ]
   },
   "currentPaddingSearchPrimitiveComponent": {
@@ -37822,5 +37873,16 @@
     "oldScanSeekRegenerationCommandPasses": false,
     "onlyDifference": "Additional development archive entries from later C1 checks",
     "originalPinnedDevelopmentFilesChanged": 0
+  },
+  "currentPaddingC2QuantitativeComponent": {
+    "receipt": "docs/benchmarks/padding-search-completion-math-proofs.json",
+    "acceptedPartialC2MathematicsOnly": true,
+    "checkedExactNames": 55,
+    "newProofDeclarations": 55,
+    "sourceUnion": 304,
+    "exactUniformSeparationAndAllRivalCountBound": true,
+    "completeR47C2": false,
+    "completeChallenge47": false,
+    "completeChallenge48": false
   }
 }

@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\PaddingSeparationCount.lean:142:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - 3*c ≤ -1
+  a - 2*c ≥ 0
+where
+ a := value
+ c := b

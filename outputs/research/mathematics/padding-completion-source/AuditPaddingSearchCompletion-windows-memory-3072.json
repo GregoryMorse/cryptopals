@@ -1,0 +1,8 @@
+{
+  "module": "AuditPaddingSearchCompletion",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2357.414,
+  "peakProcessMemoryMiB": 2305.055
+}

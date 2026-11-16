@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\PaddingUniformBudget.lean:157:12: error(lean.unknownIdentifier): Unknown constant `Finset.sum_mul`
+D:\Source\Repos\cryptopals\lean\PaddingUniformBudget.lean:156:83: error: unsolved goals
+message inverse b : ℤ
+population : ℕ
+largeB : 2 ≤ b
+even : b % 2 = 0
+wide : 6 * b ≤ ↑population
+byteWidth : ↑population < 65536 * b
+canonicalMessage : 0 ≤ message ∧ message < ↑population
+inverseLaw : message * inverse % ↑population = 1
+fiber : Fin population → Finset (Fin (recoveryTrials population) → Fin population) :=
+  fun rival =>
+    {draw |
+      ↑↑rival ≠ message ∧
+        ∀ (index : Fin (recoveryTrials population)), draw index ∉ goodQueries message (↑↑rival) b population}
+covered : survivingRivalEvent message b population ⊆ Finset.univ.biUnion fiber
+each : ∀ (rival : Fin population), population * ((fiber rival).card * 2 ^ 129) ≤ population ^ recoveryTrials population
+⊢ population * ((∑ rival, (fiber rival).card) * 2 ^ 129) = ∑ rival, population * ((fiber rival).card * 2 ^ 129)

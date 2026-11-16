@@ -1,0 +1,26 @@
+D:\Source\Repos\cryptopals\lean\PaddingSearchBoundary.lean:202:5: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSearchBoundary.lean:290:43: error: unsolved goals
+multiplier modulus b : Int
+largeB : 2 ≤ b
+wide : 6 * b ≤ modulus
+canonical : 0 ≤ multiplier ∧ multiplier < modulus
+preserves : ∀ (value : Int), 2 * b ≤ value → value < 3 * b → PrefixAccepted (value * multiplier) modulus b
+first : 2 * b ≤ -(2 * b) % modulus ∧ -(2 * b) % modulus < 3 * b
+second : PrefixAccepted ((2 * b + 1) * multiplier) modulus b
+positive : 0 < multiplier
+negative : modulus - b < multiplier
+opposite : Int := modulus - multiplier
+oppositePositive : 0 < opposite
+oppositeSmall : opposite ≤ b - 1
+equal : multiplier = modulus - 1
+every : ∀ (offset : Nat), offset ≤ (b - 1).toNat → PrefixAccepted ((-(3 * b - 1) + ↑offset) * opposite) modulus b
+bounded : (b - 1) * opposite ≤ b - 1
+cast : ↑(b - 1).toNat = b - 1
+one : opposite = 1
+canonicalNegative : 0 ≤ modulus - 2 * b ∧ modulus - 2 * b < modulus
+⊢ -(2 * b) % modulus = -(2 * b % modulus) % modulus
