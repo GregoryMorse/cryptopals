@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:368:11: error: unexpected token 'prefix'; expected '(', ':=', '|' or term
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:368:11: error: Missing cases:
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:366:16: error: unsolved goals
+case neg
+oracle : Int → Bool
+message value modulus b : Int
+canonical : 0 ≤ message ∧ message < modulus
+positiveModulus : 0 < modulus
+positiveB : 0 < b
+width : 3 * b ≤ modulus
+honest : ∀ (multiplier : Int), oracle multiplier = true ↔ PrefixAccepted (message * multiplier) modulus b
+budget : Nat
+found : (enter oracle modulus b (budget + 1)).answer = some value
+accepted : ¬oracle 1 = true
+⊢ message = value
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:368:19: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:370:76: error: unexpected token 'have'; expected ':'

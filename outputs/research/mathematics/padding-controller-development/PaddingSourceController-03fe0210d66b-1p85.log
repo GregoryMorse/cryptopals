@@ -1,0 +1,116 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:267:14: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d + e - f - g ≥ 1
+  d + e - g + h - i - j ≥ 1
+  c ≥ 1
+  a ≥ 0
+  a - d - e + f + g ≥ -1
+where
+ a := ↑budget
+ c := hit
+ d := ↑(run oracle modulus b
+        { intervals := PaddingOracleHostMerge.refine state.intervals hit modulus b, previous := some hit,
+          queries := state.queries + (choose oracle modulus b state (budget + 1)).calls,
+          maximum := max state.maximum (PaddingOracleHostMerge.refine state.intervals hit modulus b).length }
+        (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state.queries
+ e := ↑(run oracle modulus b
+      { intervals := PaddingOracleHostMerge.refine state.intervals hit modulus b, previous := some hit,
+        queries := state.queries + (choose oracle modulus b state (budget + 1)).calls,
+        maximum := max state.maximum (PaddingOracleHostMerge.refine state.intervals hit modulus b).length }
+      (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls
+ f := ↑state.queries
+ g := ↑(run oracle modulus b
+      { intervals := PaddingOracleHostMerge.refine state.intervals hit modulus b, previous := some hit,
+        queries := state.queries + (choose oracle modulus b state (budget + 1)).calls,
+        maximum := max state.maximum (PaddingOracleHostMerge.refine state.intervals hit modulus b).length }
+      (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls
+ h := ↑(run oracle modulus b
+      (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+      (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls
+ i := ↑{
+        state :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+        steps :=
+          selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+            (run oracle modulus b
+                (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+        pendingBands :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+        pendingCalls :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+        calls :=
+          (choose oracle modulus b state (budget + 1)).calls +
+            (run oracle modulus b
+                (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+        windows :=
+          (choose oracle modulus b state (budget + 1)).windows +
+            (run oracle modulus b
+                (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+        answer :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+        geometryExhausted :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+        invalidHit :=
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }.state.queries
+ j := ↑{
+      state :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+      steps :=
+        selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+      pendingBands :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+      pendingCalls :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+      calls :=
+        (choose oracle modulus b state (budget + 1)).calls +
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+      windows :=
+        (choose oracle modulus b state (budget + 1)).windows +
+          (run oracle modulus b
+              (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+      answer :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+      geometryExhausted :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+      invalidHit :=
+        (run oracle modulus b
+            (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+            (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }.pendingCalls

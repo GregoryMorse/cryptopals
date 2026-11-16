@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:268:27: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.38 = ?m.38
+but is expected to have type
+  (search oracle interval modulus b first 0).calls = 0
+in the application
+  Or.inl rfl

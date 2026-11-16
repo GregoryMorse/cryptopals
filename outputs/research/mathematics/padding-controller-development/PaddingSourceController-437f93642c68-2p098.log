@@ -1,0 +1,9 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:724:118: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.78 = ?m.78
+but is expected to have type
+  True
+in the application
+  Or.inr rfl
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:750:39: error: No goals to be solved

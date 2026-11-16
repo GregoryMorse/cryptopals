@@ -1,0 +1,2 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:48:2: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:83:23: error(lean.unknownIdentifier): Unknown constant `Nat.strong_induction_on`

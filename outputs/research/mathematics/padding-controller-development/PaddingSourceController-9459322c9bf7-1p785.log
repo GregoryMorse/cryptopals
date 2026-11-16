@@ -1,0 +1,260 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:220:10: error: Failed to rewrite using equation theorems for `run`
+
+Hint: Try rewriting with `Cryptopals.PaddingSourceController.run.eq_def`
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:254:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  dite (0 < hit) ?m.291 ?m.292
+in the target expression
+  RunSpec oracle modulus b state (budget + 1)
+    (match some hit with
+    | none => stopped state (choose oracle modulus b state (budget + 1)) false
+    | some hit =>
+      if _positive : 0 < hit then
+        if _progress : 0 < (choose oracle modulus b state (budget + 1)).calls then
+          {
+            state :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+            steps :=
+              selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+            pendingBands :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+            pendingCalls :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+            calls :=
+              (choose oracle modulus b state (budget + 1)).calls +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+            windows :=
+              (choose oracle modulus b state (budget + 1)).windows +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+            answer :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+            geometryExhausted :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+            invalidHit :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }
+        else stopped state (choose oracle modulus b state (budget + 1)) true
+      else stopped state (choose oracle modulus b state (budget + 1)) true)
+
+case pos
+oracle : Int → Bool
+modulus b : Int
+state : State
+read : readout state.intervals = none
+budget : Nat
+ih : ∀ (m : Nat), m < budget + 1 → ∀ (state : State), RunSpec oracle modulus b state m (run oracle modulus b state m)
+selected :
+  (choose oracle modulus b state (budget + 1)).calls ≤ budget + 1 ∧
+    (∀ (band : Band),
+        band ∈ (choose oracle modulus b state (budget + 1)).bands →
+          BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries (choose oracle modulus b state (budget + 1)).bands).sum =
+          (choose oracle modulus b state (budget + 1)).calls ∧
+        ∀ (hit : Int),
+          (choose oracle modulus b state (budget + 1)).answer = some hit →
+            SearchShape modulus b state
+                (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+              oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+hit : Int
+observed : (choose oracle modulus b state (budget + 1)).answer = some hit
+hitDetail :
+  SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+    oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+positive : 0 < hit
+later :
+  RunSpec oracle modulus b
+    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)
+    (run oracle modulus b
+      (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+      (budget + 1 - (choose oracle modulus b state (budget + 1)).calls))
+⊢ RunSpec oracle modulus b state (budget + 1)
+    (match some hit with
+    | none => stopped state (choose oracle modulus b state (budget + 1)) false
+    | some hit =>
+      if _positive : 0 < hit then
+        if _progress : 0 < (choose oracle modulus b state (budget + 1)).calls then
+          {
+            state :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+            steps :=
+              selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+            pendingBands :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+            pendingCalls :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+            calls :=
+              (choose oracle modulus b state (budget + 1)).calls +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+            windows :=
+              (choose oracle modulus b state (budget + 1)).windows +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+            answer :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+            geometryExhausted :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+            invalidHit :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }
+        else stopped state (choose oracle modulus b state (budget + 1)) true
+      else stopped state (choose oracle modulus b state (budget + 1)) true)
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:268:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  dite (0 < hit) ?m.305 ?m.306
+in the target expression
+  RunSpec oracle modulus b state (budget + 1)
+    (match some hit with
+    | none => stopped state (choose oracle modulus b state (budget + 1)) false
+    | some hit =>
+      if _positive : 0 < hit then
+        if _progress : 0 < (choose oracle modulus b state (budget + 1)).calls then
+          {
+            state :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+            steps :=
+              selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+            pendingBands :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+            pendingCalls :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+            calls :=
+              (choose oracle modulus b state (budget + 1)).calls +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+            windows :=
+              (choose oracle modulus b state (budget + 1)).windows +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+            answer :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+            geometryExhausted :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+            invalidHit :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }
+        else stopped state (choose oracle modulus b state (budget + 1)) true
+      else stopped state (choose oracle modulus b state (budget + 1)) true)
+
+case neg
+oracle : Int → Bool
+modulus b : Int
+state : State
+read : readout state.intervals = none
+budget : Nat
+ih : ∀ (m : Nat), m < budget + 1 → ∀ (state : State), RunSpec oracle modulus b state m (run oracle modulus b state m)
+selected :
+  (choose oracle modulus b state (budget + 1)).calls ≤ budget + 1 ∧
+    (∀ (band : Band),
+        band ∈ (choose oracle modulus b state (budget + 1)).bands →
+          BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries (choose oracle modulus b state (budget + 1)).bands).sum =
+          (choose oracle modulus b state (budget + 1)).calls ∧
+        ∀ (hit : Int),
+          (choose oracle modulus b state (budget + 1)).answer = some hit →
+            SearchShape modulus b state
+                (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+              oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+hit : Int
+observed : (choose oracle modulus b state (budget + 1)).answer = some hit
+hitDetail :
+  SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+    oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+positive : ¬0 < hit
+⊢ RunSpec oracle modulus b state (budget + 1)
+    (match some hit with
+    | none => stopped state (choose oracle modulus b state (budget + 1)) false
+    | some hit =>
+      if _positive : 0 < hit then
+        if _progress : 0 < (choose oracle modulus b state (budget + 1)).calls then
+          {
+            state :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).state,
+            steps :=
+              selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit ::
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).steps,
+            pendingBands :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingBands,
+            pendingCalls :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).pendingCalls,
+            calls :=
+              (choose oracle modulus b state (budget + 1)).calls +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).calls,
+            windows :=
+              (choose oracle modulus b state (budget + 1)).windows +
+                (run oracle modulus b
+                    (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                    (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).windows,
+            answer :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).answer,
+            geometryExhausted :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).geometryExhausted,
+            invalidHit :=
+              (run oracle modulus b
+                  (nextState state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit))
+                  (budget + 1 - (choose oracle modulus b state (budget + 1)).calls)).invalidHit }
+        else stopped state (choose oracle modulus b state (budget + 1)) true
+      else stopped state (choose oracle modulus b state (budget + 1)) true)

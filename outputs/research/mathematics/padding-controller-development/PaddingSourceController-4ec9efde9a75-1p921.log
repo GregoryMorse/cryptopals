@@ -1,0 +1,47 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:656:66: error: don't know how to synthesize placeholder for argument `selection`
+context:
+oracle : Int → Bool
+message modulus b : Int
+messageNonnegative : 0 ≤ message
+positiveModulus : 0 < modulus
+positiveB : 0 < b
+width : 3 * b ≤ modulus
+honest : ∀ (multiplier : Int), oracle multiplier = true ↔ PrefixAccepted (message * multiplier) modulus b
+state : State
+domain : StateDomain b state
+inside : PaddingOracleHistory.ContainsAny state.intervals message
+read : readout state.intervals = none
+budget : Nat
+ih :
+  ∀ (m : Nat),
+    m < budget + 1 →
+      ∀ (state : State),
+        StateDomain b state →
+          PaddingOracleHistory.ContainsAny state.intervals message →
+            (run oracle modulus b state m).geometryExhausted = false ∧
+              (run oracle modulus b state m).invalidHit = false ∧
+                (run oracle modulus b state m).windows ≤ (3 * b).toNat * (run oracle modulus b state m).calls
+selected :
+  (choose oracle modulus b state (budget + 1)).calls ≤ budget + 1 ∧
+    (∀ (band : Band),
+        band ∈ (choose oracle modulus b state (budget + 1)).bands →
+          BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries (choose oracle modulus b state (budget + 1)).bands).sum =
+          (choose oracle modulus b state (budget + 1)).calls ∧
+        ∀ (hit : Int),
+          (choose oracle modulus b state (budget + 1)).answer = some hit →
+            SearchShape modulus b state
+                (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+              oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+geometry :
+  (choose oracle modulus b state (budget + 1)).geometryExhausted = false ∧
+    (choose oracle modulus b state (budget + 1)).windows ≤
+      (3 * b).toNat * (choose oracle modulus b state (budget + 1)).calls
+hit : Int
+observed : (choose oracle modulus b state (budget + 1)).answer = some hit
+positive : 0 < hit
+detail :
+  SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state (budget + 1)) hit) ∧
+    oracle hit = true ∧ 0 < (choose oracle modulus b state (budget + 1)).calls
+⊢ Search
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:656:15: error: failed to infer `have` declaration type

@@ -1,0 +1,238 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isTrue.isTrue.isTrue
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : ceilDiv (2 * b + quotient * modulus) multiplier ≤ interval.snd
+h✝ : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ interval.snd ∧ interval.snd < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isTrue.isTrue.isFalse
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : ceilDiv (2 * b + quotient * modulus) multiplier ≤ interval.snd
+h✝ : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ interval.snd ∧ interval.snd < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isTrue.isFalse.isTrue
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : ¬interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : ceilDiv (2 * b + quotient * modulus) multiplier ≤ (3 * b - 1 + quotient * modulus) / multiplier
+h✝ : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ (3 * b - 1 + quotient * modulus) / multiplier ∧
+      (3 * b - 1 + quotient * modulus) / multiplier < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isTrue.isFalse.isFalse
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : ¬interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : ceilDiv (2 * b + quotient * modulus) multiplier ≤ (3 * b - 1 + quotient * modulus) / multiplier
+h✝ : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ (3 * b - 1 + quotient * modulus) / multiplier ∧
+      (3 * b - 1 + quotient * modulus) / multiplier < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isFalse.isTrue.isTrue
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : interval.fst ≤ interval.snd
+h✝ : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ interval.snd ∧ interval.snd < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isFalse.isTrue.isFalse
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : interval.fst ≤ interval.snd
+h✝ : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isFalse.isFalse.isTrue
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : ¬interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : interval.fst ≤ (3 * b - 1 + quotient * modulus) / multiplier
+h✝ : interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ ceilDiv (2 * b + quotient * modulus) multiplier ∧
+    ceilDiv (2 * b + quotient * modulus) multiplier ≤ (3 * b - 1 + quotient * modulus) / multiplier ∧
+      (3 * b - 1 + quotient * modulus) / multiplier < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:413:58: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case isTrue.isFalse.isFalse.isFalse
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+interval : Interval
+original : interval ∈ intervals
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+member :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+localMember :
+  refineRange interval multiplier quotient modulus b ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+retained :
+  some (refineRange interval multiplier quotient modulus b) = some (refineRange interval multiplier quotient modulus b)
+h✝² : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+h✝¹ : ¬interval.snd ≤ (3 * b - 1 + quotient * modulus) / multiplier
+nonempty : interval.fst ≤ (3 * b - 1 + quotient * modulus) / multiplier
+h✝ : ¬interval.fst ≤ ceilDiv (2 * b + quotient * modulus) multiplier
+⊢ 2 * b ≤ interval.fst ∧
+    interval.fst ≤ (3 * b - 1 + quotient * modulus) / multiplier ∧ (3 * b - 1 + quotient * modulus) / multiplier < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:481:37: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:542:8: error: Type mismatch
+  detail.left
+has type
+  1 < [].length
+but is expected to have type
+  1 < state.intervals.length

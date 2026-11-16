@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:35:17: warning: Variable name `remaining` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _remaining
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:36:19: warning: Variable name `progress` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _progress
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:83:23: error(lean.unknownIdentifier): Unknown constant `Nat.strongInductionOn`

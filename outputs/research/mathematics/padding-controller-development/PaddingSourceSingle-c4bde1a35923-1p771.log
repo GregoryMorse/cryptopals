@@ -1,0 +1,100 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:100:19: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 0
+  a - c ≥ 2
+where
+ a := ↑(match none with
+    | none =>
+      { answer := none, bands := (seek interval modulus b first (3 * b).toNat).skipped, calls := 0,
+        windows := (seek interval modulus b first (3 * b).toNat).windows, geometryExhausted := true }
+    | some quotient =>
+      have current := window interval modulus b quotient;
+      have scanned := scan oracle current.first current.last (budget + 1);
+      have observed := observedBand current.first current.last (some quotient) scanned;
+      match scanned.answer with
+      | some hit =>
+        { answer := some hit, bands := (seek interval modulus b first (3 * b).toNat).skipped ++ [observed],
+          calls := scanned.calls, windows := (seek interval modulus b first (3 * b).toNat).windows,
+          geometryExhausted := false }
+      | none =>
+        if _remaining : scanned.calls < budget + 1 then
+          if _progress : 0 < scanned.calls then
+            have later := search oracle interval modulus b (quotient + 1) (budget + 1 - scanned.calls);
+            { answer := later.answer,
+              bands := (seek interval modulus b first (3 * b).toNat).skipped ++ observed :: later.bands,
+              calls := scanned.calls + later.calls,
+              windows := (seek interval modulus b first (3 * b).toNat).windows + later.windows,
+              geometryExhausted := later.geometryExhausted }
+          else
+            { answer := none, bands := (seek interval modulus b first (3 * b).toNat).skipped ++ [observed],
+              calls := scanned.calls, windows := (seek interval modulus b first (3 * b).toNat).windows,
+              geometryExhausted := true }
+        else
+          { answer := none, bands := (seek interval modulus b first (3 * b).toNat).skipped ++ [observed],
+            calls := scanned.calls, windows := (seek interval modulus b first (3 * b).toNat).windows,
+            geometryExhausted := false }).calls
+ c := ↑budget
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:144:25: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:144:44: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:145:64: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 1
+  f - g ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  e - h - i ≤ -2
+  d ≥ 0
+  a - c ≥ 0
+where
+ a := (window interval modulus b quotient).last
+ c := (window interval modulus b quotient).first
+ d := ↑(seek interval modulus b first (3 * b).toNat).skipped.length
+ e := ↑budget
+ f := ↑(budget + 1 - (scan oracle current.first current.last (budget + 1)).calls)
+ g := ↑(search oracle interval modulus b (quotient + 1)
+      (budget + 1 - (scan oracle current.first current.last (budget + 1)).calls)).calls
+ h := ↑(scan oracle (window interval modulus b quotient).first (window interval modulus b quotient).last
+      (budget + 1)).calls
+ i := ↑(search oracle interval modulus b (quotient + 1)
+      (budget + 1 -
+        (scan oracle (window interval modulus b quotient).first (window interval modulus b quotient).last
+            (budget + 1)).calls)).calls
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:159:79: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  h ≥ 0
+  h + i ≤ 0
+  g ≥ 1
+  f ≥ 0
+  e ≥ 1
+  e - f ≤ 0
+  d ≥ 0
+  a - c ≥ 0
+where
+ a := (window interval modulus b quotient).last
+ c := (window interval modulus b quotient).first
+ d := ↑(seek interval modulus b first (3 * b).toNat).skipped.length
+ e := ↑(scan oracle current.first current.last (budget + 1)).calls
+ f := ↑budget
+ g := ↑(search oracle interval modulus b (quotient + 1)
+      (budget + 1 - (scan oracle current.first current.last (budget + 1)).calls)).calls
+ h := ↑(scan oracle (window interval modulus b quotient).first (window interval modulus b quotient).last
+      (budget + 1)).calls
+ i := ↑(search oracle interval modulus b (quotient + 1)
+      (budget + 1 -
+        (scan oracle (window interval modulus b quotient).first (window interval modulus b quotient).last
+            (budget + 1)).calls)).calls
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:167:25: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲

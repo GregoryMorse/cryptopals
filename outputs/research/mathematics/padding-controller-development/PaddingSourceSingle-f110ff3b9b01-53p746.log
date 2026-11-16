@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:47:14: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  c ≥ 1
+  a ≥ 1
+  a - c ≤ -1
+where
+ a := ↑scanned.calls
+ c := ↑(budget + 1 -
+    (scan oracle (window interval modulus b quotient).first (window interval modulus b quotient).last
+        (budget + 1)).calls)
+D:\Source\Repos\cryptopals\lean\PaddingSourceSingle.lean:87:10: error: unexpected identifier; expected '⟩'

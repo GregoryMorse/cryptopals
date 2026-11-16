@@ -1,0 +1,265 @@
+import PaddingSourceSingle
+
+set_option autoImplicit false
+
+namespace Cryptopals.PaddingSourceController
+open PaddingIntervals PaddingOracleSourceTrace PaddingSourceScan PaddingSourceSeek
+open PaddingSourceSingle
+
+def linearBands (first : Int) (result : Scan) : List Band :=
+  match result.answer with
+  | some hit => [⟨first, hit, some hit, none⟩]
+  | none => [observedBand first (first + (result.calls : Int) - 1) none result]
+
+def linear (oracle : Int → Bool) (first : Int) (fuel : Nat) : Search :=
+  let scanned := scan oracle first (first + (fuel : Int) - 1) fuel
+  ⟨scanned.answer, linearBands first scanned, scanned.calls, 0, false⟩
+
+theorem linear_spec (oracle : Int → Bool) (first : Int) (fuel : Nat) :
+    (linear oracle first fuel).calls ≤ fuel ∧
+    (∀ band ∈ (linear oracle first fuel).bands,
+      BandResponses (fun value => oracle value = true) band) ∧
+    ((linear oracle first fuel).bands.map bandQueries).sum = (linear oracle first fuel).calls ∧
+    (∀ hit, (linear oracle first fuel).answer = some hit →
+      LinearShape first hit (linear oracle first fuel).bands ∧ oracle hit = true ∧
+        0 < (linear oracle first fuel).calls) := by
+  have within := PaddingSourceScan.calls_le oracle first (first + (fuel : Int) - 1) fuel
+  refine ⟨within, ?_, ?_, ?_⟩
+  · intro band member
+    cases found : (scan oracle first (first + (fuel : Int) - 1) fuel).answer with
+    | none =>
+      have same : band = observedBand first
+          (first + ((scan oracle first (first + (fuel : Int) - 1) fuel).calls : Int) - 1)
+          none (scan oracle first (first + (fuel : Int) - 1) fuel) := by
+        simpa only [linear, linearBands, found, List.mem_singleton] using member
+      subst band
+      have valid := PaddingSourceScan.band_responses oracle first
+        (first + (fuel : Int) - 1) none fuel
+      simpa only [observedBand, found] using valid
+    | some hit =>
+      have same : band = ⟨first, hit, some hit, none⟩ := by
+        simpa only [linear, linearBands, found, List.mem_singleton] using member
+      subst band
+      have valid := PaddingSourceScan.band_responses oracle first
+        (first + (fuel : Int) - 1) none fuel
+      have detail := PaddingSourceScan.found_properties oracle first
+        (first + (fuel : Int) - 1) hit fuel found
+      simp only [observedBand, found, BandResponses] at valid
+      exact ⟨valid.1, detail.1, Int.le_refl _, detail.2.2.1⟩
+  · cases found : (scan oracle first (first + (fuel : Int) - 1) fuel).answer with
+    | none =>
+      have count := band_query_count oracle first (first + (fuel : Int) - 1) none fuel
+      simpa only [linear, linearBands, observedBand, found, List.map_cons,
+        List.map_nil, List.sum_cons, List.sum_nil, Nat.add_zero] using count
+    | some hit =>
+      have count := band_query_count oracle first (first + (fuel : Int) - 1) none fuel
+      simpa only [linear, linearBands, observedBand, found, List.map_cons,
+        List.map_nil, List.sum_cons, List.sum_nil, Nat.add_zero, bandQueries, rejectedEnd] using count
+  · intro hit found
+    have detail := PaddingSourceScan.found_properties oracle first
+      (first + (fuel : Int) - 1) hit fuel found
+    refine ⟨?_, detail.2.2.1, ?_⟩
+    · simp only [LinearShape, linear, linearBands, found]
+    · change 0 < (scan oracle first (first + (fuel : Int) - 1) fuel).calls
+      omega
+
+def choose (oracle : Int → Bool) (modulus b : Int) (state : State) (fuel : Nat) : Search :=
+  match state.previous with
+  | none => linear oracle (ceilDiv modulus (3 * b)) fuel
+  | some previous =>
+      match state.intervals with
+      | [interval] => PaddingSourceSingle.search oracle interval modulus b
+          (ceilDiv (2 * (interval.2 * previous - 2 * b)) modulus) fuel
+      | _ => if 1 < state.intervals.length then linear oracle (previous + 1) fuel
+          else ⟨none, [], 0, 0, true⟩
+
+def selectedStep (modulus b : Int) (state : State) (selection : Search) (hit : Int) : Step :=
+  ⟨selection.bands, hit, PaddingOracleHostMerge.refine state.intervals hit modulus b,
+    state.queries + selection.calls⟩
+
+theorem choose_spec (oracle : Int → Bool) (modulus b : Int) (state : State) (fuel : Nat) :
+    (choose oracle modulus b state fuel).calls ≤ fuel ∧
+    (∀ band ∈ (choose oracle modulus b state fuel).bands,
+      BandResponses (fun value => oracle value = true) band) ∧
+    ((choose oracle modulus b state fuel).bands.map bandQueries).sum =
+      (choose oracle modulus b state fuel).calls ∧
+    (∀ hit, (choose oracle modulus b state fuel).answer = some hit →
+      SearchShape modulus b state (selectedStep modulus b state
+        (choose oracle modulus b state fuel) hit) ∧ oracle hit = true ∧
+        0 < (choose oracle modulus b state fuel).calls) := by
+  cases previous : state.previous with
+  | none =>
+    have spec := linear_spec oracle (ceilDiv modulus (3 * b)) fuel
+    simpa only [choose, previous, SearchShape, selectedStep] using spec
+  | some value =>
+    cases intervals : state.intervals with
+    | nil =>
+      simp only [choose, previous, intervals, List.length_nil, Nat.not_lt_zero,
+        ite_false, List.map_nil, List.sum_nil, List.not_mem_nil, false_implies,
+        forall_const, reduceCtorEq, Nat.zero_le, and_self]
+    | cons interval rest =>
+      cases rest with
+      | nil =>
+        have spec := PaddingSourceSingle.search_spec oracle interval modulus b
+          (ceilDiv (2 * (interval.2 * value - 2 * b)) modulus) fuel
+        simpa only [Spec, choose, previous, intervals, SearchShape, selectedStep] using spec
+      | cons second tail =>
+        have many : 1 < state.intervals.length := by simp [intervals]
+        have spec := linear_spec oracle (value + 1) fuel
+        simp only [choose, previous, intervals, List.length_cons, ite_eq_left (by omega :
+          1 < tail.length + 1 + 1)]
+        refine ⟨spec.1, spec.2.1, spec.2.2.1, ?_⟩
+        intro hit found
+        have detail := spec.2.2.2 hit found
+        exact ⟨by simpa only [SearchShape, previous, intervals, selectedStep] using
+          And.intro many detail.1, detail.2⟩
+
+def readout : List Interval → Option Int
+  | [(lower, upper)] => if lower = upper then some lower else none
+  | _ => none
+
+theorem readout_some (intervals : List Interval) (value : Int)
+    (found : readout intervals = some value) : intervals = [(value, value)] := by
+  cases intervals with
+  | nil => cases found
+  | cons interval rest =>
+    cases rest with
+    | cons second tail => cases found
+    | nil =>
+      obtain ⟨lower, upper⟩ := interval
+      by_cases equal : lower = upper
+      · simp only [readout, equal, ite_true, Option.some.injEq] at found
+        subst upper
+        subst value
+        rfl
+      · simp only [readout, equal, ite_false, reduceCtorEq] at found
+
+theorem readout_none (intervals : List Interval) (absent : readout intervals = none) :
+    sourceDone intervals = false := by
+  cases intervals with
+  | nil => rfl
+  | cons interval rest =>
+    cases rest with
+    | cons second tail => rfl
+    | nil =>
+      obtain ⟨lower, upper⟩ := interval
+      by_cases equal : lower = upper
+      · simp only [readout, equal, ite_true, reduceCtorEq] at absent
+      · simp only [sourceDone, equal, decide_false]
+
+structure Report where
+  state : State
+  steps : List Step
+  pendingBands : List Band
+  pendingCalls : Nat
+  calls : Nat
+  windows : Nat
+  answer : Option Int
+  geometryExhausted : Bool
+  invalidHit : Bool
+deriving DecidableEq, Repr
+
+def stopped (state : State) (selection : Search) (invalid : Bool) : Report :=
+  ⟨state, [], selection.bands, selection.calls, selection.calls,
+    selection.windows, none, selection.geometryExhausted, invalid⟩
+
+/-- All branches use a shared remaining query budget. Only the public interval
+    state and Boolean observations choose the next query or returned value. -/
+def run (oracle : Int → Bool) (modulus b : Int) (state : State) (fuel : Nat) : Report :=
+  match readout state.intervals with
+  | some value => ⟨state, [], [], 0, 0, 0, some value, false, false⟩
+  | none =>
+      match fuel with
+      | 0 => ⟨state, [], [], 0, 0, 0, none, false, false⟩
+      | budget + 1 =>
+          let selection := choose oracle modulus b state (budget + 1)
+          match selection.answer with
+          | none => stopped state selection false
+          | some hit =>
+              if _positive : 0 < hit then
+                if _progress : 0 < selection.calls then
+                  let step := selectedStep modulus b state selection hit
+                  let later := run oracle modulus b (nextState state step)
+                    (budget + 1 - selection.calls)
+                  {later with steps := step :: later.steps,
+                    calls := selection.calls + later.calls,
+                    windows := selection.windows + later.windows}
+                else stopped state selection true
+              else stopped state selection true
+termination_by fuel
+decreasing_by
+  dsimp [selection] at _progress
+  omega
+
+def RunSpec (oracle : Int → Bool) (modulus b : Int) (state : State)
+    (fuel : Nat) (result : Report) : Prop :=
+  SourceExecution (fun value => oracle value = true) modulus b result.state state result.steps ∧
+  result.calls ≤ fuel ∧
+  (∀ band ∈ result.pendingBands, BandResponses (fun value => oracle value = true) band) ∧
+  (result.pendingBands.map bandQueries).sum = result.pendingCalls ∧
+  result.state.queries + result.pendingCalls = state.queries + result.calls ∧
+  (∀ value, result.answer = some value → result.state.intervals = [(value, value)])
+
+theorem stopped_spec (oracle : Int → Bool) (modulus b : Int) (state : State)
+    (fuel : Nat) (invalid : Bool) :
+    RunSpec oracle modulus b state fuel
+      (stopped state (choose oracle modulus b state fuel) invalid) := by
+  have selected := choose_spec oracle modulus b state fuel
+  exact ⟨rfl, selected.1, selected.2.1, selected.2.2.1, rfl,
+    by intro value found; cases found⟩
+
+theorem run_spec (oracle : Int → Bool) (modulus b : Int) (state : State) (fuel : Nat) :
+    RunSpec oracle modulus b state fuel (run oracle modulus b state fuel) := by
+  induction fuel using Nat.strongRecOn generalizing state with
+  | ind fuel ih =>
+    cases read : readout state.intervals with
+    | some value =>
+      rw [run, read]
+      refine ⟨rfl, by change 0 ≤ fuel; omega, ?_, rfl, by simp, ?_⟩
+      · intro band member
+        cases member
+      · intro returned found
+        have same : value = returned := Option.some.inj found
+        subst returned
+        exact readout_some state.intervals value read
+    | none =>
+      cases fuel with
+      | zero =>
+        rw [run, read]
+        exact ⟨rfl, Nat.le_refl _, by intro band member; cases member, rfl,
+          by simp, by intro value found; cases found⟩
+      | succ budget =>
+        have selected := choose_spec oracle modulus b state (budget + 1)
+        cases observed : (choose oracle modulus b state (budget + 1)).answer with
+        | none =>
+          rw [run, read]
+          dsimp only
+          rw [observed]
+          exact stopped_spec oracle modulus b state (budget + 1) false
+        | some hit =>
+          have hitDetail := selected.2.2.2 hit observed
+          by_cases positive : 0 < hit
+          · have later := ih
+              (budget + 1 - (choose oracle modulus b state (budget + 1)).calls) (by omega)
+              (nextState state (selectedStep modulus b state
+                (choose oracle modulus b state (budget + 1)) hit))
+            rw [run, read]
+            dsimp only
+            rw [observed, dite_eq_left positive, dite_eq_left hitDetail.2.2]
+            refine ⟨?_, ?_, later.2.2.1, later.2.2.2.1, ?_, later.2.2.2.2.2⟩
+            · exact ⟨readout_none state.intervals read, positive, hitDetail.1,
+                selected.2.1, hitDetail.2.1, rfl,
+                by simp only [selectedStep, selected.2.2.1], later.1⟩
+            · have count := later.2.1
+              change (choose oracle modulus b state (budget + 1)).calls + _ ≤ budget + 1
+              omega
+            · have counted := later.2.2.2.2.1
+              simp only [nextState, selectedStep] at counted
+              change _ + _ = state.queries + ((choose oracle modulus b state (budget + 1)).calls + _)
+              omega
+          · rw [run, read]
+            dsimp only
+            rw [observed, dite_eq_right positive]
+            exact stopped_spec oracle modulus b state (budget + 1) true
+
+end Cryptopals.PaddingSourceController

@@ -37607,7 +37607,7 @@
       "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-domain-source\\artifacts\\AuditPaddingDomainBoundary.olean"
     ]
   },
-  "currentF07RepairCheckpoint": "R47-C1",
+  "currentF07RepairCheckpoint": "R47-C2",
   "currentPaddingDomainBoundaryReceipt": "docs/benchmarks/padding-domain-boundary-math-proofs.json",
   "currentPaddingBandLastSourceCheck": {
     "module": "AuditPaddingBandProgress",
@@ -37668,14 +37668,16 @@
   },
   "currentPaddingBandProgressReceipt": "docs/benchmarks/padding-band-progress-math-proofs.json",
   "currentPaddingControllerLastSourceCheck": {
-    "module": "AuditPaddingSourceSearch",
+    "module": "AuditPaddingSourceController",
     "exitCode": 0,
-    "compilerSeconds": 1.479,
+    "compilerSeconds": 1.616,
     "memoryCapMiB": 2048,
-    "sourceSha256": "4406ba5a904b5e2e7d4de53397e214d96914d93b4092cacf347a2bc2bd738349",
+    "sourceSha256": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditPaddingSourceSearch.lean": "4406ba5a904b5e2e7d4de53397e214d96914d93b4092cacf347a2bc2bd738349",
+      "lean/AuditPaddingSourceController.lean": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
+      "lean/PaddingSourceController.lean": "73e300456b341a8c63dd190add8fa7cd6cf45fc42d7ea71903be2dbda47124c8",
+      "lean/PaddingSourceSingle.lean": "b8a998dab29b4024887ea1f601f98bbc5221f0596763d76d4a06717435d153ca",
       "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
       "lean/PaddingBandProgress.lean": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d",
       "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
@@ -37694,7 +37696,13 @@
       "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795"
     },
     "importGraph": {
-      "AuditPaddingSourceSearch": [
+      "AuditPaddingSourceController": [
+        "PaddingSourceController"
+      ],
+      "PaddingSourceController": [
+        "PaddingSourceSingle"
+      ],
+      "PaddingSourceSingle": [
         "PaddingSourceSeek"
       ],
       "PaddingSourceSeek": [
@@ -37767,21 +37775,23 @@
       "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleSearchGap.olean": "925de853dea4bed106839345850a7952c76c244bbf4db6c5e81fb396ad82d8f7",
       "outputs/research/mathematics/paper-p1-p15-source/artifacts/PaddingOracleSourceTrace.olean": "65ae572a6c47de3b3ceb63d2c897d6c99486f92bbb083bd234bfbe68ce39eb3a",
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceScan.olean": "50a68af14d3290e9c14071b28ed9c95c78b6436601db88a4160f1646e16bef7b",
-      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSeek.olean": "5beea7e8e1b1b0c6ee6dcc89c10b4140b7190d792af8521c1ee166eae0cce2cf"
+      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSeek.olean": "5beea7e8e1b1b0c6ee6dcc89c10b4140b7190d792af8521c1ee166eae0cce2cf",
+      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSingle.olean": "6c0359dd84ea559ca2de82297d42720b40c95f3f274ef84e8109606faf1cda9c",
+      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3"
     },
-    "setupSha256": "eea2e341344b7bf3cd71d63e4d1b41d5ac8f49e3c88b1d168712646ffb1a9e4c",
-    "diagnosticLines": 17,
+    "setupSha256": "8a18f279f6848f6b385dc1eaefd21a263aa2e83f1cd66499c4e3d2fa0ed653d2",
+    "diagnosticLines": 59,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSourceSearch.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSourceController.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\AuditPaddingSourceSearch.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\AuditPaddingSourceController.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\artifacts\\AuditPaddingSourceSearch.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\artifacts\\AuditPaddingSourceController.olean"
     ]
   },
   "currentPaddingSearchPrimitiveComponent": {
@@ -37794,5 +37804,16 @@
     "completeChallenge47": false,
     "completeChallenge48": false
   },
-  "finishSchedulePendingObligations": 69
+  "finishSchedulePendingObligations": 69,
+  "currentPaddingController47Component": {
+    "receipt": "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+    "completeR47C1": true,
+    "completeR47C2": false,
+    "completeR47C3": false,
+    "checkedExactNames": 57,
+    "newProofDeclarations": 40,
+    "sourceUnion": 295,
+    "completeChallenge47": false,
+    "completeChallenge48": false
+  }
 }

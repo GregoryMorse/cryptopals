@@ -1,0 +1,138 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:407:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have proposal := refineRange interval multiplier quotient modulus b;
+    if proposal.fst ≤ proposal.snd then some proposal else none) =
+    some proposal
+of `retained`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+b modulus multiplier : Int
+intervals : List Interval
+domain : IntervalDomain b intervals
+proposal : Interval
+member : proposal ∈ PaddingOracleHostRefine.rawRefine intervals multiplier modulus b
+interval : Interval
+original : interval ∈ intervals
+localMember : proposal ∈ PaddingOracleHostRefine.refineOne interval multiplier modulus b
+quotient : Int
+left✝ :
+  quotient ∈
+    PaddingOracleHostRefine.intRange (max 0 (ceilDiv (interval.fst * multiplier - (3 * b - 1)) modulus))
+      ((interval.snd * multiplier - 2 * b) / modulus)
+retained :
+  (have proposal := refineRange interval multiplier quotient modulus b;
+    if proposal.fst ≤ proposal.snd then some proposal else none) =
+    some proposal
+old : 2 * b ≤ interval.fst ∧ interval.fst ≤ interval.snd ∧ interval.snd < 3 * b
+⊢ 2 * b ≤ proposal.fst ∧ proposal.fst ≤ proposal.snd ∧ proposal.snd < 3 * b
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:467:3: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:466:72: error: unsolved goals
+numerator denominator : Int
+nonnegative : 0 ≤ numerator
+positive : 0 < denominator
+⊢ 0 ≤ ceilDiv numerator denominator
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:473:3: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:472:83: error: unsolved goals
+numerator denominator : Int
+positiveNumerator : 0 < numerator
+positiveDenominator : 0 < denominator
+⊢ 0 < ceilDiv numerator denominator
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:478:37: warning: Variable name `positiveB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positiveB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:527:37: error: unsolved goals
+oracle : Int → Bool
+modulus b : Int
+state : State
+fuel : Nat
+hit : Int
+positiveB : 0 < b
+positiveModulus : 0 < modulus
+domain : StateDomain b state
+found : (choose oracle modulus b state fuel).answer = some hit
+selected :
+  (choose oracle modulus b state fuel).calls ≤ fuel ∧
+    (∀ (band : Band),
+        band ∈ (choose oracle modulus b state fuel).bands → BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries (choose oracle modulus b state fuel).bands).sum =
+          (choose oracle modulus b state fuel).calls ∧
+        ∀ (hit : Int),
+          (choose oracle modulus b state fuel).answer = some hit →
+            SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state fuel) hit) ∧
+              oracle hit = true ∧ 0 < (choose oracle modulus b state fuel).calls
+shape : SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state fuel) hit)
+previous : state.previous = none
+firstPositive : 0 < ceilDiv modulus (3 * b)
+linearShape :
+  (choose oracle modulus b state fuel).bands =
+    [{ first := ceilDiv modulus (3 * b), last := hit, accepted := some hit, quotient := none }]
+⊢ ?m.99 = { first := ceilDiv modulus (3 * b), last := hit, accepted := some hit, quotient := none }
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:536:60: error: Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression
+  shape
+has type
+  match state.previous with
+  | none =>
+    LinearShape (ceilDiv modulus (3 * b))
+      (selectedStep modulus b state (choose oracle modulus b state fuel) hit).multiplier
+      (selectedStep modulus b state (choose oracle modulus b state fuel) hit).bands
+  | some previous =>
+    match state.intervals with
+    | [interval] =>
+      SingleShape modulus b interval (ceilDiv (2 * (interval.snd * previous - 2 * b)) modulus)
+        (selectedStep modulus b state (choose oracle modulus b state fuel) hit).multiplier
+        (selectedStep modulus b state (choose oracle modulus b state fuel) hit).bands
+    | x =>
+      1 < state.intervals.length ∧
+        LinearShape (previous + 1) (selectedStep modulus b state (choose oracle modulus b state fuel) hit).multiplier
+          (selectedStep modulus b state (choose oracle modulus b state fuel) hit).bands
+which is not a one-constructor inductive type.
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:555:41: error: unsolved goals
+oracle : Int → Bool
+modulus b : Int
+state : State
+fuel : Nat
+hit : Int
+positiveB : 0 < b
+positiveModulus : 0 < modulus
+domain : StateDomain b state
+found : (choose oracle modulus b state fuel).answer = some hit
+selected :
+  (choose oracle modulus b state fuel).calls ≤ fuel ∧
+    (∀ (band : Band),
+        band ∈ (choose oracle modulus b state fuel).bands → BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries (choose oracle modulus b state fuel).bands).sum =
+          (choose oracle modulus b state fuel).calls ∧
+        ∀ (hit : Int),
+          (choose oracle modulus b state fuel).answer = some hit →
+            SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state fuel) hit) ∧
+              oracle hit = true ∧ 0 < (choose oracle modulus b state fuel).calls
+shape : SearchShape modulus b state (selectedStep modulus b state (choose oracle modulus b state fuel) hit)
+value : Int
+previous : state.previous = some value
+priorPositive : 0 < value
+interval second : Interval
+tail : List Interval
+intervals : state.intervals = interval :: second :: tail
+linearShape :
+  (choose oracle modulus b state fuel).bands =
+    [{ first := value + 1, last := hit, accepted := some hit, quotient := none }]
+⊢ ?m.278 = { first := value + 1, last := hit, accepted := some hit, quotient := none }
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:567:57: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.56 = ?m.56
+but is expected to have type
+  True
+in the application
+  And.intro rfl
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:583:15: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.179 = ?m.179
+but is expected to have type
+  True
+in the application
+  And.intro rfl

@@ -1,0 +1,75 @@
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:62:4: error: unsolved goals
+case refine_3.refine_1
+oracle : Int → Bool
+first : Int
+fuel : Nat
+within : (scan oracle first (first + ↑fuel - 1) fuel).calls ≤ fuel
+hit : Int
+found : (linear oracle first fuel).answer = some hit
+detail :
+  first ≤ hit ∧
+    hit ≤ first + ↑fuel - 1 ∧
+      oracle hit = true ∧
+        (scan oracle first (first + ↑fuel - 1) fuel).calls = (hit - first + 1).toNat ∧
+          ∀ (value : Int), first ≤ value → value < hit → oracle value = false
+⊢ (match (scan oracle first (first + ↑fuel - 1) fuel).answer with
+    | some hit => [{ first := first, last := hit, accepted := some hit, quotient := none }]
+    | none =>
+      [observedBand first (first + ↑(scan oracle first (first + ↑fuel - 1) fuel).calls - 1) none
+          (scan oracle first (first + ↑fuel - 1) fuel)]) =
+    [{ first := first, last := hit, accepted := some hit, quotient := none }]
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:62:51: warning: This simp argument is unused:
+  found
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearShape, linear, linearBands]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:96:10: error: unsolved goals
+case some.nil
+oracle : Int → Bool
+modulus b : Int
+state : State
+fuel : Nat
+value : Int
+previous : state.previous = some value
+intervals : state.intervals = []
+⊢ True ∧ (∀ (band : Band), True) ∧ True
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:105:20: error: Ambiguous term
+  Spec
+Possible interpretations:
+  PaddingSourceSingle.Spec : (Int → Bool) → Interval → Int → Int → Int → Nat → Search → Prop
+  
+  PaddingSourceScan.Spec : (Int → Bool) → Int → Int → Nat → Scan → Prop
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:105:8: error: Type mismatch: After simplification, term
+  spec
+ has type
+  PaddingSourceSingle.Spec oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel
+    (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel)
+but is expected to have type
+  (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).calls ≤ fuel ∧
+    (∀ (band : Band),
+        band ∈ (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).bands →
+          BandResponses (fun value => oracle value = true) band) ∧
+      (List.map bandQueries
+              (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus)
+                  fuel).bands).sum =
+          (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).calls ∧
+        ∀ (hit : Int),
+          (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).answer =
+              some hit →
+            SingleShape modulus b interval (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) hit
+                (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).bands ∧
+              oracle hit = true ∧
+                0 < (search oracle interval modulus b (ceilDiv (2 * (interval.snd * value - 2 * b)) modulus) fuel).calls
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:184:59: error: unexpected identifier; expected '}'
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:230:12: error: unexpected identifier; expected '⟩'
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:217:10: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but
+  run ?oracle ?modulus ?b ?state ?fuel
+is a value of type
+  Report
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:228:12: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but
+  run ?oracle ?modulus ?b ?state ?fuel
+is a value of type
+  Report
+D:\Source\Repos\cryptopals\lean\PaddingSourceController.lean:226:6: error: Alternative `succ` has not been provided
