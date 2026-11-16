@@ -1,42 +1,35 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after **R39-R1.2 source/name acceptance**.
-The [thirteen-paper manifest](GROUP_CURVE_LATTICE_ACCEPTANCE.md) checks
-**79 result bundles and 1,683 distinct mapped declarations** for P25-P36
-plus P30a, with an exact 2,641-source closure. This is a scoped receipt
-union, not R11's fresh combined build. Published baseline stays 8,691.
+Updated 2026-11-16 after **R10.4d.1 acceptance**.
+The [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts **21 result bundles,
+801 distinct mapped declarations and an exact 127-source closure**. Five
+missing legacy source checks and a fresh 155-name standard-axiom query
+pass. Prior controller, affine and packed/binary source evidence is reused
+by exact hash; this is not R11's fresh combined publication. Baseline 8,691.
+The earlier thirteen-paper P25-P36/P30a scope remains accepted.
 
-The [signature/lattice scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) adds
-16 checked statements: exact replacement point domains, general all-residue
-RSA validity and probability-term comparisons. Eight sources pass with zero
-diagnostics; 99 names pass the standard-axiom query. Actual canonical LLL
-public-check evidence now closes its abstract checker premises. Fixed data,
-sufficient separation and fresh-data laws remain distinct.
+**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
+multiplicities and reconstruction, then both Rabin directions and required
+fault arithmetic. **8 acceptance rounds / 23 pending units / 69 ordered
+actions** remain, from 34 registered units with eleven checked. The first
+of R10.4d's three units is accepted; its remaining two units retain the
+six-paper acceptance gate. **4.25-8.5 focused hours plus build waits** is
+a low-confidence reuse allowance, not measured work or a deadline. Required
+new omissions receive quantified bounded repairs and a reforecast.
 
-**Next: R10.4d.1/F1**, field/GHASH, packed linear algebra and affine-length
-mathematics. **8 acceptance rounds / 24 pending units / 72 ordered actions**
-remain, from 34 registered units with ten checked. R10.4c is fully retired.
-**4.5-9 focused hours plus build waits** remain, low confidence and
-conditional on proof reuse; required new theorems get bounded repairs and
-an explicit reforecast. All final checks here use Lean -M2048; the largest
-measured OS commitment is about 4.51 GiB with retained lower-cap failures
-and a justified 6144 MiB envelope. Protected drafts remain unchanged.
+Both required GCM mathematical repairs are accepted: the
+[148-name controller](GCM_FINITE_CONTROLLER_WORK.md) and
+[29-name affine completion](GCM_AFFINE_COMPLETION_WORK.md). They derive
+actual computed windows, candidate states, strict rank progress, terminal
+readout, retained accepted edits, finite full query bounds and empty whole
+bad events under explicit observation meanings. Affine forced cancellation
+holds for every field word; affine acceptance is not assumed. Their
+reserves and R10.4d.1's base allowance are retired.
 
-The required [computed-controller repair](GCM_FINITE_CONTROLLER_WORK.md)
-now passes its complete **148-name joined source/name/standard-axiom check**.
-The last 65 statements cover every optimized window width, actual computed
-validation/selection, suffix/full-kernel equivalence, canonicalization,
-preferred-profile bounds and the full driver. Both routes have complete
-terminal readout, at most 127 rounds and 16,646,018 observations, and an
-empty whole bad event on correct linear observations. The entire R39-R1
-reserve is retired; continue F1's field/byte/GHASH and complete-candidate
-scope before the separate affine review. No paper unit closes here.
-
-The [R39-R2 composition](GCM_AFFINE_COMPLETION_WORK.md) now passes both
-packets and its 29-name source/standard-axiom audit: actual retained nonzero
-accepted edit, affine cancellation on every field word, both extra
-observations and an empty whole bad event. Its 0.5-1.25-hour reserve is
-retired. Continue the field conventions and complete-candidate scope audit.
+All final source/query checks here use Lean -M2048. Larger OS envelopes
+retain exact import/lower-cap evidence. The new legacy query peaks at
+4233.254 MiB within the justified 6144 MiB envelope. Protected drafts remain
+unchanged and native protocol/oracle interpretation stays explicit.
 
 ## Finish campaign: eight ordered rounds
 
@@ -44,7 +37,7 @@ This is the complete remaining mathematical lane: **three mathematical
 acceptance rounds, followed by five verification/release rounds**. Each row
 owns three detailed unit cards in the [execution plan](PURE_MATH_EXECUTION.md).
 Complete the accepted artifact before advancing. The existing round IDs,
-24 units and their order stay fixed; the six repair steps inside R39-R1.3
+23 units and their order stay fixed; the six repair steps inside R39-R1.3
 are not six new rounds. The coverage register in that plan maps all nine
 remaining mathematical/evidence families to their owner units.
 
@@ -72,7 +65,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 4.5-9 focused hours conditional on
+**Forecast:** the remaining allowance is 4.25-8.5 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -83,28 +76,28 @@ updated estimate before acceptance, rather than silently weakening the gate.
 
 The [completion campaign](PURE_MATH_EXECUTION.md#completion-campaign) now
 specifies a concrete accepted exit and two mandatory mathematical/evidence
-questions for each of the eight remaining rounds. All **24 unit cards** have
+questions for each of the eight remaining rounds. All **23 unit cards** have
 a precise finish target, ordered actions, inputs, validation, rejection
 conditions and planned evidence. The machine checker enforces complete
 round/unit coverage and the unchanged order.
 
-Execute the first three rounds as one sustained mathematics push: six
+Execute the first three rounds as one sustained mathematics push: five
 scope/probability units, then three complexity-composition units. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **4.5-9 focused-hour allowance plus build waits** remains a
+The existing **4.25-8.5 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
-The immediate R10.4d.1 audit must map actual field/byte conventions, GHASH
-mask cancellation, complete root candidates, packed-row provenance, rank and
-nullspace, and the separate affine-length extension. These are review targets;
-an evidenced missing theorem receives a bounded repair before acceptance.
+R10.4d.1 has accepted those field/byte/GHASH, complete-candidate, packed/rank
+and separate affine-extension results. Continue R10.4d.2 with the existing
+factorization/Rabin source receipt and required fault mathematics; an
+evidenced missing result receives a bounded repair before acceptance.
 
-There are **8 acceptance rounds and 24 pending work units**. Every
+There are **8 acceptance rounds and 23 pending work units**. Every
 remaining mathematical obligation and final publication check is assigned
-below. The [agent execution plan](PURE_MATH_EXECUTION.md) expands all 24
+below. The [agent execution plan](PURE_MATH_EXECUTION.md) expands all 23
 units in order into their actual statements, inputs, execution steps,
 validation, rejection conditions, outputs and commit boundaries. Its
 machine-readable source is the
@@ -157,8 +150,8 @@ are separate. Do not restart this completed construction during later paper revi
 
 **8 execution rounds remain, in two milestones: R10 -> R11.**
 **R0-R9, R10.1-R10.3, both P15 repairs and R10.4a-c are accepted. Next: R10.4d.**
-**24 unchecked work units remain in the eight rounds.** The stable cards
-contain 34 registered units; the six R10.4b units and all four R10.4c units pass. Next task: **R10.4d.1**.
+**23 unchecked work units remain in the eight rounds.** The stable cards
+contain 34 registered units; the six R10.4b units and all four R10.4c units pass. Next task: **R10.4d.2**.
 The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
 and plan checker enforce the exact order and remaining count. Completion
 of a unit does not close its acceptance round.
@@ -195,7 +188,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **4.5-9 focused hours plus build waits**, low confidence.
+is **4.25-8.5 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -285,8 +278,7 @@ rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
 **Execution priority:** R10.4c's thirteen-paper manifest is accepted. Continue
-with R10.4d.1 field/packed/rank/affine scope, then factorization,
-irreducibility, fault arithmetic and the complete six-paper join. Preserve all accepted domains and laws. Finish consecutive
+with R10.4d.2 factorization, irreducibility and fault arithmetic and the complete six-paper join. Preserve all accepted domains and laws. Finish consecutive
 units and whole acceptance rounds without routine confirmation. Keep one
 active mathematical frontier and one owned compiler; never edit live imports.
 
@@ -297,7 +289,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
+| R10.4d | 0.5–1 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1 | Accumulated unpublished inventory, shared names |
@@ -305,11 +297,11 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **4.5–9 plus build waits** | Low confidence; remaining reuse-based audits; completed proof reserves, including R39-R1, retired; build waits forecast after deduplication |
+| **Total** | **4.25–8.5 plus build waits** | Low confidence; remaining reuse-based audits; completed proof reserves, including R39-R1, retired; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
-There are **34 registered work units in this schedule; 24 are unchecked across 8 remaining acceptance rounds**. Every
+There are **34 registered work units in this schedule; 23 are unchecked across 8 remaining acceptance rounds**. Every
 worksheet has ordered task IDs, exact stop evidence, a resume boundary and
 a commit boundary. The four paper rounds additionally have 43 result-level
 rows. Work units are bounded checkpoints within substantial acceptance
@@ -317,7 +309,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4d | .1 fields/linear maps, .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance | 3 | `paper-scope-p37-p41.json` |
+| R10.4d | .2 factorization/irreducibility/fault arithmetic, .3 six-paper acceptance; .1 checked | 2 | `paper-scope-p37-p41.json` |
 | R10.4e | .1 exact 43-paper union, .2 all 66 challenge dispositions/budgets, .3 errata reconciliation | 3 | `paper-scope-all-43.json` |
 | R10.5 | .1 complexity/paper composition, .2 A6e.2 acceptance, .3 commit/build forecast | 3 | `curve-counter-complexity-source-checkpoint.json` |
 | R11.1 | .1 deduplicated receipt union, .2 full source/name closure, .3 registration | 3 | `mathematics-release-registration.json` |
@@ -325,12 +317,12 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 | R11.3 | .1 fresh serial build, .2 failure repair/exact-name audit, .3 checked build publication | 3 | `mathematics-release-source-checkpoint.json` |
 | R11.4 | .1 release completeness, .2 isolated arithmetic evidence, .3 reproducible manifest | 3 | `mathematics-release-manifest.json` |
 | R11.5 | .1 ledger consistency, .2 exact delegated handoffs, .3 final mathematical publication | 3 | `mathematics-release-handoff.json` |
-| **Total** | Full IDs and acceptance contracts are in the cards below. | **24** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
+| **Total** | Full IDs and acceptance contracts are in the cards below. | **23** | All artifacts are under `docs/benchmarks/`; unchecked artifacts are planned, not accepted. |
 
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 4.5-9-hour allowance retires the completed four-paper
+compiler run. The current 4.25-8.5-hour allowance retires the completed four-paper
 scope and all P29-R1 repairs, as well as the accepted P25/P26/P31 unit. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
@@ -892,7 +884,7 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 | Task | Bounded action | Required stop evidence |
 | --- | --- | --- |
-| R10.4d.1 | Audit P37-P39 finite-field and linear-map mathematics. | Check AES/GHASH conventions, polynomial candidate completeness, mask cancellation, linearized differences, packed maps, forced rows, accumulated rank and challenge-65 affine extension. |
+| R10.4d.1 | CHECKED: accept P37-P39 field, candidates, packed/rank and affine mathematics. | Twenty-one result bundles, 801 distinct declarations and a 127-source closure pass in paper-scope-p37-p39.json; five missing legacy source checks and the 155-name query pass with explicit observation domains. |
 | R10.4d.2 | Audit P40, P40a and P41 completion and exceptional cases. | Check square-free/distinct/equal-degree reconstruction, trace, multiplicities, zero/inseparable inputs, both directions of irreducibility and mathematical fault/coefficient traces. Keep oracle interpretation separate. |
 | R10.4d.3 | Validate and commit the six-ID manifest. | Every splitter/fallback has finite completion or a complete probability allocation; save paper-scope-p37-p41.json with exact endpoints and domain/errata evidence. |
 

@@ -1,0 +1,9 @@
+{
+  "module": "AuditGCMPaperScope",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 80.137,
+  "peakProcessMemoryMiB": 80.137,
+  "controllerFailure": "'lean/GF128WordRoot.lean'"
+}

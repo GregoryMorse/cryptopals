@@ -1,0 +1,8 @@
+{
+  "module": "GF128OneBlockUnique",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3214.938,
+  "peakProcessMemoryMiB": 3166.891
+}

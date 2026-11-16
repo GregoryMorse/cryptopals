@@ -2,48 +2,30 @@
 
 ## Current mathematics scope and remaining plan - 2026-11-16
 
-**R10.4c passes:** the [thirteen-paper scope](GROUP_CURVE_LATTICE_ACCEPTANCE.md)
-accepts all 79 bundles and 1,683 distinct mapped declarations for P25-P36
-plus P30a, with an exact 2,641-source closure. This is a scoped receipt
-union, not R11's fresh global build. Published baseline remains 8,691.
+**R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts
+21 result bundles, 801 distinct checked declarations and a 127-source
+closure. Five missing legacy source checks and a fresh 155-name query pass
+with standard axioms only. The earlier thirteen-paper group/curve/lattice
+scope and complete GCM controller/affine repairs remain accepted.
 
-The [signature/lattice scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) adds
-16 new checked statements, including exact replacement point orders and a
-general RSA roundtrip covering every residue and zero divisor. Eight source
-checks have zero diagnostics; 99 names pass the standard-axiom query. The
-actual canonical public-check consumer closes the abstract LLL checker
-premises. Fixed data, sufficient separation and fresh-data laws remain
-explicitly distinct. No new paper error is asserted.
+**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
+multiplicities and reconstruction, then both Rabin directions and required
+P41 fault arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
+[detailed instructions](PURE_MATH_EXECUTION.md) cover **8 acceptance rounds,
+23 pending units and 69 ordered actions**, from 34 registered units with
+eleven checked. The low-confidence reuse allowance is **4.25-8.5 focused
+hours plus build waits**, with completed proof reserves and the first
+unit's base allowance retired. Reprice any required new mathematics.
 
-**Next: R10.4d.1/F1.** Continue field/GHASH, packed linear algebra and the
-separate affine-length extension, then factorization/irreducibility/fault
-arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
-[execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
-rounds / 24 pending units / 72 ordered actions**, from 34 registered units
-and ten checked. **4.5-9 focused hours plus build waits** remain, low
-confidence and conditional on reuse. R10.4c allowances are retired;
-required new mathematics receives bounded repairs and a reforecast.
-
-All final source/query checks here use Lean -M2048. Larger OS envelopes
-have retained lower-cap evidence; the measured peak is about 4.51 GiB.
-Protected drafts are unchanged and no native protocol runner was executed.
-A6e.2, final combined publication and the whole goal remain open.
-Both required GCM composition repairs are checked. The
-[148-name fixed/optimized controller](GCM_FINITE_CONTROLLER_WORK.md)
-derives actual candidate states, rank progress, suffix/canonical-kernel
-equivalence, terminal readout, the 16,646,018-query cap and an empty whole
-bad event. The [29-name affine completion](GCM_AFFINE_COMPLETION_WORK.md)
-adds the actual retained nonzero accepted edit, affine cancellation on all
-field words, both additional observations and the 16,646,020-query complete
-composition. Both final sources have zero diagnostics and the new exact-name
-standard-axiom query passes. R39-R1 and R39-R2 reserves are retired.
-
-Continue F1's exact field/byte/manual-AES/GHASH and complete polynomial
-candidate mapping. The separate affine paper subset reuses the accepted
-composition. P37-P39 and the containing six-paper unit remain pending.
-The full remaining lane has three mathematical acceptance rounds followed
-by five verification/release rounds, with exact owner units in the
-[coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).
+The 148-name fixed/optimized controller and 29-name affine completion
+prove finite query/readout and empty whole bad events under explicit
+observation meanings, including zero words and affine rejection. The
+P37-P39 scope retains passive ambiguity, computed inverse guards and
+native packet/oracle handoffs. No new population law or paper erratum is
+claimed. All final Lean checks use -M2048; larger OS envelopes retain exact
+evidence. Protected delegated drafts are unchanged; no native protocol
+runner was executed. The published combined baseline stays 8,691 until
+R11's fresh global build. The six-paper gate, A6e.2 and full goal remain open.
 Earlier notices below are historical.
 
 ## Historical construction/work mathematics checkpoint - 2026-11-15

@@ -2,48 +2,30 @@
 
 ## Current mathematics scope and remaining plan - 2026-11-16
 
-**R10.4c passes:** the [thirteen-paper scope](GROUP_CURVE_LATTICE_ACCEPTANCE.md)
-accepts all 79 bundles and 1,683 distinct mapped declarations for P25-P36
-plus P30a, with an exact 2,641-source closure. This is a scoped receipt
-union, not R11's fresh global build. Published baseline remains 8,691.
+**R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts
+21 result bundles, 801 distinct checked declarations and a 127-source
+closure. Five missing legacy source checks and a fresh 155-name query pass
+with standard axioms only. The earlier thirteen-paper group/curve/lattice
+scope and complete GCM controller/affine repairs remain accepted.
 
-The [signature/lattice scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) adds
-16 new checked statements, including exact replacement point orders and a
-general RSA roundtrip covering every residue and zero divisor. Eight source
-checks have zero diagnostics; 99 names pass the standard-axiom query. The
-actual canonical public-check consumer closes the abstract LLL checker
-premises. Fixed data, sufficient separation and fresh-data laws remain
-explicitly distinct. No new paper error is asserted.
+**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
+multiplicities and reconstruction, then both Rabin directions and required
+P41 fault arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
+[detailed instructions](PURE_MATH_EXECUTION.md) cover **8 acceptance rounds,
+23 pending units and 69 ordered actions**, from 34 registered units with
+eleven checked. The low-confidence reuse allowance is **4.25-8.5 focused
+hours plus build waits**, with completed proof reserves and the first
+unit's base allowance retired. Reprice any required new mathematics.
 
-**Next: R10.4d.1/F1.** Continue field/GHASH, packed linear algebra and the
-separate affine-length extension, then factorization/irreducibility/fault
-arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
-[execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
-rounds / 24 pending units / 72 ordered actions**, from 34 registered units
-and ten checked. **4.5-9 focused hours plus build waits** remain, low
-confidence and conditional on reuse. R10.4c allowances are retired;
-required new mathematics receives bounded repairs and a reforecast.
-
-All final source/query checks here use Lean -M2048. Larger OS envelopes
-have retained lower-cap evidence; the measured peak is about 4.51 GiB.
-Protected drafts are unchanged and no native protocol runner was executed.
-A6e.2, final combined publication and the whole goal remain open.
-Both required GCM composition repairs are checked. The
-[148-name fixed/optimized controller](GCM_FINITE_CONTROLLER_WORK.md)
-derives actual candidate states, rank progress, suffix/canonical-kernel
-equivalence, terminal readout, the 16,646,018-query cap and an empty whole
-bad event. The [29-name affine completion](GCM_AFFINE_COMPLETION_WORK.md)
-adds the actual retained nonzero accepted edit, affine cancellation on all
-field words, both additional observations and the 16,646,020-query complete
-composition. Both final sources have zero diagnostics and the new exact-name
-standard-axiom query passes. R39-R1 and R39-R2 reserves are retired.
-
-Continue F1's exact field/byte/manual-AES/GHASH and complete polynomial
-candidate mapping. The separate affine paper subset reuses the accepted
-composition. P37-P39 and the containing six-paper unit remain pending.
-The full remaining lane has three mathematical acceptance rounds followed
-by five verification/release rounds, with exact owner units in the
-[coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).
+The 148-name fixed/optimized controller and 29-name affine completion
+prove finite query/readout and empty whole bad events under explicit
+observation meanings, including zero words and affine rejection. The
+P37-P39 scope retains passive ambiguity, computed inverse guards and
+native packet/oracle handoffs. No new population law or paper erratum is
+claimed. All final Lean checks use -M2048; larger OS envelopes retain exact
+evidence. Protected delegated drafts are unchanged; no native protocol
+runner was executed. The published combined baseline stays 8,691 until
+R11's fresh global build. The six-paper gate, A6e.2 and full goal remain open.
 Earlier notices below are historical.
 
 ## Historical mathematics schedule and MD4 checkpoint - 2026-11-15
@@ -4269,140 +4251,101 @@ followed by [scalar work](LLL_SCALAR_ARITHMETIC.md) and
 
 David A. McGrew and John Viega, *The Security and Performance of the
 Galois/Counter Mode (GCM) of Operation*, INDOCRYPT 2004; full version
-ePrint 2004/193.
-[Primary version record](https://eprint.iacr.org/2004/193).
+ePrint 2004/193. [Primary version record](https://eprint.iacr.org/2004/193).
 
-**Core construction background, 63–65:** the counter-plus-polynomial-MAC
-design and assumptions behind its authentication claims. S10 governs
-the final-standard bytes and lengths we implement. Require the concrete
-GHASH/AES correctness used in the attacks; a full ideal-cipher security
-reduction and performance benchmark reproduction are outside scope.
-Do not apply a nonce-respecting theorem to nonce reuse, nor infer a
-key-recovery bound from a bound on an honest scheme's forgery probability.
+**Selected mathematics accepted for 63–65:** the counter-plus-polynomial
+MAC construction, manual field and block/byte conventions, concrete
+AES-128 transformations/roundtrip and exact GHASH identities. S10 governs
+the final-standard conventions and used length specialization. The
+[21-bundle GCM scope](GCM_PAPER_SCOPE_WORK.md) maps P37–P39 to 801 distinct
+checked declarations in a 127-source closure. A fresh 155-name query and
+five missing legacy source checks pass; other exact-hash components are
+reused. This is not R11's fresh combined publication.
+
+The selected subset excludes the full ideal-cipher security reduction,
+general block widths and performance reproduction. A general AES inverse
+proof is separate from its fixed FIPS known-answer check and from any
+pseudorandomness claim. Do not apply nonce-respecting security to nonce
+reuse or infer recovery success from an honest-scheme forgery bound.
+Numeric/list byte-loop arithmetic is checked; native serializer, 96-bit-IV
+counter/mask and packet-oracle interpretation remain explicit handoffs.
 
 ### P38 — Joux: GCM authentication failures
 
 Antoine Joux, *Authentication Failures in NIST Version of GCM*, 2006.
 [Primary NIST-hosted paper](https://csrc.nist.gov/csrc/media/projects/block-cipher-techniques/documents/bcm/joux_comments.pdf).
 
-**Core, 63:** nonce reuse, cancellation of the tag mask, the polynomial
-in `H`, roots/candidate selection, and a valid new-message forgery.
-Its chosen variable-length-IV issue concerns a historical draft and
-is a distinct attack; do not attribute it to the unchanged final
-96-bit-IV construction. Full IV-based attacks are outside challenge
-63 unless separately added. Recovering `H` and a reused-nonce mask is
-not recovery of the AES key. Evidence:
-[GF128WordFullFactorization.lean](../lean/GF128WordFullFactorization.lean),
-[GF128OneBlockUnique.lean](../lean/GF128OneBlockUnique.lean),
-[Set 8](SET8.md).
+**Selected mathematics accepted for 63:** repeated-mask cancellation,
+authentic polynomial root, complete scalar/multiplicity factorization and
+linear candidates, authentic-transcript filtering, deterministic chosen
+one-block disambiguation, and a fresh word-block forgery. See the
+[exact scope map](GCM_PAPER_SCOPE_WORK.md) and
+[receipt](benchmarks/paper-scope-p37-p39.json). P40/P40a separately audit
+the actual manual factorization source and irreducibility loops.
+
+The passive three-transcript route is sound but can return `none` without
+uniqueness; expected root count is not uniqueness. The distinct chosen
+pair proves its equation nonzero and its candidate unique. The computed
+inverse is justified by `inverseWord_correct` on the nonzero ciphertext
+XOR, and the 127-step square root gives the exact word. The rich-polynomial
+hybrid retains its own nonzero-polynomial guard. This completed route has
+an empty wrong-or-none event on its authentic same-mask/chosen-pair domain.
+
+Its changed-IV attack concerns a historical draft and is outside this
+selected subset; it is not attributed to the final 96-bit-IV branch.
+Recovering H and a reused mask is not recovery of the AES key. Chosen-message
+capability, authentic packet meaning and native freshness embedding stay
+visible; no universal claim about arbitrary passive transcripts is made.
 
 ### P39 — Ferguson: truncated GCM
 
 Niels Ferguson, *Authentication Weaknesses in GCM*, 2005.
 [Primary NIST-hosted memo](https://csrc.nist.gov/csrc/media/projects/block-cipher-techniques/documents/bcm/comments/cwc-gcm/ferguson2.pdf).
 
-**Core, 64–65:** the attack-relevant authentication analysis: low
-truncated-tag strength, linearized polynomial differences, forced zero
-rows, oracle-accepted forgeries and accumulation of key equations.
-Use S10 for final-standard encoding and short-tag guidance. The
-challenge 65 length-extension affine construction must be derived
-and proved separately; it must not be presented as a verbatim
-algorithm in Ferguson's memo.
+**Selected mathematics accepted for 64–65:** linearized differences,
+forced tag rows, literal packed dependency maps, exact manual elimination,
+computed rank/nullspaces, informative first-accepted edits, equation
+accumulation and final readout. The independent complete source controller
+and challenge-65 affine extension are mapped separately from the memo's
+average forgery/information estimates. S10 supplies final-standard bit
+and length conventions. Full scope/domain evidence is in the
+[GCM scope map](GCM_PAPER_SCOPE_WORK.md).
 
-Forging often is not the same as gaining independent equations.
-For a total recovery bound, prove the actual adaptive candidate law
-gives rank progress, handle zero `H`, exclude uninformative accepted
-changes and account for retry exhaustion. The memo's attack estimates
-do not prove those properties for our Gray-code/nullspace enumerator.
-Our independent proof now closes the algebraic rank-existence obligation:
-[`GCM64UniversalWordWindow`](../lean/GCM64UniversalWordWindow.lean)
-constructs 17 editable-word effects with 16 forced tag bits zero for every
-independent candidate basis of dimension at least two. It combines
-variable-size Moore interpolation below dimension 18 with a surjective
-17-output-bit source map above it. The existing final probe handles the
-one-dimensional case. This is a source-word theorem, not yet a proof that
-the literal Python/C# packed-row solver and Gray-code control flow select
-and enumerate that window. The 32-bit packed-row and manual-dot lemmas now
-cover every visible tag bit, leaving full host-loop correspondence open.
-[`GCM64GreedyWindow`](../lean/GCM64GreedyWindow.lean) adds the selection
-theorem: a complete nullspace basis whose linear public images span those
-17 independent witnesses yields at least 17 rank-greedy choices. The
-hosts retain their fast highest-pivot selection, then use an explicit
-subset-XOR span fallback if it fails. [`GCM64ExplicitSpan`](../lean/GCM64ExplicitSpan.lean)
-proves that the fallback's finite set is the exact GF(2) span and that its
-selector finds the seventeen effects under the basis-image premise. The
-remaining source-to-model obligation identifies the hosts' packed signatures
-and nullspace basis with those linear images; it does not require a proof
-of fast pivot-selector completeness or assume Ferguson supplied one.
-[`GCM64CertifiedExplicitWindow`](../lean/GCM64CertifiedExplicitWindow.lean)
-already composes a host-checkable complete packed nullspace certificate
-with the explicit selector. [`GCM64HostSignatureRows`](../lean/GCM64HostSignatureRows.lean)
-and [`GCM64UniversalCertifiedSelector`](../lean/GCM64UniversalCertifiedSelector.lean)
-now prove that the universal source edits annihilate the forced host rows
-and have independent images under the full residual host rows, in the
-row-major order used by both hosts.
-[`GCM64PackedSignatureSpan`](../lean/GCM64PackedSignatureSpan.lean),
-[`GCM64PackedSignatureEffect`](../lean/GCM64PackedSignatureEffect.lean), and
-[`GCM64PackedCertifiedSelector`](../lean/GCM64PackedCertifiedSelector.lean)
-prove the bounded integer XOR-set scan finds seventeen effects when the
-host-checkable packed nullspace certificate holds. Both hosts now use a
-direct packed-row signature scan for the proof-route fallback. Lean proves
-this scan's mathematical row-evaluator equals the packed linear image.
-[`GCM64SourceWindow`](../lean/GCM64SourceWindow.lean) proves the scan selects
-at least seventeen paired source tweaks. The mathematics-only M08
-composition is now complete: `PackedBinaryIndependence` proves arbitrary-width
-packed signature injectivity from independence; `SelectedPackedWindow`
-preserves the exact vector/signature pairing through the first 17 outputs;
-`SourceSelectedWindow64` identifies those vectors with the actual returned
-list. The bounded running integer XOR accumulator reaches a nonzero selected
-combination satisfying any 16-bit linear constraint within 131,071 positive
-Gray indices. The existing complete kernel certificate supplies the size
-guard. These 34 exact endpoints use no public-signature identity-minor,
-assumed injection or successful scan premise, and introduce no
-random-sampling claim. See the
-[proof map](PACKED_BINARY_WINDOWS.md). Proving the elimination loop produces
-that kernel certificate is M09. Its first two mathematical subgates now
-have 101 additional audited endpoints: generic pack/unpack/truncation,
-manual shifted parity, source transpose/row order, exact first pivot,
-computed swap/XOR sweep and provenance, and packed saved-pivot refinement.
-Another 108 endpoints close the complete column controller, its derived
-RREF/rank invariant, partial pivotable columns, actual width masking and
-zero-row removal, bounded original-row provenance masks and finite loop
-work. The packed result has the original coefficient rank; no preprocessing
-or RREF certificate is assumed. Another 79 endpoints close actual free-column
-and packed OR-vector extraction, the complete independent original kernel,
-exact integer provenance replay and finite-array certificate checks. The
-checker is sound for kernel and rank; the generated arrays and their
-shape/range guards accept on bounded unsigned input. Empty/full kernels are
-covered. Another 83 endpoints close the highest-pivot helper: the actual
-unfuelled XOR loop terminates, the computed descending output is independent
-and has the original span/rank, and the full scan uses at most
-`inputCount * width` XORs. The paired fast selector retains original labelled
-inputs in order; their original signatures are independent and span its
-reduced dictionary. Sufficient rank yields exactly the requested count,
-including seventeen. This closes mathematical M09 with 371 endpoints;
-native runtime and protocol composition remain delegated.
-See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
+The accepted 34-name packed-window and 371-name elimination packages cover
+actual manual row/parity/provenance loops, complete generated kernels and
+highest-pivot labelled selection. The
+[148-name controller](GCM_FINITE_CONTROLLER_WORK.md) derives actual
+fixed/optimized windows, suffix/full-kernel equivalence, canonicalization,
+strict progress and zero/one-dimensional terminal readout. It needs no
+supplied successful scan, rank trace or kernel certificate. Under correct
+linear observations it returns every actual word, including zero, within
+127 active rounds and 16,646,018 observations. The whole wrong-or-none
+set is empty; the memo's average rates are not used as a tail bound.
 
-The affine mathematical gate, M10, is now closed too: 115 exact endpoints
-prove actual augmentation/filtering, the complete coefficient-only pivot
-controller, exact original rank, rejection iff unsatisfiable, actual
-particular/kernel extraction and every bounded packed integer solution.
-The computed 17-by-128 instance accepts every target and returns its unique
-2,176-bit integer using the existing Moore/full-rank theorem. Exact
-selected-bit decoding returns the unique seventeen words; both manual
-byte-reversal block routes decode back to those words, and the actual
-old/new byte-length/chunk loops supply their affine target. Polynomial
-loop visits and zero, empty, contradictory and redundant systems are
-covered. No successful output or rank certificate is supplied. Packet
-fixtures, authentication decisions, fallback and cryptographic recovery
-remain delegated. See [the full affine loop map](AFFINE_SOLVER_LOOPS.md).
-[`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
-Challenge 65 authentication calls to the conditional Challenge 64 query
-trace, giving a same-victim cap of 16,646,020. The remaining source trace
-refinement and search premise are unchanged.
-Evidence: [Solution8_64.py](../Python/Set8/Solution8_64.py),
-[Solution8_65.py](../Python/Set8/Solution8_65.py), [reliability](RELIABILITY.md).
+**Separate challenge-65 extension:** the
+[115-name affine solver](AFFINE_SOLVER_LOOPS.md) proves the complete
+manual augmentation, contradiction scan, coefficient-only pivots,
+particular/kernel extraction and bounded solution set. Its square 17-by-128
+instance computes the unique 2,176-bit edit from the actual old/new byte
+lengths. The [29-name complete composition](GCM_AFFINE_COMPLETION_WORK.md)
+extends these basis equations to all field words: seventeen residual
+coordinates vanish. The remaining fifteen need not vanish; uniqueness does
+not give affine acceptance or nonzero homogeneous retries.
+
+That same source-shaped composition retains the actual nonzero accepted
+fallback edit and includes the affine query and final fallback check in
+both branches. It returns the correct word and mathematically fresh
+accepted result within 16,646,020 observations. Its wrong-or-none/invalid
+result set is empty under `Correct` and `AffineCorrect`. No fresh population
+or calibration hypothesis is introduced. Native packet embedding and
+Boolean-oracle interpretation remain delegated, and this affine algorithm
+is not presented as a verbatim algorithm from Ferguson's memo.
+
+No new paper erratum is confirmed by this review. Expected forging versus
+independent rank progress, passive ambiguity and affine rejection remain
+explicit scope/implementation distinctions. The exact primary versions,
+sections, hashes and removed temporary-evidence descriptions are pinned in
+the retained primary review.
 
 ### P40 — Cantor–Zassenhaus and finite-field factorization
 

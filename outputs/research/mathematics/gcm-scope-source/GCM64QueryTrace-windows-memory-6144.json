@@ -1,0 +1,8 @@
+{
+  "module": "GCM64QueryTrace",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 2081.773,
+  "peakProcessMemoryMiB": 2035.25
+}

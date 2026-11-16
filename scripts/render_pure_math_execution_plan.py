@@ -100,6 +100,12 @@ def render() -> str:
     ])
     for coverage in contracts['completionCampaign']['remainingCoverage']:
         lines.append(f'| {coverage["obligation"]} | ' + ', '.join(coverage['units']) + ' | ' + coverage['acceptance'] + ' |')
+    completed_coverage = contracts['completionCampaign'].get('completedCoverage', [])
+    if completed_coverage:
+        lines.extend(['', '**Completed mathematical families:**', ''])
+        for coverage in completed_coverage:
+            lines.append(f'- {coverage["obligation"]}: accepted in ' + ', '.join(coverage['units']) +
+                f'; [{coverage["receipt"]}]({coverage["receipt"].removeprefix("docs/")}).')
     lines.extend([
         '', '**Accepted theory to reuse:**', '',
     ])

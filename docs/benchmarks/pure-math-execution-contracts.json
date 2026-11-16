@@ -4,12 +4,12 @@
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4d.1",
+  "nextTask": "R10.4d.2",
   "remainingAcceptanceRounds": 8,
-  "remainingWorkUnits": 24,
+  "remainingWorkUnits": 23,
   "provisionalFocusedHours": [
-    4.5,
-    9
+    4.25,
+    8.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -87,171 +87,10 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4d.1",
-      "round": "R10.4d",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p25-p36.json"
-      ],
-      "focusedHours": [
-        0.25,
-        0.5
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/AFFINE_ARITHMETIC_WORK.md",
-        "docs/AFFINE_SIGNED_INPUTS.md",
-        "docs/GCM_COMPUTED_CONTROLLER_WORK.md"
-      ],
-      "requiredStatements": [
-        "Map P37-P39 manual field/AES/GHASH polynomial encoding, mask cancellation and complete polynomial candidates.",
-        "Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.",
-        "Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p37-p39.json"
-      ],
-      "validation": "Exact theorem/source/domain mappings and arithmetic convention checks; repair a missing linear-algebra composition if found.",
-      "rejectClosureIf": [
-        "Authentication-subkey recovery is labelled AES-key recovery.",
-        "Rank, nonce or convention assumptions are silently omitted."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Match P37-P39 manual field, AES/GHASH and polynomial encoding conventions to exact accepted arithmetic endpoints."
-        },
-        {
-          "step": 2,
-          "action": "Trace mask cancellation, complete polynomial candidates, packed linearized maps and accumulated equations through forced rows, rank/nullspaces and the affine extension."
-        },
-        {
-          "step": 3,
-          "action": "Check the rank-acquisition law, finite cap and whole bad event including exceptional inputs; publish the three-paper manifest with oracle premises separated."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation.",
-      "baseFocusedHours": [
-        0.25,
-        0.5
-      ],
-      "requiredMathematicalRepairs": [
-        {
-          "id": "R39-R1",
-          "status": "checked",
-          "worksheet": "docs/GCM_COMPUTED_CONTROLLER_WORK.md",
-          "focusedHours": [
-            0,
-            0
-          ],
-          "initialFocusedHours": [
-            1.25,
-            2.5
-          ],
-          "rounds": [
-            {
-              "id": "R39-R1.1",
-              "status": "checked",
-              "focusedHours": [
-                0.25,
-                0.5
-              ],
-              "statement": "Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate.",
-              "receipt": "docs/benchmarks/gcm-computed-window-proofs.json",
-              "receiptSha256": "865a383f8dd288a160ab05f639f545d2979087b63adb5f0490809e38ab6a704f",
-              "acceptanceField": "completeR39R1_1"
-            },
-            {
-              "id": "R39-R1.2",
-              "status": "checked",
-              "focusedHours": [
-                0.5,
-                1
-              ],
-              "statement": "Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace.",
-              "receipt": "docs/benchmarks/gcm-computed-rank-proofs.json",
-              "receiptSha256": "fb386b9922a36c2bb36200d588ff6ce445071fe318f9441e262f00612abc5378",
-              "acceptanceField": "completeR39R1_2"
-            },
-            {
-              "id": "R39-R1.3",
-              "status": "checked",
-              "focusedHours": [
-                0.5,
-                1
-              ],
-              "statement": "Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints.",
-              "executionSteps": [
-                {
-                  "step": 1,
-                  "action": "Start from the actual accumulated 128-bit packed equation rows. Use CompleteBinaryController and ComputedBinaryKernel to derive the returned candidate vectors, independence, exact kernel span and dimension, then transport their bit coordinates to field words. Do not supply a basis or rank certificate as a successful-run premise."
-                },
-                {
-                  "step": 2,
-                  "action": "Define the counted finite driver on those actual row lists. At each active state call the checked computed-window first-accepted scan, append the actual new equations, recompute the manual kernel and prove that the true vector remains and candidate nullity strictly decreases. Preserve the actual returned values and query counter."
-                },
-                {
-                  "step": 3,
-                  "action": "Prove termination from the initial dimension bound of 128 without assuming an advancing trace. Cover skipped dimensions, an initially terminal system, the true zero word and both terminal dimensions zero and one. Derive the source-computed probe and canonical readout in the one-dimensional branch."
-                },
-                {
-                  "step": 4,
-                  "action": "Sum the performed scans and all other observation calls, including any prelude, fast-window attempts, terminal probe and challenge-65 extension calls. Check the proposed 127*131071+1 cap against the literal driver; retain a larger derived cap if extra branches are present rather than dropping those calls."
-                },
-                {
-                  "step": 5,
-                  "action": "Compose the complete deterministic result on the precise correct-linear-observation and input domain and prove the entire wrong-or-no-result event empty there. Keep any native observation interpretation explicit and separate; mathematical candidate generation, rank progress, termination and readout must all be derived."
-                },
-                {
-                  "step": 6,
-                  "action": "Compile changed mathematical modules with one owned compiler, then query every new literal name and standard-axiom dependency. Use a new final audit source/evidence namespace so accepted packet-one/two queries and helpers stay immutable; retain hashes, terminal records, resource retries and the joined receipt before accepting the parent repair."
-                }
-              ],
-              "validation": "Require exact source-result/candidate-basis identities, the full invariant and decreasing driver, both terminal branches, all performed observation calls and the complete admitted-domain bad event. Source-check all new modules and query all new literal names with standard axioms only; verify protected hashes and preserve both accepted component receipts unchanged.",
-              "plannedEvidence": [
-                "docs/GCM_FINITE_CONTROLLER_WORK.md",
-                "docs/benchmarks/gcm-finite-controller-proofs.json"
-              ],
-              "checkedCore": {
-                "receipt": "docs/benchmarks/gcm-finite-core-proofs.json",
-                "sha256": "a921450bab55460482c9607eb822228932bec249acc04d07d683a83a1a80bdbc",
-                "acceptanceField": "completeCanonicalFiniteController"
-              },
-              "receipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
-              "receiptSha256": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
-              "acceptanceField": "completeR39R1_3"
-            }
-          ]
-        }
-      ],
-      "affineCompletionRepair": {
-        "id": "R39-R2",
-        "status": "checked",
-        "worksheet": "docs/GCM_AFFINE_COMPLETION_WORK.md",
-        "focusedHours": [
-          0,
-          0
-        ],
-        "initialFocusedHours": [
-          0.5,
-          1.25
-        ],
-        "packets": [
-          "R39-R2.1",
-          "R39-R2.2"
-        ],
-        "plannedEvidence": "docs/benchmarks/gcm-affine-completion-proofs.json",
-        "statement": "Derive the actual retained nonzero accepted edit with unchanged report/counts, extend the computed affine basis equations to all field words, and compose challenge-65 affine/fallback selection, both extra queries and an empty whole bad event without a successful-trace or affine-acceptance premise.",
-        "receiptSha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
-        "acceptanceField": "completeR39R2"
-      }
-    },
-    {
       "task": "R10.4d.2",
       "round": "R10.4d",
       "dependsOn": [
-        "R10.4d.1"
+        "docs/benchmarks/paper-scope-p37-p39.json"
       ],
       "focusedHours": [
         0.25,
@@ -1284,11 +1123,11 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34"
+    "docs/benchmarks/paper-scope-p37-p39.json": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4d.1/F1",
-  "currentInternalTaskContract": "R10.4d.1/F1: map actual manual field, GHASH polynomial, packed-row, rank and affine-extension endpoints to P37-P39, preserving encoding, completeness and every finite failure-law premise.",
+  "currentInternalTask": "R10.4d.2/P1",
+  "currentInternalTaskContract": "R10.4d.2/P1: map exact P40 square-free/cached DDF/source EDF, finite trace fallback, multiplicities, zero/constants and reconstruction. Reuse the complete M07 source/probability-free completion receipt; then check Rabin and required P41 arithmetic.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1329,29 +1168,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "F1",
+      "id": "P1",
       "status": "pending",
-      "action": "Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction. R39-R2 is also accepted: reuse its 29 checked retained-edit/affine-completion declarations while continuing the exact field and complete-candidate scope mapping.",
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
-        "sha256": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
-        "acceptanceField": "completeR39R1"
-      }
+      "action": "Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt."
     },
     {
-      "id": "F2",
+      "id": "P2",
       "status": "pending",
-      "action": "Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery."
+      "action": "Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard."
     },
     {
-      "id": "F3",
+      "id": "P3",
       "status": "pending",
-      "action": "Reuse accepted R39-R2: actual computed affine equations cancel all seventeen forced coordinates for every field word; retained nonzero accepted edit, complete selection/readout, extra-query cap and empty whole bad event are checked. Map the separate challenge-65 scope alongside the P37-P39 field/byte and complete-candidate results before paper acceptance.",
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/gcm-affine-completion-proofs.json",
-        "sha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
-        "acceptanceField": "completeR39R2"
-      }
+      "action": "Map P41 mathematical coefficient/limb/flag and fault-point traces, negative observations, prefix completeness and exact finite readout; repair a required missing mathematical composition while leaving native fault/oracle meaning explicit."
     }
   ],
   "executionPolicy": {
@@ -1891,6 +1720,170 @@
       "finishTarget": "Join exactly thirteen paper IDs, P25-P36 and P30a, from the three accepted submanifests. Every required result must retain its proved domain, source/name provenance and failure law; the join must reject a missing mathematical result even when its paper title is present.",
       "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
       "acceptanceField": "completeR104c4"
+    },
+    "R10.4d.1": {
+      "task": "R10.4d.1",
+      "round": "R10.4d",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p25-p36.json"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/AFFINE_ARITHMETIC_WORK.md",
+        "docs/AFFINE_SIGNED_INPUTS.md",
+        "docs/GCM_COMPUTED_CONTROLLER_WORK.md"
+      ],
+      "requiredStatements": [
+        "Map P37-P39 manual field/AES/GHASH polynomial encoding, mask cancellation and complete polynomial candidates.",
+        "Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.",
+        "Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p37-p39.json"
+      ],
+      "validation": "Exact theorem/source/domain mappings and arithmetic convention checks; repair a missing linear-algebra composition if found.",
+      "rejectClosureIf": [
+        "Authentication-subkey recovery is labelled AES-key recovery.",
+        "Rank, nonce or convention assumptions are silently omitted."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Match P37-P39 manual field, AES/GHASH and polynomial encoding conventions to exact accepted arithmetic endpoints."
+        },
+        {
+          "step": 2,
+          "action": "Trace mask cancellation, complete polynomial candidates, packed linearized maps and accumulated equations through forced rows, rank/nullspaces and the affine extension."
+        },
+        {
+          "step": 3,
+          "action": "Check the rank-acquisition law, finite cap and whole bad event including exceptional inputs; publish the three-paper manifest with oracle premises separated."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "finishTarget": "For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation.",
+      "baseFocusedHours": [
+        0.25,
+        0.5
+      ],
+      "requiredMathematicalRepairs": [
+        {
+          "id": "R39-R1",
+          "status": "checked",
+          "worksheet": "docs/GCM_COMPUTED_CONTROLLER_WORK.md",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1.25,
+            2.5
+          ],
+          "rounds": [
+            {
+              "id": "R39-R1.1",
+              "status": "checked",
+              "focusedHours": [
+                0.25,
+                0.5
+              ],
+              "statement": "Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate.",
+              "receipt": "docs/benchmarks/gcm-computed-window-proofs.json",
+              "receiptSha256": "865a383f8dd288a160ab05f639f545d2979087b63adb5f0490809e38ab6a704f",
+              "acceptanceField": "completeR39R1_1"
+            },
+            {
+              "id": "R39-R1.2",
+              "status": "checked",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace.",
+              "receipt": "docs/benchmarks/gcm-computed-rank-proofs.json",
+              "receiptSha256": "fb386b9922a36c2bb36200d588ff6ce445071fe318f9441e262f00612abc5378",
+              "acceptanceField": "completeR39R1_2"
+            },
+            {
+              "id": "R39-R1.3",
+              "status": "checked",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "action": "Start from the actual accumulated 128-bit packed equation rows. Use CompleteBinaryController and ComputedBinaryKernel to derive the returned candidate vectors, independence, exact kernel span and dimension, then transport their bit coordinates to field words. Do not supply a basis or rank certificate as a successful-run premise."
+                },
+                {
+                  "step": 2,
+                  "action": "Define the counted finite driver on those actual row lists. At each active state call the checked computed-window first-accepted scan, append the actual new equations, recompute the manual kernel and prove that the true vector remains and candidate nullity strictly decreases. Preserve the actual returned values and query counter."
+                },
+                {
+                  "step": 3,
+                  "action": "Prove termination from the initial dimension bound of 128 without assuming an advancing trace. Cover skipped dimensions, an initially terminal system, the true zero word and both terminal dimensions zero and one. Derive the source-computed probe and canonical readout in the one-dimensional branch."
+                },
+                {
+                  "step": 4,
+                  "action": "Sum the performed scans and all other observation calls, including any prelude, fast-window attempts, terminal probe and challenge-65 extension calls. Check the proposed 127*131071+1 cap against the literal driver; retain a larger derived cap if extra branches are present rather than dropping those calls."
+                },
+                {
+                  "step": 5,
+                  "action": "Compose the complete deterministic result on the precise correct-linear-observation and input domain and prove the entire wrong-or-no-result event empty there. Keep any native observation interpretation explicit and separate; mathematical candidate generation, rank progress, termination and readout must all be derived."
+                },
+                {
+                  "step": 6,
+                  "action": "Compile changed mathematical modules with one owned compiler, then query every new literal name and standard-axiom dependency. Use a new final audit source/evidence namespace so accepted packet-one/two queries and helpers stay immutable; retain hashes, terminal records, resource retries and the joined receipt before accepting the parent repair."
+                }
+              ],
+              "validation": "Require exact source-result/candidate-basis identities, the full invariant and decreasing driver, both terminal branches, all performed observation calls and the complete admitted-domain bad event. Source-check all new modules and query all new literal names with standard axioms only; verify protected hashes and preserve both accepted component receipts unchanged.",
+              "plannedEvidence": [
+                "docs/GCM_FINITE_CONTROLLER_WORK.md",
+                "docs/benchmarks/gcm-finite-controller-proofs.json"
+              ],
+              "checkedCore": {
+                "receipt": "docs/benchmarks/gcm-finite-core-proofs.json",
+                "sha256": "a921450bab55460482c9607eb822228932bec249acc04d07d683a83a1a80bdbc",
+                "acceptanceField": "completeCanonicalFiniteController"
+              },
+              "receipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
+              "receiptSha256": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
+              "acceptanceField": "completeR39R1_3"
+            }
+          ]
+        }
+      ],
+      "affineCompletionRepair": {
+        "id": "R39-R2",
+        "status": "checked",
+        "worksheet": "docs/GCM_AFFINE_COMPLETION_WORK.md",
+        "focusedHours": [
+          0,
+          0
+        ],
+        "initialFocusedHours": [
+          0.5,
+          1.25
+        ],
+        "packets": [
+          "R39-R2.1",
+          "R39-R2.2"
+        ],
+        "plannedEvidence": "docs/benchmarks/gcm-affine-completion-proofs.json",
+        "statement": "Derive the actual retained nonzero accepted edit with unchanged report/counts, extend the computed affine basis equations to all field words, and compose challenge-65 affine/fallback selection, both extra queries and an empty whole bad event without a successful-trace or affine-acceptance premise.",
+        "receiptSha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
+        "acceptanceField": "completeR39R2"
+      },
+      "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+      "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+      "acceptanceField": "completeR104d1"
     }
   },
   "completedUnitWorksheets": {
@@ -2349,16 +2342,52 @@
         "receiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
         "acceptanceField": "completeR104c4"
       }
+    ],
+    "R10.4d.1": [
+      {
+        "id": "F1",
+        "status": "checked",
+        "action": "Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction. R39-R2 is also accepted: reuse its 29 checked retained-edit/affine-completion declarations while continuing the exact field and complete-candidate scope mapping.",
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
+          "sha256": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
+          "acceptanceField": "completeR39R1"
+        },
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+        "acceptanceField": "completeF1"
+      },
+      {
+        "id": "F2",
+        "status": "checked",
+        "action": "Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.",
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+        "acceptanceField": "completeF2"
+      },
+      {
+        "id": "F3",
+        "status": "checked",
+        "action": "Reuse accepted R39-R2: actual computed affine equations cancel all seventeen forced coordinates for every field word; retained nonzero accepted edit, complete selection/readout, extra-query cap and empty whole bad event are checked. Map the separate challenge-65 scope alongside the P37-P39 field/byte and complete-candidate results before paper acceptance.",
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/gcm-affine-completion-proofs.json",
+          "sha256": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
+          "acceptanceField": "completeR39R2"
+        },
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+        "acceptanceField": "completeF3"
+      }
     ]
   },
-  "currentUnitTask": "R10.4d.1",
+  "currentUnitTask": "R10.4d.2",
   "completionCampaign": {
     "scope": "pure-mathematics",
     "planningOnly": true,
     "acceptsAnyProofGate": false,
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
-    "currentTask": "R10.4d.1/F1",
+    "currentTask": "R10.4d.2/P1",
     "objective": "Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
@@ -2376,7 +2405,6 @@
       {
         "round": "R10.4d",
         "units": [
-          "R10.4d.1",
           "R10.4d.2",
           "R10.4d.3"
         ],
@@ -2386,9 +2414,15 @@
           "Do the manual factorization and Rabin source loops prove every required prime-divisor/factor/multiplicity case, including characteristic-two inseparability and deterministic fallback, while P41 arithmetic remains distinct from native oracle meaning?"
         ],
         "acceptanceEvidence": [
-          "docs/benchmarks/paper-scope-p37-p39.json",
           "docs/benchmarks/paper-scope-p40-p41.json",
           "docs/benchmarks/paper-scope-p37-p41.json"
+        ],
+        "acceptedComponentEvidence": [
+          {
+            "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+            "sha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+            "acceptanceField": "completeR104d1"
+          }
         ]
       },
       {
@@ -2531,43 +2565,6 @@
     ],
     "remainingCoverage": [
       {
-        "id": "computed-controller",
-        "obligation": "Full finite binary controller and canonical readout",
-        "units": [
-          "R10.4d.1"
-        ],
-        "inputAnchors": [
-          "docs/GCM_COMPUTED_CONTROLLER_WORK.md",
-          "docs/GCM_COMPUTED_RANK_WORK.md"
-        ],
-        "acceptance": "R39-R1 is checked in its exact 148-name joined receipt, including 65 new optimized-window/selector/controller statements. Reuse its actual candidate-state, suffix/canonical-kernel, terminal-readout, 16,646,018-query and empty whole-bad-event results when mapping the remaining paper scopes. The containing field/affine review remains pending; native observation interpretation stays explicit."
-      },
-      {
-        "id": "field-ghash",
-        "obligation": "Field representation, GHASH and complete polynomial candidates",
-        "units": [
-          "R10.4d.1"
-        ],
-        "inputAnchors": [
-          "docs/RESEARCH_PAPERS.md",
-          "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md"
-        ],
-        "acceptance": "Match field/word/byte conventions, actual manual arithmetic, GHASH polynomial equations, nonce-mask cancellation and complete root candidates to P37-P39 and the relevant specification. Retain zero/multiple roots and distinguish authentication-subkey recovery from recovery of the AES encryption key."
-      },
-      {
-        "id": "affine-extension",
-        "obligation": "Affine-length extension and final canonical reconstruction",
-        "units": [
-          "R10.4d.1"
-        ],
-        "inputAnchors": [
-          "docs/AFFINE_ARITHMETIC_WORK.md",
-          "docs/AFFINE_SIGNED_INPUTS.md",
-          "docs/AFFINE_SOLVER_LOOPS.md"
-        ],
-        "acceptance": "Review the separate challenge-65 affine system, signed-to-canonical interpretation, solver consistency, dimension/uniqueness premises and final readout. Compose its additional observations and failure event with the accepted finite linear-algebra route rather than claiming the challenge-64 result alone covers it."
-      },
-      {
         "id": "factorization-rabin",
         "obligation": "Complete factorization, multiplicities and irreducibility",
         "units": [
@@ -2683,6 +2680,53 @@
         "receipt": "docs/benchmarks/paper-scope-p25-p36.json",
         "sha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
         "boundary": "Reuse the 13-paper accepted scope with its explicit group-order, inverse, separation and fresh-data-law boundaries. Quality or a successful fixed fixture alone must not replace the exact readout or a required population premise."
+      }
+    ],
+    "completedCoverage": [
+      {
+        "id": "computed-controller",
+        "obligation": "Full finite binary controller and canonical readout",
+        "units": [
+          "R10.4d.1"
+        ],
+        "inputAnchors": [
+          "docs/GCM_COMPUTED_CONTROLLER_WORK.md",
+          "docs/GCM_COMPUTED_RANK_WORK.md"
+        ],
+        "acceptance": "R39-R1 is checked in its exact 148-name joined receipt, including 65 new optimized-window/selector/controller statements. Reuse its actual candidate-state, suffix/canonical-kernel, terminal-readout, 16,646,018-query and empty whole-bad-event results when mapping the remaining paper scopes. The containing field/affine review remains pending; native observation interpretation stays explicit.",
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b"
+      },
+      {
+        "id": "field-ghash",
+        "obligation": "Field representation, GHASH and complete polynomial candidates",
+        "units": [
+          "R10.4d.1"
+        ],
+        "inputAnchors": [
+          "docs/RESEARCH_PAPERS.md",
+          "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md"
+        ],
+        "acceptance": "Match field/word/byte conventions, actual manual arithmetic, GHASH polynomial equations, nonce-mask cancellation and complete root candidates to P37-P39 and the relevant specification. Retain zero/multiple roots and distinguish authentication-subkey recovery from recovery of the AES encryption key.",
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b"
+      },
+      {
+        "id": "affine-extension",
+        "obligation": "Affine-length extension and final canonical reconstruction",
+        "units": [
+          "R10.4d.1"
+        ],
+        "inputAnchors": [
+          "docs/AFFINE_ARITHMETIC_WORK.md",
+          "docs/AFFINE_SIGNED_INPUTS.md",
+          "docs/AFFINE_SOLVER_LOOPS.md"
+        ],
+        "acceptance": "The GCM affine-length extension is accepted with its computed unique solver, all-word forced cancellation, actual retained accepted edit, complete readout and whole query/failure composition. The earlier signed-to-canonical curve-input requirement is already checked in affine-signed-input-proofs.json and the combined mathematics baseline; it is not a new signed-coordinate requirement for the unsigned GCM bit system.",
+        "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+        "receiptSha256": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+        "scopeClarificationReceipt": "docs/benchmarks/affine-signed-input-proofs.json",
+        "scopeClarificationReceiptSha256": "89005f69c64e8a4bade61f2ec138010969705d03d8d3b4ee032b086c019fcd96"
       }
     ]
   }

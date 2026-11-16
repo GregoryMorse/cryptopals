@@ -1,0 +1,8 @@
+{
+  "module": "GF128WordRoot",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3238.465,
+  "peakProcessMemoryMiB": 3190.199
+}

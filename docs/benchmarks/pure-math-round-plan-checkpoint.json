@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    4.5,
-    9.0
+    4.25,
+    8.5
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 8,
@@ -165,6 +165,10 @@
         "P41"
       ],
       "workUnitIds": [
+        "R10.4d.2",
+        "R10.4d.3"
+      ],
+      "registeredWorkUnitIds": [
         "R10.4d.1",
         "R10.4d.2",
         "R10.4d.3"
@@ -185,6 +189,11 @@
         "R10.4e.1",
         "R10.4e.2",
         "R10.4e.3"
+      ],
+      "registeredWorkUnitIds": [
+        "R10.4e.1",
+        "R10.4e.2",
+        "R10.4e.3"
       ]
     },
     {
@@ -198,6 +207,11 @@
       "exitCheck": "A6e.2 closes only after both complete asymptotics, every required paper result and the reliability/errata reconciliation pass. The release inventory is then finite and ready for R11.1.",
       "paperIds": [],
       "workUnitIds": [
+        "R10.5.1",
+        "R10.5.2",
+        "R10.5.3"
+      ],
+      "registeredWorkUnitIds": [
         "R10.5.1",
         "R10.5.2",
         "R10.5.3"
@@ -218,6 +232,11 @@
         "R11.1.1",
         "R11.1.2",
         "R11.1.3"
+      ],
+      "registeredWorkUnitIds": [
+        "R11.1.1",
+        "R11.1.2",
+        "R11.1.3"
       ]
     },
     {
@@ -232,6 +251,11 @@
       "exitCheck": "Every source/configuration/name pin and explicit assumption is consistent with the exact frozen dependency graph. The expensive build starts only after this preflight passes.",
       "paperIds": [],
       "workUnitIds": [
+        "R11.2.1",
+        "R11.2.2",
+        "R11.2.3"
+      ],
+      "registeredWorkUnitIds": [
         "R11.2.1",
         "R11.2.2",
         "R11.2.3"
@@ -251,6 +275,11 @@
         "R11.3.1",
         "R11.3.2",
         "R11.3.3"
+      ],
+      "registeredWorkUnitIds": [
+        "R11.3.1",
+        "R11.3.2",
+        "R11.3.3"
       ]
     },
     {
@@ -264,6 +293,11 @@
       "exitCheck": "A single reproducible release manifest pins the fresh build, targeted fresh or hash-matched reused native evidence and all protected hashes, and is committed without delegated changes.",
       "paperIds": [],
       "workUnitIds": [
+        "R11.4.1",
+        "R11.4.2",
+        "R11.4.3"
+      ],
+      "registeredWorkUnitIds": [
         "R11.4.1",
         "R11.4.2",
         "R11.4.3"
@@ -282,6 +316,11 @@
       "exitCheck": "No hidden pure-mathematics queue remains. Every current ledger agrees with the checked release, and each remaining delegated parent has an exact missing premise/event and reusable theorem handoff.",
       "paperIds": [],
       "workUnitIds": [
+        "R11.5.1",
+        "R11.5.2",
+        "R11.5.3"
+      ],
+      "registeredWorkUnitIds": [
         "R11.5.1",
         "R11.5.2",
         "R11.5.3"
@@ -382,9 +421,11 @@
     {
       "task": "R10.4d.1",
       "round": "R10.4d",
-      "action": "Audit P37-P39 finite-field and linear-map mathematics.",
-      "requiredEvidence": "Check AES/GHASH conventions, polynomial candidate completeness, mask cancellation, linearized differences, packed maps, forced rows, accumulated rank and challenge-65 affine extension.",
-      "status": "pending"
+      "action": "CHECKED: accept P37-P39 field, candidates, packed/rank and affine mathematics.",
+      "requiredEvidence": "Twenty-one result bundles, 801 distinct declarations and a 127-source closure pass in paper-scope-p37-p39.json; five missing legacy source checks and the 155-name query pass with explicit observation domains.",
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p37-p39.json",
+      "acceptanceField": "completeR104d1"
     },
     {
       "task": "R10.4d.2",
@@ -559,11 +600,11 @@
     "R10.4c.1",
     "R10.4c.2",
     "R10.4c.3",
-    "R10.4c.4"
+    "R10.4c.4",
+    "R10.4d.1"
   ],
-  "remainingExecutionWorkUnits": 24,
+  "remainingExecutionWorkUnits": 23,
   "pendingWorkUnitIds": [
-    "R10.4d.1",
     "R10.4d.2",
     "R10.4d.3",
     "R10.4e.1",
@@ -588,10 +629,10 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4d.1",
-  "executionContractWorkUnits": 24,
+  "nextExecutionTask": "R10.4d.2",
+  "executionContractWorkUnits": 23,
   "completionCampaignRounds": 8,
-  "preciseFinishTargets": 24,
+  "preciseFinishTargets": 23,
   "currentProbabilitySubsteps": 3,
   "checkedProbabilitySubsteps": [
     "E4b-online.1",
@@ -603,11 +644,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-16T02:18:56.745597+00:00",
+  "recordedAtUtc": "2026-11-16T02:51:37.849325+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4d",
   "statePlanningProjection": {
-    "planSha256": "81742560f154b4d66d19e46ebae6bc2c14adf4c28c595638977d8505053aa9b1",
+    "planSha256": "b09ea44c6e8c78aa740a7aaa5208047aefe73267480a1b4972a530684839cdd7",
     "nextExecutionRound": "R10.4d",
     "remainingExecutionRounds": 8,
     "executionRoundIds": [
@@ -621,8 +662,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      4.5,
-      9
+      4.25,
+      8.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -693,9 +734,9 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 24,
+    "remainingExecutionWorkUnits": 23,
     "executionWorkUnitsByRound": {
-      "R10.4d": 3,
+      "R10.4d": 2,
       "R10.4e": 3,
       "R10.5": 3,
       "R11.1": 3,
@@ -704,7 +745,7 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4d.1",
+    "nextExecutionTask": "R10.4d.2",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
       "R10.4b.1",
@@ -716,7 +757,8 @@
       "R10.4c.1",
       "R10.4c.2",
       "R10.4c.3",
-      "R10.4c.4"
+      "R10.4c.4",
+      "R10.4d.1"
     ],
     "completeR104b2": true,
     "completeR104b3": true,
@@ -724,31 +766,31 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "299d4e5ba2e400d526725001e9b0970bf0e95c1bdc1c74ab40f7df3e48b952b3",
-    "currentMathematicalSubstep": "R10.4d.1/F1",
+    "executionContractsSha256": "b7497671dbc2206db4df0ffeff56a2510ed26f1dce38b2a515f4423fe35757bb",
+    "currentMathematicalSubstep": "R10.4d.2/P1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4d.1/F1/field-conventions: reuse accepted R39-R1 (148 names) and R39-R2 (29 names). Map actual field/byte/manual-AES/GHASH, mask cancellation and complete polynomial candidates to exact P37-P39 source/name evidence; then publish the separate affine scope without reopening accepted controller mathematics.",
-    "planRevision": "R10.4d.1: accept both R39-R2 repair packets and 29 checked names; retire the 0.5-1.25-hour reserve. All remaining mathematics stays in the existing eight rounds, 24 units and 72 ordered actions.",
+    "nextConcreteAction": "R10.4d.2/P1: reuse the accepted P37-P39 21-bundle/801-name scope and exact 127-source closure. Map P40 actual square-free/DDF/EDF/fallback/multiplicity/reconstruction, then both Rabin directions and P41 fault arithmetic; retain zero/constants, inseparability and all finite completion domains.",
+    "planRevision": "R10.4d.2: P37-P39 accepted with 21 bundles and 801 exact mapped names; five missing legacy sources and a 155-name fresh query pass. Retire the first unit allowance; eight rounds, 23 pending units and 69 primary actions remain.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
-    "nextInternalMathematicalTask": "R10.4d.1/F1",
-    "nextInternalTask": "R10.4d.1/F1"
+    "nextInternalMathematicalTask": "R10.4d.2/P1",
+    "nextInternalTask": "R10.4d.2/P1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "81742560f154b4d66d19e46ebae6bc2c14adf4c28c595638977d8505053aa9b1",
-    "docs/PURE_MATH_NEXT.md": "19025d4c7dce529e145e436a4b9c943662ee7ad5dc7b7f7e56dbdcf34dcd2f33",
+    "docs/PURE_MATH_ROUNDS.md": "b09ea44c6e8c78aa740a7aaa5208047aefe73267480a1b4972a530684839cdd7",
+    "docs/PURE_MATH_NEXT.md": "f33e3dbf40a0d67f3ac115e5fa78a1f14a425a578e59fc3003e833c18f3f6636",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "7ab708fecd89fc365ab91061459d70d5a34df9e5aa9df16e92bf7ca3a8f622f8",
-    "scripts/render_pure_math_execution_plan.py": "8e14d733b3af249bd5e74d07f2de547bf57ed4944cc4f485f50e9d205ca3b341",
-    "docs/MATHEMATICAL_GAPS.md": "1012e41e4afbba0ce00ff9a27d756108fd97a9b7ee0cfdeeff0d4cb288541092",
-    "docs/REMAINING_GAPS.md": "62e5b945b406b586d13b55c0825dc35bb69bbc6debdf0885418ee31a04a7335f",
+    "docs/PURE_MATH_EXECUTION.md": "b00701910904aa0c2cfff90137451bb461e1f79153d01deb7bd2e2948739a0b5",
+    "scripts/render_pure_math_execution_plan.py": "b068c75437315e61bf596f5ed7086a470b613bd1d5cd96c1fa761a57c6ba964c",
+    "docs/MATHEMATICAL_GAPS.md": "bf8f903dd3c3dcf655c02097c44a64949a80790cb23a0d15bc3328555b808307",
+    "docs/REMAINING_GAPS.md": "b438ff6828c32ac25d20bbf09ea36e4490cd8688de31e2abe26188f541e9afde",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "1ae6759e1cd621d954d1c1ca98d1eb3e85a330fa4a5ebba62735e27e3e51fe32",
+    "docs/RESEARCH_PAPERS.md": "6aab6832c646bb482ffdd410eeefc744c8f17d3b1d4d25bb7227cc06398d747d",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "fbd471fd5b454239927e24f0dfd808a203704a1b988a1ecaf1f564b7d8949b67",
-    "docs/benchmarks/pure-math-work-unit-status.json": "2b02c1c54a5e659866d5fdc81c24f1239ef85b0cf8aaf6fe1315f59b6bbebab9",
-    "docs/benchmarks/pure-math-execution-contracts.json": "299d4e5ba2e400d526725001e9b0970bf0e95c1bdc1c74ab40f7df3e48b952b3",
+    "scripts/check_pure_math_round_plan.py": "3cdfa2b6e028a455ee0fc27077b5774b3465d3f8542c3ca7d6904b39b378985d",
+    "docs/benchmarks/pure-math-work-unit-status.json": "30fe061be633b1fbba1b3c2e6d62c24d3dc302aa73631c0aa789bee66781c730",
+    "docs/benchmarks/pure-math-execution-contracts.json": "b7497671dbc2206db4df0ffeff56a2510ed26f1dce38b2a515f4423fe35757bb",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -756,17 +798,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/gcm-affine-completion-proofs.json": "342eee9f9dbe1ac1fe34716844d63d10ab1744440704c7df7f304668425bb394",
-    "docs/GCM_AFFINE_COMPLETION_WORK.md": "07dfd8af6f655007f8e5f85af451731bad54c2711d4f50f4254b984482048bbe"
+    "docs/benchmarks/paper-scope-p37-p39.json": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b",
+    "docs/GCM_PAPER_SCOPE_WORK.md": "471c8c0016e849f870acf18c7ce7054bec48b768a0aeca5e6a3decb9ebaecb50"
   },
-  "sourceCheckpointCommit": "2c6ff08413f6bafd9b90239d1839ed17559f2c34",
+  "sourceCheckpointCommit": "25b71bdacddb52e818ad68b75c420050c7641173",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 3,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/gcm-affine-completion-proofs.json",
-  "currentMathematicalProofMap": "docs/GCM_AFFINE_COMPLETION_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p37-p39.json",
+  "currentMathematicalProofMap": "docs/GCM_PAPER_SCOPE_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

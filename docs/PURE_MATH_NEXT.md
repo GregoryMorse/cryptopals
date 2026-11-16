@@ -1,36 +1,22 @@
 # Remaining pure mathematics
 
-**Current: R10.4d.1/F1, field/GHASH and packed linear/affine mathematics.**
-**8 acceptance rounds / 24 pending units / 72 ordered actions** remain,
-from 34 registered units with ten checked. The [round plan](PURE_MATH_ROUNDS.md),
-[execution instructions](PURE_MATH_EXECUTION.md),
-[contracts](benchmarks/pure-math-execution-contracts.json) and
-[status register](benchmarks/pure-math-work-unit-status.json) agree.
+**Current: R10.4d.2/P1, complete factorization and exceptional polynomials.**
+**8 acceptance rounds / 23 pending units / 69 ordered actions** remain,
+from 34 registered units with eleven checked. The [round plan](PURE_MATH_ROUNDS.md),
+[execution instructions](PURE_MATH_EXECUTION.md) and exact status/contracts agree.
 
-[Complete R10.4c acceptance](GROUP_CURVE_LATTICE_ACCEPTANCE.md) covers
-thirteen paper IDs, 79 result bundles and 1,683 distinct declarations,
-with an exact 2,641-source closure. Sixteen new statements complete actual
-point domains, all-residue RSA validity and exact probability comparisons.
-Eight source checks and 99 literal-name queries pass. The actual canonical
-LLL public-check consumer has fresh source/name evidence. No fresh-data
-population law or tighter literature complexity was inferred.
+[R10.4d.1 is accepted](GCM_PAPER_SCOPE_WORK.md): P37-P39 have 21 result
+bundles, 801 distinct mapped declarations and an exact 127-source closure.
+Five missing legacy source checks and a fresh 155-name standard-axiom query
+pass. The complete 148-name controller and 29-name affine completion are
+reused by exact hash. Their query/readout/failure proofs include zero words,
+affine rejection and the actual retained accepted fallback edit. Passive
+transcript ambiguity and native observation meaning remain explicit.
+This is not R11's fresh combined source publication; baseline stays 8,691.
 
-[R39-R1 is accepted](GCM_FINITE_CONTROLLER_WORK.md): the complete
-148-name joined query covers both computed routes, including 65 new
-optimized statements. Actual suffix/canonical-kernel composition, terminal
-readout, the 16,646,018-query cap and the empty whole bad event now pass.
-Its reserve is retired. Continue F1's exact field/byte/GHASH conventions,
-mask cancellation and complete polynomial candidates, then the affine scope.
-The containing paper unit remains pending. [R39-R2](GCM_AFFINE_COMPLETION_WORK.md) also passes its 29-name
-source/standard-axiom audit, including affine forced rows for every field
-word, the actual retained edit and the 16,646,020-query complete composition.
-Its repair reserve is retired; the paper unit remains pending.
-
-Execute the remaining queue consecutively:
-
-| Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
+| Round | Remaining ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | ---: |
-| R10.4d | .1 field/packed/rank/affine; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
+| R10.4d | .2 factorization/irreducibility/fault math; .3 join; .1 checked | Six-paper manifest | 0.5-1 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 failure/domain rows; .3 errata | Complete scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity; .2 A6e.2; .3 commit/forecast | Complete complexity acceptance | 0.5-1 |
 | R11.1 | .1 receipts; .2 source/name closure; .3 registration | Build inventory | 0.5-1 |
@@ -39,26 +25,25 @@ Execute the remaining queue consecutively:
 | R11.4 | .1 release; .2 isolated arithmetic evidence; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 ledgers; .2 exact delegated handoffs; .3 publish | Mathematical handoff | 0.5-1 |
 
-The allowance is **4.5-9 focused hours plus build waits**, low confidence
-and conditional on reuse. R10.4c is fully retired. Required new omissions
-get an exact theorem/domain, dependency, bounded repair and reforecast;
-they are never hidden in a scope exclusion or delegated native premise.
-The published combined baseline stays 8,691 until R11's fresh source build.
+The allowance is **4.25-8.5 focused hours plus build waits**, low confidence
+and conditional on reuse. Completed R39 repair reserves and R10.4d.1's
+base allowance are retired. Quantify and reprice required new omissions;
+never hide required mathematics in a native handoff or scope exclusion.
 
-F1 maps actual field/byte conventions, manual AES/GHASH correctness,
-nonce-mask cancellation and complete polynomial candidates. F2 checks
-packed-row provenance, forced rows, rank/nullspaces and precise finite
-completion laws. F3 checks challenge 65's separate affine extension and
-canonical readout. Reuse accepted field/factorization/binary mathematics;
-repair an evidenced missing composition before accepting P37-P39.
+P1 maps actual square-free/cached DDF/source EDF, deterministic trace
+fallback, multiplicities and reconstruction, retaining zero/constants and
+inseparability. P2 maps both Rabin directions and every required prime
+divisor/remainder. P3 maps required P41 coefficient/limb/flag/fault traces,
+negative observations, complete prefixes and mathematical readout. Reuse
+accepted M07 and fault arithmetic; repair an evidenced missing composition.
 
-Continue complete gates without routine confirmation. Keep Lean 4.35.0-rc3,
+Continue complete gates without routine confirmation. Use Lean 4.35.0-rc3,
 one owned compiler and stable live source/import closures. Prefer 2048 MiB;
-retain exact resource evidence for larger caps. No protected draft or
-global native protocol runner is imported/executed. The whole goal stays active.
+retain evidence for larger OS envelopes. No protected draft or native
+protocol runner is imported/executed. The full goal remains active.
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_group_curve_lattice_join.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_gcm_paper_scope.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

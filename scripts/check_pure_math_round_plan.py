@@ -47,14 +47,37 @@ def check_execution_contracts(ids, pending, allowances):
         assert all(len(question) >= 80 for question in gate['proofQuestions'])
         planned = {file for row in selected for file in row['plannedEvidence']}
         assert gate['acceptanceEvidence'] and set(gate['acceptanceEvidence']) <= planned
+        for component in gate.get('acceptedComponentEvidence', []):
+            evidence_path = ROOT / component['receipt']
+            assert sha256(evidence_path.read_bytes()).hexdigest() == component['sha256']
+            accepted = json.loads(evidence_path.read_text(encoding='utf8'))
+            assert accepted['passed'] and accepted[component['acceptanceField']] and not accepted['completeGoal']
     assert campaign['mathematicalAcceptanceRounds'] == [round_id for round_id in ids if round_id.startswith('R10.')]
     assert campaign['publicationRounds'] == [round_id for round_id in ids if round_id.startswith('R11.')]
     coverage = campaign['remainingCoverage']
-    assert [row['id'] for row in coverage] == [
+    coverage_ids = [
         'computed-controller', 'field-ghash', 'affine-extension', 'factorization-rabin',
         'fault-arithmetic', 'paper-scope-errata', 'whole-failure', 'curve-complexity',
         'fresh-verification-release',
     ]
+    completed_coverage = campaign.get('completedCoverage', [])
+    assert len(coverage + completed_coverage) == len(coverage_ids)
+    assert {row['id'] for row in coverage + completed_coverage} == set(coverage_ids)
+    assert [row['id'] for row in coverage] == [item for item in coverage_ids if item not in {r['id'] for r in completed_coverage}]
+    for row in completed_coverage:
+        assert row['units'] == ['R10.4d.1']
+        assert row['receipt'] == 'docs/benchmarks/paper-scope-p37-p39.json'
+        evidence_path = ROOT / row['receipt']
+        assert sha256(evidence_path.read_bytes()).hexdigest() == row['receiptSha256']
+        accepted = json.loads(evidence_path.read_text(encoding='utf8'))
+        assert accepted['passed'] and accepted['completeR104d1'] and not accepted['completeGoal']
+        assert len(row['acceptance']) >= 160
+        if row.get('scopeClarificationReceipt'):
+            clarification = ROOT / row['scopeClarificationReceipt']
+            assert sha256(clarification.read_bytes()).hexdigest() == row['scopeClarificationReceiptSha256']
+            prior = json.loads(clarification.read_text(encoding='utf8'))
+            baseline = json.loads((ROOT / 'docs/benchmarks/mathematics-first-proofs.json').read_text(encoding='utf8'))
+            assert prior['passed'] and set(prior['theoremNames']) <= set(baseline['theoremNames'])
     assert set(unit for row in coverage for unit in row['units']) == set(pending)
     for row in coverage:
         assert len(row['obligation']) >= 30 and len(row['acceptance']) >= 160
@@ -310,6 +333,16 @@ def check_execution_contracts(ids, pending, allowances):
             assert sha256(file.read_bytes()).hexdigest() == packet['receiptSha256']
             proof = json.loads(file.read_text(encoding='utf8'))
             assert proof['passed'] and proof[packet['acceptanceField']] and not proof['completeGoal']
+    if 'R10.4d.1' in contracts['completedWorkUnitContracts']:
+        gcm = contracts['completedWorkUnitContracts']['R10.4d.1']
+        assert gcm['status'] == 'checked' and gcm['acceptanceField'] == 'completeR104d1'
+        evidence = json.loads((ROOT / gcm['receipt']).read_text(encoding='utf8'))
+        assert evidence['passed'] and evidence['completeR104d1'] and not evidence['completeGoal']
+        assert evidence['resultBundleCount'] == 21 and evidence['mappedExactEndpointCount'] == 801
+        steps = contracts['completedUnitWorksheets']['R10.4d.1']
+        assert [step['id'] for step in steps] == ['F1', 'F2', 'F3']
+        assert not validate_internal_steps(steps)
+        assert 'R10.4d.1' not in pending
     # Preserve the completed MD4 worksheet independently of the current
     # unit, just as the completed probability worksheet is retained above.
     md4 = contracts['completedUnitWorksheets']['R10.4b.4']
@@ -576,6 +609,9 @@ def check() -> dict:
             if not re.match(r'https?://', link) and not link.startswith('#'):
                 assert (path.parent / link.split('#')[0]).exists(), (name, link)
 
+    for card in cards:
+        card['registeredWorkUnitIds'] = card['workUnitIds']
+        card['workUnitIds'] = [task for task in card['workUnitIds'] if task in pending]
     contract_units, probability_substeps, checked_steps, next_substep = check_execution_contracts(ids, pending, allowances)
     return dict(passed=True, remainingExecutionRounds=remaining,
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,

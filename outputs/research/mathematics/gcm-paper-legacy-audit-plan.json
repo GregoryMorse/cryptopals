@@ -1,0 +1,1021 @@
+{
+  "pureMathematicsOnly": true,
+  "auditModule": "AuditGCMPaperScope",
+  "rootModules": [
+    "AES",
+    "GF128Bytes",
+    "GF128Power",
+    "GCM63Forgery",
+    "GCM65QueryBudget",
+    "GCM65CompleteComposition"
+  ],
+  "theoremNames": [
+    "Cryptopals.AES128.xor_shuffle",
+    "Cryptopals.AES128.xor_cancel",
+    "Cryptopals.AES128.xtime_xor",
+    "Cryptopals.AES128.invMixColumn_mixColumn",
+    "Cryptopals.AES128.invSbox_sbox",
+    "Cryptopals.AES128.column_apply",
+    "Cryptopals.AES128.applyColumns_inverse",
+    "Cryptopals.AES128.invMixColumns_mixColumns",
+    "Cryptopals.AES128.invSubBytes_subBytes",
+    "Cryptopals.AES128.invShiftRows_shiftRows",
+    "Cryptopals.AES128.addRoundKey_twice",
+    "Cryptopals.AES128.invRound_round",
+    "Cryptopals.AES128.invRounds_rounds",
+    "Cryptopals.AES128.expandKeys_length",
+    "Cryptopals.AES128.schedule_length",
+    "Cryptopals.AES128.invFinalRound_finalRound",
+    "Cryptopals.AES128.decrypt_encrypt",
+    "Cryptopals.AES128.encrypt_injective",
+    "Cryptopals.AES128.fips197_encrypt",
+    "Cryptopals.AES128.fips197_decrypt",
+    "Cryptopals.GF128Bit.fieldToBlock_blockToField",
+    "Cryptopals.GF128Bit.blockToField_fieldToBlock",
+    "Cryptopals.GF128Bit.first_transmitted_bit_is_constant_coefficient",
+    "Cryptopals.GF128Bit.timesX_xor",
+    "Cryptopals.GF128Bit.selected_xor_value",
+    "Cryptopals.GF128Bit.selected_xor_bit",
+    "Cryptopals.GF128Bit.multiplyFuel_zero_right",
+    "Cryptopals.GF128Bit.multiplyWhile_eq_multiplyFuel",
+    "Cryptopals.GF128Bit.multiplyFuel_xor_left",
+    "Cryptopals.GF128Bit.multiply_xor_left",
+    "Cryptopals.GF128Bit.multiplyFuel_xor_right",
+    "Cryptopals.GF128Bit.multiply_xor_right",
+    "Cryptopals.GF128Bit.right_shift_128_zero",
+    "Cryptopals.GF128Bit.shiftSteps_eq_rightShift",
+    "Cryptopals.GF128Bit.shiftSteps_128_zero",
+    "Cryptopals.GF128Bit.multiply_zero_right",
+    "Cryptopals.GF128Bit.multiply_zero_left",
+    "Cryptopals.GF128Bit.multiply_one_right",
+    "Cryptopals.GF128Bit.carry_reduction_vector",
+    "Cryptopals.GF128Bit.generator_inverse_vector",
+    "Cryptopals.GF128Bit.squareIter_add",
+    "Cryptopals.GF128Bit.half_frobenius_vector",
+    "Cryptopals.GF128Bit.second_half_frobenius_vector",
+    "Cryptopals.GF128Bit.full_frobenius_vector",
+    "Cryptopals.GF128Bit.half_frobenius_difference_inverse_vector",
+    "Cryptopals.GF128Bit.half_frobenius_bezout_vector",
+    "Cryptopals.GF128Bit.mixed_product_vector",
+    "Cryptopals.GF128Bytes.reverseByteLoop_eq_reverse",
+    "Cryptopals.GF128Bytes.reverseByBytes_eq_rangeFold",
+    "Cryptopals.GF128Bytes.reverseByBytes_eq_blockToField",
+    "Cryptopals.GF128Bytes.reverseByCSharpByteLoop_eq_blockToField",
+    "Cryptopals.GF128Bytes.reverseByBytes_eq_fieldToBlock",
+    "Cryptopals.GF128Bytes.reverseByBytes_involutive",
+    "Cryptopals.GF128Rabin.irreducible_of_frobenius_certificates",
+    "Cryptopals.GF128Rabin.irreducible_of_polynomial_certificates",
+    "Cryptopals.GF128Rabin.gcm_modulus_irreducible",
+    "Cryptopals.GF128Rabin.gcm_field_cardinality",
+    "Cryptopals.GF128Rabin.gcm_field_mul_assoc",
+    "Cryptopals.GF128Rabin.gcm_field_mul_inv_cancel",
+    "Cryptopals.GF128Rabin.word_xor_refines_field",
+    "Cryptopals.GF128Rabin.word_multiply_refines_field",
+    "Cryptopals.GF128Rabin.word_polynomial_degree_lt",
+    "Cryptopals.GF128Rabin.wordToField_eq_zero_iff",
+    "Cryptopals.GF128Rabin.wordToField_injective",
+    "Cryptopals.GF128Rabin.word_cardinality",
+    "Cryptopals.GF128Rabin.wordToField_bijective",
+    "Cryptopals.GF128Rabin.wordToField_one",
+    "Cryptopals.GF128Rabin.word_multiply_assoc",
+    "Cryptopals.GF128Rabin.word_multiply_comm",
+    "Cryptopals.GF128Rabin.squareIter_refines_field",
+    "Cryptopals.GF128Rabin.square_root_correct",
+    "Cryptopals.GF128Rabin.word_squaring_injective",
+    "Cryptopals.GF128Rabin.word_inverse_exists",
+    "Cryptopals.GF128Rabin.transmittedBlockToField_bijective",
+    "Cryptopals.GF128Rabin.trace_power_basis_separates",
+    "Cryptopals.GF128Power.powerLoop_refines_field",
+    "Cryptopals.GF128Power.power_refines_field",
+    "Cryptopals.GF128Power.inverseWord_correct",
+    "Cryptopals.GF128Power.inverseWord_refines_field",
+    "Cryptopals.GCMNonceReuse.common_mask_cancels",
+    "Cryptopals.GCMNonceReuse.recovered_root_verifies",
+    "Cryptopals.GCMNonceReuse.forgery_mask_reuse",
+    "Cryptopals.GCMNonceReuse.one_block_tag_difference",
+    "Cryptopals.GCMNonceReuse.ghash_one_block_difference",
+    "Cryptopals.GCMNonceReuse.ghashWordsAcc_refines_field",
+    "Cryptopals.GCMNonceReuse.ghashWords_refines_field",
+    "Cryptopals.GCMNonceReuse.ghashWordsAcc_append",
+    "Cryptopals.GCMNonceReuse.ghashWords_append_singleton",
+    "Cryptopals.GCMNonceReuse.polynomialAt_ghashWords",
+    "Cryptopals.GCMNonceReuse.ghashWords_xor_step",
+    "Cryptopals.GCMNonceReuse.ghashWordsAcc_xor_zip",
+    "Cryptopals.GCMNonceReuse.ghashWords_xor_zip",
+    "Cryptopals.GCMNonceReuse.authenticationPolynomialWords_eval",
+    "Cryptopals.GCMNonceReuse.authenticationPolynomialWords_true_key_root",
+    "Cryptopals.GCMNonceReuse.ghashWords_one_block_difference",
+    "Cryptopals.GCMNonceReuse.one_block_recovery_with_inverse",
+    "Cryptopals.GCMNonceReuse.one_block_key_recoverable",
+    "Cryptopals.GCMNonceReuse.ghash_one_block_key_recoverable",
+    "Cryptopals.GF128WordFullFactorization.factorProduct_append",
+    "Cryptopals.GF128WordFullFactorization.factorProduct_map",
+    "Cryptopals.GF128WordFullFactorization.certifiedLayers_factorization",
+    "Cryptopals.GF128WordFullFactorization.certifiedLayersRun_correct",
+    "Cryptopals.GF128WordFullFactorization.factorMonicWords_correct",
+    "Cryptopals.GF128WordFullFactorization.full_factorization",
+    "Cryptopals.GF128WordFullFactorization.leading_scalar_reconstruction",
+    "Cryptopals.GF128WordFullFactorization.factorWords_correct",
+    "Cryptopals.GF128WordFullFactorization.full_factorization_with_leading",
+    "Cryptopals.GF128WordRoot.polynomialAt_refines_eval",
+    "Cryptopals.GF128WordRoot.true_key_denote_root",
+    "Cryptopals.GF128WordRoot.factorProduct_root_has_leaf",
+    "Cryptopals.GF128WordRoot.monic_root_is_linear",
+    "Cryptopals.GF128WordRoot.monic_linear_factor_extracts_key",
+    "Cryptopals.GF128WordRoot.true_key_in_factor_words",
+    "Cryptopals.GF128WordRoot.true_key_in_linear_factor",
+    "Cryptopals.GF128WordRoot.true_key_in_linear_candidates",
+    "Cryptopals.GF128WordRoot.candidateConsistent_true_key",
+    "Cryptopals.GF128WordRoot.selectUniqueConsistent_correct",
+    "Cryptopals.GF128WordRoot.selectUniqueConsistent_sound",
+    "Cryptopals.GF128WordRoot.recoverKeyFromThree_correct",
+    "Cryptopals.GF128WordRoot.recoverKeyFromThree_sound",
+    "Cryptopals.GF128WordRoot.oneBlock_consistent_implies_key",
+    "Cryptopals.GF128WordRoot.candidateConsistent_oneBlock_unique",
+    "Cryptopals.GF128WordRoot.oneBlock_difference_nonempty",
+    "Cryptopals.GF128WordRoot.recoverKeyFromThree_oneBlock_correct",
+    "Cryptopals.GF128WordRoot.recoverKeyFromThree_oneBlock_total",
+    "Cryptopals.GF128WordRoot.recoverKeyWithCertificate_correct",
+    "Cryptopals.GF128WordRoot.chosenOneBlockCertificate_correct",
+    "Cryptopals.GF128WordRoot.recoverKeyWithChosenPair_correct",
+    "Cryptopals.GCM63Forgery.forge_authentic",
+    "Cryptopals.GCM63Forgery.forge_fresh",
+    "Cryptopals.GCM63Forgery.attack_accepts",
+    "Cryptopals.GCM63Forgery.attack_accepts_fresh",
+    "Cryptopals.GCMLengthExtension.ghashAcc_append",
+    "Cryptopals.GCMLengthExtension.length_block_difference",
+    "Cryptopals.GCMLengthExtension.pad_half_block_extension",
+    "Cryptopals.GCMLengthExtension.half_block_length_difference",
+    "Cryptopals.GCMLengthExtension.ghash_words_length_block_difference",
+    "Cryptopals.GCMLengthExtension.particular_plus_kernel",
+    "Cryptopals.GCMLengthExtension.homogeneous_zero_cannot_change_length",
+    "Cryptopals.GCMLengthExtension.affine_forces_one_more_row",
+    "Cryptopals.GCMLengthExtension.source_byte_encoders_agree",
+    "Cryptopals.GCMLengthExtension.official_length_byte_shapes",
+    "Cryptopals.GCMLengthExtension.official_old_byte_encoding",
+    "Cryptopals.GCMLengthExtension.official_new_byte_encoding",
+    "Cryptopals.GCMLengthExtension.official_python_byte_length_difference",
+    "Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference",
+    "Cryptopals.GCMLengthExtension.paddedChunks16_one_tail",
+    "Cryptopals.GCMLengthExtension.paddedChunks16_aligned_cons",
+    "Cryptopals.GCMLengthExtension.paddedChunks16_full_tail",
+    "Cryptopals.GCMLengthExtension.paddedChunks16_zero_extension",
+    "Cryptopals.GCMLengthExtension.source_chunked_length_difference",
+    "Cryptopals.GCMLengthExtension.official_length_words",
+    "Cryptopals.GCMLengthExtension.official_length_delta",
+    "Cryptopals.GCMLengthExtension.official_chunked_length_difference",
+    "Cryptopals.GCM65QueryBudget.same_victim_fallback_query_cap"
+  ],
+  "moduleTheorems": {
+    "AESLinear": [
+      "Cryptopals.AES128.xor_shuffle",
+      "Cryptopals.AES128.xor_cancel",
+      "Cryptopals.AES128.xtime_xor",
+      "Cryptopals.AES128.invMixColumn_mixColumn"
+    ],
+    "AES": [
+      "Cryptopals.AES128.invSbox_sbox",
+      "Cryptopals.AES128.column_apply",
+      "Cryptopals.AES128.applyColumns_inverse",
+      "Cryptopals.AES128.invMixColumns_mixColumns",
+      "Cryptopals.AES128.invSubBytes_subBytes",
+      "Cryptopals.AES128.invShiftRows_shiftRows",
+      "Cryptopals.AES128.addRoundKey_twice",
+      "Cryptopals.AES128.invRound_round",
+      "Cryptopals.AES128.invRounds_rounds",
+      "Cryptopals.AES128.expandKeys_length",
+      "Cryptopals.AES128.schedule_length",
+      "Cryptopals.AES128.invFinalRound_finalRound",
+      "Cryptopals.AES128.decrypt_encrypt",
+      "Cryptopals.AES128.encrypt_injective",
+      "Cryptopals.AES128.fips197_encrypt",
+      "Cryptopals.AES128.fips197_decrypt"
+    ],
+    "GF128Bit": [
+      "Cryptopals.GF128Bit.fieldToBlock_blockToField",
+      "Cryptopals.GF128Bit.blockToField_fieldToBlock",
+      "Cryptopals.GF128Bit.first_transmitted_bit_is_constant_coefficient",
+      "Cryptopals.GF128Bit.timesX_xor",
+      "Cryptopals.GF128Bit.selected_xor_value",
+      "Cryptopals.GF128Bit.selected_xor_bit",
+      "Cryptopals.GF128Bit.multiplyFuel_zero_right",
+      "Cryptopals.GF128Bit.multiplyWhile_eq_multiplyFuel",
+      "Cryptopals.GF128Bit.multiplyFuel_xor_left",
+      "Cryptopals.GF128Bit.multiply_xor_left",
+      "Cryptopals.GF128Bit.multiplyFuel_xor_right",
+      "Cryptopals.GF128Bit.multiply_xor_right",
+      "Cryptopals.GF128Bit.right_shift_128_zero",
+      "Cryptopals.GF128Bit.shiftSteps_eq_rightShift",
+      "Cryptopals.GF128Bit.shiftSteps_128_zero",
+      "Cryptopals.GF128Bit.multiply_zero_right",
+      "Cryptopals.GF128Bit.multiply_zero_left",
+      "Cryptopals.GF128Bit.multiply_one_right",
+      "Cryptopals.GF128Bit.carry_reduction_vector",
+      "Cryptopals.GF128Bit.generator_inverse_vector",
+      "Cryptopals.GF128Bit.squareIter_add",
+      "Cryptopals.GF128Bit.half_frobenius_vector",
+      "Cryptopals.GF128Bit.second_half_frobenius_vector",
+      "Cryptopals.GF128Bit.full_frobenius_vector",
+      "Cryptopals.GF128Bit.half_frobenius_difference_inverse_vector",
+      "Cryptopals.GF128Bit.half_frobenius_bezout_vector",
+      "Cryptopals.GF128Bit.mixed_product_vector"
+    ],
+    "GF128Bytes": [
+      "Cryptopals.GF128Bytes.reverseByteLoop_eq_reverse",
+      "Cryptopals.GF128Bytes.reverseByBytes_eq_rangeFold",
+      "Cryptopals.GF128Bytes.reverseByBytes_eq_blockToField",
+      "Cryptopals.GF128Bytes.reverseByCSharpByteLoop_eq_blockToField",
+      "Cryptopals.GF128Bytes.reverseByBytes_eq_fieldToBlock",
+      "Cryptopals.GF128Bytes.reverseByBytes_involutive"
+    ],
+    "GF128Rabin": [
+      "Cryptopals.GF128Rabin.irreducible_of_frobenius_certificates",
+      "Cryptopals.GF128Rabin.irreducible_of_polynomial_certificates",
+      "Cryptopals.GF128Rabin.gcm_modulus_irreducible",
+      "Cryptopals.GF128Rabin.gcm_field_cardinality",
+      "Cryptopals.GF128Rabin.gcm_field_mul_assoc",
+      "Cryptopals.GF128Rabin.gcm_field_mul_inv_cancel",
+      "Cryptopals.GF128Rabin.word_xor_refines_field",
+      "Cryptopals.GF128Rabin.word_multiply_refines_field",
+      "Cryptopals.GF128Rabin.word_polynomial_degree_lt",
+      "Cryptopals.GF128Rabin.wordToField_eq_zero_iff",
+      "Cryptopals.GF128Rabin.wordToField_injective",
+      "Cryptopals.GF128Rabin.word_cardinality",
+      "Cryptopals.GF128Rabin.wordToField_bijective",
+      "Cryptopals.GF128Rabin.wordToField_one",
+      "Cryptopals.GF128Rabin.word_multiply_assoc",
+      "Cryptopals.GF128Rabin.word_multiply_comm",
+      "Cryptopals.GF128Rabin.squareIter_refines_field",
+      "Cryptopals.GF128Rabin.square_root_correct",
+      "Cryptopals.GF128Rabin.word_squaring_injective",
+      "Cryptopals.GF128Rabin.word_inverse_exists",
+      "Cryptopals.GF128Rabin.transmittedBlockToField_bijective",
+      "Cryptopals.GF128Rabin.trace_power_basis_separates"
+    ],
+    "GF128Power": [
+      "Cryptopals.GF128Power.powerLoop_refines_field",
+      "Cryptopals.GF128Power.power_refines_field",
+      "Cryptopals.GF128Power.inverseWord_correct",
+      "Cryptopals.GF128Power.inverseWord_refines_field"
+    ],
+    "Solution8_63": [
+      "Cryptopals.GCMNonceReuse.common_mask_cancels",
+      "Cryptopals.GCMNonceReuse.recovered_root_verifies",
+      "Cryptopals.GCMNonceReuse.forgery_mask_reuse",
+      "Cryptopals.GCMNonceReuse.one_block_tag_difference",
+      "Cryptopals.GCMNonceReuse.ghash_one_block_difference",
+      "Cryptopals.GCMNonceReuse.ghashWordsAcc_refines_field",
+      "Cryptopals.GCMNonceReuse.ghashWords_refines_field",
+      "Cryptopals.GCMNonceReuse.ghashWordsAcc_append",
+      "Cryptopals.GCMNonceReuse.ghashWords_append_singleton",
+      "Cryptopals.GCMNonceReuse.polynomialAt_ghashWords",
+      "Cryptopals.GCMNonceReuse.ghashWords_xor_step",
+      "Cryptopals.GCMNonceReuse.ghashWordsAcc_xor_zip",
+      "Cryptopals.GCMNonceReuse.ghashWords_xor_zip",
+      "Cryptopals.GCMNonceReuse.authenticationPolynomialWords_eval",
+      "Cryptopals.GCMNonceReuse.authenticationPolynomialWords_true_key_root",
+      "Cryptopals.GCMNonceReuse.ghashWords_one_block_difference",
+      "Cryptopals.GCMNonceReuse.one_block_recovery_with_inverse",
+      "Cryptopals.GCMNonceReuse.one_block_key_recoverable",
+      "Cryptopals.GCMNonceReuse.ghash_one_block_key_recoverable"
+    ],
+    "GF128WordFullFactorization": [
+      "Cryptopals.GF128WordFullFactorization.factorProduct_append",
+      "Cryptopals.GF128WordFullFactorization.factorProduct_map",
+      "Cryptopals.GF128WordFullFactorization.certifiedLayers_factorization",
+      "Cryptopals.GF128WordFullFactorization.certifiedLayersRun_correct",
+      "Cryptopals.GF128WordFullFactorization.factorMonicWords_correct",
+      "Cryptopals.GF128WordFullFactorization.full_factorization",
+      "Cryptopals.GF128WordFullFactorization.leading_scalar_reconstruction",
+      "Cryptopals.GF128WordFullFactorization.factorWords_correct",
+      "Cryptopals.GF128WordFullFactorization.full_factorization_with_leading"
+    ],
+    "GF128WordRoot": [
+      "Cryptopals.GF128WordRoot.polynomialAt_refines_eval",
+      "Cryptopals.GF128WordRoot.true_key_denote_root",
+      "Cryptopals.GF128WordRoot.factorProduct_root_has_leaf",
+      "Cryptopals.GF128WordRoot.monic_root_is_linear",
+      "Cryptopals.GF128WordRoot.monic_linear_factor_extracts_key",
+      "Cryptopals.GF128WordRoot.true_key_in_factor_words",
+      "Cryptopals.GF128WordRoot.true_key_in_linear_factor",
+      "Cryptopals.GF128WordRoot.true_key_in_linear_candidates",
+      "Cryptopals.GF128WordRoot.candidateConsistent_true_key",
+      "Cryptopals.GF128WordRoot.selectUniqueConsistent_correct",
+      "Cryptopals.GF128WordRoot.selectUniqueConsistent_sound",
+      "Cryptopals.GF128WordRoot.recoverKeyFromThree_correct",
+      "Cryptopals.GF128WordRoot.recoverKeyFromThree_sound"
+    ],
+    "GF128OneBlockUnique": [
+      "Cryptopals.GF128WordRoot.oneBlock_consistent_implies_key",
+      "Cryptopals.GF128WordRoot.candidateConsistent_oneBlock_unique",
+      "Cryptopals.GF128WordRoot.oneBlock_difference_nonempty",
+      "Cryptopals.GF128WordRoot.recoverKeyFromThree_oneBlock_correct",
+      "Cryptopals.GF128WordRoot.recoverKeyFromThree_oneBlock_total",
+      "Cryptopals.GF128WordRoot.recoverKeyWithCertificate_correct",
+      "Cryptopals.GF128WordRoot.chosenOneBlockCertificate_correct",
+      "Cryptopals.GF128WordRoot.recoverKeyWithChosenPair_correct"
+    ],
+    "GCM63Forgery": [
+      "Cryptopals.GCM63Forgery.forge_authentic",
+      "Cryptopals.GCM63Forgery.forge_fresh",
+      "Cryptopals.GCM63Forgery.attack_accepts",
+      "Cryptopals.GCM63Forgery.attack_accepts_fresh"
+    ],
+    "Solution8_65": [
+      "Cryptopals.GCMLengthExtension.ghashAcc_append",
+      "Cryptopals.GCMLengthExtension.length_block_difference",
+      "Cryptopals.GCMLengthExtension.pad_half_block_extension",
+      "Cryptopals.GCMLengthExtension.half_block_length_difference",
+      "Cryptopals.GCMLengthExtension.ghash_words_length_block_difference",
+      "Cryptopals.GCMLengthExtension.particular_plus_kernel",
+      "Cryptopals.GCMLengthExtension.homogeneous_zero_cannot_change_length",
+      "Cryptopals.GCMLengthExtension.affine_forces_one_more_row"
+    ],
+    "GCM65ByteEncoding": [
+      "Cryptopals.GCMLengthExtension.source_byte_encoders_agree",
+      "Cryptopals.GCMLengthExtension.official_length_byte_shapes",
+      "Cryptopals.GCMLengthExtension.official_old_byte_encoding",
+      "Cryptopals.GCMLengthExtension.official_new_byte_encoding",
+      "Cryptopals.GCMLengthExtension.official_python_byte_length_difference",
+      "Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference"
+    ],
+    "GCM65ByteChunks": [
+      "Cryptopals.GCMLengthExtension.paddedChunks16_one_tail",
+      "Cryptopals.GCMLengthExtension.paddedChunks16_aligned_cons",
+      "Cryptopals.GCMLengthExtension.paddedChunks16_full_tail",
+      "Cryptopals.GCMLengthExtension.paddedChunks16_zero_extension",
+      "Cryptopals.GCMLengthExtension.source_chunked_length_difference",
+      "Cryptopals.GCMLengthExtension.official_length_words",
+      "Cryptopals.GCMLengthExtension.official_length_delta",
+      "Cryptopals.GCMLengthExtension.official_chunked_length_difference"
+    ],
+    "GCM65QueryBudget": [
+      "Cryptopals.GCM65QueryBudget.same_victim_fallback_query_cap"
+    ]
+  },
+  "selectedLegacySourceSha256": {
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GF128Bytes.lean": "08d2a65966cce669f6f144b3e9b5671b596db0a30e29b9335884a0fae3f59e74",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GF128Power.lean": "1a4de437c3f482c3d857c93145705de28d04d8a4801c86413d834f733d7c5444",
+    "lean/Solution8_63.lean": "c87fac86f8c034d1693134443ef02a3feae7a1107d0e07a9c8b55ecd17ae653f",
+    "lean/GF128WordFullFactorization.lean": "efbfabac93182e5a370b00e77c7b53dd891aa3616ba3743342e5c18a7e1578c4",
+    "lean/GF128WordRoot.lean": "e9423f2dfc472ea01536ac222e378ccda105f89615b777df2840afadaf359f75",
+    "lean/GF128OneBlockUnique.lean": "c083f3336d940ed6dc29b68846babfc339fa148f0217067b5d8745f29309ad70",
+    "lean/GCM63Forgery.lean": "46436e9796ed7d1e2d53e5437cb07923ebc21a4f8b0f8c54b682f704a1721e83",
+    "lean/Solution8_65.lean": "8770d421ea72695ad8ff813747f492850581d771749d5217f3895afa5988b998",
+    "lean/GCM65ByteEncoding.lean": "7d18af2a5c1e21457094be4a260efa1008f191af177955d1aebcd1d3663ccab8",
+    "lean/GCM65ByteChunks.lean": "b60ff5afeb31ce0cef838db5c8333b9e933378b83766b27b12df276664dfbc2e",
+    "lean/GCM65QueryBudget.lean": "10824d647fcd32ee3d270cb8828f96a0df4217e484f6c0b1213a58e0257e8713"
+  },
+  "freshCombinedSourceBuild": false,
+  "purpose": "Literal-name and standard-axiom evidence for exact existing AES/field/byte/GHASH/candidate/affine mathematics. Reuse accepted source pins; final combined source rebuild remains R11.",
+  "missingSourceModules": [
+    "GF128WordRoot",
+    "GF128OneBlockUnique",
+    "GCM63Forgery",
+    "GCM64QueryTrace",
+    "GCM65QueryBudget"
+  ],
+  "sourceSha256": {
+    "lean/AuditGCMPaperScope.lean": "5edd6b61e15e0cfcbcf18f0094fe146bd22ec668eb8ff848cd87ff9221cf47ab",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/GF128Bytes.lean": "08d2a65966cce669f6f144b3e9b5671b596db0a30e29b9335884a0fae3f59e74",
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GF128Power.lean": "1a4de437c3f482c3d857c93145705de28d04d8a4801c86413d834f733d7c5444",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
+    "lean/GCM63Forgery.lean": "46436e9796ed7d1e2d53e5437cb07923ebc21a4f8b0f8c54b682f704a1721e83",
+    "lean/GF128OneBlockUnique.lean": "c083f3336d940ed6dc29b68846babfc339fa148f0217067b5d8745f29309ad70",
+    "lean/GF128WordRoot.lean": "e9423f2dfc472ea01536ac222e378ccda105f89615b777df2840afadaf359f75",
+    "lean/GF128WordFullFactorization.lean": "efbfabac93182e5a370b00e77c7b53dd891aa3616ba3743342e5c18a7e1578c4",
+    "lean/GF128WordFactorization.lean": "a06ce9745c79baecb1b941bd73f55fbb8e9b78ce4a53c555bd7c07121cf99c7f",
+    "lean/GF128WordEDF.lean": "243db64468eb797780f20679c4bd910352b9c9d6884c73f6bb244e187d02f241",
+    "lean/GF128WordTrace.lean": "a5b3849c40de8a7e11d743bb0330c616e149926354d584b764655abed31a4d03",
+    "lean/GF128WordFrobenius.lean": "c0ab26a85dcd169f6d631232734387527781c5403e2713964b05e7526cceeb83",
+    "lean/GF128WordSquareFree.lean": "ee29e4f81ad16e6f4a4e23e2985e25ec7ba13522812266afd20154e51edce6ac",
+    "lean/GF128WordGCD.lean": "dd282525f119f9e63f04bd1d99e3575aa250d25d10b71e659112173a21b02c82",
+    "lean/GF128WordDivision.lean": "79ac8d46dc8f2b13864471cd2e4f002a2d4537a2f4b087594dfef14932295ab7",
+    "lean/GF128WordPolynomial.lean": "181c3eac69b33a36e47d25c86c4920f9d6ba6d14904a931e905d62ea6b14cdcb",
+    "lean/GF128PolynomialTrace.lean": "8b7a82d379543d0e31cadc84e3d521bf8cef8904aa9a60a273310efaee513b91",
+    "lean/GF128Trace.lean": "c13147e89566cdf1165f8869bc10faa68b6d9b06b23a4784a5a136cf548e3079",
+    "lean/Solution8_63.lean": "c87fac86f8c034d1693134443ef02a3feae7a1107d0e07a9c8b55ecd17ae653f",
+    "lean/Solution8_64.lean": "942ca48ae86b8a13c3529ea2163f90a9fe0fc560590865695e5a63b508433230",
+    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a",
+    "lean/GCM65QueryBudget.lean": "10824d647fcd32ee3d270cb8828f96a0df4217e484f6c0b1213a58e0257e8713",
+    "lean/GCM64QueryTrace.lean": "9204b63003411cdc4b698ef477ce9c5ff44d4315628622f2568161387b72b22d",
+    "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
+    "lean/GCM65CompleteComposition.lean": "bfe1d4e1342f5f2f7378579bf88242e152a01f6256750a1633c99e90b2253e42",
+    "lean/GCM64RetainedEdit.lean": "970998dcd759f051df415d20fb17bb8fdf122f7d97a45e367fce505e51c56d4f",
+    "lean/GCM64OptimizedController.lean": "df2a528fdd66c614669e14b31979f4318b327044e0f4439dfeff0085437dd24e",
+    "lean/GCM64OptimizedSelection.lean": "478070149a1736b00701836c6899c2f69d256eee65d5de85cd4756dc71ae9d9c",
+    "lean/GCM64VariableWindow.lean": "c34fe4e9397a5a19c357587c354fb23355bfaee06621be0b8a7a36b0bcfafa27",
+    "lean/GCM64FiniteController.lean": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e",
+    "lean/GCM64TerminalReadout.lean": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
+    "lean/GCM64ControllerRows.lean": "21e7902c3880853e6a6b3d704d8576f111237cb2eaaf11974778a2c18657b204",
+    "lean/GCM64CandidateBasis.lean": "cdc82fe8f8ae1caf528ddd72997cad3d03e8962c486c81dc5616e1e3552b8835",
+    "lean/GCM64RankRefinement.lean": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
+    "lean/GCM64ComputedScan.lean": "575fb86a00124a122d1e842c7d10f3c7bc4bef5408f9895e11a558d8d8320977",
+    "lean/GCM64ComputedWindow.lean": "e2cd4639b41fede2d0c74c23f57c995432824b244c7ad6f428db37635ece6be7",
+    "lean/ComputedBinaryKernel.lean": "65ae7b0ee2309e97c00ea27b51c1223ac226747f977a6fc288bb14d5717aceba",
+    "lean/BinaryFreeColumns.lean": "cf77570dac058bd1b67f34ea1a9a19bf3e3129063672949d2f489534d33de0e0",
+    "lean/CompleteBinaryController.lean": "ccadac2f369b46a65ebce9caf61605e2ccd4c958e860d339ac9b55e3c81e7f68",
+    "lean/PackedColumnController.lean": "bc9e4b59bc5fbf730ca143cb39b6d3aa11d2f7e8bcfced14a0a576426c68baed",
+    "lean/PackedPivotRefinement.lean": "97bf40b4859b53596b9b79e628a2f42eea5feee64e4180af1a570570eb074e24",
+    "lean/PackedMatrixSemantics.lean": "c4ca264dd763ad6e5d1f9f3262e989e40b8d3e0ffd0a3721d26687dae6148ba8",
+    "lean/GCM65DotParity.lean": "2299bc8c776aa86538c436d8ba8eefc5d90e2db2f5b57cef384047cc67727ffc",
+    "lean/GCM65PackedRow.lean": "96ab5d41b84d38a398da928ff0fca496800319faeb1ac6f1dd9673d7f13298f5",
+    "lean/GCM65WordBasis.lean": "5a513bdf8f0beec4f8891a4c51c8b90d446b336173925ff6febec900f4e4b879",
+    "lean/GCM65WordColumns.lean": "5709d07095bff2da136c53fd371a63dc2b5a218df964b89d54e08c3a2411d333",
+    "lean/GCM65AbstractFullRank.lean": "9877a7eddf2b5edd168ba044cabbec4c4eecd7f08d24a67ff46db3fead9b2bdc",
+    "lean/GCM65RankObstruction.lean": "2558e30b25a7d72dda9e0a619c27e623dd12b0a1996375b608096cc53f7adb8e",
+    "lean/GCM65MooreInjective.lean": "3c0f55eecd7c4301212232069494ba328ab7a694d4d205e68cd6d1d3c9de2c23",
+    "lean/GCM65SparseCoeff.lean": "d45852e1ff2179d2b09cdd364adb66db2825e5530d1a89fc030a3324bbe9eeb2",
+    "lean/GCM65MooreBound.lean": "f6b474313fc4399846cf5d830640c6526a45ca9d9fbab8413d7ac1d0d07894cf",
+    "lean/GCM65Coordinates.lean": "7aa6252d860011b3306d958d322fa60dfe217412bba5f21c19a0f9a2401bca19",
+    "lean/GCM64PackedSignatureSpan.lean": "78519966e8407c21517fc4d3c587b120cc6573668a1de45faf04cd720a205162",
+    "lean/GCM64ExplicitSpan.lean": "765b02f2f64161da6787103fe64c3bc63573e7412cdea1e392143233fd9755f7",
+    "lean/GCM64GreedyWindow.lean": "fb08d29102ed3526ae31e24b9d8aedd236783a09926e0977c8034a539c4be444",
+    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
+    "lean/BinaryPivotSearch.lean": "63783e6a561de441107db44b5a5179f2b3c5b7cd4d6df2dd49eff926f53c056f",
+    "lean/BinaryPivotSweep.lean": "8ee24a97608819afb8829ad9df0d1bd8a9bb661a50ab897b445f27c8ea675d17",
+    "lean/BinaryRowSpan.lean": "6bb39f9c11b2000d3defe8dc4d9224ac60d4158be03c06f894c54c897a551792",
+    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
+    "lean/BinaryColumnRank.lean": "62ca10d8b418074e7a65db8ee6e5077ac69328329a12c2b9d0e9749d4c0c6267",
+    "lean/BinaryColumnInvariant.lean": "c70ff25707b5bc05c2beb319a57e6353c9aedf67e48ee57eac4bb5915cd32b28",
+    "lean/BinaryColumnController.lean": "c62edc8b2580accb7b5c5ad1b22e26823d92aff1a075e6fd156a8ab6bec1f6e9",
+    "lean/BinaryInputPreparation.lean": "724a159425654ead86d9f71a7c58320785f096cec0a6225e336148248ea001af",
+    "lean/BinaryControllerWork.lean": "a2cd3e558c0260227db22734d84f2f152f029a225ff732a2d64d50077fdd19f4",
+    "lean/PackedFreeVector.lean": "45e3f4555c09a7996884c8f45142c60ffd38043e50020f73b16d2cb52b9438a0",
+    "lean/SourceSelectedWindow64.lean": "9cb65c92de03f277e26272dc78a520ea28b0deefdcf62f09f480dc43e392ebd5",
+    "lean/SelectedPackedWindow.lean": "8463df991b5acf7c5b67460e9db1f7f85e4929f1ac79504be1ab20ce35623a68",
+    "lean/PackedBinaryIndependence.lean": "11c6554b2e242b7cdfc0150bac95cc6d3946c0256716c8dd78714762e01ff131",
+    "lean/GCM64PairedSelector.lean": "97b448235e85a914c01aa3b57088b70a61bcc3bb2b66aefed4f6de1019eaffe9",
+    "lean/GCM64HostGrayAccumulator.lean": "c56fb33fccd7c32854af220b7161cfabb75b6895c46cbcb0880b65e3fd469bb0",
+    "lean/GCM64PackedGrayWindow.lean": "af41b6392d3377ad01fd6c211c22ef87d539e1ac8f867c9c9ba195d08aa69a0d",
+    "lean/GCM64PackedEdit.lean": "1b0d0d73ba66b858df5ed337cc13f39adf41d6456f79277d5053f6c303376535",
+    "lean/GCM64SourceProgress.lean": "894f47e2665ffdc2a846749081a51557e467ca74a356009bb55a7ff15b3fe074",
+    "lean/GCM64UniversalWordWindow.lean": "9f9d841dea8e331246d01efc3398687810283891e316a4e2a34d2ebdf989b55f",
+    "lean/GCM64EditPadding.lean": "14130d17c95863dff45afb217b75d4db0fb186fd6f6865a6be7c4cc8004ae7a2",
+    "lean/GCM64SmallCandidateRank.lean": "223a7b978ce0badeacb0140c0713f1ce3d6f7cb2a0858cfd1589d2ed61c76936",
+    "lean/GCM64MooreInterpolation.lean": "70ee5d491a48c933961ad577f1677f3aee6d009bc7604ab98619c18a6a8d94df",
+    "lean/GCM64LargeCandidateRank.lean": "1493b8b062b529ddbd2461a81f9e09591aaab8b1cd58d283d415272b90da252c",
+    "lean/GCM64ProjectedMapSurjective.lean": "6fb2f6651aac34e17f4e097c4adaa1470110caaac1d69467d178569225106a55",
+    "lean/GCM64CandidateEffect.lean": "4cba135bf193c9bfccec9e7d674c883839ba8cf28c77052037599d98248d4319",
+    "lean/GCM64PackedDependency.lean": "67d3ebd381b6e028cd4ceb39a1d4b41db185a856c49e9a14aa0072465385928b",
+    "lean/GCM64ProbeExistence.lean": "c7b3f2e74d5290da74ce1d20325cf679b11b5740533b8cf86dda18d27afa29b6",
+    "lean/GCM64SourceWindow.lean": "71be466ff0526b5a90bdb2b9553387bd21801a720157c9037434c90852521b55",
+    "lean/GCM64PackedCertifiedSelector.lean": "4f8ba5770031b562cf7b88e51d76be316cdb6d117399ef71b6fddc3a9484414d",
+    "lean/GCM64PackedSignatureEffect.lean": "6c0dd7928eb600fd21988bf7fcc80ccfe02c43c1946ddb8572e0cad454dbd8f0",
+    "lean/GCM64HostSignatureRows.lean": "a19f80dd90762c899cce134c229734a90d046fbd41bf1e4f02165e7ca5052c19",
+    "lean/GCM64PackedBasisCertificate.lean": "03a1e71ab471226e39ebb1bc0edc21e2c12bccbb92cc9808adcc165c10a60531",
+    "lean/GCM64HostXorSelected.lean": "3672c8b82be046f564622794d3bf5e75253edebc47f670c29c5cc91648884ffc",
+    "lean/GCM64PackedRowProvenance.lean": "24cd91b4b1f298765f13e8966599923fa9fff741da36651c30d364a596b0cc97",
+    "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
+    "lean/GCM64UniversalCertifiedSelector.lean": "ac658e42c19a2394162cb49af101acd1ac3460978826592f0b006d0822aab838",
+    "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47",
+    "lean/FiniteFirstAccepted.lean": "d2b3ea78312a75a5b3445023c5113b52ab08646ad7a28a5754bb413861b3c726",
+    "lean/HighestPivotPairedSelector.lean": "847d486b1a0de32fa3ceb198907091fd6ad01aacfd95ad61cbbbf22da303fa17",
+    "lean/HighestPivotScan.lean": "030c6e25f9e285aa7bd1c81d685abe40a952651c2c12a7a4e15d7600b566e0df",
+    "lean/HighestPivotInsertion.lean": "b78fd183a1be3a19cbb8e22ac83d98980f0733a1e98e0049060c44e46291dfab",
+    "lean/HighestPivotReduction.lean": "979a59ef5a9c705db48e2e752b7ccff43c36a88da0c514adae6640d50d2afe23",
+    "lean/HighestPivotIndependence.lean": "d2715f13cefb3c11077f133d952c4c57dc48f8796f0872b8b9766fd9dc344f5c",
+    "lean/HighestBitElimination.lean": "38814fa9b96378154b5fca55577b7bb4fef3bbddf923b066f9f4672ac34b553d",
+    "lean/HighestPivotSourceLoop.lean": "3862ac7622c36b1e6b42a62412f972b43851aff9a973340a671e1e81c849ca7b",
+    "lean/HighestPivotOutput.lean": "508d11c14b127c494c1dc6285fb4f7006a0c32b7c0322c9d27519b7f77c2d74b",
+    "lean/PackedAffineLength65.lean": "77b0b7b7783d2b128f3e0a58fe5a64af030abe0fa0aea21860afccbd73571368",
+    "lean/PackedAffineUnique65.lean": "4332b7f67514963a4e84239cdeb9791cf5b7cc3f1a2bfdb5b4c6a8e59719ae64",
+    "lean/PackedAffineComplete.lean": "531bba57c49dd6366088757142887a59a299bb737b8090e5d5995a3bff653458",
+    "lean/PackedAffineSolver.lean": "3d96ed52f91dbb8eb666430f2f24c83ba5dde69ca3bbf157f480ddd9557359c0",
+    "lean/PackedAffineParticular.lean": "81e50629ca1ceab67fdbcfafe243567dd1e5f063a33fa51ef9764ac88713fab9",
+    "lean/BinaryAffineReadout.lean": "f03ecdf660d4d25f9f6a9ad5aed117d450e1d1ac39661f165b79a33536d3c6fd",
+    "lean/PackedAffineController.lean": "5d56b3612c02aa242564a16097be1ad0517543816423f7423a1e699affaf44e1",
+    "lean/PackedAffineInput.lean": "9d889f849da7752895012261c51dfeae3984d134e127222375d3b4a13908b41d",
+    "lean/BinaryAffineSemantics.lean": "9ce0cefa39abebe7c5c5a82058cb559351229309b7e0a328ef211d88f1bc14ea",
+    "lean/PackedAffineKernel.lean": "3d2f84f7ef592dec6b15d76b6770ea22ea1959f7d0dfc3389dd81e3e1b724d90",
+    "lean/GCM65PackedFullRank.lean": "e7796889b0cf5d4e16e72d84defecfb3115ac128706cd23d4d28765519220b2d",
+    "lean/GCM65ByteEncoding.lean": "7d18af2a5c1e21457094be4a260efa1008f191af177955d1aebcd1d3663ccab8",
+    "lean/GCM65ByteChunks.lean": "b60ff5afeb31ce0cef838db5c8333b9e933378b83766b27b12df276664dfbc2e",
+    "lean/Solution8_65.lean": "8770d421ea72695ad8ff813747f492850581d771749d5217f3895afa5988b998"
+  },
+  "importGraph": {
+    "AuditGCMPaperScope": [
+      "AES",
+      "GF128Bytes",
+      "GF128Power",
+      "GCM63Forgery",
+      "GCM65QueryBudget",
+      "GCM65CompleteComposition"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "GF128Bytes": [
+      "GF128Bit"
+    ],
+    "GF128Bit": [
+      "Std"
+    ],
+    "GF128Power": [
+      "GF128Rabin"
+    ],
+    "GF128Rabin": [
+      "Mathlib.Algebra.Polynomial.FieldDivision",
+      "Mathlib.Data.FinEnum",
+      "Mathlib.FieldTheory.Finite.Extension",
+      "Mathlib.FieldTheory.Finite.Trace",
+      "Mathlib.RingTheory.Polynomial.UniqueFactorization",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Polynomial"
+    ],
+    "GF128Polynomial": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Algebra.Polynomial.Basic",
+      "Mathlib.Algebra.Polynomial.Coeff",
+      "Mathlib.RingTheory.Coprime.Basic",
+      "Mathlib.Tactic.ComputeDegree",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Bit"
+    ],
+    "GCM63Forgery": [
+      "GF128OneBlockUnique"
+    ],
+    "GF128OneBlockUnique": [
+      "GF128WordRoot"
+    ],
+    "GF128WordRoot": [
+      "GF128WordFullFactorization",
+      "Solution8_63"
+    ],
+    "GF128WordFullFactorization": [
+      "GF128WordFactorization"
+    ],
+    "GF128WordFactorization": [
+      "GF128WordEDF"
+    ],
+    "GF128WordEDF": [
+      "GF128WordTrace"
+    ],
+    "GF128WordTrace": [
+      "GF128WordFrobenius",
+      "Mathlib.Tactic.FinCases"
+    ],
+    "GF128WordFrobenius": [
+      "Mathlib.Algebra.Ring.GeomSum",
+      "Mathlib.Algebra.CharP.Two",
+      "GF128WordSquareFree"
+    ],
+    "GF128WordSquareFree": [
+      "Mathlib.Algebra.Polynomial.Derivative",
+      "Mathlib.Algebra.CharP.Two",
+      "Mathlib.RingTheory.EuclideanDomain",
+      "Mathlib.FieldTheory.Separable",
+      "Mathlib.FieldTheory.Perfect",
+      "Mathlib.RingTheory.Polynomial.Radical",
+      "GF128WordGCD"
+    ],
+    "GF128WordGCD": [
+      "GF128WordDivision"
+    ],
+    "GF128WordDivision": [
+      "GF128WordPolynomial"
+    ],
+    "GF128WordPolynomial": [
+      "GF128PolynomialTrace",
+      "GF128Power"
+    ],
+    "GF128PolynomialTrace": [
+      "GF128Trace"
+    ],
+    "GF128Trace": [
+      "GF128Rabin"
+    ],
+    "Solution8_63": [
+      "Std",
+      "GF128Rabin",
+      "GF128WordSquareFree",
+      "Solution8_64"
+    ],
+    "Solution8_64": [
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.Algebra.Field.ZMod",
+      "GCMGray",
+      "GF128Bit",
+      "GF128Rabin"
+    ],
+    "GCMGray": [
+      "Mathlib.Data.Fintype.EquivFin"
+    ],
+    "GCM65QueryBudget": [
+      "GCM64QueryTrace"
+    ],
+    "GCM64QueryTrace": [
+      "GCM64GrayScan",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ],
+    "GCM64GrayScan": [
+      "GCMGray",
+      "Mathlib.Data.Fintype.Pigeonhole"
+    ],
+    "GCM65CompleteComposition": [
+      "GCM64RetainedEdit",
+      "PackedAffineLength65"
+    ],
+    "GCM64RetainedEdit": [
+      "GCM64OptimizedController"
+    ],
+    "GCM64OptimizedController": [
+      "GCM64OptimizedSelection",
+      "HighestPivotOutput"
+    ],
+    "GCM64OptimizedSelection": [
+      "GCM64VariableWindow",
+      "Mathlib.LinearAlgebra.Matrix.Rank",
+      "HighestPivotPairedSelector"
+    ],
+    "GCM64VariableWindow": [
+      "GCM64FiniteController"
+    ],
+    "GCM64FiniteController": [
+      "GCM64TerminalReadout"
+    ],
+    "GCM64TerminalReadout": [
+      "GCM64ControllerRows"
+    ],
+    "GCM64ControllerRows": [
+      "GCM64CandidateBasis"
+    ],
+    "GCM64CandidateBasis": [
+      "GCM64RankRefinement"
+    ],
+    "GCM64RankRefinement": [
+      "GCM64ComputedScan",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "GCM64ComputedScan": [
+      "GCM64ComputedWindow",
+      "FiniteFirstAccepted"
+    ],
+    "GCM64ComputedWindow": [
+      "ComputedBinaryKernel",
+      "SourceSelectedWindow64"
+    ],
+    "ComputedBinaryKernel": [
+      "BinaryFreeColumns",
+      "PackedFreeVector"
+    ],
+    "BinaryFreeColumns": [
+      "CompleteBinaryController",
+      "Mathlib.Data.Finset.Card"
+    ],
+    "CompleteBinaryController": [
+      "PackedColumnController",
+      "BinaryInputPreparation",
+      "BinaryControllerWork"
+    ],
+    "PackedColumnController": [
+      "PackedPivotRefinement",
+      "BinaryColumnRank"
+    ],
+    "PackedPivotRefinement": [
+      "PackedMatrixSemantics",
+      "BinaryPivotSearch"
+    ],
+    "PackedMatrixSemantics": [
+      "GCM65DotParity",
+      "GCM64PackedSignatureSpan",
+      "GCM64RrefNullspace",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "GCM65DotParity": [
+      "GCM65PackedRow"
+    ],
+    "GCM65PackedRow": [
+      "GCM65WordBasis"
+    ],
+    "GCM65WordBasis": [
+      "GCM65WordColumns",
+      "GCM65Coordinates"
+    ],
+    "GCM65WordColumns": [
+      "GCM65AbstractFullRank",
+      "GF128Rabin"
+    ],
+    "GCM65AbstractFullRank": [
+      "GCM65RankObstruction",
+      "GCM65MooreInjective",
+      "Mathlib.Data.Fin.VecNotation"
+    ],
+    "GCM65RankObstruction": [
+      "GCM65MooreInjective",
+      "GF128Rabin",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "GCM65MooreInjective": [
+      "GCM65SparseCoeff"
+    ],
+    "GCM65SparseCoeff": [
+      "GCM65MooreBound"
+    ],
+    "GCM65MooreBound": [
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "Mathlib.Algebra.CharP.Two",
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Data.FinEnum"
+    ],
+    "GCM65Coordinates": [
+      "GF128Bit",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.Field.ZMod"
+    ],
+    "GCM64PackedSignatureSpan": [
+      "GCM64ExplicitSpan",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "GCM64ExplicitSpan": [
+      "GCM64GreedyWindow",
+      "Mathlib.LinearAlgebra.Span.Basic"
+    ],
+    "GCM64GreedyWindow": [
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.Span.Defs",
+      "Mathlib.Tactic"
+    ],
+    "GCM64RrefNullspace": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "BinaryPivotSearch": [
+      "BinaryPivotSweep",
+      "Mathlib.Data.List.FinRange"
+    ],
+    "BinaryPivotSweep": [
+      "BinaryRowSpan"
+    ],
+    "BinaryRowSpan": [
+      "GCM64RowProvenanceCertificate",
+      "Mathlib.LinearAlgebra.Span.Basic"
+    ],
+    "GCM64RowProvenanceCertificate": [
+      "GCM64RrefNullspace"
+    ],
+    "BinaryColumnRank": [
+      "BinaryColumnInvariant"
+    ],
+    "BinaryColumnInvariant": [
+      "BinaryColumnController"
+    ],
+    "BinaryColumnController": [
+      "BinaryPivotSearch"
+    ],
+    "BinaryInputPreparation": [
+      "PackedMatrixSemantics",
+      "BinaryRowSpan"
+    ],
+    "BinaryControllerWork": [
+      "BinaryColumnController"
+    ],
+    "PackedFreeVector": [
+      "PackedMatrixSemantics"
+    ],
+    "SourceSelectedWindow64": [
+      "SelectedPackedWindow",
+      "GCM64SourceWindow"
+    ],
+    "SelectedPackedWindow": [
+      "PackedBinaryIndependence",
+      "GCM64PairedSelector",
+      "GCM64HostGrayAccumulator"
+    ],
+    "PackedBinaryIndependence": [
+      "GCM64PackedSignatureSpan",
+      "GCM64GrayScan"
+    ],
+    "GCM64PairedSelector": [
+      "GCM64PackedSignatureSpan"
+    ],
+    "GCM64HostGrayAccumulator": [
+      "GCM64PackedGrayWindow"
+    ],
+    "GCM64PackedGrayWindow": [
+      "GCM64GrayScan",
+      "GCM64PackedEdit"
+    ],
+    "GCM64PackedEdit": [
+      "GCM64SourceProgress"
+    ],
+    "GCM64SourceProgress": [
+      "GCM64UniversalWordWindow",
+      "GCM64ProjectedMapSurjective",
+      "GCM64CandidateEffect",
+      "Solution8_64"
+    ],
+    "GCM64UniversalWordWindow": [
+      "GCM64EditPadding",
+      "GCM64LargeCandidateRank"
+    ],
+    "GCM64EditPadding": [
+      "GCM64SmallCandidateRank"
+    ],
+    "GCM64SmallCandidateRank": [
+      "GCM64MooreInterpolation",
+      "GCM65WordBasis"
+    ],
+    "GCM64MooreInterpolation": [
+      "GCM65MooreInjective",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "GCM64LargeCandidateRank": [
+      "GCM64ProjectedMapSurjective",
+      "GCM64SmallCandidateRank",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "GCM64ProjectedMapSurjective": [
+      "GCM65WordBasis"
+    ],
+    "GCM64CandidateEffect": [
+      "GCM64PackedDependency",
+      "GCM64SmallCandidateRank",
+      "GCM64UniversalWordWindow",
+      "GCM64ProbeExistence"
+    ],
+    "GCM64PackedDependency": [
+      "GCM65DotParity"
+    ],
+    "GCM64ProbeExistence": [
+      "GCM65WordBasis"
+    ],
+    "GCM64SourceWindow": [
+      "GCM64PackedCertifiedSelector",
+      "GCM64PairedSelector"
+    ],
+    "GCM64PackedCertifiedSelector": [
+      "GCM64PackedSignatureEffect",
+      "GCM64HostXorSelected",
+      "GCM64UniversalCertifiedSelector"
+    ],
+    "GCM64PackedSignatureEffect": [
+      "GCM64HostSignatureRows",
+      "GCM64PackedSignatureSpan"
+    ],
+    "GCM64HostSignatureRows": [
+      "GCM64PackedBasisCertificate",
+      "GCM64PackedEdit",
+      "GCM64UniversalWordWindow",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "GCM64PackedBasisCertificate": [
+      "GCM64PackedGrayWindow",
+      "GCM64RrefNullspace"
+    ],
+    "GCM64HostXorSelected": [
+      "GCM64PackedRowProvenance",
+      "GCM64PackedSignatureEffect",
+      "GCM64SelectedEffect"
+    ],
+    "GCM64PackedRowProvenance": [
+      "GCM64PackedBasisCertificate",
+      "GCM64RowProvenanceCertificate"
+    ],
+    "GCM64SelectedEffect": [
+      "GCM64PackedGrayWindow",
+      "Mathlib.Data.Nat.Size"
+    ],
+    "GCM64UniversalCertifiedSelector": [
+      "GCM64CertifiedExplicitWindow",
+      "GCM64HostSignatureRows"
+    ],
+    "GCM64CertifiedExplicitWindow": [
+      "GCM64ExplicitSpan",
+      "GCM64PackedBasisCertificate"
+    ],
+    "FiniteFirstAccepted": [
+      "Std",
+      "Lean.Elab.Tactic.Omega"
+    ],
+    "HighestPivotPairedSelector": [
+      "HighestPivotScan"
+    ],
+    "HighestPivotScan": [
+      "HighestPivotInsertion",
+      "HighestPivotSourceLoop",
+      "BinaryInputPreparation"
+    ],
+    "HighestPivotInsertion": [
+      "HighestPivotReduction"
+    ],
+    "HighestPivotReduction": [
+      "HighestPivotIndependence"
+    ],
+    "HighestPivotIndependence": [
+      "HighestBitElimination",
+      "Mathlib.LinearAlgebra.Dimension.OrzechProperty"
+    ],
+    "HighestBitElimination": [
+      "PackedMatrixSemantics"
+    ],
+    "HighestPivotSourceLoop": [
+      "HighestPivotReduction"
+    ],
+    "HighestPivotOutput": [
+      "HighestPivotPairedSelector",
+      "Mathlib.Data.List.Sort"
+    ],
+    "PackedAffineLength65": [
+      "PackedAffineUnique65"
+    ],
+    "PackedAffineUnique65": [
+      "PackedAffineComplete",
+      "GCM65PackedFullRank",
+      "GCM65ByteEncoding"
+    ],
+    "PackedAffineComplete": [
+      "PackedAffineSolver",
+      "PackedAffineKernel"
+    ],
+    "PackedAffineSolver": [
+      "PackedAffineParticular"
+    ],
+    "PackedAffineParticular": [
+      "BinaryAffineReadout",
+      "PackedFreeVector"
+    ],
+    "BinaryAffineReadout": [
+      "PackedAffineController"
+    ],
+    "PackedAffineController": [
+      "PackedAffineInput",
+      "PackedColumnController",
+      "BinaryControllerWork"
+    ],
+    "PackedAffineInput": [
+      "BinaryAffineSemantics"
+    ],
+    "BinaryAffineSemantics": [
+      "BinaryInputPreparation",
+      "BinaryColumnRank",
+      "Mathlib.Algebra.BigOperators.Fin"
+    ],
+    "PackedAffineKernel": [
+      "PackedAffineController",
+      "BinaryAffineReadout",
+      "BinaryFreeColumns",
+      "PackedFreeVector"
+    ],
+    "GCM65PackedFullRank": [
+      "GCM64PackedEdit"
+    ],
+    "GCM65ByteEncoding": [
+      "GCM65ByteChunks",
+      "GF128Bytes"
+    ],
+    "GCM65ByteChunks": [
+      "Solution8_65"
+    ],
+    "Solution8_65": [
+      "Std",
+      "Solution8_64",
+      "Solution8_63",
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Tactic.Ring"
+    ]
+  },
+  "modules": [
+    "GF128WordRoot",
+    "GF128OneBlockUnique",
+    "GCM63Forgery",
+    "GCM64QueryTrace",
+    "GCM65QueryBudget"
+  ],
+  "baselineReceipts": [
+    "docs/benchmarks/mathematics-first-proofs.json",
+    "docs/benchmarks/paper-scope-p1-p15.json",
+    "docs/benchmarks/complete-polynomial-proofs.json",
+    "docs/benchmarks/affine-solver-proofs.json",
+    "docs/benchmarks/gcm-finite-controller-proofs.json",
+    "docs/benchmarks/gcm-affine-completion-proofs.json"
+  ]
+}

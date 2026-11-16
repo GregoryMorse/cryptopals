@@ -1,0 +1,50 @@
+{
+  "module": "GCM64QueryTrace",
+  "exitCode": 0,
+  "compilerSeconds": 9.76,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "9204b63003411cdc4b698ef477ce9c5ff44d4315628622f2568161387b72b22d",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/GCM64QueryTrace.lean": "9204b63003411cdc4b698ef477ce9c5ff44d4315628622f2568161387b72b22d",
+    "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
+    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a"
+  },
+  "importGraph": {
+    "GCM64QueryTrace": [
+      "GCM64GrayScan",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ],
+    "GCM64GrayScan": [
+      "GCMGray",
+      "Mathlib.Data.Fintype.Pigeonhole"
+    ],
+    "GCMGray": [
+      "Mathlib.Data.Fintype.EquivFin"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/GCMGray.olean": "e0361e41f1b613e1cf30b07230549b9fd5ca683290e88acac875fffc0a7aa9cf",
+    "lean/.lake/build/lib/lean/GCM64GrayScan.olean": "e5b5bab9bf7c9fba548641523af8a367fddadef5daa03e1de1c9b534d44fe73a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean": "d5c2608d4ca623fb16a5bf8f9c9dc47ded542eb26ffab880430a99246c5f2f58",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.server": "d1d14d44c7598f7ad82cb72c41f9815d96cde0283e016869a119c3050b935bbe",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.private": "0c3e02a7f51389f31d5a76789acdac6f6187e6f00243f6077a00c85fbc101bb8"
+  },
+  "setupSha256": "9fc938cde570514a6bcffcc7c3387cd931b0fdedd18ae6d17d9dcb546ee30cb2",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\GCM64QueryTrace.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-scope-source\\GCM64QueryTrace.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-scope-source\\artifacts\\GCM64QueryTrace.olean"
+  ]
+}

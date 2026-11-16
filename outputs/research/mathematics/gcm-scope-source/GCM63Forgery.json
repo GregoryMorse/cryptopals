@@ -1,0 +1,167 @@
+{
+  "module": "GCM63Forgery",
+  "exitCode": 0,
+  "compilerSeconds": 14.771,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "46436e9796ed7d1e2d53e5437cb07923ebc21a4f8b0f8c54b682f704a1721e83",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/GCM63Forgery.lean": "46436e9796ed7d1e2d53e5437cb07923ebc21a4f8b0f8c54b682f704a1721e83",
+    "lean/GF128OneBlockUnique.lean": "c083f3336d940ed6dc29b68846babfc339fa148f0217067b5d8745f29309ad70",
+    "lean/GF128WordRoot.lean": "e9423f2dfc472ea01536ac222e378ccda105f89615b777df2840afadaf359f75",
+    "lean/GF128WordFullFactorization.lean": "efbfabac93182e5a370b00e77c7b53dd891aa3616ba3743342e5c18a7e1578c4",
+    "lean/GF128WordFactorization.lean": "a06ce9745c79baecb1b941bd73f55fbb8e9b78ce4a53c555bd7c07121cf99c7f",
+    "lean/GF128WordEDF.lean": "243db64468eb797780f20679c4bd910352b9c9d6884c73f6bb244e187d02f241",
+    "lean/GF128WordTrace.lean": "a5b3849c40de8a7e11d743bb0330c616e149926354d584b764655abed31a4d03",
+    "lean/GF128WordFrobenius.lean": "c0ab26a85dcd169f6d631232734387527781c5403e2713964b05e7526cceeb83",
+    "lean/GF128WordSquareFree.lean": "ee29e4f81ad16e6f4a4e23e2985e25ec7ba13522812266afd20154e51edce6ac",
+    "lean/GF128WordGCD.lean": "dd282525f119f9e63f04bd1d99e3575aa250d25d10b71e659112173a21b02c82",
+    "lean/GF128WordDivision.lean": "79ac8d46dc8f2b13864471cd2e4f002a2d4537a2f4b087594dfef14932295ab7",
+    "lean/GF128WordPolynomial.lean": "181c3eac69b33a36e47d25c86c4920f9d6ba6d14904a931e905d62ea6b14cdcb",
+    "lean/GF128PolynomialTrace.lean": "8b7a82d379543d0e31cadc84e3d521bf8cef8904aa9a60a273310efaee513b91",
+    "lean/GF128Trace.lean": "c13147e89566cdf1165f8869bc10faa68b6d9b06b23a4784a5a136cf548e3079",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GF128Power.lean": "1a4de437c3f482c3d857c93145705de28d04d8a4801c86413d834f733d7c5444",
+    "lean/Solution8_63.lean": "c87fac86f8c034d1693134443ef02a3feae7a1107d0e07a9c8b55ecd17ae653f",
+    "lean/Solution8_64.lean": "942ca48ae86b8a13c3529ea2163f90a9fe0fc560590865695e5a63b508433230",
+    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a"
+  },
+  "importGraph": {
+    "GCM63Forgery": [
+      "GF128OneBlockUnique"
+    ],
+    "GF128OneBlockUnique": [
+      "GF128WordRoot"
+    ],
+    "GF128WordRoot": [
+      "GF128WordFullFactorization",
+      "Solution8_63"
+    ],
+    "GF128WordFullFactorization": [
+      "GF128WordFactorization"
+    ],
+    "GF128WordFactorization": [
+      "GF128WordEDF"
+    ],
+    "GF128WordEDF": [
+      "GF128WordTrace"
+    ],
+    "GF128WordTrace": [
+      "GF128WordFrobenius",
+      "Mathlib.Tactic.FinCases"
+    ],
+    "GF128WordFrobenius": [
+      "Mathlib.Algebra.Ring.GeomSum",
+      "Mathlib.Algebra.CharP.Two",
+      "GF128WordSquareFree"
+    ],
+    "GF128WordSquareFree": [
+      "Mathlib.Algebra.Polynomial.Derivative",
+      "Mathlib.Algebra.CharP.Two",
+      "Mathlib.RingTheory.EuclideanDomain",
+      "Mathlib.FieldTheory.Separable",
+      "Mathlib.FieldTheory.Perfect",
+      "Mathlib.RingTheory.Polynomial.Radical",
+      "GF128WordGCD"
+    ],
+    "GF128WordGCD": [
+      "GF128WordDivision"
+    ],
+    "GF128WordDivision": [
+      "GF128WordPolynomial"
+    ],
+    "GF128WordPolynomial": [
+      "GF128PolynomialTrace",
+      "GF128Power"
+    ],
+    "GF128PolynomialTrace": [
+      "GF128Trace"
+    ],
+    "GF128Trace": [
+      "GF128Rabin"
+    ],
+    "GF128Rabin": [
+      "Mathlib.Algebra.Polynomial.FieldDivision",
+      "Mathlib.Data.FinEnum",
+      "Mathlib.FieldTheory.Finite.Extension",
+      "Mathlib.FieldTheory.Finite.Trace",
+      "Mathlib.RingTheory.Polynomial.UniqueFactorization",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Polynomial"
+    ],
+    "GF128Polynomial": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Algebra.Polynomial.Basic",
+      "Mathlib.Algebra.Polynomial.Coeff",
+      "Mathlib.RingTheory.Coprime.Basic",
+      "Mathlib.Tactic.ComputeDegree",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Bit"
+    ],
+    "GF128Bit": [
+      "Std"
+    ],
+    "GF128Power": [
+      "GF128Rabin"
+    ],
+    "Solution8_63": [
+      "Std",
+      "GF128Rabin",
+      "GF128WordSquareFree",
+      "Solution8_64"
+    ],
+    "Solution8_64": [
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.Algebra.Field.ZMod",
+      "GCMGray",
+      "GF128Bit",
+      "GF128Rabin"
+    ],
+    "GCMGray": [
+      "Mathlib.Data.Fintype.EquivFin"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/GF128Bit.olean": "1d57a86e78ca7d8c55a2a4dfdae80fc4c7dc4d02bce70b31fd7dfc5cc3ba6fa2",
+    "lean/.lake/build/lib/lean/GF128Polynomial.olean": "66dd1d5077169ac1fd4f019e30f3450afcf0db0e86a78bec19da5069e9cef167",
+    "lean/.lake/build/lib/lean/GF128Rabin.olean": "fca7b0126d05bbb3e2ca3a64df787182b6bfcc474b014fcb795ace1663fc6f0e",
+    "lean/.lake/build/lib/lean/GF128Trace.olean": "ea4e3d6968845ac9ada91430cfbefbc48617e1611fb52c88c9ecc1b731f3125e",
+    "lean/.lake/build/lib/lean/GF128PolynomialTrace.olean": "f6919aa6565d2d6e8cbd16a9300b227bebd8421ca64f1ac275e8acdc6399aeac",
+    "lean/.lake/build/lib/lean/GF128Power.olean": "b102be8fa307c7cf5a9ddd3a209a2f6150ee749082a6108b1cb96801dd201b99",
+    "lean/.lake/build/lib/lean/GF128WordPolynomial.olean": "72f42fa718f61700bdc86250387aac3ea87e20fc78e6844a6ddf346318513ffd",
+    "lean/.lake/build/lib/lean/GF128WordDivision.olean": "af78cbe26c4082db11bc85f9a2abb1d829e61e76c2b6200b674de77c2cc26f03",
+    "lean/.lake/build/lib/lean/GF128WordGCD.olean": "d3b68695f7e9c289b16f79a826c86dada54e1c458cf6c28dd89206498d3c829a",
+    "lean/.lake/build/lib/lean/GF128WordSquareFree.olean": "ed767558f783be97b59d89ca1735f90960c00292cd100611ee22983d3bbbdfa4",
+    "lean/.lake/build/lib/lean/GF128WordFrobenius.olean": "cdc4bbc1b941289df89a801345b051dc56ed7693ea3273acbbc6ca6938a0de01",
+    "lean/.lake/build/lib/lean/GF128WordTrace.olean": "ccb99e250d16373d3de86328e6e3fba05591312bb7a956684b92a7a41b3719a6",
+    "lean/.lake/build/lib/lean/GF128WordEDF.olean": "6542e723f6cdcb802e74bcef57d861b139bd9db6d25ecdea58df9c0a9bfa49cd",
+    "lean/.lake/build/lib/lean/GF128WordFactorization.olean": "d6fbba227e20138a00d5e8f50fa59dec2c1423043b03d12c97ea3968fbf1b0c0",
+    "lean/.lake/build/lib/lean/GF128WordFullFactorization.olean": "49c57fc06038835baf6693784bf479062f39c1c23a25913e06a32813744f43ee",
+    "lean/.lake/build/lib/lean/GCMGray.olean": "e0361e41f1b613e1cf30b07230549b9fd5ca683290e88acac875fffc0a7aa9cf",
+    "lean/.lake/build/lib/lean/Solution8_64.olean": "73e7e711325b2254bc8fb6857ccff47d57bf3cfb0ad55c987befd215cba91896",
+    "lean/.lake/build/lib/lean/Solution8_63.olean": "e540d0047b8e3e4365c004d5eb576b2c2eaafcb91028eee926978d811162617b",
+    "outputs/research/mathematics/gcm-scope-source/artifacts/GF128WordRoot.olean": "65699655d8d818c7dd76814721f2a16f74e2105968cf12f68859b37b33933884",
+    "outputs/research/mathematics/gcm-scope-source/artifacts/GF128OneBlockUnique.olean": "9b7c73edb7caf2887a31437efc9cd74b20e74541a5c64d77293b7fd89e289c54",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "2265060650de5a73aa6e9f4de63b95c93f3ec80ecb2e4018481c021f64c4aab9",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\GCM63Forgery.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-scope-source\\GCM63Forgery.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-scope-source\\artifacts\\GCM63Forgery.olean"
+  ]
+}
