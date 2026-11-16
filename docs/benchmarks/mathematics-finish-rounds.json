@@ -6,8 +6,8 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "The 28 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 is a checked component, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.",
-  "currentEvidence": "F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build.",
+  "countingRule": "The 27 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 and F01 are checked components, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.",
+  "currentEvidence": "F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build. F01 adds a fresh 51-name query including 20 new theorems; public-state construction, complete finite search and continuation compression work pass, with a largest final Job peak of 872.762 MiB.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -77,8 +77,8 @@
     23,
     24
   ],
-  "nextRound": "F01",
-  "remainingExecutionRounds": 28,
+  "nextRound": "F02",
+  "remainingExecutionRounds": 27,
   "reusedEvidenceSha256": {
     "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
@@ -89,7 +89,8 @@
     "docs/benchmarks/paper-scope-p19-p20.json": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
     "docs/benchmarks/paper-scope-p21-p24.json": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
     "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
-    "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061"
+    "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
+    "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca"
   },
   "rounds": [
     {
@@ -130,7 +131,7 @@
     {
       "id": "F01",
       "title": "Public-state hash-extension construction and complete finite search (28-30)",
-      "status": "pending",
+      "status": "checked",
       "challenges": [
         28,
         29,
@@ -161,7 +162,10 @@
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
         "Known-answer hash tests are presented as collision resistance or unforgeability; or the successful guess is a runtime client input."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "receipt": "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json",
+      "receiptSha256": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca",
+      "acceptanceField": "completeD29"
     },
     {
       "id": "F02",

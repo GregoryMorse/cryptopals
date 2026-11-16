@@ -14,9 +14,9 @@ A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
 The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the
-remaining challenge work into 28 ordered execution rounds inside these
+remaining challenge work into 27 ordered execution rounds inside these
 seven acceptance gates. Every challenge 55-66 has a dedicated round.
-F00 is checked; start F01 with public-state hash-extension construction.
+Next substantive round: F02. Checked components retain their own receipts.
 
 ## Fixed operating rules
 
@@ -146,7 +146,7 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**D1 (pending):** R10.4e.2/D1: D25 is checked. Execute F01 public-state extension search and F02 callback timing/whole-noise composition, then accept 25-32 and continue the complete finish rounds in order.
+**D1 (pending):** R10.4e.2/D1: D25 and D29 are checked. Execute F02 callback-only public-length timing, full noisy rejection/score union and all eight 25-32 rows; then continue the finish rounds in order.
 
 **D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
@@ -169,7 +169,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Allowance including named repair:** 3–6 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
@@ -226,7 +226,8 @@ Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET4_ENTRY_WORK.md
 
 1. **checked:** Prove callback-only full chunked CTR edit recovery and same-position changes, then two deterministic IV=key leak attempts with complete readout and finite query caps.
    Evidence: [docs/benchmarks/challenge-set4-d25-entry-math-proofs.json](benchmarks/challenge-set4-d25-entry-math-proofs.json).
-2. **pending:** Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess.
+2. **checked:** Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess.
+   Evidence: [docs/benchmarks/challenge-set4-d29-entry-math-proofs.json](benchmarks/challenge-set4-d29-entry-math-proofs.json).
 3. **pending:** Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows.
 
 **Repair validation:** All new sources and exact literal names/standard axioms pass; each complete entry has the actual admitted domain, finite cap and full returned-result/failure theorem. Preserve conditional noise and native boundaries.

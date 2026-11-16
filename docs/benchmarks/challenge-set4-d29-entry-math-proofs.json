@@ -1,0 +1,641 @@
+{
+  "recordedAtUtc": "2026-11-16T13:51:52.466270+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.MerkleDamgard.glue_length",
+    "Cryptopals.MerkleDamgard.glue_length_bounds",
+    "Cryptopals.MerkleDamgard.padded_length_aligned",
+    "Cryptopals.MerkleDamgard.padding_starts_with_marker",
+    "Cryptopals.MerkleDamgard.boundary_55",
+    "Cryptopals.MerkleDamgard.boundary_56",
+    "Cryptopals.MerkleDamgard.sha1_length_abc",
+    "Cryptopals.MerkleDamgard.md4_length_abc",
+    "Cryptopals.MerkleDamgard.continue_blocks",
+    "Cryptopals.MerkleDamgard.length_extension",
+    "Cryptopals.MerkleDamgard.words_big_endian",
+    "Cryptopals.MerkleDamgard.words_little_endian",
+    "Cryptopals.MerkleDamgard.blocks_append_aligned",
+    "Cryptopals.MerkleDamgard.continuation_bytes",
+    "Cryptopals.MerkleDamgard.forged_bytes_continue",
+    "Cryptopals.SHA1.expansion_length",
+    "Cryptopals.SHA1.continuation",
+    "Cryptopals.SHA1.prefix_mac_definition",
+    "Cryptopals.SHA1.abc_known_answer",
+    "Cryptopals.SHA1.keyed_tamper_changes_tag",
+    "Cryptopals.SHA1Extension.forgery_equation",
+    "Cryptopals.SHA1Extension.successful_guess_included",
+    "Cryptopals.SHA1Extension.returned_forgery_accepted",
+    "Cryptopals.SHA1Extension.guessed_prefix_alignment",
+    "Cryptopals.SHA1Extension.actual_prefix_mac_extension",
+    "Cryptopals.MD4.continuation",
+    "Cryptopals.MD4.forgery_equation",
+    "Cryptopals.MD4.guessed_prefix_alignment",
+    "Cryptopals.MD4.actual_prefix_mac_extension",
+    "Cryptopals.MD4.abc_known_answer",
+    "Cryptopals.MD4.keyed_tamper_changes_tag",
+    "Cryptopals.LengthExtensionEntry.choose_sound",
+    "Cryptopals.LengthExtensionEntry.choose_complete",
+    "Cryptopals.LengthExtensionEntry.choose_none_iff",
+    "Cryptopals.LengthExtensionEntry.finite_query_cap",
+    "Cryptopals.LengthExtensionEntry.returned_candidate_constructed",
+    "Cryptopals.LengthExtensionEntry.in_range_accepted_search_returns",
+    "Cryptopals.LengthExtensionEntry.search_query_cap",
+    "Cryptopals.LengthExtensionEntry.payload_bounds",
+    "Cryptopals.LengthExtensionEntry.payload_is_new",
+    "Cryptopals.LengthExtensionEntry.guessed_processed_alignment",
+    "Cryptopals.LengthExtensionEntry.continuation_work_cap",
+    "Cryptopals.LengthExtensionEntry.total_continuation_work_cap",
+    "Cryptopals.LengthExtensionEntry.sha1_true_length_tag",
+    "Cryptopals.LengthExtensionEntry.md4_true_length_tag",
+    "Cryptopals.LengthExtensionEntry.sha1_complete",
+    "Cryptopals.LengthExtensionEntry.md4_complete",
+    "Cryptopals.LengthExtensionEntry.sha1_returned_full_result",
+    "Cryptopals.LengthExtensionEntry.md4_returned_full_result",
+    "Cryptopals.LengthExtensionEntry.sha1_finite_queries",
+    "Cryptopals.LengthExtensionEntry.md4_finite_queries"
+  ],
+  "checkedExactNames": 51,
+  "newProofNames": [
+    "Cryptopals.LengthExtensionEntry.choose_sound",
+    "Cryptopals.LengthExtensionEntry.choose_complete",
+    "Cryptopals.LengthExtensionEntry.choose_none_iff",
+    "Cryptopals.LengthExtensionEntry.finite_query_cap",
+    "Cryptopals.LengthExtensionEntry.returned_candidate_constructed",
+    "Cryptopals.LengthExtensionEntry.in_range_accepted_search_returns",
+    "Cryptopals.LengthExtensionEntry.search_query_cap",
+    "Cryptopals.LengthExtensionEntry.payload_bounds",
+    "Cryptopals.LengthExtensionEntry.payload_is_new",
+    "Cryptopals.LengthExtensionEntry.guessed_processed_alignment",
+    "Cryptopals.LengthExtensionEntry.continuation_work_cap",
+    "Cryptopals.LengthExtensionEntry.total_continuation_work_cap",
+    "Cryptopals.LengthExtensionEntry.sha1_true_length_tag",
+    "Cryptopals.LengthExtensionEntry.md4_true_length_tag",
+    "Cryptopals.LengthExtensionEntry.sha1_complete",
+    "Cryptopals.LengthExtensionEntry.md4_complete",
+    "Cryptopals.LengthExtensionEntry.sha1_returned_full_result",
+    "Cryptopals.LengthExtensionEntry.md4_returned_full_result",
+    "Cryptopals.LengthExtensionEntry.sha1_finite_queries",
+    "Cryptopals.LengthExtensionEntry.md4_finite_queries"
+  ],
+  "newProofDeclarations": 20,
+  "sourceSha256": {
+    "lean/LengthExtensionEntry.lean": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+    "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/AuditSet4EntryD29.lean": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8"
+  },
+  "sourceChecks": {
+    "LengthExtensionEntry": {
+      "module": "LengthExtensionEntry",
+      "exitCode": 0,
+      "compilerSeconds": 1.212,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/LengthExtensionEntry.lean": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+        "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+        "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+        "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2"
+      },
+      "importGraph": {
+        "LengthExtensionEntry": [
+          "Solution4_29",
+          "Solution4_30"
+        ],
+        "Solution4_29": [
+          "Solution4_28",
+          "FiniteSearch"
+        ],
+        "Solution4_28": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "FiniteSearch": [
+          "Std"
+        ],
+        "Solution4_30": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_28.olean": "7fce6df9c4cca7c60844c73b9f33ddc830dc6c3769145a9c31b78af3270ab625",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/FiniteSearch.olean": "70d1fa2b1fed06687bef9e5ff75e1d46b7292c912bb20401a9f6286c0d6b86ad",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_29.olean": "8b045a77e05dbe3c6657a1e8a67220fc19e885e2359c266d4e53f5bff56ab7fe",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_30.olean": "2e62b75ea1bfa50798870f8d4495234ddb55946054fb14c7aad022fa64300b25"
+      },
+      "setupSha256": "5624db0ce9dec084a3941abea4ea0ca46d32a50c4a03c3f791f446ee9496bc86",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\LengthExtensionEntry.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set4-source\\LengthExtensionEntry.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set4-source\\artifacts\\LengthExtensionEntry.olean"
+      ]
+    },
+    "AuditSet4EntryD29": {
+      "module": "AuditSet4EntryD29",
+      "exitCode": 0,
+      "compilerSeconds": 1.233,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditSet4EntryD29.lean": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+        "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+        "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "lean/LengthExtensionEntry.lean": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7"
+      },
+      "importGraph": {
+        "AuditSet4EntryD29": [
+          "MerkleDamgard",
+          "Solution4_28",
+          "Solution4_29",
+          "Solution4_30",
+          "LengthExtensionEntry"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution4_28": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "Solution4_29": [
+          "Solution4_28",
+          "FiniteSearch"
+        ],
+        "FiniteSearch": [
+          "Std"
+        ],
+        "Solution4_30": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "LengthExtensionEntry": [
+          "Solution4_29",
+          "Solution4_30"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_28.olean": "7fce6df9c4cca7c60844c73b9f33ddc830dc6c3769145a9c31b78af3270ab625",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/FiniteSearch.olean": "70d1fa2b1fed06687bef9e5ff75e1d46b7292c912bb20401a9f6286c0d6b86ad",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_29.olean": "8b045a77e05dbe3c6657a1e8a67220fc19e885e2359c266d4e53f5bff56ab7fe",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution4_30.olean": "2e62b75ea1bfa50798870f8d4495234ddb55946054fb14c7aad022fa64300b25",
+        "outputs/research/mathematics/challenge-set4-source/artifacts/LengthExtensionEntry.olean": "6afe7adbf9d959d7504aa1e9853054b188471707a5c86c215cb2169288e3f702"
+      },
+      "setupSha256": "11e8a51f1a8658f3fa9db62c4edcf0e9c57a8dc4dcfe5f5aaf73233154d229af",
+      "diagnosticLines": 51,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditSet4EntryD29.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set4-source\\AuditSet4EntryD29.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set4-source\\artifacts\\AuditSet4EntryD29.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "LengthExtensionEntry": {
+      "module": "LengthExtensionEntry",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 872.762,
+      "peakProcessMemoryMiB": 819.965
+    },
+    "AuditSet4EntryD29": {
+      "module": "AuditSet4EntryD29",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 844.535,
+      "peakProcessMemoryMiB": 792.898
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/challenge-set4-source/LengthExtensionEntry.json": "ba723620701cd89571e4d8dc7d2d22c66844f92742742441052bae15c0a9421b",
+    "outputs/research/mathematics/challenge-set4-source/LengthExtensionEntry.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-set4-source/LengthExtensionEntry.lean.txt": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+    "outputs/research/mathematics/challenge-set4-source/LengthExtensionEntry-windows-memory-2048.json": "441954b836a0096650df2bb7ed7701e2411515a3e4c744118d4457e08069ccc2",
+    "outputs/research/mathematics/challenge-set4-source/AuditSet4EntryD29.json": "092e9f408a74458f45dd68880041b1e7b24743fb6dddb87c12e4c61bb29e36ae",
+    "outputs/research/mathematics/challenge-set4-source/AuditSet4EntryD29.log": "bb40f9da28b1904d7dae948c509227a2f4f86c270cb3d74b51c415f6e64b2cef",
+    "outputs/research/mathematics/challenge-set4-source/AuditSet4EntryD29.lean.txt": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8",
+    "outputs/research/mathematics/challenge-set4-source/AuditSet4EntryD29-windows-memory-2048.json": "8590507783888982a992c1863b43aad9658e98060a874ef99478f4c62929df31"
+  },
+  "reusedExactSourceChecks": {
+    "MerkleDamgard": {
+      "module": "MerkleDamgard",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.185,
+      "sourceSha256": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_28": {
+      "module": "Solution4_28",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 4.677,
+      "sourceSha256": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_29": {
+      "module": "Solution4_29",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.071,
+      "sourceSha256": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_30": {
+      "module": "Solution4_30",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.826,
+      "sourceSha256": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    }
+  },
+  "reusedSourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MerkleDamgard.json": "a53111c3443f73483aa5c8a71623609955d17728465c695cea840413c3ebe591",
+    "outputs/research/mathematics/paper-p1-p15-source/MerkleDamgard.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_28.json": "6ebc0ea591f291665f2cf6a8b23c86432ff7b87844c7f0cc47c3afa10cbf6e7e",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_28.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_29.json": "110012956eed75ab35cb043f5b6ca98d23aa4fbd748d667b6d9fc9740e8298c3",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_29.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_30.json": "417b7c23775e41538b086d00ab31a3f33b1b5189d6a6994e43531a815961a64c",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_30.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "reusedModulesWithoutStandaloneWindowsRecord": [
+    "MerkleDamgard",
+    "Solution4_28",
+    "Solution4_29",
+    "Solution4_30"
+  ],
+  "priorReceiptSha256": {
+    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
+    "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-2f6cf351f51a-1p214.json": "7055120a130341bfbd51b446e119598265083b9d42640765b4d24c3ae6847bb1",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-2f6cf351f51a-1p214.lean.txt": "2f6cf351f51a60e5b6edc67d6b31248d0dc15073021a70470365de354bdd2305",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-2f6cf351f51a-1p214.log": "57649268c603caf0c0a2cb8df9021f69f641c5dcf416f9cd3c765611c9b176bd",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-2f6cf351f51a-5624db0ce9de-internal-2048-windows-memory-2048.json": "445c8008d7bf3765f49904d4105d5e644f237ec4beb101a6ca4488261628a525",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-4e5c4069202f-1p175.json": "0ce8bcffeab280a994a83ac5645b6e642aa72619d61ccd8b18087a7b7acd9d11",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-4e5c4069202f-1p175.lean.txt": "4e5c4069202f405eff4b21d7f96efa2edda0bebc35e63339da543e3ece17f45f",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-4e5c4069202f-1p175.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-a87b5708a933-22p496.json": "a01a92003e0178c06c6fd5f3b7c66ce46e782bb74b55bb5a02b183a63caee32f",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-a87b5708a933-22p496.lean.txt": "a87b5708a933ed5d878377348833e88d1fa0b4b09b9cef01ae975037f64508b2",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-a87b5708a933-22p496.log": "75dc98ad559e8efb5f31b15d4c064b04c3f073dcaf5fcd6d089feaaf7e7db4c5",
+    "outputs/research/mathematics/challenge-set4-development/LengthExtensionEntry-a87b5708a933-5624db0ce9de-internal-2048-windows-memory-2048.json": "111a54ac32601e9f2a4d4b29351fa143eb8b0965636742cd92b74dea4559bc85"
+  },
+  "axiomDependencies": {
+    "Cryptopals.MerkleDamgard.glue_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.glue_length_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.padded_length_aligned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.padding_starts_with_marker": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.boundary_55": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.boundary_56": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.sha1_length_abc": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.md4_length_abc": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.continue_blocks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.length_extension": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.words_big_endian": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.words_little_endian": [
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.blocks_append_aligned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.continuation_bytes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MerkleDamgard.forged_bytes_continue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1.expansion_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1.continuation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1.prefix_mac_definition": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1.abc_known_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1.keyed_tamper_changes_tag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.forgery_equation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.successful_guess_included": [
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.returned_forgery_accepted": [
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.guessed_prefix_alignment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.actual_prefix_mac_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.continuation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.forgery_equation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.guessed_prefix_alignment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.actual_prefix_mac_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.abc_known_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4.keyed_tamper_changes_tag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.choose_sound": [
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.choose_complete": [
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.choose_none_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.finite_query_cap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.returned_candidate_constructed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.in_range_accepted_search_returns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.search_query_cap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.payload_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.payload_is_new": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.guessed_processed_alignment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.continuation_work_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.total_continuation_work_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.sha1_true_length_tag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.md4_true_length_tag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.sha1_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.md4_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.sha1_returned_full_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.md4_returned_full_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.sha1_finite_queries": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LengthExtensionEntry.md4_finite_queries": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_challenge_set4_d29.py": "daaf7a80da04af7116927459bd54049fdf1751a0fcde8c688838b824c890aadf",
+    "outputs/research/mathematics/run_challenge_set4_d29_source.py": "cef7dadd49462a00332ba2feaa85a4febf33a83d669af133c86651e5116078a6",
+    "outputs/research/mathematics/run_challenge_set4_d29_with_os_cap.py": "3446cb1003e7b7eb02673ff08829b4f6e6184176c97180e325807d71e191f97a",
+    "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md": "104a48a383b067385c9638b8dc00fec9f0996babad088333c809ed83238a042c"
+  },
+  "completeD29": true,
+  "completePublicStateCandidateConstruction": true,
+  "inRangeTrueLengthSuccessDerived": true,
+  "everyReturnedCandidateAcceptedAndNew": true,
+  "uniqueGuessedLengthAssumed": false,
+  "finiteVerifierQueryCap": "guesses.length",
+  "continuationCompressionCap": "guesses.length * ((suffix.length + 72) / 64)",
+  "verifierPrivateWorkIncludedInCompressionCap": false,
+  "hashCollisionResistanceOrUnforgeabilityClaimed": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "completeS4R1": false,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nextTask": "R10.4e.2/D1/S4-R1/D31"
+}

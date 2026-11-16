@@ -11,6 +11,7 @@ TARGET = ROOT / 'docs/PURE_MATH_EXECUTION.md'
 
 def render() -> str:
     contracts = json.loads((ROOT / 'docs/benchmarks/pure-math-execution-contracts.json').read_text(encoding='utf8'))
+    finish = json.loads((ROOT / contracts['finishRoundSchedule']).read_text(encoding='utf8'))
     rows = contracts['workUnits']
     plan = (ROOT / contracts['plan']).read_text(encoding='utf8')
     titles = dict(re.findall(r'^### (R\d[^ ]*) [—–-] ([^\n]+)', plan, re.M))
@@ -32,9 +33,9 @@ def render() -> str:
         'A round ends at its accepted artifact and commit, not at a helper lemma,',
         'compiler call, short turn or context boundary. Continue consecutive rounds.', '',
         'The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the',
-        'remaining challenge work into 28 ordered execution rounds inside these',
+        f'remaining challenge work into {finish["remainingExecutionRounds"]} ordered execution rounds inside these',
         'seven acceptance gates. Every challenge 55-66 has a dedicated round.',
-        'F00 is checked; start F01 with public-state hash-extension construction.', '',
+        f'Next substantive round: {finish["nextRound"]}. Checked components retain their own receipts.', '',
         '## Fixed operating rules', '',
         '1. Read the current contract and its existing input anchors. Check the live-process',
         '   controller before compiling. Reuse accepted exact-source receipts; do not',

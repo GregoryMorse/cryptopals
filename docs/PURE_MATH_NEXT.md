@@ -1,20 +1,23 @@
 # Remaining pure mathematics
 
-**Next execution round: F01.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **28 pending execution rounds** inside the existing seven acceptance gates.
+**Next execution round: F02.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **27 pending execution rounds** inside the existing seven acceptance gates.
 It covers every remaining mathematical/release obligation, with a dedicated
 round for each challenge 55-66. Each card has a precise exit, dependencies,
 ordered actions, rejection checks, evidence and a commit/continuation rule.
 
 **S4-R1:** [D25 is checked](CHALLENGE_SET4_D25_ACCEPTANCE.md): 29 exact names,
 17 new theorems, largest final Job peak 887.473 MiB under 2048 MiB caps.
-Finish D29/F01 and D31/F02 before accepting the fourth ordered pass.
+[D29/F01 is also checked](CHALLENGE_SET4_D29_ACCEPTANCE.md): 51 names, 20 new
+theorems, complete public-state hash-extension construction/search and finite
+compression work. Its largest final Job peak is 872.762 MiB.
+Finish D31/F02 before accepting the fourth ordered pass.
 The [original 1.5-3-hour reserve](CHALLENGE_SET4_ENTRY_WORK.md) stays open
 until the complete joined source/name and eight-row disposition receipts pass.
 
 **Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
 42 remain.** Three of ten ordered passes are checked. S1/S2/S3 entry repairs
-are accepted; S4-R1 remains open after its checked D25 component. See the exact
+are accepted; S4-R1 remains open after its checked D25/D29 components. See the exact
 [Set 3 domains and token allocation](CHALLENGE_SET3_MATHEMATICS.md).
 
 The entry receipt union has 486 distinct names and 53 sources, including
@@ -49,8 +52,7 @@ scope expands. Reopen accepted theory only for precise contrary evidence.
 
 ## First concrete actions
 
-1. Execute F01's actual SHA-1/MD4 extension construction and finite search,
-   then F02's timing adapters and complete 25-32 acceptance. Reuse D25 and
+1. Execute F02's timing adapters and complete 25-32 acceptance. Reuse D25/D29 and
    the accepted 1-24 rows; inspect the remaining challenges in order. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

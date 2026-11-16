@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\LengthExtensionEntry.lean:44:35: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choose, accepted] at found
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LengthExtensionEntry.lean:75:11: error: Tactic `rfl` failed: No `[refl]` lemma registered for relation
+  LE.le
+
+Hint: Add the `[refl]` attribute to reflexivity lemmas for `LE.le` to use this tactic
+
+case nil
+Tag : Type
+verify : Forgery Tag → Bool
+⊢ queries verify [] ≤ queries verify []
+D:\Source\Repos\cryptopals\lean\LengthExtensionEntry.lean:77:106: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -1
+where
+ a := ↑rest.length
+ b := ↑(queries verify rest)
+ c := ↑(if false = true then 0 else queries verify rest)

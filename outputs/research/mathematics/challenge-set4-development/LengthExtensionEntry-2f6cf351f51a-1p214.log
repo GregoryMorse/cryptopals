@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\LengthExtensionEntry.lean:136:11: error: Type mismatch
+  Nat.le_refl 0
+has type
+  0 ≤ 0
+but is expected to have type
+  (List.map (continuationWork bigEndian message suffix) []).sum ≤ [].length * ((suffix.length + 72) / 64)

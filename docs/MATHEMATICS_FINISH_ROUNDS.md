@@ -1,12 +1,12 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-11-16. **28 execution rounds remain; next F01.**
+Updated 2026-11-16. **27 execution rounds remain; next F02.**
 
 This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.
 
-The 28 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 is a checked component, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.
+The 27 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 and F01 are checked components, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.
 
-F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build.
+F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build. F01 adds a fresh 51-name query including 20 new theorems; public-state construction, complete finite search and continuation compression work pass, with a largest final Job peak of 872.762 MiB.
 
 ## Execution and completion rules
 
@@ -30,7 +30,7 @@ Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give e
 | Round | Complete deliverable | Parent gate | State |
 | --- | --- | --- | --- |
 | [F00](#f00) | Complete finite stream/edit and two-observation leak mathematics (25-27) | R10.4e.2 | checked |
-| [F01](#f01) | Public-state hash-extension construction and complete finite search (28-30) | R10.4e.2 | pending |
+| [F01](#f01) | Public-state hash-extension construction and complete finite search (28-30) | R10.4e.2 | checked |
 | [F02](#f02) | Public-length timing models and accept all eight Set 4 rows (31-32) | R10.4e.2 | pending |
 | [F03](#f03) | Group exponentiation and manipulated-public-value mathematics (33-35) | R10.4e.2 | pending |
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | pending |
@@ -114,6 +114,8 @@ Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give e
 **Evidence:** `docs/benchmarks/challenge-set4-d29-entry-math-proofs.json`.
 
 **Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+
+**Accepted component:** docs/benchmarks/challenge-set4-d29-entry-math-proofs.json (`completeD29`).
 
 
 ## F02

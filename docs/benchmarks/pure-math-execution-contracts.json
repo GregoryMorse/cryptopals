@@ -105,7 +105,8 @@
         "docs/CHALLENGE_SET3_ENTRY_WORK.md",
         "docs/CHALLENGE_SET4_ENTRY_WORK.md",
         "docs/MATHEMATICS_FINISH_ROUNDS.md",
-        "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md"
+        "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md",
+        "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -489,8 +490,11 @@
                 },
                 {
                   "step": 2,
-                  "status": "pending",
-                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess."
+                  "status": "checked",
+                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess.",
+                  "receipt": "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json",
+                  "receiptSha256": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca",
+                  "acceptanceField": "completeD29"
                 },
                 {
                   "step": 3,
@@ -514,7 +518,8 @@
                     0.3,
                     0.6
                   ],
-                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess."
+                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess.",
+                  "status": "checked"
                 },
                 {
                   "id": "D31",
@@ -1665,7 +1670,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: retain first 24 dispositions and checked D25. Execute F01/D29 and F02/D31, then all ordered finish rounds through 66 and mathematical release.",
+  "currentInternalTaskContract": "R10.4e.2/D1: preserve checked first 24 dispositions, D25 and D29. Execute F02/D31 public-length timing and whole-noise composition, then the remaining finish rounds in order.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1702,7 +1707,8 @@
     "docs/benchmarks/paper-scope-p37-p41.json",
     "docs/benchmarks/p41-recovery-budget-math-proofs.json",
     "docs/benchmarks/paper-scope-all-43.json",
-    "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json"
+    "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json",
+    "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1713,7 +1719,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: D25 is checked. Execute F01 public-state extension search and F02 callback timing/whole-noise composition, then accept 25-32 and continue the complete finish rounds in order."
+      "action": "R10.4e.2/D1: D25 and D29 are checked. Execute F02 callback-only public-length timing, full noisy rejection/score union and all eight 25-32 rows; then continue the finish rounds in order."
     },
     {
       "id": "D2",

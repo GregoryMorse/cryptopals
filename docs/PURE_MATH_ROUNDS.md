@@ -1,14 +1,17 @@
 # Remaining mathematics: execution rounds
 
-**Full executable finish plan:** [28 pending substantive rounds](MATHEMATICS_FINISH_ROUNDS.md),
-inside the seven acceptance gates and twenty parent units below. Start F01.
+**Full executable finish plan:** [27 pending substantive rounds](MATHEMATICS_FINISH_ROUNDS.md),
+inside the seven acceptance gates and twenty parent units below. Start F02.
 Each challenge 55-66 has its own round with exact mathematical checks.
 
 **S4-R1 component checked:** [D25](CHALLENGE_SET4_D25_ACCEPTANCE.md) proves
 complete chunked stream recovery, full same-position changes and deterministic
 two-observation key recovery. All 29 queried names pass; 17 new theorems,
-2048 MiB internal/Job limits, largest final peak 887.473 MiB. D29/F01 and
-D31/F02 remain; the [1.5-3-hour S4 reserve](CHALLENGE_SET4_ENTRY_WORK.md)
+2048 MiB internal/Job limits, largest final peak 887.473 MiB.
+[D29/F01 is checked](CHALLENGE_SET4_D29_ACCEPTANCE.md): 51 names, 20 new
+theorems, actual public-state construction/search and finite compression
+work, with largest final Job peak 872.762 MiB. D31/F02 remains;
+the [1.5-3-hour S4 reserve](CHALLENGE_SET4_ENTRY_WORK.md)
 stays open until complete Set 4 acceptance. Ordered accepted rows remain 1-24.
 
 Updated 2026-11-16 after **first-24 mathematical disposition acceptance**.

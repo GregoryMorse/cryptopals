@@ -3,8 +3,10 @@
 **D25 checked.** [The complete stream/leak component](CHALLENGE_SET4_D25_ACCEPTANCE.md)
 has 29 queried names, 17 new theorems and six fresh source checks under
 2048 MiB internal/Job caps (largest final Job peak 887.473 MiB).
-The [full finish plan](MATHEMATICS_FINISH_ROUNDS.md) continues at F01/D29,
-then F02/D31. Set 4 acceptance and this reserve remain open.
+[D29/F01 is checked](CHALLENGE_SET4_D29_ACCEPTANCE.md): 51 queried names,
+20 new theorems, public-state SHA-1/MD4 candidate construction, full finite
+search and compression-work bounds. The [full finish plan](MATHEMATICS_FINISH_ROUNDS.md)
+continues at F02/D31. Set 4 acceptance and this reserve remain open.
 
 The ordered frontier is Challenge 25. The accepted P4/P5 source checks
 already cover concrete SHA-1/MD4 continuation, HMAC, complete timing scans,

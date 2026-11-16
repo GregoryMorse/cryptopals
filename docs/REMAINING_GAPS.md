@@ -3,7 +3,7 @@
 ## Current finish campaign - 2026-11-16
 
 [The full mathematical finish plan](MATHEMATICS_FINISH_ROUNDS.md) now has
-**28 pending substantive execution rounds**, nested within seven acceptance
+**27 pending substantive execution rounds**, nested within seven acceptance
 gates and twenty parent units. It covers every remaining challenge/domain/
 failure/work review and final release, with a dedicated round for each of
 55-66. Cards define exact exits, dependencies, actions, rejection checks,
@@ -12,7 +12,9 @@ evidence and commits; planning accepts no pending mathematical obligation.
 [D25 is checked](CHALLENGE_SET4_D25_ACCEPTANCE.md): 29 queried theorem names,
 17 new proofs, complete chunked stream recovery, full same-position changes
 and derived two-observation key recovery. All six checks use 2048 MiB caps;
-largest final Job peak 887.473 MiB. Next F01/D29, then F02/D31 and full Set 4
+largest final Job peak 887.473 MiB. [D29/F01 is checked](CHALLENGE_SET4_D29_ACCEPTANCE.md), adding 20 new
+theorems in a 51-name query, including actual candidate construction, full
+finite search and continuation-work bounds. Next F02/D31 and full Set 4
 acceptance. Ordered accepted challenge rows remain **1-24; 42 remain**.
 The S4 reserve remains open; the parent allowance is **6.5-13 focused hours
 plus build waits**, conditional on reuse and low confidence. New required
