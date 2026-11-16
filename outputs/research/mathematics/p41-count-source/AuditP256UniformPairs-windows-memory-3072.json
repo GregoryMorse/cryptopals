@@ -1,0 +1,8 @@
+{
+  "module": "AuditP256UniformPairs",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2254.762,
+  "peakProcessMemoryMiB": 2207.207
+}

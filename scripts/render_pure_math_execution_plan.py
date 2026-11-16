@@ -147,6 +147,14 @@ def render() -> str:
             f'Detailed packets: [{affine["worksheet"]}]({affine["worksheet"].removeprefix("docs/")}).',
             f'Remaining focused allowance: {affine["focusedHours"][0]}–{affine["focusedHours"][1]} hours; already included above.', '',
         ])
+    operands = rows[0].get('uniformOperandRepair')
+    if operands:
+        lines.extend([
+            '## Required primitive-operand counting repair', '',
+            f'**{operands["id"]} ({operands["status"]}):** {operands["statement"]}', '',
+            f'Detailed packets: [{operands["worksheet"]}]({operands["worksheet"].removeprefix("docs/")}).',
+            f'Remaining reserve: {operands["focusedHours"][0]}–{operands["focusedHours"][1]} focused hours, included above.', '',
+        ])
     for round_id in contracts['roundOrder']:
         lines.extend([f'### {round_id} — {titles[round_id]}', ''])
         gate = next(gate for gate in contracts['completionCampaign']['rounds'] if gate['round'] == round_id)

@@ -99,7 +99,8 @@
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md",
-        "docs/MATHEMATICAL_GAPS.md"
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/P41_PAPER_SCOPE_WORK.md"
       ],
       "requiredStatements": [
         "Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.",
@@ -130,7 +131,33 @@
         }
       ],
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics."
+      "finishTarget": "For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics.",
+      "baseFocusedHours": [
+        0.25,
+        0.75
+      ],
+      "uniformOperandRepair": {
+        "id": "P41-C1",
+        "status": "checked",
+        "worksheet": "docs/P256_UNIFORM_PAIR_COUNT_WORK.md",
+        "focusedHours": [
+          0,
+          0
+        ],
+        "initialFocusedHours": [
+          0.25,
+          0.5
+        ],
+        "packets": [
+          "P41-C1.1",
+          "P41-C1.2",
+          "P41-C1.3"
+        ],
+        "plannedEvidence": "docs/benchmarks/p256-uniform-pair-proofs.json",
+        "statement": "Derive the exact joint count for independent uniform canonical primitive operands from the existing per-second-operand interval cardinalities, including the truncated boundary; prove its rational correction and rigorous probability bracket without enumerating the field or asserting a point-operation distribution or recovery hazard.",
+        "receiptSha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
+        "acceptanceField": "completeP41C1"
+      }
     },
     {
       "task": "R10.4d.3",
@@ -1126,8 +1153,8 @@
     "docs/benchmarks/paper-scope-p37-p39.json": "2f1d0ba02af6d60e10fadba780e24cec4afbad28a9329c325196caac4e668e1b"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4d.2/P1",
-  "currentInternalTaskContract": "R10.4d.2/P1: map exact P40 square-free/cached DDF/source EDF, finite trace fallback, multiplicities, zero/constants and reconstruction. Reuse the complete M07 source/probability-free completion receipt; then check Rabin and required P41 arithmetic.",
+  "currentInternalTask": "R10.4d.2/P3",
+  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a and the seventeen-name P41-C1 exact primitive count are accepted. Map the remaining P41 arithmetic, signed-window/coefficient and negative-observation/prefix/readout mathematics to exact source/name evidence; do not turn a primitive uniform-pair count or benchmark into an actual point-search law.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1169,18 +1196,29 @@
   "currentUnitSubsteps": [
     {
       "id": "P1",
-      "status": "pending",
-      "action": "Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt."
+      "status": "checked",
+      "action": "Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt.",
+      "receipt": "docs/benchmarks/paper-scope-p40-p40a.json",
+      "receiptSha256": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+      "acceptanceField": "completeP1"
     },
     {
       "id": "P2",
-      "status": "pending",
-      "action": "Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard."
+      "status": "checked",
+      "action": "Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.",
+      "receipt": "docs/benchmarks/paper-scope-p40-p40a.json",
+      "receiptSha256": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+      "acceptanceField": "completeP2"
     },
     {
       "id": "P3",
       "status": "pending",
-      "action": "Map P41 mathematical coefficient/limb/flag and fault-point traces, negative observations, prefix completeness and exact finite readout; repair a required missing mathematical composition while leaving native fault/oracle meaning explicit."
+      "action": "Reuse the accepted seventeen-name exact primitive-pair count and its rational boundary correction; map remaining P41 coefficient/limb/flag and point-formula traces, signed windows, negative observations, complete prefixes and mathematical readout. Repair an evidenced missing mathematical composition while keeping actual fault observation and search-density laws explicit.",
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
+        "sha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
+        "acceptanceField": "completeP41C1"
+      }
     }
   ],
   "executionPolicy": {
@@ -2387,7 +2425,7 @@
     "acceptsAnyProofGate": false,
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
-    "currentTask": "R10.4d.2/P1",
+    "currentTask": "R10.4d.2/P3",
     "objective": "Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
@@ -2574,7 +2612,12 @@
           "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md",
           "docs/benchmarks/complete-polynomial-proofs.json"
         ],
-        "acceptance": "Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound."
+        "acceptance": "Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound.",
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/paper-scope-p40-p40a.json",
+          "sha256": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+          "acceptanceField": "completeP2"
+        }
       },
       {
         "id": "fault-arithmetic",
@@ -2729,5 +2772,6 @@
         "scopeClarificationReceiptSha256": "89005f69c64e8a4bade61f2ec138010969705d03d8d3b4ee032b086c019fcd96"
       }
     ]
-  }
+  },
+  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md"
 }

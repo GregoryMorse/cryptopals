@@ -64,7 +64,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "b09ea44c6e8c78aa740a7aaa5208047aefe73267480a1b4972a530684839cdd7",
+  "planSha256": "c8cd8679b6e141e845c1002e51e23a3118c63aaef40af781312cc0bce69fd2c1",
   "completedRounds": [
     "R0",
     "R1",
@@ -91,10 +91,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/paper-scope-p37-p39.json",
+  "currentReceipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/GCM_PAPER_SCOPE_WORK.md",
+  "currentProofMap": "docs/P256_UNIFORM_PAIR_COUNT_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -466,7 +466,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4d.2/P1: reuse the accepted P37-P39 21-bundle/801-name scope and exact 127-source closure. Map P40 actual square-free/DDF/EDF/fallback/multiplicity/reconstruction, then both Rabin directions and P41 fault arithmetic; retain zero/constants, inseparability and all finite completion domains.",
+  "nextConcreteAction": "R10.4d.2/P3/legacy-name-inventory: follow docs/P41_PAPER_SCOPE_WORK.md. Inventory missing literal-name/source evidence for FaultOracle/Fault66 and P256 carry/assembly/Booth/propagation, reuse accepted raw/group arithmetic, then audit the successful indexedRecover premise in scanned_prefix_source_bounded_log_exact against a complete partial/no-prefix controller or explicit bounded repair. No native protocol execution.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -497,7 +497,7 @@
     4.25,
     8.5
   ],
-  "forecastScope": "4.25-8.5 focused hours conditional on accepted proof reuse; retired R10.4d.1 base allowance, all completed proof reserves zero, low confidence and separate build waits.",
+  "forecastScope": "4.25-8.5 focused hours conditional on exact-hash proof reuse, completed P41-C1 reserve retired; low confidence and build waits separate.",
   "priorComponentAxiomQuerySeconds": 418.245,
   "sourceCheckScope": "Partial R10.1 control/producer component: 137 source-specific conversions and 24 dependency/context/raw-power/width bridge endpoints, all in a fresh 161-name standard-axiom query. Eight source modules checked without diagnostics. Prior 88-name component/prerequisites reused by exact hash; no full R10.1 or combined release source build.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
@@ -1458,7 +1458,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4d.2: P37-P39 accepted with 21 bundles and 801 exact mapped names; five missing legacy sources and a 155-name fresh query pass. Retire the first unit allowance; eight rounds, 23 pending units and 69 primary actions remain.",
+  "planRevision": "R10.4d.2: P1/P2 accepted, P41-C1 all seventeen source/name/axiom checks pass. Exact finite count and rational correction use no field enumeration; retire its 0.25-0.5-hour reserve. Eight rounds, 23 units and 69 primary actions remain.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2863,8 +2863,8 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "b7497671dbc2206db4df0ffeff56a2510ed26f1dce38b2a515f4423fe35757bb",
-  "currentMathematicalSubstep": "R10.4d.2/P1",
+  "executionContractsSha256": "e43a16e18fee6c9597ff1557f6bf1db40985cadca15dd5fb99a700ff5217c661",
+  "currentMathematicalSubstep": "R10.4d.2/P3",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
   "actualGeneratedSolverProcessRefinementProved": true,
@@ -2882,7 +2882,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "R10.4d.2/P1",
+  "nextInternalMathematicalTask": "R10.4d.2/P3",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2898,7 +2898,7 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4d.2/P1",
+  "nextInternalTask": "R10.4d.2/P3",
   "currentMathematicalNextContract": "docs/PROJECTIVE_PARITY_WORK.md",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
@@ -3179,7 +3179,10 @@
       "MD4Paper124Collision55": "d0e01dabb4dd62416157c9324360792909b139d2c2372e11998976540f8d9583"
     }
   },
-  "currentUnitCheckedSubsteps": [],
+  "currentUnitCheckedSubsteps": [
+    "P1",
+    "P2"
+  ],
   "currentMD4Paper124Receipt": "docs/benchmarks/md4-paper124-source-checkpoint.json",
   "currentMD4Paper124CheckedNames": 239,
   "currentMD4CheckedReceiptUnionNames": 2817,
@@ -7345,7 +7348,7 @@
   "currentRequiredRepairRound": null,
   "completeR104c2": true,
   "currentGoalTurnNewTheoremDeclarations": 16,
-  "currentDetailedMathematicalAction": "R10.4d.2/P1/factorization-result-map",
+  "currentDetailedMathematicalAction": "R10.4d.2/P3/legacy-name-inventory",
   "currentProjectiveParityLastSourceCheck": {
     "module": "AuditProjectiveParity",
     "exitCode": 0,
@@ -19392,5 +19395,78 @@
       "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-scope-source\\artifacts\\AuditGCMPaperScope.olean"
     ]
   },
-  "completeR104d1": true
+  "completeR104d1": true,
+  "currentUniformOperandRepair": {
+    "id": "P41-C1",
+    "status": "checked",
+    "worksheet": "docs/P256_UNIFORM_PAIR_COUNT_WORK.md",
+    "focusedHours": [
+      0,
+      0
+    ],
+    "initialFocusedHours": [
+      0.25,
+      0.5
+    ],
+    "packets": [
+      "P41-C1.1",
+      "P41-C1.2",
+      "P41-C1.3"
+    ],
+    "plannedEvidence": "docs/benchmarks/p256-uniform-pair-proofs.json",
+    "statement": "Derive the exact joint count for independent uniform canonical primitive operands from the existing per-second-operand interval cardinalities, including the truncated boundary; prove its rational correction and rigorous probability bracket without enumerating the field or asserting a point-operation distribution or recovery hazard.",
+    "receiptSha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
+    "acceptanceField": "completeP41C1"
+  },
+  "currentP41CountLastSourceCheck": {
+    "module": "AuditP256UniformPairs",
+    "exitCode": 0,
+    "compilerSeconds": 10.654,
+    "memoryCapMiB": 2048,
+    "sourceSha256": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+    "sourceStableDuringCompilation": true,
+    "projectDependencySha256": {
+      "lean/AuditP256UniformPairs.lean": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+      "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+      "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+    },
+    "importGraph": {
+      "AuditP256UniformPairs": [
+        "P256UniformPairs"
+      ],
+      "P256UniformPairs": [
+        "P256CarryFault",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "P256CarryFault": [
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Order.Interval.Finset.Nat",
+        "Mathlib.Algebra.BigOperators.Intervals",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ]
+    },
+    "importedArtifactSha256": {
+      "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+      "outputs/research/mathematics/p41-count-source/artifacts/P256UniformPairs.olean": "d82b2e910eafc60d81ab08f4ca736a933fdc9bc90566bb35aa413c74dddf7c69",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+    },
+    "setupSha256": "3e7f08d3bc93b4b9699aa933c7b70a9ecc6b64f7fdb9d9331f400ea76c10a1d4",
+    "diagnosticLines": 19,
+    "command": [
+      "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+      "-M",
+      "2048",
+      "-D",
+      "exponentiation.threshold=2048",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditP256UniformPairs.lean",
+      "--setup",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\AuditP256UniformPairs.setup.json",
+      "-o",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\AuditP256UniformPairs.olean"
+    ]
+  },
+  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md"
 }

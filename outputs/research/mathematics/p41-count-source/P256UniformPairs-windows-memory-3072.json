@@ -1,0 +1,8 @@
+{
+  "module": "P256UniformPairs",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2280.578,
+  "peakProcessMemoryMiB": 2234.332
+}

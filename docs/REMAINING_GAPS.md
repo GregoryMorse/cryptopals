@@ -8,9 +8,15 @@ closure. Five missing legacy source checks and a fresh 155-name query pass
 with standard axioms only. The earlier thirteen-paper group/curve/lattice
 scope and complete GCM controller/affine repairs remain accepted.
 
-**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
-multiplicities and reconstruction, then both Rabin directions and required
-P41 fault arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
+P40/P40a are also accepted: eleven bundles and 387 checked names cover
+complete deterministic factorization and both Rabin directions. P41-C1
+adds seventeen new checked declarations for the exact uniform primitive
+pair count and rational correction, without field enumeration. Its proof
+reserve is retired; actual point/search laws remain separate.
+
+**Next: R10.4d.2/P3**, remaining P41 arithmetic, signed-window, negative
+observations and complete prefix/readout scope in the
+[precise worksheet](P41_PAPER_SCOPE_WORK.md). The [round plan](PURE_MATH_ROUNDS.md) and
 [detailed instructions](PURE_MATH_EXECUTION.md) cover **8 acceptance rounds,
 23 pending units and 69 ordered actions**, from 34 registered units with
 eleven checked. The low-confidence reuse allowance is **4.25-8.5 focused

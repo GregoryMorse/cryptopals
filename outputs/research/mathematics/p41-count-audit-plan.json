@@ -1,0 +1,42 @@
+{
+  "scope": "pure-mathematics",
+  "modules": [
+    "P256UniformPairs"
+  ],
+  "auditModule": "AuditP256UniformPairs",
+  "theoremNames": [
+    "Cryptopals.P256UniformPairs.initial_indicator_sum",
+    "Cryptopals.P256UniformPairs.count_step",
+    "Cryptopals.P256UniformPairs.count_identity",
+    "Cryptopals.P256UniformPairs.uniform_count_eq",
+    "Cryptopals.P256UniformPairs.uniform_count_identity",
+    "Cryptopals.P256UniformPairs.event_mem",
+    "Cryptopals.P256UniformPairs.event_card",
+    "Cryptopals.P256UniformPairs.total_pairs",
+    "Cryptopals.P256UniformPairs.count_unique",
+    "Cryptopals.P256UniformPairs.certified_count_identity",
+    "Cryptopals.P256UniformPairs.uniform_count_certified",
+    "Cryptopals.P256UniformPairs.ratio_identity",
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_exact",
+    "Cryptopals.P256UniformPairs.uniform_pair_count_lower",
+    "Cryptopals.P256UniformPairs.uniform_pair_count_strict_estimate",
+    "Cryptopals.P256UniformPairs.ratio_bounds",
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_bounds"
+  ],
+  "sourceSha256": {
+    "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+    "lean/AuditP256UniformPairs.lean": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f"
+  },
+  "baselineReceipts": [
+    "docs/benchmarks/mathematics-first-proofs.json"
+  ],
+  "worksheet": "docs/P256_UNIFORM_PAIR_COUNT_WORK.md",
+  "primaryReview": "outputs/research/mathematics/p41-primary-review.json",
+  "fullFieldEnumeration": false,
+  "newPointOperandDistributionLaw": false,
+  "completeGoal": false,
+  "windowsMemoryCapsMiB": {
+    "P256UniformPairs": 3072,
+    "AuditP256UniformPairs": 3072
+  }
+}

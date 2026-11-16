@@ -283,6 +283,20 @@ def check_execution_contracts(ids, pending, allowances):
         assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))
         assert [Decimal(str(v)) for v in rows[0]['focusedHours']] == [
             Decimal('0.25')+remaining[0],Decimal('0.75')+remaining[1]]
+    if pending[0] == 'R10.4d.2' and rows[0].get('uniformOperandRepair'):
+        repair = rows[0]['uniformOperandRepair']
+        assert repair['id'] == 'P41-C1' and (ROOT / repair['worksheet']).is_file()
+        assert len(repair['statement']) >= 160
+        assert repair['packets'] == ['P41-C1.1', 'P41-C1.2', 'P41-C1.3']
+        if repair['status'] == 'checked':
+            path = ROOT / repair['plannedEvidence']
+            assert sha256(path.read_bytes()).hexdigest() == repair['receiptSha256']
+            accepted = json.loads(path.read_text(encoding='utf8'))
+            assert accepted['passed'] and accepted['completeP41C1'] and not accepted['completeGoal']
+            assert repair['focusedHours'] == [0, 0]
+        else:
+            assert repair['status'] == 'pending' and repair['focusedHours'] == repair['initialFocusedHours']
+        assert [Decimal(str(rows[0]['baseFocusedHours'][i])) + Decimal(str(repair['focusedHours'][i])) for i in range(2)] == [Decimal(str(v)) for v in rows[0]['focusedHours']]
     if pending[0] == 'R10.4c.3' and rows[0].get('requiredMathematicalRepairs'):
         repair, = rows[0]['requiredMathematicalRepairs']
         assert repair['id'] == 'P36-R1' and (ROOT/repair['worksheet']).is_file()

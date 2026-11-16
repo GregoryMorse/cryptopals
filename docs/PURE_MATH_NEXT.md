@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current: R10.4d.2/P1, complete factorization and exceptional polynomials.**
+**Current: R10.4d.2/P3, remaining fault arithmetic and prefix/readout scope.**
 **8 acceptance rounds / 23 pending units / 69 ordered actions** remain,
 from 34 registered units with eleven checked. The [round plan](PURE_MATH_ROUNDS.md),
 [execution instructions](PURE_MATH_EXECUTION.md) and exact status/contracts agree.
@@ -30,10 +30,17 @@ and conditional on reuse. Completed R39 repair reserves and R10.4d.1's
 base allowance are retired. Quantify and reprice required new omissions;
 never hide required mathematics in a native handoff or scope exclusion.
 
+P1/P2 are accepted in [the 387-name map](FACTORIZATION_PAPER_SCOPE_WORK.md).
+[P41-C1](P256_UNIFORM_PAIR_COUNT_WORK.md) also passes seventeen new
+source/name/standard-axiom checks: exact joint count, finite event, concrete
+certificate and rational boundary correction, without field enumeration.
+Its reserve is retired. Continue the remaining P41 arithmetic and prefix
+scope; actual point/search laws remain separate.
+
 P1 maps actual square-free/cached DDF/source EDF, deterministic trace
 fallback, multiplicities and reconstruction, retaining zero/constants and
 inseparability. P2 maps both Rabin directions and every required prime
-divisor/remainder. P3 maps required P41 coefficient/limb/flag/fault traces,
+divisor/remainder. P3 follows the [precise P41 worksheet](P41_PAPER_SCOPE_WORK.md) for coefficient/limb/flag/fault traces,
 negative observations, complete prefixes and mathematical readout. Reuse
 accepted M07 and fault arithmetic; repair an evidenced missing composition.
 

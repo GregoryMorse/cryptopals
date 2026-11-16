@@ -1,0 +1,51 @@
+{
+  "module": "P256UniformPairs",
+  "exitCode": 0,
+  "compilerSeconds": 13.438,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+  },
+  "importGraph": {
+    "P256UniformPairs": [
+      "P256CarryFault",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "P256CarryFault": [
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean": "517e0a27a676e4b21666ace66318b8db5dc6963e9e16fc29899d39297b20ff15",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.server": "d1bc55312701e316f1f1d230f4cea71b36a3d1d4ab7a5e46be7b9c2f64c3d4e9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.private": "c8405f8f1d5f8973529966977a0462c29b0a9dc595b13bc3bb39da873a2f1a80",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean": "2ce0717d5dc18d2427fde27e16a1ccbd82bcd4cf138d1eb6f5d4fdc94f55bb10",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.server": "b3f840670232f7fcb43403f27267e679e65094a20a17b07a7509ffe15ecc2d09",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.private": "cb0025f2a12e815f5000fe4d7c62a73150eab9cbf1aa1612bd56de4cddcf215e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "8395f61554dcf62dfdfbbfe87358dd4cd4d2ec6f2ae5b701b43c2768fa61b65f",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\P256UniformPairs.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\P256UniformPairs.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\P256UniformPairs.olean"
+  ]
+}

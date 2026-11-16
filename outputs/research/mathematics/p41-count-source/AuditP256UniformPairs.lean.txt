@@ -1,0 +1,19 @@
+import P256UniformPairs
+
+#print axioms Cryptopals.P256UniformPairs.initial_indicator_sum
+#print axioms Cryptopals.P256UniformPairs.count_step
+#print axioms Cryptopals.P256UniformPairs.count_identity
+#print axioms Cryptopals.P256UniformPairs.uniform_count_eq
+#print axioms Cryptopals.P256UniformPairs.uniform_count_identity
+#print axioms Cryptopals.P256UniformPairs.event_mem
+#print axioms Cryptopals.P256UniformPairs.event_card
+#print axioms Cryptopals.P256UniformPairs.total_pairs
+#print axioms Cryptopals.P256UniformPairs.count_unique
+#print axioms Cryptopals.P256UniformPairs.certified_count_identity
+#print axioms Cryptopals.P256UniformPairs.uniform_count_certified
+#print axioms Cryptopals.P256UniformPairs.ratio_identity
+#print axioms Cryptopals.P256UniformPairs.uniform_pair_rate_exact
+#print axioms Cryptopals.P256UniformPairs.uniform_pair_count_lower
+#print axioms Cryptopals.P256UniformPairs.uniform_pair_count_strict_estimate
+#print axioms Cryptopals.P256UniformPairs.ratio_bounds
+#print axioms Cryptopals.P256UniformPairs.uniform_pair_rate_bounds

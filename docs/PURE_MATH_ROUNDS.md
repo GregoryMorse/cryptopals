@@ -8,9 +8,9 @@ pass. Prior controller, affine and packed/binary source evidence is reused
 by exact hash; this is not R11's fresh combined publication. Baseline 8,691.
 The earlier thirteen-paper P25-P36/P30a scope remains accepted.
 
-**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
-multiplicities and reconstruction, then both Rabin directions and required
-fault arithmetic. **8 acceptance rounds / 23 pending units / 69 ordered
+**Next: R10.4d.2/P3**, the remaining P41 arithmetic, signed-window and
+negative-observation/prefix/readout scope in the
+[precise worksheet](P41_PAPER_SCOPE_WORK.md). P40/P40a are accepted. **8 acceptance rounds / 23 pending units / 69 ordered
 actions** remain, from 34 registered units with eleven checked. The first
 of R10.4d's three units is accepted; its remaining two units retain the
 six-paper acceptance gate. **4.25-8.5 focused hours plus build waits** is
@@ -31,15 +31,23 @@ retain exact import/lower-cap evidence. The new legacy query peaks at
 4233.254 MiB within the justified 6144 MiB envelope. Protected drafts remain
 unchanged and native protocol/oracle interpretation stays explicit.
 
+P1/P2 inside R10.4d.2 are also accepted: the
+[factorization/Rabin scope](FACTORIZATION_PAPER_SCOPE_WORK.md) has eleven
+bundles, 387 names and a 44-source closure. Continue P3 fault arithmetic.
+The [P41-C1 count](P256_UNIFORM_PAIR_COUNT_WORK.md) now passes seventeen
+source/name/standard-axiom checks: exact symbolic joint count, finite event,
+concrete count and rational correction, without field enumeration. Its
+0.25-0.5-hour reserve is retired. Actual point/recovery laws remain separate.
+
 ## Finish campaign: eight ordered rounds
 
 This is the complete remaining mathematical lane: **three mathematical
 acceptance rounds, followed by five verification/release rounds**. Each row
-owns three detailed unit cards in the [execution plan](PURE_MATH_EXECUTION.md).
+owns its remaining detailed unit cards in the [execution plan](PURE_MATH_EXECUTION.md).
 Complete the accepted artifact before advancing. The existing round IDs,
 23 units and their order stay fixed; the six repair steps inside R39-R1.3
-are not six new rounds. The coverage register in that plan maps all nine
-remaining mathematical/evidence families to their owner units.
+are not six new rounds. The coverage register maps all nine mathematical/evidence families, retaining
+completed scope receipts alongside the remaining owner units.
 
 | Order | Round | Ordered work and precise completion target |
 | --- | --- | --- |

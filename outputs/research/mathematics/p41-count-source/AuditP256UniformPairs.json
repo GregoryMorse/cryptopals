@@ -1,0 +1,50 @@
+{
+  "module": "AuditP256UniformPairs",
+  "exitCode": 0,
+  "compilerSeconds": 10.654,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/AuditP256UniformPairs.lean": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+    "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+  },
+  "importGraph": {
+    "AuditP256UniformPairs": [
+      "P256UniformPairs"
+    ],
+    "P256UniformPairs": [
+      "P256CarryFault",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "P256CarryFault": [
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+    "outputs/research/mathematics/p41-count-source/artifacts/P256UniformPairs.olean": "d82b2e910eafc60d81ab08f4ca736a933fdc9bc90566bb35aa413c74dddf7c69",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "3e7f08d3bc93b4b9699aa933c7b70a9ecc6b64f7fdb9d9331f400ea76c10a1d4",
+  "diagnosticLines": 19,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\AuditP256UniformPairs.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\AuditP256UniformPairs.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\AuditP256UniformPairs.olean"
+  ]
+}

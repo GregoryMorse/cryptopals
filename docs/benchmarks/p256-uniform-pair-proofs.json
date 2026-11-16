@@ -1,0 +1,309 @@
+{
+  "recordedAtUtc": "2026-11-16T03:29:20.452166+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.P256UniformPairs.initial_indicator_sum",
+    "Cryptopals.P256UniformPairs.count_step",
+    "Cryptopals.P256UniformPairs.count_identity",
+    "Cryptopals.P256UniformPairs.uniform_count_eq",
+    "Cryptopals.P256UniformPairs.uniform_count_identity",
+    "Cryptopals.P256UniformPairs.event_mem",
+    "Cryptopals.P256UniformPairs.event_card",
+    "Cryptopals.P256UniformPairs.total_pairs",
+    "Cryptopals.P256UniformPairs.count_unique",
+    "Cryptopals.P256UniformPairs.certified_count_identity",
+    "Cryptopals.P256UniformPairs.uniform_count_certified",
+    "Cryptopals.P256UniformPairs.ratio_identity",
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_exact",
+    "Cryptopals.P256UniformPairs.uniform_pair_count_lower",
+    "Cryptopals.P256UniformPairs.uniform_pair_count_strict_estimate",
+    "Cryptopals.P256UniformPairs.ratio_bounds",
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_bounds"
+  ],
+  "checkedExactNames": 17,
+  "sourceModules": [
+    "P256UniformPairs"
+  ],
+  "sourceSha256": {
+    "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/AuditP256UniformPairs.lean": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f"
+  },
+  "axiomDependencies": {
+    "Cryptopals.P256UniformPairs.initial_indicator_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.count_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.count_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_count_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_count_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.event_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.event_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.total_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.count_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.certified_count_identity": [
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_count_certified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.ratio_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_pair_count_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_pair_count_strict_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.ratio_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256UniformPairs.uniform_pair_rate_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceChecks": {
+    "P256UniformPairs": {
+      "module": "P256UniformPairs",
+      "exitCode": 0,
+      "compilerSeconds": 13.438,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+      },
+      "importGraph": {
+        "P256UniformPairs": [
+          "P256CarryFault",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.FieldSimp"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean": "517e0a27a676e4b21666ace66318b8db5dc6963e9e16fc29899d39297b20ff15",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.server": "d1bc55312701e316f1f1d230f4cea71b36a3d1d4ab7a5e46be7b9c2f64c3d4e9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.private": "c8405f8f1d5f8973529966977a0462c29b0a9dc595b13bc3bb39da873a2f1a80",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean": "2ce0717d5dc18d2427fde27e16a1ccbd82bcd4cf138d1eb6f5d4fdc94f55bb10",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.server": "b3f840670232f7fcb43403f27267e679e65094a20a17b07a7509ffe15ecc2d09",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.private": "cb0025f2a12e815f5000fe4d7c62a73150eab9cbf1aa1612bd56de4cddcf215e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "8395f61554dcf62dfdfbbfe87358dd4cd4d2ec6f2ae5b701b43c2768fa61b65f",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\P256UniformPairs.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\P256UniformPairs.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\P256UniformPairs.olean"
+      ]
+    },
+    "AuditP256UniformPairs": {
+      "module": "AuditP256UniformPairs",
+      "exitCode": 0,
+      "compilerSeconds": 10.654,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditP256UniformPairs.lean": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+        "lean/P256UniformPairs.lean": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+      },
+      "importGraph": {
+        "AuditP256UniformPairs": [
+          "P256UniformPairs"
+        ],
+        "P256UniformPairs": [
+          "P256CarryFault",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.FieldSimp"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "outputs/research/mathematics/p41-count-source/artifacts/P256UniformPairs.olean": "d82b2e910eafc60d81ab08f4ca736a933fdc9bc90566bb35aa413c74dddf7c69",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "3e7f08d3bc93b4b9699aa933c7b70a9ecc6b64f7fdb9d9331f400ea76c10a1d4",
+      "diagnosticLines": 19,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditP256UniformPairs.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\AuditP256UniformPairs.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\AuditP256UniformPairs.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "P256UniformPairs": {
+      "module": "P256UniformPairs",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2280.578,
+      "peakProcessMemoryMiB": 2234.332
+    },
+    "AuditP256UniformPairs": {
+      "module": "AuditP256UniformPairs",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2254.762,
+      "peakProcessMemoryMiB": 2207.207
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/p41-count-source/P256UniformPairs.json": "a70d60f0d32f3ad173cbf28251b14d207a682dca89566a75143d1fed35e86b7a",
+    "outputs/research/mathematics/p41-count-source/P256UniformPairs.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/p41-count-source/P256UniformPairs.lean.txt": "4aa4336aa4eaedaf728d3ae8f6f79ba41022cbdea86731739445c7f623e7210c",
+    "outputs/research/mathematics/p41-count-source/P256UniformPairs-windows-memory-3072.json": "aa3a8494d5eea20923f1f4162e6d01c49af945378766e88955d310aa081a553c",
+    "outputs/research/mathematics/p41-count-source/AuditP256UniformPairs.json": "18f0e5a644ce6accfe5ac573d17d3c758c514aa7ae00cdb9aaabafd082e8cef3",
+    "outputs/research/mathematics/p41-count-source/AuditP256UniformPairs.log": "ed7aa20324274a305552115688d8dbba768a1859c168b78b9a3ef06ffa412463",
+    "outputs/research/mathematics/p41-count-source/AuditP256UniformPairs.lean.txt": "c99857a627b964766411a9d9b4bf49dd1ee2331f8a71934552b05093a5b8e99f",
+    "outputs/research/mathematics/p41-count-source/AuditP256UniformPairs-windows-memory-3072.json": "7a9412930f782f02fe30b817cead2ae4cf214f1ae388077b7d882e0ca686c3f2"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-125p376.json": "760c050f02123a20fd6a6761490f9508f12e8f2b7831ece22fde68f2dc684a07",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-125p376.lean.txt": "c5916b19400b3815b71be373486eba3c3e03b83b4c24dab0054e81b167f7cf20",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-125p376.log": "480868c8aefb10c090b186535aeba9a644532030b41f3386f1cb75a270bf4974",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-23p395.json": "cb3b83264b6fdf8f176992e01af9f5f101f959f2dca027673ff1f1557ef102e1",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-23p395.lean.txt": "c5916b19400b3815b71be373486eba3c3e03b83b4c24dab0054e81b167f7cf20",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-23p395.log": "5a0ca316dac7fe1956c5f894dd7f1189356b5fc51c4c770d9b961c8de0ca8177",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-8395f61554dc-internal-2048-windows-memory-2048.json": "3449f087e7e1482204ae1bae2568c176685a2e1118f25f7f44db6db934dc82f4",
+    "outputs/research/mathematics/p41-count-development/P256UniformPairs-c5916b19400b-8395f61554dc-internal-2048-windows-memory-3072.json": "b97eb9ab74b7e8cba2e7b73f45602898048724039d81323327764ffcc679bb2f"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/p41-count-audit-plan.json": "8c50ccf0e48638c22cb530a5fe094007aab968df0bd971f73ccc6c3a6b24b631",
+    "outputs/research/mathematics/run_p41_count_source.py": "b95e23b0c99cdb0728f4d3435af428c87ecf4efc31b1d651359bf20bac3b294b",
+    "outputs/research/mathematics/run_p41_count_with_os_cap.py": "d5921f1e7eef56a38fccb3337a38c0aae6a219510faec6bcfc7cd4a981ba7dd1",
+    "outputs/research/mathematics/checkpoint_p41_uniform_pairs.py": "3e46b0112a0e9b67e8cdef76c606d323cd272dd9e8a0f5134e5501b7275d2fa5",
+    "docs/P256_UNIFORM_PAIR_COUNT_WORK.md": "6e4c57e9416a6b074bb2b98597fc5d73a1fb4ccaccf828df3aab6af3e2a7cd5b",
+    "outputs/research/mathematics/p41-primary-review.json": "392357081160be2d56ee7c5c825e00d023393c62fc7f789aa35a6c7827c9f9f0"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  },
+  "finalSourceCompilerSeconds": 13.438,
+  "finalExactNameQueryCompilerSeconds": 10.654,
+  "fullFieldEnumeration": false,
+  "symbolicFiniteSumProved": true,
+  "exactCanonicalPairEventProved": true,
+  "exactRationalCorrectionProved": true,
+  "strictProbabilityBracket": [
+    "2^-33",
+    "2^-32"
+  ],
+  "cachedArithmetic": {
+    "prime": "115792089210356248762697446949407573530086143415290314195533631308867097853951",
+    "gap": "26959946660873538059280334323183841250350249843923952699046031785985",
+    "eventCount": "3121748548498895421150270987391664700719892050074065022638688661687457757891105670577089000350208516862718461784276539714593071335144163813359615",
+    "totalPairs": "13407807923699100001122556707991011683559799356310572525877692089795444101264856492920909653436852883666100269727622878890045236257577588884142429726310401"
+  },
+  "independentUniformCanonicalPrimitiveModelExplicit": true,
+  "newPopulationLawIntroduced": false,
+  "pointOperandDistributionProved": false,
+  "actualFaultObservationDensityProved": false,
+  "fullRecoveryFailureBoundProved": false,
+  "confirmedUniversalPaperErratum": false,
+  "modelSpecificPrecisionCorrection": "The exact uniform canonical-pair rate is gap/prime minus gap*(gap-1)/(2*prime^2).",
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "completeP41C1": true,
+  "completeP41": false,
+  "completeR104d2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "nextTask": "R10.4d.2/P3/fault-result-map"
+}

@@ -8,7 +8,7 @@ including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
 **8 acceptance rounds / 23 pending units / 69 ordered actions.**
-**Start at R10.4d.2/P1.** Finish each unit before its successor.
+**Start at R10.4d.2/P3.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -142,13 +142,23 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4d.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**P1 (pending):** Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt.
+**P1 (checked):** Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt.
 
-**P2 (pending):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
+**P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
 
-**P3 (pending):** Map P41 mathematical coefficient/limb/flag and fault-point traces, negative observations, prefix completeness and exact finite readout; repair a required missing mathematical composition while leaving native fault/oracle meaning explicit.
+**P3 (pending):** Reuse the accepted seventeen-name exact primitive-pair count and its rational boundary correction; map remaining P41 coefficient/limb/flag and point-formula traces, signed windows, negative observations, complete prefixes and mathematical readout. Repair an evidenced missing mathematical composition while keeping actual fault observation and search-density laws explicit.
+
+Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
 
 ## Ordered round instructions
+
+## Required primitive-operand counting repair
+
+**P41-C1 (checked):** Derive the exact joint count for independent uniform canonical primitive operands from the existing per-second-operand interval cardinalities, including the truncated boundary; prove its rational correction and rigorous probability bracket without enumerating the field or asserting a point-operation distribution or recovery hazard.
+
+Detailed packets: [docs/P256_UNIFORM_PAIR_COUNT_WORK.md](P256_UNIFORM_PAIR_COUNT_WORK.md).
+Remaining reserve: 0–0 focused hours, included above.
 
 ### R10.4d — papers P37–P41 plus P40a
 
@@ -165,7 +175,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Allowance conditional on reuse:** 0.25–0.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`.
 
 **Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics.
 

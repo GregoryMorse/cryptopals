@@ -1,0 +1,52 @@
+{
+  "recordedAtUtc": "2026-11-16T03:05:16.765632+00:00",
+  "pureMathematicsOnly": true,
+  "primaryDownload": {
+    "url": "https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf",
+    "sha256": "8d841080bcc148c4b558aaea0465b1ae968054032a138b4f6bd624818dd74547",
+    "bytes": 115579,
+    "localPath": "tmp/pdfs/remaining-math-p40-p41/P41.pdf"
+  },
+  "pdfPages": 9,
+  "visuallyInspectedZeroBasedPdfPages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "locations": [
+    "PDF pages 2-4: four-word subtraction/correction/selector and raw trigger interval",
+    "PDF pages 6-8: signed five-bit windows, candidate postchecking, first-window ambiguity and leading zero windows",
+    "PDF page 9: estimated useful-point yield and benchmarks"
+  ],
+  "findings": [
+    "The raw trigger interval is 0 <= a-b < 2^256-p, with a displayed gap/p estimate for random operands. Existing Lean proves per-second-operand cardinality and an upper bound, not yet the exact joint count.",
+    "Five-bit signed windows, early-fault exclusion and postchecking are distinct from plain binary scalar traces. Initial-window ambiguity and leading zero windows need explicit treatment.",
+    "Useful-point yield and CPU/oracle averages are estimates, not a worst-history search hazard or a finite whole-recovery tail bound. A native sampling/density law cannot be inferred from a primitive uniform-pair model."
+  ],
+  "uniformCanonicalPairPrecisionReviewPending": false,
+  "confirmedNewErrata": [],
+  "newPopulationLawIntroduced": false,
+  "paperScopeAccepted": false,
+  "temporaryPrimaryAndRenderedEvidenceRemoved": true,
+  "removedEvidenceSha256": {
+    "tmp/pdfs/remaining-math-p40-p41/downloads.json": "723b36a458a3386ae7e0bfe7548b7db169ca7b9327fb6568f7ee1cde6d2338cf",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-1.png": "dbf12208cb238e9a28c071e077c16d55b1addc9653e1529a83475b1cceb61923",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-2.png": "23b35a1074bbad0f2714c783d2c6d5b0e524f8517df2966d5c4ea41b7b0bd83a",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-3.png": "a542fa8cc4a1224d6333e29b328f5d7b7b78acfb26b7f8d32109921207ffcfd9",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-5.png": "78b1b737b469df26c21e9aee2c9ac55e8aee5c2ffb6146965ed5cb7888952de8",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-6.png": "74ba75e4b2e870c44b550421aa833702877e7f96c9085fc3758e2a8409bdcf70",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-7.png": "8ef9c8365231c2705c9148af1fdd78d0aad44dd9719836c916b09e80a076f738",
+    "tmp/pdfs/remaining-math-p40-p41/P41-page-8.png": "51e7928c2576b599a0a4bfd08186a4feedd30023504a105514688ed48bd33e42",
+    "tmp/pdfs/remaining-math-p40-p41/P41.pdf": "8d841080bcc148c4b558aaea0465b1ae968054032a138b4f6bd624818dd74547",
+    "tmp/pdfs/remaining-math-p40-p41/P41.txt": "9ee13c6dcdec53bf77e54517e7814754ed7c84776d58abcdb9a72b2d829d8bf7"
+  },
+  "subsequentMathematicalResolution": {
+    "repair": "P41-C1",
+    "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
+    "result": "Exact symbolic pair count and rational correction; point/search distributions remain unproved."
+  }
+}

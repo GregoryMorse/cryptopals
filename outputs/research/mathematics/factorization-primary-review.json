@@ -1,0 +1,34 @@
+{
+  "recordedAtUtc": "2026-11-16T03:05:16.765242+00:00",
+  "pureMathematicsOnly": true,
+  "P40": {
+    "primaryRecord": "https://doi.org/10.1090/S0025-5718-1981-0606517-5",
+    "publisherPdf": "https://www.ams.org/journals/mcom/1981-36-154/S0025-5718-1981-0606517-5/S0025-5718-1981-0606517-5.pdf",
+    "publisherDownloadFailure": "HTTP Error 403: Forbidden",
+    "fullTextReviewed": false,
+    "locations": [
+      "Named finite-field factorization lineage; no unverified page/theorem numbers attributed to inaccessible full text."
+    ],
+    "scope": "Actual used characteristic-two source square-free/DDF/EDF/trace/multiplicity/reconstruction mathematics is independently proved in M07. Deterministic seed/trace completion does not import a randomized splitter probability or paper expected complexity. No full-text paper erratum claim."
+  },
+  "P40a": {
+    "primaryRecord": "https://epubs.siam.org/doi/10.1137/0209024",
+    "publisherMetadataAndAbstractReviewed": true,
+    "fullTextReviewed": false,
+    "metadata": {
+      "author": "Michael O. Rabin",
+      "journal": "SIAM Journal on Computing",
+      "volume": 9,
+      "issue": 2,
+      "pages": "273-280",
+      "year": 1980
+    },
+    "locations": [
+      "Publisher title, abstract and bibliographic information; deterministic criterion independently derived in source."
+    ],
+    "scope": "Only the used finite-field irreducibility criterion, both directions and manual source loops. No claim to cover all randomized root/polynomial construction algorithms or full-text errata."
+  },
+  "confirmedNewErrata": [],
+  "newPopulationLawIntroduced": false,
+  "paperScopeAccepted": false
+}

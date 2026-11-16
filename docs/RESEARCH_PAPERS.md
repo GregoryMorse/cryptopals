@@ -8,9 +8,15 @@ closure. Five missing legacy source checks and a fresh 155-name query pass
 with standard axioms only. The earlier thirteen-paper group/curve/lattice
 scope and complete GCM controller/affine repairs remain accepted.
 
-**Next: R10.4d.2/P1**, actual factorization, deterministic trace fallback,
-multiplicities and reconstruction, then both Rabin directions and required
-P41 fault arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
+P40/P40a are also accepted: eleven bundles and 387 checked names cover
+complete deterministic factorization and both Rabin directions. P41-C1
+adds seventeen new checked declarations for the exact uniform primitive
+pair count and rational correction, without field enumeration. Its proof
+reserve is retired; actual point/search laws remain separate.
+
+**Next: R10.4d.2/P3**, remaining P41 arithmetic, signed-window, negative
+observations and complete prefix/readout scope in the
+[precise worksheet](P41_PAPER_SCOPE_WORK.md). The [round plan](PURE_MATH_ROUNDS.md) and
 [detailed instructions](PURE_MATH_EXECUTION.md) cover **8 acceptance rounds,
 23 pending units and 69 ordered actions**, from 34 registered units with
 eleven checked. The low-confidence reuse allowance is **4.25-8.5 focused
@@ -4354,6 +4360,17 @@ Polynomials over Finite Fields*, Mathematics of Computation 36 (1981),
 587–592.
 [Publisher DOI](https://doi.org/10.1090/S0025-5718-1981-0606517-5).
 
+**Selected source mathematics accepted:** the
+[factorization/irreducibility map](FACTORIZATION_PAPER_SCOPE_WORK.md)
+checks eleven P40/P40a bundles, 387 distinct declarations and a 44-source
+closure, including all 382 M07 endpoints and five field/trace prerequisites.
+Exact component source/name receipts are reused; this is not R11's fresh
+combined build. The publisher PDF returned HTTP 403 in this review, so no
+fresh full-text audit, original section numbering or paper erratum is
+claimed. The actual deterministic source extensions are independently
+proved; their completion and costs do not inherit a randomized splitter
+law.
+
 **Core supporting algorithms, 63; SEA dependencies where selected:**
 square-free decomposition (including characteristic-two derivative-zero
 cases), distinct-degree and equal-degree splitting, field trace and
@@ -4400,6 +4417,12 @@ Michael O. Rabin, *Probabilistic Algorithms in Finite Fields*, SIAM Journal
 on Computing 9(2) (May 1980), 273–280.
 [Publisher DOI and abstract](https://epubs.siam.org/doi/10.1137/0209024).
 
+**Selected source mathematics accepted** in the
+[eleven-bundle P40/P40a map](FACTORIZATION_PAPER_SCOPE_WORK.md). Both
+irreducibility directions, the complete manual divisor/remainder loops,
+source exceptional cases and actual finite counts have exact checked
+endpoints. No new probabilistic classification assumption is introduced.
+
 **Required subset:** the deterministic criterion for a monic polynomial
 `f` of positive degree `n` over a field of size `Q`: `f` divides
 `X^(Q^n)-X`, and `gcd(f, X^(Q^(n/r))-X)=1` for every prime divisor `r`
@@ -4421,6 +4444,16 @@ finite-field factor-degree theorems, not adopted as a paper hypothesis.
 Sean Devlin and Filippo Valsorda, *The PARIS256 Attack, or Squeezing a
 Key Through a Carry Bit*, Black Hat USA 2018 white paper.
 [Primary full paper](https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf).
+
+The [seventeen-name exact operand count](P256_UNIFORM_PAIR_COUNT_WORK.md)
+now proves a precision clarification under independent uniform canonical
+primitive operands. With D=2^256-p, the exact raw trigger rate is
+D/p - D*(D-1)/(2*p*p), strictly between 2^-33 and 2^-32. The symbolic sum
+and small integer certificate avoid full-field enumeration. The displayed
+D/p estimate therefore has a boundary correction in this named model;
+its approximate scale remains consistent. This is not an inferred law for
+point-operation operands, observable faults, useful-point density or whole
+recovery. The P41 scope remains pending.
 
 **Core, 66:** the challenge-permitted artificial point-operation fault oracle,
 coefficient-trace reasoning, negative observations, prefix recovery and

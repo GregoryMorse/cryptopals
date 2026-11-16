@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\P256UniformPairs.lean:25:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\P256UniformPairs.lean:30:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\P256UniformPairs.lean:48:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  c - d ≥ 1
+  b ≥ 0
+  b ≥ 2
+  a ≥ 0
+  a + c ≥ 0
+where
+ a := ↑second
+ b := ↑(if second < size - width then 1 else 0)
+ c := ↑(size - second)
+ d := ↑width
