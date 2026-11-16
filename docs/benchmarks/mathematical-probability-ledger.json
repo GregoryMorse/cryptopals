@@ -1,0 +1,481 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "status": "partial-accepted-prefix",
+  "requiredChallengeIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "acceptedChallengeIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "remainingChallengeIds": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "nextChallenge": 9,
+  "prefixReceiptSha256": {
+    "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f"
+  },
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_3Certificate.lean": "0082826804cffa69c26bc3958dab8888aaf1fa4b42fdf437d88544459e304f7f",
+    "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+    "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+    "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+    "lean/AuditSet1.lean": "3db9111bd27ad39ba8427fc08253d164535547dd385c437cbf8280643ed951e6",
+    "lean/AuditSet1Entry.lean": "ecaa009f7de7069a80095503be7ae850da168eab815272dbe996baa7fb2981c5",
+    "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+    "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+    "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+    "lean/AuditRepeatingXorSearch.lean": "ed21ddd2bd1185f20797583338386f0b430d0d626376f443c8c931e6206e413f",
+    "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+    "lean/AuditSet1ChallengeLedger.lean": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665"
+  },
+  "nativeRouteSourceSha256": {
+    "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
+    "CSharp/Set1/Solution1_1.cs": "1a507fcb8a41f3b109656fe3bafe55f58ca10b2dff7f4bcd13991f05966792a1",
+    "Python/Set1/Solution1_2.py": "968983a61a9ada61d88a76dfce67404b05215b8aa4f61e39e531d0429d6e98d5",
+    "CSharp/Set1/Solution1_2.cs": "fc1f48c066dabe283864dfd605585ebfc942af3dc7ee6ce7d75e2ee41247379d",
+    "Python/Set1/Solution1_3.py": "e54a72f16828c3ac6e865350b5fed06effc0941d750b17791382d6669d3e7752",
+    "CSharp/Set1/Solution1_3.cs": "befcc01a850080d57c6010356195ba339717647a0ddfb8fe4c65738719ad2700",
+    "Python/Set1/Solution1_4.py": "93de748e3467dea1af62e0748f6af897ee1caffc3de522b9de2d86c140dcc995",
+    "CSharp/Set1/Solution1_4.cs": "782a695cd3f1e2f7da6c941b033a0e446ef6f2c03a828492b7196c0f597e655c",
+    "Python/Set1/Solution1_5.py": "0122aa4e21d7ae13bac8a0a1742e98504e05fbcf4f3a30b4594d4a625917f8af",
+    "CSharp/Set1/Solution1_5.cs": "b7e5c355e152b5ecdb85b3657af08b6fec1ffaf1b698c5fb0a6423620caa5f24",
+    "Python/Set1/Solution1_6.py": "1ee23f75f9bfaf1cc0b3a3c9c7137a364d47d3215753d4d782abf66d3356b840",
+    "CSharp/Set1/Solution1_6.cs": "627f4a6df943e588df4497a761d5f282c5f2be4629d815c287c67559ea827c15",
+    "Python/Set1/Solution1_7.py": "6f2e9672ab54b1dc5a74f79c13532db2465ae6684862e4533f7fae31dbed3577",
+    "CSharp/Set1/Solution1_7.cs": "3c8915db988545312c58612fdec310855e8a0278dfd158b6cc0e135267a75c6a",
+    "Python/Set1/Solution1_8.py": "cf5fb73d4d0b56131284f08f7425e6e82b0c0bc82fb742ea6fd39dad3ecc64c2",
+    "CSharp/Set1/Solution1_8.cs": "f944e02365f6902cd9312fd9e9abf438cc66e0cb84145d14ac5f70187528a801",
+    "Python/Set1/aes128_manual.py": "21368e3c274dde76933a373b24e9620ce3a8f1d5d65d177d3d333cf8c4df316b",
+    "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483",
+    "Python/data.py": "1ec2bcb93aa2574cbdb95e41d0c393c1037acd5e4426091d31d3d3b927804013",
+    "CSharp/Shared/Data.cs": "75da6e7ac36ade37d2f549f58f0106cae415e8aecaa88a1dec2ac83ff8da0fe2"
+  },
+  "completeR104e2": false,
+  "all66MathematicalRowsPresent": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeRouteExecutionEvidenceAccepted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "projectionHelperSha256": {
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "b9a6a14178b9ddfd36da85509c320ba412fd16db169f835d605ef2650dcedb84"
+  },
+  "rows": [
+    {
+      "challenge": 1,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad1",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_1",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Strict compact hexadecimal with an even number of valid digits; all decoded values are bytes."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 2,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad2",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_2",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Strict compact valid hex encodings and equal decoded byte lengths."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 3,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad3",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_3",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "empty on the admitted separated-data domain",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Every byte key is scanned. Original-key recovery additionally requires strict separation under the declared language score."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": true,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 4,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad4",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_4",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "empty on the admitted separated-data domain",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Nonempty list of nonempty decoded lines. Original-line/key recovery additionally requires strict mean-score separation across the actual line/key candidates."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": true,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 5,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad5",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_5",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Nonempty finite key, arbitrary finite data and nonnegative stream offset."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 6,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad6",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_6",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "empty on the admitted separated-data domain",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Public search starts at size two; standard maximum 40, retained sizes eight, sample blocks eight.",
+        "Ciphertext is generated by the modeled repeating-key stream.",
+        "Computed retained sizes include the true key length; true bytes strictly maximize each column score; every wrong normalized candidate has strictly smaller final score."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": true,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 7,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad7",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_7",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "AES-128 key and state are 16-byte vectors; finite complete-block plaintext list; ciphertext is its encryption."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 8,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "wholeBadEvent": "Cryptopals.Set1ChallengeLedger.Bad8",
+      "emptyEventTheorem": "Cryptopals.Set1ChallengeLedger.no_bad_8",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Every input line is strict hexadecimal and decodes to complete 16-byte blocks; empty input is valid.",
+        "The specification is complete positive-repetition detection and stable score ranking, not universal mode identification."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+      "proofReceiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    }
+  ]
+}

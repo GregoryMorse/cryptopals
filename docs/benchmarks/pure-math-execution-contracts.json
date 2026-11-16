@@ -99,7 +99,8 @@
         "docs/RESEARCH_PAPERS.md",
         "docs/RELIABILITY.md",
         "docs/FORMALIZATION_STATUS.md",
-        "docs/CHALLENGE_SET1_ENTRY_WORK.md"
+        "docs/CHALLENGE_SET1_ENTRY_WORK.md",
+        "docs/CHALLENGE_ECB_ENTRY_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -224,6 +225,63 @@
               "receiptSha256": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a"
             }
           ]
+        },
+        {
+          "id": "S1-ecb",
+          "status": "checked",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1,
+            2
+          ],
+          "worksheet": "docs/CHALLENGE_ECB_ENTRY_WORK.md",
+          "evidence": "Solution1_8 proves per-line collision count and a winning fixture, but no complete actual manual all-line filter and stable insertion ranking.",
+          "rounds": [
+            {
+              "id": "S1-R2",
+              "status": "checked",
+              "focusedHours": [
+                1,
+                2
+              ],
+              "statement": "For every finite list of strict hexadecimal lines whose decoded bytes have complete aligned blocks, the actual manual detector parses each line, counts exactly every unordered equal-block pair, removes exactly zero-score lines and returns every positive input-derived candidate in descending score and stable input order, without a supplied winner or candidate list.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "checked",
+                  "action": "Prove the exact equivalence of the manual nested equal-block comparisons and existing collisionPairs, with the actual parsed/aligned input-line candidate construction and no expected-answer input.",
+                  "receipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+                  "receiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+                  "acceptanceField": "wholeManualNestedPairCount"
+                },
+                {
+                  "step": 2,
+                  "status": "checked",
+                  "action": "Prove the streaming insertion rank preserves every positive candidate, complete descending score and stable input-order ties, with exact empty/invalid behavior and finite bounds.",
+                  "receipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+                  "receiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+                  "acceptanceField": "completeStreamingInsertionRankAndStableTies"
+                },
+                {
+                  "step": 3,
+                  "status": "checked",
+                  "action": "Compose the complete all-line detector, source-check every new declaration and its standard axioms, then record the first eight domain-qualified ordered mathematical dispositions.",
+                  "receipt": "docs/benchmarks/challenge-prefix-01-08.json",
+                  "receiptSha256": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
+                  "acceptanceField": "completeFirstEightMathematicalDispositions"
+                }
+              ],
+              "validation": "Exact-source manual program proof, all new literal names and standard-axiom dependencies, complete input-origin/order/membership/guard domains and finite bounds.",
+              "plannedEvidence": [
+                "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+              ],
+              "receipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+              "receiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3"
+            }
+          ]
         }
       ],
       "orderedChallengeReview": [
@@ -239,9 +297,12 @@
             7,
             8
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
-          "requiredExit": "Manual codecs, complete finite score searches, repeating-key program, manual AES and ECB detection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Manual codecs, complete finite score searches, repeating-key program, manual AES and ECB detection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "receipt": "docs/benchmarks/challenge-prefix-01-08.json",
+          "receiptSha256": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
+          "acceptanceField": "completeFirstEightMathematicalDispositions"
         },
         {
           "id": "D1.2",
@@ -1349,7 +1410,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: S1-R1 E1/E4/E6 is accepted in the 167-name receipt. Resume at Challenge 7, retain the accepted general results for 1-6, and complete the exact 66-row manual/reference/domain/whole-failure ledger in challenge order. Use the ten registered interval passes and twelve explicit advanced mathematical checks; no pass is accepted merely by planning or supporting source compilation.",
+  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-8 mathematical dispositions and their explicit empty whole bad events are accepted. Resume strictly at Challenge 9; use the remaining ordered domain/failure passes and retain all visible heuristic, population and native/reference boundaries. The 66-row ledger remains open with 58 rows left.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1396,7 +1457,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: S1-R1 E1/E4/E6 is accepted in the 167-name receipt. Resume at Challenge 7, retain the accepted general results for 1-6, and complete the exact 66-row manual/reference/domain/whole-failure ledger in challenge order. Use the ten registered interval passes and twelve explicit advanced mathematical checks; no pass is accepted merely by planning or supporting source compilation."
+      "action": "R10.4e.2/D1: Challenges 1-8 mathematical dispositions and their explicit empty whole bad events are accepted. Resume strictly at Challenge 9; use the remaining ordered domain/failure passes and retain all visible heuristic, population and native/reference boundaries. The 66-row ledger remains open with 58 rows left."
     },
     {
       "id": "D2",
@@ -3192,6 +3253,16 @@
             "receipt": "docs/benchmarks/paper-scope-all-43.json",
             "sha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
             "acceptanceField": "completeR104e1"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-ecb-entry-math-proofs.json",
+            "sha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
+            "acceptanceField": "completeS1R2"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-prefix-01-08.json",
+            "sha256": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
+            "acceptanceField": "completeFirstEightMathematicalDispositions"
           }
         ]
       },
@@ -3492,5 +3563,5 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "5-10 focused hours covers the remaining 66-domain/whole-event audit, errata and complexity composition, registration and publication work assuming existing proof reuse. Source-build waits remain unpriced until deduplication. This is not a finish commitment or an allowance for arbitrary undiscovered new mathematics."
+  "estimateBasis": "5-10 focused hours for the remaining ordered mathematical review, errata/complexity composition, registration and publication, conditional on accepted proof reuse. S1-R1/R2 reserves are retired; unknown new required theory receives a separate bounded repair. Build waits remain unknown until deduplication."
 }

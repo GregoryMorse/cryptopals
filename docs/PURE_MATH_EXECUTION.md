@@ -141,7 +141,7 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**D1 (pending):** R10.4e.2/D1: S1-R1 E1/E4/E6 is accepted in the 167-name receipt. Resume at Challenge 7, retain the accepted general results for 1-6, and complete the exact 66-row manual/reference/domain/whole-failure ledger in challenge order. Use the ten registered interval passes and twelve explicit advanced mathematical checks; no pass is accepted merely by planning or supporting source compilation.
+**D1 (pending):** R10.4e.2/D1: Challenges 1-8 mathematical dispositions and their explicit empty whole bad events are accepted. Resume strictly at Challenge 9; use the remaining ordered domain/failure passes and retain all visible heuristic, population and native/reference boundaries. The 66-row ledger remains open with 58 rows left.
 
 **D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
@@ -164,7 +164,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Allowance including named repair:** 1.5–3 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
@@ -183,6 +183,15 @@ Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET1_ENTRY_WORK.md
 
 Checked S1-R1: [docs/benchmarks/challenge-set1-entry-math-proofs.json](benchmarks/challenge-set1-entry-math-proofs.json).
 
+**Remaining repair S1-ecb (checked):** 0–0 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/CHALLENGE_ECB_ENTRY_WORK.md](CHALLENGE_ECB_ENTRY_WORK.md).
+
+| Internal packet | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| S1-R2 | checked | For every finite list of strict hexadecimal lines whose decoded bytes have complete aligned blocks, the actual manual detector parses each line, counts exactly every unordered equal-block pair, removes exactly zero-score lines and returns every positive input-derived candidate in descending score and stable input order, without a supplied winner or candidate list. | 1–2 |
+
+Checked S1-R2: [docs/benchmarks/challenge-ecb-entry-math-proofs.json](benchmarks/challenge-ecb-entry-math-proofs.json).
+
 **Ordered challenge review: subdivisions of D1, not extra acceptance rounds.**
 
 Inspect one challenge at a time. These are pending disposition checks even
@@ -192,7 +201,7 @@ before proceeding. Reuse exact accepted evidence instead of restarting theory.
 
 | Pass | Challenges in order | Required exit | State |
 | --- | --- | --- | --- |
-| D1.1 | 1–8 | Manual codecs, complete finite score searches, repeating-key program, manual AES and ECB detection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof. | pending |
+| D1.1 | 1–8 | Manual codecs, complete finite score searches, repeating-key program, manual AES and ECB detection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof. | checked |
 | D1.2 | 9–16 | Padding domains, byte/block equations, message boundaries and complete finite candidate selection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof. | pending |
 | D1.3 | 17–24 | All-block reconstruction, stream indexing, MT arithmetic and finite recovery/exhaustion. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof. | pending |
 | D1.4 | 25–32 | Stream/hash/HMAC mathematics, complete search and explicit timing-noise law. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof. | pending |

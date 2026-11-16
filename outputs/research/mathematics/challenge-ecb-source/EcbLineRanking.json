@@ -1,0 +1,63 @@
+{
+  "module": "EcbLineRanking",
+  "exitCode": 0,
+  "compilerSeconds": 1.407,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+  },
+  "importGraph": {
+    "EcbLineRanking": [
+      "Solution1_8"
+    ],
+    "Solution1_8": [
+      "Solution1_7"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_8.olean": "b9122a285bafe9d7fbfbd464567aba57fbb70d8ffaa64a4212c5b2a96ce96530"
+  },
+  "setupSha256": "637a263dbfcbcd082f2ebd837ef9ae7003e1d2070e86a860b6fd04fe9f1e100e",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\EcbLineRanking.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\EcbLineRanking.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\artifacts\\EcbLineRanking.olean"
+  ]
+}

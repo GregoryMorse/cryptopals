@@ -1,0 +1,39 @@
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:140:32: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:255:22: error: unsolved goals
+entry : Candidate
+row : String × Nat
+rest : List (String × Nat)
+ih :
+  ∀ (entries : List Candidate),
+    parseAll rest = some entries → (entry ∈ entries ↔ ∃ row, row ∈ rest ∧ parseLine row = some entry)
+value : Candidate
+first : parseLine row = some value
+tail : List Candidate
+later : parseAll rest = some tail
+parsed : some (value :: tail) = some (value :: tail)
+⊢ (entry = value ∨ ∃ row, row ∈ rest ∧ some entry = parseLine row) ↔
+    ∃ row_1, (row = row_1 ∨ row_1 ∈ rest) ∧ some entry = parseLine row_1
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:258:49: warning: This simp argument is unused:
+  exists_eq_or_imp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, ih tail later, first, Option.some.injEq, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:258:67: warning: This simp argument is unused:
+  first
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, ih tail later, exists_eq_or_imp, Option.some.injEq, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:258:74: warning: This simp argument is unused:
+  Option.some.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, ih tail later, exists_eq_or_imp, first, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

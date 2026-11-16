@@ -1,10 +1,12 @@
 # Remaining pure mathematics
 
-**Current: R10.4e.2/D1, exactly 66 challenge-domain/whole-failure rows in order.**
+**S1-R2 is accepted:** [complete ECB line ranking](CHALLENGE_ECB_ENTRY_ACCEPTANCE.md), 205 exact queried names including 38 new declarations. [Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) have accepted domain-qualified mathematical rows and eight explicit empty whole bad events. Resume at Challenge 9; 58 rows remain. Both S1 repair reserves are retired.
+
+**Current: R10.4e.2/D1, Challenge 9. Eight mathematical rows accepted; 58 remain.**
 
 **S1-R1 is accepted.** Its [167-name component](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md)
 includes 61 new general entry/search declarations. E1/E4/E6 pass; their
-1-2-hour proof reserve is retired. Resume at Challenge 7 while retaining
+1-2-hour proof reserve is retired. Resume at Challenge 9 while retaining
 the source-level results for 1-6; complete disposition rows still need their
 manual/reference and whole-event evidence. The generated plan contains ten
 ordered challenge passes and specific mathematical checks for every 55-66.

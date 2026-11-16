@@ -1,6 +1,31 @@
 # Reliability target: at most 2^-128 total failure
 
-## Current S1-R1 acceptance and complete finish plan - 2026-11-16
+## Current first-eight mathematical disposition acceptance - 2026-11-16
+
+[Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) now have accepted manual-route
+mathematical dispositions and eight explicit empty whole-bad-event theorems.
+The [S1-R2 source/query receipt](CHALLENGE_ECB_ENTRY_ACCEPTANCE.md) checks
+**205 exact names**, including **38 new declarations**, over a 25-source union.
+The actual manual nested-pair count, strict all-line parser, complete positive
+filter and streaming insertion rank are proved, including stable ties,
+input origin, successful return and finite comparison/output bounds.
+
+The challenge and probability ledgers are **partial: eight accepted rows,
+58 remaining, next Challenge 9**. Score/ranking data admission in 3/4/6 stays
+explicit; no probability that arbitrary English data satisfies it is claimed.
+Native/reference routes and source hashes are recorded; no native source or
+protocol runner was changed or executed in this component. Their release
+checks remain separate. Protected delegated source hashes still match.
+
+The complete plan remains **7 rounds / 20 pending units / 60 primary actions**.
+The first of ten challenge-review passes is checked. Both S1 proof reserves
+are retired; the remaining conditional review/publication allowance is
+**5-10 focused hours plus build waits**. New required theory gets its own
+bounded repair. The all-43 paper scope remains accepted; R10.4e.2, A6e.2,
+R11 and the full goal remain open. Published combined baseline: 8691.
+Earlier notices below are historical.
+
+## Historical S1-R1 acceptance and complete finish plan - 2026-11-16
 
 [The complete-entry repair](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md) passes
 **167 exact names**, including **61 new general proof declarations**, over

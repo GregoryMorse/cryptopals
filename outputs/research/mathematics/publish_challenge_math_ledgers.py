@@ -1,0 +1,77 @@
+"""Project accepted contiguous mathematical prefixes; never import challenges."""
+from fractions import Fraction
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+import sys
+
+ROOT=Path(__file__).resolve().parents[3]
+BENCH=ROOT/'docs/benchmarks'
+TARGETS=['challenge-mathematics-1-66.json','mathematical-probability-ledger.json']
+mode=sys.argv[1]
+assert mode in ['write','verify']
+
+
+def digest(path): return sha256((ROOT/path).read_bytes()).hexdigest()
+def read(path): return json.loads((ROOT/path).read_text(encoding='utf8'))
+
+
+state=read('outputs/research/mathematics/controller-wip.json')
+assert state['liveOwnedProcess'] is None
+for path,expected in state['protectedSourceSha256'].items(): assert digest(path)==expected
+files=sorted(p for p in BENCH.iterdir() if re.fullmatch(r'challenge-prefix-\d\d-\d\d\.json',p.name))
+assert files
+prefixes={};mathematics=[];probability=[];source_pins={};native_pins={}
+for file in files:
+    path=file.relative_to(ROOT).as_posix()
+    receipt=read(path)
+    assert receipt['passed'] and receipt['pureMathematicsOnly'] and not receipt['completeGoal']
+    assert receipt['requiredChallengeIds']==list(range(1,67))
+    ids=receipt['acceptedChallengeIds']
+    assert [r['challenge'] for r in receipt['mathematicalRows']]==ids
+    assert [r['challenge'] for r in receipt['probabilityRows']]==ids
+    assert ids==list(range(len(mathematics)+1,len(mathematics)+1+len(ids))),('Noncontiguous prefix',path)
+    proof_names=set()
+    for proof_path,expected in receipt['acceptedSourceNameReceiptSha256'].items():
+        assert digest(proof_path)==expected
+        proof=read(proof_path)
+        assert proof['passed'] and not proof['completeGoal']
+        proof_names.update(proof['theoremNames'])
+    for collection in ['sourceSha256','nativeRouteSourceSha256','retainedEvidenceSha256']:
+        for source,expected in receipt[collection].items():
+            resolved=(ROOT/source).resolve()
+            assert resolved.is_relative_to(ROOT) and source not in state['protectedSourceSha256']
+            assert digest(source)==expected,source
+            if collection=='retainedEvidenceSha256':continue
+            pins=source_pins if collection=='sourceSha256' else native_pins
+            assert source not in pins or pins[source]==expected
+            pins[source]=expected
+    for row,prob in zip(receipt['mathematicalRows'],receipt['probabilityRows'],strict=True):
+        assert row['mathematicalDispositionAccepted'] and set(row['exactTheoremNames'])<=proof_names
+        assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
+        assert row['wholeBadEvent']==prob['wholeBadEvent']
+        assert prob['emptyEventTheorem'] in proof_names
+        bound=prob['wholeFailureBound'];target=prob['engineeringTarget']
+        assert Fraction(bound['numerator'],bound['denominator'])<=Fraction(target['numerator'],target['denominator'])==Fraction(1,2**128)
+        assert list(prob['applicableEvents'])==['wrong','no_answer','true_candidate_rejection','calibration_rejection','exhaustion','fallback_failure']
+    prefixes[path]=digest(path)
+    mathematics.extend(receipt['mathematicalRows']);probability.extend(receipt['probabilityRows'])
+ids=[row['challenge'] for row in mathematics]
+assert ids==list(range(1,len(ids)+1)) and len(ids)<=66
+complete=len(ids)==66
+common=dict(passed=True,pureMathematicsOnly=True,status='complete' if complete else 'partial-accepted-prefix',
+    requiredChallengeIds=list(range(1,67)),acceptedChallengeIds=ids,
+    remainingChallengeIds=list(range(len(ids)+1,67)),nextChallenge=None if complete else len(ids)+1,
+    prefixReceiptSha256=prefixes,sourceSha256=source_pins,nativeRouteSourceSha256=native_pins,
+    completeR104e2=False,all66MathematicalRowsPresent=complete,
+    completeMathematics=False,completeGoal=False,
+    nativeRouteExecutionEvidenceAccepted=False,reservedSourceSha256=state['protectedSourceSha256'],
+    projectionHelperSha256={'outputs/research/mathematics/publish_challenge_math_ledgers.py':digest('outputs/research/mathematics/publish_challenge_math_ledgers.py')})
+for filename,rows in zip(TARGETS,[mathematics,probability],strict=True):
+    result=dict(**common,rows=rows)
+    path=BENCH/filename
+    if mode=='write':path.write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')
+    else:assert json.loads(path.read_text(encoding='utf8'))==result,filename
+print(json.dumps(dict(passed=True,verified=mode=='verify',acceptedRows=len(ids),remaining=66-len(ids),
+    nextChallenge=common['nextChallenge'],all66Complete=False)))

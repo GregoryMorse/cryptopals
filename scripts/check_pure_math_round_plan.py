@@ -152,7 +152,9 @@ def check_execution_contracts(ids, pending, allowances):
         total = [sum(Decimal(str(row['focusedHours'][i])) for row in selected) for i in range(2)]
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
     if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
-        repair, = rows[0]['requiredMathematicalRepairs']
+        repairs = rows[0]['requiredMathematicalRepairs']
+        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb']]
+        repair = repairs[0]
         assert repair['id'] == 'S1-entry' and (ROOT / repair['worksheet']).is_file()
         packet, = repair['rounds']
         assert packet['id'] == 'S1-R1' and len(packet['statement']) >= 160
@@ -162,7 +164,8 @@ def check_execution_contracts(ids, pending, allowances):
             assert sum(Decimal(str(p['hours'][i])) for p in packet['mathematicalPackages']) == Decimal(str(packet['focusedHours'][i]))
             remaining = packet['focusedHours'][i] if packet['status'] == 'pending' else 0
             assert Decimal(str(repair['focusedHours'][i])) == Decimal(str(remaining))
-            assert Decimal(str(rows[0]['baseFocusedHours'][i])) + Decimal(str(remaining)) == Decimal(str(rows[0]['focusedHours'][i]))
+            reserve = sum(Decimal(str(r['focusedHours'][i])) for r in repairs)
+            assert Decimal(str(rows[0]['baseFocusedHours'][i])) + reserve == Decimal(str(rows[0]['focusedHours'][i]))
         if packet['status'] == 'checked':
             from hashlib import sha256
             assert repair['status'] == 'checked'
@@ -178,11 +181,43 @@ def check_execution_contracts(ids, pending, allowances):
                 assert accepted['passed'] and accepted[field] and not accepted['completeGoal']
         else:
             assert packet['status'] == repair['status'] == 'pending'
+        if len(repairs) == 2:
+            repair = repairs[1]
+            assert (ROOT / repair['worksheet']).is_file()
+            packet, = repair['rounds']
+            assert packet['id'] == 'S1-R2' and len(packet['statement']) >= 160
+            assert [step['step'] for step in packet['executionSteps']] == [1,2,3]
+            assert packet['status'] == repair['status']
+            assert repair['focusedHours'] == (packet['focusedHours'] if packet['status'] == 'pending' else [0,0])
+            if packet['status'] == 'checked':
+                evidence_path = ROOT / packet['receipt']
+                assert sha256(evidence_path.read_bytes()).hexdigest() == packet['receiptSha256']
+                evidence = json.loads(evidence_path.read_text(encoding='utf8'))
+                assert evidence['passed'] and evidence['completeS1R2'] and not evidence['completeGoal']
+                fields=['wholeManualNestedPairCount','completeStreamingInsertionRankAndStableTies','completeFirstEightMathematicalDispositions']
+                for step,field in zip(packet['executionSteps'],fields,strict=True):
+                    assert step['status']=='checked' and step['acceptanceField']==field
+                    step_path=ROOT/step['receipt']
+                    assert sha256(step_path.read_bytes()).hexdigest()==step['receiptSha256']
+                    accepted=json.loads(step_path.read_text(encoding='utf8'))
+                    assert accepted['passed'] and accepted[field] and not accepted['completeGoal']
     if pending[0] == 'R10.4e.2':
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))
         assert [item['id'] for item in passes] == ['D1.'+str(i) for i in range(1, 11)]
-        assert all(item['status'] == 'pending' and len(item['requiredExit']) >= 120 for item in passes)
+        seen_pending=False
+        for item in passes:
+            assert item['status'] in ['pending','checked'] and len(item['requiredExit']) >= 120
+            if item['status']=='checked':
+                assert not seen_pending
+                path=ROOT/item['receipt']
+                assert sha256(path.read_bytes()).hexdigest()==item['receiptSha256']
+                receipt=json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt[item['acceptanceField']] and not receipt['completeGoal']
+                assert set(item['challenges'])<=set(receipt['acceptedChallengeIds'])
+            else:
+                seen_pending=True
+                assert not item.get('receipt')
         assert all(not item.get('acceptsByPlanning') for item in passes)
         hotspots = rows[0]['advancedMathematicalChecks']
         assert [item['challenge'] for item in hotspots] == list(range(55, 67))

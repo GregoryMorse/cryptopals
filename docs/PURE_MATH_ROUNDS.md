@@ -1,15 +1,17 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after **S1-R1 complete-entry acceptance**.
+**S1-R2 is accepted:** [complete ECB line ranking](CHALLENGE_ECB_ENTRY_ACCEPTANCE.md), 205 exact queried names including 38 new declarations. [Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) have accepted domain-qualified mathematical rows and eight explicit empty whole bad events. Resume at Challenge 9; 58 rows remain. Both S1 repair reserves are retired.
+
+Updated 2026-11-16 after **S1-R2 and first-eight mathematical disposition acceptance**.
 
 **7 acceptance rounds / 20 pending units / 60 ordered actions remain.**
 The [complete agent instructions](PURE_MATH_EXECUTION.md) give every unit
 its exact statement, dependencies, ordered procedure, acceptance and rejection
 checks, output, estimate and commit boundary. Ten ordered challenge-review
-passes subdivide D1; the twelve advanced challenges each have a specific
+passes subdivide D1; the first pass is checked; the twelve advanced challenges each have a specific
 mathematical checklist. These subdivisions are not extra acceptance rounds.
 
-**Current: R10.4e.2/D1, resume at Challenge 7.**
+**Current: R10.4e.2/D1, resume at Challenge 9.**
 [S1-R1](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md) now checks **167 exact names**,
 including **61 new general proof declarations**, over 22 pinned sources.
 It closes E1/E4/E6: complete manual codec, all-line selection and finite

@@ -1,0 +1,88 @@
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:26:6: error: unsolved goals
+case pos
+A : Type
+inst✝¹ : BEq A
+inst✝ : LawfulBEq A
+value : A
+rest : List A
+ih : equalAfter value rest = List.count value rest
+⊢ 1 + List.count value rest = List.count value rest + 1
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:46:28: error: Function expected at
+  List.count_le_length
+but this term has type
+  List.count ?m.28 ?m.29 ≤ List.length ?m.29
+
+Note: Expected a function because this term is being applied to the argument
+  _
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:117:25: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [beq_iff_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:125:8: error: unsolved goals
+case nil
+score : Nat
+value : Candidate
+ordered : Ordered []
+⊢ List.filter (fun entry => entry.collisionPairs == score) [value] =
+    if value.collisionPairs = score then [value] else []
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:138:10: error: Type mismatch: After simplification, term
+  congrArg (List.cons value) empty
+ has type
+  value :: List.filter (fun entry => entry.collisionPairs == score) (first :: rest) = [value]
+but is expected to have type
+  (value ::
+      if (first.collisionPairs == score) = true then
+        first :: List.filter (fun entry => entry.collisionPairs == score) rest
+      else List.filter (fun entry => entry.collisionPairs == score) rest) =
+    (if (first.collisionPairs == score) = true then
+        first :: List.filter (fun entry => entry.collisionPairs == score) rest
+      else List.filter (fun entry => entry.collisionPairs == score) rest) ++
+      [value]
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:154:11: error: Function expected at
+  List.perm_middle
+but this term has type
+  (?m.44 ++ ?m.43 :: ?m.45).Perm (?m.43 :: (?m.44 ++ ?m.45))
+
+Note: Expected a function because this term is being applied to the argument
+  initial
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:175:34: error: Tactic `assumption` failed
+
+entries : List Candidate
+⊢ Ordered []
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:179:45: error: Tactic `assumption` failed
+
+score : Nat
+entries : List Candidate
+⊢ Ordered []
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:228:36: error: Application type mismatch: The argument
+  decoding
+has type
+  decode row.fst = some bytes
+but is expected to have type
+  some bytes = some bytes
+in the application
+  And.intro decoding
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:251:22: error: unsolved goals
+entry : Candidate
+row : String × Nat
+rest : List (String × Nat)
+ih :
+  ∀ (entries : List Candidate),
+    parseAll rest = some entries → (entry ∈ entries ↔ ∃ row, row ∈ rest ∧ parseLine row = some entry)
+value : Candidate
+first : parseLine row = some value
+tail : List Candidate
+later : parseAll rest = some tail
+parsed : some (value :: tail) = some (value :: tail)
+⊢ (entry = value ∨ ∃ row, row ∈ rest ∧ parseLine row = some entry) ↔
+    value = entry ∨ ∃ row, row ∈ rest ∧ parseLine row = some entry
+D:\Source\Repos\cryptopals\lean\EcbLineRanking.lean:274:23: error: Function expected at
+  List.length_zipIdx
+but this term has type
+  (List.zipIdx ?m.46 ?m.47).length = List.length ?m.46
+
+Note: Expected a function because this term is being applied to the argument
+  lines

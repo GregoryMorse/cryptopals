@@ -1,0 +1,1687 @@
+{
+  "recordedAtUtc": "2026-11-16T11:54:55.674173+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.HexToBase64.block_roundtrip",
+    "Cryptopals.HexToBase64.block_inverse",
+    "Cryptopals.HexToBase64.encode64_length",
+    "Cryptopals.HexToBase64.decoded_hex_digit_is_nibble",
+    "Cryptopals.HexToBase64.decoded_hex_values_are_bytes",
+    "Cryptopals.HexToBase64.sextet_bounds",
+    "Cryptopals.HexToBase64.hex_nibbles_roundtrip",
+    "Cryptopals.HexToBase64.one_byte_tail",
+    "Cryptopals.HexToBase64.two_byte_tail",
+    "Cryptopals.HexToBase64.challenge1_correct",
+    "Cryptopals.HexToBase64.challenge1_passes",
+    "Cryptopals.HexToBase64.base64Digit_symbol_fin",
+    "Cryptopals.HexToBase64.base64Digit_symbol",
+    "Cryptopals.HexToBase64.symbol_ne_padding_fin",
+    "Cryptopals.HexToBase64.symbol_ne_padding",
+    "Cryptopals.HexToBase64.decode64_encode_one",
+    "Cryptopals.HexToBase64.decode64_encode_two",
+    "Cryptopals.HexToBase64.decode64_encode_step",
+    "Cryptopals.HexToBase64.decode64_encode",
+    "Cryptopals.FixedXor.xor_twice",
+    "Cryptopals.FixedXor.xorBytes_length",
+    "Cryptopals.FixedXor.xorBytes_twice",
+    "Cryptopals.FixedXor.fixedXor_twice",
+    "Cryptopals.FixedXor.rejects_unequal_lengths",
+    "Cryptopals.FixedXor.xorBytes_comm",
+    "Cryptopals.FixedXor.digit_roundtrip",
+    "Cryptopals.FixedXor.decode_encoded_chars",
+    "Cryptopals.FixedXor.decode_encode",
+    "Cryptopals.FixedXor.challenge2_correct",
+    "Cryptopals.FixedXor.fixedXor_comm",
+    "Cryptopals.FixedXor.fixedXor_length",
+    "Cryptopals.Search.best_ge_initial",
+    "Cryptopals.Search.best_ge_member",
+    "Cryptopals.Search.best_is_candidate",
+    "Cryptopals.Search.best_recovers_unique",
+    "Cryptopals.SingleByteXor.singleByteXor_twice",
+    "Cryptopals.SingleByteXor.singleByteXor_length",
+    "Cryptopals.SingleByteXor.all_keys",
+    "Cryptopals.SingleByteXor.recover_optimal",
+    "Cryptopals.SingleByteXor.recover_if_unique",
+    "Cryptopals.SingleByteXor.challenge3_decryption",
+    "Cryptopals.SingleByteXor.challenge3_unique",
+    "Cryptopals.SingleByteXor.challenge3_key",
+    "Cryptopals.DetectXor.normalizedScore_lt_iff_cross",
+    "Cryptopals.DetectXor.detect_keeps_earlier_on_tie",
+    "Cryptopals.DetectXor.detected_ge_every_line",
+    "Cryptopals.DetectXor.detected_is_input",
+    "Cryptopals.DetectXor.detects_unique_winner",
+    "Cryptopals.DetectXor.rejects_no_lines",
+    "Cryptopals.DetectXor.rejects_empty_line",
+    "Cryptopals.DetectXor.challenge4_winning_decryption",
+    "Cryptopals.RepeatingXor.xorStream_twice",
+    "Cryptopals.RepeatingXor.xorStream_length",
+    "Cryptopals.RepeatingXor.xorStream_append",
+    "Cryptopals.RepeatingXor.keyStream_periodic",
+    "Cryptopals.RepeatingXor.rejects_empty_key",
+    "Cryptopals.RepeatingXor.repeatingKeyXor_twice",
+    "Cryptopals.RepeatingXor.challenge5_correct",
+    "Cryptopals.BreakRepeatingXor.xor_mask_preserves_difference",
+    "Cryptopals.BreakRepeatingXor.byteDistance_comm",
+    "Cryptopals.BreakRepeatingXor.byteDistance_self",
+    "Cryptopals.BreakRepeatingXor.byteDistance_bound",
+    "Cryptopals.BreakRepeatingXor.byteDistance_mask",
+    "Cryptopals.BreakRepeatingXor.distance_comm",
+    "Cryptopals.BreakRepeatingXor.distance_self",
+    "Cryptopals.BreakRepeatingXor.distance_bound",
+    "Cryptopals.BreakRepeatingXor.hammingDistance_rejects_unequal",
+    "Cryptopals.BreakRepeatingXor.distance_mask",
+    "Cryptopals.BreakRepeatingXor.challenge6_distance",
+    "Cryptopals.BreakRepeatingXor.transpose_xor",
+    "Cryptopals.BreakRepeatingXor.transpose_interleave",
+    "Cryptopals.BreakRepeatingXor.normalization_denominator_positive",
+    "Cryptopals.BreakRepeatingXor.normalizedDistance_lt_iff_cross",
+    "Cryptopals.AES128.xor_shuffle",
+    "Cryptopals.AES128.xor_cancel",
+    "Cryptopals.AES128.xtime_xor",
+    "Cryptopals.AES128.invMixColumn_mixColumn",
+    "Cryptopals.AES128.invSbox_sbox",
+    "Cryptopals.AES128.column_apply",
+    "Cryptopals.AES128.applyColumns_inverse",
+    "Cryptopals.AES128.invMixColumns_mixColumns",
+    "Cryptopals.AES128.invSubBytes_subBytes",
+    "Cryptopals.AES128.invShiftRows_shiftRows",
+    "Cryptopals.AES128.addRoundKey_twice",
+    "Cryptopals.AES128.invRound_round",
+    "Cryptopals.AES128.invRounds_rounds",
+    "Cryptopals.AES128.expandKeys_length",
+    "Cryptopals.AES128.schedule_length",
+    "Cryptopals.AES128.invFinalRound_finalRound",
+    "Cryptopals.AES128.decrypt_encrypt",
+    "Cryptopals.AES128.encrypt_injective",
+    "Cryptopals.AES128.fips197_encrypt",
+    "Cryptopals.AES128.fips197_decrypt",
+    "Cryptopals.ECB.decrypt_encrypt",
+    "Cryptopals.ECB.encrypt_length",
+    "Cryptopals.ECB.decrypt_length",
+    "Cryptopals.ECB.same_blocks_same_ciphertext",
+    "Cryptopals.ECB.ciphertext_equal_iff_plaintext_equal",
+    "Cryptopals.ECB.fips197_ecb_vector",
+    "Cryptopals.DetectECB.collisionPairs_zero_iff_nodup",
+    "Cryptopals.DetectECB.detects_exactly_repetition",
+    "Cryptopals.DetectECB.count_map_injective",
+    "Cryptopals.DetectECB.collisionPairs_map_injective",
+    "Cryptopals.DetectECB.aes_ecb_preserves_collision_pairs",
+    "Cryptopals.DetectECB.rejects_partial_block",
+    "Cryptopals.DetectECB.challenge8_collision_count",
+    "Cryptopals.Set1Entry.hex_conversion_lossless",
+    "Cryptopals.Set1Entry.hex_conversion_rejection_iff",
+    "Cryptopals.Set1Entry.fixed_xor_formatted",
+    "Cryptopals.Set1Entry.fixed_xor_formatted_lossless",
+    "Cryptopals.Set1Entry.fixed_xor_formatted_inverse",
+    "Cryptopals.Set1Entry.fixed_xor_formatted_rejects",
+    "Cryptopals.Set1Entry.recovered_integer_score_maximal",
+    "Cryptopals.Set1Entry.recovered_mean_score_maximal",
+    "Cryptopals.Set1Entry.detect_lines_whole",
+    "Cryptopals.Set1Entry.detect_lines_rejection_iff",
+    "Cryptopals.Set1Entry.detect_lines_recovers_unique",
+    "Cryptopals.RepeatingXorPeriod.period_test_exact",
+    "Cryptopals.RepeatingXorPeriod.scan_return",
+    "Cryptopals.RepeatingXorPeriod.scan_total",
+    "Cryptopals.RepeatingXorPeriod.scan_minimal",
+    "Cryptopals.RepeatingXorPeriod.full_length_is_period",
+    "Cryptopals.RepeatingXorPeriod.choose_total",
+    "Cryptopals.RepeatingXorPeriod.choose_sound",
+    "Cryptopals.RepeatingXorPeriod.choose_smallest",
+    "Cryptopals.RepeatingXorPeriod.exact_period_keystream",
+    "Cryptopals.RepeatingXorPeriod.normalized_keystream",
+    "Cryptopals.RepeatingXorPeriod.normalized_xor",
+    "Cryptopals.RepeatingXorPeriod.normalized_length_le",
+    "Cryptopals.RepeatingXorPeriod.normalized_nonempty",
+    "Cryptopals.RepeatingXorPeriod.normalized_length_minimal",
+    "Cryptopals.RepeatingXorSizes.first_blocks_count",
+    "Cryptopals.RepeatingXorSizes.first_blocks_complete",
+    "Cryptopals.RepeatingXorSizes.pair_distances_count",
+    "Cryptopals.RepeatingXorSizes.pair_count_monotone",
+    "Cryptopals.RepeatingXorSizes.standard_pair_count_bound",
+    "Cryptopals.RepeatingXorSizes.eligible_sizes_nodup",
+    "Cryptopals.RepeatingXorSizes.precedes_total",
+    "Cryptopals.RepeatingXorSizes.precedes_trans",
+    "Cryptopals.RepeatingXorSizes.insert_membership",
+    "Cryptopals.RepeatingXorSizes.insert_permutation",
+    "Cryptopals.RepeatingXorSizes.insert_ordered",
+    "Cryptopals.RepeatingXorSizes.rank_permutation",
+    "Cryptopals.RepeatingXorSizes.rank_ordered",
+    "Cryptopals.RepeatingXorSizes.statistics_count",
+    "Cryptopals.RepeatingXorSizes.retained_count",
+    "Cryptopals.RepeatingXorSizes.retained_is_statistic",
+    "Cryptopals.RepeatingXorSizes.retained_sizes_nodup",
+    "Cryptopals.RepeatingXorSizes.statistic_domain",
+    "Cryptopals.RepeatingXorSizes.retained_domain",
+    "Cryptopals.RepeatingXorSizes.ranking_keeps_smallest",
+    "Cryptopals.RepeatingXorSizes.standard_size_counts",
+    "Cryptopals.RepeatingXorSearch.column_loop_indexed",
+    "Cryptopals.RepeatingXorSearch.column_loop_xor",
+    "Cryptopals.RepeatingXorSearch.finite_column_xor",
+    "Cryptopals.RepeatingXorSearch.inferred_key_length",
+    "Cryptopals.RepeatingXorSearch.inferred_column_score_maximal",
+    "Cryptopals.RepeatingXorSearch.inferred_key_from_column_separation",
+    "Cryptopals.RepeatingXorSearch.candidate_plaintext_length",
+    "Cryptopals.RepeatingXorSearch.candidate_uses_normalized_key",
+    "Cryptopals.RepeatingXorSearch.candidate_key_bounds",
+    "Cryptopals.RepeatingXorSearch.candidates_count",
+    "Cryptopals.RepeatingXorSearch.source_candidates_nonempty",
+    "Cryptopals.RepeatingXorSearch.recover_whole",
+    "Cryptopals.RepeatingXorSearch.recover_rejection_iff",
+    "Cryptopals.RepeatingXorSearch.returned_decryption_exact",
+    "Cryptopals.RepeatingXorSearch.recovered_true_plaintext",
+    "Cryptopals.EcbLineRanking.equalAfter_count",
+    "Cryptopals.EcbLineRanking.manualPairs_exact",
+    "Cryptopals.EcbLineRanking.manualPairs_budget",
+    "Cryptopals.EcbLineRanking.insert_membership",
+    "Cryptopals.EcbLineRanking.insert_permutation",
+    "Cryptopals.EcbLineRanking.insert_ordered",
+    "Cryptopals.EcbLineRanking.bucket_below",
+    "Cryptopals.EcbLineRanking.insert_bucket",
+    "Cryptopals.EcbLineRanking.rankFrom_permutation",
+    "Cryptopals.EcbLineRanking.rankFrom_ordered",
+    "Cryptopals.EcbLineRanking.rankFrom_bucket",
+    "Cryptopals.EcbLineRanking.rank_permutation",
+    "Cryptopals.EcbLineRanking.rank_ordered",
+    "Cryptopals.EcbLineRanking.rank_stable",
+    "Cryptopals.EcbLineRanking.rank_length",
+    "Cryptopals.EcbLineRanking.insert_comparisons_bound",
+    "Cryptopals.EcbLineRanking.rank_comparisons_bound",
+    "Cryptopals.EcbLineRanking.parseLine_valid",
+    "Cryptopals.EcbLineRanking.parseLine_origin",
+    "Cryptopals.EcbLineRanking.parseAll_length",
+    "Cryptopals.EcbLineRanking.parseAll_membership",
+    "Cryptopals.EcbLineRanking.parseAll_rejection_iff",
+    "Cryptopals.EcbLineRanking.parseAll_total",
+    "Cryptopals.EcbLineRanking.detect_whole",
+    "Cryptopals.EcbLineRanking.returned_candidate_domain",
+    "Cryptopals.EcbLineRanking.detect_rejection_iff",
+    "Cryptopals.EcbLineRanking.detect_total",
+    "Cryptopals.EcbLineRanking.detect_preserves_positive",
+    "Cryptopals.EcbLineRanking.returned_head_maximal",
+    "Cryptopals.EcbLineRanking.detect_empty",
+    "Cryptopals.Set1ChallengeLedger.no_bad_1",
+    "Cryptopals.Set1ChallengeLedger.no_bad_2",
+    "Cryptopals.Set1ChallengeLedger.no_bad_3",
+    "Cryptopals.Set1ChallengeLedger.no_bad_4",
+    "Cryptopals.Set1ChallengeLedger.no_bad_5",
+    "Cryptopals.Set1ChallengeLedger.no_bad_6",
+    "Cryptopals.Set1ChallengeLedger.no_bad_7",
+    "Cryptopals.Set1ChallengeLedger.no_bad_8"
+  ],
+  "checkedExactNames": 205,
+  "newProofNames": [
+    "Cryptopals.EcbLineRanking.equalAfter_count",
+    "Cryptopals.EcbLineRanking.manualPairs_exact",
+    "Cryptopals.EcbLineRanking.manualPairs_budget",
+    "Cryptopals.EcbLineRanking.insert_membership",
+    "Cryptopals.EcbLineRanking.insert_permutation",
+    "Cryptopals.EcbLineRanking.insert_ordered",
+    "Cryptopals.EcbLineRanking.bucket_below",
+    "Cryptopals.EcbLineRanking.insert_bucket",
+    "Cryptopals.EcbLineRanking.rankFrom_permutation",
+    "Cryptopals.EcbLineRanking.rankFrom_ordered",
+    "Cryptopals.EcbLineRanking.rankFrom_bucket",
+    "Cryptopals.EcbLineRanking.rank_permutation",
+    "Cryptopals.EcbLineRanking.rank_ordered",
+    "Cryptopals.EcbLineRanking.rank_stable",
+    "Cryptopals.EcbLineRanking.rank_length",
+    "Cryptopals.EcbLineRanking.insert_comparisons_bound",
+    "Cryptopals.EcbLineRanking.rank_comparisons_bound",
+    "Cryptopals.EcbLineRanking.parseLine_valid",
+    "Cryptopals.EcbLineRanking.parseLine_origin",
+    "Cryptopals.EcbLineRanking.parseAll_length",
+    "Cryptopals.EcbLineRanking.parseAll_membership",
+    "Cryptopals.EcbLineRanking.parseAll_rejection_iff",
+    "Cryptopals.EcbLineRanking.parseAll_total",
+    "Cryptopals.EcbLineRanking.detect_whole",
+    "Cryptopals.EcbLineRanking.returned_candidate_domain",
+    "Cryptopals.EcbLineRanking.detect_rejection_iff",
+    "Cryptopals.EcbLineRanking.detect_total",
+    "Cryptopals.EcbLineRanking.detect_preserves_positive",
+    "Cryptopals.EcbLineRanking.returned_head_maximal",
+    "Cryptopals.EcbLineRanking.detect_empty",
+    "Cryptopals.Set1ChallengeLedger.no_bad_1",
+    "Cryptopals.Set1ChallengeLedger.no_bad_2",
+    "Cryptopals.Set1ChallengeLedger.no_bad_3",
+    "Cryptopals.Set1ChallengeLedger.no_bad_4",
+    "Cryptopals.Set1ChallengeLedger.no_bad_5",
+    "Cryptopals.Set1ChallengeLedger.no_bad_6",
+    "Cryptopals.Set1ChallengeLedger.no_bad_7",
+    "Cryptopals.Set1ChallengeLedger.no_bad_8"
+  ],
+  "newProofDeclarations": 38,
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_3Certificate.lean": "0082826804cffa69c26bc3958dab8888aaf1fa4b42fdf437d88544459e304f7f",
+    "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+    "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+    "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+    "lean/AuditSet1.lean": "3db9111bd27ad39ba8427fc08253d164535547dd385c437cbf8280643ed951e6",
+    "lean/AuditSet1Entry.lean": "ecaa009f7de7069a80095503be7ae850da168eab815272dbe996baa7fb2981c5",
+    "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+    "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+    "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+    "lean/AuditRepeatingXorSearch.lean": "ed21ddd2bd1185f20797583338386f0b430d0d626376f443c8c931e6206e413f",
+    "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+    "lean/AuditSet1ChallengeLedger.lean": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665"
+  },
+  "freshlyCompiledSourceModules": [
+    "EcbLineRanking",
+    "Set1ChallengeLedger",
+    "AuditSet1ChallengeLedger"
+  ],
+  "sourceChecks": {
+    "EcbLineRanking": {
+      "module": "EcbLineRanking",
+      "exitCode": 0,
+      "compilerSeconds": 1.407,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+        "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+        "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+      },
+      "importGraph": {
+        "EcbLineRanking": [
+          "Solution1_8"
+        ],
+        "Solution1_8": [
+          "Solution1_7"
+        ],
+        "Solution1_7": [
+          "AES"
+        ],
+        "AES": [
+          "AESLinear"
+        ],
+        "AESLinear": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_8.olean": "b9122a285bafe9d7fbfbd464567aba57fbb70d8ffaa64a4212c5b2a96ce96530"
+      },
+      "setupSha256": "637a263dbfcbcd082f2ebd837ef9ae7003e1d2070e86a860b6fd04fe9f1e100e",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\EcbLineRanking.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\EcbLineRanking.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\artifacts\\EcbLineRanking.olean"
+      ]
+    },
+    "Set1ChallengeLedger": {
+      "module": "Set1ChallengeLedger",
+      "exitCode": 0,
+      "compilerSeconds": 1.243,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+        "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+        "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+        "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+        "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+        "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+        "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+        "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+        "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+        "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+        "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+        "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00"
+      },
+      "importGraph": {
+        "Set1ChallengeLedger": [
+          "RepeatingXorSearch",
+          "Solution1_7",
+          "EcbLineRanking"
+        ],
+        "RepeatingXorSearch": [
+          "RepeatingXorSizes",
+          "RepeatingXorPeriod",
+          "Set1Entry"
+        ],
+        "RepeatingXorSizes": [
+          "Solution1_6"
+        ],
+        "Solution1_6": [
+          "Solution1_5"
+        ],
+        "Solution1_5": [
+          "Solution1_3"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "RepeatingXorPeriod": [
+          "Solution1_5"
+        ],
+        "Set1Entry": [
+          "Base64Inverse",
+          "FixedXorHexInverse",
+          "Solution1_4",
+          "Solution1_5"
+        ],
+        "Base64Inverse": [
+          "Solution1_1"
+        ],
+        "Solution1_1": [
+          "Std",
+          "Hex"
+        ],
+        "FixedXorHexInverse": [
+          "Solution1_2"
+        ],
+        "Solution1_4": [
+          "Solution1_3"
+        ],
+        "Solution1_7": [
+          "AES"
+        ],
+        "AES": [
+          "AESLinear"
+        ],
+        "AESLinear": [
+          "Solution1_2"
+        ],
+        "EcbLineRanking": [
+          "Solution1_8"
+        ],
+        "Solution1_8": [
+          "Solution1_7"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_5.olean": "8e9cc08f5c7500df72ba467cf0618a2c50525973246474c8413e31bea5c2508f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_6.olean": "05680ceed123535e865a37d5621b959cd400491f8e17f12fc41e150a0dc1d755",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorSizes.olean": "77169e0f42758658e46993c85d09836cc5769c0df6b0a4a45206065317b4efd4",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorPeriod.olean": "7a499589907191f6149d8e99c1e3ed62958afc1193cf294ef3ca0afd97130d88",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_1.olean": "97c0d29f1674f0c3c3cbe0cef2179b70bd391795e93338f7b3fa8c3a6cb981aa",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Base64Inverse.olean": "dbf7f534dd4d544b1ea21174011c73799f1153d431d9d1469b2d0386e836c87d",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/FixedXorHexInverse.olean": "76aad4cff7e53a7fb3c304f53a933f4779d404fdac35ab2647b5438a354d86eb",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_4.olean": "6f6b9dd0d96e4d2539e1502fa25d51450d589703ba9a8b46174d33c2f9350f2a",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Set1Entry.olean": "ecf27dae714a61adb1c0a91456484fa9c53451950563ced3a81961eb9bd76c9b",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorSearch.olean": "3b145ddf941f3eb9200fbc5d02ca3f22cd60718c045dcf3d9b32cc2be132a765",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_8.olean": "b9122a285bafe9d7fbfbd464567aba57fbb70d8ffaa64a4212c5b2a96ce96530",
+        "outputs/research/mathematics/challenge-ecb-source/artifacts/EcbLineRanking.olean": "ffb0c63bd9a424c8481fadfe19cb014548a23d13038b248ea3a874a583161c67"
+      },
+      "setupSha256": "b3cb0df4def99f20abae4f654621e21281b44f16705406c86646c56048264960",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Set1ChallengeLedger.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\Set1ChallengeLedger.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\artifacts\\Set1ChallengeLedger.olean"
+      ]
+    },
+    "AuditSet1ChallengeLedger": {
+      "module": "AuditSet1ChallengeLedger",
+      "exitCode": 0,
+      "compilerSeconds": 1.158,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditSet1ChallengeLedger.lean": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665",
+        "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+        "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+        "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+        "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+        "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+        "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+        "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+        "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+        "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+        "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+        "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+        "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+        "lean/Solution1_3Certificate.lean": "0082826804cffa69c26bc3958dab8888aaf1fa4b42fdf437d88544459e304f7f"
+      },
+      "importGraph": {
+        "AuditSet1ChallengeLedger": [
+          "EcbLineRanking",
+          "Set1ChallengeLedger",
+          "RepeatingXorPeriod",
+          "RepeatingXorSizes",
+          "RepeatingXorSearch",
+          "Solution1_1",
+          "Base64Inverse",
+          "Solution1_2",
+          "FixedXorHexInverse",
+          "Solution1_3",
+          "Solution1_3Certificate",
+          "Solution1_4",
+          "Solution1_5",
+          "Solution1_6",
+          "Solution1_7",
+          "Solution1_8",
+          "Set1Entry"
+        ],
+        "EcbLineRanking": [
+          "Solution1_8"
+        ],
+        "Solution1_8": [
+          "Solution1_7"
+        ],
+        "Solution1_7": [
+          "AES"
+        ],
+        "AES": [
+          "AESLinear"
+        ],
+        "AESLinear": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Set1ChallengeLedger": [
+          "RepeatingXorSearch",
+          "Solution1_7",
+          "EcbLineRanking"
+        ],
+        "RepeatingXorSearch": [
+          "RepeatingXorSizes",
+          "RepeatingXorPeriod",
+          "Set1Entry"
+        ],
+        "RepeatingXorSizes": [
+          "Solution1_6"
+        ],
+        "Solution1_6": [
+          "Solution1_5"
+        ],
+        "Solution1_5": [
+          "Solution1_3"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "RepeatingXorPeriod": [
+          "Solution1_5"
+        ],
+        "Set1Entry": [
+          "Base64Inverse",
+          "FixedXorHexInverse",
+          "Solution1_4",
+          "Solution1_5"
+        ],
+        "Base64Inverse": [
+          "Solution1_1"
+        ],
+        "Solution1_1": [
+          "Std",
+          "Hex"
+        ],
+        "FixedXorHexInverse": [
+          "Solution1_2"
+        ],
+        "Solution1_4": [
+          "Solution1_3"
+        ],
+        "Solution1_3Certificate": [
+          "Solution1_3"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_8.olean": "b9122a285bafe9d7fbfbd464567aba57fbb70d8ffaa64a4212c5b2a96ce96530",
+        "outputs/research/mathematics/challenge-ecb-source/artifacts/EcbLineRanking.olean": "ffb0c63bd9a424c8481fadfe19cb014548a23d13038b248ea3a874a583161c67",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_5.olean": "8e9cc08f5c7500df72ba467cf0618a2c50525973246474c8413e31bea5c2508f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_6.olean": "05680ceed123535e865a37d5621b959cd400491f8e17f12fc41e150a0dc1d755",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorSizes.olean": "77169e0f42758658e46993c85d09836cc5769c0df6b0a4a45206065317b4efd4",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorPeriod.olean": "7a499589907191f6149d8e99c1e3ed62958afc1193cf294ef3ca0afd97130d88",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_1.olean": "97c0d29f1674f0c3c3cbe0cef2179b70bd391795e93338f7b3fa8c3a6cb981aa",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Base64Inverse.olean": "dbf7f534dd4d544b1ea21174011c73799f1153d431d9d1469b2d0386e836c87d",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/FixedXorHexInverse.olean": "76aad4cff7e53a7fb3c304f53a933f4779d404fdac35ab2647b5438a354d86eb",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_4.olean": "6f6b9dd0d96e4d2539e1502fa25d51450d589703ba9a8b46174d33c2f9350f2a",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Set1Entry.olean": "ecf27dae714a61adb1c0a91456484fa9c53451950563ced3a81961eb9bd76c9b",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorSearch.olean": "3b145ddf941f3eb9200fbc5d02ca3f22cd60718c045dcf3d9b32cc2be132a765",
+        "outputs/research/mathematics/challenge-ecb-source/artifacts/Set1ChallengeLedger.olean": "3be424c8091b52d670d1812d6bb0c6df28dafe27245123b990c47f957f5ddc02",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3Certificate.olean": "d389de4c19ec28b360d2c1204faea3fdf1bb6a104392dd76db36d0ba8f97b590"
+      },
+      "setupSha256": "8f0f8a72c0b6bb835dac5b8cf04574a5b064b9b8f778b4a022a38a92dafc8c16",
+      "diagnosticLines": 209,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditSet1ChallengeLedger.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\AuditSet1ChallengeLedger.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ecb-source\\artifacts\\AuditSet1ChallengeLedger.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "EcbLineRanking": {
+      "module": "EcbLineRanking",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 880.875,
+      "peakProcessMemoryMiB": 839.547
+    },
+    "Set1ChallengeLedger": {
+      "module": "Set1ChallengeLedger",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 851.434,
+      "peakProcessMemoryMiB": 809.73
+    },
+    "AuditSet1ChallengeLedger": {
+      "module": "AuditSet1ChallengeLedger",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 847.305,
+      "peakProcessMemoryMiB": 804.695
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.HexToBase64.block_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.block_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.encode64_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decoded_hex_digit_is_nibble": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decoded_hex_values_are_bytes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.sextet_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.hex_nibbles_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.one_byte_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.two_byte_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.challenge1_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.challenge1_passes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.base64Digit_symbol_fin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.base64Digit_symbol": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.symbol_ne_padding_fin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.symbol_ne_padding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decode64_encode_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decode64_encode_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decode64_encode_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.HexToBase64.decode64_encode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.xor_twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.xorBytes_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.xorBytes_twice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.fixedXor_twice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.rejects_unequal_lengths": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.xorBytes_comm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.digit_roundtrip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.decode_encoded_chars": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.decode_encode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.challenge2_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.fixedXor_comm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedXor.fixedXor_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Search.best_ge_initial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Search.best_ge_member": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Search.best_is_candidate": [
+      "propext"
+    ],
+    "Cryptopals.Search.best_recovers_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.singleByteXor_twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.singleByteXor_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.all_keys": [
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.recover_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.recover_if_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.challenge3_decryption": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.challenge3_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SingleByteXor.challenge3_key": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.normalizedScore_lt_iff_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.detect_keeps_earlier_on_tie": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.detected_ge_every_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.detected_is_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.detects_unique_winner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.rejects_no_lines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.rejects_empty_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectXor.challenge4_winning_decryption": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.xorStream_twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.xorStream_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.xorStream_append": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.keyStream_periodic": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.rejects_empty_key": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.repeatingKeyXor_twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXor.challenge5_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.xor_mask_preserves_difference": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.byteDistance_comm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.byteDistance_self": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.byteDistance_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.byteDistance_mask": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.distance_comm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.distance_self": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.distance_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.hammingDistance_rejects_unequal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.distance_mask": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.challenge6_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.transpose_xor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.transpose_interleave": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.normalization_denominator_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BreakRepeatingXor.normalizedDistance_lt_iff_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.xor_shuffle": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.xor_cancel": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.xtime_xor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invMixColumn_mixColumn": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invSbox_sbox": [
+      "propext"
+    ],
+    "Cryptopals.AES128.column_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.applyColumns_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invMixColumns_mixColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invSubBytes_subBytes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invShiftRows_shiftRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.addRoundKey_twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invRound_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invRounds_rounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.expandKeys_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.schedule_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.invFinalRound_finalRound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.decrypt_encrypt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.encrypt_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.fips197_encrypt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.AES128.fips197_decrypt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.decrypt_encrypt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.encrypt_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.decrypt_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.same_blocks_same_ciphertext": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.ciphertext_equal_iff_plaintext_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ECB.fips197_ecb_vector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.collisionPairs_zero_iff_nodup": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.detects_exactly_repetition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.count_map_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.collisionPairs_map_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.aes_ecb_preserves_collision_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.DetectECB.rejects_partial_block": [
+      "propext"
+    ],
+    "Cryptopals.DetectECB.challenge8_collision_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.hex_conversion_lossless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.hex_conversion_rejection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.fixed_xor_formatted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.fixed_xor_formatted_lossless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.fixed_xor_formatted_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.fixed_xor_formatted_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.recovered_integer_score_maximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.recovered_mean_score_maximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.detect_lines_whole": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.detect_lines_rejection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1Entry.detect_lines_recovers_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.period_test_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.scan_return": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.scan_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.scan_minimal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.full_length_is_period": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.choose_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.choose_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.choose_smallest": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.exact_period_keystream": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.normalized_keystream": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.normalized_xor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.normalized_length_le": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.normalized_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorPeriod.normalized_length_minimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.first_blocks_count": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.first_blocks_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.pair_distances_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.pair_count_monotone": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.standard_pair_count_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.eligible_sizes_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.precedes_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.precedes_trans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.insert_membership": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.insert_permutation": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.insert_ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.rank_permutation": [
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.rank_ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.statistics_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.retained_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.retained_is_statistic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.retained_sizes_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.statistic_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.retained_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.ranking_keeps_smallest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSizes.standard_size_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.column_loop_indexed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.column_loop_xor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.finite_column_xor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.inferred_key_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.inferred_column_score_maximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.inferred_key_from_column_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.candidate_plaintext_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.candidate_uses_normalized_key": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.candidate_key_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.candidates_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.source_candidates_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.recover_whole": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.recover_rejection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.returned_decryption_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RepeatingXorSearch.recovered_true_plaintext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.equalAfter_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.manualPairs_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.manualPairs_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.insert_membership": [
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.insert_permutation": [
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.insert_ordered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.bucket_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.insert_bucket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rankFrom_permutation": [
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rankFrom_ordered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rankFrom_bucket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rank_permutation": [
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rank_ordered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rank_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rank_length": [
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.insert_comparisons_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.rank_comparisons_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseLine_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseLine_origin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseAll_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseAll_membership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseAll_rejection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.parseAll_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.detect_whole": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.returned_candidate_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.detect_rejection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.detect_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.detect_preserves_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.returned_head_maximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.EcbLineRanking.detect_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_5": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_7": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Set1ChallengeLedger.no_bad_8": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/challenge-ecb-source/EcbLineRanking.json": "c317ad53aa2a0c1c4527616c1738592b7a14546847fb3dc042b6982dec9986f3",
+    "outputs/research/mathematics/challenge-ecb-source/EcbLineRanking.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-ecb-source/EcbLineRanking.lean.txt": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "outputs/research/mathematics/challenge-ecb-source/EcbLineRanking-windows-memory-2048.json": "d5804e9e66fcee65630c22dad5fb4f9e7bd88d69345ce8afdd762bfa282eb79b",
+    "outputs/research/mathematics/challenge-ecb-source/Set1ChallengeLedger.json": "7780d1fddb3a59843b69d8145dbecf223865fd537bd3aaddfc1a2bf3b21999c7",
+    "outputs/research/mathematics/challenge-ecb-source/Set1ChallengeLedger.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-ecb-source/Set1ChallengeLedger.lean.txt": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+    "outputs/research/mathematics/challenge-ecb-source/Set1ChallengeLedger-windows-memory-2048.json": "8d229f26efffde6476e99de6ecdb2cf48ddb17a93bf8171b1accc70fd80b9182",
+    "outputs/research/mathematics/challenge-ecb-source/AuditSet1ChallengeLedger.json": "fe19b8399a24514228b9a8b5a2a13cf26fba17d5d5873be2fbd914102ac77ddb",
+    "outputs/research/mathematics/challenge-ecb-source/AuditSet1ChallengeLedger.log": "fefe8aa50bbfa5582c8afa3ed83c45fcf37eddac971e37e09fc392fcdb1b1824",
+    "outputs/research/mathematics/challenge-ecb-source/AuditSet1ChallengeLedger.lean.txt": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665",
+    "outputs/research/mathematics/challenge-ecb-source/AuditSet1ChallengeLedger-windows-memory-2048.json": "0ec06254380f026d4737114fa1fb09eab37e727e09e1b6418fcf0b00a643764e"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-46ff2efcf03d-26p776.json": "f470c98115c745427693230fcda8df6e878ad8f9b960c74a2b2e50da4c7ca7c2",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-46ff2efcf03d-26p776.lean.txt": "46ff2efcf03d9fbccb8f41644ef642ec427bfb2a4d9dff3ef7040d913772ddae",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-46ff2efcf03d-26p776.log": "6e84ff174ccaec2ea4f64499a63f04f3befc2a391c35275709174058ac43b9db",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-46ff2efcf03d-637a263dbfcb-internal-2048-windows-memory-2048.json": "1a8d298b3a937c6fc5ef392d77ab52ddbca52039d01e1be3a864b837222d94d6",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-8c62a34022bc-1p327.json": "5be907331859d52efb6610175a8b118e10cda8c418a045098c11accffc31bda8",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-8c62a34022bc-1p327.lean.txt": "8c62a34022bcd240ad02f27730acf4a10d3ea895877e2607e2a545c7b11a0631",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-8c62a34022bc-1p327.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-cc6bf92d3c6e-1p35.json": "f18bbe73e37166c1f4aaaf699cb2e4cabf1016c45689afe5fc1f4678a881ba8f",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-cc6bf92d3c6e-1p35.lean.txt": "cc6bf92d3c6e174b70beaafca7e7913198a30b03ffad32187ed03c32c44b3a0d",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-cc6bf92d3c6e-1p35.log": "8f806097812102d4f91622760353ce95815ff8f9e955e580dcf893f9a4295718",
+    "outputs/research/mathematics/challenge-ecb-development/EcbLineRanking-cc6bf92d3c6e-637a263dbfcb-internal-2048-windows-memory-2048.json": "1f2f1f59b1949c1ba970b072642eedd4bf172afcacf810d8d81204d5a2f33d5b"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_challenge_ecb_entry.py": "e11dea7e9f7e80b92c50e2a15f982e8189d836fadb92702ceef5386d01be62e0",
+    "outputs/research/mathematics/run_challenge_ecb_source.py": "2de7ac54671c753a6219953435e307d6e3a20f01f92e043251f0e40786500542",
+    "outputs/research/mathematics/run_challenge_ecb_with_os_cap.py": "06cb4301c1f1b05cb3ce2eb6a71c13b4edec2651a5a95c98e4da450cb5f2cd73",
+    "docs/CHALLENGE_ECB_ENTRY_ACCEPTANCE.md": "806cdf02a7e53539168c8913e30d1e6ae1a60eec41949311d429c2dceb938302"
+  },
+  "componentReceiptSha256": {
+    "docs/benchmarks/challenge-set1-entry-math-proofs.json": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a"
+  },
+  "completeS1R2": true,
+  "completeS1R1Reused": true,
+  "wholeManualNestedPairCount": true,
+  "completeStreamingInsertionRankAndStableTies": true,
+  "strictParseAlignedPositiveFilterAndOrigin": true,
+  "totalOnValidInputAndEveryPositiveCandidateRetained": true,
+  "finitePairOutputAndInsertionComparisonBudgets": true,
+  "explicitWholeBadEventsForChallenges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "deterministicBadEventsEmptyOnStatedDomains": true,
+  "heuristicDataAdmissionProbabilityClaimed": false,
+  "universalEnglishIdentifiabilityClaimed": false,
+  "universalModeIdentificationClaimed": false,
+  "nativeRouteParityFreshlyChecked": false,
+  "challenge9OrderedDispositionAccepted": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "finalNewSourceCompilerSeconds": 2.65,
+  "finalExactNameQueryCompilerSeconds": 1.158,
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nextTask": "R10.4e.2/D1/9"
+}

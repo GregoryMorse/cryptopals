@@ -1,0 +1,8 @@
+{
+  "module": "EcbLineRanking",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 883.652,
+  "peakProcessMemoryMiB": 842.297
+}
