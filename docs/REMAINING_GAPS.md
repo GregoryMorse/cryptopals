@@ -16,12 +16,18 @@ failure-event composition and original RSA/byte input. The next rounds cover
 49–54; each challenge 55–66 then has its own full-result round. Commit each
 accepted result and continue; individual lemmas and waits do not end rounds.
 
-The [sampler dependency](PADDING47_SAMPLER_WORK.md) is now committed as
-`dcc80d4f`: 23 exact declarations, three fresh source/audit checks, standard
-axioms only. It proves the manual source, consumed-word bound and exact
-single-request accepted/exhausted count law. Multi-request/stopped-source
-composition and the whole sampler budget are still required. No new challenge
-row or full C2 task is accepted: **46 rows accepted, 20 remain**.
+The [single-request sampler dependency](PADDING47_SAMPLER_WORK.md) remains
+accepted in `dcc80d4f`. The new [complete joint sampler checkpoint](PADDING47_JOINT_SAMPLER_WORK.md),
+committed in `f7f4d477`, adds **41 checked declarations in five fresh
+source/audit checks**. It proves the actual disjoint fixed-block word layout,
+joint accepted-tuple uniformity, all sampler exhaustion and reserved-word
+bounds, and the exact <=2^-128 sampler/separation source-event probability.
+**C2-SAMPLER is checked for that explicit fixed-block mathematical route.**
+The variable-consumed-offset alternative is not certified. Efficient controller
+readout/work, actual source-event containment and RSA/blinding/bytes remain
+open; no new challenge row is accepted: **46 accepted, 20 remain**. Largest
+final Job peak is 2358.629 MiB under the justified 3072 MiB envelope, with
+internal caps 2048 MiB and every failure retained.
 
 Four explicit risk cards retain the real mathematical uncertainty: MR47
 convergence/work, MR61 general parameter generation, MR62 lattice extraction

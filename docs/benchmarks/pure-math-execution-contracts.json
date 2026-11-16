@@ -700,8 +700,24 @@
                     },
                     {
                       "id": "R47-C2-SAMPLER",
-                      "status": "pending",
-                      "statement": "Prove the bounded manual first-acceptance sampler has the exact accepted conditional uniform law and independent finite source-block composition. Include all rejected words, sampler exhaustion and consumed-word bounds, using the checked 129-bit exhaustion allocation rather than presuming a successful sampler."
+                      "status": "checked",
+                      "statement": "The fixed-block manual first-acceptance route is checked: exact joint accepted-tuple uniformity, disjoint single-stream source layout, all request exhaustion, all consumed/reserved words, and the two 129-bit allocations joined into the complete <=2^-128 sampler/separation source event. The variable-consumed-offset alternative is not claimed. C2-SOURCE/JOIN must select and bind the proved fixed-block policy to the actual controller.",
+                      "acceptedEvidence": [
+                        {
+                          "receipt": "docs/benchmarks/padding-sampler-joint-math-proofs.json",
+                          "receiptSha256": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
+                          "acceptanceField": "completeR47C2Sampler",
+                          "theoremNames": [
+                            "Cryptopals.UniformBelowProduct.conditional_uniform",
+                            "Cryptopals.UniformBelowProduct.all_success_positive",
+                            "Cryptopals.UniformBelowProduct.used_word_count",
+                            "Cryptopals.UniformBelowLayout.source_index_unique",
+                            "Cryptopals.UniformBelowLayout.stream_event_card",
+                            "Cryptopals.PaddingSampler128.source_bad_binary_fraction_128",
+                            "Cryptopals.PaddingSampler128.good_stream_identifies"
+                          ]
+                        }
+                      ]
                     },
                     {
                       "id": "R47-C2-JOIN",
@@ -715,6 +731,14 @@
                     "acceptanceField": "acceptedPartialSamplerMathematicsOnly",
                     "wholeSamplerAccepted": false,
                     "wholeC2Accepted": false
+                  },
+                  "acceptedJointSamplerCheckpoint": {
+                    "receipt": "docs/benchmarks/padding-sampler-joint-math-proofs.json",
+                    "receiptSha256": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
+                    "acceptanceField": "completeR47C2Sampler",
+                    "wholeSamplerAccepted": true,
+                    "wholeC2Accepted": false,
+                    "sourcePolicy": "fixed reserved/discarded blocks only"
                   }
                 },
                 {
@@ -738,9 +762,10 @@
                 "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907",
                 "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
                 "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6",
-                "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f"
+                "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+                "docs/benchmarks/padding-sampler-joint-math-proofs.json": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18"
               },
-              "nextCheckpoint": "R47-C2-SOURCE: actual efficient recovery/convergence and work; then the remaining joint sampler law, whole failure join and C3 original-input composition."
+              "nextCheckpoint": "R47-C2-SOURCE: actual efficient controller/readout/convergence and work; reuse checked fixed-block C2-SAMPLER, then C2-JOIN source-event containment and C3 original RSA/bytes."
             }
           ],
           "checkedSearchPrimitiveDependency": {

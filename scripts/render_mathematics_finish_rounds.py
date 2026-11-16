@@ -80,7 +80,7 @@ def render():
                          ' exact names; `' + item['acceptanceField'] + '`).'
                          for item in row['checkedPartialEvidence'])
         if row.get('remainingC2Tasks'):
-            lines.extend(['', '**Remaining C2 tasks, executed in order:**', ''])
+            lines.extend(['', '**C2 task register; the first unchecked dependency controls advancement:**', ''])
             lines.extend('- **' + task['id'] + ' (' + task['status'] + '):** ' + task['statement']
                          for task in row['remainingC2Tasks'])
         if row.get('internalWorkOrder'):

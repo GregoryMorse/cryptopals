@@ -125,6 +125,14 @@ def check():
                 assert not component['independentMultiRequestLawProved']
                 assert not component['stoppedSharedStreamLawJoined'] and not component['completeR47C2Sampler']
                 assert not component['completeR47C2'] and not component['wholeAlgorithm128BitFailureBoundProved']
+            elif partial['acceptanceField'] == 'acceptedJointSamplerMathematicsOnly':
+                assert component['completeR47C2Sampler'] and component['exactJointConditionalUniformLaw']
+                assert component['finiteSingleStreamLayoutProved'] and component['independentMultiRequestLawProved']
+                assert component['wholeUniformSourceSeparation128BitRationalBound']
+                assert component['binaryWordSpaceBoundsDischarged'] and component['sourceDerivedUniqueCompatibilityProved']
+                assert not component['variableConsumedOffsetSamplerCertified']
+                assert not component['completeR47C2'] and not component['efficientControllerReadoutProved']
+                assert not component['wholeAlgorithm128BitFailureBoundProved']
             else:
                 assert partial['acceptanceField'] == 'completeR47C1' and component['completeR47C1']
                 assert not component['completeR47C2'] and not component['completeR47C3']
@@ -143,7 +151,16 @@ def check():
         if row.get('remainingC2Tasks'):
             tasks = row['remainingC2Tasks']
             assert [task['id'] for task in tasks] == ['R47-C2-SOURCE', 'R47-C2-SAMPLER', 'R47-C2-JOIN']
-            assert all(task['status'] == 'pending' and len(task['statement']) >= 160 for task in tasks)
+            assert [task['status'] for task in tasks] == ['pending', 'checked', 'pending']
+            assert all(len(task['statement']) >= 160 for task in tasks)
+            assert not tasks[0].get('acceptedEvidence') and not tasks[2].get('acceptedEvidence')
+            sampler_evidence, = tasks[1]['acceptedEvidence']
+            sampler_path = ROOT / sampler_evidence['receipt']
+            assert sha256(sampler_path.read_bytes()).hexdigest() == sampler_evidence['receiptSha256']
+            sampler = json.loads(sampler_path.read_text(encoding='utf8'))
+            assert sampler['passed'] and sampler[sampler_evidence['acceptanceField']]
+            assert sampler_evidence['theoremNames'] and set(sampler_evidence['theoremNames']) <= set(sampler['theoremNames'])
+            assert not sampler['wholeAlgorithm128BitFailureBoundProved'] and not sampler['completeChallenge47']
             repair = next(item for item in contracts['workUnits'][0]['requiredMathematicalRepairs']
                           if item['id'] == 'R47-controller-completion')
             assert repair['rounds'][0]['mathematicalPackages'][1]['remainingMathematicalTasks'] == tasks
@@ -156,6 +173,10 @@ def check():
             assert data['reusedEvidenceSha256'][pinned['receipt']] == pinned['receiptSha256']
             assert pinned['acceptanceField'] == 'acceptedPartialSamplerMathematicsOnly'
             assert not pinned['wholeSamplerAccepted'] and not pinned['wholeC2Accepted']
+            joined = repair['rounds'][0]['mathematicalPackages'][1]['acceptedJointSamplerCheckpoint']
+            assert joined['receipt'] == sampler_evidence['receipt']
+            assert joined['receiptSha256'] == sampler_evidence['receiptSha256']
+            assert joined['wholeSamplerAccepted'] and not joined['wholeC2Accepted']
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
     assert len(pending_obligations) == len(set(pending_obligations))

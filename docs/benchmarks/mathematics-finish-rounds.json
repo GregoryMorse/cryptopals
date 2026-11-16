@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
   "countingRule": "The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round. Of the 69 detailed obligations, F07-T1 and F07-T2 are checked by the full C1 receipt; 67 remain pending. R47-C2 and R47-C3 remain at the ordered frontier.",
-  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted.",
+  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -19,7 +19,7 @@
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
   "estimate": "Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved. The C2 separation/count law is now proved. Its practical source/readout bridge remains required and unestimated until the algorithmic route and its work are established; query counts alone do not price interval fragmentation. There is no defensible unconditional completion-time estimate while MR47/MR62 routes remain unresolved. MR61/MR66 are premise/composition audits that may also expose new work; their explicit risk cards require a revised forecast if that happens.",
-  "criticalPath": "F07 now discharges R47-C2 actual convergence/whole-exhaustion mathematics and C3 original-input composition for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.",
+  "criticalPath": "F07 must now complete C2-SOURCE efficient controller/readout/work and C2-JOIN actual whole-event containment, reusing the accepted fixed-block C2-SAMPLER law, then C3 original-input composition for 47-48. F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. A source-separation event bound alone does not prove efficient controller recovery.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -132,7 +132,8 @@
     "docs/benchmarks/padding-search-primitives-math-proofs.json": "1635648ff8d2094f15f96bb37d327dbc6a4d8d22b99f3cfbcf34d862718ce873",
     "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
     "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6",
-    "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f"
+    "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+    "docs/benchmarks/padding-sampler-joint-math-proofs.json": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18"
   },
   "rounds": [
     {
@@ -489,7 +490,7 @@
       "actions": [
         "Preserve the accepted complete challenge 46 client and exact query count. Reuse the padding range/refinement/merge and source-trace primitives; inspect their exact actual byte-width and initial-blinding admissions.",
         "R47-C1 is checked: reuse its complete public-input source controller, generated SourceExecution, exact pending/initial query accounting, safe geometry and no-result/exhaustion equivalence. Do not repeat its proof or claim C2/C3 completion.",
-        "Execute R47-C2-SOURCE, SAMPLER and JOIN: reuse the checked finite-search, exact 3/4 overlap, uniform separation and 129-bit count allocations. Prove the actual bounded controller/readout, accepted sampler law and complete event/cost composition; no numerical count certificate alone accepts a practical fallback or the native two-million-query cap.",
+        "Execute R47-C2-SOURCE and JOIN using the checked complete fixed-block sampler/separation law: prove the actual efficient bounded controller/readout, source-event containment and all work costs. The sampler law is accepted; no count/identifiability certificate alone accepts interval computation, a practical fallback or the native two-million-query cap.",
         "Execute R47-C3: compose original RSA input, initial/final blinding and byte framing; accept 47 then 48 only after the complete failure gate passes, then accept and commit the unchanged 41-46 rows joined with 47-48."
       ],
       "inputEvidence": [
@@ -510,7 +511,9 @@
         "docs/benchmarks/padding-search-completion-math-proofs.json",
         "docs/PADDING47_QUANTITATIVE_WORK.md",
         "docs/benchmarks/padding-bounded-sampler-math-proofs.json",
-        "docs/PADDING47_SAMPLER_WORK.md"
+        "docs/PADDING47_SAMPLER_WORK.md",
+        "docs/benchmarks/padding-sampler-joint-math-proofs.json",
+        "docs/PADDING47_JOINT_SAMPLER_WORK.md"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -638,6 +641,13 @@
           "acceptanceField": "acceptedPartialSamplerMathematicsOnly",
           "completeParent": false,
           "checkedExactNames": 23
+        },
+        {
+          "receipt": "docs/benchmarks/padding-sampler-joint-math-proofs.json",
+          "receiptSha256": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
+          "acceptanceField": "acceptedJointSamplerMathematicsOnly",
+          "completeParent": false,
+          "checkedExactNames": 41
         }
       ],
       "remainingC2Tasks": [
@@ -648,8 +658,24 @@
         },
         {
           "id": "R47-C2-SAMPLER",
-          "status": "pending",
-          "statement": "Prove the bounded manual first-acceptance sampler has the exact accepted conditional uniform law and independent finite source-block composition. Include all rejected words, sampler exhaustion and consumed-word bounds, using the checked 129-bit exhaustion allocation rather than presuming a successful sampler."
+          "status": "checked",
+          "statement": "The fixed-block manual first-acceptance route is checked: exact joint accepted-tuple uniformity, disjoint single-stream source layout, all request exhaustion, all consumed/reserved words, and the two 129-bit allocations joined into the complete <=2^-128 sampler/separation source event. The variable-consumed-offset alternative is not claimed. C2-SOURCE/JOIN must select and bind the proved fixed-block policy to the actual controller.",
+          "acceptedEvidence": [
+            {
+              "receipt": "docs/benchmarks/padding-sampler-joint-math-proofs.json",
+              "receiptSha256": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
+              "acceptanceField": "completeR47C2Sampler",
+              "theoremNames": [
+                "Cryptopals.UniformBelowProduct.conditional_uniform",
+                "Cryptopals.UniformBelowProduct.all_success_positive",
+                "Cryptopals.UniformBelowProduct.used_word_count",
+                "Cryptopals.UniformBelowLayout.source_index_unique",
+                "Cryptopals.UniformBelowLayout.stream_event_card",
+                "Cryptopals.PaddingSampler128.source_bad_binary_fraction_128",
+                "Cryptopals.PaddingSampler128.good_stream_identifies"
+              ]
+            }
+          ]
         },
         {
           "id": "R47-C2-JOIN",
@@ -670,8 +696,8 @@
         {
           "order": 2,
           "id": "R47-C2-SAMPLER",
-          "deliverable": "Reuse the checked 23-name first-acceptance checkpoint. Derive equal joint accepted-tuple fibers, compose fresh/stopped source blocks, count any-request exhaustion and all consumed words. Use a new isolated archive; do not modify the accepted sampler checkpoint.",
-          "exit": "The actual bounded source supplies the required joint law, with the exact 129-bit exhaustion allocation. Single-request symmetry alone does not discharge this."
+          "deliverable": "Checked in the 41-name joint sampler receipt: reuse exact accepted-tuple fibers, the concrete disjoint fixed-block stream layout, complete request-exhaustion allocation and consumed/reserved-word bounds. Preserve these accepted sources and archives unchanged.",
+          "exit": "Already accepted for the fixed-block mathematical source policy. C2-SOURCE/JOIN must use that exact policy; a variable-consumption alternative still needs its own source-law bridge."
         },
         {
           "order": 3,
@@ -2788,7 +2814,7 @@
     19.75,
     55.5
   ],
-  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job.",
+  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job. The 41-name joint checkpoint passes five fresh source/audit checks at internal 2048 MiB and justified OS 3072 MiB; largest final peak is 2358.629 MiB.",
   "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
   "executionBatches": [
     {

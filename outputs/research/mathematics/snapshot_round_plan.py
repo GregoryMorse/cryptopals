@@ -35,6 +35,7 @@ PIN_PATHS = [
     'scripts/render_mathematics_finish_rounds.py', 'scripts/check_mathematics_finish_rounds.py',
     'scripts/check_pinned_math_evidence.py', 'docs/PADDING47_EVIDENCE_REPLAY.md',
     'docs/PADDING47_SAMPLER_WORK.md', 'docs/benchmarks/padding-bounded-sampler-math-proofs.json',
+    'docs/PADDING47_JOINT_SAMPLER_WORK.md', 'docs/benchmarks/padding-sampler-joint-math-proofs.json',
     'docs/CHALLENGE_SET4_ENTRY_WORK.md', 'docs/CHALLENGE_SET4_D25_ACCEPTANCE.md',
     'docs/benchmarks/challenge-set4-d25-entry-math-proofs.json',
     'docs/MATHEMATICAL_GAPS.md', 'docs/REMAINING_GAPS.md',

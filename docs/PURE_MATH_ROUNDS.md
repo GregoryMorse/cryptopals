@@ -1,7 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after the checked bounded-sampler source/count checkpoint
-and reconciliation of the complete remaining execution schedule.
+Updated 2026-11-16 after the complete fixed-block joint sampler/source-event
+probability checkpoint and reconciliation of the remaining execution schedule.
 
 **Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
@@ -69,9 +69,9 @@ RSA/blinding/bytes remain pending. Challenges 47-48 and F07 remain open.
 The [C2 quantitative checkpoint](PADDING47_QUANTITATIVE_WORK.md) adds 55
 checked declarations: finite source searches, exact wide-domain and uniform
 separation geometry, and 129-bit all-rival/sampler count bounds. It accepts
-no whole challenge or pending obligation. Execute **C2-SOURCE, C2-SAMPLER,
-C2-JOIN** in order: actual bounded controller/readout/work, the accepted
-manual sampler law, then complete event/budget composition. Explicit random
+no whole challenge or pending parent obligation. Complete **C2-SOURCE** and
+**C2-JOIN**, reusing the now-accepted fixed-block C2-SAMPLER law below:
+actual bounded controller/readout/work, then complete event/budget composition. Explicit random
 interval refinement may fragment exponentially; count certificates alone
 are insufficient for an operational fallback. The remaining source/work
 bridge is explicit and unestimated until its algorithmic route is established.
@@ -80,10 +80,15 @@ The [bounded-sampler checkpoint](PADDING47_SAMPLER_WORK.md), committed in
 `dcc80d4f`, adds 23 checked declarations in three fresh source/audit checks.
 It proves the manual first-acceptance source, exact consumed-word bounds,
 equal single-request output counts and the complete exhaustion/success
-partition. The joint multi-request and stopped-source law remains open.
-This is accepted dependency evidence; F07-T3 and all three C2 tasks remain
-pending. Continue with the four explicit F07 work packages in the finish
-schedule: SOURCE, remaining SAMPLER, JOIN, then C3 RSA/bytes.
+partition. The subsequent [joint sampler](PADDING47_JOINT_SAMPLER_WORK.md),
+committed in `f7f4d477`, adds 41 declarations in five fresh checks and closes
+**C2-SAMPLER for its explicit fixed-block source policy**. It derives joint
+uniformity, a concrete disjoint layout in one word stream, all exhaustion and
+reserved-word costs, and the exact 2^-128 sampler/separation source-event
+bound. A variable-consumed-offset alternative is not certified. F07-T3,
+C2-SOURCE/JOIN, C3 and both challenges remain pending. Continue with actual
+efficient controller readout/work, bind the proved source law and whole
+failure events, then compose C3 RSA/bytes.
 
 ## Parent acceptance register: seven gates
 

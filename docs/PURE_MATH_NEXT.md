@@ -63,9 +63,10 @@ checked declarations: actual finite next-search completion, wide-domain
 identifiability, exact uniform separation of every wrong candidate, and
 129-bit all-rival/sampler count allocations. The first-46 entry union remains
 unchanged; this is dependency evidence, not another accepted challenge.
-Next execute **C2-SOURCE, C2-SAMPLER, C2-JOIN**: bound the actual controller's
-readout and computation, prove the manual sampler's accepted law, then join
-the complete source events. Uniform random multipliers may fragment explicit
+Next complete **C2-SOURCE and C2-JOIN**, reusing the accepted fixed-block
+C2-SAMPLER checkpoint below: bound the actual controller's readout and
+computation, bind its source policy, then join the complete source events.
+Uniform random multipliers may fragment explicit
 intervals badly; their query-count theorem alone certifies no practical
 fallback or whole-challenge failure bound.
 
@@ -73,9 +74,15 @@ The [bounded-sampler checkpoint](PADDING47_SAMPLER_WORK.md) is committed as
 `dcc80d4f`: 23 exact names, three fresh successful checks, largest final Job
 peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope. It establishes
 the manual source and exact **single-request** accepted/exhausted counts.
-Joint output independence, the consumed/stopped-source bridge and the whole
-sampler allocation remain pending. Use new isolated work/evidence archives
-for their proofs; preserve this accepted checkpoint unchanged.
+The subsequent [joint checkpoint](PADDING47_JOINT_SAMPLER_WORK.md) is committed
+as `f7f4d477`: 41 new names, five fresh successful checks, peak 2358.629 MiB.
+**C2-SAMPLER is checked for the explicit fixed-block manual route**: equal
+joint output fibers, flat stream/block equivalence, all exhaustion and
+reserved-word costs, and the exact 2^-128 sampler/separation event bound.
+The variable-consumed-offset alternative is not certified. C2-SOURCE/JOIN
+must bind the proved route to an actual efficient controller/readout; neither
+challenge 47 nor 48 is yet accepted. Use new isolated proof/evidence archives
+for the next package and preserve accepted checkpoints unchanged.
 
 [Historical evidence replay](PADDING47_EVIDENCE_REPLAY.md) validates the
 receipt-owned archive entries. The old scan/seek metadata-regeneration command
@@ -94,8 +101,8 @@ pinned evidence remains unchanged and passes the pinned-evidence checker.
 
 ## First concrete actions
 
-1. Execute F07/R47-C2-SOURCE, SAMPLER and JOIN using the checked quantitative
-   checkpoint, then R47-C3 original-input composition in 47-48 and continue
+1. Execute F07/R47-C2-SOURCE and JOIN using the checked quantitative and
+   fixed-block SAMPLER checkpoints, then R47-C3 original-input composition in 47-48 and continue
    through 66. Reuse the first-46 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
