@@ -1,0 +1,8 @@
+{
+  "module": "EcbOracleDiscovery",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 887.477,
+  "peakProcessMemoryMiB": 836.117
+}

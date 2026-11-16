@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T11:37:23.480097+00:00",
+  "recordedAtUtc": "2026-11-16T12:21:39.873882+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -100,7 +100,8 @@
         "docs/RELIABILITY.md",
         "docs/FORMALIZATION_STATUS.md",
         "docs/CHALLENGE_SET1_ENTRY_WORK.md",
-        "docs/CHALLENGE_ECB_ENTRY_WORK.md"
+        "docs/CHALLENGE_ECB_ENTRY_WORK.md",
+        "docs/CHALLENGE_SET2_ENTRY_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -282,6 +283,85 @@
               "receiptSha256": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3"
             }
           ]
+        },
+        {
+          "id": "S2-entry",
+          "status": "checked",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            0.5,
+            1
+          ],
+          "worksheet": "docs/CHALLENGE_SET2_ENTRY_WORK.md",
+          "evidence": "Solution2_12.complete_suffix_recovery receives secret.length as its iteration count; Solution2_14.observedAlignmentScan selects the first-difference index from the hidden prefix length. Existing geometry supports bridges to observation-only scans.",
+          "rounds": [
+            {
+              "id": "S2-R1",
+              "status": "checked",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "For every admitted AES suffix/prefix oracle, the complete mathematical discovery programs derive the first length growth, suffix iteration count, first differing ciphertext index and prefix metadata solely from finite public query observations. No true secret length, prefix length, first index or successful scan is a runtime input. Compose the existing generic recovery and normalization results.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "checked",
+                  "action": "Prove finite observed first length growth, derived block/suffix sizes and full recovery without a supplied true suffix length, including the empty-suffix case.",
+                  "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json",
+                  "receiptSha256": "f958fbde96a5be30c5c5b0563230c1854ba1266c96a46009e8201bf446d454c4",
+                  "acceptanceField": "completeD12"
+                },
+                {
+                  "step": 2,
+                  "status": "checked",
+                  "action": "Prove finite ciphertext first-difference selection, observed-only fourth-block/padding scan and exact prefix metadata without supplied prefix length or block index.",
+                  "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json",
+                  "receiptSha256": "f958fbde96a5be30c5c5b0563230c1854ba1266c96a46009e8201bf446d454c4",
+                  "acceptanceField": "completeD14"
+                },
+                {
+                  "step": 3,
+                  "status": "checked",
+                  "action": "Join all exact Set 2 source/name/standard-axiom results and explicit whole-bad-event endpoints; accept the ordered 9-16 dispositions only after every observed-only entry bridge passes.",
+                  "receipt": "docs/benchmarks/challenge-prefix-09-16.json",
+                  "receiptSha256": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
+                  "acceptanceField": "completeSecondEightMathematicalDispositions"
+                }
+              ],
+              "mathematicalPackages": [
+                {
+                  "id": "D12",
+                  "hours": [
+                    0.2,
+                    0.4
+                  ],
+                  "action": "Prove finite observed first length growth, derived block/suffix sizes and full recovery without a supplied true suffix length, including the empty-suffix case.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+                },
+                {
+                  "id": "D14",
+                  "hours": [
+                    0.3,
+                    0.6
+                  ],
+                  "action": "Prove finite ciphertext first-difference selection, observed-only fourth-block/padding scan and exact prefix metadata without supplied prefix length or block index.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+                }
+              ],
+              "validation": "All source checks and exact names pass with explicit oracle domains, finite scan bounds, no hidden successful-scan premise and complete original-message readout.",
+              "plannedEvidence": [
+                "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+              ],
+              "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json",
+              "receiptSha256": "f958fbde96a5be30c5c5b0563230c1854ba1266c96a46009e8201bf446d454c4"
+            }
+          ]
         }
       ],
       "orderedChallengeReview": [
@@ -316,9 +396,12 @@
             15,
             16
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
-          "requiredExit": "Padding domains, byte/block equations, message boundaries and complete finite candidate selection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Padding domains, byte/block equations, message boundaries and complete finite candidate selection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "receipt": "docs/benchmarks/challenge-prefix-09-16.json",
+          "receiptSha256": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
+          "acceptanceField": "completeSecondEightMathematicalDispositions"
         },
         {
           "id": "D1.3",
@@ -1410,7 +1493,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-8 mathematical dispositions and their explicit empty whole bad events are accepted. Resume strictly at Challenge 9; use the remaining ordered domain/failure passes and retain all visible heuristic, population and native/reference boundaries. The 66-row ledger remains open with 58 rows left.",
+  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-16 mathematical dispositions and explicit empty whole bad events are accepted. Resume strictly at Challenge 17, inspect all remaining domains and complete failure allocations in order, reuse the accepted 43-paper corpus, and register only precise new required omissions. Fifty mathematical rows remain; native/reference execution stays a separate release requirement and no physical population law is inferred.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1457,7 +1540,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: Challenges 1-8 mathematical dispositions and their explicit empty whole bad events are accepted. Resume strictly at Challenge 9; use the remaining ordered domain/failure passes and retain all visible heuristic, population and native/reference boundaries. The 66-row ledger remains open with 58 rows left."
+      "action": "R10.4e.2/D1: Challenges 1-16 mathematical dispositions and explicit empty whole bad events are accepted. Resume strictly at Challenge 17, inspect all remaining domains and complete failure allocations in order, reuse the accepted 43-paper corpus, and register only precise new required omissions. Fifty mathematical rows remain; native/reference execution stays a separate release requirement and no physical population law is inferred."
     },
     {
       "id": "D2",
@@ -3263,6 +3346,16 @@
             "receipt": "docs/benchmarks/challenge-prefix-01-08.json",
             "sha256": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
             "acceptanceField": "completeFirstEightMathematicalDispositions"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-set2-entry-math-proofs.json",
+            "sha256": "f958fbde96a5be30c5c5b0563230c1854ba1266c96a46009e8201bf446d454c4",
+            "acceptanceField": "completeS2R1"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-prefix-09-16.json",
+            "sha256": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
+            "acceptanceField": "completeSecondEightMathematicalDispositions"
           }
         ]
       },
@@ -3563,5 +3656,5 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "5-10 focused hours for the remaining ordered mathematical review, errata/complexity composition, registration and publication, conditional on accepted proof reuse. S1-R1/R2 reserves are retired; unknown new required theory receives a separate bounded repair. Build waits remain unknown until deduplication."
+  "estimateBasis": "5-10 focused hours for the remaining fifty challenge-domain/event dispositions, errata and complexity composition, registration and publication, conditional on accepted proof reuse. S1-R1, S1-R2 and S2-R1 reserves are retired. Unknown new required theory receives a separate bounded repair. Build waits remain unknown until deduplication."
 }

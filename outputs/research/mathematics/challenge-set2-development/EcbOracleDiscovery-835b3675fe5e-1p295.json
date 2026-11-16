@@ -1,0 +1,92 @@
+{
+  "module": "EcbOracleDiscovery",
+  "exitCode": 1,
+  "compilerSeconds": 1.295,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "835b3675fe5e0d0ae80a4d9b9963b1d27e5bba81d9dd63aaace2ae06db431ccc",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/EcbOracleDiscovery.lean": "835b3675fe5e0d0ae80a4d9b9963b1d27e5bba81d9dd63aaace2ae06db431ccc",
+    "lean/Solution2_14.lean": "0ee1f0dd143f0586605129e12dbabec15f09ee889defbe58d1a271660939c298",
+    "lean/Solution2_12.lean": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937"
+  },
+  "importGraph": {
+    "EcbOracleDiscovery": [
+      "Solution2_14",
+      "RepeatingXorPeriod"
+    ],
+    "Solution2_14": [
+      "Solution2_12"
+    ],
+    "Solution2_12": [
+      "Solution1_3",
+      "Solution1_7"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "RepeatingXorPeriod": [
+      "Solution1_5"
+    ],
+    "Solution1_5": [
+      "Solution1_3"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+    "outputs/research/mathematics/challenge-set2-source/artifacts/Solution2_12.olean": "52793bded6c2ab888becc0265b1de1cd080ae2ea5a45e5eba6b143c98dff12f9",
+    "outputs/research/mathematics/challenge-set2-source/artifacts/Solution2_14.olean": "672684d9e950931e1a7f0c5f98cfc944963b712dd6382bdaf6749f4533acb402",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_5.olean": "8e9cc08f5c7500df72ba467cf0618a2c50525973246474c8413e31bea5c2508f",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/RepeatingXorPeriod.olean": "7a499589907191f6149d8e99c1e3ed62958afc1193cf294ef3ca0afd97130d88"
+  },
+  "setupSha256": "abe3a0351a02dd0c55db889bd5e55aeeb997de9bca83cd7e98a51f633d549693",
+  "diagnosticLines": 185,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\EcbOracleDiscovery.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set2-source\\EcbOracleDiscovery.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set2-source\\artifacts\\EcbOracleDiscovery.olean"
+  ]
+}

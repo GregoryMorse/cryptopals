@@ -153,7 +153,7 @@ def check_execution_contracts(ids, pending, allowances):
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
     if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
         repairs = rows[0]['requiredMathematicalRepairs']
-        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb']]
+        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb'], ['S1-entry','S1-ecb','S2-entry']]
         repair = repairs[0]
         assert repair['id'] == 'S1-entry' and (ROOT / repair['worksheet']).is_file()
         packet, = repair['rounds']
@@ -181,7 +181,7 @@ def check_execution_contracts(ids, pending, allowances):
                 assert accepted['passed'] and accepted[field] and not accepted['completeGoal']
         else:
             assert packet['status'] == repair['status'] == 'pending'
-        if len(repairs) == 2:
+        if len(repairs) >= 2:
             repair = repairs[1]
             assert (ROOT / repair['worksheet']).is_file()
             packet, = repair['rounds']
@@ -201,6 +201,27 @@ def check_execution_contracts(ids, pending, allowances):
                     assert sha256(step_path.read_bytes()).hexdigest()==step['receiptSha256']
                     accepted=json.loads(step_path.read_text(encoding='utf8'))
                     assert accepted['passed'] and accepted[field] and not accepted['completeGoal']
+        if len(repairs)==3:
+            repair=repairs[2]
+            assert (ROOT/repair['worksheet']).is_file()
+            packet,=repair['rounds']
+            assert packet['id']=='S2-R1' and repair['status']==packet['status']
+            assert [p['id'] for p in packet['mathematicalPackages']]==['D12','D14']
+            for i in range(2):
+                assert sum(Decimal(str(p['hours'][i])) for p in packet['mathematicalPackages'])==Decimal(str(packet['focusedHours'][i]))
+            assert repair['focusedHours']==(packet['focusedHours'] if packet['status']=='pending' else [0,0])
+            if packet['status']=='checked':
+                path=ROOT/packet['receipt']
+                assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
+                receipt=json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt['completeS2R1'] and not receipt['completeGoal']
+                fields=['completeD12','completeD14','completeSecondEightMathematicalDispositions']
+                for step,field in zip(packet['executionSteps'],fields,strict=True):
+                    assert step['status']=='checked' and step['acceptanceField']==field
+                    path=ROOT/step['receipt']
+                    assert sha256(path.read_bytes()).hexdigest()==step['receiptSha256']
+                    receipt=json.loads(path.read_text(encoding='utf8'))
+                    assert receipt['passed'] and receipt[field] and not receipt['completeGoal']
     if pending[0] == 'R10.4e.2':
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))

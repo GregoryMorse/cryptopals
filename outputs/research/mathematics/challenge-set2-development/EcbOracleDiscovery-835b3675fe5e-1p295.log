@@ -1,0 +1,185 @@
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:32:4: error: unsolved goals
+case pos
+length : Nat
+gap : Nat := 16 - length % 16
+bounds : 1 ≤ gap ∧ gap ≤ 16
+test : Nat → Bool := fun count => decide (paddedLength (length + 0) < paddedLength (length + count))
+passes : test gap = true
+result : Nat
+returned : scan test 1 256 = some result
+valid : 1 ≤ result ∧ result < 1 + 256 ∧ test result = true
+minimal : result ≤ gap
+early : result < gap
+unchanged : paddedLength (length + result) = paddedLength length
+strict : paddedLength length < paddedLength length
+⊢ result = gap
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:34:42: warning: This simp argument is unused:
+  test
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero, unchanged] at strict
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:43:78: error: unsolved goals
+length : Nat
+⊢ (do
+      let growth ← some (16 - length % 16)
+      pure (paddedLength (length + growth) - paddedLength length, paddedLength length - growth)) =
+    some (16, length)
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:44:41: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sizes, length_growth_exact, Nat.add_zero, SuffixAttack.length_growth, Nat.add_sub_cancel_left,
+    suffix_length_exact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:45:4: warning: This simp argument is unused:
+  SuffixAttack.length_growth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sizes, length_growth_exact, Option.bind_some, Nat.add_zero, Nat.add_sub_cancel_left,
+    suffix_length_exact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:45:32: warning: This simp argument is unused:
+  Nat.add_sub_cancel_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sizes, length_growth_exact, Option.bind_some, Nat.add_zero, SuffixAttack.length_growth,
+    suffix_length_exact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:45:57: warning: This simp argument is unused:
+  suffix_length_exact
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sizes, length_growth_exact, Option.bind_some, Nat.add_zero, SuffixAttack.length_growth,
+    Nat.add_sub_cancel_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:47:58: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:47:66: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:48:20: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:52:40: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:55:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:55:52: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [recoverSuffix, discovered_sizes_exact, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:55:70: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [recoverSuffix, discovered_sizes_exact, Option.bind_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:58:40: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:61:4: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:64:4: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:76:22: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:89:38: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:92:100: error: unsolved goals
+key : sorry
+prefixLength suffixLength padding : Nat
+first second : Byte
+different : first ≠ second
+prefixBytes suffixBytes : Nat → Byte
+index : Nat := (prefixLength + padding) / 16
+⊢ firstDifference (modelQuery key prefixLength prefixBytes suffixBytes) first second padding
+      (modelBlockCount prefixLength suffixLength padding) =
+    some ((prefixLength + padding) / 16)
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:115:36: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:139:37: error: Ambiguous term
+  Block
+Possible interpretations:
+  PrefixAttack.Block : Type
+  
+  SuffixAttack.Block : Type
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:143:115: error: unsolved goals
+key : sorry
+prefixLength suffixLength : Nat
+first second : Byte
+different : first ≠ second
+prefixBytes suffixBytes : Nat → Byte
+test : Nat → Bool :=
+  fun padding =>
+    (probeAt (modelQuery key prefixLength prefixBytes suffixBytes) (modelBlockCount prefixLength suffixLength) first
+        second padding).isSome
+passes : test (alignmentPadding prefixLength) = true
+padding : Nat
+returned : scan test 0 16 = some padding
+valid : 0 ≤ padding ∧ padding < 0 + 16 ∧ test padding = true
+aligned : (prefixLength + padding) % 16 = 0
+same : padding = alignmentPadding prefixLength
+⊢ probeAt (modelQuery key prefixLength prefixBytes suffixBytes) (modelBlockCount prefixLength suffixLength) first second
+      (alignmentPadding prefixLength) =
+    some (prefixLength, alignmentPadding prefixLength, (prefixLength + alignmentPadding prefixLength) / 16)
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:163:31: warning: This simp argument is unused:
+  observed_probe_exact key prefixLength suffixLength padding first second different prefixBytes suffixBytes
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some, aligned, ↓reduceIte, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:164:39: warning: This simp argument is unused:
+  aligned
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some,
+    observed_probe_exact key prefixLength suffixLength padding first second different prefixBytes suffixBytes,
+    ↓reduceIte, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\EcbOracleDiscovery.lean:164:48: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some,
+    observed_probe_exact key prefixLength suffixLength padding first second different prefixBytes suffixBytes, aligned,
+    same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,6 +1,34 @@
 # End-to-end proof status
 
-## Current first-eight mathematical disposition acceptance - 2026-11-16
+## Current first-sixteen mathematical disposition acceptance - 2026-11-16
+
+[Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
+[Set 2](CHALLENGE_SET2_MATHEMATICS.md) now have **sixteen accepted ordered
+mathematical rows and sixteen explicit empty whole-bad-event theorems**.
+The [S2-R1 source receipt](CHALLENGE_SET2_ENTRY_ACCEPTANCE.md) adds 19 proof
+declarations in a fresh 105-name query. Its union with the first 205-name
+component has **310 distinct names and 37 sources**; this is not a fresh
+combined publication. All Set 2 checks pass at 2,048 MiB (largest Job peak
+1,877.531 MiB).
+
+The complete suffix length and prefix index are now derived by finite
+observed-only scans, including empty suffixes and padding-dependent tails.
+Derived prefix metadata drives dictionary/length normalization and complete
+readout. Strict padding acceptance is proved in both directions. Heuristic
+admission in 3/4/6 remains explicit; fixed-oracle contracts and native/runtime
+interpretation are kept separate. No native protocol source was changed or
+executed and all protected hashes match.
+
+**Next: R10.4e.2/D1, Challenge 17. Fifty mathematical rows remain.**
+The full ledgers are partial. The plan remains **7 rounds / 20 pending units /
+60 primary actions**, with two of ten review passes checked. All three
+S1/S2 proof reserves are retired; the remaining conditional review/publication
+allowance is **5-10 focused hours plus build waits**. New required theory
+receives a bounded repair. The all-43 paper scope stays accepted; R10.4e.2,
+A6e.2, R11 and the full goal remain open. Published combined baseline: 8691.
+Earlier notices below are historical.
+
+## Historical first-eight mathematical disposition acceptance - 2026-11-16
 
 [Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) now have accepted manual-route
 mathematical dispositions and eight explicit empty whole-bad-event theorems.

@@ -1399,3 +1399,47 @@ validation and rejection boundaries per proof round. All their reserves
 are retired. The remaining allowance is **4.5-9 focused hours plus build
 waits**, low confidence, for the reuse-based work below. No unconditional
 point-density or observation law is inferred from a primitive pair rate.
+
+## Superseded first-eight/S2-R1 current notice (2026-11-16)
+
+# Remaining mathematics: execution rounds
+
+**Required S2-R1 composition:** [observed-only length and prefix discovery](CHALLENGE_SET2_ENTRY_WORK.md), 0.5-1 focused hours. Existing Set 2 source/name checks pass at 2,048 MiB. Complete the two exact bridges before accepting the second ordered review pass.
+
+**S1-R2 is accepted:** [complete ECB line ranking](CHALLENGE_ECB_ENTRY_ACCEPTANCE.md), 205 exact queried names including 38 new declarations. [Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) have accepted domain-qualified mathematical rows and eight explicit empty whole bad events. Resume at Challenge 9; 58 rows remain. Both S1 repair reserves are retired.
+
+Updated 2026-11-16 after **S1-R2 and first-eight mathematical disposition acceptance**.
+
+**7 acceptance rounds / 20 pending units / 60 ordered actions remain.**
+The [complete agent instructions](PURE_MATH_EXECUTION.md) give every unit
+its exact statement, dependencies, ordered procedure, acceptance and rejection
+checks, output, estimate and commit boundary. Ten ordered challenge-review
+passes subdivide D1; the first pass is checked; the twelve advanced challenges each have a specific
+mathematical checklist. These subdivisions are not extra acceptance rounds.
+
+**Current: R10.4e.2/D1, resume at Challenge 9.**
+[S1-R1](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md) now checks **167 exact names**,
+including **61 new general proof declarations**, over 22 pinned sources.
+It closes E1/E4/E6: complete manual codec, all-line selection and finite
+repeating-XOR ranking/column/key/plaintext/shortest-period programs. Their
+language/ranking admission remains explicit. This proof component does not
+itself accept all 66 challenge dispositions or native/reference realization.
+
+The [43-paper ledger](PAPER_SCOPE_ALL_43.md) is already accepted: 256
+result bundles, 5507 directly mapped names, an 8421-name result/supporting
+corpus and 3749 pinned sources. Reuse accepted Wang/Naito, conditional RC4,
+Schoof/SEA, signs/LLL, field/rank/affine and historical fault mathematics
+on their stated domains. Reopen only a specifically evidenced omission.
+
+**Rebased review/publication allowance: 5.5-11 focused hours plus build waits**,
+low confidence and conditional on proof reuse. The 66 actual theorem-domain
+review needs more allowance than mechanical row generation. The completed
+S1-R1 reserve is retired. Undiscovered required new proofs are not silently
+priced into this estimate; register their precise statement and bounded
+repair when evidenced. Build waits are forecast after dependency deduplication.
+
+The published combined baseline stays **8691** until R11's fresh combined
+source/name/standard-axiom build passes. Component unions are not a new
+publication count. The work remains pure mathematics; protected delegated
+sources are hash-checked only, and native/population interpretations stay
+explicit. Earlier current notices are retained in the planning history.

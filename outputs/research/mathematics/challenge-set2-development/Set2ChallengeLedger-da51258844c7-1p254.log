@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\Set2ChallengeLedger.lean:102:39: error: unsolved goals
+size : Nat
+result : List Byte
+valid : PKCS7.validSize size
+count : Nat
+positive : 0 < count
+within : count ≤ size
+fits : count < 256
+byte : (BitVec.ofNat 8 count).toNat = count
+aligned : (result ++ List.replicate count (BitVec.ofNat 8 count)).length % size = 0
+⊢ (List.replicate count (BitVec.ofNat 8 count)).getLast? = some (BitVec.ofNat 8 count)

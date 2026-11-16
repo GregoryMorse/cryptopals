@@ -1,42 +1,43 @@
 # Remaining mathematics: execution rounds
 
-**S1-R2 is accepted:** [complete ECB line ranking](CHALLENGE_ECB_ENTRY_ACCEPTANCE.md), 205 exact queried names including 38 new declarations. [Challenges 1-8](CHALLENGE_SET1_MATHEMATICS.md) have accepted domain-qualified mathematical rows and eight explicit empty whole bad events. Resume at Challenge 9; 58 rows remain. Both S1 repair reserves are retired.
+Updated 2026-11-16 after **first-sixteen mathematical disposition acceptance**.
 
-Updated 2026-11-16 after **S1-R2 and first-eight mathematical disposition acceptance**.
+**7 acceptance rounds / 20 pending units / 60 ordered primary actions remain.**
+[The complete instructions](PURE_MATH_EXECUTION.md) give exact statements,
+dependencies, ordered procedures, validation/rejection checks, outputs,
+estimates and commit boundaries. The first two of ten challenge-review
+passes are checked; each advanced challenge 55-66 has its own checklist.
 
-**7 acceptance rounds / 20 pending units / 60 ordered actions remain.**
-The [complete agent instructions](PURE_MATH_EXECUTION.md) give every unit
-its exact statement, dependencies, ordered procedure, acceptance and rejection
-checks, output, estimate and commit boundary. Ten ordered challenge-review
-passes subdivide D1; the first pass is checked; the twelve advanced challenges each have a specific
-mathematical checklist. These subdivisions are not extra acceptance rounds.
+**Current: R10.4e.2/D1, Challenge 17. Sixteen mathematical rows accepted;
+fifty remain.** The challenge and probability ledgers are explicitly partial.
+[Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
+[Set 2](CHALLENGE_SET2_MATHEMATICS.md) each have eight explicit empty whole-
+bad-event results on their admitted domains. The two source/name receipts
+check 205 and 105 distinct names, giving a 310-name receipt union and 37
+source files. This is not a fresh combined publication.
 
-**Current: R10.4e.2/D1, resume at Challenge 9.**
-[S1-R1](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md) now checks **167 exact names**,
-including **61 new general proof declarations**, over 22 pinned sources.
-It closes E1/E4/E6: complete manual codec, all-line selection and finite
-repeating-XOR ranking/column/key/plaintext/shortest-period programs. Their
-language/ranking admission remains explicit. This proof component does not
-itself accept all 66 challenge dispositions or native/reference realization.
+S1-R1, S1-R2 and S2-R1 are accepted and all three proof reserves are retired.
+The full manual line ranking is proved. Suffix length and prefix index
+are derived by actual finite observed-only scans; prefix normalization and
+complete readout compose. The Set 2 checks all pass at 2,048 MiB, with the
+largest measured Job peak 1,877.531 MiB. Heuristic score/ranking admission
+in 3/4/6 and fixed-oracle contracts stay explicit. Native/reference routes
+are pinned, with execution evidence a separate release requirement.
 
-The [43-paper ledger](PAPER_SCOPE_ALL_43.md) is already accepted: 256
-result bundles, 5507 directly mapped names, an 8421-name result/supporting
-corpus and 3749 pinned sources. Reuse accepted Wang/Naito, conditional RC4,
-Schoof/SEA, signs/LLL, field/rank/affine and historical fault mathematics
-on their stated domains. Reopen only a specifically evidenced omission.
+The [43-paper ledger](PAPER_SCOPE_ALL_43.md) remains accepted: 256 bundles,
+5507 directly mapped names, an 8421-name result/supporting corpus and 3749
+pinned sources. Reuse accepted research mathematics on its exact domains;
+reopen it only for a specifically evidenced required omission.
 
-**Rebased review/publication allowance: 5-10 focused hours plus build waits**,
-low confidence and conditional on proof reuse. The 66 actual theorem-domain
-review needs more allowance than mechanical row generation. The completed
-S1-R1 reserve is retired. Undiscovered required new proofs are not silently
-priced into this estimate; register their precise statement and bounded
-repair when evidenced. Build waits are forecast after dependency deduplication.
+**Remaining review/publication allowance: 5-10 focused hours plus build waits**,
+low confidence and conditional on proof reuse. Newly evidenced required
+theory receives a bounded repair and revised estimate; it is not silently
+priced as complete. Build waits are forecast after dependency deduplication.
 
-The published combined baseline stays **8691** until R11's fresh combined
-source/name/standard-axiom build passes. Component unions are not a new
-publication count. The work remains pure mathematics; protected delegated
-sources are hash-checked only, and native/population interpretations stay
-explicit. Earlier current notices are retained in the planning history.
+The published combined baseline remains **8691** until R11's fresh combined
+source/name/standard-axiom build passes. The work stays pure mathematics;
+protected delegated files remain hash-checked only. Earlier notices are
+retained in the planning history.
 
 ## Finish campaign: seven ordered rounds
 
@@ -769,10 +770,10 @@ retained below for traceability, not as additional remaining work.
 | E4b-online.2 | Couple the complete herding solver to offline and reached online failure events. Prove every returned prediction preserves the supplied prefix, correct total length, prior commitment and ordinary padded digest. | 0.75-2 |
 | E4b-online.3 | Couple the complete expandable solver to the same event split. Prove every returned second preimage is distinct, has the target length and ordinary padded digest; retain the level-1 admission exception. | 0.75-1.5 |
 | E4c | Prove the complete wrong-or-none integer and rational bounds: `(1023+1)*2^-138 = 2^-128`, with every final rejection and exhaustion covered and the named fresh-coordinate laws explicit. | 0.25-0.5 |
-| F | Verify primary P16-P18 versions/sections and required variants, including whether an optimized diamond construction is required. Prove any required missing variant; check suspected indexing errata against the primary formula. Publish the full probability/paper acceptance and exact native handoff. | 2-4 |
+| F | Verify primary P16-P18 versions/sections and required variants, including whether an optimized diamond construction is required. Prove any required missing variant; check suspected indexing errata against the primary formula. Publish the full probability/paper acceptance and exact native handoff. | 2.5-5 |
 
 These completed steps used the former .3 planning reserve of
-5.5-11.5 hours. The accepted manifest now retires that reserve. The named
+5-10.5 hours. The accepted manifest now retires that reserve. The named
 fresh-coordinate laws remain explicit premises, with no desired numeric
 tail supplied as a whole-solver assumption and no concrete AES law inferred.
 
