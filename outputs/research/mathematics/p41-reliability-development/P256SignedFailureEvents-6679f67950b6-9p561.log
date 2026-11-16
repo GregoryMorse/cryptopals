@@ -1,0 +1,86 @@
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:48:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:75:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:109:68: error: unsolved goals
+case false
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+state : S
+known : List ℤ
+accumulator actual : ℤ
+rest : List ℤ
+early : ready order known accumulator (actual :: rest) = false
+⊢ (∀ observation ∈ (stageScan order budget source state known accumulator).observations, observation.Agrees actual) ∧
+      (rest ≠ [] →
+          ∀ rival ∈ stageCandidates order known accumulator,
+            rival ≠ actual →
+              ∃ observation ∈ (stageScan order budget source state known accumulator).observations,
+                ¬observation.Agrees rival) ∧
+        GoodAlong order budget source (stageScan order budget source state known accumulator).state (known ++ [actual])
+          (extend accumulator actual) rest ↔
+    ((∀ observation ∈ (stageScan order budget source state known accumulator).observations, observation.Agrees actual) ∧
+        (rest ≠ [] →
+          ∀ rival ∈ stageCandidates order known accumulator,
+            rival ≠ actual →
+              ∃ observation ∈ (stageScan order budget source state known accumulator).observations,
+                ¬observation.Agrees rival)) ∧
+      GoodAlong order budget source (stageScan order budget source state known accumulator).state (known ++ [actual])
+        (extend accumulator actual) rest
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:136:14: error: unexpected token 'local'; expected term
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:133:24: error: unsolved goals
+case pos
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+actual : ℤ
+rest : List ℤ
+ih :
+  ∀ (state : S) (known : List ℤ) (accumulator : ℤ),
+    ¬GoodAlong order budget source state known accumulator rest →
+      ∃ index < rest.length, firstBadAt order budget source state known accumulator rest index
+state : S
+known : List ℤ
+accumulator : ℤ
+bad : ¬GoodAlong order budget source state known accumulator (actual :: rest)
+noEarly : ready order known accumulator (actual :: rest) ≠ true
+h✝ : sorry
+⊢ ∃ index < (actual :: rest).length, firstBadAt order budget source state known accumulator (actual :: rest) index
+
+case neg
+S : Type u_1
+order budget : ℕ
+source : S → List ℤ → Observation × S
+actual : ℤ
+rest : List ℤ
+ih :
+  ∀ (state : S) (known : List ℤ) (accumulator : ℤ),
+    ¬GoodAlong order budget source state known accumulator rest →
+      ∃ index < rest.length, firstBadAt order budget source state known accumulator rest index
+state : S
+known : List ℤ
+accumulator : ℤ
+bad : ¬GoodAlong order budget source state known accumulator (actual :: rest)
+noEarly : ready order known accumulator (actual :: rest) ≠ true
+h✝ : ¬sorry
+⊢ ∃ index < (actual :: rest).length, firstBadAt order budget source state known accumulator (actual :: rest) index
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:136:20: error: unexpected token ':'; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:139:77: error: unexpected token ','; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:141:104: error: unexpected token ','; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:142:41: error: unexpected token '⟩'; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:153:68: error: unexpected token 'local'; expected '⟩'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:153:6: error: Unexpected syntax
+  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:153:73: error: unexpected token ','; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+D:\Source\Repos\cryptopals\lean\P256SignedFailureEvents.lean:156:37: error: unexpected token '|'; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'

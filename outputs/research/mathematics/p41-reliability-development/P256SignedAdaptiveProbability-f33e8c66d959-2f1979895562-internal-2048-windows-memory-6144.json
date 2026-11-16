@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedAdaptiveProbability",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4059.32,
+  "peakProcessMemoryMiB": 4008.418
+}

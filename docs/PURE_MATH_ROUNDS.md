@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after **P41-R2 signed-recovery acceptance and whole-queue planning**.
+Updated 2026-11-16 after **P41-R3 actual-output probability acceptance**.
 The [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts **21 result bundles,
 801 distinct mapped declarations and an exact 127-source closure**. Five
 missing legacy source checks and a fresh 155-name standard-axiom query
@@ -8,8 +8,8 @@ pass. Prior controller, affine and packed/binary source evidence is reused
 by exact hash; this is not R11's fresh combined publication. Baseline 8,691.
 The earlier thirteen-paper P25-P36/P30a scope remains accepted.
 
-**Next: R10.4d.2/P3/P41-R3.1**, the whole failure event and complete
-producer-work composition for the checked signed controller in the
+**Next: R10.4d.2/P3/P41-R3.4**, complete producer arithmetic/storage/work
+composition for the checked signed controller in the
 [precise worksheet](P41_PAPER_SCOPE_WORK.md). P40/P40a are accepted. **8 acceptance rounds / 23 pending units / 69 ordered
 actions** remain, from 34 registered units with eleven checked. The first
 of R10.4d's three units is accepted; its remaining two units retain the
@@ -27,9 +27,9 @@ bad events under explicit observation meanings. Affine forced cancellation
 holds for every field word; affine acceptance is not assumed. Their
 reserves and R10.4d.1's base allowance are retired.
 
-Final source/query checks use Lean -M2048 except the signed recovery's
-group join, which passes unchanged at -M3072 after its retained -M2048
-interpreter-memory failure. Larger OS envelopes retain exact import/lower-cap
+Final source/query checks use Lean -M2048 except the signed recovery and
+probability group joins, which pass unchanged at -M3072 after retained -M2048
+interpreter-memory failures. Larger OS envelopes retain exact import/lower-cap
 evidence. The R2 query peaks at 4945.832 MiB within the justified 6144 MiB
 envelope. Protected drafts remain
 unchanged and native protocol/oracle interpretation stays explicit.
@@ -53,7 +53,15 @@ prove the actual source-consistent signed controller, every leading/zero/sign
 case, early manual public readout, no wrong scalar under arbitrary data,
 completion under the explicit recorded-data event, 52 stages and 1,717
 public tests. Its 3-6-hour reserve is retired. The 569-source closure includes
-public imports. R3 still owns the quantitative laws and full producer work.
+public imports. The next probability component is now checked below.
+
+**P41-R3 probability accepted:** [51 new checked declarations](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+bound the actual manual controller's whole wrong-or-no-answer event by
+`2^-128` under explicit adaptive per-call laws. Canonical true-digit inclusion
+is derived; no IID assumption, paper mean or primitive-pair hazard is used.
+The 574-source closure and joined audit pass. Steps 1-3 are checked; two
+detailed actions remain: producer arithmetic/storage/work, then full R3
+acceptance. The 2-4-hour R3 reserve is retained until that parent closes.
 
 ## Newly evidenced P41 mathematical work
 
@@ -66,7 +74,8 @@ native-only interpretation.
 
 P41-R1 now passes in the [50-name observation map](P256_OBSERVATION_MATH_WORK.md).
 R2 also passes in the [124-name signed controller map](P256_SIGNED_RECOVERY_WORK.md).
-Complete R3 through its checked whole-failure/work component and commit
+Its [51-name probability component](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+also passes. Complete the remaining R3 work composition and final receipt
 before accepting R10.4d.2:
 
 | Order | Proof round | Precise exit | Initial focused hours |
@@ -90,7 +99,7 @@ acceptance rounds, followed by five verification/release rounds**. Each row
 owns its remaining detailed unit cards in the [execution plan](PURE_MATH_EXECUTION.md).
 Complete the accepted artifact before advancing. The existing round IDs,
 23 units and their order stay fixed; the three P41-R proof rounds are internal to R10.4d.2 and add
-five remaining detailed proof actions after P41-R1/R2 acceptance. They do not inflate the outer unit count. The coverage register maps all nine mathematical/evidence families, retaining
+two remaining detailed proof actions after P41-R1/R2 and R3 probability acceptance. They do not inflate the outer unit count. The coverage register maps all nine mathematical/evidence families, retaining
 completed scope receipts alongside the remaining owner units.
 
 | Order | Round | Ordered work and precise completion target |

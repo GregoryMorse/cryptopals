@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedFailureEvents",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4055.105,
+  "peakProcessMemoryMiB": 4004.5
+}

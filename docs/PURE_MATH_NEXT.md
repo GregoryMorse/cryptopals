@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current: R10.4d.2/P3, next P41-R3 whole-failure and producer-work composition.**
+**Current: R10.4d.2/P3, next P41-R3.4 producer arithmetic/storage/work.**
 **8 acceptance rounds / 23 pending units / 69 ordered actions** remain,
 from 34 registered units with eleven checked. The [round plan](PURE_MATH_ROUNDS.md),
 [execution instructions](PURE_MATH_EXECUTION.md) and exact status/contracts agree.
@@ -36,10 +36,13 @@ the actual partial/empty-prefix manual fallback on the 32-bit domain.
 Historical signed observation and recovery remain required mathematics.
 P41-R1 now passes [50 new checked names](P256_OBSERVATION_MATH_WORK.md).
 P41-R2 also passes [124 new checked names](P256_SIGNED_RECOVERY_WORK.md).
-Continue [P41-R3](P41_PAPER_SCOPE_WORK.md#p41-r3-whole-recovery-event-finite-budget-and-work)
-for the whole failure/work budget (2-4 hours). Its five ordered actions
-finish at a checked-commit exit. It is inside the existing eight acceptance
-gates; R1/R2 are checked and one substantial proof round remains.
+The [51-name R3 probability component](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+also passes: the actual manual output has whole wrong-or-none probability
+at most `2^-128` under explicit adaptive per-call laws. R3 steps 1-3 are
+checked; **two detailed actions remain**. Continue producer arithmetic,
+rejected-proposal/prediction/public-verifier prices and retained-state
+storage, then the complete R3 receipt. The 2-4-hour reserve remains until
+that parent closes; the eight outer acceptance gates stay unchanged.
 
 P1/P2 are accepted in [the 387-name map](FACTORIZATION_PAPER_SCOPE_WORK.md).
 [P41-C1](P256_UNIFORM_PAIR_COUNT_WORK.md) also passes seventeen new

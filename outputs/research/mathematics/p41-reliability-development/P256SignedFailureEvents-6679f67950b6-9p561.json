@@ -1,0 +1,77 @@
+{
+  "module": "P256SignedFailureEvents",
+  "exitCode": 1,
+  "compilerSeconds": 9.561,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "6679f67950b6977ce8c0df563a58eaffee9a2d4f1e258e05f57bbcb2bc1f98ec",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/P256SignedFailureEvents.lean": "6679f67950b6977ce8c0df563a58eaffee9a2d4f1e258e05f57bbcb2bc1f98ec",
+    "lean/P256SignedScanPrefix.lean": "61a1b4b1c78fb2a6c2465fd1c54241b090abb9c68ee3433f54bba651d72d6316",
+    "lean/P256SignedCandidateScan.lean": "8a0414d68628b673f0e451ea16125ff02001bc168353b587d67fdf520e741497",
+    "lean/P256SignedSequence.lean": "86f5e708adc61efb8617e5057b5c6682070f78ab5555ce33ecdbf4a7846f4719",
+    "lean/P256ScalarHorner.lean": "36f8d4b184e17a9607dd39e5d01252078bc849e2c004003726e8b8dfce3601f8",
+    "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+    "lean/P256SignedRecoveryWord.lean": "b002edfcf834826630db4bfdc7a2c3d631da4e6bc026b796de515155dca7af54",
+    "lean/P256SignedRecovery.lean": "d3e209652797ea95ced0dbaf8931f465175ca65bcbae2f09bfb5a70b94669446",
+    "lean/P256SignedCompatibility.lean": "3659b6d9ef3aefd7329d0086bb7e7180dc4fe27ebf2f5407c494b02865732401"
+  },
+  "importGraph": {
+    "P256SignedFailureEvents": [
+      "P256SignedScanPrefix",
+      "P256SignedRecoveryWord"
+    ],
+    "P256SignedScanPrefix": [
+      "P256SignedCandidateScan"
+    ],
+    "P256SignedCandidateScan": [
+      "P256SignedSequence"
+    ],
+    "P256SignedSequence": [
+      "P256ScalarHorner"
+    ],
+    "P256ScalarHorner": [
+      "P256Booth"
+    ],
+    "P256Booth": [
+      "Mathlib.Tactic"
+    ],
+    "P256SignedRecoveryWord": [
+      "P256SignedRecovery"
+    ],
+    "P256SignedRecovery": [
+      "P256SignedCandidateScan",
+      "P256SignedCompatibility"
+    ],
+    "P256SignedCompatibility": [
+      "P256SignedSequence"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/P256Booth.olean": "4c0c97a8776a8dcae5ff97ddeb877aa7c88b3509502a182486f39b8befb95304",
+    "lean/.lake/build/lib/lean/P256ScalarHorner.olean": "f281f34584b3329b7b530fbb742d2db96ffe034e15b164c0cda236cb81a50e5d",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedSequence.olean": "3c6799877764762090d58f8ef59deffd5918ee54e137794a67eae3588e91b011",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedCandidateScan.olean": "9ad39db7f7207bdf7653302707737e53d6734075a4c6852ba8ae96d451728b32",
+    "outputs/research/mathematics/p41-reliability-source/artifacts/P256SignedScanPrefix.olean": "a01d6789292fcb0757fe1cdcd5841f890d05ca491da59c8f1f927e6b9c71fc96",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedCompatibility.olean": "d87b20780748c8484d7aa35011e0b1a948318f6740f6a58ebfe759671d8834dd",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedRecovery.olean": "2d179abca6fc89a60b290d5bcfbe608eccc2a31bfb8056be5c660a78d6036e7a",
+    "outputs/research/mathematics/p41-signed-source/artifacts/P256SignedRecoveryWord.olean": "32d757a76c9d39e59746ea9a4cbe46ed4be34a43c5d02c5519447e2319f5fceb",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "de168d2c9f786601d7ab1b42df923a0fc2685a31c3dfe1d23937ae21df3054d6",
+  "diagnosticLines": 86,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\P256SignedFailureEvents.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-reliability-source\\P256SignedFailureEvents.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-reliability-source\\artifacts\\P256SignedFailureEvents.olean"
+  ]
+}

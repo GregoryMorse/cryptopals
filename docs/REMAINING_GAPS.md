@@ -1,6 +1,25 @@
 # Remaining work, in challenge order
 
-## Current P41-R2 acceptance - 2026-11-16
+## Current P41-R3 probability acceptance - 2026-11-16
+
+[The actual-output probability component passes](P256_SIGNED_RELIABILITY_EVENTS_WORK.md):
+**51 new declarations** in six modules, seven fresh source/query checks,
+and an exact 574-source closure. True-label elimination and rival exhaustion
+are counted at actual adaptive calls; canonical digit inclusion is derived.
+The actual manual controller has whole wrong-or-no-answer probability at
+most `2^-128` under explicit per-call laws. No IID, primitive-pair rate or
+empirical point yield supplies those hypotheses.
+
+**Next: P41-R3.4**, the complete bounded producer arithmetic/storage/work
+composition. Price rejected proposals, prediction bits and the manual public
+verifier; arbitrary callback state has no automatic storage bound. This is
+required pure mathematics. R3 steps 1-3 are checked; two detailed actions
+remain inside the unchanged eight rounds and 23 units. The 6.25-12.5-hour
+low-confidence allowance is retained, including R3's 2-4-hour reserve until
+its complete gate closes. P41, A6e.2 and the full goal remain open.
+Published combined baseline: 8,691. Older notices below are historical.
+
+## Historical P41-R2 acceptance - 2026-11-16
 
 [P41-R2 passes](P256_SIGNED_RECOVERY_WORK.md): **124 new declarations** in
 eight modules and a joined standard-axiom audit. The actual signed controller

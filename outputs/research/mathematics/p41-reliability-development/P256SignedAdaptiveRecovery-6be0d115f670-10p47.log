@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveRecovery.lean:133:4: error: Application type mismatch: The argument
+  add_le_add_left (mul_le_mul_of_nonneg_right castSize (pow_nonneg nonnegative budget)) ?m.182
+has type
+  ↑(stageCandidates order known accumulator).length * ratio ^ budget + ?m.182 ≤ 33 * ratio ^ budget + ?m.182
+but is expected to have type
+  ↑budget * error + ↑(stageCandidates order known accumulator).length * ratio ^ budget ≤
+    ↑budget * error + 33 * ratio ^ budget
+in the application
+  LE.le.trans scanBound (add_le_add_left (mul_le_mul_of_nonneg_right castSize (pow_nonneg nonnegative budget)) ?m.182)
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveRecovery.lean:144:63: warning: `Set.setOf_false` has been deprecated: Use `Set.ofPred_false` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵a̵l̵s̵e̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲a̲l̲s̲e̲
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveRecovery.lean:144:8: error: unsolved goals
+case nil
+Ω : Type u_1
+S : Type u_2
+inst✝¹ : MeasurableSpace Ω
+P : Measure Ω
+inst✝ : IsProbabilityMeasure P
+order budget : ℕ
+source : Ω → S → List ℤ → Observation × S
+error ratio : ℝ
+errorNonnegative : 0 ≤ error
+ratioNonnegative : 0 ≤ ratio
+state : Ω → S
+active : Set Ω
+known : List ℤ
+accumulator : ℤ
+included : IncludedAlong order known accumulator []
+law : AlongLaw P order budget source error ratio state active known accumulator []
+⊢ 0 ≤ 0
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveRecovery.lean:148:81: warning: `Set.setOf_false` has been deprecated: Use `Set.ofPred_false` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵a̵l̵s̵e̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲a̲l̲s̲e̲

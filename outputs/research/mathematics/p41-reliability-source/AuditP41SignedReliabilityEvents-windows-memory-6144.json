@@ -1,0 +1,8 @@
+{
+  "module": "AuditP41SignedReliabilityEvents",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4940.59,
+  "peakProcessMemoryMiB": 4884.359
+}

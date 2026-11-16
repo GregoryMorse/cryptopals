@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedReliabilityBudget",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4072.5,
+  "peakProcessMemoryMiB": 4022.207
+}

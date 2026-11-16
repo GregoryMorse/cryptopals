@@ -1,5 +1,15 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**P41-R3 probability is checked:** [51 new results](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+prove the actual manual signed controller's whole wrong-or-no-answer bound
+at most `2^-128` under explicit adaptive per-call laws. Those laws are
+hypotheses, not consequences of a paper's point-yield mean or primitive
+operand count. **Next: P41-R3.4**, bounded producer arithmetic/storage/work,
+then full P41 acceptance. The [complete plan](PURE_MATH_ROUNDS.md) retains
+eight rounds, 23 units and two detailed R3 repair actions. Its low-confidence
+allowance remains 6.25-12.5 focused hours plus builds until the remaining
+work gate closes. Earlier notices are historical where superseded.
+
 **P41-R2 is checked:** [124 new signed-controller results](P256_SIGNED_RECOVERY_WORK.md)
 cover actual signed words/carries, zero/sign ambiguities, independent manual
 public verification, arbitrary-data no-wrong-key soundness, conditional

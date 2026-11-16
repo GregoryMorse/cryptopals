@@ -1,0 +1,8 @@
+{
+  "module": "P256SignedAdaptiveRecovery",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4072.102,
+  "peakProcessMemoryMiB": 4020.465
+}

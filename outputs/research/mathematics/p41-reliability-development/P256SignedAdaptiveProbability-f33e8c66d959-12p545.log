@@ -1,0 +1,115 @@
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:33:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256SignedAdaptiveProbability.survival_set_nested`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:39:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256SignedAdaptiveProbability.distinction_set_subset`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:46:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256SignedAdaptiveProbability.distinction_set_disjoint`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:57:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.P256SignedAdaptiveProbability.finite_union_bound`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:140:39: error: unsolved goals
+Ω : Type u_1
+S : Type u_2
+inst✝¹ : MeasurableSpace Ω
+P : Measure Ω
+inst✝ : IsProbabilityMeasure P
+active : Set Ω
+next : Ω → S → Observation × S
+state : Ω → S
+candidates : List ℤ
+actual : ℤ
+included : actual ∈ candidates
+budget : ℕ
+error tail : ℝ
+tailNonnegative : 0 ≤ tail
+perCall : ∀ index < budget, P.real (rejectionSet active next state candidates actual index) ≤ error
+perRival :
+  ∀ rival ∈ candidates, rival ≠ actual → P.real (survivalSet active next state candidates actual rival budget) ≤ tail
+events : Fin candidates.length → Set Ω :=
+  fun index =>
+    {ω | ω ∈ survivalSet active next state candidates actual candidates[index] budget ∧ candidates[index] ≠ actual}
+index : Fin candidates.length
+same : candidates[index] = actual
+ω : Ω
+⊢ ω ∈ survivalSet active next state candidates actual candidates[↑index] budget → candidates[↑index] = actual
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:142:13: error: could not synthesize default value for parameter 'h₂' using tactics
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:142:13: error: Tactic `aesop` failed, failed to prove the goal after exhaustive search.
+Initial goal:
+  Ω : Type u_1
+  S : Type u_2
+  inst✝¹ : MeasurableSpace Ω
+  P : Measure Ω
+  inst✝ : IsProbabilityMeasure P
+  active : Set Ω
+  next : Ω → S → Observation × S
+  state : Ω → S
+  candidates : List ℤ
+  actual : ℤ
+  included : actual ∈ candidates
+  budget : ℕ
+  error tail : ℝ
+  tailNonnegative : 0 ≤ tail
+  perCall : ∀ index < budget, P.real (rejectionSet active next state candidates actual index) ≤ error
+  perRival :
+    ∀ rival ∈ candidates, rival ≠ actual → P.real (survivalSet active next state candidates actual rival budget) ≤ tail
+  events : Fin candidates.length → Set Ω :=
+    fun index =>
+      {ω | ω ∈ survivalSet active next state candidates actual candidates[index] budget ∧ candidates[index] ≠ actual}
+  index : Fin candidates.length
+  same : ¬candidates[index] = actual
+  ⊢ P (survivalSet active next state candidates actual candidates[index] budget) ≠ ⊤
+Remaining goals after safe rules:
+  Ω : Type u_1
+  S : Type u_2
+  inst✝¹ : MeasurableSpace Ω
+  P : Measure Ω
+  inst✝ : IsProbabilityMeasure P
+  active : Set Ω
+  next : Ω → S → Observation × S
+  state : Ω → S
+  candidates : List ℤ
+  actual : ℤ
+  included : actual ∈ candidates
+  budget : ℕ
+  error tail : ℝ
+  tailNonnegative : 0 ≤ tail
+  perCall : ∀ index < budget, P.real (rejectionSet active next state candidates actual index) ≤ error
+  perRival :
+    ∀ rival ∈ candidates, rival ≠ actual → P.real (survivalSet active next state candidates actual rival budget) ≤ tail
+  events : Fin candidates.length → Set Ω :=
+    fun index =>
+      {ω | ω ∈ survivalSet active next state candidates actual candidates[index] budget ∧ candidates[index] ≠ actual}
+  index : Fin candidates.length
+  same : ¬candidates[index] = actual
+  ⊢ ↑index < candidates.length
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:152:6: error: Type mismatch: After simplification, term
+  ⟨⟨entered, both⟩, different⟩
+ has type
+  (ω ∈ active ∧ survives (next ω) (state ω) candidates actual rival budget) ∧ rival ≠ actual
+but is expected to have type
+  ω ∈
+    {ω |
+      ω ∈ survivalSet active next state candidates actual candidates[⟨index, within⟩] budget ∧
+        candidates[⟨index, within⟩] ≠ actual}
+D:\Source\Repos\cryptopals\lean\P256SignedAdaptiveProbability.lean:140:63: warning: This simp argument is unused:
+  same
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [events]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -190,7 +190,12 @@ def render() -> str:
                         lines.extend(['', f'Checked {packet["id"]}: [{path}]({path.removeprefix("docs/")}).'])
                     elif packet.get('executionSteps'):
                         lines.extend(['', f'**{packet["id"]}: concrete remaining repair steps**', ''])
-                        lines.extend(f'{step["step"]}. {step["action"]}' for step in packet['executionSteps'])
+                        for step in packet['executionSteps']:
+                            state = step.get('status', 'pending')
+                            lines.append(f'{step["step"]}. **{state}:** {step["action"]}')
+                            if state == 'checked':
+                                path = step['receipt']
+                                lines.append(f'   Evidence: [{path}]({path.removeprefix("docs/")}).')
                         lines.extend(['', '**Repair validation:** ' + packet['validation'], '',
                             '**Planned repair evidence:** ' + ', '.join(f'`{path}`' for path in packet['plannedEvidence']) + '.'])
             lines.extend(['', '**Execute in order:**', ''])

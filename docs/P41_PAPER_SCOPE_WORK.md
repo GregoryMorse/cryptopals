@@ -144,6 +144,13 @@ soundness and explicit conditions still required for bounded completeness.
 
 ### P41-R3: whole recovery event, finite budget and work
 
+**Probability component checked:** [51 new declarations](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+prove the actual manual controller's whole wrong-or-no-answer bound under
+explicit adaptive per-call laws, including true-label elimination and scan
+exhaustion. Steps 1-3 below pass. **Next: step 4**, the bounded producer's
+arithmetic/storage/work composition, followed by the full R3 receipt.
+The probability-only checkpoint does not accept that remaining work gate.
+
 **Domain:** R2's actual controller and every adaptive history it can reach.
 Specify the sampling law and quantitative candidate-separation/observation
 premise as theorem arguments. A point-generation benchmark or primitive
@@ -166,8 +173,11 @@ visible conditional premise; do not present sampled evidence as proof of it.
    stages, hypotheses and retries. Do not reuse the binary 30/123-stage
    allocations without a proved reduction from the signed controller.
 4. Join complete work, observation/domain laws and final public uniqueness.
-   Classify any unsupported quantitative law explicitly; no new population
-   research or native protocol experiment is authorized in this lane.
+   Follow the four [remaining work tasks](P256_SIGNED_RELIABILITY_EVENTS_WORK.md#remaining-p41-r3-gate):
+   one bounded producer attempt including rejected proposals; exact prediction,
+   raw/reference and manual public-verifier prices; retained-state/storage;
+   then whole-controller composition. Quantitative laws stay explicit.
+   No new population research or native protocol experiment is authorized.
 5. Check all new source/names/standard axioms, publish the whole-failure
    theorem, and accept P41 only when all its required mathematics is covered.
 

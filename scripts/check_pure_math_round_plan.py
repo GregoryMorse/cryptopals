@@ -315,6 +315,18 @@ def check_execution_contracts(ids, pending, allowances):
                     procedure = packet['executionSteps']
                     assert [step['step'] for step in procedure] == [1, 2, 3, 4, 5]
                     assert all(len(step['action']) >= 100 for step in procedure)
+                    unfinished_action_seen = False
+                    for step in procedure:
+                        if step.get('status', 'pending') == 'checked':
+                            assert not unfinished_action_seen, 'Skipped an unfinished repair action'
+                            component = ROOT / step['receipt']
+                            assert sha256(component.read_bytes()).hexdigest() == step['receiptSha256']
+                            checked = json.loads(component.read_text(encoding='utf8'))
+                            assert checked['passed'] and checked[step['acceptanceField']] and not checked['completeGoal']
+                        else:
+                            assert step.get('status', 'pending') == 'pending'
+                            unfinished_action_seen = True
+                    assert unfinished_action_seen, 'Accept the full proof round only through its own gate'
                     assert len(packet['validation']) >= 100 and packet['plannedEvidence']
                     assert not protected.intersection(packet['plannedEvidence'])
             assert extra['status'] == ('pending' if pending_repairs else 'checked')
@@ -659,7 +671,9 @@ def check() -> dict:
         for packet in repair['rounds'] if packet['status'] == 'pending']
     return dict(passed=True, remainingExecutionRounds=remaining,
                 remainingInternalProofRounds=[packet['id'] for packet in proof_rounds],
-                additionalDetailedRepairActions=sum(len(packet.get('executionSteps', [])) for packet in proof_rounds),
+                additionalDetailedRepairActions=sum(
+                    step.get('status', 'pending') != 'checked'
+                    for packet in proof_rounds for step in packet.get('executionSteps', [])),
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),

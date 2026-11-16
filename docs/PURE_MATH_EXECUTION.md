@@ -72,7 +72,7 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1 and P41-R2 are checked; P41-R3 and five detailed repair actions remain inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
+Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1/R2 and R3 probability steps 1-3 are checked; one internal proof round with two detailed repair actions remains inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
 
 The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
@@ -147,7 +147,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
 
-**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1, legacy arithmetic, P41-R1 and the 124-name P41-R2 signed controller pass. Complete P41-R3 on the actual manual standardRecover output: whole no-answer event, adaptive availability/progress/false-exclusion laws, exact integer allocation and producer arithmetic work. Do not turn a primitive-pair rate or benchmark into a per-history guarantee.
+**P3 (pending):** R10.4d.2/P3: P41-R1/R2 and the 51-name R3 probability component pass. The actual manual controller now has whole wrong-or-no-answer <= 2^-128 under explicit adaptive per-call laws. Continue P41-R3.4: define one bounded producer attempt and compose rejected-proposal, prediction, independent manual public-verifier, arithmetic and retained-state/storage prices. The population laws remain hypotheses; do not hide required work in a callback or native handoff.
 
 Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
@@ -176,7 +176,7 @@ Remaining reserve: 0–0 focused hours, included above.
 
 **Allowance including named repair:** 2.25–4.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`, `docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md`.
 
 **Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics. Complete the three P41-R proof rounds for historical observation, signed candidate recovery and the complete conditional failure/work budget before accepting the paper map.
 
@@ -202,11 +202,14 @@ Checked P41-R2: [docs/benchmarks/p41-signed-recovery-math-proofs.json](benchmark
 
 **P41-R3: concrete remaining repair steps**
 
-1. Define the complete bad event from the actual controller output, including true-candidate elimination, ambiguous termination, final rejection, calibration if present and exhausted search; record every event in the union allocation.
-2. Reuse checked adaptive finite-history counting and reliability arithmetic, proving actual signed-controller event containment and composition instead of treating its stage laws as independent or assuming an already correct answer.
-3. Derive integer budgets and the union split for the actual stages, hypotheses and retries; reuse 30-stage or 123-stage binary constants only after a proved reduction from this signed controller to that exact allocation.
-4. Join full work, observation and domain laws with final public uniqueness; keep unsupported population laws explicit as theorem premises and classify evidence honestly without introducing a new native protocol experiment or population-research task.
-5. Check all new sources, exact names and standard axioms, publish the whole-failure theorem and required law list, then accept P41 only after every required mathematical observation, prefix, readout and finite-budget obligation passes.
+1. **checked:** Define the complete bad event from the actual controller output, including true-candidate elimination, ambiguous termination, final rejection, calibration if present and exhausted search; record every event in the union allocation.
+   Evidence: [docs/benchmarks/p41-signed-reliability-events-proofs.json](benchmarks/p41-signed-reliability-events-proofs.json).
+2. **checked:** Reuse checked adaptive finite-history counting and reliability arithmetic, proving actual signed-controller event containment and composition instead of treating its stage laws as independent or assuming an already correct answer.
+   Evidence: [docs/benchmarks/p41-signed-reliability-events-proofs.json](benchmarks/p41-signed-reliability-events-proofs.json).
+3. **checked:** Derive integer budgets and the union split for the actual stages, hypotheses and retries; reuse 30-stage or 123-stage binary constants only after a proved reduction from this signed controller to that exact allocation.
+   Evidence: [docs/benchmarks/p41-signed-reliability-events-proofs.json](benchmarks/p41-signed-reliability-events-proofs.json).
+4. **pending:** Finish the actual bounded producer arithmetic and storage composition: define one attempt including unavailable/rejected proposals; price its prediction bits and raw/reference point operations; price the independent 256-step manual public verifier; join all of these to the counted controller. Use the four precise remaining tasks in docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md. Quantitative population laws stay explicit, and no native protocol experiment or hidden unbounded callback closes this mathematics.
+5. **pending:** Reuse the checked 51-name whole-failure probability component, source-check every new producer/work theorem, audit exact names and standard axioms, then join complete probability, work and domain evidence before issuing p41-recovery-budget-math-proofs.json and accepting P41-R3. A probability-only receipt does not accept its remaining work gate.
 
 **Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
 
@@ -634,7 +637,7 @@ Checked P41-R2: [docs/benchmarks/p41-signed-recovery-math-proofs.json](benchmark
 - Require all expected names once and scan the exact source closure for placeholders or custom axioms.
 - List every conditional distribution, admission, rank, separation and arithmetic-model premise at its parent endpoint.
 - Verify the protected-source hashes and expected standard-axiom boundary.
-- Preserve the exact same-source internal-memory exception for the concrete P256 signed group join, and verify public import closure before the fresh combined build.
+- Preserve the exact same-source internal-memory exceptions for the P256 signed recovery and probability group joins, and verify public import closure before the fresh combined build.
 
 **Execute in order:**
 
