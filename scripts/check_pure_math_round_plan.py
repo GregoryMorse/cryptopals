@@ -23,6 +23,10 @@ def check_execution_contracts(ids, pending, allowances):
     assert [row['task'] for row in rows] == pending
     assert contracts['remainingWorkUnits'] == len(rows)
     assert contracts['nextTask'] == pending[0]
+    finish_schedule = contracts.get('finishRoundSchedule')
+    assert finish_schedule == 'docs/benchmarks/mathematics-finish-rounds.json'
+    finish_check = runpy.run_path(str(ROOT / 'scripts/check_mathematics_finish_rounds.py'))['check']()
+    assert finish_check['passed'] and finish_check['parentUnits'] == len(rows)
     campaign = contracts['completionCampaign']
     assert campaign['scope'] == 'pure-mathematics'
     assert campaign['planningOnly'] and not campaign['acceptsAnyProofGate']
@@ -153,7 +157,7 @@ def check_execution_contracts(ids, pending, allowances):
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
     if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
         repairs = rows[0]['requiredMathematicalRepairs']
-        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb'], ['S1-entry','S1-ecb','S2-entry'], ['S1-entry','S1-ecb','S2-entry','S3-entry']]
+        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb'], ['S1-entry','S1-ecb','S2-entry'], ['S1-entry','S1-ecb','S2-entry','S3-entry'], ['S1-entry','S1-ecb','S2-entry','S3-entry','S4-entry']]
         repair = repairs[0]
         assert repair['id'] == 'S1-entry' and (ROOT / repair['worksheet']).is_file()
         packet, = repair['rounds']
@@ -222,7 +226,7 @@ def check_execution_contracts(ids, pending, allowances):
                     assert sha256(path.read_bytes()).hexdigest()==step['receiptSha256']
                     receipt=json.loads(path.read_text(encoding='utf8'))
                     assert receipt['passed'] and receipt[field] and not receipt['completeGoal']
-        if len(repairs)==4:
+        if len(repairs)>=4:
             repair=repairs[3];packet,=repair['rounds']
             assert repair['id']=='S3-entry' and (ROOT/repair['worksheet']).is_file()
             assert packet['id']=='S3-R1' and repair['status']==packet['status']
@@ -242,6 +246,25 @@ def check_execution_contracts(ids, pending, allowances):
                     assert sha256(path.read_bytes()).hexdigest()==step['receiptSha256']
                     receipt=json.loads(path.read_text(encoding='utf8'))
                     assert receipt['passed'] and receipt[field] and not receipt['completeGoal']
+        if len(repairs)==5:
+            repair=repairs[4];packet,=repair['rounds']
+            assert repair['id']=='S4-entry' and (ROOT/repair['worksheet']).is_file()
+            assert packet['id']=='S4-R1' and packet['status']==repair['status']
+            assert [p['id'] for p in packet['mathematicalPackages']]==['D25','D29','D31']
+            for step in packet['executionSteps']:
+                if step['status']=='checked':
+                    path=ROOT/step['receipt']
+                    assert sha256(path.read_bytes()).hexdigest()==step['receiptSha256']
+                    component=json.loads(path.read_text(encoding='utf8'))
+                    assert component['passed'] and component[step['acceptanceField']] and not component['completeGoal']
+            for i in range(2):
+                assert sum(Decimal(str(p['hours'][i])) for p in packet['mathematicalPackages'])==Decimal(str(packet['focusedHours'][i]))
+            assert repair['focusedHours']==(packet['focusedHours'] if packet['status']=='pending' else [0,0])
+            if packet['status']=='checked':
+                path=ROOT/packet['receipt']
+                assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
+                receipt=json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt['completeS4R1'] and not receipt['completeGoal']
     if pending[0] == 'R10.4e.2':
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))

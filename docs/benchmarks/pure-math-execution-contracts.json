@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    5,
-    10
+    6.5,
+    13
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; conditional on reuse; newly evidenced required theory is separately estimated",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        1.5,
-        3
+        3,
+        6
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -102,7 +102,10 @@
         "docs/CHALLENGE_SET1_ENTRY_WORK.md",
         "docs/CHALLENGE_ECB_ENTRY_WORK.md",
         "docs/CHALLENGE_SET2_ENTRY_WORK.md",
-        "docs/CHALLENGE_SET3_ENTRY_WORK.md"
+        "docs/CHALLENGE_SET3_ENTRY_WORK.md",
+        "docs/CHALLENGE_SET4_ENTRY_WORK.md",
+        "docs/MATHEMATICS_FINISH_ROUNDS.md",
+        "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -450,6 +453,82 @@
               ],
               "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
               "receiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd"
+            }
+          ]
+        },
+        {
+          "id": "S4-entry",
+          "status": "pending",
+          "focusedHours": [
+            1.5,
+            3
+          ],
+          "initialFocusedHours": [
+            1.5,
+            3
+          ],
+          "worksheet": "docs/CHALLENGE_SET4_ENTRY_WORK.md",
+          "evidence": "Existing stream/leak equations and hash/timing theorems are reusable, but complete callback-only chunked/finite-entry compositions and public-size timing adapters are missing from the elementary Set 4 models.",
+          "rounds": [
+            {
+              "id": "S4-R1",
+              "status": "pending",
+              "focusedHours": [
+                1.5,
+                3
+              ],
+              "statement": "For every admitted Set 4 byte/oracle input, compose full callback-only edit/leak recovery, actual finite public-state hash-extension search and timing/verification recovery driven by public lengths. Secrets and expected tags occur only in correctness models, not runtime client inputs. Reuse the accepted whole noisy-timing law and count all wrong/no-output/rejection/exhaustion events.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "checked",
+                  "action": "Prove callback-only full chunked CTR edit recovery and same-position changes, then two deterministic IV=key leak attempts with complete readout and finite query caps.",
+                  "receipt": "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json",
+                  "receiptSha256": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
+                  "acceptanceField": "completeD25"
+                },
+                {
+                  "step": 2,
+                  "status": "pending",
+                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess."
+                },
+                {
+                  "step": 3,
+                  "status": "pending",
+                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows."
+                }
+              ],
+              "mathematicalPackages": [
+                {
+                  "id": "D25",
+                  "hours": [
+                    0.6,
+                    1.2
+                  ],
+                  "action": "Prove callback-only full chunked CTR edit recovery and same-position changes, then two deterministic IV=key leak attempts with complete readout and finite query caps.",
+                  "status": "checked"
+                },
+                {
+                  "id": "D29",
+                  "hours": [
+                    0.3,
+                    0.6
+                  ],
+                  "action": "Prove actual finite SHA-1/MD4 extension candidate construction, accepted returned forgery and complete in-range true-length search without a supplied successful guess."
+                },
+                {
+                  "id": "D31",
+                  "hours": [
+                    0.6,
+                    1.2
+                  ],
+                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows."
+                }
+              ],
+              "validation": "All new sources and exact literal names/standard axioms pass; each complete entry has the actual admitted domain, finite cap and full returned-result/failure theorem. Preserve conditional noise and native boundaries.",
+              "plannedEvidence": [
+                "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+              ]
             }
           ]
         }
@@ -1576,7 +1655,7 @@
         }
       ],
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "Close and commit only the mathematical workstream after all earlier acceptance gates in this eight-round schedule and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains."
+      "finishTarget": "Close and commit only the mathematical workstream after all earlier acceptance gates in the seven acceptance gates and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains."
     }
   ],
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
@@ -1586,7 +1665,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-24 have accepted mathematical dispositions. Resume strictly at Challenge 25; forty-two rows remain. Preserve language/crib, oracle and unique-readout domains and the 32-byte/window-2000 uniform-negative token engineering profile. Reuse accepted paper mathematics, and register only precise new required omissions before accepting the next ordered pass.",
+  "currentInternalTaskContract": "R10.4e.2/D1: retain first 24 dispositions and checked D25. Execute F01/D29 and F02/D31, then all ordered finish rounds through 66 and mathematical release.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1622,7 +1701,8 @@
     "docs/benchmarks/paper-scope-p40-p41.json",
     "docs/benchmarks/paper-scope-p37-p41.json",
     "docs/benchmarks/p41-recovery-budget-math-proofs.json",
-    "docs/benchmarks/paper-scope-all-43.json"
+    "docs/benchmarks/paper-scope-all-43.json",
+    "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1633,7 +1713,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: Challenges 1-24 have accepted mathematical dispositions. Resume strictly at Challenge 25; forty-two rows remain. Preserve language/crib, oracle and unique-readout domains and the 32-byte/window-2000 uniform-negative token engineering profile. Reuse accepted paper mathematics, and register only precise new required omissions before accepting the next ordered pass."
+      "action": "R10.4e.2/D1: D25 is checked. Execute F01 public-state extension search and F02 callback timing/whole-noise composition, then accept 25-32 and continue the complete finish rounds in order."
     },
     {
       "id": "D2",
@@ -3759,5 +3839,6 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "5-10 focused hours for the remaining 42 domain/event dispositions, errata and complexity composition, registration and publication, conditional on accepted proof reuse. All registered S1/S2/S3 proof reserves are retired. New required theory receives a bounded repair; build waits remain unknown until deduplication."
+  "estimateBasis": "5-10 focused hours for the remaining 42 domain/event dispositions, errata and complexity composition, registration and publication, conditional on accepted proof reuse. All registered S1/S2/S3 proof reserves are retired. New required theory receives a bounded repair; build waits remain unknown until deduplication.",
+  "finishRoundSchedule": "docs/benchmarks/mathematics-finish-rounds.json"
 }

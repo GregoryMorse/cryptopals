@@ -31,6 +31,10 @@ PROJECTION = [
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
     'docs/PURE_MATH_EXECUTION.md', 'scripts/render_pure_math_execution_plan.py',
+    'docs/MATHEMATICS_FINISH_ROUNDS.md', 'docs/benchmarks/mathematics-finish-rounds.json',
+    'scripts/render_mathematics_finish_rounds.py', 'scripts/check_mathematics_finish_rounds.py',
+    'docs/CHALLENGE_SET4_ENTRY_WORK.md', 'docs/CHALLENGE_SET4_D25_ACCEPTANCE.md',
+    'docs/benchmarks/challenge-set4-d25-entry-math-proofs.json',
     'docs/MATHEMATICAL_GAPS.md', 'docs/REMAINING_GAPS.md',
     'docs/SCHOOF_COUNTER_COST_GAPS.md', 'docs/RESEARCH_PAPERS.md',
     'docs/SEA_CONTROLLER_WORK.md', 'docs/CURVE_AUXILIARY_SHARP_WORK.md',

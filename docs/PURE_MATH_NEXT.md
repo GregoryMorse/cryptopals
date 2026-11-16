@@ -1,8 +1,20 @@
 # Remaining pure mathematics
 
+**Next execution round: F01.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **28 pending execution rounds** inside the existing seven acceptance gates.
+It covers every remaining mathematical/release obligation, with a dedicated
+round for each challenge 55-66. Each card has a precise exit, dependencies,
+ordered actions, rejection checks, evidence and a commit/continuation rule.
+
+**S4-R1:** [D25 is checked](CHALLENGE_SET4_D25_ACCEPTANCE.md): 29 exact names,
+17 new theorems, largest final Job peak 887.473 MiB under 2048 MiB caps.
+Finish D29/F01 and D31/F02 before accepting the fourth ordered pass.
+The [original 1.5-3-hour reserve](CHALLENGE_SET4_ENTRY_WORK.md) stays open
+until the complete joined source/name and eight-row disposition receipts pass.
+
 **Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
-42 remain.** Three of ten ordered passes are checked. All registered entry
-repairs are accepted and their reserves are retired. See the exact
+42 remain.** Three of ten ordered passes are checked. S1/S2/S3 entry repairs
+are accepted; S4-R1 remains open after its checked D25 component. See the exact
 [Set 3 domains and token allocation](CHALLENGE_SET3_MATHEMATICS.md).
 
 The entry receipt union has 486 distinct names and 53 sources, including
@@ -20,7 +32,7 @@ compiler calls and short turns are not round exits.
 
 | Order | Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | --- | ---: |
-| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 2-4 |
+| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 3.5-7 |
 | 2 | R10.5 | .1 supported original-entry complexity; .2 A6e.2; .3 commit/forecast | Complete complexity/paper composition and deduplicated build forecast | 0.5-1 |
 | 3 | R11.1 | .1 all receipts; .2 full source/name closure; .3 registration | Complete unpublished inventory and serial build schedule | 0.5-1 |
 | 4 | R11.2 | .1 checkout/hash transport; .2 every premise/axiom; .3 freeze | Reproducible frozen preflight | 0.5-1 |
@@ -28,7 +40,7 @@ compiler calls and short turns are not round exits.
 | 6 | R11.4 | .1 release consistency; .2 isolated arithmetic evidence; .3 manifest | Reproducible release with fresh/reused labels | 0.5-1 |
 | 7 | R11.5 | .1 all ledgers; .2 exact delegated handoffs; .3 publish | Complete mathematical handoff | 0.5-1 |
 
-The remaining allowance is **5-10 focused hours plus build waits**,
+The remaining allowance is **6.5-13 focused hours plus build waits**,
 low confidence and conditional on proof reuse. It is not measured effort
 or a deadline. The estimate now prices actual theorem-domain review rather than only mechanical row generation; new required proofs are separately estimated. An evidenced
 required omission needs its exact quantified statement, domain, reusable
@@ -37,7 +49,9 @@ scope expands. Reopen accepted theory only for precise contrary evidence.
 
 ## First concrete actions
 
-1. Resume at Challenge 25 and inspect through 66 in order, retaining the accepted 1-24 rows. Record the actual manual/reference
+1. Execute F01's actual SHA-1/MD4 extension construction and finite search,
+   then F02's timing adapters and complete 25-32 acceptance. Reuse D25 and
+   the accepted 1-24 rows; inspect the remaining challenges in order. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check
    for the general manual-route statement.

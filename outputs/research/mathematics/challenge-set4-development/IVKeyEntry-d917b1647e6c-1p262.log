@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\IVKeyEntry.lean:90:23: error: unexpected token 'exists'; expected rcasesPat
+D:\Source\Repos\cryptopals\lean\IVKeyEntry.lean:90:8: error: Unexpected syntax
+  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
+D:\Source\Repos\cryptopals\lean\IVKeyEntry.lean:88:81: error: unsolved goals
+case inr
+oracle : Leak
+key first tail₁ tail₂ : Block
+honest : Honest oracle key
+padding : PaddingOracle.validSuffix (xorBlock (AES128.decrypt key tail₂) tail₁)
+valid : ∀ (delta : Block), PaddingOracle.validSuffix (finalBlock key (query first tail₁ tail₂ delta))
+seen : oracle (query first tail₁ tail₂ zero) = none
+highbit : BitVec.toNat (pair key (query first tail₁ tail₂ high)).snd[0] ≥ 128
+⊢ BitVec.toNat (pair key (query first tail₁ tail₂ high)).snd[0] ≥ 128
+D:\Source\Repos\cryptopals\lean\IVKeyEntry.lean:87:9: error: unsolved goals
+case none
+oracle : Leak
+key first tail₁ tail₂ : Block
+honest : Honest oracle key
+padding : PaddingOracle.validSuffix (xorBlock (AES128.decrypt key tail₂) tail₁)
+valid : ∀ (delta : Block), PaddingOracle.validSuffix (finalBlock key (query first tail₁ tail₂ delta))
+seen : oracle (query first tail₁ tail₂ zero) = none
+highbit : BitVec.toNat (pair key (query first tail₁ tail₂ high)).snd[0] ≥ 128
+⊢ recover oracle first tail₁ tail₂ = some key

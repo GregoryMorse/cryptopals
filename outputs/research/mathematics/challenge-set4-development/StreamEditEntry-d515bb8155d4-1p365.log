@@ -1,0 +1,98 @@
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:48:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:50:32: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  List.drop (List.length ?m.51) (?m.51 ++ ?m.52)
+in the target expression
+  List.take count
+      (List.drop (List.take offset ciphertext).length
+        (List.take (List.take offset ciphertext).length ciphertext ++
+          (applyStream stream (List.take offset ciphertext).length (List.replicate count 0) ++
+            List.drop ((List.take offset ciphertext).length + count) ciphertext))) =
+    applyStream stream (List.take offset ciphertext).length (List.replicate count 0)
+
+stream : Nat → Byte
+ciphertext : List Byte
+offset count : Nat
+inside : offset + count ≤ ciphertext.length
+off : offset ≤ ciphertext.length
+pre : (List.take offset ciphertext).length = offset
+len : (applyStream stream offset (List.replicate count 0)).length = count
+⊢ List.take count
+      (List.drop (List.take offset ciphertext).length
+        (List.take (List.take offset ciphertext).length ciphertext ++
+          (applyStream stream (List.take offset ciphertext).length (List.replicate count 0) ++
+            List.drop ((List.take offset ciphertext).length + count) ciphertext))) =
+    applyStream stream (List.take offset ciphertext).length (List.replicate count 0)
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:108:36: error: Function expected at
+  Nat.lt_min
+but this term has type
+  ?m.114 < min ?m.115 ?m.116 ↔ ?m.114 < ?m.115 ∧ ?m.114 < ?m.116
+
+Note: Expected a function because this term is being applied to the argument
+  positive
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:118:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:118:54: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:105:4: error: unsolved goals
+case neg
+oracle : Window
+stream : Nat → Byte
+cap bound : Nat
+positive : 0 < cap
+honest :
+  ∀ (start count : Nat),
+    start + count ≤ bound → oracle start count = some (applyStream stream start (List.replicate count 0))
+fuel : Nat
+ih :
+  ∀ (offset : Nat) (plaintext : List Byte),
+    plaintext.length ≤ fuel →
+      offset + plaintext.length ≤ bound →
+        recoverFuel oracle cap fuel offset (applyStream stream offset plaintext) = some plaintext
+offset : Nat
+plaintext : List Byte
+enough : plaintext.length ≤ fuel + 1
+inside : offset + plaintext.length ≤ bound
+empty : ¬plaintext = []
+nonempty : 0 < plaintext.length
+count : Nat := min cap plaintext.length
+count_le : count ≤ plaintext.length
+count_pos : 0 < count
+count_inside : offset + count ≤ bound
+mask_len : (applyStream stream offset (List.replicate count 0)).length = count
+part_len : (List.take count plaintext).length = count
+tail_enough : (List.drop count plaintext).length ≤ fuel
+tail_inside : offset + count + (List.drop count plaintext).length ≤ bound
+tail :
+  recoverFuel oracle cap fuel (offset + count) (applyStream stream (offset + count) (List.drop count plaintext)) =
+    some (List.drop count plaintext)
+nonempty_cipher : applyStream stream offset plaintext ≠ []
+part :
+  xorBytes (applyStream stream offset (List.take count plaintext))
+      (applyStream stream offset (List.replicate count 0)) =
+    List.take count plaintext
+⊢ (if count = min cap plaintext.length then some plaintext else none) = some plaintext
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:121:45: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some, mask_len, Option.map_some, applyStream_take, applyStream_drop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:121:57: warning: This simp argument is unused:
+  Option.map_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some, mask_len, ↓reduceIte, applyStream_take, applyStream_drop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:138:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲

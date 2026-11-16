@@ -1,0 +1,8 @@
+{
+  "module": "StreamEditEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 868.801,
+  "peakProcessMemoryMiB": 816.66
+}

@@ -1,0 +1,54 @@
+"""Render the substantive finish rounds from their checked planning contract."""
+import json
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+TARGET = ROOT / 'docs/MATHEMATICS_FINISH_ROUNDS.md'
+
+
+def render():
+    data = json.loads((ROOT / 'docs/benchmarks/mathematics-finish-rounds.json').read_text(encoding='utf8'))
+    pending = [r for r in data['rounds'] if r['status'] == 'pending']
+    lines = ['# Finish all remaining mathematics: substantive execution rounds', '',
+             f'Updated {data["date"]}. **{len(pending)} execution rounds remain; next {data["nextRound"]}.**', '',
+             data['scope'], '', data['countingRule'], '', data['currentEvidence'], '',
+             '## Execution and completion rules', '']
+    lines.extend(f'{i}. {rule}' for i, rule in enumerate(data['rules'], 1))
+    lines.extend(['', '## Estimate and critical path', '', data['estimate'], '',
+                  data['criticalPath'], '', '## Ordered queue', '',
+                  '| Round | Complete deliverable | Parent gate | State |',
+                  '| --- | --- | --- | --- |'])
+    for row in data['rounds']:
+        lines.append(f'| [{row["id"]}](#{row["id"].lower()}) | {row["title"]} | '
+                     + ', '.join(row['ownerUnits']) + ' | ' + row['status'] + ' |')
+    for row in data['rounds']:
+        lines.extend(['', f'## {row["id"]}', '', f'**Deliverable:** {row["title"]}.', '',
+                      '**Depends on:** ' + (', '.join(row['dependsOn']) or 'Accepted first-24 and paper receipts') + '.', '',
+                      '**Exact mathematical/release exit:** ' + row['exit'], '',
+                      '**Reuse:** ' + ', '.join(f'`{path}`' for path in row['inputEvidence']) + '.', '',
+                      '**Execute:**', ''])
+        lines.extend(f'{i}. {step}' for i, step in enumerate(row['actions'], 1))
+        lines.extend(['', '**Reject acceptance if:**', ''])
+        lines.extend('- ' + condition for condition in row['rejectIf'])
+        lines.extend(['', '**Evidence:** ' + ', '.join(f'`{path}`' for path in row['outputs']) + '.', '',
+                      '**Completion/continuation:** ' + row['completion'], ''])
+        if row['status'] == 'checked':
+            lines.extend(['**Accepted component:** ' + row['receipt'] +
+                          ' (`' + row['acceptanceField'] + '`).', ''])
+    lines.extend(['## Reproduction', '', '```text',
+                  'python -X utf8 scripts/check_mathematics_finish_rounds.py',
+                  'python -X utf8 scripts/render_mathematics_finish_rounds.py verify',
+                  'python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify',
+                  '```', '', 'Planning checks establish schedule coverage and evidence identity; they do not prove pending mathematics.', ''])
+    return '\n'.join(lines)
+
+
+if __name__ == '__main__':
+    assert sys.argv[1] in ['write', 'verify']
+    content = render()
+    if sys.argv[1] == 'write':
+        TARGET.write_text(content, encoding='utf8')
+    else:
+        assert TARGET.read_text(encoding='utf8') == content
+    print(json.dumps(dict(passed=True, mode=sys.argv[1], document='docs/MATHEMATICS_FINISH_ROUNDS.md')))

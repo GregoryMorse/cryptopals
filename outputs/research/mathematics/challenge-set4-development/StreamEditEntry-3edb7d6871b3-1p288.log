@@ -1,0 +1,45 @@
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:108:4: error: unsolved goals
+case neg
+oracle : Window
+stream : Nat → Byte
+cap bound : Nat
+positive : 0 < cap
+honest :
+  ∀ (start count : Nat),
+    start + count ≤ bound → oracle start count = some (applyStream stream start (List.replicate count 0))
+fuel : Nat
+ih :
+  ∀ (offset : Nat) (plaintext : List Byte),
+    plaintext.length ≤ fuel →
+      offset + plaintext.length ≤ bound →
+        recoverFuel oracle cap fuel offset (applyStream stream offset plaintext) = some plaintext
+offset : Nat
+plaintext : List Byte
+enough : plaintext.length ≤ fuel + 1
+inside : offset + plaintext.length ≤ bound
+empty : ¬plaintext = []
+nonempty : 0 < plaintext.length
+count : Nat := min cap plaintext.length
+count_le : count ≤ plaintext.length
+count_pos : 0 < count
+count_inside : offset + count ≤ bound
+mask_len : (applyStream stream offset (List.replicate count 0)).length = count
+part_len : (List.take count plaintext).length = count
+tail_enough : (List.drop count plaintext).length ≤ fuel
+tail_inside : offset + count + (List.drop count plaintext).length ≤ bound
+tail :
+  recoverFuel oracle cap fuel (offset + count) (applyStream stream (offset + count) (List.drop count plaintext)) =
+    some (List.drop count plaintext)
+nonempty_cipher : applyStream stream offset plaintext ≠ []
+part :
+  xorBytes (applyStream stream offset (List.take count plaintext))
+      (applyStream stream offset (List.replicate count 0)) =
+    List.take count plaintext
+⊢ (if count = min cap plaintext.length then some plaintext else none) = some plaintext
+D:\Source\Repos\cryptopals\lean\StreamEditEntry.lean:124:45: warning: This simp argument is unused:
+  ite_eq_left (rfl : count = min cap plaintext.length)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.bind_some, mask_len, applyStream_take, applyStream_drop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

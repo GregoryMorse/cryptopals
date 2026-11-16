@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-16",
+  "scopeKind": "pure-mathematics",
+  "planningOnly": true,
+  "doesNotAcceptPendingProofs": true,
+  "completeMathematics": false,
+  "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
+  "countingRule": "The 28 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 is a checked component, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.",
+  "currentEvidence": "F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build.",
+  "rules": [
+    "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
+    "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
+    "For every randomized claim define the union of all applicable wrong output, no output, true rejection, calibration rejection, exhaustion and fallback failures; prove its total at most 2^-128 under the visible sampling/dependence law. Deterministic routes prove the whole bad event empty on their actual domain.",
+    "Keep empirical support and literature hypotheses explicit, including H_RC4. Do not restart exhaustive RC4 runs or silently claim empirical data proves a physical population law. Do not hide rank, separation, sign, primality, prime-growth or oracle assumptions.",
+    "When a required new theorem is evidenced, record its exact quantified statement, counterexample/missing premise, reusable dependencies and finite acceptance test; split a bounded repair before this round can close and revise the estimate. Do not reopen accepted theory without contrary evidence.",
+    "Use Lean 4.35.0-rc3, one owned compiler and stable live source/import closure. Prefer 2 GiB; a larger measured cap needs retained exact-source or contained-import failure evidence. Never restart merely because a wait timed out.",
+    "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
+    "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
+  ],
+  "estimate": "Existing parent allowance: 6.5-13 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. F01/F02 share the remaining S4-R1 reserve; no extra hours are added by the subdivisions. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.",
+  "criticalPath": "Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Closed Schoof/SEA, Wang/Naito, conditional RC4, signs, lattice and field packages are reusable inputs, not reasons to begin those theories again.",
+  "parentAcceptanceRounds": [
+    "R10.4e",
+    "R10.5",
+    "R11.1",
+    "R11.2",
+    "R11.3",
+    "R11.4",
+    "R11.5"
+  ],
+  "parentPendingUnits": [
+    "R10.4e.2",
+    "R10.4e.3",
+    "R10.5.1",
+    "R10.5.2",
+    "R10.5.3",
+    "R11.1.1",
+    "R11.1.2",
+    "R11.1.3",
+    "R11.2.1",
+    "R11.2.2",
+    "R11.2.3",
+    "R11.3.1",
+    "R11.3.2",
+    "R11.3.3",
+    "R11.4.1",
+    "R11.4.2",
+    "R11.4.3",
+    "R11.5.1",
+    "R11.5.2",
+    "R11.5.3"
+  ],
+  "acceptedOrderedChallengeIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "nextRound": "F01",
+  "remainingExecutionRounds": 28,
+  "reusedEvidenceSha256": {
+    "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+    "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
+    "docs/benchmarks/compression-recovery-component-source-checkpoint.json": "9ba2a4b26284ccd9b10a79e6489fbdb1ffb31f751d70d196768c291bc5d296cb",
+    "docs/benchmarks/paper-scope-all-43.json": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
+    "docs/benchmarks/paper-scope-p16-p18.json": "7518506ec2fe793a85a787647f98420172571ea18cdc1e249712eb2d68490496",
+    "docs/benchmarks/paper-scope-p19-p20.json": "98c0cf10430c405a89addd3e339fb6e835b4d543f9b707d5a32808ded5ae590f",
+    "docs/benchmarks/paper-scope-p21-p24.json": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
+    "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
+    "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061"
+  },
+  "rounds": [
+    {
+      "id": "F00",
+      "title": "Complete finite stream/edit and two-observation leak mathematics (25-27)",
+      "status": "checked",
+      "challenges": [
+        25,
+        26,
+        27
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [],
+      "exit": "Prove complete callback-only chunked recovery for every positive chunk cap, complete same-position changes with unchanged outer bytes, and deterministic two-observation key recovery with retained padding and a finite query cap.",
+      "actions": [
+        "Derive the zero-window observation from the complete edit result, including offset, length, empty input and final partial-chunk cases.",
+        "Induct over the finite client loop; derive every returned byte from callback observations and bound all window queries by ciphertext length.",
+        "Derive two-observation success from the high-bit alternative, prove the returned key, unchanged final padding and retention of the first three blocks after unpadding.",
+        "Compile the actual source/import closure and query every old and new theorem with standard axioms, retaining all development failures and memory measurements."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "receipt": "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json",
+      "receiptSha256": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
+      "acceptanceField": "completeD25"
+    },
+    {
+      "id": "F01",
+      "title": "Public-state hash-extension construction and complete finite search (28-30)",
+      "status": "pending",
+      "challenges": [
+        28,
+        29,
+        30
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F00"
+      ],
+      "exit": "Build actual SHA-1 and MD4 payload/tag candidates from public digest state, message, suffix and guessed key length. Prove returned-candidate acceptance and existence of a result when the true length lies in the finite input range; retain functional hash/MAC claims separately from security claims.",
+      "actions": [
+        "Define payload and resumed tag construction with correct endian length fields, processed-byte count, glue padding and framing; never pass the secret key or correct guess to the client.",
+        "Compose the existing actual prefix-MAC continuation theorem for each hash with the true-length candidate, proving this candidate is constructed and accepted.",
+        "Prove complete finite search soundness, existence of an accepted return and the exact finite candidate/query cap. Handle empty suffixes and multiple accepted guesses without claiming length uniqueness.",
+        "Check concrete SHA-1 and MD4 manual functionality from accepted evidence, compile only the new affected closure and retain exact theorem and standard-axiom evidence."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "Known-answer hash tests are presented as collision resistance or unforgeability; or the successful guess is a runtime client input."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F02",
+      "title": "Public-length timing models and accept all eight Set 4 rows (31-32)",
+      "status": "pending",
+      "challenges": [
+        31,
+        32
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F01"
+      ],
+      "exit": "Prove callback-only finite timing readout driven by public tag length, then transport the existing complete sampler/score/rejection bound to that actual client. Accept exactly eight ordered rows 25-32 with their full domains and whole-failure allocations.",
+      "actions": [
+        "Replace ghost expected-tag recursion inputs by a public-length loop and timing/verification callbacks; prove agreement with the ideal score model and the complete returned tag with its 5121-query cap.",
+        "Prove the noisy and early-decision callback adapters agree with the accepted source-host decision, preserving the exact rejection and wrong-or-none event rather than assuming a successful score table.",
+        "Transport the whole failure theorem under measurable, independent, finite-uniform source-word laws. Include sampler rejection, all score errors, wrong/no output and finite exhaustion for the engineering 10496001-query configuration.",
+        "Publish the joined new-source/name/axiom receipt and the eight-row 25-32 component; keep the faster reference configuration and native/physical timing-law follow-ups explicit. Reuse the expensive unchanged HMAC fixture."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+        "docs/benchmarks/challenge-prefix-25-32.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "The fixed seeded transcript or real HTTP noise is silently equated with the IID uniform mathematical noise model."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F03",
+      "title": "Group exponentiation and manipulated-public-value mathematics (33-35)",
+      "status": "pending",
+      "challenges": [
+        33,
+        34,
+        35
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F02"
+      ],
+      "exit": "Compose the complete finite exponentiation/manual group arithmetic and all public-value parameter cases. State exactly when the shared value is known or recoverable, with every modular reduction and degenerate generator covered on the admitted finite domains.",
+      "actions": [
+        "Inspect the exact modular exponentiation and finite group endpoints already accepted; match the mathematical manual route and efficient reference route without executing a protocol.",
+        "Prove or reuse every parameter case, including zero/one/minus-one generators, public-value residues and parity branches; enumerate all compatible shared values.",
+        "Derive the complete returned mathematical result or candidate set and finite work, then prove the whole deterministic bad event empty on each displayed domain.",
+        "Record ordered dispositions 33-35 with exact theorem names, source hashes, group/prime admissions and any required secret-derivation interpretation left to the native handoff."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f03.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F04",
+      "title": "Verifier equations, degenerate values and complete dictionary mathematics (36-38)",
+      "status": "pending",
+      "challenges": [
+        36,
+        37,
+        38
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F03"
+      ],
+      "exit": "Compose the finite verifier/group equations, zero-residue cases and complete public dictionary search. Prove sound and complete candidate sets; a unique password readout requires visible uniqueness or a quantitative collision law, not an assumed true candidate.",
+      "actions": [
+        "Audit the manual integer/hash algebra, signed exponent handling, modulus admissions and complete parameter equations against the accepted theorem signatures.",
+        "Derive the degenerate public-value cases and all resulting verifier expressions using only the public observations supplied to each mathematical client.",
+        "Prove dictionary enumeration soundness and completeness, retained ties and finite cost. State a unique-readout premise or an explicit population/collision bound whenever uniqueness is claimed.",
+        "Write dispositions 36-38 and their full wrong-or-none events, distinguishing conditional mathematical recovery from native protocol and concrete hash interpretation."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f04.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F05",
+      "title": "Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40)",
+      "status": "pending",
+      "challenges": [
+        39,
+        40
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F04"
+      ],
+      "exit": "Prove the admitted modular inverse/exponentiation route and complete CRT/integer-root reconstruction, including coprimality, representative range and no-wrap conditions. Finish the complete eight-row 33-40 component.",
+      "actions": [
+        "Reuse the checked manual GCD/inverse, modular exponentiation, CRT and integer-root results; identify exact prime and coprimality admissions instead of proving a library implementation.",
+        "Compose encryption/decryption and broadcast reconstruction on the actual message/modulus domain, including all integer-root bounds and equality checks.",
+        "Enumerate any randomized prime-selection or exhaustion events if the selected mathematical route generates primes; allocate them once in the whole-challenge budget or retain certified primes as explicit input admission.",
+        "Accept the eight challenge dispositions 33-40 only after every prior row, full failure event, finite cap and theorem/source reference passes."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-prefix-33-40.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F06",
+      "title": "Integer and signature equations with complete finite selection (41-45)",
+      "status": "pending",
+      "challenges": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F05"
+      ],
+      "exit": "Compose the modular unblinding, signature parsing/root construction and nonce-derived key equations for every admitted input. Check all finite searches and return predicates, without turning a successful certificate into a general unqualified recovery theorem.",
+      "actions": [
+        "Match accepted manual modular inverses, CRT/root bounds and signature predicates to the complete mathematical input/output routes for 41-45.",
+        "Check the exact parser/length acceptance domain, rounding endpoints, nonce ranges, repeated-nonce identities and parameter-tampering cases rather than only valid signatures.",
+        "Derive complete finite candidate sets, accepted-result soundness and existence under the stated admission; include random blinding retries, collisions or exhaustion in any claimed probability allocation.",
+        "Write five ordered rows with full deterministic or conditional failure claims and exact evidence, keeping library reference routes and native format interpretation visible."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f06.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F07",
+      "title": "Complete parity and padding interval mathematics; accept 41-48 (46-48)",
+      "status": "pending",
+      "challenges": [
+        46,
+        47,
+        48
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F06"
+      ],
+      "exit": "Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.",
+      "actions": [
+        "Inspect the actual interval-update and complete-search endpoints, preserving open/closed boundaries, ceil/floor operations, modulus representatives and short final intervals.",
+        "Compose every mathematical update branch and candidate-preservation invariant through terminal integer reconstruction, including the optimized route and exact fallback.",
+        "Bound the full finite search cost or total wrong/no-answer probability under the real oracle/selection law; do not infer termination from a single successful transcript.",
+        "Accept the complete 41-48 component with manual/reference dispositions and exact source/name evidence after all earlier rows in the pass are closed."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-prefix-41-48.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F08",
+      "title": "Complete MAC algebra and compression-length recovery mathematics (49-51)",
+      "status": "pending",
+      "challenges": [
+        49,
+        50,
+        51
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F07"
+      ],
+      "exit": "Compose the complete MAC/message-boundary equations and the manual compression/length-observation reconstruction. Prove full readout under the actual separation/ranking domain with finite costs; make heuristic or compression-signal admissions explicit.",
+      "actions": [
+        "Reuse accepted MAC algebra and exact compression-state/length results; check framing, variable length, block alignment and all manual/reference alternatives.",
+        "Compose full candidate construction and final verification equations for 49-50, including the retained message/padding boundary rather than only a one-block cancellation.",
+        "For 51, inspect the complete finite beam/suffix reconstruction, tie handling, separator and observable length model; prove complete readout and finite work under its stated signal domain.",
+        "Record complete whole-bad events and failure allocations; a compression signal or unique beam direction is an admission until separately proved, never a universal English-data guarantee."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/compression-recovery-component-source-checkpoint.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f08.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F09",
+      "title": "Complete multicollision, expandable-message and diamond composition; accept 49-54 (52-54)",
+      "status": "pending",
+      "challenges": [
+        52,
+        53,
+        54
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F08"
+      ],
+      "exit": "Compose complete finite multicollision, expandable-message, bridge and diamond constructions, including exact target lengths, candidate readout, dynamic choices and deterministic completion. Accept the six rows 49-54 with all work and failure terms.",
+      "actions": [
+        "Reuse the accepted collision paper subsets, complete source schedules and finite construction work results; inspect dynamic cascade/diamond dependencies and message-length equations.",
+        "Derive the final distinct messages, target digest equality and complete finite result from the actual mathematical constructors, including bridge/expansion and all terminal cases.",
+        "Compose every randomized or conditional fresh-block law and its finite fallback once in the whole-challenge allocation. Keep random-function assumptions separate from the concrete block-cipher population.",
+        "Accept the complete 49-54 component and its finite total caps after each MAC/compression/collision row has exact evidence and a displayed mathematical domain."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p16-p18.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-prefix-49-54.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F10",
+      "title": "Wang/Naito: complete modifier, collision and finite work",
+      "status": "pending",
+      "challenges": [
+        55
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F09"
+      ],
+      "exit": "Compose the corrected Wang and Naito path with the actual source modifier, collision readout, complete finite work and deterministic completion. Distinguish the proved completion from a paper average or a fresh-block success law; keep corrected formulas and scope explicit. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Match the corrected Wang and Naito formulas and full modifier schedule to the accepted actual-source proof endpoints, including exceptional and failed candidate branches.",
+        "Compose full collision readout: both complete messages, distinctness and equal padded MD4 digests; derive the finite deterministic completion rather than assuming a successful paper path.",
+        "Verify the complete source work bound, including computed fallback, separately from conditional paper averages and any fresh-block success law; retain all corrected formula/errata references.",
+        "Accept the challenge-level whole bad event and finite cap on the displayed domain, with exact accepted names and source pins for every composition step."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p19-p20.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f10.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F11",
+      "title": "RC4: complete conditional whole-cookie bound and cached evidence",
+      "status": "pending",
+      "challenges": [
+        56
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F10"
+      ],
+      "exit": "Reuse the user-approved H_RC4 population premise and cached empirical support. Check every calibration rejection, true rejection, wrong output, no release and finite exhaustion event in the whole-cookie union. Retain the exact finite constants; do not replace the hypothesis by a sampled population proof. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Reuse the user-approved H_RC4 population premise and the pinned published/independent cached empirical evidence; inspect its exact bias slack, key law and configuration constants.",
+        "Enumerate all whole-cookie events: calibration rejection if used, true-candidate rejection, wrong retained candidate, wrong/no output, finite exhaustion and fallback failure; inspect their actual dependence law.",
+        "Compose the finite allocations into at most 2^-128 under the explicit hypothesis, including completeness as well as soundness; report every nonzero event and integer cap without claiming an empirical population proof.",
+        "Accept a challenge-level conditional disposition using exact theorem signatures and cached provenance; do not restart exhaustive RC4 experiments or attempt an unrequested new population theorem."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p21-p24.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f11.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F12",
+      "title": "Subgroup orders, admission and complete CRT readout",
+      "status": "pending",
+      "challenges": [
+        57
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F11"
+      ],
+      "exit": "Check exact subgroup orders, element admission, CRT range/uniqueness and complete candidate mathematics. Separate the concrete tag/hash population law and delegated host interpretation; do not inspect or import the protected host draft or classify its unknown behavior as proved. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Inspect only the accepted pure group/order/subgroup endpoints and permitted native binding metadata; never inspect, import or execute the protected host draft.",
+        "Prove exact element orders and residue/candidate preservation, then complete CRT reconstruction within the stated range, retaining every compatible result until uniqueness is justified.",
+        "Charge all element-generation, selection, tag ambiguity and finite exhaustion events that belong to the selected mathematical claim; expose concrete population/host interpretation separately.",
+        "Accept the whole mathematical result and finite budget using exact checked names; identify the delegated interpretation precisely without hiding any remaining arithmetic proof."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f12.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F13",
+      "title": "Bounded logarithms, kangaroo intervals and complete fallback",
+      "status": "pending",
+      "challenges": [
+        58
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F12"
+      ],
+      "exit": "Check the complete bounded discrete-log interval, kangaroo walk/collision semantics, interval endpoints, reconstruction and deterministic completion. Both published intervals and confinement composition need their full work/exhaustion accounting, not only a successful trace. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Match each confinement and bounded-log input to the admitted group, exact interval endpoints, residue class and cardinality; check both published interval variants.",
+        "Compose the actual kangaroo walk/collision equations through candidate verification and full interval reconstruction, including boundary and sign/representative cases.",
+        "Prove the complete finite fallback or the actual total probability of wrong/no output and exhaustion; a successful random walk trace does not establish a whole recovery law.",
+        "Accept the challenge disposition with all finite work terms and explicit transition/population assumptions, reusing exact accepted mathematics rather than rebuilding it."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f13.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F14",
+      "title": "Both original-input Schoof and SEA curve-order routes",
+      "status": "pending",
+      "challenges": [
+        59
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F13"
+      ],
+      "exit": "Reuse both original-input Schoof and SEA cardinality routes. Verify auxiliary-prime production and primality admissions, CRT/Hasse uniqueness, exceptional fibers, Elkies and Atkin branches, eta modularity, exact fallback, signed input heights and supported cost domains. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Reuse the accepted original-input cardinality endpoints for classical Schoof and SEA, pinning coefficient reduction, nonsingularity, characteristic and signed height premises.",
+        "Check every auxiliary-prime production/admission, Frobenius residue and CRT/Hasse uniqueness result, including exceptional fibers, eta modularity and Elkies/Atkin branches.",
+        "Compose the actual point count through the selected counter and finite fallback; keep certified primality and probabilistic generation errors explicit and allocated to the full challenge.",
+        "Accept both curve-order routes and their precise mathematical domains now; retain the separate supported-complexity composition for F23 without reopening closed constructions."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f14.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F15",
+      "title": "Curve/twist orders, reduced ladder and all correlated signs",
+      "status": "pending",
+      "challenges": [
+        60
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F14"
+      ],
+      "exit": "Check the complete reduced Montgomery ladder, curve and twist order, exceptional points, x-only sign ambiguity, correlated signs, CRT residues and the remaining bounded logarithm. Require all admissible sign branches and finite fallback costs, rather than assuming the correct sign. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Match the reduced Montgomery ladder and curve/twist cardinalities to the actual input domain, including exceptional coordinates, identity cases and denominator conditions.",
+        "Enumerate every admissible x-only sign branch and prove correlated-sign equations and CRT residue compatibility; never supply the correct signs to the client.",
+        "Compose each surviving branch with the remaining bounded logarithm and candidate verification, including complete finite fallback and all wrong/no-answer or exhaustion events.",
+        "Accept full mathematical recovery or the exact complete candidate set under the displayed uniqueness domain, retaining both curve counters as admitted order producers."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f15.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F16",
+      "title": "Both signature key-selection variants and certified arithmetic",
+      "status": "pending",
+      "challenges": [
+        61
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F15"
+      ],
+      "exit": "Audit both ECDSA and RSA key-selection variants, changed generator/public-key equations, local logs, exact periods, generalized CRT and primality certificates. Separate literal successful certificates from a general bounded search/recovery theorem and its total failure allocation. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Inspect both ECDSA and RSA key-selection constructions, with changed generator/public-key equations, local logs, exact periods and all admissibility checks.",
+        "Compose generalized CRT and every modular inverse, group-order and primality certificate into the complete final verification statement for the constructed public parameters.",
+        "Separate literal certificate verification from a general search theorem; account for selection rejection, prime-search retries, no candidate and finite exhaustion wherever generated inputs are claimed.",
+        "Accept both variants with complete finite work/failure statements and explicit input domains; do not claim a verified successful fixture proves all search inputs."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f16.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F17",
+      "title": "LLL reduction, hidden-number lattice and justified full readout",
+      "status": "pending",
+      "challenges": [
+        62
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F16"
+      ],
+      "exit": "Match the exact hidden-number lattice, sentinels, source LLL invariants, finite reduction and bit-work theorem to the actual readout domain. Do not infer extraction from short-vector existence or the disproved fixed-target direction gap. Any required wider extraction or input bridge needs an explicit new bounded mathematical repair. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Inspect the actual hidden-number embedding, sentinels, dimensions and rational/integer conventions; match the accepted LLL source invariants and potential-decrease/finite-work theorem.",
+        "Trace every reduction and vector readout step from the supplied observations to candidate verification; short-vector existence alone does not prove that this client returns it.",
+        "Check the exact extraction domain, uniqueness/separation premises and finite completion. Do not reuse the disproved fixed-target direction gap or assume the true vector is returned.",
+        "Accept only the complete supported recovery statement and whole failure budget. If wider extraction is required, register its exact missing mathematical theorem as a bounded repair before advancing."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f17.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F18",
+      "title": "Complete field factorization and GHASH candidate reconstruction",
+      "status": "pending",
+      "challenges": [
+        63
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F17"
+      ],
+      "exit": "Check the full field/byte convention and GHASH equations, square-free/distinct/equal-degree factorization, multiplicities, inseparability, zero and multiple roots, complete reconstruction and deterministic candidate selection. Include splitter exhaustion or the exact complete fallback budget. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Match the field basis/byte convention, full GHASH and nonce equations, polynomial construction and tag readout to the accepted exact finite-field results.",
+        "Compose square-free, distinct-degree and equal-degree factorization, covering multiplicities, inseparability, zero/constant polynomials, exceptional and multiple roots.",
+        "Derive complete candidate reconstruction and terminal selection from the actual finite factorization route; include splitter exhaustion or charge the complete deterministic fallback.",
+        "Accept the full mathematical result/candidate set and finite budget under the exact observation/uniqueness domain, retaining every exceptional branch."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p37-p41.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f18.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F19",
+      "title": "Computed editable matrix and full adaptive rank controller",
+      "status": "pending",
+      "challenges": [
+        64
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F18"
+      ],
+      "exit": "Reuse the computed editable matrix and finite controller: candidate preservation, actual rank progress, canonical terminal readout, zero-versus-nonzero final probe and the full 16646018-query cap. Preserve observation meanings; a recovered fixture is not a whole adaptive-controller proof. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Reuse the computed editable-word matrix and complete finite controller; check the actual observation equations, candidate preservation and rank-progress endpoints.",
+        "Trace all rank/packed-linear-algebra updates and terminal canonical readout, including deficient matrices and zero-versus-nonzero final probes.",
+        "Compose the entire adaptive controller with its 16646018-query cap and whole wrong-or-none event under the actual oracle domain; a recovered fixture is not a controller theorem.",
+        "Accept the complete mathematical disposition with exact names, rank/admission premises and every finite work term; preserve the meaning of accepted/rejected observations."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p37-p41.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f19.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F20",
+      "title": "All-word affine length edit and complete challenge-64 fallback",
+      "status": "pending",
+      "challenges": [
+        65
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F19"
+      ],
+      "exit": "Check the actual length encoding and affine delta, all-word matrix/solver composition, forced cancellation, retained accepted edit and rejected/no-success behavior. Compose the entire affine attempt with the Challenge 64 fallback and charge both work and every applicable failure event. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Match actual length encoding, affine delta and editable-word matrix conventions to the accepted solver and GHASH/length equations for arbitrary supported words.",
+        "Compose the affine solver, forced cancellation, retained accepted edit and final tag verification; include inconsistent systems, rejected probes and no-success branches.",
+        "Compose the whole affine attempt with the challenge-64 complete fallback, charging both work and all applicable failure events rather than only a successful affine attempt.",
+        "Accept the full finite mathematical result and budget with explicit observation/rank/field domains and exact checked parent endpoints."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p37-p41.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f20.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F21",
+      "title": "Official operation fault and historical signed carry-fault extension",
+      "status": "pending",
+      "challenges": [
+        66
+      ],
+      "ownerUnits": [
+        "R10.4e.2"
+      ],
+      "dependsOn": [
+        "F20"
+      ],
+      "exit": "Keep the official artificial operation-fault oracle and historical carry-fault extension distinct. Check raw/group observation arithmetic, complete signed candidates, zero/leading ambiguity, finite source-prefix coverage, wrong-or-none law and work; do not infer adaptive density from a single primitive pair count. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "actions": [
+        "Keep the official artificial operation-fault oracle distinct from the historical carry-fault extension; match both mathematical observations to their exact raw/group equations.",
+        "Enumerate complete signed candidates and every zero/leading/sign ambiguity; compose finite source-prefix coverage and actual terminal candidate readout.",
+        "Check the whole adaptive wrong-or-none and finite-work statements under the actual conditional law; a single primitive pair count cannot supply an adaptive density premise.",
+        "Accept both required scoped variants with precise distribution/domain/failure terms and exact source/name evidence, then verify the complete 1-66 mathematical ledger."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-p37-p41.json",
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "outputs": [
+        "docs/benchmarks/challenge-finish-f21.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F22",
+      "title": "Paper/challenge errata reconciliation and complete 43/66 scope gate",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R10.4e.3"
+      ],
+      "dependsOn": [
+        "F21"
+      ],
+      "exit": "Reconcile every paper/challenge erratum with the exact primary version, formula, effect, corrected result and confirmed-or-suspected status. The 43-paper, 66-challenge and probability ledgers must agree, and an unresolved required mathematical row prevents all-scope acceptance.",
+      "actions": [
+        "Reconcile paper and challenge errata independently, with primary evidence, corrected formula, effect and confirmed/suspected classification.",
+        "Ensure the all-paper, challenge and probability ledgers use the same scope/domain/status.",
+        "Commit the complete all-scope ledger; an evidenced new omission gets an explicit bounded repair rather than false closure."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/CRYPTOPALS_ERRATA.md",
+        "docs/MD4_ERRATA.md"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "A suspected typo is published as confirmed or a required missing proof is merely documented as closed."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F23",
+      "title": "Supported Schoof/SEA complexity, A6e.2 and deduplicated build forecast",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R10.5.1",
+        "R10.5.2",
+        "R10.5.3"
+      ],
+      "dependsOn": [
+        "F22"
+      ],
+      "exit": "Compose the actual classical Schoof and SEA original-entry cost endpoints with the complete paper/domain map. Preserve field size, signed input height, admission, auxiliary-prime type, arithmetic costs and growth premises; do not silently replace the proved implementation exponent by a tighter literature claim. Close A6e.2 only when every R10.1-R10.4 predecessor, required paper subset and supported complexity endpoint has accepted exact-source evidence. Keep distribution and entry-domain premises explicit and reject a closure based only on documenting an unproved required mathematical statement. Commit the accepted R10 state and derive a final-build forecast from deduplicated source dependencies and retained exact-module timings. Report uncovered modules and memory-retry exposure separately; overlapping component theorem counts must never be added as a fresh publication count.",
+      "actions": [
+        "Compose both original-entry finite/asymptotic theorems with the accepted four paper manifests and all-scope crosswalk.",
+        "Inspect actual parent theorem signatures for input admission, arithmetic model, prime types, cost and distribution premises.",
+        "Preserve the implementation-versus-paper comparison without strengthening supported costs.",
+        "Require all R10.1-R10.4 mathematical gates and exact evidence before accepting A6e.2.",
+        "Publish the complete complexity/paper map and source checkpoint with explicit supported domains.",
+        "Leave any delegated parent requirement open; no required pure mathematics is deferred implicitly.",
+        "Commit the complete R10 acceptance and reconcile current ledgers.",
+        "Deduplicate unpublished roots/dependencies and estimate the final serial build from retained exact-source timings.",
+        "List unknown-cost modules and memory retry exposure separately; advance immediately to R11.1."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/CURVE_COUNTER_COMPLEXITY_WORK.md",
+        "docs/benchmarks/curve-counter-complexity-source-checkpoint.json",
+        "docs/benchmarks/mathematics-release-build-forecast.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "A6e.2 relies on a narrower successful fast path or unsupported paper estimate.",
+        "Any required pure-mathematics row remains unproved or unsupported.",
+        "Build duration is represented as measured when it is only a projection."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F24",
+      "title": "Complete source/name inventory and serial build registration",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R11.1.1",
+        "R11.1.2",
+        "R11.1.3"
+      ],
+      "dependsOn": [
+        "F23"
+      ],
+      "exit": "Collect every unpublished accepted mathematical component, including additions predating R7, and form an exact theorem-name union above the published 8691 baseline. Include definition-only sources and report any missing receipt, root or provenance before registration can pass. Construct the complete import closure of the registered mathematical roots and a deterministic serial topological schedule. Every expected name must be reachable, definition-only modules must be included, and no protected delegated draft may occur as a root or transitive dependency. Publish and commit the frozen candidate names, source/configuration hashes, dependency graph and updated build forecast. Label this as registration, with no new checked publication total until the complete fresh source and exact-name audit passes.",
+      "actions": [
+        "Union all accepted mathematical receipts since the 8691 published baseline, including pre-R7 additions.",
+        "Extract exact theorem names, root modules, definition-only sources and shared prerequisites.",
+        "Deduplicate by name/source identity instead of adding overlapping receipt counts.",
+        "Compute the full mathematical root/dependency closure and deterministic serial topological order.",
+        "Include definition-only modules without inventing dummy theorem names.",
+        "Exclude every protected delegated source from roots and transitive imports; pin source/configuration.",
+        "Include ordinary and public import headers in the full project closure; compare the parsed header edges with source-check records and reject unsupported or omitted import syntax.",
+        "Publish the candidate name/root/dependency inventory and build schedule.",
+        "Update the build forecast from the exact deduplicated graph and known per-module timings.",
+        "Commit registration, explicitly distinguishing candidate inventory from a fresh checked publication count."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/mathematics-release-registration.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "A required addition predating the latest rounds is omitted or counted twice.",
+        "Any required source is unreachable or any protected draft is imported.",
+        "Candidate names are announced as a new source-checked count."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F25",
+      "title": "Checkout transport, premise/axiom audit and frozen preflight",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R11.2.1",
+        "R11.2.2",
+        "R11.2.3"
+      ],
+      "dependsOn": [
+        "F24"
+      ],
+      "exit": "Verify actual receipt, source, configuration, Git-blob and checkout bytes before compiling. Resolve LF/CRLF transport without overwriting unrelated work, regenerate only affected pins, and prove the six protected draft hashes are unchanged. Audit the precise registered closure for placeholders, custom axioms, missing/duplicate names and concealed parent premises. Record each conditional distribution, admission, rank, separation and arithmetic-model assumption alongside the exact endpoint that consumes it. Freeze the complete preflight manifest and serial schedule only after every name, hash, import and premise check passes. Record the per-closure Lean and OS memory caps and retained justification; later source/configuration edits invalidate exactly their affected dependents.",
+      "actions": [
+        "Check receipt/source/configuration pins and every import against the candidate inventory.",
+        "Resolve LF/CRLF checkout transport before paying for the fresh build; regenerate only pins whose bytes actually change.",
+        "Verify reproducible Git checkout bytes and preserve all protected drafts unchanged.",
+        "Require all expected names once and scan the exact source closure for placeholders or custom axioms.",
+        "List every conditional distribution, admission, rank, separation and arithmetic-model premise at its parent endpoint.",
+        "Verify the protected-source hashes and expected standard-axiom boundary.",
+        "Preserve the exact same-source internal-memory exceptions for the P256 signed recovery and probability group joins, and verify public import closure before the fresh combined build.",
+        "Freeze names, source/configuration hashes, dependency graph and expected audit outputs.",
+        "Specify one-owned-compiler schedule and per-closure cap strategy with retained baseline evidence.",
+        "Commit the preflight; later edits invalidate and rebuild precisely their affected closure."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/mathematics-release-preflight.json",
+        "docs/benchmarks/mathematics-release-assumptions.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "Only current working-tree bytes reproduce the receipt, or normalization invalidates an undisclosed predecessor.",
+        "A hidden producer or assumed conclusion replaces a promised mathematical result.",
+        "A queued source or import remains mutable or an untracked target enters the final schedule."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F26",
+      "title": "Fresh combined source/name/standard-axiom build and publication",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R11.3.1",
+        "R11.3.2",
+        "R11.3.3"
+      ],
+      "dependsOn": [
+        "F25"
+      ],
+      "exit": "Freshly compile every scheduled mathematical source, including definition-only modules, against the frozen toolchain/configuration and isolated new artifacts. Keep one owned compiler, OS and Lean caps, exact before/after hashes and terminal process results; do not substitute earlier component receipts. Repair only evidenced source/build failures and rebuild their affected closure, retaining failed records and memory evidence. Query every expected literal declaration and its complete standard-axiom dependency report; missing names, stale artifacts or incomplete process observation fail acceptance. Publish a deduplicated checked count only after every scheduled source, expected literal name and axiom report passes in the fresh build. Commit the complete exact-source receipt, with compiler times, peaks, caps and retries, before replacing the published 8691 baseline.",
+      "actions": [
+        "Compile every source in the frozen mathematical closure fresh, including definition-only files.",
+        "Enforce the OS memory cap as well as Lean internal cap, serially; retain exact before/after hashes and compiler results.",
+        "Resume the same live process after waits and retain all completed modules instead of launching duplicate work.",
+        "Retain actual failure/cap logs before precise source repair or justified larger-cap retry; rebuild affected dependents.",
+        "Query every literal expected theorem name, accepting standard axioms only and retaining empty-axiom reports.",
+        "Reject unexpected diagnostics, missing names, stale dependency pins and incomplete process observations.",
+        "Require every scheduled source and exact expected name to pass with the retained hashes/configuration.",
+        "Publish full timings, memory caps, failures/retries and the deduplicated checked endpoint count.",
+        "Commit the fresh source receipt; only this gate replaces the 8691 published baseline."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/mathematics-release-source-checkpoint.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "Any scheduled source is skipped, reused as fresh or edited while compiling.",
+        "An observation timeout is treated as termination or a stale artifact masks a source failure.",
+        "The new total is inferred from component counts or an incomplete final build."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F27",
+      "title": "Reproducible mathematical release and isolated arithmetic evidence",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R11.4.1",
+        "R11.4.2",
+        "R11.4.3"
+      ],
+      "dependsOn": [
+        "F26"
+      ],
+      "exit": "Require the fresh source receipt, names, assumptions, toolchain, definitions, 43-paper map and 66-challenge map to describe the same frozen built state. All release dependencies and evidence pins must be present and reproducible. Reuse isolated Python/C# manual and reference arithmetic receipts only if their entire source/checker closure still hash-matches. Changed pure arithmetic receives targeted isolated checks; do not import protected drafts, execute a global protocol runner or represent delegated native recovery as verified mathematics. Commit a complete reproducible mathematical release manifest containing exact fresh-versus-reused evidence labels, protected hashes and checkout-transport verification. Stage only an explicit owned whitelist and exclude credentials, compiled artifacts and delegated drafts.",
+      "actions": [
+        "Match registries, source/definition lists, names, assumptions and toolchain configuration to the fresh build.",
+        "Require the 43-paper and 66-challenge crosswalks to reference that same built state.",
+        "Check every final release dependency and receipt pin is included.",
+        "Hash-match the complete unchanged Python/C# arithmetic source/checker closures to their accepted isolated receipts.",
+        "If pure arithmetic changed, run only the targeted isolated routes and verify all manual/reference alternatives.",
+        "Never import/compile protected drafts or a global protocol runner; report delegated native follow-ups exactly.",
+        "Publish release pins, protected hashes and explicit fresh-versus-reused evidence labels.",
+        "Recheck reproducible checkout transport and source-only evidence completeness.",
+        "Commit the release manifest without delegated drafts or unrelated files."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/mathematics-release-manifest.json",
+        "docs/benchmarks/mathematics-release-native-evidence.json"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "Any published mathematical claim points to another unbuilt or unpinned source state.",
+        "Unchanged evidence is called fresh or a protected/global challenge route executes.",
+        "Release reproduction requires untracked local artifacts or a whole-challenge claim exceeds its premises."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    },
+    {
+      "id": "F28",
+      "title": "All-ledger reconciliation and exact mathematical handoff",
+      "status": "pending",
+      "challenges": [],
+      "ownerUnits": [
+        "R11.5.1",
+        "R11.5.2",
+        "R11.5.3"
+      ],
+      "dependsOn": [
+        "F27"
+      ],
+      "exit": "Make every current plan, gap, cost, research-paper, errata, reliability and formalization ledger agree with the accepted release count, mathematical domains and conditional status. Preserve historical notices as historical evidence rather than rewriting their prior conclusions. For every delegated parent identify the exact missing interpretation/population premise or event, reusable theorem, manual/native route and retained evidence. Inspect all 66 rows and reject a handoff that conceals any remaining required pure-mathematical proof. Close and commit only the mathematical workstream after all earlier acceptance gates in the seven acceptance gates and all required pure-math rows pass. Publish the exact release/handoff and any conditional premises, keeping the larger 1-66 goal open while a delegated parent obligation remains.",
+      "actions": [
+        "Reconcile every current plan/gap/cost/paper/errata/reliability/formalization ledger to the same accepted release.",
+        "Keep historical notices labelled historical rather than silently changing their evidence.",
+        "Require the final count, domain and conditional/delegated status to agree everywhere.",
+        "For each delegated parent list the exact missing premise/event, reusable theorem, manual/native route and accepted evidence.",
+        "Keep unproved concrete population/host interpretation distinct from the proved conditional mathematics.",
+        "Confirm no remaining required pure-mathematics item is hidden in a delegated handoff.",
+        "Publish and commit the exact final mathematical state and retained evidence.",
+        "Close only the mathematical workstream after every prior acceptance gate and pure-math row passes.",
+        "Keep the full 1-66 goal active while any separate delegated parent obligation remains; report those obligations plainly."
+      ],
+      "inputEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/PURE_MATH_EXECUTION.md"
+      ],
+      "outputs": [
+        "docs/benchmarks/mathematics-release-handoff.json",
+        "docs/MATHEMATICS_FINAL_HANDOFF.md"
+      ],
+      "rejectIf": [
+        "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
+        "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
+        "A stale ledger asserts an unconditional or whole-goal closure absent from the release.",
+        "A required mathematical proof is silently reassigned to host work or disappears from the queue.",
+        "Any hidden mathematical queue remains or the entire 1-66 goal is marked complete despite delegated requirements."
+      ],
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+    }
+  ]
+}

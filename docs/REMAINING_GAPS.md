@@ -1,6 +1,27 @@
 # Remaining work, in challenge order
 
-## Current first-24 mathematical disposition acceptance - 2026-11-16
+## Current finish campaign - 2026-11-16
+
+[The full mathematical finish plan](MATHEMATICS_FINISH_ROUNDS.md) now has
+**28 pending substantive execution rounds**, nested within seven acceptance
+gates and twenty parent units. It covers every remaining challenge/domain/
+failure/work review and final release, with a dedicated round for each of
+55-66. Cards define exact exits, dependencies, actions, rejection checks,
+evidence and commits; planning accepts no pending mathematical obligation.
+
+[D25 is checked](CHALLENGE_SET4_D25_ACCEPTANCE.md): 29 queried theorem names,
+17 new proofs, complete chunked stream recovery, full same-position changes
+and derived two-observation key recovery. All six checks use 2048 MiB caps;
+largest final Job peak 887.473 MiB. Next F01/D29, then F02/D31 and full Set 4
+acceptance. Ordered accepted challenge rows remain **1-24; 42 remain**.
+The S4 reserve remains open; the parent allowance is **6.5-13 focused hours
+plus build waits**, conditional on reuse and low confidence. New required
+mathematics receives a bounded repair and reforecast, not false closure.
+Published combined baseline stays 8691 until the final fresh build passes.
+
+Earlier notices below are historical.
+
+## Historical first-24 mathematical disposition acceptance - 2026-11-16
 
 [Challenges 17-24](CHALLENGE_SET3_MATHEMATICS.md) join the earlier sixteen:
 **24 ordered mathematical rows accepted, 42 remaining, next Challenge 25**.

@@ -1,5 +1,16 @@
 # Remaining mathematics: execution rounds
 
+**Full executable finish plan:** [28 pending substantive rounds](MATHEMATICS_FINISH_ROUNDS.md),
+inside the seven acceptance gates and twenty parent units below. Start F01.
+Each challenge 55-66 has its own round with exact mathematical checks.
+
+**S4-R1 component checked:** [D25](CHALLENGE_SET4_D25_ACCEPTANCE.md) proves
+complete chunked stream recovery, full same-position changes and deterministic
+two-observation key recovery. All 29 queried names pass; 17 new theorems,
+2048 MiB internal/Job limits, largest final peak 887.473 MiB. D29/F01 and
+D31/F02 remain; the [1.5-3-hour S4 reserve](CHALLENGE_SET4_ENTRY_WORK.md)
+stays open until complete Set 4 acceptance. Ordered accepted rows remain 1-24.
+
 Updated 2026-11-16 after **first-24 mathematical disposition acceptance**.
 
 **7 acceptance rounds / 20 pending units / 60 ordered primary actions remain.**
@@ -32,7 +43,7 @@ Lean limits remain 2048 MiB. No native protocol source was changed or run.
 
 The [43-paper scope](PAPER_SCOPE_ALL_43.md) remains accepted. Reuse exact
 proof receipts and reopen theory only for a precise required omission.
-The remaining **5-10 focused-hour review/publication allowance plus build
+The remaining **6.5-13 focused-hour review/publication allowance plus build
 waits** is low confidence and conditional on reuse. New required proofs
 receive a bounded repair and explicit revised estimate. Build waits are
 forecast after dependency deduplication.
@@ -74,7 +85,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 5-10 focused hours conditional on
+**Forecast:** the remaining allowance is 6.5-13 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -96,7 +107,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **5-10 focused-hour allowance plus build waits** remains a
+The existing **6.5-13 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -159,7 +170,7 @@ are separate. Do not restart this completed construction during later paper revi
 ## Current position and fixed order
 
 **7 execution rounds remain, in two milestones: R10 -> R11.**
-**R0-R9, R10.1-R10.3, both P15 repairs and R10.4a-c are accepted. Next: R10.4d.**
+**R0-R9, R10.1-R10.3, both P15 repairs and R10.4a-e.1 are accepted. Next: R10.4e.2.**
 **20 unchecked work units remain in the seven rounds.** The stable cards
 contain 34 registered units; the six R10.4b units and all four R10.4c units pass. Next task: **R10.4e.2**.
 The [work-unit status register](benchmarks/pure-math-work-unit-status.json)
@@ -198,7 +209,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **5-10 focused hours plus build waits**, low confidence.
+is **6.5-13 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -298,14 +309,14 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 2–4 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 3.5–7 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **5–10 plus build waits** | Low confidence; all named proof reserves retired; build waits forecast after deduplication |
+| **Total** | **6.5–13 plus build waits** | Low confidence and conditional on reuse; S4 reserve remains open; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -775,7 +786,7 @@ retained below for traceability, not as additional remaining work.
 | F | Verify primary P16-P18 versions/sections and required variants, including whether an optimized diamond construction is required. Prove any required missing variant; check suspected indexing errata against the primary formula. Publish the full probability/paper acceptance and exact native handoff. | 2.5-5 |
 
 These completed steps used the former .3 planning reserve of
-5-10.5 hours. The accepted manifest now retires that reserve. The named
+6.5-13.5 hours. The accepted manifest now retires that reserve. The named
 fresh-coordinate laws remain explicit premises, with no desired numeric
 tail supplied as a whole-solver assumption and no concrete AES law inferred.
 
