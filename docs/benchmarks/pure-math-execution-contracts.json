@@ -4,12 +4,12 @@
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4e.1",
+  "nextTask": "R10.4e.2",
   "remainingAcceptanceRounds": 7,
-  "remainingWorkUnits": 21,
+  "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    3.75,
-    7.5
+    3.5,
+    7
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -86,57 +86,10 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4e.1",
-      "round": "R10.4e",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p1-p15.json",
-        "docs/benchmarks/paper-scope-p16-p24.json",
-        "docs/benchmarks/paper-scope-p25-p36.json",
-        "docs/benchmarks/paper-scope-p37-p41.json"
-      ],
-      "focusedHours": [
-        0.25,
-        0.5
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/PAPER_SCOPE_P1_P15_WORK.md"
-      ],
-      "requiredStatements": [
-        "Union the four accepted manifests to exactly P1-P41 plus P30a/P40a, 43 unique IDs.",
-        "Preserve all required subsets per paper, exact primary version/section/result, theorem/source pins and law/domain.",
-        "Check shared specifications/dependencies separately so title coverage cannot hide a missing mathematical result."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-all-43.json"
-      ],
-      "validation": "Exact set-union, duplicate/missing-result and hash checks of all four accepted manifests.",
-      "rejectClosureIf": [
-        "Any required result is absent even though its paper title is listed."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Load the four accepted paper manifests and construct the exact 43-ID set P1-P41 plus P30a/P40a."
-        },
-        {
-          "step": 2,
-          "action": "Deduplicate shared results without deleting required subsets; verify each primary version/result, manual route, theorem, domain, law and source pin."
-        },
-        {
-          "step": 3,
-          "action": "Reject missing/duplicate IDs or title-only coverage and publish the all-paper manifest only when every required row passes."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "Verify the disjoint paper partition 15+9+13+6 gives exactly P1-P41 plus P30a/P40a, with every required result subset and version/section mapped. A title-only row, duplicate ID, unsupported scope exclusion or missing source/premise pin fails this gate."
-    },
-    {
       "task": "R10.4e.2",
       "round": "R10.4e",
       "dependsOn": [
-        "R10.4e.1"
+        "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
         0.25,
@@ -1038,14 +991,11 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
-    "docs/benchmarks/paper-scope-p16-p24.json": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1",
-    "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
-    "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061"
+    "docs/benchmarks/paper-scope-all-43.json": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4e.1/U1",
-  "currentInternalTaskContract": "R10.4e.1/U1: join exactly the four accepted paper partitions, preserving every result subrow, exact declaration/source/axiom pin, domain, conditional law and erratum. Require precisely 43 unique IDs; reject omitted or unresolved required pure mathematics and retain the native/population boundaries. This is a receipt union, not a fresh combined source publication.",
+  "currentInternalTask": "R10.4e.2/D1",
+  "currentInternalTaskContract": "R10.4e.2/D1: inspect challenges strictly in order 1-66 and create exactly one domain-qualified mathematical disposition per challenge, linking its actual manual/reference routes, accepted exact names and paper IDs. Then enumerate every applicable whole failure event and prove its complete <=2^-128 allocation or empty deterministic bad event under visible premises. Do not replace a general manual theorem with a fixture or infer a physical population law from sampled data.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1080,7 +1030,8 @@
     "docs/benchmarks/gcm-finite-controller-proofs.json",
     "docs/benchmarks/paper-scope-p40-p41.json",
     "docs/benchmarks/paper-scope-p37-p41.json",
-    "docs/benchmarks/p41-recovery-budget-math-proofs.json"
+    "docs/benchmarks/p41-recovery-budget-math-proofs.json",
+    "docs/benchmarks/paper-scope-all-43.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1089,19 +1040,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "U1",
+      "id": "D1",
       "status": "pending",
-      "action": "Verify the four exact accepted scope partitions P1-P15, P16-P24, P25-P36/P30a and P37-P41/P40a, their result-bundle/source/name/axiom pins and each required subset boundary; collect precisely 43 distinct paper IDs without a fresh combined-source claim."
+      "action": "Inspect challenges 1 through 66 in order and create exactly 66 distinct rows with manual/reference route, admitted domain, actual algorithmic result, paper IDs and exact source/name evidence. Locate a checked general theorem before treating a fixture or library route as proof."
     },
     {
-      "id": "U2",
+      "id": "D2",
       "status": "pending",
-      "action": "Construct the complete 43-paper result matrix retaining each original-versus-implementation theorem distinction, source domain, distribution hypothesis, cost units and confirmed/suspected erratum; reject every unresolved required mathematical result."
+      "action": "For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain."
     },
     {
-      "id": "U3",
+      "id": "D3",
       "status": "pending",
-      "action": "Verify and commit the exact all-43 receipt with deterministic/conditional status and source/hash provenance, then advance to the exactly 66 challenge-domain/whole-failure rows while leaving the R10.4e parent open."
+      "action": "Verify every one of the 66 ordered rows and full <=2^-128 allocation against its exact accepted declaration and source/domain pins, retain unresolved native/population parents explicitly, then publish both challenge/probability ledgers and commit before errata reconciliation."
     }
   ],
   "executionPolicy": {
@@ -2215,6 +2166,56 @@
       "receipt": "docs/benchmarks/paper-scope-p37-p41.json",
       "receiptSha256": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
       "acceptanceField": "completeR104d3"
+    },
+    "R10.4e.1": {
+      "task": "R10.4e.1",
+      "round": "R10.4e",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/paper-scope-p16-p24.json",
+        "docs/benchmarks/paper-scope-p25-p36.json",
+        "docs/benchmarks/paper-scope-p37-p41.json"
+      ],
+      "focusedHours": [
+        0.25,
+        0.5
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/PAPER_SCOPE_P1_P15_WORK.md"
+      ],
+      "requiredStatements": [
+        "Union the four accepted manifests to exactly P1-P41 plus P30a/P40a, 43 unique IDs.",
+        "Preserve all required subsets per paper, exact primary version/section/result, theorem/source pins and law/domain.",
+        "Check shared specifications/dependencies separately so title coverage cannot hide a missing mathematical result."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-all-43.json"
+      ],
+      "validation": "Exact set-union, duplicate/missing-result and hash checks of all four accepted manifests.",
+      "rejectClosureIf": [
+        "Any required result is absent even though its paper title is listed."
+      ],
+      "status": "checked",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Load the four accepted paper manifests and construct the exact 43-ID set P1-P41 plus P30a/P40a."
+        },
+        {
+          "step": 2,
+          "action": "Deduplicate shared results without deleting required subsets; verify each primary version/result, manual route, theorem, domain, law and source pin."
+        },
+        {
+          "step": 3,
+          "action": "Reject missing/duplicate IDs or title-only coverage and publish the all-paper manifest only when every required row passes."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "finishTarget": "Verify the disjoint paper partition 15+9+13+6 gives exactly P1-P41 plus P30a/P40a, with every required result subset and version/section mapped. A title-only row, duplicate ID, unsupported scope exclusion or missing source/premise pin fails this gate.",
+      "receipt": "docs/benchmarks/paper-scope-all-43.json",
+      "receiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+      "acceptanceField": "completeR104e1"
     }
   },
   "completedUnitWorksheets": {
@@ -2767,17 +2768,43 @@
         "receiptSha256": "6262d719bd1078b329fd0cab107557fc8636476ecbe2bb6bc25f720b572a4548",
         "acceptanceField": "completeP3"
       }
+    ],
+    "R10.4e.1": [
+      {
+        "id": "U1",
+        "status": "checked",
+        "action": "Verify the four exact accepted scope partitions P1-P15, P16-P24, P25-P36/P30a and P37-P41/P40a, their result-bundle/source/name/axiom pins and each required subset boundary; collect precisely 43 distinct paper IDs without a fresh combined-source claim.",
+        "receipt": "docs/benchmarks/paper-scope-all-43.json",
+        "receiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+        "acceptanceField": "completeR104e1"
+      },
+      {
+        "id": "U2",
+        "status": "checked",
+        "action": "Construct the complete 43-paper result matrix retaining each original-versus-implementation theorem distinction, source domain, distribution hypothesis, cost units and confirmed/suspected erratum; reject every unresolved required mathematical result.",
+        "receipt": "docs/benchmarks/paper-scope-all-43.json",
+        "receiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+        "acceptanceField": "completeR104e1"
+      },
+      {
+        "id": "U3",
+        "status": "checked",
+        "action": "Verify and commit the exact all-43 receipt with deterministic/conditional status and source/hash provenance, then advance to the exactly 66 challenge-domain/whole-failure rows while leaving the R10.4e parent open.",
+        "receipt": "docs/benchmarks/paper-scope-all-43.json",
+        "receiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+        "acceptanceField": "completeR104e1"
+      }
     ]
   },
-  "currentUnitTask": "R10.4e.1",
+  "currentUnitTask": "R10.4e.2",
   "completionCampaign": {
     "scope": "pure-mathematics",
     "planningOnly": true,
     "acceptsAnyProofGate": false,
-    "basedOnReceipt": "docs/benchmarks/paper-scope-p37-p41.json",
-    "basedOnReceiptSha256": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
-    "currentTask": "R10.4e.1/U1",
-    "objective": "Finish seven outer acceptance rounds containing 21 pending units and 63 primary actions. All four paper partitions and every registered P41 proof round are checked; R10.4d now accepts the six-paper 47-bundle union. Next reconcile exactly 43 paper scopes, 66 challenge whole-failure/domain rows and all errata, finish the complexity/A6e.2 composition, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.",
+    "basedOnReceipt": "docs/benchmarks/paper-scope-all-43.json",
+    "basedOnReceiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+    "currentTask": "R10.4e.2/D1",
+    "objective": "Finish seven outer acceptance rounds containing 20 pending units and 60 primary actions. R10.4d and the exact all-43 paper union are accepted. Next inspect exactly 66 challenge-domain and whole-failure rows in numerical order, reconcile errata, finish complexity/A6e.2, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.",
     "mathematicalAcceptanceRounds": [
       "R10.4e",
       "R10.5"
@@ -2793,7 +2820,6 @@
       {
         "round": "R10.4e",
         "units": [
-          "R10.4e.1",
           "R10.4e.2",
           "R10.4e.3"
         ],
@@ -2806,6 +2832,13 @@
           "docs/benchmarks/paper-scope-all-43.json",
           "docs/benchmarks/challenge-mathematics-1-66.json",
           "docs/benchmarks/mathematical-probability-ledger.json"
+        ],
+        "acceptedComponentEvidence": [
+          {
+            "receipt": "docs/benchmarks/paper-scope-all-43.json",
+            "sha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+            "acceptanceField": "completeR104e1"
+          }
         ]
       },
       {
@@ -2933,7 +2966,6 @@
         "id": "paper-scope-errata",
         "obligation": "Every required paper subset and confirmed or suspected erratum",
         "units": [
-          "R10.4e.1",
           "R10.4e.3"
         ],
         "inputAnchors": [
@@ -2941,7 +2973,9 @@
           "docs/CRYPTOPALS_ERRATA.md",
           "docs/MD4_ERRATA.md"
         ],
-        "acceptance": "Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result."
+        "acceptance": "Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result.",
+        "acceptedPaperScopeReceipt": "docs/benchmarks/paper-scope-all-43.json",
+        "acceptedPaperScopeReceiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d"
       },
       {
         "id": "whole-failure",

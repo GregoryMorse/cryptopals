@@ -7,9 +7,9 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**7 acceptance rounds / 21 pending units / 63 ordered actions.**
+**7 acceptance rounds / 20 pending units / 60 ordered actions.**
 **Included proof repairs: 0 internal rounds / 0 additional detailed actions.**
-**Start at R10.4e.1/U1.** Finish each unit before its successor.
+**Start at R10.4e.2/D1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -52,14 +52,14 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4e | 3 | 0.75–1.50 |
+| R10.4e | 2 | 0.50–1.00 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
 | R11.2 | 3 | 0.5–1.0 |
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **21** | **3.75–7.5 plus build waits** |
+| **Total** | **20** | **3.5–7 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -71,16 +71,16 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish seven outer acceptance rounds containing 21 pending units and 63 primary actions. All four paper partitions and every registered P41 proof round are checked; R10.4d now accepts the six-paper 47-bundle union. Next reconcile exactly 43 paper scopes, 66 challenge whole-failure/domain rows and all errata, finish the complexity/A6e.2 composition, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.
+Finish seven outer acceptance rounds containing 20 pending units and 60 primary actions. R10.4d and the exact all-43 paper union are accepted. Next inspect exactly 66 challenge-domain and whole-failure rows in numerical order, reconcile errata, finish complexity/A6e.2, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.
 
 The first 2 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
 publish that same mathematical state. These remain the existing
-7 acceptance rounds; their 21 units are not additional rounds.
+7 acceptance rounds; their 20 units are not additional rounds.
 
 | Round | Ordered units | Concrete accepted exit |
 | --- | --- | --- |
-| R10.4e | R10.4e.1, R10.4e.2, R10.4e.3 | Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises. |
+| R10.4e | R10.4e.2, R10.4e.3 | Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises. |
 | R10.5 | R10.5.1, R10.5.2, R10.5.3 | Accept the complete A6e.2 complexity/paper composition on the supported classical and SEA domains, commit R10 and forecast the deduplicated final build from retained measurements. |
 | R11.1 | R11.1.1, R11.1.2, R11.1.3 | Commit a complete candidate inventory of every unpublished mathematical name, source and import, with a deduplicated serial build schedule and a measured-evidence-based forecast. |
 | R11.2 | R11.2.1, R11.2.2, R11.2.3 | Commit a frozen preflight that validates actual checkout/hash transport, every source/import/name and every premise/axiom before paying for the complete fresh source build. |
@@ -98,7 +98,7 @@ covers verification and publication of the same mathematical sources.
 
 | Obligation | Ordered owner units | Required acceptance |
 | --- | --- | --- |
-| Every required paper subset and confirmed or suspected erratum | R10.4e.1, R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
+| Every required paper subset and confirmed or suspected erratum | R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
 | All 66 mathematical routes and whole failure allocations | R10.4e.2 | Produce exactly 66 challenge rows with manual/reference routes and event, sampling/dependence law, constants, finite cap, union allocation and theorem status. Include wrong, no result, true rejection, calibration rejection, exhaustion and fallback whenever applicable. Require at most 2^-128 under explicit premises, or an empty deterministic bad event. |
 | Classical Schoof and SEA full complexity composition | R10.5.1, R10.5.2 | Reuse accepted original-entry Schoof/SEA constructions, arithmetic prices and R10.2/R10.3 complexity witnesses. Join required paper scopes and all raw-height, field-size, admission, auxiliary-prime and growth premises to close A6e.2. Do not restart closed curve theory or claim an unproved tighter literature exponent. |
 | Fresh combined proof verification and mathematical publication | R10.5.3, R11.1.1, R11.1.2, R11.1.3, R11.2.1, R11.2.2, R11.2.3, R11.3.1, R11.3.2, R11.3.3, R11.4.1, R11.4.2, R11.4.3, R11.5.1, R11.5.2, R11.5.3 | Deduplicate every accepted receipt, source and name; resolve checkout/hash transport and visible assumptions; freeze the actual dependency graph; freshly compile the entire mathematical closure and audit every literal name/standard axiom. Join isolated arithmetic evidence, reconcile all ledgers and publish exact delegated handoffs with no remaining required mathematics hidden in them. |
@@ -138,14 +138,14 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 
 ## Current component and next action
 
-The current work unit is **R10.4e.1**. Its internal
+The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**U1 (pending):** Verify the four exact accepted scope partitions P1-P15, P16-P24, P25-P36/P30a and P37-P41/P40a, their result-bundle/source/name/axiom pins and each required subset boundary; collect precisely 43 distinct paper IDs without a fresh combined-source claim.
+**D1 (pending):** Inspect challenges 1 through 66 in order and create exactly 66 distinct rows with manual/reference route, admitted domain, actual algorithmic result, paper IDs and exact source/name evidence. Locate a checked general theorem before treating a fixture or library route as proof.
 
-**U2 (pending):** Construct the complete 43-paper result matrix retaining each original-versus-implementation theorem distinction, source domain, distribution hypothesis, cost units and confirmed/suspected erratum; reject every unresolved required mathematical result.
+**D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
-**U3 (pending):** Verify and commit the exact all-43 receipt with deterministic/conditional status and source/hash provenance, then advance to the exactly 66 challenge-domain/whole-failure rows while leaving the R10.4e parent open.
+**D3 (pending):** Verify every one of the 66 ordered rows and full <=2^-128 allocation against its exact accepted declaration and source/domain pins, retain unresolved native/population parents explicitly, then publish both challenge/probability ledgers and commit before errata reconciliation.
 
 ## Ordered round instructions
 
@@ -158,41 +158,9 @@ steps below do not replace or close the registered acceptance unit.
 - Does each stochastic parent count every applicable wrong/no-answer, true-candidate rejection, calibration, exhaustion and fallback event under the actual sampling/dependence law and finite cap?
 - Do deterministic rows prove an empty bad event on the admitted domain, and do all paper subsets, conditional hypotheses, manual/reference routes and primary-version errata agree across the complete ledgers?
 
-#### R10.4e.1
-
-**Dependency:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-p37-p41.json`.
-
-**Allowance conditional on reuse:** 0.25–0.5 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/PAPER_SCOPE_P1_P15_WORK.md`.
-
-**Precise finish target:** Verify the disjoint paper partition 15+9+13+6 gives exactly P1-P41 plus P30a/P40a, with every required result subset and version/section mapped. A title-only row, duplicate ID, unsupported scope exclusion or missing source/premise pin fails this gate.
-
-**Required mathematical or publication obligations:**
-
-- Union the four accepted manifests to exactly P1-P41 plus P30a/P40a, 43 unique IDs.
-- Preserve all required subsets per paper, exact primary version/section/result, theorem/source pins and law/domain.
-- Check shared specifications/dependencies separately so title coverage cannot hide a missing mathematical result.
-
-**Execute in order:**
-
-1. Load the four accepted paper manifests and construct the exact 43-ID set P1-P41 plus P30a/P40a.
-2. Deduplicate shared results without deleting required subsets; verify each primary version/result, manual route, theorem, domain, law and source pin.
-3. Reject missing/duplicate IDs or title-only coverage and publish the all-paper manifest only when every required row passes.
-
-**Validation:** Exact set-union, duplicate/missing-result and hash checks of all four accepted manifests.
-
-**Reject closure if:**
-
-- Any required result is absent even though its paper title is listed.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-all-43.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
 #### R10.4e.2
 
-**Dependency:** `R10.4e.1`.
+**Dependency:** `docs/benchmarks/paper-scope-all-43.json`.
 
 **Allowance conditional on reuse:** 0.25–0.75 focused hours.
 

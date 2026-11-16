@@ -1,6 +1,10 @@
 # Remaining pure mathematics
 
-**Current: R10.4e.1/U1, the exact 43-paper union.**
+**Current: R10.4e.2/D1, exactly 66 challenge-domain/whole-failure rows in order.**
+
+[The all-43 paper union is accepted](PAPER_SCOPE_ALL_43.md): 256 bundles,
+5507 directly mapped result names and 8421 accepted result/supporting names
+over 3749 pinned sources. R10.4e.1 is checked.
 
 [R10.4d is accepted](FIELD_FAULT_SCOPE_ACCEPTANCE.md): exactly six paper
 IDs, 47 bundles, 2,877 distinct mapped declarations and an 818-source closure.
@@ -8,8 +12,8 @@ P41 F1-F5 now maps 1,691 exact declarations across fifteen bundles, including
 all signed observation, source-prefix/controller, finite-work and conditional
 whole-failure results. All registered P41 proof reserves are retired.
 
-There are **7 acceptance rounds / 21 pending units / 63 ordered actions**,
-from 34 registered units with thirteen checked. The
+There are **7 acceptance rounds / 20 pending units / 60 ordered actions**,
+from 34 registered units with fourteen checked. The
 [detailed instructions](PURE_MATH_EXECUTION.md) give each unit its exact
 dependencies, finish target, procedure, validation/rejection criteria,
 evidence and commit boundary. Complete consecutive acceptance gates;
@@ -17,7 +21,7 @@ compiler calls and short turns are not round exits.
 
 | Order | Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | --- | ---: |
-| 1 | R10.4e | .1 exact 43-paper union; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 0.75-1.5 |
+| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 0.5-1 |
 | 2 | R10.5 | .1 supported original-entry complexity; .2 A6e.2; .3 commit/forecast | Complete complexity/paper composition and deduplicated build forecast | 0.5-1 |
 | 3 | R11.1 | .1 all receipts; .2 full source/name closure; .3 registration | Complete unpublished inventory and serial build schedule | 0.5-1 |
 | 4 | R11.2 | .1 checkout/hash transport; .2 every premise/axiom; .3 freeze | Reproducible frozen preflight | 0.5-1 |
@@ -25,7 +29,7 @@ compiler calls and short turns are not round exits.
 | 6 | R11.4 | .1 release consistency; .2 isolated arithmetic evidence; .3 manifest | Reproducible release with fresh/reused labels | 0.5-1 |
 | 7 | R11.5 | .1 all ledgers; .2 exact delegated handoffs; .3 publish | Complete mathematical handoff | 0.5-1 |
 
-The remaining allowance is **3.75-7.5 focused hours plus build waits**,
+The remaining allowance is **3.5-7 focused hours plus build waits**,
 low confidence and conditional on proof reuse. It is not measured effort
 or a deadline. No registered new-proof reserve remains. An evidenced
 required omission needs its exact quantified statement, domain, reusable
@@ -34,13 +38,15 @@ scope expands. Reopen accepted theory only for precise contrary evidence.
 
 ## First concrete actions
 
-1. Verify the accepted P1-P15, P16-P24, P25-P36/P30a and P37-P41/P40a
-   partitions, every result row and its source/name/axiom/domain pins.
-2. Build exactly 43 distinct paper rows. Preserve original-paper versus
-   implementation/transfer scope, conditional laws, cost units and errata.
-   The partition is `15+9+13+6=43`; a required unresolved result fails the gate.
-3. Accept and commit `paper-scope-all-43.json`, then continue directly to
-   the exactly 66 challenge rows and complete bad-event allocations.
+1. Inspect challenges 1 through 66 in order. Record the actual manual/reference
+   route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
+   Use the accepted 43-paper ledger; do not substitute a fixture or library check
+   for the general manual-route statement.
+2. For each stochastic route enumerate all applicable whole failure events,
+   actual dependence law, integer cap, union split and exact allocation endpoint.
+   Deterministic routes require an empty whole bad event on the admitted domain.
+3. Validate exactly 66 unique rows and all full allocations, publish the challenge
+   and probability ledgers, then continue directly to errata reconciliation.
 
 For stochastic rows count every applicable wrong/no-answer, true rejection,
 calibration rejection, exhaustion and fallback event. Retain the actual

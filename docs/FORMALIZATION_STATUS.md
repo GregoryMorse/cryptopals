@@ -1,6 +1,29 @@
 # End-to-end proof status
 
-## Current construction/work mathematics checkpoint - 2026-11-15
+## Current exact 43-paper acceptance - 2026-11-16
+
+[The complete paper ledger](PAPER_SCOPE_ALL_43.md) accepts R10.4e.1:
+**43 unique paper IDs and 256 result bundles**, with **5507 directly mapped
+result names**, an **8421-name accepted result/supporting corpus** and
+**3749 pinned sources**. All original subset/domain/law/cost/errata boundaries
+remain visible. Supporting helper names are distinguished from direct result
+endpoints; neither count is a fresh combined publication.
+
+**Next: R10.4e.2/D1**, inspect challenges strictly in order 1-66 and build
+exactly 66 manual/reference/domain/whole-failure rows. The complete allocation
+must include every applicable wrong, none, rejection, calibration, exhaustion
+and fallback event, with total at most `2^-128` under displayed premises or
+an empty deterministic bad event. No fixture, library route or paper mean
+can replace the actual general theorem and law.
+
+The [detailed plan](PURE_MATH_EXECUTION.md) has **7 rounds, 20 pending
+units and 60 ordered actions**. The remaining **3.5-7 focused hours plus
+build waits** is low confidence and conditional on reuse. An evidenced
+required omission gets a bounded repair and revised forecast. A6e.2,
+R11 and the full 1-66 goal remain open; published baseline stays 8691.
+Earlier notices below are historical.
+
+## Historical construction/work checkpoint - 2026-11-15
 
 The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
 [checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)

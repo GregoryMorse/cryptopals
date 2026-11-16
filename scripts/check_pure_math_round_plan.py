@@ -30,6 +30,7 @@ def check_execution_contracts(ids, pending, allowances):
         'docs/benchmarks/lll-parameter-full-proofs.json':'completeP36R1',
         'docs/benchmarks/paper-scope-p25-p36.json':'completeR104c',
         'docs/benchmarks/paper-scope-p37-p41.json':'completeR104d',
+        'docs/benchmarks/paper-scope-all-43.json':'completeR104e1',
     }
     assert campaign['basedOnReceipt'] in campaign_acceptance
     from hashlib import sha256

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-16T09:06:30.817446+00:00",
+  "recordedAtUtc": "2026-11-16T10:35:42.265761+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4e",
   "nextExecutionRound": "R10.4e",
@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "130f334629d22da2cd2b3b197d7f47f1bfabeb4ce5d1b3bdf14c8e0c66f9b5b8",
+  "planSha256": "1fd71a20d1aa191dcfebd1ed636dc1ebc1a6b3da8c37ec0cbb211baf6f85c76d",
   "completedRounds": [
     "R0",
     "R1",
@@ -90,10 +90,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/paper-scope-p37-p41.json",
+  "currentReceipt": "docs/benchmarks/paper-scope-all-43.json",
   "sourceCheckpointCommit": "effc15807e33a4f36e42f2cede68166fcf74b3b4",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/FIELD_FAULT_SCOPE_ACCEPTANCE.md",
+  "currentProofMap": "docs/PAPER_SCOPE_ALL_43.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.1/U1: join exactly the four accepted paper partitions, preserving every result subrow, exact declaration/source/axiom pin, domain, conditional law and erratum. Require precisely 43 unique IDs; reject omitted or unresolved required pure mathematics and retain the native/population boundaries. This is a receipt union, not a fresh combined source publication.",
+  "nextConcreteAction": "R10.4e.2/D1: inspect challenges strictly in order 1-66 and create exactly one domain-qualified mathematical disposition per challenge, linking its actual manual/reference routes, accepted exact names and paper IDs. Then enumerate every applicable whole failure event and prove its complete <=2^-128 allocation or empty deterministic bad event under visible premises. Do not replace a general manual theorem with a fixture or infer a physical population law from sampled data.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -493,8 +493,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    3.75,
-    7.5
+    3.5,
+    7
   ],
   "forecastScope": "7.25-14.5 focused hours, low confidence: 4.25-8.5 reuse-based work plus 3-6 for open P41-R3, including original 2-4 and new coverage repair 1-2. Compiler waits separate.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4d: complete P41 F1-F5 and exact six-paper union accepted: 47 result bundles, 2877 mapped names, 818 source closure. All mathematical proof reserves remain retired. Next R10.4e.1/U1, exact 43-paper union; 7 rounds/21 units/63 actions and 3.75-7.5 focused hours plus builds remain, conditional on reuse.",
+  "planRevision": "R10.4e.1: exact 43-paper union accepted with 256 bundles, 5507 directly mapped names and 8421 checked result/supporting names over 3749 sources. Next R10.4e.2/D1, challenge rows 1-66 in order. Seven rounds/20 pending units/60 actions and 3.5-7 focused hours plus builds remain, low confidence conditional on reuse.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -1903,9 +1903,9 @@
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
   },
-  "remainingExecutionWorkUnits": 21,
+  "remainingExecutionWorkUnits": 20,
   "executionWorkUnitsByRound": {
-    "R10.4e": 3,
+    "R10.4e": 2,
     "R10.5": 3,
     "R11.1": 3,
     "R11.2": 3,
@@ -1913,7 +1913,7 @@
     "R11.4": 3,
     "R11.5": 3
   },
-  "nextExecutionTask": "R10.4e.1",
+  "nextExecutionTask": "R10.4e.2",
   "forecastReview": {
     "reason": "General projective sign proof R1.1 accepted; cycle core/local factor facts also checked, but full factor-count and actual fiber consumers remain.",
     "retiredFocusedHours": [
@@ -2488,7 +2488,8 @@
     "R10.4c.4",
     "R10.4d.1",
     "R10.4d.2",
-    "R10.4d.3"
+    "R10.4d.3",
+    "R10.4e.1"
   ],
   "currentR104bRepresentationComponent": {
     "receipt": "docs/benchmarks/collision-representation-source-checkpoint.json",
@@ -2864,8 +2865,8 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "992c634de392b7501304d9e216287ac46a3edb02f5f69922eba218c8e0af61bb",
-  "currentMathematicalSubstep": "R10.4e.1/U1",
+  "executionContractsSha256": "6fb87733a46c720534e3e094442028cd1022b85806684b14a4429f0a6a31597a",
+  "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
   "actualGeneratedSolverProcessRefinementProved": true,
@@ -2883,7 +2884,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "R10.4e.1/U1",
+  "nextInternalMathematicalTask": "R10.4e.2/D1",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2899,7 +2900,7 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4e.1/U1",
+  "nextInternalTask": "R10.4e.2/D1",
   "currentMathematicalNextContract": "docs/P41_PAPER_SCOPE_WORK.md",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
@@ -7346,7 +7347,7 @@
   "currentRequiredRepairRound": null,
   "completeR104c2": true,
   "currentGoalTurnNewTheoremDeclarations": 16,
-  "currentDetailedMathematicalAction": "R10.4e.1/U1",
+  "currentDetailedMathematicalAction": "R10.4e.2/D1",
   "currentProjectiveParityLastSourceCheck": {
     "module": "AuditProjectiveParity",
     "exitCode": 0,
@@ -34967,5 +34968,17 @@
     "completeR104d": true,
     "freshCombinedSourceBuild": false,
     "physicalAdaptiveFaultLawsProved": false
+  },
+  "completeR104e1": true,
+  "currentAllPaperScopeComponent": {
+    "receipt": "docs/benchmarks/paper-scope-all-43.json",
+    "papers": 43,
+    "resultBundles": 256,
+    "directlyMappedNames": 5507,
+    "checkedReceiptUnionNames": 8421,
+    "sourceClosure": 3749,
+    "completeR104e1": true,
+    "freshCombinedSourceBuild": false,
+    "allPhysicalPopulationLawsProved": false
   }
 }
