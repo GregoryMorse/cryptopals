@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:143:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  manualPackedDot 2176 (prefixRows rows window.proposal.level output) (window.proposal.entries.get choice)
+in the target expression
+  ↑(manualPackedDot 2176 (prefixRows rows window.proposal.level output) (basis window choice)) = 0
+
+rows : List ℕ
+window : Window rows
+choice : Fin window.proposal.entries.length
+output : Fin (forced window.proposal.level * count rows)
+encoded : (BitVec.ofNat 2176 (basis window choice)).toNat = basis window choice
+⊢ ↑(manualPackedDot 2176 (prefixRows rows window.proposal.level output) (basis window choice)) = 0

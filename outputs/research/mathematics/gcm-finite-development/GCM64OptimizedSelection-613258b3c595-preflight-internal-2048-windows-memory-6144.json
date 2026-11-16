@@ -1,0 +1,9 @@
+{
+  "module": "GCM64OptimizedSelection",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 79.652,
+  "peakProcessMemoryMiB": 79.652,
+  "controllerFailure": "'lean/GCM64VariableWindow.lean'"
+}

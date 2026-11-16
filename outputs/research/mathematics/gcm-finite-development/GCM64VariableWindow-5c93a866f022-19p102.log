@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:160:2: error: Dependent elimination failed: Failed to solve equation
+  true = Bool.rec false false (decide ((BitVec.ofNat 17 index).ctz.toNat < 17))
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:159:13: warning: This simp argument is unused:
+  inWord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_true, Bool.true_and, Nat.testBit_eq_false_of_lt numerical] at on
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:159:21: warning: This simp argument is unused:
+  decide_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inWord, Bool.true_and, Nat.testBit_eq_false_of_lt numerical] at on
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:159:34: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inWord, decide_true, Nat.testBit_eq_false_of_lt numerical] at on
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

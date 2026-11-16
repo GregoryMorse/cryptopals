@@ -1,0 +1,70 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:191:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:212:74: error: unsolved goals
+rows : List ℕ
+level : Level
+independent :
+  LinearIndependent (ZMod 2)
+    (HighestPivotPairedSelector.family (remaining level * count rows)
+      (HighestPivotPairedSelector.select (width level)
+          (HighestPivotPairedSelector.initial ℕ (remaining level * count rows)) (pairs rows level)).selected)
+lengthEq : (fastProposal rows level).entries.length = (chosenPairs rows level).length
+choice : Fin (fastProposal rows level).entries.length
+pair : ℕ × ℕ := (chosenPairs rows level).get (Fin.cast lengthEq choice)
+source : pair.2 = (signature rows level (BitVec.ofNat 2176 pair.1)).toNat
+⊢ (List.map Prod.fst (chosenPairs rows level)).get choice = (chosenPairs rows level)[↑(Fin.cast lengthEq choice)].1
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:213:52: warning: This simp argument is unused:
+  List.getElem_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fastProposal, List.get_eq_getElem, pair, Fin.val_cast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:213:76: warning: This simp argument is unused:
+  Fin.val_cast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fastProposal, List.get_eq_getElem, List.getElem_map, pair]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:219:8: error: (kernel) unknown constant 'Cryptopals.GCM64OptimizedSelection.fast_entry_kernel'
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:260:4: error: Type mismatch: After simplification, term
+  SourceSelectedWindow64.selected_window_signature_independent candidates (GCM64ComputedWindow.kernelVectors candidates)
+    (GCM64ComputedWindow.computed_window_has_seventeen active candidates (computed_independent rows))
+ has type
+  @LinearIndependent (Fin 17) (ZMod 2) (Fin (16 * count rows) → ZMod 2)
+    (fun index =>
+      bits
+        (packedRows (GCM64HostSignatureRows.residualRows candidates)
+          (BitVec.ofNat 2176
+            (SourceSelectedWindow64.selectedWindow candidates (GCM64ComputedWindow.kernelVectors candidates) ⋯ index))))
+    Field.toSemifield.toSemiring Pi.addCommMonoid (Pi.Function.module (Fin (16 * count rows)) (ZMod 2) (ZMod 2))
+but is expected to have type
+  @LinearIndependent (Fin 17) (ZMod 2) (Fin (remaining 0 * count rows) → ZMod 2)
+    (fun choice =>
+      bits (packedRows (GCM64HostSignatureRows.residualRows (vectors rows)) (BitVec.ofNat 2176 (selected choice))))
+    Field.toSemifield.toSemiring Pi.addCommMonoid
+    (Pi.Function.module (Fin (remaining 0 * count rows)) (ZMod 2) (ZMod 2))
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:271:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  selected choice
+in the target expression
+  (fun choice => bits (signature rows 0 (BitVec.ofNat 2176 (selected choice)))) choice ∈
+    ↑(HighestPivotScan.inputSpace (remaining 0 * count rows) (List.map Prod.snd (pairs rows 0)))
+
+rows : List ℕ
+active : 2 ≤ count rows
+candidates : Fin (count rows) → GF128Bit.Word := vectors rows
+selected : Fin 17 → ℕ :=
+  SourceSelectedWindow64.selectedWindow candidates (GCM64ComputedWindow.kernelVectors candidates) ⋯
+independent : LinearIndependent (ZMod 2) fun choice => bits (signature rows 0 (BitVec.ofNat 2176 (selected choice)))
+choice : Fin 17
+index : Fin (GCM64ComputedWindow.freeCount candidates)
+equal : selected choice = GCM64ComputedWindow.kernelVectors candidates index
+⊢ (fun choice => bits (signature rows 0 (BitVec.ofNat 2176 (selected choice)))) choice ∈
+    ↑(HighestPivotScan.inputSpace (remaining 0 * count rows) (List.map Prod.snd (pairs rows 0)))
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:303:0: error: Invalid `end`: There is no current scope to end
+
+Note: Scopes are introduced using `namespace` and `section`

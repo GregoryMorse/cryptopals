@@ -1,0 +1,163 @@
+import GCM64VariableWindow
+import Mathlib.LinearAlgebra.Matrix.Rank
+import HighestPivotPairedSelector
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option exponentiation.threshold 4096
+
+/-! Public arithmetic validation of optimized windows. Signature rank is
+computed by manual elimination, not supplied as an independence premise. -/
+namespace Cryptopals.GCM64OptimizedSelection
+
+open GF128Rabin GCMLengthExtension GCM64CandidateBasis GCM64ControllerRows
+open GCM64RankRefinement GCM64PackedGrayWindow GCM64PackedDependency
+open GCM64PackedSignatureSpan GCM64RrefNullspace PackedPivotRefinement
+open PackedBinaryIndependence
+
+theorem computed_rank_span {rows : Nat} (width : Nat) (source : Fin rows → Nat) :
+    (CompleteBinaryController.result width source).rank =
+      Module.finrank (ZMod 2) (Submodule.span (ZMod 2) (Set.range (unpackMatrix width source))) := by
+  let matrix : Matrix (Fin rows) (Fin width) (ZMod 2) := unpackMatrix width source
+  have maps : rowMap matrix = matrix.mulVecLin := by
+    ext vector row
+    rfl
+  calc
+    _ = Module.finrank (ZMod 2) (LinearMap.range (rowMap matrix)) :=
+      (CompleteBinaryController.result_rank_exact width source).symm
+    _ = matrix.rank := by rw [maps]; rfl
+    _ = _ := matrix.rank_eq_finrank_span_row
+
+theorem computed_independent_iff {rows : Nat} (width : Nat) (source : Fin rows → Nat) :
+    LinearIndependent (ZMod 2) (unpackMatrix width source) ↔
+      (CompleteBinaryController.result width source).rank = rows := by
+  rw [linearIndependent_iff_card_eq_finrank_span]
+  simp only [Fintype.card_fin, Set.finrank]
+  rw [← computed_rank_span]
+  exact eq_comm
+
+abbrev Level := Fin 16
+
+def forced (level : Level) : Nat := 16 + level.val
+def remaining (level : Level) : Nat := 16 - level.val
+def width (level : Level) : Nat := remaining level + 1
+
+theorem profile_bounds (level : Level) :
+    16 ≤ forced level ∧ forced level ≤ 31 ∧ 1 ≤ remaining level ∧ remaining level ≤ 16 ∧
+      forced level + remaining level = 32 ∧ 2 ≤ width level ∧ width level ≤ 17 := by
+  have := level.isLt
+  simp only [forced, remaining, width]
+  omega
+
+def low (level : Level) (output : Fin (forced level)) : Fin 32 :=
+  ⟨output.val, by have := profile_bounds level; have := output.isLt; omega⟩
+
+def high (level : Level) (output : Fin (remaining level)) : Fin 32 :=
+  ⟨forced level + output.val, by have := profile_bounds level; have := output.isLt; omega⟩
+
+def prefixRows (rows : List Nat) (level : Level) : Fin (forced level * count rows) → Nat :=
+  fun index => candidateEquation (low level (finProdFinEquiv.symm index).1)
+    (vectors rows (finProdFinEquiv.symm index).2).toNat
+
+def suffixRows (rows : List Nat) (level : Level) : Fin (remaining level * count rows) → Nat :=
+  fun index => candidateEquation (high level (finProdFinEquiv.symm index).1)
+    (vectors rows (finProdFinEquiv.symm index).2).toNat
+
+def signature (rows : List Nat) (level : Level) : BitVec 2176 → BitVec (remaining level * count rows) :=
+  packedRows (suffixRows rows level)
+
+structure Proposal where
+  level : Level
+  entries : List Nat
+
+def Valid (rows : List Nat) (proposal : Proposal) : Prop :=
+  proposal.entries.length = width proposal.level ∧
+  (∀ index : Fin proposal.entries.length,
+    0 < proposal.entries.get index ∧ proposal.entries.get index < 2 ^ 2176) ∧
+  (∀ index : Fin proposal.entries.length, ∀ equation : Fin (forced proposal.level * count rows),
+    manualPackedDot 2176 (prefixRows rows proposal.level equation) (proposal.entries.get index) = 0) ∧
+  (CompleteBinaryController.result (remaining proposal.level * count rows)
+    (fun index : Fin proposal.entries.length =>
+      (signature rows proposal.level (BitVec.ofNat 2176 (proposal.entries.get index))).toNat)).rank = width proposal.level
+
+instance validDecidable (rows : List Nat) (proposal : Proposal) : Decidable (Valid rows proposal) := by
+  unfold Valid
+  infer_instance
+
+def validate (rows : List Nat) (proposal : Proposal) : Bool := decide (Valid rows proposal)
+
+theorem validate_iff (rows : List Nat) (proposal : Proposal) : validate rows proposal = true ↔ Valid rows proposal :=
+  by simp [validate]
+
+structure Window (rows : List Nat) where
+  proposal : Proposal
+  valid : Valid rows proposal
+
+def basis {rows : List Nat} (window : Window rows) : Fin window.proposal.entries.length → Nat :=
+  window.proposal.entries.get
+
+theorem window_width {rows : List Nat} (window : Window rows) :
+    remaining window.proposal.level < window.proposal.entries.length ∧ window.proposal.entries.length ≤ 17 := by
+  have size := window.valid.1
+  have bounds := profile_bounds window.proposal.level
+  unfold width at size
+  omega
+
+theorem validated_independent {rows : List Nat} (window : Window rows) :
+    LinearIndependent (ZMod 2) (fun index =>
+      bits (signature rows window.proposal.level (BitVec.ofNat 2176 (basis window index)))) := by
+  have rank := window.valid.2.2.2
+  rw [← window.valid.1] at rank
+  have independent := (computed_independent_iff (remaining window.proposal.level * count rows)
+    (fun index => (signature rows window.proposal.level
+      (BitVec.ofNat 2176 (basis window index))).toNat)).mpr rank
+  exact independent
+
+theorem packed_zero_iff {size : Nat} (rows : Fin size → Nat) (vector : BitVec 2176) :
+    packedRows rows vector = 0 ↔ ∀ output, dotZ (rows output) vector = 0 := by
+  constructor
+  · intro zero output
+    exact packedRows_zero_has_zero_row rows vector zero output
+  · intro zero
+    apply BitVec.eq_of_getLsbD_eq_iff.mpr
+    intro position inside
+    let output : Fin size := ⟨position, inside⟩
+    change (packedRows rows vector).getLsbD output.val = (0 : BitVec size).getLsbD output.val
+    rw [packedRows_bit, zero]
+    simp
+
+theorem dot_effect (value : Nat) (bounded : value < 2 ^ 2176)
+    (candidate : GF128Bit.Word) (output : Fin 32) :
+    dotZ (candidateEquation output candidate.toNat) (BitVec.ofNat 2176 value) =
+      keyEffect value (wordToField candidate) output := by
+  rw [← manualPackedDot_eq_dotZ]
+  have encoded : (BitVec.ofNat 2176 value).toNat = value := Nat.mod_eq_of_lt bounded
+  rw [encoded, GCM64CandidateEffect.packed_tweak_manual_dot_effect, key_effect_word]
+
+theorem prefix_on_basis {rows : List Nat} (window : Window rows) (choice : Fin window.proposal.entries.length) :
+    packedRows (prefixRows rows window.proposal.level) (BitVec.ofNat 2176 (basis window choice)) = 0 := by
+  apply (packed_zero_iff _ _).mpr
+  intro output
+  rw [← manualPackedDot_eq_dotZ]
+  have encoded : (BitVec.ofNat 2176 (basis window choice)).toNat = basis window choice :=
+    Nat.mod_eq_of_lt (window.valid.2.1 choice).2
+  have zero : manualPackedDot 2176 (prefixRows rows window.proposal.level output) (basis window choice) = 0 :=
+    window.valid.2.2.1 choice output
+  rw [encoded, zero, Nat.cast_zero]
+
+theorem prefix_emitted {rows : List Nat} (window : Window rows) (index : Nat)
+    (inside : index < 2 ^ window.proposal.entries.length) :
+    packedRows (prefixRows rows window.proposal.level)
+      (BitVec.ofNat 2176 (GCM64VariableWindow.emitted (basis window) index)) = 0 := by
+  have larger : index < 2 ^ 17 := inside.trans_le (Nat.pow_le_pow_right (by decide) (window_width window).2)
+  rw [GCM64VariableWindow.emitted, GCM64HostGrayAccumulator.host_nat_eq_selected _ index larger]
+  apply GCM64GrayScan.zero_on_selectedTweak _ _ (packedRows_xor _) (packedRows_zero _)
+  intro choice
+  change packedRows (prefixRows rows window.proposal.level)
+    (BitVec.ofNat 2176 (GCM64VariableWindow.padded (basis window) choice)) = 0
+  unfold GCM64VariableWindow.padded
+  split
+  · exact prefix_on_basis window _
+  · exact packedRows_zero _
+
+end Cryptopals.GCM64OptimizedSelection

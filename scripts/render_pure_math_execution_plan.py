@@ -90,9 +90,9 @@ def render() -> str:
         lines.append(f'| {gate["round"]} | ' + ', '.join(gate['units']) + ' | ' + gate['exit'] + ' |')
     lines.extend([
         '', '## Coverage of the remaining mathematical work', '',
-        'The first row is a known open proof, already isolated from the checked',
-        'one-step results. Other mathematical rows are mandatory source-level',
-        'scope/composition reviews: reuse is expected, but any evidenced missing',
+        'These rows assign every remaining scope/composition and release check',
+        'to its owner units. Checked constructions remain exact inputs until their',
+        'containing review passes. Reuse is expected, but any evidenced missing',
         'required theorem must be repaired before its gate closes. The last row',
         'covers verification and publication of the same mathematical sources.', '',
         '| Obligation | Ordered owner units | Required acceptance |',

@@ -20,7 +20,7 @@ separate affine-length extension, then factorization/irreducibility/fault
 arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
 [execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
 rounds / 24 pending units / 72 ordered actions**, from 34 registered units
-and ten checked. **5-10 focused hours plus build waits** remain, low
+and ten checked. **4.5-9 focused hours plus build waits** remain, low
 confidence and conditional on reuse. R10.4c allowances are retired;
 required new mathematics receives bounded repairs and a reforecast.
 
@@ -37,11 +37,13 @@ Earlier notices below are historical.
 
 The [seven-name computed-window](GCM_COMPUTED_WINDOW_WORK.md) and
 [35-name counted scan/rank](GCM_COMPUTED_RANK_WORK.md) packets now pass.
-The [41-name canonical finite controller](GCM_FINITE_CORE_WORK.md) now
-proves computed candidate states, complete terminal readout and the
-16,646,018-query cap with an empty whole bad event on correct observations.
-R39-R1.3 remains open for the optimized variable-width/suffix composition;
-its 0.5-1-hour conditional reserve is not retired. This is component progress; the paper unit remains
+The [complete 148-name controller repair](GCM_FINITE_CONTROLLER_WORK.md)
+now passes, adding 65 checked optimized-window/selector/controller statements.
+Both routes derive actual candidate states, terminal readout, suffix and
+canonical-kernel equivalence, the 16,646,018-query cap and an empty whole
+bad event on correct observations. R39-R1 and its reserve are retired.
+Continue F1 field/byte/GHASH and complete-candidate scope, then the separate
+affine extension; the containing paper unit remains open. This is component progress; the paper unit remains
 open. The whole remaining lane is three mathematical acceptance rounds
 followed by five verification/release rounds, with exact owner units in
 the [coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).

@@ -1,0 +1,8 @@
+{
+  "module": "GCM64OptimizedSelection",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4232.574,
+  "peakProcessMemoryMiB": 4180.984
+}

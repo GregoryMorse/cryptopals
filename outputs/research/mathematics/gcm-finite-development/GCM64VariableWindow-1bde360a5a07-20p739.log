@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:60:2: error: Type mismatch
+  selectedTweak_zero ?m.9
+has type
+  selectedTweak ?m.9 0 = 0
+but is expected to have type
+  selectedTweak (packedBasis (padded basis)) (BitVec.setWidth 17 0) = 0
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:59:21: warning: This simp argument is unused:
+  BitVec.setWidth_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chosen]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

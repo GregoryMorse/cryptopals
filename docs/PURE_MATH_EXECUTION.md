@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 3 | 1.25–2.50 |
+| R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -59,7 +59,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **24** | **5–10 plus build waits** |
+| **Total** | **24** | **4.5–9 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -91,15 +91,15 @@ publish that same mathematical state. These remain the existing
 
 ## Coverage of the remaining mathematical work
 
-The first row is a known open proof, already isolated from the checked
-one-step results. Other mathematical rows are mandatory source-level
-scope/composition reviews: reuse is expected, but any evidenced missing
+These rows assign every remaining scope/composition and release check
+to its owner units. Checked constructions remain exact inputs until their
+containing review passes. Reuse is expected, but any evidenced missing
 required theorem must be repaired before its gate closes. The last row
 covers verification and publication of the same mathematical sources.
 
 | Obligation | Ordered owner units | Required acceptance |
 | --- | --- | --- |
-| Full finite binary controller and canonical readout | R10.4d.1 | Reuse the checked seven-window, 35 one-step and 41 canonical-driver names. The complete sixteen-forced-bit driver now derives source-computed candidate bases, strict nullity descent, terminal zero/one-dimensional readout, all observation calls and an empty whole bad event. R39-R1.3 remains open for the actual optimized variable-width scan and suffix-equation/canonical-state composition. |
+| Full finite binary controller and canonical readout | R10.4d.1 | R39-R1 is checked in its exact 148-name joined receipt, including 65 new optimized-window/selector/controller statements. Reuse its actual candidate-state, suffix/canonical-kernel, terminal-readout, 16,646,018-query and empty whole-bad-event results when mapping the remaining paper scopes. The containing field/affine review remains pending; native observation interpretation stays explicit. |
 | Field representation, GHASH and complete polynomial candidates | R10.4d.1 | Match field/word/byte conventions, actual manual arithmetic, GHASH polynomial equations, nonce-mask cancellation and complete root candidates to P37-P39 and the relevant specification. Retain zero/multiple roots and distinguish authentication-subkey recovery from recovery of the AES encryption key. |
 | Affine-length extension and final canonical reconstruction | R10.4d.1 | Review the separate challenge-65 affine system, signed-to-canonical interpretation, solver consistency, dimension/uniqueness premises and final readout. Compose its additional observations and failure event with the accepted finite linear-algebra route rather than claiming the challenge-64 result alone covers it. |
 | Complete factorization, multiplicities and irreducibility | R10.4d.2 | Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound. |
@@ -139,13 +139,10 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4d.1**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key. Required repair R39-R1 first connects the computed kernel to the actual window/scan, then derives first-accepted rank progress and the complete finite controller; no successful rank trace replaces those proofs.
+**F1 (pending):** Map P37-P39 field/byte encoding, actual manual AES/GHASH, nonce-mask cancellation and complete polynomial candidates to exact source/name evidence. R39-R1 now passes: reuse the complete 148-name computed fixed/optimized controller, actual candidate states, suffix/canonical-kernel equivalence, terminal readout, whole query cap and empty bad event. Continue the field convention and affine-extension review without reopening that checked construction.
 
-Checked component: [docs/benchmarks/gcm-finite-core-proofs.json](benchmarks/gcm-finite-core-proofs.json).
+Checked component: [docs/benchmarks/gcm-finite-controller-proofs.json](benchmarks/gcm-finite-controller-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
-
-Repair packages already checked: R39R1_1, R39R1_2.
-**Next bounded action:** R39-R1.3/optimized-window: reuse the 41-name complete computed sixteen-forced-bit driver, then derive the actual variable-width validated window scan, suffix-equation and canonical-kernel composition for 16 <= forced <= 31. Its preparation spends no Boolean observations; prove every accepted optimized result has the same preservation, strict progress, finite cap and terminal readout before closing the repair.
 
 **F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 
@@ -166,7 +163,7 @@ Repair packages already checked: R39R1_1, R39R1_2.
 
 **Dependency:** `docs/benchmarks/paper-scope-p25-p36.json`.
 
-**Allowance including named repair:** 0.75–1.5 focused hours.
+**Allowance including named repair:** 0.25–0.5 focused hours.
 
 **Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`, `docs/GCM_COMPUTED_CONTROLLER_WORK.md`.
 
@@ -178,31 +175,20 @@ Repair packages already checked: R39R1_1, R39R1_2.
 - Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.
 - Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained.
 
-**Remaining repair R39-R1 (pending):** 0.5–1 hours are included above; checked rounds are retired.
+**Remaining repair R39-R1 (checked):** 0–0 hours are included above; checked rounds are retired.
 Exact domains, proof route and exit evidence: [docs/GCM_COMPUTED_CONTROLLER_WORK.md](GCM_COMPUTED_CONTROLLER_WORK.md).
 
 | Internal packet | State | Required statement | Initial hours |
 | --- | --- | --- | ---: |
 | R39-R1.1 | checked | Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate. | 0.25–0.5 |
 | R39-R1.2 | checked | Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace. | 0.5–1 |
-| R39-R1.3 | pending | Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints. | 0.5–1 |
+| R39-R1.3 | checked | Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints. | 0.5–1 |
 
 Checked R39-R1.1: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/gcm-computed-window-proofs.json).
 
 Checked R39-R1.2: [docs/benchmarks/gcm-computed-rank-proofs.json](benchmarks/gcm-computed-rank-proofs.json).
 
-**R39-R1.3: concrete remaining repair steps**
-
-1. Start from the actual accumulated 128-bit packed equation rows. Use CompleteBinaryController and ComputedBinaryKernel to derive the returned candidate vectors, independence, exact kernel span and dimension, then transport their bit coordinates to field words. Do not supply a basis or rank certificate as a successful-run premise.
-2. Define the counted finite driver on those actual row lists. At each active state call the checked computed-window first-accepted scan, append the actual new equations, recompute the manual kernel and prove that the true vector remains and candidate nullity strictly decreases. Preserve the actual returned values and query counter.
-3. Prove termination from the initial dimension bound of 128 without assuming an advancing trace. Cover skipped dimensions, an initially terminal system, the true zero word and both terminal dimensions zero and one. Derive the source-computed probe and canonical readout in the one-dimensional branch.
-4. Sum the performed scans and all other observation calls, including any prelude, fast-window attempts, terminal probe and challenge-65 extension calls. Check the proposed 127*131071+1 cap against the literal driver; retain a larger derived cap if extra branches are present rather than dropping those calls.
-5. Compose the complete deterministic result on the precise correct-linear-observation and input domain and prove the entire wrong-or-no-result event empty there. Keep any native observation interpretation explicit and separate; mathematical candidate generation, rank progress, termination and readout must all be derived.
-6. Compile changed mathematical modules with one owned compiler, then query every new literal name and standard-axiom dependency. Use a new final audit source/evidence namespace so accepted packet-one/two queries and helpers stay immutable; retain hashes, terminal records, resource retries and the joined receipt before accepting the parent repair.
-
-**Repair validation:** Require exact source-result/candidate-basis identities, the full invariant and decreasing driver, both terminal branches, all performed observation calls and the complete admitted-domain bad event. Source-check all new modules and query all new literal names with standard axioms only; verify protected hashes and preserve both accepted component receipts unchanged.
-
-**Planned repair evidence:** `docs/GCM_FINITE_CONTROLLER_WORK.md`, `docs/benchmarks/gcm-finite-controller-proofs.json`.
+Checked R39-R1.3: [docs/benchmarks/gcm-finite-controller-proofs.json](benchmarks/gcm-finite-controller-proofs.json).
 
 **Execute in order:**
 

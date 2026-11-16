@@ -1,0 +1,477 @@
+{
+  "module": "GCM64VariableWindow",
+  "exitCode": 1,
+  "compilerSeconds": 56.283,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "0e3c840527cf181c3e09f248744a5e98756388a57554be850f37dffbb448d3d8",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/GCM64VariableWindow.lean": "0e3c840527cf181c3e09f248744a5e98756388a57554be850f37dffbb448d3d8",
+    "lean/GCM64FiniteController.lean": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e",
+    "lean/GCM64TerminalReadout.lean": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
+    "lean/GCM64ControllerRows.lean": "21e7902c3880853e6a6b3d704d8576f111237cb2eaaf11974778a2c18657b204",
+    "lean/GCM64CandidateBasis.lean": "cdc82fe8f8ae1caf528ddd72997cad3d03e8962c486c81dc5616e1e3552b8835",
+    "lean/GCM64RankRefinement.lean": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
+    "lean/GCM64ComputedScan.lean": "575fb86a00124a122d1e842c7d10f3c7bc4bef5408f9895e11a558d8d8320977",
+    "lean/GCM64ComputedWindow.lean": "e2cd4639b41fede2d0c74c23f57c995432824b244c7ad6f428db37635ece6be7",
+    "lean/ComputedBinaryKernel.lean": "65ae7b0ee2309e97c00ea27b51c1223ac226747f977a6fc288bb14d5717aceba",
+    "lean/BinaryFreeColumns.lean": "cf77570dac058bd1b67f34ea1a9a19bf3e3129063672949d2f489534d33de0e0",
+    "lean/CompleteBinaryController.lean": "ccadac2f369b46a65ebce9caf61605e2ccd4c958e860d339ac9b55e3c81e7f68",
+    "lean/PackedColumnController.lean": "bc9e4b59bc5fbf730ca143cb39b6d3aa11d2f7e8bcfced14a0a576426c68baed",
+    "lean/PackedPivotRefinement.lean": "97bf40b4859b53596b9b79e628a2f42eea5feee64e4180af1a570570eb074e24",
+    "lean/PackedMatrixSemantics.lean": "c4ca264dd763ad6e5d1f9f3262e989e40b8d3e0ffd0a3721d26687dae6148ba8",
+    "lean/GCM65DotParity.lean": "2299bc8c776aa86538c436d8ba8eefc5d90e2db2f5b57cef384047cc67727ffc",
+    "lean/GCM65PackedRow.lean": "96ab5d41b84d38a398da928ff0fca496800319faeb1ac6f1dd9673d7f13298f5",
+    "lean/GCM65WordBasis.lean": "5a513bdf8f0beec4f8891a4c51c8b90d446b336173925ff6febec900f4e4b879",
+    "lean/GCM65WordColumns.lean": "5709d07095bff2da136c53fd371a63dc2b5a218df964b89d54e08c3a2411d333",
+    "lean/GCM65AbstractFullRank.lean": "9877a7eddf2b5edd168ba044cabbec4c4eecd7f08d24a67ff46db3fead9b2bdc",
+    "lean/GCM65RankObstruction.lean": "2558e30b25a7d72dda9e0a619c27e623dd12b0a1996375b608096cc53f7adb8e",
+    "lean/GCM65MooreInjective.lean": "3c0f55eecd7c4301212232069494ba328ab7a694d4d205e68cd6d1d3c9de2c23",
+    "lean/GCM65SparseCoeff.lean": "d45852e1ff2179d2b09cdd364adb66db2825e5530d1a89fc030a3324bbe9eeb2",
+    "lean/GCM65MooreBound.lean": "f6b474313fc4399846cf5d830640c6526a45ca9d9fbab8413d7ac1d0d07894cf",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GCM65Coordinates.lean": "7aa6252d860011b3306d958d322fa60dfe217412bba5f21c19a0f9a2401bca19",
+    "lean/GCM64PackedSignatureSpan.lean": "78519966e8407c21517fc4d3c587b120cc6573668a1de45faf04cd720a205162",
+    "lean/GCM64ExplicitSpan.lean": "765b02f2f64161da6787103fe64c3bc63573e7412cdea1e392143233fd9755f7",
+    "lean/GCM64GreedyWindow.lean": "fb08d29102ed3526ae31e24b9d8aedd236783a09926e0977c8034a539c4be444",
+    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
+    "lean/BinaryPivotSearch.lean": "63783e6a561de441107db44b5a5179f2b3c5b7cd4d6df2dd49eff926f53c056f",
+    "lean/BinaryPivotSweep.lean": "8ee24a97608819afb8829ad9df0d1bd8a9bb661a50ab897b445f27c8ea675d17",
+    "lean/BinaryRowSpan.lean": "6bb39f9c11b2000d3defe8dc4d9224ac60d4158be03c06f894c54c897a551792",
+    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
+    "lean/BinaryColumnRank.lean": "62ca10d8b418074e7a65db8ee6e5077ac69328329a12c2b9d0e9749d4c0c6267",
+    "lean/BinaryColumnInvariant.lean": "c70ff25707b5bc05c2beb319a57e6353c9aedf67e48ee57eac4bb5915cd32b28",
+    "lean/BinaryColumnController.lean": "c62edc8b2580accb7b5c5ad1b22e26823d92aff1a075e6fd156a8ab6bec1f6e9",
+    "lean/BinaryInputPreparation.lean": "724a159425654ead86d9f71a7c58320785f096cec0a6225e336148248ea001af",
+    "lean/BinaryControllerWork.lean": "a2cd3e558c0260227db22734d84f2f152f029a225ff732a2d64d50077fdd19f4",
+    "lean/PackedFreeVector.lean": "45e3f4555c09a7996884c8f45142c60ffd38043e50020f73b16d2cb52b9438a0",
+    "lean/SourceSelectedWindow64.lean": "9cb65c92de03f277e26272dc78a520ea28b0deefdcf62f09f480dc43e392ebd5",
+    "lean/SelectedPackedWindow.lean": "8463df991b5acf7c5b67460e9db1f7f85e4929f1ac79504be1ab20ce35623a68",
+    "lean/PackedBinaryIndependence.lean": "11c6554b2e242b7cdfc0150bac95cc6d3946c0256716c8dd78714762e01ff131",
+    "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
+    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a",
+    "lean/GCM64PairedSelector.lean": "97b448235e85a914c01aa3b57088b70a61bcc3bb2b66aefed4f6de1019eaffe9",
+    "lean/GCM64HostGrayAccumulator.lean": "c56fb33fccd7c32854af220b7161cfabb75b6895c46cbcb0880b65e3fd469bb0",
+    "lean/GCM64PackedGrayWindow.lean": "af41b6392d3377ad01fd6c211c22ef87d539e1ac8f867c9c9ba195d08aa69a0d",
+    "lean/GCM64PackedEdit.lean": "1b0d0d73ba66b858df5ed337cc13f39adf41d6456f79277d5053f6c303376535",
+    "lean/GCM64SourceProgress.lean": "894f47e2665ffdc2a846749081a51557e467ca74a356009bb55a7ff15b3fe074",
+    "lean/GCM64UniversalWordWindow.lean": "9f9d841dea8e331246d01efc3398687810283891e316a4e2a34d2ebdf989b55f",
+    "lean/GCM64EditPadding.lean": "14130d17c95863dff45afb217b75d4db0fb186fd6f6865a6be7c4cc8004ae7a2",
+    "lean/GCM64SmallCandidateRank.lean": "223a7b978ce0badeacb0140c0713f1ce3d6f7cb2a0858cfd1589d2ed61c76936",
+    "lean/GCM64MooreInterpolation.lean": "70ee5d491a48c933961ad577f1677f3aee6d009bc7604ab98619c18a6a8d94df",
+    "lean/GCM64LargeCandidateRank.lean": "1493b8b062b529ddbd2461a81f9e09591aaab8b1cd58d283d415272b90da252c",
+    "lean/GCM64ProjectedMapSurjective.lean": "6fb2f6651aac34e17f4e097c4adaa1470110caaac1d69467d178569225106a55",
+    "lean/GCM64CandidateEffect.lean": "4cba135bf193c9bfccec9e7d674c883839ba8cf28c77052037599d98248d4319",
+    "lean/GCM64PackedDependency.lean": "67d3ebd381b6e028cd4ceb39a1d4b41db185a856c49e9a14aa0072465385928b",
+    "lean/GCM64ProbeExistence.lean": "c7b3f2e74d5290da74ce1d20325cf679b11b5740533b8cf86dda18d27afa29b6",
+    "lean/Solution8_64.lean": "942ca48ae86b8a13c3529ea2163f90a9fe0fc560590865695e5a63b508433230",
+    "lean/GCM64SourceWindow.lean": "71be466ff0526b5a90bdb2b9553387bd21801a720157c9037434c90852521b55",
+    "lean/GCM64PackedCertifiedSelector.lean": "4f8ba5770031b562cf7b88e51d76be316cdb6d117399ef71b6fddc3a9484414d",
+    "lean/GCM64PackedSignatureEffect.lean": "6c0dd7928eb600fd21988bf7fcc80ccfe02c43c1946ddb8572e0cad454dbd8f0",
+    "lean/GCM64HostSignatureRows.lean": "a19f80dd90762c899cce134c229734a90d046fbd41bf1e4f02165e7ca5052c19",
+    "lean/GCM64PackedBasisCertificate.lean": "03a1e71ab471226e39ebb1bc0edc21e2c12bccbb92cc9808adcc165c10a60531",
+    "lean/GCM64HostXorSelected.lean": "3672c8b82be046f564622794d3bf5e75253edebc47f670c29c5cc91648884ffc",
+    "lean/GCM64PackedRowProvenance.lean": "24cd91b4b1f298765f13e8966599923fa9fff741da36651c30d364a596b0cc97",
+    "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
+    "lean/GCM64UniversalCertifiedSelector.lean": "ac658e42c19a2394162cb49af101acd1ac3460978826592f0b006d0822aab838",
+    "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47",
+    "lean/FiniteFirstAccepted.lean": "d2b3ea78312a75a5b3445023c5113b52ab08646ad7a28a5754bb413861b3c726"
+  },
+  "importGraph": {
+    "GCM64VariableWindow": [
+      "GCM64FiniteController"
+    ],
+    "GCM64FiniteController": [
+      "GCM64TerminalReadout"
+    ],
+    "GCM64TerminalReadout": [
+      "GCM64ControllerRows"
+    ],
+    "GCM64ControllerRows": [
+      "GCM64CandidateBasis"
+    ],
+    "GCM64CandidateBasis": [
+      "GCM64RankRefinement"
+    ],
+    "GCM64RankRefinement": [
+      "GCM64ComputedScan",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "GCM64ComputedScan": [
+      "GCM64ComputedWindow",
+      "FiniteFirstAccepted"
+    ],
+    "GCM64ComputedWindow": [
+      "ComputedBinaryKernel",
+      "SourceSelectedWindow64"
+    ],
+    "ComputedBinaryKernel": [
+      "BinaryFreeColumns",
+      "PackedFreeVector"
+    ],
+    "BinaryFreeColumns": [
+      "CompleteBinaryController",
+      "Mathlib.Data.Finset.Card"
+    ],
+    "CompleteBinaryController": [
+      "PackedColumnController",
+      "BinaryInputPreparation",
+      "BinaryControllerWork"
+    ],
+    "PackedColumnController": [
+      "PackedPivotRefinement",
+      "BinaryColumnRank"
+    ],
+    "PackedPivotRefinement": [
+      "PackedMatrixSemantics",
+      "BinaryPivotSearch"
+    ],
+    "PackedMatrixSemantics": [
+      "GCM65DotParity",
+      "GCM64PackedSignatureSpan",
+      "GCM64RrefNullspace",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "GCM65DotParity": [
+      "GCM65PackedRow"
+    ],
+    "GCM65PackedRow": [
+      "GCM65WordBasis"
+    ],
+    "GCM65WordBasis": [
+      "GCM65WordColumns",
+      "GCM65Coordinates"
+    ],
+    "GCM65WordColumns": [
+      "GCM65AbstractFullRank",
+      "GF128Rabin"
+    ],
+    "GCM65AbstractFullRank": [
+      "GCM65RankObstruction",
+      "GCM65MooreInjective",
+      "Mathlib.Data.Fin.VecNotation"
+    ],
+    "GCM65RankObstruction": [
+      "GCM65MooreInjective",
+      "GF128Rabin",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "GCM65MooreInjective": [
+      "GCM65SparseCoeff"
+    ],
+    "GCM65SparseCoeff": [
+      "GCM65MooreBound"
+    ],
+    "GCM65MooreBound": [
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "Mathlib.Algebra.CharP.Two",
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Data.FinEnum"
+    ],
+    "GF128Rabin": [
+      "Mathlib.Algebra.Polynomial.FieldDivision",
+      "Mathlib.Data.FinEnum",
+      "Mathlib.FieldTheory.Finite.Extension",
+      "Mathlib.FieldTheory.Finite.Trace",
+      "Mathlib.RingTheory.Polynomial.UniqueFactorization",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Polynomial"
+    ],
+    "GF128Polynomial": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Algebra.Polynomial.Basic",
+      "Mathlib.Algebra.Polynomial.Coeff",
+      "Mathlib.RingTheory.Coprime.Basic",
+      "Mathlib.Tactic.ComputeDegree",
+      "Mathlib.Tactic.LinearCombination",
+      "GF128Bit"
+    ],
+    "GF128Bit": [
+      "Std"
+    ],
+    "GCM65Coordinates": [
+      "GF128Bit",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.Field.ZMod"
+    ],
+    "GCM64PackedSignatureSpan": [
+      "GCM64ExplicitSpan",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "GCM64ExplicitSpan": [
+      "GCM64GreedyWindow",
+      "Mathlib.LinearAlgebra.Span.Basic"
+    ],
+    "GCM64GreedyWindow": [
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.Span.Defs",
+      "Mathlib.Tactic"
+    ],
+    "GCM64RrefNullspace": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "BinaryPivotSearch": [
+      "BinaryPivotSweep",
+      "Mathlib.Data.List.FinRange"
+    ],
+    "BinaryPivotSweep": [
+      "BinaryRowSpan"
+    ],
+    "BinaryRowSpan": [
+      "GCM64RowProvenanceCertificate",
+      "Mathlib.LinearAlgebra.Span.Basic"
+    ],
+    "GCM64RowProvenanceCertificate": [
+      "GCM64RrefNullspace"
+    ],
+    "BinaryColumnRank": [
+      "BinaryColumnInvariant"
+    ],
+    "BinaryColumnInvariant": [
+      "BinaryColumnController"
+    ],
+    "BinaryColumnController": [
+      "BinaryPivotSearch"
+    ],
+    "BinaryInputPreparation": [
+      "PackedMatrixSemantics",
+      "BinaryRowSpan"
+    ],
+    "BinaryControllerWork": [
+      "BinaryColumnController"
+    ],
+    "PackedFreeVector": [
+      "PackedMatrixSemantics"
+    ],
+    "SourceSelectedWindow64": [
+      "SelectedPackedWindow",
+      "GCM64SourceWindow"
+    ],
+    "SelectedPackedWindow": [
+      "PackedBinaryIndependence",
+      "GCM64PairedSelector",
+      "GCM64HostGrayAccumulator"
+    ],
+    "PackedBinaryIndependence": [
+      "GCM64PackedSignatureSpan",
+      "GCM64GrayScan"
+    ],
+    "GCM64GrayScan": [
+      "GCMGray",
+      "Mathlib.Data.Fintype.Pigeonhole"
+    ],
+    "GCMGray": [
+      "Mathlib.Data.Fintype.EquivFin"
+    ],
+    "GCM64PairedSelector": [
+      "GCM64PackedSignatureSpan"
+    ],
+    "GCM64HostGrayAccumulator": [
+      "GCM64PackedGrayWindow"
+    ],
+    "GCM64PackedGrayWindow": [
+      "GCM64GrayScan",
+      "GCM64PackedEdit"
+    ],
+    "GCM64PackedEdit": [
+      "GCM64SourceProgress"
+    ],
+    "GCM64SourceProgress": [
+      "GCM64UniversalWordWindow",
+      "GCM64ProjectedMapSurjective",
+      "GCM64CandidateEffect",
+      "Solution8_64"
+    ],
+    "GCM64UniversalWordWindow": [
+      "GCM64EditPadding",
+      "GCM64LargeCandidateRank"
+    ],
+    "GCM64EditPadding": [
+      "GCM64SmallCandidateRank"
+    ],
+    "GCM64SmallCandidateRank": [
+      "GCM64MooreInterpolation",
+      "GCM65WordBasis"
+    ],
+    "GCM64MooreInterpolation": [
+      "GCM65MooreInjective",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "GCM64LargeCandidateRank": [
+      "GCM64ProjectedMapSurjective",
+      "GCM64SmallCandidateRank",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "GCM64ProjectedMapSurjective": [
+      "GCM65WordBasis"
+    ],
+    "GCM64CandidateEffect": [
+      "GCM64PackedDependency",
+      "GCM64SmallCandidateRank",
+      "GCM64UniversalWordWindow",
+      "GCM64ProbeExistence"
+    ],
+    "GCM64PackedDependency": [
+      "GCM65DotParity"
+    ],
+    "GCM64ProbeExistence": [
+      "GCM65WordBasis"
+    ],
+    "Solution8_64": [
+      "Mathlib.Algebra.CharP.Lemmas",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.Algebra.Field.ZMod",
+      "GCMGray",
+      "GF128Bit",
+      "GF128Rabin"
+    ],
+    "GCM64SourceWindow": [
+      "GCM64PackedCertifiedSelector",
+      "GCM64PairedSelector"
+    ],
+    "GCM64PackedCertifiedSelector": [
+      "GCM64PackedSignatureEffect",
+      "GCM64HostXorSelected",
+      "GCM64UniversalCertifiedSelector"
+    ],
+    "GCM64PackedSignatureEffect": [
+      "GCM64HostSignatureRows",
+      "GCM64PackedSignatureSpan"
+    ],
+    "GCM64HostSignatureRows": [
+      "GCM64PackedBasisCertificate",
+      "GCM64PackedEdit",
+      "GCM64UniversalWordWindow",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "GCM64PackedBasisCertificate": [
+      "GCM64PackedGrayWindow",
+      "GCM64RrefNullspace"
+    ],
+    "GCM64HostXorSelected": [
+      "GCM64PackedRowProvenance",
+      "GCM64PackedSignatureEffect",
+      "GCM64SelectedEffect"
+    ],
+    "GCM64PackedRowProvenance": [
+      "GCM64PackedBasisCertificate",
+      "GCM64RowProvenanceCertificate"
+    ],
+    "GCM64SelectedEffect": [
+      "GCM64PackedGrayWindow",
+      "Mathlib.Data.Nat.Size"
+    ],
+    "GCM64UniversalCertifiedSelector": [
+      "GCM64CertifiedExplicitWindow",
+      "GCM64HostSignatureRows"
+    ],
+    "GCM64CertifiedExplicitWindow": [
+      "GCM64ExplicitSpan",
+      "GCM64PackedBasisCertificate"
+    ],
+    "FiniteFirstAccepted": [
+      "Std",
+      "Lean.Elab.Tactic.Omega"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/GCM65MooreBound.olean": "3a7f79f72b06785273d82e32895a6408dc071d0417f76cd38d4190fd73001970",
+    "lean/.lake/build/lib/lean/GCM65SparseCoeff.olean": "ba73efaa21110fbe86795accd38d1ad153ac2da6ba231ee73292b14872c1de52",
+    "lean/.lake/build/lib/lean/GCM65MooreInjective.olean": "a1a7f61c8a919b9c60270749cf2e64d004e0ab370b8b949b3ed3cef6a7beb15c",
+    "lean/.lake/build/lib/lean/GF128Bit.olean": "1d57a86e78ca7d8c55a2a4dfdae80fc4c7dc4d02bce70b31fd7dfc5cc3ba6fa2",
+    "lean/.lake/build/lib/lean/GF128Polynomial.olean": "66dd1d5077169ac1fd4f019e30f3450afcf0db0e86a78bec19da5069e9cef167",
+    "lean/.lake/build/lib/lean/GF128Rabin.olean": "fca7b0126d05bbb3e2ca3a64df787182b6bfcc474b014fcb795ace1663fc6f0e",
+    "lean/.lake/build/lib/lean/GCM65RankObstruction.olean": "0f79f588c341789d994def79c24648528eb4f41093afec02f8b7b616aa8d7dfb",
+    "lean/.lake/build/lib/lean/GCM65AbstractFullRank.olean": "add9e5850a64547e2fcdc0a3539eed6096b7e48475adbfeeb19262e1d1a14125",
+    "lean/.lake/build/lib/lean/GCM65WordColumns.olean": "b4e379a2172d356f913aa6cdf6a42b011d4976003a51be27493971c370a55d9b",
+    "lean/.lake/build/lib/lean/GCM65Coordinates.olean": "72a65327105db9c3a628cf89974e342db4f8f2e0dfc936c69c69d31d38d202c0",
+    "lean/.lake/build/lib/lean/GCM65WordBasis.olean": "8d1b030ff5630c8422286b798f544e7ed731ac4300471d90e10740c81532f577",
+    "lean/.lake/build/lib/lean/GCM65PackedRow.olean": "2bf36fcc7638afb54e7781516656766b6227e54688ef3478e0829446616f8250",
+    "lean/.lake/build/lib/lean/GCM65DotParity.olean": "409c10388e2b09e00829b466ff3cb39d5f1d4f4953e6a5822fd035eb0f80dd72",
+    "lean/.lake/build/lib/lean/GCM64GreedyWindow.olean": "a3bc8b93173455141cdc217a1d7bd602fd5c2793930964de0b53354d47cce35e",
+    "lean/.lake/build/lib/lean/GCM64ExplicitSpan.olean": "8184487d76cccad6d3092539d9a09c917796c757b6bad00fd37f2de158dd7619",
+    "lean/.lake/build/lib/lean/GCM64PackedSignatureSpan.olean": "caca9df0fdd9c192a12be3f027ad6a6aa158f361253540e12b9ad0170eb9d806",
+    "lean/.lake/build/lib/lean/GCM64RrefNullspace.olean": "ae72628a263c5c976fee65abb9f5999cff7f65faae82afb28238b738f7a74a8f",
+    "lean/.lake/build/lib/lean/PackedMatrixSemantics.olean": "d018402283f6953fe6500ec38b5dbc9ab7de490ec3d2754599b20ddd8a044430",
+    "lean/.lake/build/lib/lean/GCM64RowProvenanceCertificate.olean": "2a554d01045a522164fd27e2f634fd8fb8af1696226311e82c3014476120a818",
+    "lean/.lake/build/lib/lean/BinaryRowSpan.olean": "24abcd7f9375467cd5fb846ebd6f3c3098a08751c7b2f51b23af5689c619eb2b",
+    "lean/.lake/build/lib/lean/BinaryPivotSweep.olean": "7593642a82ef67e97aa111aeeeb462ded46c5eb9e0470a0d31331d7c233a291d",
+    "lean/.lake/build/lib/lean/BinaryPivotSearch.olean": "a09b8f794d89011b85e78a172f55b90b6f7aea1c67b6b0d9b2e0431e7eb0bb54",
+    "lean/.lake/build/lib/lean/PackedPivotRefinement.olean": "464fef351d8fd85e617782edaf0ae79eb68efe7cd41166eec1dc4c9ee108046b",
+    "lean/.lake/build/lib/lean/BinaryColumnController.olean": "17a42045378b5d43339ba03a79c08f0a8b813c6f992bcaaea93e9def030f18eb",
+    "lean/.lake/build/lib/lean/BinaryColumnInvariant.olean": "aa8a150174fc3d8c836ee5e268e571ed509b90c8bbf3ea9c104ede8a81b59b5d",
+    "lean/.lake/build/lib/lean/BinaryColumnRank.olean": "cf1ae8919c57449bcb96887afff42322b4a5278d79a2382646aa58ef79697942",
+    "lean/.lake/build/lib/lean/PackedColumnController.olean": "f7537af306a269015660c59a6de1fd0b0a22bd5bf3f39ec79ec743b3f61b1eeb",
+    "lean/.lake/build/lib/lean/BinaryInputPreparation.olean": "18a85ac110025a8b9887b2da765458317a0c56d279aa5a2922803141ff948acc",
+    "lean/.lake/build/lib/lean/BinaryControllerWork.olean": "bfdbc2d59ee5d3d742bec4685dd5d62842791a4ceac00732355f5f56db724e4f",
+    "lean/.lake/build/lib/lean/CompleteBinaryController.olean": "5122fdeb0d43a58f5c71fc282086fd0996f08e916f3ac24b9eb82281713def10",
+    "lean/.lake/build/lib/lean/BinaryFreeColumns.olean": "fec6f6aec126b493f43caf70e83c39f815b207cc6c9902755a5f348c0909340e",
+    "lean/.lake/build/lib/lean/PackedFreeVector.olean": "97be3d436bf2a26a820afae144c27d1ddd170322e7b70391078717717ba3234a",
+    "lean/.lake/build/lib/lean/ComputedBinaryKernel.olean": "36e4197c9b5d9342fa6416f1f807da02ff5997896a77c9976e8a6d4e4f64eb17",
+    "lean/.lake/build/lib/lean/GCMGray.olean": "e0361e41f1b613e1cf30b07230549b9fd5ca683290e88acac875fffc0a7aa9cf",
+    "lean/.lake/build/lib/lean/GCM64GrayScan.olean": "e5b5bab9bf7c9fba548641523af8a367fddadef5daa03e1de1c9b534d44fe73a",
+    "lean/.lake/build/lib/lean/PackedBinaryIndependence.olean": "bfdb29dbffbd566324c0c4b6c3a4337da4480d2d6620dfaf7511647608bf9da1",
+    "lean/.lake/build/lib/lean/GCM64PairedSelector.olean": "10158ff763bf21df49aac4f9e45f39883751eab0fd7b731d1551c4a7966d8745",
+    "lean/.lake/build/lib/lean/GCM64MooreInterpolation.olean": "0d0fb4d5efc6f28cd3b1c1927ca4b26f4d1007008d287e6401953b400aab906f",
+    "lean/.lake/build/lib/lean/GCM64SmallCandidateRank.olean": "d470fd39070601070d39b8e6c0f80eba51f028cdbd0682e85f969cc175321975",
+    "lean/.lake/build/lib/lean/GCM64EditPadding.olean": "a376edaaf76bc11e81e53243e0d52ee114d211e87cd97cc00251b2193a8c1376",
+    "lean/.lake/build/lib/lean/GCM64ProjectedMapSurjective.olean": "b6744066dd1f2113af1be07e123a3864748a1df8998a6feddf1edca0d23ecff4",
+    "lean/.lake/build/lib/lean/GCM64LargeCandidateRank.olean": "8f865b3a4fcdeead162f38b5b1f3537a9ce330d8df163a8b1868fbe2905fcd87",
+    "lean/.lake/build/lib/lean/GCM64UniversalWordWindow.olean": "38699411c447a37829fe42d91a1f4caf7e41e9756eea49cd9b4b0e2761ae1407",
+    "lean/.lake/build/lib/lean/GCM64PackedDependency.olean": "8b4f05bac5b3e75ce6cf2644a06938ded4a343dd86e7893ecf51f51b744d0b35",
+    "lean/.lake/build/lib/lean/GCM64ProbeExistence.olean": "e4d640374d7ab6ca74e05a0a7bba04d0721174348094755c5e670f8e01037a78",
+    "lean/.lake/build/lib/lean/GCM64CandidateEffect.olean": "c76f43f87ecd4d89d20eba5814ab766b637fa46f3fc65b72ca19674a173f456b",
+    "lean/.lake/build/lib/lean/Solution8_64.olean": "73e7e711325b2254bc8fb6857ccff47d57bf3cfb0ad55c987befd215cba91896",
+    "lean/.lake/build/lib/lean/GCM64SourceProgress.olean": "557cf1f49bdab69394ef2071218614c63cf46af74a5b425771ff7357cda1c7ef",
+    "lean/.lake/build/lib/lean/GCM64PackedEdit.olean": "65c5ef176e7c9f000744586643b9abaae33bed5e42b07662897051db25056825",
+    "lean/.lake/build/lib/lean/GCM64PackedGrayWindow.olean": "59dc36e872ecc0432bfc1996a266327219b4792db7f04c6a7599a5cdaf700261",
+    "lean/.lake/build/lib/lean/GCM64HostGrayAccumulator.olean": "bc9e33065ce7b6716e1c6dc892b56e100b17edcd5758d3d0c10021e389b00643",
+    "lean/.lake/build/lib/lean/SelectedPackedWindow.olean": "1d55cacf48416dbe6a455dc5f29e6abcc2200f2df999c7705fe0ace67dde8c82",
+    "lean/.lake/build/lib/lean/GCM64PackedBasisCertificate.olean": "4d2dc424cc3fcc9f89d7ddec4003034d59b0d708d4c321f02fa26cadae8393c5",
+    "lean/.lake/build/lib/lean/GCM64HostSignatureRows.olean": "a550645593dfe2b7700fb09b96120b65fab48602cd94826237b822a635e75344",
+    "lean/.lake/build/lib/lean/GCM64PackedSignatureEffect.olean": "d67aa4c270aff9e395a666564a599914766499a87a2bbae286a0dd8c43dffff8",
+    "lean/.lake/build/lib/lean/GCM64PackedRowProvenance.olean": "b93adf2bc9a8221c946281b6bdd03f0e6ad9658b2129d8e2509fc5e075a00230",
+    "lean/.lake/build/lib/lean/GCM64SelectedEffect.olean": "cbf15904f81cb0d69ef8dc04f4799bc4354637d8c39ab5109041e0aa2c82fd64",
+    "lean/.lake/build/lib/lean/GCM64HostXorSelected.olean": "aa85575aaeb728055457d074a4d8438d4cc49762c5eed78d52c1c85e183606e3",
+    "lean/.lake/build/lib/lean/GCM64CertifiedExplicitWindow.olean": "4c7ae31774259ee9d9e39968f262b466e7e77350a617526def97fec5c4b847ed",
+    "lean/.lake/build/lib/lean/GCM64UniversalCertifiedSelector.olean": "abace8f39fa05d3b03535bb5407de9336d2a5ec9da68be76e38b3346e72d59b3",
+    "lean/.lake/build/lib/lean/GCM64PackedCertifiedSelector.olean": "e62070b90e50888a4bbc4fcb38ff98bed972fc96303d62201dd25201a0997bac",
+    "lean/.lake/build/lib/lean/GCM64SourceWindow.olean": "65e896a720d9f4dd6060c4fadaa3ab9b664e4c22254fc93601b722704f4dfc01",
+    "lean/.lake/build/lib/lean/SourceSelectedWindow64.olean": "10d73716e3d300ca66b140953bdfa5e58b160758a5454cce215a021ad58b30d6",
+    "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64ComputedWindow.olean": "19488da2f30e179d58a5dc817f2409f73e928b662ff8083a9cad217dfa5027b2",
+    "outputs/research/mathematics/gcm-computed-source/artifacts/FiniteFirstAccepted.olean": "85b0c765f16b75f9233b6060dda7015ae83180b2158680f20d6ee62a91e8a722",
+    "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64ComputedScan.olean": "f86f25321a9fdfcd0baf9542804d05ca1ca7f922416329152de337b68cb264a7",
+    "outputs/research/mathematics/gcm-computed-source/artifacts/GCM64RankRefinement.olean": "f65f376eace2a16db6ab01165dfaf1958625f42af9ea3a5e8c1e3d732c9ddde4",
+    "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64CandidateBasis.olean": "41d836a134e4122d14a54b0dce001b8f450eb696d947427b9af005f25e39d1dc",
+    "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64ControllerRows.olean": "0393d4a70741b1df8fed53f3ff370f650e3736f31a71702aa0efb47216177f4c",
+    "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64TerminalReadout.olean": "146dbb50ae061102aa66110759e9515ad462ee6890113bf432d5526a43f08b3f",
+    "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64FiniteController.olean": "8a238328b7a653b805c2302fead9cb0cbbf84468f784856bbaa4d07dcba22baf",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "c9d3f28db56339c2986b247afccf9e8776efedeecee11fa859f4638657832910",
+  "diagnosticLines": 71,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\GCM64VariableWindow.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\GCM64VariableWindow.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\artifacts\\GCM64VariableWindow.olean"
+  ]
+}

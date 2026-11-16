@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-16T00:26:53.443922+00:00",
+  "recordedAtUtc": "2026-11-16T01:30:03.986027+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4d",
   "nextExecutionRound": "R10.4d",
@@ -64,7 +64,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "cb99f073ca303a59e8db3d68c0f46d560b656560737a6232e45075f430cec07c",
+  "planSha256": "e66fc611ee077f12e1782bbe2d28ef55cee0439c7a874d0870dec51006f42ae4",
   "completedRounds": [
     "R0",
     "R1",
@@ -91,10 +91,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/gcm-finite-core-proofs.json",
+  "currentReceipt": "docs/benchmarks/gcm-finite-controller-proofs.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/GCM_FINITE_CORE_WORK.md",
+  "currentProofMap": "docs/GCM_FINITE_CONTROLLER_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -466,7 +466,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4d.1/F1/R39-R1.3/optimized-window: reuse the checked 41-name complete canonical finite driver; derive the optimized variable-width window scan and suffix-equation/canonical-kernel composition. Preserve all actual query calls, first-accepted progress, terminal branches and the complete bad event. R39-R1.3 and the paper scope remain open.",
+  "nextConcreteAction": "R10.4d.1/F1/field-conventions: reuse the complete checked 148-name R39-R1 fixed/optimized controller. Map actual manual field/byte/GHASH conventions, mask cancellation and complete polynomial candidates to P37-P39; then inspect the separate challenge-65 affine extension. Repair is closed, paper unit remains open; do not rebuild unchanged controller mathematics.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -494,8 +494,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    5,
-    10
+    4.5,
+    9
   ],
   "forecastScope": "Base remaining audit/publication reuse allowance plus the still-open R1.2/R1.3 reserve of 1.5-3 focused hours; low confidence, builds/waits separate.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1458,7 +1458,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4d.1: the 41-name canonical computed finite controller passes source/name/standard-axiom checks. It proves complete fixed-route recovery, zero/one-dimensional readout, empty whole bad event and the 16,646,018-query cap. Optimized variable-width/suffix composition remains R39-R1.3; its reserve is not retired. Eight rounds/24 units/5-10 focused hours plus builds remain, conditional on reuse.",
+  "planRevision": "R10.4d.1: the whole R39-R1 repair passes a fresh 148-name joined standard-axiom audit, adding 65 source-checked optimized statements. Retire its final 0.5-1-hour reserve. Eight rounds/24 pending units remain; revised 4.5-9 focused hours plus build waits, conditional on reuse. Next is F1 field convention/root-candidate scope; paper unit, A6e.2 and whole goal stay open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2862,7 +2862,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "bb113fa8619a29ad6c7e269a25ea5373d4ab81e58dcfb9443105fb4e5346c626",
+  "executionContractsSha256": "af4058ac95fd58b923ad3a8f4d1acc15aeba5eef2b219cdf576a5731a15f12cf",
   "currentMathematicalSubstep": "R10.4d.1/F1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -7344,7 +7344,7 @@
   "currentRequiredRepairRound": null,
   "completeR104c2": true,
   "currentGoalTurnNewTheoremDeclarations": 16,
-  "currentDetailedMathematicalAction": "R10.4d.1/F1/R39-R1.3/optimized-window",
+  "currentDetailedMathematicalAction": "R10.4d.1/F1/field-conventions",
   "currentProjectiveParityLastSourceCheck": {
     "module": "AuditProjectiveParity",
     "exitCode": 0,
@@ -17368,14 +17368,20 @@
     ]
   },
   "currentGcmFiniteLastSourceCheck": {
-    "module": "AuditGCM64FiniteController",
+    "module": "AuditGCM64OptimizedController",
     "exitCode": 0,
-    "compilerSeconds": 18.971,
+    "compilerSeconds": 19.234,
     "memoryCapMiB": 2048,
-    "sourceSha256": "aea8a7534946eb1bb8e42f2b1952b148dd1b8a8902016c1f18a6bed4ebc23d19",
+    "sourceSha256": "d752310a6528167cfcd949accd9c844e01fdc1816881f4738a988b810999c179",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditGCM64FiniteController.lean": "aea8a7534946eb1bb8e42f2b1952b148dd1b8a8902016c1f18a6bed4ebc23d19",
+      "lean/AuditGCM64OptimizedController.lean": "d752310a6528167cfcd949accd9c844e01fdc1816881f4738a988b810999c179",
+      "lean/GCM64OptimizedController.lean": "df2a528fdd66c614669e14b31979f4318b327044e0f4439dfeff0085437dd24e",
+      "lean/GCM64OptimizedSelection.lean": "478070149a1736b00701836c6899c2f69d256eee65d5de85cd4756dc71ae9d9c",
+      "lean/GCM64VariableWindow.lean": "c34fe4e9397a5a19c357587c354fb23355bfaee06621be0b8a7a36b0bcfafa27",
+      "lean/GCM64FiniteController.lean": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e",
+      "lean/GCM64TerminalReadout.lean": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
+      "lean/GCM64ControllerRows.lean": "21e7902c3880853e6a6b3d704d8576f111237cb2eaaf11974778a2c18657b204",
       "lean/GCM64CandidateBasis.lean": "cdc82fe8f8ae1caf528ddd72997cad3d03e8962c486c81dc5616e1e3552b8835",
       "lean/GCM64RankRefinement.lean": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
       "lean/GCM64ComputedScan.lean": "575fb86a00124a122d1e842c7d10f3c7bc4bef5408f9895e11a558d8d8320977",
@@ -17444,16 +17450,39 @@
       "lean/GCM64UniversalCertifiedSelector.lean": "ac658e42c19a2394162cb49af101acd1ac3460978826592f0b006d0822aab838",
       "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47",
       "lean/FiniteFirstAccepted.lean": "d2b3ea78312a75a5b3445023c5113b52ab08646ad7a28a5754bb413861b3c726",
-      "lean/GCM64ControllerRows.lean": "21e7902c3880853e6a6b3d704d8576f111237cb2eaaf11974778a2c18657b204",
-      "lean/GCM64TerminalReadout.lean": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
-      "lean/GCM64FiniteController.lean": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e"
+      "lean/HighestPivotPairedSelector.lean": "847d486b1a0de32fa3ceb198907091fd6ad01aacfd95ad61cbbbf22da303fa17",
+      "lean/HighestPivotScan.lean": "030c6e25f9e285aa7bd1c81d685abe40a952651c2c12a7a4e15d7600b566e0df",
+      "lean/HighestPivotInsertion.lean": "b78fd183a1be3a19cbb8e22ac83d98980f0733a1e98e0049060c44e46291dfab",
+      "lean/HighestPivotReduction.lean": "979a59ef5a9c705db48e2e752b7ccff43c36a88da0c514adae6640d50d2afe23",
+      "lean/HighestPivotIndependence.lean": "d2715f13cefb3c11077f133d952c4c57dc48f8796f0872b8b9766fd9dc344f5c",
+      "lean/HighestBitElimination.lean": "38814fa9b96378154b5fca55577b7bb4fef3bbddf923b066f9f4672ac34b553d",
+      "lean/HighestPivotSourceLoop.lean": "3862ac7622c36b1e6b42a62412f972b43851aff9a973340a671e1e81c849ca7b",
+      "lean/HighestPivotOutput.lean": "508d11c14b127c494c1dc6285fb4f7006a0c32b7c0322c9d27519b7f77c2d74b"
     },
     "importGraph": {
-      "AuditGCM64FiniteController": [
-        "GCM64CandidateBasis",
-        "GCM64ControllerRows",
-        "GCM64TerminalReadout",
+      "AuditGCM64OptimizedController": [
+        "GCM64OptimizedController"
+      ],
+      "GCM64OptimizedController": [
+        "GCM64OptimizedSelection",
+        "HighestPivotOutput"
+      ],
+      "GCM64OptimizedSelection": [
+        "GCM64VariableWindow",
+        "Mathlib.LinearAlgebra.Matrix.Rank",
+        "HighestPivotPairedSelector"
+      ],
+      "GCM64VariableWindow": [
         "GCM64FiniteController"
+      ],
+      "GCM64FiniteController": [
+        "GCM64TerminalReadout"
+      ],
+      "GCM64TerminalReadout": [
+        "GCM64ControllerRows"
+      ],
+      "GCM64ControllerRows": [
+        "GCM64CandidateBasis"
       ],
       "GCM64CandidateBasis": [
         "GCM64RankRefinement"
@@ -17746,14 +17775,33 @@
         "Std",
         "Lean.Elab.Tactic.Omega"
       ],
-      "GCM64ControllerRows": [
-        "GCM64CandidateBasis"
+      "HighestPivotPairedSelector": [
+        "HighestPivotScan"
       ],
-      "GCM64TerminalReadout": [
-        "GCM64ControllerRows"
+      "HighestPivotScan": [
+        "HighestPivotInsertion",
+        "HighestPivotSourceLoop",
+        "BinaryInputPreparation"
       ],
-      "GCM64FiniteController": [
-        "GCM64TerminalReadout"
+      "HighestPivotInsertion": [
+        "HighestPivotReduction"
+      ],
+      "HighestPivotReduction": [
+        "HighestPivotIndependence"
+      ],
+      "HighestPivotIndependence": [
+        "HighestBitElimination",
+        "Mathlib.LinearAlgebra.Dimension.OrzechProperty"
+      ],
+      "HighestBitElimination": [
+        "PackedMatrixSemantics"
+      ],
+      "HighestPivotSourceLoop": [
+        "HighestPivotReduction"
+      ],
+      "HighestPivotOutput": [
+        "HighestPivotPairedSelector",
+        "Mathlib.Data.List.Sort"
       ]
     },
     "importedArtifactSha256": {
@@ -17828,23 +17876,35 @@
       "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64ControllerRows.olean": "0393d4a70741b1df8fed53f3ff370f650e3736f31a71702aa0efb47216177f4c",
       "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64TerminalReadout.olean": "146dbb50ae061102aa66110759e9515ad462ee6890113bf432d5526a43f08b3f",
       "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64FiniteController.olean": "8a238328b7a653b805c2302fead9cb0cbbf84468f784856bbaa4d07dcba22baf",
+      "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64VariableWindow.olean": "46813eea6a0d57aeca3f6c9de3fb914828dfca4af28ad1025837c1b1cbe6f88b",
+      "lean/.lake/build/lib/lean/HighestBitElimination.olean": "94620ea61a63008ab1f5c8d3cb62e95bcf3e0bfba3cbba74b92dbb517aaebe89",
+      "lean/.lake/build/lib/lean/HighestPivotIndependence.olean": "44ef0a23f3eadcee85f7e4c2e65a4e9d4150d1625cbd294086717d9d16acf170",
+      "lean/.lake/build/lib/lean/HighestPivotReduction.olean": "def0ac8c995e959af1d7c7e89f16643cd4ba10dc263950cc7bcf20a52075b15b",
+      "lean/.lake/build/lib/lean/HighestPivotInsertion.olean": "ab5e9bbb743ef2c4cf32347cbacdfbd462c404b3c09252a4f432817ae04214b3",
+      "lean/.lake/build/lib/lean/HighestPivotSourceLoop.olean": "d301173c65a2361b258c8608803868ea49b687b2f946f3101b7e56658c054c46",
+      "lean/.lake/build/lib/lean/HighestPivotScan.olean": "a936ba0c30bea9380a5ea8e38c47eaddebb2e7faf79ea08ef60d2be7bda820a8",
+      "lean/.lake/build/lib/lean/HighestPivotPairedSelector.olean": "a4025f1458e1f70adbbf0e2feca332970b6c783095e95c871320eafba41c555e",
+      "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64OptimizedSelection.olean": "77bfe125d0bea043723c0c4a50fb0b1757d55ab34a7c736f67520f2efeb914b2",
+      "lean/.lake/build/lib/lean/HighestPivotOutput.olean": "500b4d74825548c3bf2692482b42caf23f884d2154cdc1c5f7ddd14924aae0f6",
+      "outputs/research/mathematics/gcm-finite-source/artifacts/GCM64OptimizedController.olean": "d8c7a446237aa03db810cff05cc393e9d70661bf4bcb28981756594cc456ed2e",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
       "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
     },
-    "setupSha256": "ae4d079fc51fdb409ae873febf7863ff5de00d239d93c84ca5b09b442ec92047",
-    "diagnosticLines": 41,
+    "setupSha256": "982ba5fc376c174fe316a4f4bc339c53e49d210081b358f07115a825836b04ad",
+    "diagnosticLines": 176,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditGCM64FiniteController.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditGCM64OptimizedController.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\AuditGCM64FiniteController.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\AuditGCM64OptimizedController.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\artifacts\\AuditGCM64FiniteController.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\gcm-finite-source\\artifacts\\AuditGCM64OptimizedController.olean"
     ]
-  }
+  },
+  "completeR39R1": true
 }

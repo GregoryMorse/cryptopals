@@ -1,0 +1,55 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:250:10: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:242:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:254:8: error: (kernel) unknown constant 'Cryptopals.GCM64OptimizedController.equations_space'
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:297:16: error: unexpected token ':='; expected 'else'
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:310:19: error: Application type mismatch: The argument
+  terminal_query_cap rows observe
+has type
+  (terminal rows observe).queries ≤ 1
+but is expected to have type
+  (run observe 0 rows).queries ≤ 0 * 131071 + 1
+in the application
+  And.intro (terminal_query_cap rows observe)
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:310:52: error: unsolved goals
+observe : ℕ → Bool
+rows : List ℕ
+⊢ (sorry observe 0 rows).rounds = 0
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:313:4: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: If you meant to destruct this conjunction, use the `cases` tactic instead
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case succ
+observe : ℕ → Bool
+fuel : ℕ
+ih : ∀ (rows : List ℕ), (run observe fuel rows).queries ≤ fuel * 131071 + 1 ∧ (run observe fuel rows).rounds ≤ fuel
+rows : List ℕ
+⊢ (sorry observe (fuel + 1) rows).queries ≤ (fuel + 1) * 131071 + 1 ∧ (sorry observe (fuel + 1) rows).rounds ≤ fuel + 1
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:310:61: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:310:66: warning: This simp argument is unused:
+  GCM64FiniteController.terminal_rounds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [run]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:332:12: error: Type mismatch
+  terminal_correct rows observe actual correct retained enough
+has type
+  (terminal rows observe).answer = some actual
+but is expected to have type
+  (run observe 0 rows).answer = some actual
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:335:15: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:335:10: warning: declaration uses `sorry`

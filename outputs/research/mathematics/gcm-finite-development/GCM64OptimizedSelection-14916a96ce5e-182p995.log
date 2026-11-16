@@ -1,0 +1,44 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:220:89: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:222:4: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:203:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:226:8: error: (kernel) unknown constant 'Cryptopals.GCM64OptimizedSelection.fast_independent'
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:267:4: error: Type mismatch: After simplification, term
+  SourceSelectedWindow64.selected_window_signature_independent candidates (GCM64ComputedWindow.kernelVectors candidates)
+    (GCM64ComputedWindow.computed_window_has_seventeen active candidates (computed_independent rows))
+ has type
+  @LinearIndependent (Fin 17) (ZMod 2) (Fin (16 * count rows) → ZMod 2)
+    (fun index =>
+      bits
+        (packedRows (GCM64HostSignatureRows.residualRows candidates)
+          (BitVec.ofNat 2176
+            (SourceSelectedWindow64.selectedWindow candidates (GCM64ComputedWindow.kernelVectors candidates) ⋯ index))))
+    Field.toSemifield.toSemiring Pi.addCommMonoid (Pi.Function.module (Fin (16 * count rows)) (ZMod 2) (ZMod 2))
+but is expected to have type
+  @LinearIndependent (Fin 17) (ZMod 2) (Fin (remaining base * count rows) → ZMod 2)
+    (fun choice =>
+      bits (packedRows (GCM64HostSignatureRows.residualRows (vectors rows)) (BitVec.ofNat 2176 (selected choice))))
+    Field.toSemifield.toSemiring Pi.addCommMonoid
+    (Pi.Function.module (Fin (remaining base * count rows)) (ZMod 2) (ZMod 2))
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:284:29: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:259:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:297:4: error: (kernel) unknown constant 'Cryptopals.GCM64OptimizedSelection.base_input_rank'

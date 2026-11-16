@@ -1,0 +1,206 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:63:6: error: Type mismatch: After simplification, term
+  actual_forced window actual retained index inside ⟨↑output, before⟩
+ has type
+  @Eq (ZMod 2) ((keyEffect (emitted window index)) (wordToField actual) output) 0
+but is expected to have type
+  @Eq (ZMod 2) ((keyEffect (emitted window index)) (wordToField actual) output) (0 output)
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:70:6: error: Type mismatch: After simplification, term
+  suffix ⟨↑output - forced window.proposal.level, after⟩
+ has type
+  @Eq (ZMod 2) ((keyEffect (emitted window index)) (wordToField actual) output) 0
+but is expected to have type
+  @Eq (ZMod 2) ((keyEffect (emitted window index)) (wordToField actual) output) (0 output)
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:195:79: error: unsolved goals
+rows : List ℕ
+window : Window rows
+observe : ℕ → Bool
+index : ℕ
+lower : 1 ≤ index
+upper : index < 1 + (2 ^ window.proposal.entries.length - 1)
+inside : index < 2 ^ window.proposal.entries.length
+⊢ observe (emitted window index) = observe (GCM64VariableWindow.emitted (basis window) index)
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:224:58: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  dot (?left + ?right) ?vector
+in the target expression
+  left + right ∈ {row | dot row (coordinates value) = 0}
+
+value : GCMField
+left right : Fin 128 → ZMod 2
+leftZero : left ∈ {row | dot row (coordinates value) = 0}
+rightZero : right ∈ {row | dot row (coordinates value) = 0}
+⊢ left + right ∈ {row | dot row (coordinates value) = 0}
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:243:10: error: Function expected at
+  zero ?m.79
+but this term has type
+  ?m.78 ∈ ↑(orthogonal value)
+
+Note: Expected a function because this term is being applied to the argument
+  (List.mem_toFinset.mpr (List.mem_map.mpr ⟨row, member, rfl⟩))
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:311:52: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - 131071*d ≥ 131073
+  0 ≤ b ≤ 131071
+  a ≥ 2
+where
+ a := ↑(count rows)
+ b := ↑(scan window observe).queries
+ c := ↑(match (scan (select rows active (preference rows active)) observe).answer with
+    | none =>
+      { answer := none, queries := (scan (select rows active (preference rows active)) observe).queries, rounds := 1 }
+    | some index =>
+      {
+        answer :=
+          (run observe fuel
+              (canonical
+                (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                  (emitted (select rows active (preference rows active)) index)))).answer,
+        queries :=
+          (scan (select rows active (preference rows active)) observe).queries +
+            (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).queries,
+        rounds :=
+          (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).rounds +
+            1 }).queries
+ d := ↑fuel
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:311:52: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 2
+  0 ≤ b ≤ 131071
+  a ≥ 2
+where
+ a := ↑(count rows)
+ b := ↑(scan window observe).queries
+ c := ↑(match (scan (select rows active (preference rows active)) observe).answer with
+    | none =>
+      { answer := none, queries := (scan (select rows active (preference rows active)) observe).queries, rounds := 1 }
+    | some index =>
+      {
+        answer :=
+          (run observe fuel
+              (canonical
+                (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                  (emitted (select rows active (preference rows active)) index)))).answer,
+        queries :=
+          (scan (select rows active (preference rows active)) observe).queries +
+            (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).queries,
+        rounds :=
+          (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).rounds +
+            1 }).rounds
+ d := ↑fuel
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:315:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - e ≥ 0
+  131071*c - d ≥ -1
+  131071*c - f ≤ -131073
+  0 ≤ b ≤ 131071
+  a ≥ 2
+where
+ a := ↑(count rows)
+ b := ↑(scan window observe).queries
+ c := ↑fuel
+ d := ↑(run observe fuel (canonical (appendSuffix rows window.proposal.level (emitted window index)))).queries
+ e := ↑(run observe fuel (canonical (appendSuffix rows window.proposal.level (emitted window index)))).rounds
+ f := ↑(match (scan (select rows active (preference rows active)) observe).answer with
+    | none =>
+      { answer := none, queries := (scan (select rows active (preference rows active)) observe).queries, rounds := 1 }
+    | some index =>
+      {
+        answer :=
+          (run observe fuel
+              (canonical
+                (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                  (emitted (select rows active (preference rows active)) index)))).answer,
+        queries :=
+          (scan (select rows active (preference rows active)) observe).queries +
+            (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).queries,
+        rounds :=
+          (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).rounds +
+            1 }).queries
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:315:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - e ≥ 0
+  c - f ≤ -2
+  131071*c - d ≥ -1
+  0 ≤ b ≤ 131071
+  a ≥ 2
+where
+ a := ↑(count rows)
+ b := ↑(scan window observe).queries
+ c := ↑fuel
+ d := ↑(run observe fuel (canonical (appendSuffix rows window.proposal.level (emitted window index)))).queries
+ e := ↑(run observe fuel (canonical (appendSuffix rows window.proposal.level (emitted window index)))).rounds
+ f := ↑(match (scan (select rows active (preference rows active)) observe).answer with
+    | none =>
+      { answer := none, queries := (scan (select rows active (preference rows active)) observe).queries, rounds := 1 }
+    | some index =>
+      {
+        answer :=
+          (run observe fuel
+              (canonical
+                (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                  (emitted (select rows active (preference rows active)) index)))).answer,
+        queries :=
+          (scan (select rows active (preference rows active)) observe).queries +
+            (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).queries,
+        rounds :=
+          (run observe fuel
+                (canonical
+                  (appendSuffix rows (select rows active (preference rows active)).proposal.level
+                    (emitted (select rows active (preference rows active)) index)))).rounds +
+            1 }).rounds
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:311:27: warning: This simp argument is unused:
+  answer
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:313:19: warning: This simp argument is unused:
+  answer
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:337:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedController.lean:326:17: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

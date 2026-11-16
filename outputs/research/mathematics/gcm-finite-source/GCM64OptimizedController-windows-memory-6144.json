@@ -1,0 +1,8 @@
+{
+  "module": "GCM64OptimizedController",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4281.578,
+  "peakProcessMemoryMiB": 4230.293
+}

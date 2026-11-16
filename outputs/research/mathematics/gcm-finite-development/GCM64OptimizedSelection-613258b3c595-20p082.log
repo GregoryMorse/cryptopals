@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:34:2: error: 'change' tactic failed, pattern
+  rows = Module.finrank (ZMod 2) ↥(Submodule.span (ZMod 2) (Set.range (unpackMatrix width source))) ↔ ?m.40
+is not definitionally equal to target
+  Fintype.card (Fin rows) = Set.finrank (ZMod 2) (Set.range (unpackMatrix width source)) ↔
+    (CompleteBinaryController.result width source).rank = rows
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:89:2: error: Type mismatch
+  decide_eq_true_eq
+has type
+  (decide ?m.2 = true) = ?m.2
+but is expected to have type
+  validate rows proposal = true ↔ Valid rows proposal
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:138:8: error(lean.unknownIdentifier): Unknown constant `Cryptopals.GCM64OptimizedSelection.packed_zero_iff.mpr`
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:139:8: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:154:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\GCM64OptimizedSelection.lean:156:4: error: `simp` made no progress

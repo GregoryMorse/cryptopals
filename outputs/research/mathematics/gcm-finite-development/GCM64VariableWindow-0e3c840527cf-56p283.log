@@ -1,0 +1,71 @@
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:34:40: error: Application type mismatch: The argument
+  equal
+has type
+  Fin.castLE within left = Fin.castLE within right
+but is expected to have type
+  left = right
+in the application
+  congrArg Fin.val equal
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:58:84: error: unsolved goals
+width : ℕ
+basis : Fin width → ℕ
+⊢ selectedTweak (packedBasis (padded basis)) 0#17 = 0#2176
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:59:16: warning: This simp argument is unused:
+  selectedTweak_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [chosen]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:81:13: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:95:65: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun selection => signature (chosen basis selection)) left
+in the target expression
+  bits (signature (chosen basis left)) = bits (signature (chosen basis right))
+
+width signatureWidth : ℕ
+within : width ≤ 17
+basis : Fin width → ℕ
+signature : BitVec 2176 → BitVec signatureWidth
+additive : ∀ (left right : BitVec 2176), signature (left ^^^ right) = signature left ^^^ signature right
+zero : signature 0 = 0
+independent : LinearIndependent (ZMod 2) fun index => bits (signature (BitVec.ofNat 2176 (basis index)))
+left right : BitVec width
+equal :
+  (fun selection => signature (chosen basis selection)) left =
+    (fun selection => signature (chosen basis selection)) right
+index : Fin width
+⊢ bits (signature (chosen basis left)) = bits (signature (chosen basis right))
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:126:57: warning: This simp argument is unused:
+  Nat.mod_eq_of_lt largeBound
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.toNat_setWidth, Nat.mod_eq_of_lt bound]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:132:84: error: unsolved goals
+width remaining : ℕ
+more : remaining < width
+basis : Fin width → ℕ
+tag : BitVec 2176 → BitVec remaining
+additive : ∀ (left right : BitVec 2176), tag (left ^^^ right) = tag left ^^^ tag right
+observed : Fin (2 ^ width) → Fin (2 ^ remaining) := fun index => (tag (chosen basis { toFin := index })).toFin
+smaller : Fintype.card (Fin (2 ^ remaining)) < Fintype.card (Fin (2 ^ width))
+leftIndex rightIndex : Fin (2 ^ width)
+different : leftIndex ≠ rightIndex
+same : observed leftIndex = observed rightIndex
+left : BitVec width := { toFin := leftIndex }
+right : BitVec width := { toFin := rightIndex }
+distinct : left ≠ right
+equalTag : tag (chosen basis left) = tag (chosen basis right)
+⊢ 0#remaining = 0
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:157:2: error: Type mismatch: After simplification, term
+  accepted
+ has type
+  tag (chosen basis selection) = 0
+but is expected to have type
+  tag (chosen basis (GCMGray.encode (BitVec.setWidth width encoded))) = 0

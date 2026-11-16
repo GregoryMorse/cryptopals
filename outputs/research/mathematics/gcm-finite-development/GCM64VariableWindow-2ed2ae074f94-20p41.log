@@ -1,0 +1,4 @@
+D:\Source\Repos\cryptopals\lean\GCM64VariableWindow.lean:61:4: error: 'change' tactic failed, pattern
+  0 % 2 ^ width % 2 ^ 17 = 0 % 2 ^ 17
+is not definitionally equal to target
+  (BitVec.setWidth 17 0).toNat = BitVec.toNat 0
