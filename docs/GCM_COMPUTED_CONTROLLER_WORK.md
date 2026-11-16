@@ -1,13 +1,16 @@
 # Computed finite binary controller: required mathematical completion
 
-Current parent: **R10.4d.1**, P37-P39 field/linear-map scope. The existing
+Current parent: **R10.4d.1**, P37-P39 field/linear-map scope. At registration,
+the existing
 `SourceSelectedWindow64.complete_selected_window` takes bounded kernel
 vectors, their annihilation/free-coordinate identity and rank-nullity as
 premises. `ComputedBinaryKernel` and `GeneratedBinaryCertificate` derive
-these facts from elimination, but the selected mathematical sources do not
-yet compose that computed producer into the actual returned window.
-`GCM64QueryTrace` also takes rank advancement and per-scan caps as premises.
-Those are precise open composition requirements, not a paper erratum.
+these facts from elimination, but the selected mathematical sources had not
+composed that computed producer into the actual returned window.
+`GCM64QueryTrace` also took rank advancement and per-scan caps as premises.
+The accepted packets below discharge these requirements for the fixed
+sixteen-forced-bit route. The optimized variable-width composition remains
+open; neither issue is a paper erratum.
 
 **R39-R1.1 and R39-R1.2 pass:** the
 [seven-name computed-window package](GCM_COMPUTED_WINDOW_WORK.md) derives
@@ -15,7 +18,15 @@ the former certificate premises from actual elimination. The
 [35-name scan/rank package](GCM_COMPUTED_RANK_WORK.md) derives the counted
 first accepted informative result, preservation of the true vector and
 strict rank progress. Their reserves are retired. R39-R1.3 retains
-0.5-1 hour conditional on reuse; the complete controller is still open.
+0.5-1 hour conditional on reuse; the broader controller composition is open.
+
+**The canonical finite core also passes:** its
+[41-name package](GCM_FINITE_CORE_WORK.md) derives each successive manual
+candidate basis, actual packed row updates, the public-observation driver,
+zero/one-dimensional readout and an empty whole bad event. The fixed route
+needs at most 127 scans and 16,646,018 observations. R39-R1.3 remains open
+for the actual optimized variable-width selector/scan, suffix-equation and
+canonical-state composition. The checked core is not a substitute for it.
 
 ## Domain and acceptance target
 
@@ -51,6 +62,14 @@ affine proofs by exact hash. Keep the actual first-index and query counts.
 These are ordered proof checkpoints within the existing packet, not
 additional acceptance rounds. The exact machine-readable procedure and
 planned receipt are in the [execution contracts](benchmarks/pure-math-execution-contracts.json).
+
+Steps 1-6 now have source/name evidence for the fixed sixteen-forced-bit
+core. Reuse that immutable package. The remaining optimized branch must
+derive the same result for width `32-forced+1`, with `16 ≤ forced ≤ 31`,
+using the actual validated signature window. Its local preparation makes
+no Boolean observations. Prove the actual finite first-accepted scan and
+suffix-row/canonical-kernel equivalence before closing this repair; do not
+assume that a theorem for width seventeen covers every smaller width.
 
 1. Generate each successive candidate basis from the actual accumulated
    128-bit packed rows using the manual elimination/kernel producer. Prove

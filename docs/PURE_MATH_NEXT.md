@@ -19,9 +19,10 @@ Required [R39-R1 repair](GCM_COMPUTED_CONTROLLER_WORK.md): connect the
 computed kernel to the actual paired window, derive first-accepted rank
 progress, then compose the full finite controller and terminal readout.
 The seven-window and [35 scan/rank names](GCM_COMPUTED_RANK_WORK.md) pass.
-Only R39-R1.3 remains in the repair, with a 0.5-1-hour conditional reserve.
-Its six mandatory steps cover computed candidate bases, actual driver,
-termination/readout, whole query cap, bad event and exact proof audit.
+The [41-name canonical driver](GCM_FINITE_CORE_WORK.md) now proves the
+complete fixed sixteen-forced-bit result, terminal readout, empty whole bad
+event and 16,646,018-query cap. R39-R1.3 remains open for optimized
+variable-width/suffix composition; its 0.5-1-hour reserve is not retired.
 Neither checked component closes the parent paper unit.
 
 Execute the remaining queue consecutively:

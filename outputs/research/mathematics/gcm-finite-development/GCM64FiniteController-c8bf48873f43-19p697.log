@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:87:38: warning: This simp argument is unused:
+  emitted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [test, decide_eq_true_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:77:2: warning: Unused tactic linter: `change observe (emitted rows active index) = true ↔ _ = true` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

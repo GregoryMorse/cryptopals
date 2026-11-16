@@ -1,0 +1,64 @@
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:30:84: error: unsolved goals
+case this
+power : Fin 17
+bit : Fin 128
+selected : Fin 2176 := variableIndex power bit
+⊢ ?m.23
+
+power : Fin 17
+bit : Fin 128
+selected : Fin 2176 := variableIndex power bit
+this : ?m.23
+⊢ selectedBitsFromTweak (1 <<< ↑(variableIndex power bit)) = [(power, bit)]
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:32:7: error: unexpected token 'at'; expected command
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:64:38: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:86:64: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:112:42: error: unsolved goals
+case «0»
+rows : List ℕ
+one : count rows = 1
+actual : GF128Bit.Word
+first : Fin (count rows) := ⟨0, ⋯⟩
+retained : wordToField actual ∈ ZMod 2 ∙ wordToField (vectors rows first)
+rangeOne : (Set.range fun index => wordToField (vectors rows index)) = {wordToField (vectors rows first)}
+equal : (fun i => i) ⟨0, ⋯⟩ • wordToField (vectors rows first) = wordToField actual
+⊢ 0 = 0 ∨ 0 = 1
+
+case «1»
+rows : List ℕ
+one : count rows = 1
+actual : GF128Bit.Word
+first : Fin (count rows) := ⟨0, ⋯⟩
+retained : wordToField actual ∈ ZMod 2 ∙ wordToField (vectors rows first)
+rangeOne : (Set.range fun index => wordToField (vectors rows index)) = {wordToField (vectors rows first)}
+equal : (fun i => i) ⟨1, ⋯⟩ • wordToField (vectors rows first) = wordToField actual
+⊢ 1 = 0 ∨ 1 = 1
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:130:39: error(lean.unknownIdentifier): Unknown identifier `candidate`
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:131:41: error(lean.unknownIdentifier): Unknown identifier `candidate`
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:133:50: error(lean.unknownIdentifier): Unknown identifier `candidate`
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:134:43: error(lean.unknownIdentifier): Unknown identifier `candidate`
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:134:11: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:130:2: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64TerminalReadout.lean:163:4: error: Type mismatch: After simplification, term
+  congrArg some result
+ has type
+  @Eq (Option GF128Bit.Word) (some (readout (vectors rows ⟨0, ⋯⟩) observe)) (some actual)
+but is expected to have type
+  @Eq (Option GF128Bit.Word)
+    (if h : 1 = 0 then { answer := some 0, queries := 0, rounds := 0 }
+      else { answer := some (readout (vectors rows ⟨0, ⋯⟩) observe), queries := 1, rounds := 0 }).answer
+    (some actual)

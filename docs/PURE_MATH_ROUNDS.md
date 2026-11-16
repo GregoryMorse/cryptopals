@@ -31,9 +31,12 @@ supplied successful rank trace or kernel certificate can close this gap.
 The [seven-name computed-window packet](GCM_COMPUTED_WINDOW_WORK.md) and
 [35-name first-accepted/rank packet](GCM_COMPUTED_RANK_WORK.md) both pass.
 Their reserves are retired; **0.5-1 hour conditional on proof reuse** remains
-in R39-R1.3. The complete finite driver, source-computed successive candidate
-bases, terminal readout and whole-run cap remain unproved. Six mandatory
-steps below make that work explicit; a failed reuse route needs a reforecast.
+in R39-R1.3. The [41-name canonical finite core](GCM_FINITE_CORE_WORK.md)
+now proves successive source-computed candidate states, the complete
+fixed sixteen-forced-bit driver, terminal readout and the 16,646,018-query
+cap with an empty whole bad event. The optimized variable-width selector,
+first-accepted scan and suffix/canonical-state composition remain open.
+The repair reserve is not retired; a failed reuse route needs a reforecast.
 Neither checked component closes a paper scope or parent acceptance round.
 
 ## Finish campaign: eight ordered rounds

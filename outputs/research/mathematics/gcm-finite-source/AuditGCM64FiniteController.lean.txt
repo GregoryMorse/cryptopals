@@ -1,0 +1,46 @@
+import GCM64CandidateBasis
+import GCM64ControllerRows
+import GCM64TerminalReadout
+import GCM64FiniteController
+
+#print axioms Cryptopals.GCM64CandidateBasis.coordinates_word
+#print axioms Cryptopals.GCM64CandidateBasis.bit_basis_word
+#print axioms Cryptopals.GCM64CandidateBasis.coordinates_vector
+#print axioms Cryptopals.GCM64CandidateBasis.computed_independent
+#print axioms Cryptopals.GCM64CandidateBasis.computed_spans
+#print axioms Cryptopals.GCM64CandidateBasis.count_eq_nullity
+#print axioms Cryptopals.GCM64CandidateBasis.count_le
+#print axioms Cryptopals.GCM64CandidateBasis.vector_retained
+#print axioms Cryptopals.GCM64CandidateBasis.actual_in_span
+#print axioms Cryptopals.GCM64CandidateBasis.vector_nonzero
+#print axioms Cryptopals.GCM64ControllerRows.row_functional_apply
+#print axioms Cryptopals.GCM64ControllerRows.row_functional_zero
+#print axioms Cryptopals.GCM64ControllerRows.row_functional_xor
+#print axioms Cryptopals.GCM64ControllerRows.single_row_effect
+#print axioms Cryptopals.GCM64ControllerRows.folded_row_effect
+#print axioms Cryptopals.GCM64ControllerRows.assembled_row_effect
+#print axioms Cryptopals.GCM64ControllerRows.equations_zero_iff
+#print axioms Cryptopals.GCM64ControllerRows.appended_kernel
+#print axioms Cryptopals.GCM64ControllerRows.recomputed_count_decreases
+#print axioms Cryptopals.GCM64TerminalReadout.single_bits
+#print axioms Cryptopals.GCM64TerminalReadout.probe_tweak_nonzero
+#print axioms Cryptopals.GCM64TerminalReadout.probe_search_correct
+#print axioms Cryptopals.GCM64TerminalReadout.probe_separates
+#print axioms Cryptopals.GCM64TerminalReadout.zero_dim_actual
+#print axioms Cryptopals.GCM64TerminalReadout.one_dim_actual
+#print axioms Cryptopals.GCM64TerminalReadout.readout_correct
+#print axioms Cryptopals.GCM64TerminalReadout.terminal_query_cap
+#print axioms Cryptopals.GCM64TerminalReadout.terminal_correct
+#print axioms Cryptopals.GCM64FiniteController.bounded_search_congr
+#print axioms Cryptopals.GCM64FiniteController.effect_zero_iff_residual
+#print axioms Cryptopals.GCM64FiniteController.emitted_nonzero
+#print axioms Cryptopals.GCM64FiniteController.observation_matches
+#print axioms Cryptopals.GCM64FiniteController.public_scan_eq
+#print axioms Cryptopals.GCM64FiniteController.public_scan_progress
+#print axioms Cryptopals.GCM64FiniteController.terminal_rounds
+#print axioms Cryptopals.GCM64FiniteController.run_bounds
+#print axioms Cryptopals.GCM64FiniteController.run_correct
+#print axioms Cryptopals.GCM64FiniteController.recover_correct
+#print axioms Cryptopals.GCM64FiniteController.recover_query_cap
+#print axioms Cryptopals.GCM64FiniteController.recover_round_cap
+#print axioms Cryptopals.GCM64FiniteController.whole_bad_event_empty

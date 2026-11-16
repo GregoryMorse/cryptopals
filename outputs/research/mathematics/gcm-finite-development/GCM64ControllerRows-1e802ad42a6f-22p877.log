@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:75:2: error: Type mismatch
+  Iff.symm List.forall_mem_iff_get
+has type
+  (∀ (i : Fin (List.length ?m.38)), ?m.39 (List.get ?m.38 i)) ↔ ∀ x ∈ ?m.38, ?m.39 x
+but is expected to have type
+  (∀ (index : Fin rows.length), (rowFunctional (rows.get index)) value = 0) ↔
+    ∀ row ∈ rows, (rowFunctional row) value = 0

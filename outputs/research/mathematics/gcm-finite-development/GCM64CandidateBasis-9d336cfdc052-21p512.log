@@ -1,0 +1,30 @@
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:20:66: error: unsolved goals
+word : GF128Bit.Word
+index : Fin 128
+⊢ (if BitVec.getLsbD word ↑((finCongr GF128Polynomial.modulus_natDegree).symm index) = true then 1 else 0) =
+    if BitVec.getLsbD word ↑index = true then 1 else 0
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:31:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:52:2: error: Type mismatch: After simplification, term
+  ComputedBinaryKernel.basis_independent 128 rows.get
+ has type
+  @LinearIndependent (Fin (BinaryFreeColumns.freeList (CompleteBinaryController.result 128 rows.get).pivots).length)
+    (ZMod 2) (Fin 128 → ZMod 2) (fun free => unpackBits 128 (ComputedBinaryKernel.basis 128 rows.get free))
+    Field.toSemifield.toSemiring Pi.addCommMonoid (Pi.Function.module (Fin 128) (ZMod 2) (ZMod 2))
+but is expected to have type
+  @LinearIndependent (Fin (count rows)) (ZMod 2) (Fin 128 → ZMod 2)
+    (fun x => unpackBits 128 (ComputedBinaryKernel.basis 128 rows.get x)) Field.toSemifield.toSemiring Pi.addCommMonoid
+    (Pi.Function.module (Fin 128) (ZMod 2) (ZMod 2))
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:68:76: error(lean.invalidField): Invalid field `injective`: The environment does not contain `LinearMap.injective`, so it is not possible to project the field `injective` from an expression
+  ↑coordinates
+of type
+  GCMField →ₗ[ZMod 2] Fin 128 → ZMod 2
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:57:40: error: unsolved goals
+rows : List ℕ
+image :
+  (⇑coordinates '' Set.range fun index => wordToField (vectors rows index)) =
+    Set.range fun index => unpackBits 128 (ComputedBinaryKernel.basis 128 rows.get index)
+value : GCMField
+⊢ value ∈ Submodule.span (ZMod 2) (Set.range fun index => wordToField (vectors rows index)) ↔
+    value ∈ (equations rows).ker

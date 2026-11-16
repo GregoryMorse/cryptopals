@@ -1,0 +1,84 @@
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:44:36: error(lean.unknownIdentifier): Unknown identifier `GCM64EditPadding.firstThirtyTwoCoordinates_word_bit`
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:32:82: error: unsolved goals
+output : Fin 32
+power : Fin 17
+delta input : Fin 128
+unit : coordinates (bitBasis input) = Pi.single input 1
+⊢ (if BitVec.getLsbD (wordColumn power (inputBitWord delta) (inputBitWord input)) ↑output = true then 1 else 0) =
+    GCM64SmallCandidateRank.firstThirtyTwoCoordinates
+      (wordToField (wordColumn power (inputBitWord delta) (inputBitWord input))) output
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:66:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:75:2: error: Type mismatch
+  Iff.symm List.forall_mem_iff_get
+has type
+  (∀ (i : Fin (List.length ?m.30)), ?m.31 (List.get ?m.30 i)) ↔ ∀ x ∈ ?m.30, ?m.31 x
+but is expected to have type
+  (∀ (row : Fin rows.length), dot (PackedPivotRefinement.unpackMatrix 128 rows.get row) (coordinates value) = 0) ↔
+    ∀ row ∈ rows, (rowFunctional row) value = 0
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:86:69: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (equations ?rows) ?value = 0
+in the target expression
+  (∀ row ∈ append rows tweak, (rowFunctional row) value = 0) ↔
+    (∀ row ∈ rows, (rowFunctional row) value = 0) ∧
+      (equations (List.ofFn (assembledRow (selectedBitsFromTweak tweak)))) value = 0
+
+rows : List ℕ
+tweak : ℕ
+value : GCMField
+⊢ (∀ row ∈ append rows tweak, (rowFunctional row) value = 0) ↔
+    (∀ row ∈ rows, (rowFunctional row) value = 0) ∧
+      (equations (List.ofFn (assembledRow (selectedBitsFromTweak tweak)))) value = 0
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    equations (List.ofFn (assembledRow (selectedBitsFromTweak tweak)))
+  has type
+    @LinearMap (ZMod 2) (ZMod 2) Field.toSemifield.toSemiring Field.toSemifield.toSemiring (RingHom.id (ZMod 2))
+      GCMField (Fin (List.ofFn (assembledRow (selectedBitsFromTweak tweak))).length → ZMod 2)
+      Field.toSemifield.toAddCommMonoid Pi.addCommMonoid Algebra.toModule
+      (Pi.Function.module (Fin (List.ofFn (assembledRow (selectedBitsFromTweak tweak))).length) (ZMod 2) (ZMod 2))
+  but is expected to have type
+    @LinearMap (ZMod 2) (ZMod 2) Field.toSemifield.toSemiring Field.toSemifield.toSemiring (RingHom.id (ZMod 2))
+      GCMField (Fin 32 → ZMod 2) Field.toSemifield.toAddCommMonoid Pi.addCommMonoid Algebra.toModule
+      (Pi.Function.module (Fin 32) (ZMod 2) (ZMod 2))
+  in the application
+    ⇑(equations (List.ofFn (assembledRow (selectedBitsFromTweak tweak))))
+D:\Source\Repos\cryptopals\lean\GCM64ControllerRows.lean:104:26: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    Module.finrank (ZMod 2) ↥(equations (append rows (GCM64ComputedScan.tweak (vectors rows) active ⋯ index))).ker < _a
+Error: Application type mismatch: The argument
+  vectors rows
+has type
+  Fin (count rows) → GF128Bit.Word
+but is expected to have type
+  Fin _a → GF128Bit.Word
+in the application
+  GCM64ComputedScan.tweak (vectors rows)
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case refine_2
+rows : List ℕ
+active : 2 ≤ count rows
+actual : GF128Bit.Word
+retained : wordToField actual ∈ (equations rows).ker
+x✝ : Module.Finite (ZMod 2) GCMField := Polynomial.Monic.finite_adjoinRoot GF128Polynomial.modulus_monic
+index : ℕ
+result : (GCM64ComputedScan.scan (vectors rows) active ⋯ (actualConstraint actual)).answer = some index
+left✝ : (GCM64ComputedScan.scan (vectors rows) active ⋯ (actualConstraint actual)).queries = index
+cap : index ≤ 131071
+preserved :
+  wordToField actual ∈ ((equations rows).prod (keyEffect (GCM64ComputedScan.tweak (vectors rows) active ⋯ index))).ker
+progress :
+  Module.finrank (ZMod 2) ↥(equations rows).range <
+    Module.finrank (ZMod 2)
+      ↥((equations rows).prod (keyEffect (GCM64ComputedScan.tweak (vectors rows) active ⋯ index))).range
+⊢ Module.finrank (ZMod 2) ↥(equations (append rows (GCM64ComputedScan.tweak (vectors rows) active ⋯ index))).ker <
+    count rows

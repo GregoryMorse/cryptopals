@@ -37,9 +37,11 @@ Earlier notices below are historical.
 
 The [seven-name computed-window](GCM_COMPUTED_WINDOW_WORK.md) and
 [35-name counted scan/rank](GCM_COMPUTED_RANK_WORK.md) packets now pass.
-The complete computed finite controller, terminal readout and whole query
-cap remain R39-R1.3, with six explicit steps and a 0.5-1-hour reserve
-conditional on reuse. This is component progress; the paper unit remains
+The [41-name canonical finite controller](GCM_FINITE_CORE_WORK.md) now
+proves computed candidate states, complete terminal readout and the
+16,646,018-query cap with an empty whole bad event on correct observations.
+R39-R1.3 remains open for the optimized variable-width/suffix composition;
+its 0.5-1-hour conditional reserve is not retired. This is component progress; the paper unit remains
 open. The whole remaining lane is three mathematical acceptance rounds
 followed by five verification/release rounds, with exact owner units in
 the [coverage register](PURE_MATH_EXECUTION.md#coverage-of-the-remaining-mathematical-work).

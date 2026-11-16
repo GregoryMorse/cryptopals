@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:83:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (keyEffect (tweak (vectors rows) active ⋯ index)) (wordToField actual) = 0
+in the target expression
+  (keyEffect (emitted rows active index)) (wordToField actual) = 0 ↔
+    test (vectors rows) active ⋯ (actualConstraint actual) index = true
+
+rows : List ℕ
+active : 2 ≤ count rows
+actual : GF128Bit.Word
+observe : ℕ → Bool
+correct : Correct actual observe
+retained : wordToField actual ∈ (equations rows).ker
+index : ℕ
+positive : 0 < index
+cap : index ≤ 131071
+forced :
+  packedRows (GCM64PackedGrayWindow.forcedRows actual) (BitVec.ofNat 2176 (tweak (vectors rows) active ⋯ index)) = 0
+⊢ (keyEffect (emitted rows active index)) (wordToField actual) = 0 ↔
+    test (vectors rows) active ⋯ (actualConstraint actual) index = true
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:133:52: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:133:52: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:137:24: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:137:24: error: `dsimp` made no progress
+D:\Source\Repos\cryptopals\lean\GCM64FiniteController.lean:176:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲

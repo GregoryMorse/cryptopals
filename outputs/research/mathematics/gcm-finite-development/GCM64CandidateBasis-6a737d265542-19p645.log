@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:53:2: error: Type mismatch: After simplification, term
+  ComputedBinaryKernel.basis_independent 128 rows.get
+ has type
+  LinearIndependent (ZMod 2) fun free => unpackBits 128 (ComputedBinaryKernel.basis 128 rows.get free)
+but is expected to have type
+  LinearIndependent (ZMod 2) fun x => coordinates (wordToField (vectors rows x))
+D:\Source\Repos\cryptopals\lean\GCM64CandidateBasis.lean:71:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ⇑coordinates '' Set.range fun index => wordToField (vectors rows index)
+in the target expression
+  ↑coordinates value ∈
+      Submodule.span (ZMod 2) (⇑↑coordinates '' Set.range fun index => wordToField (vectors rows index)) ↔
+    value ∈ (equations rows).ker
+
+rows : List ℕ
+image :
+  (⇑coordinates '' Set.range fun index => wordToField (vectors rows index)) =
+    Set.range fun index => unpackBits 128 (ComputedBinaryKernel.basis 128 rows.get index)
+value : GCMField
+⊢ ↑coordinates value ∈
+      Submodule.span (ZMod 2) (⇑↑coordinates '' Set.range fun index => wordToField (vectors rows index)) ↔
+    value ∈ (equations rows).ker

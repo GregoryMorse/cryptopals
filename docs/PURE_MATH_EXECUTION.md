@@ -99,7 +99,7 @@ covers verification and publication of the same mathematical sources.
 
 | Obligation | Ordered owner units | Required acceptance |
 | --- | --- | --- |
-| Full finite binary controller and canonical readout | R10.4d.1 | Finish the known open R39-R1.3 proof: source-computed candidate bases, actual counted driver, strict nullity descent, terminal zero/one-dimensional readout, all observation calls and an empty whole bad event on the correct-observation domain. Seven-window and 35 one-step names are checked; the complete controller is not yet checked. |
+| Full finite binary controller and canonical readout | R10.4d.1 | Reuse the checked seven-window, 35 one-step and 41 canonical-driver names. The complete sixteen-forced-bit driver now derives source-computed candidate bases, strict nullity descent, terminal zero/one-dimensional readout, all observation calls and an empty whole bad event. R39-R1.3 remains open for the actual optimized variable-width scan and suffix-equation/canonical-state composition. |
 | Field representation, GHASH and complete polynomial candidates | R10.4d.1 | Match field/word/byte conventions, actual manual arithmetic, GHASH polynomial equations, nonce-mask cancellation and complete root candidates to P37-P39 and the relevant specification. Retain zero/multiple roots and distinguish authentication-subkey recovery from recovery of the AES encryption key. |
 | Affine-length extension and final canonical reconstruction | R10.4d.1 | Review the separate challenge-65 affine system, signed-to-canonical interpretation, solver consistency, dimension/uniqueness premises and final readout. Compose its additional observations and failure event with the accepted finite linear-algebra route rather than claiming the challenge-64 result alone covers it. |
 | Complete factorization, multiplicities and irreducibility | R10.4d.2 | Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound. |
@@ -141,11 +141,11 @@ steps below do not replace or close the registered acceptance unit.
 
 **F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key. Required repair R39-R1 first connects the computed kernel to the actual window/scan, then derives first-accepted rank progress and the complete finite controller; no successful rank trace replaces those proofs.
 
-Checked component: [docs/benchmarks/gcm-computed-rank-proofs.json](benchmarks/gcm-computed-rank-proofs.json).
+Checked component: [docs/benchmarks/gcm-finite-core-proofs.json](benchmarks/gcm-finite-core-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
 
 Repair packages already checked: R39R1_1, R39R1_2.
-**Next bounded action:** R39-R1.3: derive the successive actual candidate bases from manual packed elimination, compose the counted finite rank driver and its strict decrease, discharge terminal zero/one-dimensional readout, and prove the complete query bound and whole admitted-domain bad event. Reuse the checked seven-window and 35 first-accepted/rank statements; do not assume a successful trace or oracle-selected basis.
+**Next bounded action:** R39-R1.3/optimized-window: reuse the 41-name complete computed sixteen-forced-bit driver, then derive the actual variable-width validated window scan, suffix-equation and canonical-kernel composition for 16 <= forced <= 31. Its preparation spends no Boolean observations; prove every accepted optimized result has the same preservation, strict progress, finite cap and terminal readout before closing the repair.
 
 **F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 

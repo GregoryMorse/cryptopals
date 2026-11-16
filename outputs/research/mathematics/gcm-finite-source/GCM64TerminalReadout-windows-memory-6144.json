@@ -1,0 +1,8 @@
+{
+  "module": "GCM64TerminalReadout",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4229.582,
+  "peakProcessMemoryMiB": 4178.184
+}
