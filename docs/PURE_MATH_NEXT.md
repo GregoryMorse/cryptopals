@@ -1,8 +1,16 @@
 # Remaining pure mathematics
 
-**Current: F03 / R10.4e.2/D1, Challenge 33.** Thirty-two ordered mathematical
-rows are accepted; 34 remain. Four of ten ordered passes are checked.
-The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md) has **26 pending
+**F03/G33 accepted:** [complete group mathematics for 33-35](CHALLENGE_SET5_GROUP_MATHEMATICS.md).
+The first **35 ordered rows are accepted; 31 remain**. The fresh 63-name query
+adds 34 theorems; entry receipt union: 708 distinct names and 116 sources.
+All three checks pass at 2048 MiB (largest final Job peak 887.203 MiB).
+The G33 reserve is retired. **Next F04 / Challenge 36**, with **25 pending
+execution rounds** and a conditional **5-10-hour allowance plus build waits**.
+Earlier Set 4 details below remain accepted inputs; their frontier is superseded.
+
+**Current: F04 / R10.4e.2/D1, Challenge 36.** Thirty-five ordered mathematical
+rows are accepted; 31 remain. Four of ten ordered passes are checked.
+The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md) has **25 pending
 execution rounds**, nested within seven acceptance gates and twenty parent
 units. Every challenge 55-66 retains a dedicated round with exact actions,
 dependencies, rejection checks, evidence and a commit boundary.
@@ -44,8 +52,8 @@ are forecast after dependency deduplication. Published baseline stays 8691.
 
 ## First concrete actions
 
-1. Execute F03 for Challenge 33 and every group/public-value case in 33-35,
-   then continue through 66 in order. Reuse the accepted first-32 rows and
+1. Execute F04 for verifier and complete dictionary mathematics in 36-38,
+   then continue through 66 in order. Reuse the accepted first-35 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

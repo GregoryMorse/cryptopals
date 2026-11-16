@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "2996266b0a8b07c3141c972d085e79d577a43049e2ef9094c6534ba80fdbbad4",
+  "planSha256": "6857930943bd7050fd7982936e5d6e4caca5ddfbd8135038299a258f3e94ad08",
   "completedRounds": [
     "R0",
     "R1",
@@ -90,10 +90,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/challenge-prefix-25-32.json",
+  "currentReceipt": "docs/benchmarks/challenge-finish-f03.json",
   "sourceCheckpointCommit": "effc15807e33a4f36e42f2cede68166fcf74b3b4",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CHALLENGE_SET4_MATHEMATICS.md",
+  "currentProofMap": "docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F03: first 32 mathematical dispositions accepted. Complete group exponentiation and every public-value/parameter case for 33-35, then execute all remaining finish rounds in challenge order. Reuse accepted paper mathematics and keep native/physical-law handoffs explicit.",
+  "nextConcreteAction": "R10.4e.2/D1/F04: first35 mathematical rows accepted. Complete verifier/group equations, degenerate values and full dictionary matching for36-38, preserving any uniqueness domain; then continue in challenge order.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2: full F02/S4-R1 and ordered rows 25-32 accepted (159 names, 65 new theorems; entry union 645 names and 109 sources). All entry reserves retired; 26 substantive rounds remain within 7 acceptance gates and 20 units; next F03/33. Conditional allowance 5-10 hours plus build waits.",
+  "planRevision": "R10.4e.2: F03/G33 and ordered33-35 accepted; 63 queried names, 34 new theorems, entry union708 names/116 sources. G33 reserve retired;25 substantive rounds remain, next F04/36; conditional allowance5-10 hours plus build waits.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "afbd2751a932948b5f168ef6a7479019048dd42367e24aa1e21afb24317ed2be",
+  "executionContractsSha256": "f8a895013edbbfe0d5ac47b934cd51ec45824af732a64f0bf5d68427ef7fb67f",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -35738,12 +35738,79 @@
       "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set4-source\\artifacts\\AuditSet4ProbabilityLedger.olean"
     ]
   },
-  "currentFinishRound": "F03",
-  "remainingFinishExecutionRounds": 26,
+  "currentFinishRound": "F04",
+  "remainingFinishExecutionRounds": 25,
   "currentSet4MathematicsD25Receipt": "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json",
   "currentSet4MathematicsD25ReceiptSha256": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
   "currentSet4MathematicsD29Receipt": "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json",
   "currentSet4MathematicsD29ReceiptSha256": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca",
   "currentSet4MathematicsReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
-  "currentSet4MathematicsReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f"
+  "currentSet4MathematicsReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+  "currentSet5MathematicsLastSourceCheck": {
+    "module": "AuditGroupEntry",
+    "exitCode": 0,
+    "compilerSeconds": 1.265,
+    "memoryCapMiB": 2048,
+    "sourceSha256": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+    "sourceStableDuringCompilation": true,
+    "projectDependencySha256": {
+      "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+      "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+      "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+      "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+      "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+      "lean/GroupFailureLedger.lean": "8de6481c377d356450ce29f4662e68e47b2922389ef5aa1008eb99ed83ae588c"
+    },
+    "importGraph": {
+      "AuditGroupEntry": [
+        "ModularArithmetic",
+        "Solution5_33",
+        "Solution5_34",
+        "Solution5_35",
+        "GroupEntry",
+        "GroupFailureLedger"
+      ],
+      "ModularArithmetic": [
+        "Std"
+      ],
+      "Solution5_33": [
+        "ModularArithmetic"
+      ],
+      "Solution5_34": [
+        "Solution5_33"
+      ],
+      "Solution5_35": [
+        "Solution5_34"
+      ],
+      "GroupEntry": [
+        "Solution5_35"
+      ],
+      "GroupFailureLedger": [
+        "GroupEntry"
+      ]
+    },
+    "importedArtifactSha256": {
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_33.olean": "d6195d3e3923059256bf9968fb6890a3007924547d39b487073ae6ec7c3c9474",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_34.olean": "9b86830806d92c728c5e804b05f5bb223634670c1fb4a3c2ccc4993ebacf5441",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_35.olean": "4e37ad9260a8cf7c18230dc0d18da444cdc28b78f7f39f241fb28d6bfe8b8d6b",
+      "outputs/research/mathematics/challenge-set5-source/artifacts/GroupEntry.olean": "c03cde1c9019e6299de108b65ae3bb7b6cee702ece9c66556b9253045a910ce7",
+      "outputs/research/mathematics/challenge-set5-source/artifacts/GroupFailureLedger.olean": "8a5cffb2a42262eef9ed686f5e18fc673759d43af75588e3f9abe00d73810fe7"
+    },
+    "setupSha256": "1eafdc947c6cbb36f1985669cb7c99aafc493c86c1cf1c91de8169d68d0014a2",
+    "diagnosticLines": 63,
+    "command": [
+      "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+      "-M",
+      "2048",
+      "-D",
+      "exponentiation.threshold=2048",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditGroupEntry.lean",
+      "--setup",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\AuditGroupEntry.setup.json",
+      "-o",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\artifacts\\AuditGroupEntry.olean"
+    ]
+  }
 }

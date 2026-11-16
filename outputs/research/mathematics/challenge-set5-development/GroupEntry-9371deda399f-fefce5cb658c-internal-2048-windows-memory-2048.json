@@ -1,0 +1,8 @@
+{
+  "module": "GroupEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 872.48,
+  "peakProcessMemoryMiB": 818.879
+}

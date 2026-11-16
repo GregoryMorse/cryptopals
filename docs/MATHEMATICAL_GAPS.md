@@ -1,6 +1,24 @@
 # Mathematics-first work queue
 
-## Current first-32 mathematical acceptance - 2026-11-16
+## Current first-35 mathematical acceptance - 2026-11-16
+
+[F03/G33 is accepted](CHALLENGE_SET5_GROUP_MATHEMATICS.md): complete counted
+halving, honest agreement, zero-value cases, exact candidate sets and public
+readout across all generator/parity/zero-exponent cases. The 63-name query
+adds 34 theorems, with three empty whole events on the displayed domains.
+First **35 ordered rows accepted; 31 remain**. Entry receipt union: 708
+names and 116 sources. All three checks pass at 2048 MiB; largest final
+Job peak 887.203 MiB. One-sided candidate completeness is not promoted to
+unique plaintext selection. No native protocol source changed or ran.
+
+The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md) has **25 pending execution
+rounds**, nested inside seven acceptance gates and twenty parent units.
+Next F04/36. All registered reserves are retired; conditional allowance
+5-10 focused hours plus build waits. Full 66-row, complexity, errata and
+fresh-release gates remain open; published combined baseline stays 8691.
+Earlier notices below are historical.
+
+## Historical first-32 mathematical acceptance - 2026-11-16
 
 [Set 4 is accepted](CHALLENGE_SET4_MATHEMATICS.md): complete callback-only
 stream/leak recovery, actual public-state hash-extension search and public-length

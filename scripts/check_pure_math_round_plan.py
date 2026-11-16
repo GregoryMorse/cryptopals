@@ -157,7 +157,9 @@ def check_execution_contracts(ids, pending, allowances):
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
     if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
         repairs = rows[0]['requiredMathematicalRepairs']
-        assert [r['id'] for r in repairs] in [['S1-entry'], ['S1-entry','S1-ecb'], ['S1-entry','S1-ecb','S2-entry'], ['S1-entry','S1-ecb','S2-entry','S3-entry'], ['S1-entry','S1-ecb','S2-entry','S3-entry','S4-entry']]
+        repair_order=['S1-entry','S1-ecb','S2-entry','S3-entry','S4-entry','S5-group']
+        assert [r['id'] for r in repairs] == repair_order[:len(repairs)]
+        assert len(repairs)<=len(repair_order)
         repair = repairs[0]
         assert repair['id'] == 'S1-entry' and (ROOT / repair['worksheet']).is_file()
         packet, = repair['rounds']
@@ -246,7 +248,7 @@ def check_execution_contracts(ids, pending, allowances):
                     assert sha256(path.read_bytes()).hexdigest()==step['receiptSha256']
                     receipt=json.loads(path.read_text(encoding='utf8'))
                     assert receipt['passed'] and receipt[field] and not receipt['completeGoal']
-        if len(repairs)==5:
+        if len(repairs)>=5:
             repair=repairs[4];packet,=repair['rounds']
             assert repair['id']=='S4-entry' and (ROOT/repair['worksheet']).is_file()
             assert packet['id']=='S4-R1' and packet['status']==repair['status']
@@ -265,6 +267,16 @@ def check_execution_contracts(ids, pending, allowances):
                 assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
                 receipt=json.loads(path.read_text(encoding='utf8'))
                 assert receipt['passed'] and receipt['completeS4R1'] and not receipt['completeGoal']
+        if len(repairs)==6:
+            repair=repairs[5];packet,=repair['rounds']
+            assert repair['id']=='S5-group' and (ROOT/repair['worksheet']).is_file()
+            assert packet['id']=='G33' and repair['status']==packet['status']
+            assert repair['focusedHours']==(packet['focusedHours'] if packet['status']=='pending' else [0,0])
+            if packet['status']=='checked':
+                path=ROOT/packet['receipt']
+                assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
+                receipt=json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt['completeG33'] and not receipt['completeGoal']
     if pending[0] == 'R10.4e.2':
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))

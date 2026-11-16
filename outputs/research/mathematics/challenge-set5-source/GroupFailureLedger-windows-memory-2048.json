@@ -1,0 +1,8 @@
+{
+  "module": "GroupFailureLedger",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 859.301,
+  "peakProcessMemoryMiB": 806.016
+}

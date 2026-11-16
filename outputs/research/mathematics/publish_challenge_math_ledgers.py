@@ -1,4 +1,4 @@
-"""Project accepted contiguous mathematical prefixes; never import challenges."""
+"""Project accepted contiguous mathematical components; never import challenges."""
 from fractions import Fraction
 from hashlib import sha256
 import json
@@ -20,7 +20,9 @@ def read(path): return json.loads((ROOT/path).read_text(encoding='utf8'))
 state=read('outputs/research/mathematics/controller-wip.json')
 assert state['liveOwnedProcess'] is None
 for path,expected in state['protectedSourceSha256'].items(): assert digest(path)==expected
-files=sorted(p for p in BENCH.iterdir() if re.fullmatch(r'challenge-prefix-\d\d-\d\d\.json',p.name))
+files=[p for p in BENCH.iterdir() if re.fullmatch(r'challenge-(?:prefix-\d\d-\d\d|finish-f\d\d)\.json',p.name)]
+files.sort(key=lambda p:(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds'][0],
+    -len(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds']),p.name))
 assert files
 prefixes={};mathematics=[];probability=[];source_pins={};native_pins={}
 for file in files:
@@ -31,7 +33,7 @@ for file in files:
     ids=receipt['acceptedChallengeIds']
     assert [r['challenge'] for r in receipt['mathematicalRows']]==ids
     assert [r['challenge'] for r in receipt['probabilityRows']]==ids
-    assert ids==list(range(len(mathematics)+1,len(mathematics)+1+len(ids))),('Noncontiguous prefix',path)
+    assert ids and ids==list(range(ids[0],ids[-1]+1)),('Noncontiguous component',path)
     proof_names=set()
     for proof_path,expected in receipt['acceptedSourceNameReceiptSha256'].items():
         assert digest(proof_path)==expected
@@ -71,8 +73,13 @@ for file in files:
         bound=prob['wholeFailureBound'];target=prob['engineeringTarget']
         assert Fraction(bound['numerator'],bound['denominator'])<=Fraction(target['numerator'],target['denominator'])==Fraction(1,2**128)
         assert list(prob['applicableEvents'])==['wrong','no_answer','true_candidate_rejection','calibration_rejection','exhaustion','fallback_failure']
+        if row['challenge']<=len(mathematics):
+            assert mathematics[row['challenge']-1]==row and probability[row['challenge']-1]==prob,('Conflicting accepted overlap',path,row['challenge'])
+        else:
+            assert row['challenge']==len(mathematics)+1,('Skipped challenge',path,row['challenge'])
+            mathematics.append(row)
+            probability.append(prob)
     prefixes[path]=digest(path)
-    mathematics.extend(receipt['mathematicalRows']);probability.extend(receipt['probabilityRows'])
 ids=[row['challenge'] for row in mathematics]
 assert ids==list(range(1,len(ids)+1)) and len(ids)<=66
 complete=len(ids)==66

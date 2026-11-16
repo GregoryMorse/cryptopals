@@ -102,12 +102,12 @@
     29,
     30,
     31,
-    32
-  ],
-  "remainingChallengeIds": [
+    32,
     33,
     34,
-    35,
+    35
+  ],
+  "remainingChallengeIds": [
     36,
     37,
     38,
@@ -140,12 +140,13 @@
     65,
     66
   ],
-  "nextChallenge": 33,
+  "nextChallenge": 36,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
     "docs/benchmarks/challenge-prefix-09-16.json": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
     "docs/benchmarks/challenge-prefix-17-24.json": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
-    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351"
+    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351",
+    "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -256,7 +257,14 @@
     "lean/Timing32SourcePrefix.lean": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
     "lean/Set4ChallengeLedger.lean": "0338f8b27d39bd17d36d2093d360801615675f2b0e09e4cd3ad065f0fe5ab7de",
     "lean/AuditSet4ChallengeLedger.lean": "451d41d187c5aaf2fbf5d2da142d831a254eca809200294d0ff8567cf5d267a0",
-    "lean/AuditSet4ProbabilityLedger.lean": "19f478f489a607a1dc6ed07fbf460af4852dbf0814db844f50b0a355dd0d4ed3"
+    "lean/AuditSet4ProbabilityLedger.lean": "19f478f489a607a1dc6ed07fbf460af4852dbf0814db844f50b0a355dd0d4ed3",
+    "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+    "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/GroupFailureLedger.lean": "8de6481c377d356450ce29f4662e68e47b2922389ef5aa1008eb99ed83ae588c",
+    "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -332,7 +340,15 @@
     "Python/Set4/timing.py": "bb89abb750302e10c4d499240ed0d5019b7c398271841746300cb4e87ccddcf1",
     "CSharp/Set4/Hashes.cs": "6a92836c36d968237eb2bfdf657b8137bb81c7dfac2fa71dc53ec0f95bb90526",
     "CSharp/Set4/Extension.cs": "3da371a88fe7b5c28de13c6eb5d5a84b2c744426605ef519ed4f33475607ed15",
-    "CSharp/Set4/Timing.cs": "cc299b950e8c913035d8b3c29c7a9aa5460c4b4464445144f99f22caab3f51b2"
+    "CSharp/Set4/Timing.cs": "cc299b950e8c913035d8b3c29c7a9aa5460c4b4464445144f99f22caab3f51b2",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "Python/Set5/Solution5_33.py": "7e527def571a0e214ce388de0ce26a1720b8dbbfe1c93f87fe1ce6b93407cfed",
+    "CSharp/Set5/Solution5_33.cs": "836e2128658fa0735cf603aa52404e6928d7becb4415b1470a6b575eabf70f1d",
+    "Python/Set5/Solution5_34.py": "a9e8ea940699a2995d8d874a2176a254e661cb56be21babaa1a894960ea0972e",
+    "CSharp/Set5/Solution5_34.cs": "4cf5d7fd7573864b33bf7d4947c290cfce8d7e733354e7de756e876e0213fc03",
+    "Python/Set5/Solution5_35.py": "391af40b9afeacf28d0f0c9b6c68b11bccc0b6fc82f89ab1dc0a22624bd3ee8d",
+    "CSharp/Set5/Solution5_35.cs": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061"
   },
   "completeR104e2": false,
   "all66MathematicalRowsPresent": false,
@@ -348,7 +364,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "6c89c18bf46e566bcebd4b39c3ee362c25077ebb50000e55b2dd959d24ff00be"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "20c94cbc7f5171625005279a52a8a03ab8b840d75aa628b2dc39703ee950fe9c"
   },
   "rows": [
     {
@@ -1476,6 +1492,106 @@
       "extraFallbackStagePresent": false,
       "seededFixtureOrPhysicalNetworkIIDClaimed": false,
       "legacyReferenceEngineeringGuaranteeClaimed": false
+    },
+    {
+      "challenge": 33,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.GroupFailureLedger.Bad33",
+      "emptyEventTheorem": "Cryptopals.GroupFailureLedger.no_bad_33",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "Positive modulus, nonnegative integer generator and natural exponents; no primality, generator-order or exponent-distribution assumption is needed for agreement.",
+        "Operation count is modular multiplications; arbitrary-size integer bit cost and native/runtime interpretation remain separate."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-group-entry-math-proofs.json",
+      "proofReceiptSha256": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 34,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.GroupFailureLedger.Bad34",
+      "emptyEventTheorem": "Cryptopals.GroupFailureLedger.no_bad_34",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "Both private exponents are positive; the zero-exponent boundary is proved and excluded from the zero-secret claim.",
+        "The derived key is any deterministic mathematical function of the common secret; native byte/packet interpretation is not claimed verified by this component."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-group-entry-math-proofs.json",
+      "proofReceiptSha256": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 35,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.GroupFailureLedger.Bad35",
+      "emptyEventTheorem": "Cryptopals.GroupFailureLedger.no_bad_35",
+      "applicableEvents": {
+        "wrong": "empty for the complete mathematical result/candidate claim on the displayed domain",
+        "no_answer": "empty where exact readout is claimed; unsupported inputs are outside that admission and rejected explicitly",
+        "true_candidate_rejection": "empty: the complete candidate set and admitted readout retain every compatible case",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: finite arithmetic and at-most-two candidate construction",
+        "fallback_failure": "not applicable: no randomized fallback"
+      },
+      "domain": [
+        "Modulus greater than two and generator congruent to zero, one or minus one; arbitrary natural exponents, including zero.",
+        "Exact single-value public readout requires both observations to correspond to the same negotiated generator. One-sided negotiation instead has the complete at-most-two candidate set and the separately proved forced-public-one leg.",
+        "No unique plaintext/key is inferred merely from passing padding; concrete packet/verification meaning remains an explicit native handoff."
+      ],
+      "samplingLaw": "any probability law supported on the stated algebraic domain; no exponent independence or uniformity required",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "proofReceipt": "docs/benchmarks/challenge-set5-group-entry-math-proofs.json",
+      "proofReceiptSha256": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
     }
   ]
 }

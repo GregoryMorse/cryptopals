@@ -6,8 +6,8 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "The 26 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units; these are different levels of one schedule, not added workloads. F00-F02 and ordered rows 1-32 are checked; 34 ordered rows remain. Every challenge 55-66 retains a dedicated round.",
-  "currentEvidence": "Set 4 has 159 queried names (65 new theorems), seven empty deterministic whole events and one complete measure-valued noisy-timing bound at most 2^-128 under its displayed law. Entry receipt union: 645 distinct names and 109 sources. All 43 paper scopes remain accepted inputs. Internal Lean caps remain 2048 MiB; justified Job envelopes range from 2048 to 4096 MiB (largest final peak 4081.750 MiB). Published combined baseline stays 8691 until the F26 fresh build.",
+  "countingRule": "The 25 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units. F00-F03 and ordered rows 1-35 are checked; 31 ordered rows remain. The 33-40 pass is partly accepted through its F03 component; every challenge 55-66 retains a dedicated round.",
+  "currentEvidence": "F03 adds 34 theorems in a fresh 63-name query, all at 2048 MiB caps (largest final Job peak 887.203 MiB). The accepted entry union has 708 distinct names and 116 sources. There are 33 empty whole events, one finite-uniform token allocation and one complete conditional timing measure bound. Published combined baseline stays 8691 until F26 fresh publication.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -18,8 +18,8 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
-  "estimate": "Existing parent allowance: 5-10 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. All S1-S4 entry-proof reserves are retired after their accepted joins; subdivisions add no extra hours. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.",
-  "criticalPath": "F00-F02 and ordered rows 1-32 are accepted. Critical path: F03-F09 close ordered rows 33-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata and complexity; F24-F28 register, preflight, freshly build, release and hand off. Closed paper constructions are reusable inputs; reopen only for precise contrary evidence.",
+  "estimate": "Existing parent allowance: 5-10 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. All registered entry-proof reserves, including G33, are retired after their accepted joins. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.",
+  "criticalPath": "F00-F03 and ordered rows 1-35 are accepted. F04-F09 finish 36-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory and reopen only for precise contrary evidence.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -83,10 +83,13 @@
     29,
     30,
     31,
-    32
+    32,
+    33,
+    34,
+    35
   ],
-  "nextRound": "F03",
-  "remainingExecutionRounds": 26,
+  "nextRound": "F04",
+  "remainingExecutionRounds": 25,
   "reusedEvidenceSha256": {
     "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
@@ -100,7 +103,9 @@
     "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
     "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca",
     "docs/benchmarks/challenge-set4-entry-math-proofs.json": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
-    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351"
+    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351",
+    "docs/benchmarks/challenge-set5-group-entry-math-proofs.json": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
+    "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
   },
   "rounds": [
     {
@@ -219,7 +224,7 @@
     {
       "id": "F03",
       "title": "Group exponentiation and manipulated-public-value mathematics (33-35)",
-      "status": "pending",
+      "status": "checked",
       "challenges": [
         33,
         34,
@@ -248,7 +253,67 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "boundedRepair": {
+        "id": "S5-group",
+        "status": "checked",
+        "focusedHours": [
+          0,
+          0
+        ],
+        "initialFocusedHours": [
+          0.5,
+          1
+        ],
+        "worksheet": "docs/CHALLENGE_SET5_GROUP_WORK.md",
+        "evidence": "General modular identities are accepted, but the whole observed-public-input readout, arbitrary parity/zero-exponent cases and complete counted entry event remain to compose.",
+        "rounds": [
+          {
+            "id": "G33",
+            "status": "checked",
+            "focusedHours": [
+              0.5,
+              1
+            ],
+            "statement": "For every modulus greater than two, every finite natural exponent and every degenerate generator residue, derive the complete shared-value readout from public observations, prove honest and injected-value results, finite logarithmic multiplication counts and empty whole failure events on the exact domains.",
+            "executionSteps": [
+              {
+                "step": 1,
+                "status": "checked",
+                "action": "Prove exact halving rounds and modular multiplication bounds, keeping operation counts distinct from bit work.",
+                "receipt": "docs/benchmarks/challenge-finish-f03.json",
+                "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+                "acceptanceField": "completeG33"
+              },
+              {
+                "step": 2,
+                "status": "checked",
+                "action": "Construct public-observation readout and prove every zero/one/minus-one generator case, including zero exponents and all parities.",
+                "receipt": "docs/benchmarks/challenge-finish-f03.json",
+                "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+                "acceptanceField": "completeG33"
+              },
+              {
+                "step": 3,
+                "status": "checked",
+                "action": "Compose whole failure events and accept the complete 33-35 source/name/domain receipt without native protocol execution.",
+                "receipt": "docs/benchmarks/challenge-finish-f03.json",
+                "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+                "acceptanceField": "completeG33"
+              }
+            ],
+            "validation": "All exact sources, literal names and standard axioms pass; the three complete mathematical rows retain domains, all failure events and finite costs.",
+            "plannedEvidence": [
+              "docs/benchmarks/challenge-finish-f03.json"
+            ],
+            "receipt": "docs/benchmarks/challenge-finish-f03.json",
+            "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
+          }
+        ]
+      },
+      "receipt": "docs/benchmarks/challenge-finish-f03.json",
+      "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
+      "acceptanceField": "completeF03MathematicalDispositions"
     },
     {
       "id": "F04",

@@ -1,0 +1,67 @@
+{
+  "module": "AuditGroupEntry",
+  "exitCode": 0,
+  "compilerSeconds": 1.265,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/AuditGroupEntry.lean": "0bc1b57e8a668112bd9d03953fa6257c33d0f53a56e11303932984824b60c8c7",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+    "lean/GroupFailureLedger.lean": "8de6481c377d356450ce29f4662e68e47b2922389ef5aa1008eb99ed83ae588c"
+  },
+  "importGraph": {
+    "AuditGroupEntry": [
+      "ModularArithmetic",
+      "Solution5_33",
+      "Solution5_34",
+      "Solution5_35",
+      "GroupEntry",
+      "GroupFailureLedger"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Solution5_33": [
+      "ModularArithmetic"
+    ],
+    "Solution5_34": [
+      "Solution5_33"
+    ],
+    "Solution5_35": [
+      "Solution5_34"
+    ],
+    "GroupEntry": [
+      "Solution5_35"
+    ],
+    "GroupFailureLedger": [
+      "GroupEntry"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_33.olean": "d6195d3e3923059256bf9968fb6890a3007924547d39b487073ae6ec7c3c9474",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_34.olean": "9b86830806d92c728c5e804b05f5bb223634670c1fb4a3c2ccc4993ebacf5441",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_35.olean": "4e37ad9260a8cf7c18230dc0d18da444cdc28b78f7f39f241fb28d6bfe8b8d6b",
+    "outputs/research/mathematics/challenge-set5-source/artifacts/GroupEntry.olean": "c03cde1c9019e6299de108b65ae3bb7b6cee702ece9c66556b9253045a910ce7",
+    "outputs/research/mathematics/challenge-set5-source/artifacts/GroupFailureLedger.olean": "8a5cffb2a42262eef9ed686f5e18fc673759d43af75588e3f9abe00d73810fe7"
+  },
+  "setupSha256": "1eafdc947c6cbb36f1985669cb7c99aafc493c86c1cf1c91de8169d68d0014a2",
+  "diagnosticLines": 63,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\AuditGroupEntry.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\AuditGroupEntry.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set5-source\\artifacts\\AuditGroupEntry.olean"
+  ]
+}

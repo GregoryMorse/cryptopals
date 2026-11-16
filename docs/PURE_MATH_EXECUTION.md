@@ -14,9 +14,9 @@ A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
 The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the
-remaining challenge work into 26 ordered execution rounds inside these
+remaining challenge work into 25 ordered execution rounds inside these
 seven acceptance gates. Every challenge 55-66 has a dedicated round.
-Next substantive round: F03. Checked components retain their own receipts.
+Next substantive round: F04. Checked components retain their own receipts.
 
 ## Fixed operating rules
 
@@ -146,7 +146,7 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**D1 (pending):** R10.4e.2/D1: first32 rows and full Set4 are accepted. Execute F03 group/arithmetic cases33-35, then continue all remaining finish rounds in strict challenge order.
+**D1 (pending):** R10.4e.2/D1: preserve the first 35 accepted rows. Complete F04 verifier/dictionary mathematics for36-38, then F05 modular inverse/CRT/root reconstruction for39-40 and the remaining finish rounds.
 
 **D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
@@ -169,7 +169,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **Allowance including named repair:** 1.5–3 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
@@ -223,6 +223,15 @@ Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET4_ENTRY_WORK.md
 | S4-R1 | checked | For every admitted Set 4 byte/oracle input, compose full callback-only edit/leak recovery, actual finite public-state hash-extension search and timing/verification recovery driven by public lengths. Secrets and expected tags occur only in correctness models, not runtime client inputs. Reuse the accepted whole noisy-timing law and count all wrong/no-output/rejection/exhaustion events. | 1.5–3 |
 
 Checked S4-R1: [docs/benchmarks/challenge-set4-entry-math-proofs.json](benchmarks/challenge-set4-entry-math-proofs.json).
+
+**Remaining repair S5-group (checked):** 0–0 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET5_GROUP_WORK.md](CHALLENGE_SET5_GROUP_WORK.md).
+
+| Internal packet | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| G33 | checked | For every modulus greater than two, every finite natural exponent and every degenerate generator residue, derive the complete shared-value readout from public observations, prove honest and injected-value results, finite logarithmic multiplication counts and empty whole failure events on the exact domains. | 0.5–1 |
+
+Checked G33: [docs/benchmarks/challenge-finish-f03.json](benchmarks/challenge-finish-f03.json).
 
 **Ordered challenge review: subdivisions of D1, not extra acceptance rounds.**
 

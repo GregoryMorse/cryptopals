@@ -1,0 +1,181 @@
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:34:27: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:45:27: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:54:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  if 2 ≤ exponent then ?m.86 else ?m.87
+in the target expression
+  1 + ((if 2 ≤ exponent / 2 then (exponent / 2 / 2).log2 + 1 else 0) + 1) = exponent.log2 + 1
+
+case pos
+exponent : Nat
+ih : ∀ (m : Nat), m < exponent → 0 < m → rounds m = m.log2 + 1
+positive : 0 < exponent
+large : 2 ≤ exponent
+halfPositive : 0 < exponent / 2
+⊢ 1 + ((if 2 ≤ exponent / 2 then (exponent / 2 / 2).log2 + 1 else 0) + 1) = exponent.log2 + 1
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:58:6: error: Tactic `decide` failed to reduce
+  @decide (rounds 1 = Nat.log2 1 + 1) (instDecidableEqNat (rounds 1) (Nat.log2 1 + 1))
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqNat` and `Nat.decEq`, reduction got stuck at
+  (rounds 1).beq (Nat.log2 1 + 1)
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:62:20: error: Tactic `decide` failed to reduce
+  @decide (rounds 0 ≤ Nat.log2 0 + 1) ((rounds 0).decLe (Nat.log2 0 + 1))
+to `true` or `false`.
+
+After unfolding the instance `Nat.decLe`, reduction got stuck at
+  (rounds 0).ble (Nat.log2 0 + 1)
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:127:18: error: Expected type must not contain free variables
+  [1, modulus - 1].length ≤ 2
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:149:5: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:147:2: error: unsolved goals
+case pos
+modulus generator exponent : Nat
+large : 1 < modulus
+residue : generator % modulus = modulus - 1
+even : exponent % 2 = 0
+form : exponent = 2 * (exponent / 2)
+⊢ powMod (modulus - 1) exponent modulus = 1
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:144:87: error: unsolved goals
+case neg
+modulus generator exponent : Nat
+large : 1 < modulus
+residue : generator % modulus = modulus - 1
+even : ¬exponent % 2 = 0
+⊢ powMod (modulus - 1) exponent modulus = if exponent % 2 = 0 then 1 else modulus - 1
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:165:2: error: unsolved goals
+case inr.inr.isTrue
+modulus generator exponent : Nat
+large : 2 < modulus
+negative : generator % modulus = modulus - 1
+nonzero : generator % modulus ≠ 0
+h✝ : modulus ≤ 1
+⊢ (if exponent % 2 = 0 then 1 else modulus - 1) = 0 ∨ (exponent % 2 = 1 → modulus = 2)
+
+case inr.inr.isFalse
+modulus generator exponent : Nat
+large : 2 < modulus
+negative : generator % modulus = modulus - 1
+nonzero : generator % modulus ≠ 0
+h✝ : ¬modulus ≤ 1
+⊢ (if exponent % 2 = 0 then 1 else modulus - 1) ∈ if modulus = 2 then [1] else [1, modulus - 1]
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:167:34: warning: This simp argument is unused:
+  nonzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, negative, ↓reduceIte, Nat.sub_eq_zero_iff_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:177:6: error: Tactic `subst` failed: did not find equation for eliminating 'value'
+
+case inl.inr
+modulus generator value : Nat
+large : 2 < modulus
+zero : generator % modulus = 0
+same : value = 1 ∨ value ∈ []
+⊢ ∃ exponent, powMod generator exponent modulus = value
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:180:4: error: Tactic `subst` failed: did not find equation for eliminating 'value'
+
+case inr.inl
+modulus generator value : Nat
+large : 2 < modulus
+one : generator % modulus = 1
+nonzero : generator % modulus ≠ 0
+member : value ∈ if 1 = 0 then [0, 1] else [1]
+⊢ ∃ exponent, powMod generator exponent modulus = value
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:185:23: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  Bool.rec (motive := fun x => x.Reflects (modulus - 1 = 0) → List Nat)
+      (fun x => if modulus - 1 = 1 then [1] else [1, modulus - 1]) (fun x => [0, 1]) (decide (modulus - 1 = 0)) ⋯ =
+    value :: same
+at case `List.Mem.head`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:174:67: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, zero, ↓reduceIte, List.mem_cons] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:179:34: warning: This simp argument is unused:
+  nonzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, one, ↓reduceIte, List.mem_singleton] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:179:60: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, nonzero, one, ↓reduceIte] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:184:34: warning: This simp argument is unused:
+  nonzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, notOne, negative, ↓reduceIte, List.mem_cons, List.mem_singleton] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:184:43: warning: This simp argument is unused:
+  notOne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, nonzero, negative, ↓reduceIte, List.mem_cons, List.mem_singleton] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:184:73: warning: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, nonzero, notOne, negative, ↓reduceIte, List.mem_singleton] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:184:88: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [candidates, large, nonzero, notOne, negative, ↓reduceIte, List.mem_cons] at member
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:247:66: warning: This simp argument is unused:
+  distinct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [readValue, nonzero, notOne, ae, be, product_even_iff, Ne.symm distinct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupEntry.lean:274:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  some (readValue modulus generator publicA publicB)
+in the target expression
+  recoverPublic modulus generator publicA publicB = some (DiffieHellman.shared modulus publicB alice)
+
+case isTrue
+modulus generator publicA publicB answer : Nat
+admitted :
+  2 < modulus ∧
+    Supported modulus generator ∧ publicA ∈ candidates modulus generator ∧ publicB ∈ candidates modulus generator
+found : some (readValue modulus generator publicA publicB) = some answer
+alice bob : Nat
+complete : recoverPublic modulus generator publicA publicB = some (DiffieHellman.shared modulus publicB alice)
+a : DiffieHellman.publicValue modulus generator alice = publicA
+b : DiffieHellman.publicValue modulus generator bob = publicB
+⊢ 2 < modulus ∧
+    Supported modulus generator ∧
+      ∃ alice bob,
+        DiffieHellman.publicValue modulus generator alice = publicA ∧
+          DiffieHellman.publicValue modulus generator bob = publicB ∧
+            DiffieHellman.shared modulus publicB alice = answer

@@ -1,10 +1,18 @@
 # Remaining mathematics: execution rounds
 
+**F03/G33 accepted:** [complete group mathematics for 33-35](CHALLENGE_SET5_GROUP_MATHEMATICS.md).
+The first **35 ordered rows are accepted; 31 remain**. The fresh 63-name query
+adds 34 theorems; entry receipt union: 708 distinct names and 116 sources.
+All three checks pass at 2048 MiB (largest final Job peak 887.203 MiB).
+The G33 reserve is retired. **Next F04 / Challenge 36**, with **25 pending
+execution rounds** and a conditional **5-10-hour allowance plus build waits**.
+Earlier Set 4 details below remain accepted inputs; their frontier is superseded.
+
 Updated 2026-11-16 after **complete Set 4 mathematical acceptance**.
 
-**Current: F03 / R10.4e.2/D1, Challenge 33. Thirty-two ordered mathematical
-rows are accepted; 34 remain.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **26 pending substantive execution rounds**, inside the existing seven
+**Current: F04 / R10.4e.2/D1, Challenge 36. Thirty-five ordered mathematical
+rows are accepted; 31 remain.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **25 pending substantive execution rounds**, inside the existing seven
 acceptance gates, twenty parent units and sixty primary actions. Every
 advanced challenge 55-66 has a dedicated round; four of ten ordered passes
 are checked. The detailed legacy registration below retains earlier evidence.
