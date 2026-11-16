@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
   "countingRule": "The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round. Of the 69 detailed obligations, F07-T1 and F07-T2 are checked by the full C1 receipt; 67 remain pending. R47-C2 and R47-C3 remain at the ordered frontier.",
-  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted.",
+  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -18,7 +18,7 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
-  "estimate": "Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved. The C2 separation/count law is now proved. Its practical source/readout bridge remains required and unestimated until the algorithmic route and its work are established; query counts alone do not price interval fragmentation.",
+  "estimate": "Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved. The C2 separation/count law is now proved. Its practical source/readout bridge remains required and unestimated until the algorithmic route and its work are established; query counts alone do not price interval fragmentation. There is no defensible unconditional completion-time estimate while MR47/MR62 routes remain unresolved. MR61/MR66 are premise/composition audits that may also expose new work; their explicit risk cards require a revised forecast if that happens.",
   "criticalPath": "F07 now discharges R47-C2 actual convergence/whole-exhaustion mathematics and C3 original-input composition for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.",
   "parentAcceptanceRounds": [
     "R10.4e",
@@ -131,7 +131,8 @@
     "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907",
     "docs/benchmarks/padding-search-primitives-math-proofs.json": "1635648ff8d2094f15f96bb37d327dbc6a4d8d22b99f3cfbcf34d862718ce873",
     "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
-    "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6"
+    "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6",
+    "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f"
   },
   "rounds": [
     {
@@ -507,7 +508,9 @@
         "docs/benchmarks/padding-controller47-entry-math-proofs.json",
         "docs/PADDING47_SOURCE_CONTROLLER_WORK.md",
         "docs/benchmarks/padding-search-completion-math-proofs.json",
-        "docs/PADDING47_QUANTITATIVE_WORK.md"
+        "docs/PADDING47_QUANTITATIVE_WORK.md",
+        "docs/benchmarks/padding-bounded-sampler-math-proofs.json",
+        "docs/PADDING47_SAMPLER_WORK.md"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -628,6 +631,13 @@
           "acceptanceField": "acceptedPartialC2MathematicsOnly",
           "completeParent": false,
           "checkedExactNames": 55
+        },
+        {
+          "receipt": "docs/benchmarks/padding-bounded-sampler-math-proofs.json",
+          "receiptSha256": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+          "acceptanceField": "acceptedPartialSamplerMathematicsOnly",
+          "completeParent": false,
+          "checkedExactNames": 23
         }
       ],
       "remainingC2Tasks": [
@@ -645,6 +655,35 @@
           "id": "R47-C2-JOIN",
           "status": "pending",
           "statement": "Connect the actual returned-result and no-result source events to the checked all-rival and sampler events. Compose both 129-bit allocations into the whole <=2^-128 failure theorem and justify the complete query, word, time and space configuration before C3 RSA/blinding/nonunit/byte composition."
+        }
+      ],
+      "executionOrdinal": 1,
+      "executionSummary": "47-48: efficient controller convergence, complete bounded sampling, full failure join, RSA/byte composition.",
+      "estimateClass": "route discovery + composition",
+      "internalWorkOrder": [
+        {
+          "order": 1,
+          "id": "R47-C2-SOURCE",
+          "deliverable": "Resolve MR47: produce the actual bounded efficient controller/readout and prove its recovery progress plus complete query, time and storage costs.",
+          "exit": "The source result exists independently of a supplied successful trace; its no-result event is quantitatively covered. Numerical uniform-query counts alone are insufficient."
+        },
+        {
+          "order": 2,
+          "id": "R47-C2-SAMPLER",
+          "deliverable": "Reuse the checked 23-name first-acceptance checkpoint. Derive equal joint accepted-tuple fibers, compose fresh/stopped source blocks, count any-request exhaustion and all consumed words. Use a new isolated archive; do not modify the accepted sampler checkpoint.",
+          "exit": "The actual bounded source supplies the required joint law, with the exact 129-bit exhaustion allocation. Single-request symmetry alone does not discharge this."
+        },
+        {
+          "order": 3,
+          "id": "R47-C2-JOIN",
+          "deliverable": "Contain actual wrong/no-result events in the proved separation/exhaustion union and compose the two 129-bit allocations. Include every fallback query/word/operation/storage term.",
+          "exit": "A complete source-level <=2^-128 failure theorem on the selected domain, without assuming recovery or ignoring exhaustion."
+        },
+        {
+          "order": 4,
+          "id": "R47-C3",
+          "deliverable": "Compose original RSA input, blinding/unblinding, nonunit cases and fixed-width byte framing; accept 47, then 48, then the 41-48 component.",
+          "exit": "The complete F07 receipt, ordered challenge rows and full failure/work budgets pass; commit and continue immediately into F08."
         }
       ]
     },
@@ -742,7 +781,10 @@
         ],
         "principalFalseClosure": "One-block cancellation and a compression example do not establish complete arbitrary-message recovery.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 2,
+      "executionSummary": "49-51: complete MAC-message equations and compression readout on its explicit signal domain.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F09",
@@ -844,7 +886,10 @@
         ],
         "principalFalseClosure": "Pairwise collision lemmas and random-function averages alone do not close adaptive full-message constructions.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 3,
+      "executionSummary": "52-54: full collision, expansion, bridge and diamond constructors; all lengths, retries and work.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F10",
@@ -952,7 +997,10 @@
         ],
         "principalFalseClosure": "A cached collision, a path implication, or two extra implementation shields cannot silently replace the corrected paper path and complete modifier.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 4,
+      "executionSummary": "55: corrected Wang/Naito modifier to distinct complete MD4 messages and full completion/work.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F11",
@@ -1055,7 +1103,10 @@
         ],
         "principalFalseClosure": "Empirical support cannot prove the unsampled RC4 population law; H_RC4 must remain a theorem premise, and cached data must not trigger another exhaustive run.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 5,
+      "executionSummary": "56: whole-cookie failure <=2^-128 under explicit H_RC4, including rejection and exhaustion.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F12",
@@ -1144,7 +1195,10 @@
         ],
         "principalFalseClosure": "The protected SubgroupHost57 draft is not a reusable premise or allowed import. Exact arithmetic cannot establish an unproved concrete hash/tag distribution.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 6,
+      "executionSummary": "57: exact subgroup admission, all observation-derived residues and complete CRT readout.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F13",
@@ -1233,7 +1287,10 @@
         ],
         "principalFalseClosure": "Expected kangaroo work does not bound the implemented deterministic walk, and the fallback must actually execute and be charged.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 7,
+      "executionSummary": "58: both interval-log routes, verified kangaroo results and complete BSGS fallback.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F14",
@@ -1349,7 +1406,10 @@
         ],
         "principalFalseClosure": "An auxiliary algebraic lemma or checked known order cannot stand in for either original-input point-counting algorithm. Correctness closes here; supported complexity closes again at F23.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 8,
+      "executionSummary": "59: Schoof AND SEA return the original curve cardinality through computed admissions and retries.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F15",
@@ -1442,7 +1502,10 @@
         ],
         "principalFalseClosure": "A guessed sign, discarded true branch, assumed order or omitted infinity case invalidates full recovery.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 9,
+      "executionSummary": "60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F16",
@@ -1533,7 +1596,10 @@
         ],
         "principalFalseClosure": "The literal replacement-prime certificates establish those primes only; they do not prove arbitrary prime-search completion.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 10,
+      "executionSummary": "61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.",
+      "estimateClass": "composition + generation audit"
     },
     {
       "id": "F17",
@@ -1643,7 +1709,10 @@
         ],
         "principalFalseClosure": "LLL approximation and lattice membership do not by themselves imply the target is exposed by the client. This is a named high-risk mathematical repair, not routine Lean transcription.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 11,
+      "executionSummary": "62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability.",
+      "estimateClass": "route discovery + composition"
     },
     {
       "id": "F18",
@@ -1747,7 +1816,10 @@
         ],
         "principalFalseClosure": "A probabilistic splitter prefix, one successful factor certificate or a unique-root premise without its chosen-input proof cannot close the entire pipeline.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 12,
+      "executionSummary": "63: complete manual field factorization, all root candidates and verified GHASH reconstruction.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F19",
@@ -1842,7 +1914,10 @@
         ],
         "principalFalseClosure": "A fixture, assumed identity minor, merely existing nullspace vector or successful final probe cannot replace computed rank progress and complete return.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 13,
+      "executionSummary": "64: computed binary matrices and complete adaptive rank controller with full counted work.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F20",
@@ -1937,7 +2012,10 @@
         ],
         "principalFalseClosure": "Zero-leading-word fixtures and a solved supplied matrix cannot substitute for arbitrary supported length words and the computed all-word system.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 14,
+      "executionSummary": "65: all-word affine length edits, inconsistency handling and complete 64 fallback.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F21",
@@ -2034,7 +2112,10 @@
         ],
         "principalFalseClosure": "Do not conflate the official oracle with the historical bug or reuse an unconditional pair count as a conditional adaptive guarantee.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 15,
+      "executionSummary": "66: official operation faults and historical signed carry faults, full adaptive law and readout.",
+      "estimateClass": "conditional-law audit + composition"
     },
     {
       "id": "F22",
@@ -2105,7 +2186,10 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "A scope spreadsheet cannot prove a missing theorem or upgrade a conditional result to an unconditional one.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 16,
+      "executionSummary": "All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled.",
+      "estimateClass": "evidence reconciliation"
     },
     {
       "id": "F23",
@@ -2245,7 +2329,10 @@
         ],
         "principalFalseClosure": "Field-operation, bit-work, input-height and expected-work models are different claims; a proof for one cannot be relabelled as another.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 17,
+      "executionSummary": "Both curve-counter complexity results and A6e.2; deduplicated measured final-build forecast.",
+      "estimateClass": "conditional reuse/composition"
     },
     {
       "id": "F24",
@@ -2332,7 +2419,10 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "Overlapping receipt counts and a registered schedule do not establish a freshly compiled declaration or a new checked publication count.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 18,
+      "executionSummary": "Exact release source/name union, complete import graph and serial build registration.",
+      "estimateClass": "release engineering"
     },
     {
       "id": "F25",
@@ -2422,7 +2512,10 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "A clean source scan does not prove a concealed population or extraction premise. The signature audit must inspect what the final theorem actually assumes.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 19,
+      "executionSummary": "Reproducible Git/checkout bytes, complete premise/axiom audit and frozen preflight.",
+      "estimateClass": "release engineering"
     },
     {
       "id": "F26",
@@ -2507,7 +2600,10 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "Earlier component receipts and cached oleans cannot substitute for this fresh combined source gate.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 20,
+      "executionSummary": "Fresh full source build and every exact-name/standard-axiom query; publish only after success.",
+      "estimateClass": "release engineering + build wait"
     },
     {
       "id": "F27",
@@ -2593,7 +2689,10 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "A matching top-level filename is not a matching full arithmetic source/checker closure.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 21,
+      "executionSummary": "Reproducible mathematics release with matching isolated manual/reference arithmetic evidence.",
+      "estimateClass": "release engineering"
     },
     {
       "id": "F28",
@@ -2679,14 +2778,17 @@
         "exactReuseAnchorNames": [],
         "principalFalseClosure": "Ledger agreement is not a license to mark the larger goal complete while delegated requirements remain.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
-      }
+      },
+      "executionOrdinal": 22,
+      "executionSummary": "Every ledger reconciled; complete mathematics disposition and exact separate native handoff.",
+      "estimateClass": "release reconciliation"
     }
   ],
   "provisionalFocusedHours": [
     19.75,
     55.5
   ],
-  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure.",
+  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job.",
   "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
   "executionBatches": [
     {
@@ -2750,5 +2852,53 @@
     "Close the round only when its full receipt, domains, whole failure allocation and ordered ledger update pass; then continue directly into the next round. A chat turn, compiler wait or context boundary is not a round.",
     "If a required statement is false or lacks a proved route, retain the counterexample or exact missing premise, replace the vague task with a bounded repair at the same frontier, and reforecast its remaining work. Do not invent a probability law, assume convergence or promise a deadline for unknown mathematics."
   ],
-  "progressReportContract": "After each complete round report: round and accepted rows; exact receipt/commit; deterministic or conditional whole-failure result and finite work; measured build time/peak; next full round; changed estimate and any precise new mathematical obligation. Partial saves retain the parent as pending."
+  "progressReportContract": "After each complete round report: round and accepted rows; exact receipt/commit; deterministic or conditional whole-failure result and finite work; measured build time/peak; next full round; changed estimate and any precise new mathematical obligation. Partial saves retain the parent as pending.",
+  "executionPolicy": {
+    "roundMeaning": "There are 22 remaining full-result acceptance rounds, numbered 1-22 below (stable IDs F07-F28). They cover all 20 remaining ordered challenge rows, required paper/bonus mathematics, probability/complexity joins and the final fresh release. The 67 pending theorem/release obligations are checkpoints inside those rounds, not 67 additional chat turns. A round ends at its accepted result, not at an elapsed time, one lemma or a context boundary.",
+    "economy": "Read the current round card and exact-hash accepted input endpoints first. Reuse proved theory and cached arithmetic evidence; compile only changed affected closures until the one final frozen full build. Use routine proof effort for mechanical composition and reserve sustained investigation for the registered route risks. Do not rescan thousands of unchanged declarations, repeat exhaustive experiments or re-prove libraries. Preserve accepted proof checkpoints and continue into the next work package without a routine approval pause.",
+    "resumeContract": "Each partial save records the current round/work-package ID, proved and still-missing quantified statements, exact source/receipt hashes, last terminal compiler status, next concrete action and estimate changes. Commit coherent checked work immediately. Resume that frontier without replaying completed theory; retain the whole parent as pending until its complete receipt passes."
+  },
+  "routeRiskRule": "These are mathematical obligations, not reasons to stop working or pass them to native-code verification. The 19.75-55.5-hour sum below is a conditional reuse/review allowance, not a forecast for solving an unknown theorem. Establish the stated route, record its premises and full computational cost, then reforecast before claiming completion. No silent new heuristic or vacuous successful-run premise closes a risk.",
+  "mathematicalRouteRisks": [
+    {
+      "id": "MR47",
+      "round": "F07",
+      "title": "Efficient complete interval-controller readout",
+      "status": "open",
+      "requirement": "Derive a finite useful recovery/work cap for an actual public-input controller on the admitted byte-width domain, including the no-result event. Uniform query separation is already proved; it does not bound interval fragmentation or the original adaptive controller convergence.",
+      "nextInvestigation": "Inspect the actual controller/refinement recurrence and prove a sufficient progress potential or choose a complete represented readout with justified operation/storage bounds. Test the intended statement against the retained reflection and long-gap families before formalization. Preserve the optimized route; do not assume that IID queries describe its adaptive choices.",
+      "exit": "A source-derived return/no-return theorem and full work bounds, joined to the actual sampler/dependence law; no exponential enumeration or numerical query count alone substitutes for the required route.",
+      "forecast": "Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time."
+    },
+    {
+      "id": "MR61",
+      "round": "F16",
+      "title": "Generated key-selection parameter completion",
+      "status": "audit required",
+      "requirement": "For every retained claim about generated/search parameters, distinguish a certificate for one input from a general finite search or <=2^-128 whole failure theorem. Include prime/order admission and all rejected candidates.",
+      "nextInvestigation": "Read both accepted variant endpoints and list whether each input is a public certified parameter or is actually produced by a claimed general search. Reuse the accepted generation result only if its quantified domain and exact event match.",
+      "exit": "Both variants have complete mathematical dispositions; any general parameter search has its own proved finite completion/failure budget rather than a supplied successful certificate.",
+      "forecast": "The 1-3-hour allowance covers reuse/audit. If a required general generation theorem is absent, state and reforecast that repair before accepting F16."
+    },
+    {
+      "id": "MR62",
+      "round": "F17",
+      "title": "LLL output extraction rather than short-vector existence",
+      "status": "open",
+      "requirement": "Prove the actual full-row/sentinel extraction succeeds on its promised input domain, then bound all wrong/no-output events under the displayed nonce/message/hash law. A reduced basis alone does not imply the target scalar is returned.",
+      "nextInvestigation": "Trace P34/P35 exact hypotheses into the computed lattice and actual reducer/readout. Use the retained disproof of the fixed-first-vector direction-gap claim to reject that route. Determine a sufficient proved extraction domain or a wider complete extraction algorithm before writing the whole probability join.",
+      "exit": "Actual observation-derived readout and final verification with extraction/separation established, full finite work and whole recovery failure <=2^-128 under explicit supported premises.",
+      "forecast": "The 2-5-hour allowance is conditional on reusing accepted extraction results. Any missing wider extraction theorem remains unestimated until its route is established."
+    },
+    {
+      "id": "MR66",
+      "round": "F21",
+      "title": "Adaptive fault-law composition",
+      "status": "audit required",
+      "requirement": "Relate reached operation/fault observations to the conditional law required by the complete hazard tree, with both signs, rejected proposals and every terminal failure counted. Marginal primitive-pair density does not imply an adaptive per-history hazard.",
+      "nextInvestigation": "Compose the accepted signed-prefix/source endpoints with the full-budget hazard result, checking its premise at every actual reached state. Keep the official operation-fault result and historical carry-fault extension distinct; record any still-conditional source-law premise by its quantified statement.",
+      "exit": "Both scoped results have source-derived full readout/work and complete <=2^-128 event coverage under the actual displayed conditional law, without replacing adaptive dependence by an IID assertion.",
+      "forecast": "The 1-3-hour allowance covers the accepted-endpoint audit/join. Any missing conditional-law theorem requires a separate stated repair and revised estimate."
+    }
+  ]
 }

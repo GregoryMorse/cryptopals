@@ -18,6 +18,11 @@ remaining challenge work into 22 ordered execution rounds inside these
 seven acceptance gates. Every challenge 55-66 has a dedicated round.
 Next substantive round: F07. Checked components retain their own receipts.
 
+Use the numbered [remaining-work board](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance)
+for the 22 full-result exits and its four explicit mathematical route-risk cards.
+The 67 pending theorem/release obligations are internal checkpoints, not extra rounds.
+A conditional reuse allowance is not a forecast for an unresolved theorem.
+
 ## Fixed operating rules
 
 1. Read the current contract and its existing input anchors. Check the live-process

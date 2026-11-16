@@ -1,6 +1,36 @@
 # Remaining work, in challenge order
 
-## Current: checked C2 quantitative mathematics; source/work bridge open - 2026-11-16
+## Current: complete remaining execution schedule - 2026-11-16
+
+The authoritative [round-by-round finish plan](MATHEMATICS_FINISH_ROUNDS.md)
+now numbers **22 full-result execution rounds**, with 67 pending theorem or
+release obligations, exact reuse anchors, domains, prerequisites, acceptance
+tests and planned evidence. These cover all remaining mathematical work:
+ordered challenges 47–66, every required paper subset and bonus, whole failure
+probabilities, supported complexity, errata and the final fresh verification.
+The seven parent gates/twenty units are the same work, not an additional queue.
+
+The current frontier is **execution 1 / F07 / R47-C2-SOURCE**. The four F07
+packages are actual controller/work, the remaining joint sampler law, complete
+failure-event composition and original RSA/byte input. The next rounds cover
+49–54; each challenge 55–66 then has its own full-result round. Commit each
+accepted result and continue; individual lemmas and waits do not end rounds.
+
+The [sampler dependency](PADDING47_SAMPLER_WORK.md) is now committed as
+`dcc80d4f`: 23 exact declarations, three fresh source/audit checks, standard
+axioms only. It proves the manual source, consumed-word bound and exact
+single-request accepted/exhausted count law. Multi-request/stopped-source
+composition and the whole sampler budget are still required. No new challenge
+row or full C2 task is accepted: **46 rows accepted, 20 remain**.
+
+Four explicit risk cards retain the real mathematical uncertainty: MR47
+convergence/work, MR61 general parameter generation, MR62 lattice extraction
+and MR66 adaptive fault-law composition. The 19.75–55.5-hour conditional
+reuse/review allowance is not an unconditional completion estimate. Establish
+and reforecast any missing route at its owning round before accepting it.
+The published combined baseline remains 8691. Native/protected work is untouched.
+
+## Historical: checked C2 quantitative mathematics; source/work bridge open - 2026-11-16
 
 [The quantitative checkpoint](PADDING47_QUANTITATIVE_WORK.md) adds 55 checked
 Lean declarations: complete finite next-source searches, wide-domain oracle

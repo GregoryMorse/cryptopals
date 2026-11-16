@@ -17,6 +17,24 @@ def render():
     lines.extend(f'{i}. {rule}' for i, rule in enumerate(data['rules'], 1))
     lines.extend(['', '## Estimate and critical path', '', data['estimate'], '',
                   data['criticalPath'], '', '**Measured current checkpoint:** ' + data['measuredCheckpoint'], '',
+                  '## Remaining work at a glance', '', data['executionPolicy']['roundMeaning'], '',
+                  '| Execution | Round | Required result | Estimate class |',
+                  '| ---: | --- | --- | --- |'])
+    for row in pending:
+        lines.append(f'| {row["executionOrdinal"]} | [{row["id"]}](#{row["id"].lower()}) | '
+                     + row['executionSummary'] + ' | ' + row['estimateClass'] + ' |')
+    lines.extend(['', '**Economical execution:** ' + data['executionPolicy']['economy'], '',
+                  '**Resume/commit contract:** ' + data['executionPolicy']['resumeContract'], '',
+                  '## Mathematical route risks requiring explicit resolution', '',
+                  data['routeRiskRule'], ''])
+    for risk in data['mathematicalRouteRisks']:
+        lines.extend(['### ' + risk['id'] + ': ' + risk['title'], '',
+                      '**Owner:** ' + risk['round'] + '. **State:** ' + risk['status'] + '.', '',
+                      '**Exact remaining requirement:** ' + risk['requirement'], '',
+                      '**Next investigation:** ' + risk['nextInvestigation'], '',
+                      '**Accepted exit:** ' + risk['exit'], '',
+                      '**Forecast:** ' + risk['forecast'], ''])
+    lines.extend([
                   '## Sustained execution batches', '', data['batchRule'], '',
                   '| Push | Consecutive rounds | Accepted exit |', '| --- | --- | --- |'])
     for batch in data['executionBatches']:
@@ -40,7 +58,10 @@ def render():
         lines.extend(f'{i}. **{row["id"]}.{i}:** {step}' for i, step in enumerate(row['actions'], 1))
         if row['status'] == 'pending':
             packet = row['executionPacket']
-            lines.extend(['', '**Work type:** ' + packet['workKind'] + '.', '',
+            lines.extend(['', '**Execution ordinal:** ' + str(row['executionOrdinal']) + ' of ' + str(len(pending)) + '.', '',
+                          '**Remaining result:** ' + row['executionSummary'], '',
+                          '**Estimate class:** ' + row['estimateClass'] + '.', '',
+                          '**Work type:** ' + packet['workKind'] + '.', '',
                           '**Input domain:** ' + packet['domain'], '',
                           '**First concrete action:** ' + packet['firstAction'], '',
                           '**Numbered theorem/check obligations:**', ''])
@@ -62,6 +83,11 @@ def render():
             lines.extend(['', '**Remaining C2 tasks, executed in order:**', ''])
             lines.extend('- **' + task['id'] + ' (' + task['status'] + '):** ' + task['statement']
                          for task in row['remainingC2Tasks'])
+        if row.get('internalWorkOrder'):
+            lines.extend(['', '**Concrete remaining work order within this round:**', ''])
+            for step in row['internalWorkOrder']:
+                lines.append(str(step['order']) + '. **' + step['id'] + ':** ' + step['deliverable']
+                             + ' **Exit:** ' + step['exit'])
         if row['status'] == 'pending':
             low, high = row['planningFocusedHours']
             lines.extend(['', f'**Working budget:** {low:g}–{high:g} focused hours, conditional on accepted theory reuse. Build waiting is separate.', '',

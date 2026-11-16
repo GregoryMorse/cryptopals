@@ -1,7 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after complete C1 acceptance and the checked C2 quantitative
-search/separation/count checkpoint.
+Updated 2026-11-16 after the checked bounded-sampler source/count checkpoint
+and reconciliation of the complete remaining execution schedule.
 
 **Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
@@ -14,6 +14,22 @@ The finish schedule now gives every pending round an execution packet:
 accepted paper-bundle IDs, exact reuse declarations and specific rejection
 checks. These subdivide the existing 22 substantive rounds; individual
 obligations, chat turns and compiler waits do not add completion rounds.
+
+**Use execution ordinals 1–22 in the [finish schedule](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance).**
+The seven parent gates and twenty work units below are bookkeeping for those
+same rounds. They are not extra rounds to execute. Each round card identifies
+the admitted input domain, exact accepted reuse anchors, numbered statements,
+first action, full-result exit, planned receipt and false-closure checks.
+Execute the five sustained pushes in order, completing and committing each
+round rather than returning after isolated lemmas.
+
+The route-risk register names **MR47** (efficient controller convergence),
+**MR61** (general parameter generation), **MR62** (actual lattice extraction)
+and **MR66** (adaptive fault-law composition). The existing 19.75–55.5-hour
+sum is a conditional reuse/review allowance. It is not an unconditional
+completion estimate for unresolved mathematics. Establish and price any
+missing route at its current round before acceptance; no required theorem
+may be hidden in a delegated implementation handoff.
 
 [Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
 fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
@@ -60,7 +76,16 @@ interval refinement may fragment exponentially; count certificates alone
 are insufficient for an operational fallback. The remaining source/work
 bridge is explicit and unestimated until its algorithmic route is established.
 
-## Finish campaign: seven ordered rounds
+The [bounded-sampler checkpoint](PADDING47_SAMPLER_WORK.md), committed in
+`dcc80d4f`, adds 23 checked declarations in three fresh source/audit checks.
+It proves the manual first-acceptance source, exact consumed-word bounds,
+equal single-request output counts and the complete exhaustion/success
+partition. The joint multi-request and stopped-source law remains open.
+This is accepted dependency evidence; F07-T3 and all three C2 tasks remain
+pending. Continue with the four explicit F07 work packages in the finish
+schedule: SOURCE, remaining SAMPLER, JOIN, then C3 RSA/bytes.
+
+## Parent acceptance register: seven gates
 
 This is the complete remaining mathematical lane: **two mathematical
 acceptance rounds, followed by five verification/release rounds**. Each row

@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "6e85f02fb1757b046b394287fb7cc61ad9575ccda9f718528cbeeec786937d26",
+  "planSha256": "0468e7c16f951fbed6a80fe7d039c8f60e1238c3e778863c1097199996537782",
   "completedRounds": [
     "R0",
     "R1",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2-SOURCE: reuse the checked 55-name quantitative checkpoint to prove an actual bounded controller/readout with justified time/space work. Random global multiplier interval fragmentation is not certified. Then prove C2-SAMPLER accepted conditional uniformity and C2-JOIN whole source-event <=2^-128 composition; C3 follows. Start further proofs in new isolated work/development directories.",
+  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2-SOURCE: execute ordinal 1 in docs/MATHEMATICS_FINISH_ROUNDS.md. Establish MR47 actual efficient controller convergence/readout and full work. Reuse the checked C1, 55-name quantitative and 23-name sampler checkpoints. Then finish joint/stopped source sampling, C2-JOIN whole <=2^-128 events and C3 original RSA/bytes. Use new isolated proof/evidence archives; no accepted checkpoint is to be rewritten.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,12 +1457,12 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2 remains the first open parent. C1 is checked; C2 now has 55 checked finite-search/identifiability/separation/count declarations in 46ff1a43. C2-SOURCE, C2-SAMPLER and C2-JOIN remain pending. Numerical all-rival and rejection-count allocations are not an accepted efficient fallback or whole failure theorem. First 46 rows unchanged; 67 pending obligations in 22 rounds; conditional allowance remains 19.75-55.5 plus builds and explicit unestimated source/work bridge.",
+  "planRevision": "R10.4e.2 remains the first open parent. The complete remaining mathematics is registered as 22 full-result execution rounds, 67 pending obligations, 20 remaining challenge rows and four explicit route-risk cards. The 23-name single-request sampler dependency is checked and committed in dcc80d4f; C2-SOURCE/SAMPLER/JOIN and C3 remain pending. The 19.75-55.5-hour allowance is conditional reuse/review work; unknown convergence/extraction routes have no unconditional completion forecast. No whole challenge or new combined count is accepted.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 63,
-  "thisGoalTurnNewModules": 0,
+  "thisGoalTurnNewEndpoints": 23,
+  "thisGoalTurnNewModules": 2,
   "freshRoundAxiomEndpoints": 711,
   "r9CountingAuditReceipts": [
     "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "dd22e5a0b6395c43c247acb4c4bf841b61f3b5cff4013875204c52a396f26ccb",
+  "executionContractsSha256": "f3f4db74ebe1b296186dc4926d525da69590ae24e3a7cbc65b28b145dc8e28c8",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -37668,19 +37668,14 @@
   },
   "currentPaddingBandProgressReceipt": "docs/benchmarks/padding-band-progress-math-proofs.json",
   "currentPaddingControllerLastSourceCheck": {
-    "module": "AuditPaddingSearchCompletion",
+    "module": "AuditPaddingSourceController",
     "exitCode": 0,
-    "compilerSeconds": 6.77,
+    "compilerSeconds": 1.616,
     "memoryCapMiB": 2048,
-    "sourceSha256": "cb9d6a710b19c4055108a1cc27f7ea58e4b1b8740e74c32e852b0d1d9c74dc30",
+    "sourceSha256": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditPaddingSearchCompletion.lean": "cb9d6a710b19c4055108a1cc27f7ea58e4b1b8740e74c32e852b0d1d9c74dc30",
-      "lean/PaddingUniformBudget.lean": "4f3ffa9f9bd6af8836447ea0aceb52e358e8b350d4e64db33849b2f77f496bd8",
-      "lean/PaddingSeparationCount.lean": "83461b4c123f5fa1ad0228e32b89150d04063572030406af5ea9d28b92161a21",
-      "lean/PaddingSearchBoundary.lean": "b4d5fc15b680df0281807d37fa79ef31104c5db83acde444b128012cb89d7373",
-      "lean/PaddingSingleCompletion.lean": "b315967fb2e6f1c3eb9d2072b300595abb8b0b1b65e410a649871c7ed84f92f8",
-      "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+      "lean/AuditPaddingSourceController.lean": "5125998909ce903591593f9499bfe51970eb3dd7f7708cbb7be32511b318ebd6",
       "lean/PaddingSourceController.lean": "73e300456b341a8c63dd190add8fa7cd6cf45fc42d7ea71903be2dbda47124c8",
       "lean/PaddingSourceSingle.lean": "b8a998dab29b4024887ea1f601f98bbc5221f0596763d76d4a06717435d153ca",
       "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
@@ -37698,30 +37693,10 @@
       "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
       "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
       "lean/IntegerRoots.lean": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
-      "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
-      "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
-      "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
-      "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+      "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795"
     },
     "importGraph": {
-      "AuditPaddingSearchCompletion": [
-        "PaddingUniformBudget"
-      ],
-      "PaddingUniformBudget": [
-        "PaddingSeparationCount",
-        "CollisionUniformCounting",
-        "Mathlib.Algebra.BigOperators.Ring.Finset"
-      ],
-      "PaddingSeparationCount": [
-        "PaddingSearchBoundary"
-      ],
-      "PaddingSearchBoundary": [
-        "PaddingSingleCompletion"
-      ],
-      "PaddingSingleCompletion": [
-        "PaddingAcceptedMilestone"
-      ],
-      "PaddingAcceptedMilestone": [
+      "AuditPaddingSourceController": [
         "PaddingSourceController"
       ],
       "PaddingSourceController": [
@@ -37782,24 +37757,6 @@
       ],
       "PaddingOracleSearchGap": [
         "PaddingOracleHostRefine"
-      ],
-      "CollisionUniformCounting": [
-        "CollisionProbabilityBudget",
-        "Mathlib.Data.Finset.Prod"
-      ],
-      "CollisionProbabilityBudget": [
-        "CollisionSearchProbability"
-      ],
-      "CollisionSearchProbability": [
-        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
-        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
-        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
-        "Mathlib.Algebra.Order.Ring.Pow",
-        "Mathlib.Data.Fintype.Card",
-        "Mathlib.Data.Fintype.BigOperators",
-        "Mathlib.Data.Fintype.Pi",
-        "Mathlib.Data.Nat.Size",
-        "Mathlib.Data.Rat.Cast.Order"
       ]
     },
     "importedArtifactSha256": {
@@ -37820,29 +37777,21 @@
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceScan.olean": "50a68af14d3290e9c14071b28ed9c95c78b6436601db88a4160f1646e16bef7b",
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSeek.olean": "5beea7e8e1b1b0c6ee6dcc89c10b4140b7190d792af8521c1ee166eae0cce2cf",
       "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceSingle.olean": "6c0359dd84ea559ca2de82297d42720b40c95f3f274ef84e8109606faf1cda9c",
-      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3",
-      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingAcceptedMilestone.olean": "41fb896a803df30a5a43987d55e7bfcca5da21edc968695cd6b617efbb537768",
-      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSingleCompletion.olean": "7cc3a4fc4576e016e6b2e95974ced79fccfa7c8ecb445ad737bcaf4e80af9f92",
-      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSearchBoundary.olean": "9b34d3d9c962875767a62528b29f1b222aedc99442bcd9a58683190856824565",
-      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingSeparationCount.olean": "6b0261b02a3310623cf365f4794a90116a3a322c852d0047b4e938a44baadb0c",
-      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
-      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
-      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
-      "outputs/research/mathematics/padding-completion-source/artifacts/PaddingUniformBudget.olean": "20b9cdb22176749b6824c1c8eb7f21c7977032b6350fa60b30c56d3181a500b0"
+      "outputs/research/mathematics/padding-controller-source/artifacts/PaddingSourceController.olean": "592d89aa6380654b1042ed213207ad4229c619ffa2e8550e9fea47ee57aba2b3"
     },
-    "setupSha256": "5c8b748cbe2e0a142776c71bb1e4ed6a6c1fa300ef47c1d15788a9811429b582",
-    "diagnosticLines": 69,
+    "setupSha256": "8a18f279f6848f6b385dc1eaefd21a263aa2e83f1cd66499c4e3d2fa0ed653d2",
+    "diagnosticLines": 59,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSearchCompletion.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingSourceController.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\AuditPaddingSearchCompletion.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\AuditPaddingSourceController.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-completion-source\\artifacts\\AuditPaddingSearchCompletion.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-controller-source\\artifacts\\AuditPaddingSourceController.olean"
     ]
   },
   "currentPaddingSearchPrimitiveComponent": {
@@ -37884,5 +37833,98 @@
     "completeR47C2": false,
     "completeChallenge47": false,
     "completeChallenge48": false
+  },
+  "currentPaddingBoundedSamplerComponent": {
+    "receipt": "docs/benchmarks/padding-bounded-sampler-math-proofs.json",
+    "acceptedPartialSamplerMathematicsOnly": true,
+    "checkedExactNames": 23,
+    "newProofDeclarations": 23,
+    "sourceUnion": 307,
+    "checkpointCommit": "dcc80d4f",
+    "completeManualBoundedSampler": true,
+    "exactSingleRequestUniformCountLaw": true,
+    "independentMultiRequestLawProved": false,
+    "completeR47C2Sampler": false,
+    "completeR47C2": false,
+    "completeChallenge47": false,
+    "completeChallenge48": false
+  },
+  "currentPaddingSamplerLastSourceCheck": {
+    "module": "AuditPaddingBoundedSampler",
+    "exitCode": 0,
+    "compilerSeconds": 18.264,
+    "memoryCapMiB": 2048,
+    "sourceSha256": "88953f721d80da83b971108afda86aae9a15c1a73fb21d2d1be382099e613655",
+    "sourceStableDuringCompilation": true,
+    "projectDependencySha256": {
+      "lean/AuditPaddingBoundedSampler.lean": "88953f721d80da83b971108afda86aae9a15c1a73fb21d2d1be382099e613655",
+      "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+      "lean/UniformBelowCounting.lean": "c7be94f0aeedd4c27e4cd1d2d5ad51ecbbe0c85d3626c7294c1ce42adc0185a7",
+      "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+      "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+      "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+      "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
+    },
+    "importGraph": {
+      "AuditPaddingBoundedSampler": [
+        "UniformBelowSource",
+        "UniformBelowCounting"
+      ],
+      "UniformBelowSource": [
+        "Std"
+      ],
+      "UniformBelowCounting": [
+        "UniformBelowSource",
+        "Rsa39FirstPrimeLaw",
+        "CollisionUniformCounting",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "Rsa39FirstPrimeLaw": [
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.List.OfFn",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+      ],
+      "CollisionUniformCounting": [
+        "CollisionProbabilityBudget",
+        "Mathlib.Data.Finset.Prod"
+      ],
+      "CollisionProbabilityBudget": [
+        "CollisionSearchProbability"
+      ],
+      "CollisionSearchProbability": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Algebra.Order.Ring.Pow",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Nat.Size",
+        "Mathlib.Data.Rat.Cast.Order"
+      ]
+    },
+    "importedArtifactSha256": {
+      "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+      "outputs/research/mathematics/rsa39-entry-source/artifacts/Rsa39FirstPrimeLaw.olean": "73cf86c84e93a7fa7459be5db477793fe980dd7487bc4ff9c521266ad4f79fe1",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+      "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555"
+    },
+    "setupSha256": "aa131f2f93befda8dbe6d0158889d80ffd7191a84269851a5d1f6727edb8bae9",
+    "diagnosticLines": 23,
+    "command": [
+      "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+      "-M",
+      "2048",
+      "-D",
+      "exponentiation.threshold=2048",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditPaddingBoundedSampler.lean",
+      "--setup",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\AuditPaddingBoundedSampler.setup.json",
+      "-o",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\padding-sampler-source\\artifacts\\AuditPaddingBoundedSampler.olean"
+    ]
   }
 }

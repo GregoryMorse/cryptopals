@@ -23,6 +23,19 @@ def check():
     assert [r['id'] for r in rows] == [f'F{i:02}' for i in range(29)]
     pending = [r for r in rows if r['status'] == 'pending']
     assert data['nextRound'] == pending[0]['id'] and data['remainingExecutionRounds'] == len(pending)
+    assert [r['executionOrdinal'] for r in pending] == list(range(1, len(pending) + 1))
+    assert all(len(r['executionSummary']) >= 70 and len(r['estimateClass']) >= 15 for r in pending)
+    policy = data['executionPolicy']
+    assert set(policy) == {'roundMeaning', 'economy', 'resumeContract'}
+    assert all(len(value) >= 200 for value in policy.values())
+    risks = data['mathematicalRouteRisks']
+    assert [(r['id'], r['round']) for r in risks] == [
+        ('MR47', 'F07'), ('MR61', 'F16'), ('MR62', 'F17'), ('MR66', 'F21')]
+    assert len(data['routeRiskRule']) >= 200
+    for risk in risks:
+        assert risk['round'] in {r['id'] for r in pending}
+        assert risk['status'] in ['open', 'audit required']
+        assert all(len(risk[field]) >= 120 for field in ['requirement', 'nextInvestigation', 'exit', 'forecast'])
     assert [value for batch in data['executionBatches'] for value in batch['rounds']] == [r['id'] for r in pending]
     totals = [sum(Decimal(str(r['planningFocusedHours'][i])) for r in pending) for i in range(2)]
     assert totals == list(map(lambda v: Decimal(str(v)), data['provisionalFocusedHours']))
@@ -105,6 +118,13 @@ def check():
                 assert component['exactSamplerExhaustion129BitCountBound']
                 assert not component['wholeAlgorithm128BitFailureBoundProved']
                 assert not component['operationalFallbackImplementedOrCertified']
+            elif partial['acceptanceField'] == 'acceptedPartialSamplerMathematicsOnly':
+                assert component['completeManualBoundedSampler']
+                assert component['exactSingleRequestUniformCountLaw']
+                assert component['exactSingleRequestExhaustionCount'] and component['exactConsumedWordBound']
+                assert not component['independentMultiRequestLawProved']
+                assert not component['stoppedSharedStreamLawJoined'] and not component['completeR47C2Sampler']
+                assert not component['completeR47C2'] and not component['wholeAlgorithm128BitFailureBoundProved']
             else:
                 assert partial['acceptanceField'] == 'completeR47C1' and component['completeR47C1']
                 assert not component['completeR47C2'] and not component['completeR47C3']
@@ -127,6 +147,15 @@ def check():
             repair = next(item for item in contracts['workUnits'][0]['requiredMathematicalRepairs']
                           if item['id'] == 'R47-controller-completion')
             assert repair['rounds'][0]['mathematicalPackages'][1]['remainingMathematicalTasks'] == tasks
+            steps = row['internalWorkOrder']
+            assert [step['order'] for step in steps] == [1, 2, 3, 4]
+            assert [step['id'] for step in steps] == [task['id'] for task in tasks] + ['R47-C3']
+            assert all(len(step['deliverable']) >= 130 and len(step['exit']) >= 100 for step in steps)
+            pinned = repair['rounds'][0]['mathematicalPackages'][1]['acceptedSamplerPartialCheckpoint']
+            assert pinned['receipt'] in data['reusedEvidenceSha256']
+            assert data['reusedEvidenceSha256'][pinned['receipt']] == pinned['receiptSha256']
+            assert pinned['acceptanceField'] == 'acceptedPartialSamplerMathematicsOnly'
+            assert not pinned['wholeSamplerAccepted'] and not pinned['wholeC2Accepted']
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
     assert len(pending_obligations) == len(set(pending_obligations))

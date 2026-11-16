@@ -6,7 +6,7 @@ This is the full remaining mathematics lane, including end-to-end manual mathema
 
 The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round. Of the 69 detailed obligations, F07-T1 and F07-T2 are checked by the full C1 receipt; 67 remain pending. R47-C2 and R47-C3 remain at the ordered frontier.
 
-Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted.
+Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted.
 
 ## Execution and completion rules
 
@@ -21,11 +21,96 @@ Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/
 
 ## Estimate and critical path
 
-Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved. The C2 separation/count law is now proved. Its practical source/readout bridge remains required and unestimated until the algorithmic route and its work are established; query counts alone do not price interval fragmentation.
+Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved. The C2 separation/count law is now proved. Its practical source/readout bridge remains required and unestimated until the algorithmic route and its work are established; query counts alone do not price interval fragmentation. There is no defensible unconditional completion-time estimate while MR47/MR62 routes remain unresolved. MR61/MR66 are premise/composition audits that may also expose new work; their explicit risk cards require a revised forecast if that happens.
 
 F07 now discharges R47-C2 actual convergence/whole-exhaustion mathematics and C3 original-input composition for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.
 
-**Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure.
+**Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job.
+
+## Remaining work at a glance
+
+There are 22 remaining full-result acceptance rounds, numbered 1-22 below (stable IDs F07-F28). They cover all 20 remaining ordered challenge rows, required paper/bonus mathematics, probability/complexity joins and the final fresh release. The 67 pending theorem/release obligations are checkpoints inside those rounds, not 67 additional chat turns. A round ends at its accepted result, not at an elapsed time, one lemma or a context boundary.
+
+| Execution | Round | Required result | Estimate class |
+| ---: | --- | --- | --- |
+| 1 | [F07](#f07) | 47-48: efficient controller convergence, complete bounded sampling, full failure join, RSA/byte composition. | route discovery + composition |
+| 2 | [F08](#f08) | 49-51: complete MAC-message equations and compression readout on its explicit signal domain. | conditional reuse/composition |
+| 3 | [F09](#f09) | 52-54: full collision, expansion, bridge and diamond constructors; all lengths, retries and work. | conditional reuse/composition |
+| 4 | [F10](#f10) | 55: corrected Wang/Naito modifier to distinct complete MD4 messages and full completion/work. | conditional reuse/composition |
+| 5 | [F11](#f11) | 56: whole-cookie failure <=2^-128 under explicit H_RC4, including rejection and exhaustion. | conditional reuse/composition |
+| 6 | [F12](#f12) | 57: exact subgroup admission, all observation-derived residues and complete CRT readout. | conditional reuse/composition |
+| 7 | [F13](#f13) | 58: both interval-log routes, verified kangaroo results and complete BSGS fallback. | conditional reuse/composition |
+| 8 | [F14](#f14) | 59: Schoof AND SEA return the original curve cardinality through computed admissions and retries. | conditional reuse/composition |
+| 9 | [F15](#f15) | 60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout. | conditional reuse/composition |
+| 10 | [F16](#f16) | 61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee. | composition + generation audit |
+| 11 | [F17](#f17) | 62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability. | route discovery + composition |
+| 12 | [F18](#f18) | 63: complete manual field factorization, all root candidates and verified GHASH reconstruction. | conditional reuse/composition |
+| 13 | [F19](#f19) | 64: computed binary matrices and complete adaptive rank controller with full counted work. | conditional reuse/composition |
+| 14 | [F20](#f20) | 65: all-word affine length edits, inconsistency handling and complete 64 fallback. | conditional reuse/composition |
+| 15 | [F21](#f21) | 66: official operation faults and historical signed carry faults, full adaptive law and readout. | conditional-law audit + composition |
+| 16 | [F22](#f22) | All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled. | evidence reconciliation |
+| 17 | [F23](#f23) | Both curve-counter complexity results and A6e.2; deduplicated measured final-build forecast. | conditional reuse/composition |
+| 18 | [F24](#f24) | Exact release source/name union, complete import graph and serial build registration. | release engineering |
+| 19 | [F25](#f25) | Reproducible Git/checkout bytes, complete premise/axiom audit and frozen preflight. | release engineering |
+| 20 | [F26](#f26) | Fresh full source build and every exact-name/standard-axiom query; publish only after success. | release engineering + build wait |
+| 21 | [F27](#f27) | Reproducible mathematics release with matching isolated manual/reference arithmetic evidence. | release engineering |
+| 22 | [F28](#f28) | Every ledger reconciled; complete mathematics disposition and exact separate native handoff. | release reconciliation |
+
+**Economical execution:** Read the current round card and exact-hash accepted input endpoints first. Reuse proved theory and cached arithmetic evidence; compile only changed affected closures until the one final frozen full build. Use routine proof effort for mechanical composition and reserve sustained investigation for the registered route risks. Do not rescan thousands of unchanged declarations, repeat exhaustive experiments or re-prove libraries. Preserve accepted proof checkpoints and continue into the next work package without a routine approval pause.
+
+**Resume/commit contract:** Each partial save records the current round/work-package ID, proved and still-missing quantified statements, exact source/receipt hashes, last terminal compiler status, next concrete action and estimate changes. Commit coherent checked work immediately. Resume that frontier without replaying completed theory; retain the whole parent as pending until its complete receipt passes.
+
+## Mathematical route risks requiring explicit resolution
+
+These are mathematical obligations, not reasons to stop working or pass them to native-code verification. The 19.75-55.5-hour sum below is a conditional reuse/review allowance, not a forecast for solving an unknown theorem. Establish the stated route, record its premises and full computational cost, then reforecast before claiming completion. No silent new heuristic or vacuous successful-run premise closes a risk.
+
+### MR47: Efficient complete interval-controller readout
+
+**Owner:** F07. **State:** open.
+
+**Exact remaining requirement:** Derive a finite useful recovery/work cap for an actual public-input controller on the admitted byte-width domain, including the no-result event. Uniform query separation is already proved; it does not bound interval fragmentation or the original adaptive controller convergence.
+
+**Next investigation:** Inspect the actual controller/refinement recurrence and prove a sufficient progress potential or choose a complete represented readout with justified operation/storage bounds. Test the intended statement against the retained reflection and long-gap families before formalization. Preserve the optimized route; do not assume that IID queries describe its adaptive choices.
+
+**Accepted exit:** A source-derived return/no-return theorem and full work bounds, joined to the actual sampler/dependence law; no exponential enumeration or numerical query count alone substitutes for the required route.
+
+**Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
+
+### MR61: Generated key-selection parameter completion
+
+**Owner:** F16. **State:** audit required.
+
+**Exact remaining requirement:** For every retained claim about generated/search parameters, distinguish a certificate for one input from a general finite search or <=2^-128 whole failure theorem. Include prime/order admission and all rejected candidates.
+
+**Next investigation:** Read both accepted variant endpoints and list whether each input is a public certified parameter or is actually produced by a claimed general search. Reuse the accepted generation result only if its quantified domain and exact event match.
+
+**Accepted exit:** Both variants have complete mathematical dispositions; any general parameter search has its own proved finite completion/failure budget rather than a supplied successful certificate.
+
+**Forecast:** The 1-3-hour allowance covers reuse/audit. If a required general generation theorem is absent, state and reforecast that repair before accepting F16.
+
+### MR62: LLL output extraction rather than short-vector existence
+
+**Owner:** F17. **State:** open.
+
+**Exact remaining requirement:** Prove the actual full-row/sentinel extraction succeeds on its promised input domain, then bound all wrong/no-output events under the displayed nonce/message/hash law. A reduced basis alone does not imply the target scalar is returned.
+
+**Next investigation:** Trace P34/P35 exact hypotheses into the computed lattice and actual reducer/readout. Use the retained disproof of the fixed-first-vector direction-gap claim to reject that route. Determine a sufficient proved extraction domain or a wider complete extraction algorithm before writing the whole probability join.
+
+**Accepted exit:** Actual observation-derived readout and final verification with extraction/separation established, full finite work and whole recovery failure <=2^-128 under explicit supported premises.
+
+**Forecast:** The 2-5-hour allowance is conditional on reusing accepted extraction results. Any missing wider extraction theorem remains unestimated until its route is established.
+
+### MR66: Adaptive fault-law composition
+
+**Owner:** F21. **State:** audit required.
+
+**Exact remaining requirement:** Relate reached operation/fault observations to the conditional law required by the complete hazard tree, with both signs, rejected proposals and every terminal failure counted. Marginal primitive-pair density does not imply an adaptive per-history hazard.
+
+**Next investigation:** Compose the accepted signed-prefix/source endpoints with the full-budget hazard result, checking its premise at every actual reached state. Keep the official operation-fault result and historical carry-fault extension distinct; record any still-conditional source-law premise by its quantified statement.
+
+**Accepted exit:** Both scoped results have source-derived full readout/work and complete <=2^-128 event coverage under the actual displayed conditional law, without replacing adaptive dependence by an IID assertion.
+
+**Forecast:** The 1-3-hour allowance covers the accepted-endpoint audit/join. Any missing conditional-law theorem requires a separate stated repair and revised estimate.
 
 ## Sustained execution batches
 
@@ -298,7 +383,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.
 
-**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`, `docs/benchmarks/challenge-prefix-46-46.json`, `docs/benchmarks/challenge-set6-parity-entry-math-proofs.json`, `docs/benchmarks/padding-domain-boundary-math-proofs.json`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/benchmarks/padding-band-progress-math-proofs.json`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`, `docs/benchmarks/padding-search-completion-math-proofs.json`, `docs/PADDING47_QUANTITATIVE_WORK.md`.
+**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`, `docs/benchmarks/challenge-prefix-46-46.json`, `docs/benchmarks/challenge-set6-parity-entry-math-proofs.json`, `docs/benchmarks/padding-domain-boundary-math-proofs.json`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/benchmarks/padding-band-progress-math-proofs.json`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`, `docs/benchmarks/padding-search-completion-math-proofs.json`, `docs/PADDING47_QUANTITATIVE_WORK.md`, `docs/benchmarks/padding-bounded-sampler-math-proofs.json`, `docs/PADDING47_SAMPLER_WORK.md`.
 
 **Numbered checkpoints:**
 
@@ -306,6 +391,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F07.2:** R47-C1 is checked: reuse its complete public-input source controller, generated SourceExecution, exact pending/initial query accounting, safe geometry and no-result/exhaustion equivalence. Do not repeat its proof or claim C2/C3 completion.
 3. **F07.3:** Execute R47-C2-SOURCE, SAMPLER and JOIN: reuse the checked finite-search, exact 3/4 overlap, uniform separation and 129-bit count allocations. Prove the actual bounded controller/readout, accepted sampler law and complete event/cost composition; no numerical count certificate alone accepts a practical fallback or the native two-million-query cap.
 4. **F07.4:** Execute R47-C3: compose original RSA input, initial/final blinding and byte framing; accept 47 then 48 only after the complete failure gate passes, then accept and commit the unchanged 41-46 rows joined with 47-48.
+
+**Execution ordinal:** 1 of 22.
+
+**Remaining result:** 47-48: efficient controller convergence, complete bounded sampling, full failure join, RSA/byte composition.
+
+**Estimate class:** route discovery + composition.
 
 **Work type:** mathematical repair.
 
@@ -335,12 +426,20 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-search-primitives-math-proofs.json` (17 exact names; `completePaddingSearchPrimitives`).
 - `docs/benchmarks/padding-controller47-entry-math-proofs.json` (57 exact names; `completeR47C1`).
 - `docs/benchmarks/padding-search-completion-math-proofs.json` (55 exact names; `acceptedPartialC2MathematicsOnly`).
+- `docs/benchmarks/padding-bounded-sampler-math-proofs.json` (23 exact names; `acceptedPartialSamplerMathematicsOnly`).
 
 **Remaining C2 tasks, executed in order:**
 
 - **R47-C2-SOURCE (pending):** Prove the actual bounded controller/readout and full time/space bound on the chosen configuration. The checked uniform separation count does not justify explicit random-multiplier interval refinement, which can fragment exponentially. Preserve the optimized route; no exponential candidate enumeration or supplied successful trace may close this source/work bridge.
 - **R47-C2-SAMPLER (pending):** Prove the bounded manual first-acceptance sampler has the exact accepted conditional uniform law and independent finite source-block composition. Include all rejected words, sampler exhaustion and consumed-word bounds, using the checked 129-bit exhaustion allocation rather than presuming a successful sampler.
 - **R47-C2-JOIN (pending):** Connect the actual returned-result and no-result source events to the checked all-rival and sampler events. Compose both 129-bit allocations into the whole <=2^-128 failure theorem and justify the complete query, word, time and space configuration before C3 RSA/blinding/nonunit/byte composition.
+
+**Concrete remaining work order within this round:**
+
+1. **R47-C2-SOURCE:** Resolve MR47: produce the actual bounded efficient controller/readout and prove its recovery progress plus complete query, time and storage costs. **Exit:** The source result exists independently of a supplied successful trace; its no-result event is quantitatively covered. Numerical uniform-query counts alone are insufficient.
+2. **R47-C2-SAMPLER:** Reuse the checked 23-name first-acceptance checkpoint. Derive equal joint accepted-tuple fibers, compose fresh/stopped source blocks, count any-request exhaustion and all consumed words. Use a new isolated archive; do not modify the accepted sampler checkpoint. **Exit:** The actual bounded source supplies the required joint law, with the exact 129-bit exhaustion allocation. Single-request symmetry alone does not discharge this.
+3. **R47-C2-JOIN:** Contain actual wrong/no-result events in the proved separation/exhaustion union and compose the two 129-bit allocations. Include every fallback query/word/operation/storage term. **Exit:** A complete source-level <=2^-128 failure theorem on the selected domain, without assuming recovery or ignoring exhaustion.
+4. **R47-C3:** Compose original RSA input, blinding/unblinding, nonunit cases and fixed-width byte framing; accept 47, then 48, then the 41-48 component. **Exit:** The complete F07 receipt, ordered challenge rows and full failure/work budgets pass; commit and continue immediately into F08.
 
 **Working budget:** 2.25–6 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
@@ -374,6 +473,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F08.2:** Compose full candidate construction and final verification equations for 49-50, including the retained message/padding boundary rather than only a one-block cancellation.
 3. **F08.3:** For 51, inspect the complete finite beam/suffix reconstruction, tie handling, separator and observable length model; prove complete readout and finite work under its stated signal domain.
 4. **F08.4:** Record complete whole-bad events and failure allocations; a compression signal or unique beam direction is an admission until separately proved, never a universal English-data guarantee.
+
+**Execution ordinal:** 2 of 22.
+
+**Remaining result:** 49-51: complete MAC-message equations and compression readout on its explicit signal domain.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** composition with signal-domain audit.
 
@@ -430,6 +535,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F09.2:** Derive the final distinct messages, target digest equality and complete finite result from the actual mathematical constructors, including bridge/expansion and all terminal cases.
 3. **F09.3:** Compose every randomized or conditional fresh-block law and its finite fallback once in the whole-challenge allocation. Keep random-function assumptions separate from the concrete block-cipher population.
 4. **F09.4:** Accept the complete 49-54 component and its finite total caps after each MAC/compression/collision row has exact evidence and a displayed mathematical domain.
+
+**Execution ordinal:** 3 of 22.
+
+**Remaining result:** 52-54: full collision, expansion, bridge and diamond constructors; all lengths, retries and work.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** composition with finite-work audit.
 
@@ -488,6 +599,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F10.3:** Verify the complete source work bound, including computed fallback, separately from conditional paper averages and any fresh-block success law; retain all corrected formula/errata references.
 4. **F10.4:** Accept the challenge-level whole bad event and finite cap on the displayed domain, with exact accepted names and source pins for every composition step.
 
+**Execution ordinal:** 4 of 22.
+
+**Remaining result:** 55: corrected Wang/Naito modifier to distinct complete MD4 messages and full completion/work.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** Wang/Naito source-to-result composition.
 
 **Input domain:** Sixteen 32-bit words, corrected paper conditions, the actual ordered modifier/repair schedules and ordinary padded MD4.
@@ -543,6 +660,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F11.2:** Enumerate all whole-cookie events: calibration rejection if used, true-candidate rejection, wrong retained candidate, wrong/no output, finite exhaustion and fallback failure; inspect their actual dependence law.
 3. **F11.3:** Compose the finite allocations into at most 2^-128 under the explicit hypothesis, including completeness as well as soundness; report every nonzero event and integer cap without claiming an empirical population proof.
 4. **F11.4:** Accept a challenge-level conditional disposition using exact theorem signatures and cached provenance; do not restart exhaustive RC4 experiments or attempt an unrequested new population theorem.
+
+**Execution ordinal:** 5 of 22.
+
+**Remaining result:** 56: whole-cookie failure <=2^-128 under explicit H_RC4, including rejection and exhaustion.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** conditional probability composition.
 
@@ -602,6 +725,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F12.3:** Charge all element-generation, selection, tag ambiguity and finite exhaustion events that belong to the selected mathematical claim; expose concrete population/host interpretation separately.
 4. **F12.4:** Accept the whole mathematical result and finite budget using exact checked names; identify the delegated interpretation precisely without hiding any remaining arithmetic proof.
 
+**Execution ordinal:** 6 of 22.
+
+**Remaining result:** 57: exact subgroup admission, all observation-derived residues and complete CRT readout.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** group/order and CRT composition.
 
 **Input domain:** Admitted finite groups, exact subgroup orders, the public scalar range and the displayed observation/tag separation law.
@@ -658,6 +787,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F13.3:** Prove the complete finite fallback or the actual total probability of wrong/no output and exhaustion; a successful random walk trace does not establish a whole recovery law.
 4. **F13.4:** Accept the challenge disposition with all finite work terms and explicit transition/population assumptions, reusing exact accepted mathematics rather than rebuilding it.
 
+**Execution ordinal:** 7 of 22.
+
+**Remaining result:** 58: both interval-log routes, verified kangaroo results and complete BSGS fallback.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** bounded-log and fallback composition.
 
 **Input domain:** Exact base order, an inclusive public exponent interval and arbitrary admitted deterministic jump schedules.
@@ -713,6 +848,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F14.2:** Check every auxiliary-prime production/admission, Frobenius residue and CRT/Hasse uniqueness result, including exceptional fibers, eta modularity and Elkies/Atkin branches.
 3. **F14.3:** Compose the actual point count through the selected counter and finite fallback; keep certified primality and probabilistic generation errors explicit and allocated to the full challenge.
 4. **F14.4:** Accept both curve-order routes and their precise mathematical domains now; retain the separate supported-complexity composition for F23 without reopening closed constructions.
+
+**Execution ordinal:** 8 of 22.
+
+**Remaining result:** 59: Schoof AND SEA return the original curve cardinality through computed admissions and retries.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** two curve-count entry compositions.
 
@@ -773,6 +914,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F15.3:** Compose each surviving branch with the remaining bounded logarithm and candidate verification, including complete finite fallback and all wrong/no-answer or exhaustion events.
 4. **F15.4:** Accept full mathematical recovery or the exact complete candidate set under the displayed uniqueness domain, retaining both curve counters as admitted order producers.
 
+**Execution ordinal:** 9 of 22.
+
+**Remaining result:** 60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** ladder, twist and signed readout composition.
 
 **Input domain:** The admitted Montgomery curve/twist, canonical scalar range, actual x-only ladder including infinity/zero/exceptional coordinates and exact group orders from the curve counters.
@@ -829,6 +976,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F16.3:** Separate literal certificate verification from a general search theorem; account for selection rejection, prime-search retries, no candidate and finite exhaustion wherever generated inputs are claimed.
 4. **F16.4:** Accept both variants with complete finite work/failure statements and explicit input domains; do not claim a verified successful fixture proves all search inputs.
 
+**Execution ordinal:** 10 of 22.
+
+**Remaining result:** 61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.
+
+**Estimate class:** composition + generation audit.
+
 **Work type:** two key-selection entry compositions.
 
 **Input domain:** Both admitted ECDSA and RSA variants, exact point/group orders, invertibility/period guards and certified local primes.
@@ -884,6 +1037,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F17.2:** Trace every reduction and vector readout step from the supplied observations to candidate verification; short-vector existence alone does not prove that this client returns it.
 3. **F17.3:** Check the exact extraction domain, uniqueness/separation premises and finite completion. Do not reuse the disproved fixed-target direction gap or assume the true vector is returned.
 4. **F17.4:** Accept only the complete supported recovery statement and whole failure budget. If wider extraction is required, register its exact missing mathematical theorem as a bounded repair before advancing.
+
+**Execution ordinal:** 11 of 22.
+
+**Remaining result:** 62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability.
+
+**Estimate class:** route discovery + composition.
 
 **Work type:** lattice readout repair and composition.
 
@@ -944,6 +1103,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F18.3:** Derive complete candidate reconstruction and terminal selection from the actual finite factorization route; include splitter exhaustion or charge the complete deterministic fallback.
 4. **F18.4:** Accept the full mathematical result/candidate set and finite budget under the exact observation/uniqueness domain, retaining every exceptional branch.
 
+**Execution ordinal:** 12 of 22.
+
+**Remaining result:** 63: complete manual field factorization, all root candidates and verified GHASH reconstruction.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** field factorization and candidate composition.
 
 **Input domain:** The concrete GF(2^128) byte/bit convention, manual AES/GHASH equations and all supported raw authentication polynomials including zero, constants and inseparable inputs.
@@ -1002,6 +1167,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F19.3:** Compose the entire adaptive controller with its 16646018-query cap and whole wrong-or-none event under the actual oracle domain; a recovered fixture is not a controller theorem.
 4. **F19.4:** Accept the complete mathematical disposition with exact names, rank/admission premises and every finite work term; preserve the meaning of accepted/rejected observations.
 
+**Execution ordinal:** 13 of 22.
+
+**Remaining result:** 64: computed binary matrices and complete adaptive rank controller with full counted work.
+
+**Estimate class:** conditional reuse/composition.
+
 **Work type:** binary-linear adaptive controller composition.
 
 **Input domain:** The actual computed editable-word matrix, transmitted tag-bit convention, honest Boolean observations and the full rank/candidate-state domain.
@@ -1057,6 +1228,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F20.2:** Compose the affine solver, forced cancellation, retained accepted edit and final tag verification; include inconsistent systems, rejected probes and no-success branches.
 3. **F20.3:** Compose the whole affine attempt with the challenge-64 complete fallback, charging both work and all applicable failure events rather than only a successful affine attempt.
 4. **F20.4:** Accept the full finite mathematical result and budget with explicit observation/rank/field domains and exact checked parent endpoints.
+
+**Execution ordinal:** 14 of 22.
+
+**Remaining result:** 65: all-word affine length edits, inconsistency handling and complete 64 fallback.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** affine length-edit and fallback composition.
 
@@ -1114,6 +1291,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 3. **F21.3:** Check the whole adaptive wrong-or-none and finite-work statements under the actual conditional law; a single primitive pair count cannot supply an adaptive density premise.
 4. **F21.4:** Accept both required scoped variants with precise distribution/domain/failure terms and exact source/name evidence, then verify the complete 1-66 mathematical ledger.
 
+**Execution ordinal:** 15 of 22.
+
+**Remaining result:** 66: official operation faults and historical signed carry faults, full adaptive law and readout.
+
+**Estimate class:** conditional-law audit + composition.
+
 **Work type:** signed fault arithmetic and whole-event composition.
 
 **Input domain:** Keep the official artificial operation-fault oracle and historical signed P-256 carry-fault extension separate, with their actual raw/group and conditional observation laws.
@@ -1169,6 +1352,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 2. **F22.2:** Ensure the all-paper, challenge and probability ledgers use the same scope/domain/status.
 3. **F22.3:** Commit the complete all-scope ledger; an evidenced new omission gets an explicit bounded repair rather than false closure.
 
+**Execution ordinal:** 16 of 22.
+
+**Remaining result:** All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled.
+
+**Estimate class:** evidence reconciliation.
+
 **Work type:** scope and errata reconciliation.
 
 **Input domain:** Every accepted required subset in the 43-paper ledger and every challenge row 1-66, preserving primary version and historical evidence identity.
@@ -1223,6 +1412,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 7. **F23.7:** Commit the complete R10 acceptance and reconcile current ledgers.
 8. **F23.8:** Deduplicate unpublished roots/dependencies and estimate the final serial build from retained exact-source timings.
 9. **F23.9:** List unknown-cost modules and memory retry exposure separately; advance immediately to R11.1.
+
+**Execution ordinal:** 17 of 22.
+
+**Remaining result:** Both curve-counter complexity results and A6e.2; deduplicated measured final-build forecast.
+
+**Estimate class:** conditional reuse/composition.
 
 **Work type:** supported complexity composition.
 
@@ -1292,6 +1487,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 9. **F24.9:** Update the build forecast from the exact deduplicated graph and known per-module timings.
 10. **F24.10:** Commit registration, explicitly distinguishing candidate inventory from a fresh checked publication count.
 
+**Execution ordinal:** 18 of 22.
+
+**Remaining result:** Exact release source/name union, complete import graph and serial build registration.
+
+**Estimate class:** release engineering.
+
 **Work type:** release inventory.
 
 **Input domain:** All accepted unpublished mathematical sources and literal theorem names above the 8691 published baseline, including definition-only modules.
@@ -1350,6 +1551,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 9. **F25.9:** Specify one-owned-compiler schedule and per-closure cap strategy with retained baseline evidence.
 10. **F25.10:** Commit the preflight; later edits invalidate and rebuild precisely their affected closure.
 
+**Execution ordinal:** 19 of 22.
+
+**Remaining result:** Reproducible Git/checkout bytes, complete premise/axiom audit and frozen preflight.
+
+**Estimate class:** release engineering.
+
 **Work type:** release preflight.
 
 **Input domain:** The exact registered Lean/toolchain/configuration checkout and expected literal names, with all conditional theorem premises visible.
@@ -1406,6 +1613,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 7. **F26.7:** Require every scheduled source and exact expected name to pass with the retained hashes/configuration.
 8. **F26.8:** Publish full timings, memory caps, failures/retries and the deduplicated checked endpoint count.
 9. **F26.9:** Commit the fresh source receipt; only this gate replaces the 8691 published baseline.
+
+**Execution ordinal:** 20 of 22.
+
+**Remaining result:** Fresh full source build and every exact-name/standard-axiom query; publish only after success.
+
+**Estimate class:** release engineering + build wait.
 
 **Work type:** fresh complete proof build.
 
@@ -1464,6 +1677,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 8. **F27.8:** Recheck reproducible checkout transport and source-only evidence completeness.
 9. **F27.9:** Commit the release manifest without delegated drafts or unrelated files.
 
+**Execution ordinal:** 21 of 22.
+
+**Remaining result:** Reproducible mathematics release with matching isolated manual/reference arithmetic evidence.
+
+**Estimate class:** release engineering.
+
 **Work type:** reproducible release evidence.
 
 **Input domain:** The exact fresh F26 built state, manual/reference pure-arithmetic source closures and the complete paper/challenge maps.
@@ -1520,6 +1739,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 7. **F28.7:** Publish and commit the exact final mathematical state and retained evidence.
 8. **F28.8:** Close only the mathematical workstream after every prior acceptance gate and pure-math row passes.
 9. **F28.9:** Keep the full 1-66 goal active while any separate delegated parent obligation remains; report those obligations plainly.
+
+**Execution ordinal:** 22 of 22.
+
+**Remaining result:** Every ledger reconciled; complete mathematics disposition and exact separate native handoff.
+
+**Estimate class:** release reconciliation.
 
 **Work type:** final mathematical reconciliation.
 

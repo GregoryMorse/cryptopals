@@ -708,7 +708,14 @@
                       "status": "pending",
                       "statement": "Connect the actual returned-result and no-result source events to the checked all-rival and sampler events. Compose both 129-bit allocations into the whole <=2^-128 failure theorem and justify the complete query, word, time and space configuration before C3 RSA/blinding/nonunit/byte composition."
                     }
-                  ]
+                  ],
+                  "acceptedSamplerPartialCheckpoint": {
+                    "receipt": "docs/benchmarks/padding-bounded-sampler-math-proofs.json",
+                    "receiptSha256": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+                    "acceptanceField": "acceptedPartialSamplerMathematicsOnly",
+                    "wholeSamplerAccepted": false,
+                    "wholeC2Accepted": false
+                  }
                 },
                 {
                   "id": "R47-C3",
@@ -730,9 +737,10 @@
                 "docs/benchmarks/padding-domain-boundary-math-proofs.json": "bc1fef0c9b4ab3a97c67dd422e54e1f54bbb87666278046a102788ff25d26c4d",
                 "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907",
                 "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
-                "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6"
+                "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6",
+                "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f"
               },
-              "nextCheckpoint": "R47-C1: callback source controller; reuse the complete finite empty-band milestone rather than re-proving it."
+              "nextCheckpoint": "R47-C2-SOURCE: actual efficient recovery/convergence and work; then the remaining joint sampler law, whole failure join and C3 original-input composition."
             }
           ],
           "checkedSearchPrimitiveDependency": {

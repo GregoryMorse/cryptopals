@@ -11,6 +11,18 @@ Every pending round now has a detailed execution packet in the
 actions, accepted paper bundles, exact reuse anchors and false-closure checks.
 These are acceptance rounds, not a promise of one chat turn per round.
 
+Use the [numbered execution board](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance)
+and the full round cards as the working queue. **22 full-result rounds**
+cover the entire remaining mathematics and release lane. Seven parent gates
+and twenty work units describe the same work at coarser levels. No additional
+round is created by a compiler wait, helper proof or context boundary.
+
+The explicit mathematical risk cards are MR47 (controller convergence/work),
+MR61 (general parameter generation), MR62 (lattice extraction) and MR66
+(adaptive fault law). Their statements, next investigations and acceptance
+tests are in the finish schedule. Unknown theorem discovery is unestimated;
+the conditional 19.75–55.5-hour allowance must not be presented as a deadline.
+
 [Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
 fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
 readout, public re-encryption guard, exact bit-length query budget and optional
@@ -56,6 +68,14 @@ readout and computation, prove the manual sampler's accepted law, then join
 the complete source events. Uniform random multipliers may fragment explicit
 intervals badly; their query-count theorem alone certifies no practical
 fallback or whole-challenge failure bound.
+
+The [bounded-sampler checkpoint](PADDING47_SAMPLER_WORK.md) is committed as
+`dcc80d4f`: 23 exact names, three fresh successful checks, largest final Job
+peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope. It establishes
+the manual source and exact **single-request** accepted/exhausted counts.
+Joint output independence, the consumed/stopped-source bridge and the whole
+sampler allocation remain pending. Use new isolated work/evidence archives
+for their proofs; preserve this accepted checkpoint unchanged.
 
 [Historical evidence replay](PADDING47_EVIDENCE_REPLAY.md) validates the
 receipt-owned archive entries. The old scan/seek metadata-regeneration command
