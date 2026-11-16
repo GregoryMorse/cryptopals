@@ -1,5 +1,14 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current P41 review:** [233 legacy declarations](P41_LEGACY_MATH_WORK.md)
+are checked, including partial/empty-prefix binary completion. Historical
+signed recovery still needs [three explicit mathematical proof rounds](P41_PAPER_SCOPE_WORK.md):
+observable comparison, complete signed candidates, and the whole failure/work
+budget. The [complete remaining plan](PURE_MATH_ROUNDS.md) includes their
+7-16-hour reserve; total allowance is 11.25-24.5 focused hours plus builds,
+low confidence. No P41 paper acceptance is claimed. Earlier notices below
+are historical where superseded by this review.
+
 ## Current mathematics scope and remaining plan - 2026-11-16
 
 **R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts
@@ -4453,7 +4462,11 @@ and small integer certificate avoid full-field enumeration. The displayed
 D/p estimate therefore has a boundary correction in this named model;
 its approximate scale remains consistent. This is not an inferred law for
 point-operation operands, observable faults, useful-point density or whole
-recovery. The P41 scope remains pending.
+recovery. The P41 scope remains pending. The [233-name legacy review](P41_LEGACY_MATH_WORK.md)
+now confirms binary partial/empty-prefix completion, but historical signed
+recovery requires the three proof rounds in the [P41 worksheet](P41_PAPER_SCOPE_WORK.md).
+Its observation and recovery algebra remains required pure mathematics;
+it is not a native-only handoff.
 
 **Core, 66:** the challenge-permitted artificial point-operation fault oracle,
 coefficient-trace reasoning, negative observations, prefix recovery and

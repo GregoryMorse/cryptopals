@@ -1,0 +1,8 @@
+{
+  "module": "Fault66ConcreteMaskedCompletion",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4239.926,
+  "peakProcessMemoryMiB": 4189.012
+}

@@ -1,0 +1,54 @@
+{
+  "module": "P256HistoricalCall870",
+  "exitCode": 0,
+  "compilerSeconds": 18.192,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/P256HistoricalCall870.lean": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+    "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+    "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+  },
+  "importGraph": {
+    "P256HistoricalCall870": [
+      "P256InlineDouble"
+    ],
+    "P256InlineDouble": [
+      "P256Assembly",
+      "Mathlib.Tactic"
+    ],
+    "P256Assembly": [
+      "P256CarryFault"
+    ],
+    "P256CarryFault": [
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+    "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+    "lean/.lake/build/lib/lean/P256InlineDouble.olean": "cdbd75137428a5e5f59327a4f92efc85a0074372a785cf8d7c20841e247e3083",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "69ea6ba279d53e1c19dec1bf5771a78f8542a664b5a552d27f7092298462a7bc",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\P256HistoricalCall870.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\P256HistoricalCall870.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\P256HistoricalCall870.olean"
+  ]
+}

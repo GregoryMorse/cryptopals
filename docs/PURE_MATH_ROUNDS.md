@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after **R10.4d.1 acceptance**.
+Updated 2026-11-16 after **P41 legacy-component acceptance and mathematical gap review**.
 The [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts **21 result bundles,
 801 distinct mapped declarations and an exact 127-source closure**. Five
 missing legacy source checks and a fresh 155-name standard-axiom query
@@ -13,7 +13,7 @@ negative-observation/prefix/readout scope in the
 [precise worksheet](P41_PAPER_SCOPE_WORK.md). P40/P40a are accepted. **8 acceptance rounds / 23 pending units / 69 ordered
 actions** remain, from 34 registered units with eleven checked. The first
 of R10.4d's three units is accepted; its remaining two units retain the
-six-paper acceptance gate. **4.25-8.5 focused hours plus build waits** is
+six-paper acceptance gate. **11.25-24.5 focused hours plus build waits** is
 a low-confidence reuse allowance, not measured work or a deadline. Required
 new omissions receive quantified bounded repairs and a reforecast.
 
@@ -39,14 +39,40 @@ source/name/standard-axiom checks: exact symbolic joint count, finite event,
 concrete count and rational correction, without field enumeration. Its
 0.25-0.5-hour reserve is retired. Actual point/recovery laws remain separate.
 
+## Newly evidenced P41 mathematical work
+
+The [233-name legacy component](P41_LEGACY_MATH_WORK.md) is accepted.
+It proves the existing binary observation and partial/empty-prefix manual
+fallback mathematics on the 32-bit domain. It does not prove recovery of
+historical signed windows. The research scope explicitly requires that
+extension; its observation and recovery mathematics cannot be delegated as
+native-only interpretation.
+
+Execute three substantial internal proof rounds, each through a checked
+component and commit, before accepting R10.4d.2:
+
+| Order | Proof round | Precise exit | Focused hours |
+| --- | --- | --- | ---: |
+| 1 | P41-R1 | Actual raw-output/group comparison and the signed observation relation, with all geometric guards and any false-positive event explicit. | 2-6 |
+| 2 | P41-R2 | Actual finite signed-candidate controller, true-candidate preservation, initial/leading-zero ambiguity, complete readout and exhaustion behavior for all canonical scalars. | 3-6 |
+| 3 | P41-R3 | Whole wrong-or-no-answer bound at most 2^-128 under explicit quantitative laws, exact integer allocations and complete work for that controller. | 2-4 |
+
+The [quantified worksheet](P41_PAPER_SCOPE_WORK.md#p41-r1-observable-arithmetic-relation)
+and generated execution plan contain five ordered actions, dependencies,
+validation and rejection boundaries per proof round. The reserve is **7-16
+focused hours**, added to **4.25-8.5 hours** of remaining reuse-based work:
+**11.25-24.5 focused hours plus build waits**, low confidence. Reforecast
+at R1's accepted exit and retire each checked reserve. No unconditional
+point-density or observation law is inferred from a primitive pair rate.
+
 ## Finish campaign: eight ordered rounds
 
 This is the complete remaining mathematical lane: **three mathematical
 acceptance rounds, followed by five verification/release rounds**. Each row
 owns its remaining detailed unit cards in the [execution plan](PURE_MATH_EXECUTION.md).
 Complete the accepted artifact before advancing. The existing round IDs,
-23 units and their order stay fixed; the six repair steps inside R39-R1.3
-are not six new rounds. The coverage register maps all nine mathematical/evidence families, retaining
+23 units and their order stay fixed; the three P41-R proof rounds are internal to R10.4d.2 and add
+15 detailed proof actions. They do not inflate the outer unit count. The coverage register maps all nine mathematical/evidence families, retaining
 completed scope receipts alongside the remaining owner units.
 
 | Order | Round | Ordered work and precise completion target |
@@ -73,7 +99,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 4.25-8.5 focused hours conditional on
+**Forecast:** the remaining allowance is 11.25-24.5 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -90,11 +116,12 @@ conditions and planned evidence. The machine checker enforces complete
 round/unit coverage and the unchanged order.
 
 Execute the first three rounds as one sustained mathematics push: five
-scope/probability units, then three complexity-composition units. Follow
+scope/probability units, including the three P41-R proof rounds, then three
+complexity-composition units. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **4.25-8.5 focused-hour allowance plus build waits** remains a
+The existing **11.25-24.5 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -196,7 +223,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **4.25-8.5 focused hours plus build waits**, low confidence.
+is **11.25-24.5 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -290,14 +317,14 @@ with R10.4d.2 factorization, irreducibility and fault arithmetic and the complet
 units and whole acceptance rounds without routine confirmation. Keep one
 active mathematical frontier and one owned compiler; never edit live imports.
 
-The allowances below cover focused proof/edit/audit work and assume reuse
-of existing proofs. They exclude build waits, inactive C2 and newly evidenced
-required mathematics. Record actual failures and compiler time separately.
+The allowances below combine reuse-based proof/edit/audit work with the
+explicit 7-16-hour P41-R reserve. They exclude build waits, inactive C2 and
+any further newly evidenced required mathematics. Record actual failures and compiler time separately.
 No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4d | 0.5–1 | Six mappings, factorization/rank/fault mathematics |
+| R10.4d | 7.5–17 | Three historical-recovery proof rounds plus remaining mappings |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1 | Accumulated unpublished inventory, shared names |
@@ -305,7 +332,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **4.25–8.5 plus build waits** | Low confidence; remaining reuse-based audits; completed proof reserves, including R39-R1, retired; build waits forecast after deduplication |
+| **Total** | **11.25–24.5 plus build waits** | Low confidence; includes the explicit 7-16-hour P41-R reserve; completed reserves retired; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -330,7 +357,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 4.25-8.5-hour allowance retires the completed four-paper
+compiler run. The current 11.25-24.5-hour allowance retires the completed four-paper
 scope and all P29-R1 repairs, as well as the accepted P25/P26/P31 unit. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across

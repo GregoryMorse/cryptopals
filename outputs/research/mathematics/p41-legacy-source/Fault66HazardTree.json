@@ -1,0 +1,44 @@
+{
+  "module": "Fault66HazardTree",
+  "exitCode": 0,
+  "compilerSeconds": 19.174,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+  },
+  "importGraph": {
+    "Fault66HazardTree": [
+      "Mathlib.Tactic",
+      "Reliability"
+    ],
+    "Reliability": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "113b75880c9dfb86ba2fdeafe63f76d2e1d2f279334e87305bce4ffa7c5e0699",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Fault66HazardTree.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\Fault66HazardTree.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\Fault66HazardTree.olean"
+  ]
+}

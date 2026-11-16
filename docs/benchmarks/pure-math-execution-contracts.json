@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T01:30:03.968748+00:00",
+  "recordedAtUtc": "2026-11-16T03:57:51.880389+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 8,
   "remainingWorkUnits": 23,
   "provisionalFocusedHours": [
-    4.25,
-    8.5
+    11.25,
+    24.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
@@ -93,19 +93,21 @@
         "docs/benchmarks/paper-scope-p37-p39.json"
       ],
       "focusedHours": [
-        0.25,
-        0.75
+        7.25,
+        16.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/POLYNOMIAL_FACTORIZATION_LOOPS.md",
         "docs/MATHEMATICAL_GAPS.md",
-        "docs/P41_PAPER_SCOPE_WORK.md"
+        "docs/P41_PAPER_SCOPE_WORK.md",
+        "docs/P41_LEGACY_MATH_WORK.md"
       ],
       "requiredStatements": [
         "Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.",
         "Check both directions of Rabin irreducibility and the source loop over every required prime divisor and cached remainder.",
-        "Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate."
+        "Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate.",
+        "Complete the required historical observation, signed-candidate/prefix and whole-failure mathematics in P41-R1 through P41-R3, without relabelling missing mathematics as a native-only handoff."
       ],
       "plannedEvidence": [
         "docs/benchmarks/paper-scope-p40-p41.json"
@@ -113,7 +115,8 @@
       "validation": "Primary-result and exact finite-loop proof audit; include deterministic fallback or full splitter-exhaustion probability.",
       "rejectClosureIf": [
         "A probabilistic splitter has no bounded completion allocation.",
-        "An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain."
+        "An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain.",
+        "Historical signed recovery, initial/leading-zero ambiguity or the whole wrong-or-no-answer event is replaced by binary recoding, a successful prefix premise or an unsupported point-density claim."
       ],
       "status": "pending",
       "executionSteps": [
@@ -127,11 +130,11 @@
         },
         {
           "step": 3,
-          "action": "Map coefficient/limb/flag and negative-observation arithmetic into complete prefix candidates; publish P40/P40a/P41 while retaining the separate host/oracle boundary."
+          "action": "Complete P41-R1, P41-R2 and P41-R3, then map all required historical and binary mathematics into the exact P40/P40a/P41 receipt; preserve every actual population law and native observation interpretation explicitly."
         }
       ],
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics.",
+      "finishTarget": "For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics. Complete the three P41-R proof rounds for historical observation, signed candidate recovery and the complete conditional failure/work budget before accepting the paper map.",
       "baseFocusedHours": [
         0.25,
         0.75
@@ -157,7 +160,130 @@
         "statement": "Derive the exact joint count for independent uniform canonical primitive operands from the existing per-second-operand interval cardinalities, including the truncated boundary; prove its rational correction and rigorous probability bracket without enumerating the field or asserting a point-operation distribution or recovery hazard.",
         "receiptSha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
         "acceptanceField": "completeP41C1"
-      }
+      },
+      "requiredMathematicalRepairs": [
+        {
+          "id": "P41-R",
+          "status": "pending",
+          "worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
+          "focusedHours": [
+            7,
+            16
+          ],
+          "initialFocusedHours": [
+            7,
+            16
+          ],
+          "evidence": "The checked signed recoding and computed-domain scalar group theorems do not prove the historical adaptive signed-digit recovery; existing FaultOracle prefix and completion theorems are binary. The research scope expressly requires the historical extension.",
+          "rounds": [
+            {
+              "id": "P41-R1",
+              "status": "pending",
+              "focusedHours": [
+                2,
+                6
+              ],
+              "statement": "For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "action": "Reuse the exact carry, word, point, scalar and base-order receipts; extract the actual raw-function and geometric-check signatures and all zero, infinity and range guards before defining any new observation relation."
+                },
+                {
+                  "step": 2,
+                  "action": "Define mathematical raw-output comparison, including invalid raw coordinates, zero and infinity; prove its normalization and represented-group meaning on the exact admitted domain without assuming vulnerable outputs are correct."
+                },
+                {
+                  "step": 3,
+                  "action": "Compose signed table selection, zero digits and actual raw transitions using checked source arithmetic; preserve the vulnerable result separately from a reference-correctness check and retain every reached word bound."
+                },
+                {
+                  "step": 4,
+                  "action": "Establish the precise candidate-observation implication consumed by the signed controller; if a deterministic implication fails, retain its counterexample and false-positive event rather than assuming early errors never cancel."
+                },
+                {
+                  "step": 5,
+                  "action": "Source-check and audit every new declaration, then publish the exact observation domain and all residual population or protocol-interpretation premises; commit this complete mathematical component before advancing."
+                }
+              ],
+              "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
+              "plannedEvidence": [
+                "docs/benchmarks/p41-observation-math-proofs.json"
+              ]
+            },
+            {
+              "id": "P41-R2",
+              "status": "pending",
+              "focusedHours": [
+                3,
+                6
+              ],
+              "statement": "For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "action": "Derive admissible signed digits and cross-window carry restrictions from checked radix-32 reconstruction, including both signs, zero, top and low boundaries, and canonical scalars with leading zero windows."
+                },
+                {
+                  "step": 2,
+                  "action": "Define actual finite candidate updates and prove preservation of the true candidate using R1 observation semantics, retaining inconsistent observations, every rejection branch and the precise remaining population premises."
+                },
+                {
+                  "step": 3,
+                  "action": "Resolve initial-window ambiguity and runs of zero windows by keeping mathematically possible alternatives until valid observations distinguish them; do not force an unsupported nonzero leading digit or independent-window law."
+                },
+                {
+                  "step": 4,
+                  "action": "Prove whole-controller invariants, finite termination and canonical public-scalar uniqueness; give an explicit unresolved or no-answer result on exhaustion without hiding an exhaustive 256-bit scalar search in fallback."
+                },
+                {
+                  "step": 5,
+                  "action": "Derive actual branch, state and work bounds, source-check the complete controller, query every new exact name and standard axiom, and commit its exact soundness and still-conditional completion statement."
+                }
+              ],
+              "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
+              "plannedEvidence": [
+                "docs/benchmarks/p41-signed-recovery-math-proofs.json"
+              ]
+            },
+            {
+              "id": "P41-R3",
+              "status": "pending",
+              "focusedHours": [
+                2,
+                4
+              ],
+              "statement": "For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "action": "Define the complete bad event from the actual controller output, including true-candidate elimination, ambiguous termination, final rejection, calibration if present and exhausted search; record every event in the union allocation."
+                },
+                {
+                  "step": 2,
+                  "action": "Reuse checked adaptive finite-history counting and reliability arithmetic, proving actual signed-controller event containment and composition instead of treating its stage laws as independent or assuming an already correct answer."
+                },
+                {
+                  "step": 3,
+                  "action": "Derive integer budgets and the union split for the actual stages, hypotheses and retries; reuse 30-stage or 123-stage binary constants only after a proved reduction from this signed controller to that exact allocation."
+                },
+                {
+                  "step": 4,
+                  "action": "Join full work, observation and domain laws with final public uniqueness; keep unsupported population laws explicit as theorem premises and classify evidence honestly without introducing a new native protocol experiment or population-research task."
+                },
+                {
+                  "step": 5,
+                  "action": "Check all new sources, exact names and standard axioms, publish the whole-failure theorem and required law list, then accept P41 only after every required mathematical observation, prefix, readout and finite-budget obligation passes."
+                }
+              ],
+              "validation": "Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.",
+              "plannedEvidence": [
+                "docs/benchmarks/p41-recovery-budget-math-proofs.json"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "task": "R10.4d.3",
@@ -1154,7 +1280,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4d.2/P3",
-  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a and the seventeen-name P41-C1 exact primitive count are accepted. Map the remaining P41 arithmetic, signed-window/coefficient and negative-observation/prefix/readout mathematics to exact source/name evidence; do not turn a primitive uniform-pair count or benchmark into an actual point-search law.",
+  "currentInternalTaskContract": "R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1213,12 +1339,19 @@
     {
       "id": "P3",
       "status": "pending",
-      "action": "Reuse the accepted seventeen-name exact primitive-pair count and its rational boundary correction; map remaining P41 coefficient/limb/flag and point-formula traces, signed windows, negative observations, complete prefixes and mathematical readout. Repair an evidenced missing mathematical composition while keeping actual fault observation and search-density laws explicit.",
+      "action": "R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.",
       "checkedComponent": {
         "receipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
         "sha256": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37",
         "acceptanceField": "completeP41C1"
-      }
+      },
+      "checkedPriceComponents": [
+        {
+          "receipt": "docs/benchmarks/p41-legacy-math-proofs.json",
+          "sha256": "f216d4c17248cc95face98d8112a762fc5d0f6e28e9a0a926d83a362697d90ff",
+          "acceptanceField": "completeP41LegacyComponent"
+        }
+      ]
     }
   ],
   "executionPolicy": {
@@ -2426,7 +2559,7 @@
     "basedOnReceipt": "docs/benchmarks/paper-scope-p25-p36.json",
     "basedOnReceiptSha256": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
     "currentTask": "R10.4d.2/P3",
-    "objective": "Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.",
+    "objective": "Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions, including three registered historical-recovery mathematical proof rounds with fifteen detailed actions inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.",
     "mathematicalAcceptanceRounds": [
       "R10.4d",
       "R10.4e",
@@ -2629,7 +2762,7 @@
           "docs/RESEARCH_PAPERS.md",
           "docs/MATHEMATICAL_GAPS.md"
         ],
-        "acceptance": "Map exactly the required P41 arithmetic subset: coefficient/operation traces, positive and negative observations, prefix completeness, exceptional arithmetic cases and the mathematical readout or its visible domain. Native fault/oracle interpretation remains delegated; an unproved mathematical enumeration cannot be delegated with it."
+        "acceptance": "Complete P41-R1 observable arithmetic, P41-R2 the finite signed candidate controller with signs, initial ambiguity and zero windows, and P41-R3 whole wrong-or-no-answer probability/work. Preserve raw/group domains and actual laws. Reuse the checked 233-name binary/limb component, but do not substitute it for required historical recovery or delegate the missing mathematics."
       },
       {
         "id": "paper-scope-errata",

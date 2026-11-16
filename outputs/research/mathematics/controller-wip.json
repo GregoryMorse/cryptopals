@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-16T01:30:03.986027+00:00",
+  "recordedAtUtc": "2026-11-16T03:59:58.540050+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4d",
   "nextExecutionRound": "R10.4d",
@@ -64,7 +64,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "c8cd8679b6e141e845c1002e51e23a3118c63aaef40af781312cc0bce69fd2c1",
+  "planSha256": "73e8b716119329a2f0e201a7cf0c61bd3c02e3e56fdde1bd78dbf8518bc0ee64",
   "completedRounds": [
     "R0",
     "R1",
@@ -91,10 +91,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/p256-uniform-pair-proofs.json",
+  "currentReceipt": "docs/benchmarks/p41-legacy-math-proofs.json",
   "sourceCheckpointCommit": "58a1ac97",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/P256_UNIFORM_PAIR_COUNT_WORK.md",
+  "currentProofMap": "docs/P41_LEGACY_MATH_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -466,7 +466,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4d.2/P3/legacy-name-inventory: follow docs/P41_PAPER_SCOPE_WORK.md. Inventory missing literal-name/source evidence for FaultOracle/Fault66 and P256 carry/assembly/Booth/propagation, reuse accepted raw/group arithmetic, then audit the successful indexedRecover premise in scanned_prefix_source_bounded_log_exact against a complete partial/no-prefix controller or explicit bounded repair. No native protocol execution.",
+  "nextConcreteAction": "R10.4d.2/P3/P41-R1.1: reuse the checked 233-name legacy component and all P-256 source/group receipts. Extract actual raw scalar output and geometric-domain signatures, then define the mathematical observable comparison. Complete the three registered historical observation, signed-controller and whole-failure proof rounds before P41 acceptance. No native protocol execution.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -494,10 +494,10 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    4.25,
-    8.5
+    11.25,
+    24.5
   ],
-  "forecastScope": "4.25-8.5 focused hours conditional on exact-hash proof reuse, completed P41-C1 reserve retired; low confidence and build waits separate.",
+  "forecastScope": "11.25-24.5 focused hours, low confidence: 4.25-8.5 reuse-based remaining work plus 7-16 explicitly registered P41 historical-recovery mathematics. Compiler waits separate; reforecast at P41-R1 acceptance.",
   "priorComponentAxiomQuerySeconds": 418.245,
   "sourceCheckScope": "Partial R10.1 control/producer component: 137 source-specific conversions and 24 dependency/context/raw-power/width bridge endpoints, all in a fresh 161-name standard-axiom query. Eight source modules checked without diagnostics. Prior 88-name component/prerequisites reused by exact hash; no full R10.1 or combined release source build.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
@@ -1458,11 +1458,11 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4d.2: P1/P2 accepted, P41-C1 all seventeen source/name/axiom checks pass. Exact finite count and rational correction use no field enumeration; retire its 0.25-0.5-hour reserve. Eight rounds, 23 units and 69 primary actions remain.",
+  "planRevision": "R10.4d.2: P1/P2, P41-C1 and the 233-name legacy component pass. Binary partial/empty-prefix manual completion is already total on its 32-bit domain; historical signed adaptive recovery remains required pure mathematics. Register P41-R1/R2/R3 with 15 detailed actions and a 7-16-hour reserve. Eight outer rounds, 23 pending units and 69 primary actions remain.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 8,
+  "thisGoalTurnNewEndpoints": 0,
   "thisGoalTurnNewModules": 3,
   "freshRoundAxiomEndpoints": 711,
   "r9CountingAuditReceipts": [
@@ -2863,7 +2863,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "e43a16e18fee6c9597ff1557f6bf1db40985cadca15dd5fb99a700ff5217c661",
+  "executionContractsSha256": "3aa73dbab2c887fc839f4c4cdb8b32bffbacb1a18bee5025cd934c8dbe4901a0",
   "currentMathematicalSubstep": "R10.4d.2/P3",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -2899,7 +2899,7 @@
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
   "nextInternalTask": "R10.4d.2/P3",
-  "currentMathematicalNextContract": "docs/PROJECTIVE_PARITY_WORK.md",
+  "currentMathematicalNextContract": "docs/P41_PAPER_SCOPE_WORK.md",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
     "exitCode": 0,
@@ -7348,7 +7348,7 @@
   "currentRequiredRepairRound": null,
   "completeR104c2": true,
   "currentGoalTurnNewTheoremDeclarations": 16,
-  "currentDetailedMathematicalAction": "R10.4d.2/P3/legacy-name-inventory",
+  "currentDetailedMathematicalAction": "R10.4d.2/P3/P41-R1.1",
   "currentProjectiveParityLastSourceCheck": {
     "module": "AuditProjectiveParity",
     "exitCode": 0,
@@ -19468,5 +19468,248 @@
       "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-count-source\\artifacts\\AuditP256UniformPairs.olean"
     ]
   },
-  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md"
+  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
+  "currentP41LegacyLastSourceCheck": {
+    "module": "AuditP41LegacyScope",
+    "exitCode": 0,
+    "compilerSeconds": 18.98,
+    "memoryCapMiB": 2048,
+    "sourceSha256": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+    "sourceStableDuringCompilation": true,
+    "projectDependencySha256": {
+      "lean/AuditP41LegacyScope.lean": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+      "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+      "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+      "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+      "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+      "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+      "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+      "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+      "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+      "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+      "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+      "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+      "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+      "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+      "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+      "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+      "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+      "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+      "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+      "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+      "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+      "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+      "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+      "lean/Fault66ConcreteMaskedCompletion.lean": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+      "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+      "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+      "lean/Fault66FullBudget.lean": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+      "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
+      "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+      "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+      "lean/P256HistoricalCall870.lean": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c"
+    },
+    "importGraph": {
+      "AuditP41LegacyScope": [
+        "Solution8_66",
+        "Fault66BoundedScan",
+        "Fault66Classifier",
+        "Fault66IndexedScan",
+        "Fault66OfflineCompletion",
+        "Fault66HostWalk",
+        "Fault66HostTable",
+        "Fault66ProbeCapacity",
+        "Fault66ProbeMap",
+        "Fault66ArrayTable",
+        "Fault66MaskedArray",
+        "Fault66ConcreteMaskedCompletion",
+        "Fault66HazardTree",
+        "Fault66FullBudget",
+        "P256Assembly",
+        "P256CarryFault",
+        "P256CarryLimb",
+        "P256Booth",
+        "P256InlineDouble",
+        "P256HistoricalCall870"
+      ],
+      "Solution8_66": [
+        "Mathlib.Algebra.Group.Defs",
+        "Mathlib.GroupTheory.OrderOfElement",
+        "Std",
+        "P256Assembly"
+      ],
+      "P256Assembly": [
+        "P256CarryFault"
+      ],
+      "P256CarryFault": [
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Order.Interval.Finset.Nat",
+        "Mathlib.Algebra.BigOperators.Intervals",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "Fault66BoundedScan": [
+        "Solution8_66"
+      ],
+      "Fault66Classifier": [
+        "Fault66BoundedScan"
+      ],
+      "Fault66IndexedScan": [
+        "Fault66Classifier"
+      ],
+      "Fault66OfflineCompletion": [
+        "ConcreteChallenge60Base",
+        "Fault66IndexedScan",
+        "IncrementalBabyTable",
+        "Solution8_66"
+      ],
+      "ConcreteChallenge60Base": [
+        "ConcreteCurveBase",
+        "PrattOrder",
+        "IncrementalBabyTable"
+      ],
+      "ConcreteCurveBase": [
+        "ConcreteCurve"
+      ],
+      "ConcreteCurve": [
+        "PrattField",
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+      ],
+      "PrattField": [
+        "Mathlib.NumberTheory.LucasPrimality",
+        "Mathlib.Data.List.Prime",
+        "Mathlib.Tactic.NormNum.Prime"
+      ],
+      "PrattOrder": [
+        "PrattField"
+      ],
+      "IncrementalBabyTable": [
+        "ExecutableBoundedLog"
+      ],
+      "ExecutableBoundedLog": [
+        "BoundedDiscreteLog",
+        "Mathlib.GroupTheory.OrderOfElement"
+      ],
+      "BoundedDiscreteLog": [
+        "Mathlib.Algebra.Field.Basic",
+        "Mathlib.Data.Nat.Sqrt",
+        "Mathlib.Tactic"
+      ],
+      "Fault66HostWalk": [
+        "Fault66HostTable"
+      ],
+      "Fault66HostTable": [
+        "ConcreteChallenge60Base",
+        "Fault66OfflineCompletion",
+        "IncrementalBabyTable",
+        "Mathlib.Tactic"
+      ],
+      "Fault66ProbeCapacity": [
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic"
+      ],
+      "Fault66ProbeMap": [
+        "Fault66ProbeCapacity",
+        "IncrementalBabyTable",
+        "Mathlib.Tactic"
+      ],
+      "Fault66ArrayTable": [
+        "Fault66ProbeWalk"
+      ],
+      "Fault66ProbeWalk": [
+        "Fault66ProbeMap",
+        "Fault66HostWalk"
+      ],
+      "Fault66MaskedArray": [
+        "Fault66ArrayTable"
+      ],
+      "Fault66ConcreteMaskedCompletion": [
+        "Fault66MaskedArray",
+        "Fault66HostTable"
+      ],
+      "Fault66HazardTree": [
+        "Mathlib.Tactic",
+        "Reliability"
+      ],
+      "Reliability": [
+        "Std"
+      ],
+      "Fault66FullBudget": [
+        "ConcreteChallenge60Base",
+        "Fault66HazardTree"
+      ],
+      "P256CarryLimb": [
+        "P256CarryFault",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ],
+      "P256Booth": [
+        "Mathlib.Tactic"
+      ],
+      "P256InlineDouble": [
+        "P256Assembly",
+        "Mathlib.Tactic"
+      ],
+      "P256HistoricalCall870": [
+        "P256InlineDouble"
+      ]
+    },
+    "importedArtifactSha256": {
+      "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+      "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+      "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+      "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+      "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+      "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+      "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+      "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+      "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+      "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+      "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+      "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+      "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+      "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+      "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+      "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+      "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+      "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+      "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+      "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+      "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+      "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+      "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66ConcreteMaskedCompletion.olean": "f0977fdea86aa4e1dbae7c2f793da6c72efff8e27ef18d0fc383a972d4564ea5",
+      "lean/.lake/build/lib/lean/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+      "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66HazardTree.olean": "c47ed4dabd833be90edeff445fde739de015bdaa8e34c9cbabd8a3855fd3d6d2",
+      "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66FullBudget.olean": "16749ef0faeebe56fb6d0896c9b85160970090cfe315a403b4e96c1a24030590",
+      "lean/.lake/build/lib/lean/P256CarryLimb.olean": "ac28f817baefa3516baf9dffc01ff8f2a75cde44c67a6784b202c56488c8272f",
+      "lean/.lake/build/lib/lean/P256Booth.olean": "4c0c97a8776a8dcae5ff97ddeb877aa7c88b3509502a182486f39b8befb95304",
+      "lean/.lake/build/lib/lean/P256InlineDouble.olean": "cdbd75137428a5e5f59327a4f92efc85a0074372a785cf8d7c20841e247e3083",
+      "outputs/research/mathematics/p41-legacy-source/artifacts/P256HistoricalCall870.olean": "ecf68b552b1851c6266292c5ffd7415507338c3b0b01f8ebacddc0fdad187e15",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+      "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+    },
+    "setupSha256": "7bc38d1cc92ae035e3653102766adf552f24cdfd8cd2010542d760e72ba5dedc",
+    "diagnosticLines": 289,
+    "command": [
+      "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+      "-M",
+      "2048",
+      "-D",
+      "exponentiation.threshold=2048",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditP41LegacyScope.lean",
+      "--setup",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\AuditP41LegacyScope.setup.json",
+      "-o",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\AuditP41LegacyScope.olean"
+    ]
+  },
+  "currentP41LegacyReceipt": "docs/benchmarks/p41-legacy-math-proofs.json",
+  "currentP41LegacyExactNames": 233,
+  "remainingInternalProofRounds": [
+    "P41-R1",
+    "P41-R2",
+    "P41-R3"
+  ],
+  "additionalDetailedRepairActions": 15,
+  "historicalSignedRecoveryChecked": false
 }

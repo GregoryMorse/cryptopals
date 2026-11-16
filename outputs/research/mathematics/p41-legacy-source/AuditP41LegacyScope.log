@@ -1,0 +1,289 @@
+'Cryptopals.FaultOracle.no_fault_excludes_triggered_branch' does not depend on any axioms
+'Cryptopals.FaultOracle.other_bool_after_exclusion' depends on axioms: [propext]
+'Cryptopals.FaultOracle.trace_58' depends on axioms: [propext]
+'Cryptopals.FaultOracle.trace_62' depends on axioms: [propext]
+'Cryptopals.FaultOracle.oracle_append' depends on axioms: [propext]
+'Cryptopals.FaultOracle.no_fault_excludes_next_doubling' depends on axioms: [propext]
+'Cryptopals.FaultOracle.no_fault_recovers_bit' depends on axioms: [propext]
+'Cryptopals.FaultOracle.advance_nsmul' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.afterPrefix_nsmul' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.operationTrace_58' depends on axioms: [propext]
+'Cryptopals.FaultOracle.operationTrace_62' depends on axioms: [propext]
+'Cryptopals.FaultOracle.coefficientOracle_eq_trace' depends on axioms: [propext]
+'Cryptopals.FaultOracle.oracle_eq_coefficientOracle' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.groupOracle_eq_trace' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.no_fault_recovers_bit_after_prefix' depends on axioms: [propext]
+'Cryptopals.FaultOracle.final_candidates_distinct' depends on axioms: [propext]
+'Cryptopals.FaultOracle.finalBitFromPublic_correct' depends on axioms: [propext]
+'Cryptopals.FaultOracle.canonical_public_scalar_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.scan_complete' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.scan_recovers_after_prefix' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.official_receipt_shape' depends on axioms: [propext]
+'Cryptopals.FaultOracle.official_recovered_scalar' does not depend on any axioms
+'Cryptopals.FaultOracle.classify_zero' depends on axioms: [propext]
+'Cryptopals.FaultOracle.classify_one' depends on axioms: [propext]
+'Cryptopals.FaultOracle.oracle_prefix_clear' depends on axioms: [propext]
+'Cryptopals.FaultOracle.classify_zero_from_point_receipt' depends on axioms: [propext]
+'Cryptopals.FaultOracle.classify_one_from_point_receipt' depends on axioms: [propext]
+'Cryptopals.FaultOracle.classify_target_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.classify_no_fault_recovers_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.classified_scan_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_probe_of_accepted' depends on axioms: [propext]
+'Cryptopals.FaultOracle.indexed_scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FaultOracle.indexed_scan_cursor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_scan_complete_before_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_scan_recovers_before_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_recover_cursor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_recover_from_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_classifier_probe_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FaultOracle.indexed_classifier_recovers_before_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_shift_or_bit' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_prefix_matches_fault_coefficient' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_prefix_shift' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_prefix_append' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_prefix_value_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_prefix_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.indexed_recover_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.recovered_prefix_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.known_prefix_suffix_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.host_known_prefix_offline_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.scanned_prefix_offline_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.partial_scan_32bit_offline_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.published_32bit_offline_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostWalk.baby_loop_invariant' depends on axioms: [propext]
+'Cryptopals.Fault66HostWalk.baby_loop_from_identity' depends on axioms: [propext]
+'Cryptopals.Fault66HostWalk.giant_loop_invariant' depends on axioms: [propext]
+'Cryptopals.Fault66HostWalk.giant_loop_full_table' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66HostWalk.source_bounded_log_eq_table' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66HostWalk.source_bounded_additive_eq_full_table' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66HostWalk.source_bounded_additive_recovers_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostWalk.scanned_prefix_source_bounded_log_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostTable.no_repeat_below_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HostTable.full_table_eq_host_below_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HostTable.full_table_additive_eq_host_below_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostTable.full_table_additive_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HostTable.full_table_additive_recovers_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostTable.challenge_base_full_table_eq_host' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostTable.challenge_base_full_table_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HostTable.known_prefix_full_table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HostTable.scanned_prefix_full_table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.masked_probe_eq_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.masked_probe_eq_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.probe_covers' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.masked_probe_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.probe_distinct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.probe_finds_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.half_full_finds_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeCapacity.masked_half_full_finds_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ProbeMap.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.lookup_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.insert_search_of_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.insert_search_of_first_empty' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.scan_complete' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.scan_some_preserved' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.lookup_some_preserved' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.earlier_probe_ne' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.placed_lookup_new' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.placed_well_formed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.placed_lookup_eq_first_insert' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.empty_well_formed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.empty_lookup' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.placed_refines_incremental_table' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.duplicate_refines_incremental_table' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ProbeMap.first_empty_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.occupied_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.occupied_place_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.insert_step_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.source_insert_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.source_baby_table_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.source_full_baby_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.baby_table_slots_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ProbeMap.full_baby_lookup_slots_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ArrayTable.slots_of_array_replicate' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.slots_of_array_set' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_insert_size' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_insert_refines' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_baby_table_size' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_baby_table_refines' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_baby_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ArrayTable.slots_of_split_empty' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.slots_of_split_set' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_insert_sizes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_insert_refines' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_baby_table_sizes' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_baby_table_refines' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_baby_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_bounded_eq_probe' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_bounded_eq_probe' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66ArrayTable.array_bounded_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ArrayTable.split_bounded_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_probe_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_scan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_insert_search_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_insert_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_scan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_insert_search_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_insert_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.insert_search_hash_congr' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66MaskedArray.scan_hash_congr' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66MaskedArray.array_insert_hash_congr' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66MaskedArray.split_insert_hash_congr' depends on axioms: [propext, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_insert_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_insert_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_lookup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_lookup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_baby_table_refines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_baby_table_refines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_bounded_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_bounded_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_array_bounded_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66MaskedArray.masked_split_bounded_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_array_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_split_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_array_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_split_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_array_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_split_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66ConcreteMaskedCompletion.partial_scan_masked_completion_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66HazardTree.uniform_path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HazardTree.failure_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.Fault66HazardTree.thirty_stages_uniform_tree_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.Fault66FullBudget.challenge_base_order_has_125_bits' depends on axioms: [propext]
+'Cryptopals.Fault66FullBudget.canonical_scalar_below_125_bits' depends on axioms: [propext]
+'Cryptopals.Fault66FullBudget.full_length_conditional_search_budget' depends on axioms: [propext]
+'Cryptopals.Fault66FullBudget.full_length_coordinate_allocation' depends on axioms: [propext]
+'Cryptopals.Fault66FullBudget.full_length_adaptive_tree_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256CarryFault.register_modulus_pos' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.selector_register_zero_iff_flags' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.selector_register_zero_iff' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.borrow_always_carries' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryFault.assembly_sub_eq_buggy' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryFault.no_borrow_no_carry_iff_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.assembly_sub_noncanonical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.assembly_sub_field_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.prime_pos' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.prime_lt_limb' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.gap_formula' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.gap_pos' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.gap_lt_prime' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.prime_add_gap' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.gap_ratio_bracket' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.reduced_sub_lt_prime' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryFault.buggy_sub_noncanonical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.buggy_sub_fits_limb' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryFault.buggy_sub_eq_reduced_unless_trigger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256CarryFault.triggered_output_is_prime_offset' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.buggy_sub_field_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.triggered_output_differs' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryFault.trigger_at_equal_operands' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.threshold_is_not_triggered' depends on axioms: [propext]
+'Cryptopals.P256CarryFault.mem_triggeringAs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.triggeringAs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.uniform_pair_trigger_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryFault.uniform_pair_trigger_count_lt_two_pow32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.P256CarryLimb.unpack_bounded' depends on axioms: [propext]
+'Cryptopals.P256CarryLimb.pack_unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.subStep_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.addStep_identity' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryLimb.four_substeps_reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.four_addsteps_reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.subChain_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.addChain_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.primeWords_pack' depends on axioms: [propext]
+'Cryptopals.P256CarryLimb.primeWords_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.radix_four' depends on axioms: [propext]
+'Cryptopals.P256CarryLimb.pack_lt_radix_four' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryLimb.subChain_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.addChain_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256CarryLimb.selector_zero_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256CarryLimb.limbOutput_eq_buggySub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256Booth.carry_le_one' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256Booth.signedWindow_local' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256Booth.signedWindow_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256Booth.recoded_eq' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256Booth.recoded_256' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256Booth.shifted_window_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256Booth.shiftedRecoded_eq_recoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256Booth.shiftedRecoded_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256Booth.sourceWindow_eq_shifted' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256Booth.sourceWindow_top' depends on axioms: [propext]
+'Cryptopals.P256Booth.sourceWindow_last' depends on axioms: [propext]
+'Cryptopals.P256Booth.sourceWindow_low' depends on axioms: [propext]
+'Cryptopals.P256Booth.groupRecoded_eq' depends on axioms: [propext]
+'Cryptopals.P256Booth.groupRecoded_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.P256InlineDouble.sourceInlineDouble_eq_inlineDouble' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.inlineDouble_canonical' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.inlineDouble_noncanonical_low' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.inlineDouble_noncanonical_high' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.inlineDouble_noncanonical_wrong' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.triggered_inlineDouble_wrong' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.assembly_sub_then_inlineDouble_wrong' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256InlineDouble.assembly_sub_then_sourceInlineDouble_wrong' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256HistoricalCall870.left_canonical' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.right_canonical' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.call870_triggers' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.call870_upper_half' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.call870_vulnerable_y' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256HistoricalCall870.call870_patched_y' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.call870_vulnerable_inline' depends on axioms: [propext, Quot.sound]
+'Cryptopals.P256HistoricalCall870.call870_patched_inline' depends on axioms: [propext]
+'Cryptopals.P256HistoricalCall870.call870_changes_field_residue' depends on axioms: [propext, Quot.sound]

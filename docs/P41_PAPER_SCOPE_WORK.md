@@ -35,5 +35,149 @@ No additional mathematical repair is claimed merely from the review
 targets above. Inspect actual definitions and signatures first. An
 evidenced required omission gets a quantified theorem, domain, reusable
 dependencies, finite acceptance target and revised allowance before work.
-The current 0.25-0.75-hour unit base allowance assumes reuse; compile waits
-are separate. Do not hide new proof work in that mechanical review price.
+The 0.25-0.75-hour unit base allowance covers reuse only; compile waits
+are separate. The review below identifies required new historical-recovery
+mathematics. Its three proof rounds are separately priced before coding.
+
+## Review result: checked component and required repair
+
+[233 existing declarations are now checked](P41_LEGACY_MATH_WORK.md),
+with four fresh source builds and an exact standard-axiom query. F1's
+legacy inventory is complete. F4's suspected binary partial-prefix gap is
+already discharged by `partial_scan_masked_completion_total`, including
+exhaustion before the first learned bit. This does not extend its 32-bit
+suffix domain to every 125-bit scalar.
+
+There is a different, evidenced gap. `P256Booth.groupRecoded_256` proves
+signed representation, and `P256ScalarGroupComplete.complete_api_group`
+proves group correctness on its computed geometric domain. Neither proves
+adaptive recovery of a historical signed-digit sequence. The checked
+`FaultOracle` classifier and partial-prefix results use binary digits.
+The current research ledger explicitly requires the historical extension
+and still records its adaptive recovery as open. It cannot disappear into
+the native-only handoff.
+
+**Repair owner: R10.4d.2/P3.** Complete the following three proof rounds in
+order, then accept the P41 result map and six-paper join. Each round ends
+with source/name/axiom evidence and a commit. A helper lemma or context
+boundary is not its exit. These are internal proof rounds within the eight
+existing acceptance gates; they do not alter the 23 pending outer units.
+
+### P41-R1: observable arithmetic relation
+
+**Domain:** every canonical scalar `0 <= k < n` for the proved P-256 base
+order `n`, a bounded raw point input, and the actual 52-window scalar
+function. Preserve infinity, zero scalar, signed control aliases, all reached
+word bounds and each computed geometric check. Noncanonical intermediates
+must remain raw integers until a proved conversion is valid.
+
+**Required statement:** define the mathematical output comparison from
+the existing raw scalar function to the independent group result. Prove
+the representation/normalization and signed transition lemmas consumed by
+candidate filtering. Distinguish a register trigger, a changed field value
+and an observable output difference. A local trigger alone cannot certify
+the last two. State exactly what a usable observation certificate checks.
+
+**Execute:**
+
+1. Reuse the exact carry/word/point/scalar and base-order receipts. Extract
+   actual raw-function and geometric-check signatures into the repair map.
+2. Define output comparison mathematically, including zero, infinity and
+   invalid raw output. Prove its relation to the represented group result.
+3. Compose signed table selection, zero digits and raw transitions. Keep
+   the vulnerable raw function separate from a reference-correctness check.
+4. Establish the candidate-observation implication required by R2. If a
+   deterministic implication is false, retain the counterexample and its
+   exact false-positive event; do not assume that an earlier error cannot
+   cancel later. Any unproved population premise must be explicit.
+5. Source-check and query every new name. Publish the exact observation
+   domain, remaining population/interpretation premises and counterexamples.
+
+**Reuse:** M11/M12, the 1,123-name P-256/limb baseline, the seventeen-name
+primitive count and the 233-name legacy component. Rebuild only affected
+sources. Native protocol-error interpretation stays delegated.
+
+**Exit:** `p41-observation-math-proofs.json`; no historical-recovery claim.
+**Allowance:** 2-6 focused hours, low confidence, plus compiler waits.
+
+### P41-R2: complete signed candidate and prefix mathematics
+
+**Domain:** all canonical scalars, including zero and scalars with leading
+zero windows; exact radix-32/Booth compatibility, negative digits, both
+signs, zero digits and the top/low boundary windows. Use R1's exact
+observation relation and preserve any explicit law it requires.
+
+**Required statement:** define the actual finite mathematical candidate
+controller, derive preservation of the true candidate from its observations,
+and prove complete reconstruction with final public-point uniqueness. A
+supplied correct prefix, successful scan or singleton is not an input to
+the final theorem. Exhaustion must have an explicit result.
+
+**Execute:**
+
+1. Derive the exact admissible signed digits and cross-window carry
+   restrictions from the checked recoding, without treating 52 digits as
+   independent choices or assuming the leading digit is nonzero.
+2. Define finite candidate updates and establish true-candidate preservation
+   from R1. Include contradictory observations and all rejection branches.
+3. Resolve initial-window ambiguity and runs of zero windows, retaining
+   alternative prefixes until a mathematically valid distinction is made.
+4. Prove the whole controller's invariant, finite termination and canonical
+   public-scalar uniqueness. Return unresolved candidates or no answer
+   honestly on budget exhaustion; do not introduce exhaustive 256-bit search.
+5. Derive branch/state and work bounds from that actual controller, source-
+   check it, query all names, and publish its exact completion conditions.
+
+**Exit:** `p41-signed-recovery-math-proofs.json`, with deterministic
+soundness and explicit conditions still required for bounded completeness.
+**Allowance:** 3-6 focused hours, low confidence, plus compiler waits.
+
+### P41-R3: whole recovery event, finite budget and work
+
+**Domain:** R2's actual controller and every adaptive history it can reach.
+Specify the sampling law and quantitative candidate-separation/observation
+premise as theorem arguments. A point-generation benchmark or primitive
+uniform-pair rate supplies neither of these laws.
+
+**Required statement:** prove `Pr[wrong scalar or no scalar] <= 2^-128`
+under the displayed quantitative laws, with explicit integer budgets and
+full arithmetic/query work. Count true-candidate elimination, ambiguous
+termination, calibration if any, exhausted candidate search, all stages
+and final rejection. A law not established for real operands remains a
+visible conditional premise; do not present sampled evidence as proof of it.
+
+**Execute:**
+
+1. Define the complete bad event from R2's actual output, not a surrogate
+   event that omits no answer, early false rejection or ambiguous prefixes.
+2. Reuse the adaptive finite-history counting and reliability mathematics;
+   prove the event-containment/composition for this signed controller.
+3. Derive integer budgets and the union split for the actual number of
+   stages, hypotheses and retries. Do not reuse the binary 30/123-stage
+   allocations without a proved reduction from the signed controller.
+4. Join complete work, observation/domain laws and final public uniqueness.
+   Classify any unsupported quantitative law explicitly; no new population
+   research or native protocol experiment is authorized in this lane.
+5. Check all new source/names/standard axioms, publish the whole-failure
+   theorem, and accept P41 only when all its required mathematics is covered.
+
+**Exit:** `p41-recovery-budget-math-proofs.json`, then the P41 result map
+inside `paper-scope-p40-p41.json`. Conditional laws remain visible.
+**Allowance:** 2-4 focused hours, low confidence, plus compiler waits.
+
+## Revised complete campaign
+
+There are **eight outer acceptance rounds / 23 pending units**, including
+these **three newly registered mathematical proof rounds**. The new reserve
+is **7-16 focused hours**. Adding it to the remaining reuse-based work gives
+**11.25-24.5 focused hours plus separately forecast build waits**, with low
+confidence. This is a planning allowance, not a deadline. Reforecast after
+R1; a concrete required omission must receive its own bounded statement
+before it changes scope. Retire each accepted round's reserve immediately.
+
+After R3: finish P41's exact result map, join the six papers, check the
+43-paper and 66-challenge ledgers, finish complexity composition, and carry
+the existing R11 registration/build/release rounds to their specified exits.
+The [generated execution plan](PURE_MATH_EXECUTION.md) contains all outer
+unit cards. Reuse closed Wang/Naito, conditional RC4, Schoof/SEA and lattice
+results unless a specific required omission is evidenced.

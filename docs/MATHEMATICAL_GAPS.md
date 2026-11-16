@@ -1,5 +1,33 @@
 # Mathematics-first work queue
 
+## Current P41 mathematical review and complete execution plan - 2026-11-16
+
+The [233-name P41 legacy component](P41_LEGACY_MATH_WORK.md) passes four
+fresh source checks and an exact standard-axiom query. The existing binary
+partial/empty-prefix theorem already supplies complete 32-bit manual
+fallback; no useful-point hazard or successful full scan is needed there.
+This does not prove the historical signed-digit recovery extension.
+
+That required mathematics now has **three ordered proof rounds** inside
+R10.4d.2: P41-R1 observable raw/group arithmetic (2-6 focused hours),
+P41-R2 complete signed candidate/prefix/readout mathematics (3-6), and
+P41-R3 whole wrong-or-no-answer probability and work (2-4). Each has five
+concrete actions, quantified domains, exact dependencies, checked evidence
+and a commit exit in the [P41 worksheet](P41_PAPER_SCOPE_WORK.md).
+A binary classifier or signed representation is not a substitute for them.
+
+The [complete plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
+cover **eight outer acceptance rounds / 23 pending units / 69 primary
+plus fifteen repair actions**. The revised allowance is **11.25-24.5
+focused hours plus separately forecast build waits**, low confidence:
+7-16 for required new proofs, 4.25-8.5 for remaining reuse-based work.
+Reforecast at P41-R1 acceptance. Conditional population/observation laws
+remain explicit; no new law is inferred from the primitive-pair count.
+Native protocol interpretation is separately delegated, while all required
+observation algebra and signed recovery mathematics stays in this lane.
+P41, A6e.2 and the full goal remain open; the published baseline stays
+8,691 until the fresh combined R11 build. Older notices are historical.
+
 ## Current mathematics scope and remaining plan - 2026-11-16
 
 **R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts

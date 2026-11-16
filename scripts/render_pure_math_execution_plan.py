@@ -15,6 +15,9 @@ def render() -> str:
     plan = (ROOT / contracts['plan']).read_text(encoding='utf8')
     titles = dict(re.findall(r'^### (R\d[^ ]*) [—–-] ([^\n]+)', plan, re.M))
     action_count = sum(len(row['executionSteps']) for row in rows)
+    proof_rounds = [packet for row in rows for repair in row.get('requiredMathematicalRepairs', [])
+        for packet in repair['rounds'] if packet['status'] == 'pending']
+    repair_actions = sum(len(packet.get('executionSteps', [])) for packet in proof_rounds)
     lines = [
         '# Complete remaining mathematics: agent execution instructions', '',
         'This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).',
@@ -24,6 +27,7 @@ def render() -> str:
         'including required repairs discovered while checking a paper subset. It does',
         'not authorize native protocol/oracle work or new population-law research.', '',
         f'**{len(contracts["roundOrder"])} acceptance rounds / {len(rows)} pending units / {action_count} ordered actions.**',
+        f'**Included proof repairs: {len(proof_rounds)} internal rounds / {repair_actions} additional detailed actions.**',
         f'**Start at {contracts["currentInternalTask"]}.** Finish each unit before its successor.',
         'A round ends at its accepted artifact and commit, not at a helper lemma,',
         'compiler call, short turn or context boundary. Continue consecutive rounds.', '',

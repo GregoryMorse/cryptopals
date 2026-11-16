@@ -8,6 +8,7 @@ including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
 **8 acceptance rounds / 23 pending units / 69 ordered actions.**
+**Included proof repairs: 3 internal rounds / 15 additional detailed actions.**
 **Start at R10.4d.2/P3.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
@@ -51,7 +52,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 2 | 0.50–1.00 |
+| R10.4d | 2 | 7.50–17.00 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -59,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **23** | **4.25–8.5 plus build waits** |
+| **Total** | **23** | **11.25–24.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -71,7 +72,7 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish the entire remaining mathematical lane in the existing eight acceptance rounds: six remaining scope/probability units, three complexity-composition units and fifteen fresh-build/publication units. Each of the 24 unit cards below states an exact finish target. Continue through complete gates without waiting for routine confirmation.
+Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions, including three registered historical-recovery mathematical proof rounds with fifteen detailed actions inside R10.4d.2. Continue through accepted artifacts and commits; short turns are not round exits.
 
 The first 3 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
@@ -100,7 +101,7 @@ covers verification and publication of the same mathematical sources.
 | Obligation | Ordered owner units | Required acceptance |
 | --- | --- | --- |
 | Complete factorization, multiplicities and irreducibility | R10.4d.2 | Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound. |
-| Required arithmetic trace and prefix completeness | R10.4d.2 | Map exactly the required P41 arithmetic subset: coefficient/operation traces, positive and negative observations, prefix completeness, exceptional arithmetic cases and the mathematical readout or its visible domain. Native fault/oracle interpretation remains delegated; an unproved mathematical enumeration cannot be delegated with it. |
+| Required arithmetic trace and prefix completeness | R10.4d.2 | Complete P41-R1 observable arithmetic, P41-R2 the finite signed candidate controller with signs, initial ambiguity and zero windows, and P41-R3 whole wrong-or-no-answer probability/work. Preserve raw/group domains and actual laws. Reuse the checked 233-name binary/limb component, but do not substitute it for required historical recovery or delegate the missing mathematics. |
 | Every required paper subset and confirmed or suspected erratum | R10.4d.3, R10.4e.1, R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
 | All 66 mathematical routes and whole failure allocations | R10.4e.2 | Produce exactly 66 challenge rows with manual/reference routes and event, sampling/dependence law, constants, finite cap, union allocation and theorem status. Include wrong, no result, true rejection, calibration rejection, exhaustion and fallback whenever applicable. Require at most 2^-128 under explicit premises, or an empty deterministic bad event. |
 | Classical Schoof and SEA full complexity composition | R10.5.1, R10.5.2 | Reuse accepted original-entry Schoof/SEA constructions, arithmetic prices and R10.2/R10.3 complexity witnesses. Join required paper scopes and all raw-height, field-size, admission, auxiliary-prime and growth premises to close A6e.2. Do not restart closed curve theory or claim an unproved tighter literature exponent. |
@@ -146,7 +147,7 @@ steps below do not replace or close the registered acceptance unit.
 
 **P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
 
-**P3 (pending):** Reuse the accepted seventeen-name exact primitive-pair count and its rational boundary correction; map remaining P41 coefficient/limb/flag and point-formula traces, signed windows, negative observations, complete prefixes and mathematical readout. Repair an evidenced missing mathematical composition while keeping actual fault observation and search-density laws explicit.
+**P3 (pending):** R10.4d.2/P3: P40/P40a, P41-C1 and the 233-name legacy component pass. Complete the newly registered P41-R1 observation, P41-R2 signed-controller and P41-R3 whole-failure mathematical proof rounds; a binary controller or signed representation does not prove historical recovery.
 
 Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
 Its exact acceptance field and fingerprint are pinned in the contracts.
@@ -173,23 +174,69 @@ Remaining reserve: 0–0 focused hours, included above.
 
 **Dependency:** `docs/benchmarks/paper-scope-p37-p39.json`.
 
-**Allowance conditional on reuse:** 0.25–0.75 focused hours.
+**Allowance including named repair:** 7.25–16.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`.
 
-**Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics.
+**Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics. Complete the three P41-R proof rounds for historical observation, signed candidate recovery and the complete conditional failure/work budget before accepting the paper map.
 
 **Required mathematical or publication obligations:**
 
 - Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.
 - Check both directions of Rabin irreducibility and the source loop over every required prime divisor and cached remainder.
 - Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate.
+- Complete the required historical observation, signed-candidate/prefix and whole-failure mathematics in P41-R1 through P41-R3, without relabelling missing mathematics as a native-only handoff.
+
+**Remaining repair P41-R (pending):** 7–16 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/P41_PAPER_SCOPE_WORK.md](P41_PAPER_SCOPE_WORK.md).
+
+| Internal packet | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| P41-R1 | pending | For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement. | 2–6 |
+| P41-R2 | pending | For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton. | 3–6 |
+| P41-R3 | pending | For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate. | 2–4 |
+
+**P41-R1: concrete remaining repair steps**
+
+1. Reuse the exact carry, word, point, scalar and base-order receipts; extract the actual raw-function and geometric-check signatures and all zero, infinity and range guards before defining any new observation relation.
+2. Define mathematical raw-output comparison, including invalid raw coordinates, zero and infinity; prove its normalization and represented-group meaning on the exact admitted domain without assuming vulnerable outputs are correct.
+3. Compose signed table selection, zero digits and actual raw transitions using checked source arithmetic; preserve the vulnerable result separately from a reference-correctness check and retain every reached word bound.
+4. Establish the precise candidate-observation implication consumed by the signed controller; if a deterministic implication fails, retain its counterexample and false-positive event rather than assuming early errors never cancel.
+5. Source-check and audit every new declaration, then publish the exact observation domain and all residual population or protocol-interpretation premises; commit this complete mathematical component before advancing.
+
+**Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
+
+**Planned repair evidence:** `docs/benchmarks/p41-observation-math-proofs.json`.
+
+**P41-R2: concrete remaining repair steps**
+
+1. Derive admissible signed digits and cross-window carry restrictions from checked radix-32 reconstruction, including both signs, zero, top and low boundaries, and canonical scalars with leading zero windows.
+2. Define actual finite candidate updates and prove preservation of the true candidate using R1 observation semantics, retaining inconsistent observations, every rejection branch and the precise remaining population premises.
+3. Resolve initial-window ambiguity and runs of zero windows by keeping mathematically possible alternatives until valid observations distinguish them; do not force an unsupported nonzero leading digit or independent-window law.
+4. Prove whole-controller invariants, finite termination and canonical public-scalar uniqueness; give an explicit unresolved or no-answer result on exhaustion without hiding an exhaustive 256-bit scalar search in fallback.
+5. Derive actual branch, state and work bounds, source-check the complete controller, query every new exact name and standard axiom, and commit its exact soundness and still-conditional completion statement.
+
+**Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
+
+**Planned repair evidence:** `docs/benchmarks/p41-signed-recovery-math-proofs.json`.
+
+**P41-R3: concrete remaining repair steps**
+
+1. Define the complete bad event from the actual controller output, including true-candidate elimination, ambiguous termination, final rejection, calibration if present and exhausted search; record every event in the union allocation.
+2. Reuse checked adaptive finite-history counting and reliability arithmetic, proving actual signed-controller event containment and composition instead of treating its stage laws as independent or assuming an already correct answer.
+3. Derive integer budgets and the union split for the actual stages, hypotheses and retries; reuse 30-stage or 123-stage binary constants only after a proved reduction from this signed controller to that exact allocation.
+4. Join full work, observation and domain laws with final public uniqueness; keep unsupported population laws explicit as theorem premises and classify evidence honestly without introducing a new native protocol experiment or population-research task.
+5. Check all new sources, exact names and standard axioms, publish the whole-failure theorem and required law list, then accept P41 only after every required mathematical observation, prefix, readout and finite-budget obligation passes.
+
+**Repair validation:** Fresh affected-source and literal-name standard-axiom checks; retain the exact quantified domain, complete algorithmic refinement, all rejection/exhaustion cases and every unproved population or protocol premise. No fixture or assumed successful prefix closes a general result.
+
+**Planned repair evidence:** `docs/benchmarks/p41-recovery-budget-math-proofs.json`.
 
 **Execute in order:**
 
 1. Trace square-free, distinct/equal-degree and trace splitting through multiplicity, zero, inseparability and final factor reconstruction.
 2. Check both Rabin irreducibility directions against the actual prime-divisor/remainder loops; retain rejection cases and bounded splitting completion.
-3. Map coefficient/limb/flag and negative-observation arithmetic into complete prefix candidates; publish P40/P40a/P41 while retaining the separate host/oracle boundary.
+3. Complete P41-R1, P41-R2 and P41-R3, then map all required historical and binary mathematics into the exact P40/P40a/P41 receipt; preserve every actual population law and native observation interpretation explicitly.
 
 **Validation:** Primary-result and exact finite-loop proof audit; include deterministic fallback or full splitter-exhaustion probability.
 
@@ -197,6 +244,7 @@ Remaining reserve: 0–0 focused hours, included above.
 
 - A probabilistic splitter has no bounded completion allocation.
 - An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain.
+- Historical signed recovery, initial/leading-zero ambiguity or the whole wrong-or-no-answer event is replaced by binary recoding, a successful prefix premise or an unsupported point-density claim.
 
 **Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p40-p41.json`.
 

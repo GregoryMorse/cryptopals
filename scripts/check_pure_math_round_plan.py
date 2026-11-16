@@ -296,7 +296,34 @@ def check_execution_contracts(ids, pending, allowances):
             assert repair['focusedHours'] == [0, 0]
         else:
             assert repair['status'] == 'pending' and repair['focusedHours'] == repair['initialFocusedHours']
-        assert [Decimal(str(rows[0]['baseFocusedHours'][i])) + Decimal(str(repair['focusedHours'][i])) for i in range(2)] == [Decimal(str(v)) for v in rows[0]['focusedHours']]
+        extras = rows[0].get('requiredMathematicalRepairs', [])
+        for extra in extras:
+            assert extra['id'] == 'P41-R' and (ROOT / extra['worksheet']).is_file()
+            assert [packet['id'] for packet in extra['rounds']] == ['P41-R1', 'P41-R2', 'P41-R3']
+            assert all(len(packet['statement']) >= 160 for packet in extra['rounds'])
+            pending_repairs = []
+            for packet in extra['rounds']:
+                if packet['status'] == 'checked':
+                    assert not pending_repairs, 'Skipped an unfinished historical-recovery proof round'
+                    file = ROOT / packet['receipt']
+                    assert sha256(file.read_bytes()).hexdigest() == packet['receiptSha256']
+                    accepted = json.loads(file.read_text(encoding='utf8'))
+                    assert accepted['passed'] and accepted[packet['acceptanceField']] and not accepted['completeGoal']
+                else:
+                    assert packet['status'] == 'pending'
+                    pending_repairs.append(packet)
+                    procedure = packet['executionSteps']
+                    assert [step['step'] for step in procedure] == [1, 2, 3, 4, 5]
+                    assert all(len(step['action']) >= 100 for step in procedure)
+                    assert len(packet['validation']) >= 100 and packet['plannedEvidence']
+                    assert not protected.intersection(packet['plannedEvidence'])
+            assert extra['status'] == ('pending' if pending_repairs else 'checked')
+            for i in range(2):
+                assert sum(Decimal(str(p['focusedHours'][i])) for p in extra['rounds']) == Decimal(str(extra['initialFocusedHours'][i]))
+                assert sum(Decimal(str(p['focusedHours'][i])) for p in pending_repairs) == Decimal(str(extra['focusedHours'][i]))
+        assert [Decimal(str(rows[0]['baseFocusedHours'][i])) + Decimal(str(repair['focusedHours'][i])) +
+            sum(Decimal(str(extra['focusedHours'][i])) for extra in extras)
+            for i in range(2)] == [Decimal(str(v)) for v in rows[0]['focusedHours']]
     if pending[0] == 'R10.4c.3' and rows[0].get('requiredMathematicalRepairs'):
         repair, = rows[0]['requiredMathematicalRepairs']
         assert repair['id'] == 'P36-R1' and (ROOT/repair['worksheet']).is_file()
@@ -627,7 +654,12 @@ def check() -> dict:
         card['registeredWorkUnitIds'] = card['workUnitIds']
         card['workUnitIds'] = [task for task in card['workUnitIds'] if task in pending]
     contract_units, probability_substeps, checked_steps, next_substep = check_execution_contracts(ids, pending, allowances)
+    contracts = json.loads((ROOT / 'docs/benchmarks/pure-math-execution-contracts.json').read_text(encoding='utf8'))
+    proof_rounds = [packet for row in contracts['workUnits'] for repair in row.get('requiredMathematicalRepairs', [])
+        for packet in repair['rounds'] if packet['status'] == 'pending']
     return dict(passed=True, remainingExecutionRounds=remaining,
+                remainingInternalProofRounds=[packet['id'] for packet in proof_rounds],
+                additionalDetailedRepairActions=sum(len(packet.get('executionSteps', [])) for packet in proof_rounds),
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),

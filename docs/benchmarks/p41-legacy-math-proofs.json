@@ -1,0 +1,1986 @@
+{
+  "recordedAtUtc": "2026-11-16T03:54:50.389759+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.FaultOracle.no_fault_excludes_triggered_branch",
+    "Cryptopals.FaultOracle.other_bool_after_exclusion",
+    "Cryptopals.FaultOracle.trace_58",
+    "Cryptopals.FaultOracle.trace_62",
+    "Cryptopals.FaultOracle.oracle_append",
+    "Cryptopals.FaultOracle.no_fault_excludes_next_doubling",
+    "Cryptopals.FaultOracle.no_fault_recovers_bit",
+    "Cryptopals.FaultOracle.advance_nsmul",
+    "Cryptopals.FaultOracle.afterPrefix_nsmul",
+    "Cryptopals.FaultOracle.operationTrace_58",
+    "Cryptopals.FaultOracle.operationTrace_62",
+    "Cryptopals.FaultOracle.coefficientOracle_eq_trace",
+    "Cryptopals.FaultOracle.oracle_eq_coefficientOracle",
+    "Cryptopals.FaultOracle.groupOracle_eq_trace",
+    "Cryptopals.FaultOracle.no_fault_recovers_bit_after_prefix",
+    "Cryptopals.FaultOracle.final_candidates_distinct",
+    "Cryptopals.FaultOracle.finalBitFromPublic_correct",
+    "Cryptopals.FaultOracle.canonical_public_scalar_unique",
+    "Cryptopals.FaultOracle.scan_sound",
+    "Cryptopals.FaultOracle.scan_complete",
+    "Cryptopals.FaultOracle.scan_recovers_after_prefix",
+    "Cryptopals.FaultOracle.official_receipt_shape",
+    "Cryptopals.FaultOracle.official_recovered_scalar",
+    "Cryptopals.FaultOracle.classify_zero",
+    "Cryptopals.FaultOracle.classify_one",
+    "Cryptopals.FaultOracle.oracle_prefix_clear",
+    "Cryptopals.FaultOracle.classify_zero_from_point_receipt",
+    "Cryptopals.FaultOracle.classify_one_from_point_receipt",
+    "Cryptopals.FaultOracle.classify_target_fault",
+    "Cryptopals.FaultOracle.classify_no_fault_recovers_bit",
+    "Cryptopals.FaultOracle.classified_scan_recovers",
+    "Cryptopals.FaultOracle.indexed_probe_of_accepted",
+    "Cryptopals.FaultOracle.indexed_scan_sound",
+    "Cryptopals.FaultOracle.indexed_scan_cursor_bounds",
+    "Cryptopals.FaultOracle.indexed_scan_complete_before_witness",
+    "Cryptopals.FaultOracle.indexed_scan_recovers_before_witness",
+    "Cryptopals.FaultOracle.indexed_recover_cursor_bounds",
+    "Cryptopals.FaultOracle.indexed_recover_from_schedule",
+    "Cryptopals.FaultOracle.indexed_classifier_probe_sound",
+    "Cryptopals.FaultOracle.indexed_classifier_recovers_before_witness",
+    "Cryptopals.Fault66OfflineCompletion.host_shift_or_bit",
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_matches_fault_coefficient",
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_shift",
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_append",
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_value_bound",
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_interval",
+    "Cryptopals.Fault66OfflineCompletion.indexed_recover_sound",
+    "Cryptopals.Fault66OfflineCompletion.recovered_prefix_sound",
+    "Cryptopals.Fault66OfflineCompletion.known_prefix_suffix_recovers",
+    "Cryptopals.Fault66OfflineCompletion.host_known_prefix_offline_exact",
+    "Cryptopals.Fault66OfflineCompletion.scanned_prefix_offline_exact",
+    "Cryptopals.Fault66OfflineCompletion.partial_scan_32bit_offline_total",
+    "Cryptopals.Fault66OfflineCompletion.published_32bit_offline_total",
+    "Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_width",
+    "Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_bounded",
+    "Cryptopals.Fault66HostWalk.baby_loop_invariant",
+    "Cryptopals.Fault66HostWalk.baby_loop_from_identity",
+    "Cryptopals.Fault66HostWalk.giant_loop_invariant",
+    "Cryptopals.Fault66HostWalk.giant_loop_full_table",
+    "Cryptopals.Fault66HostWalk.source_bounded_log_eq_table",
+    "Cryptopals.Fault66HostWalk.source_bounded_additive_eq_full_table",
+    "Cryptopals.Fault66HostWalk.source_bounded_additive_recovers_exponent",
+    "Cryptopals.Fault66HostWalk.scanned_prefix_source_bounded_log_exact",
+    "Cryptopals.Fault66HostTable.no_repeat_below_order",
+    "Cryptopals.Fault66HostTable.full_table_eq_host_below_order",
+    "Cryptopals.Fault66HostTable.full_table_additive_eq_host_below_order",
+    "Cryptopals.Fault66HostTable.full_table_additive_sound",
+    "Cryptopals.Fault66HostTable.full_table_additive_recovers_exponent",
+    "Cryptopals.Fault66HostTable.challenge_base_full_table_eq_host",
+    "Cryptopals.Fault66HostTable.challenge_base_full_table_recovers",
+    "Cryptopals.Fault66HostTable.known_prefix_full_table_exact",
+    "Cryptopals.Fault66HostTable.scanned_prefix_full_table_exact",
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_eq_mod",
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_eq_cyclic",
+    "Cryptopals.Fault66ProbeCapacity.probe_covers",
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_covers",
+    "Cryptopals.Fault66ProbeCapacity.probe_distinct",
+    "Cryptopals.Fault66ProbeCapacity.probe_finds_empty",
+    "Cryptopals.Fault66ProbeCapacity.half_full_finds_empty",
+    "Cryptopals.Fault66ProbeCapacity.masked_half_full_finds_empty",
+    "Cryptopals.Fault66ProbeMap.scan_sound",
+    "Cryptopals.Fault66ProbeMap.lookup_sound",
+    "Cryptopals.Fault66ProbeMap.insert_search_of_lookup",
+    "Cryptopals.Fault66ProbeMap.insert_search_of_first_empty",
+    "Cryptopals.Fault66ProbeMap.scan_complete",
+    "Cryptopals.Fault66ProbeMap.scan_some_preserved",
+    "Cryptopals.Fault66ProbeMap.lookup_some_preserved",
+    "Cryptopals.Fault66ProbeMap.earlier_probe_ne",
+    "Cryptopals.Fault66ProbeMap.placed_lookup_new",
+    "Cryptopals.Fault66ProbeMap.placed_well_formed",
+    "Cryptopals.Fault66ProbeMap.placed_lookup_eq_first_insert",
+    "Cryptopals.Fault66ProbeMap.empty_well_formed",
+    "Cryptopals.Fault66ProbeMap.empty_lookup",
+    "Cryptopals.Fault66ProbeMap.placed_refines_incremental_table",
+    "Cryptopals.Fault66ProbeMap.duplicate_refines_incremental_table",
+    "Cryptopals.Fault66ProbeMap.first_empty_witness",
+    "Cryptopals.Fault66ProbeMap.occupied_place",
+    "Cryptopals.Fault66ProbeMap.occupied_place_card_le",
+    "Cryptopals.Fault66ProbeMap.insert_step_exists",
+    "Cryptopals.Fault66ProbeMap.source_insert_refines",
+    "Cryptopals.Fault66ProbeMap.source_baby_table_refines",
+    "Cryptopals.Fault66ProbeMap.source_full_baby_lookup",
+    "Cryptopals.Fault66ProbeMap.baby_table_slots_exist",
+    "Cryptopals.Fault66ProbeMap.full_baby_lookup_slots_exist",
+    "Cryptopals.Fault66ArrayTable.slots_of_array_replicate",
+    "Cryptopals.Fault66ArrayTable.slots_of_array_set",
+    "Cryptopals.Fault66ArrayTable.array_insert_size",
+    "Cryptopals.Fault66ArrayTable.array_insert_refines",
+    "Cryptopals.Fault66ArrayTable.array_baby_table_size",
+    "Cryptopals.Fault66ArrayTable.array_baby_table_refines",
+    "Cryptopals.Fault66ArrayTable.array_baby_lookup",
+    "Cryptopals.Fault66ArrayTable.slots_of_split_empty",
+    "Cryptopals.Fault66ArrayTable.slots_of_split_set",
+    "Cryptopals.Fault66ArrayTable.split_insert_sizes",
+    "Cryptopals.Fault66ArrayTable.split_insert_refines",
+    "Cryptopals.Fault66ArrayTable.split_baby_table_sizes",
+    "Cryptopals.Fault66ArrayTable.split_baby_table_refines",
+    "Cryptopals.Fault66ArrayTable.split_baby_lookup",
+    "Cryptopals.Fault66ArrayTable.array_bounded_eq_probe",
+    "Cryptopals.Fault66ArrayTable.split_bounded_eq_probe",
+    "Cryptopals.Fault66ArrayTable.array_bounded_recovers",
+    "Cryptopals.Fault66ArrayTable.split_bounded_recovers",
+    "Cryptopals.Fault66MaskedArray.masked_probe_val",
+    "Cryptopals.Fault66MaskedArray.masked_array_scan_eq",
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_search_eq",
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_eq",
+    "Cryptopals.Fault66MaskedArray.masked_split_scan_eq",
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_search_eq",
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_eq",
+    "Cryptopals.Fault66MaskedArray.insert_search_hash_congr",
+    "Cryptopals.Fault66MaskedArray.scan_hash_congr",
+    "Cryptopals.Fault66MaskedArray.array_insert_hash_congr",
+    "Cryptopals.Fault66MaskedArray.split_insert_hash_congr",
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_refines",
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_refines",
+    "Cryptopals.Fault66MaskedArray.masked_array_lookup_eq",
+    "Cryptopals.Fault66MaskedArray.masked_split_lookup_eq",
+    "Cryptopals.Fault66MaskedArray.masked_array_baby_table_refines",
+    "Cryptopals.Fault66MaskedArray.masked_split_baby_table_refines",
+    "Cryptopals.Fault66MaskedArray.masked_array_bounded_eq",
+    "Cryptopals.Fault66MaskedArray.masked_split_bounded_eq",
+    "Cryptopals.Fault66MaskedArray.masked_array_bounded_recovers",
+    "Cryptopals.Fault66MaskedArray.masked_split_bounded_recovers",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_array_recovers",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_split_recovers",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_array_exact",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_split_exact",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_array_exact",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_split_exact",
+    "Cryptopals.Fault66ConcreteMaskedCompletion.partial_scan_masked_completion_total",
+    "Cryptopals.Fault66HazardTree.uniform_path_count",
+    "Cryptopals.Fault66HazardTree.failure_count_le",
+    "Cryptopals.Fault66HazardTree.thirty_stages_uniform_tree_budget",
+    "Cryptopals.Fault66FullBudget.challenge_base_order_has_125_bits",
+    "Cryptopals.Fault66FullBudget.canonical_scalar_below_125_bits",
+    "Cryptopals.Fault66FullBudget.full_length_conditional_search_budget",
+    "Cryptopals.Fault66FullBudget.full_length_coordinate_allocation",
+    "Cryptopals.Fault66FullBudget.full_length_adaptive_tree_budget",
+    "Cryptopals.P256CarryFault.register_modulus_pos",
+    "Cryptopals.P256CarryFault.selector_register_zero_iff_flags",
+    "Cryptopals.P256CarryFault.selector_register_zero_iff",
+    "Cryptopals.P256CarryFault.borrow_always_carries",
+    "Cryptopals.P256CarryFault.assembly_sub_eq_buggy",
+    "Cryptopals.P256CarryFault.no_borrow_no_carry_iff_trigger",
+    "Cryptopals.P256CarryFault.assembly_sub_noncanonical_iff",
+    "Cryptopals.P256CarryFault.assembly_sub_field_residue",
+    "Cryptopals.P256CarryFault.prime_pos",
+    "Cryptopals.P256CarryFault.prime_lt_limb",
+    "Cryptopals.P256CarryFault.gap_formula",
+    "Cryptopals.P256CarryFault.gap_pos",
+    "Cryptopals.P256CarryFault.gap_lt_prime",
+    "Cryptopals.P256CarryFault.prime_add_gap",
+    "Cryptopals.P256CarryFault.gap_ratio_bracket",
+    "Cryptopals.P256CarryFault.reduced_sub_lt_prime",
+    "Cryptopals.P256CarryFault.buggy_sub_noncanonical_iff",
+    "Cryptopals.P256CarryFault.buggy_sub_fits_limb",
+    "Cryptopals.P256CarryFault.buggy_sub_eq_reduced_unless_trigger",
+    "Cryptopals.P256CarryFault.triggered_output_is_prime_offset",
+    "Cryptopals.P256CarryFault.buggy_sub_field_residue",
+    "Cryptopals.P256CarryFault.triggered_output_differs",
+    "Cryptopals.P256CarryFault.trigger_at_equal_operands",
+    "Cryptopals.P256CarryFault.threshold_is_not_triggered",
+    "Cryptopals.P256CarryFault.mem_triggeringAs_iff",
+    "Cryptopals.P256CarryFault.triggeringAs_card",
+    "Cryptopals.P256CarryFault.uniform_pair_trigger_count_le",
+    "Cryptopals.P256CarryFault.uniform_pair_trigger_count_lt_two_pow32",
+    "Cryptopals.P256CarryLimb.unpack_bounded",
+    "Cryptopals.P256CarryLimb.pack_unpack",
+    "Cryptopals.P256CarryLimb.subStep_identity",
+    "Cryptopals.P256CarryLimb.addStep_identity",
+    "Cryptopals.P256CarryLimb.four_substeps_reassemble",
+    "Cryptopals.P256CarryLimb.four_addsteps_reassemble",
+    "Cryptopals.P256CarryLimb.subChain_correct",
+    "Cryptopals.P256CarryLimb.addChain_correct",
+    "Cryptopals.P256CarryLimb.primeWords_pack",
+    "Cryptopals.P256CarryLimb.primeWords_bounded",
+    "Cryptopals.P256CarryLimb.radix_four",
+    "Cryptopals.P256CarryLimb.pack_lt_radix_four",
+    "Cryptopals.P256CarryLimb.subChain_numeric",
+    "Cryptopals.P256CarryLimb.addChain_numeric",
+    "Cryptopals.P256CarryLimb.selector_zero_iff",
+    "Cryptopals.P256CarryLimb.limbOutput_eq_buggySub",
+    "Cryptopals.P256Booth.carry_le_one",
+    "Cryptopals.P256Booth.signedWindow_local",
+    "Cryptopals.P256Booth.signedWindow_range",
+    "Cryptopals.P256Booth.recoded_eq",
+    "Cryptopals.P256Booth.recoded_256",
+    "Cryptopals.P256Booth.shifted_window_split",
+    "Cryptopals.P256Booth.shiftedRecoded_eq_recoded",
+    "Cryptopals.P256Booth.shiftedRecoded_256",
+    "Cryptopals.P256Booth.sourceWindow_eq_shifted",
+    "Cryptopals.P256Booth.sourceWindow_top",
+    "Cryptopals.P256Booth.sourceWindow_last",
+    "Cryptopals.P256Booth.sourceWindow_low",
+    "Cryptopals.P256Booth.groupRecoded_eq",
+    "Cryptopals.P256Booth.groupRecoded_256",
+    "Cryptopals.P256InlineDouble.sourceInlineDouble_eq_inlineDouble",
+    "Cryptopals.P256InlineDouble.inlineDouble_canonical",
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_low",
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_high",
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_wrong",
+    "Cryptopals.P256InlineDouble.triggered_inlineDouble_wrong",
+    "Cryptopals.P256InlineDouble.assembly_sub_then_inlineDouble_wrong",
+    "Cryptopals.P256InlineDouble.assembly_sub_then_sourceInlineDouble_wrong",
+    "Cryptopals.P256HistoricalCall870.left_canonical",
+    "Cryptopals.P256HistoricalCall870.right_canonical",
+    "Cryptopals.P256HistoricalCall870.call870_triggers",
+    "Cryptopals.P256HistoricalCall870.call870_upper_half",
+    "Cryptopals.P256HistoricalCall870.call870_vulnerable_y",
+    "Cryptopals.P256HistoricalCall870.call870_patched_y",
+    "Cryptopals.P256HistoricalCall870.call870_vulnerable_inline",
+    "Cryptopals.P256HistoricalCall870.call870_patched_inline",
+    "Cryptopals.P256HistoricalCall870.call870_changes_field_residue"
+  ],
+  "checkedExactNames": 233,
+  "sourceModules": [
+    "Solution8_66",
+    "Fault66BoundedScan",
+    "Fault66Classifier",
+    "Fault66IndexedScan",
+    "Fault66OfflineCompletion",
+    "Fault66HostWalk",
+    "Fault66HostTable",
+    "Fault66ProbeCapacity",
+    "Fault66ProbeMap",
+    "Fault66ArrayTable",
+    "Fault66MaskedArray",
+    "Fault66ConcreteMaskedCompletion",
+    "Fault66HazardTree",
+    "Fault66FullBudget",
+    "P256Assembly",
+    "P256CarryFault",
+    "P256CarryLimb",
+    "P256Booth",
+    "P256InlineDouble",
+    "P256HistoricalCall870"
+  ],
+  "freshlyCompiledSourceModules": [
+    "Fault66ConcreteMaskedCompletion",
+    "Fault66HazardTree",
+    "Fault66FullBudget",
+    "P256HistoricalCall870"
+  ],
+  "sourceSha256": {
+    "lean/Fault66ConcreteMaskedCompletion.lean": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+    "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+    "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+    "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+    "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+    "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+    "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+    "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+    "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+    "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+    "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+    "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Fault66FullBudget.lean": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+    "lean/P256HistoricalCall870.lean": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+    "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+    "lean/AuditP41LegacyScope.lean": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+    "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
+    "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee"
+  },
+  "axiomDependencies": {
+    "Cryptopals.FaultOracle.no_fault_excludes_triggered_branch": [],
+    "Cryptopals.FaultOracle.other_bool_after_exclusion": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.trace_58": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.trace_62": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.oracle_append": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.no_fault_excludes_next_doubling": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.no_fault_recovers_bit": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.advance_nsmul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.afterPrefix_nsmul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.operationTrace_58": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.operationTrace_62": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.coefficientOracle_eq_trace": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.oracle_eq_coefficientOracle": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.groupOracle_eq_trace": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.no_fault_recovers_bit_after_prefix": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.final_candidates_distinct": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.finalBitFromPublic_correct": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.canonical_public_scalar_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.scan_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.scan_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.scan_recovers_after_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.official_receipt_shape": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.official_recovered_scalar": [],
+    "Cryptopals.FaultOracle.classify_zero": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classify_one": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.oracle_prefix_clear": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classify_zero_from_point_receipt": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classify_one_from_point_receipt": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classify_target_fault": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classify_no_fault_recovers_bit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.classified_scan_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_probe_of_accepted": [
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_scan_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_scan_cursor_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_scan_complete_before_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_scan_recovers_before_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_recover_cursor_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_recover_from_schedule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_classifier_probe_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FaultOracle.indexed_classifier_recovers_before_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_shift_or_bit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_matches_fault_coefficient": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_shift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_append": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_value_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_prefix_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.indexed_recover_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.recovered_prefix_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.known_prefix_suffix_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.host_known_prefix_offline_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.scanned_prefix_offline_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.partial_scan_32bit_offline_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.published_32bit_offline_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66OfflineCompletion.published_offline_baby_table_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.baby_loop_invariant": [
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.baby_loop_from_identity": [
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.giant_loop_invariant": [
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.giant_loop_full_table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.source_bounded_log_eq_table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.source_bounded_additive_eq_full_table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.source_bounded_additive_recovers_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostWalk.scanned_prefix_source_bounded_log_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.no_repeat_below_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.full_table_eq_host_below_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.full_table_additive_eq_host_below_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.full_table_additive_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.full_table_additive_recovers_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.challenge_base_full_table_eq_host": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.challenge_base_full_table_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.known_prefix_full_table_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HostTable.scanned_prefix_full_table_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_eq_mod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_eq_cyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.probe_covers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.masked_probe_covers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.probe_distinct": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.probe_finds_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.half_full_finds_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeCapacity.masked_half_full_finds_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.scan_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.lookup_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.insert_search_of_lookup": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.insert_search_of_first_empty": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.scan_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.scan_some_preserved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.lookup_some_preserved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.earlier_probe_ne": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.placed_lookup_new": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.placed_well_formed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.placed_lookup_eq_first_insert": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.empty_well_formed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.empty_lookup": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.placed_refines_incremental_table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.duplicate_refines_incremental_table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.first_empty_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.occupied_place": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.occupied_place_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.insert_step_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.source_insert_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.source_baby_table_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.source_full_baby_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.baby_table_slots_exist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ProbeMap.full_baby_lookup_slots_exist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.slots_of_array_replicate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.slots_of_array_set": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_insert_size": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_insert_refines": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_baby_table_size": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_baby_table_refines": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_baby_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.slots_of_split_empty": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.slots_of_split_set": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_insert_sizes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_insert_refines": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_baby_table_sizes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_baby_table_refines": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_baby_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_bounded_eq_probe": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_bounded_eq_probe": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.array_bounded_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ArrayTable.split_bounded_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_probe_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_scan_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_search_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_scan_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_search_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.insert_search_hash_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.scan_hash_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.array_insert_hash_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.split_insert_hash_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_insert_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_insert_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_lookup_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_lookup_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_baby_table_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_baby_table_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_bounded_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_bounded_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_array_bounded_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66MaskedArray.masked_split_bounded_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_array_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.masked_additive_split_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_array_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.known_prefix_masked_split_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_array_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.complete_masked_split_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteMaskedCompletion.partial_scan_masked_completion_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HazardTree.uniform_path_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HazardTree.failure_count_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66HazardTree.thirty_stages_uniform_tree_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66FullBudget.challenge_base_order_has_125_bits": [
+      "propext"
+    ],
+    "Cryptopals.Fault66FullBudget.canonical_scalar_below_125_bits": [
+      "propext"
+    ],
+    "Cryptopals.Fault66FullBudget.full_length_conditional_search_budget": [
+      "propext"
+    ],
+    "Cryptopals.Fault66FullBudget.full_length_coordinate_allocation": [
+      "propext"
+    ],
+    "Cryptopals.Fault66FullBudget.full_length_adaptive_tree_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.register_modulus_pos": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.selector_register_zero_iff_flags": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.selector_register_zero_iff": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.borrow_always_carries": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.assembly_sub_eq_buggy": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.no_borrow_no_carry_iff_trigger": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.assembly_sub_noncanonical_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.assembly_sub_field_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.prime_pos": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.prime_lt_limb": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.gap_formula": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.gap_pos": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.gap_lt_prime": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.prime_add_gap": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.gap_ratio_bracket": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.reduced_sub_lt_prime": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.buggy_sub_noncanonical_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.buggy_sub_fits_limb": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.buggy_sub_eq_reduced_unless_trigger": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.triggered_output_is_prime_offset": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.buggy_sub_field_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.triggered_output_differs": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.trigger_at_equal_operands": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.threshold_is_not_triggered": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.mem_triggeringAs_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.triggeringAs_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.uniform_pair_trigger_count_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryFault.uniform_pair_trigger_count_lt_two_pow32": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.unpack_bounded": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.pack_unpack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.subStep_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.addStep_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.four_substeps_reassemble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.four_addsteps_reassemble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.subChain_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.addChain_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.primeWords_pack": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.primeWords_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.radix_four": [
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.pack_lt_radix_four": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.subChain_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.addChain_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.selector_zero_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256CarryLimb.limbOutput_eq_buggySub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.carry_le_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.signedWindow_local": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.signedWindow_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.recoded_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.recoded_256": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.shifted_window_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.shiftedRecoded_eq_recoded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.shiftedRecoded_256": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.sourceWindow_eq_shifted": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256Booth.sourceWindow_top": [
+      "propext"
+    ],
+    "Cryptopals.P256Booth.sourceWindow_last": [
+      "propext"
+    ],
+    "Cryptopals.P256Booth.sourceWindow_low": [
+      "propext"
+    ],
+    "Cryptopals.P256Booth.groupRecoded_eq": [
+      "propext"
+    ],
+    "Cryptopals.P256Booth.groupRecoded_256": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.sourceInlineDouble_eq_inlineDouble": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.inlineDouble_canonical": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_low": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_high": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.inlineDouble_noncanonical_wrong": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.triggered_inlineDouble_wrong": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.assembly_sub_then_inlineDouble_wrong": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256InlineDouble.assembly_sub_then_sourceInlineDouble_wrong": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.left_canonical": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.right_canonical": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_triggers": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_upper_half": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_vulnerable_y": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_patched_y": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_vulnerable_inline": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_patched_inline": [
+      "propext"
+    ],
+    "Cryptopals.P256HistoricalCall870.call870_changes_field_residue": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceChecks": {
+    "Fault66ConcreteMaskedCompletion": {
+      "module": "Fault66ConcreteMaskedCompletion",
+      "exitCode": 0,
+      "compilerSeconds": 182.874,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Fault66ConcreteMaskedCompletion.lean": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+      },
+      "importGraph": {
+        "Fault66ConcreteMaskedCompletion": [
+          "Fault66MaskedArray",
+          "Fault66HostTable"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "3da007e476a6b456822bf34a987622269631a8191446e752113c1a942364ff80",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Fault66ConcreteMaskedCompletion.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\Fault66ConcreteMaskedCompletion.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\Fault66ConcreteMaskedCompletion.olean"
+      ]
+    },
+    "Fault66HazardTree": {
+      "module": "Fault66HazardTree",
+      "exitCode": 0,
+      "compilerSeconds": 19.174,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+      },
+      "importGraph": {
+        "Fault66HazardTree": [
+          "Mathlib.Tactic",
+          "Reliability"
+        ],
+        "Reliability": [
+          "Std"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.server": "33f18d877d59152b6876c01b09c479ef596bd0f482f544f8cab04a607960cd79",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean.private": "2fa56838801c6c02fe71f20b8a5a9e1707d574acb133abd32c4e1111574aa673",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "113b75880c9dfb86ba2fdeafe63f76d2e1d2f279334e87305bce4ffa7c5e0699",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Fault66HazardTree.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\Fault66HazardTree.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\Fault66HazardTree.olean"
+      ]
+    },
+    "Fault66FullBudget": {
+      "module": "Fault66FullBudget",
+      "exitCode": 0,
+      "compilerSeconds": 18.946,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Fault66FullBudget.lean": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+      },
+      "importGraph": {
+        "Fault66FullBudget": [
+          "ConcreteChallenge60Base",
+          "Fault66HazardTree"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HazardTree": [
+          "Mathlib.Tactic",
+          "Reliability"
+        ],
+        "Reliability": [
+          "Std"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66HazardTree.olean": "c47ed4dabd833be90edeff445fde739de015bdaa8e34c9cbabd8a3855fd3d6d2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "beb643093f56ab05e81a1e80965d4a336f3b8292ee4185371b8cd1e8167bb89b",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Fault66FullBudget.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\Fault66FullBudget.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\Fault66FullBudget.olean"
+      ]
+    },
+    "P256HistoricalCall870": {
+      "module": "P256HistoricalCall870",
+      "exitCode": 0,
+      "compilerSeconds": 18.192,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/P256HistoricalCall870.lean": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+        "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53"
+      },
+      "importGraph": {
+        "P256HistoricalCall870": [
+          "P256InlineDouble"
+        ],
+        "P256InlineDouble": [
+          "P256Assembly",
+          "Mathlib.Tactic"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/P256InlineDouble.olean": "cdbd75137428a5e5f59327a4f92efc85a0074372a785cf8d7c20841e247e3083",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "69ea6ba279d53e1c19dec1bf5771a78f8542a664b5a552d27f7092298462a7bc",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\P256HistoricalCall870.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\P256HistoricalCall870.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\P256HistoricalCall870.olean"
+      ]
+    },
+    "AuditP41LegacyScope": {
+      "module": "AuditP41LegacyScope",
+      "exitCode": 0,
+      "compilerSeconds": 18.98,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditP41LegacyScope.lean": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ConcreteMaskedCompletion.lean": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+        "lean/Fault66HazardTree.lean": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/Fault66FullBudget.lean": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+        "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
+        "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+        "lean/P256InlineDouble.lean": "6abc6f7d9b19b1f15eb2f24901729c8fed444f8b5fa8f5d5fe5940a1fa310214",
+        "lean/P256HistoricalCall870.lean": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c"
+      },
+      "importGraph": {
+        "AuditP41LegacyScope": [
+          "Solution8_66",
+          "Fault66BoundedScan",
+          "Fault66Classifier",
+          "Fault66IndexedScan",
+          "Fault66OfflineCompletion",
+          "Fault66HostWalk",
+          "Fault66HostTable",
+          "Fault66ProbeCapacity",
+          "Fault66ProbeMap",
+          "Fault66ArrayTable",
+          "Fault66MaskedArray",
+          "Fault66ConcreteMaskedCompletion",
+          "Fault66HazardTree",
+          "Fault66FullBudget",
+          "P256Assembly",
+          "P256CarryFault",
+          "P256CarryLimb",
+          "P256Booth",
+          "P256InlineDouble",
+          "P256HistoricalCall870"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ConcreteMaskedCompletion": [
+          "Fault66MaskedArray",
+          "Fault66HostTable"
+        ],
+        "Fault66HazardTree": [
+          "Mathlib.Tactic",
+          "Reliability"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "Fault66FullBudget": [
+          "ConcreteChallenge60Base",
+          "Fault66HazardTree"
+        ],
+        "P256CarryLimb": [
+          "P256CarryFault",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ],
+        "P256Booth": [
+          "Mathlib.Tactic"
+        ],
+        "P256InlineDouble": [
+          "P256Assembly",
+          "Mathlib.Tactic"
+        ],
+        "P256HistoricalCall870": [
+          "P256InlineDouble"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66ConcreteMaskedCompletion.olean": "f0977fdea86aa4e1dbae7c2f793da6c72efff8e27ef18d0fc383a972d4564ea5",
+        "lean/.lake/build/lib/lean/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66HazardTree.olean": "c47ed4dabd833be90edeff445fde739de015bdaa8e34c9cbabd8a3855fd3d6d2",
+        "outputs/research/mathematics/p41-legacy-source/artifacts/Fault66FullBudget.olean": "16749ef0faeebe56fb6d0896c9b85160970090cfe315a403b4e96c1a24030590",
+        "lean/.lake/build/lib/lean/P256CarryLimb.olean": "ac28f817baefa3516baf9dffc01ff8f2a75cde44c67a6784b202c56488c8272f",
+        "lean/.lake/build/lib/lean/P256Booth.olean": "4c0c97a8776a8dcae5ff97ddeb877aa7c88b3509502a182486f39b8befb95304",
+        "lean/.lake/build/lib/lean/P256InlineDouble.olean": "cdbd75137428a5e5f59327a4f92efc85a0074372a785cf8d7c20841e247e3083",
+        "outputs/research/mathematics/p41-legacy-source/artifacts/P256HistoricalCall870.olean": "ecf68b552b1851c6266292c5ffd7415507338c3b0b01f8ebacddc0fdad187e15",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+      },
+      "setupSha256": "7bc38d1cc92ae035e3653102766adf552f24cdfd8cd2010542d760e72ba5dedc",
+      "diagnosticLines": 289,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditP41LegacyScope.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\AuditP41LegacyScope.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\p41-legacy-source\\artifacts\\AuditP41LegacyScope.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "Fault66ConcreteMaskedCompletion": {
+      "module": "Fault66ConcreteMaskedCompletion",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4239.926,
+      "peakProcessMemoryMiB": 4189.012
+    },
+    "Fault66HazardTree": {
+      "module": "Fault66HazardTree",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4155.738,
+      "peakProcessMemoryMiB": 4109.246
+    },
+    "Fault66FullBudget": {
+      "module": "Fault66FullBudget",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4199.195,
+      "peakProcessMemoryMiB": 4148.73
+    },
+    "P256HistoricalCall870": {
+      "module": "P256HistoricalCall870",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4036.508,
+      "peakProcessMemoryMiB": 3988.18
+    },
+    "AuditP41LegacyScope": {
+      "module": "AuditP41LegacyScope",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4235.984,
+      "peakProcessMemoryMiB": 4184.66
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/p41-legacy-source/Fault66ConcreteMaskedCompletion.json": "be0ab799a9d76ee42dfedb0c42d6c557fc1c22bcbcb5fe1fe54696db2212c62d",
+    "outputs/research/mathematics/p41-legacy-source/Fault66ConcreteMaskedCompletion.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/p41-legacy-source/Fault66ConcreteMaskedCompletion.lean.txt": "46c2f64c7adc1eaeac1f317dda6f8744151ec9dfcfff97517274f169299436ef",
+    "outputs/research/mathematics/p41-legacy-source/Fault66ConcreteMaskedCompletion-windows-memory-6144.json": "7796808508ce6916a9acea2c6b7a10f7a828a7d99bf57ebd790e4da6a0f9beb4",
+    "outputs/research/mathematics/p41-legacy-source/Fault66HazardTree.json": "ef1c589b0a092de237448294de65f1163139af5b0453a52de3f8bcb1b10b2104",
+    "outputs/research/mathematics/p41-legacy-source/Fault66HazardTree.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/p41-legacy-source/Fault66HazardTree.lean.txt": "b257be22cb847658207ceee8ba044bb2409c15864f001f9d087e3faf95df56b9",
+    "outputs/research/mathematics/p41-legacy-source/Fault66HazardTree-windows-memory-6144.json": "d0c17c1fe9cd1c38096c88c3438cf88e3b9d0b2d16b2b4bed4617ad48e679f87",
+    "outputs/research/mathematics/p41-legacy-source/Fault66FullBudget.json": "41b78617b184b870858e1db483bbc1abcb99af84d5997f5d8d260fa23172b85f",
+    "outputs/research/mathematics/p41-legacy-source/Fault66FullBudget.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/p41-legacy-source/Fault66FullBudget.lean.txt": "a49caf55dc9ae226e5c66f80746578f71f35647a87782ce8eee7e8475835d4dd",
+    "outputs/research/mathematics/p41-legacy-source/Fault66FullBudget-windows-memory-6144.json": "699cacf475c2b624c9d3ae7516aecf8b17fe91f3650fa3b862efae92117f4049",
+    "outputs/research/mathematics/p41-legacy-source/P256HistoricalCall870.json": "42495ca75543c10c2f9675cda9567631923b6a6e9644f42817f97cf56b63df3e",
+    "outputs/research/mathematics/p41-legacy-source/P256HistoricalCall870.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/p41-legacy-source/P256HistoricalCall870.lean.txt": "bd5dccadb9d353f3636d46a1f91d41d8dd23e3b4a960a1a0056958677782a58c",
+    "outputs/research/mathematics/p41-legacy-source/P256HistoricalCall870-windows-memory-6144.json": "0ae8e433f050772d749ff1a64c29b92e1ce9293797873ffc406b53f095e03d13",
+    "outputs/research/mathematics/p41-legacy-source/AuditP41LegacyScope.json": "e3437cb29dd84b432e6a740b4d4fe4a8e4bf21ca73fc9fae7a6ef62770886580",
+    "outputs/research/mathematics/p41-legacy-source/AuditP41LegacyScope.log": "af9ecedc881fb502bcb8d69e31784fc6bba93fa90e99d43068ac11ce8e420eae",
+    "outputs/research/mathematics/p41-legacy-source/AuditP41LegacyScope.lean.txt": "bab7cd8e81b14e7788b5b759ebac78e28f90e9bf2cfa387b2d408febae9c9dcc",
+    "outputs/research/mathematics/p41-legacy-source/AuditP41LegacyScope-windows-memory-6144.json": "b9baaf9270a6da0043dc2b9ca29d420e6bfe051d4793ef16941bc483114c8205"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/p41-legacy-audit-plan.json": "b2b63d189b32fb3120be7c799952557919367b12cfa4aa74963b5b9415b2bd2f",
+    "outputs/research/mathematics/run_p41_legacy_source.py": "95defee534b3de8df63735ce22e31d35bbbbbc67448217b22d65bc5fdd3a8c50",
+    "outputs/research/mathematics/run_p41_legacy_with_os_cap.py": "eb68004e49ac7acb718c3b8062724dc2a8c9648c6f88e82fa7921092716e2352",
+    "outputs/research/mathematics/checkpoint_p41_legacy_scope.py": "e0572046284435523b29ba1f04079519445bc1a970c9bf04065c4d54d990ea01",
+    "docs/P41_LEGACY_MATH_WORK.md": "171573c5600e9e24dc8b134d1f4629de612346b274e29a2fa3cb066608cf8199"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217",
+    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
+    "docs/benchmarks/p256-uniform-pair-proofs.json": "ba84e9ffcdc9772089fbc6e4e6e6f2029e2fb98b52b6f2d5ee41c4004c788e37"
+  },
+  "finalSourceCompilerSeconds": 239.186,
+  "finalExactNameQueryCompilerSeconds": 18.98,
+  "binaryObservationSoundnessOnStatedDomainChecked": true,
+  "partialAndEmptyPrefixCompletion32Checked": true,
+  "manualMaskedAndSplitFallbackChecked": true,
+  "signedRecodingChecked": true,
+  "signedAdaptiveRecoveryChecked": false,
+  "fullHistoricalObservationBridgeChecked": false,
+  "conditionalAdaptiveHazardCountingChecked": true,
+  "actualCoordinateOrHistoricalPopulationLawProved": false,
+  "historicalWholeRecoveryFailureBoundProved": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "completeP41LegacyComponent": true,
+  "completeP41": false,
+  "completeR104d2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "nextTask": "R10.4d.2/P3/P41-R1"
+}
