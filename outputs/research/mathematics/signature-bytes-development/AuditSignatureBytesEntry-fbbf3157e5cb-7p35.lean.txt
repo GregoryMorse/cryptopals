@@ -1,0 +1,6 @@
+import SignatureBytesEntry
+
+#print axioms Cryptopals.SignatureBytesEntry.decode_fixed_bytes
+#print axioms Cryptopals.SignatureBytesEntry.window_byte_prefix
+#print axioms Cryptopals.SignatureBytesEntry.returned_manual_byte_prefix
+#print axioms Cryptopals.SignatureBytesEntry.no_bad_42

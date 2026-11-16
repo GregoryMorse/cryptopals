@@ -1,0 +1,8 @@
+{
+  "module": "AuditSignatureBytesEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3106.949,
+  "peakProcessMemoryMiB": 3053.488
+}

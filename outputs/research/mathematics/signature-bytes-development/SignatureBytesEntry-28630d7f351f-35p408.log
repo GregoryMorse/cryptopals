@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\SignatureBytesEntry.lean:32:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≤ 0
+  a ≥ 0
+  a - c ≥ 1
+  a + b - c ≥ 1
+where
+ a := ↑(SRP.decodeInteger header) * ↑(256 ^ tailWidth)
+ b := ↑256 ^ tailWidth
+ c := ↑value
