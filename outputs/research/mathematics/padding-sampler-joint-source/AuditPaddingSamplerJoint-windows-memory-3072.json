@@ -1,0 +1,8 @@
+{
+  "module": "AuditPaddingSamplerJoint",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2319.734,
+  "peakProcessMemoryMiB": 2267.848
+}

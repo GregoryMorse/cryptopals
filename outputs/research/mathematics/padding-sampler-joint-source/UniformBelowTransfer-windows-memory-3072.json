@@ -1,0 +1,8 @@
+{
+  "module": "UniformBelowTransfer",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2316.219,
+  "peakProcessMemoryMiB": 2263.754
+}

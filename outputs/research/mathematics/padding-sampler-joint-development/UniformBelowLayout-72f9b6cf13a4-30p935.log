@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\UniformBelowLayout.lean:17:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b - d ≤ -1
+  a ≥ 0
+  a - c ≥ 1
+where
+ a := ↑↑request * ↑attempts
+ b := ↑↑attempt
+ c := ↑attempts * ↑↑request
+ d := ↑attempts

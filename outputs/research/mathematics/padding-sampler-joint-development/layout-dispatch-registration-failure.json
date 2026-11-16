@@ -1,0 +1,7 @@
+{
+  "module": "UniformBelowLayout",
+  "exitCode": 1,
+  "compilerStarted": false,
+  "wrapperSourceSha256": "2e6f0c72ab35c35048870ee8f3ddccea6beb032718a4343d1f29dc79c932e1c3",
+  "reason": "New wrapper still consulted immutable prior sampler registration; corrected to the isolated joint registration. No Lean compiler was started."
+}

@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\UniformBelowProduct.lean:111:31: error: Application type mismatch: The argument
+  found
+has type
+  outputs bound space attempts requests words index = some value
+but is expected to have type
+  some value = some ↑⟨value, range⟩
+in the application
+  Exists.intro ⟨value, range⟩ found
+D:\Source\Repos\cryptopals\lean\UniformBelowProduct.lean:147:30: warning: Variable name `space` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _space
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,48 @@
+import UniformBelowProduct
+import UniformBelowTransfer
+import UniformBelowLayout
+import PaddingSampler128
+
+set_option Elab.async false
+
+#print axioms Cryptopals.UniformBelowProduct.tuple_fiber_mem
+#print axioms Cryptopals.UniformBelowProduct.tuple_fiber_card
+#print axioms Cryptopals.UniformBelowProduct.tuple_fibers_disjoint
+#print axioms Cryptopals.UniformBelowProduct.selected_event_mem
+#print axioms Cryptopals.UniformBelowProduct.selected_event_card
+#print axioms Cryptopals.UniformBelowProduct.all_success_mem
+#print axioms Cryptopals.UniformBelowProduct.all_success_card
+#print axioms Cryptopals.UniformBelowProduct.all_success_partition
+#print axioms Cryptopals.UniformBelowProduct.conditional_uniform
+#print axioms Cryptopals.UniformBelowProduct.multiplicity_positive
+#print axioms Cryptopals.UniformBelowProduct.all_success_positive
+#print axioms Cryptopals.UniformBelowProduct.available_word_count
+#print axioms Cryptopals.UniformBelowProduct.used_word_count
+#print axioms Cryptopals.UniformBelowTransfer.failed_at_mem
+#print axioms Cryptopals.UniformBelowTransfer.failed_at_card
+#print axioms Cryptopals.UniformBelowTransfer.any_failure_mem
+#print axioms Cryptopals.UniformBelowTransfer.failure_count
+#print axioms Cryptopals.UniformBelowTransfer.raw_source_card
+#print axioms Cryptopals.UniformBelowTransfer.selected_budget
+#print axioms Cryptopals.UniformBelowTransfer.failure_budget
+#print axioms Cryptopals.UniformBelowTransfer.two_half_union
+#print axioms Cryptopals.UniformBelowTransfer.whole_budget
+#print axioms Cryptopals.UniformBelowLayout.source_index_value
+#print axioms Cryptopals.UniformBelowLayout.source_index_unique
+#print axioms Cryptopals.UniformBelowLayout.blocks_disjoint
+#print axioms Cryptopals.UniformBelowLayout.source_index_bounded
+#print axioms Cryptopals.UniformBelowLayout.block_equiv_apply
+#print axioms Cryptopals.UniformBelowLayout.stream_outputs_source
+#print axioms Cryptopals.UniformBelowLayout.stream_event_card
+#print axioms Cryptopals.UniformBelowLayout.stream_failure_mem
+#print axioms Cryptopals.UniformBelowLayout.stream_selected_mem
+#print axioms Cryptopals.UniformBelowLayout.whole_stream_budget
+#print axioms Cryptopals.PaddingSampler128.source_bad_count_128
+#print axioms Cryptopals.PaddingSampler128.source_bad_fraction_128
+#print axioms Cryptopals.PaddingSampler128.bad_streams_mem
+#print axioms Cryptopals.PaddingSampler128.good_stream_separates
+#print axioms Cryptopals.PaddingSampler128.good_stream_identifies
+#print axioms Cryptopals.PaddingSampler128.attempts_positive
+#print axioms Cryptopals.PaddingSampler128.binary_space_bounds
+#print axioms Cryptopals.PaddingSampler128.source_bad_binary_fraction_128
+#print axioms Cryptopals.PaddingSampler128.profile_attempt_and_word_caps

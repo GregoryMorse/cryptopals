@@ -1,0 +1,8 @@
+{
+  "module": "PaddingSampler128",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2342.18,
+  "peakProcessMemoryMiB": 2289.641
+}

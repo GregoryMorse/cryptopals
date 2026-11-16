@@ -1,0 +1,30 @@
+D:\Source\Repos\cryptopals\lean\UniformBelowTransfer.lean:128:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  f + g ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d + e - 2*f - 2*g ≥ 1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≥ 0
+  2*a - b - c ≥ 0
+where
+ a := ↑total
+ b := ↑first.card * ↑(2 ^ (bits + 1))
+ c := ↑second.card * ↑(2 ^ (bits + 1))
+ d := ↑first.card * ↑(2 ^ bits * 2)
+ e := ↑second.card * ↑(2 ^ bits * 2)
+ f := ↑first.card * ↑(2 ^ bits)
+ g := ↑second.card * ↑(2 ^ bits)
+D:\Source\Repos\cryptopals\lean\UniformBelowTransfer.lean:132:32: error: Application type mismatch: The argument
+  Finset.card_union_le
+has type
+  ∀ (s t : Finset ?m.190), (s ∪ t).card ≤ s.card + t.card
+but is expected to have type
+  ?m.187 ≤ ?m.188
+in the application
+  Nat.mul_le_mul_right ?m.189 Finset.card_union_le
