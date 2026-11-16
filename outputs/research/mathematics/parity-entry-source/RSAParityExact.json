@@ -1,0 +1,43 @@
+{
+  "module": "RSAParityExact",
+  "exitCode": 0,
+  "compilerSeconds": 1.624,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "a6dbee5e30e546e24e3be8aa8421eefe894ed66a3604fa4573e29cd7620b2a54",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/RSAParityExact.lean": "a6dbee5e30e546e24e3be8aa8421eefe894ed66a3604fa4573e29cd7620b2a54",
+    "lean/Solution6_46.lean": "0294e6aba96e89ebff37856537c50625a99eafe6127b208dcbed9d03b12fff34",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+  },
+  "importGraph": {
+    "RSAParityExact": [
+      "Solution6_46",
+      "ModularArithmetic"
+    ],
+    "Solution6_46": [
+      "Std"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/parity-entry-source/artifacts/Solution6_46.olean": "b9f043c03d424562527ec6f8a503de6275c1671e7889985a5ab06f3eaa106596",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf"
+  },
+  "setupSha256": "1ae36dae67b4eef9e5f4bd5ed55d97db94d933704ba73983d1daeb175f2387d8",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\RSAParityExact.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\parity-entry-source\\RSAParityExact.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\parity-entry-source\\artifacts\\RSAParityExact.olean"
+  ]
+}

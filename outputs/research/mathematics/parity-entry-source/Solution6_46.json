@@ -1,0 +1,31 @@
+{
+  "module": "Solution6_46",
+  "exitCode": 0,
+  "compilerSeconds": 56.947,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "0294e6aba96e89ebff37856537c50625a99eafe6127b208dcbed9d03b12fff34",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Solution6_46.lean": "0294e6aba96e89ebff37856537c50625a99eafe6127b208dcbed9d03b12fff34"
+  },
+  "importGraph": {
+    "Solution6_46": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "bea42db206a19b15afbf6819a79d803b88f2d28e194981115b161fb1d62974df",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Solution6_46.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\parity-entry-source\\Solution6_46.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\parity-entry-source\\artifacts\\Solution6_46.olean"
+  ]
+}

@@ -1,0 +1,34 @@
+import ParityReadoutEntry
+
+#print axioms Cryptopals.RSAParity.parity_doubling
+#print axioms Cryptopals.RSAParity.lower_half_preserves
+#print axioms Cryptopals.RSAParity.upper_half_preserves
+#print axioms Cryptopals.RSAParity.numerator_width_preserved
+#print axioms Cryptopals.RSAParity.interval_isolates_integer
+#print axioms Cryptopals.RSAParity.composite_modulus_suffices
+#print axioms Cryptopals.RSAParity.even_modulus_fails
+#print axioms Cryptopals.RSAParityExact.parity_of_quotient
+#print axioms Cryptopals.RSAParityExact.quotient_double
+#print axioms Cryptopals.RSAParityExact.even_step
+#print axioms Cryptopals.RSAParityExact.odd_step
+#print axioms Cryptopals.RSAParityExact.ciphertext_next
+#print axioms Cryptopals.RSAParityExact.decrypted_ciphertext_at
+#print axioms Cryptopals.RSAParityExact.initial_bounds
+#print axioms Cryptopals.RSAParityExact.step_bounds
+#print axioms Cryptopals.RSAParityExact.run_bounds
+#print axioms Cryptopals.RSAParityExact.run_denominator
+#print axioms Cryptopals.RSAParityExact.exact_width
+#print axioms Cryptopals.RSAParityExact.run_width
+#print axioms Cryptopals.RSAParityExact.exact_bounds_contains
+#print axioms Cryptopals.RSAParityExact.narrow_interval_unique
+#print axioms Cryptopals.RSAParityExact.run_recovers
+#print axioms Cryptopals.RSAParityExact.rsa_roundtrip_reduced
+#print axioms Cryptopals.RSAParityExact.rsa_parity_oracle_at
+#print axioms Cryptopals.ParityReadoutEntry.exact_query_count
+#print axioms Cryptopals.ParityReadoutEntry.client_matches_exact
+#print axioms Cryptopals.ParityReadoutEntry.ceiling_candidate_bounds
+#print axioms Cryptopals.ParityReadoutEntry.model_ceiling_exact
+#print axioms Cryptopals.ParityReadoutEntry.complete_readout
+#print axioms Cryptopals.ParityReadoutEntry.default_budget_suffices
+#print axioms Cryptopals.ParityReadoutEntry.complete_bytes
+#print axioms Cryptopals.ParityReadoutEntry.no_bad_46

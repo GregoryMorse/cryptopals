@@ -1,0 +1,74 @@
+D:\Source\Repos\cryptopals\lean\ParityReadoutEntry.lean:54:8: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => oracle (ciphertextAt message exponent (p * q) (count + 1)) = decide (_a % 2 = 0)
+Error: Application type mismatch: The argument
+  instDecidableEqNat
+    (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2) 0
+has type
+  Decidable
+    (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2 = 0)
+but is expected to have type
+  Decidable (_a % 2 = 0)
+in the application
+  @decide (_a % 2 = 0)
+    (instDecidableEqNat
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2)
+      0)
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case succ
+p q exponent message : ℕ
+oracle : ℕ → Bool
+hp : Nat.Prime p
+hq : Nat.Prime q
+distinct : p ≠ q
+coprime : exponent.gcd ((p - 1) * (q - 1)) = 1
+correct : OracleCorrect (p * q) (RSAEntry.privateExponent p q exponent) oracle
+count : ℕ
+ih :
+  queryRun (p * q) (powMod 2 exponent (p * q)) (powMod message exponent (p * q)) oracle count =
+    { bounds := RSAParityExact.run count message (p * q), ciphertext := ciphertextAt message exponent (p * q) count,
+      queries := count }
+positive : 0 < p * q
+nextCipher :
+  ciphertextAt message exponent (p * q) (count + 1) =
+    ciphertextAt message exponent (p * q) count * powMod 2 exponent (p * q) % (p * q)
+observation :
+  oracle (ciphertextAt message exponent (p * q) (count + 1)) =
+    decide
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat
+            (p * q) %
+          2 =
+        0)
+⊢ queryStep (p * q) (powMod 2 exponent (p * q)) oracle
+      { bounds := RSAParityExact.run count message (p * q), ciphertext := ciphertextAt message exponent (p * q) count,
+        queries := count } =
+    { bounds := RSAParityExact.run (count + 1) message (p * q),
+      ciphertext := ciphertextAt message exponent (p * q) (count + 1), queries := count + 1 }
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    instDecidableEqNat
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2) 0
+  has type
+    Decidable
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2 =
+        0)
+  but is expected to have type
+    Decidable
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat
+            (p * q) %
+          2 =
+        0)
+  in the application
+    @decide
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat
+            (p * q) %
+          2 =
+        0)
+      (instDecidableEqNat
+        (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2)
+        0)

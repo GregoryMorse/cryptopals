@@ -1,0 +1,154 @@
+D:\Source\Repos\cryptopals\lean\ParityReadoutEntry.lean:46:48: error: Ambiguous term
+  run
+Possible interpretations:
+  RSAParityExact.run : ℕ → ℕ → ℕ → State
+  
+  FixedXor.run : IO Unit
+D:\Source\Repos\cryptopals\lean\ParityReadoutEntry.lean:46:9: error: unsolved goals
+case zero
+p q exponent message : ℕ
+oracle : ℕ → Bool
+hp : Nat.Prime p
+hq : Nat.Prime q
+distinct : p ≠ q
+coprime : exponent.gcd ((p - 1) * (q - 1)) = 1
+correct : OracleCorrect (p * q) (RSAEntry.privateExponent p q exponent) oracle
+⊢ { bounds := initial (p * q), ciphertext := powMod message exponent (p * q), queries := 0 } =
+    { bounds := RSAParityExact.run 0 message (p * q), ciphertext := powMod message exponent (p * q), queries := 0 }
+D:\Source\Repos\cryptopals\lean\ParityReadoutEntry.lean:53:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSA.inverse exponent ((p - 1) * (q - 1))).toNat (p * q)
+in the target expression
+  oracle (ciphertextAt message exponent (p * q) (count + 1)) =
+    decide
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2 =
+        0)
+
+case succ
+p q exponent message : ℕ
+oracle : ℕ → Bool
+hp : Nat.Prime p
+hq : Nat.Prime q
+distinct : p ≠ q
+coprime : exponent.gcd ((p - 1) * (q - 1)) = 1
+correct : OracleCorrect (p * q) (RSAEntry.privateExponent p q exponent) oracle
+count : ℕ
+ih :
+  queryRun (p * q) (powMod 2 exponent (p * q)) (powMod message exponent (p * q)) oracle count =
+    { bounds := RSAParityExact.run count message (p * q), ciphertext := ciphertextAt message exponent (p * q) count,
+      queries := count }
+positive : 0 < p * q
+nextCipher :
+  ciphertextAt message exponent (p * q) (count + 1) =
+    ciphertextAt message exponent (p * q) count * powMod 2 exponent (p * q) % (p * q)
+observation :
+  oracle (ciphertextAt message exponent (p * q) (count + 1)) =
+    decide
+      (powMod (ciphertextAt message exponent (p * q) (count + 1)) (RSAEntry.privateExponent p q exponent) (p * q) % 2 =
+        0)
+⊢ queryStep (p * q) (powMod 2 exponent (p * q)) oracle
+      { bounds := RSAParityExact.run count message (p * q), ciphertext := ciphertextAt message exponent (p * q) count,
+        queries := count } =
+    { bounds := RSAParityExact.run (count + 1) message (p * q),
+      ciphertext := ciphertextAt message exponent (p * q) (count + 1), queries := count + 1 }
+D:\Source\Repos\cryptopals\lean\ParityReadoutEntry.lean:114:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (if
+          0 < (RSAParityExact.run count message (p * q)).denominator ∧
+            powMod _a exponent (p * q) = powMod message exponent (p * q) then
+        some _a
+      else none) =
+      some message
+Error: Application type mismatch: The argument
+  instDecidableAnd
+has type
+  Decidable
+    (0 <
+        { bounds := RSAParityExact.run count message (p * q), ciphertext := ciphertextAt message exponent (p * q) count,
+              queries := count }.bounds.denominator ∧
+      powMod
+          (ceilingReadout
+            { bounds := RSAParityExact.run count message (p * q),
+              ciphertext := ciphertextAt message exponent (p * q) count, queries := count })
+          exponent (p * q) =
+        powMod message exponent (p * q))
+but is expected to have type
+  Decidable
+    (0 < (RSAParityExact.run count message (p * q)).denominator ∧
+      powMod _a exponent (p * q) = powMod message exponent (p * q))
+in the application
+  @ite (Option ℕ)
+    (0 < (RSAParityExact.run count message (p * q)).denominator ∧
+      powMod _a exponent (p * q) = powMod message exponent (p * q))
+    instDecidableAnd
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+p q exponent message count : ℕ
+oracle : ℕ → Bool
+hp : Nat.Prime p
+hq : Nat.Prime q
+distinct : p ≠ q
+coprime : exponent.gcd ((p - 1) * (q - 1)) = 1
+odd : p * q % 2 = 1
+inside : message < p * q
+enough : p * q < 2 ^ count
+correct : OracleCorrect (p * q) (RSAEntry.privateExponent p q exponent) oracle
+result :
+  ((RSAParityExact.run count message (p * q)).lower + (RSAParityExact.run count message (p * q)).denominator - 1) /
+      (RSAParityExact.run count message (p * q)).denominator =
+    message
+denominatorPositive : 0 < (RSAParityExact.run count message (p * q)).denominator
+⊢ (if
+        0 < (RSAParityExact.run count message (p * q)).denominator ∧
+          powMod
+              (((RSAParityExact.run count message (p * q)).lower +
+                    (RSAParityExact.run count message (p * q)).denominator -
+                  1) /
+                (RSAParityExact.run count message (p * q)).denominator)
+              exponent (p * q) =
+            powMod message exponent (p * q) then
+      some
+        (((RSAParityExact.run count message (p * q)).lower + (RSAParityExact.run count message (p * q)).denominator -
+            1) /
+          (RSAParityExact.run count message (p * q)).denominator)
+    else none) =
+    some message
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    instDecidableAnd
+  has type
+    Decidable
+      (0 <
+          { bounds := RSAParityExact.run count message (p * q),
+                ciphertext := ciphertextAt message exponent (p * q) count, queries := count }.bounds.denominator ∧
+        powMod
+            (ceilingReadout
+              { bounds := RSAParityExact.run count message (p * q),
+                ciphertext := ciphertextAt message exponent (p * q) count, queries := count })
+            exponent (p * q) =
+          powMod message exponent (p * q))
+  but is expected to have type
+    Decidable
+      (0 < (RSAParityExact.run count message (p * q)).denominator ∧
+        powMod
+            (((RSAParityExact.run count message (p * q)).lower +
+                  (RSAParityExact.run count message (p * q)).denominator -
+                1) /
+              (RSAParityExact.run count message (p * q)).denominator)
+            exponent (p * q) =
+          powMod message exponent (p * q))
+  in the application
+    @ite (Option ℕ)
+      (0 < (RSAParityExact.run count message (p * q)).denominator ∧
+        powMod
+            (((RSAParityExact.run count message (p * q)).lower +
+                  (RSAParityExact.run count message (p * q)).denominator -
+                1) /
+              (RSAParityExact.run count message (p * q)).denominator)
+            exponent (p * q) =
+          powMod message exponent (p * q))
+      instDecidableAnd

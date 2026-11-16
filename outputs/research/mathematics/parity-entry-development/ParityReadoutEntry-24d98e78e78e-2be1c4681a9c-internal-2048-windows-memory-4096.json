@@ -1,0 +1,8 @@
+{
+  "module": "ParityReadoutEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 3134.16,
+  "peakProcessMemoryMiB": 3079.824
+}
