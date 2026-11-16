@@ -1,0 +1,193 @@
+import PaddingSearchBoundary
+import Mathlib.Tactic.Linarith
+
+set_option autoImplicit false
+set_option Elab.async false
+
+namespace Cryptopals.PaddingEdgeWindow
+open PaddingIntervals PaddingOracleHostRefine PaddingSourceSeek PaddingSearchBoundary
+
+def modulus (b : Int) : Int := edgeModulus b 16000
+def message (b : Int) : Int := edgeMessage b
+def lower (b : Int) : Int := max (2 * b) (ceilDiv (modulus b + 2 * b) 16001)
+def interval (b : Int) : Interval := (lower b, message b)
+
+def oracle (b multiplier : Int) : Bool :=
+  decide (2 * b ≤ (message b * multiplier) % modulus b ∧
+    (message b * multiplier) % modulus b < 3 * b)
+
+theorem oracle_honest (b multiplier : Int) :
+    oracle b multiplier = true ↔ PrefixAccepted (message b * multiplier) (modulus b) b := by
+  simp only [oracle, PrefixAccepted, decide_eq_true_eq]
+
+theorem parameter_domain (b : Int) (large : 16002 ≤ b) :
+    0 < b ∧ 32768 * b ≤ modulus b ∧ modulus b < 65536 * b ∧
+      0 ≤ message b ∧ message b < modulus b ∧
+      (message b * 16000) % modulus b = 1 ∧
+      PrefixAccepted (message b) (modulus b) b := by
+  have width := edge_full_width b (by omega)
+  have conforming := edge_message_conforming b 16000 (by omega) (by decide)
+  have inverse := edge_unit_witness b 16000 (by omega) (by decide)
+  exact ⟨by omega, width.1, width.2, conforming.1, conforming.2.1, inverse, conforming.2.2⟩
+
+theorem ceil_eq (numerator denominator value : Int) (positive : 0 < denominator)
+    (before : (value - 1) * denominator < numerator)
+    (after : numerator ≤ value * denominator) : ceilDiv numerator denominator = value := by
+  have upper := (ceiling_division numerator denominator value positive).mpr after
+  have notBefore : ¬ceilDiv numerator denominator ≤ value - 1 := by
+    intro bound
+    have bad := (ceiling_division numerator denominator (value - 1) positive).mp bound
+    omega
+  omega
+
+theorem initial_multiplier (b : Int) (large : 16002 ≤ b) :
+    ceilDiv (modulus b) (3 * b) = 16000 := by
+  apply ceil_eq _ _ _ (by omega)
+  · dsimp only [modulus, edgeModulus, edgeMessage]
+    omega
+  · dsimp only [modulus, edgeModulus, edgeMessage]
+    omega
+
+theorem stride_rejected (b : Int) (large : 16002 ≤ b) : oracle b 16000 = false := by
+  have inverse := (parameter_domain b large).2.2.2.2.2.1
+  cases observed : oracle b 16000 with
+  | false => rfl
+  | true =>
+    have accepted := (oracle_honest b 16000).mp observed
+    unfold PrefixAccepted at accepted
+    rw [inverse] at accepted
+    omega
+
+theorem next_stride_accepted (b : Int) (large : 16002 ≤ b) : oracle b 16001 = true := by
+  apply (oracle_honest b 16001).mpr
+  have decomposition : message b * 16001 = message b + 1 + modulus b := by
+    dsimp only [message, modulus, edgeModulus, edgeMessage]
+    omega
+  have canonical : 0 ≤ message b + 1 ∧ message b + 1 < modulus b := by
+    dsimp only [message, modulus, edgeModulus, edgeMessage]
+    omega
+  unfold PrefixAccepted
+  rw [decomposition, Int.add_emod, Int.emod_self, Int.add_zero, Int.emod_emod,
+    Int.emod_eq_of_lt canonical.1 canonical.2]
+  dsimp only [message, edgeMessage]
+  omega
+
+theorem lower_limits (b : Int) (large : 16002 ≤ b) :
+    2 * b ≤ lower b ∧ lower b < message b := by
+  have upper : ceilDiv (modulus b + 2 * b) 16001 ≤ message b - 1 := by
+    apply (ceiling_division _ _ _ (by decide : (0 : Int) < 16001)).mpr
+    dsimp only [message, modulus, edgeModulus, edgeMessage]
+    omega
+  dsimp only [lower, message, edgeMessage] at *
+  constructor
+  · exact le_max_left _ _
+  · exact max_lt (by omega) (by omega)
+
+theorem initial_quotients (b : Int) (large : 16002 ≤ b) :
+    ceilDiv (2 * b * 16001 - (3 * b - 1)) (modulus b) = 1 ∧
+      ((3 * b - 1) * 16001 - 2 * b) / modulus b = 1 := by
+  have positive : 0 < modulus b := by
+    have domain := parameter_domain b large
+    omega
+  constructor
+  · apply ceil_eq _ _ _ positive
+    · dsimp only [modulus, edgeModulus, edgeMessage]
+      omega
+    · dsimp only [modulus, edgeModulus, edgeMessage]
+      omega
+  · apply (Int.ediv_eq_iff_of_pos positive).mpr
+    dsimp only [modulus, edgeModulus, edgeMessage]
+    omega
+
+theorem first_proposal (b : Int) (large : 16002 ≤ b) :
+    refineRange (2 * b, 3 * b - 1) 16001 1 (modulus b) b = interval b := by
+  have quotient : (3 * b - 1 + modulus b) / 16001 = message b := by
+    apply (Int.ediv_eq_iff_of_pos (by decide : (0 : Int) < 16001)).mpr
+    dsimp only [modulus, message, edgeModulus, edgeMessage]
+    omega
+  simp only [refineRange, interval, lower, Int.one_mul]
+  rw [quotient]
+  congr 1
+  · congr 1 <;> omega
+  · exact min_eq_right (by dsimp only [message, edgeMessage]; omega)
+
+theorem first_refinement (b : Int) (large : 16002 ≤ b) :
+    PaddingOracleHostMerge.refine [(2 * b, 3 * b - 1)] 16001 (modulus b) b = [interval b] := by
+  have quotients := initial_quotients b large
+  have proposal := first_proposal b large
+  have valid : (interval b).1 ≤ (interval b).2 := by
+    have bounds := lower_limits b large
+    exact Int.le_of_lt bounds.2
+  have raw : rawRefine [(2 * b, 3 * b - 1)] 16001 (modulus b) b = [interval b] := by
+    simp only [rawRefine, List.flatMap_cons, List.flatMap_nil, List.append_nil,
+      refineOne, quotients.1, quotients.2]
+    norm_num only [intRange, List.range_succ, List.range_zero, List.map_cons, List.map_nil,
+      List.filterMap_cons, List.filterMap_nil, retainProposal, proposal, valid]
+  rw [PaddingOracleHostMerge.refine, raw]
+  rfl
+
+theorem next_quotient (b : Int) (large : 16002 ≤ b) :
+    ceilDiv (2 * ((interval b).2 * 16001 - 2 * b)) (modulus b) = 3 := by
+  have positive : 0 < modulus b := by have domain := parameter_domain b large; omega
+  apply ceil_eq _ _ _ positive
+  · dsimp only [interval, message, modulus, edgeModulus, edgeMessage]
+    omega
+  · dsimp only [interval, message, modulus, edgeModulus, edgeMessage]
+    omega
+
+/-- Every quotient window in the reached interval is nonempty. A long wait
+    here therefore consumes oracle calls; it is not just skipped geometry. -/
+theorem window_nonempty (b quotient : Int) (large : 16002 ≤ b) (nonnegative : 0 ≤ quotient) :
+    (window (interval b) (modulus b) b quotient).first ≤
+      (window (interval b) (modulus b) b quotient).last := by
+  have limits := lower_limits b large
+  have positiveMessage : 0 < message b := by dsimp only [message, edgeMessage]; omega
+  have scaled := Int.mul_le_mul_of_nonneg_right
+    (show lower b ≤ message b - 1 by omega) (show 0 ≤ 16000 * quotient + 1 by omega)
+  have before : ceilDiv (2 * b + quotient * modulus b) (message b) ≤ 16000 * quotient + 1 := by
+    apply (ceiling_division _ _ _ positiveMessage).mpr
+    dsimp only [message, modulus, edgeModulus, edgeMessage]
+    nlinarith
+  have after : 16000 * quotient + 1 ≤ (3 * b - 1 + quotient * modulus b) / lower b := by
+    apply (Int.le_ediv_iff_mul_le (by omega : 0 < lower b)).mpr
+    dsimp only [message, modulus, edgeModulus, edgeMessage] at scaled ⊢
+    nlinarith
+  exact before.trans after
+
+theorem window_range (b quotient : Int) (large : 16002 ≤ b) (range : 3 ≤ quotient ∧ quotient ≤ b) :
+    32000 ≤ (window (interval b) (modulus b) b quotient).first ∧
+      (window (interval b) (modulus b) b quotient).last < 32000 * b := by
+  have limits := lower_limits b large
+  have positiveModulus : 0 < modulus b := by have domain := parameter_domain b large; omega
+  have positiveMessage : 0 < message b := by dsimp only [message, edgeMessage]; omega
+  have quotientLower := Int.mul_le_mul_of_nonneg_right range.1 (Int.le_of_lt positiveModulus)
+  have quotientUpper := Int.mul_le_mul_of_nonneg_right range.2 (Int.le_of_lt positiveModulus)
+  constructor
+  · by_contra tooSmall
+    have bound : ceilDiv (2 * b + quotient * modulus b) (message b) ≤ 31999 := by
+      change ¬32000 ≤ ceilDiv (2 * b + quotient * modulus b) (message b) at tooSmall
+      omega
+    have scaled := (ceiling_division _ _ _ positiveMessage).mp bound
+    dsimp only [modulus, message, edgeModulus, edgeMessage] at quotientLower scaled
+    nlinarith
+  · by_contra tooLarge
+    have bound : 32000 * b ≤ (3 * b - 1 + quotient * modulus b) / lower b := by
+      change ¬(3 * b - 1 + quotient * modulus b) / lower b < 32000 * b at tooLarge
+      omega
+    have scaled := (Int.le_ediv_iff_mul_le (by omega : 0 < lower b)).mp bound
+    have lowerScaled := Int.mul_le_mul_of_nonneg_left limits.1 (show 0 ≤ 32000 * b by omega)
+    dsimp only [modulus, edgeModulus, edgeMessage] at quotientUpper
+    nlinarith [sq_nonneg b]
+
+theorem window_rejected (b quotient multiplier : Int) (large : 16002 ≤ b)
+    (range : 3 ≤ quotient ∧ quotient ≤ b)
+    (inside : (window (interval b) (modulus b) b quotient).first ≤ multiplier ∧
+      multiplier ≤ (window (interval b) (modulus b) b quotient).last) : oracle b multiplier = false := by
+  have limits := window_range b quotient large range
+  have rejected := edge_long_rejection_gap b 16000 multiplier (by omega) (by decide)
+    (show 2 * 16000 ≤ multiplier ∧ multiplier < (2 * b) * 16000 by constructor <;> omega)
+  cases observed : oracle b multiplier with
+  | false => rfl
+  | true => exact False.elim (rejected ((oracle_honest b multiplier).mp observed))
+
+end Cryptopals.PaddingEdgeWindow

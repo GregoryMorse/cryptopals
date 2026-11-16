@@ -1,0 +1,122 @@
+# Cryptopals 1–66: release status and handoff
+
+Status checked 2026-11-16. **The project is not at final validation.** The
+[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 46 accepted
+ordered challenge rows (1–46), 20 open rows (47–66), 22 open execution rounds
+(F07–F28), and 67 pending theorem or release obligations. Forty-three paper
+scope bundles are accepted, but their acceptance does not establish the missing
+challenge-level algorithms, full failure events, or release checks. The
+published combined proof baseline is 8,691 endpoints; a fresh full build and
+standard-axiom publication are still pending. No all-66 proof or release claim
+follows from the current receipts.
+
+## User-directed execution exception
+
+Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
+mathematical work may start at F08 / challenges 49–51. The accepted *contiguous*
+prefix remains 1–46 even if later rows are individually completed. Return to
+F07 before claiming all 66 rows or starting final release acceptance. This
+exception supersedes the schedule's strict-order work rule for those two rows
+only; it does not relax any proof or probability requirement.
+
+## Mathematical work to pass to another agent
+
+Use the exact input domains, accepted theorem anchors, paper IDs, and
+acceptance tests in each [round card](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance).
+Process later challenges in order, one challenge result at a time. A component
+or a passing fixture is not a complete row.
+
+| Round | Rows | Required mathematical result |
+| --- | --- | --- |
+| F07 (deferred) | 47–48 | Efficient controller readout and finite work; join the accepted fixed-block sampler/separation law to the actual source, then original RSA, blinding, and byte semantics. |
+| F08 | 49–51 | Complete CBC-MAC message equations and compression readout on its declared signal domain. |
+| F09 | 52–54 | Full collision, expandable-message, bridge, and diamond constructors; lengths, retries, and work. |
+| F10 | 55 | Corrected Wang/Naito modifier yielding distinct complete MD4 messages; completion and work. |
+| F11 | 56 | Whole-cookie failure at most 2^-128 under the explicit RC4 output-law hypothesis, including rejection and exhaustion. |
+| F12 | 57 | Exact subgroup admission, observation-derived residues, and complete CRT readout. |
+| F13 | 58 | Both interval-log routes, verified kangaroo output, and complete BSGS fallback. |
+| F14 | 59 | Schoof and SEA return the original curve cardinality through computed admissions and retries. |
+| F15 | 60 | Curve/twist orders, correlated signs, ladder exceptions, and final readout. |
+| F16 | 61 | Both key-selection variants, arithmetic certificates, and any claimed generated-input guarantee. |
+| F17 | 62 | Actual LLL basis, reduction, extraction, and whole recovery probability; a short-vector existence result alone is insufficient. |
+| F18 | 63 | Manual field factorization, all root candidates, and verified GHASH reconstruction. |
+| F19 | 64 | Computed binary matrices and complete adaptive rank controller with counted work. |
+| F20 | 65 | All-word affine length edits, inconsistency handling, and complete challenge-64 fallback. |
+| F21 | 66 | Official operation faults and separately labelled historical signed-carry faults, adaptive law, and readout. |
+
+For every stochastic route, the **entire** wrong-or-no-output event, including
+true rejection, calibration rejection, exhaustion, and fallback failure where
+applicable, must be bounded by 2^-128 under the stated sampling/dependence law.
+Empirical data and the RC4 `H_RC4` hypothesis must remain visibly conditional.
+Deterministic routes need the whole bad event empty on their admitted domains.
+The highest-risk unresolved mathematical routes are MR47 controller convergence,
+MR61 generated-parameter admission, MR62 LLL extraction, and MR66 adaptive
+fault-law composition; their exact exit conditions appear in the finish schedule.
+
+After challenge results, F22 reconciles all research scopes, bonuses, and
+errata; F23 closes supported complexity and build forecast; F24–F28 freeze,
+freshly build, audit axioms and names, reconcile native evidence, and publish
+the release. These seven rounds remain open. No final Lean build has been
+accepted for this release.
+
+### Unaccepted Bleichenbacher draft
+
+The latest arithmetic-domain draft is retained as
+[`PaddingEdgeWindow.lean.txt`](math-drafts/PaddingEdgeWindow.lean.txt), outside
+the importable `lean/` tree because it does not compile. Its local source
+snapshot and failed build evidence are also under
+`outputs/research/mathematics/padding-controller-boundary-{source,development}/`.
+The exact draft source SHA-256 is
+`53a7ab83ef83ccd8f0b74be2d7c9302700526d369d2c9dbdebc6321f2438f2d6`.
+Its 2026-11-16 Lean run failed after 84.713 seconds (internal 2048 MiB,
+Windows job 3072 MiB) with three proof failures near lines 111, 121, and 180.
+It proves no new accepted challenge row or controller convergence theorem.
+The arithmetic-domain construction is **not** a certified RSA-key/challenge
+counterexample. Reuse the checked C1, quantitative C2, and fixed-block joint
+sampler receipts identified in [the padding checkpoint](PADDING47_JOINT_SAMPLER_WORK.md)
+when F07 resumes.
+
+## Separate Python/C# and release work
+
+The mathematics lane explicitly excludes native protocol execution and
+physical service/population interpretation. Python/C# consistency, manual
+versus reference routes, cross-language outputs, finite caps, and the actual
+protocol behavior still need an independently recorded release pass. Six
+challenge-57 paths currently contain protected uncommitted work; preserve
+them and do not overwrite, stage, or use them as frozen release evidence until
+that work has a checked handoff: `CSharp/Set8/Solution8_57.cs`,
+`Python/Set8/Solution8_57.py`, `docs/benchmarks/subgroup57-host-routes.json`,
+`scripts/check_subgroup57_routes.py`, `tests/test_set8.py`, and
+`lean/SubgroupHost57.lean`. Do not infer that prior
+focused host tests replace an all-set release run. The final validation scope
+is spelled out in F24–F28.
+
+## Validation at this checkpoint
+
+- `scripts/check_mathematics_finish_rounds.py`: passed; independently reports
+  46 accepted ordered rows, 22 remaining rounds, 67 pending obligations.
+- `scripts/render_pure_math_execution_plan.py verify`: passed.
+- `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
+- `outputs/research/mathematics/validate_round_plan.py`: passed.
+- The first Python 1–7 pytest invocation reached 17 passing tests, then its
+  Set 1 C# parity fixture failed because `dotnet build CSharp` exited 1.
+  Pytest captured the build output without printing its diagnostic; this is
+  **not** a classified source defect or a passing C# validation.
+- A Python-only 1–7 selection (excluding C# fixtures) progressed past 73%
+  without a reported test failure, with one skip, then was interrupted during
+  the slow Set 6 published-challenge portion. It has **no final passing
+  summary**; challenges 47–48 are deferred. A separate narrowed Set 2 run
+  recorded 107 passed before reaching a still-included C# fixture and exiting
+  with the same `dotnet build` setup error. These partial results do not
+  constitute a Python release pass.
+- A focused Set 1–2 Python-only run, excluding C# fixtures and runner tests,
+  completed: **128 passed, 29 deselected, one pytest configuration warning**
+  (`cache_dir` is unknown when the cache plugin is disabled).
+- Full Lean source/name/axiom build, all Python/C# challenge checks, and the
+  final cross-language release gate: **not completed at this checkpoint**.
+
+Lean target: 4.35.0-rc3. Prefer a 2048 MiB internal cap; retain measured
+contained-import evidence when a larger OS job envelope is required. Preserve
+accepted receipts and exact source hashes. Do not label a plan check as a
+proof, an empirical distribution as an unconditional law, or this handoff as
+completion of the 1–66 goal.
