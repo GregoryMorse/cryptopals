@@ -120,8 +120,8 @@ def render() -> str:
     lines.extend('- ' + rule for rule in contracts['completionCampaign']['executionRules'])
     lines.extend([
         '', '**At every complete round exit report:** ' + ', '.join(contracts['completionCampaign']['exitReportFields']) + '.', '',
-        'The focused-hour allowance above is conditional on reusing the current',
-        'proofs. It excludes newly evidenced missing theorems and the final build.',
+        'The focused-hour allowance includes the listed new-proof reserves and',
+        'assumes reuse elsewhere. Further unregistered mathematics and build waits are excluded.',
         'Do not report it as a completion deadline. Required new mathematics gets',
         'a named, quantified repair at its current gate; accepted work stays accepted.', '',
         '## Current component and next action', '',

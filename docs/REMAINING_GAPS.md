@@ -28,7 +28,7 @@ observation algebra and signed recovery mathematics stays in this lane.
 P41, A6e.2 and the full goal remain open; the published baseline stays
 8,691 until the fresh combined R11 build. Older notices are historical.
 
-## Current mathematics scope and remaining plan - 2026-11-16
+## Historical GCM and primitive-count checkpoint - 2026-11-16
 
 **R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts
 21 result bundles, 801 distinct checked declarations and a 127-source

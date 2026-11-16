@@ -14,7 +14,8 @@ negative-observation/prefix/readout scope in the
 actions** remain, from 34 registered units with eleven checked. The first
 of R10.4d's three units is accepted; its remaining two units retain the
 six-paper acceptance gate. **11.25-24.5 focused hours plus build waits** is
-a low-confidence reuse allowance, not measured work or a deadline. Required
+a low-confidence combined allowance, including the P41-R reserve, not
+measured work or a deadline. Required
 new omissions receive quantified bounded repairs and a reforecast.
 
 Both required GCM mathematical repairs are accepted: the

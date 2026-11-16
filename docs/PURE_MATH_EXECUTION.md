@@ -133,8 +133,8 @@ covers verification and publication of the same mathematical sources.
 
 **At every complete round exit report:** closed round and exact accepted statement, receipt and commit, remaining assumptions and delegated premises, next unit and first action, rounds and units remaining, revised focused allowance, measured build time and remaining build forecast.
 
-The focused-hour allowance above is conditional on reusing the current
-proofs. It excludes newly evidenced missing theorems and the final build.
+The focused-hour allowance includes the listed new-proof reserves and
+assumes reuse elsewhere. Further unregistered mathematics and build waits are excluded.
 Do not report it as a completion deadline. Required new mathematics gets
 a named, quantified repair at its current gate; accepted work stays accepted.
 
