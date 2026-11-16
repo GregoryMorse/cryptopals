@@ -1,0 +1,8 @@
+{
+  "module": "TimingProbabilityEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 4081.75,
+  "peakProcessMemoryMiB": 4028.93
+}

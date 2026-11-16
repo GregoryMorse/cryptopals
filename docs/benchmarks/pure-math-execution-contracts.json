@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    6.5,
-    13
+    5,
+    10
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; conditional on reuse; newly evidenced required theory is separately estimated",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        3,
-        6
+        1.5,
+        3
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -106,7 +106,9 @@
         "docs/CHALLENGE_SET4_ENTRY_WORK.md",
         "docs/MATHEMATICS_FINISH_ROUNDS.md",
         "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md",
-        "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md"
+        "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md",
+        "docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md",
+        "docs/CHALLENGE_SET4_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -459,10 +461,10 @@
         },
         {
           "id": "S4-entry",
-          "status": "pending",
+          "status": "checked",
           "focusedHours": [
-            1.5,
-            3
+            0,
+            0
           ],
           "initialFocusedHours": [
             1.5,
@@ -473,7 +475,7 @@
           "rounds": [
             {
               "id": "S4-R1",
-              "status": "pending",
+              "status": "checked",
               "focusedHours": [
                 1.5,
                 3
@@ -498,8 +500,11 @@
                 },
                 {
                   "step": 3,
-                  "status": "pending",
-                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows."
+                  "status": "checked",
+                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows.",
+                  "receipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+                  "receiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+                  "acceptanceField": "completeD31"
                 }
               ],
               "mathematicalPackages": [
@@ -527,13 +532,16 @@
                     0.6,
                     1.2
                   ],
-                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows."
+                  "action": "Prove callback-only ideal/noisy timing readout from public tag length, link early/final verification to the accepted whole sampler/score/rejection probability law, and accept eight complete ordered rows.",
+                  "status": "checked"
                 }
               ],
               "validation": "All new sources and exact literal names/standard axioms pass; each complete entry has the actual admitted domain, finite cap and full returned-result/failure theorem. Preserve conditional noise and native boundaries.",
               "plannedEvidence": [
                 "docs/benchmarks/challenge-set4-entry-math-proofs.json"
-              ]
+              ],
+              "receipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+              "receiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f"
             }
           ]
         }
@@ -608,9 +616,12 @@
             31,
             32
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
-          "requiredExit": "Stream/hash/HMAC mathematics, complete search and explicit timing-noise law. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Stream/hash/HMAC mathematics, complete search and explicit timing-noise law. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "receipt": "docs/benchmarks/challenge-prefix-25-32.json",
+          "receiptSha256": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351",
+          "acceptanceField": "completeFourthEightMathematicalDispositions"
         },
         {
           "id": "D1.5",
@@ -1670,7 +1681,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: preserve checked first 24 dispositions, D25 and D29. Execute F02/D31 public-length timing and whole-noise composition, then the remaining finish rounds in order.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 32 mathematical dispositions and S1-S4 repairs are checked. Execute F03 at Challenge33 and inspect through66 in order, reusing accepted exact-hash paper components.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1708,7 +1719,9 @@
     "docs/benchmarks/p41-recovery-budget-math-proofs.json",
     "docs/benchmarks/paper-scope-all-43.json",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json",
-    "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json"
+    "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json",
+    "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+    "docs/benchmarks/challenge-prefix-25-32.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1719,7 +1732,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: D25 and D29 are checked. Execute F02 callback-only public-length timing, full noisy rejection/score union and all eight 25-32 rows; then continue the finish rounds in order."
+      "action": "R10.4e.2/D1: first32 rows and full Set4 are accepted. Execute F03 group/arithmetic cases33-35, then continue all remaining finish rounds in strict challenge order."
     },
     {
       "id": "D2",

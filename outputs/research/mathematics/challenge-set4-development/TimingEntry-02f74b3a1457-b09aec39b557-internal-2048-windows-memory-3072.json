@@ -1,0 +1,8 @@
+{
+  "module": "TimingEntry",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2111.625,
+  "peakProcessMemoryMiB": 2060.094
+}

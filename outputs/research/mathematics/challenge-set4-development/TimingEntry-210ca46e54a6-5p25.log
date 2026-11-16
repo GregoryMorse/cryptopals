@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:18:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:17:35: warning: This simp argument is unused:
+  Vector.getElem_ofFn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scoreRow, Vector.get]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:34:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  fun candidate => (scoreRow score).get candidate.toFin
+in the target expression
+  (have row := scoreRow score;
+    best (fun candidate => row.get candidate.toFin) 0 keys) =
+    best score 0 keys
+
+score : Byte → ℤ
+same : (fun candidate => (scoreRow score).get candidate.toFin) = score
+⊢ (have row := scoreRow score;
+    best (fun candidate => row.get candidate.toFin) 0 keys) =
+    best score 0 keys

@@ -1,5 +1,11 @@
 # S4-R1: complete observed-only Set 4 composition
 
+**S4-R1/F02 accepted.** [The complete source/name receipt](CHALLENGE_SET4_ENTRY_ACCEPTANCE.md)
+checks 159 names, including 65 new theorems. [All eight ordered rows](CHALLENGE_SET4_MATHEMATICS.md)
+and their seven empty/one measure-valued whole-failure allocations pass.
+The reserve is retired. The registration and original estimates below are
+historical. Continue F03 at Challenge 33 in the [finish schedule](MATHEMATICS_FINISH_ROUNDS.md).
+
 **D25 checked.** [The complete stream/leak component](CHALLENGE_SET4_D25_ACCEPTANCE.md)
 has 29 queried names, 17 new theorems and six fresh source checks under
 2048 MiB internal/Job caps (largest final Job peak 887.473 MiB).

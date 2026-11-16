@@ -1,12 +1,12 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-11-16. **27 execution rounds remain; next F02.**
+Updated 2026-11-16. **26 execution rounds remain; next F03.**
 
 This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.
 
-The 27 pending execution rounds below subdivide the existing 7 acceptance gates and 20 parent work units; these counts are different levels of one schedule, not added workloads. F00 and F01 are checked components, not acceptance of the entire 25-32 pass. Twenty-four ordered challenge rows remain accepted; 42 ordered rows still need acceptance. Every challenge 55-66 has its own dedicated round.
+The 26 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units; these are different levels of one schedule, not added workloads. F00-F02 and ordered rows 1-32 are checked; 34 ordered rows remain. Every challenge 55-66 retains a dedicated round.
 
-F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six passing source checks at internal/Job 2048 MiB limits (largest final Job peak 887.473 MiB). The all-43 paper scope remains an accepted input. Published combined baseline stays 8691 until F26 passes a fresh complete build. F01 adds a fresh 51-name query including 20 new theorems; public-state construction, complete finite search and continuation compression work pass, with a largest final Job peak of 872.762 MiB.
+Set 4 has 159 queried names (65 new theorems), seven empty deterministic whole events and one complete measure-valued noisy-timing bound at most 2^-128 under its displayed law. Entry receipt union: 645 distinct names and 109 sources. All 43 paper scopes remain accepted inputs. Internal Lean caps remain 2048 MiB; justified Job envelopes range from 2048 to 4096 MiB (largest final peak 4081.750 MiB). Published combined baseline stays 8691 until the F26 fresh build.
 
 ## Execution and completion rules
 
@@ -21,9 +21,9 @@ F00 has a fresh 29-name standard-axiom query, including 17 new theorems, and six
 
 ## Estimate and critical path
 
-Existing parent allowance: 6.5-13 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. F01/F02 share the remaining S4-R1 reserve; no extra hours are added by the subdivisions. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.
+Existing parent allowance: 5-10 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. All S1-S4 entry-proof reserves are retired after their accepted joins; subdivisions add no extra hours. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.
 
-Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Closed Schoof/SEA, Wang/Naito, conditional RC4, signs, lattice and field packages are reusable inputs, not reasons to begin those theories again.
+F00-F02 and ordered rows 1-32 are accepted. Critical path: F03-F09 close ordered rows 33-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata and complexity; F24-F28 register, preflight, freshly build, release and hand off. Closed paper constructions are reusable inputs; reopen only for precise contrary evidence.
 
 ## Ordered queue
 
@@ -31,7 +31,7 @@ Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give e
 | --- | --- | --- | --- |
 | [F00](#f00) | Complete finite stream/edit and two-observation leak mathematics (25-27) | R10.4e.2 | checked |
 | [F01](#f01) | Public-state hash-extension construction and complete finite search (28-30) | R10.4e.2 | checked |
-| [F02](#f02) | Public-length timing models and accept all eight Set 4 rows (31-32) | R10.4e.2 | pending |
+| [F02](#f02) | Public-length timing models and accept all eight Set 4 rows (31-32) | R10.4e.2 | checked |
 | [F03](#f03) | Group exponentiation and manipulated-public-value mathematics (33-35) | R10.4e.2 | pending |
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | pending |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | pending |
@@ -144,6 +144,8 @@ Critical path: F01-F02 finish Set 4; F03-F09 close ordered 33-54; F10-F21 give e
 **Evidence:** `docs/benchmarks/challenge-set4-entry-math-proofs.json`, `docs/benchmarks/challenge-prefix-25-32.json`.
 
 **Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+
+**Accepted component:** docs/benchmarks/challenge-prefix-25-32.json (`completeFourthEightMathematicalDispositions`).
 
 
 ## F03

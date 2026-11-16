@@ -1,16 +1,14 @@
 {
   "passed": true,
   "remainingExecutionRounds": 7,
-  "remainingInternalProofRounds": [
-    "S4-R1"
-  ],
-  "additionalDetailedRepairActions": 1,
+  "remainingInternalProofRounds": [],
+  "additionalDetailedRepairActions": 0,
   "detailedWorkCards": 7,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    6.5,
-    13.0
+    5.0,
+    10.0
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 7,
@@ -626,11 +624,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-16T13:54:48.033921+00:00",
+  "recordedAtUtc": "2026-11-16T14:17:45.360124+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
-    "planSha256": "8d76a50749273a6ffd2a08e22ceccb26d3af54ea08d391bab1cc84ba62ab2f1c",
+    "planSha256": "2996266b0a8b07c3141c972d085e79d577a43049e2ef9094c6534ba80fdbbad4",
     "nextExecutionRound": "R10.4e",
     "remainingExecutionRounds": 7,
     "executionRoundIds": [
@@ -643,8 +641,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      6.5,
-      13
+      5,
+      10
     ],
     "paperInventoryIds": [
       "P1",
@@ -750,30 +748,30 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "e2f5ccbfc4faf720b3086d453e3a1cad807d6ced4f0511ddd4f2069a55671cb1",
+    "executionContractsSha256": "afbd2751a932948b5f168ef6a7479019048dd42367e24aa1e21afb24317ed2be",
     "currentMathematicalSubstep": "R10.4e.2/D1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4e.2/D1/F02: D25 and D29 checked. Prove callback-only timing recovery driven by public tag length, transport the accepted whole sampler/score/rejection bound, and accept all eight ordered 25-32 rows.",
-    "planRevision": "R10.4e.2: F01/D29 checked (51 names, 20 new theorems). 27 substantive finish rounds remain within seven acceptance gates/20 units; next F02/D31. S4 reserve stays open until complete Set4 acceptance.",
+    "nextConcreteAction": "R10.4e.2/D1/F03: first 32 mathematical dispositions accepted. Complete group exponentiation and every public-value/parameter case for 33-35, then execute all remaining finish rounds in challenge order. Reuse accepted paper mathematics and keep native/physical-law handoffs explicit.",
+    "planRevision": "R10.4e.2: full F02/S4-R1 and ordered rows 25-32 accepted (159 names, 65 new theorems; entry union 645 names and 109 sources). All entry reserves retired; 26 substantive rounds remain within 7 acceptance gates and 20 units; next F03/33. Conditional allowance 5-10 hours plus build waits.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4e.2/D1",
     "nextInternalTask": "R10.4e.2/D1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "8d76a50749273a6ffd2a08e22ceccb26d3af54ea08d391bab1cc84ba62ab2f1c",
-    "docs/PURE_MATH_NEXT.md": "0409ba466be530c0a834e68d033f2fec78d8324fd8d0e1220a1362c80d4194b9",
+    "docs/PURE_MATH_ROUNDS.md": "2996266b0a8b07c3141c972d085e79d577a43049e2ef9094c6534ba80fdbbad4",
+    "docs/PURE_MATH_NEXT.md": "4b97f9dc599f68cb5650a398672404503dd2f831bbbae1da4c98f43abe215830",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
-    "docs/PURE_MATH_EXECUTION.md": "4bd0eac8e6d88553a426c0a9055995598bb349fe84c1bf16c9c73b92ee1f5c65",
+    "docs/PURE_MATH_EXECUTION.md": "91eb727bc208bb2648467711f8229c0e1837932a5511c66f9139d2d488f46026",
     "scripts/render_pure_math_execution_plan.py": "11ad00933fb8381bf939b1edcf6f8297790a8b4f83d03ba15855c3c7aec58511",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "8a8c635043c7be2d19705fffea6883abaa8ec9c8fc7779fae2b3a09a8b4699f8",
-    "docs/benchmarks/mathematics-finish-rounds.json": "7496ba9992cad0c9de6fc2cd9f504bb58d76b346822ce523432e70772f2ac470",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "65cea6b94760abda698721e1888fb1df3f8c1a81804a670776fc601b5d639d7f",
+    "docs/benchmarks/mathematics-finish-rounds.json": "0be8d083bcb225695b40fdea1fa089a5870e50e1702e1073cddb0b4efc22a9d7",
     "scripts/render_mathematics_finish_rounds.py": "99074efbbe19247e5399760146e5ee2638d88671a3c90dc75997f901192fa92d",
-    "scripts/check_mathematics_finish_rounds.py": "9607389cad23cb3c5b3eb7acfcea752968f1dc032d33e6ad94c2aca47646f0c3",
-    "docs/CHALLENGE_SET4_ENTRY_WORK.md": "d804d2905685c7630166d471f3b5efa8d4a09903848bf1d8c4b1ed9a60afd958",
+    "scripts/check_mathematics_finish_rounds.py": "d7e4b6c5d177ddaaa0bee2c4e25b0556fd4e883d41cc6500ca43aaadbd2f81d8",
+    "docs/CHALLENGE_SET4_ENTRY_WORK.md": "dd54eb57c44c0f81a3a8b203a03a9fcd3eaacbe1908f9920f9daad42ffa2443d",
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
-    "docs/MATHEMATICAL_GAPS.md": "6e884bd2672ac401fe59470a41c3d19733bd3d092296e4f912ad3cff1fcbb52d",
-    "docs/REMAINING_GAPS.md": "cdf3d167a072f1bafe8969bd6aa423f8d3ce2be917d288fa219f4260268ab159",
+    "docs/MATHEMATICAL_GAPS.md": "3f256c1f4a5aa57ea5509124aa1058486af0fbb8195f1100b97a0648406a271d",
+    "docs/REMAINING_GAPS.md": "b647d3484b8fa7d0f546a8dbcda727cf6ce988228ad5bde412e9ac796885ff84",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "8b54015305a2b54ff1070aafec568440cc5b32dba7693343e660bdf04655e6d2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
@@ -781,7 +779,7 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "116ff3316023ba4552139316b1b2c431493fb643ab5dcc22eb7904754b45b238",
     "docs/benchmarks/pure-math-work-unit-status.json": "158161422c905ad80dbaaecf0ffca638479242f13adaa6e5206c3372ed9a1a8b",
-    "docs/benchmarks/pure-math-execution-contracts.json": "e2f5ccbfc4faf720b3086d453e3a1cad807d6ced4f0511ddd4f2069a55671cb1",
+    "docs/benchmarks/pure-math-execution-contracts.json": "afbd2751a932948b5f168ef6a7479019048dd42367e24aa1e21afb24317ed2be",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -789,17 +787,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "75ed319070825ee20b58b7631ddc840e8f12df62fb7dcda241af8cefe8614c03",
-    "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json": "9d6f1621e9d1fa735159967a9a9d927f45ffed1f7e79bb7f614e5e1654ba9eca",
-    "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md": "104a48a383b067385c9638b8dc00fec9f0996babad088333c809ed83238a042c"
+    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351",
+    "docs/CHALLENGE_SET4_MATHEMATICS.md": "519f4bbf2abe117855dba93d4a2143bfe4882f1a1b95b690667ce622b053a499"
   },
-  "sourceCheckpointCommit": "f97a7bc599de9f4eaac1079ddbe2516010a1a2c6",
+  "sourceCheckpointCommit": "899d75bb7e03e1cf4e629a76fddd88598d729826",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/challenge-set4-d29-entry-math-proofs.json",
-  "currentMathematicalProofMap": "docs/CHALLENGE_SET4_D29_ACCEPTANCE.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/challenge-prefix-25-32.json",
+  "currentMathematicalProofMap": "docs/CHALLENGE_SET4_MATHEMATICS.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

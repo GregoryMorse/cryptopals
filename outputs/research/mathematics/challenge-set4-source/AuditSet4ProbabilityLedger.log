@@ -1,0 +1,36 @@
+'Cryptopals.NoisyTimingBudget.source_host_early_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_decision_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_good_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_failure_subset_virtual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_failure_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_any_bad_candidate_ennreal_lt_2pow_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_accepted_bad_score_lt_2pow_129' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_unaccepted_eq_rejection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_score_or_rejection_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.TimingProbabilityEntry.early_accept_iff_equal' depends on axioms: [propext, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.client_host_eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.client_host_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.client_good_table_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.TimingProbabilityEntry.bad_output_iff_none_or_wrong' depends on axioms: [propext, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.whole_failure_eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.whole_failure_lt_2pow_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TimingProbabilityEntry.whole_failure_at_most_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

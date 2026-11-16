@@ -1,0 +1,56 @@
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:16:62: error: unsolved goals
+score : Byte → ℤ
+candidate : Byte
+⊢ score { toFin := ⟨↑(Fin.cast ⋯ candidate.toFin), ⋯⟩ } = score candidate
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:30:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:52:69: warning: This simp argument is unused:
+  Nat.add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [recover, ih, Nat.add_assoc, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:65:81: error: unsolved goals
+verify : List Byte → Bool
+score : List Byte → Byte → ℤ
+expected : List Byte
+honest : ∀ (candidate : List Byte), verify candidate = true ↔ candidate = expected
+⊢ (if recoverByScores score [] expected = expected then some (recoverByScores score [] expected) else none) =
+    if recoverByScores score [] expected = expected then some expected else none
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:73:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the type
+  (have candidate := recover score size [];
+    if verify candidate = true then some candidate else none) =
+    some answer
+of `found`
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+verify : List Byte → Bool
+score : List Byte → Byte → ℤ
+size : ℕ
+expected answer : List Byte
+honest : ∀ (candidate : List Byte), verify candidate = true ↔ candidate = expected
+found :
+  (have candidate := recover score size [];
+    if verify candidate = true then some candidate else none) =
+    some answer
+⊢ answer = expected
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:113:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ -1
+where
+ a := ↑known.length
+ b := ↑(size - (known.length + 1))
+ c := ↑[].length
+D:\Source\Repos\cryptopals\lean\TimingEntry.lean:112:35: warning: This simp argument is unused:
+  List.length_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_append, List.length_cons] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

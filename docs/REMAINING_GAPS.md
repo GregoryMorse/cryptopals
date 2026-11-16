@@ -1,6 +1,28 @@
 # Remaining work, in challenge order
 
-## Current finish campaign - 2026-11-16
+## Current first-32 mathematical acceptance - 2026-11-16
+
+[Set 4 is accepted](CHALLENGE_SET4_MATHEMATICS.md): complete callback-only
+stream/leak recovery, actual public-state hash-extension search and public-length
+timing composition. Its query checks 159 names, including 65 new theorems.
+The accepted entry receipt union has 645 distinct names and 109 sources.
+Ordered rows **1-32 are accepted; 34 remain**, with thirty empty whole events,
+one finite-uniform token allocation and one complete measure-valued timing
+allocation under its displayed source-word/verifier law. Native/physical-law
+follow-ups remain explicit; no native protocol source changed or ran.
+
+The [finish plan](MATHEMATICS_FINISH_ROUNDS.md) has **26 pending substantive
+execution rounds** inside seven acceptance gates/twenty parent units. Next
+F03, Challenge 33. All entry-proof reserves are retired. Remaining allowance:
+**5-10 focused hours plus build waits**, conditional on reuse and low confidence.
+All internal caps remain 2048 MiB; D31 uses justified 3072/4096 MiB Job envelopes
+after retained lower-cap failures (largest final peak 4081.750 MiB).
+The all-43 paper scope stays accepted. Full 66-row, complexity, errata and
+fresh-release gates remain open; published combined baseline stays 8691.
+
+Earlier notices below are historical.
+
+## Historical finish campaign - 2026-11-16
 
 [The full mathematical finish plan](MATHEMATICS_FINISH_ROUNDS.md) now has
 **27 pending substantive execution rounds**, nested within seven acceptance

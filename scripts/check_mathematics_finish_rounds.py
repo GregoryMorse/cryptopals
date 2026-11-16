@@ -15,7 +15,9 @@ def check():
     assert data['doesNotAcceptPendingProofs'] and not data['completeMathematics']
     assert data['parentAcceptanceRounds'] == contracts['roundOrder']
     assert data['parentPendingUnits'] == [r['task'] for r in contracts['workUnits']]
-    assert data['acceptedOrderedChallengeIds'] == list(range(1, 25))
+    accepted = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
+    assert accepted['passed'] and data['acceptedOrderedChallengeIds'] == accepted['acceptedChallengeIds']
+    assert data['acceptedOrderedChallengeIds'] == list(range(1, len(data['acceptedOrderedChallengeIds']) + 1))
     rows = data['rounds']
     assert [r['id'] for r in rows] == [f'F{i:02}' for i in range(29)]
     pending = [r for r in rows if r['status'] == 'pending']
@@ -51,7 +53,7 @@ def check():
     renderer = runpy.run_path(str(ROOT / 'scripts/render_mathematics_finish_rounds.py'))['render']
     assert (ROOT / 'docs/MATHEMATICS_FINISH_ROUNDS.md').read_text(encoding='utf8') == renderer()
     return dict(passed=True, executionRounds=len(pending), checkedComponents=len(rows)-len(pending),
-                mathematicalChallengeCoverage='25-66', acceptedOrderedRows=24,
+                mathematicalChallengeCoverage='25-66', acceptedOrderedRows=len(data['acceptedOrderedChallengeIds']),
                 parentAcceptanceRounds=len(data['parentAcceptanceRounds']), parentUnits=len(owners),
                 nextRound=data['nextRound'], planningIsNotProofAcceptance=True)
 

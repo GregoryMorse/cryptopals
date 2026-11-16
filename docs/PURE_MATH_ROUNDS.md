@@ -1,59 +1,37 @@
 # Remaining mathematics: execution rounds
 
-**Full executable finish plan:** [27 pending substantive rounds](MATHEMATICS_FINISH_ROUNDS.md),
-inside the seven acceptance gates and twenty parent units below. Start F02.
-Each challenge 55-66 has its own round with exact mathematical checks.
+Updated 2026-11-16 after **complete Set 4 mathematical acceptance**.
 
-**S4-R1 component checked:** [D25](CHALLENGE_SET4_D25_ACCEPTANCE.md) proves
-complete chunked stream recovery, full same-position changes and deterministic
-two-observation key recovery. All 29 queried names pass; 17 new theorems,
-2048 MiB internal/Job limits, largest final peak 887.473 MiB.
-[D29/F01 is checked](CHALLENGE_SET4_D29_ACCEPTANCE.md): 51 names, 20 new
-theorems, actual public-state construction/search and finite compression
-work, with largest final Job peak 872.762 MiB. D31/F02 remains;
-the [1.5-3-hour S4 reserve](CHALLENGE_SET4_ENTRY_WORK.md)
-stays open until complete Set 4 acceptance. Ordered accepted rows remain 1-24.
+**Current: F03 / R10.4e.2/D1, Challenge 33. Thirty-two ordered mathematical
+rows are accepted; 34 remain.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **26 pending substantive execution rounds**, inside the existing seven
+acceptance gates, twenty parent units and sixty primary actions. Every
+advanced challenge 55-66 has a dedicated round; four of ten ordered passes
+are checked. The detailed legacy registration below retains earlier evidence.
 
-Updated 2026-11-16 after **first-24 mathematical disposition acceptance**.
+[Set 1](CHALLENGE_SET1_MATHEMATICS.md), [Set 2](CHALLENGE_SET2_MATHEMATICS.md),
+[Set 3](CHALLENGE_SET3_MATHEMATICS.md) and [Set 4](CHALLENGE_SET4_MATHEMATICS.md)
+have exact accepted mathematical/domain dispositions. The Set 4 query checks
+159 names, including 65 new theorems. The entry receipt union has **645
+distinct names and 109 sources**, including thirty empty whole events, one
+finite-uniform allocation and one complete measure-valued timing allocation.
+The all-43 paper scope remains accepted. This is not a fresh combined build.
 
-**7 acceptance rounds / 20 pending units / 60 ordered primary actions remain.**
-[The complete instructions](PURE_MATH_EXECUTION.md) give every exact statement,
-dependency, procedure, validation/rejection check, evidence and commit boundary.
-Three of ten ordered challenge passes are checked. Every advanced challenge
-55-66 retains its specific mathematical checklist.
+All S1-S4 entry repairs and their reserves are retired. The full noisy timing
+bound counts sampler rejection and wrong/absent output under its measurable,
+independent finite-uniform source-word law; physical network and seeded-fixture
+interpretation remain explicit separate work. Legacy fast profiles stay visible.
+No native protocol source changed or ran; protected hashes remain unchanged.
 
-**Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
-42 remain.** [Set 1](CHALLENGE_SET1_MATHEMATICS.md),
-[Set 2](CHALLENGE_SET2_MATHEMATICS.md) and
-[Set 3](CHALLENGE_SET3_MATHEMATICS.md) retain their exact data/oracle domains.
-There are 23 empty whole-event allocations and one exact finite-uniform
-allocation for token classification. The latest fresh query checks 176
-names, including 63 new declarations. The accepted entry receipt union has
-486 distinct names and 53 sources; this is not a fresh combined publication.
+Internal Lean caps remain 2048 MiB. D25/D29 stay within 2048 MiB Job envelopes;
+D31 elementary checks use justified 3072 MiB, probability checks 4096 MiB after
+retained lower-cap failures. Largest final Job peak: 4081.750 MiB. Source,
+failure, snapshot and import-identity evidence is retained.
 
-All registered S1/S2/S3 entry repairs are accepted and their reserves are
-retired. Padding recovery is Boolean-oracle-only with a 4352-per-block cap;
-ragged/common-width CTR reconstruction and public crib derivation compose.
-Actual MT observations/searches are reused. Unique seed readout remains
-conditional, and language/crib admission is explicit. The 32-byte token
-profile meets 2^-128 for uniform negatives and a window <=2000; the 16-byte
-legacy route stays visible and native profile selection/checking is open.
-
-Padding/CTR sources pass under 2048 MiB Job caps. The finite-set import and
-combined token modules use the justified 3072 MiB envelope, with a retained
-2048 MiB import failure; the largest final peak is 2284.914 MiB. Internal
-Lean limits remain 2048 MiB. No native protocol source was changed or run.
-
-The [43-paper scope](PAPER_SCOPE_ALL_43.md) remains accepted. Reuse exact
-proof receipts and reopen theory only for a precise required omission.
-The remaining **6.5-13 focused-hour review/publication allowance plus build
-waits** is low confidence and conditional on reuse. New required proofs
-receive a bounded repair and explicit revised estimate. Build waits are
-forecast after dependency deduplication.
-
-Published combined baseline: **8691**, until R11's fresh complete source/name/
-standard-axiom build passes. Protected delegated files remain hash-checked
-only. Earlier notices are preserved in the planning history.
+The remaining **5-10 focused-hour allowance plus build waits** is conditional
+on reuse and low confidence. A newly evidenced required theorem receives a
+bounded repair and explicit reforecast. Build waits are forecast after source
+deduplication. Published combined baseline remains **8691** until R11 passes.
 
 ## Finish campaign: seven ordered rounds
 
@@ -88,7 +66,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 6.5-13 focused hours conditional on
+**Forecast:** the remaining allowance is 5-10 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -110,7 +88,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **6.5-13 focused-hour allowance plus build waits** remains a
+The existing **5-10 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -212,7 +190,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **6.5-13 focused hours plus build waits**, low confidence.
+is **5-10 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -312,14 +290,14 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 3.5–7 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 2–4 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **6.5–13 plus build waits** | Low confidence and conditional on reuse; S4 reserve remains open; build waits forecast after deduplication |
+| **Total** | **5–10 plus build waits** | Low confidence and conditional on reuse; all entry reserves retired; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -343,7 +321,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 3.5-7-hour allowance retires the completed four-paper
+compiler run. The current 2-4-hour allowance retires the completed four-paper
 scope and all P29-R1 repairs, as well as the accepted P25/P26/P31 unit. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across

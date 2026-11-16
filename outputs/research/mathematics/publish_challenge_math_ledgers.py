@@ -55,12 +55,19 @@ for file in files:
             assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
             assert prob['emptyEventTheorem'] in proof_names
         else:
-            assert kind=='finite-uniform-count'
+            assert kind in ['finite-uniform-count','measure-bound']
             assert row['emptyWholeBadEventTheorem'] is None and prob['emptyEventTheorem'] is None
             assert row['wholeFailureAllocationTheorem']==prob['wholeAllocationTheorem']
             assert prob['wholeAllocationTheorem'] in proof_names
-            assert prob['deterministicPartEmptyTheorem'] in proof_names
-            assert prob['boundCoversWrongAndAbsentOutputs'] and prob['uniformNegativeLawRequired']
+            assert prob['boundCoversWrongAndAbsentOutputs']
+            if kind=='finite-uniform-count':
+                assert prob['deterministicPartEmptyTheorem'] in proof_names
+                assert prob['uniformNegativeLawRequired']
+            else:
+                assert prob['measureProbabilityLawRequired'] and prob['samplerRejectionIncluded']
+                assert not prob['calibrationStagePresent'] and not prob['extraFallbackStagePresent']
+                allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
+                assert allocation<=Fraction(1,2**128)
         bound=prob['wholeFailureBound'];target=prob['engineeringTarget']
         assert Fraction(bound['numerator'],bound['denominator'])<=Fraction(target['numerator'],target['denominator'])==Fraction(1,2**128)
         assert list(prob['applicableEvents'])==['wrong','no_answer','true_candidate_rejection','calibration_rejection','exhaustion','fallback_failure']

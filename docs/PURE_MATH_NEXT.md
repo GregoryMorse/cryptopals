@@ -1,59 +1,52 @@
 # Remaining pure mathematics
 
-**Next execution round: F02.** The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **27 pending execution rounds** inside the existing seven acceptance gates.
-It covers every remaining mathematical/release obligation, with a dedicated
-round for each challenge 55-66. Each card has a precise exit, dependencies,
-ordered actions, rejection checks, evidence and a commit/continuation rule.
+**Current: F03 / R10.4e.2/D1, Challenge 33.** Thirty-two ordered mathematical
+rows are accepted; 34 remain. Four of ten ordered passes are checked.
+The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md) has **26 pending
+execution rounds**, nested within seven acceptance gates and twenty parent
+units. Every challenge 55-66 retains a dedicated round with exact actions,
+dependencies, rejection checks, evidence and a commit boundary.
 
-**S4-R1:** [D25 is checked](CHALLENGE_SET4_D25_ACCEPTANCE.md): 29 exact names,
-17 new theorems, largest final Job peak 887.473 MiB under 2048 MiB caps.
-[D29/F01 is also checked](CHALLENGE_SET4_D29_ACCEPTANCE.md): 51 names, 20 new
-theorems, complete public-state hash-extension construction/search and finite
-compression work. Its largest final Job peak is 872.762 MiB.
-Finish D31/F02 before accepting the fourth ordered pass.
-The [original 1.5-3-hour reserve](CHALLENGE_SET4_ENTRY_WORK.md) stays open
-until the complete joined source/name and eight-row disposition receipts pass.
+[Set 4 is accepted](CHALLENGE_SET4_MATHEMATICS.md). Its joined source receipt
+checks 159 exact names, including 65 new theorems. The accepted entry receipt
+union is 645 distinct names and 109 sources. There are 30 empty whole events,
+one finite-uniform token allocation and one complete measure-valued timing
+allocation. Their oracle, data and distribution domains remain explicit;
+this is not R11's fresh combined publication.
 
-**Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
-42 remain.** Three of ten ordered passes are checked. S1/S2/S3 entry repairs
-are accepted; S4-R1 remains open after its checked D25/D29 components. See the exact
-[Set 3 domains and token allocation](CHALLENGE_SET3_MATHEMATICS.md).
+All S1-S4 entry-proof reserves are retired. Callback-only chunked recovery,
+two-observation key recovery, actual public-state hash-extension search and
+public-length timing composition are complete. The noisy timing profile has
+1025 paired samples, one pass, a 10496001-query cap and a full wrong-or-none/
+sampler-rejection bound at most 2^-128 under the displayed law. Faster legacy
+profiles and native/physical-law follow-ups remain separate.
 
-The entry receipt union has 486 distinct names and 53 sources, including
-the latest 176-name query/63 new declarations. Unique-seed, language/crib,
-oracle and uniform-negative laws stay visible. Token engineering uses the
-existing 32-byte/window-2000 configuration; legacy 16-byte/native follow-ups
-remain explicit. This is not R11's fresh combined publication.
+All internal Lean caps stay 2048 MiB. The D31 elementary sources/query use
+a justified 3072 MiB Job envelope; probability sources/query use 4096 MiB
+after retained lower-cap failures. Largest final Job peak: 4081.750 MiB.
+D25/D29 stay within 2048 MiB. No native protocol source changed or ran.
 
-There are **7 acceptance rounds / 20 pending units / 60 ordered actions**,
-from 34 registered units with fourteen checked. The
-[detailed instructions](PURE_MATH_EXECUTION.md) give each unit its exact
-dependencies, finish target, procedure, validation/rejection criteria,
-evidence and commit boundary. Complete consecutive acceptance gates;
-compiler calls and short turns are not round exits.
+| Order | Acceptance gate | Remaining exit | Conditional focused hours |
+| --- | --- | --- | ---: |
+| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 2-4 |
+| 2 | R10.5 | Supported Schoof/SEA complexity, A6e.2 and build forecast | 0.5-1 |
+| 3 | R11.1 | Complete source/name inventory and serial registration | 0.5-1 |
+| 4 | R11.2 | Checkout/hash transport, premise audit and frozen preflight | 0.5-1 |
+| 5 | R11.3 | Fresh complete source/name/standard-axiom publication | 0.5-1 plus build |
+| 6 | R11.4 | Reproducible release and isolated arithmetic evidence | 0.5-1 |
+| 7 | R11.5 | Reconciled ledgers and exact mathematical handoff | 0.5-1 |
 
-| Order | Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
-| --- | --- | --- | --- | ---: |
-| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 3.5-7 |
-| 2 | R10.5 | .1 supported original-entry complexity; .2 A6e.2; .3 commit/forecast | Complete complexity/paper composition and deduplicated build forecast | 0.5-1 |
-| 3 | R11.1 | .1 all receipts; .2 full source/name closure; .3 registration | Complete unpublished inventory and serial build schedule | 0.5-1 |
-| 4 | R11.2 | .1 checkout/hash transport; .2 every premise/axiom; .3 freeze | Reproducible frozen preflight | 0.5-1 |
-| 5 | R11.3 | .1 fresh serial compilation; .2 precise repairs/name audit; .3 publish | Fresh combined source/name/standard-axiom receipt | 0.5-1 plus build |
-| 6 | R11.4 | .1 release consistency; .2 isolated arithmetic evidence; .3 manifest | Reproducible release with fresh/reused labels | 0.5-1 |
-| 7 | R11.5 | .1 all ledgers; .2 exact delegated handoffs; .3 publish | Complete mathematical handoff | 0.5-1 |
-
-The remaining allowance is **6.5-13 focused hours plus build waits**,
-low confidence and conditional on proof reuse. It is not measured effort
-or a deadline. The estimate now prices actual theorem-domain review rather than only mechanical row generation; new required proofs are separately estimated. An evidenced
-required omission needs its exact quantified statement, domain, reusable
-dependencies, affected gate, bounded repair and revised forecast before
-scope expands. Reopen accepted theory only for precise contrary evidence.
+Remaining allowance: **5-10 focused hours plus build waits**, conditional on
+reuse and low confidence. It is not measured effort or a completion promise.
+A required new theorem receives a precise bounded repair and reforecast;
+no missing mathematics may be hidden in a native handoff. Final build waits
+are forecast after dependency deduplication. Published baseline stays 8691.
 
 ## First concrete actions
 
-1. Execute F02's timing adapters and complete 25-32 acceptance. Reuse D25/D29 and
-   the accepted 1-24 rows; inspect the remaining challenges in order. Record the actual manual/reference
+1. Execute F03 for Challenge 33 and every group/public-value case in 33-35,
+   then continue through 66 in order. Reuse the accepted first-32 rows and
+   exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check
    for the general manual-route statement.

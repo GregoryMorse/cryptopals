@@ -94,9 +94,7 @@
     21,
     22,
     23,
-    24
-  ],
-  "remainingChallengeIds": [
+    24,
     25,
     26,
     27,
@@ -104,7 +102,9 @@
     29,
     30,
     31,
-    32,
+    32
+  ],
+  "remainingChallengeIds": [
     33,
     34,
     35,
@@ -140,11 +140,12 @@
     65,
     66
   ],
-  "nextChallenge": 25,
+  "nextChallenge": 33,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
     "docs/benchmarks/challenge-prefix-09-16.json": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
-    "docs/benchmarks/challenge-prefix-17-24.json": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a"
+    "docs/benchmarks/challenge-prefix-17-24.json": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
+    "docs/benchmarks/challenge-prefix-25-32.json": "71d2641cc428fe177e1ed40d1d12a511f1dba56c0abcb1a38a3dff4a9cee3351"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -199,7 +200,63 @@
     "lean/MTCloneObservation.lean": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
     "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
     "lean/AuditSet3ChallengeLedger.lean": "60ca7eb23a29a7bf9474e4802870eb821eec2d17cb728953f86cf6e88406f59b",
-    "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c"
+    "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c",
+    "lean/Solution4_25.lean": "353155fe9dd627a2c4017c17ad74bba47cca350ebb5fa92f9abf7a399b553f4b",
+    "lean/Solution4_26.lean": "78576ba1b702fd9f52e46a744fb7748f238fb15a4ad5e12c76083626dba12f76",
+    "lean/Solution4_27.lean": "42a3b7de693211e44c27cc221e0f0bf53f178e0f8875e2ac7c9af87aa9a2e19e",
+    "lean/StreamEditEntry.lean": "62f8ed580bbab894667e54e3c670749baadc4f8f4bc9122f00209349f4773c0e",
+    "lean/IVKeyEntry.lean": "0298bdaf00dc783c76501507d8d206b0788bd5d5f5a605ad73100c76dee4d8ff",
+    "lean/AuditSet4EntryD25.lean": "50c5c6bf939343ca33173fa76312cf3b639b3939142d351fbf088c7348aca9ef",
+    "lean/LengthExtensionEntry.lean": "30201429045487fcb08db1bf585ee44670d1d3f8dccb5f9348a49fdf5dc34aa7",
+    "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/AuditSet4EntryD29.lean": "39600844b9c72c1fd64aea9f75b4bedbb6f548d9cbef4a0f889162367a30dda8",
+    "lean/TimingEntry.lean": "d525a260d590be0b14785342318a4d5796eed22d72a35aa7b875b32a0b4c5585",
+    "lean/Solution4_31.lean": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+    "lean/Solution4_32.lean": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+    "lean/TimingProbabilityEntry.lean": "ea00d96d0a7a90d37534ee5b7c11d01cb10bc37eac7a06d9af35b6f5972cf2b5",
+    "lean/Timing32SourceHost.lean": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+    "lean/Timing32SourceDecision.lean": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+    "lean/Timing32SourceMedian.lean": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+    "lean/Timing32SourceWideBudget.lean": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+    "lean/Timing32SourceCandidateUnion.lean": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+    "lean/Timing32SourceShuffleMix.lean": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+    "lean/Timing32SourceStreamSplit.lean": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+    "lean/Timing32SourceBadRounds.lean": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+    "lean/Timing32AtomBernoulli.lean": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+    "lean/Timing32SourceRoundAtoms.lean": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+    "lean/Timing32SourceAtomLaw.lean": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+    "lean/Timing32PairBridge.lean": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32SourcePair.lean": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+    "lean/Timing32SourceDistribution.lean": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+    "lean/Timing32SourceCursors.lean": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+    "lean/Timing32FullSchedule.lean": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32WideProduct.lean": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+    "lean/Timing32SourceStreams.lean": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+    "lean/Timing32SourceProduct.lean": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+    "lean/Timing32BinomialLaw.lean": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+    "lean/Timing32BinomialBridge.lean": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+    "lean/Timing32BinomialTail.lean": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+    "lean/Timing32SourceOrder.lean": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+    "lean/Timing32ShuffleUniform.lean": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+    "lean/Timing32ShuffleNoiseLaw.lean": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+    "lean/Timing32SourceShuffleNoise.lean": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+    "lean/Timing32ShuffleInvariant.lean": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/Timing32MedianBridge.lean": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+    "lean/Timing32SourceSignal.lean": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+    "lean/Timing32SourcePrefix.lean": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+    "lean/Set4ChallengeLedger.lean": "0338f8b27d39bd17d36d2093d360801615675f2b0e09e4cd3ad065f0fe5ab7de",
+    "lean/AuditSet4ChallengeLedger.lean": "451d41d187c5aaf2fbf5d2da142d831a254eca809200294d0ff8567cf5d267a0",
+    "lean/AuditSet4ProbabilityLedger.lean": "19f478f489a607a1dc6ed07fbf460af4852dbf0814db844f50b0a355dd0d4ed3"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -253,7 +310,29 @@
     "Python/Set3/Solution3_23.py": "0ec9a49001c57790dcc39d20355862ff9254794670753b67fdb26ff38521c3c8",
     "CSharp/Set3/Solution3_23.cs": "f2e130ccf80bb555d9c106ab6de6482c8c218c77fc7e6bbfc4c4ae385aad6722",
     "Python/Set3/Solution3_24.py": "795be140bc7193622200b017abfa3b65b6b4829ece7cd3198c104c22ca286deb",
-    "CSharp/Set3/Solution3_24.cs": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5"
+    "CSharp/Set3/Solution3_24.cs": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5",
+    "Python/Set4/Solution4_25.py": "2bdfb1725a101167fcbf24621d3fc4264fa8bf152dcbf3430c270ceb8e85908b",
+    "CSharp/Set4/Solution4_25.cs": "628d0719be9e6a498b240be157a31c5a8ff71ec4f8add6de44c1fbf5308f2f50",
+    "Python/Set4/Solution4_26.py": "474dd4f6114e97d652d6b4e818238b924920c61ec378e43f69fa97fc24bbc2e1",
+    "CSharp/Set4/Solution4_26.cs": "b415e90de8006a8c4b96add99f15ccb10030eb66d9cfb8feefe913beeba2e51a",
+    "Python/Set4/Solution4_27.py": "874be83ae401d81cac32f0ec9cce81492819b0166c9f6cb4705a0a0e232a785f",
+    "CSharp/Set4/Solution4_27.cs": "529f77258e1bca0bbbae526109bea480a98b39e9729c7c071367cbefe6531a49",
+    "Python/Set4/Solution4_28.py": "8dc5541af5bf72530ae472270b9bd17c9f0980303e028936906d19b5b94a78a2",
+    "CSharp/Set4/Solution4_28.cs": "d532c923410037f33a04c63902489384de486bbabd343690fe1fada6210a18be",
+    "Python/Set4/Solution4_29.py": "04fa8a87f56c2e138e526d2da94e6e39f714845afd9f322d8bc2943db3d850f3",
+    "CSharp/Set4/Solution4_29.cs": "4f964764f1d2453f305cf73e18eed450278d7e30d81b0cf23d8b046cd17a6e3b",
+    "Python/Set4/Solution4_30.py": "6dda3d00336dd13a27fe5f049da863297c4b875a2d3e6fb0303f7c163a717ca7",
+    "CSharp/Set4/Solution4_30.cs": "2c93177e54e202aff04a45cc41d23d95b65fe494951cc09e1d2a62e16ed9255b",
+    "Python/Set4/Solution4_31.py": "849b8b992b3adb12ca85a8220cbd6aa8792df0fec5b2cb53e68c33b87861bea2",
+    "CSharp/Set4/Solution4_31.cs": "3985083fdf465a3307870ac1ce6d4c719262b8731d68579117cb856920085792",
+    "Python/Set4/Solution4_32.py": "3ad71d1cb491f97377b6fcdeab0559a6cc7242cca508134fc64daeea836d2e12",
+    "CSharp/Set4/Solution4_32.cs": "c84f7151631633b18be30a8f642bd05267e493a5bd5de864c0013bb23f34048c",
+    "Python/Set4/hashes.py": "ac6ec25332ea8f402b69cee1a138a4294497e9ae3a3701d9d396808921378eb9",
+    "Python/Set4/extension.py": "41df995dc75de49b1dcf213c9d2afb594820bfd245c2d52ccf7889f793dd71d9",
+    "Python/Set4/timing.py": "bb89abb750302e10c4d499240ed0d5019b7c398271841746300cb4e87ccddcf1",
+    "CSharp/Set4/Hashes.cs": "6a92836c36d968237eb2bfdf657b8137bb81c7dfac2fa71dc53ec0f95bb90526",
+    "CSharp/Set4/Extension.cs": "3da371a88fe7b5c28de13c6eb5d5a84b2c744426605ef519ed4f33475607ed15",
+    "CSharp/Set4/Timing.cs": "cc299b950e8c913035d8b3c29c7a9aa5460c4b4464445144f99f22caab3f51b2"
   },
   "completeR104e2": false,
   "all66MathematicalRowsPresent": false,
@@ -269,7 +348,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "b10a4be718ac52ea6f448bcb7db5879486c0b027e9771776917767daeb79c8f3"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "6c89c18bf46e566bcebd4b39c3ee362c25077ebb50000e55b2dd959d24ff00be"
   },
   "rows": [
     {
@@ -1578,6 +1657,437 @@
       },
       "uniqueSeedReadoutConditional": true,
       "unconditionalUniqueSeedIdentificationClaimed": false
+    },
+    {
+      "challenge": 25,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete callback-only chunked recovery returns every plaintext byte; all in-bounds windows and the partial final chunk compose, with a finite ciphertext-length query bound.",
+      "domain": [
+        "Positive public chunk cap, arbitrary byte stream and finite plaintext.",
+        "The edit callback returns the complete in-bounds replacement ciphertext; the zero-window adapter is derived, not assumed to return plaintext."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_25.py",
+          "entry": "recover_plaintext_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_25.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_25.py",
+          "entry": "recover_plaintext"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_25.cs",
+          "entry": "Solve"
+        }
+      },
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.StreamEditEntry.complete_chunked_recovery",
+        "Cryptopals.StreamEditEntry.zeroWindow_model",
+        "Cryptopals.StreamEditEntry.complete_recovery_queries",
+        "Cryptopals.Set4ChallengeLedger.no_bad_25"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad25",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_25",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 26,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "A complete same-position transformation returns the desired middle plaintext and preserves both outer plaintext segments.",
+      "domain": [
+        "Known chosen middle at the public byte position; desired length equals known length.",
+        "Same stream/position; the complete theorem preserves the left and right plaintext."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_26.py",
+          "entry": "forge_admin_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_26.cs",
+          "entry": "ForgeAdminManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_26.py",
+          "entry": "forge_admin"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_26.cs",
+          "entry": "ForgeAdmin"
+        }
+      },
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.StreamEditEntry.complete_same_position_change",
+        "Cryptopals.CTRBitflip.quoting_removes_metacharacters",
+        "Cryptopals.Set4ChallengeLedger.no_bad_26"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad26",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_26",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 27,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Two public ciphertext observations suffice for the complete returned key; padding and all required leaked bytes are preserved.",
+      "domain": [
+        "IV equals key; retained final two ciphertext blocks decrypt to a valid padding suffix.",
+        "The displayed padding-first leak contract is sound and exposes retained non-ASCII plaintext. Success of one of the two observations is derived, not supplied."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_27.py",
+          "entry": "recover_key_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_27.cs",
+          "entry": "RecoverKeyManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_27.py",
+          "entry": "recover_key"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_27.cs",
+          "entry": "RecoverKey"
+        }
+      },
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.IVKeyEntry.complete_two_query_recovery",
+        "Cryptopals.IVKeyEntry.third_high_bit_forced",
+        "Cryptopals.IVKeyEntry.original_padding_preserved",
+        "Cryptopals.IVKeyEntry.first_three_survive_unpadding",
+        "Cryptopals.IVKeyEntry.at_most_two_queries",
+        "Cryptopals.Set4ChallengeLedger.no_bad_27"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad27",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_27",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 28,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "The manual SHA-1 compression/padding construction and secret-prefix MAC satisfy the stated algorithmic framing equations.",
+      "domain": [
+        "Finite key/message byte lists and the algorithmic SHA-1 prefix-MAC construction.",
+        "Standard encoded 64-bit bit length; this is functional hashing/framing, not unforgeability or collision resistance."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_28.py",
+          "entry": "SecretPrefixMacService.sign_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_28.cs",
+          "entry": "SignManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_28.py",
+          "entry": "SecretPrefixMacService.sign"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_28.cs",
+          "entry": "Sign"
+        }
+      },
+      "researchPaperIds": [
+        "P4"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.MerkleDamgard.padded_length_aligned",
+        "Cryptopals.MerkleDamgard.padding_starts_with_marker",
+        "Cryptopals.MerkleDamgard.words_big_endian",
+        "Cryptopals.SHA1.abc_known_answer",
+        "Cryptopals.Set4ChallengeLedger.no_bad_28"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad28",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_28",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 29,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Actual public-state SHA-1 payload/tag construction and full finite search return an accepted new message whenever the true key length is in range.",
+      "domain": [
+        "Public state is the observed manual SHA-1 prefix MAC of the message.",
+        "Exact Boolean verifier; true key length belongs to the finite guessed range; returned accepted length need not be unique."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_29.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_29.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_29.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_29.cs",
+          "entry": "Solve"
+        }
+      },
+      "researchPaperIds": [
+        "P4"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.LengthExtensionEntry.sha1_complete",
+        "Cryptopals.LengthExtensionEntry.sha1_returned_full_result",
+        "Cryptopals.LengthExtensionEntry.sha1_finite_queries",
+        "Cryptopals.LengthExtensionEntry.total_continuation_work_cap",
+        "Cryptopals.Set4ChallengeLedger.no_bad_29"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad29",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_29",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 30,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Actual public-state MD4 payload/tag construction and full finite search return an accepted new message whenever the true key length is in range.",
+      "domain": [
+        "Public state is the observed manual MD4 prefix MAC of the message.",
+        "Exact Boolean verifier and true length in the finite range; little-endian framing; empty suffixes and multiple accepted guesses are allowed."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_30.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_30.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_30.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_30.cs",
+          "entry": "Solve"
+        }
+      },
+      "researchPaperIds": [
+        "P4"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.LengthExtensionEntry.md4_complete",
+        "Cryptopals.LengthExtensionEntry.md4_returned_full_result",
+        "Cryptopals.LengthExtensionEntry.md4_finite_queries",
+        "Cryptopals.LengthExtensionEntry.total_continuation_work_cap",
+        "Cryptopals.Set4ChallengeLedger.no_bad_30"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad30",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_30",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 31,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "A public-length cached-score timing client recovers the complete verified ideal tag, with a 5121-query full-scan bound.",
+      "domain": [
+        "Public 20-byte tag length; positive exact prefix-dependent timing increment and arbitrary baseline.",
+        "Exact verification callback; all candidate scores are cached before ranking."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_31.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_31.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_31.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_31.cs",
+          "entry": "Solve"
+        }
+      },
+      "researchPaperIds": [
+        "P5"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.TimingEntry.ideal_complete",
+        "Cryptopals.TimingEntry.score_row_lookup",
+        "Cryptopals.TimingEntry.public_count_agrees_with_ghost",
+        "Cryptopals.TimingEntry.twenty_byte_scan_queries",
+        "Cryptopals.Set4ChallengeLedger.no_bad_31"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.Set4ChallengeLedger.Bad31",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set4ChallengeLedger.no_bad_31",
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 32,
+      "mathematicalDispositionAccepted": true,
+      "status": "conditional-whole-measure-bound-proved",
+      "claim": "The complete callback-only noisy decision has wrong-or-absent output plus source-sampler rejection probability at most 2^-128 under the explicit finite-word law, with at most 10496001 service queries.",
+      "domain": [
+        "Public 20-byte length; one pass and 1025 paired observations per candidate.",
+        "Measurable source-word coordinates, joint independence and the exact finite-uniform law stated in whole_failure_at_most_2pow_128.",
+        "Exact verifier and the accepted virtual timing/noise interpretation; physical HTTP noise and the seeded fixture are not silently asserted to satisfy this law."
+      ],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_32.py",
+          "entry": "solve_statistical"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_32.cs",
+          "entry": "SolveStatistical"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set4/Solution4_32.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set4/Solution4_32.cs",
+          "entry": "Solve"
+        }
+      },
+      "researchPaperIds": [
+        "P5"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.TimingProbabilityEntry.client_host_eq_source",
+        "Cryptopals.TimingProbabilityEntry.client_host_sound",
+        "Cryptopals.TimingProbabilityEntry.client_good_table_complete",
+        "Cryptopals.TimingProbabilityEntry.whole_failure_eq_source",
+        "Cryptopals.TimingProbabilityEntry.whole_failure_at_most_2pow_128",
+        "Cryptopals.NoisyTimingBudget.source_wide_accepted_bad_score_lt_2pow_129",
+        "Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128",
+        "Cryptopals.TimingEntry.noisy_twenty_byte_queries"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set4-entry-math-proofs.json",
+      "proofReceiptSha256": "457c2dd3eb228d90ee853e2e13ffc313f02032acb3275628eb262c58c314190f",
+      "wholeBadEvent": "Cryptopals.TimingProbabilityEntry.wholeFailure",
+      "emptyWholeBadEventTheorem": null,
+      "nativeEvidence": "Route headers and hashes only; no fresh native execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "wholeFailureAllocationTheorem": "Cryptopals.TimingProbabilityEntry.whole_failure_at_most_2pow_128",
+      "engineeringProfile": {
+        "pairedSamples": 1025,
+        "attempts": 1,
+        "tagBytes": 20,
+        "serviceQueryCap": 10496001
+      },
+      "manualRouteOptions": {
+        "Python": {
+          "manual": true
+        },
+        "CSharp": {
+          "manual": true
+        }
+      },
+      "referenceEngineeringEntry": {
+        "Python": "solve_statistical(manual=False)",
+        "CSharp": "SolveStatistical(manual: false)"
+      },
+      "legacyReferenceProfile": {
+        "pairedSamples": 65,
+        "attempts": 2,
+        "queryCap": 2662402
+      },
+      "legacyReferenceEngineeringGuaranteeClaimed": false,
+      "nativeEngineeringProfileExecutionOpen": true
     }
   ]
 }
