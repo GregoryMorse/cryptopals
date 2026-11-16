@@ -3,6 +3,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import runpy
+from decimal import Decimal
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,6 +23,16 @@ def check():
     assert [r['id'] for r in rows] == [f'F{i:02}' for i in range(29)]
     pending = [r for r in rows if r['status'] == 'pending']
     assert data['nextRound'] == pending[0]['id'] and data['remainingExecutionRounds'] == len(pending)
+    assert [value for batch in data['executionBatches'] for value in batch['rounds']] == [r['id'] for r in pending]
+    totals = [sum(Decimal(str(r['planningFocusedHours'][i])) for r in pending) for i in range(2)]
+    assert totals == list(map(lambda v: Decimal(str(v)), data['provisionalFocusedHours']))
+    assert data['provisionalFocusedHours'] == contracts['provisionalFocusedHours']
+    for gate in contracts['roundOrder']:
+        units = {u['task'] for u in contracts['workUnits'] if u['round'] == gate}
+        selected = [r for r in pending if set(r['ownerUnits']) <= units]
+        for i in range(2):
+            assert sum(Decimal(str(r['planningFocusedHours'][i])) for r in selected) == sum(
+                Decimal(str(u['focusedHours'][i])) for u in contracts['workUnits'] if u['task'] in units)
     assert [challenge for r in rows for challenge in r['challenges']] == list(range(25, 67))
     assert [r['challenges'] for r in rows if len(r['challenges']) == 1] == [[i] for i in range(55, 67)]
     known, owners = set(), set()
@@ -43,6 +54,10 @@ def check():
             assert accepted['passed'] and accepted[row['acceptanceField']] and not accepted['completeGoal']
         else:
             assert not row.get('receipt'), 'A planned output is not accepted evidence'
+            lower, upper = row['planningFocusedHours']
+            assert 0 < lower <= upper
+            assert len(row['reviewRisk']) >= 80 and len(row['buildBoundary']) >= 80
+            assert row['checkpointIds'] == [row['id'] + '.' + str(i) for i in range(1, len(row['actions']) + 1)]
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
     for path, expected in data['reusedEvidenceSha256'].items():

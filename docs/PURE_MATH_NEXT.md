@@ -1,40 +1,45 @@
 # Remaining pure mathematics
 
-**Current: F05 / R10.4e.2/D1, Challenge 39. Thirty-eight ordered mathematical
-rows are accepted; 28 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **24 pending execution rounds** inside seven acceptance gates and twenty
-parent units. Four full challenge passes and the 33-38 subrange are checked.
-Every challenge 55-66 retains its dedicated detailed round.
+**Current: F06 / R10.4e.2/D1, Challenge 41. Forty ordered mathematical
+rows are accepted; 26 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **23 pending execution rounds** inside seven acceptance gates and twenty
+parent units. Five complete challenge passes (1-40) are checked. Every
+challenge 55-66 has its own full-result round with numbered checkpoints,
+reused evidence, rejection conditions and a concrete accepted artifact.
 
-[F03 group mathematics](CHALLENGE_SET5_GROUP_MATHEMATICS.md) and
-[F04 verifier/dictionary mathematics](CHALLENGE_SET5_SRP_MATHEMATICS.md) are
-accepted after Set 4. F04 checks 54 exact names and adds 11 theorems. The
-accepted entry receipt union now has **747 distinct names and 121 sources**,
-with 36 empty whole events, one finite-uniform token allocation and one
-complete conditional timing measure bound. This is not a fresh combined
-publication; the published baseline remains 8691 until R11 passes.
+[F05 RSA/broadcast mathematics](CHALLENGE_SET5_RSA_MATHEMATICS.md) is accepted.
+The exact-name queries check 989 distinct names, including 20 new theorems.
+There are 119 fresh source/query checks, including 115 old probability sources
+that previously lacked exact-source receipts. The accepted entry union now
+has **1676 distinct names and 255 sources**: 37 empty whole events, one finite
+uniform token allocation and two conditional measure allocations. The RSA
+whole bound includes wrong keys and no key; IID source bytes and the published
+prime-distribution estimate remain explicit hypotheses.
 
-Both new F04 source checks pass at 2048 MiB internal and Windows Job caps;
-largest final Job peak 867.586 MiB. All registered reserves are retired.
-The remaining allowance is **5-10 focused hours plus build waits**, conditional
-on reuse and low confidence. A required new theorem gets a bounded repair
-and reforecast. Native/runtime/population interpretations remain explicit;
-no native protocol source was changed or run.
+All Lean internal caps remain 2048 MiB. The largest final Windows Job peak
+was 4670.648 MiB, with the justified 6144 MiB envelope and all lower-cap
+failures retained. No native protocol source was changed or executed.
+The combined published baseline remains 8691 until the full fresh build.
+
+The detailed round budgets sum to **19.5-54.5 focused hours plus build waits**,
+conditional on accepted theory reuse and low confidence. This supersedes
+the optimistic 5-10-hour blanket allowance. It is a working budget, not a
+deadline or a claim that unknown new research is already priced. Every
+required new theorem gets an exact statement, bounded repair and reforecast.
 
 | Order | Acceptance gate | Remaining exit | Conditional focused hours |
 | --- | --- | --- | ---: |
-| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 2-4 |
-| 2 | R10.5 | Supported Schoof/SEA complexity, A6e.2 and build forecast | 0.5-1 |
-| 3 | R11.1 | Complete source/name inventory and serial registration | 0.5-1 |
-| 4 | R11.2 | Checkout/hash transport, premise audit and frozen preflight | 0.5-1 |
-| 5 | R11.3 | Fresh complete source/name/standard-axiom publication | 0.5-1 plus build |
-| 6 | R11.4 | Reproducible release and isolated arithmetic evidence | 0.5-1 |
-| 7 | R11.5 | Reconciled ledgers and exact mathematical handoff | 0.5-1 |
+| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 16.0-45.0 |
+| 2 | R10.5 | Supported Schoof/SEA complexity, A6e.2 and build forecast | 1.0-3.0 |
+| 3 | R11.1 | Complete source/name inventory and serial registration | 0.5-1.0 |
+| 4 | R11.2 | Checkout/hash transport, premise audit and frozen preflight | 0.5-1.5 |
+| 5 | R11.3 | Fresh complete source/name/standard-axiom publication | 0.5-1.5 plus build |
+| 6 | R11.4 | Reproducible release and isolated arithmetic evidence | 0.5-1.5 |
+| 7 | R11.5 | Reconciled ledgers and exact mathematical handoff | 0.5-1.0 |
 
 ## First concrete actions
 
-1. Execute F05 for manual inverse/RSA admission and exact CRT/root
-   reconstruction in 39-40, then continue through 66. Reuse the first-38 rows and
+1. Execute F06 for complete integer/signature/nonce readout in 41-45, then continue through 66. Reuse the first-40 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

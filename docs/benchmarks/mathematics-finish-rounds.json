@@ -6,8 +6,8 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "The 24 pending execution rounds subdivide the existing 7 acceptance gates and 20 parent work units. F00-F04 and ordered rows 1-38 are checked; 28 ordered rows remain. The 33-40 pass is accepted through its F03/F04 components, with 39-40 still open. Every challenge 55-66 retains a dedicated round.",
-  "currentEvidence": "F04 adds 11 theorems in a fresh 54-name query, all at 2048 MiB caps (largest final Job peak 867.586 MiB). The accepted entry union has 747 distinct names and 121 sources. There are 36 empty whole events, one finite-uniform token allocation and one complete conditional timing measure bound. Published combined baseline stays 8691 until F26 fresh publication.",
+  "countingRule": "The 23 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F05 and ordered rows 1-40 are checked; 26 challenge rows remain. Every challenge 55-66 retains its dedicated full-result round. Numbered checkpoints belong to their round and do not create extra acceptance rounds.",
+  "currentEvidence": "F05 checks 989 distinct exact names and adds 20 theorems. Its 119 fresh source/query checks include 115 previously unreceipted old probability modules. The accepted entry union has 1676 distinct names and 255 sources: 37 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Published combined baseline stays 8691 until F26.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -18,8 +18,8 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
-  "estimate": "Existing parent allowance: 5-10 focused hours plus build waits, conditional on reuse and low confidence. This is a review/composition allowance, not a guaranteed completion estimate for unknown new theorems. All registered entry-proof reserves, including G33, are retired after their accepted joins. Do not price a newly discovered proof as a few minutes: register it, state the revised range and retain actual compiler/wait time separately. The final build has no defensible elapsed estimate until F23/F24 deduplicate source timings and unknown modules.",
-  "criticalPath": "F00-F04 and ordered rows 1-38 are accepted. F05-F09 finish 39-54; F10-F21 give every advanced challenge its complete mathematical acceptance; F22-F23 close errata/complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory and reopen only for precise contrary evidence.",
+  "estimate": "Working budget: 19.5-54.5 focused hours, summed explicitly from the 23 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
+  "criticalPath": "F06-F09 finish challenge rows 41-54; F10-F21 give 55-66 one complete mathematical round each; F22 reconciles paper/challenge errata; F23 closes supported Schoof/SEA complexity; F24-F28 register, preflight, freshly build, release and hand off. Reuse exact accepted theory rather than re-proving it. Ordered challenge acceptance never jumps an open row.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -89,10 +89,12 @@
     35,
     36,
     37,
-    38
+    38,
+    39,
+    40
   ],
-  "nextRound": "F05",
-  "remainingExecutionRounds": 24,
+  "nextRound": "F06",
+  "remainingExecutionRounds": 23,
   "reusedEvidenceSha256": {
     "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
@@ -110,7 +112,10 @@
     "docs/benchmarks/challenge-set5-group-entry-math-proofs.json": "01b3a1e717af54917c2f3c73f0f373d38be4ce2a96918220a09d60a673d9308f",
     "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
     "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json": "2cfbd0ded520ed280590aa9f9adb56e6a98d3833f0d11a5b994e2e2bfe25f1ed",
-    "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac"
+    "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac",
+    "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json": "9d1b239d15a8d4f53ceb7c0cda50cbf8e78c33ff558b3c90fc792b4f987182d2",
+    "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9",
+    "docs/benchmarks/challenge-prefix-33-40.json": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf"
   },
   "rounds": [
     {
@@ -360,7 +365,7 @@
     {
       "id": "F05",
       "title": "Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40)",
-      "status": "pending",
+      "status": "checked",
       "challenges": [
         39,
         40
@@ -388,7 +393,11 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "sourceVerificationRegistration": "outputs/research/mathematics/rsa39-entry-registration.json",
+      "receipt": "docs/benchmarks/challenge-prefix-33-40.json",
+      "receiptSha256": "88344a7841851cdf3ddf0a85fcf4d33dcd58f530841922364822d762107ef3bf",
+      "acceptanceField": "completeFifthEightMathematicalDispositions"
     },
     {
       "id": "F06",
@@ -415,7 +424,9 @@
         "Write five ordered rows with full deterministic or conditional failure claims and exact evidence, keeping library reference routes and native format interpretation visible."
       ],
       "inputEvidence": [
-        "docs/benchmarks/paper-scope-p1-p15.json"
+        "docs/benchmarks/paper-scope-p1-p15.json",
+        "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json",
+        "docs/benchmarks/challenge-prefix-33-40.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f06.json"
@@ -424,7 +435,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        2
+      ],
+      "reviewRisk": "Parser/rounding boundaries, noninvertible denominators and nonce-candidate completeness must be visible in the returned-result theorem.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F06.1",
+        "F06.2",
+        "F06.3",
+        "F06.4"
+      ]
     },
     {
       "id": "F07",
@@ -458,7 +481,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Every interval endpoint, conforming-range branch and finite-oracle search exhaustion must be included; a successful trace is insufficient.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F07.1",
+        "F07.2",
+        "F07.3",
+        "F07.4"
+      ]
     },
     {
       "id": "F08",
@@ -493,7 +528,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        2
+      ],
+      "reviewRisk": "Compression identifiability and ties require a stated signal domain; no universal plaintext-recovery law follows from one example.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F08.1",
+        "F08.2",
+        "F08.3",
+        "F08.4"
+      ]
     },
     {
       "id": "F09",
@@ -528,7 +575,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Fresh-block/random-function assumptions and dynamic bridge/diamond dependencies must survive the whole-message composition.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F09.1",
+        "F09.2",
+        "F09.3",
+        "F09.4"
+      ]
     },
     {
       "id": "F10",
@@ -561,7 +620,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "A paper path or cached successful pair cannot replace the complete modifier, distinct full messages, equal digest and finite completion.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F10.1",
+        "F10.2",
+        "F10.3",
+        "F10.4"
+      ]
     },
     {
       "id": "F11",
@@ -594,7 +665,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1.5
+      ],
+      "reviewRisk": "H_RC4 stays explicit. Count true rejection and no release as well as wrong candidates; cached sampling is supporting evidence only.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F11.1",
+        "F11.2",
+        "F11.3",
+        "F11.4"
+      ]
     },
     {
       "id": "F12",
@@ -627,7 +710,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        2
+      ],
+      "reviewRisk": "Exact subgroup order, CRT uniqueness and tag ambiguity are separate obligations. Protected host drafts remain completely excluded.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F12.1",
+        "F12.2",
+        "F12.3",
+        "F12.4"
+      ]
     },
     {
       "id": "F13",
@@ -660,7 +755,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        2
+      ],
+      "reviewRisk": "A successful kangaroo walk is not an exhaustion theorem. Both interval variants require complete verified readout and finite fallback.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F13.1",
+        "F13.2",
+        "F13.3",
+        "F13.4"
+      ]
     },
     {
       "id": "F14",
@@ -675,7 +782,7 @@
       "dependsOn": [
         "F13"
       ],
-      "exit": "Reuse both original-input Schoof and SEA cardinality routes. Verify auxiliary-prime production and primality admissions, CRT/Hasse uniqueness, exceptional fibers, Elkies and Atkin branches, eta modularity, exact fallback, signed input heights and supported cost domains. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.",
+      "exit": "For every original nonsingular short-Weierstrass input over the admitted prime field, compose both classical Schoof and SEA returns with the actual cardinality (affine points plus infinity). Preserve coefficient reduction, characteristic, auxiliary primality, exceptional fibers, Frobenius residues, Elkies/Atkin/eta branches, CRT/Hasse uniqueness and exact fallback; no supplied correct count or successful branch is a client input.",
       "actions": [
         "Reuse the accepted original-input cardinality endpoints for classical Schoof and SEA, pinning coefficient reduction, nonsingularity, characteristic and signed height premises.",
         "Check every auxiliary-prime production/admission, Frobenius residue and CRT/Hasse uniqueness result, including exceptional fibers, eta modularity and Elkies/Atkin branches.",
@@ -693,7 +800,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "The conclusion must count the original nonsingular input curve for both counters, including exceptional fibers and both SEA branches.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F14.1",
+        "F14.2",
+        "F14.3",
+        "F14.4"
+      ]
     },
     {
       "id": "F15",
@@ -726,7 +845,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Every correlated sign and exceptional ladder case must be retained; supplying the correct sign or order is not a recovery proof.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F15.1",
+        "F15.2",
+        "F15.3",
+        "F15.4"
+      ]
     },
     {
       "id": "F16",
@@ -759,7 +890,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Successful certificates prove their own input only. A claimed general parameter search requires its own complete rejection/exhaustion law.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F16.1",
+        "F16.2",
+        "F16.3",
+        "F16.4"
+      ]
     },
     {
       "id": "F17",
@@ -792,7 +935,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        2,
+        5
+      ],
+      "reviewRisk": "LLL short-vector existence does not establish extraction. The disproved fixed-target direction gap cannot be reused as a premise.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F17.1",
+        "F17.2",
+        "F17.3",
+        "F17.4"
+      ]
     },
     {
       "id": "F18",
@@ -825,7 +980,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Multiplicity, inseparability, zero/constant polynomials and splitter exhaustion must be covered by complete candidate reconstruction.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F18.1",
+        "F18.2",
+        "F18.3",
+        "F18.4"
+      ]
     },
     {
       "id": "F19",
@@ -858,7 +1025,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Adaptive rank progress and observation semantics must be proved for the computed matrix; a fixture or independent-rank assumption is insufficient.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F19.1",
+        "F19.2",
+        "F19.3",
+        "F19.4"
+      ]
     },
     {
       "id": "F20",
@@ -891,7 +1070,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        2
+      ],
+      "reviewRisk": "Charge the unsuccessful affine attempt and full challenge-64 fallback; accepted edits, rejected probes and inconsistent systems remain explicit.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F20.1",
+        "F20.2",
+        "F20.3",
+        "F20.4"
+      ]
     },
     {
       "id": "F21",
@@ -924,7 +1115,19 @@
         "A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.",
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Primitive pair counts do not establish an adaptive fault-density law. Official operation faults and historical carry faults stay separate.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F21.1",
+        "F21.2",
+        "F21.3",
+        "F21.4"
+      ]
     },
     {
       "id": "F22",
@@ -957,7 +1160,18 @@
         "The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.",
         "A suspected typo is published as confirmed or a required missing proof is merely documented as closed."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1.5
+      ],
+      "reviewRisk": "A suspected typo is not confirmed errata; all 43 paper scopes, 66 challenge domains and probability statements must reconcile exactly.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F22.1",
+        "F22.2",
+        "F22.3"
+      ]
     },
     {
       "id": "F23",
@@ -1000,7 +1214,24 @@
         "Any required pure-mathematics row remains unproved or unsupported.",
         "Build duration is represented as measured when it is only a projection."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        1,
+        3
+      ],
+      "reviewRisk": "Keep field-operation cost separate from bit cost and signed input height; a conditional prime-growth premise cannot become unconditional.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F23.1",
+        "F23.2",
+        "F23.3",
+        "F23.4",
+        "F23.5",
+        "F23.6",
+        "F23.7",
+        "F23.8",
+        "F23.9"
+      ]
     },
     {
       "id": "F24",
@@ -1042,7 +1273,25 @@
         "Any required source is unreachable or any protected draft is imported.",
         "Candidate names are announced as a new source-checked count."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1
+      ],
+      "reviewRisk": "Deduplicate all sources, definitions and literal theorem names without counting a candidate inventory as freshly verified evidence.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F24.1",
+        "F24.2",
+        "F24.3",
+        "F24.4",
+        "F24.5",
+        "F24.6",
+        "F24.7",
+        "F24.8",
+        "F24.9",
+        "F24.10"
+      ]
     },
     {
       "id": "F25",
@@ -1085,7 +1334,25 @@
         "A hidden producer or assumed conclusion replaces a promised mathematical result.",
         "A queued source or import remains mutable or an untracked target enters the final schedule."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1.5
+      ],
+      "reviewRisk": "Line endings, Git transport, hidden premises and changed imports can invalidate exact-source receipts despite matching file names.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F25.1",
+        "F25.2",
+        "F25.3",
+        "F25.4",
+        "F25.5",
+        "F25.6",
+        "F25.7",
+        "F25.8",
+        "F25.9",
+        "F25.10"
+      ]
     },
     {
       "id": "F26",
@@ -1126,7 +1393,24 @@
         "An observation timeout is treated as termination or a stale artifact masks a source failure.",
         "The new total is inferred from component counts or an incomplete final build."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1.5
+      ],
+      "reviewRisk": "A stale compiled artifact is not fresh source verification. All frozen modules and literal names must pass before publishing a new count.",
+      "buildBoundary": "Register the complete frozen source/import closure, compile it serially and audit all literal names and standard axioms. Publish only after every recorded terminal result passes.",
+      "checkpointIds": [
+        "F26.1",
+        "F26.2",
+        "F26.3",
+        "F26.4",
+        "F26.5",
+        "F26.6",
+        "F26.7",
+        "F26.8",
+        "F26.9"
+      ]
     },
     {
       "id": "F27",
@@ -1168,7 +1452,24 @@
         "Unchanged evidence is called fresh or a protected/global challenge route executes.",
         "Release reproduction requires untracked local artifacts or a whole-challenge claim exceeds its premises."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1.5
+      ],
+      "reviewRisk": "Manual/reference arithmetic evidence must match the fresh release hashes; native protocol execution remains outside this mathematics lane.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F27.1",
+        "F27.2",
+        "F27.3",
+        "F27.4",
+        "F27.5",
+        "F27.6",
+        "F27.7",
+        "F27.8",
+        "F27.9"
+      ]
     },
     {
       "id": "F28",
@@ -1210,7 +1511,85 @@
         "A required mathematical proof is silently reassigned to host work or disappears from the queue.",
         "Any hidden mathematical queue remains or the entire 1-66 goal is marked complete despite delegated requirements."
       ],
-      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round."
+      "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
+      "planningFocusedHours": [
+        0.5,
+        1
+      ],
+      "reviewRisk": "A missing mathematical obligation cannot be reclassified as native interpretation. Every final status must agree with retained evidence.",
+      "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
+      "checkpointIds": [
+        "F28.1",
+        "F28.2",
+        "F28.3",
+        "F28.4",
+        "F28.5",
+        "F28.6",
+        "F28.7",
+        "F28.8",
+        "F28.9"
+      ]
+    }
+  ],
+  "provisionalFocusedHours": [
+    19.5,
+    54.5
+  ],
+  "measuredCheckpoint": "F05 retained 119 successful fresh source/query checks and all failed attempts. Largest final Windows Job peak 4670.648 MiB; all Lean internal caps were 2048 MiB. A 6144 MiB process envelope was justified by recorded 2048/3072/4096 MiB import failures. This is measured resource evidence, not an estimate for later rounds.",
+  "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
+  "executionBatches": [
+    {
+      "id": "B1",
+      "rounds": [
+        "F06",
+        "F07",
+        "F08",
+        "F09"
+      ],
+      "exit": "Accept complete challenge mathematics 41-54 with every full failure event and finite cap."
+    },
+    {
+      "id": "B2",
+      "rounds": [
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "exit": "Accept 55-58, retaining Wang/Naito corrections, explicit H_RC4 and complete group/log readout."
+    },
+    {
+      "id": "B3",
+      "rounds": [
+        "F14",
+        "F15",
+        "F16",
+        "F17"
+      ],
+      "exit": "Accept 59-62: both original-input curve counters, all signs, both key-selection variants and justified lattice extraction."
+    },
+    {
+      "id": "B4",
+      "rounds": [
+        "F18",
+        "F19",
+        "F20",
+        "F21"
+      ],
+      "exit": "Accept 63-66 and all 66 ordered challenge mathematics/probability rows."
+    },
+    {
+      "id": "B5",
+      "rounds": [
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28"
+      ],
+      "exit": "Reconcile research/errata/complexity, freeze and freshly verify the full release, then produce the exact mathematical handoff."
     }
   ]
 }

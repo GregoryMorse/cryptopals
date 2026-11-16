@@ -1,6 +1,32 @@
 # Mathematics-first work queue
 
-## Current first-38 mathematical acceptance - 2026-11-16
+## Current first-40 mathematical acceptance and detailed finish plan - 2026-11-16
+
+[F05 is accepted](CHALLENGE_SET5_RSA_MATHEMATICS.md): complete all-residue
+manual RSA, fixed-width byte readout, reduced-CRT/actual-Newton broadcast
+reconstruction and the complete fresh-key wrong-or-none allocation. Its
+989-name query includes 20 new theorems; 119 fresh source/query checks
+recover exact provenance for all 115 previously unreceipted old modules.
+The accepted entry union is 1676 distinct names / 255 sources.
+
+**First 40 rows accepted; 26 challenge rows remain. Next F06 / Challenge 41.**
+The [detailed finish plan](MATHEMATICS_FINISH_ROUNDS.md) assigns all remaining
+mathematics, errata, complexity and publication to **23 numbered rounds**,
+with concrete checkpoint IDs, dependencies, accepted evidence, rejection
+conditions, per-round working budgets and five sustained execution batches.
+Every advanced challenge 55-66 retains its own round. Pending planning rows
+are not proof acceptances. Missing required pure mathematics is repaired at
+its current frontier rather than delegated as native interpretation.
+
+Budgets sum to 19.5-54.5 focused hours plus separately measured build waits,
+conditional on accepted theory reuse; the old 5-10-hour blanket allowance is
+superseded. All internal Lean caps remain 2048 MiB. Largest final F05 Job peak
+4670.648 MiB; justified 6144 MiB envelope and failures are retained. Explicit
+source/prime-distribution premises remain visible. No native protocol source
+changed or ran; the full release and combined baseline 8691 remain open.
+Earlier notices below are historical.
+
+## Historical first-38 mathematical acceptance - 2026-11-16
 
 [F04 is accepted](CHALLENGE_SET5_SRP_MATHEMATICS.md): exact constructed proof
 agreement and acceptance, consumed attempts, replay rejection, zero-value

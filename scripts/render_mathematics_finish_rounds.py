@@ -16,19 +16,30 @@ def render():
              '## Execution and completion rules', '']
     lines.extend(f'{i}. {rule}' for i, rule in enumerate(data['rules'], 1))
     lines.extend(['', '## Estimate and critical path', '', data['estimate'], '',
-                  data['criticalPath'], '', '## Ordered queue', '',
-                  '| Round | Complete deliverable | Parent gate | State |',
-                  '| --- | --- | --- | --- |'])
+                  data['criticalPath'], '', '**Measured current checkpoint:** ' + data['measuredCheckpoint'], '',
+                  '## Sustained execution batches', '', data['batchRule'], '',
+                  '| Push | Consecutive rounds | Accepted exit |', '| --- | --- | --- |'])
+    for batch in data['executionBatches']:
+        lines.append('| ' + batch['id'] + ' | ' + ', '.join(batch['rounds']) + ' | ' + batch['exit'] + ' |')
+    lines.extend(['', '## Ordered queue', '',
+                  '| Round | Complete deliverable | Parent gate | State | Focused hours |',
+                  '| --- | --- | --- | --- | ---: |'])
     for row in data['rounds']:
         lines.append(f'| [{row["id"]}](#{row["id"].lower()}) | {row["title"]} | '
-                     + ', '.join(row['ownerUnits']) + ' | ' + row['status'] + ' |')
+                     + ', '.join(row['ownerUnits']) + ' | ' + row['status'] + ' | '
+                     + (f'{row["planningFocusedHours"][0]:g}–{row["planningFocusedHours"][1]:g}' if row['status'] == 'pending' else 'accepted') + ' |')
     for row in data['rounds']:
         lines.extend(['', f'## {row["id"]}', '', f'**Deliverable:** {row["title"]}.', '',
                       '**Depends on:** ' + (', '.join(row['dependsOn']) or 'Accepted first-24 and paper receipts') + '.', '',
                       '**Exact mathematical/release exit:** ' + row['exit'], '',
                       '**Reuse:** ' + ', '.join(f'`{path}`' for path in row['inputEvidence']) + '.', '',
-                      '**Execute:**', ''])
-        lines.extend(f'{i}. {step}' for i, step in enumerate(row['actions'], 1))
+                      '**Numbered checkpoints:**', ''])
+        lines.extend(f'{i}. **{row["id"]}.{i}:** {step}' for i, step in enumerate(row['actions'], 1))
+        if row['status'] == 'pending':
+            low, high = row['planningFocusedHours']
+            lines.extend(['', f'**Working budget:** {low:g}–{high:g} focused hours, conditional on accepted theory reuse. Build waiting is separate.', '',
+                          '**Principal review risk:** ' + row['reviewRisk'], '',
+                          '**Build/verification boundary:** ' + row['buildBoundary']])
         lines.extend(['', '**Reject acceptance if:**', ''])
         lines.extend('- ' + condition for condition in row['rejectIf'])
         lines.extend(['', '**Evidence:** ' + ', '.join(f'`{path}`' for path in row['outputs']) + '.', '',
