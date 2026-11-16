@@ -157,7 +157,7 @@ def check_execution_contracts(ids, pending, allowances):
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
     if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
         repairs = rows[0]['requiredMathematicalRepairs']
-        repair_order=['S1-entry','S1-ecb','S2-entry','S3-entry','S4-entry','S5-group']
+        repair_order=['S1-entry','S1-ecb','S2-entry','S3-entry','S4-entry','S5-group','R47-controller-completion']
         assert [r['id'] for r in repairs] == repair_order[:len(repairs)]
         assert len(repairs)<=len(repair_order)
         repair = repairs[0]
@@ -267,7 +267,7 @@ def check_execution_contracts(ids, pending, allowances):
                 assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
                 receipt=json.loads(path.read_text(encoding='utf8'))
                 assert receipt['passed'] and receipt['completeS4R1'] and not receipt['completeGoal']
-        if len(repairs)==6:
+        if len(repairs)>=6:
             repair=repairs[5];packet,=repair['rounds']
             assert repair['id']=='S5-group' and (ROOT/repair['worksheet']).is_file()
             assert packet['id']=='G33' and repair['status']==packet['status']
@@ -277,6 +277,35 @@ def check_execution_contracts(ids, pending, allowances):
                 assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
                 receipt=json.loads(path.read_text(encoding='utf8'))
                 assert receipt['passed'] and receipt['completeG33'] and not receipt['completeGoal']
+        if len(repairs)>=7:
+            repair=repairs[6];packet,=repair['rounds']
+            assert repair['id']=='R47-controller-completion' and (ROOT/repair['worksheet']).is_file()
+            assert packet['id']=='R47-C' and packet['status']==repair['status']
+            assert len(packet['statement'])>=160 and len(packet['validation'])>=160
+            assert [step['step'] for step in packet['executionSteps']]==[1,2,3]
+            assert [part['id'] for part in packet['mathematicalPackages']]==['R47-C1','R47-C2','R47-C3']
+            for i in range(2):
+                assert sum(Decimal(str(part['hours'][i])) for part in packet['mathematicalPackages'])==Decimal(str(packet['focusedHours'][i]))
+            assert repair['focusedHours']==(packet['focusedHours'] if packet['status']=='pending' else [0,0])
+            boundary=json.loads((ROOT/'docs/benchmarks/padding-domain-boundary-math-proofs.json').read_text(encoding='utf8'))
+            assert boundary['passed'] and boundary['completePaddingDomainBoundary']
+            assert not boundary['completeChallenge47'] and not boundary['completeChallenge48'] and not boundary['completeF07']
+            band=json.loads((ROOT/'docs/benchmarks/padding-band-progress-math-proofs.json').read_text(encoding='utf8'))
+            assert band['passed'] and band['completePaddingBandProgress']
+            assert not band['acceptedOracleResponseClaimed'] and not band['wholeControllerConvergenceClaimed']
+            assert not band['completeChallenge47'] and not band['completeChallenge48'] and not band['completeF07']
+            for receipt_path, expected in packet['acceptedDependencyReceiptSha256'].items():
+                assert sha256((ROOT/receipt_path).read_bytes()).hexdigest()==expected
+                assert json.loads((ROOT/receipt_path).read_text(encoding='utf8'))['passed']
+            if packet['status']=='checked':
+                path=ROOT/packet['receipt']
+                assert sha256(path.read_bytes()).hexdigest()==packet['receiptSha256']
+                receipt=json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt['completeR47C'] and not receipt['completeGoal']
+            else:
+                assert packet['status']=='pending' and not packet.get('receipt')
+                ledger=json.loads((ROOT/'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
+                assert 47 not in ledger['acceptedChallengeIds'] and 48 not in ledger['acceptedChallengeIds']
     if pending[0] == 'R10.4e.2':
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))

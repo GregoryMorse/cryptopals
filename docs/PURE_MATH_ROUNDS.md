@@ -1,31 +1,39 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after F06 acceptance.
+Updated 2026-11-16 after complete parity acceptance and R47-C registration.
 
-**Current: F07 / R10.4e.2/D1, Challenge 46. Forty-five ordered mathematical
-rows are accepted; 21 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **22 pending execution rounds** inside seven acceptance gates and twenty
-parent units. Five complete passes and the 41-45 subrange are checked.
-Every challenge 55-66 retains its own full-result round and numbered checkpoints.
+**Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
+rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **22 pending execution rounds** inside seven acceptance gates/twenty units.
+Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66
+retains its own complete-result round.
 
-[F06 signature/integer mathematics](CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md)
-is accepted with 52 new theorems across 156 exact queried names. Ten fresh
-source/query checks include the previously unreceipted blinding and repeated
-nonce sources. The [byte-prefix bridge](CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md)
-proves the actual 128-byte verifier block, not only an integer window.
-The accepted entry union now has **1827 distinct names and 274 sources**:
-42 empty whole events, one finite-uniform token allocation and two conditional
-measure allocations. Replay-pair fingerprint separation and exact generator
-order remain explicit mathematical domain premises; no unsupported physical
-or concrete population guarantee is inferred.
+[Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
+fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
+readout, public re-encryption guard, exact bit-length query budget and optional
+known-width bytes. The accepted challenge-entry union is **1859 names and
+279 sources**: 43 empty whole events and three explicit nonempty allocations.
+No native protocol source changed or ran. The combined baseline remains 8691.
 
-All internal Lean caps remain 2048 MiB. Largest final F06 Job peak was
-3543.730 MiB; the 4096 MiB envelope and lower-cap failures are retained.
-No native protocol source was changed or run. The combined published baseline
-remains 8691 until the full fresh build. The detailed round budgets now sum
-to **18.5-52.5 focused hours plus build waits**, conditional on accepted theory
-reuse and low confidence. This working budget is not a deadline; required new
-mathematics receives a bounded repair and reforecast at the same frontier.
+Nine separate verified padding-domain lemmas prove that the old coarse
+`3B<=n` domain alone cannot imply singleton termination. This is not a
+counterexample to the actual byte-width challenge or a paper erratum.
+The [R47-C repair](PADDING47_COMPLETION_WORK.md) now specifies the exact
+controller, convergence/full-exhaustion and original-input/byte obligations.
+A completed fixture trace does not close that general mathematical gap.
+
+Working budgets sum to **20.5-57.5 focused hours plus builds**, including
+F07's revised 3-8-hour working reserve. These are low-confidence conditional
+allowances, not a completion deadline. Any residual convergence theorem is
+explicitly unestimated until its route is established and reforecast.
+All internal caps remain 2048 MiB; largest final parity Job peak 3147.105 MiB
+under the justified 4096 MiB envelope. The boundary query passes under a
+2048 MiB Job cap, peak 866.215 MiB. All failures and source evidence remain.
+
+The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
+verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
+a nonempty band. This bounds empty-window progress, not oracle acceptance.
+R47-C1 must now compose it with the full public-input source controller.
 
 ## Finish campaign: seven ordered rounds
 
@@ -60,7 +68,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 18.5-52.5 focused hours conditional on
+**Forecast:** the remaining allowance is 20.5-57.5 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -82,7 +90,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **18.5-52.5 focused-hour allowance plus build waits** remains a
+The existing **20.5-57.5 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -184,7 +192,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **18.5-52.5 focused hours plus build waits**, low confidence.
+is **20.5-57.5 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -249,7 +257,7 @@ composition, followed by the final combined publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4e | 15.0–43.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
+| R10.4e | 17.0–48.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
 | R10.5 | 1.0–3.0 | Close A6e.2; asymptotics map/receipt, consistent paper/errata/cost ledgers and commit. No required paper row can be closed merely by documenting a missing proof. |
 | R11.1 | 0.5–1.0 | Complete registration manifest of roots, exact endpoints and dependency closure. Definition-only files compiled without dummy theorems; delegated drafts excluded. |
 | R11.2 | 0.5–1.5 | Unique names, no placeholders/custom axioms, consistent hashes/configuration and explicit assumptions; preflight the combined build graph before paying for it. |
@@ -278,20 +286,20 @@ units and whole acceptance rounds without routine confirmation. Keep one
 active mathematical frontier and one owned compiler; never edit live imports.
 
 The allowances below combine reuse-based proof/edit/audit work with the
-completed P41-R reserves now retired. They exclude build waits, inactive C2 and
+completed P41-R reserves now retired. They include the named R47-C reserve and exclude build waits, inactive C2 and
 any further newly evidenced required mathematics. Record actual failures and compiler time separately.
 No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 15.0–43.0 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 17.0–48.0 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 1.0–3.0 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1.0 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1.5 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1.5 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1.5 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1.0 | All ledgers and exact delegated handoff |
-| **Total** | **18.5–52.5 plus build waits** | Low confidence and conditional on reuse; all entry reserves retired; build waits forecast after deduplication |
+| **Total** | **20.5–57.5 plus build waits** | Low confidence and conditional on reuse; earlier entry reserves retired; R47-C is pending; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -303,7 +311,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4e | 15.0–43.0 | 2 | `paper-scope-all-43.json` |
+| R10.4e | 17.0–48.0 | 2 | `paper-scope-all-43.json` |
 | R10.5 | 1.0–3.0 | 3 | `curve-counter-complexity-source-checkpoint.json` |
 | R11.1 | 0.5–1.0 | 3 | `mathematics-release-registration.json` |
 | R11.2 | 0.5–1.5 | 3 | `mathematics-release-preflight.json` |

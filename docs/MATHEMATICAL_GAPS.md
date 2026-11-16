@@ -1,6 +1,36 @@
 # Mathematics-first work queue
 
-## Current first-45 mathematical acceptance - 2026-11-16
+## Current first-46 acceptance and precise padding completion repair - 2026-11-16
+
+[Complete challenge 46 mathematics](CHALLENGE_SET6_PARITY_MATHEMATICS.md) is
+accepted: public-input parity loop, derived ceiling and re-encryption,
+bit-length query count and known-width byte readout. The 32-name query adds
+eight theorems; accepted challenge-entry union is 1859 names / 279 sources.
+First **46 rows accepted; 20 remain; next 47**. F07 and its 47-48 rows remain open.
+
+The [R47-C repair](PADDING47_COMPLETION_WORK.md) gives three precise
+checkpoints: actual callback source controller, real convergence and full
+wrong-or-none/exhaustion bound, then complete RSA/blinding/byte composition.
+Nine verified boundary theorems show why coarse interval assumptions cannot
+supply the missing convergence result; they do not refute the actual byte
+configuration or assert a paper erratum. Completed fixtures remain accepted
+but cannot substitute for the general required theorem.
+
+The full plan retains 22 finish rounds, seven acceptance gates and twenty
+parent units. Working budgets are 20.5-57.5 conditional focused hours plus
+builds, including F07's 3-8-hour reserve; residual unknown convergence theory
+is explicitly unestimated. Internal caps stay 2048 MiB, largest final parity
+Job peak 3147.105 MiB. The nine-name boundary query passes with a 2048 MiB Job
+cap, peak 866.215 MiB. No native protocol source changed or ran; published
+combined baseline 8691 and the full mathematical release remain open.
+The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
+verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
+a nonempty band. This bounds empty-window progress, not oracle acceptance.
+R47-C1 must now compose it with the full public-input source controller.
+
+Earlier notices below are historical.
+
+## Historical first-45 mathematical acceptance - 2026-11-16
 
 [F06 is accepted](CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md): complete manual
 RSA observation/readout, computed Newton prefix construction, actual 128-byte

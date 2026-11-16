@@ -115,10 +115,10 @@
     42,
     43,
     44,
-    45
+    45,
+    46
   ],
   "remainingChallengeIds": [
-    46,
     47,
     48,
     49,
@@ -140,7 +140,7 @@
     65,
     66
   ],
-  "nextChallenge": 46,
+  "nextChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
     "docs/benchmarks/challenge-prefix-09-16.json": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
@@ -150,7 +150,8 @@
     "docs/benchmarks/challenge-finish-f03.json": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add",
     "docs/benchmarks/challenge-finish-f04.json": "7bf6554350ef48439fec8a20a290cf85822b91b8a1f062d0ccab29e8acf99bac",
     "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9",
-    "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f"
+    "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
+    "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -426,7 +427,12 @@
     "lean/AuditSignatureEntry.lean": "349c6264492b705d212e7a3a0018f70d50d9ea455032825051acfa6d4763cf89",
     "lean/DSAConcrete45.lean": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
     "lean/SignatureBytesEntry.lean": "830201e3ec40f31e19556702e483ab2e9ef43363b6c63d6673f66ceabbfa6b63",
-    "lean/AuditSignatureBytesEntry.lean": "b5f0e99394cc76de2b293415bdcaebb7cbaa3d18e8e01979b243bce2caa44db8"
+    "lean/AuditSignatureBytesEntry.lean": "b5f0e99394cc76de2b293415bdcaebb7cbaa3d18e8e01979b243bce2caa44db8",
+    "lean/Solution6_46.lean": "0294e6aba96e89ebff37856537c50625a99eafe6127b208dcbed9d03b12fff34",
+    "lean/RSAParityExact.lean": "a6dbee5e30e546e24e3be8aa8421eefe894ed66a3604fa4573e29cd7620b2a54",
+    "lean/RSAParityPrime.lean": "fdf941d7d0c69aa5fce4505cdf85de070df13d4d8551182d2eb7136b855da17f",
+    "lean/ParityReadoutEntry.lean": "fe58a7cf7224e4efb96566d8bc95414ea46a41a6d807b71bdb11dee64e5f7de6",
+    "lean/AuditParityReadoutEntry.lean": "f29c21a352cfdbccb5e065ba18d076ec6139d2a160fc30ea5ebcafd6609c8efb"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -530,7 +536,9 @@
     "Python/Set6/Solution6_44.py": "526f4741b982343ad3f261e01128cc5de7e72bb873d2c48fa64fbc30aaa44e6b",
     "CSharp/Set6/Solution6_44.cs": "074a89da5b68542ab89270a1c172e7effbf48ffea7c64926cf9955d71e10107e",
     "Python/Set6/Solution6_45.py": "a04ae51a95436e5d376c86d54e8261453a8fc76f6fb0ea18723310e8f874a94d",
-    "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f"
+    "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f",
+    "Python/Set6/Solution6_46.py": "6411b29c8b67cdd6e820966ef06d86b6d94765cc24299cb56400967d6bec757b",
+    "CSharp/Set6/Solution6_46.cs": "ba4654a64d5875ce30d47cdd9e217c9d366eb1ddb17f0a8fade66c342dad18c4"
   },
   "completeR104e2": false,
   "all66MathematicalRowsPresent": false,
@@ -3064,6 +3072,66 @@
       "nativeReferenceReleaseCheckOpen": true,
       "literalAstOrCompilerVerificationClaimed": false,
       "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 46,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete callback-driven public-input parity client, derived ceiling readout, public re-encryption guard and exact bit-length query count; known-width bytes round-trip.",
+      "domain": [
+        "Distinct admitted primes, odd product modulus, public exponent coprime to the totient and message integer in 0..modulus-1.",
+        "The public-input client receives only modulus/exponent/ciphertext and a correct Boolean RSA parity oracle. Hidden plaintext/private key occur only in correctness statements.",
+        "Exactly modulus.size+1 calls derive the ceiling readout and pass public re-encryption; no successful candidate or interval membership is supplied to the client.",
+        "Optional exact byte recovery requires the original width as metadata. Unknown leading zeros, native byte-format/runtime interpretation and independent fresh-key generation are not silently covered."
+      ],
+      "researchPaperIds": [
+        "P9"
+      ],
+      "specificationIds": [],
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_46.py",
+          "entry": "recover_plaintext_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_46.cs",
+          "entry": "RecoverPlaintextManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set6/Solution6_46.py",
+          "entry": "recover_plaintext"
+        },
+        "CSharp": {
+          "path": "CSharp/Set6/Solution6_46.cs",
+          "entry": "RecoverPlaintext"
+        }
+      },
+      "challengeBinding": {
+        "Python": "Python/Set6/Solution6_46.py",
+        "CSharp": "CSharp/Set6/Solution6_46.cs"
+      },
+      "exactTheoremNames": [
+        "Cryptopals.ParityReadoutEntry.exact_query_count",
+        "Cryptopals.ParityReadoutEntry.client_matches_exact",
+        "Cryptopals.ParityReadoutEntry.ceiling_candidate_bounds",
+        "Cryptopals.ParityReadoutEntry.model_ceiling_exact",
+        "Cryptopals.ParityReadoutEntry.complete_readout",
+        "Cryptopals.ParityReadoutEntry.default_budget_suffices",
+        "Cryptopals.ParityReadoutEntry.complete_bytes",
+        "Cryptopals.ParityReadoutEntry.no_bad_46"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set6-parity-entry-math-proofs.json",
+      "proofReceiptSha256": "f8383fbe1db66d07e1239cec4528474bfc701163c266a0117ee80748d8f6c5b6",
+      "wholeBadEvent": "Cryptopals.ParityReadoutEntry.Bad46",
+      "emptyWholeBadEventTheorem": "Cryptopals.ParityReadoutEntry.no_bad_46",
+      "nativeEvidence": "Source binding signatures and hashes only; no native protocol execution or literal AST/compiler refinement.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "unknownByteWidthRecoveryClaimed": false,
       "completeWholeChallengeGoal": false
     }
   ]

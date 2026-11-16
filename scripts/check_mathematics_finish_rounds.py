@@ -58,6 +58,15 @@ def check():
             assert 0 < lower <= upper
             assert len(row['reviewRisk']) >= 80 and len(row['buildBoundary']) >= 80
             assert row['checkpointIds'] == [row['id'] + '.' + str(i) for i in range(1, len(row['actions']) + 1)]
+        if row.get('acceptedSubrangeIds'):
+            component_ids=set()
+            for receipt_path, expected in row['acceptedSubcomponentReceiptSha256'].items():
+                assert receipt_path not in protected and sha256((ROOT/receipt_path).read_bytes()).hexdigest()==expected
+                component=json.loads((ROOT/receipt_path).read_text(encoding='utf8'))
+                assert component['passed'] and not component['completeGoal']
+                component_ids.update(component['acceptedChallengeIds'])
+            assert set(row['acceptedSubrangeIds'])==component_ids
+            assert component_ids<=set(data['acceptedOrderedChallengeIds'])
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
     for path, expected in data['reusedEvidenceSha256'].items():

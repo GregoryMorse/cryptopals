@@ -8,7 +8,7 @@ including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
 **7 acceptance rounds / 20 pending units / 60 ordered actions.**
-**Included proof repairs: 0 internal rounds / 0 additional detailed actions.**
+**Included proof repairs: 1 internal rounds / 3 additional detailed actions.**
 **Start at R10.4e.2/D1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
@@ -57,14 +57,14 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4e | 2 | 15.0–43.0 |
+| R10.4e | 2 | 17.0–48.0 |
 | R10.5 | 3 | 1.0–3.0 |
 | R11.1 | 3 | 0.5–1.0 |
 | R11.2 | 3 | 0.5–1.5 |
 | R11.3 | 3 | 0.5–1.5 |
 | R11.4 | 3 | 0.5–1.5 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **20** | **18.5–52.5 plus build waits** |
+| **Total** | **20** | **20.5–57.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -146,7 +146,7 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**D1 (pending):** R10.4e.2/D1: preserve first 45 accepted rows. Execute F07 for complete parity and padding interval mathematics 46-48, then F08-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing.
+**D1 (pending):** R10.4e.2/D1: preserve first 46 accepted rows. Execute F07/R47-C1 for the complete callback padding source controller, composing the accepted 3B-window nonempty-band milestone with query and computation budgets. Then discharge real convergence/full-exhaustion and original-input composition before accepting 47-48.
 
 **D2 (pending):** For every stochastic row identify wrong return, no answer, true rejection, calibration rejection, exhaustion and fallback failure as applicable. Link the actual dependence law, integer budget, union split and complete allocation endpoint; deterministic rows require an empty whole bad event on the admitted domain.
 
@@ -167,9 +167,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-all-43.json`.
 
-**Allowance including named repair:** 14.5–41.5 focused hours.
+**Allowance including named repair:** 16.5–46.5 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`, `docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/PADDING47_BAND_PROGRESS.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
@@ -232,6 +232,31 @@ Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET5_GROUP_WORK.md
 | G33 | checked | For every modulus greater than two, every finite natural exponent and every degenerate generator residue, derive the complete shared-value readout from public observations, prove honest and injected-value results, finite logarithmic multiplication counts and empty whole failure events on the exact domains. | 0.5–1 |
 
 Checked G33: [docs/benchmarks/challenge-finish-f03.json](benchmarks/challenge-finish-f03.json).
+
+**Remaining repair R47-controller-completion (pending):** 2–5 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/PADDING47_COMPLETION_WORK.md](PADDING47_COMPLETION_WORK.md).
+
+| Internal packet | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| R47-C | pending | Complete the public-input padding source controller and derive its whole return/exhaustion theorem for the actual selected byte-width configuration. The existing generic trace theorem takes successful completion as a premise, and the checked reflection counterexample proves that its coarse domain alone cannot imply singleton termination. | 2–5 |
+
+**R47-C: concrete remaining repair steps**
+
+1. **pending:** Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness.
+2. **pending:** Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint.
+3. **pending:** Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result.
+
+**Repair validation:** Fresh exact-source and literal-name/standard-axiom checks of the complete controller and full deterministic/probability endpoint; actual byte-domain, all branches and all cutoff/rejection events must be displayed. Register and reforecast any unresolved convergence theorem before acceptance.
+
+**Planned repair evidence:** `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/benchmarks/padding-controller47-completion-math-proofs.json`, `docs/benchmarks/challenge-prefix-41-48.json`.
+
+**Bounded mathematical packages, included in this repair reserve:**
+
+| Package | Exact exit | Focused hours |
+| --- | --- | ---: |
+| R47-C1 | Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness. | 0.75–2 |
+| R47-C2 | Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint. | 1–2.5 |
+| R47-C3 | Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result. | 0.25–0.5 |
 
 **Ordered challenge review: subdivisions of D1, not extra acceptance rounds.**
 

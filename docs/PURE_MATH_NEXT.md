@@ -1,33 +1,41 @@
 # Remaining pure mathematics
 
-**Current: F07 / R10.4e.2/D1, Challenge 46. Forty-five ordered mathematical
-rows are accepted; 21 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
-has **22 pending execution rounds** inside seven acceptance gates and twenty
-parent units. Five complete passes and the 41-45 subrange are checked.
-Every challenge 55-66 retains its own full-result round and numbered checkpoints.
+**Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
+rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
+has **22 pending execution rounds** inside seven acceptance gates/twenty units.
+Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66
+retains its own complete-result round.
 
-[F06 signature/integer mathematics](CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md)
-is accepted with 52 new theorems across 156 exact queried names. Ten fresh
-source/query checks include the previously unreceipted blinding and repeated
-nonce sources. The [byte-prefix bridge](CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md)
-proves the actual 128-byte verifier block, not only an integer window.
-The accepted entry union now has **1827 distinct names and 274 sources**:
-42 empty whole events, one finite-uniform token allocation and two conditional
-measure allocations. Replay-pair fingerprint separation and exact generator
-order remain explicit mathematical domain premises; no unsupported physical
-or concrete population guarantee is inferred.
+[Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
+fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
+readout, public re-encryption guard, exact bit-length query budget and optional
+known-width bytes. The accepted challenge-entry union is **1859 names and
+279 sources**: 43 empty whole events and three explicit nonempty allocations.
+No native protocol source changed or ran. The combined baseline remains 8691.
 
-All internal Lean caps remain 2048 MiB. Largest final F06 Job peak was
-3543.730 MiB; the 4096 MiB envelope and lower-cap failures are retained.
-No native protocol source was changed or run. The combined published baseline
-remains 8691 until the full fresh build. The detailed round budgets now sum
-to **18.5-52.5 focused hours plus build waits**, conditional on accepted theory
-reuse and low confidence. This working budget is not a deadline; required new
-mathematics receives a bounded repair and reforecast at the same frontier.
+Nine separate verified padding-domain lemmas prove that the old coarse
+`3B<=n` domain alone cannot imply singleton termination. This is not a
+counterexample to the actual byte-width challenge or a paper erratum.
+The [R47-C repair](PADDING47_COMPLETION_WORK.md) now specifies the exact
+controller, convergence/full-exhaustion and original-input/byte obligations.
+A completed fixture trace does not close that general mathematical gap.
+
+Working budgets sum to **20.5-57.5 focused hours plus builds**, including
+F07's revised 3-8-hour working reserve. These are low-confidence conditional
+allowances, not a completion deadline. Any residual convergence theorem is
+explicitly unestimated until its route is established and reforecast.
+All internal caps remain 2048 MiB; largest final parity Job peak 3147.105 MiB
+under the justified 4096 MiB envelope. The boundary query passes under a
+2048 MiB Job cap, peak 866.215 MiB. All failures and source evidence remain.
+
+The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
+verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
+a nonempty band. This bounds empty-window progress, not oracle acceptance.
+R47-C1 must now compose it with the full public-input source controller.
 
 | Order | Acceptance gate | Remaining exit | Conditional focused hours |
 | --- | --- | --- | ---: |
-| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 15.0-43.0 |
+| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 17.0-48.0 |
 | 2 | R10.5 | Supported Schoof/SEA complexity, A6e.2 and build forecast | 1.0-3.0 |
 | 3 | R11.1 | Complete source/name inventory and serial registration | 0.5-1.0 |
 | 4 | R11.2 | Checkout/hash transport, premise audit and frozen preflight | 0.5-1.5 |
@@ -37,7 +45,7 @@ mathematics receives a bounded repair and reforecast at the same frontier.
 
 ## First concrete actions
 
-1. Execute F07 for complete parity/padding interval readout in 46-48, then continue through 66. Reuse the first-45 rows and
+1. Execute F07/R47-C1 for the complete padding source controller, then convergence/full-exhaustion and original-input composition in 47-48, then continue through 66. Reuse the first-46 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

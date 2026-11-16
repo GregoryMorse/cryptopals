@@ -1,14 +1,16 @@
 {
   "passed": true,
   "remainingExecutionRounds": 7,
-  "remainingInternalProofRounds": [],
-  "additionalDetailedRepairActions": 0,
+  "remainingInternalProofRounds": [
+    "R47-C"
+  ],
+  "additionalDetailedRepairActions": 3,
   "detailedWorkCards": 7,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    18.5,
-    52.5
+    20.5,
+    57.5
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 7,
@@ -624,11 +626,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-16T16:21:21.483100+00:00",
+  "recordedAtUtc": "2026-11-16T17:00:20.214133+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
-    "planSha256": "1ccffff11ae545acfed68a96a872ef6fd20aedc04816d43e95a405d02e295161",
+    "planSha256": "dd86add61784e6dff6be6214e13a424408f85680397dbde0e055ca9afce72443",
     "nextExecutionRound": "R10.4e",
     "remainingExecutionRounds": 7,
     "executionRoundIds": [
@@ -641,8 +643,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      18.5,
-      52.5
+      20.5,
+      57.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -748,38 +750,38 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "66ba0fac5b64d578c51e3782d091777df4d636a04c2779daf79f127f58361604",
+    "executionContractsSha256": "2ba1a71f734a64d27b6c97303684afadb8b32540ca51041df189c3c03e181499",
     "currentMathematicalSubstep": "R10.4e.2/D1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4e.2/D1/F07/46: inspect exact parity/padding interval endpoints and finite-search domains for 46-48; compose full manual returned results and wrong-or-none events in order before accepting the complete 41-48 component.",
-    "planRevision": "R10.4e.2: F06 accepted with complete 41-45 rows, 52 new theorems and the actual 128-byte verifier-prefix bridge. Next F07/46; 22 substantive rounds remain, with 18.5-52.5 conditional focused hours plus measured build waits.",
+    "nextConcreteAction": "R10.4e.2/D1/F07/R47-C1: construct the full public-input callback padding source controller, using the proved 3B-quotient nonempty-band milestone to account for empty-window computation. Derive exact SourceExecution, returned results and cutoff events before proving R47-C2 convergence and full <=2^-128 exhaustion.",
+    "planRevision": "R10.4e.2: complete challenge 46 public-input parity readout accepted. R47-C registers the required padding controller/convergence/whole-exhaustion repair; nine verified boundary lemmas reject coarse-domain uniqueness. Twenty challenge rows and 22 finish rounds remain; 20.5-57.5 conditional working hours plus builds, with residual unknown convergence theory explicitly unestimated. R47-C1 now has the eight-name finite empty-band milestone accepted at 2048 MiB; it is not a recovery or accepted-response guarantee.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4e.2/D1",
     "nextInternalTask": "R10.4e.2/D1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "1ccffff11ae545acfed68a96a872ef6fd20aedc04816d43e95a405d02e295161",
-    "docs/PURE_MATH_NEXT.md": "3ff4d62394836cd22d81aaeea2a30934b1c72c5ca197cac788c13e65aff3a809",
+    "docs/PURE_MATH_ROUNDS.md": "dd86add61784e6dff6be6214e13a424408f85680397dbde0e055ca9afce72443",
+    "docs/PURE_MATH_NEXT.md": "4955e34261d4b899bf103dade5384cbe9288a28a74401824eb930012ce55eb2f",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
-    "docs/PURE_MATH_EXECUTION.md": "1a0c8e41389ebc6b1b8e3f8a94f1563c7fcf0d963b18298a897536f3a5d6ece1",
+    "docs/PURE_MATH_EXECUTION.md": "d7912888f4005269c71ac81bc1c67ea856e9200dc4d67776997cdcb97df1723f",
     "scripts/render_pure_math_execution_plan.py": "11ad00933fb8381bf939b1edcf6f8297790a8b4f83d03ba15855c3c7aec58511",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "a3d99b238ded53fbeb83820267eb8efc71a8513697e026561016c9c205570e21",
-    "docs/benchmarks/mathematics-finish-rounds.json": "fb2873e801d6d7ff439c50915374d054ca95c06ebc513b5f534d3b7528079f5f",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "dafb441a7d8af45c9c99e4fa1866675fd1867d6b4a9063785c82ff315d2cd334",
+    "docs/benchmarks/mathematics-finish-rounds.json": "f6f3fc4b9fa40d1142f345bd866c5f3a6b32c7f9128db7714796dd0f0e7c7294",
     "scripts/render_mathematics_finish_rounds.py": "ae1083c48eeeef53af496ac27f70ea3742c2ade8141de8fcb2cdd0883422d687",
-    "scripts/check_mathematics_finish_rounds.py": "59e27c829d372bc110d6a97e4e31815e559c53764528af98e3ad6911243f24ff",
+    "scripts/check_mathematics_finish_rounds.py": "8867317662d6e4a32b5bede61efa34dd1751e865ffb5762236c75d01d83d8804",
     "docs/CHALLENGE_SET4_ENTRY_WORK.md": "dd54eb57c44c0f81a3a8b203a03a9fcd3eaacbe1908f9920f9daad42ffa2443d",
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
-    "docs/MATHEMATICAL_GAPS.md": "e8ce077267e037a2aa18431b4a032972c372ed54e4fa4e271cc16d690a562f2c",
-    "docs/REMAINING_GAPS.md": "0fe3e7301f86d83658a86df367fe6e7ebc92b026dde2c793a511fba661d53024",
+    "docs/MATHEMATICAL_GAPS.md": "82b58957cb67c5a66e300770d34f7625fb791fbd7b3567fd86112036f8513937",
+    "docs/REMAINING_GAPS.md": "2dec7c13db613817f618c690d818f82fca81600af1f5dc6f63f095e3585fe5f2",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "8b54015305a2b54ff1070aafec568440cc5b32dba7693343e660bdf04655e6d2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "6a44cd91ee56308b9af440c4cc5e3215a6a9820e2d7bf71f01d101b426d016a9",
+    "scripts/check_pure_math_round_plan.py": "a7c37a611da88c373515333a6904e9e4be4d1e2ba1204e69a2982a82a78b70b2",
     "docs/benchmarks/pure-math-work-unit-status.json": "158161422c905ad80dbaaecf0ffca638479242f13adaa6e5206c3372ed9a1a8b",
-    "docs/benchmarks/pure-math-execution-contracts.json": "66ba0fac5b64d578c51e3782d091777df4d636a04c2779daf79f127f58361604",
+    "docs/benchmarks/pure-math-execution-contracts.json": "2ba1a71f734a64d27b6c97303684afadb8b32540ca51041df189c3c03e181499",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -787,17 +789,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "75ed319070825ee20b58b7631ddc840e8f12df62fb7dcda241af8cefe8614c03",
-    "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
-    "docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md": "38af244c8316713f74adadfa31a4a5182061c62aa8c9b88d2ab15ef9c8d09a36"
+    "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
+    "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "49fc03c847c25947a092ff62d2532a57a452cf85",
+  "sourceCheckpointCommit": "bd4f1057e3f89a2f25a844530d9298b11e5ffa7d",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/challenge-finish-f06.json",
-  "currentMathematicalProofMap": "docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/challenge-prefix-46-46.json",
+  "currentMathematicalProofMap": "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

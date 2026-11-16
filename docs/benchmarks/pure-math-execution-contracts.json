@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T16:21:17.797851+00:00",
+  "recordedAtUtc": "2026-11-16T16:51:40.981259+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    18.5,
-    52.5
+    20.5,
+    57.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        14.5,
-        41.5
+        16.5,
+        46.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -116,7 +116,10 @@
         "docs/CHALLENGE_SET5_RSA_MATHEMATICS.md",
         "docs/CHALLENGE_SET6_SIGNATURE_WORK.md",
         "docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md",
-        "docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md"
+        "docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md",
+        "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md",
+        "docs/PADDING47_COMPLETION_WORK.md",
+        "docs/PADDING47_BAND_PROGRESS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -609,6 +612,88 @@
               "receiptSha256": "d675790efe511fb95bb4bccb336a29a7c52657428f5e76d7ae9bf7e623c14add"
             }
           ]
+        },
+        {
+          "id": "R47-controller-completion",
+          "status": "pending",
+          "focusedHours": [
+            2,
+            5
+          ],
+          "initialFocusedHours": [
+            2,
+            5
+          ],
+          "worksheet": "docs/PADDING47_COMPLETION_WORK.md",
+          "evidence": "Existing source trace semantics and fixed 81474/124074-query certificates do not construct a general returning controller or prove its full <=2^-128 exhaustion law. Nine verified reflection/domain lemmas rule out the tempting coarse-domain completion theorem. The extra 2-5 hours supplement F07 base 1-3 hours, giving total 3-8; residual unknown theory remains explicitly unestimated.",
+          "rounds": [
+            {
+              "id": "R47-C",
+              "status": "pending",
+              "focusedHours": [
+                2,
+                5
+              ],
+              "statement": "Complete the public-input padding source controller and derive its whole return/exhaustion theorem for the actual selected byte-width configuration. The existing generic trace theorem takes successful completion as a premise, and the checked reflection counterexample proves that its coarse domain alone cannot imply singleton termination.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "pending",
+                  "action": "Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness."
+                },
+                {
+                  "step": 2,
+                  "status": "pending",
+                  "action": "Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint."
+                },
+                {
+                  "step": 3,
+                  "status": "pending",
+                  "action": "Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result."
+                }
+              ],
+              "mathematicalPackages": [
+                {
+                  "id": "R47-C1",
+                  "hours": [
+                    0.75,
+                    2
+                  ],
+                  "status": "pending",
+                  "action": "Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness."
+                },
+                {
+                  "id": "R47-C2",
+                  "hours": [
+                    1,
+                    2.5
+                  ],
+                  "status": "pending",
+                  "action": "Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint."
+                },
+                {
+                  "id": "R47-C3",
+                  "hours": [
+                    0.25,
+                    0.5
+                  ],
+                  "status": "pending",
+                  "action": "Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result."
+                }
+              ],
+              "validation": "Fresh exact-source and literal-name/standard-axiom checks of the complete controller and full deterministic/probability endpoint; actual byte-domain, all branches and all cutoff/rejection events must be displayed. Register and reforecast any unresolved convergence theorem before acceptance.",
+              "plannedEvidence": [
+                "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+                "docs/benchmarks/padding-controller47-completion-math-proofs.json",
+                "docs/benchmarks/challenge-prefix-41-48.json"
+              ],
+              "acceptedDependencyReceiptSha256": {
+                "docs/benchmarks/padding-domain-boundary-math-proofs.json": "bc1fef0c9b4ab3a97c67dd422e54e1f54bbb87666278046a102788ff25d26c4d",
+                "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907"
+              },
+              "nextCheckpoint": "R47-C1: callback source controller; reuse the complete finite empty-band milestone rather than re-proving it."
+            }
+          ]
         }
       ],
       "orderedChallengeReview": [
@@ -742,10 +827,12 @@
             42,
             43,
             44,
-            45
+            45,
+            46
           ],
           "acceptedSubcomponentReceiptSha256": {
-            "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f"
+            "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
+            "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c"
           }
         },
         {
@@ -1774,7 +1861,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: first 45 ordered mathematical rows and F00-F06 are checked. Execute F07 at Challenge 46, then continue in order through 66 with complete returned results, finite work and whole-failure events.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 46 ordered rows are accepted. Continue F07 at 47, execute R47-C1 source-controller construction, then prove the actual convergence/full-exhaustion endpoint and compose 48. The nine-name domain boundary accepts no recovery gate.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1824,7 +1911,11 @@
     "docs/benchmarks/challenge-prefix-33-40.json",
     "docs/benchmarks/challenge-finish-f06.json",
     "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
-    "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json"
+    "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json",
+    "docs/benchmarks/challenge-prefix-46-46.json",
+    "docs/benchmarks/challenge-set6-parity-entry-math-proofs.json",
+    "docs/benchmarks/padding-domain-boundary-math-proofs.json",
+    "docs/benchmarks/padding-band-progress-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1835,7 +1926,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: preserve first 45 accepted rows. Execute F07 for complete parity and padding interval mathematics 46-48, then F08-F21 in order. Reuse exact accepted theory and repair the first evidenced required omission before advancing."
+      "action": "R10.4e.2/D1: preserve first 46 accepted rows. Execute F07/R47-C1 for the complete callback padding source controller, composing the accepted 3B-window nonempty-band milestone with query and computation budgets. Then discharge real convergence/full-exhaustion and original-input composition before accepting 47-48."
     },
     {
       "id": "D2",
@@ -3671,6 +3762,11 @@
             "receipt": "docs/benchmarks/challenge-finish-f06.json",
             "sha256": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
             "acceptanceField": "completeF06MathematicalDispositions"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-prefix-46-46.json",
+            "sha256": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
+            "acceptanceField": "completeParity46MathematicalDisposition"
           }
         ]
       },
@@ -3971,6 +4067,6 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "Working budget: 18.5-52.5 focused hours, summed explicitly from the 22 rounds below, plus separately measured build waiting. This supersedes the optimistic 5-10-hour blanket allowance. These are low-confidence planning ranges for reuse, composition, review and evidence; they are not measured remaining work, a deadline or a promise that unknown new theorems fit the range. At the first evidenced missing required theorem, state the quantified obligation and missing premise, insert a bounded repair at that same frontier and revise this sum before acceptance.",
+  "estimateBasis": "Working budget: 20.5-57.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 now carries a 3-8-hour source-controller/completion working reserve, replacing its 1-3-hour reuse allowance. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve.",
   "finishRoundSchedule": "docs/benchmarks/mathematics-finish-rounds.json"
 }
