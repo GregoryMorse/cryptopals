@@ -1,0 +1,25 @@
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:119:37: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:119:43: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:120:50: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:120:71: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:121:56: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:122:68: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:123:55: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:127:46: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:127:52: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:128:25: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:130:50: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:131:68: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:148:58: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:148:64: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:152:24: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:155:55: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:155:61: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:156:31: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:161:29: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:163:53: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:163:59: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:165:32: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:170:61: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:170:67: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\Set3ChallengeLedger.lean:173:50: error: unexpected identifier; expected ':'

@@ -1,15 +1,15 @@
 # Remaining pure mathematics
 
-**Current: R10.4e.2/D1, Challenge 17. Sixteen mathematical rows accepted;
-fifty remain.** [Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
-[Set 2](CHALLENGE_SET2_MATHEMATICS.md) have explicit empty whole-failure
-events on their admitted domains. Their separately checked 205/105 names
-form a 310-name receipt union over 37 sources, not a fresh publication.
+**Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
+42 remain.** Three of ten ordered passes are checked. All registered entry
+repairs are accepted and their reserves are retired. See the exact
+[Set 3 domains and token allocation](CHALLENGE_SET3_MATHEMATICS.md).
 
-S1-R1, S1-R2 and S2-R1 are accepted; all their proof reserves are retired.
-The first two ordered review passes are checked. Continue at 17, reuse the
-accepted [43-paper scope](PAPER_SCOPE_ALL_43.md), and preserve heuristic,
-oracle, population and native/reference boundaries explicitly.
+The entry receipt union has 486 distinct names and 53 sources, including
+the latest 176-name query/63 new declarations. Unique-seed, language/crib,
+oracle and uniform-negative laws stay visible. Token engineering uses the
+existing 32-byte/window-2000 configuration; legacy 16-byte/native follow-ups
+remain explicit. This is not R11's fresh combined publication.
 
 There are **7 acceptance rounds / 20 pending units / 60 ordered actions**,
 from 34 registered units with fourteen checked. The
@@ -37,7 +37,7 @@ scope expands. Reopen accepted theory only for precise contrary evidence.
 
 ## First concrete actions
 
-1. Inspect challenges 1 through 66 in order. Record the actual manual/reference
+1. Resume at Challenge 25 and inspect through 66 in order, retaining the accepted 1-24 rows. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check
    for the general manual-route statement.

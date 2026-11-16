@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:183:51: error: Type mismatch
+  List.length_filterMap_le
+has type
+  ∀ (f : ?m.5 → Option ?m.6) (l : List ?m.5), (List.filterMap f l).length ≤ l.length
+but is expected to have type
+  (column rows position).length ≤ rows.length
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:198:15: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.86 = ?m.86
+but is expected to have type
+  True
+in the application
+  And.intro rfl

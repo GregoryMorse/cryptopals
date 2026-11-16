@@ -1,0 +1,93 @@
+{
+  "module": "TokenUniformBound",
+  "exitCode": 0,
+  "compilerSeconds": 8.442,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "6922954abd9b4d845c7ddd50c9a21ff11e6cc3ac5d9a1a6a48b1d710951c01c6",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TokenUniformBound.lean": "6922954abd9b4d845c7ddd50c9a21ff11e6cc3ac5d9a1a6a48b1d710951c01c6",
+    "lean/Solution3_24.lean": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "lean/Solution3_22.lean": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "lean/Solution3_18.lean": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46"
+  },
+  "importGraph": {
+    "TokenUniformBound": [
+      "Solution3_24",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Solution3_24": [
+      "Solution3_22",
+      "Solution3_18"
+    ],
+    "Solution3_22": [
+      "Solution3_21",
+      "FiniteSearch"
+    ],
+    "Solution3_21": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "FiniteSearch": [
+      "Std"
+    ],
+    "Solution3_18": [
+      "Solution1_7"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution3_21.olean": "d58d5410dd45b235d20cdddc773e1c692dc3bc57d348a6d27ff2d2c4ab92e726",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/FiniteSearch.olean": "70d1fa2b1fed06687bef9e5ff75e1d46b7292c912bb20401a9f6286c0d6b86ad",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution3_22.olean": "26d83085d658c305e9ddf70c30d690224f47eba40ad726e4906d68367939468b",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution3_18.olean": "ab3399a5a5f270faf53531af5f7d2dec9bb79d09cb1e140ccf982490c7084e3c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution3_24.olean": "e038cb53cada9f1c510f10f9fb42f83c0cea19353ecacaceeb9fd12059fe2106",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean": "2fa8f9f352251c1998c0c37759f3121163cd58b149c6c6d801cd523e66e5b1b8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean.server": "220a57e0a18e1ce4b64e31daf91cfff50a6b77e3e85ae9114d4d96b877b6b219",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Pi.olean.private": "b487a15925daa0d53cd6cc8f1d095252e7b5edd73ce63fd995f91618ddf21697",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean": "9bb920af1e3bab6a90923a90e9e734e052a02ac2c3260dd831ffd16d13ba7844",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.server": "a5f60a9d498d7a379f734b6f5520be15f81d61b4cd2854b225f3aace64a65d6a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.private": "68c1395349fae086242cb4e7840161f19bd989d5f2ecdbf6299a9e423d17e1ba"
+  },
+  "setupSha256": "de4a4fbc829c2f38a38aeb58dd1f4ab5f5bd6cd858006d7c910c1ca9a77be88e",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TokenUniformBound.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set3-source\\TokenUniformBound.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-set3-source\\artifacts\\TokenUniformBound.olean"
+  ]
+}

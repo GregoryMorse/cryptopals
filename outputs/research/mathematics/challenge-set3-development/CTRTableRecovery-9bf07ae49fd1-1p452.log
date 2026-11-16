@@ -1,0 +1,51 @@
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:134:36: error: Type mismatch: After simplification, term
+  accepted
+ has type
+  constraint.fst = ↑position
+but is expected to have type
+  decide (constraint.fst = ↑position) = true
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:135:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  constraint.snd
+in the target expression
+  (match some constraint with
+    | some constraint => constraint.snd
+    | none => estimate (↑position == 0) (column rows ↑position)) =
+    stream ↑position
+
+case some
+rows : List (List Byte)
+constraints : List Constraint
+stream : Nat → Byte
+truth : ∀ (constraint : Constraint), constraint ∈ constraints → constraint.snd = stream constraint.fst
+separated : Separated rows constraints stream
+position : Fin (width rows)
+constraint : Constraint
+found : hint constraints ↑position = some constraint
+member : constraint ∈ constraints
+same : constraint.fst = ↑position
+⊢ (match some constraint with
+    | some constraint => constraint.snd
+    | none => estimate (↑position == 0) (column rows ↑position)) =
+    stream ↑position
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:170:8: error(lean.unknownIdentifier): Unknown constant `List.map_eq_self.mpr`
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:171:8: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:208:15: error: Type mismatch: After simplification, term
+  member
+ has type
+  row = first
+but is expected to have type
+  commonWidth [first] ≤ row.length
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:232:2: error: Type mismatch
+  applyStream_take stream 0 (commonWidth rows) row
+has type
+  List.take (commonWidth rows) (applyStream stream 0 row) = applyStream stream 0 (List.take (commonWidth rows) row)
+but is expected to have type
+  List.take (commonWidth (List.map (applyStream stream 0) rows)) (applyStream stream 0 row) =
+    applyStream stream 0 (List.take (commonWidth rows) row)
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:229:23: warning: This simp argument is unused:
+  common_width_encryption
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [truncate, encryptRows, List.map_map, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

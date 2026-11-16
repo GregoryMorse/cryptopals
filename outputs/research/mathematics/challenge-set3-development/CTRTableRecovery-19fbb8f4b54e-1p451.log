@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:171:45: error: Application type mismatch: The argument
+  List.map_id
+has type
+  ∀ (l : List ?m.18), List.map id l = l
+but is expected to have type
+  List.map id plaintext = plaintext
+in the application
+  Eq.trans ?m.17 List.map_id
+D:\Source\Repos\cryptopals\lean\CTRTableRecovery.lean:169:63: error: unsolved goals
+stream : Nat → Byte
+plaintext : List (List Byte)
+mask : List Byte
+correct : ∀ (position : Nat), position < width (encryptRows stream plaintext) → mask.getD position 0 = stream position
+row : List Byte
+member : row ∈ plaintext
+bound : row.length ≤ width (encryptRows stream plaintext)
+⊢ row = id row

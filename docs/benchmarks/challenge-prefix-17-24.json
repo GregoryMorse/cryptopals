@@ -1,0 +1,946 @@
+{
+  "recordedAtUtc": "2026-11-16T13:07:16.970376+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "requiredChallengeIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "acceptedChallengeIds": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "mathematicalRows": [
+    {
+      "challenge": 17,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Boolean-oracle-only byte/block/CBC recovery and strict framed readout are exact; whole validity-query cost is at most 4352 per block.",
+      "domain": [
+        "Honest fixed-key Boolean padding-validity oracle; complete CBC block framing with a strict PKCS#7-padded plaintext representation. No key/intermediate is a recovery input."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_17.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_17.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_17.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_17.cs",
+          "entry": "Solve"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [
+        "P1"
+      ],
+      "specificationIds": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.PaddingOracleEntry.complete_framed_message",
+        "Cryptopals.PaddingOracleEntry.complete_oracle_cbc",
+        "Cryptopals.PaddingOracleEntry.complete_query_budget",
+        "Cryptopals.Set3ChallengeLedger.no_bad_17"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad17",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_17",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 18,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Manual little-endian nonce/counter CTR preserves length, inverts itself, composes arbitrary byte chunks and never wraps an admitted counter.",
+      "domain": [
+        "AES-128 block key, 64-bit nonce, nonnegative offset and full data range below the 64-bit counter capacity."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_18.py",
+          "entry": "aes128_ctr_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_18.cs",
+          "entry": "CryptManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_18.py",
+          "entry": "aes128_ctr"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_18.cs",
+          "entry": "Crypt"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CTR.crypt_twice",
+        "Cryptopals.CTR.crypt_chunking",
+        "Cryptopals.CTR.counter_nonce_byte",
+        "Cryptopals.CTR.counter_count_byte",
+        "Cryptopals.CTR.every_selected_counter_does_not_wrap",
+        "Cryptopals.Set3ChallengeLedger.no_bad_18"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad18",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_18",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 19,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Actual ragged columns, derived public crib masks, finite scoring, consistency guards and complete row restoration recover every admitted plaintext byte.",
+      "domain": [
+        "Shared fixed keystream; arbitrary ragged byte rows; true public row/column plaintext cribs.",
+        "Strict declared score separation on columns not covered by derived crib masks. No probability that arbitrary English satisfies this is claimed."
+      ],
+      "dataDependentRecoveryAdmission": true,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_19.py",
+          "entry": "solve_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_19.cs",
+          "entry": "SolveManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_19.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_19.cs",
+          "entry": "Solve"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [
+        "P2"
+      ],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CTRTableRecovery.complete_ragged_recovery",
+        "Cryptopals.CTRTableRecovery.crib_derives_true_mask",
+        "Cryptopals.CTRTableRecovery.recover_rejection_iff",
+        "Cryptopals.CTRTableRecovery.successful_output_shape",
+        "Cryptopals.Set3ChallengeLedger.no_bad_19"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad19",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_19",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 20,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Computed common width, real row truncation and full finite column reconstruction recover every retained plaintext prefix; the general ragged alternative is also proved.",
+      "domain": [
+        "Shared fixed keystream and actual minimum-width truncation; every common plaintext prefix is returned.",
+        "Strict declared score separation on the retained columns; full tails use the separately proved ragged route with its own admission."
+      ],
+      "dataDependentRecoveryAdmission": true,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_20.py",
+          "entry": "recover_common_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_20.cs",
+          "entry": "RecoverCommonManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_20.py",
+          "entry": "recover_common"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_20.cs",
+          "entry": "RecoverCommon"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [
+        "P2"
+      ],
+      "specificationIds": [
+        "S2",
+        "S3"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CTRTableRecovery.complete_common_recovery",
+        "Cryptopals.CTRTableRecovery.common_width_encryption",
+        "Cryptopals.CTRTableRecovery.truncated_row_width",
+        "Cryptopals.CTRTableRecovery.complete_ragged_recovery",
+        "Cryptopals.Set3ChallengeLedger.no_bad_20"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad20",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_20",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 21,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "The concrete scalar initialization, rolling history/recurrence and finite MT output construction satisfy the published algorithmic equations.",
+      "domain": [
+        "Published MT19937-32 rolling recurrence and 2002 scalar initialization; arbitrary 32-bit seed and finite output count. Period/primitivity is not asserted."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_21.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_21.cs",
+          "entry": "Solve"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_21.py",
+          "entry": "solve"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_21.cs",
+          "entry": "Solve"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [
+        "Python",
+        "CSharp"
+      ],
+      "researchPaperIds": [
+        "P3"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.MersenneTwister.seeded_recurrence",
+        "Cryptopals.MersenneTwister.advance_retains_history",
+        "Cryptopals.MersenneTwister.next_output",
+        "Cryptopals.MersenneTwister.reference_first",
+        "Cryptopals.Set3ChallengeLedger.no_bad_21"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad21",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_21",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 22,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "The complete in-window timestamp matching set is sound and contains the true seed; collisions remain explicit and unique readout is conditional.",
+      "domain": [
+        "Inclusive bounded timestamp window and complete list of matching first outputs; native timestamp domain is nonnegative and below 2^32.",
+        "Exact singleton/first-match seed identification additionally requires transcript uniqueness; no universal unique decoder is asserted."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_22.py",
+          "entry": "recent_seeds"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_22.cs",
+          "entry": "RecentSeeds"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_22.py",
+          "entry": "recent_seeds"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_22.cs",
+          "entry": "RecentSeeds"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [
+        "Python",
+        "CSharp"
+      ],
+      "researchPaperIds": [
+        "P3"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.TimestampSeed.recovered_seed_iff",
+        "Cryptopals.TimestampSeed.timestamp_search_complete",
+        "Cryptopals.TimestampSeed.one_output_cannot_identify_both",
+        "Cryptopals.Set3ChallengeLedger.unique_timestamp_readout",
+        "Cryptopals.Set3ChallengeLedger.timestamp_result_bound",
+        "Cryptopals.Set3ChallengeLedger.no_bad_22"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad22",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_22",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "uniqueSeedReadoutConditional": true,
+      "unconditionalUniqueSeedIdentificationClaimed": false
+    },
+    {
+      "challenge": 23,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Untemper 624 actual generated observations, recover the advanced rolling state and predict every requested future output.",
+      "domain": [
+        "Exactly 624 consecutive actual MT outputs from an admitted rolling state; arbitrary future count. Captured state is derived, not supplied."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_23.py",
+          "entry": "clone_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_23.cs",
+          "entry": "CloneManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_23.py",
+          "entry": "clone"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_23.cs",
+          "entry": "Clone"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [
+        "P3"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.MTClone.untemper_temper",
+        "Cryptopals.MTCloneObservation.clone_actual_observations",
+        "Cryptopals.MTCloneObservation.clone_predicts_after_observation",
+        "Cryptopals.Set3ChallengeLedger.no_bad_23"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad23",
+      "emptyWholeBadEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_23",
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 24,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Complete finite seed/token matching and inverse stream use are exact; whole 32-byte token false-classification failure is at most 2^-128 under the stated uniform-negative law.",
+      "domain": [
+        "Full 0..65535 seed scan, arbitrary known-suffix transcript and complete matching candidates; singleton reference readout additionally requires uniqueness.",
+        "Token engineering profile uses the existing configurable length 32 and window <=2000; legacy default length 16 remains a reference configuration.",
+        "Authentic in-window positives are never missed; negative tokens are uniform over the finite 32-byte space; any positive/negative mixture is allowed.",
+        "No MT-output uniformity or independence law is assumed; native profile selection/execution remains open."
+      ],
+      "dataDependentRecoveryAdmission": false,
+      "manualRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_24.py",
+          "entry": "recover_seeds_manual"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_24.cs",
+          "entry": "RecoverSeedsManual"
+        }
+      },
+      "referenceRoutes": {
+        "Python": {
+          "path": "Python/Set3/Solution3_24.py",
+          "entry": "recover_seed"
+        },
+        "CSharp": {
+          "path": "CSharp/Set3/Solution3_24.cs",
+          "entry": "RecoverSeed"
+        }
+      },
+      "referenceReusesSameAlreadyManualAlgorithm": false,
+      "referenceSameAsManualLanguages": [],
+      "researchPaperIds": [
+        "P3"
+      ],
+      "specificationIds": [],
+      "exactTheoremNames": [
+        "Cryptopals.MTStream.known_suffix_search_complete",
+        "Cryptopals.MTStream.recovered_seed_iff_suffix_matches",
+        "Cryptopals.MTStream.unique_seed_recovered_first",
+        "Cryptopals.Set3ChallengeLedger.complete_16bit_candidate_bound",
+        "Cryptopals.Set3ChallengeLedger.recent_token_never_missed",
+        "Cryptopals.Set3ChallengeLedger.whole_24_engineering",
+        "Cryptopals.Set3ChallengeLedger.whole_24_mixture_engineering",
+        "Cryptopals.TokenUniformBound.detector_accepts_iff",
+        "Cryptopals.TokenUniformBound.engineering_18_bytes",
+        "Cryptopals.TokenUniformBound.legacy_16_union_bound_insufficient",
+        "Cryptopals.Set3ChallengeLedger.no_bad_24_det"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.wholeNegative24",
+      "emptyWholeBadEventTheorem": null,
+      "nativeEvidence": "source route bindings and hashes reviewed; no fresh native execution in this mathematical component",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false,
+      "wholeFailureAllocationTheorem": "Cryptopals.Set3ChallengeLedger.whole_24_mixture_engineering",
+      "engineeringProfile": {
+        "tokenBytes": 32,
+        "windowMaximum": 2000,
+        "seedFirst": 0,
+        "seedLast": 65535
+      },
+      "legacyReferenceTokenBytes": 16,
+      "referenceFirstMatchRequiresUniqueness": true,
+      "manualAdditionalEntries": {
+        "Python": [
+          "mt_stream_manual",
+          "reset_token_manual",
+          "token_seeds_manual"
+        ],
+        "CSharp": [
+          "CryptManual",
+          "ResetTokenManual",
+          "TokenSeedsManual"
+        ]
+      },
+      "uniqueSeedReadoutConditional": true,
+      "unconditionalUniqueSeedIdentificationClaimed": false
+    }
+  ],
+  "probabilityRows": [
+    {
+      "challenge": 17,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad17",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_17",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Honest fixed-key Boolean padding-validity oracle; complete CBC block framing with a strict PKCS#7-padded plaintext representation. No key/intermediate is a recovery input."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 18,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad18",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_18",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "AES-128 block key, 64-bit nonce, nonnegative offset and full data range below the 64-bit counter capacity."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 19,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad19",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_19",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Shared fixed keystream; arbitrary ragged byte rows; true public row/column plaintext cribs.",
+        "Strict declared score separation on columns not covered by derived crib masks. No probability that arbitrary English satisfies this is claimed."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": true,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 20,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad20",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_20",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "empty on the admitted domain; total return is included",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Shared fixed keystream and actual minimum-width truncation; every common plaintext prefix is returned.",
+        "Strict declared score separation on the retained columns; full tails use the separately proved ragged route with its own admission."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": true,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 21,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad21",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_21",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Published MT19937-32 rolling recurrence and 2002 scalar initialization; arbitrary 32-bit seed and finite output count. Period/primitivity is not asserted."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 22,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad22",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_22",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Inclusive bounded timestamp window and complete list of matching first outputs; native timestamp domain is nonnegative and below 2^32.",
+        "Exact singleton/first-match seed identification additionally requires transcript uniqueness; no universal unique decoder is asserted."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false,
+      "unconditionalUniqueSeedIdentificationClaimed": false
+    },
+    {
+      "challenge": 23,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.Bad23",
+      "emptyEventTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_23",
+      "applicableEvents": {
+        "wrong": "empty on the admitted mathematical domain",
+        "no_answer": "not applicable: total finite mathematical function",
+        "true_candidate_rejection": "not applicable: no statistical rejection stage",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Exactly 624 consecutive actual MT outputs from an admitted rolling state; arbitrary future count. Captured state is derived, not supplied."
+      ],
+      "samplingLaw": "any law supported on the displayed admitted input domain; the algorithm itself is deterministic",
+      "wholeFailureBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 24,
+      "status": "empty-whole-event-proved-on-displayed-domain",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "wholeBadEvent": "Cryptopals.Set3ChallengeLedger.wholeNegative24",
+      "emptyEventTheorem": null,
+      "applicableEvents": {
+        "wrong": "Deterministic inverse/matching errors are empty; false negative-token provenance acceptance has the exact finite count bound.",
+        "no_answer": "Authentic recent tokens and complete seed matching never omit their true candidate. Empty negative results are correct rejection; unique seed readout remains conditional.",
+        "true_candidate_rejection": "Authentic in-window positives are never missed; all transcript-compatible seeds are retained.",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "empty: the declared finite algorithm returns on the admitted domain",
+        "fallback_failure": "not applicable: no probabilistic fallback"
+      },
+      "domain": [
+        "Full 0..65535 seed scan, arbitrary known-suffix transcript and complete matching candidates; singleton reference readout additionally requires uniqueness.",
+        "Token engineering profile uses the existing configurable length 32 and window <=2000; legacy default length 16 remains a reference configuration.",
+        "Authentic in-window positives are never missed; negative tokens are uniform over the finite 32-byte space; any positive/negative mixture is allowed.",
+        "No MT-output uniformity or independence law is assumed; native profile selection/execution remains open."
+      ],
+      "samplingLaw": "Any mixture of authentic in-window MT positives and 32-byte negative vectors uniform conditional on the searched now/window. No MT-word uniformity or IID assumption; mixture total weight is positive.",
+      "wholeFailureBound": {
+        "numerator": 2001,
+        "denominator": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "boundCoversWrongAndAbsentOutputs": true,
+      "quantitativeAdmissionPopulationBound": null,
+      "conditionalHeuristicRecovery": false,
+      "proofReceipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+      "proofReceiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false,
+      "boundKind": "finite-uniform-count",
+      "wholeAllocationTheorem": "Cryptopals.Set3ChallengeLedger.whole_24_mixture_engineering",
+      "deterministicPartEmptyTheorem": "Cryptopals.Set3ChallengeLedger.no_bad_24_det",
+      "uniformNegativeLawRequired": true,
+      "tokenBytes": 32,
+      "windowMaximum": 2000,
+      "uniformSampleSpaceSize": 115792089237316195423570985008687907853269984665640564039457584007913129639936,
+      "legacyReferenceTokenBytes": 16,
+      "legacyDefaultBoundClaimed": false,
+      "uniqueSeedReadoutRequiresTranscriptUniqueness": true,
+      "unconditionalUniqueSeedIdentificationClaimed": false
+    }
+  ],
+  "nextChallenge": 25,
+  "completeThirdEightMathematicalDispositions": true,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "acceptedSourceNameReceiptSha256": {
+    "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd"
+  },
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_3Certificate.lean": "0082826804cffa69c26bc3958dab8888aaf1fa4b42fdf437d88544459e304f7f",
+    "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+    "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_8.lean": "26f0d1e5a36387c2fa380fdf44988b4aceb6d99edf3311ecf72fce3b97905f00",
+    "lean/Set1Entry.lean": "8cd3a8fe37f16297894b1eb731bea08d95c5d83616bcfec9166a632ce9f1011e",
+    "lean/AuditSet1.lean": "3db9111bd27ad39ba8427fc08253d164535547dd385c437cbf8280643ed951e6",
+    "lean/AuditSet1Entry.lean": "ecaa009f7de7069a80095503be7ae850da168eab815272dbe996baa7fb2981c5",
+    "lean/RepeatingXorPeriod.lean": "9af14c5b9e9a75f555633f999bd4a4276797df9970b09afd4fb78ddea5635443",
+    "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+    "lean/RepeatingXorSearch.lean": "367f93cbada4b8e4bdef80bdbbb23601ecda13aa9f03b9bb202f5add21b0959f",
+    "lean/AuditRepeatingXorSearch.lean": "ed21ddd2bd1185f20797583338386f0b430d0d626376f443c8c931e6206e413f",
+    "lean/EcbLineRanking.lean": "f0ec4249261a240241b8ff9388f43a00d3d762a33689265cf2e96081464599a4",
+    "lean/Set1ChallengeLedger.lean": "d6cbe63537e37b97a2e45817d518beabe715cd212e3b2c52df583e11989c603a",
+    "lean/AuditSet1ChallengeLedger.lean": "5645ad10a7e774b02ac725514c442f71603f6a8447e5a29b8d2199f1a1c1b665",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Solution2_11.lean": "c99884688329b15344612e5134e688c02e1ae9ce56016fc10894b22b90e4373c",
+    "lean/Solution2_12.lean": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "lean/Solution2_13.lean": "a90b23d1b57aa4dc3f07c433ca270dcec994eb946d7fa0f1a1122254c5c98009",
+    "lean/Solution2_15.lean": "3ad58ee0ecb3f8e6e30ebf74cc51a61f45403ccc9caa7d530df1f19545f50f90",
+    "lean/Solution2_14.lean": "0ee1f0dd143f0586605129e12dbabec15f09ee889defbe58d1a271660939c298",
+    "lean/Solution2_16.lean": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+    "lean/AuditSet2.lean": "3e5b7267f0dc1ae22879e978d362582de465b3a3733f6b0f1145bdc05e858ace",
+    "lean/EcbOracleDiscovery.lean": "0f0d8995ec54f82fe326d288ecdfea5ab6c647bb1114f8f65f88d3e70f08b068",
+    "lean/Set2ChallengeLedger.lean": "58456d3ba2c63c259f4170fcc50623183c3d6a1bd094666905eb2600e9a4bc07",
+    "lean/AuditSet2ChallengeLedger.lean": "313b73e9c6e4cf5315759e8879718cfe2457c46275f7250946c937028316c867",
+    "lean/PaddingOracleEntry.lean": "da997280c506532d2dced23315bd2501ab7791aeaf437ec04932f09d49edd766",
+    "lean/Solution3_17.lean": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+    "lean/CTRTableRecovery.lean": "95c007e068cbc789d93cbe1e16dfb79cd95d044e355b36a775618a0658a19a0c",
+    "lean/Solution3_20.lean": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+    "lean/Solution3_19.lean": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+    "lean/Solution3_18.lean": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "lean/TokenUniformBound.lean": "6922954abd9b4d845c7ddd50c9a21ff11e6cc3ac5d9a1a6a48b1d710951c01c6",
+    "lean/Solution3_24.lean": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "lean/Solution3_22.lean": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "lean/Set3ChallengeLedger.lean": "1b01007b9e48795449de2535d790f01f91cf0df21753b357a7e80b1be91ed65b",
+    "lean/MTCloneObservation.lean": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+    "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "lean/AuditSet3ChallengeLedger.lean": "60ca7eb23a29a7bf9474e4802870eb821eec2d17cb728953f86cf6e88406f59b",
+    "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c"
+  },
+  "nativeRouteSourceSha256": {
+    "Python/Set3/Solution3_17.py": "08874142aa30acd244ae59a42bc5fb2800d77405cc744b83703bebaa0561fdff",
+    "CSharp/Set3/Solution3_17.cs": "2430a480b01d2d70b1de0264994b423b44e7a7bd029b045bf25c99b07e8aaed8",
+    "Python/Set3/Solution3_18.py": "e2cd019109546abe3a5accf346b9bd06992934349bcc60acd4f3a1e6cd076b16",
+    "CSharp/Set3/Solution3_18.cs": "61d2f54a42d55986cd731797221e94827765949b262294e34ff066155f478f36",
+    "Python/Set3/Solution3_19.py": "9b4d58b9fe720f1f4a8e3442d11b525ef463d451329bb74db31fa6b41561f0df",
+    "CSharp/Set3/Solution3_19.cs": "070a1334dc21c538340a16d91be19a98ea19a85bcf63828fcab2122d8cec6d9d",
+    "Python/Set3/Solution3_20.py": "abf13900846ff5a18396fad65bd3e24d72bea8aeabec834b6006bb01f4be5260",
+    "CSharp/Set3/Solution3_20.cs": "f986e3a72ddbb6d8623d84a0e0006d58a6fb109dcbcc58e2cc923de19de0fe11",
+    "Python/Set3/Solution3_21.py": "b24b60b6e56f2ab5bd4224e86abdda3ccc6ed47d20e7fea26583ce7051f86813",
+    "CSharp/Set3/Solution3_21.cs": "a24fc42c55934082d95de589267a59f7cbe2663037da1b439c7d04833e2e4ea0",
+    "Python/Set3/Solution3_22.py": "188fb1b69656c4f3c3174351294c3a6e74f9fb7ab0283ddaa00dad240c0119ef",
+    "CSharp/Set3/Solution3_22.cs": "a9db577ac630d8767432e4c80b1a7d1bbcb63759842f0d58777d62de2cc66df9",
+    "Python/Set3/Solution3_23.py": "0ec9a49001c57790dcc39d20355862ff9254794670753b67fdb26ff38521c3c8",
+    "CSharp/Set3/Solution3_23.cs": "f2e130ccf80bb555d9c106ab6de6482c8c218c77fc7e6bbfc4c4ae385aad6722",
+    "Python/Set3/Solution3_24.py": "795be140bc7193622200b017abfa3b65b6b4829ece7cd3198c104c22ca286deb",
+    "CSharp/Set3/Solution3_24.cs": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5",
+    "Python/Set1/aes128_manual.py": "21368e3c274dde76933a373b24e9620ce3a8f1d5d65d177d3d333cf8c4df316b",
+    "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483",
+    "Python/data.py": "1ec2bcb93aa2574cbdb95e41d0c393c1037acd5e4426091d31d3d3b927804013",
+    "CSharp/Shared/Data.cs": "75da6e7ac36ade37d2f549f58f0106cae415e8aecaa88a1dec2ac83ff8da0fe2"
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/checkpoint_challenge_prefix_17_24.py": "4c895b96e78eda3a0c8a2b0967c2d2287045d99250da0c12cf94acb4e48d18c9",
+    "docs/CHALLENGE_SET3_MATHEMATICS.md": "d560f9aa7b9cef23a85fd91469f745f0facd53340b2c75b7f6f28527649d764b"
+  },
+  "nativeCodeExecuted": false,
+  "nativeCodeChanged": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  }
+}

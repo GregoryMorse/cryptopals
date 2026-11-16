@@ -1,43 +1,45 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after **first-sixteen mathematical disposition acceptance**.
+Updated 2026-11-16 after **first-24 mathematical disposition acceptance**.
 
 **7 acceptance rounds / 20 pending units / 60 ordered primary actions remain.**
-[The complete instructions](PURE_MATH_EXECUTION.md) give exact statements,
-dependencies, ordered procedures, validation/rejection checks, outputs,
-estimates and commit boundaries. The first two of ten challenge-review
-passes are checked; each advanced challenge 55-66 has its own checklist.
+[The complete instructions](PURE_MATH_EXECUTION.md) give every exact statement,
+dependency, procedure, validation/rejection check, evidence and commit boundary.
+Three of ten ordered challenge passes are checked. Every advanced challenge
+55-66 retains its specific mathematical checklist.
 
-**Current: R10.4e.2/D1, Challenge 17. Sixteen mathematical rows accepted;
-fifty remain.** The challenge and probability ledgers are explicitly partial.
-[Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
-[Set 2](CHALLENGE_SET2_MATHEMATICS.md) each have eight explicit empty whole-
-bad-event results on their admitted domains. The two source/name receipts
-check 205 and 105 distinct names, giving a 310-name receipt union and 37
-source files. This is not a fresh combined publication.
+**Current: R10.4e.2/D1, Challenge 25. Twenty-four mathematical rows accepted;
+42 remain.** [Set 1](CHALLENGE_SET1_MATHEMATICS.md),
+[Set 2](CHALLENGE_SET2_MATHEMATICS.md) and
+[Set 3](CHALLENGE_SET3_MATHEMATICS.md) retain their exact data/oracle domains.
+There are 23 empty whole-event allocations and one exact finite-uniform
+allocation for token classification. The latest fresh query checks 176
+names, including 63 new declarations. The accepted entry receipt union has
+486 distinct names and 53 sources; this is not a fresh combined publication.
 
-S1-R1, S1-R2 and S2-R1 are accepted and all three proof reserves are retired.
-The full manual line ranking is proved. Suffix length and prefix index
-are derived by actual finite observed-only scans; prefix normalization and
-complete readout compose. The Set 2 checks all pass at 2,048 MiB, with the
-largest measured Job peak 1,877.531 MiB. Heuristic score/ranking admission
-in 3/4/6 and fixed-oracle contracts stay explicit. Native/reference routes
-are pinned, with execution evidence a separate release requirement.
+All registered S1/S2/S3 entry repairs are accepted and their reserves are
+retired. Padding recovery is Boolean-oracle-only with a 4352-per-block cap;
+ragged/common-width CTR reconstruction and public crib derivation compose.
+Actual MT observations/searches are reused. Unique seed readout remains
+conditional, and language/crib admission is explicit. The 32-byte token
+profile meets 2^-128 for uniform negatives and a window <=2000; the 16-byte
+legacy route stays visible and native profile selection/checking is open.
 
-The [43-paper ledger](PAPER_SCOPE_ALL_43.md) remains accepted: 256 bundles,
-5507 directly mapped names, an 8421-name result/supporting corpus and 3749
-pinned sources. Reuse accepted research mathematics on its exact domains;
-reopen it only for a specifically evidenced required omission.
+Padding/CTR sources pass under 2048 MiB Job caps. The finite-set import and
+combined token modules use the justified 3072 MiB envelope, with a retained
+2048 MiB import failure; the largest final peak is 2284.914 MiB. Internal
+Lean limits remain 2048 MiB. No native protocol source was changed or run.
 
-**Remaining review/publication allowance: 5-10 focused hours plus build waits**,
-low confidence and conditional on proof reuse. Newly evidenced required
-theory receives a bounded repair and revised estimate; it is not silently
-priced as complete. Build waits are forecast after dependency deduplication.
+The [43-paper scope](PAPER_SCOPE_ALL_43.md) remains accepted. Reuse exact
+proof receipts and reopen theory only for a precise required omission.
+The remaining **5-10 focused-hour review/publication allowance plus build
+waits** is low confidence and conditional on reuse. New required proofs
+receive a bounded repair and explicit revised estimate. Build waits are
+forecast after dependency deduplication.
 
-The published combined baseline remains **8691** until R11's fresh combined
-source/name/standard-axiom build passes. The work stays pure mathematics;
-protected delegated files remain hash-checked only. Earlier notices are
-retained in the planning history.
+Published combined baseline: **8691**, until R11's fresh complete source/name/
+standard-axiom build passes. Protected delegated files remain hash-checked
+only. Earlier notices are preserved in the planning history.
 
 ## Finish campaign: seven ordered rounds
 

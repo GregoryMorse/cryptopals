@@ -1,6 +1,36 @@
 # Mathematics-first work queue
 
-## Current first-sixteen mathematical disposition acceptance - 2026-11-16
+## Current first-24 mathematical disposition acceptance - 2026-11-16
+
+[Challenges 17-24](CHALLENGE_SET3_MATHEMATICS.md) join the earlier sixteen:
+**24 ordered mathematical rows accepted, 42 remaining, next Challenge 25**.
+The [S3-R1 source receipt](CHALLENGE_SET3_ENTRY_ACCEPTANCE.md) checks 176 exact
+names and adds 63 declarations. The accepted entry receipt union has 486
+distinct names and 53 sources; it is not a fresh combined publication.
+
+Boolean-oracle-only padding recovery has a 4352-per-block query bound.
+Actual ragged/common-width CTR readout, public crib derivation and guards
+compose. MT actual-observation cloning and complete matching are reused;
+unique readout and language/crib admissions remain explicit. The token
+whole event has an exact finite-uniform bound: the existing 32-byte route
+and window <=2000 meet 2^-128 for authentic recent positives/uniform negatives
+and their mixtures. No MT-word IID/uniformity assumption is used. The legacy
+16-byte configuration and first-match reference uniqueness restriction stay
+visible; native profile selection/execution remains a release requirement.
+
+New padding/CTR sources pass at 2048 MiB. The finite-set/combined modules
+use a justified 3072 MiB Job envelope after a retained 2048 MiB import failure;
+the highest final peak is 2284.914 MiB. All internal Lean caps stay 2048 MiB.
+No native protocol source changed or ran; protected hashes still match.
+
+The plan remains **7 rounds / 20 pending units / 60 primary actions**, with
+three of ten challenge passes checked. All entry-proof reserves are retired.
+Remaining conditional review/publication allowance: **5-10 focused hours plus
+build waits**. The all-43 paper scope stays accepted; the full 66-row,
+complexity/A6e.2 and R11 gates remain open. Published combined baseline: 8691.
+Earlier notices below are historical.
+
+## Historical first-sixteen mathematical disposition acceptance - 2026-11-16
 
 [Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
 [Set 2](CHALLENGE_SET2_MATHEMATICS.md) now have **sixteen accepted ordered

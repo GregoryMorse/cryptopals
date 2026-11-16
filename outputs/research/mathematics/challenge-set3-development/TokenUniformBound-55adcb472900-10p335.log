@@ -1,0 +1,52 @@
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:35:2: error: Type mismatch
+  List.ofFn_getElem
+has type
+  (List.ofFn fun (i : Fin (List.length ?m.19)) => ?m.19[↑i]) = ?m.19
+but is expected to have type
+  (List.ofFn fun (index : Fin length) => (MTStream.token timestamp length)[↑index]) = MTStream.token timestamp length
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:44:60: error: Application type mismatch: The argument
+  nonempty
+has type
+  MTStream.tokenSeeds (sampleBytes sample) now window ≠ []
+of sort `Prop` but is expected to have type
+  List ?m.14
+of sort `Type ?u.10` in the application
+  List.exists_mem_of_ne_nil nonempty
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:59:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  MTStream.tokenSeeds (sampleBytes sample) now window
+in the target expression
+  timestamp ∈
+    FiniteSearch.matching (fun stamp => MTStream.token stamp (sampleBytes sample).length) (sampleBytes sample)
+      (TimestampSeed.candidates now window)
+
+case mpr
+length now window : ℕ
+sample : Token length
+accepted : sample ∈ acceptedTokens length now window
+timestamp : ℕ
+member : timestamp ∈ (TimestampSeed.candidates now window).toFinset
+same : tokenVector timestamp length = sample
+agrees : MTStream.token timestamp (sampleBytes sample).length = sampleBytes sample
+found :
+  timestamp ∈
+    FiniteSearch.matching (fun stamp => MTStream.token stamp (sampleBytes sample).length) (sampleBytes sample)
+      (TimestampSeed.candidates now window)
+empty : MTStream.tokenSeeds (sampleBytes sample) now window = []
+⊢ False
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:63:20: error(lean.unknownIdentifier): Unknown constant `Fintype.card_fun`
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:62:92: error: unsolved goals
+length : ℕ
+⊢ Fintype.card (Fin length → Fin 256) = 256 ^ length
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:63:38: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Token, Fintype.card_fun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TokenUniformBound.lean:70:56: error: Type mismatch
+  List.toFinset_card_le
+has type
+  ∀ (l : List ?m.29), l.toFinset.card ≤ l.length
+but is expected to have type
+  (TimestampSeed.candidates now window).toFinset.card ≤ (TimestampSeed.candidates now window).length

@@ -49,9 +49,18 @@ for file in files:
             pins[source]=expected
     for row,prob in zip(receipt['mathematicalRows'],receipt['probabilityRows'],strict=True):
         assert row['mathematicalDispositionAccepted'] and set(row['exactTheoremNames'])<=proof_names
-        assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
         assert row['wholeBadEvent']==prob['wholeBadEvent']
-        assert prob['emptyEventTheorem'] in proof_names
+        kind=prob.get('boundKind','empty-event')
+        if kind=='empty-event':
+            assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
+            assert prob['emptyEventTheorem'] in proof_names
+        else:
+            assert kind=='finite-uniform-count'
+            assert row['emptyWholeBadEventTheorem'] is None and prob['emptyEventTheorem'] is None
+            assert row['wholeFailureAllocationTheorem']==prob['wholeAllocationTheorem']
+            assert prob['wholeAllocationTheorem'] in proof_names
+            assert prob['deterministicPartEmptyTheorem'] in proof_names
+            assert prob['boundCoversWrongAndAbsentOutputs'] and prob['uniformNegativeLawRequired']
         bound=prob['wholeFailureBound'];target=prob['engineeringTarget']
         assert Fraction(bound['numerator'],bound['denominator'])<=Fraction(target['numerator'],target['denominator'])==Fraction(1,2**128)
         assert list(prob['applicableEvents'])==['wrong','no_answer','true_candidate_rejection','calibration_rejection','exhaustion','fallback_failure']

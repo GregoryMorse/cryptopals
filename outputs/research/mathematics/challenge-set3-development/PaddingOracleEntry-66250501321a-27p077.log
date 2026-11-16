@@ -1,0 +1,91 @@
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:24:41: warning: This simp argument is unused:
+  same
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [CBC.xorBlock, flipPenultimate, Ne.symm same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:34:58: error(lean.unknownIdentifier): Unknown constant `Bool.true_eq_true`
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:44:95: error: unsolved goals
+oracle : Block → Bool
+intermediate known : Block
+position : Fin 16
+honest : ∀ (probe : Block), oracle probe = true ↔ validSuffix (CBC.xorBlock intermediate probe)
+same : trial oracle known position = oracleAccept intermediate known position
+⊢ ((firstAccepted (oracleAccept intermediate known position) SingleByteXor.keys).bind fun guess =>
+      some (Vector.set known (↑position) (guess ^^^ paddingByte position) ⋯)) =
+    do
+    let guess ← firstAccepted (oracleAccept intermediate known position) SingleByteXor.keys
+    some (Vector.set known (↑position) (guess ^^^ paddingByte position) ⋯)
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:110:2: error: Type mismatch: After simplification, term
+  inverse
+ has type
+  @Eq (Option (List Byte))
+    ((if 0 < 16 ∧ 16 < 256 then some (PKCS7.padded 16 plaintext) else none).bind (PaddingValidation.unpad 16))
+    (some plaintext)
+but is expected to have type
+  @Eq (Option (List Byte)) (PaddingValidation.unpad 16 (PKCS7.padded 16 plaintext)) (some plaintext)
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:138:73: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [last, ↓reduceIte, false_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:164:97: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:167:83: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ -3840
+  0 ≤ a ≤ 512
+  a + c ≥ 4353
+where
+ a := ↑(byteQueries oracle known ⟨15, ⋯⟩)
+ b := ↑(if 15 = 16 then 256 else 0)
+ c := ↑(remainingQueries oracle 15 updated)
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:167:83: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  0 ≤ d ≤ 256
+  c ≥ 0
+  b ≥ 0
+  0 ≤ a ≤ 15
+  256*a - c - d + e ≤ -257
+  256*a + b - c ≥ 0
+where
+ a := ↑remaining
+ b := ↑(if remaining = 16 then 256 else 0)
+ c := ↑(remainingQueries oracle remaining updated)
+ d := ↑(byteQueries oracle known ⟨remaining, valid⟩)
+ e := ↑(if remaining + 1 = 16 then 256 else 0)
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:184:16: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ -4096
+  b ≥ 0
+  a ≥ 0
+  4352*a - b ≥ 0
+  4352*a - d ≤ -4353
+where
+ a := ↑rest.length
+ b := ↑(chainQueries oracle rest)
+ c := ↑(if 16 = 16 then 256 else 0)
+ d := ↑(remainingQueries (oracle first) 16 (Vector.replicate 16 0))
+D:\Source\Repos\cryptopals\lean\PaddingOracleEntry.lean:184:16: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ -4096
+  b ≥ 0
+  a ≥ 0
+  4352*a - b ≥ 0
+  4352*a - b - d ≤ -4353
+where
+ a := ↑rest.length
+ b := ↑(chainQueries oracle rest)
+ c := ↑(if 16 = 16 then 256 else 0)
+ d := ↑(remainingQueries (oracle first) 16 (Vector.replicate 16 0))

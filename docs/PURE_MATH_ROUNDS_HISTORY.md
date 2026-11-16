@@ -1443,3 +1443,48 @@ source/name/standard-axiom build passes. Component unions are not a new
 publication count. The work remains pure mathematics; protected delegated
 sources are hash-checked only, and native/population interpretations stay
 explicit. Earlier current notices are retained in the planning history.
+
+## Superseded first-sixteen/S3-R1 current notice (2026-11-16)
+
+# Remaining mathematics: execution rounds
+
+**Required S3-R1 composition:** [complete Set 3 mathematical entries](CHALLENGE_SET3_ENTRY_WORK.md), 1-2 focused hours. Complete D17, D19 and D21 before accepting the third ordered pass. Unchanged MT sources/certificates are reused.
+
+Updated 2026-11-16 after **first-sixteen mathematical disposition acceptance**.
+
+**7 acceptance rounds / 20 pending units / 60 ordered primary actions remain.**
+[The complete instructions](PURE_MATH_EXECUTION.md) give exact statements,
+dependencies, ordered procedures, validation/rejection checks, outputs,
+estimates and commit boundaries. The first two of ten challenge-review
+passes are checked; each advanced challenge 55-66 has its own checklist.
+
+**Current: R10.4e.2/D1, Challenge 17. Sixteen mathematical rows accepted;
+fifty remain.** The challenge and probability ledgers are explicitly partial.
+[Set 1](CHALLENGE_SET1_MATHEMATICS.md) and
+[Set 2](CHALLENGE_SET2_MATHEMATICS.md) each have eight explicit empty whole-
+bad-event results on their admitted domains. The two source/name receipts
+check 205 and 105 distinct names, giving a 310-name receipt union and 37
+source files. This is not a fresh combined publication.
+
+S1-R1, S1-R2 and S2-R1 are accepted and all three proof reserves are retired.
+The full manual line ranking is proved. Suffix length and prefix index
+are derived by actual finite observed-only scans; prefix normalization and
+complete readout compose. The Set 2 checks all pass at 2,048 MiB, with the
+largest measured Job peak 1,877.531 MiB. Heuristic score/ranking admission
+in 3/4/6 and fixed-oracle contracts stay explicit. Native/reference routes
+are pinned, with execution evidence a separate release requirement.
+
+The [43-paper ledger](PAPER_SCOPE_ALL_43.md) remains accepted: 256 bundles,
+5507 directly mapped names, an 8421-name result/supporting corpus and 3749
+pinned sources. Reuse accepted research mathematics on its exact domains;
+reopen it only for a specifically evidenced required omission.
+
+**Remaining review/publication allowance: 6-12 focused hours plus build waits**,
+low confidence and conditional on proof reuse. Newly evidenced required
+theory receives a bounded repair and revised estimate; it is not silently
+priced as complete. Build waits are forecast after dependency deduplication.
+
+The published combined baseline remains **8691** until R11's fresh combined
+source/name/standard-axiom build passes. The work stays pure mathematics;
+protected delegated files remain hash-checked only. Earlier notices are
+retained in the planning history.

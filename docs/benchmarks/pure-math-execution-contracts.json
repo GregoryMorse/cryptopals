@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T12:21:39.873882+00:00",
+  "recordedAtUtc": "2026-11-16T13:11:56.555890+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -101,7 +101,8 @@
         "docs/FORMALIZATION_STATUS.md",
         "docs/CHALLENGE_SET1_ENTRY_WORK.md",
         "docs/CHALLENGE_ECB_ENTRY_WORK.md",
-        "docs/CHALLENGE_SET2_ENTRY_WORK.md"
+        "docs/CHALLENGE_SET2_ENTRY_WORK.md",
+        "docs/CHALLENGE_SET3_ENTRY_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -362,6 +363,95 @@
               "receiptSha256": "f958fbde96a5be30c5c5b0563230c1854ba1266c96a46009e8201bf446d454c4"
             }
           ]
+        },
+        {
+          "id": "S3-entry",
+          "status": "checked",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1,
+            2
+          ],
+          "worksheet": "docs/CHALLENGE_SET3_ENTRY_WORK.md",
+          "evidence": "The padding model embeds hidden intermediate/key parameters inside its entry functions; complete ragged/common-width readout is not composed in the CTR column-only proofs. MT capture/search results are reusable but need whole-event row composition.",
+          "rounds": [
+            {
+              "id": "S3-R1",
+              "status": "checked",
+              "focusedHours": [
+                1,
+                2
+              ],
+              "statement": "For every admitted Set 3 byte/oracle input, prove the complete manual mathematical programs: Boolean-oracle-only padding recovery, finite column/crib reconstruction of every CTR row, and MT generation/actual-observation cloning/complete seed-token matching. Retain score, crib and uniqueness data admissions and count every wrong/no-answer/exhaustion event.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "checked",
+                  "action": "Prove actual Boolean-oracle-only finite padding-byte/block/full-message recovery and its full query budget, with no key/intermediate runtime input.",
+                  "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+                  "receiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+                  "acceptanceField": "completeD17"
+                },
+                {
+                  "step": 2,
+                  "status": "checked",
+                  "action": "Prove complete ragged/common-width column construction, finite scoring and public crib-mask derivation, every-row readout and finite guards, retaining visible data admission.",
+                  "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+                  "receiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+                  "acceptanceField": "completeD19"
+                },
+                {
+                  "step": 3,
+                  "status": "checked",
+                  "action": "Compose actual MT initialization and 624-observation prediction with exhaustive timestamp/16-bit/token matching and eight exact whole-event dispositions; preserve ambiguity and conditional unique readout.",
+                  "receipt": "docs/benchmarks/challenge-prefix-17-24.json",
+                  "receiptSha256": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
+                  "acceptanceField": "completeThirdEightMathematicalDispositions"
+                }
+              ],
+              "mathematicalPackages": [
+                {
+                  "id": "D17",
+                  "hours": [
+                    0.35,
+                    0.7
+                  ],
+                  "action": "Prove actual Boolean-oracle-only finite padding-byte/block/full-message recovery and its full query budget, with no key/intermediate runtime input.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+                },
+                {
+                  "id": "D19",
+                  "hours": [
+                    0.45,
+                    0.9
+                  ],
+                  "action": "Prove complete ragged/common-width column construction, finite scoring and public crib-mask derivation, every-row readout and finite guards, retaining visible data admission.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+                },
+                {
+                  "id": "D21",
+                  "hours": [
+                    0.2,
+                    0.4
+                  ],
+                  "action": "Compose actual MT initialization and 624-observation prediction with exhaustive timestamp/16-bit/token matching and eight exact whole-event dispositions; preserve ambiguity and conditional unique readout. Include the exact finite-uniform negative-token event, the existing 32-byte/window-2000 engineering profile, authentic-positive no-miss theorem and arbitrary-mixture allocation; retain the 16-byte legacy route explicitly.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+                }
+              ],
+              "validation": "Exact source and literal-name standard-axiom evidence for complete entries, finite budgets and all eight ordered mathematical/whole-event rows; no hidden runtime answers or unproved distribution-free identification.",
+              "plannedEvidence": [
+                "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+              ],
+              "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+              "receiptSha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd"
+            }
+          ]
         }
       ],
       "orderedChallengeReview": [
@@ -415,9 +505,12 @@
             23,
             24
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
-          "requiredExit": "All-block reconstruction, stream indexing, MT arithmetic and finite recovery/exhaustion. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "All-block reconstruction, stream indexing, MT arithmetic and finite recovery/exhaustion. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "receipt": "docs/benchmarks/challenge-prefix-17-24.json",
+          "receiptSha256": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
+          "acceptanceField": "completeThirdEightMathematicalDispositions"
         },
         {
           "id": "D1.4",
@@ -1493,7 +1586,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-16 mathematical dispositions and explicit empty whole bad events are accepted. Resume strictly at Challenge 17, inspect all remaining domains and complete failure allocations in order, reuse the accepted 43-paper corpus, and register only precise new required omissions. Fifty mathematical rows remain; native/reference execution stays a separate release requirement and no physical population law is inferred.",
+  "currentInternalTaskContract": "R10.4e.2/D1: Challenges 1-24 have accepted mathematical dispositions. Resume strictly at Challenge 25; forty-two rows remain. Preserve language/crib, oracle and unique-readout domains and the 32-byte/window-2000 uniform-negative token engineering profile. Reuse accepted paper mathematics, and register only precise new required omissions before accepting the next ordered pass.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1540,7 +1633,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "R10.4e.2/D1: Challenges 1-16 mathematical dispositions and explicit empty whole bad events are accepted. Resume strictly at Challenge 17, inspect all remaining domains and complete failure allocations in order, reuse the accepted 43-paper corpus, and register only precise new required omissions. Fifty mathematical rows remain; native/reference execution stays a separate release requirement and no physical population law is inferred."
+      "action": "R10.4e.2/D1: Challenges 1-24 have accepted mathematical dispositions. Resume strictly at Challenge 25; forty-two rows remain. Preserve language/crib, oracle and unique-readout domains and the 32-byte/window-2000 uniform-negative token engineering profile. Reuse accepted paper mathematics, and register only precise new required omissions before accepting the next ordered pass."
     },
     {
       "id": "D2",
@@ -3356,6 +3449,16 @@
             "receipt": "docs/benchmarks/challenge-prefix-09-16.json",
             "sha256": "6874dd049ffd44cc129e501719990b83b8838318432e072eda80dff63ba6dcfe",
             "acceptanceField": "completeSecondEightMathematicalDispositions"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-set3-entry-math-proofs.json",
+            "sha256": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
+            "acceptanceField": "completeS3R1"
+          },
+          {
+            "receipt": "docs/benchmarks/challenge-prefix-17-24.json",
+            "sha256": "e73441f6595f023dc9d34d70e1bb3ccb87798b1e835aaddf4d978fc6ba35628a",
+            "acceptanceField": "completeThirdEightMathematicalDispositions"
           }
         ]
       },
@@ -3656,5 +3759,5 @@
     ]
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
-  "estimateBasis": "5-10 focused hours for the remaining fifty challenge-domain/event dispositions, errata and complexity composition, registration and publication, conditional on accepted proof reuse. S1-R1, S1-R2 and S2-R1 reserves are retired. Unknown new required theory receives a separate bounded repair. Build waits remain unknown until deduplication."
+  "estimateBasis": "5-10 focused hours for the remaining 42 domain/event dispositions, errata and complexity composition, registration and publication, conditional on accepted proof reuse. All registered S1/S2/S3 proof reserves are retired. New required theory receives a bounded repair; build waits remain unknown until deduplication."
 }
