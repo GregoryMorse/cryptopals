@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\Solution1_8.lean:62:57: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected

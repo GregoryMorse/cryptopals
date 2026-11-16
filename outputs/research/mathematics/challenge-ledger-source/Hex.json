@@ -1,0 +1,31 @@
+{
+  "module": "Hex",
+  "exitCode": 0,
+  "compilerSeconds": 44.395,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+  },
+  "importGraph": {
+    "Hex": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "49314029a49898426b8e0494631c0b3fce38724494885d6cd21589d854351290",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Hex.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\Hex.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\Hex.olean"
+  ]
+}

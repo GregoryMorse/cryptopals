@@ -1,6 +1,31 @@
 # Mathematics-first work queue
 
-## Current exact 43-paper acceptance - 2026-11-16
+## Current S1-R1 acceptance and complete finish plan - 2026-11-16
+
+[The complete-entry repair](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md) passes
+**167 exact names**, including **61 new general proof declarations**, over
+22 pinned sources. E1/E4/E6 now compose the actual manual codecs, all-line
+selection and finite repeating-XOR ranking/column/key/plaintext/shortest-period
+programs. Data-admission predicates remain visible; no universal English
+identifiability or heuristic population law is claimed.
+
+**Next: R10.4e.2/D1, Challenge 7**, retaining the general results for 1-6.
+The [complete remaining plan](PURE_MATH_EXECUTION.md) contains **7 acceptance
+rounds / 20 pending units / 60 ordered actions**, with ten ordered review
+passes and a specific mathematical checklist for each challenge 55-66.
+Every unit has dependencies, exact exit, validation/rejection criteria,
+evidence and commit boundary. The earlier Set 1 repair reserve is retired.
+
+The rebased **5-10 focused-hour review/publication allowance plus build waits**
+is low confidence and conditional on proof reuse. Newly evidenced required
+theory gets a named bounded repair; unknown proof work is not priced as done.
+The exact 43-paper acceptance remains valid. The 66-row and whole-failure
+ledgers, complexity/A6e.2 and R11 release remain open. Component receipts do
+not replace the published combined baseline of 8691. No native/protocol code
+was changed or executed; protected delegated files were hash-checked only.
+Earlier notices below are historical.
+
+## Historical exact 43-paper acceptance - 2026-11-16
 
 [The complete paper ledger](PAPER_SCOPE_ALL_43.md) accepts R10.4e.1:
 **43 unique paper IDs and 256 result bundles**, with **5507 directly mapped

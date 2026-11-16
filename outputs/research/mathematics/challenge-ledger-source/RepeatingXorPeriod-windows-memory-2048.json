@@ -1,0 +1,8 @@
+{
+  "module": "RepeatingXorPeriod",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 878.934,
+  "peakProcessMemoryMiB": 827.133
+}

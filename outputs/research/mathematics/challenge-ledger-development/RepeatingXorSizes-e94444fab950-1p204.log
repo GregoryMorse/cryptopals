@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:200:2: error: Type mismatch: After simplification, term
+  List.Pairwise.take ranked
+ has type
+  List.Pairwise (fun x1 x2 => x1 ≠ x2)
+    (List.take settings.retainedSizes (List.map SizeScore.size (rank (statistics settings data))))
+but is expected to have type
+  (List.take settings.retainedSizes (List.map SizeScore.size (rank (statistics settings data)))).Nodup

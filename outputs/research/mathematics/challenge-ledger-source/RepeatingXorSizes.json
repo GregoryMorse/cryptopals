@@ -1,0 +1,65 @@
+{
+  "module": "RepeatingXorSizes",
+  "exitCode": 0,
+  "compilerSeconds": 1.182,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/RepeatingXorSizes.lean": "ea5cf53e9955bb852ba0bec17490916602d32bb1a47432da71035f4afbfc000a",
+    "lean/Solution1_6.lean": "794a52251d94947c15e838559c6fbc0fd98b5d57207d1c78f1ca6768e78c314f",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab"
+  },
+  "importGraph": {
+    "RepeatingXorSizes": [
+      "Solution1_6"
+    ],
+    "Solution1_6": [
+      "Solution1_5"
+    ],
+    "Solution1_5": [
+      "Solution1_3"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_5.olean": "8e9cc08f5c7500df72ba467cf0618a2c50525973246474c8413e31bea5c2508f",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_6.olean": "05680ceed123535e865a37d5621b959cd400491f8e17f12fc41e150a0dc1d755"
+  },
+  "setupSha256": "e6d3e363a13c546923bb27da33faaae1c12b34331967e72900ce299a45f9a6e7",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\RepeatingXorSizes.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\RepeatingXorSizes.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\RepeatingXorSizes.olean"
+  ]
+}

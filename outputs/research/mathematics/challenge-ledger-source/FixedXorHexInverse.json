@@ -1,0 +1,43 @@
+{
+  "module": "FixedXorHexInverse",
+  "exitCode": 0,
+  "compilerSeconds": 1.169,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+  },
+  "importGraph": {
+    "FixedXorHexInverse": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f"
+  },
+  "setupSha256": "19d9298dbeb6862e5d981ce24706a32f13bcaeb36d60d9240391a8a550a62ed0",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\FixedXorHexInverse.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\FixedXorHexInverse.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\FixedXorHexInverse.olean"
+  ]
+}

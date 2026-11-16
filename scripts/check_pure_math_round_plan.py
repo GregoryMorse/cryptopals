@@ -151,6 +151,45 @@ def check_execution_contracts(ids, pending, allowances):
         assert selected, round_id
         total = [sum(Decimal(str(row['focusedHours'][i])) for row in selected) for i in range(2)]
         assert total == list(map(Decimal, allowance)), (round_id, 'Contract allowance sum')
+    if pending[0] == 'R10.4e.2' and rows[0].get('requiredMathematicalRepairs'):
+        repair, = rows[0]['requiredMathematicalRepairs']
+        assert repair['id'] == 'S1-entry' and (ROOT / repair['worksheet']).is_file()
+        packet, = repair['rounds']
+        assert packet['id'] == 'S1-R1' and len(packet['statement']) >= 160
+        assert [p['id'] for p in packet['mathematicalPackages']] == ['E1','E4','E6']
+        assert [p['step'] for p in packet['executionSteps']] == [1,2,3]
+        for i in range(2):
+            assert sum(Decimal(str(p['hours'][i])) for p in packet['mathematicalPackages']) == Decimal(str(packet['focusedHours'][i]))
+            remaining = packet['focusedHours'][i] if packet['status'] == 'pending' else 0
+            assert Decimal(str(repair['focusedHours'][i])) == Decimal(str(remaining))
+            assert Decimal(str(rows[0]['baseFocusedHours'][i])) + Decimal(str(remaining)) == Decimal(str(rows[0]['focusedHours'][i]))
+        if packet['status'] == 'checked':
+            from hashlib import sha256
+            assert repair['status'] == 'checked'
+            evidence_path = ROOT / packet['receipt']
+            assert sha256(evidence_path.read_bytes()).hexdigest() == packet['receiptSha256']
+            evidence = json.loads(evidence_path.read_text(encoding='utf8'))
+            assert evidence['passed'] and evidence['completeS1R1'] and not evidence['completeGoal']
+            for step, field in zip(packet['executionSteps'], ['completeS1E1','completeS1E4','completeS1E6'], strict=True):
+                assert step['status'] == 'checked' and step['acceptanceField'] == field
+                step_path = ROOT / step['receipt']
+                assert sha256(step_path.read_bytes()).hexdigest() == step['receiptSha256']
+                accepted = json.loads(step_path.read_text(encoding='utf8'))
+                assert accepted['passed'] and accepted[field] and not accepted['completeGoal']
+        else:
+            assert packet['status'] == repair['status'] == 'pending'
+    if pending[0] == 'R10.4e.2':
+        passes = rows[0]['orderedChallengeReview']
+        assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))
+        assert [item['id'] for item in passes] == ['D1.'+str(i) for i in range(1, 11)]
+        assert all(item['status'] == 'pending' and len(item['requiredExit']) >= 120 for item in passes)
+        assert all(not item.get('acceptsByPlanning') for item in passes)
+        hotspots = rows[0]['advancedMathematicalChecks']
+        assert [item['challenge'] for item in hotspots] == list(range(55, 67))
+        for item in hotspots:
+            assert len(item['requiredCheck']) >= 140 and item['status'] == 'pending'
+            for anchor in item['inputAnchors']:
+                assert anchor not in protected and (ROOT / anchor).is_file()
     total = [sum(Decimal(str(row['focusedHours'][i])) for row in rows) for i in range(2)]
     assert total == [Decimal(str(value)) for value in contracts['provisionalFocusedHours']]
     steps = contracts['currentSubsteps']

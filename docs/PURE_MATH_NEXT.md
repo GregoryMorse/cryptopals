@@ -2,6 +2,13 @@
 
 **Current: R10.4e.2/D1, exactly 66 challenge-domain/whole-failure rows in order.**
 
+**S1-R1 is accepted.** Its [167-name component](CHALLENGE_SET1_ENTRY_ACCEPTANCE.md)
+includes 61 new general entry/search declarations. E1/E4/E6 pass; their
+1-2-hour proof reserve is retired. Resume at Challenge 7 while retaining
+the source-level results for 1-6; complete disposition rows still need their
+manual/reference and whole-event evidence. The generated plan contains ten
+ordered challenge passes and specific mathematical checks for every 55-66.
+
 [The all-43 paper union is accepted](PAPER_SCOPE_ALL_43.md): 256 bundles,
 5507 directly mapped result names and 8421 accepted result/supporting names
 over 3749 pinned sources. R10.4e.1 is checked.
@@ -21,7 +28,7 @@ compiler calls and short turns are not round exits.
 
 | Order | Round | Ordered work | Accepted exit | Focused hours conditional on reuse |
 | --- | --- | --- | --- | ---: |
-| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 0.5-1 |
+| 1 | R10.4e |  .1 checked; .2 exactly 66 whole-failure/domain rows; .3 errata | Complete mutually consistent mathematical scope/failure ledger | 2-4 |
 | 2 | R10.5 | .1 supported original-entry complexity; .2 A6e.2; .3 commit/forecast | Complete complexity/paper composition and deduplicated build forecast | 0.5-1 |
 | 3 | R11.1 | .1 all receipts; .2 full source/name closure; .3 registration | Complete unpublished inventory and serial build schedule | 0.5-1 |
 | 4 | R11.2 | .1 checkout/hash transport; .2 every premise/axiom; .3 freeze | Reproducible frozen preflight | 0.5-1 |
@@ -29,9 +36,9 @@ compiler calls and short turns are not round exits.
 | 6 | R11.4 | .1 release consistency; .2 isolated arithmetic evidence; .3 manifest | Reproducible release with fresh/reused labels | 0.5-1 |
 | 7 | R11.5 | .1 all ledgers; .2 exact delegated handoffs; .3 publish | Complete mathematical handoff | 0.5-1 |
 
-The remaining allowance is **3.5-7 focused hours plus build waits**,
+The remaining allowance is **5-10 focused hours plus build waits**,
 low confidence and conditional on proof reuse. It is not measured effort
-or a deadline. No registered new-proof reserve remains. An evidenced
+or a deadline. The estimate now prices actual theorem-domain review rather than only mechanical row generation; new required proofs are separately estimated. An evidenced
 required omission needs its exact quantified statement, domain, reusable
 dependencies, affected gate, bounded repair and revised forecast before
 scope expands. Reopen accepted theory only for precise contrary evidence.

@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:52:52: error(lean.unknownIdentifier): Unknown constant `Rat.inv_one`
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:52:2: error: Type mismatch: After simplification, term
+  recover_optimal data key
+ has type
+  ↑(englishScore (singleByteXor data key)) * (↑1)⁻¹ ≤ ↑(englishScore (singleByteXor data (recover data))) * (↑1)⁻¹
+but is expected to have type
+  englishScore (singleByteXor data key) ≤ englishScore (singleByteXor data (recover data))
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:60:10: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:72:9: warning: `Int.ofNat_nonneg` has been deprecated: Use `Int.natCast_nonneg` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵.̵o̵f̵N̵a̵t̵_̵n̵o̵n̵n̵e̵g̵I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲n̲o̲n̲n̲e̲g̲
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:70:32: warning: This simp argument is unused:
+  candidateLength
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lineCandidate, singleByteXor_length] at crossing
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

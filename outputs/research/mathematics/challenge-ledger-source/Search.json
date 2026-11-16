@@ -1,0 +1,32 @@
+{
+  "module": "Search",
+  "exitCode": 0,
+  "compilerSeconds": 1.097,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab"
+  },
+  "importGraph": {
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ]
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "07190e3a9b83baccc13be751893589a98e8e6385a954efff37551981fad87c0f",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Search.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\Search.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\Search.olean"
+  ]
+}

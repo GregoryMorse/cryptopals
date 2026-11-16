@@ -1,0 +1,8 @@
+{
+  "module": "RepeatingXorSizes",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 857.996,
+  "peakProcessMemoryMiB": 806.141
+}

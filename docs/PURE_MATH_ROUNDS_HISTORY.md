@@ -1289,3 +1289,113 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 **Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
 
 **Commit boundary:** Commit a coherent verified component promptly, and the complete acceptance receipt at the round exit. Label prepared unchecked files separately; exclude delegated changes.
+
+
+## Superseded pre-S1-R1 current notice (2026-11-16)
+
+# Remaining mathematics: execution rounds
+
+Updated 2026-11-16 after **complete R10.4d six-paper acceptance**.
+
+**Next: R10.4e.2/D1**, inspect challenge dispositions strictly in order 1-66. The accepted [all-43 ledger](PAPER_SCOPE_ALL_43.md) has 256 result bundles,
+5507 directly mapped names and an 8421-name result/supporting corpus over
+3749 sources. The accepted
+[six-paper result map](FIELD_FAULT_SCOPE_ACCEPTANCE.md) has **47 bundles,
+2877 distinct mapped names and an 818-source closure**. P41 F1-F5 and all
+historical signed observation/recovery/probability/work rounds are checked.
+The registered Set 1 entry-composition repair reserves 1-2 focused hours; actual physical population laws stay visible.
+
+**Required bounded repair: S1-R1.** The ordered review found missing whole-entry
+compositions for the actual all-line detector and repeating-XOR key-size/
+candidate/period program. Complete [E1/E4/E6](CHALLENGE_SET1_ENTRY_WORK.md)
+from the existing general inverse, score and transpose proofs before accepting
+later dispositions. This one internal 1-2-hour proof round gives a revised
+4.5-9-hour low-confidence allowance plus builds; seven outer rounds and
+twenty units stay fixed.
+
+**7 acceptance rounds / 20 pending units / 60 ordered actions** remain,
+from 34 registered units with fourteen checked. Two scope/complexity rounds
+are followed by five registration/build/release rounds. The allowance is
+**4.5-9 focused hours plus build waits**, low confidence and conditional
+on reuse. Every unit has an exact finish target, dependencies, ordered
+procedure, validation/rejection criteria, evidence and commit boundary in
+[the generated instructions](PURE_MATH_EXECUTION.md).
+
+The accepted component history below remains reusable by exact hash.
+Its reference to an open containing gate describes that earlier checkpoint;
+R10.4d is now closed. The published combined baseline remains 8,691 until
+R11's single fresh combined source/name/standard-axiom build passes.
+
+Both required GCM mathematical repairs are accepted: the
+[148-name controller](GCM_FINITE_CONTROLLER_WORK.md) and
+[29-name affine completion](GCM_AFFINE_COMPLETION_WORK.md). They derive
+actual computed windows, candidate states, strict rank progress, terminal
+readout, retained accepted edits, finite full query bounds and empty whole
+bad events under explicit observation meanings. Affine forced cancellation
+holds for every field word; affine acceptance is not assumed. Their
+reserves and R10.4d.1's base allowance are retired.
+
+Final source/query checks use Lean -M2048 except the signed recovery and
+probability group joins, which pass unchanged at -M3072 after retained -M2048
+interpreter-memory failures. Larger OS envelopes retain exact import/lower-cap
+evidence. The R2 query peaks at 4945.832 MiB within the justified 6144 MiB
+envelope. Protected drafts remain
+unchanged and native protocol/oracle interpretation stays explicit.
+
+P1/P2 inside R10.4d.2 are also accepted: the
+[factorization/Rabin scope](FACTORIZATION_PAPER_SCOPE_WORK.md) has eleven
+bundles, 387 names and a 44-source closure. Continue P3 fault arithmetic.
+The [P41-C1 count](P256_UNIFORM_PAIR_COUNT_WORK.md) now passes seventeen
+source/name/standard-axiom checks: exact symbolic joint count, finite event,
+concrete count and rational correction, without field enumeration. Its
+0.25-0.5-hour reserve is retired. Actual point/recovery laws remain separate.
+
+**Previous checked component:** [P41-R1](P256_OBSERVATION_MATH_WORK.md) adds 50
+source/name/standard-axiom checked declarations for complete raw API
+normalization, full/x-only comparisons, exact sign ambiguity, known-log
+responses, signed transitions and finite certificates with explicit coverage.
+Its 2-6-hour reserve is retired. P41-R2 is also checked; next is P41-R3.
+
+**P41-R2 accepted:** [124 new checked declarations](P256_SIGNED_RECOVERY_WORK.md)
+prove the actual source-consistent signed controller, every leading/zero/sign
+case, early manual public readout, no wrong scalar under arbitrary data,
+completion under the explicit recorded-data event, 52 stages and 1,717
+public tests. Its 3-6-hour reserve is retired. The 569-source closure includes
+public imports. The next probability component is now checked below.
+
+**P41-R3 probability accepted:** [51 new checked declarations](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+bound the actual manual controller's whole wrong-or-no-answer event by
+`2^-128` under explicit adaptive per-call laws. Canonical true-digit inclusion
+is derived; no IID assumption, paper mean or primitive-pair hazard is used.
+The 574-source probability closure remains unchanged. The complete
+[193-name R3 receipt](P256_SIGNED_PRODUCER_WORK.md) now accepts steps 4-5
+and C1-C3 as well. All three historical-recovery proof rounds are checked;
+continue result mapping with the conditional population laws visible.
+
+## Completed P41 mathematical work
+
+The [233-name legacy component](P41_LEGACY_MATH_WORK.md) is accepted.
+It proves the existing binary observation and partial/empty-prefix manual
+fallback mathematics on the 32-bit domain. It does not prove recovery of
+historical signed windows. The research scope explicitly requires that
+extension; its observation and recovery mathematics cannot be delegated as
+native-only interpretation.
+
+P41-R1 now passes in the [50-name observation map](P256_OBSERVATION_MATH_WORK.md).
+R2 also passes in the [124-name signed controller map](P256_SIGNED_RECOVERY_WORK.md).
+Its [51-name probability component](P256_SIGNED_RELIABILITY_EVENTS_WORK.md)
+also passes. The full R3 source/work receipt now passes too. These completed
+internal rounds are inputs to the now-accepted R10.4d.2 result map:
+
+| Order | Proof round | Precise exit | Initial focused hours |
+| --- | --- | --- | ---: |
+| 1 | P41-R1 (checked) | Actual raw-output/group comparison and the signed observation relation, with all geometric guards and any false-positive event explicit. | 2-6 |
+| 2 | P41-R2 (checked) | Actual finite signed-candidate controller, true-candidate preservation, initial/leading-zero ambiguity, complete readout and exhaustion behavior for all canonical scalars. | 3-6 |
+| 3 | P41-R3 (checked) | Whole wrong-or-no-answer bound at most 2^-128 under explicit quantitative laws, exact integer allocations and complete work for that controller, including coverage repair C1-C3. | 3-6 |
+
+The [quantified worksheet](P41_PAPER_SCOPE_WORK.md#p41-r1-observable-arithmetic-relation)
+and generated execution plan contain five ordered actions, dependencies,
+validation and rejection boundaries per proof round. All their reserves
+are retired. The remaining allowance is **4.5-9 focused hours plus build
+waits**, low confidence, for the reuse-based work below. No unconditional
+point-density or observation law is inferred from a primitive pair rate.

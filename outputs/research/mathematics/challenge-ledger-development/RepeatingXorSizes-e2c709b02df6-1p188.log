@@ -1,0 +1,30 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:31:51: error(lean.invalidField): Invalid field `trans_le`: The environment does not contain `Nat.le.trans_le`, so it is not possible to project the field `trans_le` from an expression
+  range
+of type
+  index.succ.le (min settings.sampledBlocks (data.length / size))
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:49:43: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:49:9: error: unsolved goals
+case zero
+a : Nat
+bounded : a ≤ 0
+zero : a = 0
+⊢ pairCount a ≤ pairCount 0
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:61:40: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  pair_count_monotone (firstBlocks standard data size).length 8 count
+of type
+  (pairCount (firstBlocks standard data size).length).le (pairCount 8)
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:94:20: error(lean.unknownIdentifier): Unknown constant `Rat.lt_trans`
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:113:75: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [insert, before, ih, or_left_comm, or_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:113:99: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [insert, before, ih, or_assoc, or_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

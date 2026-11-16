@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-16T06:23:23.865105+00:00",
+  "recordedAtUtc": "2026-11-16T11:37:23.480097+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,11 +8,11 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    3.5,
-    7
+    5,
+    10
   ],
   "buildWaitHours": null,
-  "forecastConfidence": "Low: includes the remaining named controller-proof reserve; other allowances assume reuse. Unpriced required omissions and deduplicated final-build waiting need explicit estimates before acceptance. This is not a completion-time promise.",
+  "forecastConfidence": "low; conditional on reuse; newly evidenced required theory is separately estimated",
   "roundOrder": [
     "R10.4e",
     "R10.5",
@@ -92,13 +92,14 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        0.25,
-        0.75
+        1.5,
+        3
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/RELIABILITY.md",
-        "docs/FORMALIZATION_STATUS.md"
+        "docs/FORMALIZATION_STATUS.md",
+        "docs/CHALLENGE_SET1_ENTRY_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -129,7 +130,360 @@
         }
       ],
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain."
+      "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
+      "baseFocusedHours": [
+        1.5,
+        3
+      ],
+      "requiredMathematicalRepairs": [
+        {
+          "id": "S1-entry",
+          "status": "checked",
+          "focusedHours": [
+            0,
+            0
+          ],
+          "initialFocusedHours": [
+            1,
+            2
+          ],
+          "worksheet": "docs/CHALLENGE_SET1_ENTRY_WORK.md",
+          "evidence": "Solution1_4 has selection lemmas for a supplied candidate list but no whole detectLines all-line/all-key composition. Solution1_6 defines Hamming, transpose and normalization pieces, but not the actual retained-eight key-size/key/plaintext/period program. These are required mathematical algorithm obligations.",
+          "rounds": [
+            {
+              "id": "S1-R1",
+              "status": "checked",
+              "focusedHours": [
+                1,
+                2
+              ],
+              "statement": "For every admitted input of the actual Set 1 manual entry programs, compose complete codec/XOR return semantics, actual all-line/all-key mean-score selection and the finite repeating-XOR key-size/candidate/period pipeline. The code receives no correct key, winning candidate list or successful scan; necessary language/ranking admission is a theorem domain, not a runtime oracle.",
+              "executionSteps": [
+                {
+                  "step": 1,
+                  "status": "checked",
+                  "action": "Compose the general successful-hex byte bound, full Base64 inverse and complete formatted fixed-XOR inverse into explicit actual-entry return/losslessness/error theorems for every admitted input.",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json",
+                  "receiptSha256": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a",
+                  "acceptanceField": "completeS1E1"
+                },
+                {
+                  "step": 2,
+                  "status": "checked",
+                  "action": "Prove that actual detectLines constructs its own candidates, returns on every admitted nonempty input list, selects an originating line/key and dominates every byte-key mean score on every input line; include all rejection guards.",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json",
+                  "receiptSha256": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a",
+                  "acceptanceField": "completeS1E4"
+                },
+                {
+                  "step": 3,
+                  "status": "checked",
+                  "action": "Define and verify the actual complete-block distance ranking, finite retained-size search, ragged-column key inference, plaintext selection and exact-period normalization. Prove membership/optimality, finite caps and complete returned-decryption semantics, retaining statistical/language admission explicitly.",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json",
+                  "receiptSha256": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a",
+                  "acceptanceField": "completeS1E6"
+                }
+              ],
+              "mathematicalPackages": [
+                {
+                  "id": "E1",
+                  "hours": [
+                    0.1,
+                    0.2
+                  ],
+                  "action": "Compose the general successful-hex byte bound, full Base64 inverse and complete formatted fixed-XOR inverse into explicit actual-entry return/losslessness/error theorems for every admitted input.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json"
+                },
+                {
+                  "id": "E4",
+                  "hours": [
+                    0.3,
+                    0.6
+                  ],
+                  "action": "Prove that actual detectLines constructs its own candidates, returns on every admitted nonempty input list, selects an originating line/key and dominates every byte-key mean score on every input line; include all rejection guards.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json"
+                },
+                {
+                  "id": "E6",
+                  "hours": [
+                    0.6,
+                    1.2
+                  ],
+                  "action": "Define and verify the actual complete-block distance ranking, finite retained-size search, ragged-column key inference, plaintext selection and exact-period normalization. Prove membership/optimality, finite caps and complete returned-decryption semantics, retaining statistical/language admission explicitly.",
+                  "status": "checked",
+                  "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json"
+                }
+              ],
+              "validation": "Fresh affected-source and every exact-name/standard-axiom check. Inspect actual entry definitions and quantified domains, invalid/empty/ragged inputs and finite search/normalization. Do not substitute an official fixture, helper algebra or supplied winner for the complete algorithm; do not claim universal English identifiability.",
+              "plannedEvidence": [
+                "docs/benchmarks/challenge-set1-entry-math-proofs.json"
+              ],
+              "receipt": "docs/benchmarks/challenge-set1-entry-math-proofs.json",
+              "receiptSha256": "eeb6fda67cb957dda0bc5cf7aab7560851acedf1142db0cef1961a5455dd517a"
+            }
+          ]
+        }
+      ],
+      "orderedChallengeReview": [
+        {
+          "id": "D1.1",
+          "challenges": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Manual codecs, complete finite score searches, repeating-key program, manual AES and ECB detection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.2",
+          "challenges": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Padding domains, byte/block equations, message boundaries and complete finite candidate selection. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.3",
+          "challenges": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "All-block reconstruction, stream indexing, MT arithmetic and finite recovery/exhaustion. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.4",
+          "challenges": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Stream/hash/HMAC mathematics, complete search and explicit timing-noise law. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.5",
+          "challenges": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Group arithmetic, prime/inverse admissions, modular roots and CRT reconstruction. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.6",
+          "challenges": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Complete interval/integer arithmetic, signature predicates and all bounded search events. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.7",
+          "challenges": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "MAC/hash algebra, compression and collision compositions with every finite fallback. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.8",
+          "challenges": [
+            55,
+            56
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Wang/Naito complete collision composition and conditional RC4 whole failure. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.9",
+          "challenges": [
+            57,
+            58,
+            59,
+            60
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Group orders, bounded logs, both curve counters, twist and sign reconstruction. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        },
+        {
+          "id": "D1.10",
+          "challenges": [
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "status": "pending",
+          "acceptsByPlanning": false,
+          "requiredExit": "Signature key selection, LLL, field/factorization/rank/affine and signed-fault mathematics. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+        }
+      ],
+      "advancedMathematicalChecks": [
+        {
+          "challenge": 55,
+          "status": "pending",
+          "requiredCheck": "Compose the corrected Wang and Naito path with the actual source modifier, collision readout, complete finite work and deterministic completion. Distinguish the proved completion from a paper average or a fresh-block success law; keep corrected formulas and scope explicit.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p19-p20.json"
+          ]
+        },
+        {
+          "challenge": 56,
+          "status": "pending",
+          "requiredCheck": "Reuse the user-approved H_RC4 population premise and cached empirical support. Check every calibration rejection, true rejection, wrong output, no release and finite exhaustion event in the whole-cookie union. Retain the exact finite constants; do not replace the hypothesis by a sampled population proof.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p21-p24.json"
+          ]
+        },
+        {
+          "challenge": 57,
+          "status": "pending",
+          "requiredCheck": "Check exact subgroup orders, element admission, CRT range/uniqueness and complete candidate mathematics. Separate the concrete tag/hash population law and delegated host interpretation; do not inspect or import the protected host draft or classify its unknown behavior as proved.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p25-p36.json"
+          ]
+        },
+        {
+          "challenge": 58,
+          "status": "pending",
+          "requiredCheck": "Check the complete bounded discrete-log interval, kangaroo walk/collision semantics, interval endpoints, reconstruction and deterministic completion. Both published intervals and confinement composition need their full work/exhaustion accounting, not only a successful trace.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p25-p36.json"
+          ]
+        },
+        {
+          "challenge": 59,
+          "status": "pending",
+          "requiredCheck": "Reuse both original-input Schoof and SEA cardinality routes. Verify auxiliary-prime production and primality admissions, CRT/Hasse uniqueness, exceptional fibers, Elkies and Atkin branches, eta modularity, exact fallback, signed input heights and supported cost domains.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p28-p30a.json"
+          ]
+        },
+        {
+          "challenge": 60,
+          "status": "pending",
+          "requiredCheck": "Check the complete reduced Montgomery ladder, curve and twist order, exceptional points, x-only sign ambiguity, correlated signs, CRT residues and the remaining bounded logarithm. Require all admissible sign branches and finite fallback costs, rather than assuming the correct sign.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p25-p36.json"
+          ]
+        },
+        {
+          "challenge": 61,
+          "status": "pending",
+          "requiredCheck": "Audit both ECDSA and RSA key-selection variants, changed generator/public-key equations, local logs, exact periods, generalized CRT and primality certificates. Separate literal successful certificates from a general bounded search/recovery theorem and its total failure allocation.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p25-p36.json"
+          ]
+        },
+        {
+          "challenge": 62,
+          "status": "pending",
+          "requiredCheck": "Match the exact hidden-number lattice, sentinels, source LLL invariants, finite reduction and bit-work theorem to the actual readout domain. Do not infer extraction from short-vector existence or the disproved fixed-target direction gap. Any required wider extraction or input bridge needs an explicit new bounded mathematical repair.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p25-p36.json"
+          ]
+        },
+        {
+          "challenge": 63,
+          "status": "pending",
+          "requiredCheck": "Check the full field/byte convention and GHASH equations, square-free/distinct/equal-degree factorization, multiplicities, inseparability, zero and multiple roots, complete reconstruction and deterministic candidate selection. Include splitter exhaustion or the exact complete fallback budget.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p37-p41.json"
+          ]
+        },
+        {
+          "challenge": 64,
+          "status": "pending",
+          "requiredCheck": "Reuse the computed editable matrix and finite controller: candidate preservation, actual rank progress, canonical terminal readout, zero-versus-nonzero final probe and the full 16646018-query cap. Preserve observation meanings; a recovered fixture is not a whole adaptive-controller proof.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p37-p41.json"
+          ]
+        },
+        {
+          "challenge": 65,
+          "status": "pending",
+          "requiredCheck": "Check the actual length encoding and affine delta, all-word matrix/solver composition, forced cancellation, retained accepted edit and rejected/no-success behavior. Compose the entire affine attempt with the Challenge 64 fallback and charge both work and every applicable failure event.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p37-p41.json"
+          ]
+        },
+        {
+          "challenge": 66,
+          "status": "pending",
+          "requiredCheck": "Keep the official artificial operation-fault oracle and historical carry-fault extension distinct. Check raw/group observation arithmetic, complete signed candidates, zero/leading ambiguity, finite source-prefix coverage, wrong-or-none law and work; do not infer adaptive density from a single primitive pair count.",
+          "inputAnchors": [
+            "docs/RESEARCH_PAPERS.md",
+            "docs/benchmarks/paper-scope-p40-p41.json"
+          ]
+        }
+      ]
     },
     {
       "task": "R10.4e.3",
@@ -138,8 +492,8 @@
         "R10.4e.2"
       ],
       "focusedHours": [
-        0.25,
-        0.25
+        0.5,
+        1
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -995,7 +1349,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: inspect challenges strictly in order 1-66 and create exactly one domain-qualified mathematical disposition per challenge, linking its actual manual/reference routes, accepted exact names and paper IDs. Then enumerate every applicable whole failure event and prove its complete <=2^-128 allocation or empty deterministic bad event under visible premises. Do not replace a general manual theorem with a fixture or infer a physical population law from sampled data.",
+  "currentInternalTaskContract": "R10.4e.2/D1: S1-R1 E1/E4/E6 is accepted in the 167-name receipt. Resume at Challenge 7, retain the accepted general results for 1-6, and complete the exact 66-row manual/reference/domain/whole-failure ledger in challenge order. Use the ten registered interval passes and twelve explicit advanced mathematical checks; no pass is accepted merely by planning or supporting source compilation.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1042,7 +1396,7 @@
     {
       "id": "D1",
       "status": "pending",
-      "action": "Inspect challenges 1 through 66 in order and create exactly 66 distinct rows with manual/reference route, admitted domain, actual algorithmic result, paper IDs and exact source/name evidence. Locate a checked general theorem before treating a fixture or library route as proof."
+      "action": "R10.4e.2/D1: S1-R1 E1/E4/E6 is accepted in the 167-name receipt. Resume at Challenge 7, retain the accepted general results for 1-6, and complete the exact 66-row manual/reference/domain/whole-failure ledger in challenge order. Use the ten registered interval passes and twelve explicit advanced mathematical checks; no pass is accepted merely by planning or supporting source compilation."
     },
     {
       "id": "D2",
@@ -2804,7 +3158,7 @@
     "basedOnReceipt": "docs/benchmarks/paper-scope-all-43.json",
     "basedOnReceiptSha256": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
     "currentTask": "R10.4e.2/D1",
-    "objective": "Finish seven outer acceptance rounds containing 20 pending units and 60 primary actions. R10.4d and the exact all-43 paper union are accepted. Next inspect exactly 66 challenge-domain and whole-failure rows in numerical order, reconcile errata, finish complexity/A6e.2, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.",
+    "objective": "Finish the remaining pure-mathematical scope and complexity compositions in the first two acceptance rounds, then register, freshly compile and publish the same mathematical state in five verification/release rounds. S1-R1 is accepted; review all 66 exact domains/events in order and repair only specific evidenced omissions before acceptance. No required mathematics may disappear into a delegated host handoff.",
     "mathematicalAcceptanceRounds": [
       "R10.4e",
       "R10.5"
@@ -3137,5 +3491,6 @@
       }
     ]
   },
-  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md"
+  "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
+  "estimateBasis": "5-10 focused hours covers the remaining 66-domain/whole-event audit, errata and complexity composition, registration and publication work assuming existing proof reuse. Source-build waits remain unpriced until deduplication. This is not a finish commitment or an allowance for arbitrary undiscovered new mathematics."
 }

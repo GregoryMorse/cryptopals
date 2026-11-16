@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorSearch.lean:138:73: error: Type mismatch
+  Option.noConfusion
+has type
+  ?m.31 = ?m.33 → ?m.32 ≍ ?m.34 → Option.noConfusionType ?m.30 ?m.32 ?m.34
+but is expected to have type
+  some output ≠ none
+D:\Source\Repos\cryptopals\lean\RepeatingXorSearch.lean:167:11: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.120 = ?m.120
+but is expected to have type
+  True
+in the application
+  And.intro rfl

@@ -1,0 +1,84 @@
+{
+  "module": "Set1Entry",
+  "exitCode": 1,
+  "compilerSeconds": 1.162,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "ffefc7c5c1fae4ec85839ceae4eb38946afbc7f1910007b89067a7a5c08388cf",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Set1Entry.lean": "ffefc7c5c1fae4ec85839ceae4eb38946afbc7f1910007b89067a7a5c08388cf",
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/FixedXorHexInverse.lean": "80148067f6215d211eb8505dacb9b3b9d956897b1e3ae54f570e4e9c6b32aadc",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Solution1_4.lean": "e9c158011359feec87bc994598905052e375197a4b996ad37e9051c71183c68b",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_5.lean": "288c0d3d40003d94648059042903215a8ef03a10f6871d13c5d391e4572a0937"
+  },
+  "importGraph": {
+    "Set1Entry": [
+      "Base64Inverse",
+      "FixedXorHexInverse",
+      "Solution1_4",
+      "Solution1_5"
+    ],
+    "Base64Inverse": [
+      "Solution1_1"
+    ],
+    "Solution1_1": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "FixedXorHexInverse": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Solution1_4": [
+      "Solution1_3"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ],
+    "Solution1_5": [
+      "Solution1_3"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_1.olean": "97c0d29f1674f0c3c3cbe0cef2179b70bd391795e93338f7b3fa8c3a6cb981aa",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Base64Inverse.olean": "dbf7f534dd4d544b1ea21174011c73799f1153d431d9d1469b2d0386e836c87d",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/FixedXorHexInverse.olean": "76aad4cff7e53a7fb3c304f53a933f4779d404fdac35ab2647b5438a354d86eb",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_4.olean": "6f6b9dd0d96e4d2539e1502fa25d51450d589703ba9a8b46174d33c2f9350f2a",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_5.olean": "8e9cc08f5c7500df72ba467cf0618a2c50525973246474c8413e31bea5c2508f"
+  },
+  "setupSha256": "8b3042725843273cf415c74ae3264755ceda26743c23fb0c4acce47fff5e3faa",
+  "diagnosticLines": 21,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Set1Entry.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\Set1Entry.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\Set1Entry.olean"
+  ]
+}

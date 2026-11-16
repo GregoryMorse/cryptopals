@@ -199,6 +199,13 @@ def render() -> str:
                         lines.extend(['', '**Repair validation:** ' + packet['validation'], '',
                             '**Planned repair evidence:** ' + ', '.join(f'`{path}`' for path in packet['plannedEvidence']) + '.'])
                     coverage = packet.get('representativeCoverageRepair')
+                    packages = packet.get('mathematicalPackages', [])
+                    if packages and packet['status'] != 'checked':
+                        lines.extend(['', '**Bounded mathematical packages, included in this repair reserve:**', '',
+                            '| Package | Exact exit | Focused hours |', '| --- | --- | ---: |'])
+                        for package in packages:
+                            lo, hi = package['hours']
+                            lines.append(f'| {package["id"]} | {package["action"]} | {lo}–{hi} |')
                     if coverage and packet['status'] != 'checked':
                         lines.extend(['', f'**{coverage["id"]}: bounded coverage correction**', '',
                             coverage['statement'], '',
@@ -220,6 +227,21 @@ def render() -> str:
                                 '**Execution:** ' + package['action'], '',
                                 '**Validation:** ' + package['validation'], '',
                                 '**Evidence:** ' + ', '.join(f'`{path}`' for path in package['evidence']) + '.', ''])
+            reviews = row.get('orderedChallengeReview', [])
+            if reviews:
+                lines.extend(['', '**Ordered challenge review: subdivisions of D1, not extra acceptance rounds.**', '',
+                    'Inspect one challenge at a time. These are pending disposition checks even',
+                    'where their supporting mathematical components already pass. Preserve the',
+                    'first unresolved challenge; a new required theorem receives a bounded repair',
+                    'before proceeding. Reuse exact accepted evidence instead of restarting theory.', '',
+                    '| Pass | Challenges in order | Required exit | State |', '| --- | --- | --- | --- |'])
+                for review in reviews:
+                    ids = review['challenges']
+                    lines.append(f'| {review["id"]} | {ids[0]}–{ids[-1]} | {review["requiredExit"]} | {review["status"]} |')
+                lines.extend(['', '**Mandatory checks for the advanced challenges:**', '',
+                    '| Challenge | Specific mathematical acceptance check |', '| --- | --- |'])
+                for item in row['advancedMathematicalChecks']:
+                    lines.append(f'| {item["challenge"]} | {item["requiredCheck"]} |')
             lines.extend(['', '**Execute in order:**', ''])
             lines.extend(f'{step["step"]}. {step["action"]}' for step in row['executionSteps'])
             lines.extend(['', '**Validation:** ' + row['validation'], '',

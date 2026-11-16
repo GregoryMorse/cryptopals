@@ -1,0 +1,43 @@
+{
+  "module": "Base64Inverse",
+  "exitCode": 0,
+  "compilerSeconds": 5.307,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Base64Inverse.lean": "edf6416920894931a6c7f2458bb23f3f2bfda03f47476fb740e9bd99c9abfdfc",
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+  },
+  "importGraph": {
+    "Base64Inverse": [
+      "Solution1_1"
+    ],
+    "Solution1_1": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_1.olean": "97c0d29f1674f0c3c3cbe0cef2179b70bd391795e93338f7b3fa8c3a6cb981aa"
+  },
+  "setupSha256": "9f52879b9fe1e4fb2192be306a5c021012822abd54088cb87bbe3513f09f7635",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Base64Inverse.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\Base64Inverse.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\Base64Inverse.olean"
+  ]
+}

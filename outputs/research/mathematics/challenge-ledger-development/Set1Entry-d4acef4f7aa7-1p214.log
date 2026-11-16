@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:52:2: error: Type mismatch: After simplification, term
+  recover_optimal data key
+ has type
+  ↑(englishScore (singleByteXor data key)) / 1 ≤ ↑(englishScore (singleByteXor data (recover data))) / 1
+but is expected to have type
+  englishScore (singleByteXor data key) ≤ englishScore (singleByteXor data (recover data))
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:61:7: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:60:39: error: unsolved goals
+data : List Byte
+index : Nat
+key : Byte
+empty : ¬data = []
+⊢ 0 < data.length
+D:\Source\Repos\cryptopals\lean\Set1Entry.lean:60:2: error: unsolved goals
+case neg
+data : List Byte
+index : Nat
+key : Byte
+empty : ¬data = []
+positive : 0 < data.length
+⊢ normalizedScore (lineCandidate data index key) ≤ normalizedScore (lineCandidate data index (recover data))

@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:83:55: error: Function expected at
+  List.nodup_range
+but this term has type
+  (List.range ?m.31).Nodup
+
+Note: Expected a function because this term is being applied to the argument
+  _
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:83:32: error: Function expected at
+  different
+but this term has type
+  ?m.11 a b
+
+Note: Expected a function because this term is being applied to the argument
+  (by omega)
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:79:111: error: unsolved goals
+settings : Settings
+data : List Byte
+⊢ List.Pairwise (fun x1 x2 => x1 ≠ x2) (List.map (fun index => index + 2) (List.range (settings.maximumSize - 1)))
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:196:4: error: Type mismatch: After simplification, term
+  eligible_sizes_nodup settings data
+ has type
+  (eligibleSizes settings data).Nodup
+but is expected to have type
+  (List.map (fun x => x) (eligibleSizes settings data)).Nodup
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:199:65: error: Invalid argument name `n` for function `List.Pairwise.take`
+
+Hint: Perhaps you meant one of the following parameter names:
+  • `α`: n̵α̲
+  • `R`: n̵R̲
+  • `l`: n̵l̲
+  • `i`: n̵i̲
+  • `h`: n̵h̲

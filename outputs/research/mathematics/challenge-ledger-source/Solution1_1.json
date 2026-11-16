@@ -1,0 +1,38 @@
+{
+  "module": "Solution1_1",
+  "exitCode": 0,
+  "compilerSeconds": 3.835,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/Solution1_1.lean": "592a00fe7f2361ff221b626bd6d5f89fa64cca524cad6c320338d734bde7c54b",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02"
+  },
+  "importGraph": {
+    "Solution1_1": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437"
+  },
+  "setupSha256": "8bfab614f046a88d98c9ad0c571a6a3b30c46e65d50e6be31f5c71498f826e61",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\Solution1_1.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\Solution1_1.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\challenge-ledger-source\\artifacts\\Solution1_1.olean"
+  ]
+}

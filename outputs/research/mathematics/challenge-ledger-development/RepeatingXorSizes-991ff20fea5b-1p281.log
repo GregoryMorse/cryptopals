@@ -1,0 +1,15 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:81:8: error(lean.unknownIdentifier): Unknown constant `List.Nodup.filter`
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:82:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:195:4: error: Type mismatch: After simplification, term
+  eligible_sizes_nodup settings data
+ has type
+  (eligibleSizes settings data).Nodup
+but is expected to have type
+  (List.map (fun x => x) (eligibleSizes settings data)).Nodup
+D:\Source\Repos\cryptopals\lean\RepeatingXorSizes.lean:198:45: error: Function expected at
+  List.Pairwise.take ranked
+but this term has type
+  List.Pairwise (fun x1 x2 => x1 ≠ x2) (List.take ?m.36 (List.map SizeScore.size (rank (statistics settings data))))
+
+Note: Expected a function because this term is being applied to the argument
+  settings.retainedSizes

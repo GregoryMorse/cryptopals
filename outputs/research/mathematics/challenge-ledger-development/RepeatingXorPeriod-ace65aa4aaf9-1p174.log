@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:91:71: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:91:82: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑other
+ b := ↑key.length
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:96:39: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:104:14: error(lean.unknownIdentifier): Unknown constant `List.getD_take`
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:104:2: error: Type mismatch: After simplification, term
+  Eq.symm matching
+ has type
+  key.getD (position % period) 0 = key.getD (position % key.length) 0
+but is expected to have type
+  (List.take period key).getD (position % period) 0 = key.getD (position % key.length) 0
+D:\Source\Repos\cryptopals\lean\RepeatingXorPeriod.lean:129:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
