@@ -6,8 +6,8 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round.",
-  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; R47-C1, 47-48 and F07 remain open.",
+  "countingRule": "The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round. Of the 69 detailed obligations, F07-T1 and F07-T2 are checked by the full C1 receipt; 67 remain pending. R47-C2 and R47-C3 remain at the ordered frontier.",
+  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open.",
   "rules": [
     "Execute rounds in order and carry each through its full accepted artifact and commit. Continue automatically into its successor; do not turn individual lemmas, waits or short chat turns into round exits.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -18,8 +18,8 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "For early grouped rounds inspect challenges one at a time and stop on the first required omission. Grouping amortizes reuse and acceptance work; it does not permit skipping a row or accepting later rows over an open earlier gap."
   ],
-  "estimate": "Working budget: 20.5-57.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 now carries a 3-8-hour source-controller/completion working reserve, replacing its 1-3-hour reuse allowance. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved.",
-  "criticalPath": "F07 first discharges R47-C source-controller and actual whole-exhaustion mathematics for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.",
+  "estimate": "Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved.",
+  "criticalPath": "F07 now discharges R47-C2 actual convergence/whole-exhaustion mathematics and C3 original-input composition for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -129,7 +129,8 @@
     "docs/benchmarks/challenge-set6-parity-entry-math-proofs.json": "f8383fbe1db66d07e1239cec4528474bfc701163c266a0117ee80748d8f6c5b6",
     "docs/benchmarks/padding-domain-boundary-math-proofs.json": "bc1fef0c9b4ab3a97c67dd422e54e1f54bbb87666278046a102788ff25d26c4d",
     "docs/benchmarks/padding-band-progress-math-proofs.json": "8fea6f01fd2c68238446e13b8bbff2fb3dd10abb14c473a3b280cfad4cc19907",
-    "docs/benchmarks/padding-search-primitives-math-proofs.json": "1635648ff8d2094f15f96bb37d327dbc6a4d8d22b99f3cfbcf34d862718ce873"
+    "docs/benchmarks/padding-search-primitives-math-proofs.json": "1635648ff8d2094f15f96bb37d327dbc6a4d8d22b99f3cfbcf34d862718ce873",
+    "docs/benchmarks/padding-controller47-entry-math-proofs.json": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a"
   },
   "rounds": [
     {
@@ -485,7 +486,7 @@
       "exit": "Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.",
       "actions": [
         "Preserve the accepted complete challenge 46 client and exact query count. Reuse the padding range/refinement/merge and source-trace primitives; inspect their exact actual byte-width and initial-blinding admissions.",
-        "Execute R47-C1: construct the public-input Boolean-callback controller for every initial, multiple-interval and single-interval quotient/band branch, including empty bands, rejected calls and every finite exhaustion path; derive emitted source execution and exact returned results.",
+        "R47-C1 is checked: reuse its complete public-input source controller, generated SourceExecution, exact pending/initial query accounting, safe geometry and no-result/exhaustion equivalence. Do not repeat its proof or claim C2/C3 completion.",
         "Execute R47-C2: prove actual convergence and the whole wrong-or-none/rejection/exhaustion bound on the selected configuration, using the real dependence law and a justified total cap. The native 2000000-query cap, a successful trace and heuristic averages are not presumed sufficient.",
         "Execute R47-C3: compose original RSA input, initial/final blinding and byte framing; accept 47 then 48 only after the complete failure gate passes, then accept and commit the unchanged 41-46 rows joined with 47-48."
       ],
@@ -501,7 +502,9 @@
         "docs/benchmarks/padding-band-progress-math-proofs.json",
         "docs/PADDING47_BAND_PROGRESS.md",
         "docs/benchmarks/padding-search-primitives-math-proofs.json",
-        "docs/PADDING47_SEARCH_PRIMITIVES.md"
+        "docs/PADDING47_SEARCH_PRIMITIVES.md",
+        "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+        "docs/PADDING47_SOURCE_CONTROLLER_WORK.md"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -512,8 +515,8 @@
       ],
       "completion": "Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.",
       "planningFocusedHours": [
-        3,
-        8
+        2.25,
+        6
       ],
       "reviewRisk": "A completed fixture trace is not a source controller or a general exhaustion bound. The verified reflection counterexample rules out uniqueness on the coarse 3B<=n domain; retain actual byte widths and never assume IID consecutive multipliers.",
       "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
@@ -533,17 +536,42 @@
       "executionPacket": {
         "workKind": "mathematical repair",
         "domain": "Actual positive byte-width RSA padding parameters, canonical residues and the honest Boolean prefix callback; retain all initial-blinding and interval-domain guards.",
-        "firstAction": "Compose PaddingSourceScan and PaddingSourceSeek into the single-interval search, all branch selection and the outer source controller; preserve partial work at every cutoff.",
+        "firstAction": "Execute R47-C2: state the exact actual byte-width/key/message domain and selected query configuration; derive the real convergence/full-exhaustion bound for the checked complete controller, without an IID law for consecutive multipliers or an assumed sufficient cap.",
         "obligations": [
           {
             "id": "F07-T1",
-            "status": "pending",
-            "statement": "From public n, B, ciphertext observations and remaining budget, the computed initial/linear/multiple-interval/single-interval controller emits SourceExecution with exact rejected, accepted and terminal-pending query counts. No secret message or successful trace is a runtime input."
+            "status": "checked",
+            "statement": "From public n, B, ciphertext observations and remaining budget, the computed initial/linear/multiple-interval/single-interval controller emits SourceExecution with exact rejected, accepted and terminal-pending query counts. No secret message or successful trace is a runtime input.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+                "receiptSha256": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
+                "acceptanceField": "completeR47C1",
+                "theoremNames": [
+                  "Cryptopals.PaddingSourceController.run_spec",
+                  "Cryptopals.PaddingSourceController.entry_accounting",
+                  "Cryptopals.PaddingSourceController.entry_execution",
+                  "Cryptopals.PaddingSourceController.entry_recovers",
+                  "Cryptopals.PaddingSourceController.entry_wrong_or_none_iff",
+                  "Cryptopals.PaddingSourceController.entry_absent_exhausts"
+                ]
+              }
+            ]
           },
           {
             "id": "F07-T2",
-            "status": "pending",
-            "statement": "For every admitted interval, consecutive empty-window processing terminates without an extra oracle query. Compose the checked 3B-window milestone and bounded scan through the entire recursive controller, not just one window."
+            "status": "checked",
+            "statement": "For every admitted interval, consecutive empty-window processing terminates without an extra oracle query. Compose the checked 3B-window milestone and bounded scan through the entire recursive controller, not just one window.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+                "receiptSha256": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
+                "acceptanceField": "completeR47C1",
+                "theoremNames": [
+                  "Cryptopals.PaddingSourceController.entry_geometry"
+                ]
+              }
+            ]
           },
           {
             "id": "F07-T3",
@@ -583,6 +611,13 @@
           "acceptanceField": "completePaddingSearchPrimitives",
           "completeParent": false,
           "checkedExactNames": 17
+        },
+        {
+          "receipt": "docs/benchmarks/padding-controller47-entry-math-proofs.json",
+          "receiptSha256": "d932fc31be38f075fe65d5eb6a500ae9cb2eddf11de2f4292dc2bda08135038a",
+          "acceptanceField": "completeR47C1",
+          "completeParent": false,
+          "checkedExactNames": 57
         }
       ]
     },
@@ -2300,7 +2335,9 @@
       ],
       "inputEvidence": [
         "docs/benchmarks/paper-scope-all-43.json",
-        "docs/PURE_MATH_EXECUTION.md"
+        "docs/PURE_MATH_EXECUTION.md",
+        "docs/PADDING47_EVIDENCE_REPLAY.md",
+        "scripts/check_pinned_math_evidence.py"
       ],
       "outputs": [
         "docs/benchmarks/mathematics-release-preflight.json",
@@ -2340,7 +2377,7 @@
           {
             "id": "F25-T1",
             "status": "pending",
-            "statement": "Receipt pins, Git blobs, actual LF/CRLF checkout bytes and every project import agree on a reproducible source tree while the six protected hashes remain unchanged."
+            "statement": "Receipt pins, Git blobs, actual LF/CRLF checkout bytes and every project import agree on a reproducible source tree while the six protected hashes remain unchanged. Verify historical receipt-owned archive entries rather than regenerating their metadata from unrelated later failure files; preserve every failed check."
           },
           {
             "id": "F25-T2",
@@ -2619,10 +2656,10 @@
     }
   ],
   "provisionalFocusedHours": [
-    20.5,
-    57.5
+    19.75,
+    55.5
   ],
-  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; complete source-controller composition is still pending.",
+  "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB.",
   "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
   "executionBatches": [
     {

@@ -284,6 +284,19 @@ def check_execution_contracts(ids, pending, allowances):
             assert len(packet['statement'])>=160 and len(packet['validation'])>=160
             assert [step['step'] for step in packet['executionSteps']]==[1,2,3]
             assert [part['id'] for part in packet['mathematicalPackages']]==['R47-C1','R47-C2','R47-C3']
+            pending_parts = []
+            for part in packet['mathematicalPackages']:
+                if part['status'] == 'checked':
+                    assert not pending_parts and part['hours'] == [0, 0]
+                    component_path = ROOT / part['receipt']
+                    assert sha256(component_path.read_bytes()).hexdigest() == part['receiptSha256']
+                    component = json.loads(component_path.read_text(encoding='utf8'))
+                    assert component['passed'] and component[part['acceptanceField']]
+                    assert not component['completeChallenge47'] and not component['completeChallenge48']
+                    assert not component['completeF07'] and not component['completeGoal']
+                else:
+                    assert part['status'] == 'pending'
+                    pending_parts.append(part['id'])
             for i in range(2):
                 assert sum(Decimal(str(part['hours'][i])) for part in packet['mathematicalPackages'])==Decimal(str(packet['focusedHours'][i]))
             assert repair['focusedHours']==(packet['focusedHours'] if packet['status']=='pending' else [0,0])

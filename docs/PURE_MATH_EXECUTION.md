@@ -57,14 +57,14 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4e | 2 | 17.0–48.0 |
+| R10.4e | 2 | 16.25–46.0 |
 | R10.5 | 3 | 1.0–3.0 |
 | R11.1 | 3 | 0.5–1.0 |
 | R11.2 | 3 | 0.5–1.5 |
 | R11.3 | 3 | 0.5–1.5 |
 | R11.4 | 3 | 0.5–1.5 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **20** | **20.5–57.5 plus build waits** |
+| **Total** | **20** | **19.75–55.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -167,9 +167,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-all-43.json`.
 
-**Allowance including named repair:** 16.5–46.5 focused hours.
+**Allowance including named repair:** 15.75–44.5 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`, `docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`, `docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
@@ -233,16 +233,17 @@ Exact domains, proof route and exit evidence: [docs/CHALLENGE_SET5_GROUP_WORK.md
 
 Checked G33: [docs/benchmarks/challenge-finish-f03.json](benchmarks/challenge-finish-f03.json).
 
-**Remaining repair R47-controller-completion (pending):** 2–5 hours are included above; checked rounds are retired.
+**Remaining repair R47-controller-completion (pending):** 1.25–3 hours are included above; checked rounds are retired.
 Exact domains, proof route and exit evidence: [docs/PADDING47_COMPLETION_WORK.md](PADDING47_COMPLETION_WORK.md).
 
 | Internal packet | State | Required statement | Initial hours |
 | --- | --- | --- | ---: |
-| R47-C | pending | Complete the public-input padding source controller and derive its whole return/exhaustion theorem for the actual selected byte-width configuration. The existing generic trace theorem takes successful completion as a premise, and the checked reflection counterexample proves that its coarse domain alone cannot imply singleton termination. | 2–5 |
+| R47-C | pending | Complete the public-input padding source controller and derive its whole return/exhaustion theorem for the actual selected byte-width configuration. The existing generic trace theorem takes successful completion as a premise, and the checked reflection counterexample proves that its coarse domain alone cannot imply singleton termination. | 1.25–3 |
 
 **R47-C: concrete remaining repair steps**
 
-1. **pending:** Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness.
+1. **checked:** Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness.
+   Evidence: [docs/benchmarks/padding-controller47-entry-math-proofs.json](benchmarks/padding-controller47-entry-math-proofs.json).
 2. **pending:** Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint.
 3. **pending:** Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result.
 
@@ -254,7 +255,7 @@ Exact domains, proof route and exit evidence: [docs/PADDING47_COMPLETION_WORK.md
 
 | Package | Exact exit | Focused hours |
 | --- | --- | ---: |
-| R47-C1 | Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness. | 0.75–2 |
+| R47-C1 | Construct the complete public-input callback source controller, with every band/quotient branch, rejected response, empty window and query/computation cutoff; derive SourceExecution and full returned-result soundness. | 0–0 |
 | R47-C2 | Prove actual convergence and the complete <=2^-128 wrong-or-none/rejection/exhaustion allocation for the selected byte-width and sampling configuration. A fixture, heuristic mean, coarse-domain uniqueness claim or invented IID law cannot close this checkpoint. | 1–2.5 |
 | R47-C3 | Compose RSA input, all initial/final blinding and bytes with the full controller theorem; accept 47 then 48, verify the complete 41-48 join and commit the entire F07 result. | 0.25–0.5 |
 
@@ -569,7 +570,7 @@ before proceeding. Reuse exact accepted evidence instead of restarting theory.
 
 **Allowance conditional on reuse:** 0.2–0.6 focused hours.
 
-**Existing inputs:** `.gitattributes`, `scripts/build_lean_serial.py`.
+**Existing inputs:** `.gitattributes`, `scripts/build_lean_serial.py`, `docs/PADDING47_EVIDENCE_REPLAY.md`, `scripts/check_pinned_math_evidence.py`.
 
 **Precise finish target:** Verify actual receipt, source, configuration, Git-blob and checkout bytes before compiling. Resolve LF/CRLF transport without overwriting unrelated work, regenerate only affected pins, and prove the six protected draft hashes are unchanged.
 

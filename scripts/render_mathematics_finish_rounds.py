@@ -43,7 +43,7 @@ def render():
             lines.extend(['', '**Work type:** ' + packet['workKind'] + '.', '',
                           '**Input domain:** ' + packet['domain'], '',
                           '**First concrete action:** ' + packet['firstAction'], '',
-                          '**Pending theorem/check obligations:**', ''])
+                          '**Numbered theorem/check obligations:**', ''])
             lines.extend(f'- **{item["id"]} ({item["status"]}):** {item["statement"]}'
                          for item in packet['obligations'])
             if packet['reuseResultBundleIds']:

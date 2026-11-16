@@ -1,6 +1,31 @@
 # Mathematics-first work queue
 
-## Current first-46 acceptance and precise padding completion repair - 2026-11-16
+## Current: complete C1 source controller; next convergence - 2026-11-16
+
+[R47-C1 is checked](PADDING47_SOURCE_CONTROLLER_WORK.md): the public-input
+callback controller constructs its own execution and interval updates, counts
+every rejected/accepted/unfinished and initial query, and returns only the
+correct value under the honest-oracle contract. Admitted reachable states
+cannot hit the geometry safeguards; every conforming no-result run exhausts
+its whole query budget. The fresh audit checks 57 names and 40 new declarations
+under both 2048 MiB caps, largest final Job peak 929.621 MiB. Proofs, failed
+checks and exact source snapshots are committed in `8cefd11b`.
+
+First **46 mathematical rows remain accepted; 20 remain; next R47-C2**.
+C2 must prove actual convergence/full exhaustion on the selected byte-width
+and budget; C3 then composes RSA/blinding/bytes. Neither challenge 47 nor 48
+is accepted by C1. The combined published baseline remains 8691.
+
+The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md) retains 22 substantive
+rounds and 69 explicit obligations: two checked, 67 pending. The C1 extra
+0.75-2-hour allowance is retired; remaining conditional working budgets are
+19.75-55.5 focused hours plus builds, including F07 2.25-6. Unknown residual
+convergence mathematics is unestimated until its proved route is established.
+No native protocol source changed or ran; all six protected hashes match.
+
+Earlier notices below are historical.
+
+## Historical first-46 acceptance and precise padding completion repair - 2026-11-16
 
 [Complete challenge 46 mathematics](CHALLENGE_SET6_PARITY_MATHEMATICS.md) is
 accepted: public-input parity loop, derived ceiling and re-encryption,

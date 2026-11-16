@@ -7,8 +7,7 @@ Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66
 retains its own complete-result round.
 
 Every pending round now has a detailed execution packet in the
-[finish schedule](MATHEMATICS_FINISH_ROUNDS.md): **69 numbered pending
-theorem/release obligations** across 22 rounds, with input domains, first
+[finish schedule](MATHEMATICS_FINISH_ROUNDS.md): **69 numbered theorem/release obligations: two checked and 67 pending** across 22 rounds, with input domains, first
 actions, accepted paper bundles, exact reuse anchors and false-closure checks.
 These are acceptance rounds, not a promise of one chat turn per round.
 
@@ -26,8 +25,8 @@ The [R47-C repair](PADDING47_COMPLETION_WORK.md) now specifies the exact
 controller, convergence/full-exhaustion and original-input/byte obligations.
 A completed fixture trace does not close that general mathematical gap.
 
-Working budgets sum to **20.5-57.5 focused hours plus builds**, including
-F07's revised 3-8-hour working reserve. These are low-confidence conditional
+Working budgets sum to **19.75-55.5 focused hours plus builds**, including
+F07's remaining 2.25-6-hour reserve after the checked C1 allowance is retired. These are low-confidence conditional
 allowances, not a completion deadline. Any residual convergence theorem is
 explicitly unestimated until its route is established and reforecast.
 All internal caps remain 2048 MiB; largest final parity Job peak 3147.105 MiB
@@ -40,13 +39,21 @@ a nonempty band. This bounds empty-window progress, not oracle acceptance.
 The [scan/empty-window checkpoint](PADDING47_SEARCH_PRIMITIVES.md) adds
 17 verified declarations in three source/query checks, with largest Job peak
 893.695 MiB. It proves exact rejected-prefix/query accounting and finite
-empty-window seeking. R47-C1 must now compose these primitives with the full
-public-input source controller; R47-C2 convergence/exhaustion and R47-C3
-RSA/blinding/byte composition follow in that order. All three remain pending.
+empty-window seeking. The [complete C1 controller](PADDING47_SOURCE_CONTROLLER_WORK.md)
+is now checked: 40 new declarations in a 57-name audit, peak 929.621 MiB.
+It derives its own execution, counts all pending/initial calls, has no artificial
+geometry failure on admitted reachable states and proves conforming no-result
+uses the entire query budget. R47-C2 convergence/full exhaustion and R47-C3
+RSA/blinding/bytes remain pending. Challenges 47-48 and F07 remain open.
+
+[Historical evidence replay](PADDING47_EVIDENCE_REPLAY.md) validates the
+receipt-owned archive entries. The old scan/seek metadata-regeneration command
+sees later C1 files and fails its final archive-list comparison; all original
+pinned evidence remains unchanged and passes the pinned-evidence checker.
 
 | Order | Acceptance gate | Remaining exit | Conditional focused hours |
 | --- | --- | --- | ---: |
-| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 17.0-48.0 |
+| 1 | R10.4e | Complete all 66 domain/failure rows and errata | 16.25-46.0 |
 | 2 | R10.5 | Supported Schoof/SEA complexity, A6e.2 and build forecast | 1.0-3.0 |
 | 3 | R11.1 | Complete source/name inventory and serial registration | 0.5-1.0 |
 | 4 | R11.2 | Checkout/hash transport, premise audit and frozen preflight | 0.5-1.5 |
@@ -56,7 +63,7 @@ RSA/blinding/byte composition follow in that order. All three remain pending.
 
 ## First concrete actions
 
-1. Execute F07/R47-C1 for the complete padding source controller, then convergence/full-exhaustion and original-input composition in 47-48, then continue through 66. Reuse the first-46 rows and
+1. Execute F07/R47-C2 for actual convergence and full exhaustion of the checked complete controller, then R47-C3 original-input composition in 47-48, then continue through 66. Reuse the first-46 rows and
    exact paper receipts; stop on the first required mathematical omission. Record the actual manual/reference
    route, admitted domain, algorithmic claim, exact accepted names and paper IDs.
    Use the accepted 43-paper ledger; do not substitute a fixture or library check

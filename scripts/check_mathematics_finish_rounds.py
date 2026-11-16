@@ -70,8 +70,20 @@ def check():
             assert len(obligations) >= 3
             assert [item['id'] for item in obligations] == [row['id'] + '-T' + str(i) for i in range(1, len(obligations) + 1)]
             for item in obligations:
-                assert item['status'] == 'pending' and len(item['statement']) >= 100
-                pending_obligations.append(item['id'])
+                assert len(item['statement']) >= 100
+                if item['status'] == 'pending':
+                    assert not item.get('acceptedEvidence')
+                    pending_obligations.append(item['id'])
+                else:
+                    assert item['status'] == 'checked' and item['acceptedEvidence']
+                    for evidence in item['acceptedEvidence']:
+                        path = ROOT / evidence['receipt']
+                        assert evidence['receipt'] not in protected
+                        assert sha256(path.read_bytes()).hexdigest() == evidence['receiptSha256']
+                        component = json.loads(path.read_text(encoding='utf8'))
+                        assert component['passed'] and component[evidence['acceptanceField']]
+                        assert not component['completeGoal']
+                        assert evidence['theoremNames'] and set(evidence['theoremNames']) <= set(component['theoremNames'])
             assert set(packet['reusePaperIds']) <= set(papers['paperIds'])
             selected = [b for b in papers['resultBundles'] if b['paperId'] in packet['reusePaperIds']]
             assert packet['reuseResultBundleIds'] == [b['id'] for b in selected]
@@ -84,7 +96,12 @@ def check():
             component = json.loads(path.read_text(encoding='utf8'))
             assert component['passed'] and component[partial['acceptanceField']]
             assert component['checkedExactNames'] == partial['checkedExactNames']
-            assert not component['completeR47C1'] and not component['completeChallenge47']
+            if partial['acceptanceField'] == 'completePaddingSearchPrimitives':
+                assert not component['completeR47C1']
+            else:
+                assert partial['acceptanceField'] == 'completeR47C1' and component['completeR47C1']
+                assert not component['completeR47C2'] and not component['completeR47C3']
+            assert not component['completeChallenge47']
             assert not component['completeChallenge48'] and not component['completeF07']
             assert not component['completeGoal']
         if row.get('acceptedSubrangeIds'):

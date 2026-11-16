@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "4274071c04166d4814f97c11979af45f2d99061763e66ab0542e39b9842b0d83",
+  "planSha256": "7891d3a7ca9aaf7fe26fb9f007b3e63550a2a69597232b9bf6f17a41d79c1ba2",
   "completedRounds": [
     "R0",
     "R1",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C1: compose the checked callback scan and empty-window seek into the single-interval search and complete public-input source controller, derive execution and all query/cutoff costs; then discharge R47-C2 convergence/whole exhaustion and R47-C3 RSA/blinding/bytes before accepting 47-48.",
+  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2: derive the actual convergence/full-query-exhaustion bound for the checked public callback controller on the selected byte-width/key/message domain. Justify the finite cap and real dependence law; then compose R47-C3 RSA/blinding/bytes before accepting 47-48.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -493,8 +493,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    20.5,
-    57.5
+    19.75,
+    55.5
   ],
   "forecastScope": "7.25-14.5 focused hours, low confidence: 4.25-8.5 reuse-based work plus 3-6 for open P41-R3, including original 2-4 and new coverage repair 1-2. Compiler waits separate.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2 remains the first open parent. The complete remaining pure-math schedule now has 22 substantive rounds and 69 explicit pending theorem/release obligations, with exact domains, reuse anchors and false-closure checks. The 17-name search dependency is accepted; R47-C1 and 47-48 remain pending, first 46 unchanged.",
+  "planRevision": "R10.4e.2 remains the first open parent. R47-C1 is now checked (40 new declarations, 57-name audit), retiring its extra 0.75-2-hour allowance. F07-T1/T2 are checked; 67 of 69 obligations remain pending inside the same 22 substantive rounds. R47-C2 then C3 remain open, first 46 ordered rows unchanged; current allowance 19.75-55.5 plus builds.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "f7bffab9b0a622aa0bd9706a491e7585b99ceac24686bdef6f2e38f7cce355b4",
+  "executionContractsSha256": "5e44b8060dbb71214dd2e35b3b4f644dcb6c892a4d14f70cb06a433602c4d9c0",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -37804,7 +37804,7 @@
     "completeChallenge47": false,
     "completeChallenge48": false
   },
-  "finishSchedulePendingObligations": 69,
+  "finishSchedulePendingObligations": 67,
   "currentPaddingController47Component": {
     "receipt": "docs/benchmarks/padding-controller47-entry-math-proofs.json",
     "completeR47C1": true,
@@ -37815,5 +37815,12 @@
     "sourceUnion": 295,
     "completeChallenge47": false,
     "completeChallenge48": false
+  },
+  "currentPaddingHistoricalReplay": {
+    "document": "docs/PADDING47_EVIDENCE_REPLAY.md",
+    "pinnedEvidencePasses": true,
+    "oldScanSeekRegenerationCommandPasses": false,
+    "onlyDifference": "Additional development archive entries from later C1 checks",
+    "originalPinnedDevelopmentFilesChanged": 0
   }
 }

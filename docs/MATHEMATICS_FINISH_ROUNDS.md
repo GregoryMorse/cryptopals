@@ -4,9 +4,9 @@ Updated 2026-11-16. **22 execution rounds remain; next F07.**
 
 This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.
 
-The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round.
+The 22 pending execution rounds subdivide seven acceptance gates and twenty parent work units. F00-F06 and ordered rows 1-46 are checked; F07 has its complete 46 subcomponent accepted and 47-48 still open. Twenty challenge rows remain. Every challenge 55-66 retains its own full-result round; R47-C is one internal repair with three checkpoints, not another parent acceptance round. Of the 69 detailed obligations, F07-T1 and F07-T2 are checked by the full C1 receipt; 67 remain pending. R47-C2 and R47-C3 remain at the ordered frontier.
 
-Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; R47-C1, 47-48 and F07 remain open.
+Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open.
 
 ## Execution and completion rules
 
@@ -21,11 +21,11 @@ Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/
 
 ## Estimate and critical path
 
-Working budget: 20.5-57.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 now carries a 3-8-hour source-controller/completion working reserve, replacing its 1-3-hour reuse allowance. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved.
+Working budget: 19.75-55.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 has 2.25-6 focused hours remaining after retiring the checked C1 extra reserve of 0.75-2 hours; the original 3-8-hour working allowance is retained historically. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. Treat the 22 rounds as an acceptance schedule, not a guaranteed number of chat turns or an unconditional time forecast. High-risk route discovery remains F07-T3, F17-T3/T4 and the conditional-law composition in F21; unused reuse allowance is not evidence that these gaps are solved.
 
-F07 first discharges R47-C source-controller and actual whole-exhaustion mathematics for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.
+F07 now discharges R47-C2 actual convergence/whole-exhaustion mathematics and C3 original-input composition for 47-48, preserving accepted 46; F08-F09 finish 49-54. F10-F21 give 55-66 dedicated acceptance, F22 reconciles errata, F23 closes supported complexity and F24-F28 freshly verify and release. No required completion theorem is replaced by a fixture or hidden premise.
 
-**Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; complete source-controller composition is still pending.
+**Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB.
 
 ## Sustained execution batches
 
@@ -62,7 +62,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | checked | accepted |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | checked | accepted |
 | [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | checked | accepted |
-| [F07](#f07) | Complete parity and padding interval mathematics; accept 41-48 (46-48) | R10.4e.2 | pending | 3–8 |
+| [F07](#f07) | Complete parity and padding interval mathematics; accept 41-48 (46-48) | R10.4e.2 | pending | 2.25–6 |
 | [F08](#f08) | Complete MAC algebra and compression-length recovery mathematics (49-51) | R10.4e.2 | pending | 1–2 |
 | [F09](#f09) | Complete multicollision, expandable-message and diamond composition; accept 49-54 (52-54) | R10.4e.2 | pending | 1–3 |
 | [F10](#f10) | Wang/Naito: complete modifier, collision and finite work | R10.4e.2 | pending | 1–3 |
@@ -298,12 +298,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.
 
-**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`, `docs/benchmarks/challenge-prefix-46-46.json`, `docs/benchmarks/challenge-set6-parity-entry-math-proofs.json`, `docs/benchmarks/padding-domain-boundary-math-proofs.json`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/benchmarks/padding-band-progress-math-proofs.json`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`.
+**Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`, `docs/benchmarks/challenge-prefix-46-46.json`, `docs/benchmarks/challenge-set6-parity-entry-math-proofs.json`, `docs/benchmarks/padding-domain-boundary-math-proofs.json`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/benchmarks/padding-band-progress-math-proofs.json`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`.
 
 **Numbered checkpoints:**
 
 1. **F07.1:** Preserve the accepted complete challenge 46 client and exact query count. Reuse the padding range/refinement/merge and source-trace primitives; inspect their exact actual byte-width and initial-blinding admissions.
-2. **F07.2:** Execute R47-C1: construct the public-input Boolean-callback controller for every initial, multiple-interval and single-interval quotient/band branch, including empty bands, rejected calls and every finite exhaustion path; derive emitted source execution and exact returned results.
+2. **F07.2:** R47-C1 is checked: reuse its complete public-input source controller, generated SourceExecution, exact pending/initial query accounting, safe geometry and no-result/exhaustion equivalence. Do not repeat its proof or claim C2/C3 completion.
 3. **F07.3:** Execute R47-C2: prove actual convergence and the whole wrong-or-none/rejection/exhaustion bound on the selected configuration, using the real dependence law and a justified total cap. The native 2000000-query cap, a successful trace and heuristic averages are not presumed sufficient.
 4. **F07.4:** Execute R47-C3: compose original RSA input, initial/final blinding and byte framing; accept 47 then 48 only after the complete failure gate passes, then accept and commit the unchanged 41-46 rows joined with 47-48.
 
@@ -311,12 +311,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Input domain:** Actual positive byte-width RSA padding parameters, canonical residues and the honest Boolean prefix callback; retain all initial-blinding and interval-domain guards.
 
-**First concrete action:** Compose PaddingSourceScan and PaddingSourceSeek into the single-interval search, all branch selection and the outer source controller; preserve partial work at every cutoff.
+**First concrete action:** Execute R47-C2: state the exact actual byte-width/key/message domain and selected query configuration; derive the real convergence/full-exhaustion bound for the checked complete controller, without an IID law for consecutive multipliers or an assumed sufficient cap.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
-- **F07-T1 (pending):** From public n, B, ciphertext observations and remaining budget, the computed initial/linear/multiple-interval/single-interval controller emits SourceExecution with exact rejected, accepted and terminal-pending query counts. No secret message or successful trace is a runtime input.
-- **F07-T2 (pending):** For every admitted interval, consecutive empty-window processing terminates without an extra oracle query. Compose the checked 3B-window milestone and bounded scan through the entire recursive controller, not just one window.
+- **F07-T1 (checked):** From public n, B, ciphertext observations and remaining budget, the computed initial/linear/multiple-interval/single-interval controller emits SourceExecution with exact rejected, accepted and terminal-pending query counts. No secret message or successful trace is a runtime input.
+- **F07-T2 (checked):** For every admitted interval, consecutive empty-window processing terminates without an extra oracle query. Compose the checked 3B-window milestone and bounded scan through the entire recursive controller, not just one window.
 - **F07-T3 (pending):** On the actual byte-width/configuration, derive a justified finite recovery cap and bound the entire wrong-or-none event by 2^-128 under the actual dependence law. Source soundness alone does not bound exhaustion; the two-million-query setting is a claim to prove, not a premise.
 - **F07-T4 (pending):** Compose RSA blinding/unblinding and fixed-width bytes with the full result; accept ordered rows 47 and 48 and the complete 41-48 join only after the whole failure gate.
 
@@ -333,8 +333,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Checked partial dependencies; parent remains pending:**
 
 - `docs/benchmarks/padding-search-primitives-math-proofs.json` (17 exact names; `completePaddingSearchPrimitives`).
+- `docs/benchmarks/padding-controller47-entry-math-proofs.json` (57 exact names; `completeR47C1`).
 
-**Working budget:** 3–8 focused hours, conditional on accepted theory reuse. Build waiting is separate.
+**Working budget:** 2.25–6 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
 **Principal review risk:** A completed fixture trace is not a source controller or a general exhaustion bound. The verified reflection counterexample rules out uniqueness on the coarse 3B<=n domain; retain actual byte widths and never assume IID consecutive multipliers.
 
@@ -373,7 +374,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Read the accepted MAC and compression endpoints and instantiate their exact framing/signal premises, processing rows 49, 50, 51 in order.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F08-T1 (pending):** For every admitted 49-50 input, construct the complete altered message and its accepted MAC, including IV/length/padding boundaries and the final full-message verification equation.
 - **F08-T2 (pending):** For every 51 input satisfying the stated signal domain, the complete finite candidate/beam loop preserves the true suffix, handles ties and returns the promised complete readout.
@@ -429,7 +430,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Match the three accepted paper subsets to the exact complete constructors and terminal outputs for 52, 53 and 54.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F09-T1 (pending):** Construct the full distinct multicollision messages and equal final digests, including every cascade stage and the exact strengthening boundary.
 - **F09-T2 (pending):** Derive the actual expandable-message target length and bridge readout, then the complete diamond path and announced-digest equality from the computed constructors.
@@ -486,7 +487,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Reuse P19/P20 exact source endpoints; join modifier, selection, byte encoding, digest equality and full work into the challenge-55 entry theorem.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F10-T1 (pending):** Connect the corrected 124-condition path and every implemented Wang/Naito repair branch to the actual complete modifier output, keeping reachability separate from a guarded path implication.
 - **F10-T2 (pending):** Derive two complete distinct byte messages, the specified modular differential and equality of their ordinary padded MD4 digests from the computed result.
@@ -542,7 +543,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Reuse the accepted conditional host/result and total-tail endpoints; audit every terminal event and compose their existing exact numerical budgets.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F11-T1 (pending):** Identify which observable selector/calibration route actually runs, and carry its histogram, score, rejection and first-return behavior to the final whole-cookie result.
 - **F11-T2 (pending):** Separate true-candidate rejection from wrong-candidate survival and include calibration rejection, no release, finite exhaustion and fallback failure wherever applicable.
@@ -600,7 +601,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Use only accepted group/order/CRT sources and their exact domains; hash-check the six protected files without reading or importing them.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F12-T1 (pending):** The computed element-order admission and prime-power projection produce the exact subgroup/order data used by each finite residue search.
 - **F12-T2 (pending):** The complete observation-derived residue sets retain the actual scalar, and generalized CRT computes all compatible canonical residues until the public range justifies uniqueness.
@@ -656,7 +657,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose accepted cached-walk, first-insert BSGS and generalized-CRT endpoints into the full 58 entry result.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F13-T1 (pending):** The computed tame/wild walks preserve their distance equations; collision subtraction, range guards and verification produce only valid candidates.
 - **F13-T2 (pending):** The entire fast walk plus complete shifted BSGS fallback returns the unique admitted exponent without a supplied collision or favorable jump schedule.
@@ -712,7 +713,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Read both accepted original-generated-entry endpoints and their exact signature premises; fill only the remaining challenge-entry/cardinality composition.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F14-T1 (pending):** Classical Schoof computes every torsion residue, terminates its exceptional factor/sign retries, constructs a sufficient coprime auxiliary prefix and returns the actual affine-plus-infinity cardinality via centered CRT/Hasse uniqueness.
 - **F14-T2 (pending):** SEA generates its actual eta/modular observations, handles Elkies and Atkin fibers with all trace signs and multiplicities, and reaches the same actual cardinality through its computed first-return and exact fallback schedules.
@@ -771,7 +772,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Join accepted ladder, twist, correlated-sign/parity and bounded-completion endpoints for challenge 60.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F15-T1 (pending):** The reduced ladder and coordinate change compute the specified group multiple for every admitted scalar and retained exceptional case; curve and twist orders compose correctly.
 - **F15-T2 (pending):** The computed root fibers, sign correlations, parity discriminator and signed CRT retain every admissible branch, including coincident zero roots and ambiguous base signs.
@@ -827,7 +828,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose both P32 variants separately, then unite the full challenge-61 entry and failure/work statement.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F16-T1 (pending):** Construct the changed ECDSA generator/public point and prove copied-signature verification, nonidentity, required changed-point inequalities and exact-order admissions.
 - **F16-T2 (pending):** Construct the RSA local logarithms/periods and generalized CRT exponent, proving the copied-signature verification and private roundtrip with all inverse and primality certificates.
@@ -883,7 +884,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Trace the accepted P34 readout and P35 probability boundary back to their exact hypotheses before attempting any broader recovery claim.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F17-T1 (pending):** Compute the actual embedded integer basis from the observations and prove the signed target witness belongs to its lattice, including sentinel scaling and canonical scalar conventions.
 - **F17-T2 (pending):** Apply the complete actual LLL reducer with lattice preservation, reducedness, initialization and finite bit-work, then derive what the actual full-row/sentinel readout returns rather than merely proving a short vector exists.
@@ -942,7 +943,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Reuse the complete P40/P40a factorizer and P38 chosen one-block uniqueness/composition; close the full 63 entry.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F18-T1 (pending):** Construct the exact observation polynomial and prove the true authentication word is a root using the complete GHASH/length and reused-mask equations.
 - **F18-T2 (pending):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
@@ -1000,7 +1001,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose P39-01 through P39-08 and the actual optimized/finite controller reports into the full challenge-64 entry result.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F19-T1 (pending):** Every computed matrix row, packed elimination/provenance operation and free-column kernel basis has the exact original binary-linear field meaning; no rank/RREF certificate is supplied.
 - **F19-T2 (pending):** Every accepted informative edit preserves the true authentication word and strictly reduces the computed remaining dimension; rejected edits, Gray traversal and zero/nonzero terminal probes have their original meanings.
@@ -1056,7 +1057,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose accepted P39-09 through P39-11 with the full F19 controller theorem and exact length-byte identities.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F20-T1 (pending):** The computed all-word length delta and affine matrix have the intended GHASH effect, and the source affine solver returns exactly all solutions or correctly rejects inconsistency.
 - **F20-T2 (pending):** The actual square-system edit, byte/block decoders and retained accepted probe give forced cancellation and the final verified tag for the complete supported word domain.
@@ -1112,7 +1113,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose the accepted P41 source, signed-prefix, full-budget and hazard-tree endpoints into two clearly scoped challenge-66 results.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F21-T1 (pending):** The official artificial oracle and finite observation classifier have exact operation/prefix semantics; partial scans and offline completion cover every scalar boundary and full public verification.
 - **F21-T2 (pending):** For the historical extension, reached raw field/point operations and visible signed scalar words preserve the proved source meaning, including invalid/infinite outputs, both signs, zero runs and leading ambiguity.
@@ -1167,7 +1168,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Join F07-F21 challenge receipts with the all-43 scope receipt and reconcile RESEARCH_PAPERS.md and both errata indexes.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F22-T1 (pending):** Every required paper/challenge clause maps to exact accepted source declarations, supported domain, cost/failure law and documented disposition; unrelated paper sections are explicitly outside scope.
 - **F22-T2 (pending):** Every claimed erratum has the pinned edition/location, exact printed issue, checked correction or counterexample and affected implementation/proof endpoints. Distinguish a real error from a missing assumption, heuristic or unproved extension.
@@ -1222,7 +1223,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Compose the accepted original complexity entry endpoints with the final domain/paper manifests, then close R10 and register the final build forecast.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F23-T1 (pending):** Both original-input point counters have complete finite/asymptotic bounds derived from their actual source work endpoints, including rejected/discarded branches, auxiliary generation, eta/kernel routes and exact fallback.
 - **F23-T2 (pending):** The accepted curve/paper map and all R10 predecessors establish the full supported A6e.2 statement without substituting a sharper literature exponent or concealing a prime-growth/cost assumption.
@@ -1290,7 +1291,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Collect and deduplicate accepted receipt roots before parsing the complete import closure and writing the serial build registration.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F24-T1 (pending):** The candidate release inventory is the deduplicated exact name/source union of accepted receipts, with complete provenance and no additive double counting.
 - **F24-T2 (pending):** A complete ordinary/public import graph yields a serial topological source schedule; every expected name and definition-only source is reachable and no protected draft is a transitive dependency.
@@ -1327,7 +1328,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Verify actual receipt, source, configuration, Git-blob and checkout bytes before compiling. Resolve LF/CRLF transport without overwriting unrelated work, regenerate only affected pins, and prove the six protected draft hashes are unchanged. Audit the precise registered closure for placeholders, custom axioms, missing/duplicate names and concealed parent premises. Record each conditional distribution, admission, rank, separation and arithmetic-model assumption alongside the exact endpoint that consumes it. Freeze the complete preflight manifest and serial schedule only after every name, hash, import and premise check passes. Record the per-closure Lean and OS memory caps and retained justification; later source/configuration edits invalidate exactly their affected dependents.
 
-**Reuse:** `docs/benchmarks/paper-scope-all-43.json`, `docs/PURE_MATH_EXECUTION.md`.
+**Reuse:** `docs/benchmarks/paper-scope-all-43.json`, `docs/PURE_MATH_EXECUTION.md`, `docs/PADDING47_EVIDENCE_REPLAY.md`, `scripts/check_pinned_math_evidence.py`.
 
 **Numbered checkpoints:**
 
@@ -1348,9 +1349,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Resolve byte transport and premise discrepancies before paying for the fresh complete build.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
-- **F25-T1 (pending):** Receipt pins, Git blobs, actual LF/CRLF checkout bytes and every project import agree on a reproducible source tree while the six protected hashes remain unchanged.
+- **F25-T1 (pending):** Receipt pins, Git blobs, actual LF/CRLF checkout bytes and every project import agree on a reproducible source tree while the six protected hashes remain unchanged. Verify historical receipt-owned archive entries rather than regenerating their metadata from unrelated later failure files; preserve every failed check.
 - **F25-T2 (pending):** Every registered source is free of sorry/admit/custom axioms/native_decide; every endpoint lists its actual population, rank, separation, primality, admission and cost premises.
 - **F25-T3 (pending):** A frozen preflight records expected names/axioms, source graph, serial schedule and justified per-closure OS/internal caps; any subsequent edit invalidates its affected dependent closure.
 
@@ -1405,7 +1406,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Execute the frozen serial build; resume its existing compiler across waits and rebuild only actual changed dependents after evidenced repairs.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F26-T1 (pending):** Every source in the scheduled mathematical closure freshly compiles, including definition-only modules, with before/after hashes, terminal status and retained diagnostics/resource measurements.
 - **F26-T2 (pending):** Every literal expected declaration appears exactly once in the completed audit with only the allowed standard axioms; missing names, stale imports or unobserved processes fail the gate.
@@ -1462,7 +1463,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Join the freshly built mathematical manifest with exact-hash isolated arithmetic receipts and verify source-only release completeness.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F27-T1 (pending):** The release contains the same names, definitions, assumptions, toolchain and evidence pins as the fresh source receipt, all 43 paper scopes and all 66 challenge rows.
 - **F27-T2 (pending):** Unchanged isolated Python/C# arithmetic evidence is reused only by complete source/checker hash identity; changed pure arithmetic receives targeted isolated manual/reference checks without a protocol runner.
@@ -1519,7 +1520,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **First concrete action:** Reconcile current ledgers to the final release and inspect every row for hidden mathematical omissions before the final mathematical handoff.
 
-**Pending theorem/check obligations:**
+**Numbered theorem/check obligations:**
 
 - **F28-T1 (pending):** All current ledgers agree on exact release identity, checked names, 66 mathematical dispositions, supported domains, conditional laws and required research/bonus coverage.
 - **F28-T2 (pending):** Every separate delegated parent identifies its exact missing interpretation/event, reusable theorem, route and evidence; no remaining required pure mathematics is relabelled as native work.

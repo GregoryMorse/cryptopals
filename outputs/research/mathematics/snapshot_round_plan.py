@@ -33,6 +33,7 @@ PIN_PATHS = [
     'docs/PURE_MATH_EXECUTION.md', 'scripts/render_pure_math_execution_plan.py',
     'docs/MATHEMATICS_FINISH_ROUNDS.md', 'docs/benchmarks/mathematics-finish-rounds.json',
     'scripts/render_mathematics_finish_rounds.py', 'scripts/check_mathematics_finish_rounds.py',
+    'scripts/check_pinned_math_evidence.py', 'docs/PADDING47_EVIDENCE_REPLAY.md',
     'docs/CHALLENGE_SET4_ENTRY_WORK.md', 'docs/CHALLENGE_SET4_D25_ACCEPTANCE.md',
     'docs/benchmarks/challenge-set4-d25-entry-math-proofs.json',
     'docs/MATHEMATICAL_GAPS.md', 'docs/REMAINING_GAPS.md',
