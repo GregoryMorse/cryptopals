@@ -1,6 +1,28 @@
 # Remaining work, in challenge order
 
-## Current P41-R3 acceptance and remaining schedule - 2026-11-16
+## Current complete R10.4d exit - 2026-11-16
+
+[The six-paper scope is accepted](FIELD_FAULT_SCOPE_ACCEPTANCE.md):
+**P37-P41/P40a, 47 bundles, 2877 distinct mapped names and an 818-source
+closure**. The P41 result map closes F1-F5 with fifteen bundles and 1691
+exact names, including every registered signed observation/recovery,
+finite source/work and conditional whole-failure proof. No required
+arithmetic is relabelled as native interpretation; physical adaptive laws
+and concrete protocol/runtime realization remain explicit boundaries.
+
+**Next: R10.4e.1/U1**, the exact 43-paper union, then exactly 66 whole-failure/
+domain rows and errata, complexity/A6e.2, and the five R11 verification/release
+rounds. The [complete plan](PURE_MATH_EXECUTION.md) has **7 acceptance
+rounds / 21 pending units / 63 ordered actions**. The remaining allowance
+is **3.75-7.5 focused hours plus build waits**, low confidence and conditional
+on reuse. Every unit has dependencies, exact exit, ordered actions,
+validation/rejection criteria, evidence and a commit boundary.
+
+No native/protocol runner was executed and no physical population theorem
+is inferred. This is exact-source receipt reuse, not R11's fresh combined
+publication; the combined baseline stays 8691. Earlier notices are historical.
+
+## Historical P41-R3 acceptance and schedule - 2026-11-16
 
 [The complete R3 component](P256_SIGNED_PRODUCER_WORK.md) accepts **193 exact
 names**, including **142 new producer/work results** and the 51 previously

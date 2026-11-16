@@ -1,6 +1,28 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current P41-R3 acceptance and remaining schedule - 2026-11-16
+## Current complete R10.4d exit - 2026-11-16
+
+[The six-paper scope is accepted](FIELD_FAULT_SCOPE_ACCEPTANCE.md):
+**P37-P41/P40a, 47 bundles, 2877 distinct mapped names and an 818-source
+closure**. The P41 result map closes F1-F5 with fifteen bundles and 1691
+exact names, including every registered signed observation/recovery,
+finite source/work and conditional whole-failure proof. No required
+arithmetic is relabelled as native interpretation; physical adaptive laws
+and concrete protocol/runtime realization remain explicit boundaries.
+
+**Next: R10.4e.1/U1**, the exact 43-paper union, then exactly 66 whole-failure/
+domain rows and errata, complexity/A6e.2, and the five R11 verification/release
+rounds. The [complete plan](PURE_MATH_EXECUTION.md) has **7 acceptance
+rounds / 21 pending units / 63 ordered actions**. The remaining allowance
+is **3.75-7.5 focused hours plus build waits**, low confidence and conditional
+on reuse. Every unit has dependencies, exact exit, ordered actions,
+validation/rejection criteria, evidence and a commit boundary.
+
+No native/protocol runner was executed and no physical population theorem
+is inferred. This is exact-source receipt reuse, not R11's fresh combined
+publication; the combined baseline stays 8691. Earlier notices are historical.
+
+## Historical P41-R3 acceptance and schedule - 2026-11-16
 
 [The complete R3 component](P256_SIGNED_PRODUCER_WORK.md) accepts **193 exact
 names**, including **142 new producer/work results** and the 51 previously
@@ -4518,6 +4540,42 @@ finite-field factor-degree theorems, not adopted as a paper hypothesis.
 Sean Devlin and Filippo Valsorda, *The PARIS256 Attack, or Squeezing a
 Key Through a Carry Bit*, Black Hat USA 2018 white paper.
 [Primary full paper](https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf).
+
+**Mathematical scope accepted in R10.4d.2:** the
+[result-level map](P41_RESULT_SCOPE.md) has **15 bundles, 1,691 exact
+names and a 662-source closure**. Exact existing source/name/standard-axiom
+receipts cover the limb/flag chain, manual Montgomery and point/scalar
+programs, actual full/x observations, all canonical signed prefixes, finite
+controller, complete weighted work and whole conditional failure budget.
+P41-C1, R1, R2, R3 and the coverage correction C1-C3 are checked.
+
+The artificial binary route includes total actual partial/empty-prefix
+completion on its configured 32-bit domain. The historical signed route
+begins with no learned prefix, uses manual full-public verification and
+cannot return a wrong canonical scalar under arbitrary observations. Its
+whole wrong-or-none bound is at most `2^-128` under the explicitly displayed
+adaptive availability/separation and false-exclusion laws. Those physical
+population laws remain hypotheses; the source paper's practical averages
+and the uniform primitive-pair rate do not establish them.
+
+The exact independent uniform canonical-pair probability is
+`D/p-D*(D-1)/(2*p*p)`, with `D=2^256-p`. Its finite boundary correction is
+a named-model precision clarification, consistent with the approximate
+published scale. No new paper erratum is confirmed. The repaired `+16`
+and completed-word producer defects were repository draft bugs, not paper
+errors. Runtime/ABI/protocol interpretation remains a precise separate
+handoff; no required arithmetic or signed-controller theorem is delegated.
+
+The [complete P40/P40a/P41 receipt](benchmarks/paper-scope-p40-p41.json)
+pins every declaration block, source/import dependency and domain. It
+reuses checked components and does not change the 8,691 combined baseline.
+
+#### Historical implementation checkpoints
+
+The earlier entries below preserve their original progress boundaries.
+Their statements that historical observation or signed recovery remains
+open are superseded by the complete result map above. The fixed fixture,
+runtime trace and native adapters remain distinct evidence categories.
 
 The [seventeen-name exact operand count](P256_UNIFORM_PAIR_COUNT_WORK.md)
 now proves a precision clarification under independent uniform canonical

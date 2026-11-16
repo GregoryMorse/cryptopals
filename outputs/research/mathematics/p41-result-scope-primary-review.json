@@ -1,0 +1,28 @@
+{
+  "recordedAtUtc": "2026-11-16",
+  "pureMathematicsOnly": true,
+  "primaryUrl": "https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf",
+  "primaryPdfSha256FromPriorDownload": "8d841080bcc148c4b558aaea0465b1ae968054032a138b4f6bd624818dd74547",
+  "priorVisualReview": "outputs/research/mathematics/p41-primary-review.json",
+  "currentTextReviewOfAllNinePages": true,
+  "newVisualInspectionClaimed": false,
+  "locations": [
+    "PDF pages 2-4: faulty subtraction/correction/selector, trigger interval and approximate random-operand probability",
+    "PDF pages 5-6: binary exposition, known-log comparison and signed five-bit actual schedule",
+    "PDF pages 7-8: flags versus final postchecking, first-window ambiguity and leading/interior zero windows",
+    "PDF page 9: measured/estimated useful-point yield and cost"
+  ],
+  "resolution": [
+    "P41-C1 supplies the exact finite boundary correction in its independent uniform canonical primitive-pair model. The paper approximate scale remains consistent.",
+    "P41-R1/R2/R3 supply the required observation, signed controller, complete finite arithmetic/work and whole-event mathematics. Their explicit adaptive population premises are not proved by the paper yield estimates.",
+    "The finite-minimum +16 omission and completed-word leakage were defects in an unaccepted repository draft, repaired before acceptance. They are not paper errata.",
+    "Runtime call order, ABI and concrete protocol reply interpretation remain separate from the proved arithmetic. No missing field, signed-prefix or controller theorem is delegated."
+  ],
+  "confirmedNewPaperErrata": [],
+  "physicalPopulationLawIntroducedOrProved": false,
+  "newExhaustiveExperimentRun": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "temporaryFilesCreated": false,
+  "priorRemovedEvidenceRemainsRemoved": true
+}

@@ -1,6 +1,16 @@
-# P41 mathematics: remaining scope worksheet
+# P41 mathematics: completed scope worksheet
 
-**Current: R10.4d.2/P3.** P40/P40a are accepted in their 387-name map.
+**R10.4d.2 is accepted:** the [P41 result map](P41_RESULT_SCOPE.md) closes
+F1-F5 with 15 bundles, 1,691 exact names and a 662-source closure. The
+[complete six-paper union](FIELD_FAULT_SCOPE_ACCEPTANCE.md) also closes
+R10.4d.3 and R10.4d. Next is the exact 43-paper ledger, R10.4e.1.
+
+The original worksheet below is retained as the review/proof history.
+Every F1-F5 item and all three P41-R rounds now have accepted evidence.
+Physical adaptive population laws and native response/ABI interpretation
+remain explicit. No new required arithmetic is delegated.
+
+**Historical starting boundary:** P40/P40a were accepted in their 387-name map.
 The separate P41-C1 primitive-pair count has seventeen checked new
 declarations and its reserve is retired. P41 itself is pending. This
 worksheet covers the remaining pure mathematics; native fault/protocol

@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "scope": "pure-mathematics",
   "roundIds": [
-    "R10.4d",
     "R10.4e",
     "R10.5",
     "R11.1",
@@ -12,9 +11,9 @@
     "R11.5"
   ],
   "registeredWorkUnits": 34,
-  "checkedWorkUnits": 11,
-  "remainingWorkUnits": 23,
-  "nextTask": "R10.4d.2",
+  "checkedWorkUnits": 13,
+  "remainingWorkUnits": 21,
+  "nextTask": "R10.4e.1",
   "workUnits": [
     {
       "task": "R10.4b.1",
@@ -87,11 +86,15 @@
     },
     {
       "task": "R10.4d.2",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p40-p41.json",
+      "acceptanceField": "completeR104d2"
     },
     {
       "task": "R10.4d.3",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p37-p41.json",
+      "acceptanceField": "completeR104d3"
     },
     {
       "task": "R10.4e.1",

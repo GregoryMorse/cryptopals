@@ -7,9 +7,9 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**8 acceptance rounds / 23 pending units / 69 ordered actions.**
+**7 acceptance rounds / 21 pending units / 63 ordered actions.**
 **Included proof repairs: 0 internal rounds / 0 additional detailed actions.**
-**Start at R10.4d.2/P3.** Finish each unit before its successor.
+**Start at R10.4e.1/U1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -52,7 +52,6 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 2 | 0.50–1.00 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -60,7 +59,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **23** | **4.25–8.5 plus build waits** |
+| **Total** | **21** | **3.75–7.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,16 +71,15 @@ exact contrary evidence identifies a required omission.
 
 ## Completion campaign
 
-Finish eight outer acceptance rounds containing 23 pending units and 69 primary actions. P41-R1/R2/R3, all coverage corrections and complete producer/work/probability are checked. Next finish P41 result mapping and the six-paper join, then the complete 43-paper/66-challenge/errata union, complexity composition and five reproducible R11 rounds. Continue through accepted artifacts and commits; short turns are not round exits.
+Finish seven outer acceptance rounds containing 21 pending units and 63 primary actions. All four paper partitions and every registered P41 proof round are checked; R10.4d now accepts the six-paper 47-bundle union. Next reconcile exactly 43 paper scopes, 66 challenge whole-failure/domain rows and all errata, finish the complexity/A6e.2 composition, then complete the five reproducible R11 registration/build/release rounds. Continue through accepted artifacts and commits; short turns are not round exits.
 
-The first 3 rounds finish mathematical scope, recovery, probability and
+The first 2 rounds finish mathematical scope, recovery, probability and
 complexity acceptance. The five R11 rounds then register, freshly build and
 publish that same mathematical state. These remain the existing
-8 acceptance rounds; their 23 units are not additional rounds.
+7 acceptance rounds; their 21 units are not additional rounds.
 
 | Round | Ordered units | Concrete accepted exit |
 | --- | --- | --- |
-| R10.4d | R10.4d.2, R10.4d.3 | Accept all six field, GCM, linear-algebra, factorization, irreducibility and fault-arithmetic paper scopes with their complete exceptional-input and finite-completion mathematics. |
 | R10.4e | R10.4e.1, R10.4e.2, R10.4e.3 | Accept exactly 43 paper scopes and 66 challenge mathematical dispositions, with matching errata and whole-challenge failure allocations of at most 2^-128 on visible premises. |
 | R10.5 | R10.5.1, R10.5.2, R10.5.3 | Accept the complete A6e.2 complexity/paper composition on the supported classical and SEA domains, commit R10 and forecast the deduplicated final build from retained measurements. |
 | R11.1 | R11.1.1, R11.1.2, R11.1.3 | Commit a complete candidate inventory of every unpublished mathematical name, source and import, with a deduplicated serial build schedule and a measured-evidence-based forecast. |
@@ -100,9 +98,7 @@ covers verification and publication of the same mathematical sources.
 
 | Obligation | Ordered owner units | Required acceptance |
 | --- | --- | --- |
-| Complete factorization, multiplicities and irreducibility | R10.4d.2 | Map P40/P40a to actual square-free, distinct-degree and equal-degree loops, reconstruction and both directions of the Rabin criterion. Cover zero/constants, repeated factors and characteristic-two inseparability, all required prime divisors, finite splitter exhaustion and complete fallback or its whole failure bound. |
-| Required arithmetic trace and prefix completeness | R10.4d.2 | Complete P41-R1 observable arithmetic, P41-R2 the finite signed candidate controller with signs, initial ambiguity and zero windows, and P41-R3 whole wrong-or-no-answer probability/work. Preserve raw/group domains and actual laws. Reuse the checked 233-name binary/limb component, but do not substitute it for required historical recovery or delegate the missing mathematics. |
-| Every required paper subset and confirmed or suspected erratum | R10.4d.3, R10.4e.1, R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
+| Every required paper subset and confirmed or suspected erratum | R10.4e.1, R10.4e.3 | Join the last six scopes, then all 43 paper IDs in the exact 15+9+13+6 partition. Keep every required result/version/section, its actual theorem/domain and source/name receipt, required repairs and supported errata classification. A citation or paper title alone does not close a required result. |
 | All 66 mathematical routes and whole failure allocations | R10.4e.2 | Produce exactly 66 challenge rows with manual/reference routes and event, sampling/dependence law, constants, finite cap, union allocation and theorem status. Include wrong, no result, true rejection, calibration rejection, exhaustion and fallback whenever applicable. Require at most 2^-128 under explicit premises, or an empty deterministic bad event. |
 | Classical Schoof and SEA full complexity composition | R10.5.1, R10.5.2 | Reuse accepted original-entry Schoof/SEA constructions, arithmetic prices and R10.2/R10.3 complexity witnesses. Join required paper scopes and all raw-height, field-size, admission, auxiliary-prime and growth premises to close A6e.2. Do not restart closed curve theory or claim an unproved tighter literature exponent. |
 | Fresh combined proof verification and mathematical publication | R10.5.3, R11.1.1, R11.1.2, R11.1.3, R11.2.1, R11.2.2, R11.2.3, R11.3.1, R11.3.2, R11.3.3, R11.4.1, R11.4.2, R11.4.3, R11.5.1, R11.5.2, R11.5.3 | Deduplicate every accepted receipt, source and name; resolve checkout/hash transport and visible assumptions; freeze the actual dependency graph; freshly compile the entire mathematical closure and audit every literal name/standard axiom. Join isolated arithmetic evidence, reconcile all ledgers and publish exact delegated handoffs with no remaining required mathematics hidden in them. |
@@ -112,6 +108,8 @@ covers verification and publication of the same mathematical sources.
 - Full finite binary controller and canonical readout: accepted in R10.4d.1; [docs/benchmarks/paper-scope-p37-p39.json](benchmarks/paper-scope-p37-p39.json).
 - Field representation, GHASH and complete polynomial candidates: accepted in R10.4d.1; [docs/benchmarks/paper-scope-p37-p39.json](benchmarks/paper-scope-p37-p39.json).
 - Affine-length extension and final canonical reconstruction: accepted in R10.4d.1; [docs/benchmarks/paper-scope-p37-p39.json](benchmarks/paper-scope-p37-p39.json).
+- Complete factorization, multiplicities and irreducibility: accepted in R10.4d.2; [docs/benchmarks/paper-scope-p40-p41.json](benchmarks/paper-scope-p40-p41.json).
+- Required arithmetic trace and prefix completeness: accepted in R10.4d.2; [docs/benchmarks/paper-scope-p40-p41.json](benchmarks/paper-scope-p40-p41.json).
 
 **Accepted theory to reuse:**
 
@@ -140,117 +138,16 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 
 ## Current component and next action
 
-The current work unit is **R10.4d.2**. Its internal
+The current work unit is **R10.4e.1**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**P1 (checked):** Map P40 to the complete actual square-free, cached distinct-degree and equal-degree source loops, deterministic trace fallback, multiplicities, reconstruction and exceptional polynomial branches; reuse the exact 382-name M07 receipt.
+**U1 (pending):** Verify the four exact accepted scope partitions P1-P15, P16-P24, P25-P36/P30a and P37-P41/P40a, their result-bundle/source/name/axiom pins and each required subset boundary; collect precisely 43 distinct paper IDs without a fresh combined-source claim.
 
-**P2 (checked):** Map P40a to both directions of the actual cached Rabin criterion, complete manual prime-divisor coverage, remainder uniqueness and zero/constant rejection; retain every positive-degree/finite-field guard.
+**U2 (pending):** Construct the complete 43-paper result matrix retaining each original-versus-implementation theorem distinction, source domain, distribution hypothesis, cost units and confirmed/suspected erratum; reject every unresolved required mathematical result.
 
-**P3 (pending):** R10.4d.2/P3/P41-result-map: finish F1-F5 by mapping every required original/result endpoint and domain to the accepted legacy, uniform-pair, R1, R2 and complete R3 receipts. Preserve explicit adaptive population laws and native interpretation boundaries; then issue paper-scope-p40-p41.json and continue to the six-paper join. All historical-recovery proof rounds and coverage C1-C3 are checked; no proof reserve remains.
-
-Checked component: [docs/benchmarks/p256-uniform-pair-proofs.json](benchmarks/p256-uniform-pair-proofs.json).
-Its exact acceptance field and fingerprint are pinned in the contracts.
+**U3 (pending):** Verify and commit the exact all-43 receipt with deterministic/conditional status and source/hash provenance, then advance to the exactly 66 challenge-domain/whole-failure rows while leaving the R10.4e parent open.
 
 ## Ordered round instructions
-
-## Required primitive-operand counting repair
-
-**P41-C1 (checked):** Derive the exact joint count for independent uniform canonical primitive operands from the existing per-second-operand interval cardinalities, including the truncated boundary; prove its rational correction and rigorous probability bracket without enumerating the field or asserting a point-operation distribution or recovery hazard.
-
-Detailed packets: [docs/P256_UNIFORM_PAIR_COUNT_WORK.md](P256_UNIFORM_PAIR_COUNT_WORK.md).
-Remaining reserve: 0–0 focused hours, included above.
-
-### R10.4d — papers P37–P41 plus P40a
-
-**Whole-round finish target:** Accept all six field, GCM, linear-algebra, factorization, irreducibility and fault-arithmetic paper scopes with their complete exceptional-input and finite-completion mathematics.
-
-**Questions that must be resolved before acceptance:**
-
-- Do the actual packed rows, binary elimination, nullspaces, forced constraints and affine-length extension imply the claimed readout, with any rank-acquisition law and finite query budget explicitly preserved?
-- Do the manual factorization and Rabin source loops prove every required prime-divisor/factor/multiplicity case, including characteristic-two inseparability and deterministic fallback, while P41 arithmetic remains distinct from native oracle meaning?
-
-#### R10.4d.2
-
-**Dependency:** `docs/benchmarks/paper-scope-p37-p39.json`.
-
-**Allowance including named repair:** 0.25–0.75 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/POLYNOMIAL_FACTORIZATION_LOOPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/P41_PAPER_SCOPE_WORK.md`, `docs/P41_LEGACY_MATH_WORK.md`, `docs/P256_SIGNED_RELIABILITY_EVENTS_WORK.md`, `docs/P256_SIGNED_PRODUCER_WORK.md`, `docs/benchmarks/p41-recovery-budget-math-proofs.json`.
-
-**Precise finish target:** For P40/P40a prove the actual factorization and Rabin loops cover all required divisors, factors and multiplicities, including zero, constants and characteristic-two inseparability, with complete deterministic fallback or bounded exhaustion. For P41 inspect only the required arithmetic trace, negative-observation and prefix-completeness mathematics. Complete the three P41-R proof rounds for historical observation, signed candidate recovery and the complete conditional failure/work budget before accepting the paper map.
-
-**Required mathematical or publication obligations:**
-
-- Map P40/P40a square-free, distinct/equal-degree splitting, trace, multiplicity and reconstruction, including zero and inseparability.
-- Check both directions of Rabin irreducibility and the source loop over every required prime divisor and cached remainder.
-- Map P41 mathematical coefficient/limb/flag traces, negative observations and prefix-candidate completeness, keeping host/oracle meaning separate.
-- Complete the required historical observation, signed-candidate/prefix and whole-failure mathematics in P41-R1 through P41-R3, without relabelling missing mathematics as a native-only handoff.
-
-**Remaining repair P41-R (checked):** 0–0 hours are included above; checked rounds are retired.
-Exact domains, proof route and exit evidence: [docs/P41_PAPER_SCOPE_WORK.md](P41_PAPER_SCOPE_WORK.md).
-
-| Internal packet | State | Required statement | Initial hours |
-| --- | --- | --- | ---: |
-| P41-R1 | checked | For every canonical P-256 scalar and bounded raw point, define observable output comparison from the actual 52-window raw scalar function and prove its representation and signed-transition consequences, preserving computed geometric domains and separating local flags, field divergence and observable disagreement. | 2–6 |
-| P41-R2 | checked | For every canonical scalar, define and verify the actual finite signed-candidate controller, preserving the true candidate through negative observations, initial ambiguity, leading and interior zero windows, signed carries and public-point readout without assuming a successful prefix or supplied singleton. | 3–6 |
-| P41-R3 | checked | For the actual signed controller and every reachable adaptive history, prove the whole wrong-or-no-result event at most 2^-128 under explicit quantitative observation and separation laws, with integer budgets and complete query/arithmetic work rather than a binary-stage or primitive-pair surrogate. | 3–6 |
-
-Checked P41-R1: [docs/benchmarks/p41-observation-math-proofs.json](benchmarks/p41-observation-math-proofs.json).
-
-Checked P41-R2: [docs/benchmarks/p41-signed-recovery-math-proofs.json](benchmarks/p41-signed-recovery-math-proofs.json).
-
-Checked P41-R3: [docs/benchmarks/p41-recovery-budget-math-proofs.json](benchmarks/p41-recovery-budget-math-proofs.json).
-
-**Execute in order:**
-
-1. Trace square-free, distinct/equal-degree and trace splitting through multiplicity, zero, inseparability and final factor reconstruction.
-2. Check both Rabin irreducibility directions against the actual prime-divisor/remainder loops; retain rejection cases and bounded splitting completion.
-3. Complete P41-R1, P41-R2 and P41-R3, then map all required historical and binary mathematics into the exact P40/P40a/P41 receipt; preserve every actual population law and native observation interpretation explicitly.
-
-**Validation:** Primary-result and exact finite-loop proof audit; include deterministic fallback or full splitter-exhaustion probability.
-
-**Reject closure if:**
-
-- A probabilistic splitter has no bounded completion allocation.
-- An exceptional polynomial or necessary fault-arithmetic branch is excluded without a stated domain.
-- Historical signed recovery, initial/leading-zero ambiguity or the whole wrong-or-no-answer event is replaced by binary recoding, a successful prefix premise or an unsupported point-density claim.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p40-p41.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
-#### R10.4d.3
-
-**Dependency:** `R10.4d.2`.
-
-**Allowance conditional on reuse:** 0.25–0.25 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`.
-
-**Precise finish target:** Accept exactly six paper IDs, P37-P41 and P40a, only when each required field, factorization, rank and arithmetic result has checked source/name evidence and its exceptional cases are covered. List the separate native interpretation premises without moving a missing mathematical proof there.
-
-**Required mathematical or publication obligations:**
-
-- Join exactly P37-P41 plus P40a and every required result subrow.
-- Check all irreducibility/factorization, rank and fault-math exceptional cases and finite completion claims.
-- Publish and commit the six-ID manifest with an exact delegated interpretation handoff.
-
-**Execute in order:**
-
-1. Load the accepted field/linear-map and factorization/fault submanifests and verify required exceptional-case rows.
-2. Join exactly six IDs, P37-P41 plus P40a, retaining finite completion and every rank/irreducibility premise.
-3. Check all evidence pins, commit the six-paper acceptance and exact interpretation handoff, and advance to R10.4e.1.
-
-**Validation:** Mechanical six-ID coverage and checked submanifest/source/premise pins, then commit.
-
-**Reject closure if:**
-
-- A required finite-field or linear-algebra proof is moved into the host handoff.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p37-p41.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
 
 ### R10.4e — all-paper, errata and reliability reconciliation
 
@@ -263,7 +160,7 @@ Checked P41-R3: [docs/benchmarks/p41-recovery-budget-math-proofs.json](benchmark
 
 #### R10.4e.1
 
-**Dependency:** `R10.4d.3`.
+**Dependency:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-p37-p41.json`.
 
 **Allowance conditional on reuse:** 0.25–0.5 focused hours.
 

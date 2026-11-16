@@ -29,6 +29,7 @@ def check_execution_contracts(ids, pending, allowances):
     campaign_acceptance = {
         'docs/benchmarks/lll-parameter-full-proofs.json':'completeP36R1',
         'docs/benchmarks/paper-scope-p25-p36.json':'completeR104c',
+        'docs/benchmarks/paper-scope-p37-p41.json':'completeR104d',
     }
     assert campaign['basedOnReceipt'] in campaign_acceptance
     from hashlib import sha256
@@ -65,12 +66,20 @@ def check_execution_contracts(ids, pending, allowances):
     assert {row['id'] for row in coverage + completed_coverage} == set(coverage_ids)
     assert [row['id'] for row in coverage] == [item for item in coverage_ids if item not in {r['id'] for r in completed_coverage}]
     for row in completed_coverage:
-        assert row['units'] == ['R10.4d.1']
-        assert row['receipt'] == 'docs/benchmarks/paper-scope-p37-p39.json'
+        completed_owner = {
+            'computed-controller': ('R10.4d.1','paper-scope-p37-p39','completeR104d1'),
+            'field-ghash': ('R10.4d.1','paper-scope-p37-p39','completeR104d1'),
+            'affine-extension': ('R10.4d.1','paper-scope-p37-p39','completeR104d1'),
+            'factorization-rabin': ('R10.4d.2','paper-scope-p40-p41','completeR104d2'),
+            'fault-arithmetic': ('R10.4d.2','paper-scope-p40-p41','completeR104d2'),
+        }
+        unit,receipt_name,flag = completed_owner[row['id']]
+        assert row['units'] == [unit]
+        assert row['receipt'] == 'docs/benchmarks/'+receipt_name+'.json'
         evidence_path = ROOT / row['receipt']
         assert sha256(evidence_path.read_bytes()).hexdigest() == row['receiptSha256']
         accepted = json.loads(evidence_path.read_text(encoding='utf8'))
-        assert accepted['passed'] and accepted['completeR104d1'] and not accepted['completeGoal']
+        assert accepted['passed'] and accepted[flag] and not accepted['completeGoal']
         assert len(row['acceptance']) >= 160
         if row.get('scopeClarificationReceipt'):
             clarification = ROOT / row['scopeClarificationReceipt']
@@ -539,8 +548,8 @@ def check() -> dict:
     # not the complete paper inventory.
     paper_rounds = ['R10.4a', 'R10.4b', 'R10.4c', 'R10.4d']
     manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json', 'R10.4b': 'paper-scope-p16-p24.json',
-        'R10.4c':'paper-scope-p25-p36.json'}
-    acceptance_by_round = {'R10.4a': 'completeR104a', 'R10.4b': 'completeR104b','R10.4c':'completeR104c'}
+        'R10.4c':'paper-scope-p25-p36.json','R10.4d':'paper-scope-p37-p41.json'}
+    acceptance_by_round = {'R10.4a': 'completeR104a', 'R10.4b': 'completeR104b','R10.4c':'completeR104c','R10.4d':'completeR104d'}
     for round_id in paper_rounds:
         if round_id not in ids:
             assert round_id in manifest_by_round, ('Missing closed paper receipt', round_id)
@@ -582,7 +591,7 @@ def check() -> dict:
     # Keep the stable work cards while distinguishing checked work inside an
     # open round. A component checkpoint does not retire its parent round.
     closed_work_units = []
-    for closed_round, count in [('R10.4b',6),('R10.4c',4)]:
+    for closed_round, count in [('R10.4b',6),('R10.4c',4),('R10.4d',3)]:
         if closed_round not in ids:
             closed_card, = re.findall(r'^### '+re.escape(closed_round)+r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S)
             closed_units = re.findall(r'^\| ('+re.escape(closed_round)+r'\.[1-9][0-9]*) \| ([^|\n]+) \| ([^|\n]+) \|$', closed_card, re.M)
