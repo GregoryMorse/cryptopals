@@ -6,6 +6,12 @@ has **22 pending execution rounds** inside seven acceptance gates/twenty units.
 Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66
 retains its own complete-result round.
 
+Every pending round now has a detailed execution packet in the
+[finish schedule](MATHEMATICS_FINISH_ROUNDS.md): **69 numbered pending
+theorem/release obligations** across 22 rounds, with input domains, first
+actions, accepted paper bundles, exact reuse anchors and false-closure checks.
+These are acceptance rounds, not a promise of one chat turn per round.
+
 [Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
 fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
 readout, public re-encryption guard, exact bit-length query budget and optional
@@ -31,7 +37,12 @@ under the justified 4096 MiB envelope. The boundary query passes under a
 The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
 verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
 a nonempty band. This bounds empty-window progress, not oracle acceptance.
-R47-C1 must now compose it with the full public-input source controller.
+The [scan/empty-window checkpoint](PADDING47_SEARCH_PRIMITIVES.md) adds
+17 verified declarations in three source/query checks, with largest Job peak
+893.695 MiB. It proves exact rejected-prefix/query accounting and finite
+empty-window seeking. R47-C1 must now compose these primitives with the full
+public-input source controller; R47-C2 convergence/exhaustion and R47-C3
+RSA/blinding/byte composition follow in that order. All three remain pending.
 
 | Order | Acceptance gate | Remaining exit | Conditional focused hours |
 | --- | --- | --- | ---: |

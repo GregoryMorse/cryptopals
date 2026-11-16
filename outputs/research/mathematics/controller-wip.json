@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "dd86add61784e6dff6be6214e13a424408f85680397dbde0e055ca9afce72443",
+  "planSha256": "4274071c04166d4814f97c11979af45f2d99061763e66ab0542e39b9842b0d83",
   "completedRounds": [
     "R0",
     "R1",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C1: construct the full public-input callback padding source controller, using the proved 3B-quotient nonempty-band milestone to account for empty-window computation. Derive exact SourceExecution, returned results and cutoff events before proving R47-C2 convergence and full <=2^-128 exhaustion.",
+  "nextConcreteAction": "R10.4e.2/D1/F07/R47-C1: compose the checked callback scan and empty-window seek into the single-interval search and complete public-input source controller, derive execution and all query/cutoff costs; then discharge R47-C2 convergence/whole exhaustion and R47-C3 RSA/blinding/bytes before accepting 47-48.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2: complete challenge 46 public-input parity readout accepted. R47-C registers the required padding controller/convergence/whole-exhaustion repair; nine verified boundary lemmas reject coarse-domain uniqueness. Twenty challenge rows and 22 finish rounds remain; 20.5-57.5 conditional working hours plus builds, with residual unknown convergence theory explicitly unestimated. R47-C1 now has the eight-name finite empty-band milestone accepted at 2048 MiB; it is not a recovery or accepted-response guarantee.",
+  "planRevision": "R10.4e.2 remains the first open parent. The complete remaining pure-math schedule now has 22 substantive rounds and 69 explicit pending theorem/release obligations, with exact domains, reuse anchors and false-closure checks. The 17-name search dependency is accepted; R47-C1 and 47-48 remain pending, first 46 unchanged.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "2ba1a71f734a64d27b6c97303684afadb8b32540ca51041df189c3c03e181499",
+  "executionContractsSha256": "f7bffab9b0a622aa0bd9706a491e7585b99ceac24686bdef6f2e38f7cce355b4",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -37793,5 +37793,6 @@
     "completeR47C1": false,
     "completeChallenge47": false,
     "completeChallenge48": false
-  }
+  },
+  "finishSchedulePendingObligations": 69
 }

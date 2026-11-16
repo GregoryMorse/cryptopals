@@ -21,6 +21,9 @@ def render():
                   '| Push | Consecutive rounds | Accepted exit |', '| --- | --- | --- |'])
     for batch in data['executionBatches']:
         lines.append('| ' + batch['id'] + ' | ' + ', '.join(batch['rounds']) + ' | ' + batch['exit'] + ' |')
+    lines.extend(['', '## Starting and finishing each round', ''])
+    lines.extend(f'{i}. {step}' for i, step in enumerate(data['roundStartRunbook'], 1))
+    lines.extend(['', '**Required progress report:** ' + data['progressReportContract'], ''])
     lines.extend(['', '## Ordered queue', '',
                   '| Round | Complete deliverable | Parent gate | State | Focused hours |',
                   '| --- | --- | --- | --- | ---: |'])
@@ -35,6 +38,26 @@ def render():
                       '**Reuse:** ' + ', '.join(f'`{path}`' for path in row['inputEvidence']) + '.', '',
                       '**Numbered checkpoints:**', ''])
         lines.extend(f'{i}. **{row["id"]}.{i}:** {step}' for i, step in enumerate(row['actions'], 1))
+        if row['status'] == 'pending':
+            packet = row['executionPacket']
+            lines.extend(['', '**Work type:** ' + packet['workKind'] + '.', '',
+                          '**Input domain:** ' + packet['domain'], '',
+                          '**First concrete action:** ' + packet['firstAction'], '',
+                          '**Pending theorem/check obligations:**', ''])
+            lines.extend(f'- **{item["id"]} ({item["status"]}):** {item["statement"]}'
+                         for item in packet['obligations'])
+            if packet['reuseResultBundleIds']:
+                lines.extend(['', '**Accepted paper bundles to compose:** ' +
+                              ', '.join('`' + value + '`' for value in packet['reuseResultBundleIds']) + '.', '',
+                              '**Exact existing anchor declarations (inspect signatures first):**', ''])
+                lines.extend('- `' + name + '`' for name in packet['exactReuseAnchorNames'])
+            lines.extend(['', '**Specific false-closure check:** ' + packet['principalFalseClosure'], '',
+                          '**Packet acceptance:** ' + packet['acceptance']])
+        if row.get('checkedPartialEvidence'):
+            lines.extend(['', '**Checked partial dependencies; parent remains pending:**', ''])
+            lines.extend('- `' + item['receipt'] + '` (' + str(item['checkedExactNames']) +
+                         ' exact names; `' + item['acceptanceField'] + '`).'
+                         for item in row['checkedPartialEvidence'])
         if row['status'] == 'pending':
             low, high = row['planningFocusedHours']
             lines.extend(['', f'**Working budget:** {low:g}–{high:g} focused hours, conditional on accepted theory reuse. Build waiting is separate.', '',

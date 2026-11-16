@@ -27,6 +27,10 @@ def check():
     totals = [sum(Decimal(str(r['planningFocusedHours'][i])) for r in pending) for i in range(2)]
     assert totals == list(map(lambda v: Decimal(str(v)), data['provisionalFocusedHours']))
     assert data['provisionalFocusedHours'] == contracts['provisionalFocusedHours']
+    papers = json.loads((ROOT / 'docs/benchmarks/paper-scope-all-43.json').read_text(encoding='utf8'))
+    paper_names = set(papers['theoremNames'])
+    assert len(data['roundStartRunbook']) >= 5 and len(data['progressReportContract']) >= 100
+    pending_obligations = []
     for gate in contracts['roundOrder']:
         units = {u['task'] for u in contracts['workUnits'] if u['round'] == gate}
         selected = [r for r in pending if set(r['ownerUnits']) <= units]
@@ -58,6 +62,31 @@ def check():
             assert 0 < lower <= upper
             assert len(row['reviewRisk']) >= 80 and len(row['buildBoundary']) >= 80
             assert row['checkpointIds'] == [row['id'] + '.' + str(i) for i in range(1, len(row['actions']) + 1)]
+            packet = row['executionPacket']
+            assert len(packet['workKind']) >= 10 and len(packet['domain']) >= 80
+            assert len(packet['firstAction']) >= 80 and len(packet['principalFalseClosure']) >= 80
+            assert len(packet['acceptance']) >= 100
+            obligations = packet['obligations']
+            assert len(obligations) >= 3
+            assert [item['id'] for item in obligations] == [row['id'] + '-T' + str(i) for i in range(1, len(obligations) + 1)]
+            for item in obligations:
+                assert item['status'] == 'pending' and len(item['statement']) >= 100
+                pending_obligations.append(item['id'])
+            assert set(packet['reusePaperIds']) <= set(papers['paperIds'])
+            selected = [b for b in papers['resultBundles'] if b['paperId'] in packet['reusePaperIds']]
+            assert packet['reuseResultBundleIds'] == [b['id'] for b in selected]
+            assert set(packet['exactReuseAnchorNames']) <= paper_names
+            assert set(packet['exactReuseAnchorNames']) <= {name for b in selected for name in b['theoremNames']}
+        for partial in row.get('checkedPartialEvidence', []):
+            assert row['status'] == 'pending' and not partial['completeParent']
+            path = ROOT / partial['receipt']
+            assert sha256(path.read_bytes()).hexdigest() == partial['receiptSha256']
+            component = json.loads(path.read_text(encoding='utf8'))
+            assert component['passed'] and component[partial['acceptanceField']]
+            assert component['checkedExactNames'] == partial['checkedExactNames']
+            assert not component['completeR47C1'] and not component['completeChallenge47']
+            assert not component['completeChallenge48'] and not component['completeF07']
+            assert not component['completeGoal']
         if row.get('acceptedSubrangeIds'):
             component_ids=set()
             for receipt_path, expected in row['acceptedSubcomponentReceiptSha256'].items():
@@ -69,6 +98,7 @@ def check():
             assert component_ids<=set(data['acceptedOrderedChallengeIds'])
         known.add(row['id'])
     assert owners == set(data['parentPendingUnits'])
+    assert len(pending_obligations) == len(set(pending_obligations))
     for path, expected in data['reusedEvidenceSha256'].items():
         assert path not in protected and sha256((ROOT / path).read_bytes()).hexdigest() == expected
         assert json.loads((ROOT / path).read_text(encoding='utf8'))['passed']
@@ -79,6 +109,7 @@ def check():
     return dict(passed=True, executionRounds=len(pending), checkedComponents=len(rows)-len(pending),
                 mathematicalChallengeCoverage='25-66', acceptedOrderedRows=len(data['acceptedOrderedChallengeIds']),
                 parentAcceptanceRounds=len(data['parentAcceptanceRounds']), parentUnits=len(owners),
+                pendingTheoremOrReleaseObligations=len(pending_obligations),
                 nextRound=data['nextRound'], planningIsNotProofAcceptance=True)
 
 

@@ -26,7 +26,17 @@ combined baseline 8691 and the full mathematical release remain open.
 The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
 verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
 a nonempty band. This bounds empty-window progress, not oracle acceptance.
-R47-C1 must now compose it with the full public-input source controller.
+The [scan/empty-window dependency](PADDING47_SEARCH_PRIMITIVES.md) adds
+17 checked declarations in three fresh source/query checks, peak 893.695 MiB.
+R47-C1 must compose these into the complete public-input source controller;
+it remains pending before convergence/full exhaustion and RSA/blinding/bytes.
+
+The [complete finish schedule](MATHEMATICS_FINISH_ROUNDS.md) now contains
+69 numbered pending theorem/release obligations across the same 22 rounds.
+Every round has a concrete first action, exact input domain, accepted paper
+bundles/reuse declarations and a specific false-closure check. High-risk
+mathematical route discovery is explicitly identified for padding convergence,
+lattice extraction and the signed-fault conditional-law composition.
 
 Earlier notices below are historical.
 

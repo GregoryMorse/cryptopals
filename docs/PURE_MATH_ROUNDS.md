@@ -1,12 +1,19 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-16 after complete parity acceptance and R47-C registration.
+Updated 2026-11-16 after the checked search-primitives checkpoint and full
+remaining-round execution packets.
 
 **Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
 has **22 pending execution rounds** inside seven acceptance gates/twenty units.
 Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66
 retains its own complete-result round.
+
+The finish schedule now gives every pending round an execution packet:
+69 numbered theorem/release obligations with explicit domains, first actions,
+accepted paper-bundle IDs, exact reuse declarations and specific rejection
+checks. These subdivide the existing 22 substantive rounds; individual
+obligations, chat turns and compiler waits do not add completion rounds.
 
 [Challenge 46](CHALLENGE_SET6_PARITY_MATHEMATICS.md) adds eight theorems in a
 fresh 32-name query: the public-input Boolean-oracle loop, derived ceiling
@@ -33,7 +40,12 @@ under the justified 4096 MiB envelope. The boundary query passes under a
 The [empty-band progress dependency](PADDING47_BAND_PROGRESS.md) adds eight
 verified theorems at 2048 MiB: every 3B consecutive quotient windows contain
 a nonempty band. This bounds empty-window progress, not oracle acceptance.
-R47-C1 must now compose it with the full public-input source controller.
+The [scan/empty-window checkpoint](PADDING47_SEARCH_PRIMITIVES.md) adds
+17 verified declarations in three source/query checks (largest Job peak
+893.695 MiB). It proves exact queried-prefix accounting and finite ordered
+empty-window seeking. R47-C1 source-controller composition remains pending,
+followed by R47-C2 convergence/full exhaustion and R47-C3 original-input
+composition. No additional challenge row is accepted by this dependency.
 
 ## Finish campaign: seven ordered rounds
 

@@ -119,7 +119,9 @@
         "docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md",
         "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md",
         "docs/PADDING47_COMPLETION_WORK.md",
-        "docs/PADDING47_BAND_PROGRESS.md"
+        "docs/PADDING47_BAND_PROGRESS.md",
+        "docs/benchmarks/padding-search-primitives-math-proofs.json",
+        "docs/PADDING47_SEARCH_PRIMITIVES.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -693,7 +695,14 @@
               },
               "nextCheckpoint": "R47-C1: callback source controller; reuse the complete finite empty-band milestone rather than re-proving it."
             }
-          ]
+          ],
+          "checkedSearchPrimitiveDependency": {
+            "receipt": "docs/benchmarks/padding-search-primitives-math-proofs.json",
+            "receiptSha256": "1635648ff8d2094f15f96bb37d327dbc6a4d8d22b99f3cfbcf34d862718ce873",
+            "acceptanceField": "completePaddingSearchPrimitives",
+            "checkedExactNames": 17,
+            "completeR47C1": false
+          }
         }
       ],
       "orderedChallengeReview": [
@@ -1861,7 +1870,7 @@
   },
   "firstUncheckedProbabilitySubstep": null,
   "currentInternalTask": "R10.4e.2/D1",
-  "currentInternalTaskContract": "R10.4e.2/D1: first 46 ordered rows are accepted. Continue F07 at 47, execute R47-C1 source-controller construction, then prove the actual convergence/full-exhaustion endpoint and compose 48. The nine-name domain boundary accepts no recovery gate.",
+  "currentInternalTaskContract": "R10.4e.2/D1: first 46 ordered rows are accepted. Continue F07 at 47, execute R47-C1 source-controller construction, then prove the actual convergence/full-exhaustion endpoint and compose 48. The nine-name domain boundary accepts no recovery gate. The 17-name scan/empty-window dependency checkpoint is accepted; it does not complete R47-C1. Execute the 69 pending theorem/release obligations in the 22 detailed finish packets, reusing exact paper anchors and retaining all parent gates.",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
     "docs/benchmarks/collision-probability-source-checkpoint.json",
@@ -1915,7 +1924,8 @@
     "docs/benchmarks/challenge-prefix-46-46.json",
     "docs/benchmarks/challenge-set6-parity-entry-math-proofs.json",
     "docs/benchmarks/padding-domain-boundary-math-proofs.json",
-    "docs/benchmarks/padding-band-progress-math-proofs.json"
+    "docs/benchmarks/padding-band-progress-math-proofs.json",
+    "docs/benchmarks/padding-search-primitives-math-proofs.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
