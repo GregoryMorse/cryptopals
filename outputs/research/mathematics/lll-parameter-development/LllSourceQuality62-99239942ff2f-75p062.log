@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\LllSourceQuality62.lean:25:2: error: failed to prove positivity/nonnegativity/nonzeroness
+D:\Source\Repos\cryptopals\lean\LllSourceQuality62.lean:119:4: error: Type mismatch: After simplification, term
+  determinant_eq_norm_product state correct.left (Nat.le_refl m)
+ has type
+  @Eq ℚ (↑(gram state.basis m ⋯).det) (∏ i, state.norms (Fin.castLE ⋯ i))
+but is expected to have type
+  @Eq ℚ (↑(gram state.basis m ⋯).det) (∏ i, state.norms i)

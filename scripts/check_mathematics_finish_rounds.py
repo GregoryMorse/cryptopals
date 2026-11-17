@@ -143,6 +143,7 @@ def check():
                 continue
             if partial['acceptanceField'] in {
                 'completeGeneralLllRowFactorSlack', 'completeGeneralLllRowFactorSharpness',
+                'completeGeneralLllSourceQuality',
             }:
                 assert row['id'] == 'F17' and component['pureMathematicsOnly']
                 assert not component['acceptsChallenge62'] and not component['completeF17']

@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\LllStrictReduced62.lean:24:16: error: Tactic `decide` failed to reduce
+  @decide (nearest (-1 / 2) ≠ 0) instDecidableNot
+to `true` or `false`.
+
+After unfolding the instances `instDecidableNot`, `Int.decEq`, `Int.decLt`, `Int.decNonneg`, and `Int.instDecidableEq`, reduction got stuck at
+  match nearest (-1 / 2), 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+D:\Source\Repos\cryptopals\lean\LllStrictReduced62.lean:27:16: error: Tactic `decide` failed to reduce
+  @decide (nearest (1 / 2) ≠ 0) instDecidableNot
+to `true` or `false`.
+
+After unfolding the instances `instDecidableNot`, `Int.decEq`, `Int.decLt`, `Int.decNonneg`, and `Int.instDecidableEq`, reduction got stuck at
+  match nearest (1 / 2), 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯

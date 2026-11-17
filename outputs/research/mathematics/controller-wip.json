@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: the general LLL row and prefix factors are sharp on integer bases. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: checked the general and default reducer output quality and strict-input execution. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -95500,6 +95500,12 @@
     "path": "docs/benchmarks/lll-quality-sharp62-proofs.json",
     "sha256": "8b0bb484fa73d09dedaa079572f2f42d641297d2381f47886129a35da5b6fd3b",
     "exactNames": 3,
+    "completeF17": false
+  },
+  "currentLllSourceQuality62Receipt": {
+    "path": "docs/benchmarks/lll-source-quality62-proofs.json",
+    "sha256": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778",
+    "exactNames": 12,
     "completeF17": false
   }
 }

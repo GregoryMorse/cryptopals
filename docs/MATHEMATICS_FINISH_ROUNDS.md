@@ -851,6 +851,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/lll-quality-slack62-proofs.json` (3 exact names; `completeGeneralLllRowFactorSlack`).
 - `docs/benchmarks/lll-quality-sharp62-proofs.json` (3 exact names; `completeGeneralLllRowFactorSharpness`).
+- `docs/benchmarks/lll-source-quality62-proofs.json` (12 exact names; `completeGeneralLllSourceQuality`).
 
 **Working budget:** 2–5 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 

@@ -1,0 +1,579 @@
+{
+  "module": "LllSourceQuality62",
+  "exitCode": 1,
+  "compilerSeconds": 75.062,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "99239942ff2f90c4e4e7e97cad2147eeb689c6ff54edd8cc56224bdf404a720c",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/LllSourceQuality62.lean": "99239942ff2f90c4e4e7e97cad2147eeb689c6ff54edd8cc56224bdf404a720c",
+    "lean/LllParameterDefault62.lean": "a06528dad03256c4dbfd0b5534de23303ed465235a568e1c80f44472b0110af8",
+    "lean/LllParameterQuality62.lean": "dad0376d5b0bfd1e3031b010536ae60b68c9ef2b29cb5a0848774d2510135d1f",
+    "lean/LllParameterQuantitative62.lean": "b79cb4ba9c13e7e5a4adb885132ec777778d62ee8d1ac54e229c3b226fcbd538",
+    "lean/LllParameterTermination62.lean": "0700587a63cfea5943699ac99cf6f8cfadcfbe55330880dc85150e2fa6022b08",
+    "lean/LllParameterControl62.lean": "e7b04436a3a3339bae36fb5956f12f97b4aa6f53aad64b970a1296de26b574f0",
+    "lean/LllReducedPrefix62.lean": "3ff2d65790b8bf5fc83b54610c73742e0ddd704c9ac378ffd40259401be4e94e",
+    "lean/LllIteration62.lean": "020e105c7d82a4f3b0bf3ee6eaf54cd0b8068c9654a5ecc7680f05491430a37f",
+    "lean/LllStateReplay62.lean": "5e27bee2bf8f4208b694661c141b2d5f3a12d34a1216f51d475294c3972b5f0f",
+    "lean/LllDescendingReduction62.lean": "c2be5d52cbb6b6ab9abb332b1b78674861420d9d08f7cb4ae0b3254068fa0a58",
+    "lean/LllSizeReduction62.lean": "f34c361d975a3272b267d615a58c4534d90f37ba00044bb4c7470b55bd483d4a",
+    "lean/LllReductionState62.lean": "64509d2a3982887b2bb9600581a916c175407c8d4f40fc7f3947ebd2953686b1",
+    "lean/LllGramSchmidtGuard62.lean": "f46e25d0087e7d10ac5554ac193d9239a56ede60f0e495555e19bb37d3ce56dc",
+    "lean/LllGramSchmidtState62.lean": "cfd18925956ee5b328f6b4d22e03015e50ed8be2674a4d705f02a8893fe792b2",
+    "lean/LllGramSchmidtConstruction62.lean": "69cd7cdc6c7143e265dcb19df2a16bb4ad0c805efd345046541ad74f9ed461e8",
+    "lean/LllOrthogonalProjection62.lean": "572f9d8710c7e07d22b20d9cf665abd87084995bdf7ca246b284b128242f7a9a",
+    "lean/LllProjectionLoop62.lean": "90cc7bf11cdf6ace71b9b831877801f6becd18878dae2d84553b039f0abd3408",
+    "lean/LllGramSchmidtUpdates62.lean": "904d6b710d04dee0471f58ef1e59c3985d4195a900f9a2e0e136e4489db84cd7",
+    "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25",
+    "lean/LllNearestInteger62.lean": "363adc9fb7677e04d85cbee306ffceeda41872301fb5b82fd77a1e130e00c229",
+    "lean/LllRationalNormalization62.lean": "b658e291a7d54135c922f7d206c630e1291b87ce2bb58ecc3fea8e5441f9afd7",
+    "lean/LllRationalPair62.lean": "11aedeb0cec8c4105e309863b51da5e5725797df03e210b2578068dd24fc9ffe",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/LllAdjacentSwap62.lean": "6f658ebb45b2fa97177ed5eef057b701a4ea2c4170be3878fa84a8512b7abaff",
+    "lean/LllSwapReconstruction62.lean": "0eee5f39f1a0905057a9bf3475a815d0db5dd3be3bfc6bc464085593f7eca31d",
+    "lean/LllTermination62.lean": "ab727ba161102dc70c9baf4850b65627c7ddc185c1ded8f7fde745ab997d9208",
+    "lean/LllIntegerPotential62.lean": "3f5808ee7b724db74e104fd021fd5be7dbadc5918aac409c8f849bcffd619a94",
+    "lean/LllGramDeterminant62.lean": "6aea2ba2f4c32ad3d095c86f401528897bfd318cf946cda057c39987ae06f8cf",
+    "lean/LllStateInitialization62.lean": "636a8a7f8c7ff921e52408295d229bc5ce723ee12975642b9e810af42449005d",
+    "lean/LllFinitePrefixSums62.lean": "af154022b324afbef349a69202783f847ba7b63e31498b75bb6f9e3479754939",
+    "lean/LllInputHeight62.lean": "05d0b9558d578017bac3e555a2339873338948db57f11722da0c1a9aece75ce9",
+    "lean/LllWorkBound62.lean": "50981e78cc1fd624fab344a2f524f8f791822996f5bb72f44545305c392e194a",
+    "lean/LllCompleteReduction62.lean": "fea6cf4ae5a7a660c76f846574d8deb70d6d31f72058da5c4b020bb43e82df03",
+    "lean/LllIntegerCoordinates62.lean": "bcea723e039cb419f9a481736cb7278a7151822355ba386b301ad233e6a0a723",
+    "lean/LllQualityRows62.lean": "3f6b7e57d9d645419338e262028c035c0faba74ed8b89f810daf91aebde5484a",
+    "lean/LllQualityNorms62.lean": "bea61420ea934f3f4268f20505f182fbd37eb0231f4ccf0027d3e8fbe23bf8a8",
+    "lean/LllNormIdentities62.lean": "582ed6e19e802ca53bc6b09a48d47f4c07c5d02dfe1003d293b580cef80b3abf",
+    "lean/LllIndependentCompetitors62.lean": "488bd2ecdd64492fbb9183518ef119958b8532f7aa98495388c4bbfcb933454f",
+    "lean/LllVectorQuality62.lean": "ea53d585ba7e36b5ce9718d4b52494b6be6edf3dbc3fc676011aa3274db2b699",
+    "lean/LllSuccessiveMinima62.lean": "56b0e21a72db7ffc7a491746cfacab1df2e3c4d630c94a031e817220af116d5b",
+    "lean/LllDeterminantQuality62.lean": "e4ac56805d0346c6554b4520ea8199fd0766ce66f3e14db6594e6e5632830ad4",
+    "lean/LllVolumePreservation62.lean": "9886619c1a1b57b8d33f09b02d08d7d989d46d30642752f73ee20b5e3a3d6dfa",
+    "lean/LllEuclideanMinima62.lean": "22620cde25562552720fbdcb806738e3e239a11cb65bfc61e5a01a9183247935",
+    "lean/LllCompleteQuality62.lean": "22f6c8e50cd8cba45537840a0d261c39d26715dba59d56182fad06c2f6296a63",
+    "lean/LllPrimitiveExposure62.lean": "fb42930315a07ebfa3384261f55f152e884b528c096775f15624ae2545807e13",
+    "lean/LllExpandedWorkPolynomial62.lean": "0209ef6651727e69cae24ddeef2652deb7eebac454449e4001733707dcc1f5b3",
+    "lean/LllPolynomialWork62.lean": "db62942ac543f180add9196086ad5233280d04dbbbe566ee49b2622730bf88c1",
+    "lean/LllFreshCheckerWork62.lean": "3c954a039231c3b1af0802948b75f88e654702cd29a046d8dfe1bc75ad8d4192",
+    "lean/LllFinalBasisHeight62.lean": "c6a367d026ae743e22302e494a484690bcb3b9c235709ad8a3ec1c2d0db28e75",
+    "lean/LllOuterWork62.lean": "d83c28271b72f7ea93228b0bb2ad7321711375c7297cb24952b20e964d5aeb95",
+    "lean/LllDescendingWork62.lean": "c810c67c38079a29e98fe8f0e24134c67b8791e87eb1cbd34f09dd9be16109d5",
+    "lean/LllUniformWorkUnits62.lean": "f2a537bb5955d53e1676aedcb75ac080789f27fc09794837cd807644146c09c3",
+    "lean/LllInitializationCharges62.lean": "6eb82709abd76439bba01f190cea00e531baade12aeb48d3453f2b50ed5e961f",
+    "lean/LllInitializationFoldWork62.lean": "ae0395a97c5ca859a831fa4e78092038a9ed57943a41b8efbbff11298e930af4",
+    "lean/LllInitializationProjectionWork62.lean": "844dbbaadbe0b773825aaed18fbde3c60c140903b3d78946c9bba0425959f823",
+    "lean/LllProjectionWork62.lean": "c80669dbde08ef2e4d5cc913b05b3751ea9714afd2f2f10a15bae199a74c29d2",
+    "lean/LllInitializationOperandBounds62.lean": "8f01c3540f80336c2b204d7afb1495be842d1e444caba3d730a94d516ccef45f",
+    "lean/LllInitializationDotBounds62.lean": "de52f5a0126bb46a68d5ce23dcfd0f980ecc253d4c1355c3fc8f8655843ee182",
+    "lean/LllDotAccumulatorBounds62.lean": "eafc9316b3ecda72bb4fa9a63c28c6f4e98443b1137e76078976555b0c3b53d5",
+    "lean/LllScalarWork62.lean": "b24ec394587c9763f1744ec8a8538c40f6142262b90c4f741b3a9601a9c892ec",
+    "lean/LllNormalizationWork62.lean": "3f3bc7ce480a3a3af8aca2a3f3e4caaa2c9c8a71b325c5f8c6b83c79025ef153",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/LllNormalizationBounds62.lean": "6e1844d45a56ca4eedeecf75036c1f94a3e1a47a8348f630684ea30742e31e07",
+    "lean/LllRawPairBounds62.lean": "4ffda135793beb1242fbf004f55a7c6cb7a88a28ed39948e3890ea2e8dd433af",
+    "lean/LllMagnitudeBits62.lean": "ccbee5c2f3fe52508d08af33db87a3ff469cc95968d1c3deca8f98d2d6dd5dd5",
+    "lean/LllIntermediateBounds62.lean": "5b74c4564c95cc4d8e9ac082e9e4380a6862f06a9f663f721cb62ea330b621b8",
+    "lean/LllPartialReduction62.lean": "60857fdf046c3058b7c183f3282d361a703009e1d79216df8264aae3109ec554",
+    "lean/LllWeightGrowth62.lean": "245de6faf702f20152e2bfda7d0076d330ad9c5935f5d7c6a99120220d507d28",
+    "lean/LllRowBounds62.lean": "e4636f059b7e96566652ac09b80e142336468ddeeec39d5f890702e4726a4253",
+    "lean/LllNormBounds62.lean": "fbfe2121d7630d0a16f2e022f760242f1dde20b1862cb48fe7ff1dc701d24e2e",
+    "lean/LllRoundingBounds62.lean": "77adc7489e05cdf45580c17ef359ae6daeb311df22a839986c6f82b1e0413515",
+    "lean/RationalCommonDenominator.lean": "23b8cc7d082a57396e4740fd8a54b29a230a142c27361657075b79a36ba32484",
+    "lean/LllSourceArithmeticBounds62.lean": "19211bca3c4255ff4ee82cff37d0c2cd7cc0415e8626d19aec5bf6d291e96065",
+    "lean/LllExecutionRationals62.lean": "8628e225d0c448364fd4b9aa2c88ca4551977a39ab7335ab70ef498ded4285a4",
+    "lean/LllRationalDenominators62.lean": "34b7f1d2983ec7cc44b6185139b26064f820f7ad72e011495148c5a791896522",
+    "lean/LllGramFractions62.lean": "c3602dcb064da807440e4621d9d59a4cbfc6dadedefa64cef475e540db303cc6",
+    "lean/LllAdjugateProjection62.lean": "44f7c01b42a7ef2ce8a5281aa83efe0166067a50aaf410063c775001fa5d08ea",
+    "lean/LllOrthogonalResidual62.lean": "307fb51620462e545eeb0e3e78b01c229aea2fb183f7a8b2c5cd56cce6590787",
+    "lean/LllPrefixSpan62.lean": "93f7f5950074acecbc33de8237c0f10145b341b9dca9a1f90842be7f4c42ec89",
+    "lean/LllExecutionBounds62.lean": "d5168d817241870a258552ff474a72fa8edd3470c91bd6fee7b31db3f4c5c972",
+    "lean/LllDotWork62.lean": "e6a175644ca090e6b438de3d8aa4b42e27438852e10ccb4f5ef0774170e23055",
+    "lean/LllCanonicalArithmetic62.lean": "009f4a737b6232d540f49f71e93d56045d53c7ac3dd9f852c4c8c18c8b3ba7ae",
+    "lean/LllConstructionCharges62.lean": "e417891d147f955cf36fd57006bf0d9148bf1d959a07b9581901596126351abf",
+    "lean/LllReachedExpressionBounds62.lean": "9343aea75c4dea0aedb8f78a12b983421f6be39be3977fb7fc59a4a6f27fc629",
+    "lean/LllExpressionCallWork62.lean": "c8dcd9c8f374daae179741003511363e8bb8fa30e66b2b91f84d6a7c38a5432f",
+    "lean/LllReductionExpressionBounds62.lean": "41fc4de3cbd493d85a0801d5ca80b1d60db5357c64c27d148c858de8b36cb26e",
+    "lean/LllFreshChecker62.lean": "d47ad5b8248b83249139abbb650037e6e746a1bd328eb13bb8cadc591896427e",
+    "lean/LllDecompositionUnique62.lean": "40329aaa5773c2fb47f35b27176b3b9debc68505cf1a6db1ef08a42b12a50911",
+    "lean/LllTraceVerification62.lean": "c04cbe1ff31498e377dd797d399f7e1969c335191fccb36eefc7629bf197cee3",
+    "lean/LllIterationTrace62.lean": "fc655a3418cc54f60b48fe7da3d92df896d7b50188baa6a0fe163271a81b581c",
+    "lean/LllDescendingTrace62.lean": "70a6f088ba7710f5fe75dcc003c112bf89862fe3c6f44c047311052177fbc020",
+    "lean/LllQualitySlack62.lean": "0f738f6d4b5ba85db9f0682c3b4387edcc05e7a97abfbcb2ab6d922cc123f1eb"
+  },
+  "importGraph": {
+    "LllSourceQuality62": [
+      "LllParameterDefault62",
+      "LllQualitySlack62"
+    ],
+    "LllParameterDefault62": [
+      "LllParameterQuality62",
+      "LllTraceVerification62"
+    ],
+    "LllParameterQuality62": [
+      "LllParameterQuantitative62",
+      "LllIntegerCoordinates62",
+      "LllIndependentCompetitors62",
+      "LllSuccessiveMinima62",
+      "LllDeterminantQuality62",
+      "LllVolumePreservation62",
+      "LllEuclideanMinima62"
+    ],
+    "LllParameterQuantitative62": [
+      "LllParameterTermination62",
+      "LllInputHeight62",
+      "Mathlib.Algebra.Order.Floor.Ring",
+      "Mathlib.Algebra.Order.Ring.Pow",
+      "Mathlib.Data.Rat.Floor"
+    ],
+    "LllParameterTermination62": [
+      "LllParameterControl62",
+      "LllTermination62",
+      "LllStateInitialization62"
+    ],
+    "LllParameterControl62": [
+      "LllReducedPrefix62"
+    ],
+    "LllReducedPrefix62": [
+      "LllIteration62"
+    ],
+    "LllIteration62": [
+      "LllStateReplay62"
+    ],
+    "LllStateReplay62": [
+      "LllDescendingReduction62",
+      "LllAdjacentSwap62"
+    ],
+    "LllDescendingReduction62": [
+      "LllSizeReduction62"
+    ],
+    "LllSizeReduction62": [
+      "LllReductionState62",
+      "LllNearestInteger62"
+    ],
+    "LllReductionState62": [
+      "LllGramSchmidtGuard62",
+      "IntegerLatticeRowOperations",
+      "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+      "Mathlib.Data.Finset.Max"
+    ],
+    "LllGramSchmidtGuard62": [
+      "LllGramSchmidtState62"
+    ],
+    "LllGramSchmidtState62": [
+      "LllGramSchmidtConstruction62"
+    ],
+    "LllGramSchmidtConstruction62": [
+      "LllOrthogonalProjection62",
+      "Mathlib.LinearAlgebra.LinearIndependent.Basic"
+    ],
+    "LllOrthogonalProjection62": [
+      "LllProjectionLoop62",
+      "Mathlib.LinearAlgebra.Span.Basic",
+      "Mathlib.Data.List.Pairwise"
+    ],
+    "LllProjectionLoop62": [
+      "LllGramSchmidtUpdates62",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Tactic.Abel"
+    ],
+    "LllGramSchmidtUpdates62": [
+      "Mathlib.LinearAlgebra.Matrix.DotProduct",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "IntegerLatticeRowOperations": [
+      "Mathlib.LinearAlgebra.Span.Basic",
+      "Mathlib.Tactic.Abel"
+    ],
+    "LllNearestInteger62": [
+      "LllRationalNormalization62",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "LllRationalNormalization62": [
+      "LllRationalPair62",
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Int.GCD",
+      "Mathlib.Data.Rat.Lemmas",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "LllRationalPair62": [
+      "Mathlib.Data.Rat.Cast.Order",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Ring"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "LllAdjacentSwap62": [
+      "LllSwapReconstruction62"
+    ],
+    "LllSwapReconstruction62": [
+      "LllReductionState62"
+    ],
+    "LllTermination62": [
+      "LllIntegerPotential62",
+      "LllReducedPrefix62"
+    ],
+    "LllIntegerPotential62": [
+      "LllGramDeterminant62",
+      "LllIteration62"
+    ],
+    "LllGramDeterminant62": [
+      "LllReductionState62",
+      "Mathlib.LinearAlgebra.Matrix.Block",
+      "Mathlib.Algebra.BigOperators.Fin"
+    ],
+    "LllStateInitialization62": [
+      "LllFinitePrefixSums62"
+    ],
+    "LllFinitePrefixSums62": [
+      "LllReductionState62",
+      "Mathlib.Algebra.BigOperators.Fin"
+    ],
+    "LllInputHeight62": [
+      "LllWorkBound62",
+      "Mathlib.LinearAlgebra.Matrix.AbsoluteValue",
+      "Mathlib.Data.Nat.Factorial.Basic"
+    ],
+    "LllWorkBound62": [
+      "LllCompleteReduction62"
+    ],
+    "LllCompleteReduction62": [
+      "LllTermination62",
+      "LllStateInitialization62"
+    ],
+    "LllIntegerCoordinates62": [
+      "LllQualityRows62",
+      "Mathlib.LinearAlgebra.Finsupp.LinearCombination"
+    ],
+    "LllQualityRows62": [
+      "LllQualityNorms62",
+      "LllGramDeterminant62"
+    ],
+    "LllQualityNorms62": [
+      "LllNormIdentities62",
+      "LllReducedPrefix62"
+    ],
+    "LllNormIdentities62": [
+      "LllReductionState62"
+    ],
+    "LllIndependentCompetitors62": [
+      "LllVectorQuality62",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "LllVectorQuality62": [
+      "LllIntegerCoordinates62"
+    ],
+    "LllSuccessiveMinima62": [
+      "LllIndependentCompetitors62"
+    ],
+    "LllDeterminantQuality62": [
+      "LllQualityRows62",
+      "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset"
+    ],
+    "LllVolumePreservation62": [
+      "LllDeterminantQuality62",
+      "LllCompleteReduction62",
+      "LllIntegerPotential62"
+    ],
+    "LllEuclideanMinima62": [
+      "LllSuccessiveMinima62",
+      "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+      "Mathlib.Algebra.Order.Floor.Semiring",
+      "LllStateInitialization62",
+      "LllCompleteQuality62"
+    ],
+    "LllCompleteQuality62": [
+      "LllPrimitiveExposure62",
+      "LllVolumePreservation62",
+      "LllExpandedWorkPolynomial62"
+    ],
+    "LllPrimitiveExposure62": [
+      "LllSuccessiveMinima62"
+    ],
+    "LllExpandedWorkPolynomial62": [
+      "LllPolynomialWork62"
+    ],
+    "LllPolynomialWork62": [
+      "LllFreshCheckerWork62",
+      "Mathlib.Tactic.GCongr"
+    ],
+    "LllFreshCheckerWork62": [
+      "LllFinalBasisHeight62",
+      "LllFreshChecker62"
+    ],
+    "LllFinalBasisHeight62": [
+      "LllOuterWork62"
+    ],
+    "LllOuterWork62": [
+      "LllDescendingWork62"
+    ],
+    "LllDescendingWork62": [
+      "LllUniformWorkUnits62"
+    ],
+    "LllUniformWorkUnits62": [
+      "LllInitializationCharges62"
+    ],
+    "LllInitializationCharges62": [
+      "LllInitializationFoldWork62",
+      "LllConstructionCharges62"
+    ],
+    "LllInitializationFoldWork62": [
+      "LllInitializationProjectionWork62"
+    ],
+    "LllInitializationProjectionWork62": [
+      "LllProjectionWork62"
+    ],
+    "LllProjectionWork62": [
+      "LllInitializationOperandBounds62"
+    ],
+    "LllInitializationOperandBounds62": [
+      "LllInitializationDotBounds62",
+      "LllDotWork62"
+    ],
+    "LllInitializationDotBounds62": [
+      "LllDotAccumulatorBounds62",
+      "LllSourceArithmeticBounds62"
+    ],
+    "LllDotAccumulatorBounds62": [
+      "LllScalarWork62",
+      "RationalCommonDenominator",
+      "LllProjectionLoop62"
+    ],
+    "LllScalarWork62": [
+      "LllNormalizationWork62",
+      "LllRoundingBounds62"
+    ],
+    "LllNormalizationWork62": [
+      "EuclideanWorkBound",
+      "LllNormalizationBounds62"
+    ],
+    "EuclideanWorkBound": [
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Nat.Size",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "LllNormalizationBounds62": [
+      "LllRawPairBounds62"
+    ],
+    "LllRawPairBounds62": [
+      "LllRationalNormalization62",
+      "LllMagnitudeBits62"
+    ],
+    "LllMagnitudeBits62": [
+      "LllIntermediateBounds62"
+    ],
+    "LllIntermediateBounds62": [
+      "LllPartialReduction62"
+    ],
+    "LllPartialReduction62": [
+      "LllWeightGrowth62"
+    ],
+    "LllWeightGrowth62": [
+      "LllRowBounds62"
+    ],
+    "LllRowBounds62": [
+      "LllNormBounds62"
+    ],
+    "LllNormBounds62": [
+      "LllNormIdentities62",
+      "LllInputHeight62"
+    ],
+    "LllRoundingBounds62": [
+      "LllRawPairBounds62",
+      "LllNearestInteger62"
+    ],
+    "RationalCommonDenominator": [
+      "Mathlib.Data.Rat.Lemmas",
+      "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Order.Ring.Abs",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "LllSourceArithmeticBounds62": [
+      "LllScalarWork62",
+      "LllExecutionRationals62"
+    ],
+    "LllExecutionRationals62": [
+      "LllRationalDenominators62",
+      "LllExecutionBounds62"
+    ],
+    "LllRationalDenominators62": [
+      "LllGramFractions62",
+      "RationalCommonDenominator",
+      "LllNormBounds62"
+    ],
+    "LllGramFractions62": [
+      "LllAdjugateProjection62"
+    ],
+    "LllAdjugateProjection62": [
+      "LllOrthogonalResidual62",
+      "Mathlib.LinearAlgebra.Matrix.Adjugate"
+    ],
+    "LllOrthogonalResidual62": [
+      "LllPrefixSpan62",
+      "LllGramDeterminant62"
+    ],
+    "LllPrefixSpan62": [
+      "LllFinitePrefixSums62",
+      "Mathlib.Tactic.Abel"
+    ],
+    "LllExecutionBounds62": [
+      "LllMagnitudeBits62"
+    ],
+    "LllDotWork62": [
+      "LllCanonicalArithmetic62",
+      "LllDotAccumulatorBounds62"
+    ],
+    "LllCanonicalArithmetic62": [
+      "LllScalarWork62"
+    ],
+    "LllConstructionCharges62": [
+      "LllReachedExpressionBounds62"
+    ],
+    "LllReachedExpressionBounds62": [
+      "LllExpressionCallWork62",
+      "LllSourceArithmeticBounds62"
+    ],
+    "LllExpressionCallWork62": [
+      "LllReductionExpressionBounds62"
+    ],
+    "LllReductionExpressionBounds62": [
+      "LllProjectionWork62",
+      "LllAdjacentSwap62"
+    ],
+    "LllFreshChecker62": [
+      "LllDecompositionUnique62"
+    ],
+    "LllDecompositionUnique62": [
+      "LllAdjugateProjection62",
+      "LllCompleteReduction62"
+    ],
+    "LllTraceVerification62": [
+      "LllIterationTrace62",
+      "LllCompleteReduction62"
+    ],
+    "LllIterationTrace62": [
+      "LllDescendingTrace62",
+      "LllIteration62"
+    ],
+    "LllDescendingTrace62": [
+      "LllStateReplay62"
+    ],
+    "LllQualitySlack62": [
+      "LllParameterQuality62"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/LllGramSchmidtUpdates62.olean": "ec363bfe5aaa57694dd65aee3b12e3202d6b599603636b62438d218ab1a7c330",
+    "lean/.lake/build/lib/lean/LllProjectionLoop62.olean": "cc9af84ef11c9b02c420b4f5e2b00a517615fbdf64a53ed5ac7c47722da4f554",
+    "lean/.lake/build/lib/lean/LllOrthogonalProjection62.olean": "85a6930e6051d4106c86bfe4824d5411d026f7774ae5d1fe05c8723a8c5036b7",
+    "lean/.lake/build/lib/lean/LllGramSchmidtConstruction62.olean": "b5c4af78be628b93a2a3014c823bcee5f52e31a5c759f98fe1d26eb791bd6dff",
+    "lean/.lake/build/lib/lean/LllGramSchmidtState62.olean": "af66d740ceacbe01b33abf89dd19058e53563e0911676eed6be44a741daa3fa8",
+    "lean/.lake/build/lib/lean/LllGramSchmidtGuard62.olean": "119fd932468318589d94752fff5025c312f32ebef0bc719718c1d42c35557264",
+    "lean/.lake/build/lib/lean/IntegerLatticeRowOperations.olean": "8ef34555d1e813bd8e0027ac01f0d029f281e715decc5542187e20fc9454d98f",
+    "lean/.lake/build/lib/lean/LllReductionState62.olean": "8727ecd6e5d777fd3332a9915af35cd52722794f7ad17b76a62bf9f2d909931e",
+    "lean/.lake/build/lib/lean/LllRationalPair62.olean": "bc979fa80247a3b90f34fe850f05c40b374f30f1a4885bd4f50f400b94c92fa2",
+    "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "lean/.lake/build/lib/lean/LllRationalNormalization62.olean": "2d5bdf350a6a9c302778821442e3e0a5d86df1e092e6cc997710e8755c33da6a",
+    "lean/.lake/build/lib/lean/LllNearestInteger62.olean": "19cfb3394a942c3a8726488c0ce4d3123352b8709b2343e74243997cc14f26f0",
+    "lean/.lake/build/lib/lean/LllSizeReduction62.olean": "5b5d1e66e65999d1eb7879157af7fc51d3016a765feb30840b246726d99f1530",
+    "lean/.lake/build/lib/lean/LllDescendingReduction62.olean": "9f1decf9c0742821470b62bacfd6dd3bc3ae388a555fb249278c89cab712bdfe",
+    "lean/.lake/build/lib/lean/LllSwapReconstruction62.olean": "dbeb7b9a6cf8403ad568eccaf4de5061838cc7c846aad514ed1d9ea5621abcae",
+    "lean/.lake/build/lib/lean/LllAdjacentSwap62.olean": "1d7a463409f4707270a95868f2aafa68e3fe12479ac38cac8feb8b60f60f9c1e",
+    "lean/.lake/build/lib/lean/LllStateReplay62.olean": "d5db1fe086a7bc99096c6bffea36ff52a3b94c55ffa6429cafd97384240a917e",
+    "lean/.lake/build/lib/lean/LllIteration62.olean": "d291ed6ca7df08987069ddd2ee0897e539662705055ea8cc4e9d5632a872e5b2",
+    "lean/.lake/build/lib/lean/LllReducedPrefix62.olean": "a58e26f91db0b11cdc577cb14001254117d5c52bc499b43aaee44dd3766708f1",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllParameterControl62.olean": "21f04ed3778b13da6d56b7e5a79cfdf8baf0c56eef349c257e503ad8bd4b4ff0",
+    "lean/.lake/build/lib/lean/LllGramDeterminant62.olean": "b29d82b6f73e51c812c53c7430632b2f48dd0bf07adc48190b3b1bc6c021b5f3",
+    "lean/.lake/build/lib/lean/LllIntegerPotential62.olean": "c54044b73da5c77c72f32c0e506994fabd5c2bde44994396d1cf7cb3702cb086",
+    "lean/.lake/build/lib/lean/LllTermination62.olean": "8b064dec25dd2fb3c3cc3bc9b8575ec9eab109bb076142bb574079a186a46352",
+    "lean/.lake/build/lib/lean/LllFinitePrefixSums62.olean": "e756beb9743ba2142f73d9b47f26c3334e66f562c37d3aeef0bdbd4e4d3c5fd5",
+    "lean/.lake/build/lib/lean/LllStateInitialization62.olean": "3eab79a89bf49295d03ac17bea36f36df54ac6ee07747783af78b02f0471b03d",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllParameterTermination62.olean": "7339bf9b997f791292a6b7a24450ec93f3f96dcbae33bce1869c7caf3bb4f957",
+    "lean/.lake/build/lib/lean/LllCompleteReduction62.olean": "4d703c21096413734bbeb5b982ed33678150f806eb7e7b2715a4fc9706680b1b",
+    "lean/.lake/build/lib/lean/LllWorkBound62.olean": "1529a36ba2cc33b5c8a49bc26dce9235efe7c9730311bf7e9dd62cee95feed0a",
+    "lean/.lake/build/lib/lean/LllInputHeight62.olean": "7d3ba1e75de9ea04583e072006a9ec6762f8197b9144165a31fc41c9170e01a5",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllParameterQuantitative62.olean": "f06091d32bee80be79e44582de60481efeb160b2385672cd3a2e49ed970e7bf7",
+    "lean/.lake/build/lib/lean/LllNormIdentities62.olean": "32e87e05e06b96e6626442b5e3262fae0685552f4588d5a0e4e57b7ec1ada1a9",
+    "lean/.lake/build/lib/lean/LllQualityNorms62.olean": "382e11efe3975cc22a6518fda1d94dc3f79a3f25f2807f327aa576fda466f6d9",
+    "lean/.lake/build/lib/lean/LllQualityRows62.olean": "923529a769035b86add44a449162bd443612a2ed24b6d223938072e6498432f0",
+    "lean/.lake/build/lib/lean/LllIntegerCoordinates62.olean": "6e14424d72295d0ab649ba41e6fc1d42f0d1640c102ec8fd96cb02ce0b1504bb",
+    "lean/.lake/build/lib/lean/LllVectorQuality62.olean": "1e2740298850dc6eb9203af3163f6e8c688c9c08301aafe99af5d6061c2ea7ec",
+    "lean/.lake/build/lib/lean/LllIndependentCompetitors62.olean": "aaafa86dc4b7937ba5d6374862de525f29b3bdd9f4dd6f5346a43dc5f5d66c1f",
+    "lean/.lake/build/lib/lean/LllSuccessiveMinima62.olean": "a2b058c6f01ca2d1f83f69e8bed37ef624ed35d7782fa2992ba2683cd855fad7",
+    "lean/.lake/build/lib/lean/LllDeterminantQuality62.olean": "a91d4391664c8cf2039cee0ec1709087883e3f746213a3673dac9fecc0dd4715",
+    "lean/.lake/build/lib/lean/LllVolumePreservation62.olean": "c99972c1540bb010e7035185950bf267de9d6c3642d9371e9265314b6abde198",
+    "lean/.lake/build/lib/lean/LllPrimitiveExposure62.olean": "9d98aa1fea972cc8a149ec109a710ec348fe222eeeb1f871fb2130abd899f06f",
+    "lean/.lake/build/lib/lean/EuclideanWorkBound.olean": "419458dca4fa3af6ebcde271f1ff1f0f6df89259bf83dda7c2f240380c2127e0",
+    "lean/.lake/build/lib/lean/LllNormBounds62.olean": "046523a7fa52a86f505a5351e955dc856647ed9ac21f5353ad610221776d14e7",
+    "lean/.lake/build/lib/lean/LllRowBounds62.olean": "ef73dc41c16ef83fb87ea06e46ef783ca8de85bb59f1cb1e1d680b5e68c68d3a",
+    "lean/.lake/build/lib/lean/LllWeightGrowth62.olean": "0541b194b15255750b16ee79f4af69989124c920db7b48aa27822b70e7519b54",
+    "lean/.lake/build/lib/lean/LllPartialReduction62.olean": "48839abf8980b45016d357b2c1c5a1f747d605dbb529242eb161e6484999adad",
+    "lean/.lake/build/lib/lean/LllIntermediateBounds62.olean": "e28212cfba3bc37024b3ad3475ec2bbcdf68067f94992016e35b018ffcf31a18",
+    "lean/.lake/build/lib/lean/LllMagnitudeBits62.olean": "98b25a02feabcf0cf89c080c8576845fb34e118093788fd90326956c707e48bf",
+    "lean/.lake/build/lib/lean/LllRawPairBounds62.olean": "b92b05d5bd5cad4ac8aaa06c1d29368e1d7e14683c536adda030ba1b3a446968",
+    "lean/.lake/build/lib/lean/LllNormalizationBounds62.olean": "ea7e0be22bafaeb97865ef6dd57522bbf7bdbb7fe78f8d45331c3e2a407ba512",
+    "lean/.lake/build/lib/lean/LllNormalizationWork62.olean": "cc817cc9e44b9be66c43cae7cb8eacb7d732d4633647119e11762894b09660c9",
+    "lean/.lake/build/lib/lean/LllRoundingBounds62.olean": "abbfa788650837bf6ed96a06657cec4bfff15c8011227037d6a4f77a28c37d25",
+    "lean/.lake/build/lib/lean/LllScalarWork62.olean": "ae9d2eba6de080747142650764c5e13578479416435089cfd34bd32910893293",
+    "lean/.lake/build/lib/lean/RationalCommonDenominator.olean": "018fe5c55bdac68e126a199b5b99dc3410df74be9fc8dbb9a6c6e7c367ec27f9",
+    "lean/.lake/build/lib/lean/LllDotAccumulatorBounds62.olean": "f60e481ca1936f1a7acf3620b81651e0e4e0c35064e90e134f26d6af92da11cd",
+    "lean/.lake/build/lib/lean/LllPrefixSpan62.olean": "13a4ccde79969b904d26b8906d445e0680f8fa45124f038b51b6ae4775cf6bc0",
+    "lean/.lake/build/lib/lean/LllOrthogonalResidual62.olean": "129b51f8cc4bfc3d1b78cc07e8a3d5123b15735e06b93926f95667dec8ae3517",
+    "lean/.lake/build/lib/lean/LllAdjugateProjection62.olean": "50f1b8f6efed2ca8921d562b787171df14ed4e23d3f03135dd5efb3c7bbcf338",
+    "lean/.lake/build/lib/lean/LllGramFractions62.olean": "6f1a613e16a487501eae81a13904ec59920b34e71d569a9e0c45b6d0317c7355",
+    "lean/.lake/build/lib/lean/LllRationalDenominators62.olean": "1218b73e87f62a000eb1b0bc8789951347950b9295e6ca4dccfb9c263adb8d87",
+    "lean/.lake/build/lib/lean/LllExecutionBounds62.olean": "cfc1d85e0c7e848724323716d8315186c6e586b209650cde77410461f3523146",
+    "lean/.lake/build/lib/lean/LllExecutionRationals62.olean": "03eb01aa02902ca243746376af5d4c1a94af4c6f6b005b77be36e4751e581002",
+    "lean/.lake/build/lib/lean/LllSourceArithmeticBounds62.olean": "d3f5ee9bad3b711fcc95906e3c635555e33c0a6d9fddea1019a4cfc02ef92e1a",
+    "lean/.lake/build/lib/lean/LllInitializationDotBounds62.olean": "e3e48aa16282d60cadf6315d44e7f485021c5ba4ebfae14f9e4667bd3d7e255c",
+    "lean/.lake/build/lib/lean/LllCanonicalArithmetic62.olean": "1fcc3793257fb6e80ae17a74bd449ebba4bc703d8cf26a803b8062e960446c1c",
+    "lean/.lake/build/lib/lean/LllDotWork62.olean": "8f2d077f96c5393b917eba8c0a0988195f824a6ae379a34af1b29db9006f17d7",
+    "lean/.lake/build/lib/lean/LllInitializationOperandBounds62.olean": "241d47ad4b238812b7de57f7e4bd2b3eefb362af9af20b9ba2ca830f6b465e5a",
+    "lean/.lake/build/lib/lean/LllProjectionWork62.olean": "6e2ed8d432a0ab4af8a08e5fc963ecf819e97fb89847a4f7c06d9acc5b454084",
+    "lean/.lake/build/lib/lean/LllInitializationProjectionWork62.olean": "0481c00605ec8c6350c189b054e496eb7cbc2951d4b1066fabf5f35d40e209a8",
+    "lean/.lake/build/lib/lean/LllInitializationFoldWork62.olean": "3e1499449843fd8411241d9cb637db214e9a76ddbb80b2a609bcbafc49fdcbbd",
+    "lean/.lake/build/lib/lean/LllReductionExpressionBounds62.olean": "f3629eadfe34da5147a3299d35cd1a0e581827579bca087db663838554e1367d",
+    "lean/.lake/build/lib/lean/LllExpressionCallWork62.olean": "315baff5f8cbfb87ab0a1f199e38e3c74ab25a0ae2666638e44d756b94e60a23",
+    "lean/.lake/build/lib/lean/LllReachedExpressionBounds62.olean": "5b5694b2f78ed0f279271acc2228c34dc8d42cf0c25c2e3a634cb6d3edfb0a12",
+    "lean/.lake/build/lib/lean/LllConstructionCharges62.olean": "0b116f953a73be6976910697b52d797f2ace4261bc7327ef3183a605619e6e92",
+    "lean/.lake/build/lib/lean/LllInitializationCharges62.olean": "620bca99d3ac06d8b89c58b4cc6f1ff02d306139d6023e36be7a652c0d29706c",
+    "lean/.lake/build/lib/lean/LllUniformWorkUnits62.olean": "bbcd5349b74c0f2a81aa088c5b7d90815d397e0c8d276c0d6af0a51937b590bc",
+    "lean/.lake/build/lib/lean/LllDescendingWork62.olean": "4b7a7bf501aed762d6ed358e917dd66a64136f7a326dff2a4b9f21ee5c17a37b",
+    "lean/.lake/build/lib/lean/LllOuterWork62.olean": "663bea8ba75da30aa5a9aa59cd7ec57c7f94ac5b27f412db9763a8fab9f872ae",
+    "lean/.lake/build/lib/lean/LllFinalBasisHeight62.olean": "ace1b7c766da6c0ecb576399f971a5e0d15453ba054007b06ed106ad261717ef",
+    "lean/.lake/build/lib/lean/LllDecompositionUnique62.olean": "fda6ba74260ee1cf7a21430614dcc3d71bcd8611f67c6c83de535c88f066ed06",
+    "lean/.lake/build/lib/lean/LllFreshChecker62.olean": "c44e82ff4852915ca90e812ea80fc1bed6d15d5ccbd542c44c6fa942522d3865",
+    "lean/.lake/build/lib/lean/LllFreshCheckerWork62.olean": "246b5b0b218e52ea2aa7493e70284452ff245f97022f032dd7b25fdce231a648",
+    "lean/.lake/build/lib/lean/LllPolynomialWork62.olean": "5027a16fbd0c3d7ff45529a7df315c35d19676ce58e58fc23f6106b159365348",
+    "lean/.lake/build/lib/lean/LllExpandedWorkPolynomial62.olean": "2a118871957d0a307f0da1366727412ec30988f5d82fa92fb857af6fbcdb93e5",
+    "lean/.lake/build/lib/lean/LllCompleteQuality62.olean": "0fd416710c4c032a16e8956c27357cf165bf862ad21b3dcf9126fde7e02bcccf",
+    "lean/.lake/build/lib/lean/LllEuclideanMinima62.olean": "75567b4f41ea79f733808f69fa5493b66986ab44270c6e99ceeeeecee551b999",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllParameterQuality62.olean": "87ea870bf053ea7680700ba9672ecf6f1a6c2126c6ccd026a16bfd8c1efba2d6",
+    "lean/.lake/build/lib/lean/LllDescendingTrace62.olean": "5d9a1dd3bcdad0ff9bc7868552c9ad31324e45686179bf83d92ccb9063e84987",
+    "lean/.lake/build/lib/lean/LllIterationTrace62.olean": "d3f525b8bde2383abe06d1b03a9cd4a39d428ddd6a93d9368508054dbe3a22aa",
+    "lean/.lake/build/lib/lean/LllTraceVerification62.olean": "713190c151aea98cda77860f3d7d7efcef117cea794c6870b1801e9935222e5f",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllParameterDefault62.olean": "eb85588b8ae62aecd4960a060437cd7328e6c9a6e1305042ad896a2860417804",
+    "outputs/research/mathematics/lll-parameter-source/artifacts/LllQualitySlack62.olean": "5189f58ebeead9b25549481dc964166e9ab4b101362218ce38656cddaafa718e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+  },
+  "setupSha256": "a2ccab4819a611def03335afc1cc15e5fb9e4af666ffaa4bb03b518247e57405",
+  "diagnosticLines": 7,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\LllSourceQuality62.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lll-parameter-source\\LllSourceQuality62.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\lll-parameter-source\\artifacts\\LllSourceQuality62.olean"
+  ]
+}

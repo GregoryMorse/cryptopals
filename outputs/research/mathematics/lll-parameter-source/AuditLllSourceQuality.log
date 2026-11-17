@@ -1,0 +1,18 @@
+'Cryptopals.LllSourceQuality62.successive_factor_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllSourceQuality62.source_successive_quality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllSourceQuality62.source_real_successive_quality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllSourceQuality62.source_full_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllSourceQuality62.source_quality_and_iteration_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllSourceQuality62.default_source_successive_quality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.LllStrictReduced62.nearest_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllStrictReduced62.iteration_forward_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllStrictReduced62.execution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllStrictReduced62.finish_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllStrictReduced62.reduction_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllStrictReduced62.default_reduction_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]

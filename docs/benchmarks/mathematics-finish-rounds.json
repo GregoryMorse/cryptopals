@@ -2854,9 +2854,16 @@
           "acceptanceField": "completeGeneralLllRowFactorSharpness",
           "checkedExactNames": 3,
           "completeParent": false
+        },
+        {
+          "receipt": "docs/benchmarks/lll-source-quality62-proofs.json",
+          "receiptSha256": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778",
+          "acceptanceField": "completeGeneralLllSourceQuality",
+          "checkedExactNames": 12,
+          "completeParent": false
         }
       ],
-      "resultScope": "General LLL row-quality slack and sharpness are checked. One integer basis simultaneously attains all geometric row-factor and prefix product bounds for every allowed rational parameter and rank. Challenge-specific readout and the whole failure bound remain open."
+      "resultScope": "The initialized general and default LLL reduction now has checked row-specific successive-minimum bounds. It preserves strictly half-size, Lovasz-passing inputs and counts the forward visits exactly. The checked row-factor and prefix product bounds are sharp for reduced integer bases. Challenge-specific readout and the whole failure bound remain open."
     },
     {
       "id": "F18",
