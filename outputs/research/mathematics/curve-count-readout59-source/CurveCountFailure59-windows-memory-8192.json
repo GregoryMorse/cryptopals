@@ -1,8 +1,8 @@
 {
   "module": "CurveCountFailure59",
-  "exitCode": 1,
+  "exitCode": 0,
   "internalMemoryCapMiB": 3072,
   "windowsJobMemoryCapMiB": 8192,
-  "peakJobMemoryMiB": 5891.094,
-  "peakProcessMemoryMiB": 5829.895
+  "peakJobMemoryMiB": 5900.086,
+  "peakProcessMemoryMiB": 5839.984
 }

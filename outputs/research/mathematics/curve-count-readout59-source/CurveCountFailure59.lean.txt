@@ -32,10 +32,12 @@ theorem whole_failure_empty {Choice : Type} (input : SEAOriginalGeneratedEntry.I
     wholeBadEvent input raw supported rounds cap sources = ∅ := by
   have valid := admission_from_original input.a input.b large smooth
   ext choice
-  have first := classical_result (seaFallbackInput input) (sea_supported input raw supported)
-    rounds cap (sources choice).1 valid
+  have first : (classical (seaFallbackInput input) (sea_supported input raw supported)
+      rounds cap (sources choice).1).result = some (Nat.card
+        (QuadraticTwistCount.shortCurve (input.a : ZMod p) (input.b : ZMod p)).Point : Int) :=
+    classical_result (seaFallbackInput input) (sea_supported input raw supported) rounds cap (sources choice).1 valid
   have second := sea_result input raw supported rounds cap (sources choice).2 valid
-  simp only [wholeBadEvent, Set.mem_setOf_eq, first, second, ne_eq, not_true_eq_false, or_self, Set.mem_empty_iff_false]
+  simp only [wholeBadEvent, Set.mem_ofPred_eq, first, second, ne_eq, not_true_eq_false, or_self, Set.mem_empty_iff_false]
 
 theorem both_manual_routes (input : SEAOriginalGeneratedEntry.Input) (raw : Option Int)
     (supported : CurveCounterEntryDomains.Supported input.csharp p raw) (rounds cap : Nat)
@@ -45,5 +47,6 @@ theorem both_manual_routes (input : SEAOriginalGeneratedEntry.Input) (raw : Opti
       (sea input raw supported rounds cap right).result := by
   have valid := admission_from_original input.a input.b large smooth
   rw [classical_result _ _ _ _ _ valid, sea_result _ _ _ _ _ _ valid]
+  rfl
 
 end Cryptopals.CurveCountFailure59

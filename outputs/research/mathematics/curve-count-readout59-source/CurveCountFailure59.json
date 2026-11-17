@@ -1,12 +1,12 @@
 {
   "module": "CurveCountFailure59",
-  "exitCode": 1,
-  "compilerSeconds": 554.341,
+  "exitCode": 0,
+  "compilerSeconds": 45.868,
   "memoryCapMiB": 3072,
-  "sourceSha256": "1fa92eff6a4891d7cbfaa9d5945149b949791bf72fa21702014df8237b3c78d5",
+  "sourceSha256": "1740a03a78b329ab9ee508a28f6f94c87f1cbcc5a5ff99a17de8e8e9647c41b0",
   "sourceStableDuringCompilation": true,
   "projectDependencySha256": {
-    "lean/CurveCountFailure59.lean": "1fa92eff6a4891d7cbfaa9d5945149b949791bf72fa21702014df8237b3c78d5",
+    "lean/CurveCountFailure59.lean": "1740a03a78b329ab9ee508a28f6f94c87f1cbcc5a5ff99a17de8e8e9647c41b0",
     "lean/CurveCountReadout59.lean": "bb0d924c0f19b1a8ce9acfebd70db20b5d9c5f1a054b294f9c561cb34f05eaf7",
     "lean/SchoofOriginalGeneratedEntry.lean": "7c7b5de6cf536ca7228bb4a7bb385cb87b8e539ee28ef4f35010ff1ea9350dba",
     "lean/SchoofClassicalAdmissionWork.lean": "abcf04ee62863d68f3c355c2ea9c10d7843fcdc7e24efa4a24a97ca37ca465db",
@@ -13310,13 +13310,10 @@
     "lean/.lake/build/lib/lean/SchoofGeneratedAuxiliaryPrefix.olean": "2a8fa69551acfca00e69df4e7a0dce0d8788300e48124d769600f9487c65fd4f",
     "lean/.lake/build/lib/lean/SEAControllerGeneratedEntry.olean": "c83898326b77e75b0888d9dc4c300fc956ba8f0836d9542c6d8aadd56b10f5de",
     "lean/.lake/build/lib/lean/SEAOriginalGeneratedEntry.olean": "763c4b54c21423df038a87eea77c7c496b62e1c97f80aa418b11e7a75dfeec57",
-    "outputs/research/mathematics/curve-count-readout59-source/artifacts/CurveCountReadout59.olean": "0e79b16f71fa43ffcc36e94576d7f298bdfa16222263f3a82ae7dc2f48689e8a",
-    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean": "183cce48cfe19499d3a6ed024d82c1c0fea7ad4bb9cb51a1f640fa890694558c",
-    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.server": "7e2867caabf5c89b0b79a6192540b51b792454dd261bb1c79d6b484eb15d9654",
-    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/RatFunc/Luroth.olean.private": "153688ab42a60af1ecd219900d70af8ee47721f44799be73df4dda06a74dd6be"
+    "outputs/research/mathematics/curve-count-readout59-source/artifacts/CurveCountReadout59.olean": "0e79b16f71fa43ffcc36e94576d7f298bdfa16222263f3a82ae7dc2f48689e8a"
   },
   "setupSha256": "2a96f2d450a4dc3945154f6869fad1a47993fb663ab4495f29309971abd3c37f",
-  "diagnosticLines": 47,
+  "diagnosticLines": 0,
   "command": [
     "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
     "-M",

@@ -77,12 +77,15 @@ baseline = dict(read(ROOT/'docs/benchmarks/paper-scope-all-43.json')['sourceSha2
 baseline.update(read(ROOT/'docs/benchmarks/challenge57-readout-math-proofs.json')['sourceSha256'])
 # Merge public setups first; later parent setups must never overwrite
 # a selected artifact's exact file group (including required private data).
-for module in order:
-    if module == MODULE:
+for parent in graph[MODULE]:
+    if parent not in graph:
         continue
-    config = LEAN/'.lake/build/ir'/Path(*module.split('.')).with_suffix('.setup.json')
-    if config.exists():
-        arts.update(read(config)['importArts'])
+    candidates = [WORK/(parent+'.setup.json')]
+    candidates.extend(folder/(parent+'.setup.json') for folder in ACCEPTED_WORK)
+    candidates.append(LEAN/'.lake/build/ir'/Path(*parent.split('.')).with_suffix('.setup.json'))
+    config = next((path for path in candidates if path.is_file()),None)
+    assert config is not None,('Missing direct-parent setup',parent)
+    arts.update(read(config)['importArts'])
 for module in order:
     if module == MODULE:
         continue
@@ -147,6 +150,8 @@ print(json.dumps(dict(starting=MODULE,internalMemoryCapMiB=CAP,localSources=len(
 start = time.monotonic()
 result = subprocess.run(command,cwd=LEAN,env=env,capture_output=True,text=True,encoding='utf8')
 seconds = round(time.monotonic()-start,3)
+print(json.dumps(dict(compilerExited=MODULE,exitCode=result.returncode,compilerSeconds=seconds,verifyingStableSourceAndImports=True)),flush=True)
+(WORK/(MODULE+'.log')).write_text(result.stdout+result.stderr,encoding='utf8')
 for path,expected in pins.items():
     assert digest(ROOT/path) == expected,('Live source changed',path)
 for path,expected in artifact_pins.items():

@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
   "countingRule": "56 mathematical rows are accepted; 10 remain. The contiguous prefix stays 1-46 while 47-48 are user-deferred. 16 execution rounds and 49 theorem/release obligations remain. Next active round is F14, challenge 59; F07 remains the first unresolved round.",
-  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged. F08 is now accepted: 36 exact-name/standard-axiom results, 24 new proof declarations, 145 source files, complete byte/padding MAC equations and finite compression readout/work on the displayed signal domain. No native source was read or executed. F09 is checked: 125 exact-name/standard-axiom results, 11 new declarations, a complete arbitrary supplied-target route for 53 and conservative whole-run compression work charging both target passes. Both 52 scorers and pairwise/dynamic 54 routes retain their distinct result and failure/work contracts. F10 is accepted by docs/benchmarks/challenge-finish-f10.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p19-p20.json. F11 is accepted by docs/benchmarks/challenge-finish-f11.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p21-p24.json. F12 is accepted by docs/benchmarks/challenge-finish-f12.json, using the exact source/name evidence in docs/benchmarks/challenge57-readout-math-proofs.json. F13 is accepted by docs/benchmarks/challenge-finish-f13.json, using the exact source/name evidence in docs/benchmarks/challenge58-readout-math-proofs.json.",
+  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged. F08 is now accepted: 36 exact-name/standard-axiom results, 24 new proof declarations, 145 source files, complete byte/padding MAC equations and finite compression readout/work on the displayed signal domain. No native source was read or executed. F09 is checked: 125 exact-name/standard-axiom results, 11 new declarations, a complete arbitrary supplied-target route for 53 and conservative whole-run compression work charging both target passes. Both 52 scorers and pairwise/dynamic 54 routes retain their distinct result and failure/work contracts. F10 is accepted by docs/benchmarks/challenge-finish-f10.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p19-p20.json. F11 is accepted by docs/benchmarks/challenge-finish-f11.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p21-p24.json. F12 is accepted by docs/benchmarks/challenge-finish-f12.json, using the exact source/name evidence in docs/benchmarks/challenge57-readout-math-proofs.json. F13 is accepted by docs/benchmarks/challenge-finish-f13.json, using the exact source/name evidence in docs/benchmarks/challenge58-readout-math-proofs.json. F14 has a checked original-counter completion component: 14 new exact names in three fresh source/query checks on 1977 pinned mathematical sources. Both completed original counters return the actual cardinality for every finite sampler transcript on the certified prime/nonsingular domain, and all first/fallback work is charged. F14 and row 59 remain pending for the explicit point/order/observation-to-readout review; no later row is accepted.",
   "rules": [
     "Execute active rounds in order; user-deferred F07 (47-48) remains pending while work resumes at F14. Each round requires its complete checked receipt and commit. A deferred round is never accepted by skipping it.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -19,7 +19,7 @@
     "Inspect each challenge in order within the active round. The only authorized ordering exception is deferring 47-48; later checked rows do not extend the contiguous accepted prefix past 46."
   ],
   "estimate": "The conditional reuse/review allowance is 14.75-42 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.",
-  "criticalPath": "F07 (47-48) remains user-deferred. Continue at F14, challenge 59. All accepted rows retain their displayed mathematical domains, full failure/work contracts and exact receipt hashes; F22-F28 still own errata/complexity reconciliation and the fresh release.",
+  "criticalPath": "F07 (47-48) remains user-deferred. Continue F14 at F14-R1/R2/R3: bind the checked counter completion to the full challenge-59 mathematical readout and whole failure event before 60. F22-F28 still own scope/errata/complexity reconciliation and fresh release acceptance.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -143,7 +143,8 @@
     "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536",
     "docs/benchmarks/challenge57-readout-math-proofs.json": "df2627212040b9777a85b3d0f06adba963f89ddaa581566de1f0bff975ee78ca",
     "docs/benchmarks/challenge-finish-f13.json": "cac61118f7c6ac1d54dd2f1e878d9e1ff568d1cf3d13e4480d4336699f2f38d8",
-    "docs/benchmarks/challenge58-readout-math-proofs.json": "396d9020d0422b79df3016d628df29a173ad94db0a889dccfea22df970be6349"
+    "docs/benchmarks/challenge58-readout-math-proofs.json": "396d9020d0422b79df3016d628df29a173ad94db0a889dccfea22df970be6349",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e"
   },
   "rounds": [
     {
@@ -1988,11 +1989,14 @@
         "Reuse the accepted original-input cardinality endpoints for classical Schoof and SEA, pinning coefficient reduction, nonsingularity, characteristic and signed height premises.",
         "Check every auxiliary-prime production/admission, Frobenius residue and CRT/Hasse uniqueness result, including exceptional fibers, eta modularity and Elkies/Atkin branches.",
         "Compose the actual point count through the selected counter and finite fallback; keep certified primality and probabilistic generation errors explicit and allocated to the full challenge.",
+        "Close the outer admission-abort gap with the specified generated-Schoof completion route: retain every original successful count, run the generated exact counter after no result, and charge both attempts. Certify the whole wrong-or-absent result event for every finite sampler transcript on the actual prime-field/nonsingular domain.",
         "Accept both curve-order routes and their precise mathematical domains now; retain the separate supported-complexity composition for F23 without reopening closed constructions."
       ],
       "inputEvidence": [
         "docs/benchmarks/paper-scope-p25-p36.json",
-        "docs/benchmarks/paper-scope-all-43.json"
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/CURVE_COUNT59_COMPLETION_WORK.md",
+        "docs/benchmarks/curve-count59-completion-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f14.json"
@@ -2006,18 +2010,19 @@
         1,
         3
       ],
-      "reviewRisk": "The conclusion must count the original nonsingular input curve for both counters, including exceptional fibers and both SEA branches.",
+      "reviewRisk": "The conclusion must count the original nonsingular input curve for both counters, including exceptional fibers and both SEA branches. The outer probabilistic field sampler can abort even on a prime; its admission-success premise must be discharged or its no-result branch completed, with all work charged.",
       "buildBoundary": "Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.",
       "checkpointIds": [
         "F14.1",
         "F14.2",
         "F14.3",
-        "F14.4"
+        "F14.4",
+        "F14.5"
       ],
       "executionPacket": {
         "workKind": "two curve-count entry compositions",
         "domain": "Original signed short-Weierstrass coefficients over an admitted prime field, nonsingularity, actual characteristic and explicit auxiliary-prime/height guards.",
-        "firstAction": "Read both accepted original-generated-entry endpoints and their exact signature premises; fill only the remaining challenge-entry/cardinality composition.",
+        "firstAction": "Use the checked original-counter completion receipt, then map point/order selection, actual mathematical observations and residue/CRT readout to the complete challenge-59 result and whole failure law before accepting F14.",
         "obligations": [
           {
             "id": "F14-T1",
@@ -2083,11 +2088,103 @@
           "Cryptopals.SEAEtaGeneratorWork.returned_body"
         ],
         "principalFalseClosure": "An auxiliary algebraic lemma or checked known order cannot stand in for either original-input point-counting algorithm. Correctness closes here; supported complexity closes again at F23.",
-        "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
+        "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.",
+        "admissionCompletionRepair": {
+          "id": "MR59-ENTRY",
+          "status": "checked-counter-component",
+          "mapsToObligation": "F14-T3",
+          "observedGap": "The accepted original-entry cardinality theorems require admission acceptance. The inner zero-failure theorem does not include outer capped sampler rejection.",
+          "quantifiedExit": "For every certified prime p >= 5, nonsingular signed original curve, supported representation and every finite raw sampler transcript, both completed original-entry reports return the actual affine-plus-infinity cardinality; the price includes all first-attempt and fallback work.",
+          "route": "Retain original successful reports; after no result execute the generated manual Schoof counter with its own computed auxiliary prefix, torsion residues and CRT. No expected count or supplied geometry callback.",
+          "proofSources": [
+            "lean/CurveCountReadout59.lean",
+            "lean/CurveCountFailure59.lean"
+          ],
+          "acceptanceTests": [
+            "Both new sources freshly compile on stable exact-hash accepted imports.",
+            "Literal-name and allowed-standard-axiom checks pass.",
+            "The full original-input wrong-or-absent union is empty, including sampler rejection.",
+            "Both original complete budgets plus generated fallback work are charged.",
+            "The F14 receipt, ordered ledger and plan checks pass before 60."
+          ],
+          "nativeBoundary": "Native protocol source/execution remains separate; the new complete mathematical alternative needs a recorded native adapter before release.",
+          "documentation": "docs/CURVE_COUNT59_COMPLETION_WORK.md",
+          "doesNotAcceptF14": true,
+          "beforeChallengeRowAcceptance": {
+            "requiredReview": "Map the P26/P27 exact point-selection/order, observed-residue and manual reconstruction premises to the complete invalid-curve mathematical readout; identify its whole tagged-observation failure law.",
+            "rejectIf": "The curve-counting bonus is used as a substitute for an unproved whole challenge recovery/readout join.",
+            "ifRequiredJoinAbsent": "Record its precise statement, exact reusable dependencies, finite acceptance tests and bounded repair allowance inside F14; do not accept row 59 or move to 60."
+          },
+          "proofReceipt": "docs/benchmarks/curve-count59-completion-proofs.json",
+          "proofReceiptSha256": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+          "checkedExactNames": 14
+        },
+        "remainingReadoutReviewSubrounds": [
+          {
+            "id": "F14-R1",
+            "status": "pending",
+            "task": "Fix the public mathematical curve family, scalar domain and actual observation encoding. Determine full-point versus coordinate-only information and preserve structural sign ambiguity before applying any random tag-collision law. Use public specifications and mathematical models; native protocol source/execution remains outside this lane.",
+            "exit": "An explicit mathematical client/success predicate and observations, with every original-input and encoding premise named.",
+            "reviewAllowanceHours": [
+              0.25,
+              0.5
+            ]
+          },
+          {
+            "id": "F14-R2",
+            "status": "pending",
+            "task": "Map the computed counter outputs to factor selection, actual point construction, exact-order admissions and LCM coverage. Check prime-power multiplicity and group exponent: divisibility of the group cardinality alone does not show that a proposed cofactor projection has the requested order. Discharge point-search witness premises for the official inputs or prove the complete actual selection law.",
+            "exit": "Checked mathematical admissions and source completion/work, without supplied successful points, exact-order outcomes or unexplained order constants.",
+            "reviewAllowanceHours": [
+              0.25,
+              0.5
+            ]
+          },
+          {
+            "id": "F14-R3",
+            "status": "pending",
+            "task": "Join actual observed candidates, all required sign/residue alternatives, manual CRT, canonical/public or effective-key verification and finite work. Define the full wrong-or-absent result event, including selection, rejection, candidate caps and fallback; prove <=2^-128 under its explicit law. A full-point pair-collision assumption cannot hide deterministic equal-coordinate signs.",
+            "exit": "The complete challenge-59 mathematical disposition and probability/work receipt passes. If a required theorem is missing, split its precise bounded repair and revise the forecast before proceeding.",
+            "reviewAllowanceHours": [
+              0.25,
+              0.5
+            ]
+          }
+        ],
+        "readoutReviewAllowance": "These are review checkpoints within the existing F14 allowance, not claimed missing theorems or accepted obligations. Reforecast any evidenced new required proof before acceptance."
       },
       "executionOrdinal": 2,
       "executionSummary": "59: Schoof AND SEA return the original curve cardinality through computed admissions and retries.",
-      "estimateClass": "conditional reuse/composition"
+      "estimateClass": "conditional reuse/composition",
+      "checkedPartialEvidence": [
+        {
+          "receipt": "docs/benchmarks/curve-count59-completion-proofs.json",
+          "receiptSha256": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+          "acceptanceField": "completeOriginalCounterCompletion59",
+          "checkedExactNames": 14,
+          "completeParent": false
+        }
+      ],
+      "internalWorkOrder": [
+        {
+          "order": 1,
+          "id": "F14-R1",
+          "deliverable": "Fix the public mathematical curve family, scalar domain and actual observation encoding. Determine full-point versus coordinate-only information and preserve structural sign ambiguity before applying any random tag-collision law. Use public specifications and mathematical models; native protocol source/execution remains outside this lane.",
+          "exit": "An explicit mathematical client/success predicate and observations, with every original-input and encoding premise named."
+        },
+        {
+          "order": 2,
+          "id": "F14-R2",
+          "deliverable": "Map the computed counter outputs to factor selection, actual point construction, exact-order admissions and LCM coverage. Check prime-power multiplicity and group exponent: divisibility of the group cardinality alone does not show that a proposed cofactor projection has the requested order. Discharge point-search witness premises for the official inputs or prove the complete actual selection law.",
+          "exit": "Checked mathematical admissions and source completion/work, without supplied successful points, exact-order outcomes or unexplained order constants."
+        },
+        {
+          "order": 3,
+          "id": "F14-R3",
+          "deliverable": "Join actual observed candidates, all required sign/residue alternatives, manual CRT, canonical/public or effective-key verification and finite work. Define the full wrong-or-absent result event, including selection, rejection, candidate caps and fallback; prove <=2^-128 under its explicit law. A full-point pair-collision assumption cannot hide deterministic equal-coordinate signs.",
+          "exit": "The complete challenge-59 mathematical disposition and probability/work receipt passes. If a required theorem is missing, split its precise bounded repair and revise the forecast before proceeding."
+        }
+      ]
     },
     {
       "id": "F15",

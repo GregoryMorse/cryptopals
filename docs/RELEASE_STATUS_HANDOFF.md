@@ -36,7 +36,7 @@ or a passing fixture is not a complete row.
 | F11 (accepted conditionally) | 56 | [Whole-cookie failure including calibration rejection](CHALLENGE56_MATHEMATICS.md) is at most 3*2^-130 < 2^-128 under explicit H_RC4 and sampling premises; cached evidence revalidated, zero new RC4 queries. |
 | F12 (accepted conditionally) | 57 | [Complete public-input subgroup/CRT client](CHALLENGE57_MATHEMATICS.md), computed seeds, all-match preservation, whole failure and finite work; explicit full-derived-tag pair law includes the KDF term. |
 | F13 (accepted conditionally) | 58 | [Computed observed residue, actual walk and complete manual BSGS](CHALLENGE58_MATHEMATICS.md), both inclusive intervals, full failed-walk/probe work and whole failure under the explicit KDF/MAC pair law. |
-| F14 | 59 | Schoof and SEA return the original curve cardinality through computed admissions and retries. |
+| F14 (pending) | 59 | [Original-counter completion checked](CURVE_COUNT59_COMPLETION_WORK.md): 14 new names remove the sampler-success premise and charge both attempts. Point/order selection and the full observation-to-scalar/effective-key readout review remain open before row acceptance. |
 | F15 | 60 | Curve/twist orders, correlated signs, ladder exceptions, and final readout. |
 | F16 | 61 | Both key-selection variants, arithmetic certificates, and any claimed generated-input guarantee. |
 | F17 | 62 | Actual LLL basis, reduction, extraction, and whole recovery probability; a short-vector existence result alone is insufficient. |
@@ -122,6 +122,15 @@ is spelled out in F24–F28.
   interval algorithm. Both table layouts, endpoints, arbitrary jump schedules,
   rejected observations and full fallback work are covered. Conditional whole
   failure is at most 348382*2^-256 under the full-derived-tag pair law.
+- `scripts/check_curve_count_completion59.py verify`: checks fourteen new
+  declarations in three fresh source/query checks on 1977 pinned mathematical
+  sources. A missing original count falls back to the generated manual Schoof
+  counter; both completed counters have an empty wrong-or-absent count event
+  on the certified prime-field, nonsingular-input domain. The full challenge-59
+  disposition remains pending; F14-R1/R2/R3 must check actual point/order
+  selection, structural signs, observed candidates, reconstruction and the
+  complete recovery failure/work law. No native protocol source was read or
+  executed, and no challenge row was accepted by this component.
 - `scripts/render_pure_math_execution_plan.py verify`: passed.
 - `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
 - `outputs/research/mathematics/validate_round_plan.py`: passed.
@@ -146,7 +155,9 @@ Lean target: 4.35.0-rc3. Prefer a 2048 MiB internal cap; retain measured
 exact-source and contained-import failures when a larger cap is required.
 Challenge 58 retains its failed 2 GiB internal and 2/3/4 GiB OS checks;
 successful new-source checks use a 3 GiB internal/6 GiB OS envelope, with
-measured successful peaks below 4.8 GiB. Preserve
+measured successful peaks below 4.8 GiB. The challenge-59 counter component
+retains its separate import/interpreter failures and uses a 3 GiB internal,
+8 GiB OS envelope with successful measured peaks below 5.8 GiB. Preserve
 accepted receipts and exact source hashes. Do not label a plan check as a
 proof, an empirical distribution as an unconditional law, or this handoff as
 completion of the 1–66 goal.

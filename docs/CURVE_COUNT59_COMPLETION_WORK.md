@@ -1,6 +1,7 @@
 # Challenge 59: original-entry completion repair
 
-This is an in-progress mathematical checkpoint for F14. Challenge 59 is not
+This is a checked counter-completion component for F14, with fourteen exact
+theorem names in three fresh source/query checks. Challenge 59 is not
 accepted by this document. Challenge 58 is accepted separately in commit
 `2c8ccc3e`; challenges 47-48 remain deferred.
 
@@ -57,6 +58,10 @@ The central statements are:
 
 ## Acceptance sequence
 
+Steps 1-2 are checked by `docs/benchmarks/curve-count59-completion-proofs.json`.
+The complete challenge disposition and its readout review in steps 3-4 remain
+open. This receipt does not accept F14 or the challenge-59 row.
+
 1. Freshly compile `CurveCountReadout59` and `CurveCountFailure59` with stable
    exact-hash accepted imports. Retain every failed source and cap check.
 2. Query every new theorem by literal name and audit its standard axioms.
@@ -90,7 +95,14 @@ seconds, a 3072 MiB internal limit, an 8192 MiB Windows job cap and a measured
 the import overhead. The earlier 2048 MiB internal interpreter failure and
 the rejected-guard simplification failure are retained. The unneeded pricing
 import was removed, reducing the source closure from 2042 to 1975 files.
-The whole-failure source and exact-name/axiom query still require their own
-terminal checks. Each final source record must retain its actual internal
+The whole-failure source also passes with zero diagnostics in 45.868 compiler
+seconds (5900.086 MiB job peak). Its rejected draft and input-projection
+normalization repair are retained. The driver now reuses the checked direct
+parent setup rather than reparsing every transitive setup; source/import
+hash guards remain intact, and the previous driver is preserved verbatim.
+The exact-name query passes in 24.204 compiler seconds (5897.402 MiB job peak).
+Its fourteen declarations use only the permitted standard axioms. There is
+no remaining owned compiler process at this component checkpoint.
+Each final source record must retain its actual internal
 cap, measured peak and terminal result. Neither a running
 compiler nor this repair document is proof acceptance.
