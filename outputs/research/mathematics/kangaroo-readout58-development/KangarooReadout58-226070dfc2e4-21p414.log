@@ -1,0 +1,137 @@
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:143:4: error: Type mismatch: After simplification, term
+  nonemptyOrders
+ has type
+  ConfinementPlan58.factorPlan ≠ []
+but is expected to have type
+  List.map (fun order => (↑(secret % order), order)) ConfinementPlan58.factorPlan ≠ []
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:153:2: error: Type mismatch: After simplification, term
+  assembled
+ has type
+  @Eq (Option SubgroupCrt57.State) (SubgroupCrt57.run (SubgroupReadout57.records secret ConfinementPlan58.factorPlan))
+    (some (↑secret % ↑confinementModulus, confinementModulus))
+but is expected to have type
+  @Eq (Option SubgroupCrt57.State)
+    (do
+      let records ← some (SubgroupReadout57.records secret ConfinementPlan58.factorPlan)
+      SubgroupCrt57.run records)
+    (some (↑secret % ↑confinementModulus, confinementModulus))
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:173:89: error: unsolved goals
+Tag : Type
+inst✝ : DecidableEq Tag
+split : Bool
+hash : Group → ℕ
+tag : ℕ → Group → Tag
+observed : ℕ → Tag
+publicElement : Group
+jump : Group → ℕ
+tameFuel wildFuel secret : ℕ
+within : secret < subgroupOrder
+publicValue : publicElement = generatorUnit ^ secret
+honest : ∀ order ∈ ConfinementPlan58.factorPlan, observed order = tag order (Confinement58.hostBase order ^ secret)
+separated :
+  ∀ order ∈ ConfinementPlan58.factorPlan,
+    ∀ guess < order, guess ≠ secret % order → tag order (Confinement58.hostBase order ^ guess) ≠ observed order
+rFound : residue tag observed = some (↑(secret % confinementModulus), confinementModulus)
+positive : 0 < confinementModulus
+targetValue :
+  publicElement / generatorUnit ^ (secret % confinementModulus) =
+    (generatorUnit ^ confinementModulus) ^ (secret / confinementModulus)
+quotient :
+  interval split hash (generatorUnit ^ confinementModulus)
+      (publicElement / generatorUnit ^ (secret % confinementModulus)) jump 0
+      ((subgroupOrder - 1 - secret % confinementModulus) / confinementModulus) tameFuel wildFuel =
+    some (secret / confinementModulus)
+⊢ (do
+      let state ← some (↑(secret % confinementModulus), confinementModulus)
+      if state.2 = confinementModulus ∧ 0 ≤ state.1 ∧ state.1.toNat < state.2 then do
+          let quotient ←
+            interval split hash (generatorUnit ^ confinementModulus)
+                (generatorUnit ^ secret / generatorUnit ^ state.1.toNat) jump 0
+                ((subgroupOrder - 1 - state.1.toNat) / confinementModulus) tameFuel wildFuel
+          if
+                state.1.toNat + quotient * confinementModulus < subgroupOrder ∧
+                  generatorUnit ^ (state.1.toNat + quotient * confinementModulus) = generatorUnit ^ secret then
+              some (state.1.toNat + quotient * confinementModulus)
+            else none
+        else none) =
+    some secret
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:192:29: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Int.natCast_nonneg, Int.toNat_natCast, Nat.mod_lt secret positive, and_self,
+    ite_true, quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:192:47: warning: This simp argument is unused:
+  Int.natCast_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.toNat_natCast, Nat.mod_lt secret positive, and_self,
+    ite_true, quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:192:67: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Nat.mod_lt secret positive, and_self,
+    ite_true, quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:193:4: warning: This simp argument is unused:
+  Nat.mod_lt secret positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast, and_self, ite_true,
+    quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:193:32: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, ite_true, quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:193:42: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, and_self, quotient, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:193:52: warning: This simp argument is unused:
+  quotient
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, and_self, ite_true, quotient_reconstruction, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:193:62: warning: This simp argument is unused:
+  quotient_reconstruction
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, and_self, ite_true, quotient, within, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:194:4: warning: This simp argument is unused:
+  within
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, and_self, ite_true, quotient, quotient_reconstruction, publicValue, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:194:25: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, rFound, Option.bind_some, Int.natCast_nonneg, Int.toNat_natCast,
+    Nat.mod_lt secret positive, and_self, ite_true, quotient, quotient_reconstruction, within, publicValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

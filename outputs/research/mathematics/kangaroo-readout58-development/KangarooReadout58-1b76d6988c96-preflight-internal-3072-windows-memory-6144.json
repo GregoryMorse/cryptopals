@@ -1,0 +1,9 @@
+{
+  "module": "KangarooReadout58",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 74.703,
+  "peakProcessMemoryMiB": 74.703,
+  "controllerFailure": "D:\\Source\\Repos\\cryptopals\\outputs\\research\\rc4-moment\\build\\FiniteIntervalWalk.olean"
+}

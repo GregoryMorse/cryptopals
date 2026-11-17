@@ -1,0 +1,8 @@
+{
+  "module": "KangarooReadout58",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4228.195,
+  "peakProcessMemoryMiB": 4173.629
+}

@@ -1,0 +1,38 @@
+D:\Source\Repos\cryptopals\lean\ConfinementPlan58.lean:43:8: error: Type mismatch: After simplification, term
+  success
+ has type
+  (if seedAccepted order candidate then (some candidate, 1)
+      else ((seedFrom order fuel (candidate + 1)).1, (seedFrom order fuel (candidate + 1)).2 + 1)).1 =
+    some found
+but is expected to have type
+  (if seedAccepted order candidate then (some candidate, 1)
+      else
+        ((seedFrom order (fuel + extra) (candidate + 1)).1, (seedFrom order (fuel + extra) (candidate + 1)).2 + 1)).1 =
+    some found
+D:\Source\Repos\cryptopals\lean\ConfinementPlan58.lean:54:44: error: Type mismatch: After simplification, term
+  returned
+ has type
+  (if seedAccepted order candidate then (some candidate, 1)
+      else ((seedFrom order fuel (candidate + 1)).1, (seedFrom order fuel (candidate + 1)).2 + 1)).1 =
+    some found
+but is expected to have type
+  candidate = found
+D:\Source\Repos\cryptopals\lean\ConfinementPlan58.lean:54:6: error: unsolved goals
+case pos
+order fuel candidate : ℕ
+accepted : seedAccepted order candidate
+ih :
+  ∀ (candidate_1 : ℕ),
+    (seedFrom order fuel candidate_1).1 = some candidate →
+      candidate_1 ≤ candidate ∧ (seedFrom order fuel candidate_1).2 = candidate - candidate_1 + 1
+returned : (seedFrom order (fuel + 1) candidate).1 = some candidate
+⊢ (if seedAccepted order candidate then (some candidate, 1)
+      else ((seedFrom order fuel (candidate + 1)).1, (seedFrom order fuel (candidate + 1)).2 + 1)).2 =
+    1
+D:\Source\Repos\cryptopals\lean\ConfinementPlan58.lean:56:24: warning: This simp argument is unused:
+  accepted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seedFrom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

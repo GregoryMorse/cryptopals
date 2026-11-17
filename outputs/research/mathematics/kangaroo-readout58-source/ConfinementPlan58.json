@@ -1,0 +1,110 @@
+{
+  "module": "ConfinementPlan58",
+  "exitCode": 0,
+  "compilerSeconds": 27.287,
+  "memoryCapMiB": 3072,
+  "sourceSha256": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+    "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+    "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417"
+  },
+  "importGraph": {
+    "ConfinementPlan58": [
+      "Confinement58Selection",
+      "SubgroupPlan57"
+    ],
+    "Confinement58Selection": [
+      "Confinement58"
+    ],
+    "Confinement58": [
+      "Solution8_58",
+      "Reliability",
+      "Mathlib.Data.Nat.ChineseRemainder"
+    ],
+    "Solution8_58": [
+      "ModularArithmetic",
+      "Pratt58",
+      "IncrementalBabyTable",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Data.ZMod.Units",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "Pratt58": [
+      "PrattField"
+    ],
+    "PrattField": [
+      "Mathlib.NumberTheory.LucasPrimality",
+      "Mathlib.Data.List.Prime",
+      "Mathlib.Tactic.NormNum.Prime"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog",
+      "Mathlib.GroupTheory.OrderOfElement"
+    ],
+    "BoundedDiscreteLog": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Tactic"
+    ],
+    "Reliability": [
+      "Std"
+    ],
+    "SubgroupPlan57": [
+      "Solution8_57"
+    ],
+    "Solution8_57": [
+      "ModularArithmetic",
+      "Mathlib.Data.Nat.ChineseRemainder",
+      "Mathlib.Data.ZMod.Units",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.NormNum.Prime",
+      "Reliability"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+    "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+    "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+    "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec"
+  },
+  "setupSha256": "969216c0031ccea72cbf109802cab181f9d683ddc7d3c6b3e179126db48a8195",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "3072",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\ConfinementPlan58.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\ConfinementPlan58.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\ConfinementPlan58.olean"
+  ]
+}

@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\KangarooReadoutWork58.lean:52:13: error: Application type mismatch: The argument
+  scan
+has type
+  (SubgroupReadout57.collect Confinement58.hostBase tag observed ConfinementPlan58.factorPlan).2 ≤ 174198
+but is expected to have type
+  (readoutWork tag observed).1 ≤ 174198
+in the application
+  And.intro scan

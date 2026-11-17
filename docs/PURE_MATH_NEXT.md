@@ -1,5 +1,10 @@
 # Remaining pure mathematics
 
+## Current checkpoint: F13 accepted - 2026-11-17
+
+56 mathematical challenge rows are accepted; 10 remain. Challenges 47-48 remain deferred; next active work is F14, challenge 59. The plan has 16 pending execution rounds and 49 pending theorem/release obligations. See [the accepted result](CHALLENGE58_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
+
+
 ## Current checkpoint: F12 accepted - 2026-11-17
 
 55 mathematical challenge rows are accepted; 11 remain. Challenges 47-48 remain deferred; next active work is F13, challenge 58. The plan has 17 pending execution rounds and 52 pending theorem/release obligations. See [the accepted result](CHALLENGE57_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.

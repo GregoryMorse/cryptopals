@@ -1,0 +1,3000 @@
+{
+  "recordedAtUtc": "2026-11-17T03:21:33.957631+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.KangarooReadoutWork58.collected_length",
+    "Cryptopals.KangarooReadoutWork58.all_observation_work",
+    "Cryptopals.ConfinementPlan58.official_factor_plan",
+    "Cryptopals.ConfinementPlan58.official_plan_counts",
+    "Cryptopals.ConfinementPlan58.seed_success_stable",
+    "Cryptopals.ConfinementPlan58.seed_return_work",
+    "Cryptopals.ConfinementPlan58.four_candidates_suffice",
+    "Cryptopals.ConfinementPlan58.first_seed_computed",
+    "Cryptopals.ConfinementPlan58.computed_seed_base_value",
+    "Cryptopals.ConfinementPlan58.computed_base_order",
+    "Cryptopals.ConfinementPlan58.selected_seed_tests",
+    "Cryptopals.ConfinementPlan58.official_seed_tests",
+    "Cryptopals.KangarooReadout58.fallback_count_result",
+    "Cryptopals.KangarooReadout58.fallback_exact",
+    "Cryptopals.KangarooReadout58.fallback_probe_bound",
+    "Cryptopals.KangarooReadout58.interval_complete",
+    "Cryptopals.KangarooReadout58.interval_work_bound",
+    "Cryptopals.KangarooReadout58.inclusive_endpoints",
+    "Cryptopals.KangarooReadout58.manual_variants_agree",
+    "Cryptopals.KangarooReadout58.finish_at_complete",
+    "Cryptopals.KangarooReadout58.residue_recovers",
+    "Cryptopals.KangarooReadout58.finish_complete",
+    "Cryptopals.KangarooReadout58.client_complete",
+    "Cryptopals.KangarooReadout58.collection_and_crt_work",
+    "Cryptopals.KangarooReadout58.published_intervals_complete",
+    "Cryptopals.KangarooReadout58.published_interval_work",
+    "Cryptopals.KangarooReadout58.confinement_interval_work",
+    "Cryptopals.KangarooReadoutProbability58.wrong_guess_count",
+    "Cryptopals.KangarooReadoutProbability58.no_false_match",
+    "Cryptopals.KangarooReadoutProbability58.total_wrong_comparisons",
+    "Cryptopals.KangarooReadoutProbability58.tag_failure_count",
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_covered",
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_empty",
+    "Cryptopals.KangarooReadoutProbability58.whole_count_bound",
+    "Cryptopals.KangarooReadoutProbability58.whole_probability_bound",
+    "Cryptopals.Confinement58.certified_prime_order",
+    "Cryptopals.Confinement58.witness2_from_host_candidate",
+    "Cryptopals.Confinement58.witness2_coprime",
+    "Cryptopals.Confinement58.witness2_period",
+    "Cryptopals.Confinement58.witness2_nonidentity",
+    "Cryptopals.Confinement58.witness2_exact_order",
+    "Cryptopals.Confinement58.witness12457_from_host_candidate",
+    "Cryptopals.Confinement58.witness12457_coprime",
+    "Cryptopals.Confinement58.witness12457_period",
+    "Cryptopals.Confinement58.witness12457_nonidentity",
+    "Cryptopals.Confinement58.witness12457_exact_order",
+    "Cryptopals.Confinement58.witness14741_from_host_candidate",
+    "Cryptopals.Confinement58.witness14741_coprime",
+    "Cryptopals.Confinement58.witness14741_period",
+    "Cryptopals.Confinement58.witness14741_nonidentity",
+    "Cryptopals.Confinement58.witness14741_exact_order",
+    "Cryptopals.Confinement58.witness18061_from_host_candidate",
+    "Cryptopals.Confinement58.witness18061_coprime",
+    "Cryptopals.Confinement58.witness18061_period",
+    "Cryptopals.Confinement58.witness18061_nonidentity",
+    "Cryptopals.Confinement58.witness18061_exact_order",
+    "Cryptopals.Confinement58.witness31193_from_host_candidate",
+    "Cryptopals.Confinement58.witness31193_coprime",
+    "Cryptopals.Confinement58.witness31193_period",
+    "Cryptopals.Confinement58.witness31193_nonidentity",
+    "Cryptopals.Confinement58.witness31193_exact_order",
+    "Cryptopals.Confinement58.witness33941_from_host_candidate",
+    "Cryptopals.Confinement58.witness33941_coprime",
+    "Cryptopals.Confinement58.witness33941_period",
+    "Cryptopals.Confinement58.witness33941_nonidentity",
+    "Cryptopals.Confinement58.witness33941_exact_order",
+    "Cryptopals.Confinement58.witness63803_from_host_candidate",
+    "Cryptopals.Confinement58.witness63803_coprime",
+    "Cryptopals.Confinement58.witness63803_period",
+    "Cryptopals.Confinement58.witness63803_nonidentity",
+    "Cryptopals.Confinement58.witness63803_exact_order",
+    "Cryptopals.Confinement58.wrong_tag_comparisons",
+    "Cryptopals.Confinement58.uniform_tag_collision_budget",
+    "Cryptopals.Confinement58.matching_tag_identifies_residue",
+    "Cryptopals.Confinement58.scan_tags_recovers_residue",
+    "Cryptopals.Confinement58.factors_pairwise",
+    "Cryptopals.Confinement58.factors_nonzero",
+    "Cryptopals.Confinement58.factors_product",
+    "Cryptopals.Confinement58.host_base_order",
+    "Cryptopals.Confinement58.scanned_crt_is_secret_residue",
+    "Cryptopals.Confinement58.full_host_recovery",
+    "Cryptopals.Confinement58.full_host_recovery_with_fast",
+    "Cryptopals.Confinement58.failed_or_exhausted_recovery_implies_bad_tag",
+    "Cryptopals.Confinement58Selection.candidate2_is_identity",
+    "Cryptopals.Confinement58Selection.candidate3_is_identity",
+    "Cryptopals.Confinement58Selection.candidate4_is_identity",
+    "Cryptopals.Confinement58Selection.order_two_first_successful_candidate",
+    "Cryptopals.Kangaroo.modular_power_cast",
+    "Cryptopals.Kangaroo.published_small_vector_power",
+    "Cryptopals.Kangaroo.published_large_vector_power",
+    "Cryptopals.Kangaroo.published_subgroup_divides_field_order",
+    "Cryptopals.Kangaroo.published_generator_period",
+    "Cryptopals.Kangaroo.published_generator_nonidentity",
+    "Cryptopals.Kangaroo.published_generator_coprime",
+    "Cryptopals.Kangaroo.published_generator_exact_order",
+    "Cryptopals.Kangaroo.published_target20_coprime",
+    "Cryptopals.Kangaroo.published_target20_is_generator_power",
+    "Cryptopals.Kangaroo.published_small_vector_exact_log",
+    "Cryptopals.Kangaroo.published_target40_coprime",
+    "Cryptopals.Kangaroo.published_target40_is_generator_power",
+    "Cryptopals.Kangaroo.published_large_vector_exact_log",
+    "Cryptopals.Kangaroo.published_reduced_base_exact_order",
+    "Cryptopals.Kangaroo.checked_kangaroo_or_fallback_recovers",
+    "Cryptopals.Kangaroo.checked_kangaroo_of_complete_fallback",
+    "Cryptopals.Kangaroo.quotient_reconstruction",
+    "Cryptopals.Kangaroo.quotient_within_host_interval",
+    "Cryptopals.Kangaroo.transformed_target",
+    "Cryptopals.Kangaroo.official_small_interval_index",
+    "Cryptopals.Kangaroo.official_large_interval_index",
+    "Cryptopals.Kangaroo.published_confinement_modulus",
+    "Cryptopals.Kangaroo.published_quotient_upper",
+    "Cryptopals.Kangaroo.official_large_bsgs_width",
+    "Cryptopals.Kangaroo.published_quotient_bsgs_width",
+    "Cryptopals.Kangaroo.published_quotient_width_bound",
+    "Cryptopals.Kangaroo.published_bsgs_widths_fit_int32",
+    "Cryptopals.Kangaroo.official_kangaroo_step_caps",
+    "Cryptopals.Kangaroo.official_walk_and_table_iteration_caps",
+    "Cryptopals.Kangaroo.confinement_quotient_exact",
+    "Cryptopals.Kangaroo.quotient_upper_below_reduced_order",
+    "Cryptopals.Kangaroo.confinement_quotient_checked_fast",
+    "Cryptopals.Kangaroo.published_secret_quotient_exact",
+    "Cryptopals.FiniteIntervalWalk.cached_advance_eq",
+    "Cryptopals.FiniteIntervalWalk.advance_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_invariant",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_monotone",
+    "Cryptopals.FiniteIntervalWalk.walk_distance_le",
+    "Cryptopals.FiniteIntervalWalk.tame_invariant",
+    "Cryptopals.FiniteIntervalWalk.wild_invariant",
+    "Cryptopals.FiniteIntervalWalk.collision_equation",
+    "Cryptopals.FiniteIntervalWalk.candidate_sound",
+    "Cryptopals.FiniteIntervalWalk.candidate_of_collision",
+    "Cryptopals.FiniteIntervalWalk.chase_sound",
+    "Cryptopals.FiniteIntervalWalk.chase_cost_le",
+    "Cryptopals.FiniteIntervalWalk.chase_distance_budget",
+    "Cryptopals.FiniteIntervalWalk.chase_at_collision",
+    "Cryptopals.CompleteIntervalWalk.trial_sound",
+    "Cryptopals.CompleteIntervalWalk.trial_cost_le",
+    "Cryptopals.CompleteIntervalWalk.interval_power_unique",
+    "Cryptopals.CompleteIntervalWalk.solve_sound",
+    "Cryptopals.CompleteIntervalWalk.complete_recovery",
+    "Cryptopals.CompleteIntervalWalk.solve_cost_le",
+    "Cryptopals.ConfiguredGroupSearch.python_configured",
+    "Cryptopals.ConfiguredGroupSearch.csharp_configured",
+    "Cryptopals.ConfiguredGroupSearch.python_reference",
+    "Cryptopals.ConfiguredGroupSearch.csharp_reference",
+    "Cryptopals.ConfiguredGroupSearch.variants_agree",
+    "Cryptopals.ConfiguredGroupSearch.python_sound",
+    "Cryptopals.ConfiguredGroupSearch.csharp_sound",
+    "Cryptopals.ConfiguredGroupSearch.python_none_iff",
+    "Cryptopals.ConfiguredGroupSearch.csharp_none_iff",
+    "Cryptopals.ConfiguredGroupSearch.python_complete",
+    "Cryptopals.ConfiguredGroupSearch.csharp_complete",
+    "Cryptopals.ConfiguredGroupSearch.python_exact",
+    "Cryptopals.ConfiguredGroupSearch.csharp_exact",
+    "Cryptopals.ConfiguredGroupSearch.source_32_bit_bounds",
+    "Cryptopals.ConfiguredSearchCounts.array_result",
+    "Cryptopals.ConfiguredSearchCounts.split_result",
+    "Cryptopals.ConfiguredSearchCounts.array_probe_bound",
+    "Cryptopals.ConfiguredSearchCounts.split_probe_bound",
+    "Cryptopals.ConfiguredSearchCounts.source_worst_case",
+    "Cryptopals.ConfiguredSearchCounts.array_32_bit_probe_bound",
+    "Cryptopals.ConfiguredSearchCounts.split_32_bit_probe_bound",
+    "Cryptopals.SubgroupReadoutProbability57.wrong_guess_count",
+    "Cryptopals.SubgroupReadoutProbability57.no_false_match",
+    "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons",
+    "Cryptopals.SubgroupReadoutProbability57.tag_failure_count",
+    "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered",
+    "Cryptopals.SubgroupReadoutProbability57.whole_count_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound"
+  ],
+  "checkedExactNames": 170,
+  "newProofNames": [
+    "Cryptopals.KangarooReadoutWork58.collected_length",
+    "Cryptopals.KangarooReadoutWork58.all_observation_work",
+    "Cryptopals.ConfinementPlan58.official_factor_plan",
+    "Cryptopals.ConfinementPlan58.official_plan_counts",
+    "Cryptopals.ConfinementPlan58.seed_success_stable",
+    "Cryptopals.ConfinementPlan58.seed_return_work",
+    "Cryptopals.ConfinementPlan58.four_candidates_suffice",
+    "Cryptopals.ConfinementPlan58.first_seed_computed",
+    "Cryptopals.ConfinementPlan58.computed_seed_base_value",
+    "Cryptopals.ConfinementPlan58.computed_base_order",
+    "Cryptopals.ConfinementPlan58.selected_seed_tests",
+    "Cryptopals.ConfinementPlan58.official_seed_tests",
+    "Cryptopals.KangarooReadout58.fallback_count_result",
+    "Cryptopals.KangarooReadout58.fallback_exact",
+    "Cryptopals.KangarooReadout58.fallback_probe_bound",
+    "Cryptopals.KangarooReadout58.interval_complete",
+    "Cryptopals.KangarooReadout58.interval_work_bound",
+    "Cryptopals.KangarooReadout58.inclusive_endpoints",
+    "Cryptopals.KangarooReadout58.manual_variants_agree",
+    "Cryptopals.KangarooReadout58.finish_at_complete",
+    "Cryptopals.KangarooReadout58.residue_recovers",
+    "Cryptopals.KangarooReadout58.finish_complete",
+    "Cryptopals.KangarooReadout58.client_complete",
+    "Cryptopals.KangarooReadout58.collection_and_crt_work",
+    "Cryptopals.KangarooReadout58.published_intervals_complete",
+    "Cryptopals.KangarooReadout58.published_interval_work",
+    "Cryptopals.KangarooReadout58.confinement_interval_work",
+    "Cryptopals.KangarooReadoutProbability58.wrong_guess_count",
+    "Cryptopals.KangarooReadoutProbability58.no_false_match",
+    "Cryptopals.KangarooReadoutProbability58.total_wrong_comparisons",
+    "Cryptopals.KangarooReadoutProbability58.tag_failure_count",
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_covered",
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_empty",
+    "Cryptopals.KangarooReadoutProbability58.whole_count_bound",
+    "Cryptopals.KangarooReadoutProbability58.whole_probability_bound"
+  ],
+  "newProofDeclarations": 35,
+  "sourceSha256": {
+    "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+    "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+    "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+    "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+    "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+    "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+    "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+    "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+    "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+    "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+    "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+    "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+    "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+    "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+    "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+    "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+    "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+    "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+    "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+    "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+    "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+    "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+    "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+    "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+    "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+    "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406",
+    "lean/KangarooReadoutProbability58.lean": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+    "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+    "lean/KangarooReadoutWork58.lean": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16",
+    "lean/AuditKangarooReadout58.lean": "f9bfb28216ac6c7134c3295c04a9702f1fdc54e153ee1adcd8bcc43ab242a4d5"
+  },
+  "sourceChecks": {
+    "Confinement58": {
+      "module": "Confinement58",
+      "exitCode": 0,
+      "compilerSeconds": 28.633,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+      },
+      "importGraph": {
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ChineseRemainder.olean": "244d0a77f212579d32382d992218706bbbf9113a692189344b12998b4a1ab6d2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ChineseRemainder.olean.server": "23c56027f7c0a5499555d5dcba720c2207aa278b1cd3ea305970a899f1f92ec2",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ChineseRemainder.olean.private": "24a1a4081b4d77b59427ea1f8035529446a029cec1d5cf6806b30734eff19692"
+      },
+      "setupSha256": "5c960ea6c5e4df7f920a136bea845d6568be9a01d389000beb9778105dfca485",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Confinement58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\Confinement58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\Confinement58.olean"
+      ]
+    },
+    "Confinement58Selection": {
+      "module": "Confinement58Selection",
+      "exitCode": 0,
+      "compilerSeconds": 22.343,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923"
+      },
+      "importGraph": {
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899"
+      },
+      "setupSha256": "3127ecdd7281a223398cad9d13f44878882328d8e972548cd09db1d03f4ccd3b",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\Confinement58Selection.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\Confinement58Selection.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\Confinement58Selection.olean"
+      ]
+    },
+    "ConfinementPlan58": {
+      "module": "ConfinementPlan58",
+      "exitCode": 0,
+      "compilerSeconds": 27.287,
+      "memoryCapMiB": 3072,
+      "sourceSha256": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417"
+      },
+      "importGraph": {
+        "ConfinementPlan58": [
+          "Confinement58Selection",
+          "SubgroupPlan57"
+        ],
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec"
+      },
+      "setupSha256": "969216c0031ccea72cbf109802cab181f9d683ddc7d3c6b3e179126db48a8195",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "3072",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\ConfinementPlan58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\ConfinementPlan58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\ConfinementPlan58.olean"
+      ]
+    },
+    "KangarooReadout58": {
+      "module": "KangarooReadout58",
+      "exitCode": 0,
+      "compilerSeconds": 22.38,
+      "memoryCapMiB": 3072,
+      "sourceSha256": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+        "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+        "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+        "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+        "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+        "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+        "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+        "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+        "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+        "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406"
+      },
+      "importGraph": {
+        "KangarooReadout58": [
+          "ConfinementPlan58",
+          "SubgroupReadoutWork57",
+          "CompleteIntervalWalk",
+          "ConfiguredSearchCounts"
+        ],
+        "ConfinementPlan58": [
+          "Confinement58Selection",
+          "SubgroupPlan57"
+        ],
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "CompleteIntervalWalk": [
+          "FiniteIntervalWalk",
+          "BoundedSearchBudget"
+        ],
+        "FiniteIntervalWalk": [
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Lean.Elab.Tactic.Omega",
+          "Mathlib.Tactic.Ring"
+        ],
+        "BoundedSearchBudget": [
+          "IncrementalBabyTable"
+        ],
+        "ConfiguredSearchCounts": [
+          "ConfiguredGroupSearch"
+        ],
+        "ConfiguredGroupSearch": [
+          "BoundedGroupSearch",
+          "BoundedTableCapacity",
+          "BoundedWalkCounts"
+        ],
+        "BoundedGroupSearch": [
+          "BoundedTableWalk",
+          "BoundedSearchBudget"
+        ],
+        "BoundedTableWalk": [
+          "Fault66MaskedArray"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ],
+        "BoundedTableCapacity": [
+          "BoundedTableWalk",
+          "ManualIntegerSquareRoot"
+        ],
+        "ManualIntegerSquareRoot": [
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "BoundedWalkCounts": [
+          "BoundedProbeCounts",
+          "BoundedGroupSearch"
+        ],
+        "BoundedProbeCounts": [
+          "BoundedTableInsertion"
+        ],
+        "BoundedTableInsertion": [
+          "BoundedTableWalk"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/ConfinementPlan58.olean": "72cfd46750e252ebb2472c4f070c6e146c6d9b624f28bee230c29b7e506190f6",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutWork57.olean": "bade9c5cad54f8c024c39de883d9e33c213dc209ed2e2f483c70c4d796e8df1a",
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f",
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "lean/.lake/build/lib/lean/BoundedTableWalk.olean": "dc722770a2d822913e5c385c85f6365b90366ec4b31560aac1eadb08c17395de",
+        "lean/.lake/build/lib/lean/BoundedGroupSearch.olean": "0bcfe0312bc30e96684754b48209c0dff8fa612205c06c13bbc8824fa1f8b313",
+        "lean/.lake/build/lib/lean/ManualIntegerSquareRoot.olean": "4b1b765fa61770a4ab15726b9894e10a035affb03f36897514a27d0fa9c8ee40",
+        "lean/.lake/build/lib/lean/BoundedTableCapacity.olean": "08ced12a7144386c64bc0278a73d8d9e778046be722fbdf648b132a83acf8ebe",
+        "lean/.lake/build/lib/lean/BoundedTableInsertion.olean": "b0691105ccaf9cdb77df81a569db942da7c63cb8961312cd91fcc3e4ae87b799",
+        "lean/.lake/build/lib/lean/BoundedProbeCounts.olean": "1bc8565508e12e7f6d28375d7f0b7137c965d528072aaa18f0322f006c8e1b0a",
+        "lean/.lake/build/lib/lean/BoundedWalkCounts.olean": "d62b473e45ade5e1f8d387691d39927a848d8b404919839f8524aa09ae37f16d",
+        "lean/.lake/build/lib/lean/ConfiguredGroupSearch.olean": "ecbc69ab9e9b67f79ac6fda0ba929a1ad5c9a426338d65e8f64908f1009d0570",
+        "lean/.lake/build/lib/lean/ConfiguredSearchCounts.olean": "bf7925450a20e8ba6b7a20e7547e5cd30e97970939d8b3eaf6d6324b0623eb67"
+      },
+      "setupSha256": "54ed1f8ca8877323f110e844c59a10e3d3352c87d3122828d6035c0326f7ea58",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "3072",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\KangarooReadout58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\KangarooReadout58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\KangarooReadout58.olean"
+      ]
+    },
+    "KangarooReadoutProbability58": {
+      "module": "KangarooReadoutProbability58",
+      "exitCode": 0,
+      "compilerSeconds": 22.058,
+      "memoryCapMiB": 3072,
+      "sourceSha256": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/KangarooReadoutProbability58.lean": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+        "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+        "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+        "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+        "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+        "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+        "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+        "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+        "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+        "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+        "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406",
+        "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2"
+      },
+      "importGraph": {
+        "KangarooReadoutProbability58": [
+          "KangarooReadout58",
+          "SubgroupReadoutProbability57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ],
+        "KangarooReadout58": [
+          "ConfinementPlan58",
+          "SubgroupReadoutWork57",
+          "CompleteIntervalWalk",
+          "ConfiguredSearchCounts"
+        ],
+        "ConfinementPlan58": [
+          "Confinement58Selection",
+          "SubgroupPlan57"
+        ],
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "CompleteIntervalWalk": [
+          "FiniteIntervalWalk",
+          "BoundedSearchBudget"
+        ],
+        "FiniteIntervalWalk": [
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Lean.Elab.Tactic.Omega",
+          "Mathlib.Tactic.Ring"
+        ],
+        "BoundedSearchBudget": [
+          "IncrementalBabyTable"
+        ],
+        "ConfiguredSearchCounts": [
+          "ConfiguredGroupSearch"
+        ],
+        "ConfiguredGroupSearch": [
+          "BoundedGroupSearch",
+          "BoundedTableCapacity",
+          "BoundedWalkCounts"
+        ],
+        "BoundedGroupSearch": [
+          "BoundedTableWalk",
+          "BoundedSearchBudget"
+        ],
+        "BoundedTableWalk": [
+          "Fault66MaskedArray"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ],
+        "BoundedTableCapacity": [
+          "BoundedTableWalk",
+          "ManualIntegerSquareRoot"
+        ],
+        "ManualIntegerSquareRoot": [
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "BoundedWalkCounts": [
+          "BoundedProbeCounts",
+          "BoundedGroupSearch"
+        ],
+        "BoundedProbeCounts": [
+          "BoundedTableInsertion"
+        ],
+        "BoundedTableInsertion": [
+          "BoundedTableWalk"
+        ],
+        "SubgroupReadoutProbability57": [
+          "SubgroupReadout57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/ConfinementPlan58.olean": "72cfd46750e252ebb2472c4f070c6e146c6d9b624f28bee230c29b7e506190f6",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutWork57.olean": "bade9c5cad54f8c024c39de883d9e33c213dc209ed2e2f483c70c4d796e8df1a",
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f",
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "lean/.lake/build/lib/lean/BoundedTableWalk.olean": "dc722770a2d822913e5c385c85f6365b90366ec4b31560aac1eadb08c17395de",
+        "lean/.lake/build/lib/lean/BoundedGroupSearch.olean": "0bcfe0312bc30e96684754b48209c0dff8fa612205c06c13bbc8824fa1f8b313",
+        "lean/.lake/build/lib/lean/ManualIntegerSquareRoot.olean": "4b1b765fa61770a4ab15726b9894e10a035affb03f36897514a27d0fa9c8ee40",
+        "lean/.lake/build/lib/lean/BoundedTableCapacity.olean": "08ced12a7144386c64bc0278a73d8d9e778046be722fbdf648b132a83acf8ebe",
+        "lean/.lake/build/lib/lean/BoundedTableInsertion.olean": "b0691105ccaf9cdb77df81a569db942da7c63cb8961312cd91fcc3e4ae87b799",
+        "lean/.lake/build/lib/lean/BoundedProbeCounts.olean": "1bc8565508e12e7f6d28375d7f0b7137c965d528072aaa18f0322f006c8e1b0a",
+        "lean/.lake/build/lib/lean/BoundedWalkCounts.olean": "d62b473e45ade5e1f8d387691d39927a848d8b404919839f8524aa09ae37f16d",
+        "lean/.lake/build/lib/lean/ConfiguredGroupSearch.olean": "ecbc69ab9e9b67f79ac6fda0ba929a1ad5c9a426338d65e8f64908f1009d0570",
+        "lean/.lake/build/lib/lean/ConfiguredSearchCounts.olean": "bf7925450a20e8ba6b7a20e7547e5cd30e97970939d8b3eaf6d6324b0623eb67",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/KangarooReadout58.olean": "7197c985eeae41f0d5987a6e48bd7bc0d3dbf6a1d09c7a9ff88ba7c8af6df454",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutProbability57.olean": "5d2d981808d769a429b5247d8696284ff96575e5d32962b75c31f33810437110",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean": "c91a60744656cfc1044bcfcb3ec2062195bc989498c3f467d5f558bf35034e3a",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean.server": "25280ea0cf5f4561a92a4d00919d755786b9e8ecbd6d4f0cd664aa61f18d8376",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean.private": "5f87bcb64b66c26f40cba589fd12b55c5756cc2b587560407066866f0437f53e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean": "9bb920af1e3bab6a90923a90e9e734e052a02ac2c3260dd831ffd16d13ba7844",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.server": "a5f60a9d498d7a379f734b6f5520be15f81d61b4cd2854b225f3aace64a65d6a",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.private": "68c1395349fae086242cb4e7840161f19bd989d5f2ecdbf6299a9e423d17e1ba"
+      },
+      "setupSha256": "3d677e097553f94d0118b7b30a106adc7d8c0c110775c44d98c5fd6feac57508",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "3072",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\KangarooReadoutProbability58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\KangarooReadoutProbability58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\KangarooReadoutProbability58.olean"
+      ]
+    },
+    "KangarooReadoutWork58": {
+      "module": "KangarooReadoutWork58",
+      "exitCode": 0,
+      "compilerSeconds": 20.205,
+      "memoryCapMiB": 3072,
+      "sourceSha256": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/KangarooReadoutWork58.lean": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16",
+        "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+        "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+        "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+        "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+        "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+        "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+        "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+        "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+        "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+        "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406"
+      },
+      "importGraph": {
+        "KangarooReadoutWork58": [
+          "KangarooReadout58"
+        ],
+        "KangarooReadout58": [
+          "ConfinementPlan58",
+          "SubgroupReadoutWork57",
+          "CompleteIntervalWalk",
+          "ConfiguredSearchCounts"
+        ],
+        "ConfinementPlan58": [
+          "Confinement58Selection",
+          "SubgroupPlan57"
+        ],
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "CompleteIntervalWalk": [
+          "FiniteIntervalWalk",
+          "BoundedSearchBudget"
+        ],
+        "FiniteIntervalWalk": [
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Lean.Elab.Tactic.Omega",
+          "Mathlib.Tactic.Ring"
+        ],
+        "BoundedSearchBudget": [
+          "IncrementalBabyTable"
+        ],
+        "ConfiguredSearchCounts": [
+          "ConfiguredGroupSearch"
+        ],
+        "ConfiguredGroupSearch": [
+          "BoundedGroupSearch",
+          "BoundedTableCapacity",
+          "BoundedWalkCounts"
+        ],
+        "BoundedGroupSearch": [
+          "BoundedTableWalk",
+          "BoundedSearchBudget"
+        ],
+        "BoundedTableWalk": [
+          "Fault66MaskedArray"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ],
+        "BoundedTableCapacity": [
+          "BoundedTableWalk",
+          "ManualIntegerSquareRoot"
+        ],
+        "ManualIntegerSquareRoot": [
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "BoundedWalkCounts": [
+          "BoundedProbeCounts",
+          "BoundedGroupSearch"
+        ],
+        "BoundedProbeCounts": [
+          "BoundedTableInsertion"
+        ],
+        "BoundedTableInsertion": [
+          "BoundedTableWalk"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/ConfinementPlan58.olean": "72cfd46750e252ebb2472c4f070c6e146c6d9b624f28bee230c29b7e506190f6",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutWork57.olean": "bade9c5cad54f8c024c39de883d9e33c213dc209ed2e2f483c70c4d796e8df1a",
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f",
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "lean/.lake/build/lib/lean/BoundedTableWalk.olean": "dc722770a2d822913e5c385c85f6365b90366ec4b31560aac1eadb08c17395de",
+        "lean/.lake/build/lib/lean/BoundedGroupSearch.olean": "0bcfe0312bc30e96684754b48209c0dff8fa612205c06c13bbc8824fa1f8b313",
+        "lean/.lake/build/lib/lean/ManualIntegerSquareRoot.olean": "4b1b765fa61770a4ab15726b9894e10a035affb03f36897514a27d0fa9c8ee40",
+        "lean/.lake/build/lib/lean/BoundedTableCapacity.olean": "08ced12a7144386c64bc0278a73d8d9e778046be722fbdf648b132a83acf8ebe",
+        "lean/.lake/build/lib/lean/BoundedTableInsertion.olean": "b0691105ccaf9cdb77df81a569db942da7c63cb8961312cd91fcc3e4ae87b799",
+        "lean/.lake/build/lib/lean/BoundedProbeCounts.olean": "1bc8565508e12e7f6d28375d7f0b7137c965d528072aaa18f0322f006c8e1b0a",
+        "lean/.lake/build/lib/lean/BoundedWalkCounts.olean": "d62b473e45ade5e1f8d387691d39927a848d8b404919839f8524aa09ae37f16d",
+        "lean/.lake/build/lib/lean/ConfiguredGroupSearch.olean": "ecbc69ab9e9b67f79ac6fda0ba929a1ad5c9a426338d65e8f64908f1009d0570",
+        "lean/.lake/build/lib/lean/ConfiguredSearchCounts.olean": "bf7925450a20e8ba6b7a20e7547e5cd30e97970939d8b3eaf6d6324b0623eb67",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/KangarooReadout58.olean": "7197c985eeae41f0d5987a6e48bd7bc0d3dbf6a1d09c7a9ff88ba7c8af6df454"
+      },
+      "setupSha256": "154ec668ed4f3049e5c842065a1f51ea39e7781ed83f9303820f25336b7135a4",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "3072",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\KangarooReadoutWork58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\KangarooReadoutWork58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\KangarooReadoutWork58.olean"
+      ]
+    },
+    "AuditKangarooReadout58": {
+      "module": "AuditKangarooReadout58",
+      "exitCode": 0,
+      "compilerSeconds": 20.499,
+      "memoryCapMiB": 3072,
+      "sourceSha256": "f9bfb28216ac6c7134c3295c04a9702f1fdc54e153ee1adcd8bcc43ab242a4d5",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditKangarooReadout58.lean": "f9bfb28216ac6c7134c3295c04a9702f1fdc54e153ee1adcd8bcc43ab242a4d5",
+        "lean/KangarooReadoutProbability58.lean": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+        "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+        "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+        "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+        "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+        "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+        "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+        "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+        "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+        "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+        "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+        "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+        "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+        "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+        "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+        "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+        "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+        "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+        "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+        "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+        "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+        "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+        "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+        "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+        "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+        "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+        "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+        "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+        "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+        "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406",
+        "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+        "lean/KangarooReadoutWork58.lean": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16"
+      },
+      "importGraph": {
+        "AuditKangarooReadout58": [
+          "KangarooReadoutProbability58",
+          "KangarooReadoutWork58"
+        ],
+        "KangarooReadoutProbability58": [
+          "KangarooReadout58",
+          "SubgroupReadoutProbability57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ],
+        "KangarooReadout58": [
+          "ConfinementPlan58",
+          "SubgroupReadoutWork57",
+          "CompleteIntervalWalk",
+          "ConfiguredSearchCounts"
+        ],
+        "ConfinementPlan58": [
+          "Confinement58Selection",
+          "SubgroupPlan57"
+        ],
+        "Confinement58Selection": [
+          "Confinement58"
+        ],
+        "Confinement58": [
+          "Solution8_58",
+          "Reliability",
+          "Mathlib.Data.Nat.ChineseRemainder"
+        ],
+        "Solution8_58": [
+          "ModularArithmetic",
+          "Pratt58",
+          "IncrementalBabyTable",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Pratt58": [
+          "PrattField"
+        ],
+        "PrattField": [
+          "Mathlib.NumberTheory.LucasPrimality",
+          "Mathlib.Data.List.Prime",
+          "Mathlib.Tactic.NormNum.Prime"
+        ],
+        "IncrementalBabyTable": [
+          "ExecutableBoundedLog"
+        ],
+        "ExecutableBoundedLog": [
+          "BoundedDiscreteLog",
+          "Mathlib.GroupTheory.OrderOfElement"
+        ],
+        "BoundedDiscreteLog": [
+          "Mathlib.Algebra.Field.Basic",
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "CompleteIntervalWalk": [
+          "FiniteIntervalWalk",
+          "BoundedSearchBudget"
+        ],
+        "FiniteIntervalWalk": [
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Lean.Elab.Tactic.Omega",
+          "Mathlib.Tactic.Ring"
+        ],
+        "BoundedSearchBudget": [
+          "IncrementalBabyTable"
+        ],
+        "ConfiguredSearchCounts": [
+          "ConfiguredGroupSearch"
+        ],
+        "ConfiguredGroupSearch": [
+          "BoundedGroupSearch",
+          "BoundedTableCapacity",
+          "BoundedWalkCounts"
+        ],
+        "BoundedGroupSearch": [
+          "BoundedTableWalk",
+          "BoundedSearchBudget"
+        ],
+        "BoundedTableWalk": [
+          "Fault66MaskedArray"
+        ],
+        "Fault66MaskedArray": [
+          "Fault66ArrayTable"
+        ],
+        "Fault66ArrayTable": [
+          "Fault66ProbeWalk"
+        ],
+        "Fault66ProbeWalk": [
+          "Fault66ProbeMap",
+          "Fault66HostWalk"
+        ],
+        "Fault66ProbeMap": [
+          "Fault66ProbeCapacity",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "Fault66ProbeCapacity": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic"
+        ],
+        "Fault66HostWalk": [
+          "Fault66HostTable"
+        ],
+        "Fault66HostTable": [
+          "ConcreteChallenge60Base",
+          "Fault66OfflineCompletion",
+          "IncrementalBabyTable",
+          "Mathlib.Tactic"
+        ],
+        "ConcreteChallenge60Base": [
+          "ConcreteCurveBase",
+          "PrattOrder",
+          "IncrementalBabyTable"
+        ],
+        "ConcreteCurveBase": [
+          "ConcreteCurve"
+        ],
+        "ConcreteCurve": [
+          "PrattField",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+        ],
+        "PrattOrder": [
+          "PrattField"
+        ],
+        "Fault66OfflineCompletion": [
+          "ConcreteChallenge60Base",
+          "Fault66IndexedScan",
+          "IncrementalBabyTable",
+          "Solution8_66"
+        ],
+        "Fault66IndexedScan": [
+          "Fault66Classifier"
+        ],
+        "Fault66Classifier": [
+          "Fault66BoundedScan"
+        ],
+        "Fault66BoundedScan": [
+          "Solution8_66"
+        ],
+        "Solution8_66": [
+          "Mathlib.Algebra.Group.Defs",
+          "Mathlib.GroupTheory.OrderOfElement",
+          "Std",
+          "P256Assembly"
+        ],
+        "P256Assembly": [
+          "P256CarryFault"
+        ],
+        "P256CarryFault": [
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Order.Interval.Finset.Nat",
+          "Mathlib.Algebra.BigOperators.Intervals",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+        ],
+        "BoundedTableCapacity": [
+          "BoundedTableWalk",
+          "ManualIntegerSquareRoot"
+        ],
+        "ManualIntegerSquareRoot": [
+          "Mathlib.Data.Nat.Sqrt",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "BoundedWalkCounts": [
+          "BoundedProbeCounts",
+          "BoundedGroupSearch"
+        ],
+        "BoundedProbeCounts": [
+          "BoundedTableInsertion"
+        ],
+        "BoundedTableInsertion": [
+          "BoundedTableWalk"
+        ],
+        "SubgroupReadoutProbability57": [
+          "SubgroupReadout57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ],
+        "KangarooReadoutWork58": [
+          "KangarooReadout58"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/Pratt58.olean": "71d28561d19ff7350b399b988349cc06c374744ba9f7adf0c4f891c5b2ebc4bb",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/Solution8_58.olean": "d5333d17f6de79a5bbed83e068cfe62f585d6802b3f9afde3ddf5eb9c288b5da",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58.olean": "1f6e652c330e5ab611eca7d48f3ed5a06eb7fef1af4a6bae5e16e59973bc7899",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/Confinement58Selection.olean": "67d02455b0120adc2b1530640e0966f1a9d7ee0572c6e81fe645c7fdf35afb06",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/ConfinementPlan58.olean": "72cfd46750e252ebb2472c4f070c6e146c6d9b624f28bee230c29b7e506190f6",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutWork57.olean": "bade9c5cad54f8c024c39de883d9e33c213dc209ed2e2f483c70c4d796e8df1a",
+        "outputs/research/mathematics/interval-walk-source/artifacts/FiniteIntervalWalk.olean": "1959a4aa1d8af23eb5ec583a3fc409fc6c3e4c3a6ab3522b5582cf6837305534",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "outputs/research/mathematics/interval-walk-source/artifacts/CompleteIntervalWalk.olean": "fea920cc37f04e46498ad515940470ca528faeaae33cfb01fc951f6c6aa8711f",
+        "lean/.lake/build/lib/lean/Fault66ProbeCapacity.olean": "290645c3229d3aa8242ddc96459e0967e3baac8b865acbfc3191f782491dcce0",
+        "lean/.lake/build/lib/lean/Fault66ProbeMap.olean": "ba7213d4ad3caf8c42b3290bcf8b53058a872e6a447aebbdcc632e490fd987de",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+        "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+        "lean/.lake/build/lib/lean/P256CarryFault.olean": "dc50ba73ae11dbdece5e369800629f90eefe9cdb85dbb24b98a492df5aae9d79",
+        "lean/.lake/build/lib/lean/P256Assembly.olean": "876f68d1177f66c0d48112bb3c014683d162813086d79f236b4bed98b90db071",
+        "lean/.lake/build/lib/lean/Solution8_66.olean": "199d850d0a801370d0803871036a1ece6191edd004a268210928ef74bee14c11",
+        "lean/.lake/build/lib/lean/Fault66BoundedScan.olean": "56d5677f3e22dd4224ffdc3e74415f34481d2c94a4d58d4e761cf0b7ace4098e",
+        "lean/.lake/build/lib/lean/Fault66Classifier.olean": "f18fd24f7e96205d0a5149e1352f85a798841f9e5cd7db2d4f2fb3bafb37deb3",
+        "lean/.lake/build/lib/lean/Fault66IndexedScan.olean": "12aac27a0352732d050429010bab2b31fc11e0ef44de65394b4e6742af2b954d",
+        "lean/.lake/build/lib/lean/Fault66OfflineCompletion.olean": "855520a7ba159137231f8a8fd838ca65a5100e75114f43f73adb43f605d22fb4",
+        "lean/.lake/build/lib/lean/Fault66HostTable.olean": "8e487d8bba1303f3b616722d543316903285c61b50267dfd10756b0297f4aef2",
+        "lean/.lake/build/lib/lean/Fault66HostWalk.olean": "4d3e6665db862d5287d514db6d8364c3d5d0eea9bd677ceb633be245c8683c9a",
+        "lean/.lake/build/lib/lean/Fault66ProbeWalk.olean": "714b015113969aeb927ef7e5c17d2b12f951abbc61adc9c46ace9eafeac7dd37",
+        "lean/.lake/build/lib/lean/Fault66ArrayTable.olean": "70118b645fb56eb9248688ca5eb685988dba33e1e706d9d37d654bc76501bc7c",
+        "lean/.lake/build/lib/lean/Fault66MaskedArray.olean": "94cbd49d6b09bb4a66175d6fab44ef43c7fd98d21cbb6ec37cf2ed9a04ba8347",
+        "lean/.lake/build/lib/lean/BoundedTableWalk.olean": "dc722770a2d822913e5c385c85f6365b90366ec4b31560aac1eadb08c17395de",
+        "lean/.lake/build/lib/lean/BoundedGroupSearch.olean": "0bcfe0312bc30e96684754b48209c0dff8fa612205c06c13bbc8824fa1f8b313",
+        "lean/.lake/build/lib/lean/ManualIntegerSquareRoot.olean": "4b1b765fa61770a4ab15726b9894e10a035affb03f36897514a27d0fa9c8ee40",
+        "lean/.lake/build/lib/lean/BoundedTableCapacity.olean": "08ced12a7144386c64bc0278a73d8d9e778046be722fbdf648b132a83acf8ebe",
+        "lean/.lake/build/lib/lean/BoundedTableInsertion.olean": "b0691105ccaf9cdb77df81a569db942da7c63cb8961312cd91fcc3e4ae87b799",
+        "lean/.lake/build/lib/lean/BoundedProbeCounts.olean": "1bc8565508e12e7f6d28375d7f0b7137c965d528072aaa18f0322f006c8e1b0a",
+        "lean/.lake/build/lib/lean/BoundedWalkCounts.olean": "d62b473e45ade5e1f8d387691d39927a848d8b404919839f8524aa09ae37f16d",
+        "lean/.lake/build/lib/lean/ConfiguredGroupSearch.olean": "ecbc69ab9e9b67f79ac6fda0ba929a1ad5c9a426338d65e8f64908f1009d0570",
+        "lean/.lake/build/lib/lean/ConfiguredSearchCounts.olean": "bf7925450a20e8ba6b7a20e7547e5cd30e97970939d8b3eaf6d6324b0623eb67",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/KangarooReadout58.olean": "7197c985eeae41f0d5987a6e48bd7bc0d3dbf6a1d09c7a9ff88ba7c8af6df454",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutProbability57.olean": "5d2d981808d769a429b5247d8696284ff96575e5d32962b75c31f33810437110",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/KangarooReadoutProbability58.olean": "329a63900245556b92591846fa34c27f6a36f254b3fa2a83d73c528878ebb173",
+        "outputs/research/mathematics/kangaroo-readout58-source/artifacts/KangarooReadoutWork58.olean": "c238b08d0c1f03a4a339a7c9a6126c4f1d09acf52a4522401e27ea9f5021d264"
+      },
+      "setupSha256": "c453a2eaab5c11088cc9b6d0eabc56d665854c35869651747f7e834ecae93720",
+      "diagnosticLines": 186,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "3072",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditKangarooReadout58.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\AuditKangarooReadout58.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\kangaroo-readout58-source\\artifacts\\AuditKangarooReadout58.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "Confinement58": {
+      "module": "Confinement58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4509.988,
+      "peakProcessMemoryMiB": 4459.301
+    },
+    "Confinement58Selection": {
+      "module": "Confinement58Selection",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4288.16,
+      "peakProcessMemoryMiB": 4236.012
+    },
+    "ConfinementPlan58": {
+      "module": "ConfinementPlan58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 3072,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4800.301,
+      "peakProcessMemoryMiB": 4748.801
+    },
+    "KangarooReadout58": {
+      "module": "KangarooReadout58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 3072,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4254.035,
+      "peakProcessMemoryMiB": 4198.125
+    },
+    "KangarooReadoutProbability58": {
+      "module": "KangarooReadoutProbability58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 3072,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4245.617,
+      "peakProcessMemoryMiB": 4189.719
+    },
+    "KangarooReadoutWork58": {
+      "module": "KangarooReadoutWork58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 3072,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4233.516,
+      "peakProcessMemoryMiB": 4177.535
+    },
+    "AuditKangarooReadout58": {
+      "module": "AuditKangarooReadout58",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 3072,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4229.914,
+      "peakProcessMemoryMiB": 4175.168
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58.json": "092d77e18eb8437e4bb5fa89a91316971b87d62e9d4617f2bcf1dfc9ed2a3d4c",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58.lean.txt": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58-windows-memory-2048.json": "c104be14ebbd98b516105ec9f8746b2e8b383bb5e74e38e0273176fab05760bb",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58-windows-memory-3072.json": "3afb4efa8f0821f95011c71450e6fd74d403fa99de9fa33def70ffb1dd180d6e",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58-windows-memory-4096.json": "de800474f20c6e8123c39e3e6687e82ae342b05ade663c678c616ffe4c4a251b",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58-windows-memory-6144.json": "a5d4a974cd4224270d977136343d4d42dae24008bd5f08da232842379f24b5ca",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58Selection.json": "68e313f6b236ebd17d3c46ecccb33ef6af210d42733a939a106e1e4d44998b71",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58Selection.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58Selection.lean.txt": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+    "outputs/research/mathematics/kangaroo-readout58-source/Confinement58Selection-windows-memory-6144.json": "cb76e4e08385faf9f45fb247f1f7abce780b324277c5ad85f4b79768d0b4636a",
+    "outputs/research/mathematics/kangaroo-readout58-source/ConfinementPlan58.json": "ab036a9211c87d1af9371174ccf0ff23b8b5fd2eece998539912ba66954ddbfa",
+    "outputs/research/mathematics/kangaroo-readout58-source/ConfinementPlan58.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/ConfinementPlan58.lean.txt": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+    "outputs/research/mathematics/kangaroo-readout58-source/ConfinementPlan58-windows-memory-2048.json": "057363f848d75461175fa06d53f72d4eed9603c54ec2929af786ee9393e37502",
+    "outputs/research/mathematics/kangaroo-readout58-source/ConfinementPlan58-windows-memory-6144.json": "cb6fefa70ed4ea7bf9e8fd18c5953bb7bc3ee8f688c99c1975536c48c4ac7e4a",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadout58.json": "6186451d90a501f5efad90e375c4da61868f7a916a8d45c6c6f42e7b5fc984de",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadout58.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadout58.lean.txt": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadout58-windows-memory-6144.json": "fa29d07887a63a08c21abe94e27c07bd3e37f436cf726fa87f1cec16c05ce9f2",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutProbability58.json": "db046d916f6bd1f638a99b9bcdaee4ab3b020d33be4eac6af8d48d26aa45fa7a",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutProbability58.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutProbability58.lean.txt": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutProbability58-windows-memory-6144.json": "9f4f335e6cd6335bfc27f16521430ff7e6e3f3c3133275bb593bfea6dd5ceffd",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutWork58.json": "01078115a8c1e4d9dcde8483ea6a84f0eca55ea33aafbac2073b5bb10abfbb14",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutWork58.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutWork58.lean.txt": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16",
+    "outputs/research/mathematics/kangaroo-readout58-source/KangarooReadoutWork58-windows-memory-6144.json": "62a669b542ffc940f87b96c0ac892fdc516302d78acd205c5472368a711758d1",
+    "outputs/research/mathematics/kangaroo-readout58-source/AuditKangarooReadout58.json": "8cb38f302508d3ea48e86c1bce5814edcfb3dfe5ba20fe4649efaf73e7c2066d",
+    "outputs/research/mathematics/kangaroo-readout58-source/AuditKangarooReadout58.log": "f7a28ab843d327c4c6c94ac445b1f6db4508ce7ab765f51f7a6ce99fdfc6d9e4",
+    "outputs/research/mathematics/kangaroo-readout58-source/AuditKangarooReadout58.lean.txt": "f9bfb28216ac6c7134c3295c04a9702f1fdc54e153ee1adcd8bcc43ab242a4d5",
+    "outputs/research/mathematics/kangaroo-readout58-source/AuditKangarooReadout58-windows-memory-6144.json": "438cdcd64ca381282c11cf1627f19dd3c14a646f01e84c93b850292b4c26fec9"
+  },
+  "reusedExactSourceReceiptSha256": {
+    "docs/benchmarks/paper-scope-all-43.json": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+    "docs/benchmarks/challenge57-readout-math-proofs.json": "df2627212040b9777a85b3d0f06adba963f89ddaa581566de1f0bff975ee78ca"
+  },
+  "axiomDependencies": {
+    "Cryptopals.KangarooReadoutWork58.collected_length": [
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutWork58.all_observation_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.official_factor_plan": [
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.official_plan_counts": [
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.seed_success_stable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.seed_return_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.four_candidates_suffice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.first_seed_computed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.computed_seed_base_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.computed_base_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.selected_seed_tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfinementPlan58.official_seed_tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.fallback_count_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.fallback_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.fallback_probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.interval_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.interval_work_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.inclusive_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.manual_variants_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.finish_at_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.residue_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.finish_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.client_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.collection_and_crt_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.published_intervals_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.published_interval_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadout58.confinement_interval_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.wrong_guess_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.no_false_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.total_wrong_comparisons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.tag_failure_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.whole_failure_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.whole_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KangarooReadoutProbability58.whole_probability_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.certified_prime_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness2_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness2_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness2_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness2_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness2_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness12457_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness12457_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness12457_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness12457_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness12457_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness14741_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness14741_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness14741_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness14741_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness14741_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness18061_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness18061_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness18061_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness18061_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness18061_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness31193_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness31193_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness31193_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness31193_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness31193_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness33941_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness33941_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness33941_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness33941_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness33941_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness63803_from_host_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness63803_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness63803_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness63803_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.witness63803_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.wrong_tag_comparisons": [],
+    "Cryptopals.Confinement58.uniform_tag_collision_budget": [
+      "propext"
+    ],
+    "Cryptopals.Confinement58.matching_tag_identifies_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.scan_tags_recovers_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.factors_pairwise": [],
+    "Cryptopals.Confinement58.factors_nonzero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.factors_product": [],
+    "Cryptopals.Confinement58.host_base_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.scanned_crt_is_secret_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.full_host_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.full_host_recovery_with_fast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58.failed_or_exhausted_recovery_implies_bad_tag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58Selection.candidate2_is_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58Selection.candidate3_is_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58Selection.candidate4_is_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Confinement58Selection.order_two_first_successful_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.modular_power_cast": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_small_vector_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_large_vector_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_subgroup_divides_field_order": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_generator_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_generator_nonidentity": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_generator_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_generator_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_target20_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_target20_is_generator_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_small_vector_exact_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_target40_coprime": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_target40_is_generator_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_large_vector_exact_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_reduced_base_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.checked_kangaroo_or_fallback_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.checked_kangaroo_of_complete_fallback": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.quotient_reconstruction": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.quotient_within_host_interval": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.transformed_target": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.official_small_interval_index": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.official_large_interval_index": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_confinement_modulus": [],
+    "Cryptopals.Kangaroo.published_quotient_upper": [],
+    "Cryptopals.Kangaroo.official_large_bsgs_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_quotient_bsgs_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_quotient_width_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_bsgs_widths_fit_int32": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.official_kangaroo_step_caps": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.official_walk_and_table_iteration_caps": [
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.confinement_quotient_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.quotient_upper_below_reduced_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.confinement_quotient_checked_fast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Kangaroo.published_secret_quotient_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.cached_advance_eq": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.advance_invariant": [],
+    "Cryptopals.FiniteIntervalWalk.walk_invariant": [],
+    "Cryptopals.FiniteIntervalWalk.walk_distance_monotone": [],
+    "Cryptopals.FiniteIntervalWalk.walk_distance_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.tame_invariant": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.wild_invariant": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.collision_equation": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.candidate_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.candidate_of_collision": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_sound": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_distance_budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWalk.chase_at_collision": [
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.trial_sound": [
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.trial_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.interval_power_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.solve_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.complete_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteIntervalWalk.solve_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_configured": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_configured": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_reference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_reference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.variants_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.python_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.csharp_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredGroupSearch.source_32_bit_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.array_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.split_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.array_probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.split_probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.source_worst_case": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.array_32_bit_probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConfiguredSearchCounts.split_32_bit_probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.wrong_guess_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.no_false_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.tag_failure_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-56p239.json": "54283a47170049fa5e78500c318591576c6e363b4c2c0372b888ff783268e275",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-56p239.lean.txt": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-56p239.log": "ec6305bd705b2e50b20eb6112200e7589077b35a178263c9d65f9e5e2fba494c",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-5c960ea6c5e4-internal-2048-windows-memory-2048.json": "c104be14ebbd98b516105ec9f8746b2e8b383bb5e74e38e0273176fab05760bb",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-5c960ea6c5e4-internal-2048-windows-memory-3072.json": "3afb4efa8f0821f95011c71450e6fd74d403fa99de9fa33def70ffb1dd180d6e",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-5c960ea6c5e4-internal-2048-windows-memory-4096.json": "de800474f20c6e8123c39e3e6687e82ae342b05ade663c678c616ffe4c4a251b",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-64p509.json": "c566f1da5958d9d7a5b4d5f00cad8e9bf12f2ddb7b8f4a39310c1660911a4d7c",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-64p509.lean.txt": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-64p509.log": "cb490290133f56a4a62f5cdfe4c1a2ee82dea73cdee4f289f5f4ce109fa8147b",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-98p438.json": "b5a877760d8940904c1a6ca687ad69a066ab08129043493e569e0734f5452a44",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-98p438.lean.txt": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "outputs/research/mathematics/kangaroo-readout58-development/Confinement58-c097444249c4-98p438.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-0866a30c4f62-preflight-internal-2048-windows-memory-2048.json": "057363f848d75461175fa06d53f72d4eed9603c54ec2929af786ee9393e37502",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-21p464.json": "aaa8733791a6b72125201dd12507391c900605c60473694482ae4c31e71b8c06",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-21p464.lean.txt": "b946004a522e654b7ddb1a2c33ece3071a3084da3a6c43edc5819364f906be1c",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-21p464.log": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-25p445.json": "63250301fd5f90045439ef9c513afa6bec8c97b7b7e171066ac498bb02c41866",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-25p445.lean.txt": "b946004a522e654b7ddb1a2c33ece3071a3084da3a6c43edc5819364f906be1c",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-25p445.log": "fd51113795cacf6fba281a4d73a9dda4d580f271ee1aec7c1a00eb0c942dbecb",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-969216c0031c-internal-2048-windows-memory-6144.json": "b0f230424617153b4cb080c28dfb3ea7ceaf93e9d1249bac596ba2b76976f051",
+    "outputs/research/mathematics/kangaroo-readout58-development/ConfinementPlan58-b946004a522e-969216c0031c-internal-3072-windows-memory-6144.json": "fdbab6ed23e32c1122acb23b71ad93188de8905309a86643f7076b9bb04f219d",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-1b76d6988c96-21p031.json": "d821bf4103744c19f1dde6f0b99afd4cdc63f97a52f0b061d68996d172769ab7",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-1b76d6988c96-21p031.lean.txt": "1b76d6988c96cbdf41b2b90217457dc416dd1f5cb89ea36937465fd5fb03b0dc",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-1b76d6988c96-21p031.log": "be7e9b2ad887d2c66f8b74ee738ed05e8e4a8648909c0e7c3be0b2c842595f83",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-1b76d6988c96-54ed1f8ca887-internal-3072-windows-memory-6144.json": "3932a7f4b40a14c662a09320b1815d0fc961dfc90b979adf3da9d362b6c011ae",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-1b76d6988c96-preflight-internal-3072-windows-memory-6144.json": "a9b44450b403f4792b5595c96c38da0276d12994cfafc38068f13c060fdd094f",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-226070dfc2e4-21p414.json": "77f0c96930e362eb825878656509cefd759f5ea3afa4ec1fb40866258f413573",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-226070dfc2e4-21p414.lean.txt": "226070dfc2e409dd81832b74a694a930f865cb917a5347ec73dfa0e2b2cc74a3",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-226070dfc2e4-21p414.log": "b6963ff2c9d284c3a731430fd74a7b6b3645853c1151874c74eb24427e82cb82",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-226070dfc2e4-54ed1f8ca887-internal-3072-windows-memory-6144.json": "fc6bae04ff1208d425f15a45f33bb1f09052bf1aa549b81b1a92c8c48986377b",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-7767482f2a46-33p755.json": "69d1c982d0fbe18e0896239ed9d22b65aa85ca470bb2abb14f969069fb644017",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-7767482f2a46-33p755.lean.txt": "7767482f2a46666528b0f713b3f056b94e0ce7ad9d6363c9013535144cbce331",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-7767482f2a46-33p755.log": "97098d392dee035459cda841f4e50ae550c289f2439af300bf8e80b1af26820d",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-7767482f2a46-54ed1f8ca887-internal-3072-windows-memory-6144.json": "c5e73a87c26b4777c616b76050d1f916df906789a179ddfc70b42f1f1138caa3",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-dca852b3e883-34p99.json": "46acf640db027d6eb20a0e37b183c8cc1f556e5311b7de7141373dcc8cc307be",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-dca852b3e883-34p99.lean.txt": "dca852b3e883c155db8f09fe3bee79da0ab621c419728dec37a2af68f9c07fe6",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-dca852b3e883-34p99.log": "9d54a6b5e3a80cc2235c309e78f46e3642a0d49b59a66dc1b7ccf691198489e5",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadout58-dca852b3e883-54ed1f8ca887-internal-3072-windows-memory-6144.json": "f74f3fdffa19186f779a2176ca31959267f4619c05a710ef50b90ac109a2ec82",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutProbability58-21a684f9fd04-21p037.json": "8c924d47b50ab21736cab201e2c037dfb6b2d0508edb79745f686aa329d6f978",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutProbability58-21a684f9fd04-21p037.lean.txt": "21a684f9fd046602d62854258e76986f689f099e5cd2ec1541090f85f0e1352b",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutProbability58-21a684f9fd04-21p037.log": "1c5c148e292691f59a9d604d0c72f127c9985e254f5dd938b5de414054445498",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutWork58-714c4ab6fadd-154ec668ed4f-internal-3072-windows-memory-6144.json": "5580f56ee20a48730a93db5f54042bb85acd76c3a57e416b19ccbd3af487c43c",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutWork58-714c4ab6fadd-21p434.json": "7531a1838b405ed7e39584397bfd8a5b82567b23b2dca6c56f6fe39dd6a3c939",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutWork58-714c4ab6fadd-21p434.lean.txt": "714c4ab6fadd9ad6d2ece01edf076a6b8e05decf6350a1a04a0c4a0a8acd8dd0",
+    "outputs/research/mathematics/kangaroo-readout58-development/KangarooReadoutWork58-714c4ab6fadd-21p434.log": "df517be4621eb537c83b1a71f4eed1292656f31790e24fbe398f6abcb9b6c865"
+  },
+  "retainedEvidenceSha256": {
+    "scripts/check_kangaroo_readout58.py": "2621add66206813a8bab9c018ee82094f7f919e028102370bf82ac1d41d85bb5",
+    "docs/CHALLENGE58_MATHEMATICS.md": "5a26a9c5c6510f8723d40ebdd2498ef9ba418653aa85fddf21c2fd2d8c62f5d7",
+    "outputs/research/mathematics/run_kangaroo_readout58_source.py": "1fba988d0495283dbcd151f426b3d8595868fad3bdb68f099ba9948a9b17777c",
+    "outputs/research/mathematics/run_kangaroo_readout58_with_os_cap.py": "15728eaaa1015b665155f517e5f69c550448cfa7c0f31cae542d9d4827425b22",
+    "outputs/research/mathematics/kangaroo-readout58-registration.json": "72a4a34e78d206c730eea0abc03adf4e88e336a84540f2847cba0b7c9a7b7ee9"
+  },
+  "completeF13MathematicalDispositions": true,
+  "completePublicInputManualCrtReadout": true,
+  "actualWalkAndManualFallbackJoined": true,
+  "inclusiveEndpointsChecked": true,
+  "manualTableVariantsAgree": true,
+  "allFailedWalkAndWorstCaseProbesCharged": true,
+  "completeObservedResidueScan": true,
+  "exactSeedConstructionConnected": true,
+  "completeFiniteScanAndFoldWork": true,
+  "conditionalWholeFailureBoundProved": true,
+  "fullDerivedTagPairPremiseExplicit": true,
+  "kdfAndTagFailureUnionProved": true,
+  "concreteShaHmacPopulationLawProved": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "deferredChallengeIds": [
+    47,
+    48
+  ],
+  "nextTask": "R10.4e.2/D1/F14/59"
+}

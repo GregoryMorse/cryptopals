@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\KangarooReadoutProbability58.lean:99:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.KangarooReadoutProbability58.whole_failure_empty`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

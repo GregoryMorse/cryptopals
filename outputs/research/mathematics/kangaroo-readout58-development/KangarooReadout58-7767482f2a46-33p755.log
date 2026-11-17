@@ -1,0 +1,5 @@
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:198:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:169:8: error: (kernel) excessive memory consumption detected

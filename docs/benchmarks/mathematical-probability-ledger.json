@@ -125,7 +125,8 @@
     54,
     55,
     56,
-    57
+    57,
+    58
   ],
   "acceptedContiguousChallengeIds": [
     1,
@@ -182,7 +183,6 @@
   "remainingChallengeIds": [
     47,
     48,
-    58,
     59,
     60,
     61,
@@ -192,7 +192,7 @@
     65,
     66
   ],
-  "nextChallenge": 58,
+  "nextChallenge": 59,
   "firstUnacceptedChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
@@ -210,7 +210,8 @@
     "docs/benchmarks/challenge-prefix-55-56.json": "1abb21d9b3ed3809f2987be24a52f7e981a80304434584fdfb6ed9989d9b48b2",
     "docs/benchmarks/challenge-finish-f10.json": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da",
     "docs/benchmarks/challenge-finish-f11.json": "86350dfd35cfeb2a13d370df5cdcb00a57e67f92bb2dc58a00d3eb64913177cf",
-    "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536"
+    "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536",
+    "docs/benchmarks/challenge-finish-f13.json": "cac61118f7c6ac1d54dd2f1e878d9e1ff568d1cf3d13e4480d4336699f2f38d8"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -1120,7 +1121,50 @@
     "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
     "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
     "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
-    "lean/AuditSubgroupReadout57.lean": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac"
+    "lean/AuditSubgroupReadout57.lean": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac",
+    "lean/Confinement58.lean": "c097444249c430743100f349892db71869109f508759ab90ffa18b93f6524b4b",
+    "lean/Solution8_58.lean": "2d48cf08a071b0e03a65ebdfa808329767c49d606085ff4a8c6d2856e61e0251",
+    "lean/Pratt58.lean": "d63fb6df15521d14e75ef136ae1e1751e71d020c355217cd7012fa80bd2994a0",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/Confinement58Selection.lean": "701fa82f028eb30249f803852daf9164c127a7c7c1f4df10c137c82b2b5c7a78",
+    "lean/ConfinementPlan58.lean": "3df6cc526b9dd7454e93b4b09d926e579a7ecd46322f66994556449c4ce83169",
+    "lean/KangarooReadout58.lean": "9d16e24dc65a57b613a4fd48a9dd5fb27d3a8ffa2022fac5ce97a79b090352ef",
+    "lean/CompleteIntervalWalk.lean": "b6d6fabe9411c48a6adc9126e7bb794443a274e2c53a390f80256ba5789c994e",
+    "lean/FiniteIntervalWalk.lean": "eed06ab2c840d5c68b7ec0078cb525ae1a7fbff69e8d13386ac7726c2420ce4a",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/ConfiguredSearchCounts.lean": "5212cfe9ea52bc631ffe4b832dca18528f31b6a0bc04eff8a4a8be7ac9a91702",
+    "lean/ConfiguredGroupSearch.lean": "0e16a313686899f1f643563541f0668040f8ec627cdf31d1e3f1f684ce9cbb5d",
+    "lean/BoundedGroupSearch.lean": "263b7a5f4e003e50b0baec743338e59415c361f884715ae61bad27753fe7a188",
+    "lean/BoundedTableWalk.lean": "479fc1fabf9d11b5710e31cc3f0dcc5741ec03fe46e542dbc571a0949e8d197e",
+    "lean/Fault66MaskedArray.lean": "5c27d1700f4ac96c932a75854c76d9ae78e3b865dc140a25f2b67880a09876bf",
+    "lean/Fault66ArrayTable.lean": "5406eec122596eb9ba1548efe47ede70a4f7ab907d6a7efd0fcf4223ca83f647",
+    "lean/Fault66ProbeWalk.lean": "b7281b8c8b93e9437d0139e88546ab458cd095d0410ba42a195ec74d6938a18b",
+    "lean/Fault66ProbeMap.lean": "e30df6292db3040546e73bbc5348f22bd2fee3964055b589e88312c88345c43d",
+    "lean/Fault66ProbeCapacity.lean": "f86d02732dd41d600e4ee34d9fa0b9744c517eefb37ce6c64b58834439483fc2",
+    "lean/Fault66HostWalk.lean": "74ad5696959342302aef3e4e64bb69a2760afe441df58dd3e15e899557813d39",
+    "lean/Fault66HostTable.lean": "ba47aba14d5d6c706154dbf4e25f05d63c49d583f3fe45f969156963e532b310",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/Fault66OfflineCompletion.lean": "799ad28a51f6a3e999449790dee40449d420a5256f61af5831fa2eca078713b6",
+    "lean/Fault66IndexedScan.lean": "5735250d301feb67fe89c8cfabb2cf007a73a4b071d2bba6ec728f98657597a8",
+    "lean/Fault66Classifier.lean": "3c4ab6bd4871cea5f906725f0063f8bf0a1169841417faa6bca2adb487c333b7",
+    "lean/Fault66BoundedScan.lean": "74db8a54d3fb4e23fa8b79e2094e96d047283b957012da9583247de47907195b",
+    "lean/Solution8_66.lean": "d84ef07d36d43c804c959f2f6866f75451cc2d4250874b94b9fdc2368fae0c01",
+    "lean/P256Assembly.lean": "1ef94c494fb7ac55b53c0d2ce403d3f39d3c021e563dd8d4d9503d94e8e1da9d",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/BoundedTableCapacity.lean": "6d7a5f975448873854a827a04d245ea94855a44fff451fe0d3a92379aa963fc4",
+    "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+    "lean/BoundedWalkCounts.lean": "e8b8cf4bed3df9743035e0000f36a11a983d58b535af344ba1f6a6a31d0ecbad",
+    "lean/BoundedProbeCounts.lean": "49cf7d7af8751e8980257a9eb5e57e916d5e73c87e518034328d7ba125e9a14e",
+    "lean/BoundedTableInsertion.lean": "ef48c3c44231113c47944ab3f0f939ae9a149bb48388dccd868572401a072406",
+    "lean/KangarooReadoutProbability58.lean": "b6b1e605b181cfceac8eb2655dd9f5a644abd5323e7347ead56228e3a38c3033",
+    "lean/KangarooReadoutWork58.lean": "b835b58bad6b0148441b100c2e988f6a25235b33882031fca35b067a21f5cb16",
+    "lean/AuditKangarooReadout58.lean": "f9bfb28216ac6c7134c3295c04a9702f1fdc54e153ee1adcd8bcc43ab242a4d5"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -3277,6 +3321,65 @@
       ],
       "proofReceipt": "docs/benchmarks/challenge57-readout-math-proofs.json",
       "proofReceiptSha256": "df2627212040b9777a85b3d0f06adba963f89ddaa581566de1f0bff975ee78ca",
+      "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
+    },
+    {
+      "challenge": 58,
+      "status": "conditional-complete-finite-derived-tag-pair-bound",
+      "algorithmRandomized": false,
+      "environmentMayBeRandom": true,
+      "boundKind": "conditional-finite-pair-count",
+      "wholeBadEvent": "Cryptopals.KangarooReadoutProbability58.wholeFailure",
+      "emptyEventTheorem": null,
+      "wholeAllocationTheorem": "Cryptopals.KangarooReadoutProbability58.whole_probability_bound",
+      "applicableEvents": {
+        "wrong": "covered by the complete wrong/true tag-equality union",
+        "no_answer": "covered: observed scans, manual CRT, interval fallback and final guards are complete on separation",
+        "true_candidate_rejection": "covered, including ambiguity-induced wrong first matches and final rejection",
+        "calibration_rejection": "not applicable: no calibration",
+        "exhaustion": "seed/scan admissions proved complete; arbitrary finite failed walk is charged before fallback",
+        "fallback_failure": "manual BSGS is proved complete for the full inclusive interval under arbitrary hashes"
+      },
+      "domain": [
+        "The official prime-order group, computed seven-factor cofactor scan, computed ascending seed admissions and exact-order certificates; secret < subgroupOrder.",
+        "The client takes publicElement, complete observed tags, public walk budgets/jumps and table hash, with no secret, residue, successful collision or quotient input.",
+        "Honest observations and publicElement = generatorUnit^secret; complete KDF/tag observation law is a separate visible premise.",
+        "Observed incremental scans feed manual generalized CRT, transformed public target, actual tame/wild walk, complete shifted manual BSGS, reconstruction and derived final guards.",
+        "Both manual table layouts compute the same result under arbitrary hashes; inclusive interval endpoints, duplicate points, failed walks and full fallback are covered.",
+        "The finite nonempty uniform whole-input law allocates at most 2*2^-256 to each wrong/true complete derived-tag pair, including separate KDF and unequal-key MAC terms. Comparison events need not be independent.",
+        "Work charges 28 seed tests, 174198 comparisons, seven CRT updates, all failed walk updates and worst-case table-slot probes; these are separate operation units, not physical runtime or bit complexity.",
+        "Both published intervals are complete for every admitted exponent. The confinement quotient is derived from the computed residue and reduced-base order.",
+        "The pair law is explicit, not a proof of concrete SHA-256/HMAC or physical entropy. Native source interpretation, runtime/reference parity and final release stay separate."
+      ],
+      "samplingLaw": "finite uniform whole-input law with the displayed complete derived-tag pair bound; no comparison independence",
+      "fullDerivedTagPairLawRequired": true,
+      "kdfAndMacTermsIncluded": true,
+      "concreteShaHmacPopulationLawProved": false,
+      "countBoundTheorem": "Cryptopals.KangarooReadoutProbability58.whole_count_bound",
+      "pairCountTheorem": "Cryptopals.KangarooReadoutProbability58.total_wrong_comparisons",
+      "wrongComparisonCount": 174191,
+      "allRejectedAndExhaustedBranchesIncluded": true,
+      "boundCoversWrongAndAbsentOutputs": true,
+      "wholeFailureBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "engineeringTarget": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "allocationComponents": [
+        {
+          "numerator": 174191,
+          "denominator": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+        },
+        {
+          "numerator": 174191,
+          "denominator": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+        }
+      ],
+      "proofReceipt": "docs/benchmarks/challenge58-readout-math-proofs.json",
+      "proofReceiptSha256": "396d9020d0422b79df3016d628df29a173ad94db0a889dccfea22df970be6349",
       "nativeRuntimeOrPhysicalFailureProbabilityClaimed": false
     }
   ]

@@ -1,0 +1,34 @@
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:83:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [interval, ordered, ite_true, fast, found, Option.map_some, Nat.add_sub_of_le bounds.1]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:133:27: error: Type mismatch
+  some (secret % confinementModulus, confinementModulus)
+has type
+  Option (ℕ × ℕ)
+but is expected to have type
+  Option SubgroupCrt57.State
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:141:80: error: Expected type must not contain free variables
+  List.map (fun order => (↑(secret % order), order)) Confinement58.factors ≠ []
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:169:17: error(lean.unknownIdentifier): Unknown identifier `residue_recovers`
+D:\Source\Repos\cryptopals\lean\KangarooReadout58.lean:168:89: error: unsolved goals
+Tag : Type
+inst✝ : DecidableEq Tag
+split : Bool
+hash : Group → ℕ
+tag : ℕ → Group → Tag
+observed : ℕ → Tag
+publicElement : Group
+jump : Group → ℕ
+tameFuel wildFuel secret : ℕ
+within : secret < subgroupOrder
+publicValue : publicElement = generatorUnit ^ secret
+honest : ∀ order ∈ ConfinementPlan58.factorPlan, observed order = tag order (Confinement58.hostBase order ^ secret)
+separated :
+  ∀ order ∈ ConfinementPlan58.factorPlan,
+    ∀ guess < order, guess ≠ secret % order → tag order (Confinement58.hostBase order ^ guess) ≠ observed order
+⊢ client split hash tag observed publicElement jump tameFuel wildFuel = some secret

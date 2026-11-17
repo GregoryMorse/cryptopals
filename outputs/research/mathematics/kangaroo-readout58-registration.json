@@ -1,0 +1,11 @@
+{
+  "allowedModules": [
+    "Confinement58",
+    "Confinement58Selection",
+    "ConfinementPlan58",
+    "KangarooReadout58",
+    "KangarooReadoutProbability58",
+    "AuditKangarooReadout58",
+    "KangarooReadoutWork58"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "module": "Confinement58",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4509.988,
+  "peakProcessMemoryMiB": 4459.301
+}
