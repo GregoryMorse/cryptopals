@@ -14,8 +14,8 @@ theorem projected_witness {G : Type} [Group G] [Finite G] (total order : Nat)
     (cardinality : Nat.card G = total) (prime : order.Prime) (divides : order ∣ total)
     (coprime : order.Coprime (total / order)) :
     ∃ point : G, orderOf point = order ∧ orderOf (point ^ (total / order)) = order := by
-  letI : Fact order.Prime := ⟨prime⟩
-  obtain ⟨point, exactOrder⟩ := exists_prime_orderOf_dvd_card' order (by simpa only [cardinality] using divides)
+  let : Fact order.Prime := ⟨prime⟩
+  obtain ⟨point, exactOrder⟩ := exists_prime_orderOf_dvd_card' (G := G) order (by simpa only [cardinality] using divides)
   refine ⟨point, exactOrder, ?_⟩
   have relative : (orderOf point).Coprime (total / order) := by simpa only [exactOrder] using coprime
   exact (relative.orderOf_pow).trans exactOrder
@@ -67,8 +67,11 @@ theorem test_of_lift (total order input : Nat) (point : Point p a b) (prime : or
         intro value member
         have same : value = order := by simpa using member
         simpa only [same] using prime)).mpr exactOrder
-  simp [test, lifted, screened]
+  unfold test
+  rw [lifted]
+  simp only [Option.bind_some, screened, ↓reduceIte]
 
+omit [(curve (a : ZMod p) (b : ZMod p)).IsElliptic] in
 theorem manual_projection (total order : Nat) (point : Point p a b) :
     CanonicalScalarArithmetic.natural p (a : ZMod p) (CurveObservation59.fullKey p a b point) (total / order) =
       .ok (CurveObservation59.fullKey p a b ((total / order) • point)) := by
@@ -77,12 +80,13 @@ theorem manual_projection (total order : Nat) (point : Point p a b) :
 theorem select_work (total order fuel start : Nat) : (select p a b total order fuel start).2 ≤ fuel :=
   CoordinateSourceScan.scan_count_le _ fuel start
 
+omit [(curve (a : ZMod p) (b : ZMod p)).IsElliptic] in
 theorem projected_order_from_nonzero (total order : Nat) (point : Point p a b)
     (cardinality : Nat.card (Point p a b) = total) (prime : order.Prime) (divides : order ∣ total)
     (nonzero : (total / order) • point ≠ 0) : addOrderOf ((total / order) • point) = order := by
-  letI : Fact order.Prime := ⟨prime⟩
+  let : Fact order.Prime := ⟨prime⟩
   apply addOrderOf_eq_prime _ nonzero
-  rw [← mul_nsmul, Nat.mul_div_cancel' divides, ← cardinality]
+  rw [← mul_nsmul, Nat.div_mul_cancel divides, ← cardinality]
   exact card_nsmul_eq_zero'
 
 theorem select_exact_order (total order fuel start : Nat) (prime : order.Prime)
@@ -95,6 +99,7 @@ theorem test_mod (total order input : Nat) : test p a b total order (input % p) 
   classical
   simp only [test, Nat.mod_mod]
 
+omit [(curve (a : ZMod p) (b : ZMod p)).IsElliptic] in
 /-- A public square and a canonical-sign check certify the result of the
 manual root program without replaying its search inside the kernel. -/
 theorem lift_from_root_certificate (large : 2 < p) (input : Nat) (ordinate : ZMod p)
@@ -127,7 +132,7 @@ theorem select_within_witness (total order fuel start offset : Nat) (point : Poi
         have rejected := earlier offset (by omega)
         rw [accepted] at rejected
         cases rejected
-      exact ⟨result, returned, by change (CoordinateSourceScan.scan _ _ _).2 ≤ _; omega⟩
+      exact ⟨result, rfl, by change (CoordinateSourceScan.scan _ _ _).2 ≤ _; omega⟩
 
 /-- Cauchy's point is a proof witness only. The program independently scans
 canonical roots and tests their actual cofactor projections. Either root sign
@@ -151,7 +156,7 @@ theorem accepted_coordinate_exists (total order : Nat) (large : 2 < p)
   have affine : ∃ input < p, CanonicalPointSigns.coordinate p a b original = some input := by
     cases value : original with
     | zero => exact False.elim (notZero value)
-    | some x y valid => exact ⟨x.val, ZMod.val_lt x, by rw [value]; rfl⟩
+    | some x y valid => exact ⟨x.val, ZMod.val_lt x, rfl⟩
   obtain ⟨input, within, coordinate⟩ := affine
   have normalized : CanonicalPointSigns.coordinate p a b original = some (normalize p (input : Int)) := by
     simpa only [normalize_value, Int.cast_natCast, ZMod.val_natCast, Nat.mod_eq_of_lt within] using coordinate
@@ -161,7 +166,7 @@ theorem accepted_coordinate_exists (total order : Nat) (large : 2 < p)
     rcases signs with same | opposite
     · rw [same]
       exact projection
-    · rw [opposite, nsmul_neg, addOrderOf_neg]
+    · rw [opposite, neg_nsmul, addOrderOf_neg]
       exact projection
   refine ⟨input, within, (total / order) • lifted, ?_⟩
   exact test_of_lift p a b total order input lifted prime
@@ -173,7 +178,7 @@ theorem select_complete (total order start : Nat) (large : 2 < p)
     (select p a b total order p start).1 ≠ none := by
   classical
   obtain ⟨input, within, point, found⟩ := accepted_coordinate_exists p a b total order large cardinality prime divides coprime
-  have existsInScan := CoordinateSourceScan.canonical_coverage p start (test p a b total order)
+  have existsInScan := CoordinateSourceScan.canonical_coverage p start input (test p a b total order)
     (Fact.out : Nat.Prime p).pos within point found
   have periodic : (fun coordinate => test p a b total order (coordinate % p)) = test p a b total order := by
     funext coordinate
@@ -189,7 +194,7 @@ theorem select_complete_with_work (total order start : Nat) (large : 2 < p)
   cases returned : (select p a b total order p start).1 with
   | none => exact (present returned).elim
   | some pair =>
-      exact ⟨pair.1, pair.2, returned, select_exact_order p a b total order p start prime pair.1 pair.2 returned,
+      exact ⟨pair.1, pair.2, rfl, select_exact_order p a b total order p start prime pair.1 pair.2 returned,
         select_work p a b total order p start⟩
 
 end Cryptopals.CurvePointAdmission59

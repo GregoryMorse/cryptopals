@@ -1,4 +1,5 @@
 import CurveFamilyReadout59
+import CurveTrialCertificates59
 
 set_option autoImplicit false
 set_option Elab.async false
@@ -44,6 +45,10 @@ set_option maxHeartbeats 0 in
 theorem reference_plan : plan referenceCounts =
     [(210,3),(210,11),(210,23),(210,31),(210,89),(210,4999),(210,28411),(210,45361),
      (504,5),(504,7),(504,61),(504,12157),(504,34693),(727,37),(727,67),(727,607),(727,1979)] := by
+  unfold plan candidates referenceCounts
+  simp only [List.flatMap_cons, List.flatMap_nil]
+  rw [CurveTrialCertificates59.trial_210, CurveTrialCertificates59.trial_504,
+    CurveTrialCertificates59.trial_727]
   decide +kernel
 
 theorem reference_sizes :

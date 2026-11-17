@@ -13,7 +13,7 @@ BASE = 'outputs/research/mathematics/'
 WORK = BASE + 'curve-family59-source/'
 TARGET = 'docs/benchmarks/curve-family59-math-proofs.json'
 PAPERS = 'docs/benchmarks/paper-scope-all-43.json'
-FRESH = ['CurveObservation59', 'CurveFamilyReadout59', 'CurveFamilyPlan59', 'CurveFamilyProbability59', 'CurvePointAdmission59', 'CurveCounterFamily59', 'CurveFamilyAdmission59', 'CurvePointPrefixes59', 'CurveChallenge59', 'AuditCurveFamily59']
+FRESH = ['CurveObservation59', 'CurveFamilyReadout59', 'CurvePointAdmission59', 'CurveTrialBlocks59', 'CurveTrialCertificates59', 'CurveFamilyPlan59', 'CurveFamilyProbability59', 'CurveCounterFamily59', 'CurveFamilyAdmission59', 'CurvePointPrefixes59', 'CurveChallenge59', 'CurveFamilyService59', 'AuditCurveFamily59']
 
 
 def read(path): return json.loads((ROOT / path).read_text(encoding='utf8'))
@@ -91,7 +91,7 @@ def check(mode):
     development = {p.relative_to(ROOT).as_posix(): digest(p.relative_to(ROOT).as_posix())
                    for p in sorted((ROOT / (BASE + 'curve-family59-development')).iterdir()) if p.is_file()}
     retained = ['scripts/check_curve_family59_math.py', 'docs/CURVE_FAMILY59_MATHEMATICS.md']
-    retained += [BASE + p for p in ['curve-family59-public-points.py', 'curve-family59-public-points.json', 'prepare_curve_point_prefixes59.py', 'run_curve_family59_source.py', 'run_curve_family59_with_os_cap.py',
+    retained += [BASE + p for p in ['curve-family59-public-points.py', 'curve-family59-public-points.json', 'prepare_curve_point_prefixes59.py', 'prepare_curve_trial_certificates59.py', 'run_curve_family59_source.py', 'run_curve_family59_with_os_cap.py',
                                    'curve-family59-registration.json']]
     receipt = dict(recordedAtUtc=datetime.now(UTC).isoformat(), passed=True, pureMathematicsOnly=True,
         toolchain='leanprover/lean4:v4.35.0-rc3', theoremNames=names, checkedExactNames=len(names),

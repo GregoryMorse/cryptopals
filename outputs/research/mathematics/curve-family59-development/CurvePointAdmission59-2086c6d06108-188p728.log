@@ -1,0 +1,132 @@
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:17:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:18:73: error: Type mismatch: After simplification, term
+  divides
+ has type
+  order ∣ total
+but is expected to have type
+  order ∣ Nat.card ?m.27
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:62:69: error: unsolved goals
+p : ℕ
+inst✝¹ : Fact (Nat.Prime p)
+a b : ℤ
+inst✝ : WeierstrassCurve.IsElliptic (curve ↑a ↑b)
+total order input : ℕ
+point : Point p a b
+prime : Nat.Prime order
+lifted : CanonicalPointSigns.pointLift p a b ↑(input % p) = some point
+exactOrder : addOrderOf ((total / order) • point) = order
+screened : FactoredGroupOrder.screen (Multiplicative.ofAdd ((total / order) • point)) order [order] = true
+⊢ ((CanonicalPointSigns.pointLift p a b (↑input % ↑p)).bind fun a_1 =>
+      if FactoredGroupOrder.screen (Multiplicative.ofAdd a_1 ^ (total / order)) order [order] = true then
+        some ((total / order) • a_1)
+      else none) =
+    some ((total / order) • point)
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:70:14: warning: This simp argument is unused:
+  lifted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [test, screened]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:70:22: warning: This simp argument is unused:
+  screened
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [test, lifted]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:72:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurvePointAdmission59.manual_projection`:
+  [WeierstrassCurve.IsElliptic (curve ↑a ↑b)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic (curve ↑a ↑b)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:83:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:85:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  order * (total / order)
+in the target expression
+  (total / order * order) • point = 0
+
+p : ℕ
+inst✝¹ : Fact (Nat.Prime p)
+a b : ℤ
+inst✝ : WeierstrassCurve.IsElliptic (curve ↑a ↑b)
+total order : ℕ
+point : Point p a b
+cardinality : Nat.card (Point p a b) = total
+prime : Nat.Prime order
+divides : order ∣ total
+nonzero : (total / order) • point ≠ 0
+this : Fact (Nat.Prime order) := { out := prime }
+⊢ (total / order * order) • point = 0
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:100:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurvePointAdmission59.lift_from_root_certificate`:
+  [WeierstrassCurve.IsElliptic (curve ↑a ↑b)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic (curve ↑a ↑b)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:130:21: error: Application type mismatch: The argument
+  returned
+has type
+  (select p a b total order fuel start).1 = some result
+but is expected to have type
+  some result = some result
+in the application
+  And.intro returned
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:154:60: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  original
+in the target expression
+  CanonicalPointSigns.coordinate p a b (WeierstrassCurve.Affine.Point.some x y valid) = some x.val
+
+p : ℕ
+inst✝¹ : Fact (Nat.Prime p)
+a b : ℤ
+inst✝ : WeierstrassCurve.IsElliptic (curve ↑a ↑b)
+total order : ℕ
+large : 2 < p
+cardinality : Nat.card (Point p a b) = total
+prime : Nat.Prime order
+divides : order ∣ total
+coprime : order.Coprime (total / order)
+element : Multiplicative (Point p a b)
+originalOrder : orderOf element = order
+projectedOrder : orderOf (element ^ (total / order)) = order
+original : Point p a b := Multiplicative.toAdd element
+notZero : original ≠ 0
+projection : addOrderOf ((total / order) • original) = order
+x y : ZMod p
+valid : (curve ↑a ↑b).Nonsingular x y
+value : original = WeierstrassCurve.Affine.Point.some x y valid
+⊢ CanonicalPointSigns.coordinate p a b (WeierstrassCurve.Affine.Point.some x y valid) = some x.val
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:164:20: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `nsmul_neg ?h ?hn` is a proof of
+  ?m.270 • ?m.269 < 0
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:176:71: error: Application type mismatch: The argument
+  test p a b total order
+has type
+  ℕ → Option (Point p a b)
+but is expected to have type
+  ℕ
+in the application
+  CoordinateSourceScan.canonical_coverage p start (test p a b total order)
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:192:29: error: Application type mismatch: The argument
+  returned
+has type
+  (select p a b total order p start).1 = some pair
+but is expected to have type
+  some pair = some (pair.1, pair.2)
+in the application
+  And.intro returned

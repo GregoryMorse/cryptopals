@@ -6,8 +6,10 @@ A prepared source file or a running compiler is not a checked proof.
 
 Checkpoint status: `CurveFamilyReadout59` passed with zero diagnostics in
 184.288 compiler seconds; `CurveObservation59` passed with zero diagnostics
-in 19.861 seconds. Both used the 2048 MiB internal limit. The factor-plan
-source is still being checked. All other new joins and public-point
+in 19.861 seconds; `CurvePointAdmission59` passed with zero diagnostics in
+22.701 seconds. `CurveTrialBlocks59` passed in 14.349 seconds. All four used
+the 2048 MiB internal limit. The factor-plan
+certificate is being restructured. All other new joins and public-point
 certificates described below are prepared sources, not accepted proofs.
 No full component receipt or challenge-59 acceptance has been issued.
 
@@ -105,3 +107,19 @@ check exceeded its first 3 GiB OS cap and was retried with 6 GiB; that failure
 is retained. The 2 GiB internal compiler limit remains separate from the OS
 limit. Only final successful source records and standard-axiom reports qualify
 for `docs/benchmarks/curve-family59-math-proofs.json`.
+
+The original monolithic factor-plan certificate terminated after 1414.970
+compiler seconds with an internal interpreter memory exception. Its measured
+job peak was 3457.328 MiB under the 6144 MiB OS cap. No process was killed:
+the attempt had already terminated when the ownership query was attempted.
+`CurveTrialBlocks59` instead proves a symbolic continuation law for the
+unchanged trial-division program; `CurveTrialCertificates59` prepares 192
+closed 512-step certificates joined by that law. No unverified Python result
+or native decision axiom replaces kernel checking. This restructuring needs
+its own successful source checks before the factor plan can be accepted.
+The first segmented check passed all 192 blocks but its three final
+compositions exceeded the 8192 recursion-depth allowance. The next owned
+attempt was deliberately stopped after 379.064 seconds to replace implicit
+`change` conversion with separately oriented initial equalities and opaque
+continuation theorems. That interruption is recorded as an interruption,
+not as mathematical rejection or successful verification.

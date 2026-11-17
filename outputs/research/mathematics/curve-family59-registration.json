@@ -5,6 +5,13 @@
     "CurveFamilyProbability59",
     "CurveFamilyPlan59",
     "AuditCurveFamily59",
-    "CurvePointAdmission59"
+    "CurvePointAdmission59",
+    "CurveCounterFamily59",
+    "CurveFamilyAdmission59",
+    "CurvePointPrefixes59",
+    "CurveChallenge59",
+    "CurveFamilyService59",
+    "CurveTrialBlocks59",
+    "CurveTrialCertificates59"
   ]
 }

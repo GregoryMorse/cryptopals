@@ -75,6 +75,7 @@ arts = dict(setup['importArts'])
 artifact_pins = {}
 baseline = dict(read(ROOT/'docs/benchmarks/paper-scope-all-43.json')['sourceSha256'])
 baseline.update(read(ROOT/'docs/benchmarks/challenge57-readout-math-proofs.json')['sourceSha256'])
+baseline.update(read(ROOT/'docs/benchmarks/curve-count59-completion-proofs.json')['sourceSha256'])
 # Merge public setups first; later parent setups must never overwrite
 # a selected artifact's exact file group (including required private data).
 for parent in graph[MODULE]:

@@ -1,0 +1,31 @@
+D:\Source\Repos\cryptopals\lean\CurvePointAdmission59.lean:169:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  -(?n • ?a)
+in the target expression
+  addOrderOf ((total / order) • -original) = order
+
+case inr
+p : ℕ
+inst✝¹ : Fact (Nat.Prime p)
+a b : ℤ
+inst✝ : WeierstrassCurve.IsElliptic (curve ↑a ↑b)
+total order : ℕ
+large : 2 < p
+cardinality : Nat.card (Point p a b) = total
+prime : Nat.Prime order
+divides : order ∣ total
+coprime : order.Coprime (total / order)
+element : Multiplicative (Point p a b)
+originalOrder : orderOf element = order
+projectedOrder : orderOf (element ^ (total / order)) = order
+original : Point p a b := Multiplicative.toAdd element
+notZero : original ≠ 0
+projection : addOrderOf ((total / order) • original) = order
+input : ℕ
+within : input < p
+coordinate : CanonicalPointSigns.coordinate p a b original = some input
+normalized : CanonicalPointSigns.coordinate p a b original = some (AffineCanonicalCoordinates.normalize p ↑input)
+lifted : CanonicalPointSigns.Point p a b
+found : CanonicalPointSigns.pointLift p a b ↑input = some lifted
+sameCoordinate : CanonicalPointSigns.coordinate p a b lifted = some (AffineCanonicalCoordinates.normalize p ↑input)
+opposite : lifted = -original
+⊢ addOrderOf ((total / order) • -original) = order

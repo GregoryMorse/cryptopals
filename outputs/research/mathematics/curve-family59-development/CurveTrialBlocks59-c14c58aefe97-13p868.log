@@ -1,0 +1,90 @@
+D:\Source\Repos\cryptopals\lean\CurveTrialBlocks59.lean:40:8: error: unsolved goals
+case mk.false.isTrue.isTrue
+limit fuel candidate value : ℕ
+factors : List ℕ
+h✝¹ : candidate ≤ limit ∧ candidate * candidate ≤ value
+h✝ : candidate = 2
+⊢ (factors ++
+      if value % candidate = 0 then
+        candidate :: SubgroupPlan57.trialFrom limit fuel 3 (SubgroupPlan57.stripPowers value candidate)
+      else SubgroupPlan57.trialFrom limit fuel 3 value) =
+    (if value % candidate = 0 then
+          { candidate := 3, value := SubgroupPlan57.stripPowers value candidate, factors := factors ++ [candidate],
+            done := false }
+        else { candidate := 3, value := value, factors := factors, done := false }).factors ++
+      if
+          (if value % candidate = 0 then
+                { candidate := 3, value := SubgroupPlan57.stripPowers value candidate,
+                  factors := factors ++ [candidate], done := false }
+              else { candidate := 3, value := value, factors := factors, done := false }).done =
+            true then
+        []
+      else
+        SubgroupPlan57.trialFrom limit fuel
+          (if value % candidate = 0 then
+              { candidate := 3, value := SubgroupPlan57.stripPowers value candidate, factors := factors ++ [candidate],
+                done := false }
+            else { candidate := 3, value := value, factors := factors, done := false }).candidate
+          (if value % candidate = 0 then
+              { candidate := 3, value := SubgroupPlan57.stripPowers value candidate, factors := factors ++ [candidate],
+                done := false }
+            else { candidate := 3, value := value, factors := factors, done := false }).value
+
+case mk.false.isTrue.isFalse
+limit fuel candidate value : ℕ
+factors : List ℕ
+h✝¹ : candidate ≤ limit ∧ candidate * candidate ≤ value
+h✝ : ¬candidate = 2
+⊢ (factors ++
+      if value % candidate = 0 then
+        candidate :: SubgroupPlan57.trialFrom limit fuel (candidate + 2) (SubgroupPlan57.stripPowers value candidate)
+      else SubgroupPlan57.trialFrom limit fuel (candidate + 2) value) =
+    (if value % candidate = 0 then
+          { candidate := candidate + 2, value := SubgroupPlan57.stripPowers value candidate,
+            factors := factors ++ [candidate], done := false }
+        else { candidate := candidate + 2, value := value, factors := factors, done := false }).factors ++
+      if
+          (if value % candidate = 0 then
+                { candidate := candidate + 2, value := SubgroupPlan57.stripPowers value candidate,
+                  factors := factors ++ [candidate], done := false }
+              else { candidate := candidate + 2, value := value, factors := factors, done := false }).done =
+            true then
+        []
+      else
+        SubgroupPlan57.trialFrom limit fuel
+          (if value % candidate = 0 then
+              { candidate := candidate + 2, value := SubgroupPlan57.stripPowers value candidate,
+                factors := factors ++ [candidate], done := false }
+            else { candidate := candidate + 2, value := value, factors := factors, done := false }).candidate
+          (if value % candidate = 0 then
+              { candidate := candidate + 2, value := SubgroupPlan57.stripPowers value candidate,
+                factors := factors ++ [candidate], done := false }
+            else { candidate := candidate + 2, value := value, factors := factors, done := false }).value
+D:\Source\Repos\cryptopals\lean\CurveTrialBlocks59.lean:40:26: warning: This simp argument is unused:
+  finish
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveTrialBlocks59.lean:40:34: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finish]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveTrialBlocks59.lean:41:16: warning: This simp argument is unused:
+  finish
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveTrialBlocks59.lean:41:24: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finish]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
