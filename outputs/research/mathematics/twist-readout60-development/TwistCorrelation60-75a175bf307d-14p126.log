@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\TwistCorrelation60.lean:92:66: error(lean.invalidField): Invalid field `mpr`: The environment does not contain `Nat.le.mpr`, so it is not possible to project the field `mpr` from an expression
+  Finset.card_le_two
+of type `{?m.154, ?m.155}.card.le 2`

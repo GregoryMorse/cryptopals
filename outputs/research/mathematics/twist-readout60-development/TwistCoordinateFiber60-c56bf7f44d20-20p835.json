@@ -1,0 +1,66 @@
+{
+  "module": "TwistCoordinateFiber60",
+  "exitCode": 1,
+  "compilerSeconds": 20.835,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "c56bf7f44d20193efc9416a16bf456fa7e208e176b417541ff360cdc4e07f95b",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistCoordinateFiber60.lean": "c56bf7f44d20193efc9416a16bf456fa7e208e176b417541ff360cdc4e07f95b",
+    "lean/QuadraticTwistProjective.lean": "863f72df718e68073f1b126856aa5cf581935ff3d504fc570a3595d0015fa00d",
+    "lean/QuadraticTwistLadder.lean": "b7983279a60df1a03761d196e964f1f86e2eea94590fab8720e8713a8be4f294",
+    "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+    "lean/QuadraticTwistCount.lean": "756bfc086d27fb461075020c302c385dec21808d402f1f625ac26d5f6b494c3f",
+    "lean/CurvePointCount.lean": "ee8393ba4905e8b55c2aaf69561f175e0ddcd26affc994fd4f3ed674cca1fa7e"
+  },
+  "importGraph": {
+    "TwistCoordinateFiber60": [
+      "QuadraticTwistProjective"
+    ],
+    "QuadraticTwistProjective": [
+      "QuadraticTwistLadder"
+    ],
+    "QuadraticTwistLadder": [
+      "MontgomeryLadder",
+      "QuadraticTwistCount"
+    ],
+    "MontgomeryLadder": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "QuadraticTwistCount": [
+      "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "CurvePointCount"
+    ],
+    "CurvePointCount": [
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.SetTheory.Cardinal.NatCard"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+    "lean/.lake/build/lib/lean/CurvePointCount.olean": "a4dd7c254620bee9233939e109443617642d2d749e22ab6f154f4465c2d96d70",
+    "lean/.lake/build/lib/lean/QuadraticTwistCount.olean": "ee50b0be00800c8ffb8a1e44e12a8ea934686ab623d71b0cfef44475cde07389",
+    "lean/.lake/build/lib/lean/QuadraticTwistLadder.olean": "8a366de67d894c22181768485ddc5c6057f33f074414ccc16c87d42a20bfdc55",
+    "lean/.lake/build/lib/lean/QuadraticTwistProjective.olean": "b469fea9eee2e5c2a8bbdd90ca8412c2f681204d418ec36b4eee79702f5ec818"
+  },
+  "setupSha256": "a872742876d28b75b93efd34291072979e36a6e6b05ea0747215addc01b861a9",
+  "diagnosticLines": 30,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistCoordinateFiber60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\TwistCoordinateFiber60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\artifacts\\TwistCoordinateFiber60.olean"
+  ]
+}

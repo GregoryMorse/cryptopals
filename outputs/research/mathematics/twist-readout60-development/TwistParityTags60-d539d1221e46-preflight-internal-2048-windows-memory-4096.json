@@ -1,0 +1,9 @@
+{
+  "module": "TwistParityTags60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 77.523,
+  "peakProcessMemoryMiB": 77.523,
+  "controllerFailure": "('Missing direct-parent setup', 'UnitCoordinateLadderParity')"
+}

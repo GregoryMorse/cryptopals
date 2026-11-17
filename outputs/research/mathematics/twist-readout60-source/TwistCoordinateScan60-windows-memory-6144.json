@@ -1,0 +1,8 @@
+{
+  "module": "TwistCoordinateScan60",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4064.363,
+  "peakProcessMemoryMiB": 4006.793
+}

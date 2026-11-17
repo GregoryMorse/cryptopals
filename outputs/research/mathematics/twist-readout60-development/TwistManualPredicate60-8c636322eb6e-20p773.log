@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:44:2: error: Tactic `apply` failed: could not unify the conclusion of `@funext`
+  ?f = ?g
+with the goal
+  (∀ (x : ZMod field), ¬x ^ 2 = ↑input * ↑input * ↑input + 534 * ↑input * ↑input + ↑input) ↔
+    ∀ (x : ZMod field), ¬x ^ 2 = ↑input ^ 3 + 534 * ↑input ^ 2 + ↑input
+
+Note: The full type of `@funext` is
+  ∀ {α : Sort ?u.43} {β : α → Sort ?u.42} {f g : (x : α) → β x}, (∀ (x : α), f x = g x) → f = g
+
+input : ℕ
+⊢ (∀ (x : ZMod field), ¬x ^ 2 = ↑input * ↑input * ↑input + 534 * ↑input * ↑input + ↑input) ↔
+    ∀ (x : ZMod field), ¬x ^ 2 = ↑input ^ 3 + 534 * ↑input ^ 2 + ↑input

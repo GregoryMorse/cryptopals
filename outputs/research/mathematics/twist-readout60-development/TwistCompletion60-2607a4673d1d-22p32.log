@@ -1,0 +1,25 @@
+D:\Source\Repos\cryptopals\lean\TwistCompletion60.lean:45:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ProjectiveIntegerLadder.ladder field 534 4 secret width
+in the target expression
+  ↑(ProjectiveIntegerLadder.ladder Cryptopals.ConcreteProjectiveIntegerLadder.p✝ 534 4 secret width) =
+    (MontgomeryLadder.groupX 534 (secret • publishedMontgomeryBase)).getD 0
+
+secret : ℕ
+within : secret < baseOrder
+zero : ProjectiveIntegerLadder.ladder field 534 4 secret width = 0
+bounded : secret < 2 ^ width
+geometry :
+  ↑(ProjectiveIntegerLadder.ladder Cryptopals.ConcreteProjectiveIntegerLadder.p✝ 534 4 secret width) =
+    (MontgomeryLadder.groupX 534 (secret • publishedMontgomeryBase)).getD 0
+⊢ (MontgomeryLadder.groupX 534 (secret • publishedMontgomeryBase)).getD 0 = 0
+D:\Source\Repos\cryptopals\lean\TwistCompletion60.lean:61:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  MontgomeryLadder.hostLadderX 534 4 0 width
+in the target expression
+  MontgomeryLadder.hostLadderX (↑534) (↑4) 0 width = 0
+
+within : 0 < baseOrder
+⊢ MontgomeryLadder.hostLadderX (↑534) (↑4) 0 width = 0
+D:\Source\Repos\cryptopals\lean\TwistCompletion60.lean:79:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲

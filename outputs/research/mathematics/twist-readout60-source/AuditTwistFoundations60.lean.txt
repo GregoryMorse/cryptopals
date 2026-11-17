@@ -1,0 +1,112 @@
+import TwistParameters60
+import TwistCoordinateFiber60
+import TwistReadoutScan60
+import TwistTrialContinuation60
+import TwistTrialCertificates60
+import TwistOrder60
+import TwistPlan60
+import TwistManualPredicate60
+import TwistPointSource60
+import TwistPointExact60
+import TwistCoordinateScan60
+import TwistCorrelation60
+import TwistParityTags60
+import TwistObserved60
+import TwistCompletion60
+import TwistReadoutProbability60
+
+set_option Elab.async false
+
+#print axioms Cryptopals.TwistParameters60.width_exact
+#print axioms Cryptopals.TwistParameters60.scalar_room
+#print axioms Cryptopals.TwistParameters60.field_positive
+#print axioms Cryptopals.TwistParameters60.odd_base_order
+#print axioms Cryptopals.TwistCoordinateFiber60.odd_period_self_neg
+#print axioms Cryptopals.TwistCoordinateFiber60.decoded_neg
+#print axioms Cryptopals.TwistCoordinateFiber60.zero_coordinate_self_neg
+#print axioms Cryptopals.TwistCoordinateFiber60.decoded_zero_iff
+#print axioms Cryptopals.TwistCoordinateFiber60.option_coordinate_eq_iff_sign
+#print axioms Cryptopals.TwistCoordinateFiber60.decoded_eq_iff_sign
+#print axioms Cryptopals.TwistReadoutScan60.scan_work
+#print axioms Cryptopals.TwistReadoutScan60.scan_hit
+#print axioms Cryptopals.TwistReadoutScan60.collection_work
+#print axioms Cryptopals.TwistReadoutScan60.collected_length
+#print axioms Cryptopals.TwistReadoutScan60.collection_from_scans
+#print axioms Cryptopals.TwistReadoutScan60.group_scan_unsigned
+#print axioms Cryptopals.TwistReadoutScan60.records_positive
+#print axioms Cryptopals.TwistReadoutScan60.records_period
+#print axioms Cryptopals.TwistReadoutScan60.records_signed
+#print axioms Cryptopals.TwistReadoutScan60.raw_representatives_complete
+#print axioms Cryptopals.TwistReadoutScan60.actual_branch_budget
+#print axioms Cryptopals.TwistTrialContinuation60.stopped_steps
+#print axioms Cryptopals.TwistTrialContinuation60.stopped_finish
+#print axioms Cryptopals.TwistTrialCertificates60.completed
+#print axioms Cryptopals.TwistTrialCertificates60.manual_twist_factors
+#print axioms Cryptopals.TwistOrder60.supported
+#print axioms Cryptopals.TwistOrder60.admitted
+#print axioms Cryptopals.TwistOrder60.report_result
+#print axioms Cryptopals.TwistOrder60.base_count_result
+#print axioms Cryptopals.TwistOrder60.twist_count_result
+#print axioms Cryptopals.TwistOrder60.computed_published_counts
+#print axioms Cryptopals.TwistOrder60.base_count_work
+#print axioms Cryptopals.TwistPlan60.reference_orders
+#print axioms Cryptopals.TwistPlan60.reference_modulus
+#print axioms Cryptopals.TwistPlan60.selected_primes
+#print axioms Cryptopals.TwistPlan60.selected_admissions
+#print axioms Cryptopals.TwistPlan60.combined_admission
+#print axioms Cryptopals.TwistPlan60.exact_prime_divisors
+#print axioms Cryptopals.TwistPlan60.readout_sizes
+#print axioms Cryptopals.TwistPlan60.remaining_interval
+#print axioms Cryptopals.TwistPlan60.computed_orders
+#print axioms Cryptopals.TwistManualPredicate60.ladder_zero
+#print axioms Cryptopals.TwistManualPredicate60.input_zero
+#print axioms Cryptopals.TwistManualPredicate60.root_rejected
+#print axioms Cryptopals.TwistManualPredicate60.projected_field
+#print axioms Cryptopals.TwistManualPredicate60.projected_zero
+#print axioms Cryptopals.TwistManualPredicate60.accepted_eq
+#print axioms Cryptopals.TwistPointSource60.scan_within
+#print axioms Cryptopals.TwistPointSource60.accepted_witness
+#print axioms Cryptopals.TwistPointSource60.prime_witnesses
+#print axioms Cryptopals.TwistPointSource60.prime_sources
+#print axioms Cryptopals.TwistPointSource60.combined_witness
+#print axioms Cryptopals.TwistPointSource60.combined_source
+#print axioms Cryptopals.TwistPointSource60.source_work
+#print axioms Cryptopals.TwistPointSource60.returned_admitted
+#print axioms Cryptopals.TwistPointExact60.cardinality
+#print axioms Cryptopals.TwistPointExact60.integer_ladder
+#print axioms Cryptopals.TwistPointExact60.admitted_exact
+#print axioms Cryptopals.TwistPointExact60.prime_source_exact
+#print axioms Cryptopals.TwistPointExact60.combined_source_exact
+#print axioms Cryptopals.TwistCoordinateScan60.scalar_period
+#print axioms Cryptopals.TwistCoordinateScan60.wrong_half_coordinate
+#print axioms Cryptopals.TwistCoordinateScan60.computed_scan
+#print axioms Cryptopals.TwistCorrelation60.distinct_mem
+#print axioms Cryptopals.TwistCorrelation60.distinct_nodup
+#print axioms Cryptopals.TwistCorrelation60.distinct_length
+#print axioms Cryptopals.TwistCorrelation60.distinct_work
+#print axioms Cryptopals.TwistCorrelation60.filter_mem
+#print axioms Cryptopals.TwistCorrelation60.filter_length
+#print axioms Cryptopals.TwistCorrelation60.true_retained
+#print axioms Cryptopals.TwistCorrelation60.at_most_two
+#print axioms Cryptopals.TwistParityTags60.response_parity
+#print axioms Cryptopals.TwistParityTags60.classified
+#print axioms Cryptopals.TwistParityTags60.failure_covered
+#print axioms Cryptopals.TwistParityTags60.collision_count
+#print axioms Cryptopals.TwistParityTags60.failure_count
+#print axioms Cryptopals.TwistObserved60.raw_canonical
+#print axioms Cryptopals.TwistObserved60.selected_basis
+#print axioms Cryptopals.TwistObserved60.selected_nonzero
+#print axioms Cryptopals.TwistObserved60.raw_geometry
+#print axioms Cryptopals.TwistObserved60.wrong_raw_distinct
+#print axioms Cryptopals.TwistObserved60.scan_recovers
+#print axioms Cryptopals.TwistObserved60.collection_recovers
+#print axioms Cryptopals.TwistCompletion60.zero_coordinate_self_neg
+#print axioms Cryptopals.TwistCompletion60.public_zero_iff
+#print axioms Cryptopals.TwistCompletion60.actual_public_input
+#print axioms Cryptopals.TwistCompletion60.proposal_work
+#print axioms Cryptopals.TwistCompletion60.complete_recovery
+#print axioms Cryptopals.TwistReadoutProbability60.wrong_count
+#print axioms Cryptopals.TwistReadoutProbability60.no_false_match
+#print axioms Cryptopals.TwistReadoutProbability60.exact_wrong_comparisons
+#print axioms Cryptopals.TwistReadoutProbability60.scan_count
+#print axioms Cryptopals.TwistReadoutProbability60.scan_and_parity_count

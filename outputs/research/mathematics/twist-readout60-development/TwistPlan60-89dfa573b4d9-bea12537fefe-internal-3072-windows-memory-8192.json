@@ -1,0 +1,8 @@
+{
+  "module": "TwistPlan60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 8192,
+  "peakJobMemoryMiB": 5928.949,
+  "peakProcessMemoryMiB": 5867.34
+}

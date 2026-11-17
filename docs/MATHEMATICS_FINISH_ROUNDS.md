@@ -671,7 +671,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Check the complete reduced Montgomery ladder, curve and twist order, exceptional points, x-only sign ambiguity, correlated signs, CRT residues and the remaining bounded logarithm. Require all admissible sign branches and finite fallback costs, rather than assuming the correct sign. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
 
-**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`.
+**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/CURVE60_READOUT_WORK.md`, `docs/TWIST60_FOUNDATIONS.md`, `docs/benchmarks/twist60-foundations-math-proofs.json`.
 
 **Numbered checkpoints:**
 
@@ -708,6 +708,17 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Specific false-closure check:** A guessed sign, discarded true branch, assumed order or omitted infinity case invalidates full recovery.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
+
+**Checked partial dependencies; parent remains pending:**
+
+- `docs/benchmarks/twist60-foundations-math-proofs.json` (93 exact names; `completeTwistFoundations60`).
+
+**Concrete remaining work order within this round:**
+
+1. **F15-R1:** Join reduced coordinate fibers, zero/infinity behavior, all scalar widths and the actual parity ladder before imposing any tag-collision law. **Exit:** Checked pure algebra: odd-period reduced encodings identify exactly the two signs and have no extra zero alias.
+2. **F15-R2:** Derive actual twist orders from completed counters; compute the factor plan and execute manual coordinate/projection/order admissions without supplied successful points. **Exit:** Computed counts/factors and source points, with exact orders and finite prefix/work proofs.
+3. **F15-R3:** Feed observed public tag scans through every compatible signed CRT branch, combined filtering, both public lifts, complete logarithm fallback and actual parity-tag classification. **Exit:** Complete exact-scalar client with no secret/residue/sign or successful proposal input.
+4. **F15-R4:** Prove the composed wrong-or-absent event <=2^-128 under explicit finite canonical KDF/MAC laws; include every rejection, exhaustion, branch and discarded fallback cost. **Exit:** Literal-name/standard-axiom and complete challenge-60 receipt passes before moving to 61.
 
 **Working budget:** 1–3 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 

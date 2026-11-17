@@ -1,0 +1,4 @@
+D:\Source\Repos\cryptopals\lean\TwistOrder60.lean:24:2: error: Expected type must not contain free variables
+  SchoofCurveGuardWork.accepts field (input template).a (input template).b = true
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables

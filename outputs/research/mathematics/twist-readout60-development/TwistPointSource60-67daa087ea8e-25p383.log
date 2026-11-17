@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\TwistPointSource60.lean:81:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  37220200115549684379403037
+in the target expression
+  prime ∣ Cryptopals.ConcreteChallenge60HostPredicate.attackOrder✝
+
+prime : ℕ
+member : prime ∈ orders referenceCount
+⊢ prime ∣ Cryptopals.ConcreteChallenge60HostPredicate.attackOrder✝

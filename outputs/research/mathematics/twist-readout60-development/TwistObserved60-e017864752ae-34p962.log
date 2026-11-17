@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\TwistObserved60.lean:47:2: error: Type mismatch: After simplification, term
+  values
+ has type
+  ProjectiveIntegerLadder.ladder field 534 (↑(coordinate order)) scalar width % Cryptopals.ConcreteCurve.modulus✝ =
+    ZMod.val (decoded 178 2 (scalar • point))
+but is expected to have type
+  raw order scalar = ZMod.val (decoded 178 2 (scalar • point))
+D:\Source\Repos\cryptopals\lean\TwistObserved60.lean:90:66: error: Type mismatch: After simplification, term
+  half
+ has type
+  @LT.lt ℕ instLTNat (TwistUnsignedOracle.unsignedResidue order secret) (order / 2 + 1)
+but is expected to have type
+  @LT.lt ℕ instLTNat (TwistUnsignedOracle.unsignedResidue order secret) (TwistReadoutScan60.halfBudget order)
+D:\Source\Repos\cryptopals\lean\TwistObserved60.lean:93:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  raw order secret
+in the target expression
+  mac sample order
+      (derive sample order (ZMod.val (decoded 178 2 (TwistUnsignedOracle.unsignedResidue order secret • point)))) =
+    tags derive mac sample order secret
+
+case hit
+Ω Key Tag : Type
+inst✝ : DecidableEq Tag
+derive : Ω → ℕ → ℕ → Key
+mac : Ω → ℕ → Key → Tag
+secret : ℕ
+sample : Ω
+order : ℕ
+member : order ∈ orders referenceCount
+secretBound : secret < baseOrder
+separated :
+  ∀ guess < TwistReadoutScan60.halfBudget order,
+    guess ≠ TwistUnsignedOracle.unsignedResidue order secret →
+      tags derive mac sample order guess ≠ response derive mac secret sample order
+point : TwistPointExact60.Point
+exactOrder : addOrderOf point = order
+encoding : groupU 178 2 point = some ↑(coordinate order)
+positive : 0 < order
+half : TwistUnsignedOracle.unsignedResidue order secret < order / 2 + 1
+targetBound : TwistUnsignedOracle.unsignedResidue order secret < 2 ^ width
+⊢ mac sample order
+      (derive sample order (ZMod.val (decoded 178 2 (TwistUnsignedOracle.unsignedResidue order secret • point)))) =
+    tags derive mac sample order secret

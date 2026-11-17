@@ -1,0 +1,8 @@
+{
+  "module": "TwistReadoutScan60",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 2349.211,
+  "peakProcessMemoryMiB": 2294.844
+}

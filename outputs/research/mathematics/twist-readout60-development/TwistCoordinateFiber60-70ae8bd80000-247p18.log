@@ -1,0 +1,93 @@
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:14:4: error: Type mismatch
+  neg_add_cancel point
+has type
+  -point + point = 0
+but is expected to have type
+  -point + -point = 0
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:17:45: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 • point
+in the target expression
+  2 • (period / 2) • point + 1 • point = point
+
+G : Type u_1
+inst✝ : AddCommGroup G
+period : ℕ
+point : G
+odd : period % 2 = 1
+killed : period • point = 0
+same : point = -point
+twice : 2 • point = 0
+decomposition : period = period / 2 * 2 + 1
+⊢ 2 • (period / 2) • point + 1 • point = point
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:42:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype K
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:47:29: error(lean.unknownIdentifier): Unknown identifier `pow_eq_zero`
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:35:19: error: unsolved goals
+case some.refine_2
+K : Type u_1
+inst✝ : Field K
+c d : K
+unit : d ≠ 0
+x : K
+coordinate : x / d - c = 0
+xValue : x = d * c
+root : (d * c) ^ 3 + shortA c * d ^ 2 * (d * c) + shortB c * d ^ 3 = 0
+valid : (shortCurve (shortA c * d ^ 2) (shortB c * d ^ 3)).Nonsingular x 0
+zero : groupU c d (WeierstrassCurve.Affine.Point.some x 0 valid) = some 0
+square : 0 ^ 2 = 0
+⊢ WeierstrassCurve.Affine.Point.some x 0 valid = -WeierstrassCurve.Affine.Point.some x 0 valid
+
+case some.refine_1
+K : Type u_1
+inst✝ : Field K
+c d : K
+unit : d ≠ 0
+x y : K
+valid : (shortCurve (shortA c * d ^ 2) (shortB c * d ^ 3)).Nonsingular x y
+zero : groupU c d (WeierstrassCurve.Affine.Point.some x y valid) = some 0
+coordinate : x / d - c = 0
+xValue : x = d * c
+⊢ Fintype K
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:49:12: warning: This simp argument is unused:
+  WeierstrassCurve.Affine.Point.neg_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [WeierstrassCurve.Affine.negY, shortCurve]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:49:52: warning: This simp argument is unused:
+  WeierstrassCurve.Affine.negY
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [WeierstrassCurve.Affine.Point.neg_some, shortCurve]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:52:37: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.19
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:57:11: error: unsolved goals
+case mp.none.zero
+K : Type u_1
+inst✝ : Field K
+c d : K
+period : ℕ
+killed : sorry
+unit : ¬d = 0
+odd : period % 2 = 1
+zero : decoded c d WeierstrassCurve.Affine.Point.zero = 0
+⊢ WeierstrassCurve.Affine.Point.zero = 0
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:62:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommGroup (Point c d)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:92:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.21
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:92:75: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.27
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

@@ -2504,7 +2504,10 @@
       ],
       "inputEvidence": [
         "docs/benchmarks/paper-scope-p25-p36.json",
-        "docs/benchmarks/paper-scope-all-43.json"
+        "docs/benchmarks/paper-scope-all-43.json",
+        "docs/CURVE60_READOUT_WORK.md",
+        "docs/TWIST60_FOUNDATIONS.md",
+        "docs/benchmarks/twist60-foundations-math-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f15.json"
@@ -2576,7 +2579,51 @@
       },
       "executionOrdinal": 2,
       "executionSummary": "60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout.",
-      "estimateClass": "conditional reuse/composition"
+      "estimateClass": "conditional reuse/composition",
+      "internalWorkOrder": [
+        {
+          "order": 1,
+          "id": "F15-R1",
+          "status": "checked",
+          "deliverable": "Join reduced coordinate fibers, zero/infinity behavior, all scalar widths and the actual parity ladder before imposing any tag-collision law.",
+          "exit": "Checked pure algebra: odd-period reduced encodings identify exactly the two signs and have no extra zero alias.",
+          "receipt": "docs/benchmarks/twist60-foundations-math-proofs.json",
+          "receiptSha256": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d"
+        },
+        {
+          "order": 2,
+          "id": "F15-R2",
+          "status": "checked",
+          "deliverable": "Derive actual twist orders from completed counters; compute the factor plan and execute manual coordinate/projection/order admissions without supplied successful points.",
+          "exit": "Computed counts/factors and source points, with exact orders and finite prefix/work proofs.",
+          "receipt": "docs/benchmarks/twist60-foundations-math-proofs.json",
+          "receiptSha256": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d"
+        },
+        {
+          "order": 3,
+          "id": "F15-R3",
+          "status": "pending",
+          "deliverable": "Feed observed public tag scans through every compatible signed CRT branch, combined filtering, both public lifts, complete logarithm fallback and actual parity-tag classification.",
+          "exit": "Complete exact-scalar client with no secret/residue/sign or successful proposal input."
+        },
+        {
+          "order": 4,
+          "id": "F15-R4",
+          "status": "pending",
+          "deliverable": "Prove the composed wrong-or-absent event <=2^-128 under explicit finite canonical KDF/MAC laws; include every rejection, exhaustion, branch and discarded fallback cost.",
+          "exit": "Literal-name/standard-axiom and complete challenge-60 receipt passes before moving to 61."
+        }
+      ],
+      "checkedPartialEvidence": [
+        {
+          "receipt": "docs/benchmarks/twist60-foundations-math-proofs.json",
+          "receiptSha256": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d",
+          "acceptanceField": "completeTwistFoundations60",
+          "checkedExactNames": 93,
+          "completeParent": false
+        }
+      ],
+      "resultScope": "F15-R1/R2 foundations checked; observed scans, public completion and parity/union components checked. Dynamic computed-count entry, actual combined-filter service, composed client, complete bad event and all-branch work remain open. No challenge-60 acceptance."
     },
     {
       "id": "F16",

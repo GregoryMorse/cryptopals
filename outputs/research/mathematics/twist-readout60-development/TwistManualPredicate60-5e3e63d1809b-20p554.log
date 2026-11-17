@@ -1,0 +1,43 @@
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:32:2: error: Type mismatch: After simplification, term
+  ZMod.val_eq_zero ↑input
+ has type
+  Iff (input % Cryptopals.ConcreteCurve.modulus✝ = 0) (↑input = 0)
+but is expected to have type
+  Iff (input % field = 0) (↑input = 0)
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:36:36: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field ℕ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:44:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field ℕ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:46:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:56:32: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:52:71: error: unsolved goals
+order : ℕ
+factors : List ℕ
+input : ℕ
+⊢ (¬↑input = 0 ∧
+      (¬∃ y, y ^ 2 = sorry) ∧
+        ¬projected 233970423115425145549737651362517029924 order input = 0 ∧
+          MontgomeryLadder.hostLadderX 534 sorry order 128 = 0 ∧
+            ∀ prime ∈ factors, ¬MontgomeryLadder.hostLadderX 534 sorry (order / prime) 128 = 0) ↔
+    ¬↑input = 0 ∧
+      (¬∃ y, y ^ 2 = MontgomeryLadder.rhs 534 ↑input) ∧
+        ¬MontgomeryLadder.hostLadderX 534 (↑input) (Cryptopals.ConcreteChallenge60HostPredicate.twistOrder✝ / order)
+                128 =
+              0 ∧
+          MontgomeryLadder.hostLadderX 534
+                (MontgomeryLadder.hostLadderX 534 (↑input)
+                  (Cryptopals.ConcreteChallenge60HostPredicate.twistOrder✝ / order) 128)
+                order 128 =
+              0 ∧
+            ∀ q ∈ factors,
+              ¬MontgomeryLadder.hostLadderX 534
+                    (MontgomeryLadder.hostLadderX 534 (↑input)
+                      (Cryptopals.ConcreteChallenge60HostPredicate.twistOrder✝ / order) 128)
+                    (order / q) 128 =
+                  0

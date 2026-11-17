@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\TwistParityTags60.lean:25:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.TwistParityTags60.response_parity`:
+  [DecidableEq Tag]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Tag] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\TwistParityTags60.lean:51:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.TwistParityTags60.failure_covered`:
+  [DecidableEq Ω]
+  [DecidableEq Key]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] [DecidableEq Key] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

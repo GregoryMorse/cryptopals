@@ -1,6 +1,21 @@
 # Cryptopals 1–66: release status and handoff
 
-## Current mathematical checkpoint: challenge 59 accepted ? 2026-11-17
+## Active checkpoint: challenge 60 foundations, 2026-11-17
+
+57 mathematical rows remain accepted: 1–46 and 49–59. Nine rows remain open;
+47–48 are user-deferred, and 60–66 are pending. This is not final validation.
+F15-R1/R2 are now checked: [the challenge-60 foundations](TWIST60_FOUNDATIONS.md)
+cover 17 source/query checks, 2,504 new mathematical theorems and 93 literal
+standard-axiom endpoints. The full challenge-60 result is still pending.
+
+The next work is F15-R3: dynamic computed-count entry, the actual combined
+response/filter join and composed recovery with all-branch work. F15-R4 must
+then join the full wrong-or-absent event to the checked scan/parity allocation.
+The exact remaining joins are in the linked foundations document. No native
+protocol source was inspected or executed. Fifteen finish rounds and 46 parent
+obligations remain; the published combined baseline remains 8,691 until F26.
+
+## Previous accepted challenge checkpoint: 59
 
 57 mathematical rows are accepted; nine remain (47?48 are user-deferred,
 then 60?66). The next active round is F15, challenge 60. Fifteen execution
@@ -28,6 +43,8 @@ kept the 2048 MiB internal limit. All failure/cap evidence is retained.
 Source portability, native parity and final combined validation remain their
 explicit release gates. Earlier checkpoints below are historical.
 
+## Historical pre-challenge-59 checkpoint
+
 Status checked 2026-11-17. **The goal is active; the project is not at final validation.** The
 [mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 56 accepted
 challenge rows (1–46 and 49–58), 10 open rows, 16 open execution rounds
@@ -41,7 +58,7 @@ follows from the current receipts.
 ## User-directed execution exception
 
 Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
-mathematical work continues at F14 / challenge 59. F08–F13 (49–58) are accepted.
+mathematical work continues at F15 / challenge 60; challenge 59 is accepted. F08–F13 (49–58) are accepted.
 The accepted *contiguous*
 prefix remains 1–46 even if later rows are individually completed. Return to
 F07 before claiming all 66 rows or starting final release acceptance. This

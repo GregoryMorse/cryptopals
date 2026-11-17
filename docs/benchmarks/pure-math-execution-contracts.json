@@ -132,7 +132,8 @@
         "docs/CHALLENGE56_MATHEMATICS.md",
         "docs/CHALLENGE57_MATHEMATICS.md",
         "docs/CHALLENGE58_MATHEMATICS.md",
-        "docs/CURVE_FAMILY59_MATHEMATICS.md"
+        "docs/CURVE_FAMILY59_MATHEMATICS.md",
+        "docs/CURVE60_READOUT_WORK.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",

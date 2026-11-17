@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\TwistPointExact60.lean:15:2: error: Type mismatch: After simplification, term
+  PublishedCurveOrdersCertified.all_published_orders.right.right.right.right
+ has type
+  @Eq ℕ (Nat.card (shortCurve (-95051 * 2 ^ 2) (11279326 * 2 ^ 3)).Point) 233970423115425145549737651362517029924
+but is expected to have type
+  @Eq ℕ (Nat.card Point) referenceCount

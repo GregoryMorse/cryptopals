@@ -1,0 +1,39 @@
+{
+  "module": "TwistParameters60",
+  "exitCode": 0,
+  "compilerSeconds": 24.096,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "76a159053254f85bc8a4be3397d13d3474367a8d7f7739df1e1d559d18682d13",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistParameters60.lean": "76a159053254f85bc8a4be3397d13d3474367a8d7f7739df1e1d559d18682d13",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c"
+  },
+  "importGraph": {
+    "TwistParameters60": [
+      "PrattField"
+    ],
+    "PrattField": [
+      "Mathlib.NumberTheory.LucasPrimality",
+      "Mathlib.Data.List.Prime",
+      "Mathlib.Tactic.NormNum.Prime"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c"
+  },
+  "setupSha256": "6d4629d380f3bda388c40b06b7621f54d12e6e8b76a0ba4576ef7f7a71b0fd34",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistParameters60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\TwistParameters60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\artifacts\\TwistParameters60.olean"
+  ]
+}

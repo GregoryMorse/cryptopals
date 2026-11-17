@@ -1,0 +1,8 @@
+{
+  "module": "TwistPointExact60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 8192,
+  "peakJobMemoryMiB": 5936.145,
+  "peakProcessMemoryMiB": 5873.125
+}

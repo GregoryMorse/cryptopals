@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\TwistCompletion60.lean:60:4: error: Type mismatch: After simplification, term
+  ConcreteProjectiveIntegerLadder.base_scalar_value 0 width public_zero_iff._proof_2
+ has type
+  @Eq ℕ (ProjectiveIntegerLadder.ladder Cryptopals.ConcreteProjectiveIntegerLadder.p✝ 534 4 0 width) 0
+but is expected to have type
+  @Eq ℕ (ProjectiveIntegerLadder.ladder field 534 4 0 width) 0

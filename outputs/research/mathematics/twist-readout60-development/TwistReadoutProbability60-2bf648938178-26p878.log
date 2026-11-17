@@ -1,0 +1,9 @@
+D:\Source\Repos\cryptopals\lean\TwistReadoutProbability60.lean:28:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ((Finset.range (order / 2 + 1)).erase (TwistUnsignedOracle.unsignedResidue order secret)).card
+in the target expression
+  ((Finset.range (halfBudget order)).erase (TwistUnsignedOracle.unsignedResidue order secret)).card = order / 2
+
+secret order : ℕ
+positive : 0 < order
+within : TwistUnsignedOracle.unsignedResidue order secret < order / 2 + 1
+⊢ ((Finset.range (halfBudget order)).erase (TwistUnsignedOracle.unsignedResidue order secret)).card = order / 2

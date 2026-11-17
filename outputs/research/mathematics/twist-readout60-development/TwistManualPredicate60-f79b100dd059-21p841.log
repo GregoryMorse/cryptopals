@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\TwistManualPredicate60.lean:39:2: error: Type mismatch: After simplification, term
+  IntegerCurveCoordinates.rejects_exact field root_rejected._proof_1 534 1 0 ↑input
+ has type
+  Iff (IntegerCurveCoordinates.accepts field 534 1 0 ↑input = false)
+    ¬∃ ordinate, ordinate * ordinate = ↑input * (↑input * ↑input) + 534 * (↑input * ↑input) + ↑input
+but is expected to have type
+  Iff (IntegerCurveCoordinates.accepts field 534 1 0 ↑input = false)
+    ¬∃ y, y * y = ↑input * (↑input * ↑input) + 534 * (↑input * ↑input) + ↑input

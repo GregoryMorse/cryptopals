@@ -1,0 +1,112 @@
+{
+  "module": "TwistCoordinateScan60",
+  "exitCode": 0,
+  "compilerSeconds": 18.853,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "58e91659fb1215183302de7876436400a232b0efe02021d6e2cbefbdd6dadbc6",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistCoordinateScan60.lean": "58e91659fb1215183302de7876436400a232b0efe02021d6e2cbefbdd6dadbc6",
+    "lean/TwistCoordinateFiber60.lean": "f06977292a1171714315645f8b95ad6f5903b9201bf007e04e5c4b4616f9c3fd",
+    "lean/QuadraticTwistProjective.lean": "863f72df718e68073f1b126856aa5cf581935ff3d504fc570a3595d0015fa00d",
+    "lean/QuadraticTwistLadder.lean": "b7983279a60df1a03761d196e964f1f86e2eea94590fab8720e8713a8be4f294",
+    "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+    "lean/QuadraticTwistCount.lean": "756bfc086d27fb461075020c302c385dec21808d402f1f625ac26d5f6b494c3f",
+    "lean/CurvePointCount.lean": "ee8393ba4905e8b55c2aaf69561f175e0ddcd26affc994fd4f3ed674cca1fa7e",
+    "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
+    "lean/TwistUnsignedOracle.lean": "e0deb9cac7038ab4c831eb28282ef41ca2e7f3b4cf64ff92b65d6f172c3ba187",
+    "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+    "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+  },
+  "importGraph": {
+    "TwistCoordinateScan60": [
+      "TwistCoordinateFiber60",
+      "TwistReadoutScan60"
+    ],
+    "TwistCoordinateFiber60": [
+      "QuadraticTwistProjective"
+    ],
+    "QuadraticTwistProjective": [
+      "QuadraticTwistLadder"
+    ],
+    "QuadraticTwistLadder": [
+      "MontgomeryLadder",
+      "QuadraticTwistCount"
+    ],
+    "MontgomeryLadder": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "QuadraticTwistCount": [
+      "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "CurvePointCount"
+    ],
+    "CurvePointCount": [
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.SetTheory.Cardinal.NatCard"
+    ],
+    "TwistReadoutScan60": [
+      "TwistUnsignedOracle",
+      "SignedCrtRepresentatives"
+    ],
+    "TwistUnsignedOracle": [
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Mathlib.Order.MinMax"
+    ],
+    "SignedCrtRepresentatives": [
+      "SignedCongruenceEnumeration"
+    ],
+    "SignedCongruenceEnumeration": [
+      "GeneralizedCrtCorrectness"
+    ],
+    "GeneralizedCrtCorrectness": [
+      "SubgroupCrt57"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Int.ModEq",
+      "Mathlib.Tactic.Ring"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+    "lean/.lake/build/lib/lean/CurvePointCount.olean": "a4dd7c254620bee9233939e109443617642d2d749e22ab6f154f4465c2d96d70",
+    "lean/.lake/build/lib/lean/QuadraticTwistCount.olean": "ee50b0be00800c8ffb8a1e44e12a8ea934686ab623d71b0cfef44475cde07389",
+    "lean/.lake/build/lib/lean/QuadraticTwistLadder.olean": "8a366de67d894c22181768485ddc5c6057f33f074414ccc16c87d42a20bfdc55",
+    "lean/.lake/build/lib/lean/QuadraticTwistProjective.olean": "b469fea9eee2e5c2a8bbdd90ca8412c2f681204d418ec36b4eee79702f5ec818",
+    "outputs/research/mathematics/twist-readout60-source/artifacts/TwistCoordinateFiber60.olean": "024115fb480ee22923fa03dd6c0b0f62f7e784d052e9b36495c68b70ba211a37",
+    "lean/.lake/build/lib/lean/TwistUnsignedOracle.olean": "b68c54d1dd723b881646b9b1bdd0c2a9af36dc67039528f404514883549dbc7e",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+    "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+    "lean/.lake/build/lib/lean/SignedCongruenceEnumeration.olean": "168d0228489180a5831f5e20067b6829fb4c6aee0342300ac608c1ab980b3e9d",
+    "lean/.lake/build/lib/lean/SignedCrtRepresentatives.olean": "93b7521e0536f1bc16e3f61e681289f6656cb98161f1ba5bfa06522872a2392c",
+    "outputs/research/mathematics/twist-readout60-source/artifacts/TwistReadoutScan60.olean": "7c3f4d510d7e51bf39bbc2fdc1280095861277800c88c78ad50004e86d0a6059"
+  },
+  "setupSha256": "de5a7d87a366761f34af4848a365a968ed44ca60ad1b02a1694522c926c4a01b",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistCoordinateScan60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\TwistCoordinateScan60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\artifacts\\TwistCoordinateScan60.olean"
+  ]
+}

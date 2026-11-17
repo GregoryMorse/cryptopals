@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\TwistPointSource60.lean:44:53: error: unsolved goals
+count order : ℕ
+factors : List ℕ
+offset : ℕ
+before : offset < field
+hit : TwistManualPredicate60.accepted count order factors ((coordinateStart + offset) % field) = true
+⊢ some (TwistManualPredicate60.projected count order ((coordinateStart + offset) % field)) = some ?m.31
+
+count order : ℕ
+factors : List ℕ
+offset : ℕ
+before : offset < field
+hit : TwistManualPredicate60.accepted count order factors ((coordinateStart + offset) % field) = true
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\TwistPointSource60.lean:51:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  TwistManualPredicate60.accepted 233970423115425145549737651362517029924 ?order ?factors ?input
+in the target expression
+  TwistManualPredicate60.accepted referenceCount order [order] 6 = true
+
+order : ℕ
+member : order ∈ orders referenceCount
+⊢ TwistManualPredicate60.accepted referenceCount order [order] 6 = true
+D:\Source\Repos\cryptopals\lean\TwistPointSource60.lean:73:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  TwistManualPredicate60.accepted 233970423115425145549737651362517029924 ?order ?factors ?input
+in the target expression
+  TwistManualPredicate60.accepted referenceCount (modulus referenceCount) (orders referenceCount) 1000 = true
+
+⊢ TwistManualPredicate60.accepted referenceCount (modulus referenceCount) (orders referenceCount) 1000 = true

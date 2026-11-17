@@ -1,0 +1,8 @@
+{
+  "module": "TwistPointSource60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 8192,
+  "peakJobMemoryMiB": 5931.605,
+  "peakProcessMemoryMiB": 5871.527
+}

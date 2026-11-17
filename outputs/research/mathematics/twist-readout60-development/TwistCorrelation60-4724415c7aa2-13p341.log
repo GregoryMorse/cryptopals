@@ -1,0 +1,31 @@
+D:\Source\Repos\cryptopals\lean\TwistCorrelation60.lean:50:7: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\TwistCorrelation60.lean:48:23: error: unsolved goals
+case cons
+first : ℕ
+rest : List ℕ
+ih : distinctWork rest ≤ rest.length ^ 2
+⊢ rest.length + 1 + distinctWork rest ≤ (rest.length + 1) ^ 2
+D:\Source\Repos\cryptopals\lean\TwistCorrelation60.lean:89:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (distinct ?m.135).length
+in the target expression
+  (filter base tag observed values).length ≤ 2
+
+G Tag : Type
+inst✝¹ : AddCommGroup G
+inst✝ : DecidableEq Tag
+base : G
+order secret : ℕ
+tag : G → Tag
+observed : Tag
+values : List ℕ
+positive : 0 < order
+exactOrder : addOrderOf base = order
+honest : observed = tag (secret • base)
+canonical : ∀ value ∈ values, value < order
+separates :
+  ∀ (left right : ℕ),
+    left < order →
+      right < order →
+        tag (left • base) = tag (right • base) → left • base = right • base ∨ left • base = -(right • base)
+contained : (filter base tag observed values).toFinset ⊆ {secret % order, order - secret % order}
+⊢ (filter base tag observed values).length ≤ 2

@@ -1,0 +1,8 @@
+{
+  "module": "TwistCorrelation60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2358.004,
+  "peakProcessMemoryMiB": 2304.27
+}

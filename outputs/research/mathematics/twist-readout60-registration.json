@@ -1,0 +1,24 @@
+{
+  "allowedModules": [
+    "TwistCoordinateFiber60",
+    "TwistReadoutScan60",
+    "TwistTrialContinuation60",
+    "TwistTrialCertificates60",
+    "TwistPlan60",
+    "TwistPointSource60",
+    "TwistCorrelation60",
+    "TwistCompletion60",
+    "TwistProbability60",
+    "TwistClient60",
+    "AuditTwistReadout60",
+    "TwistOrder60",
+    "TwistParameters60",
+    "TwistManualPredicate60",
+    "TwistCoordinateScan60",
+    "TwistPointExact60",
+    "TwistParityTags60",
+    "TwistReadoutProbability60",
+    "TwistObserved60",
+    "AuditTwistFoundations60"
+  ]
+}

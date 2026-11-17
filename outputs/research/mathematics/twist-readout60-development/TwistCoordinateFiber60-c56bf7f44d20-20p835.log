@@ -1,0 +1,30 @@
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:36:19: error: unsolved goals
+case some
+K : Type u_1
+inst✝ : Field K
+c d : K
+unit : d ≠ 0
+x : K
+coordinate : x / d - c = 0
+xValue : x = d * c
+root : (d * c) ^ 3 + shortA c * d ^ 2 * (d * c) + shortB c * d ^ 3 = 0
+valid : (shortCurve (shortA c * d ^ 2) (shortB c * d ^ 3)).Nonsingular x 0
+zero : groupU c d (WeierstrassCurve.Affine.Point.some x 0 valid) = some 0
+square : 0 ^ 2 = 0
+⊢ WeierstrassCurve.Affine.Point.some x 0 valid = WeierstrassCurve.Affine.Point.some x 0 ⋯
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:61:37: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.57
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:73:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommGroup (Point c d)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:104:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.59
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:104:75: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSMul ℕ (Point c d) ?m.65
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

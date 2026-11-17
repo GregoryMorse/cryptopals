@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:62:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.TwistCoordinateFiber60.decoded_zero_iff`:
+  [WeierstrassCurve.IsElliptic (shortCurve (shortA c * d ^ 2) (shortB c * d ^ 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic (shortCurve (shortA c * d ^ 2) (shortB c * d ^ 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\TwistCoordinateFiber60.lean:80:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.TwistCoordinateFiber60.option_coordinate_eq_iff_sign`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,8 @@
+{
+  "module": "TwistReadoutProbability60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 8192,
+  "peakJobMemoryMiB": 5929.309,
+  "peakProcessMemoryMiB": 5868.188
+}

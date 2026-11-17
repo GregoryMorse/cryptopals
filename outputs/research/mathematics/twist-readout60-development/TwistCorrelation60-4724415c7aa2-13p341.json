@@ -1,0 +1,72 @@
+{
+  "module": "TwistCorrelation60",
+  "exitCode": 1,
+  "compilerSeconds": 13.341,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "4724415c7aa230e6b254aed44724f33fb2e1976a356daed4b9f4e463e9f32bf5",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistCorrelation60.lean": "4724415c7aa230e6b254aed44724f33fb2e1976a356daed4b9f4e463e9f32bf5",
+    "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
+    "lean/TwistUnsignedOracle.lean": "e0deb9cac7038ab4c831eb28282ef41ca2e7f3b4cf64ff92b65d6f172c3ba187",
+    "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+    "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+  },
+  "importGraph": {
+    "TwistCorrelation60": [
+      "TwistReadoutScan60"
+    ],
+    "TwistReadoutScan60": [
+      "TwistUnsignedOracle",
+      "SignedCrtRepresentatives"
+    ],
+    "TwistUnsignedOracle": [
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Mathlib.Order.MinMax"
+    ],
+    "SignedCrtRepresentatives": [
+      "SignedCongruenceEnumeration"
+    ],
+    "SignedCongruenceEnumeration": [
+      "GeneralizedCrtCorrectness"
+    ],
+    "GeneralizedCrtCorrectness": [
+      "SubgroupCrt57"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Int.ModEq",
+      "Mathlib.Tactic.Ring"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/TwistUnsignedOracle.olean": "b68c54d1dd723b881646b9b1bdd0c2a9af36dc67039528f404514883549dbc7e",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+    "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+    "lean/.lake/build/lib/lean/SignedCongruenceEnumeration.olean": "168d0228489180a5831f5e20067b6829fb4c6aee0342300ac608c1ab980b3e9d",
+    "lean/.lake/build/lib/lean/SignedCrtRepresentatives.olean": "93b7521e0536f1bc16e3f61e681289f6656cb98161f1ba5bfa06522872a2392c",
+    "outputs/research/mathematics/twist-readout60-source/artifacts/TwistReadoutScan60.olean": "7c3f4d510d7e51bf39bbc2fdc1280095861277800c88c78ad50004e86d0a6059"
+  },
+  "setupSha256": "d7a1dfaa717973874f0b0fe73d33a9c704878a9fcb1af1f69e82a52c7e5d7b8d",
+  "diagnosticLines": 31,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistCorrelation60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\TwistCorrelation60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\artifacts\\TwistCorrelation60.olean"
+  ]
+}

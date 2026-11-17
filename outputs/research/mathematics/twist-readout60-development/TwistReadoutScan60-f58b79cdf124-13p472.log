@@ -1,0 +1,37 @@
+D:\Source\Repos\cryptopals\lean\TwistReadoutScan60.lean:40:6: error: unsolved goals
+case pos
+Tag : Type
+inst✝ : DecidableEq Tag
+guessTag : ℕ → Tag
+observed : Tag
+target : ℕ
+hit : guessTag target = observed
+fuel : ℕ
+ih :
+  ∀ start ≤ target,
+    target < start + fuel →
+      (∀ (guess : ℕ), start ≤ guess → guess < target → guessTag guess ≠ observed) →
+        (scanFrom guessTag observed fuel start).1 = some target
+start : ℕ
+afterStart : start ≤ target
+beforeEnd : target < start + (fuel + 1)
+earlier : ∀ (guess : ℕ), start ≤ guess → guess < target → guessTag guess ≠ observed
+matched : guessTag start = observed
+same : start = target
+⊢ (if guessTag target = observed then (some target, 1)
+      else ((scanFrom guessTag observed fuel (target + 1)).1, (scanFrom guessTag observed fuel (target + 1)).2 + 1)).1 =
+    some target
+D:\Source\Repos\cryptopals\lean\TwistReadoutScan60.lean:43:29: warning: This simp argument is unused:
+  matched
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scanFrom, ↓reduceIte, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistReadoutScan60.lean:43:38: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scanFrom, matched, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -114,6 +114,18 @@ def check():
             component = json.loads(path.read_text(encoding='utf8'))
             assert component['passed'] and component[partial['acceptanceField']]
             assert component['checkedExactNames'] == partial['checkedExactNames']
+            if partial['acceptanceField'] == 'completeTwistFoundations60':
+                assert row['id'] == 'F15'
+                assert component['completeF15R1'] and component['completeF15R2']
+                assert component['computedOriginalCounterAndTwistCount'] and component['manualTrialProgramCertified']
+                assert component['sourceExactOrdersProved'] and component['manualCoordinateSourceSelection']
+                assert component['manualObservedUnsignedScansProved'] and component['publicZeroAndBothLiftCompletionProved']
+                assert component['separateParityTagClassifierProved'] and component['scanAndParityUnionAllocationProved']
+                assert not component['acceptsChallenge60'] and not component['completeF15MathematicalDispositions']
+                assert not component['actualWholeClientBadEventJoined'] and not component['fullFailureProbabilityClaimed']
+                assert not component['nativeCodeChanged'] and not component['nativeCodeExecuted']
+                assert not component['completeMathematics'] and not component['completeGoal']
+                continue
             if partial['acceptanceField'] == 'completeOriginalCounterCompletion59':
                 assert row['id'] == 'F14'
                 assert component['originalAdmissionSuccessPremiseRemoved']

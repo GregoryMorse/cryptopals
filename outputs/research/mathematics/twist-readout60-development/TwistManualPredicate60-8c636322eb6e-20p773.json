@@ -1,0 +1,485 @@
+{
+  "module": "TwistManualPredicate60",
+  "exitCode": 1,
+  "compilerSeconds": 20.773,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "8c636322eb6e68af46c1b2e902d4957c787df112d0e1de31b7f700018eda3aae",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistManualPredicate60.lean": "8c636322eb6e68af46c1b2e902d4957c787df112d0e1de31b7f700018eda3aae",
+    "lean/TwistParameters60.lean": "76a159053254f85bc8a4be3397d13d3474367a8d7f7739df1e1d559d18682d13",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+    "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+    "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+    "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+    "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+    "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+    "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+    "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+    "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+    "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+    "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+    "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+    "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+    "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+    "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+    "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+    "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+    "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+    "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+    "lean/ConcreteChallenge60HostPredicate.lean": "f8b13462dffeae86cc5848df24d0930547583158dcfc817343eeb44f2bd655dd",
+    "lean/ConcreteChallenge60FiniteSearch.lean": "11d6f9c00efcd476e596f938dd23325668969c729d053d9899d69a5d5ba9c2c5",
+    "lean/ConcreteChallenge60TwistCombinedExact.lean": "8ee6762cb3d3f8d993aa3577ad6dd4b4021735cbb05c4c44ffeb2cfdc0422f45",
+    "lean/ConcreteChallenge60TwistCombinedOrder11.lean": "213fce260b0ed3284f572a3fa7d7b1612a0c7d580c496ac73efff6c93377281a",
+    "lean/ConcreteChallenge60TwistProjectionCombined.lean": "ec7719ac9ea875f63a48680dad8ac5008dd5be75cdfbf18ae7d7d9744e9fb8ee",
+    "lean/ConcreteChallenge60TwistWitnesses.lean": "1cdf947b0adad236aed15fae8fa9391d2014664ac7767159e0ff35e3236e7542",
+    "lean/ConcreteChallenge60TwistScalar.lean": "42aa45dea99213c3e446993670b94a4cb5a4acc5f660a6b750952544c0b58144",
+    "lean/QuadraticTwistScalar.lean": "6310c431d615f36e9897e889949b28d9a4cb556d63ef4d9ca9613a51bf033377",
+    "lean/QuadraticTwistProjective.lean": "863f72df718e68073f1b126856aa5cf581935ff3d504fc570a3595d0015fa00d",
+    "lean/QuadraticTwistLadder.lean": "b7983279a60df1a03761d196e964f1f86e2eea94590fab8720e8713a8be4f294",
+    "lean/QuadraticTwistCount.lean": "756bfc086d27fb461075020c302c385dec21808d402f1f625ac26d5f6b494c3f",
+    "lean/CurvePointCount.lean": "ee8393ba4905e8b55c2aaf69561f175e0ddcd26affc994fd4f3ed674cca1fa7e",
+    "lean/ConcreteChallenge60TwistCount.lean": "6c7e544cdf84719aa904b8e4ccc7a63cd12975213ff9f9fc5df468229e8a4f36",
+    "lean/ConcreteCurveBaseOrder.lean": "3299df9e8657003d6d7ffd046fd2239f23850bee2c5dabb2bdec6e773d24401c",
+    "lean/ConcreteCurveBaseChecks.lean": "1f89b2f81bfb85db76af89381547d5eff19e97b3453b4a4cf12c9be2af8eb1fe",
+    "lean/PublishedCurveOrders.lean": "7b49bffdc1016c891b60c91097a5cb870c5209c1d26bde6d782be8ac83729d63",
+    "lean/MathlibCurveOrder.lean": "cfb7de6c32a7b61847284ec97078eaf5f05c20bded767db89619172027de8ab3",
+    "lean/Solution8_59.lean": "cde1684725471b33a606daeb6f1f02587160b800f1348da85fca4f39321a7e46",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/ConcreteCurvePointCount.lean": "91bde262ad5ea4c185a2cabeb4af612546ba7b8187eedd657b30181e3588285d",
+    "lean/ConcreteChallenge60Sign.lean": "9f036ae933f46f30110659a328787f68a3bca631a86fea7b251b875294341130",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+    "lean/StepanovPremises.lean": "21d6032f3acb0e5fae18bac760bcf1fdb378360ce41608385919dd6d9cb5cd52",
+    "lean/ConcreteChallenge60OrderElementary.lean": "c568c52755f63cce83fc0d9bec525f1bcf1c2831b5de04b541b0f398ca96101d",
+    "lean/ConcreteChallenge60TwistCombinedOrder107.lean": "13c7278cda2c67830fa3a7bfbf64257c28bbf880c10ae86e86449bac5c49f9c3",
+    "lean/ConcreteChallenge60TwistCombinedOrder197.lean": "e91acbf447d01341b73f85d33f6d97ca07fd28b6a5d786dfdd52ebd84d728e0e",
+    "lean/ConcreteChallenge60TwistCombinedOrder1621.lean": "4b640903ebf452d13e20af2b46e235916f3394aa2a4e317a2d01b18a7ca651de",
+    "lean/ConcreteChallenge60TwistCombinedOrder105143.lean": "8b2566e310c93a9c8ccf8c1a720690eac94da8a8eadf5b010dd546da67fe3b76",
+    "lean/ConcreteChallenge60TwistCombinedOrder405373.lean": "1d3f2c6605f3b14db57ba6c6823f47e5ccd74c2285153f557f94d10fc9e4d249",
+    "lean/ConcreteChallenge60TwistCombinedOrder2323367.lean": "ec54fa6b58c9a39e6137a837c8eac355a362c19e9c19add77a1d02926abe3c2c",
+    "lean/ConcreteChallenge60TwistSearch.lean": "2b382d87df02854678f963f61989ebb16c088a5827b1a302d50124373bfdb2f0",
+    "lean/ConcreteChallenge60TwistProjection11.lean": "b7ceac55d311c962869a1750e9e7ee345e40ed3a82a5ccf2a7821db23c540a92",
+    "lean/ConcreteChallenge60TwistProjection107.lean": "189c1d367a28d03bea8f769d5c5518d2776605863ca3848e2624d3b96b14962b",
+    "lean/ConcreteChallenge60TwistProjection197.lean": "57dd8d013c17c1a971d01a32593f8faccd81cb852ddeda3032fb74ac0748d322",
+    "lean/ConcreteChallenge60TwistProjection1621.lean": "c50682f1b856d9ebb00a86fa00349d7665f1a060f33c3321224938b4d173239d",
+    "lean/ConcreteChallenge60TwistProjection105143.lean": "41403139bec0c42911177f2ab6c61ba03fad352c9208610b172b952e16d850ab",
+    "lean/ConcreteChallenge60TwistProjection405373.lean": "baee209628cde4d59ee1803278169788a0b173f6186d0360e84b56339dae44c9",
+    "lean/ConcreteChallenge60TwistProjection2323367.lean": "7193ca59c216f42c9c4dd65bfffa430939ed5f3bb4139ca085bdd9184254cde8"
+  },
+  "importGraph": {
+    "TwistManualPredicate60": [
+      "TwistParameters60",
+      "ProjectiveIntegerLadder",
+      "IntegerCurveCoordinates",
+      "ConcreteChallenge60HostPredicate"
+    ],
+    "TwistParameters60": [
+      "PrattField"
+    ],
+    "PrattField": [
+      "Mathlib.NumberTheory.LucasPrimality",
+      "Mathlib.Data.List.Prime",
+      "Mathlib.Tactic.NormNum.Prime"
+    ],
+    "ProjectiveIntegerLadder": [
+      "ManualModularPower",
+      "MontgomeryLadder"
+    ],
+    "ManualModularPower": [
+      "AffineCanonicalCoordinates",
+      "BinaryScalarLoop",
+      "ModularArithmetic"
+    ],
+    "AffineCanonicalCoordinates": [
+      "AffineScalarArithmetic",
+      "CanonicalPointKey",
+      "SubgroupCrt57"
+    ],
+    "AffineScalarArithmetic": [
+      "BinaryScalarLoop"
+    ],
+    "BinaryScalarLoop": [
+      "AffineManualAddition",
+      "Mathlib.Data.Nat.Size"
+    ],
+    "AffineManualAddition": [
+      "AffineManualInverse"
+    ],
+    "AffineManualInverse": [
+      "AffinePointArithmetic",
+      "SubgroupArithmetic57"
+    ],
+    "AffinePointArithmetic": [
+      "ConcreteCurve"
+    ],
+    "ConcreteCurve": [
+      "PrattField",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point"
+    ],
+    "SubgroupArithmetic57": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "CanonicalPointKey": [
+      "CanonicalRootSource"
+    ],
+    "CanonicalRootSource": [
+      "CanonicalRootCompletion",
+      "Fault66CanonicalPoint"
+    ],
+    "CanonicalRootCompletion": [
+      "SEAManualSquareRoot59",
+      "Fault66CanonicalRoot"
+    ],
+    "SEAManualSquareRoot59": [
+      "SEATonelliParameters59",
+      "Mathlib.NumberTheory.LegendreSymbol.Basic"
+    ],
+    "SEATonelliParameters59": [
+      "SEATonelliSource59"
+    ],
+    "SEATonelliSource59": [
+      "SEATonelliLoop59",
+      "Mathlib.FieldTheory.Finite.Basic"
+    ],
+    "SEATonelliLoop59": [
+      "SEATonelliStep59"
+    ],
+    "SEATonelliStep59": [
+      "Mathlib.Tactic"
+    ],
+    "Fault66CanonicalRoot": [
+      "ConcreteCurveBase",
+      "Mathlib.Algebra.Ring.Commute"
+    ],
+    "ConcreteCurveBase": [
+      "ConcreteCurve"
+    ],
+    "Fault66CanonicalPoint": [
+      "Fault66CanonicalRoot"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57",
+      "Mathlib.Data.Int.ModEq",
+      "Mathlib.Tactic.Ring"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ],
+    "MontgomeryLadder": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "IntegerCurveCoordinates": [
+      "IntegerQuadraticCharacter",
+      "CoordinateSourceScan"
+    ],
+    "IntegerQuadraticCharacter": [
+      "ManualModularPower",
+      "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic"
+    ],
+    "CoordinateSourceScan": [
+      "CyclicCoordinateEnumeration",
+      "CanonicalRootSource"
+    ],
+    "CyclicCoordinateEnumeration": [
+      "BoundedSearchBudget",
+      "TwistFiniteCoordinateSearch"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog",
+      "Mathlib.GroupTheory.OrderOfElement"
+    ],
+    "BoundedDiscreteLog": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Tactic"
+    ],
+    "TwistFiniteCoordinateSearch": [
+      "Std"
+    ],
+    "ConcreteChallenge60HostPredicate": [
+      "ConcreteChallenge60FiniteSearch"
+    ],
+    "ConcreteChallenge60FiniteSearch": [
+      "TwistFiniteCoordinateSearch",
+      "ConcreteChallenge60TwistCombinedExact"
+    ],
+    "ConcreteChallenge60TwistCombinedExact": [
+      "ConcreteChallenge60TwistCombinedOrder11",
+      "ConcreteChallenge60TwistCombinedOrder107",
+      "ConcreteChallenge60TwistCombinedOrder197",
+      "ConcreteChallenge60TwistCombinedOrder1621",
+      "ConcreteChallenge60TwistCombinedOrder105143",
+      "ConcreteChallenge60TwistCombinedOrder405373",
+      "ConcreteChallenge60TwistCombinedOrder2323367",
+      "ConcreteChallenge60TwistSearch"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder11": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistProjectionCombined": [
+      "ConcreteChallenge60TwistWitnesses",
+      "ConcreteChallenge60OrderElementary"
+    ],
+    "ConcreteChallenge60TwistWitnesses": [
+      "ConcreteChallenge60TwistScalar"
+    ],
+    "ConcreteChallenge60TwistScalar": [
+      "QuadraticTwistScalar",
+      "ConcreteChallenge60TwistCount"
+    ],
+    "QuadraticTwistScalar": [
+      "QuadraticTwistProjective"
+    ],
+    "QuadraticTwistProjective": [
+      "QuadraticTwistLadder"
+    ],
+    "QuadraticTwistLadder": [
+      "MontgomeryLadder",
+      "QuadraticTwistCount"
+    ],
+    "QuadraticTwistCount": [
+      "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.Tactic",
+      "CurvePointCount"
+    ],
+    "CurvePointCount": [
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.SetTheory.Cardinal.NatCard"
+    ],
+    "ConcreteChallenge60TwistCount": [
+      "QuadraticTwistCount",
+      "QuadraticTwistLadder",
+      "ConcreteCurveBase",
+      "ConcreteCurveBaseOrder",
+      "ConcreteChallenge60Sign",
+      "Solution8_60",
+      "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum"
+    ],
+    "ConcreteCurveBaseOrder": [
+      "ConcreteCurveBaseChecks",
+      "PublishedCurveOrders",
+      "ConcreteCurvePointCount"
+    ],
+    "ConcreteCurveBaseChecks": [
+      "ConcreteCurveBase"
+    ],
+    "PublishedCurveOrders": [
+      "MathlibCurveOrder",
+      "PrattOrder",
+      "Mathlib.Analysis.Real.Sqrt",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum"
+    ],
+    "MathlibCurveOrder": [
+      "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Solution8_59"
+    ],
+    "Solution8_59": [
+      "Std"
+    ],
+    "PrattOrder": [
+      "PrattField"
+    ],
+    "ConcreteCurvePointCount": [
+      "CurvePointCount",
+      "ConcreteCurve",
+      "Mathlib.Analysis.Real.Sqrt",
+      "Mathlib.Tactic.Ring"
+    ],
+    "ConcreteChallenge60Sign": [
+      "ConcreteChallenge60Base",
+      "Solution8_60",
+      "ConcreteCurvePointCount",
+      "MontgomeryLadder",
+      "StepanovPremises",
+      "Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange"
+    ],
+    "ConcreteChallenge60Base": [
+      "ConcreteCurveBase",
+      "PrattOrder",
+      "IncrementalBabyTable"
+    ],
+    "Solution8_60": [
+      "Mathlib.Data.Nat.Sqrt",
+      "Std"
+    ],
+    "StepanovPremises": [
+      "ConcreteCurvePointCount",
+      "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+      "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+      "Mathlib.Algebra.Polynomial.FieldDivision"
+    ],
+    "ConcreteChallenge60OrderElementary": [
+      "ConcreteChallenge60TwistCount",
+      "ConcreteChallenge60Base"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder107": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder197": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder1621": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder105143": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder405373": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistCombinedOrder2323367": [
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistSearch": [
+      "ConcreteChallenge60TwistProjection11",
+      "ConcreteChallenge60TwistProjection107",
+      "ConcreteChallenge60TwistProjection197",
+      "ConcreteChallenge60TwistProjection1621",
+      "ConcreteChallenge60TwistProjection105143",
+      "ConcreteChallenge60TwistProjection405373",
+      "ConcreteChallenge60TwistProjection2323367",
+      "ConcreteChallenge60TwistProjectionCombined"
+    ],
+    "ConcreteChallenge60TwistProjection11": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection107": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection197": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection1621": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection105143": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection405373": [
+      "ConcreteChallenge60TwistWitnesses"
+    ],
+    "ConcreteChallenge60TwistProjection2323367": [
+      "ConcreteChallenge60TwistWitnesses"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+    "outputs/research/mathematics/twist-readout60-source/artifacts/TwistParameters60.olean": "e276aada194da135ab420fad1fe4871866e015152c408519103dc2b211e671ce",
+    "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+    "lean/.lake/build/lib/lean/AffinePointArithmetic.olean": "d85b182b75d9ca5fd271364b4aec7a7aff717fec78108823ac61f9ba260e456c",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "lean/.lake/build/lib/lean/AffineManualInverse.olean": "693b0e6add09d387d891fe5261cbd909923c58d62eaab9410234252f7023fd0d",
+    "lean/.lake/build/lib/lean/AffineManualAddition.olean": "1d54563b76f8ac8c79aa807d2c43912732115492f9a7087cacabfc55257f312d",
+    "lean/.lake/build/lib/lean/BinaryScalarLoop.olean": "d32841d6a9c6cb7d3276c9915f3a4e1168c18088ac4df5ad0ebe41f7b6cff7e4",
+    "lean/.lake/build/lib/lean/AffineScalarArithmetic.olean": "155cec2ffde1fba3c2dc9fa6097fd0be2f28eef8c4ad8f3b7a392b3566ed0edc",
+    "lean/.lake/build/lib/lean/SEATonelliStep59.olean": "8e3948fe8afcf2b32d4068b066a845ef30dce8d9e78c5425426d8bb46b0a8923",
+    "lean/.lake/build/lib/lean/SEATonelliLoop59.olean": "e1874d46e69bcd169a8b1cefe82d564fce886e4eb95ea199aa1f1417f627b788",
+    "lean/.lake/build/lib/lean/SEATonelliSource59.olean": "20e9db03fc0b932f1197af928cd48b15bd0bee4b1610dfdcb6dd464aecd68fd7",
+    "lean/.lake/build/lib/lean/SEATonelliParameters59.olean": "80ae3daae2b17f30d41bbd294f824d86beb29e1583c881b7734778a17572f445",
+    "lean/.lake/build/lib/lean/SEAManualSquareRoot59.olean": "6a2603fb5d46c0b757a61f45c7790ecdeabb42917917868913465ac847617531",
+    "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+    "lean/.lake/build/lib/lean/Fault66CanonicalRoot.olean": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+    "lean/.lake/build/lib/lean/CanonicalRootCompletion.olean": "1b8241ad06db2f00aae86178ee00dff78244fe0c0ebd3662dfe49435780d80f4",
+    "lean/.lake/build/lib/lean/Fault66CanonicalPoint.olean": "10a3c6bdf5163afa047af31bdf533e06273d2ed3cfe54bc63eb9d30e9efdb6a9",
+    "lean/.lake/build/lib/lean/CanonicalRootSource.olean": "692270d16405fe32ac7a2d28b5a99cf2020e5cb3bfd3d96a8816d6950573ad2c",
+    "lean/.lake/build/lib/lean/CanonicalPointKey.olean": "0edb915474264c36b4b30e136565f63d3f87a94b81e6edbf929beb449b8a8296",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+    "lean/.lake/build/lib/lean/AffineCanonicalCoordinates.olean": "aa7a04a09426b8d1b745107d26eb660f411a0d8bbb85fd150ba171cf9764afe4",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "lean/.lake/build/lib/lean/ManualModularPower.olean": "d12638ebe77b0b71e51dc241014fc385dbc3127507aa85bd520a9bd7330b61b2",
+    "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+    "lean/.lake/build/lib/lean/ProjectiveIntegerLadder.olean": "49c15314c41def77b1488c3ba1b451dd16d00a83f9ea4513ba70b44f978b55bc",
+    "lean/.lake/build/lib/lean/IntegerQuadraticCharacter.olean": "88d2d2303ff2174d44675b4294fd06b321e15511aacd3cb8203dce3b6329d6c6",
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+    "lean/.lake/build/lib/lean/TwistFiniteCoordinateSearch.olean": "d04b4067c3fa702b21d91c4e16fda9a00d88173c5477402d0a0aa74b7a9e2332",
+    "lean/.lake/build/lib/lean/CyclicCoordinateEnumeration.olean": "fb48550f057c99cf373329601eb8cf888a085611393ea91aedb052365361b731",
+    "lean/.lake/build/lib/lean/CoordinateSourceScan.olean": "d1bde74365ae278af8fc33dce01a9ab0b4d3ea3123ff44d083277b4d37537119",
+    "lean/.lake/build/lib/lean/IntegerCurveCoordinates.olean": "75d625be41795e1f11ab4374b2c69ddcb313d6d90e3c72c997628a207e6bdf5e",
+    "lean/.lake/build/lib/lean/CurvePointCount.olean": "a4dd7c254620bee9233939e109443617642d2d749e22ab6f154f4465c2d96d70",
+    "lean/.lake/build/lib/lean/QuadraticTwistCount.olean": "ee50b0be00800c8ffb8a1e44e12a8ea934686ab623d71b0cfef44475cde07389",
+    "lean/.lake/build/lib/lean/QuadraticTwistLadder.olean": "8a366de67d894c22181768485ddc5c6057f33f074414ccc16c87d42a20bfdc55",
+    "lean/.lake/build/lib/lean/QuadraticTwistProjective.olean": "b469fea9eee2e5c2a8bbdd90ca8412c2f681204d418ec36b4eee79702f5ec818",
+    "lean/.lake/build/lib/lean/QuadraticTwistScalar.olean": "6a4eec89c2788d5decf4ac9e825da60bf23efec397b1d060d8e1172f18b448b1",
+    "lean/.lake/build/lib/lean/ConcreteCurveBaseChecks.olean": "e162120e98fa3a12765943c06f4f0ea954ce156f5597cc476481fcc6cc354b80",
+    "lean/.lake/build/lib/lean/Solution8_59.olean": "b575b907a7c88796046129536a566c8585df0664e77ca04f03a0db2a7141a405",
+    "lean/.lake/build/lib/lean/MathlibCurveOrder.olean": "2e342afc342476512c2c0d5e5d04f4fbe0ede7f7b88710275e112a7dd2e3b8b4",
+    "lean/.lake/build/lib/lean/PrattOrder.olean": "ce159353ab6cc718bd045e37f236accdf6949f6a8e9c4462347af68957291481",
+    "lean/.lake/build/lib/lean/PublishedCurveOrders.olean": "d31c4d5336ad559c88a28e243a16ae8a2d3491d519cb731133363254870b2552",
+    "lean/.lake/build/lib/lean/ConcreteCurvePointCount.olean": "5a6415fe083266f72adecca7a4cec6d6f2ca7bb96e015d3d8dfd597736f8a86d",
+    "lean/.lake/build/lib/lean/ConcreteCurveBaseOrder.olean": "096314f932c1c8028286191986f03796df3650d7b0628c6ee14b9d45b59ae29e",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60Base.olean": "6dc7267438a2fa4ef89829121807b97e24c4da51a35819537fe466664b5ec8e0",
+    "lean/.lake/build/lib/lean/Solution8_60.olean": "7852c6180c8355cfda67026cf5097dff19b9f36d3423601f01d7b355257cb17f",
+    "lean/.lake/build/lib/lean/StepanovPremises.olean": "3b4f46ae636615f19cbac91a37dba5f8c1ca0763f8965ffacc009b61608066d5",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60Sign.olean": "7126618d7633810f43b12084a69c8f0086ee273824bed959f5f1aaaad5b3cce1",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCount.olean": "1ab54c2a749a01fdf3d15e9e09d8102fd651f1b04e29d99222a38049db63772d",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistScalar.olean": "51d783ac8309d4a8108aa1c12ad68e7c7a6c116a6abdea8440df70eb683055cc",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistWitnesses.olean": "349bb9dbde58aba378750d9b3aeb0c83003ed79be287811b9511d6ddad06adcd",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60OrderElementary.olean": "1445b235139d252b8240a7f56c4db23da07da5160f2587262f30fb40b069fab1",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjectionCombined.olean": "ff852db6dac428a37ef8c96fce3199464ff21e45a02369d3f1b0b07672f7beb8",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder11.olean": "f2fe6271180101b51c77f0ddd3c65203bb7d89cdaaa361a7df4a07f6c32dfb44",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder107.olean": "a5647b01aa0d80d4f11f3b85a2613b8730d47589c9406728007839294182fbfa",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder197.olean": "0df7334e3affe8a8abdc86e26a4e9f7ec1de8f3eaa5ace14132f23c6ec2eb5c8",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder1621.olean": "e644b4edfaaa54037127b826bdc40f3a50803e535e11e20b201063cfac3cbbdc",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder105143.olean": "405ea932a34a501934c642c7e65ad7c3c1108ec11e9859369e5eb98530e31072",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder405373.olean": "314034ce8a2d744cc398687f3ee35628b2ec1e959fb83033b6b660ca8b4becb1",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedOrder2323367.olean": "cfe77090b6316613600b147cf90dba0a6bad4883ac4a8442f9a3b9b4161889a3",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection11.olean": "f3b5beb5031cc2cf2ba89cf225817ede66a80bd08d8d9ddb36fae67b1f1f6225",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection107.olean": "17c9ad68eb048b0aa19dfa7ccccfc9d0b42652e4c279afc7027ed16dbc2f4f6d",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection197.olean": "e2f2e236fe97bea0685e51ce08b8fa4cd1014a2f462c2eb3a71887414f602685",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection1621.olean": "0ea48379adbd755ff56a430505b8ca29165083d7b225f2e3087a5a3b79abb4f2",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection105143.olean": "5774c553662c56b08c3dc07865d678af47d43fcf5b212dce8d6f7111e9cd9c1f",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection405373.olean": "afc7050e72a6b3cf408395bd44630f1429653bdc53d700e0f6b8945ca4a34958",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistProjection2323367.olean": "7317d932eb91ee071af936156429c6faf0ad33c26791cfcf333f9009c95921a7",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistSearch.olean": "5e693c89995cedfde824e11fd9a871518068a07cac096ed3c6626d4dc6e57028",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60TwistCombinedExact.olean": "f86adb23680fd1df7cd4019c5695ccd9393a2ab2b4d7f16c0a2c7bed33e3b059",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60FiniteSearch.olean": "3c77cfe82cc1bc7ae695543415a25cef20c75027513506e1d00923bbf3f385d6",
+    "lean/.lake/build/lib/lean/ConcreteChallenge60HostPredicate.olean": "b46d4efe0a2ccf702fa203f429342b33d5688c0c1b9c4487acbe3502a5037664"
+  },
+  "setupSha256": "917fe72ec8c78cc3c9647052550327a5ad9e56b55c6c656ed0cee60c22343ec5",
+  "diagnosticLines": 12,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistManualPredicate60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\TwistManualPredicate60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-readout60-source\\artifacts\\TwistManualPredicate60.olean"
+  ]
+}

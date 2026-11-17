@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\TwistPlan60.lean:80:103: error: unsolved goals
+accelerated : Bool
+template : SEAOriginalGeneratedEntry.Input
+rounds cap : ℕ
+tables : SEAEntryPrimalityWork.Tables
+⊢ orders 233970423115425145549737651362517029924 = orders referenceCount
