@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:37:134: error: failed to synthesize
+  Decidable ((AffinePointArithmetic.curve ↑(-95051) ↑210).Equation ↑0 ↑14628823844745378177968216093057036768)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:178:134: error: failed to synthesize
+  Decidable ((AffinePointArithmetic.curve ↑(-95051) ↑504).Equation ↑3 ↑52160521802178376386336841615431862281)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:274:134: error: failed to synthesize
+  Decidable ((AffinePointArithmetic.curve ↑(-95051) ↑727).Equation ↑0 ↑52425059704348418274725182472099223189)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

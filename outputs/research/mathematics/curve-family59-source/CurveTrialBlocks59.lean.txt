@@ -29,6 +29,10 @@ def steps (limit : Nat) : Nat → State → State
 def finish (limit fuel : Nat) (state : State) : List Nat :=
   state.factors ++ if state.done then [] else SubgroupPlan57.trialFrom limit fuel state.candidate state.value
 
+theorem initial (limit fuel candidate value : Nat) :
+    finish limit fuel ⟨candidate, value, [], false⟩ = SubgroupPlan57.trialFrom limit fuel candidate value := by
+  rfl
+
 theorem finish_step (limit fuel : Nat) (state : State) :
     finish limit (fuel + 1) state = finish limit fuel (advance limit state) := by
   cases state with

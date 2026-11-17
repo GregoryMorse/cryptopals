@@ -9,24 +9,31 @@ lines = ['import CurveFamilyAdmission59', '', 'set_option autoImplicit false',
          'set_option maxHeartbeats 0', '', 'namespace Cryptopals.CurvePointPrefixes59',
          'open CurveCounterFamily59 CurveFamilyAdmission59 CurveFamilyPlan59 CurveFamilyReadout59', '']
 for data in points:
+    label = data['label']
+    lines += [f'local instance elliptic{label} : (AffinePointArithmetic.curve',
+        f'    ((-95051 : Int) : ZMod field) (({label} : Int) : ZMod field)).IsElliptic := elliptic {label}', '']
+for data in points:
     label, x, y, total = (data[k] for k in ['label','x','y','cardinality'])
     lines += [f'def point{label} : Point {label} :=',
         f'  .some {x} {y} ((ConcreteCurve.curve {label}).equation_iff_nonsingular.mp',
         f'    (((ConcreteCurve.curve {label}).equation_iff {x} {y}).mpr (by decide +kernel)))', '']
-    lines += [f'theorem canonical_lift_{label} : CanonicalPointSigns.pointLift field (-95051) {label} {x} = some point{label} := by',
+    lines += [f'theorem canonical_lift_{label} : CanonicalPointSigns.pointLift field (-95051) {label} (({x} : Nat) : Int) = some point{label} := by',
         f'  have square : ({y} : ZMod field) * {y} = IntegerCurveCoordinates.polynomial',
-        f'      (0 : ZMod field) (-95051) {label} {x} := by decide +kernel',
+        f'      (0 : ZMod field) ((-95051 : Int) : ZMod field) (({label} : Int) : ZMod field) (({x} : Nat) : ZMod field) := by decide +kernel',
         f'  have smaller : ({y} : ZMod field).val ≤ (-({y} : ZMod field)).val := by decide +kernel',
         f'  have lifted := CurvePointAdmission59.lift_from_root_certificate field (-95051) {label}',
         f'    (by decide +kernel) {x} ({y} : ZMod field) square smaller',
-        f'  have normalized : AffineCanonicalCoordinates.normalize field ({x} : Int) = {x} := by decide +kernel',
+        f'  have normalized : AffineCanonicalCoordinates.normalize field (({x} : Nat) : Int) = {x} := by decide +kernel',
         f'  have ordinate : ({y} : ZMod field).val = {y} := by decide +kernel',
         '  rw [normalized, ordinate] at lifted',
         f'  unfold CanonicalPointSigns.pointLift',
         '  rw [lifted]',
         f'  simp only [Option.bind_some]',
-        f'  have valid : (ConcreteCurve.curve {label}).Equation {x} {y} := by decide +kernel',
-        f'  rw [dif_pos valid]',
+        f'  have valid : (AffinePointArithmetic.curve ((-95051 : Int) : ZMod field)',
+        f'    (({label} : Int) : ZMod field)).Equation (({x} : Nat) : ZMod field) (({y} : Nat) : ZMod field) := by',
+        '      rw [AffineCoordinateValidation.short_equation]',
+        '      decide +kernel',
+        f'  rw [dite_eq_left valid]',
         '  rfl', '']
     for order in data['orders']:
         lines += [f'theorem projection_nonzero_{label}_{order} : ({total // order} : Nat) • point{label} ≠ 0 := by',
@@ -39,11 +46,9 @@ for data in points:
             f'    projection_nonzero_{label}_{order}',
             f'  have accepted := CurvePointAdmission59.test_of_lift field (-95051) {label}',
             f'    {total} {order} {x} point{label} (by norm_num)',
-            f'    (by simpa only [show {x} % field = {x} from by decide +kernel] using canonical_lift_{label}) exactOrder',
-            f'  have bounded := CurvePointAdmission59.select_within_witness field (-95051) {label}',
-            f'    {total} {order} field 0 {x} (({total} / {order}) • point{label})',
-            f'    (by decide +kernel) (by simpa only [Nat.zero_add] using accepted)',
-            '  exact bounded.choose_spec.2', '']
+            f'    canonical_lift_{label} exactOrder',
+            f'  exact source_bound_from_witness referenceCounts ({label},{order}) {x}',
+            f'    (({total} / {order}) • point{label}) (by decide +kernel) accepted', '']
 lines += ['theorem official_source_test_budget :',
           '    ((plan referenceCounts).map (fun query => (source referenceCounts query).2)).sum ≤ 32 := by']
 for data in points:

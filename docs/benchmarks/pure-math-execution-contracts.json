@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    14.75,
-    42.0
+    13.75,
+    39.0
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        10.75,
-        31.0
+        9.75,
+        28.0
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -131,7 +131,8 @@
         "docs/CHALLENGE55_MATHEMATICS.md",
         "docs/CHALLENGE56_MATHEMATICS.md",
         "docs/CHALLENGE57_MATHEMATICS.md",
-        "docs/CHALLENGE58_MATHEMATICS.md"
+        "docs/CHALLENGE58_MATHEMATICS.md",
+        "docs/CURVE_FAMILY59_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -164,8 +165,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        9.5,
-        28.0
+        8.5,
+        25.0
       ],
       "requiredMathematicalRepairs": [
         {
@@ -984,11 +985,13 @@
           "requiredExit": "Group orders, bounded logs, both curve counters, twist and sign reconstruction. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
           "acceptedSubrangeIds": [
             57,
-            58
+            58,
+            59
           ],
           "acceptedSubcomponentReceiptSha256": {
             "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536",
-            "docs/benchmarks/challenge-finish-f13.json": "cac61118f7c6ac1d54dd2f1e878d9e1ff568d1cf3d13e4480d4336699f2f38d8"
+            "docs/benchmarks/challenge-finish-f13.json": "cac61118f7c6ac1d54dd2f1e878d9e1ff568d1cf3d13e4480d4336699f2f38d8",
+            "docs/benchmarks/challenge-finish-f14.json": "d6414fee4dfdd4fd384ad5b7df427f5237f3575b57a18030ec581dec1ffc28ae"
           }
         },
         {
@@ -1057,12 +1060,15 @@
         },
         {
           "challenge": 59,
-          "status": "pending",
+          "status": "checked",
           "requiredCheck": "Reuse both original-input Schoof and SEA cardinality routes. Verify auxiliary-prime production and primality admissions, CRT/Hasse uniqueness, exceptional fibers, Elkies and Atkin branches, eta modularity, exact fallback, signed input heights and supported cost domains.",
           "inputAnchors": [
             "docs/RESEARCH_PAPERS.md",
             "docs/benchmarks/paper-scope-p28-p30a.json"
-          ]
+          ],
+          "receipt": "docs/benchmarks/challenge-finish-f14.json",
+          "receiptSha256": "d6414fee4dfdd4fd384ad5b7df427f5237f3575b57a18030ec581dec1ffc28ae",
+          "acceptanceField": "completeF14MathematicalDispositions"
         },
         {
           "challenge": 60,
@@ -4211,8 +4217,8 @@
       47,
       48
     ],
-    "activeNextFinishRound": "F14",
-    "nextChallenge": 59,
+    "activeNextFinishRound": "F15",
+    "nextChallenge": 60,
     "doesNotAcceptDeferredRows": true
   }
 }

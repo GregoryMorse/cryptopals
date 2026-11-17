@@ -46,7 +46,7 @@ for label, count in COUNTS.items():
     result = factors+([] if done else [value] if 1 < value <= LIMIT else [])
     results[label] = result
     lines += [f'theorem initial_{label} : finish {LIMIT} {TOTAL} state_{label}_0 =',
-              f'    SubgroupPlan57.trialFrom {LIMIT} {TOTAL} 2 {count} := by rfl', '',
+              f'    SubgroupPlan57.trialFrom {LIMIT} {TOTAL} 2 {count} := initial {LIMIT} {TOTAL} 2 {count}', '',
               f'theorem continuation_{label} : finish {LIMIT} {TOTAL} state_{label}_0 = {str(result).replace(" ","")} := by']
     for block in range(TOTAL//WIDTH):
         tail = TOTAL-(block+1)*WIDTH

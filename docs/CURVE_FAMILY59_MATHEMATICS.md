@@ -1,125 +1,156 @@
-# Challenge 59: curve-family mathematical joins
+# Challenge 59: complete mathematical disposition
 
-This work is mathematics only. Challenges 47–48 remain deferred and unaccepted.
-Challenge 59 remains pending until its complete round receipt is accepted.
-A prepared source file or a running compiler is not a checked proof.
+The mathematical client and both curve-ordering bonuses are checked. Thirteen
+fresh source/query checks cover 326 literal theorem names: 312 new declarations
+(including the segmented numerical certificates) and fourteen general original
+counter-completion endpoints queried again. Every query has only the permitted
+standard axioms. Challenges 47?48 remain user-deferred and unaccepted.
 
-Checkpoint status: `CurveFamilyReadout59` passed with zero diagnostics in
-184.288 compiler seconds; `CurveObservation59` passed with zero diagnostics
-in 19.861 seconds; `CurvePointAdmission59` passed with zero diagnostics in
-22.701 seconds. `CurveTrialBlocks59` passed in 14.349 seconds. All four used
-the 2048 MiB internal limit. The factor-plan
-certificate is being restructured. All other new joins and public-point
-certificates described below are prepared sources, not accepted proofs.
-No full component receipt or challenge-59 acceptance has been issued.
+Acceptance is recorded by `docs/benchmarks/curve-family59-math-proofs.json`
+and `docs/benchmarks/challenge-finish-f14.json`. These receipts concern the
+manual mathematics under the displayed observation laws. Native execution,
+reference parity and the final combined build remain separate release gates.
+The active goal and the other remaining mathematical rounds are not complete.
 
-## Scope and observation model
+## Mathematical input and observation domain
 
-The official specifications are
-[challenge 59](https://cryptopals.com/sets/8/challenges/59.txt) and its referenced
-[challenge 57](https://cryptopals.com/sets/8/challenges/57.txt).
-The former uses full affine points; the latter specifies a MAC of the shared
-group value. The text does not prescribe a byte-level point-to-key encoding.
-Our mathematical manual route preserves both canonical coordinates and tags
-infinity separately. It does not substitute the x-only ladder from challenge 60.
+The specifications are [challenge 59](https://cryptopals.com/sets/8/challenges/59.txt)
+and its referenced [challenge 57](https://cryptopals.com/sets/8/challenges/57.txt).
+The readout uses their published field, common coefficient -95051, public
+alternate coefficients 210/504/727, and scalar interval
+0 <= secret < 29246302889428143187362802287225875743.
 
-`CurveObservation59` proves injectivity of that full encoding, the exact
-common-a manual scalar result on the submitted point's curve, and the derived
-tag equation. Negation preserves the x-coordinate but does not in general
-preserve the full shared value. A byte serialization/KDF/MAC adapter must
-preserve this distinction. Native protocol sources are outside this pass.
+The shared value preserves both canonical coordinates and a distinct infinity
+tag. The text does not prescribe a byte-level point-to-key serialization.
+`CurveObservation59` proves the full representation injective and derives the
+actual common-a manual scalar result on the submitted point's curve. The
+x-coordinate alone identifies both signs; this is the separate challenge-60
+model. A native adapter must preserve the chosen full-point representation,
+including finite x=0, and the displayed derive/MAC semantics.
 
-## Closing point-admission premises
+`CurveFamilyService59.response` receives the submitted encoded point and runs
+the manual scalar program before derivation and MAC. It receives no expected
+curve cardinality, factor list, successful point or residue. Its observation
+normal form uses reference counts only in the proof. `computed_response`
+proves that the actual computed source points produce that normal form, with
+no scalar-program error or supplied honesty premise for this service.
 
-`CurvePointAdmission59` uses Cauchy's theorem and a valuation-one prime factor:
-if r divides N and is coprime to N/r, a finite group of cardinality N contains
-a point whose cofactor projection has exact order r. The group need not be
-cyclic. Cardinality divisibility alone is not used to assert that every
-projection is nonzero.
+## Both original counting algorithms
 
-The source selector scans canonical coordinates, runs the manual canonical
-root program, projects the resulting point, and screens its actual order.
-The canonical root is one of the two possible signs of Cauchy's witness;
-negation preserves the projected order. Thus a complete field scan succeeds
-from every cursor, without a supplied successful point. Work includes rejected
-coordinates and has a finite field-size bound.
+The fourteen `CurveCountReadout59` / `CurveCountFailure59` endpoints retain
+the general original-input domain: certified prime p >= 5, nonsingular signed
+short-Weierstrass coefficients, and the explicit supported representation and
+height bounds. This includes the point at infinity in the actual cardinality.
 
-For the published curves, separate public square/projection certificates are
-prepared for much shorter bounds: coordinate 0 for b=210, coordinate 3 for
-b=504 and coordinate 0 for b=727. The 17 selected orders therefore require at
-most 32 coordinate tests in total. The Python generator is pure independent
-finite-field arithmetic. Its JSON is numerical evidence until the corresponding
-Lean certificates pass. Public witnesses are proof certificates; the program
-still executes its own root/coordinate/order scan.
+Execute the configured original Schoof or SEA report. Keep a successful
+count; after an absent result execute the generated exact classical Schoof
+counter. All original work, aborted sampler work, fallback work and retained
+data are charged. Both wrong and absent count events are empty for every
+finite preliminary sampler transcript. No uniform-byte assumption is needed
+for correctness. Width premises remain explicit in the work bounds.
 
-## Executed counts and readout
+`CurveCounterFamily59` executes the selected completed counter on each public
+alternate curve. Published cardinality certificates establish what these
+executions return in the proof; expected counts and geometric callbacks are
+absent from the program inputs. The accepted P27?P30a source/name receipts
+retain the general torsion, exceptional-fiber, Frobenius, eta, Elkies/Atkin,
+centered-CRT, Hasse and termination mathematics. A known-order fixture is not
+credited as the implementation of either general counting algorithm.
 
-`CurveCounterFamily59` runs the completed original Schoof or SEA counter on
-each of the three public labels. Neither expected cardinalities nor geometric
-callbacks are runtime inputs. Previously certified published cardinalities
-identify the returned values in the proof. The counter work bound charges
-the original attempt, all admission aborts, the fallback and retained data.
+## Computed plan and complete point admission
 
-`CurveFamilyPlan59` computes its factor list from those counts through the
-manual trial-division and gcd programs. It filters out primes with unsuitable
-cofactors, removes duplicate orders, and stops when the product covers the
-scalar interval. Its proposed exact result has 17 orders, 128541 total scan
-comparisons, 128524 wrong comparisons and LCM
-36176197638476548995697030087481175842505. These are checked conclusions,
-not a caller-provided factor plan. This numerical certificate remains pending
-at the checkpoint described above.
+The manual trial division and gcd compute the plan. `CurveTrialBlocks59`
+proves a symbolic continuation law for the unchanged trial program;
+`CurveTrialCertificates59` kernel-checks 192 closed blocks of 512 steps and
+composes them into the three full factor computations. No native decision
+axiom or trusted numerical-generator output is used.
 
-`CurveFamilyReadout59` supports a genuinely indexed family of groups. It
-counts incremental scans and CRT updates. On collision-free observations it
-recovers the scalar through the manual generalized CRT. Every returned scalar
-also passes the public interval and group-value check; uniqueness follows
-when the public generator's order covers that interval.
+The computed prefix has 17 orders, 128541 total comparisons, 128524 wrong
+comparisons and LCM 36176197638476548995697030087481175842505. The LCM covers
+the scalar interval. Selected primes divide their actual counts and are
+coprime to their cofactors.
 
-`CurveFamilyAdmission59` and `CurveChallenge59` are the intended joins from
-executed counts through point selection to the actual readout. The latter's
-failure event is `result != some secret`: wrong values and every no-result
-branch are included. It does not assume that the outer admission succeeded
-or that a suitable point was supplied.
+Cardinality does not imply cyclicity. `CurvePointAdmission59` uses Cauchy's
+theorem: a valuation-one prime admits an exact-order point whose cofactor
+projection survives. The source program independently scans coordinates,
+runs the manual canonical root program, projects and screens actual orders.
+Both root signs preserve projection order, so canonical root choice cannot
+lose Cauchy's witness. The selector terminates from every cursor within a
+full field scan, without receiving a successful point.
 
-## Probability premise and remaining boundary
+The public square/projection certificates sharpen this to coordinate 0 for
+b=210, coordinate 3 for b=504, and coordinate 0 for b=727, across all selected
+orders. All 17 nonzero projections and canonical root signs are kernel-checked.
+One full traversal uses at most 32 coordinate tests. Without memoization, the
+client's admission check and later base readout can conservatively use two
+traversals, at most 64 tests. The independent Python arithmetic generator
+produces untrusted certificate data; Lean verifies the relevant conclusions.
 
-`CurveFamilyProbability59` uses an explicit finite-sample law: each comparison
-of a wrong residue with the true derived observation has probability at most
-2*2^-256. The two terms allow a KDF collision and a MAC collision. No
-independence between residue comparisons is required for the union bound.
-The 128524 wrong comparisons give a numerator of 257048 and a bound at most
-2^-129, sufficient for the whole-challenge 2^-128 parameter once point and
-counter admission are joined. Neither SHA-256 nor a concrete fixed MAC is
-declared to have an unconditional random-function distribution.
+Qualification for the F22 errata review: divisibility r | N alone does not
+justify successful projection by N/r for an arbitrary finite group. An
+exponent-r group of size r^2 would project every point to zero. Our valuation-one
+condition is sufficient, not necessary; other group structures can admit
+successful projections with higher multiplicity. The already documented
+doubling-denominator correction remains in `CRYPTOPALS_ERRATA.md`.
 
-The complete receipt must expose that law, the observation equation, certified
-prime/nonsingular domain, original-input counter work and actual point-source
-work. Literal-name axiom queries must cover every new theorem. Remaining
-service-model/adapter or work joins must be recorded explicitly; this helper
-document cannot accept F14 or advance the ledger by itself.
+## Actual readout and whole failure bound
 
-## Evidence discipline
+`CurveFamilyReadout59` handles different curve groups in one indexed family.
+Incremental observed scans feed the manual generalized CRT, canonical scalar
+interval and final public-value check. Scan work is at most 128541 comparisons;
+CRT work is at most seventeen updates, including failed updates. Every returned
+scalar passes the displayed interval/public check. The more general uniqueness
+statement also records the required public generator-order bound.
 
-Fresh Lean checks use 4.35.0-rc3, one owned compiler, stable exact source/import
-hashes and measured Windows job limits. Failed sources, diagnostics and memory
-attempts are retained in the component development directory. The factor-plan
-check exceeded its first 3 GiB OS cap and was retried with 6 GiB; that failure
-is retained. The 2 GiB internal compiler limit remains separate from the OS
-limit. Only final successful source records and standard-axiom reports qualify
-for `docs/benchmarks/curve-family59-math-proofs.json`.
+`CurveChallenge59` executes counts, computes the plan, checks point admission
+and performs that readout. Its complete failure event is `result != some secret`.
+It includes wrong output and every no-result branch, rather than conditioning
+on successful outer admission or selection.
 
-The original monolithic factor-plan certificate terminated after 1414.970
-compiler seconds with an internal interpreter memory exception. Its measured
-job peak was 3457.328 MiB under the 6144 MiB OS cap. No process was killed:
-the attempt had already terminated when the ownership query was attempted.
-`CurveTrialBlocks59` instead proves a symbolic continuation law for the
-unchanged trial-division program; `CurveTrialCertificates59` prepares 192
-closed 512-step certificates joined by that law. No unverified Python result
-or native decision axiom replaces kernel checking. This restructuring needs
-its own successful source checks before the factor plan can be accepted.
-The first segmented check passed all 192 blocks but its three final
-compositions exceeded the 8192 recursion-depth allowance. The next owned
-attempt was deliberately stopped after 379.064 seconds to replace implicit
-`change` conversion with separately oriented initial equalities and opaque
-continuation theorems. That interruption is recorded as an interruption,
-not as mathematical rejection or successful verification.
+For every fixed admitted secret, use a finite nonempty uniform sample law.
+The two explicit premises bound collisions of unequal **canonical** encoded
+inputs in the KDF, and MAC collisions after unequal derived keys, by 2^-256
+each. Canonical coordinates keep the quantified input domain finite. The
+manual service response and encoding injectivity derive the actual comparison
+law. No independence between comparisons is required.
+
+The union contains 128524 wrong comparisons. Its numerator is at most 257048
+over 2^256, hence at most 2^-129. Counter and point-selection failure are zero
+on the displayed domain, so the complete client satisfies the required
+whole wrong-or-absent bound <=2^-128. These are explicit population-law
+hypotheses, not unconditional theorems about concrete SHA-256/HMAC or physical
+entropy. Native/runtime failure probability is not claimed.
+
+Supported bit-complexity reconciliation remains F23. Primitive work units,
+root/scalar bounds and original/fallback counter prices are retained in the
+named sources and receipts; operation counts are not wall-clock predictions.
+
+## Verification and retained development evidence
+
+All checks used Lean 4.35.0-rc3 and one owned compiler, with stable exact source
+and import hashes. No protected protocol source was inspected, imported,
+changed or executed. The final axiom query checked all 326 literal names.
+The receipt contains every final source/query record, memory measurement,
+source snapshot, dependency pin and all retained failed-development evidence.
+
+The standalone readout/encoding/point/plan/probability sources used the 2048 MiB
+internal limit. The large accepted counter imports required the justified
+3072 MiB internal / 8192 MiB OS limits; the largest final job peak was
+6345.840 MiB for public point certificates. The 2 GiB preference remains soft.
+
+The original monolithic factor certificate exceeded a 3 GiB OS attempt and
+then the 2 GiB internal interpreter limit after 1414.970 seconds. The first
+segmented composition exceeded its recursion allowance; a subsequent owned
+attempt was deliberately stopped after 379.064 seconds to repair concrete
+conversion. A further check isolated memory failures to three concrete
+initial identities. The generic symbolic identity removed those conversions:
+all blocks and their final composition then passed in 42.321 seconds, with
+zero diagnostics and a measured 2563.371 MiB job peak. The checked factor plan
+passed in 14.824 seconds. All failed sources, diagnostics, cap attempts and
+the deliberate interruption are retained with their actual outcomes.
+
+The receipt also retains declaration/cast repairs, linter-only repairs and the
+prior source-check helper bytes. Historical compiler logs remain verbatim,
+including their whitespace. Current source hygiene is checked separately.
+This component does not refresh the published combined baseline of 8691 names;
+the fresh combined release remains F26.

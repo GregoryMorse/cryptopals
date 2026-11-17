@@ -41,6 +41,8 @@ def referenceCounts : List (Nat × Nat) :=
 
 def referenceOrder (label : Nat) : Nat := (referenceCounts.lookup label).getD 0
 
+attribute [local irreducible] SubgroupPlan57.trialFrom
+
 set_option maxHeartbeats 0 in
 theorem reference_plan : plan referenceCounts =
     [(210,3),(210,11),(210,23),(210,31),(210,89),(210,4999),(210,28411),(210,45361),

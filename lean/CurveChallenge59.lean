@@ -34,7 +34,7 @@ theorem client_reference (accelerated : Bool) (template : SEAOriginalGeneratedEn
     client accelerated template rounds cap tables tags observed generator publicElement =
       CurveFamilyReadout59.client (bases referenceCounts) tags observed (plan referenceCounts)
         scalarBound generator publicElement := by
-  simp only [client, computed_counts, admission_guard, Bool.true_eq, ↓reduceIte]
+  simp only [client, computed_counts, admission_guard, ↓reduceIte]
 
 theorem client_recovers (accelerated : Bool) (template : SEAOriginalGeneratedEntry.Input)
     (rounds cap : Nat) (tables : Nat → SEAEntryPrimalityWork.Tables)
@@ -61,6 +61,7 @@ noncomputable def wholeFailure (accelerated : Bool) (template : SEAOriginalGener
   Finset.univ.filter fun sample => client accelerated template rounds cap tables (tags sample)
     (observed sample) generator publicElement ≠ some secret
 
+omit [DecidableEq Ω] in
 theorem whole_failure_reference (accelerated : Bool) (template : SEAOriginalGeneratedEntry.Input)
     (rounds cap : Nat) (tables : Nat → SEAEntryPrimalityWork.Tables)
     (tags : Ω → (query : Query) → Group query.1 → Tag) (observed : Ω → Query → Tag)

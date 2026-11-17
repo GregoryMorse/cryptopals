@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:41:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑(coefficient query.1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:47:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑(coefficient query.1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:53:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑(coefficient query.1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:56:14: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:64:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑(coefficient query.1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

@@ -9,7 +9,7 @@ namespace Cryptopals.CurveFamilyAdmission59
 open CurveCounterFamily59 CurveFamilyPlan59 CurveFamilyReadout59
 
 instance elliptic (label : Nat) :
-    (AffinePointArithmetic.curve (-95051 : ZMod field) (coefficient label : ZMod field)).IsElliptic := by
+    (AffinePointArithmetic.curve ((-95051 : Int) : ZMod field) (coefficient label : ZMod field)).IsElliptic := by
   unfold coefficient
   split
   · exact ConcreteCurve.b210_elliptic
@@ -46,6 +46,18 @@ theorem source_work (counts : List (Nat × Nat)) (query : Query) :
     (source counts query).2 ≤ field := by
   exact CurvePointAdmission59.select_work field (-95051) (coefficient query.1) _ _ _ _
 
+/-- A symbolic work bridge avoids evaluating a large-fuel root scan merely
+to convert a concrete certificate's type. -/
+theorem source_bound_from_witness (counts : List (Nat × Nat)) (query : Query)
+    (offset : Nat) (point : Point query.1) (before : offset < field)
+    (accepted : CurvePointAdmission59.test field (-95051) (coefficient query.1)
+      ((counts.lookup query.1).getD 0) query.2 offset = some point) :
+    (source counts query).2 ≤ offset + 1 := by
+  have bounded := CurvePointAdmission59.select_within_witness field (-95051) (coefficient query.1)
+    ((counts.lookup query.1).getD 0) query.2 field 0 offset point before
+    (by simpa only [Nat.zero_add] using accepted)
+  exact bounded.choose_spec.2
+
 theorem source_complete (query : Query) (member : query ∈ plan referenceCounts) :
     (source referenceCounts query).1 ≠ none := by
   classical
@@ -53,7 +65,7 @@ theorem source_complete (query : Query) (member : query ∈ plan referenceCounts
   have found := CurvePointAdmission59.select_complete field (-95051) (coefficient query.1)
     (referenceOrder query.1) query.2 0 (by decide +kernel)
     (selected_cardinality query member) (selected_order_primes query member) admitted.1 admitted.2
-  simpa only [source, referenceOrder, Option.map_eq_none_iff] using found
+  simpa only [source, referenceOrder, ne_eq, Option.map_eq_none_iff] using found
 
 theorem source_exact (query : Query) (member : query ∈ plan referenceCounts)
     (point : Group query.1) (returned : (source referenceCounts query).1 = some point) :

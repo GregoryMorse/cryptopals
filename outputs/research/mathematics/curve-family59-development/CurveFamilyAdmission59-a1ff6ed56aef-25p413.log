@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CurveFamilyAdmission59.lean:56:2: error: Type mismatch: After simplification, term
+  found
+ has type
+  (CurvePointAdmission59.select field (-95051) (coefficient query.1) ((List.lookup query.1 referenceCounts).getD 0)
+        query.2 field 0).1 ≠
+    none
+but is expected to have type
+  Option.map (fun pair => Multiplicative.ofAdd pair.1)
+      (CurvePointAdmission59.select field (-95051) (coefficient query.1) ((List.lookup query.1 referenceCounts).getD 0)
+          query.2 field 0).1 ≠
+    none

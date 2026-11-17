@@ -6,10 +6,10 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "56 mathematical rows are accepted; 10 remain. The contiguous prefix stays 1-46 while 47-48 are user-deferred. 16 execution rounds and 49 theorem/release obligations remain. Next active round is F14, challenge 59; F07 remains the first unresolved round.",
-  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged. F08 is now accepted: 36 exact-name/standard-axiom results, 24 new proof declarations, 145 source files, complete byte/padding MAC equations and finite compression readout/work on the displayed signal domain. No native source was read or executed. F09 is checked: 125 exact-name/standard-axiom results, 11 new declarations, a complete arbitrary supplied-target route for 53 and conservative whole-run compression work charging both target passes. Both 52 scorers and pairwise/dynamic 54 routes retain their distinct result and failure/work contracts. F10 is accepted by docs/benchmarks/challenge-finish-f10.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p19-p20.json. F11 is accepted by docs/benchmarks/challenge-finish-f11.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p21-p24.json. F12 is accepted by docs/benchmarks/challenge-finish-f12.json, using the exact source/name evidence in docs/benchmarks/challenge57-readout-math-proofs.json. F13 is accepted by docs/benchmarks/challenge-finish-f13.json, using the exact source/name evidence in docs/benchmarks/challenge58-readout-math-proofs.json. F14 has a checked original-counter completion component: 14 new exact names in three fresh source/query checks on 1977 pinned mathematical sources. Both completed original counters return the actual cardinality for every finite sampler transcript on the certified prime/nonsingular domain, and all first/fallback work is charged. F14 and row 59 remain pending for the explicit point/order/observation-to-readout review; no later row is accepted.",
+  "countingRule": "57 mathematical rows are accepted; 9 remain. The contiguous prefix stays 1-46 while 47-48 are user-deferred. 15 execution rounds and 46 theorem/release obligations remain. Next active round is F15, challenge 60; F07 remains the first unresolved round.",
+  "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged. F08 is now accepted: 36 exact-name/standard-axiom results, 24 new proof declarations, 145 source files, complete byte/padding MAC equations and finite compression readout/work on the displayed signal domain. No native source was read or executed. F09 is checked: 125 exact-name/standard-axiom results, 11 new declarations, a complete arbitrary supplied-target route for 53 and conservative whole-run compression work charging both target passes. Both 52 scorers and pairwise/dynamic 54 routes retain their distinct result and failure/work contracts. F10 is accepted by docs/benchmarks/challenge-finish-f10.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p19-p20.json. F11 is accepted by docs/benchmarks/challenge-finish-f11.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p21-p24.json. F12 is accepted by docs/benchmarks/challenge-finish-f12.json, using the exact source/name evidence in docs/benchmarks/challenge57-readout-math-proofs.json. F13 is accepted by docs/benchmarks/challenge-finish-f13.json, using the exact source/name evidence in docs/benchmarks/challenge58-readout-math-proofs.json. F14 has a checked original-counter completion component: 14 new exact names in three fresh source/query checks on 1977 pinned mathematical sources. Both completed original counters return the actual cardinality for every finite sampler transcript on the certified prime/nonsingular domain, and all first/fallback work is charged. F14 and row 59 remain pending for the explicit point/order/observation-to-readout review; no later row is accepted. F14 is accepted by docs/benchmarks/challenge-finish-f14.json, using the exact source/name evidence in docs/benchmarks/curve-family59-math-proofs.json.",
   "rules": [
-    "Execute active rounds in order; user-deferred F07 (47-48) remains pending while work resumes at F14. Each round requires its complete checked receipt and commit. A deferred round is never accepted by skipping it.",
+    "Execute active rounds in order; user-deferred F07 (47-48) remains pending while work resumes at F15. Each round requires its complete checked receipt and commit. A deferred round is never accepted by skipping it.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
     "For every randomized claim define the union of all applicable wrong output, no output, true rejection, calibration rejection, exhaustion and fallback failures; prove its total at most 2^-128 under the visible sampling/dependence law. Deterministic routes prove the whole bad event empty on their actual domain.",
     "Keep empirical support and literature hypotheses explicit, including H_RC4. Do not restart exhaustive RC4 runs or silently claim empirical data proves a physical population law. Do not hide rank, separation, sign, primality, prime-growth or oracle assumptions.",
@@ -18,8 +18,8 @@
     "Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.",
     "Inspect each challenge in order within the active round. The only authorized ordering exception is deferring 47-48; later checked rows do not extend the contiguous accepted prefix past 46."
   ],
-  "estimate": "The conditional reuse/review allowance is 14.75-42 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.",
-  "criticalPath": "F07 (47-48) remains user-deferred. Continue F14 at F14-R1/R2/R3: bind the checked counter completion to the full challenge-59 mathematical readout and whole failure event before 60. F22-F28 still own scope/errata/complexity reconciliation and fresh release acceptance.",
+  "estimate": "The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.",
+  "criticalPath": "F07 (47-48) remains user-deferred. Continue at F15, challenge 60. All accepted rows retain their displayed mathematical domains, full failure/work contracts and exact receipt hashes; F22-F28 still own errata/complexity reconciliation and the fresh release.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -100,7 +100,7 @@
     46
   ],
   "nextRound": "F07",
-  "remainingExecutionRounds": 16,
+  "remainingExecutionRounds": 15,
   "reusedEvidenceSha256": {
     "docs/benchmarks/challenge-set3-entry-math-proofs.json": "d124c1bf42e7de0f60a5c9fd61cdf9613e5d62a73e41ad97d5a58d7a21da9bbd",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
@@ -144,7 +144,9 @@
     "docs/benchmarks/challenge57-readout-math-proofs.json": "df2627212040b9777a85b3d0f06adba963f89ddaa581566de1f0bff975ee78ca",
     "docs/benchmarks/challenge-finish-f13.json": "cac61118f7c6ac1d54dd2f1e878d9e1ff568d1cf3d13e4480d4336699f2f38d8",
     "docs/benchmarks/challenge58-readout-math-proofs.json": "396d9020d0422b79df3016d628df29a173ad94db0a889dccfea22df970be6349",
-    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e"
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+    "docs/benchmarks/challenge-finish-f14.json": "d6414fee4dfdd4fd384ad5b7df427f5237f3575b57a18030ec581dec1ffc28ae",
+    "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f"
   },
   "rounds": [
     {
@@ -1974,7 +1976,7 @@
     {
       "id": "F14",
       "title": "Both original-input Schoof and SEA curve-order routes",
-      "status": "pending",
+      "status": "checked",
       "challenges": [
         59
       ],
@@ -2026,18 +2028,300 @@
         "obligations": [
           {
             "id": "F14-T1",
-            "status": "pending",
-            "statement": "Classical Schoof computes every torsion residue, terminates its exceptional factor/sign retries, constructs a sufficient coprime auxiliary prefix and returns the actual affine-plus-infinity cardinality via centered CRT/Hasse uniqueness."
+            "status": "checked",
+            "statement": "Classical Schoof computes every torsion residue, terminates its exceptional factor/sign retries, constructs a sufficient coprime auxiliary prefix and returns the actual affine-plus-infinity cardinality via centered CRT/Hasse uniqueness.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+                "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
+                "acceptanceField": "completeF14MathematicalDispositions",
+                "theoremNames": [
+                  "Cryptopals.CurveChallenge59.admission_guard",
+                  "Cryptopals.CurveChallenge59.client_recovers",
+                  "Cryptopals.CurveChallenge59.client_reference",
+                  "Cryptopals.CurveChallenge59.whole_count_bound",
+                  "Cryptopals.CurveChallenge59.whole_failure_reference",
+                  "Cryptopals.CurveChallenge59.whole_probability_bound",
+                  "Cryptopals.CurveCountFailure59.admission_from_original",
+                  "Cryptopals.CurveCountFailure59.both_manual_routes",
+                  "Cryptopals.CurveCountFailure59.whole_failure_empty",
+                  "Cryptopals.CurveCountReadout59.classical_first_safe",
+                  "Cryptopals.CurveCountReadout59.classical_result",
+                  "Cryptopals.CurveCountReadout59.classical_work",
+                  "Cryptopals.CurveCountReadout59.complete_result",
+                  "Cryptopals.CurveCountReadout59.complete_work",
+                  "Cryptopals.CurveCountReadout59.fallback_result",
+                  "Cryptopals.CurveCountReadout59.fallback_work",
+                  "Cryptopals.CurveCountReadout59.sea_first_safe",
+                  "Cryptopals.CurveCountReadout59.sea_result",
+                  "Cryptopals.CurveCountReadout59.sea_supported",
+                  "Cryptopals.CurveCountReadout59.sea_work",
+                  "Cryptopals.CurveCounterFamily59.admitted",
+                  "Cryptopals.CurveCounterFamily59.count_result",
+                  "Cryptopals.CurveCounterFamily59.counts_result",
+                  "Cryptopals.CurveCounterFamily59.family_work",
+                  "Cryptopals.CurveCounterFamily59.report_result",
+                  "Cryptopals.CurveCounterFamily59.report_work",
+                  "Cryptopals.CurveCounterFamily59.supported",
+                  "Cryptopals.CurveFamilyAdmission59.bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_counts",
+                  "Cryptopals.CurveFamilyAdmission59.computed_sources_complete",
+                  "Cryptopals.CurveFamilyAdmission59.selected_cardinality",
+                  "Cryptopals.CurveFamilyAdmission59.source_bound_from_witness",
+                  "Cryptopals.CurveFamilyAdmission59.source_complete",
+                  "Cryptopals.CurveFamilyAdmission59.source_exact",
+                  "Cryptopals.CurveFamilyAdmission59.source_work",
+                  "Cryptopals.CurveFamilyPlan59.reference_plan",
+                  "Cryptopals.CurveFamilyPlan59.reference_sizes",
+                  "Cryptopals.CurveFamilyPlan59.reference_wide",
+                  "Cryptopals.CurveFamilyPlan59.selected_order_primes",
+                  "Cryptopals.CurveFamilyPlan59.selected_projection_admissions",
+                  "Cryptopals.CurveFamilyProbability59.readout_count_bound",
+                  "Cryptopals.CurveFamilyProbability59.readout_failure_covered",
+                  "Cryptopals.CurveFamilyProbability59.readout_probability_bound",
+                  "Cryptopals.CurveFamilyProbability59.tag_failure_count",
+                  "Cryptopals.CurveFamilyProbability59.total_wrong_comparisons",
+                  "Cryptopals.CurveFamilyReadout59.actual_crt_work",
+                  "Cryptopals.CurveFamilyReadout59.actual_residue_retained",
+                  "Cryptopals.CurveFamilyReadout59.client_sound",
+                  "Cryptopals.CurveFamilyReadout59.collection_recovers",
+                  "Cryptopals.CurveFamilyReadout59.collection_work",
+                  "Cryptopals.CurveFamilyReadout59.complete_client",
+                  "Cryptopals.CurveFamilyReadout59.wrong_output_impossible",
+                  "Cryptopals.CurveFamilyService59.complete_model_count_bound",
+                  "Cryptopals.CurveFamilyService59.computed_response",
+                  "Cryptopals.CurveFamilyService59.encode_canonical",
+                  "Cryptopals.CurveFamilyService59.encode_injective",
+                  "Cryptopals.CurveFamilyService59.manual_observation",
+                  "Cryptopals.CurveFamilyService59.pair_law_from_kdf_mac",
+                  "Cryptopals.CurveFamilyService59.wrong_encoding_distinct",
+                  "Cryptopals.CurveObservation59.coordinate_key_sign",
+                  "Cryptopals.CurveObservation59.distinct_residue_encodings",
+                  "Cryptopals.CurveObservation59.full_key_injective",
+                  "Cryptopals.CurveObservation59.full_key_sign",
+                  "Cryptopals.CurveObservation59.observed_derived_tag",
+                  "Cryptopals.CurveObservation59.wrong_curve_scalar",
+                  "Cryptopals.CurvePointAdmission59.accepted_coordinate_exists",
+                  "Cryptopals.CurvePointAdmission59.lift_from_root_certificate",
+                  "Cryptopals.CurvePointAdmission59.manual_projection",
+                  "Cryptopals.CurvePointAdmission59.projected_order_from_nonzero",
+                  "Cryptopals.CurvePointAdmission59.projected_witness",
+                  "Cryptopals.CurvePointAdmission59.select_complete",
+                  "Cryptopals.CurvePointAdmission59.select_complete_with_work",
+                  "Cryptopals.CurvePointAdmission59.select_within_witness",
+                  "Cryptopals.CurvePointAdmission59.test_exact_order",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_210",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_504",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_727",
+                  "Cryptopals.CurvePointPrefixes59.official_source_test_budget",
+                  "Cryptopals.CurveTrialBlocks59.finish_step",
+                  "Cryptopals.CurveTrialBlocks59.finish_steps",
+                  "Cryptopals.CurveTrialBlocks59.initial",
+                  "Cryptopals.CurveTrialCertificates59.trial_210",
+                  "Cryptopals.CurveTrialCertificates59.trial_504",
+                  "Cryptopals.CurveTrialCertificates59.trial_727"
+                ]
+              }
+            ]
           },
           {
             "id": "F14-T2",
-            "status": "pending",
-            "statement": "SEA generates its actual eta/modular observations, handles Elkies and Atkin fibers with all trace signs and multiplicities, and reaches the same actual cardinality through its computed first-return and exact fallback schedules."
+            "status": "checked",
+            "statement": "SEA generates its actual eta/modular observations, handles Elkies and Atkin fibers with all trace signs and multiplicities, and reaches the same actual cardinality through its computed first-return and exact fallback schedules.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+                "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
+                "acceptanceField": "completeF14MathematicalDispositions",
+                "theoremNames": [
+                  "Cryptopals.CurveChallenge59.admission_guard",
+                  "Cryptopals.CurveChallenge59.client_recovers",
+                  "Cryptopals.CurveChallenge59.client_reference",
+                  "Cryptopals.CurveChallenge59.whole_count_bound",
+                  "Cryptopals.CurveChallenge59.whole_failure_reference",
+                  "Cryptopals.CurveChallenge59.whole_probability_bound",
+                  "Cryptopals.CurveCountFailure59.admission_from_original",
+                  "Cryptopals.CurveCountFailure59.both_manual_routes",
+                  "Cryptopals.CurveCountFailure59.whole_failure_empty",
+                  "Cryptopals.CurveCountReadout59.classical_first_safe",
+                  "Cryptopals.CurveCountReadout59.classical_result",
+                  "Cryptopals.CurveCountReadout59.classical_work",
+                  "Cryptopals.CurveCountReadout59.complete_result",
+                  "Cryptopals.CurveCountReadout59.complete_work",
+                  "Cryptopals.CurveCountReadout59.fallback_result",
+                  "Cryptopals.CurveCountReadout59.fallback_work",
+                  "Cryptopals.CurveCountReadout59.sea_first_safe",
+                  "Cryptopals.CurveCountReadout59.sea_result",
+                  "Cryptopals.CurveCountReadout59.sea_supported",
+                  "Cryptopals.CurveCountReadout59.sea_work",
+                  "Cryptopals.CurveCounterFamily59.admitted",
+                  "Cryptopals.CurveCounterFamily59.count_result",
+                  "Cryptopals.CurveCounterFamily59.counts_result",
+                  "Cryptopals.CurveCounterFamily59.family_work",
+                  "Cryptopals.CurveCounterFamily59.report_result",
+                  "Cryptopals.CurveCounterFamily59.report_work",
+                  "Cryptopals.CurveCounterFamily59.supported",
+                  "Cryptopals.CurveFamilyAdmission59.bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_counts",
+                  "Cryptopals.CurveFamilyAdmission59.computed_sources_complete",
+                  "Cryptopals.CurveFamilyAdmission59.selected_cardinality",
+                  "Cryptopals.CurveFamilyAdmission59.source_bound_from_witness",
+                  "Cryptopals.CurveFamilyAdmission59.source_complete",
+                  "Cryptopals.CurveFamilyAdmission59.source_exact",
+                  "Cryptopals.CurveFamilyAdmission59.source_work",
+                  "Cryptopals.CurveFamilyPlan59.reference_plan",
+                  "Cryptopals.CurveFamilyPlan59.reference_sizes",
+                  "Cryptopals.CurveFamilyPlan59.reference_wide",
+                  "Cryptopals.CurveFamilyPlan59.selected_order_primes",
+                  "Cryptopals.CurveFamilyPlan59.selected_projection_admissions",
+                  "Cryptopals.CurveFamilyProbability59.readout_count_bound",
+                  "Cryptopals.CurveFamilyProbability59.readout_failure_covered",
+                  "Cryptopals.CurveFamilyProbability59.readout_probability_bound",
+                  "Cryptopals.CurveFamilyProbability59.tag_failure_count",
+                  "Cryptopals.CurveFamilyProbability59.total_wrong_comparisons",
+                  "Cryptopals.CurveFamilyReadout59.actual_crt_work",
+                  "Cryptopals.CurveFamilyReadout59.actual_residue_retained",
+                  "Cryptopals.CurveFamilyReadout59.client_sound",
+                  "Cryptopals.CurveFamilyReadout59.collection_recovers",
+                  "Cryptopals.CurveFamilyReadout59.collection_work",
+                  "Cryptopals.CurveFamilyReadout59.complete_client",
+                  "Cryptopals.CurveFamilyReadout59.wrong_output_impossible",
+                  "Cryptopals.CurveFamilyService59.complete_model_count_bound",
+                  "Cryptopals.CurveFamilyService59.computed_response",
+                  "Cryptopals.CurveFamilyService59.encode_canonical",
+                  "Cryptopals.CurveFamilyService59.encode_injective",
+                  "Cryptopals.CurveFamilyService59.manual_observation",
+                  "Cryptopals.CurveFamilyService59.pair_law_from_kdf_mac",
+                  "Cryptopals.CurveFamilyService59.wrong_encoding_distinct",
+                  "Cryptopals.CurveObservation59.coordinate_key_sign",
+                  "Cryptopals.CurveObservation59.distinct_residue_encodings",
+                  "Cryptopals.CurveObservation59.full_key_injective",
+                  "Cryptopals.CurveObservation59.full_key_sign",
+                  "Cryptopals.CurveObservation59.observed_derived_tag",
+                  "Cryptopals.CurveObservation59.wrong_curve_scalar",
+                  "Cryptopals.CurvePointAdmission59.accepted_coordinate_exists",
+                  "Cryptopals.CurvePointAdmission59.lift_from_root_certificate",
+                  "Cryptopals.CurvePointAdmission59.manual_projection",
+                  "Cryptopals.CurvePointAdmission59.projected_order_from_nonzero",
+                  "Cryptopals.CurvePointAdmission59.projected_witness",
+                  "Cryptopals.CurvePointAdmission59.select_complete",
+                  "Cryptopals.CurvePointAdmission59.select_complete_with_work",
+                  "Cryptopals.CurvePointAdmission59.select_within_witness",
+                  "Cryptopals.CurvePointAdmission59.test_exact_order",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_210",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_504",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_727",
+                  "Cryptopals.CurvePointPrefixes59.official_source_test_budget",
+                  "Cryptopals.CurveTrialBlocks59.finish_step",
+                  "Cryptopals.CurveTrialBlocks59.finish_steps",
+                  "Cryptopals.CurveTrialBlocks59.initial",
+                  "Cryptopals.CurveTrialCertificates59.trial_210",
+                  "Cryptopals.CurveTrialCertificates59.trial_504",
+                  "Cryptopals.CurveTrialCertificates59.trial_727"
+                ]
+              }
+            ]
           },
           {
             "id": "F14-T3",
-            "status": "pending",
-            "statement": "Both original-input reports include coefficient reduction, primality/admission or generation budgets, all discarded work and every exceptional branch; no supplied correct count, eigenvalue, geometry callback or successful retry is a runtime input."
+            "status": "checked",
+            "statement": "Both original-input reports include coefficient reduction, primality/admission or generation budgets, all discarded work and every exceptional branch; no supplied correct count, eigenvalue, geometry callback or successful retry is a runtime input.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+                "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
+                "acceptanceField": "completeF14MathematicalDispositions",
+                "theoremNames": [
+                  "Cryptopals.CurveChallenge59.admission_guard",
+                  "Cryptopals.CurveChallenge59.client_recovers",
+                  "Cryptopals.CurveChallenge59.client_reference",
+                  "Cryptopals.CurveChallenge59.whole_count_bound",
+                  "Cryptopals.CurveChallenge59.whole_failure_reference",
+                  "Cryptopals.CurveChallenge59.whole_probability_bound",
+                  "Cryptopals.CurveCountFailure59.admission_from_original",
+                  "Cryptopals.CurveCountFailure59.both_manual_routes",
+                  "Cryptopals.CurveCountFailure59.whole_failure_empty",
+                  "Cryptopals.CurveCountReadout59.classical_first_safe",
+                  "Cryptopals.CurveCountReadout59.classical_result",
+                  "Cryptopals.CurveCountReadout59.classical_work",
+                  "Cryptopals.CurveCountReadout59.complete_result",
+                  "Cryptopals.CurveCountReadout59.complete_work",
+                  "Cryptopals.CurveCountReadout59.fallback_result",
+                  "Cryptopals.CurveCountReadout59.fallback_work",
+                  "Cryptopals.CurveCountReadout59.sea_first_safe",
+                  "Cryptopals.CurveCountReadout59.sea_result",
+                  "Cryptopals.CurveCountReadout59.sea_supported",
+                  "Cryptopals.CurveCountReadout59.sea_work",
+                  "Cryptopals.CurveCounterFamily59.admitted",
+                  "Cryptopals.CurveCounterFamily59.count_result",
+                  "Cryptopals.CurveCounterFamily59.counts_result",
+                  "Cryptopals.CurveCounterFamily59.family_work",
+                  "Cryptopals.CurveCounterFamily59.report_result",
+                  "Cryptopals.CurveCounterFamily59.report_work",
+                  "Cryptopals.CurveCounterFamily59.supported",
+                  "Cryptopals.CurveFamilyAdmission59.bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_bases_exact",
+                  "Cryptopals.CurveFamilyAdmission59.computed_counts",
+                  "Cryptopals.CurveFamilyAdmission59.computed_sources_complete",
+                  "Cryptopals.CurveFamilyAdmission59.selected_cardinality",
+                  "Cryptopals.CurveFamilyAdmission59.source_bound_from_witness",
+                  "Cryptopals.CurveFamilyAdmission59.source_complete",
+                  "Cryptopals.CurveFamilyAdmission59.source_exact",
+                  "Cryptopals.CurveFamilyAdmission59.source_work",
+                  "Cryptopals.CurveFamilyPlan59.reference_plan",
+                  "Cryptopals.CurveFamilyPlan59.reference_sizes",
+                  "Cryptopals.CurveFamilyPlan59.reference_wide",
+                  "Cryptopals.CurveFamilyPlan59.selected_order_primes",
+                  "Cryptopals.CurveFamilyPlan59.selected_projection_admissions",
+                  "Cryptopals.CurveFamilyProbability59.readout_count_bound",
+                  "Cryptopals.CurveFamilyProbability59.readout_failure_covered",
+                  "Cryptopals.CurveFamilyProbability59.readout_probability_bound",
+                  "Cryptopals.CurveFamilyProbability59.tag_failure_count",
+                  "Cryptopals.CurveFamilyProbability59.total_wrong_comparisons",
+                  "Cryptopals.CurveFamilyReadout59.actual_crt_work",
+                  "Cryptopals.CurveFamilyReadout59.actual_residue_retained",
+                  "Cryptopals.CurveFamilyReadout59.client_sound",
+                  "Cryptopals.CurveFamilyReadout59.collection_recovers",
+                  "Cryptopals.CurveFamilyReadout59.collection_work",
+                  "Cryptopals.CurveFamilyReadout59.complete_client",
+                  "Cryptopals.CurveFamilyReadout59.wrong_output_impossible",
+                  "Cryptopals.CurveFamilyService59.complete_model_count_bound",
+                  "Cryptopals.CurveFamilyService59.computed_response",
+                  "Cryptopals.CurveFamilyService59.encode_canonical",
+                  "Cryptopals.CurveFamilyService59.encode_injective",
+                  "Cryptopals.CurveFamilyService59.manual_observation",
+                  "Cryptopals.CurveFamilyService59.pair_law_from_kdf_mac",
+                  "Cryptopals.CurveFamilyService59.wrong_encoding_distinct",
+                  "Cryptopals.CurveObservation59.coordinate_key_sign",
+                  "Cryptopals.CurveObservation59.distinct_residue_encodings",
+                  "Cryptopals.CurveObservation59.full_key_injective",
+                  "Cryptopals.CurveObservation59.full_key_sign",
+                  "Cryptopals.CurveObservation59.observed_derived_tag",
+                  "Cryptopals.CurveObservation59.wrong_curve_scalar",
+                  "Cryptopals.CurvePointAdmission59.accepted_coordinate_exists",
+                  "Cryptopals.CurvePointAdmission59.lift_from_root_certificate",
+                  "Cryptopals.CurvePointAdmission59.manual_projection",
+                  "Cryptopals.CurvePointAdmission59.projected_order_from_nonzero",
+                  "Cryptopals.CurvePointAdmission59.projected_witness",
+                  "Cryptopals.CurvePointAdmission59.select_complete",
+                  "Cryptopals.CurvePointAdmission59.select_complete_with_work",
+                  "Cryptopals.CurvePointAdmission59.select_within_witness",
+                  "Cryptopals.CurvePointAdmission59.test_exact_order",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_210",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_504",
+                  "Cryptopals.CurvePointPrefixes59.canonical_lift_727",
+                  "Cryptopals.CurvePointPrefixes59.official_source_test_budget",
+                  "Cryptopals.CurveTrialBlocks59.finish_step",
+                  "Cryptopals.CurveTrialBlocks59.finish_steps",
+                  "Cryptopals.CurveTrialBlocks59.initial",
+                  "Cryptopals.CurveTrialCertificates59.trial_210",
+                  "Cryptopals.CurveTrialCertificates59.trial_504",
+                  "Cryptopals.CurveTrialCertificates59.trial_727"
+                ]
+              }
+            ]
           }
         ],
         "reusePaperIds": [
@@ -2091,7 +2375,7 @@
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.",
         "admissionCompletionRepair": {
           "id": "MR59-ENTRY",
-          "status": "checked-counter-component",
+          "status": "included-in-checked-whole-F14-composition",
           "mapsToObligation": "F14-T3",
           "observedGap": "The accepted original-entry cardinality theorems require admission acceptance. The inner zero-failure theorem does not include outer capped sampler rejection.",
           "quantifiedExit": "For every certified prime p >= 5, nonsingular signed original curve, supported representation and every finite raw sampler transcript, both completed original-entry reports return the actual affine-plus-infinity cardinality; the price includes all first-attempt and fallback work.",
@@ -2153,10 +2437,41 @@
         ],
         "readoutReviewAllowance": "These are review checkpoints within the existing F14 allowance, not claimed missing theorems or accepted obligations. Reforecast any evidenced new required proof before acceptance."
       },
-      "executionOrdinal": 2,
       "executionSummary": "59: Schoof AND SEA return the original curve cardinality through computed admissions and retries.",
       "estimateClass": "conditional reuse/composition",
-      "checkedPartialEvidence": [
+      "internalWorkOrder": [
+        {
+          "order": 1,
+          "id": "F14-R1",
+          "deliverable": "Fix the public mathematical curve family, scalar domain and actual observation encoding. Determine full-point versus coordinate-only information and preserve structural sign ambiguity before applying any random tag-collision law. Use public specifications and mathematical models; native protocol source/execution remains outside this lane.",
+          "exit": "An explicit mathematical client/success predicate and observations, with every original-input and encoding premise named.",
+          "status": "checked",
+          "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+          "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f"
+        },
+        {
+          "order": 2,
+          "id": "F14-R2",
+          "deliverable": "Map the computed counter outputs to factor selection, actual point construction, exact-order admissions and LCM coverage. Check prime-power multiplicity and group exponent: divisibility of the group cardinality alone does not show that a proposed cofactor projection has the requested order. Discharge point-search witness premises for the official inputs or prove the complete actual selection law.",
+          "exit": "Checked mathematical admissions and source completion/work, without supplied successful points, exact-order outcomes or unexplained order constants.",
+          "status": "checked",
+          "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+          "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f"
+        },
+        {
+          "order": 3,
+          "id": "F14-R3",
+          "deliverable": "Join actual observed candidates, all required sign/residue alternatives, manual CRT, canonical/public or effective-key verification and finite work. Define the full wrong-or-absent result event, including selection, rejection, candidate caps and fallback; prove <=2^-128 under its explicit law. A full-point pair-collision assumption cannot hide deterministic equal-coordinate signs.",
+          "exit": "The complete challenge-59 mathematical disposition and probability/work receipt passes. If a required theorem is missing, split its precise bounded repair and revise the forecast before proceeding.",
+          "status": "checked",
+          "receipt": "docs/benchmarks/curve-family59-math-proofs.json",
+          "receiptSha256": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f"
+        }
+      ],
+      "receipt": "docs/benchmarks/challenge-finish-f14.json",
+      "receiptSha256": "d6414fee4dfdd4fd384ad5b7df427f5237f3575b57a18030ec581dec1ffc28ae",
+      "acceptanceField": "completeF14MathematicalDispositions",
+      "historicalCheckedPartialEvidence": [
         {
           "receipt": "docs/benchmarks/curve-count59-completion-proofs.json",
           "receiptSha256": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
@@ -2165,26 +2480,7 @@
           "completeParent": false
         }
       ],
-      "internalWorkOrder": [
-        {
-          "order": 1,
-          "id": "F14-R1",
-          "deliverable": "Fix the public mathematical curve family, scalar domain and actual observation encoding. Determine full-point versus coordinate-only information and preserve structural sign ambiguity before applying any random tag-collision law. Use public specifications and mathematical models; native protocol source/execution remains outside this lane.",
-          "exit": "An explicit mathematical client/success predicate and observations, with every original-input and encoding premise named."
-        },
-        {
-          "order": 2,
-          "id": "F14-R2",
-          "deliverable": "Map the computed counter outputs to factor selection, actual point construction, exact-order admissions and LCM coverage. Check prime-power multiplicity and group exponent: divisibility of the group cardinality alone does not show that a proposed cofactor projection has the requested order. Discharge point-search witness premises for the official inputs or prove the complete actual selection law.",
-          "exit": "Checked mathematical admissions and source completion/work, without supplied successful points, exact-order outcomes or unexplained order constants."
-        },
-        {
-          "order": 3,
-          "id": "F14-R3",
-          "deliverable": "Join actual observed candidates, all required sign/residue alternatives, manual CRT, canonical/public or effective-key verification and finite work. Define the full wrong-or-absent result event, including selection, rejection, candidate caps and fallback; prove <=2^-128 under its explicit law. A full-point pair-collision assumption cannot hide deterministic equal-coordinate signs.",
-          "exit": "The complete challenge-59 mathematical disposition and probability/work receipt passes. If a required theorem is missing, split its precise bounded repair and revise the forecast before proceeding."
-        }
-      ]
+      "resultScope": "Complete original Schoof/SEA counting, computed factors and source points, full-point service observations, manual CRT and <=2^-128 whole wrong-or-absent failure under explicit finite canonical-input KDF/MAC laws. Native release remains separate."
     },
     {
       "id": "F15",
@@ -2278,7 +2574,7 @@
         "principalFalseClosure": "A guessed sign, discarded true branch, assumed order or omitted infinity case invalidates full recovery.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 3,
+      "executionOrdinal": 2,
       "executionSummary": "60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout.",
       "estimateClass": "conditional reuse/composition"
     },
@@ -2372,7 +2668,7 @@
         "principalFalseClosure": "The literal replacement-prime certificates establish those primes only; they do not prove arbitrary prime-search completion.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 4,
+      "executionOrdinal": 3,
       "executionSummary": "61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.",
       "estimateClass": "composition + generation audit"
     },
@@ -2485,7 +2781,7 @@
         "principalFalseClosure": "LLL approximation and lattice membership do not by themselves imply the target is exposed by the client. This is a named high-risk mathematical repair, not routine Lean transcription.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 5,
+      "executionOrdinal": 4,
       "executionSummary": "62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability.",
       "estimateClass": "route discovery + composition"
     },
@@ -2592,7 +2888,7 @@
         "principalFalseClosure": "A probabilistic splitter prefix, one successful factor certificate or a unique-root premise without its chosen-input proof cannot close the entire pipeline.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 6,
+      "executionOrdinal": 5,
       "executionSummary": "63: complete manual field factorization, all root candidates and verified GHASH reconstruction.",
       "estimateClass": "conditional reuse/composition"
     },
@@ -2690,7 +2986,7 @@
         "principalFalseClosure": "A fixture, assumed identity minor, merely existing nullspace vector or successful final probe cannot replace computed rank progress and complete return.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 7,
+      "executionOrdinal": 6,
       "executionSummary": "64: computed binary matrices and complete adaptive rank controller with full counted work.",
       "estimateClass": "conditional reuse/composition"
     },
@@ -2788,7 +3084,7 @@
         "principalFalseClosure": "Zero-leading-word fixtures and a solved supplied matrix cannot substitute for arbitrary supported length words and the computed all-word system.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 8,
+      "executionOrdinal": 7,
       "executionSummary": "65: all-word affine length edits, inconsistency handling and complete 64 fallback.",
       "estimateClass": "conditional reuse/composition"
     },
@@ -2888,7 +3184,7 @@
         "principalFalseClosure": "Do not conflate the official oracle with the historical bug or reuse an unconditional pair count as a conditional adaptive guarantee.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 9,
+      "executionOrdinal": 8,
       "executionSummary": "66: official operation faults and historical signed carry faults, full adaptive law and readout.",
       "estimateClass": "conditional-law audit + composition"
     },
@@ -2962,7 +3258,7 @@
         "principalFalseClosure": "A scope spreadsheet cannot prove a missing theorem or upgrade a conditional result to an unconditional one.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 10,
+      "executionOrdinal": 9,
       "executionSummary": "All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled.",
       "estimateClass": "evidence reconciliation"
     },
@@ -3105,7 +3401,7 @@
         "principalFalseClosure": "Field-operation, bit-work, input-height and expected-work models are different claims; a proof for one cannot be relabelled as another.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 11,
+      "executionOrdinal": 10,
       "executionSummary": "Both curve-counter complexity results and A6e.2; deduplicated measured final-build forecast.",
       "estimateClass": "conditional reuse/composition"
     },
@@ -3195,7 +3491,7 @@
         "principalFalseClosure": "Overlapping receipt counts and a registered schedule do not establish a freshly compiled declaration or a new checked publication count.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 12,
+      "executionOrdinal": 11,
       "executionSummary": "Exact release source/name union, complete import graph and serial build registration.",
       "estimateClass": "release engineering"
     },
@@ -3288,7 +3584,7 @@
         "principalFalseClosure": "A clean source scan does not prove a concealed population or extraction premise. The signature audit must inspect what the final theorem actually assumes.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 13,
+      "executionOrdinal": 12,
       "executionSummary": "Reproducible Git/checkout bytes, complete premise/axiom audit and frozen preflight.",
       "estimateClass": "release engineering"
     },
@@ -3376,7 +3672,7 @@
         "principalFalseClosure": "Earlier component receipts and cached oleans cannot substitute for this fresh combined source gate.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 14,
+      "executionOrdinal": 13,
       "executionSummary": "Fresh full source build and every exact-name/standard-axiom query; publish only after success.",
       "estimateClass": "release engineering + build wait"
     },
@@ -3465,7 +3761,7 @@
         "principalFalseClosure": "A matching top-level filename is not a matching full arithmetic source/checker closure.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 15,
+      "executionOrdinal": 14,
       "executionSummary": "Reproducible mathematics release with matching isolated manual/reference arithmetic evidence.",
       "estimateClass": "release engineering"
     },
@@ -3554,14 +3850,14 @@
         "principalFalseClosure": "Ledger agreement is not a license to mark the larger goal complete while delegated requirements remain.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
-      "executionOrdinal": 16,
+      "executionOrdinal": 15,
       "executionSummary": "Every ledger reconciled; complete mathematics disposition and exact separate native handoff.",
       "estimateClass": "release reconciliation"
     }
   ],
   "provisionalFocusedHours": [
-    14.75,
-    42.0
+    13.75,
+    39.0
   ],
   "measuredCheckpoint": "Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job. The 41-name joint checkpoint passes five fresh source/audit checks at internal 2048 MiB and justified OS 3072 MiB; largest final peak is 2358.629 MiB.",
   "batchRule": "Execute these consecutive blocks as sustained pushes. Commit each complete round promptly and continue into its successor without routine confirmation. A compiler wait, helper lemma or context boundary does not complete a round. Stop advancement only for a precise required omission, repair it at the current frontier, then resume the same order.",
@@ -3581,7 +3877,6 @@
     {
       "id": "B3",
       "rounds": [
-        "F14",
         "F15",
         "F16",
         "F17"
@@ -3622,7 +3917,7 @@
   ],
   "progressReportContract": "After each complete round report: round and accepted rows; exact receipt/commit; deterministic or conditional whole-failure result and finite work; measured build time/peak; next full round; changed estimate and any precise new mathematical obligation. Partial saves retain the parent as pending.",
   "executionPolicy": {
-    "roundMeaning": "There are 16 remaining full-result rounds covering 10 open challenge rows and the final research/complexity/release gates. Their 49 pending obligations are checkpoints, not a count of chat turns. A compiler wait, helper lemma or elapsed context does not finish a round. Only F07 is deferred by explicit user instruction; no missing theorem is accepted by deferral.",
+    "roundMeaning": "There are 15 remaining full-result rounds covering 9 open challenge rows and the final research/complexity/release gates. Their 46 pending obligations are checkpoints, not a count of chat turns. A compiler wait, helper lemma or elapsed context does not finish a round. Only F07 is deferred by explicit user instruction; no missing theorem is accepted by deferral.",
     "economy": "Read the current round card and exact-hash accepted input endpoints first. Reuse proved theory and cached arithmetic evidence; compile only changed affected closures until the one final frozen full build. Use routine proof effort for mechanical composition and reserve sustained investigation for the registered route risks. Do not rescan thousands of unchanged declarations, repeat exhaustive experiments or re-prove libraries. Preserve accepted proof checkpoints and continue into the next work package without a routine approval pause.",
     "resumeContract": "Each partial save records the current round/work-package ID, proved and still-missing quantified statements, exact source/receipt hashes, last terminal compiler status, next concrete action and estimate changes. Commit coherent checked work immediately. Resume that frontier without replaying completed theory; retain the whole parent as pending until its complete receipt passes."
   },
@@ -3725,11 +4020,12 @@
     55,
     56,
     57,
-    58
+    58,
+    59
   ],
   "deferredChallengeIds": [
     47,
     48
   ],
-  "activeNextRound": "F14"
+  "activeNextRound": "F15"
 }

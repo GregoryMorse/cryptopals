@@ -1,5 +1,10 @@
 > **Current mathematics checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
 
+## Current checkpoint: F14 accepted - 2026-11-17
+
+57 mathematical challenge rows are accepted; 9 remain. Challenges 47-48 remain deferred; next active work is F15, challenge 60. The plan has 15 pending execution rounds and 46 pending theorem/release obligations. See [the accepted result](CURVE_FAMILY59_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
+
+
 # Remaining mathematics: execution rounds
 
 ## Current checkpoint: F13 accepted - 2026-11-17
@@ -26,14 +31,14 @@
 
 Challenges 52-54 are mathematically accepted in the complete 49-54 component: 125 audited names and 11 new theorems, including the arbitrary supplied-target 53 solver, complete whole-failure union and full work with both target passes. There are 52 accepted rows (1-46 and 49-54), 14 open rows, 20 pending execution rounds and 61 pending theorem/release obligations. Challenges 47-48 remain deferred; next active work is F10 / challenge 55. The goal is active. See [the completed proof map](CHALLENGE_SET7_COLLISION_MATHEMATICS.md). No native source was read or executed.
 
-Remaining conditional reuse allowance: 14.75-42 focused hours plus builds; unresolved new theorem discovery remains unestimated. Older frontier notices below are historical and do not override this checkpoint.
+Remaining conditional reuse allowance: 13.75-39 focused hours plus builds; unresolved new theorem discovery remains unestimated. Older frontier notices below are historical and do not override this checkpoint.
 
 
 ## Current checkpoint: F08 accepted; goal paused - 2026-11-17
 
 Challenges 49-51 are accepted in challenge-finish-f08.json: 36 exact-name/standard-axiom results, including 24 new theorems. There are 49 accepted mathematical rows (1-46 and 49-51), 17 open rows, 21 pending execution rounds, and 64 pending theorem/release obligations. Challenges 47-48 remain deferred; the contiguous prefix is 1-46. Next active work when resumed: F09 / challenge 52. See [the completed proof map](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md). No native source was read or executed.
 
-The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 14.75-42 focused hours plus builds; unresolved route discovery remains unestimated.
+The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 13.75-39 focused hours plus builds; unresolved route discovery remains unestimated.
 
 
 Updated 2026-11-16 after the complete fixed-block joint sampler/source-event
@@ -61,7 +66,7 @@ round rather than returning after isolated lemmas.
 
 The route-risk register names **MR47** (efficient controller convergence),
 **MR61** (general parameter generation), **MR62** (actual lattice extraction)
-and **MR66** (adaptive fault-law composition). The existing 14.75–42-hour
+and **MR66** (adaptive fault-law composition). The existing 13.75–39-hour
 sum is a conditional reuse/review allowance. It is not an unconditional
 completion estimate for unresolved mathematics. Establish and price any
 missing route at its current round before acceptance; no required theorem
@@ -81,7 +86,7 @@ The [R47-C repair](PADDING47_COMPLETION_WORK.md) now specifies the exact
 controller, convergence/full-exhaustion and original-input/byte obligations.
 A completed fixture trace does not close that general mathematical gap.
 
-Working budgets sum to **14.75-42 focused hours plus builds**, including
+Working budgets sum to **13.75-39 focused hours plus builds**, including
 F07's remaining 2.25-6-hour reserve after the checked C1 allowance is retired. These are low-confidence conditional
 allowances, not a completion deadline. Any residual convergence theorem is
 explicitly unestimated until its route is established and reforecast.
@@ -159,7 +164,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 14.75-42 focused hours conditional on
+**Forecast:** the remaining allowance is 13.75-39 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -181,7 +186,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **14.75-42 focused-hour allowance plus build waits** remains a
+The existing **13.75-39 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -283,7 +288,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **14.75-42 focused hours plus build waits**, low confidence.
+is **13.75-39 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -348,7 +353,7 @@ composition, followed by the final combined publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4e | 11.25–32.5 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
+| R10.4e | 10.25–29.5 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
 | R10.5 | 1.0–3.0 | Close A6e.2; asymptotics map/receipt, consistent paper/errata/cost ledgers and commit. No required paper row can be closed merely by documenting a missing proof. |
 | R11.1 | 0.5–1.0 | Complete registration manifest of roots, exact endpoints and dependency closure. Definition-only files compiled without dummy theorems; delegated drafts excluded. |
 | R11.2 | 0.5–1.5 | Unique names, no placeholders/custom axioms, consistent hashes/configuration and explicit assumptions; preflight the combined build graph before paying for it. |
@@ -383,14 +388,14 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 11.25–32.5 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 10.25–29.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 1.0–3.0 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1.0 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1.5 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1.5 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1.5 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1.0 | All ledgers and exact delegated handoff |
-| **Total** | **14.75–42 plus build waits** | Low confidence and conditional on reuse; earlier entry reserves retired; R47-C is pending; build waits forecast after deduplication |
+| **Total** | **13.75–39 plus build waits** | Low confidence and conditional on reuse; earlier entry reserves retired; R47-C is pending; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -402,7 +407,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4e | 11.25–32.5 | 2 | `paper-scope-all-43.json` |
+| R10.4e | 10.25–29.5 | 2 | `paper-scope-all-43.json` |
 | R10.5 | 1.0–3.0 | 3 | `curve-counter-complexity-source-checkpoint.json` |
 | R11.1 | 0.5–1.0 | 3 | `mathematics-release-registration.json` |
 | R11.2 | 0.5–1.5 | 3 | `mathematics-release-preflight.json` |

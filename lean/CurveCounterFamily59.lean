@@ -25,8 +25,14 @@ theorem supported (template : SEAOriginalGeneratedEntry.Input) (label : Nat) :
 theorem admitted (template : SEAOriginalGeneratedEntry.Input) (label : Nat) :
     SchoofCurveGuardWork.accepts field (input template label).a (input template label).b = true := by
   change SchoofCurveGuardWork.accepts field (-95051) (coefficient label) = true
-  unfold coefficient
-  split <;> try split <;> decide +kernel
+  by_cases first : label = 210
+  · simp only [coefficient, ite_eq_left first]
+    decide +kernel
+  · by_cases second : label = 504
+    · simp only [coefficient, ite_eq_right first, ite_eq_left second]
+      decide +kernel
+    · simp only [coefficient, ite_eq_right first, ite_eq_right second]
+      decide +kernel
 
 noncomputable def report (accelerated : Bool) (template : SEAOriginalGeneratedEntry.Input)
     (label rounds cap : Nat) (tables : SEAEntryPrimalityWork.Tables) : CurveCountReadout59.Report :=

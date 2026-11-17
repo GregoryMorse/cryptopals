@@ -1,12 +1,12 @@
 {
   "module": "CurveTrialBlocks59",
   "exitCode": 0,
-  "compilerSeconds": 14.349,
+  "compilerSeconds": 13.861,
   "memoryCapMiB": 2048,
-  "sourceSha256": "35f732eb7b6e0854f1834617e4efee42e708745a7a70cd89a7ad91d51cc843c8",
+  "sourceSha256": "847651213bdafabc415e482c5a6a5ac89f4fe4240576607eaab9051331d7ba1b",
   "sourceStableDuringCompilation": true,
   "projectDependencySha256": {
-    "lean/CurveTrialBlocks59.lean": "35f732eb7b6e0854f1834617e4efee42e708745a7a70cd89a7ad91d51cc843c8",
+    "lean/CurveTrialBlocks59.lean": "847651213bdafabc415e482c5a6a5ac89f4fe4240576607eaab9051331d7ba1b",
     "lean/CurveFamilyReadout59.lean": "b095eacf21fa76f947f9d8f8591c5fcdc366eb9e6b203f6f215da549e82bbb0d",
     "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
     "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",

@@ -1,0 +1,212 @@
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:15:29: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:23:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  AffineCanonicalCoordinates.normalize field 0
+in the target expression
+  IntegerCurveCoordinates.lift field 0 (-95051) 210 ↑0 =
+    some (AffineCanonicalCoordinates.normalize field ↑0, ZMod.val 14628823844745378177968216093057036768)
+
+square :
+  14628823844745378177968216093057036768 * 14628823844745378177968216093057036768 =
+    IntegerCurveCoordinates.polynomial 0 (-95051) 210 0
+smaller : ZMod.val 14628823844745378177968216093057036768 ≤ (-14628823844745378177968216093057036768).val
+lifted :
+  IntegerCurveCoordinates.lift field 0 (-95051) 210 ↑0 =
+    some (AffineCanonicalCoordinates.normalize field ↑0, ZMod.val 14628823844745378177968216093057036768)
+normalized : AffineCanonicalCoordinates.normalize field 0 = 0
+ordinate : ZMod.val 14628823844745378177968216093057036768 = 14628823844745378177968216093057036768
+⊢ sorry = some point210
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:40:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:43:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:57:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:60:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:74:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:77:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:91:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:94:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:108:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:111:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:125:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:128:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:142:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:145:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:159:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:162:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑210)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:171:29: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:176:80: error: Application type mismatch: The argument
+  square
+has type
+  52160521802178376386336841615431862281 * 52160521802178376386336841615431862281 =
+    IntegerCurveCoordinates.polynomial 0 (-95051) 504 3
+but is expected to have type
+  52160521802178376386336841615431862281 * 52160521802178376386336841615431862281 =
+    IntegerCurveCoordinates.polynomial 0 ↑(-95051) ↑504 ↑3
+in the application
+  CurvePointAdmission59.lift_from_root_certificate field (-95051) 504 ?m.60 3 52160521802178376386336841615431862281
+    square
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:179:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  AffineCanonicalCoordinates.normalize field 3
+in the target expression
+  IntegerCurveCoordinates.lift field 0 (-95051) 504 ↑3 =
+    some (AffineCanonicalCoordinates.normalize field ↑3, ZMod.val 52160521802178376386336841615431862281)
+
+square :
+  52160521802178376386336841615431862281 * 52160521802178376386336841615431862281 =
+    IntegerCurveCoordinates.polynomial 0 (-95051) 504 3
+smaller : ZMod.val 52160521802178376386336841615431862281 ≤ (-52160521802178376386336841615431862281).val
+lifted :
+  IntegerCurveCoordinates.lift field 0 (-95051) 504 ↑3 =
+    some (AffineCanonicalCoordinates.normalize field ↑3, ZMod.val 52160521802178376386336841615431862281)
+normalized : AffineCanonicalCoordinates.normalize field 3 = 3
+ordinate : ZMod.val 52160521802178376386336841615431862281 = 52160521802178376386336841615431862281
+⊢ sorry = some point504
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:196:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:199:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:190:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:213:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:216:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:207:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:230:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:233:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:224:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:247:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:250:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:241:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:264:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:267:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑504)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:258:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:276:29: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:284:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  AffineCanonicalCoordinates.normalize field 0
+in the target expression
+  IntegerCurveCoordinates.lift field 0 (-95051) 727 ↑0 =
+    some (AffineCanonicalCoordinates.normalize field ↑0, ZMod.val 52425059704348418274725182472099223189)
+
+square :
+  52425059704348418274725182472099223189 * 52425059704348418274725182472099223189 =
+    IntegerCurveCoordinates.polynomial 0 (-95051) 727 0
+smaller : ZMod.val 52425059704348418274725182472099223189 ≤ (-52425059704348418274725182472099223189).val
+lifted :
+  IntegerCurveCoordinates.lift field 0 (-95051) 727 ↑0 =
+    some (AffineCanonicalCoordinates.normalize field ↑0, ZMod.val 52425059704348418274725182472099223189)
+normalized : AffineCanonicalCoordinates.normalize field 0 = 0
+ordinate : ZMod.val 52425059704348418274725182472099223189 = 52425059704348418274725182472099223189
+⊢ sorry = some point727
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:301:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:304:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:318:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:321:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:335:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:338:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:352:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurvePointPrefixes59.lean:355:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  WeierstrassCurve.IsElliptic (AffinePointArithmetic.curve ↑(-95051) ↑727)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

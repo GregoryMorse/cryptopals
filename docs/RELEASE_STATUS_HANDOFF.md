@@ -1,5 +1,33 @@
 # Cryptopals 1–66: release status and handoff
 
+## Current mathematical checkpoint: challenge 59 accepted ? 2026-11-17
+
+57 mathematical rows are accepted; nine remain (47?48 are user-deferred,
+then 60?66). The next active round is F15, challenge 60. Fifteen execution
+rounds and 46 parent theorem/release obligations remain; the goal is active.
+
+[The complete challenge-59 mathematics](CURVE_FAMILY59_MATHEMATICS.md)
+now joins both original Schoof/SEA counters to computed factor selection,
+Cauchy-based source admissions, canonical signs, actual manual service
+responses and full CRT recovery. Thirteen fresh source/query checks passed;
+326 literal names have only standard axioms. The complete wrong-or-absent
+bound is <=2^-128 under explicit canonical-input KDF/MAC collision laws.
+These population laws and the certified prime/nonsingular input domains
+remain visible. Native protocol sources were hash-checked only.
+
+The official point-source bound is 32 coordinate tests per traversal; no
+successful point or correct count is a client input. Both original admission
+aborts and generated exact fallback work are included. Both curve-ordering
+bonuses retain their general original-input domains. Source/name receipts:
+`docs/benchmarks/curve-family59-math-proofs.json` and
+`docs/benchmarks/challenge-finish-f14.json`.
+
+The published combined baseline remains 8691 until F26. Larger counter imports
+required a measured maximum final job peak of 6345.840 MiB; standalone sources
+kept the 2048 MiB internal limit. All failure/cap evidence is retained.
+Source portability, native parity and final combined validation remain their
+explicit release gates. Earlier checkpoints below are historical.
+
 Status checked 2026-11-17. **The goal is active; the project is not at final validation.** The
 [mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 56 accepted
 challenge rows (1–46 and 49–58), 10 open rows, 16 open execution rounds

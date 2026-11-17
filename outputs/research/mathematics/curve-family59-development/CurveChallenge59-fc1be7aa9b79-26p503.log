@@ -1,0 +1,13 @@
+D:\Source\Repos\cryptopals\lean\CurveChallenge59.lean:37:55: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, computed_counts, admission_guard, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveChallenge59.lean:64:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveChallenge59.whole_failure_reference`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
