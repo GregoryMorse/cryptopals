@@ -1,0 +1,45 @@
+{
+  "module": "TwoPrimePowerRoundtrip",
+  "exitCode": 0,
+  "compilerSeconds": 38.613,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+  },
+  "importGraph": {
+    "TwoPrimePowerRoundtrip": [
+      "ModularArithmetic",
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.Data.Nat.ModEq"
+    ],
+    "ModularArithmetic": [
+      "Std"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean": "87af401dba0cecb1fb9fe98941e37e4b9556d3ce248ea98cc52d29ce656f79ce",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.server": "cf7dddbf07e78e4fd22680de20e167f2a3276658126d573495c753b3b338baf5",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.private": "db525d52791eaefb7d1c7178a6e562b7c7eb8b073f2cda64319dbf4abc4d0a1c",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ModEq.olean": "4379038c1643ec4c5d8448760ab07cbf9e00044e12f54f31dea77fc35390117e",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ModEq.olean.server": "b3415adb3f911b2bfab8f1fefe7684f9a79fb9cfb826ff7a527f4c84be17b533",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/ModEq.olean.private": "9b6fb5fdbf08fae249bd51b5e332b842c67d15c7d1d15f46d9abf5ce60d1472f"
+  },
+  "setupSha256": "849bb6b3c27c61a35ef62e7f1904463a251ec15a835301092c21401d2c5c424c",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwoPrimePowerRoundtrip.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\TwoPrimePowerRoundtrip.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\TwoPrimePowerRoundtrip.olean"
+  ]
+}

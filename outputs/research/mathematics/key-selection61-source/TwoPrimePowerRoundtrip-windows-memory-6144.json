@@ -1,0 +1,8 @@
+{
+  "module": "TwoPrimePowerRoundtrip",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3113.355,
+  "peakProcessMemoryMiB": 3053.984
+}

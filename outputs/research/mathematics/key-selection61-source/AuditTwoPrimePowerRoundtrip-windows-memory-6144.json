@@ -1,0 +1,8 @@
+{
+  "module": "AuditTwoPrimePowerRoundtrip",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 3096.965,
+  "peakProcessMemoryMiB": 3037.977
+}

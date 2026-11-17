@@ -2651,7 +2651,9 @@
       "inputEvidence": [
         "docs/benchmarks/paper-scope-p25-p36.json",
         "docs/benchmarks/paper-scope-all-43.json",
-        "docs/KEY_SELECTION61_MATH_WORK.md"
+        "docs/KEY_SELECTION61_MATH_WORK.md",
+        "docs/benchmarks/key-selection61-geometry-checkpoint.json",
+        "docs/benchmarks/key-selection61-rsa-roundtrip.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f16.json"
@@ -2721,7 +2723,8 @@
       },
       "executionOrdinal": 3,
       "executionSummary": "61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.",
-      "estimateClass": "composition + generation audit"
+      "estimateClass": "composition + generation audit",
+      "resultScope": "Checked the standalone two-prime RSA arithmetic in both directions, with canonical inverse existence and uniqueness. The full F16 selection and failure obligations remain open."
     },
     {
       "id": "F17",

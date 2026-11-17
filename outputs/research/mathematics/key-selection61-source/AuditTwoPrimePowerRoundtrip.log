@@ -1,0 +1,9 @@
+'Cryptopals.TwoPrimePowerRoundtrip.exponent_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.congruence_of_prime_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.fixes_prime_of_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.fixes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.roundtrip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.canonical_inverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.TwoPrimePowerRoundtrip.repeated_prime_fails' depends on axioms: [propext, Quot.sound]

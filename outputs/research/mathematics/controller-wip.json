@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F16: compose signed zero-coefficient selection and manual ECDSA arithmetic, then RSA local-log/prime-selection entry; 47,48,60 remain user-deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F16: the all-residue RSA arithmetic criterion is checked; the remaining arithmetic domain and whole-search claims require separate evidence. Challenges 47, 48 and 60 remain deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2: user deferred challenge 60 after eight additional passing mathematical source checks. Move to F16/challenge 61; no final 60 acceptance claim.",
+  "planRevision": "R10.4e.2: F16 remains active. The checked RSA arithmetic now includes necessity, canonical inverse uniqueness and the repeated-prime counterexample.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -95445,51 +95445,49 @@
   },
   "currentUnacceptedTwist60Checkpoint": "outputs/research/mathematics/twist-client60-wip.json",
   "currentKeySelection61LastSourceCheck": {
-    "module": "AuditKeySelection61",
+    "module": "AuditTwoPrimePowerRoundtrip",
     "exitCode": 0,
-    "compilerSeconds": 7.084,
+    "compilerSeconds": 15.71,
     "memoryCapMiB": 2048,
-    "sourceSha256": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
+    "sourceSha256": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b",
     "sourceStableDuringCompilation": true,
     "projectDependencySha256": {
-      "lean/AuditKeySelection61.lean": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
-      "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
-      "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+      "lean/AuditTwoPrimePowerRoundtrip.lean": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b",
+      "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+      "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
     },
     "importGraph": {
-      "AuditKeySelection61": [
-        "KeySelectionChoice61"
+      "AuditTwoPrimePowerRoundtrip": [
+        "TwoPrimePowerRoundtrip"
       ],
-      "KeySelectionChoice61": [
-        "KeySelectionGeometry61",
-        "Mathlib.Algebra.Field.ZMod",
-        "Mathlib.Data.Finset.Card",
-        "Mathlib.Tactic.Linarith"
+      "TwoPrimePowerRoundtrip": [
+        "ModularArithmetic",
+        "Mathlib.FieldTheory.Finite.Basic",
+        "Mathlib.Data.Nat.ModEq"
       ],
-      "KeySelectionGeometry61": [
-        "Mathlib.Algebra.Module.Basic",
-        "Mathlib.Tactic.FieldSimp",
-        "Mathlib.Tactic.LinearCombination"
+      "ModularArithmetic": [
+        "Std"
       ]
     },
     "importedArtifactSha256": {
-      "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionGeometry61.olean": "1ab55b6975111333e629de7c4c39cbfda16dadef758e8fb3f64a14e3f36b0c56",
-      "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionChoice61.olean": "a4cabe3c21ef9e15a5bcb86f2d832fb04499631b357667cd6172505b5c216461"
+      "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+      "outputs/research/mathematics/key-selection61-source/artifacts/TwoPrimePowerRoundtrip.olean": "4b1b297e2a687ed452416e2d3d6e437c42502262db1df7803034ecdc984099bb"
     },
-    "setupSha256": "b0b86f77f8e60a73643945f07e19b6df3e0c14878ffda01f002fa856848cc048",
-    "diagnosticLines": 14,
+    "setupSha256": "56dc856b906d7f93d032a318abd0bc0dbda25df94aa0d651c8e68e154244b128",
+    "diagnosticLines": 9,
     "command": [
       "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
       "-M",
       "2048",
       "-D",
       "exponentiation.threshold=2048",
-      "D:\\Source\\Repos\\cryptopals\\lean\\AuditKeySelection61.lean",
+      "D:\\Source\\Repos\\cryptopals\\lean\\AuditTwoPrimePowerRoundtrip.lean",
       "--setup",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\AuditKeySelection61.setup.json",
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\AuditTwoPrimePowerRoundtrip.setup.json",
       "-o",
-      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\AuditKeySelection61.olean"
+      "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\AuditTwoPrimePowerRoundtrip.olean"
     ]
   },
-  "currentKeySelection61Checkpoint": "docs/benchmarks/key-selection61-geometry-checkpoint.json"
+  "currentKeySelection61Checkpoint": "docs/benchmarks/key-selection61-geometry-checkpoint.json",
+  "currentKeySelection61RsaArithmeticReceipt": "docs/benchmarks/key-selection61-rsa-roundtrip.json"
 }

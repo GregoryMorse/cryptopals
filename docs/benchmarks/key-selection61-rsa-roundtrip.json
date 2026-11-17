@@ -1,0 +1,138 @@
+{
+  "recordedAtUtc": "2026-11-17T19:00:08.800339+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.TwoPrimePowerRoundtrip.exponent_positive",
+    "Cryptopals.TwoPrimePowerRoundtrip.congruence_of_prime_divisor",
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_prime_of_congruence",
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_iff",
+    "Cryptopals.TwoPrimePowerRoundtrip.roundtrip_iff",
+    "Cryptopals.TwoPrimePowerRoundtrip.canonical_inverse_iff",
+    "Cryptopals.TwoPrimePowerRoundtrip.repeated_prime_fails"
+  ],
+  "checkedExactNames": 7,
+  "sourceSha256": {
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/AuditTwoPrimePowerRoundtrip.lean": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b"
+  },
+  "sourceChecks": {
+    "TwoPrimePowerRoundtrip": {
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "sourceSha256": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+      "projectDependencySha256": {
+        "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+      },
+      "diagnosticLines": 0,
+      "compilerSeconds": 38.613,
+      "memoryCapMiB": 2048
+    },
+    "AuditTwoPrimePowerRoundtrip": {
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "sourceSha256": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b",
+      "projectDependencySha256": {
+        "lean/AuditTwoPrimePowerRoundtrip.lean": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b",
+        "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4"
+      },
+      "diagnosticLines": 9,
+      "compilerSeconds": 15.71,
+      "memoryCapMiB": 2048
+    }
+  },
+  "windowsMemoryChecks": {
+    "TwoPrimePowerRoundtrip": {
+      "module": "TwoPrimePowerRoundtrip",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 3113.355,
+      "peakProcessMemoryMiB": 3053.984
+    },
+    "AuditTwoPrimePowerRoundtrip": {
+      "module": "AuditTwoPrimePowerRoundtrip",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 3096.965,
+      "peakProcessMemoryMiB": 3037.977
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/key-selection61-source/AuditTwoPrimePowerRoundtrip-windows-memory-6144.json": "5dbb911831fa3b0fd5db75b2d5049aeb9c93c1e8d210a8cc9c8997d6e275d54e",
+    "outputs/research/mathematics/key-selection61-source/AuditTwoPrimePowerRoundtrip.json": "54398c808ed2beaf899e8b5205da8fc7d28bac7570b45c7d51928b951a12bfd7",
+    "outputs/research/mathematics/key-selection61-source/AuditTwoPrimePowerRoundtrip.lean.txt": "a924ec03b959fcb761ad25d0b3250ce4198aa0f5d61a258267a722a59fdc5f5b",
+    "outputs/research/mathematics/key-selection61-source/AuditTwoPrimePowerRoundtrip.log": "7744536258c22c5804a90e41fab612105946353d2ff58d06a98d27d27350ddc1",
+    "outputs/research/mathematics/key-selection61-source/TwoPrimePowerRoundtrip-windows-memory-6144.json": "e2abb57f10aab1bbea01f38cd8e740f3060938886861c31fa9755795044e455b",
+    "outputs/research/mathematics/key-selection61-source/TwoPrimePowerRoundtrip.json": "0a946622fcce0149e9374713c4a1c766e84085deea184683efae05aa3c4df1a3",
+    "outputs/research/mathematics/key-selection61-source/TwoPrimePowerRoundtrip.lean.txt": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "outputs/research/mathematics/key-selection61-source/TwoPrimePowerRoundtrip.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-16p79.json": "8501ed1c5138119d4f00f2118a4bca1148b6cb53029bb7276275e0aec5c88827",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-16p79.lean.txt": "e4fe00cbde440b58b9327160a104f38e979ced3d4dbe97f8baa308b1743df74c",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-16p79.log": "e2ee97e1486990c230773b239aef434dd599717d66fdd92194c2ca11f8b78f1d",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-215p42.json": "56262af6f5f9fe3365cf345d51398a045334c6765bd0a75c1a7b5c8fb98b986e",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-215p42.lean.txt": "e4fe00cbde440b58b9327160a104f38e979ced3d4dbe97f8baa308b1743df74c",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-215p42.log": "376d00692aeb937b4cb3f5853016b48a3f734e7309f82bac6e0214f8a861cadc",
+    "outputs/research/mathematics/key-selection61-development/TwoPrimePowerRoundtrip-e4fe00cbde44-849bb6b3c27c-internal-2048-windows-memory-3072.json": "bd6b544144be5299808007123e320fb78602f213a49d3d0f2ac101d1e3d08b47"
+  },
+  "retainedEvidenceSha256": {},
+  "reusedExactSourceReceiptSha256": {},
+  "axiomDependencies": {
+    "Cryptopals.TwoPrimePowerRoundtrip.exponent_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.congruence_of_prime_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_prime_of_congruence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.roundtrip_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.canonical_inverse_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.repeated_prime_fails": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "allResidueRoundtripIff": true,
+  "canonicalInverseExistenceAndUniqueness": true,
+  "repeatedPrimeCounterexample": true,
+  "completeF16MathematicalDispositions": false,
+  "acceptsChallenge61": false,
+  "generatedParametersProvedComplete": false,
+  "wholeChallengeFailureBoundProved": false,
+  "completeGoal": false
+}

@@ -744,7 +744,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact mathematical/release exit:** Audit both ECDSA and RSA key-selection variants, changed generator/public-key equations, local logs, exact periods, generalized CRT and primality certificates. Separate literal successful certificates from a general bounded search/recovery theorem and its total failure allocation. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
 
-**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/KEY_SELECTION61_MATH_WORK.md`.
+**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/KEY_SELECTION61_MATH_WORK.md`, `docs/benchmarks/key-selection61-geometry-checkpoint.json`, `docs/benchmarks/key-selection61-rsa-roundtrip.json`.
 
 **Numbered checkpoints:**
 

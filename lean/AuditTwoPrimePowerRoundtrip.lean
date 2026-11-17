@@ -1,0 +1,11 @@
+import TwoPrimePowerRoundtrip
+
+set_option Elab.async false
+
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.exponent_positive
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.congruence_of_prime_divisor
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.fixes_prime_of_congruence
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.fixes_iff
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.roundtrip_iff
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.canonical_inverse_iff
+#print axioms Cryptopals.TwoPrimePowerRoundtrip.repeated_prime_fails

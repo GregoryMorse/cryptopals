@@ -48,7 +48,30 @@ the actual four-entry first-match selector's completion theorem; the generic
 field model still needs its manual modular-arithmetic refinement in step 3.
 Neither source check accepts the full ECDSA or RSA variant.
 
-The prime-order
-field condition is `q > 4`. The zero-coefficient branch is deliberately not
-covered by the nonzero-coefficient theorem; step 3 must join its separate,
-proved algebraic behavior rather than hide it in a negligible-event claim.
+The prime-order field condition is `q > 4`. Step 3 has a separate obligation
+for the zero message coefficient. Its behavior is algebraic and applies
+regardless of the parameter sampling law.
+
+## RSA arithmetic criterion
+
+For distinct primes `p` and `q` and positive exponents `e` and `d`, the
+roundtrip of manual modular exponentiation fixes every residue below `p*q`
+exactly when `e*d ≡ 1 mod lcm(p−1, q−1)`. The converse reduces to the two
+prime fields and checks every unit through its canonical representative.
+Sufficiency handles zero separately in each field and therefore covers
+zero divisors of the product. The general power-map theorem accounts
+for exponent zero as well. When the factors coincide, the residue `p` is
+a counterexample to every power exponent greater than one modulo `p²`.
+
+The common period also gives an exact existence criterion. A public
+exponent coprime to that period has one private exponent in the least-residue
+range that works for every residue. A public exponent that fails this
+coprimality test has no such private exponent.
+
+The arithmetic theorem is independent of parameter discovery and signature
+inputs. Challenge 61's generated-parameter completion and failure bound
+remain open.
+
+The statements and proofs are in `lean/TwoPrimePowerRoundtrip.lean`.
+The seven endpoint names, the Lean version and the measured memory are recorded
+in [the arithmetic receipt](benchmarks/key-selection61-rsa-roundtrip.json).

@@ -626,7 +626,7 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-17T17:03:48.482432+00:00",
+  "recordedAtUtc": "2026-11-17T19:01:20.306158+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
@@ -753,8 +753,8 @@
     "executionContractsSha256": "206e99dbc37899ae8d4777d8f61a723ebfbbb0acb9f7857d002735daaf43b9f0",
     "currentMathematicalSubstep": "R10.4e.2/D1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4e.2/D1/F16: compose signed zero-coefficient selection and manual ECDSA arithmetic, then RSA local-log/prime-selection entry; 47,48,60 remain user-deferred.",
-    "planRevision": "R10.4e.2: user deferred challenge 60 after eight additional passing mathematical source checks. Move to F16/challenge 61; no final 60 acceptance claim.",
+    "nextConcreteAction": "R10.4e.2/D1/F16: the all-residue RSA arithmetic criterion is checked; the remaining arithmetic domain and whole-search claims require separate evidence. Challenges 47, 48 and 60 remain deferred.",
+    "planRevision": "R10.4e.2: F16 remains active. The checked RSA arithmetic now includes necessity, canonical inverse uniqueness and the repeated-prime counterexample.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4e.2/D1",
     "nextInternalTask": "R10.4e.2/D1"
@@ -765,8 +765,8 @@
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
     "docs/PURE_MATH_EXECUTION.md": "3e70a78dbdb85e790380d29d2867e81571604c083ba62ee7596bebcb5a589f36",
     "scripts/render_pure_math_execution_plan.py": "d3a7ab4d089183dcfc92bf4929618a08feb4cb9e063f05556619fe9c1806ba81",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "7734067de46b1242e58c947039c422cba2a71371a5d2ffe12f296bfdd92b272e",
-    "docs/benchmarks/mathematics-finish-rounds.json": "222d3ef3cca3fee65024a5aedc4fa5403c1a495e81497fce5c1e172037d06148",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "e8e20ef50a35ea7d1bab7ce2f72898d92fdab9799cc67b3041ddc80e575ab5f5",
+    "docs/benchmarks/mathematics-finish-rounds.json": "1b2c14fb1cb93c23afa15b07149dc60ffb8f9e3f433748aa89c950654a292cd5",
     "scripts/render_mathematics_finish_rounds.py": "7492cdf2145e0df6042ce3a794c6501dfd06dcd5d3536d43203fd2c390bcce47",
     "scripts/check_mathematics_finish_rounds.py": "d223a14b08a97113ffba93a0025c54f07a192b22e1ee7f62c26d3b9cf51f8ad5",
     "scripts/check_pinned_math_evidence.py": "56882f9d66f6b51d50010a9f9d4209716fb77eff8cfb26333a226b177cef67d4",
@@ -798,7 +798,7 @@
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
     "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "12b2c1eb2b2ac3fb1225bfbadf87d0685683fe06",
+  "sourceCheckpointCommit": "a69c1c9871fc1cb5b6f478892f0c7dfd758da862",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,

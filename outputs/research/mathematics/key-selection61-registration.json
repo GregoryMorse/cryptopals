@@ -3,6 +3,8 @@
     "KeySelectionGeometry61",
     "KeySelectionChoice61",
     "KeySelectionManual61",
-    "AuditKeySelection61"
+    "AuditKeySelection61",
+    "TwoPrimePowerRoundtrip",
+    "AuditTwoPrimePowerRoundtrip"
   ]
 }
