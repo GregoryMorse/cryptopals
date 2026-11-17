@@ -1,6 +1,10 @@
 > **Current mathematics checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
 
-## Active mathematical work: F16 / challenge 61 - 2026-11-17
+## Active mathematical work for challenge 62
+
+Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
+
+## Historical challenge 61 checkpoint
 
 The user has explicitly deferred challenges 47, 48 and 60, without accepting them. The accepted ledger still has 57 rows; the active next challenge is 61. Challenge 60's eight later passing source checks are saved in `outputs/research/mathematics/twist-client60-wip.json`; its final audit/publication was deferred. Challenge 61 now has checked generator-selection geometry and a deterministic four-candidate selection theorem for the nonzero message coefficient, with 12 literal standard-axiom endpoints. The signed zero-coefficient/manual-arithmetic join and RSA search/composition remain pending. See [the current work order](KEY_SELECTION61_MATH_WORK.md). Earlier notices below are historical.
 

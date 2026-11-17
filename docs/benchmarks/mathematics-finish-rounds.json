@@ -6,7 +6,7 @@
   "doesNotAcceptPendingProofs": true,
   "completeMathematics": false,
   "scope": "This is the full remaining mathematics lane, including end-to-end manual mathematical algorithms, paper subsets, whole failure probabilities, finite work and final publication. Native protocol implementation/execution, physical service/population interpretation and the six protected delegated files stay outside this lane. A missing required mathematical theorem cannot be moved into that handoff.",
-  "countingRule": "57 mathematical rows are accepted; nine remain. Challenges 47, 48 and 60 are user-deferred and unaccepted. Next active round is F16/challenge 61. Fifteen finish rounds and 46 theorem/release obligations remain; deferral does not count as completion.",
+  "countingRule": "57 mathematical rows are accepted and nine remain. Challenges 47, 48, 60 and 61 are deferred. Challenge 62 is active in F17. Fifteen finish rounds and 46 theorem or release obligations remain.",
   "currentEvidence": "Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/query checks. The accepted challenge-entry union has 1859 distinct names and 279 sources: 43 empty whole events, one finite-uniform token allocation and two conditional measure allocations. Seventeen additional checked padding dependencies (nine domain and eight band-progress theorems) do not accept 47 or 48. Published combined baseline stays 8691 until F26. The scan/empty-window dependency checkpoint adds 17 checked declarations in three source/query checks, below 900 MiB peak; The complete R47-C1 checkpoint is now checked: 40 additional declarations in a 57-name audit; R47-C2/C3, 47-48 and F07 remain open. C2 has 55 further checked mathematical declarations: finite next-search completion, wide-domain identifiability, exact uniform separation and all-rival/sampler count allocations. Its source/work and sampler-law joins remain open; no new challenge row or whole C2 obligation is accepted. A separate 23-name sampler checkpoint now proves the manual source, exact consumed-word cap, equal single-request accepted fibers and exact exhaustion/partition counts. Multi-request/stopped-source composition and the whole sampler allocation remain pending; no additional challenge row is accepted. The subsequent 41-name joint-sampler checkpoint closes C2-SAMPLER for an explicit fixed-block manual policy: accepted tuples are IID conditionally by exact fiber counts, the flat source layout is proved, all request exhaustion is charged and the complete sampler/separation source event has an exact <=2^-128 rational bound. Efficient controller readout/event containment and C3 remain open; 46 accepted rows and 67 pending parent obligations are unchanged. F08 is now accepted: 36 exact-name/standard-axiom results, 24 new proof declarations, 145 source files, complete byte/padding MAC equations and finite compression readout/work on the displayed signal domain. No native source was read or executed. F09 is checked: 125 exact-name/standard-axiom results, 11 new declarations, a complete arbitrary supplied-target route for 53 and conservative whole-run compression work charging both target passes. Both 52 scorers and pairwise/dynamic 54 routes retain their distinct result and failure/work contracts. F10 is accepted by docs/benchmarks/challenge-finish-f10.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p19-p20.json. F11 is accepted by docs/benchmarks/challenge-finish-f11.json, using the exact source/name evidence in docs/benchmarks/paper-scope-p21-p24.json. F12 is accepted by docs/benchmarks/challenge-finish-f12.json, using the exact source/name evidence in docs/benchmarks/challenge57-readout-math-proofs.json. F13 is accepted by docs/benchmarks/challenge-finish-f13.json, using the exact source/name evidence in docs/benchmarks/challenge58-readout-math-proofs.json. F14 has a checked original-counter completion component: 14 new exact names in three fresh source/query checks on 1977 pinned mathematical sources. Both completed original counters return the actual cardinality for every finite sampler transcript on the certified prime/nonsingular domain, and all first/fallback work is charged. F14 and row 59 remain pending for the explicit point/order/observation-to-readout review; no later row is accepted. F14 is accepted by docs/benchmarks/challenge-finish-f14.json, using the exact source/name evidence in docs/benchmarks/curve-family59-math-proofs.json.",
   "rules": [
     "Execute active rounds in order; user-deferred F07 (47-48) remains pending while work resumes at F15. Each round requires its complete checked receipt and commit. A deferred round is never accepted by skipping it.",
@@ -19,7 +19,7 @@
     "Inspect each challenge in order within the active round. The only authorized ordering exception is deferring 47-48; later checked rows do not extend the contiguous accepted prefix past 46."
   ],
   "estimate": "The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.",
-  "criticalPath": "Respect explicit deferrals F07 (47-48) and F15 (60). Continue F16/challenge 61, then 62-66 and the remaining research/complexity/release gates. Return to all deferred rows before claiming all 66 results.",
+  "criticalPath": "Resume F17 for challenge 62. F07 for challenges 47 and 48, F15 for 60 and F16 for 61 are deferred. The all-66 release requires a disposition for every row.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -2624,9 +2624,9 @@
         }
       ],
       "resultScope": "F15-R1/R2 foundations checked; observed scans, public completion and parity/union components checked. Dynamic computed-count entry, actual combined-filter service, composed client, complete bad event and all-branch work remain open. No challenge-60 acceptance.",
+      "unacceptedSourceCheckpoint": "outputs/research/mathematics/twist-client60-wip.json",
       "userDeferred": true,
-      "userDeferralReason": "User explicitly requested skipping 60 and moving on. Eight additional mathematical source checks pass, including the complete conditional failure and all-branch work sources, but the final axiom/name audit and acceptance publication remain deferred.",
-      "unacceptedSourceCheckpoint": "outputs/research/mathematics/twist-client60-wip.json"
+      "userDeferralReason": "The user explicitly deferred 60 and 61. The checked source evidence for 60 is retained."
     },
     {
       "id": "F16",
@@ -2724,7 +2724,9 @@
       "executionOrdinal": 3,
       "executionSummary": "61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.",
       "estimateClass": "composition + generation audit",
-      "resultScope": "Checked the standalone two-prime RSA arithmetic in both directions, with canonical inverse existence and uniqueness. The full F16 selection and failure obligations remain open."
+      "resultScope": "Checked the standalone two-prime RSA arithmetic in both directions, with canonical inverse existence and uniqueness. The full F16 selection and failure obligations remain open.",
+      "userDeferred": true,
+      "userDeferralReason": "The user explicitly deferred 60 and 61. The checked geometry and RSA arithmetic receipts for 61 are retained."
     },
     {
       "id": "F17",
@@ -3971,7 +3973,7 @@
   ],
   "progressReportContract": "After each complete round report: round and accepted rows; exact receipt/commit; deterministic or conditional whole-failure result and finite work; measured build time/peak; next full round; changed estimate and any precise new mathematical obligation. Partial saves retain the parent as pending.",
   "executionPolicy": {
-    "roundMeaning": "There are 15 remaining full-result rounds covering 9 open challenge rows and the final research/complexity/release gates. Their 46 pending obligations are checkpoints, not a count of chat turns. A compiler wait, helper lemma or elapsed context does not finish a round. Only F07 is deferred by explicit user instruction; no missing theorem is accepted by deferral.",
+    "roundMeaning": "There are 15 remaining full-result rounds covering 9 open challenge rows and the final research/complexity/release gates. Their 46 pending obligations are checkpoints, not a count of chat turns. A compiler wait, helper lemma or elapsed context does not finish a round. The user deferred F07, F15 and F16; no missing theorem is accepted by deferral.",
     "economy": "Read the current round card and exact-hash accepted input endpoints first. Reuse proved theory and cached arithmetic evidence; compile only changed affected closures until the one final frozen full build. Use routine proof effort for mechanical composition and reserve sustained investigation for the registered route risks. Do not rescan thousands of unchanged declarations, repeat exhaustive experiments or re-prove libraries. Preserve accepted proof checkpoints and continue into the next work package without a routine approval pause.",
     "resumeContract": "Each partial save records the current round/work-package ID, proved and still-missing quantified statements, exact source/receipt hashes, last terminal compiler status, next concrete action and estimate changes. Commit coherent checked work immediately. Resume that frontier without replaying completed theory; retain the whole parent as pending until its complete receipt passes."
   },
@@ -4080,7 +4082,8 @@
   "deferredChallengeIds": [
     47,
     48,
-    60
+    60,
+    61
   ],
-  "activeNextRound": "F16"
+  "activeNextRound": "F17"
 }

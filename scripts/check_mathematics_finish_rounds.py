@@ -22,7 +22,7 @@ def check():
         assert data['acceptedChallengeIds'] == accepted['acceptedChallengeIds']
         deferred = data['deferredChallengeIds']
         assert deferred == accepted['deferredChallengeIds']
-        assert deferred in [[47,48], [47,48,60]]
+        assert deferred in [[47,48], [47,48,60,61]]
         def is_deferred(row):
             remaining = set(row['challenges']) - set(accepted['acceptedChallengeIds'])
             return bool(remaining) and remaining <= set(deferred)

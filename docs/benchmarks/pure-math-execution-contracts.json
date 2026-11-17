@@ -4217,11 +4217,12 @@
     "deferredChallengeIds": [
       47,
       48,
-      60
+      60,
+      61
     ],
-    "activeNextFinishRound": "F16",
-    "nextChallenge": 61,
+    "activeNextFinishRound": "F17",
+    "nextChallenge": 62,
     "doesNotAcceptDeferredRows": true,
-    "challenge60Reason": "Explicit user request on 2026-11-17: Skip 60 and move on in that case."
+    "challenge60And61Reason": "The user explicitly deferred both challenges 60 and 61."
   }
 }

@@ -1,10 +1,8 @@
 # Challenge 61: ordered mathematical work
 
-The user explicitly deferred challenge 60 on 2026-11-17. Its eight additional
-passing source checks are retained in
-`outputs/research/mathematics/twist-client60-wip.json`; no challenge-60 final
-name/axiom audit or acceptance receipt was produced. The active round is F16,
-challenge 61. Challenges 47, 48 and 60 remain unaccepted deferrals.
+Challenge 61 is deferred at the user?s request. The active round is F17,
+challenge 62. The proofs and evidence below record the completed mathematical
+work on 61 for a later pass.
 
 This work inspects mathematical sources only. Existing P32 verification
 identities, exact-order certificates, RSA prime/local-log certificates and

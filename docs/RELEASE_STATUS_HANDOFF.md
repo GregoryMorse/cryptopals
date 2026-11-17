@@ -1,6 +1,10 @@
 # Cryptopals 1–66: release status and handoff
 
-## Active checkpoint: challenge 61, with 60 user-deferred, 2026-11-17
+## Active mathematical work for challenge 62
+
+Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
+
+## Historical checkpoint before the deferral correction
 
 The user explicitly requested skipping 60 and moving on. Challenges 47, 48
 and 60 are now deferred and unaccepted; the active next round is F16 / 61.

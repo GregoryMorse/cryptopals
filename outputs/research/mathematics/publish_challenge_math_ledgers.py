@@ -22,7 +22,7 @@ assert state['liveOwnedProcess'] is None
 for path,expected in state['protectedSourceSha256'].items(): assert digest(path)==expected
 exception=read('docs/benchmarks/pure-math-execution-contracts.json')['executionException']
 authorized_deferred=exception['deferredChallengeIds']
-assert authorized_deferred in [[47,48], [47,48,60]]
+assert authorized_deferred in [[47,48], [47,48,60,61]]
 files=[p for p in BENCH.iterdir() if re.fullmatch(r'challenge-(?:prefix-\d\d-\d\d|finish-f\d\d)\.json',p.name)]
 files.sort(key=lambda p:(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds'][0],
     -len(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds']),p.name))
