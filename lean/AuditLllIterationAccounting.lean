@@ -1,0 +1,6 @@
+import LllIterationAccounting62
+
+#print axioms Cryptopals.LllIterationAccounting62.round_swap_rows
+#print axioms Cryptopals.LllIterationAccounting62.checked_round_next_index
+#print axioms Cryptopals.LllIterationAccounting62.accepted_iteration_count
+#print axioms Cryptopals.LllIterationAccounting62.source_iteration_count

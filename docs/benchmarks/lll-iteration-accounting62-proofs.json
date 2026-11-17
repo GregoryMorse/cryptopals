@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "target": "AuditLllIterationAccounting",
+  "moduleCount": 32,
+  "checkedExactNames": 4,
+  "axiomDependencies": {
+    "Cryptopals.LllIterationAccounting62.round_swap_rows": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIterationAccounting62.checked_round_next_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIterationAccounting62.accepted_iteration_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIterationAccounting62.source_iteration_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "focusedConfigurationSha256": "ce7cf2ac325bda0cf0f7502998e85cc7cbf74cd9bc15a0f30f40fc8d8dc9826f",
+  "sourceSha256": {
+    "lean/LllGramSchmidtUpdates62.lean": "904d6b710d04dee0471f58ef1e59c3985d4195a900f9a2e0e136e4489db84cd7",
+    "lean/LllProjectionLoop62.lean": "90cc7bf11cdf6ace71b9b831877801f6becd18878dae2d84553b039f0abd3408",
+    "lean/LllOrthogonalProjection62.lean": "572f9d8710c7e07d22b20d9cf665abd87084995bdf7ca246b284b128242f7a9a",
+    "lean/LllGramSchmidtConstruction62.lean": "69cd7cdc6c7143e265dcb19df2a16bb4ad0c805efd345046541ad74f9ed461e8",
+    "lean/LllGramSchmidtState62.lean": "cfd18925956ee5b328f6b4d22e03015e50ed8be2674a4d705f02a8893fe792b2",
+    "lean/LllGramSchmidtGuard62.lean": "f46e25d0087e7d10ac5554ac193d9239a56ede60f0e495555e19bb37d3ce56dc",
+    "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25",
+    "lean/LllReductionState62.lean": "64509d2a3982887b2bb9600581a916c175407c8d4f40fc7f3947ebd2953686b1",
+    "lean/LllRationalPair62.lean": "11aedeb0cec8c4105e309863b51da5e5725797df03e210b2578068dd24fc9ffe",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/LllRationalNormalization62.lean": "b658e291a7d54135c922f7d206c630e1291b87ce2bb58ecc3fea8e5441f9afd7",
+    "lean/LllNearestInteger62.lean": "363adc9fb7677e04d85cbee306ffceeda41872301fb5b82fd77a1e130e00c229",
+    "lean/LllSizeReduction62.lean": "f34c361d975a3272b267d615a58c4534d90f37ba00044bb4c7470b55bd483d4a",
+    "lean/LllDescendingReduction62.lean": "c2be5d52cbb6b6ab9abb332b1b78674861420d9d08f7cb4ae0b3254068fa0a58",
+    "lean/LllSwapReconstruction62.lean": "0eee5f39f1a0905057a9bf3475a815d0db5dd3be3bfc6bc464085593f7eca31d",
+    "lean/LllAdjacentSwap62.lean": "6f658ebb45b2fa97177ed5eef057b701a4ea2c4170be3878fa84a8512b7abaff",
+    "lean/LllStateReplay62.lean": "5e27bee2bf8f4208b694661c141b2d5f3a12d34a1216f51d475294c3972b5f0f",
+    "lean/LllDescendingTrace62.lean": "70a6f088ba7710f5fe75dcc003c112bf89862fe3c6f44c047311052177fbc020",
+    "lean/LllIteration62.lean": "020e105c7d82a4f3b0bf3ee6eaf54cd0b8068c9654a5ecc7680f05491430a37f",
+    "lean/LllIterationTrace62.lean": "fc655a3418cc54f60b48fe7da3d92df896d7b50188baa6a0fe163271a81b581c",
+    "lean/LllGramDeterminant62.lean": "6aea2ba2f4c32ad3d095c86f401528897bfd318cf946cda057c39987ae06f8cf",
+    "lean/LllIntegerPotential62.lean": "3f5808ee7b724db74e104fd021fd5be7dbadc5918aac409c8f849bcffd619a94",
+    "lean/LllReducedPrefix62.lean": "3ff2d65790b8bf5fc83b54610c73742e0ddd704c9ac378ffd40259401be4e94e",
+    "lean/LllTermination62.lean": "ab727ba161102dc70c9baf4850b65627c7ddc185c1ded8f7fde745ab997d9208",
+    "lean/LllFinitePrefixSums62.lean": "af154022b324afbef349a69202783f847ba7b63e31498b75bb6f9e3479754939",
+    "lean/LllStateInitialization62.lean": "636a8a7f8c7ff921e52408295d229bc5ce723ee12975642b9e810af42449005d",
+    "lean/LllCompleteReduction62.lean": "fea6cf4ae5a7a660c76f846574d8deb70d6d31f72058da5c4b020bb43e82df03",
+    "lean/LllTraceVerification62.lean": "c04cbe1ff31498e377dd797d399f7e1969c335191fccb36eefc7629bf197cee3",
+    "lean/LllWorkBound62.lean": "50981e78cc1fd624fab344a2f524f8f791822996f5bb72f44545305c392e194a",
+    "lean/LllComputedTrace62.lean": "16db393c5c9a4f35d9ac196ed6b9b4b2b956cd48842c5412a01498f994011166",
+    "lean/LllIterationAccounting62.lean": "94544c100075b4d19e7d3be58b174ea63993fdc41622527bdf320fb70e4c3de8",
+    "lean/AuditLllIterationAccounting.lean": "71b821a3bee4dc2ded4085cc09c8949f1883b2455c772327b0ec82496dc9c685"
+  },
+  "theoremNames": [
+    "Cryptopals.LllIterationAccounting62.round_swap_rows",
+    "Cryptopals.LllIterationAccounting62.checked_round_next_index",
+    "Cryptopals.LllIterationAccounting62.accepted_iteration_count",
+    "Cryptopals.LllIterationAccounting62.source_iteration_count"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Exact iteration accounting for the accepted full LLL trace and for traces computed by the default source reducer.",
+  "countingIdentity": "From starting index i, iterations = rank - i + swap count + count of swaps above row one. For the initialized reducer use rank - 1 with natural subtraction.",
+  "pureMathematicsOnly": true,
+  "acceptsChallenge62": false,
+  "completeF17": false,
+  "firstRunRefreshedLocalLibraries": 2,
+  "aggregateLakeFreshnessVerified": true,
+  "command": "python -X utf8 scripts/check_lll_iteration_accounting.py",
+  "checkerSha256": "95776a35b407caf5c6cf15333fe8482c8f0e86c79a59f418889d35f71fabec65",
+  "relatedHostVerificationSha256": {
+    "docs/benchmarks/lll-host-quality.json": "708c48f498aaa6a010b92e9ade6647d676c0a6dcc08998251972ec01022fe2e3"
+  },
+  "repeatRunRefreshedLocalLibraries": 0,
+  "sourceAndAuditDiagnostics": 0
+}
