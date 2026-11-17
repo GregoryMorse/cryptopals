@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: Lean verifies the default reducer iteration count from its actual swap trace. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: the compact default LLL host trace has verified acceptance, replay, and iteration-count semantics. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -95525,6 +95525,12 @@
     "path": "docs/benchmarks/lll-iteration-accounting62-proofs.json",
     "sha256": "aff714591bd35bf216fd6a3c78846c672785f57f4e639d9a905e538b0c678f43",
     "exactNames": 4,
+    "completeF17": false
+  },
+  "currentLllCompactTraceReceipt": {
+    "path": "docs/benchmarks/lll-compact-trace62-proofs.json",
+    "sha256": "ae58603f944d32c5078f7b5dbd9ff536588bfcc4597cb30cfb2fc3183bfdd2fa",
+    "exactNames": 9,
     "completeF17": false
   }
 }

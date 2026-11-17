@@ -32,6 +32,14 @@ Run the iteration-count proof check with the pinned Lean toolchain and installed
 python -X utf8 scripts/check_lll_iteration_accounting.py
 ```
 
+The compact LLL checker compares the supplied integer operations with the default reducer?s source-derived trace. Lean proves that acceptance supplies the exact reduced basis and visit count, with lattice preservation and fresh reducedness. A half-tie trace matched all four host routes and returned two visits in Lean. The kernel rejected a missing swap and an extra pair of inverse operations. [Compact trace proof receipt](benchmarks/lll-compact-trace62-proofs.json)
+
+Run the compact trace proof checks with the pinned Lean toolchain and installed dependencies.
+
+```text
+python -X utf8 scripts/check_lll_compact_trace.py
+```
+
 ## Historical challenge 61 checkpoint
 
 The user has explicitly deferred challenges 47, 48 and 60, without accepting them. The accepted ledger still has 57 rows; the active next challenge is 61. Challenge 60's eight later passing source checks are saved in `outputs/research/mathematics/twist-client60-wip.json`; its final audit/publication was deferred. Challenge 61 now has checked generator-selection geometry and a deterministic four-candidate selection theorem for the nonzero message coefficient, with 12 literal standard-axiom endpoints. The signed zero-coefficient/manual-arithmetic join and RSA search/composition remain pending. See [the current work order](KEY_SELECTION61_MATH_WORK.md). Earlier notices below are historical.

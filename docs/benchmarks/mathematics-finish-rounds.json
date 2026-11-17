@@ -149,7 +149,8 @@
     "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
     "docs/benchmarks/lll-quality-lake-build.json": "00e9b0f9c6dfcde319d425025f97006c986a73d13cfe7ea1d04da4becd0d13ff",
     "docs/benchmarks/lll-host-quality.json": "708c48f498aaa6a010b92e9ade6647d676c0a6dcc08998251972ec01022fe2e3",
-    "docs/benchmarks/lll-iteration-accounting62-proofs.json": "aff714591bd35bf216fd6a3c78846c672785f57f4e639d9a905e538b0c678f43"
+    "docs/benchmarks/lll-iteration-accounting62-proofs.json": "aff714591bd35bf216fd6a3c78846c672785f57f4e639d9a905e538b0c678f43",
+    "docs/benchmarks/lll-compact-trace62-proofs.json": "ae58603f944d32c5078f7b5dbd9ff536588bfcc4597cb30cfb2fc3183bfdd2fa"
   },
   "rounds": [
     {
@@ -2866,7 +2867,7 @@
           "completeParent": false
         }
       ],
-      "resultScope": "The initialized general and default LLL reduction now has checked row-specific successive-minimum bounds. It preserves strictly half-size, Lovasz-passing inputs and counts the forward visits exactly. The checked row-factor and prefix product bounds are sharp for reduced integer bases. The focused Lake build verifies 96 named theorems in four audits. The manual and reference Python and C# routes matched the independent exact oracle on 13,929 bounded matrices. Lean derives the exact outer-iteration count from the actual default reducer swap trace. Challenge-specific readout and the whole failure bound remain open."
+      "resultScope": "The initialized general and default LLL reduction now has checked row-specific successive-minimum bounds. It preserves strictly half-size, Lovasz-passing inputs and counts the forward visits exactly. The checked row-factor and prefix product bounds are sharp for reduced integer bases. The focused Lake build verifies 96 named theorems in four audits. The manual and reference Python and C# routes matched the independent exact oracle on 13,929 bounded matrices. Lean derives the exact outer-iteration count from the actual default reducer swap trace. Lean checks compact row-operation receipts against the default reducer and returns the exact basis and visit count. The half-tie receipt matched all four host routes and passed the kernel check. Challenge-specific readout and the whole failure bound remain open."
     },
     {
       "id": "F18",
