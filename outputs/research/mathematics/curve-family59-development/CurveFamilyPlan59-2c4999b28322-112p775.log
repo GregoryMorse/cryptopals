@@ -1,0 +1,40 @@
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:17:26: error(lean.unknownIdentifier): Unknown identifier `SubgroupCrt57.gcdLoop`
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:25:3: error: unexpected token 'prefix'; expected identifier
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:29:19: error: unexpected token 'prefix'; expected term
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:29:26: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:31:52: error: unexpected token 'prefix'; expected term
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:32:8: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:47:2: error: Tactic `decide` failed to reduce
+  @decide
+    (plan referenceCounts =
+      [(210, 3), (210, 11), (210, 23), (210, 31), (210, 89), (210, 4999), (210, 28411), (210, 45361), (504, 5),
+        (504, 7), (504, 61), (504, 12157), (504, 34693), (727, 37), (727, 67), (727, 607), (727, 1979)])
+    (instDecidableEqList (plan referenceCounts)
+      [(210, 3), (210, 11), (210, 23), (210, 31), (210, 89), (210, 4999), (210, 28411), (210, 45361), (504, 5),
+        (504, 7), (504, 61), (504, 12157), (504, 34693), (727, 37), (727, 67), (727, 607), (727, 1979)])
+to `true` or `false`.
+
+Reduction got stuck at
+  match plan referenceCounts with
+  | [] =>
+    match
+      [(210, 3), (210, 11), (210, 23), (210, 31), (210, 89), (210, 4999), (210, 28411), (210, 45361), (504, 5),
+        (504, 7), (504, 61), (504, 12157), (504, 34693), (727, 37), (727, 67), (727, 607), (727, 1979)] with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match
+      [(210, 3), (210, 11), (210, 23), (210, 31), (210, 89), (210, 4999), (210, 28411), (210, 45361), (504, 5),
+        (504, 7), (504, 61), (504, 12157), (504, 34693), (727, 37), (727, 67), (727, 607), (727, 1979)] with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | { decide := true, reflects_decide := hab } =>
+        match as.hasDecEq bs with
+        | { decide := true, reflects_decide := habs } => isTrue ⋯
+        | { decide := false, reflects_decide := nabs } => isFalse ⋯
+      | { decide := false, reflects_decide := nab } => isFalse ⋯
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:73:5: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:73:11: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:75:23: error: unexpected token ']'; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveFamilyPlan59.lean:77:23: error: unexpected token ']'; expected ':'

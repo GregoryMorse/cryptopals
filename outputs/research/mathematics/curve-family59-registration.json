@@ -1,0 +1,10 @@
+{
+  "allowedModules": [
+    "CurveObservation59",
+    "CurveFamilyReadout59",
+    "CurveFamilyProbability59",
+    "CurveFamilyPlan59",
+    "AuditCurveFamily59",
+    "CurvePointAdmission59"
+  ]
+}

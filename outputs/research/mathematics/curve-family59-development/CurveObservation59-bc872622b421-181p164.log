@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\CurveObservation59.lean:53:4: error: Type mismatch: After simplification, term
+  leftWithin
+ has type
+  left < order
+but is expected to have type
+  left ∈ Set.Iio order
+D:\Source\Repos\cryptopals\lean\CurveObservation59.lean:54:4: error: Type mismatch: After simplification, term
+  rightWithin
+ has type
+  right < order
+but is expected to have type
+  right ∈ Set.Iio order
