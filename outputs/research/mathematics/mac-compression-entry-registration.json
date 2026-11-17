@@ -1,0 +1,8 @@
+{
+  "allowedModules": [
+    "CBCMACMessageEntry",
+    "CompressionReadoutEntry",
+    "AuditMACCompressionEntry"
+  ],
+  "completeGoal": false
+}

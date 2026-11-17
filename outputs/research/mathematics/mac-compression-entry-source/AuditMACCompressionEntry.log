@@ -1,0 +1,46 @@
+'Cryptopals.CBCMACMessageEntry.bytes_append' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.bytes_cons' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.bytes_length' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.aligned_prefix_padding' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.block_prefix_padding' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.first_block_frame' depends on axioms: [propext]
+'Cryptopals.CBCMACMessageEntry.variable_iv_message' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.replacement_changes_message' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.fixed_iv_message' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.extension_changes_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.chosen_prefix_message' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.counted_mac_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.extension_verification_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.no_bad_variable_iv' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.no_bad_fixed_iv' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.no_bad_chosen_prefix' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACMessageEntry.no_bad_message49' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CBCMACJavaScript.original_source_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CBCMACJavaScript.visible_prefix_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CBCMACJavaScript.official_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CBCMACJavaScript.chosen_prefix_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CBCMACJavaScript.bridge_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CBCMACJavaScript.forged_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.counted_run_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.complete_manual_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.tie_rank_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.complete_tied_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.no_bad_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.length_channel_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionReadoutEntry.official_instance_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.all_suffixes_admitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionFinalRecovery.every_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionFinalRecovery.complete_certificate_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.both_length_channels_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.reference_scores_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

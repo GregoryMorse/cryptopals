@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:25:32: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:25:38: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:26:27: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:26:45: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:31:30: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:31:38: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:32:33: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:32:57: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:39:26: error(lean.unknownIdentifier): Unknown identifier `aligned_prefix_padding`
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:38:76: error: unsolved goals
+first : Block
+tail : List Byte
+tailBlocks : List Block
+framed : bytes tailBlocks = PKCS7.padded 16 tail
+⊢ Vector.toList first ++ PKCS7.padded 16 tail = PKCS7.padded 16 (Vector.toList first ++ tail)
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:70:27: error(lean.unknownIdentifier): Unknown identifier `block_prefix_padding`
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:80:45: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:80:53: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:83:52: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:84:24: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:85:48: error: unexpected token '++'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:91:70: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CBCMACMessageEntry.lean:91:87: error: unexpected identifier; expected ':'

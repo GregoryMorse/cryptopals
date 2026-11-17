@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    19.75,
-    55.5
+    18.75,
+    53.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        15.75,
-        44.5
+        14.75,
+        42.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -125,7 +125,8 @@
         "docs/benchmarks/padding-controller47-entry-math-proofs.json",
         "docs/PADDING47_SOURCE_CONTROLLER_WORK.md",
         "docs/benchmarks/padding-search-completion-math-proofs.json",
-        "docs/PADDING47_QUANTITATIVE_WORK.md"
+        "docs/PADDING47_QUANTITATIVE_WORK.md",
+        "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -158,8 +159,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        14.5,
-        41.5
+        13.5,
+        39.5
       ],
       "requiredMathematicalRepairs": [
         {
@@ -928,7 +929,15 @@
           ],
           "status": "pending",
           "acceptsByPlanning": false,
-          "requiredExit": "MAC/hash algebra, compression and collision compositions with every finite fallback. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "MAC/hash algebra, compression and collision compositions with every finite fallback. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "acceptedSubrangeIds": [
+            49,
+            50,
+            51
+          ],
+          "acceptedSubcomponentReceiptSha256": {
+            "docs/benchmarks/challenge-finish-f08.json": "912cf76fd0020193263a30848714162e8f393f0f0fae758b22b833dcaf9c795b"
+          }
         },
         {
           "id": "D1.8",
@@ -4154,5 +4163,14 @@
   },
   "currentP41Worksheet": "docs/P41_PAPER_SCOPE_WORK.md",
   "estimateBasis": "Working budget: 20.5-57.5 focused hours, summed from the 22 pending rounds, plus separately measured builds. F07 now carries a 3-8-hour source-controller/completion working reserve, replacing its 1-3-hour reuse allowance. The exact R47-C obligations are registered; the convergence analysis allowance is not a promise that unknown new mathematics fits. Any residual required theorem remains unestimated until its statement/route is established and must be reforecast before acceptance. No completion deadline or successful recovery is inferred from spending the reserve. R47-C1 is checked; its extra 0.75-2 focused-hour allowance is retired, leaving F07 2.25-6 and total 19.75-55.5 conditional hours plus builds. Residual C2 convergence mathematics remains unestimated until its route is established.",
-  "finishRoundSchedule": "docs/benchmarks/mathematics-finish-rounds.json"
+  "finishRoundSchedule": "docs/benchmarks/mathematics-finish-rounds.json",
+  "executionException": {
+    "deferredChallengeIds": [
+      47,
+      48
+    ],
+    "activeNextFinishRound": "F09",
+    "nextChallenge": 52,
+    "doesNotAcceptDeferredRows": true
+  }
 }

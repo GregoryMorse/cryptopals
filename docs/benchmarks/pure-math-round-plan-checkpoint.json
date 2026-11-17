@@ -9,8 +9,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    19.75,
-    55.5
+    18.75,
+    53.5
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 7,
@@ -626,11 +626,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-16T19:58:20.618925+00:00",
+  "recordedAtUtc": "2026-11-17T01:21:11.455108+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
-    "planSha256": "d4da54ef6e13b5c103db531cd578506d3fb29179efaccd7787e40e183613c439",
+    "planSha256": "d683e1292a94774768130020c6f9e9167bf1194bf15d5e5d9c0edd23b3707def",
     "nextExecutionRound": "R10.4e",
     "remainingExecutionRounds": 7,
     "executionRoundIds": [
@@ -643,8 +643,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      19.75,
-      55.5
+      18.75,
+      53.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -750,25 +750,25 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "345d0e0cd1509beb3bc95d2d31c0a17242a518c712a8cea29d4dd45501a222fe",
+    "executionContractsSha256": "61da44f2ce5a8b844f87943eef8c4a6ebc5a32a7c719edef82a0eb7cda4c9cf8",
     "currentMathematicalSubstep": "R10.4e.2/D1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4e.2/D1/F07/R47-C2-SOURCE: establish MR47 actual efficient controller/readout/convergence and full query/time/storage work. Reuse checked C1, 55-name quantitative, 23-name single-request and 41-name joint sampler/source-event proofs. C2-SAMPLER is checked for fixed reserved/discarded blocks only. C2-JOIN must bind that policy to actual controller events; source separation alone is not efficient readout. Then C3 original RSA/blinding/nonunits/bytes. Use fresh isolated archives, preserving accepted checkpoints.",
-    "planRevision": "R10.4e.2 remains the first open parent. The 41-name joint sampler/source-event checkpoint is committed in f7f4d477 and closes C2-SAMPLER for an explicit fixed-block policy. Its actual raw-source sampler/separation event has an exact <=2^-128 rational bound; no efficient controller or whole-challenge recovery guarantee follows yet. C2-SOURCE/JOIN and C3 remain open. First 46 rows, 22 pending full-result rounds and 67 pending parent obligations are unchanged. Unknown convergence/extraction routes remain unestimated; the conditional allowance is not a deadline.",
+    "nextConcreteAction": "R10.4e.2/D1: goal paused; on resume continue F09 challenge 52, with F07/47-48 deferred by user.",
+    "planRevision": "R10.4e.2: F08 complete, 49 accepted mathematical rows with contiguous prefix 46. F07 deferred. Goal paused before F09.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4e.2/D1",
     "nextInternalTask": "R10.4e.2/D1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "d4da54ef6e13b5c103db531cd578506d3fb29179efaccd7787e40e183613c439",
-    "docs/PURE_MATH_NEXT.md": "90ac293e3c6be93a9721304212bc4ea6b9b86508ba986063b5f18c03953b3d68",
+    "docs/PURE_MATH_ROUNDS.md": "d683e1292a94774768130020c6f9e9167bf1194bf15d5e5d9c0edd23b3707def",
+    "docs/PURE_MATH_NEXT.md": "0483191f738feac39d5ac8a17173d313e9f7b68ca1cd5c4290dac30298697595",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
-    "docs/PURE_MATH_EXECUTION.md": "6748b91d9a9f5d30ee780b4e1b84faa9fc7855416b1464ef4b8a31fb6a4e52c4",
+    "docs/PURE_MATH_EXECUTION.md": "9cc7f430e2147b432ea42428fb8d6f4b44dcf286daab7d69ac71383a907d3989",
     "scripts/render_pure_math_execution_plan.py": "d3a7ab4d089183dcfc92bf4929618a08feb4cb9e063f05556619fe9c1806ba81",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "9836c0a2df8fdb54dc0d0759237d392c740f343d41e1c8c0a1a141fc3f258a6e",
-    "docs/benchmarks/mathematics-finish-rounds.json": "8f1292627328e799357b742f331ae6ddb56f5549784862a35447a919ba5e16d3",
-    "scripts/render_mathematics_finish_rounds.py": "dd41ee9873e87bd236d9f081be22583b4ab55653c64ba57786c1edaafd240d8a",
-    "scripts/check_mathematics_finish_rounds.py": "53162f59846fd189abf84a5445896803a141e2e6558a994f56cd2f321e875289",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "0f65fbafa1e7f8d7651fa397f8cc30151f386edde30ae73062eb3e65e598f43c",
+    "docs/benchmarks/mathematics-finish-rounds.json": "b5becb1102a290629f7a544285b7b982491da630960c237356377746454e872b",
+    "scripts/render_mathematics_finish_rounds.py": "cdd5218d82e995395cd779b0727de7ce3bc36e156c97dbca5b0fcdf04c9a5094",
+    "scripts/check_mathematics_finish_rounds.py": "8cc2a9187fa2c2447172531412a73f3af28369ce3ee468fe449101126c99e8ca",
     "scripts/check_pinned_math_evidence.py": "56882f9d66f6b51d50010a9f9d4209716fb77eff8cfb26333a226b177cef67d4",
     "docs/PADDING47_EVIDENCE_REPLAY.md": "ec98581ddfbf97bbd3c8580b66f25c18a333f6d0091005453c22d6a07277d33f",
     "docs/PADDING47_SAMPLER_WORK.md": "25398823ec732dbf7366d873cc24843d9528fa113a9c98bba2247b7ce2b5c01a",
@@ -778,8 +778,8 @@
     "docs/CHALLENGE_SET4_ENTRY_WORK.md": "dd54eb57c44c0f81a3a8b203a03a9fcd3eaacbe1908f9920f9daad42ffa2443d",
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
-    "docs/MATHEMATICAL_GAPS.md": "4e79495649fd3200d877ed5b473fd743c5854c3757d9ecfacd968668381ed823",
-    "docs/REMAINING_GAPS.md": "ecdf56acfd10ade07af6800de7047eda9ed7b22fecb828929ca0b38623eace03",
+    "docs/MATHEMATICAL_GAPS.md": "9c7a35fc8b3bdaee99fd4a5dfb66af668650e6fac5b62af3d0236c9d7def0035",
+    "docs/REMAINING_GAPS.md": "0ae54d6a98b253c9ba57b16273e8ff05f97c27d639adf98ac752e1dc912cc2cd",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "8b54015305a2b54ff1070aafec568440cc5b32dba7693343e660bdf04655e6d2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
@@ -787,7 +787,7 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "1cba6d3efc8fad6b7dc90d992aa051739938a703906cc040fd51f8b61a86b144",
     "docs/benchmarks/pure-math-work-unit-status.json": "158161422c905ad80dbaaecf0ffca638479242f13adaa6e5206c3372ed9a1a8b",
-    "docs/benchmarks/pure-math-execution-contracts.json": "345d0e0cd1509beb3bc95d2d31c0a17242a518c712a8cea29d4dd45501a222fe",
+    "docs/benchmarks/pure-math-execution-contracts.json": "61da44f2ce5a8b844f87943eef8c4a6ebc5a32a7c719edef82a0eb7cda4c9cf8",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -798,7 +798,7 @@
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
     "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "f7f4d477139f3aae6e985d151e0c29c4e886278a",
+  "sourceCheckpointCommit": "314aaadbf3dd6e4437cd419d7a4186e7b2584cf4",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,

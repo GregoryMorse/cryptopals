@@ -1,4 +1,4 @@
-"""Project accepted contiguous mathematical components; never import challenges."""
+"""Project accepted mathematics, retaining the user-deferred 47–48 gap."""
 from fractions import Fraction
 from hashlib import sha256
 import json
@@ -24,7 +24,7 @@ files=[p for p in BENCH.iterdir() if re.fullmatch(r'challenge-(?:prefix-\d\d-\d\
 files.sort(key=lambda p:(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds'][0],
     -len(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds']),p.name))
 assert files
-prefixes={};mathematics=[];probability=[];source_pins={};native_pins={}
+prefixes={};mathematics={};probability={};source_pins={};native_pins={}
 for file in files:
     path=file.relative_to(ROOT).as_posix()
     receipt=read(path)
@@ -73,25 +73,35 @@ for file in files:
         bound=prob['wholeFailureBound'];target=prob['engineeringTarget']
         assert Fraction(bound['numerator'],bound['denominator'])<=Fraction(target['numerator'],target['denominator'])==Fraction(1,2**128)
         assert list(prob['applicableEvents'])==['wrong','no_answer','true_candidate_rejection','calibration_rejection','exhaustion','fallback_failure']
-        if row['challenge']<=len(mathematics):
-            assert mathematics[row['challenge']-1]==row and probability[row['challenge']-1]==prob,('Conflicting accepted overlap',path,row['challenge'])
+        if row['challenge'] in mathematics:
+            assert mathematics[row['challenge']]==row and probability[row['challenge']]==prob,('Conflicting accepted overlap',path,row['challenge'])
         else:
-            assert row['challenge']==len(mathematics)+1,('Skipped challenge',path,row['challenge'])
-            mathematics.append(row)
-            probability.append(prob)
+            skipped=set(range(1,row['challenge']))-set(mathematics)
+            assert skipped <= {47,48},('Unauthorized skipped challenge',path,row['challenge'])
+            mathematics[row['challenge']]=row
+            probability[row['challenge']]=prob
     prefixes[path]=digest(path)
-ids=[row['challenge'] for row in mathematics]
-assert ids==list(range(1,len(ids)+1)) and len(ids)<=66
+ids=sorted(mathematics)
+assert set(ids)<=set(range(1,67))
+contiguous=[]
+for challenge in range(1,67):
+    if challenge not in mathematics:break
+    contiguous.append(challenge)
+remaining=[i for i in range(1,67) if i not in mathematics]
+deferred=[i for i in [47,48] if i in remaining]
+actionable=[i for i in remaining if i not in deferred]
 complete=len(ids)==66
-common=dict(passed=True,pureMathematicsOnly=True,status='complete' if complete else 'partial-accepted-prefix',
+common=dict(passed=True,pureMathematicsOnly=True,status='complete' if complete else 'partial-with-explicit-deferrals',
     requiredChallengeIds=list(range(1,67)),acceptedChallengeIds=ids,
-    remainingChallengeIds=list(range(len(ids)+1,67)),nextChallenge=None if complete else len(ids)+1,
+    acceptedContiguousChallengeIds=contiguous, deferredChallengeIds=deferred,
+    remainingChallengeIds=remaining,nextChallenge=actionable[0] if actionable else None,
+    firstUnacceptedChallenge=remaining[0] if remaining else None,
     prefixReceiptSha256=prefixes,sourceSha256=source_pins,nativeRouteSourceSha256=native_pins,
     completeR104e2=False,all66MathematicalRowsPresent=complete,
     completeMathematics=False,completeGoal=False,
     nativeRouteExecutionEvidenceAccepted=False,reservedSourceSha256=state['protectedSourceSha256'],
     projectionHelperSha256={'outputs/research/mathematics/publish_challenge_math_ledgers.py':digest('outputs/research/mathematics/publish_challenge_math_ledgers.py')})
-for filename,rows in zip(TARGETS,[mathematics,probability],strict=True):
+for filename,rows in zip(TARGETS,[[mathematics[i] for i in ids],[probability[i] for i in ids]],strict=True):
     result=dict(**common,rows=rows)
     path=BENCH/filename
     if mode=='write':path.write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')

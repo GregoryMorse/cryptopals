@@ -1,0 +1,8 @@
+{
+  "module": "CBCMACMessageEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 855.109,
+  "peakProcessMemoryMiB": 803.211
+}

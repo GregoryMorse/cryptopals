@@ -1,5 +1,12 @@
 # Remaining pure mathematics
 
+## Current checkpoint: F08 accepted; goal paused - 2026-11-17
+
+Challenges 49-51 are accepted in challenge-finish-f08.json: 36 exact-name/standard-axiom results, including 24 new theorems. There are 49 accepted mathematical rows (1-46 and 49-51), 17 open rows, 21 pending execution rounds, and 64 pending theorem/release obligations. Challenges 47-48 remain deferred; the contiguous prefix is 1-46. Next active work when resumed: F09 / challenge 52. See [the completed proof map](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md). No native source was read or executed.
+
+The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 18.75-53.5 focused hours plus builds; unresolved route discovery remains unestimated.
+
+
 **Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
 has **22 pending execution rounds** inside seven acceptance gates/twenty units.

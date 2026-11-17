@@ -1,0 +1,91 @@
+{
+  "module": "CBCMACMessageEntry",
+  "exitCode": 0,
+  "compilerSeconds": 33.713,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "45efaffbc3a3ad79926f8cfcb100bd5a760511b117adca0846b7405a9e8ef251",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/CBCMACMessageEntry.lean": "45efaffbc3a3ad79926f8cfcb100bd5a760511b117adca0846b7405a9e8ef251",
+    "lean/CBCMACFull.lean": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+    "lean/Solution7_49.lean": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab"
+  },
+  "importGraph": {
+    "CBCMACMessageEntry": [
+      "CBCMACFull",
+      "Solution2_9"
+    ],
+    "CBCMACFull": [
+      "Solution7_49"
+    ],
+    "Solution7_49": [
+      "Solution2_10"
+    ],
+    "Solution2_10": [
+      "Solution1_7"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "Solution1_2": [
+      "Std",
+      "Hex"
+    ],
+    "Hex": [
+      "Std"
+    ],
+    "Solution2_9": [
+      "Solution1_3"
+    ],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Search": [
+      "Std",
+      "Init.Data.Rat.Lemmas"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AESLinear.olean": "bfd2f6b0e44e84fb3585d9c52479dc8cb5f89a3a57e779cf15eae2b4bdea41ff",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/AES.olean": "c164dee3f31f664b9114526b2b00dce07783669880169e6f4342a874c31573b3",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_7.olean": "7bf1c081e476624cb10e4706d1b7ffb41184a5d5e76fd0c86530faf247b40b06",
+    "outputs/research/mathematics/challenge-set2-source/artifacts/Solution2_10.olean": "d516c98a3c58f76aac91481f7f7954c8f06dd29fd270c3f88900ca20f1e7ef73",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution7_49.olean": "695390f180043421f3da9be880634a2eeda1d41f9cc1285a15122a9fac7d4954",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CBCMACFull.olean": "d50c493a66c37f9d92d7e56799bcedc31f88387fbdc37e1379d052e14cc8cd52",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+    "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+    "outputs/research/mathematics/challenge-set2-source/artifacts/Solution2_9.olean": "05a24497f0292a5b94e519b8214c9b64b6f4d846599aac7302493094a41cf9e1"
+  },
+  "setupSha256": "c80c9ce624265cf54f0589be904fef9fa69b504877a8dd80669b0bfd5c5179ac",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\CBCMACMessageEntry.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\mac-compression-entry-source\\CBCMACMessageEntry.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\mac-compression-entry-source\\artifacts\\CBCMACMessageEntry.olean"
+  ]
+}

@@ -1,0 +1,40 @@
+import CBCMACMessageEntry
+import CBCMACConcrete50
+import CompressionReadoutEntry
+
+#print axioms Cryptopals.CBCMACMessageEntry.bytes_append
+#print axioms Cryptopals.CBCMACMessageEntry.bytes_cons
+#print axioms Cryptopals.CBCMACMessageEntry.bytes_length
+#print axioms Cryptopals.CBCMACMessageEntry.aligned_prefix_padding
+#print axioms Cryptopals.CBCMACMessageEntry.block_prefix_padding
+#print axioms Cryptopals.CBCMACMessageEntry.first_block_frame
+#print axioms Cryptopals.CBCMACMessageEntry.variable_iv_message
+#print axioms Cryptopals.CBCMACMessageEntry.replacement_changes_message
+#print axioms Cryptopals.CBCMACMessageEntry.fixed_iv_message
+#print axioms Cryptopals.CBCMACMessageEntry.extension_changes_length
+#print axioms Cryptopals.CBCMACMessageEntry.chosen_prefix_message
+#print axioms Cryptopals.CBCMACMessageEntry.counted_mac_exact
+#print axioms Cryptopals.CBCMACMessageEntry.extension_verification_work
+#print axioms Cryptopals.CBCMACMessageEntry.no_bad_variable_iv
+#print axioms Cryptopals.CBCMACMessageEntry.no_bad_fixed_iv
+#print axioms Cryptopals.CBCMACMessageEntry.no_bad_chosen_prefix
+#print axioms Cryptopals.CBCMACMessageEntry.no_bad_message49
+#print axioms Cryptopals.CBCMACJavaScript.original_source_bytes
+#print axioms Cryptopals.CBCMACJavaScript.visible_prefix_bytes
+#print axioms Cryptopals.CBCMACJavaScript.official_tag
+#print axioms Cryptopals.CBCMACJavaScript.chosen_prefix_tag
+#print axioms Cryptopals.CBCMACJavaScript.bridge_bytes
+#print axioms Cryptopals.CBCMACJavaScript.forged_tag
+#print axioms Cryptopals.CompressionReadoutEntry.counted_run_exact
+#print axioms Cryptopals.CompressionReadoutEntry.complete_manual_readout
+#print axioms Cryptopals.CompressionReadoutEntry.tie_rank_sound
+#print axioms Cryptopals.CompressionReadoutEntry.complete_tied_readout
+#print axioms Cryptopals.CompressionReadoutEntry.no_bad_readout
+#print axioms Cryptopals.CompressionReadoutEntry.length_channel_readout
+#print axioms Cryptopals.CompressionReadoutEntry.official_instance_complete
+#print axioms Cryptopals.CompressionFinalRecovery.all_suffixes_admitted
+#print axioms Cryptopals.CompressionFinalRecovery.every_prefix
+#print axioms Cryptopals.CompressionFinalRecovery.complete_certificate_accepted
+#print axioms Cryptopals.CompressionFinalRecovery.both_length_channels_recover
+#print axioms Cryptopals.CompressionFinalRecovery.reference_scores_recover
+#print axioms Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible

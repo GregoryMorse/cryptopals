@@ -1,9 +1,9 @@
 # Cryptopals 1–66: release status and handoff
 
-Status checked 2026-11-16. **The project is not at final validation.** The
-[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 46 accepted
-ordered challenge rows (1–46), 20 open rows (47–66), 22 open execution rounds
-(F07–F28), and 67 pending theorem or release obligations. Forty-three paper
+Status checked 2026-11-17. **The goal is paused; the project is not at final validation.** The
+[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 49 accepted
+challenge rows (1–46 and 49–51), 17 open rows, 21 open execution rounds
+(F07 and F09–F28), and 64 pending theorem or release obligations. Forty-three paper
 scope bundles are accepted, but their acceptance does not establish the missing
 challenge-level algorithms, full failure events, or release checks. The
 published combined proof baseline is 8,691 endpoints; a fresh full build and
@@ -13,7 +13,8 @@ follows from the current receipts.
 ## User-directed execution exception
 
 Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
-mathematical work may start at F08 / challenges 49–51. The accepted *contiguous*
+mathematical work on resume starts at F09 / challenge 52. F08 (49–51) is accepted.
+The accepted *contiguous*
 prefix remains 1–46 even if later rows are individually completed. Return to
 F07 before claiming all 66 rows or starting final release acceptance. This
 exception supersedes the schedule's strict-order work rule for those two rows
@@ -29,7 +30,7 @@ or a passing fixture is not a complete row.
 | Round | Rows | Required mathematical result |
 | --- | --- | --- |
 | F07 (deferred) | 47–48 | Efficient controller readout and finite work; join the accepted fixed-block sampler/separation law to the actual source, then original RSA, blinding, and byte semantics. |
-| F08 | 49–51 | Complete CBC-MAC message equations and compression readout on its declared signal domain. |
+| F08 (accepted) | 49–51 | [Complete byte/padding MAC equations and finite compression readout](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md): 36 audited names, 24 new theorems. |
 | F09 | 52–54 | Full collision, expandable-message, bridge, and diamond constructors; lengths, retries, and work. |
 | F10 | 55 | Corrected Wang/Naito modifier yielding distinct complete MD4 messages; completion and work. |
 | F11 | 56 | Whole-cookie failure at most 2^-128 under the explicit RC4 output-law hypothesis, including rejection and exhaustion. |
@@ -94,7 +95,11 @@ is spelled out in F24–F28.
 ## Validation at this checkpoint
 
 - `scripts/check_mathematics_finish_rounds.py`: passed; independently reports
-  46 accepted ordered rows, 22 remaining rounds, 67 pending obligations.
+  contiguous prefix 1–46, 21 remaining rounds, 64 pending obligations. The
+  challenge/probability ledgers also accept 49–51 while preserving the deferral.
+- `scripts/check_mac_compression_rows.py verify`: accepts the full 49–51
+  mathematical dispositions on their displayed domains; 36 exact names use
+  only the allowed standard axioms. No native source was read or executed.
 - `scripts/render_pure_math_execution_plan.py verify`: passed.
 - `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
 - `outputs/research/mathematics/validate_round_plan.py`: passed.

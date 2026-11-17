@@ -17,7 +17,12 @@ def check():
     assert data['parentAcceptanceRounds'] == contracts['roundOrder']
     assert data['parentPendingUnits'] == [r['task'] for r in contracts['workUnits']]
     accepted = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
-    assert accepted['passed'] and data['acceptedOrderedChallengeIds'] == accepted['acceptedChallengeIds']
+    assert accepted['passed'] and data['acceptedOrderedChallengeIds'] == accepted.get('acceptedContiguousChallengeIds', accepted['acceptedChallengeIds'])
+    if 'acceptedChallengeIds' in data:
+        assert data['acceptedChallengeIds'] == accepted['acceptedChallengeIds']
+        assert data['deferredChallengeIds'] == accepted['deferredChallengeIds'] == [47,48]
+        assert data['activeNextRound'] == next(r['id'] for r in data['rounds']
+            if r['status'] == 'pending' and r['id'] != 'F07')
     assert data['acceptedOrderedChallengeIds'] == list(range(1, len(data['acceptedOrderedChallengeIds']) + 1))
     rows = data['rounds']
     assert [r['id'] for r in rows] == [f'F{i:02}' for i in range(29)]

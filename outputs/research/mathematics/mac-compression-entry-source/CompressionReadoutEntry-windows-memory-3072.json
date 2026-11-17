@@ -1,0 +1,8 @@
+{
+  "module": "CompressionReadoutEntry",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2292.637,
+  "peakProcessMemoryMiB": 2238.887
+}
