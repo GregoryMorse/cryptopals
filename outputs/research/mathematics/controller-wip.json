@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: checked the general and default reducer output quality and strict-input execution. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: the focused Lake route checks the general LLL mathematics. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -95506,6 +95506,12 @@
     "path": "docs/benchmarks/lll-source-quality62-proofs.json",
     "sha256": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778",
     "exactNames": 12,
+    "completeF17": false
+  },
+  "currentLllLakeBuildReceipt": {
+    "path": "docs/benchmarks/lll-quality-lake-build.json",
+    "sha256": "00e9b0f9c6dfcde319d425025f97006c986a73d13cfe7ea1d04da4becd0d13ff",
+    "exactNames": 96,
     "completeF17": false
   }
 }

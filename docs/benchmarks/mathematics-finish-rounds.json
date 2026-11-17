@@ -146,7 +146,8 @@
     "docs/benchmarks/challenge58-readout-math-proofs.json": "396d9020d0422b79df3016d628df29a173ad94db0a889dccfea22df970be6349",
     "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
     "docs/benchmarks/challenge-finish-f14.json": "d6414fee4dfdd4fd384ad5b7df427f5237f3575b57a18030ec581dec1ffc28ae",
-    "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f"
+    "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
+    "docs/benchmarks/lll-quality-lake-build.json": "00e9b0f9c6dfcde319d425025f97006c986a73d13cfe7ea1d04da4becd0d13ff"
   },
   "rounds": [
     {
@@ -2863,7 +2864,7 @@
           "completeParent": false
         }
       ],
-      "resultScope": "The initialized general and default LLL reduction now has checked row-specific successive-minimum bounds. It preserves strictly half-size, Lovasz-passing inputs and counts the forward visits exactly. The checked row-factor and prefix product bounds are sharp for reduced integer bases. Challenge-specific readout and the whole failure bound remain open."
+      "resultScope": "The initialized general and default LLL reduction now has checked row-specific successive-minimum bounds. It preserves strictly half-size, Lovasz-passing inputs and counts the forward visits exactly. The checked row-factor and prefix product bounds are sharp for reduced integer bases. The focused Lake build verifies 96 named theorems in four audits. Challenge-specific readout and the whole failure bound remain open."
     },
     {
       "id": "F18",
