@@ -57,7 +57,7 @@ for file in files:
             assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
             assert prob['emptyEventTheorem'] in proof_names
         else:
-            assert kind in ['finite-uniform-count','conditional-finite-count','measure-bound']
+            assert kind in ['finite-uniform-count','conditional-finite-count','conditional-measure-bound','measure-bound']
             assert row['emptyWholeBadEventTheorem'] is None and prob['emptyEventTheorem'] is None
             assert row['wholeFailureAllocationTheorem']==prob['wholeAllocationTheorem']
             assert prob['wholeAllocationTheorem'] in proof_names
@@ -69,6 +69,13 @@ for file in files:
                 assert prob['uniformReachedHistoryLawRequired'] and not prob['concreteCompressionPopulationLawProved']
                 assert prob['conditionalLawPremises'] and prob['countBoundTheorem'] in proof_names
                 assert prob['allRejectedAndExhaustedBranchesIncluded']
+                allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
+                assert allocation<=Fraction(1,2**128)
+            elif kind=='conditional-measure-bound':
+                assert prob['populationHypothesis'] == 'Cryptopals.RC4ScoreMomentTotal.H_RC4'
+                assert not prob['populationHypothesisProved'] and prob['measureProbabilityLawRequired']
+                assert prob['calibrationStagePresent'] and prob['calibrationRejectionIncluded']
+                assert not prob['extraFallbackStagePresent']
                 allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
                 assert allocation<=Fraction(1,2**128)
             else:

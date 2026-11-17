@@ -70,8 +70,32 @@ for review in unit['orderedChallengeReview']:
     if not covered: continue
     review['acceptedSubrangeIds'] = sorted(set(review.get('acceptedSubrangeIds', [])) | set(covered))
     review.setdefault('acceptedSubcomponentReceiptSha256', {})[receipt_path] = digest(receipt_path)
-    if review['acceptedSubrangeIds'] == review['challenges'] and set(review['challenges']) <= set(receipt['acceptedChallengeIds']):
-        review.update(status='checked', receipt=receipt_path, receiptSha256=digest(receipt_path), acceptanceField=acceptance)
+    if review['acceptedSubrangeIds'] == review['challenges']:
+        if set(review['challenges']) <= set(receipt['acceptedChallengeIds']):
+            review.update(status='checked', receipt=receipt_path, receiptSha256=digest(receipt_path), acceptanceField=acceptance)
+        else:
+            # Join the exact already-accepted rows. This performs no new proof
+            # acceptance and never fills a missing row by inference.
+            group_path = f'docs/benchmarks/challenge-prefix-{review["challenges"][0]:02}-{review["challenges"][-1]:02}.json'
+            assert not (ROOT / group_path).exists()
+            probability_ledger = read('docs/benchmarks/mathematical-probability-ledger.json')
+            math_rows = [r for r in ledger['rows'] if r['challenge'] in review['challenges']]
+            probability_rows = [r for r in probability_ledger['rows'] if r['challenge'] in review['challenges']]
+            assert [r['challenge'] for r in math_rows] == [r['challenge'] for r in probability_rows] == review['challenges']
+            proofs = {r['proofReceipt']: r['proofReceiptSha256'] for r in math_rows}
+            sources = {}
+            for path, expected in proofs.items():
+                assert digest(path) == expected
+                for source, pin in read(path)['sourceSha256'].items():
+                    assert source not in sources or sources[source] == pin
+                    sources[source] = pin
+            group = dict(passed=True, pureMathematicsOnly=True, requiredChallengeIds=list(range(1,67)),
+                acceptedChallengeIds=review['challenges'], mathematicalRows=math_rows, probabilityRows=probability_rows,
+                completeMathematicalDispositions=True, acceptedSourceNameReceiptSha256=proofs, sourceSha256=sources,
+                nativeRouteSourceSha256={}, retainedEvidenceSha256=dict(review['acceptedSubcomponentReceiptSha256']),
+                completeMathematics=False, completeGoal=False, nativeCodeChanged=False, nativeCodeExecuted=False)
+            write(group_path, group)
+            review.update(status='checked', receipt=group_path, receiptSha256=digest(group_path), acceptanceField='completeMathematicalDispositions')
 for hotspot in unit['advancedMathematicalChecks']:
     if hotspot['challenge'] in receipt['acceptedChallengeIds']:
         hotspot.update(status='checked', receipt=receipt_path, receiptSha256=digest(receipt_path), acceptanceField=acceptance)

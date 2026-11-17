@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    16.75,
-    47.5
+    16.25,
+    46.0
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        12.75,
-        36.5
+        12.25,
+        35.0
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -128,7 +128,8 @@
         "docs/PADDING47_QUANTITATIVE_WORK.md",
         "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md",
         "docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md",
-        "docs/CHALLENGE55_MATHEMATICS.md"
+        "docs/CHALLENGE55_MATHEMATICS.md",
+        "docs/CHALLENGE56_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -161,8 +162,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        11.5,
-        33.5
+        11.0,
+        32.0
       ],
       "requiredMathematicalRepairs": [
         {
@@ -953,15 +954,20 @@
             55,
             56
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
           "requiredExit": "Wang/Naito complete collision composition and conditional RC4 whole failure. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
           "acceptedSubrangeIds": [
-            55
+            55,
+            56
           ],
           "acceptedSubcomponentReceiptSha256": {
-            "docs/benchmarks/challenge-finish-f10.json": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da"
-          }
+            "docs/benchmarks/challenge-finish-f10.json": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da",
+            "docs/benchmarks/challenge-finish-f11.json": "86350dfd35cfeb2a13d370df5cdcb00a57e67f92bb2dc58a00d3eb64913177cf"
+          },
+          "receipt": "docs/benchmarks/challenge-prefix-55-56.json",
+          "receiptSha256": "1abb21d9b3ed3809f2987be24a52f7e981a80304434584fdfb6ed9989d9b48b2",
+          "acceptanceField": "completeMathematicalDispositions"
         },
         {
           "id": "D1.9",
@@ -1005,12 +1011,15 @@
         },
         {
           "challenge": 56,
-          "status": "pending",
+          "status": "checked",
           "requiredCheck": "Reuse the user-approved H_RC4 population premise and cached empirical support. Check every calibration rejection, true rejection, wrong output, no release and finite exhaustion event in the whole-cookie union. Retain the exact finite constants; do not replace the hypothesis by a sampled population proof.",
           "inputAnchors": [
             "docs/RESEARCH_PAPERS.md",
             "docs/benchmarks/paper-scope-p21-p24.json"
-          ]
+          ],
+          "receipt": "docs/benchmarks/challenge-finish-f11.json",
+          "receiptSha256": "86350dfd35cfeb2a13d370df5cdcb00a57e67f92bb2dc58a00d3eb64913177cf",
+          "acceptanceField": "completeF11MathematicalDispositions"
         },
         {
           "challenge": 57,
@@ -4186,8 +4195,8 @@
       47,
       48
     ],
-    "activeNextFinishRound": "F11",
-    "nextChallenge": 56,
+    "activeNextFinishRound": "F12",
+    "nextChallenge": 57,
     "doesNotAcceptDeferredRows": true
   }
 }

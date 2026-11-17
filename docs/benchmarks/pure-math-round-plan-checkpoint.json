@@ -9,8 +9,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    16.75,
-    47.5
+    16.25,
+    46.0
   ],
   "inputAnchorFiles": 19,
   "explicitExitChecks": 7,
@@ -626,11 +626,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-17T02:03:23.888953+00:00",
+  "recordedAtUtc": "2026-11-17T02:11:27.973605+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
-    "planSha256": "bccdd51d4c5e358f921a40a6ebbaf9785fd9c16793d3b630742bec724c715c95",
+    "planSha256": "43145987e6101d34db3fb89001fb8ed1841d4fbe28dd9496014e840b8928d552",
     "nextExecutionRound": "R10.4e",
     "remainingExecutionRounds": 7,
     "executionRoundIds": [
@@ -643,8 +643,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      16.75,
-      47.5
+      16.25,
+      46.0
     ],
     "paperInventoryIds": [
       "P1",
@@ -750,23 +750,23 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "dfefb3762b612d945eef83977c5931045f20148c361f42fb499c4330aa6430d9",
+    "executionContractsSha256": "3ba26792b874909895ea30135bf24bcea2082e4dbff8fe83b02629115fd90c14",
     "currentMathematicalSubstep": "R10.4e.2/D1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4e.2/D1: F10 accepted; continue F11, challenge 56; F07/47-48 remain deferred.",
-    "planRevision": "R10.4e.2: 53 mathematical rows accepted. Next F11; F07 is user-deferred.",
+    "nextConcreteAction": "R10.4e.2/D1: F11 accepted; continue F12, challenge 57; F07/47-48 remain deferred.",
+    "planRevision": "R10.4e.2: 54 mathematical rows accepted. Next F12; F07 is user-deferred.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
     "nextInternalMathematicalTask": "R10.4e.2/D1",
     "nextInternalTask": "R10.4e.2/D1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "bccdd51d4c5e358f921a40a6ebbaf9785fd9c16793d3b630742bec724c715c95",
-    "docs/PURE_MATH_NEXT.md": "142b51596fb7d5f62d08446fd08479d6f06767e3da7fbf15a8502d4e3047b1df",
+    "docs/PURE_MATH_ROUNDS.md": "43145987e6101d34db3fb89001fb8ed1841d4fbe28dd9496014e840b8928d552",
+    "docs/PURE_MATH_NEXT.md": "be24d8475b816817871eef6114d40a7c3505582c4b0540c6efdde16874216c50",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
-    "docs/PURE_MATH_EXECUTION.md": "b0fb296f1809db39a8930bdd89e838cc7f1a24ef7514af520a14b008d4238956",
+    "docs/PURE_MATH_EXECUTION.md": "0f8fe8d266d84f7fcedf1377156284ec518776be89297ee02f65d1acb0d81a53",
     "scripts/render_pure_math_execution_plan.py": "d3a7ab4d089183dcfc92bf4929618a08feb4cb9e063f05556619fe9c1806ba81",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "ce9db99afd3e83499dffd55be43f3e0fc01133b68290e56b69c7c7d32e3b0915",
-    "docs/benchmarks/mathematics-finish-rounds.json": "ae50bdbb5b7a257bb4549570256fd238a23e16db6829e92463fc9c820d4843a3",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "f81a713e4016487dbdae6c3f28b173ff1da4d389a3a6c2b1bf313497cd1612f6",
+    "docs/benchmarks/mathematics-finish-rounds.json": "3120288052c64dcafad9ad0c11f8eae8e2ce04d42f8d2cc0e0ebb7156b6a0888",
     "scripts/render_mathematics_finish_rounds.py": "cdd5218d82e995395cd779b0727de7ce3bc36e156c97dbca5b0fcdf04c9a5094",
     "scripts/check_mathematics_finish_rounds.py": "8cc2a9187fa2c2447172531412a73f3af28369ce3ee468fe449101126c99e8ca",
     "scripts/check_pinned_math_evidence.py": "56882f9d66f6b51d50010a9f9d4209716fb77eff8cfb26333a226b177cef67d4",
@@ -778,8 +778,8 @@
     "docs/CHALLENGE_SET4_ENTRY_WORK.md": "dd54eb57c44c0f81a3a8b203a03a9fcd3eaacbe1908f9920f9daad42ffa2443d",
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
-    "docs/MATHEMATICAL_GAPS.md": "a9b90778a52eeee0524ec974223148fd3c39068f45804a1f361d625f05a0d8ca",
-    "docs/REMAINING_GAPS.md": "a73e43ac546eb65060958c5f553d4607ec9110d65f34f4a361c45e5f6fdfbb5a",
+    "docs/MATHEMATICAL_GAPS.md": "b66eba930b3232d5cc44ea282d2f44fbd3db7bc4b3686f7ea85feb5926797cc2",
+    "docs/REMAINING_GAPS.md": "d28f19bf756c3878217c809538f92ded90daae7efafb5601d7fda760fec826fa",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "8b54015305a2b54ff1070aafec568440cc5b32dba7693343e660bdf04655e6d2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
@@ -787,7 +787,7 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "dc792a63dfa1a3bb7f2e4979b9e5891733733669524754275945895b2444d69d",
     "docs/benchmarks/pure-math-work-unit-status.json": "158161422c905ad80dbaaecf0ffca638479242f13adaa6e5206c3372ed9a1a8b",
-    "docs/benchmarks/pure-math-execution-contracts.json": "dfefb3762b612d945eef83977c5931045f20148c361f42fb499c4330aa6430d9",
+    "docs/benchmarks/pure-math-execution-contracts.json": "3ba26792b874909895ea30135bf24bcea2082e4dbff8fe83b02629115fd90c14",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -798,7 +798,7 @@
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
     "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "4a35331304c3e5b524fd1e6fdc9591865026731a",
+  "sourceCheckpointCommit": "613eefd59d00ae8fdd77ba617a19da32ed2cb51e",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,

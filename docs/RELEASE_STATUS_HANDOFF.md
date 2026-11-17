@@ -1,9 +1,9 @@
 # Cryptopals 1–66: release status and handoff
 
 Status checked 2026-11-17. **The goal is active; the project is not at final validation.** The
-[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 53 accepted
-challenge rows (1–46 and 49–55), 13 open rows, 19 open execution rounds
-(F07 and F11–F28), and 58 pending theorem or release obligations. Forty-three paper
+[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 54 accepted
+challenge rows (1–46 and 49–56), 12 open rows, 18 open execution rounds
+(F07 and F12–F28), and 55 pending theorem or release obligations. Forty-three paper
 scope bundles are accepted, but their acceptance does not establish the missing
 challenge-level algorithms, full failure events, or release checks. The
 published combined proof baseline is 8,691 endpoints; a fresh full build and
@@ -13,7 +13,7 @@ follows from the current receipts.
 ## User-directed execution exception
 
 Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
-mathematical work continues at F11 / challenge 56. F08–F10 (49–55) are accepted.
+mathematical work continues at F12 / challenge 57. F08–F11 (49–56) are accepted.
 The accepted *contiguous*
 prefix remains 1–46 even if later rows are individually completed. Return to
 F07 before claiming all 66 rows or starting final release acceptance. This
@@ -33,7 +33,7 @@ or a passing fixture is not a complete row.
 | F08 (accepted) | 49–51 | [Complete byte/padding MAC equations and finite compression readout](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md): 36 audited names, 24 new theorems. |
 | F09 (accepted) | 52–54 | [Complete collision constructors and supplied-target second preimage](CHALLENGE_SET7_COLLISION_MATHEMATICS.md): 125 audited names, 11 new theorems. |
 | F10 (accepted) | 55 | [Complete measured Wang/Naito program](CHALLENGE55_MATHEMATICS.md), distinct full padded-digest collision, deterministic computed completion and full word-step bound. |
-| F11 | 56 | Whole-cookie failure at most 2^-128 under the explicit RC4 output-law hypothesis, including rejection and exhaustion. |
+| F11 (accepted conditionally) | 56 | [Whole-cookie failure including calibration rejection](CHALLENGE56_MATHEMATICS.md) is at most 3*2^-130 < 2^-128 under explicit H_RC4 and sampling premises; cached evidence revalidated, zero new RC4 queries. |
 | F12 | 57 | Exact subgroup admission, observation-derived residues, and complete CRT readout. |
 | F13 | 58 | Both interval-log routes, verified kangaroo output, and complete BSGS fallback. |
 | F14 | 59 | Schoof and SEA return the original curve cardinality through computed admissions and retries. |
@@ -95,8 +95,8 @@ is spelled out in F24–F28.
 ## Validation at this checkpoint
 
 - `scripts/check_mathematics_finish_rounds.py`: passed; independently reports
-  contiguous prefix 1–46, 19 remaining rounds, 58 pending obligations. The
-  challenge/probability ledgers also accept 49–55 while preserving the deferral.
+  contiguous prefix 1–46, 18 remaining rounds, 55 pending obligations. The
+  challenge/probability ledgers also accept 49–56 while preserving the deferral.
 - `scripts/check_mac_compression_rows.py verify`: accepts the full 49–51
   mathematical dispositions on their displayed domains; 36 exact names use
   only the allowed standard axioms. No native source was read or executed.
@@ -108,6 +108,10 @@ is spelled out in F24–F28.
   endpoints in the verified 2,817-name P19/P20 source/axiom receipt union.
   Whole modeled failure is zero; every failed attempt and computed fallback
   is included in the finite word-step bound.
+- `scripts/check_rc4_challenge56.py verify`: accepts 56 under H_RC4 and the
+  exact sampling law, reusing the verified 265-name P21–P24 scope. Calibration
+  rejection and absent output are included; the population hypothesis remains
+  unproved and no new RC4 sampling was performed.
 - `scripts/render_pure_math_execution_plan.py verify`: passed.
 - `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
 - `outputs/research/mathematics/validate_round_plan.py`: passed.
