@@ -16,6 +16,14 @@ python -X utf8 scripts/check_lll_quality_proofs.py
 
 The command builds four focused Lake targets, refreshes stale modules serially under a 2 GiB Lean memory setting, and checks the 96 named axiom reports in the resulting Lake traces. The first run rebuilt 13 libraries and confirmed freshness across the 98-module dependency graph. [Lake verification receipt](benchmarks/lll-quality-lake-build.json)
 
+The bounded host check covers 13,929 matrices across the manual and reference routes in Python and C#. It checks the returned basis and exact row-operation trace against independent Gram?Schmidt recomputation, then compares squared lengths with exact successive minima and the original Gram determinant. It verifies the strict-input behavior and reconstructs iteration counts from the swap trace. The shared host domain starts at nonempty bases. All four routes reject an empty basis, and Lean also verifies rank zero. [Host verification receipt](benchmarks/lll-host-quality.json)
+
+Run the host check with the installed .NET 10 SDK.
+
+```text
+python -X utf8 scripts/check_lll_host_quality.py
+```
+
 ## Historical challenge 61 checkpoint
 
 The user has explicitly deferred challenges 47, 48 and 60, without accepting them. The accepted ledger still has 57 rows; the active next challenge is 61. Challenge 60's eight later passing source checks are saved in `outputs/research/mathematics/twist-client60-wip.json`; its final audit/publication was deferred. Challenge 61 now has checked generator-selection geometry and a deterministic four-candidate selection theorem for the nonzero message coefficient, with 12 literal standard-axiom endpoints. The signed zero-coefficient/manual-arithmetic join and RSA search/composition remain pending. See [the current work order](KEY_SELECTION61_MATH_WORK.md). Earlier notices below are historical.

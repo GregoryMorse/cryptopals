@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "matrices": 13929,
+  "routeRuns": 55716,
+  "strictInputs": 473,
+  "halfTieInputs": 7616,
+  "backwardSwaps": 7056,
+  "maxRecomputedIterations": 6,
+  "emptyBasisRejections": 4,
+  "caseTranscriptSha256": "52bd5617671c9ae37e3897838d177dc65e417691f02ac8420411a2938e60d413",
+  "sourceSha256": {
+    "Python/Set8/lattice.py": "d39d0b5ed8b88d79714a9537dfd066b63a72f4c6ab4b46a572a8816fda0212da",
+    "Python/Set8/rational.py": "99ee44c6a843ac8f637849b45f9132d8bde8899b054886b1a6c1fc657725a114",
+    "CSharp/Set8/Lattice.cs": "0d84c1d5da2f2ab00df7a8b6bae90f635daa12eaf78ee2c1e5a2c8f0907f3787",
+    "scripts/check_lll_host_quality.py": "dbcaa608f8790d167f62146e083c6284a7a8dc0d0145e2dbadd5903651395fc6"
+  },
+  "scope": "Bounded exact-arithmetic host verification of general LLL for F17.",
+  "matrixDomain": "All full-rank square matrices of ranks 1 and 2 with entries -3 through 3, all full-rank 3 by 3 matrices with entries -1 through 1, and three rectangular matrices.",
+  "expectedResults": "Independent Gram-Schmidt recomputation after each operation, exact successive minima by finite ball enumeration, original Gram determinant, and forward-visit counts from the recomputed schedule and swap trace.",
+  "hostDomain": "Nonempty independent rectangular integer row bases at the shared Lovasz parameter of 99/100. The empty-basis cases are guard rejections in all host routes.",
+  "referenceAndManualRoutes": [
+    "Python fractions",
+    "Python manual rationals",
+    "C# reference GCD",
+    "C# manual GCD"
+  ],
+  "csharpSdk": "10.0.403",
+  "csharpTargetFramework": "net10.0",
+  "standaloneCSharpSources": [
+    "CSharp/Set8/Lattice.cs"
+  ],
+  "testFile": "tests/test_lll_mathematics.py",
+  "existingTestsPassed": 10,
+  "pureMathematicsOnly": true,
+  "acceptsChallenge62": false,
+  "completeF17": false,
+  "referenceLeanEvidenceSha256": {
+    "docs/benchmarks/lll-source-quality62-proofs.json": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778",
+    "docs/benchmarks/lll-quality-lake-build.json": "00e9b0f9c6dfcde319d425025f97006c986a73d13cfe7ea1d04da4becd0d13ff"
+  }
+}
