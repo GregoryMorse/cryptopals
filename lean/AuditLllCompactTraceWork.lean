@@ -1,0 +1,11 @@
+import LllCompactTraceWork62
+
+#print axioms Cryptopals.LllCompactTraceWork62.compare_true_iff
+#print axioms Cryptopals.LllCompactTraceWork62.compare_inspections_bound
+#print axioms Cryptopals.LllCompactTraceWork62.compare_self
+#print axioms Cryptopals.LllCompactTraceWork62.compare_extra_suffix
+#print axioms Cryptopals.LllCompactTraceWork62.check_with_work_result
+#print axioms Cryptopals.LllCompactTraceWork62.rejected_trace_replays_zero
+#print axioms Cryptopals.LllCompactTraceWork62.accepted_trace_inspections
+#print axioms Cryptopals.LllCompactTraceWork62.work_bounded_by_source_steps
+#print axioms Cryptopals.LllCompactTraceWork62.polynomial_trace_work_bound

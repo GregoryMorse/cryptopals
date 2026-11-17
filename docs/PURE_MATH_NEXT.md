@@ -40,6 +40,14 @@ Run the compact trace proof checks with the pinned Lean toolchain and installed 
 python -X utf8 scripts/check_lll_compact_trace.py
 ```
 
+Lean also verifies a work-counting variant of the compact checker. It returns the same result and inspects at most one more list position than the length of the reference trace, regardless of the supplied trace length. Rejected traces replay zero operations. The number of emitted operations, inspected positions and replayed operations has a polynomial bound in the input dimensions and entry height. The bound counts operations on pre-parsed traces. [Compact trace work proof receipt](benchmarks/lll-compact-trace-work62-proofs.json)
+
+Run the structural work audit with the pinned Lean toolchain and installed dependencies.
+
+```text
+python -X utf8 scripts/check_lll_compact_trace_work.py
+```
+
 ## Historical challenge 61 checkpoint
 
 The user has explicitly deferred challenges 47, 48 and 60, without accepting them. The accepted ledger still has 57 rows; the active next challenge is 61. Challenge 60's eight later passing source checks are saved in `outputs/research/mathematics/twist-client60-wip.json`; its final audit/publication was deferred. Challenge 61 now has checked generator-selection geometry and a deterministic four-candidate selection theorem for the nonzero message coefficient, with 12 literal standard-axiom endpoints. The signed zero-coefficient/manual-arithmetic join and RSA search/composition remain pending. See [the current work order](KEY_SELECTION61_MATH_WORK.md). Earlier notices below are historical.

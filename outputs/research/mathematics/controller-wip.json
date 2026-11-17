@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: the compact default LLL host trace has verified acceptance, replay, and iteration-count semantics. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: the compact default LLL checker has verified result equivalence and a structural work bound. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -95530,6 +95530,12 @@
   "currentLllCompactTraceReceipt": {
     "path": "docs/benchmarks/lll-compact-trace62-proofs.json",
     "sha256": "ae58603f944d32c5078f7b5dbd9ff536588bfcc4597cb30cfb2fc3183bfdd2fa",
+    "exactNames": 9,
+    "completeF17": false
+  },
+  "currentLllCompactTraceWorkReceipt": {
+    "path": "docs/benchmarks/lll-compact-trace-work62-proofs.json",
+    "sha256": "96c09538711ce7d06e94bd39888181d6d3cca30d512e8b1b36ef439e8f471b8c",
     "exactNames": 9,
     "completeF17": false
   }
