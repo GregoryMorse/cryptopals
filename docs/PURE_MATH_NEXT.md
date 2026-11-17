@@ -1,10 +1,10 @@
-> **Current mathematics checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
-
 ## Active mathematical work for challenge 62
 
 Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows and the checked mathematics for 60 and 61.
 
 Lean checked the exact difference between the geometric LLL row factor and its standard power bound for every rational parameter between 1/4 and 1. It also verified the strict squared-norm bound for rows after the first. The three theorem endpoints use only standard Lean axioms. The challenge-specific readout and whole failure bound remain open. [Proof receipt](benchmarks/lll-quality-slack62-proofs.json)
+
+For every allowed rational LLL parameter and every rank, Lean constructed a reduced integer basis in dimension four times the rank that attains the geometric bound at each row. The product of the row factors gives a sharp bound on the squared orthogonality defect of every prefix. [Proof receipt](benchmarks/lll-quality-sharp62-proofs.json)
 
 ## Historical challenge 61 checkpoint
 
@@ -15,6 +15,8 @@ The user has explicitly deferred challenges 47, 48 and 60, without accepting the
 
 57 mathematical challenge rows are accepted; 9 remain. Challenges 47-48 remain deferred; next active work is F15, challenge 60. The plan has 15 pending execution rounds and 46 pending theorem/release obligations. See [the accepted result](CURVE_FAMILY59_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
+
+> **Historical F14 checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
 
 # Remaining pure mathematics
 

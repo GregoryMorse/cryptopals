@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: general LLL row-quality slack is checked. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: the general LLL row and prefix factors are sharp on integer bases. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -95493,6 +95493,12 @@
   "currentLllQualitySlack62Receipt": {
     "path": "docs/benchmarks/lll-quality-slack62-proofs.json",
     "sha256": "6a158bead19be961ca9a049ac4f2e97dc9f7cd244da28c7c3324343b6528f3da",
+    "exactNames": 3,
+    "completeF17": false
+  },
+  "currentLllQualitySharp62Receipt": {
+    "path": "docs/benchmarks/lll-quality-sharp62-proofs.json",
+    "sha256": "8b0bb484fa73d09dedaa079572f2f42d641297d2381f47886129a35da5b6fd3b",
     "exactNames": 3,
     "completeF17": false
   }

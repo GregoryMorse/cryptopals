@@ -1,0 +1,5 @@
+import LllQualitySharp62
+
+#print axioms Cryptopals.LllQualitySharp62.row_factor_attained
+#print axioms Cryptopals.LllQualitySharp62.prefix_factor_bound
+#print axioms Cryptopals.LllQualitySharp62.prefix_factor_attained

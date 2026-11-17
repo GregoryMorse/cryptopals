@@ -2847,9 +2847,16 @@
           "acceptanceField": "completeGeneralLllRowFactorSlack",
           "checkedExactNames": 3,
           "completeParent": false
+        },
+        {
+          "receipt": "docs/benchmarks/lll-quality-sharp62-proofs.json",
+          "receiptSha256": "8b0bb484fa73d09dedaa079572f2f42d641297d2381f47886129a35da5b6fd3b",
+          "acceptanceField": "completeGeneralLllRowFactorSharpness",
+          "checkedExactNames": 3,
+          "completeParent": false
         }
       ],
-      "resultScope": "General LLL row-quality factor has an exact difference from the usual power bound, with strict inequality for positive row indices. Challenge-specific readout and the whole failure bound remain open."
+      "resultScope": "General LLL row-quality slack and sharpness are checked. One integer basis simultaneously attains all geometric row-factor and prefix product bounds for every allowed rational parameter and rank. Challenge-specific readout and the whole failure bound remain open."
     },
     {
       "id": "F18",

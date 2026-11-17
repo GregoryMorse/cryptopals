@@ -141,7 +141,9 @@ def check():
                 assert not component['completeF14MathematicalDispositions'] and not component['completeR104e2']
                 assert not component['completeMathematics'] and not component['completeGoal']
                 continue
-            if partial['acceptanceField'] == 'completeGeneralLllRowFactorSlack':
+            if partial['acceptanceField'] in {
+                'completeGeneralLllRowFactorSlack', 'completeGeneralLllRowFactorSharpness',
+            }:
                 assert row['id'] == 'F17' and component['pureMathematicsOnly']
                 assert not component['acceptsChallenge62'] and not component['completeF17']
                 assert not component['fullFailureProbabilityClaimed']

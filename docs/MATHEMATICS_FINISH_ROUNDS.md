@@ -850,6 +850,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Checked partial dependencies; parent remains pending:**
 
 - `docs/benchmarks/lll-quality-slack62-proofs.json` (3 exact names; `completeGeneralLllRowFactorSlack`).
+- `docs/benchmarks/lll-quality-sharp62-proofs.json` (3 exact names; `completeGeneralLllRowFactorSharpness`).
 
 **Working budget:** 2–5 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 

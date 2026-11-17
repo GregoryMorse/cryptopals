@@ -1,0 +1,25 @@
+D:\Source\Repos\cryptopals\lean\LllQualitySharp62.lean:84:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+D:\Source\Repos\cryptopals\lean\LllQualitySharp62.lean:84:6: error: unsolved goals
+m : ℕ
+parts : Fin m → Fin 4 → ℤ
+row : Fin m
+k : Fin 4
+a✝ : k ∈ Finset.univ
+⊢ (if True then ↑(parts row k) * 2 else 0) ^ 2 = ↑(parts row k) ^ 2 * 4
+D:\Source\Repos\cryptopals\lean\LllQualitySharp62.lean:84:19: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LllQualitySharp62.lean:121:12: error: No goals to be solved
