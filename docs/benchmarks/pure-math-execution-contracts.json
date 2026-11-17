@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    17.75,
-    50.5
+    16.75,
+    47.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        13.75,
-        39.5
+        12.75,
+        36.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -127,7 +127,8 @@
         "docs/benchmarks/padding-search-completion-math-proofs.json",
         "docs/PADDING47_QUANTITATIVE_WORK.md",
         "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md",
-        "docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md"
+        "docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md",
+        "docs/CHALLENGE55_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -160,8 +161,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        12.5,
-        36.5
+        11.5,
+        33.5
       ],
       "requiredMathematicalRepairs": [
         {
@@ -954,7 +955,13 @@
           ],
           "status": "pending",
           "acceptsByPlanning": false,
-          "requiredExit": "Wang/Naito complete collision composition and conditional RC4 whole failure. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Wang/Naito complete collision composition and conditional RC4 whole failure. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "acceptedSubrangeIds": [
+            55
+          ],
+          "acceptedSubcomponentReceiptSha256": {
+            "docs/benchmarks/challenge-finish-f10.json": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da"
+          }
         },
         {
           "id": "D1.9",
@@ -986,12 +993,15 @@
       "advancedMathematicalChecks": [
         {
           "challenge": 55,
-          "status": "pending",
+          "status": "checked",
           "requiredCheck": "Compose the corrected Wang and Naito path with the actual source modifier, collision readout, complete finite work and deterministic completion. Distinguish the proved completion from a paper average or a fresh-block success law; keep corrected formulas and scope explicit.",
           "inputAnchors": [
             "docs/RESEARCH_PAPERS.md",
             "docs/benchmarks/paper-scope-p19-p20.json"
-          ]
+          ],
+          "receipt": "docs/benchmarks/challenge-finish-f10.json",
+          "receiptSha256": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da",
+          "acceptanceField": "completeF10MathematicalDispositions"
         },
         {
           "challenge": 56,
@@ -4176,8 +4186,8 @@
       47,
       48
     ],
-    "activeNextFinishRound": "F10",
-    "nextChallenge": 55,
+    "activeNextFinishRound": "F11",
+    "nextChallenge": 56,
     "doesNotAcceptDeferredRows": true
   }
 }

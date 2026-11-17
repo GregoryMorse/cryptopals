@@ -348,7 +348,13 @@ def check_execution_contracts(ids, pending, allowances):
         hotspots = rows[0]['advancedMathematicalChecks']
         assert [item['challenge'] for item in hotspots] == list(range(55, 67))
         for item in hotspots:
-            assert len(item['requiredCheck']) >= 140 and item['status'] == 'pending'
+            assert len(item['requiredCheck']) >= 140 and item['status'] in ['pending', 'checked']
+            if item['status'] == 'checked':
+                path = ROOT / item['receipt']
+                assert sha256(path.read_bytes()).hexdigest() == item['receiptSha256']
+                receipt = json.loads(path.read_text(encoding='utf8'))
+                assert receipt['passed'] and receipt[item['acceptanceField']] and not receipt['completeGoal']
+                assert item['challenge'] in receipt['acceptedChallengeIds']
             for anchor in item['inputAnchors']:
                 assert anchor not in protected and (ROOT / anchor).is_file()
     total = [sum(Decimal(str(row['focusedHours'][i])) for row in rows) for i in range(2)]

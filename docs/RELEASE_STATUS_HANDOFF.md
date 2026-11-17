@@ -1,9 +1,9 @@
 # Cryptopals 1–66: release status and handoff
 
 Status checked 2026-11-17. **The goal is active; the project is not at final validation.** The
-[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 52 accepted
-challenge rows (1–46 and 49–54), 14 open rows, 20 open execution rounds
-(F07 and F10–F28), and 61 pending theorem or release obligations. Forty-three paper
+[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 53 accepted
+challenge rows (1–46 and 49–55), 13 open rows, 19 open execution rounds
+(F07 and F11–F28), and 58 pending theorem or release obligations. Forty-three paper
 scope bundles are accepted, but their acceptance does not establish the missing
 challenge-level algorithms, full failure events, or release checks. The
 published combined proof baseline is 8,691 endpoints; a fresh full build and
@@ -13,7 +13,7 @@ follows from the current receipts.
 ## User-directed execution exception
 
 Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
-mathematical work continues at F10 / challenge 55. F08 (49–51) and F09 (52–54) are accepted.
+mathematical work continues at F11 / challenge 56. F08–F10 (49–55) are accepted.
 The accepted *contiguous*
 prefix remains 1–46 even if later rows are individually completed. Return to
 F07 before claiming all 66 rows or starting final release acceptance. This
@@ -32,7 +32,7 @@ or a passing fixture is not a complete row.
 | F07 (deferred) | 47–48 | Efficient controller readout and finite work; join the accepted fixed-block sampler/separation law to the actual source, then original RSA, blinding, and byte semantics. |
 | F08 (accepted) | 49–51 | [Complete byte/padding MAC equations and finite compression readout](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md): 36 audited names, 24 new theorems. |
 | F09 (accepted) | 52–54 | [Complete collision constructors and supplied-target second preimage](CHALLENGE_SET7_COLLISION_MATHEMATICS.md): 125 audited names, 11 new theorems. |
-| F10 | 55 | Corrected Wang/Naito modifier yielding distinct complete MD4 messages; completion and work. |
+| F10 (accepted) | 55 | [Complete measured Wang/Naito program](CHALLENGE55_MATHEMATICS.md), distinct full padded-digest collision, deterministic computed completion and full word-step bound. |
 | F11 | 56 | Whole-cookie failure at most 2^-128 under the explicit RC4 output-law hypothesis, including rejection and exhaustion. |
 | F12 | 57 | Exact subgroup admission, observation-derived residues, and complete CRT readout. |
 | F13 | 58 | Both interval-log routes, verified kangaroo output, and complete BSGS fallback. |
@@ -95,8 +95,8 @@ is spelled out in F24–F28.
 ## Validation at this checkpoint
 
 - `scripts/check_mathematics_finish_rounds.py`: passed; independently reports
-  contiguous prefix 1–46, 20 remaining rounds, 61 pending obligations. The
-  challenge/probability ledgers also accept 49–54 while preserving the deferral.
+  contiguous prefix 1–46, 19 remaining rounds, 58 pending obligations. The
+  challenge/probability ledgers also accept 49–55 while preserving the deferral.
 - `scripts/check_mac_compression_rows.py verify`: accepts the full 49–51
   mathematical dispositions on their displayed domains; 36 exact names use
   only the allowed standard axioms. No native source was read or executed.
@@ -104,6 +104,10 @@ is spelled out in F24–F28.
   full 49–54 component; 125 names use only the allowed standard axioms. The
   supplied-target 53 extension and both target passes are proved explicitly;
   53–54 retain their visible conditional fresh-coordinate laws.
+- `scripts/check_md4_challenge55.py verify`: accepts 55 by reuse of 17 exact
+  endpoints in the verified 2,817-name P19/P20 source/axiom receipt union.
+  Whole modeled failure is zero; every failed attempt and computed fallback
+  is included in the finite word-step bound.
 - `scripts/render_pure_math_execution_plan.py verify`: passed.
 - `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
 - `outputs/research/mathematics/validate_round_plan.py`: passed.
