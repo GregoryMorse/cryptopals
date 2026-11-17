@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\CurveCountReadout59.lean:80:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c - d + e ≤ -2
+where
+ a := ↑(SchoofCurveGuardWork.budget height height)
+ b := ↑(SchoofCurveGuardWork.cost p input.a input.b)
+ c := ↑(if h : false = true then
+      { result := (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).result,
+        work :=
+          SchoofCurveGuardWork.cost p input.a input.b +
+              (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).work +
+            1,
+        retained := (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).retained }
+    else { result := none, work := SchoofCurveGuardWork.cost p input.a input.b + 1, retained := 0 }).work
+ d := ↑(if h : false = true then
+      { result := (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).result,
+        work :=
+          SchoofCurveGuardWork.cost p input.a input.b +
+              (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).work +
+            1,
+        retained := (SchoofCounterGeneratedCore.count (configuration input ⋯) ⋯).retained }
+    else { result := none, work := SchoofCurveGuardWork.cost p input.a input.b + 1, retained := 0 }).retained
+ e := ↑(if h : false = true then SchoofCounterGeneratedCore.budget (configuration input ⋯) ⋯ else 0)
+D:\Source\Repos\cryptopals\lean\CurveCountReadout59.lean:79:48: warning: This simp argument is unused:
+  ↓reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fallback, fallbackBudget, valid]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

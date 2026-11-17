@@ -1,0 +1,8 @@
+{
+  "module": "CurveCountReadout59",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 5636.203,
+  "peakProcessMemoryMiB": 5572.031
+}

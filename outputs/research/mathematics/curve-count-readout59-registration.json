@@ -1,0 +1,7 @@
+{
+  "allowedModules": [
+    "CurveCountReadout59",
+    "CurveCountFailure59",
+    "AuditCurveCountReadout59"
+  ]
+}

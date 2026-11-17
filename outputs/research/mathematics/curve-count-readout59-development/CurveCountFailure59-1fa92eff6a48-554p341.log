@@ -1,0 +1,47 @@
+D:\Source\Repos\cryptopals\lean\CurveCountFailure59.lean:38:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+D:\Source\Repos\cryptopals\lean\CurveCountFailure59.lean:32:64: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+Choice : Type
+input : SEAOriginalGeneratedEntry.Input
+raw : Option ℤ
+supported : CurveCounterEntryDomains.Supported input.csharp p raw
+rounds cap : ℕ
+sources : Choice → SEAEntryPrimalityWork.Tables × SEAEntryPrimalityWork.Tables
+large : 5 ≤ p
+smooth : SchoofCurveGuardWork.discriminant input.a input.b % ↑p ≠ 0
+valid : SchoofCurveGuardWork.accepts p input.a input.b = true
+choice : Choice
+first :
+  (classical (seaFallbackInput input) ⋯ rounds cap (sources choice).1).result =
+    some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑(seaFallbackInput input).a ↑(seaFallbackInput input).b).Point)
+second :
+  (sea input raw supported rounds cap (sources choice).2).result =
+    some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑input.a ↑input.b).Point)
+⊢ ¬some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑(seaFallbackInput input).a ↑(seaFallbackInput input).b).Point) =
+          some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑input.a ↑input.b).Point) ∨
+      False ↔
+    False
+D:\Source\Repos\cryptopals\lean\CurveCountFailure59.lean:38:87: warning: This simp argument is unused:
+  or_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wholeBadEvent, Set.mem_setOf_eq, first, second, ne_eq, not_true_eq_false, Set.mem_empty_iff_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveCountFailure59.lean:45:59: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+input : SEAOriginalGeneratedEntry.Input
+raw : Option ℤ
+supported : CurveCounterEntryDomains.Supported input.csharp p raw
+rounds cap : ℕ
+left right : SEAEntryPrimalityWork.Tables
+large : 5 ≤ p
+smooth : SchoofCurveGuardWork.discriminant input.a input.b % ↑p ≠ 0
+valid : SchoofCurveGuardWork.accepts p input.a input.b = true
+⊢ some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑(seaFallbackInput input).a ↑(seaFallbackInput input).b).Point) =
+    some ↑(Nat.card (QuadraticTwistCount.shortCurve ↑input.a ↑input.b).Point)
