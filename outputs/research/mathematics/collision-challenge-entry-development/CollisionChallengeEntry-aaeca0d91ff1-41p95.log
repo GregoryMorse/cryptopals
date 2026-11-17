@@ -1,0 +1,73 @@
+D:\Source\Repos\cryptopals\lean\CollisionChallengeEntry.lean:77:10: error: 'change' tactic failed, pattern
+  (?m.191 + ?m.193 + ?m.195 +
+      match
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels) candidates).hit with
+      | none => 0
+      | some val => ?m.228 val) ≤
+    ?m.205
+is not definitionally equal to target
+  ((CollisionRetryExpandable.build compress (CollisionRetryDiamond.scopedChoice population 23 compress 16 144) levels 0
+              0 initial).calls +
+          ((CollisionExpandablePublic.target levels).length - 1) +
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels)
+            (CollisionReliabilityPublic.expandableCandidates population compress levels initial)).calls +
+      match
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels)
+            (CollisionReliabilityPublic.expandableCandidates population compress levels initial)).hit with
+      | none => 0
+      | some (index, block) =>
+        (CollisionExpandablePublic.target levels ++
+              CollisionExpandablePublic.padding (CollisionExpandablePublic.target levels).length).length +
+          (CollisionExpandableBridge.assemble report.stages index block (CollisionExpandablePublic.target levels) ++
+              CollisionExpandablePublic.padding
+                (CollisionExpandableBridge.assemble report.stages index block
+                    (CollisionExpandablePublic.target levels)).length).length) ≤
+    levels * (23 * (4 * population)) + 4 * 2 ^ levels + population * 138
+D:\Source\Repos\cryptopals\lean\CollisionChallengeEntry.lean:89:10: error: 'change' tactic failed, pattern
+  (?m.304 + ?m.306 + ?m.308 +
+      match
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels) candidates).hit with
+      | none => 0
+      | some val => ?m.341 val) ≤
+    ?m.318
+is not definitionally equal to target
+  ((CollisionRetryExpandable.build compress (CollisionRetryDiamond.scopedChoice population 23 compress 16 144) levels 0
+              0 initial).calls +
+          ((CollisionExpandablePublic.target levels).length - 1) +
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels)
+            (CollisionReliabilityPublic.expandableCandidates population compress levels initial)).calls +
+      match
+        (CollisionExpandableBridge.search compress Fin.val levels initial report.state
+            (CollisionExpandablePublic.target levels)
+            (CollisionReliabilityPublic.expandableCandidates population compress levels initial)).hit with
+      | none => 0
+      | some (index, block) =>
+        (CollisionExpandablePublic.target levels ++
+              CollisionExpandablePublic.padding (CollisionExpandablePublic.target levels).length).length +
+          (CollisionExpandableBridge.assemble report.stages index block (CollisionExpandablePublic.target levels) ++
+              CollisionExpandablePublic.padding
+                (CollisionExpandableBridge.assemble report.stages index block
+                    (CollisionExpandablePublic.target levels)).length).length) ≤
+    levels * (23 * (4 * population)) + 4 * 2 ^ levels + population * 138
+D:\Source\Repos\cryptopals\lean\CollisionChallengeEntry.lean:107:24: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (CollisionExpandableController.counters 96 (2 ^ levels)).flatten.length
+in the target expression
+  (CollisionExpandablePublic.target levels).flatten.length = 16 * 2 ^ levels
+
+population : ℕ
+compress : Fin population → Block → Fin population
+levels : ℕ
+initial : Fin population
+result : CollisionExpandablePublic.Result (Fin population)
+returned : CollisionReliabilityPublic.expandableRun population compress levels initial = some result
+original : result.original = CollisionExpandablePublic.target levels
+distinct : result.forged.flatten ≠ result.original.flatten
+length : result.forged.flatten.length = result.original.flatten.length
+forged : CollisionExpandablePublic.digest compress initial result.forged = result.digest
+target : CollisionExpandablePublic.digest compress initial result.original = result.digest
+⊢ (CollisionExpandablePublic.target levels).flatten.length = 16 * 2 ^ levels

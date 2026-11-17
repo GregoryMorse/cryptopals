@@ -57,7 +57,7 @@ for file in files:
             assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
             assert prob['emptyEventTheorem'] in proof_names
         else:
-            assert kind in ['finite-uniform-count','measure-bound']
+            assert kind in ['finite-uniform-count','conditional-finite-count','measure-bound']
             assert row['emptyWholeBadEventTheorem'] is None and prob['emptyEventTheorem'] is None
             assert row['wholeFailureAllocationTheorem']==prob['wholeAllocationTheorem']
             assert prob['wholeAllocationTheorem'] in proof_names
@@ -65,6 +65,12 @@ for file in files:
             if kind=='finite-uniform-count':
                 assert prob['deterministicPartEmptyTheorem'] in proof_names
                 assert prob['uniformNegativeLawRequired']
+            elif kind=='conditional-finite-count':
+                assert prob['uniformReachedHistoryLawRequired'] and not prob['concreteCompressionPopulationLawProved']
+                assert prob['conditionalLawPremises'] and prob['countBoundTheorem'] in proof_names
+                assert prob['allRejectedAndExhaustedBranchesIncluded']
+                allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
+                assert allocation<=Fraction(1,2**128)
             else:
                 assert prob['measureProbabilityLawRequired'] and prob['samplerRejectionIncluded']
                 assert not prob['calibrationStagePresent'] and not prob['extraFallbackStagePresent']

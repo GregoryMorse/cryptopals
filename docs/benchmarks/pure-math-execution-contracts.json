@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    18.75,
-    53.5
+    17.75,
+    50.5
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        14.75,
-        42.5
+        13.75,
+        39.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -126,7 +126,8 @@
         "docs/PADDING47_SOURCE_CONTROLLER_WORK.md",
         "docs/benchmarks/padding-search-completion-math-proofs.json",
         "docs/PADDING47_QUANTITATIVE_WORK.md",
-        "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md"
+        "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md",
+        "docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -159,8 +160,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        13.5,
-        39.5
+        12.5,
+        36.5
       ],
       "requiredMathematicalRepairs": [
         {
@@ -927,17 +928,23 @@
             53,
             54
           ],
-          "status": "pending",
+          "status": "checked",
           "acceptsByPlanning": false,
           "requiredExit": "MAC/hash algebra, compression and collision compositions with every finite fallback. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
           "acceptedSubrangeIds": [
             49,
             50,
-            51
+            51,
+            52,
+            53,
+            54
           ],
           "acceptedSubcomponentReceiptSha256": {
-            "docs/benchmarks/challenge-finish-f08.json": "912cf76fd0020193263a30848714162e8f393f0f0fae758b22b833dcaf9c795b"
-          }
+            "docs/benchmarks/challenge-prefix-49-54.json": "9add7f5876ac28eb07528b1d7a11a6c5cdd5e3707b3b7d5d0a60c68116e29db4"
+          },
+          "receipt": "docs/benchmarks/challenge-prefix-49-54.json",
+          "receiptSha256": "9add7f5876ac28eb07528b1d7a11a6c5cdd5e3707b3b7d5d0a60c68116e29db4",
+          "acceptanceField": "complete49To54MathematicalDispositions"
         },
         {
           "id": "D1.8",
@@ -4169,8 +4176,8 @@
       47,
       48
     ],
-    "activeNextFinishRound": "F09",
-    "nextChallenge": 52,
+    "activeNextFinishRound": "F10",
+    "nextChallenge": 55,
     "doesNotAcceptDeferredRows": true
   }
 }

@@ -334,7 +334,15 @@ def check_execution_contracts(ids, pending, allowances):
                 assert receipt['passed'] and receipt[item['acceptanceField']] and not receipt['completeGoal']
                 assert set(item['challenges'])<=set(receipt['acceptedChallengeIds'])
             else:
-                seen_pending=True
+                deferred = set(contracts.get('executionException', {}).get('deferredChallengeIds', []))
+                remaining = set(item['challenges']) - set(item.get('acceptedSubrangeIds', []))
+                authorized_deferment = item['id'] == 'D1.6' and deferred == remaining == {47, 48}
+                if authorized_deferment:
+                    ledger = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
+                    assert set(item['acceptedSubrangeIds']) <= set(ledger['acceptedChallengeIds'])
+                    assert not deferred.intersection(ledger['acceptedChallengeIds'])
+                else:
+                    seen_pending=True
                 assert not item.get('receipt')
         assert all(not item.get('acceptsByPlanning') for item in passes)
         hotspots = rows[0]['advancedMathematicalChecks']

@@ -1,0 +1,9 @@
+{
+  "allowedModules": [
+    "CollisionChallengeEntry",
+    "CollisionArbitraryTarget",
+    "CollisionArbitraryTargetWork",
+    "AuditCollisionChallengeEntry"
+  ],
+  "completeGoal": false
+}

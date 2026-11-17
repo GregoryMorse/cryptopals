@@ -119,7 +119,10 @@
     46,
     49,
     50,
-    51
+    51,
+    52,
+    53,
+    54
   ],
   "acceptedContiguousChallengeIds": [
     1,
@@ -176,9 +179,6 @@
   "remainingChallengeIds": [
     47,
     48,
-    52,
-    53,
-    54,
     55,
     56,
     57,
@@ -192,7 +192,7 @@
     65,
     66
   ],
-  "nextChallenge": 52,
+  "nextChallenge": 55,
   "firstUnacceptedChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
@@ -205,6 +205,7 @@
     "docs/benchmarks/challenge-finish-f05.json": "577759be7704a1b40f251f5cf08f5eb51fbc99dc967351088594996a7d081bf9",
     "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
+    "docs/benchmarks/challenge-prefix-49-54.json": "9add7f5876ac28eb07528b1d7a11a6c5cdd5e3707b3b7d5d0a60c68116e29db4",
     "docs/benchmarks/challenge-finish-f08.json": "912cf76fd0020193263a30848714162e8f393f0f0fae758b22b833dcaf9c795b"
   },
   "sourceSha256": {
@@ -622,7 +623,62 @@
     "lean/CompressionHeaderLiteral66.lean": "8d02072542b778079ec2d5a302dab8a8f2d5e942a5776cae339996e9f9b8e271",
     "lean/CompressionHeaderAdmission.lean": "3c2823ce24acdfc9a1a33363c16eecfb63fba4a65e0755f2978b9edb68fe0111",
     "lean/AuditMACCompressionEntry.lean": "4405b6fb9d198d88651e11e81b9f23fb180afadaeeb2e33f20d6f92e5d919b8f",
-    "lean/CBCMACConcrete50.lean": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304"
+    "lean/CBCMACConcrete50.lean": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+    "lean/CollisionChallengeEntry.lean": "f8fb74b3996b5331e5fcaa31c36c838abc76af0ef30b4fbe19db3756161adcc9",
+    "lean/CollisionCascadeTree.lean": "fb3120386df2d1705f2f1a86f7e4270d792598f25839ff38f308783bda20e52d",
+    "lean/CollisionCascadePublic.lean": "7adb3581fc484157b3b70eaa451960438b38967716d5d87f724bcd90d4a880f7",
+    "lean/CollisionCascadeController.lean": "341330cec26c133734fdde8f462a155185961ae22dd3227f14ca8878a2deafc1",
+    "lean/CollisionJouxPrefixes.lean": "32f094f1f95be64ec33ffb4d4110f84c25a73432f666ae8b04e1b21c50640cd5",
+    "lean/CollisionJouxController.lean": "1c549f98e169a349d449f2c5fa5bc7ae03d610d3d2e9306f381cd00c3b0014fb",
+    "lean/CollisionSourceSearch.lean": "4cdfb8f3e8ac5722a996c7fb68f5f1fa4d521f72c417e73e19c5300eeb76f093",
+    "lean/CollisionCounterEncoding.lean": "21a3ec5b62aa982c93efee96fec4d4052058df6513c79b75e529378dfca9ebe6",
+    "lean/FiniteCollisionSearch.lean": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+    "lean/CollisionCacheRepresentation.lean": "07eef5073aba6316b813a31f438173d82820fa3fc3110fc6ef6d1a6ee3c00258",
+    "lean/FiniteCrossSearch.lean": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "lean/JouxFull.lean": "9a55f0ccc23e44c329e14b89baeaed159b38b28bee2691ea527d4c56a0cbff56",
+    "lean/Solution7_52.lean": "cc4b54565f696dacc8ef8bc2392874ea40bb56b95b3ef7535cf8fc01b3913f41",
+    "lean/CollisionGeneratedSearch.lean": "0a024b35fede7b40be15b4ced93f2ee800a09c662ba34e9b30d503d56e8d867c",
+    "lean/CollisionByteMessages.lean": "4050965a7eb4e5ff09bd2f6d2a0493a349e239e2c504b3cac831ec426b8b1d76",
+    "lean/CollisionConstructionCosts.lean": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+    "lean/CollisionSearchSchedule.lean": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+    "lean/CollisionDynamicHerding.lean": "1caf95d84d2960ef853dd5569bb11b9df00d40497f487d30a648fe600562ba80",
+    "lean/CollisionDynamicStreaming.lean": "e90547d3a7714567668751e5d2c7a3edc4398115f3ec1b3a2d058a9f22dfc8a2",
+    "lean/CollisionDynamicBuild.lean": "b01370b7892df4595726338ee581869530cae56271986d8fbb0f3d74d42f1020",
+    "lean/CollisionDynamicDiamond.lean": "ec14d3b762f0310497c0d07cd12d878bf60a1cac01ed0cd82a6862e932fc80a7",
+    "lean/CollisionReliabilityController.lean": "b0bc977252acbf5b6e1d542f1f13be36357fe679f16fd7cfe66dcf888ed450b5",
+    "lean/CollisionSelectionSymmetry.lean": "5a9818b105012a3c30bc1366410323ff9df8802706b86f971d84e70391fb3c44",
+    "lean/CollisionUniformCounting.lean": "f49df73dbaab2163850f44ac2547276b88ef027a48c9a6a25de875dba0731fac",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+    "lean/CollisionCrossController.lean": "83084bdaa7f2ff645cdca995930f940543f26e4b76e0a00f249fe24657baaf7b",
+    "lean/CollisionDiamondMerge.lean": "e9920e3246171921d5693f3466a600d0d41e36dd9f7e7994d9e15456009b21d9",
+    "lean/CollisionExpandableController.lean": "cfd3c73c41d6cd3005a5ff015a4b0a11ce408875f725581fae41dc2d9d4ba241",
+    "lean/ExpandableFull.lean": "23c16cb82f890e60f0f1ee95c011886fb5ad5ff45d6e6c82c460b073aa5231c1",
+    "lean/Solution7_53.lean": "e99ad6af3b99202de41709a2c6aed7301cb9ef13dc5ca11f593b3706eb894063",
+    "lean/CollisionDiamondController.lean": "403deea889480da1eeaae6ebb7fad653c34acda4a0afcdaa140ab743abc97532",
+    "lean/CollisionDiamondEdges.lean": "091574c95706b3836a2013754cae42328ad7ffa2f267db045ac8092b03d85785",
+    "lean/CollisionTargetCache.lean": "c1d966d4e5507084097bbd01660d30d62bf558d0aed8ed35f66f54c4fac2d9a8",
+    "lean/CollisionReliabilityPublic.lean": "beb0a135aad16ec76733f7981898af6eace4e8ac241b1652282f113ae93d25f3",
+    "lean/CollisionRequestExpandable.lean": "1cacc38ccd28173276ad84b221b767f9b96dfac34694a9dc5c9e771c4b140c2e",
+    "lean/CollisionRequestDiamond.lean": "64f2eb4ee012a690e6f34ba85f18804bbe0241e64add3e477029d6c6fcff50ae",
+    "lean/CollisionRequestProtocol.lean": "77cc82048c06d284b9c83e2fdd191f1699a9219c5e4ae81645214d6811757ff6",
+    "lean/CollisionFreshAllocation.lean": "b89c9e89a6d6ed6b1b35a3e38f28d30925a8bf3b6671910e92ec52d4542c93d4",
+    "lean/CollisionBridgeProbability.lean": "31a035d769aa9932549af268a62bcb7a9559bb1ff32a5b6f7e89c85542677a6b",
+    "lean/CollisionRetryExpandable.lean": "cbf7e660a0e5ea60a803f0da6c3adae7808252b82f19561cbd20b79c8f17b6c7",
+    "lean/CollisionRetryDiamond.lean": "0824d6ebfe70c4924df44c8164682be27c769987a79ce928252935fc77396e94",
+    "lean/CollisionFiniteProcess.lean": "2fe865be5a893d5f3dd98e641f9e4a59fa9e426166e39cbddc8f1dfbf1ab2c7f",
+    "lean/CollisionRetryProbability.lean": "e141b65c3b7ef5d21c3608259a152b80eb24283db5b2ffba42e567952118ed65",
+    "lean/CollisionDiamondPaths.lean": "ab11054800ea4eb2c79f70184eb7b1206a20ab19021f6ecd1898a5487c410b69",
+    "lean/CollisionHerdingController.lean": "76c9a8048fc462f47621751abc696d2f8eb042e4c643ddf4b46a3e077f262530",
+    "lean/Solution7_54.lean": "fa184f935b6c8bd9b3e28a95a76fe013f7b8439d7383ee9a07471ff8b720b6bd",
+    "lean/CollisionExpandableSelection.lean": "954ccb5c646db842104a2e64ca93a17115d56d01925caf2b6e9e5518a19a5c9f",
+    "lean/CollisionExpandablePublic.lean": "f8a6fad73d64058f20cc1b5c8a8592e3a551dafb8d3cb80323487d742a02a47e",
+    "lean/CollisionExpandableBridge.lean": "09c56aea1daa589ea95a7cc417b0d8b3bc067e85055df619ccebfe873b89e683",
+    "lean/CollisionTargetChain.lean": "86a2181b70f2bef0d25feb702b09775fb465e7de742bd4bd62e7d247acce8631",
+    "lean/CollisionArbitraryTarget.lean": "984575c7eb521c0733b82663722915c5061c42ab0d29922116e1c0d19b70f868",
+    "lean/CollisionArbitraryTargetWork.lean": "41175abeca4b90f91ecabc015a1a0c2e9d1d166dcdf8c35a55e5c9d4be4f35e6",
+    "lean/AuditCollisionChallengeEntry.lean": "74df052a5a2954861f3d2ca6ac424cc95aaf7a645fd91a2fdabfde61a5ca731b",
+    "lean/CollisionPaperErrata.lean": "76b5564198dd74088b05a31be83a835c8c92cb48dc66e1a14b35d0a7ec24a19b"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -744,7 +800,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "13bb1c96888581534c294ebbe76e762c7159dc3d5c5a9d9a07f8d7a4b2c7b487"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "ab16200b747a9e781322b3e072624cb42fb9d5b9b13b9431ab62651cb1479780"
   },
   "rows": [
     {
@@ -3427,6 +3483,122 @@
         "Lean": "lean/CompressionReadoutEntry.lean"
       },
       "nativeEvidence": "No native source read or executed in this checkpoint; native correspondence and reference execution remain release obligations.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 52,
+      "mathematicalDispositionAccepted": true,
+      "status": "general-manual-mathematics-proved-on-displayed-domain",
+      "claim": "Computed full multicollision and concatenated-hash collision, distinct equal-length bytes and ordinary strengthening; both independent and shared-prefix scorers complete deterministically.",
+      "domain": [
+        "Arbitrary compression maps on the displayed finite states; injective manual state encodings and 16-byte counter blocks with sufficient field room.",
+        "The concrete cascade uses 8-bit and 16-bit states, derives the first successful level at most 17, and charges all preceding levels and final checks.",
+        "The general Joux constructor is separately quantified over admitted finite state spaces; no birthday-tail premise or successful pair is an algorithm input."
+      ],
+      "researchPaperIds": [
+        "P16"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CollisionChallengeEntry.complete52",
+        "Cryptopals.CollisionJouxController.build_total",
+        "Cryptopals.CollisionJouxController.generated_messages_distinct",
+        "Cryptopals.CollisionJouxController.generated_padded_collision",
+        "Cryptopals.CollisionCascadePublic.source_complete_work",
+        "Cryptopals.CollisionCascadePublic.source_failure_empty",
+        "Cryptopals.CollisionCascadePublic.padding_exact_bytes",
+        "Cryptopals.CollisionCascadeTree.run_total",
+        "Cryptopals.CollisionCascadeTree.returned_combined_collision",
+        "Cryptopals.CollisionCascadeTree.complete_query_bound",
+        "Cryptopals.CollisionCascadeTree.whole_failure_impossible"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json",
+      "proofReceiptSha256": "6c74a3a68b31171e175004d334b0e20e6b9b0c30af9227b7cd7d61cd0dedebcf",
+      "wholeBadEvent": "negation of complete returned distinct padded multicollision/cascade correctness or no output",
+      "emptyWholeBadEventTheorem": "Cryptopals.CollisionCascadePublic.source_failure_empty",
+      "wholeFailureAllocationTheorem": null,
+      "nativeEvidence": "Mathematical source only; no native source read or executed. Runtime correspondence and efficient/reference route checks remain delegated.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 53,
+      "mathematicalDispositionAccepted": true,
+      "status": "whole-recovery-proved-under-explicit-fresh-coordinate-laws",
+      "claim": "Complete supplied-target second preimage from computed expandable stages, occupied-state bridge and corrected suffix; whole failure and full query work are proved on the displayed conditional model.",
+      "domain": [
+        "Population 65536, 2 <= k <= 12, arbitrary supplied target content with exactly 2^k blocks of 16 bytes.",
+        "The manual candidate allocator excludes every supplied target block; a bridge therefore proves distinctness without a target domain-byte restriction.",
+        "Offline conditional fresh-coordinate law: CollisionRequestExpandable.FreshModel for the actual reached stage contexts and all 23 attempts.",
+        "Online conditional fresh-coordinate law: BridgeFreshModel for CollisionArbitraryTarget.context and its actual occupied-state set and allocated candidates.",
+        "Finite nonempty uniformly weighted input universe supporting the two displayed reached-context laws; neither is asserted for actual truncated AES.",
+        "Full compression work charges retries, dummy hashing, both target passes, bridge probes and final guards. Manual exclusion preparation and storage have separate finite units."
+      ],
+      "researchPaperIds": [
+        "P17"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CollisionArbitraryTarget.target_positive",
+        "Cryptopals.CollisionArbitraryTarget.candidate_guarantees",
+        "Cryptopals.CollisionArbitraryTarget.returned_correct",
+        "Cryptopals.CollisionArbitraryTarget.returns_on_hit",
+        "Cryptopals.CollisionArbitraryTarget.failure_covered",
+        "Cryptopals.CollisionArbitraryTarget.failure_count",
+        "Cryptopals.CollisionArbitraryTarget.failure_probability",
+        "Cryptopals.CollisionArbitraryTargetWork.full_query_bound",
+        "Cryptopals.CollisionExpandableSelection.selected_length",
+        "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json",
+      "proofReceiptSha256": "6c74a3a68b31171e175004d334b0e20e6b9b0c30af9227b7cd7d61cd0dedebcf",
+      "wholeBadEvent": "Cryptopals.CollisionArbitraryTarget.failure",
+      "emptyWholeBadEventTheorem": null,
+      "wholeFailureAllocationTheorem": "Cryptopals.CollisionArbitraryTarget.failure_probability",
+      "nativeEvidence": "Mathematical source only; no native source read or executed. Runtime correspondence and efficient/reference route checks remain delegated.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 54,
+      "mathematicalDispositionAccepted": true,
+      "status": "whole-recovery-proved-under-explicit-fresh-coordinate-laws",
+      "claim": "Computed pairwise and dynamic diamonds, saved complete paths and later-prefix reveal reach their own prior length/root commitments; all failed fast work and fallback are charged.",
+      "domain": [
+        "Population 65536, depth <= 10, exactly 2^depth leaves, supplied block-aligned prefix, and total strengthening bit length fitting the 64-bit field.",
+        "The root and public total length are committed before prefix content is supplied; different valid builder routes may have different roots.",
+        "Pairwise offline FreshModel and actual reached bridge-context BridgeFreshModel on a finite nonempty uniformly weighted universe.",
+        "The continuing dynamic route uses actual multi-start matching and complete pairwise fallback; its whole failure is pointwise contained in the baseline event.",
+        "No numerical completion law is assumed for the nominal short matching quantum; full compression work includes discarded fast calls, fallback, both commitment calls, prefix processing, bridge probes and final verification.",
+        "Concrete truncated-AES freshness, host/runtime semantics and physical distribution claims remain outside the mathematical acceptance."
+      ],
+      "researchPaperIds": [
+        "P18"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.CollisionReliabilityPublic.herding_run_correct",
+        "Cryptopals.CollisionReliabilityPublic.herding_failure_covered",
+        "Cryptopals.CollisionReliabilityPublic.herding_failure_count",
+        "Cryptopals.CollisionReliabilityPublic.herding_failure_probability",
+        "Cryptopals.CollisionDynamicHerding.run_correct",
+        "Cryptopals.CollisionDynamicHerding.baseline_success_preserved",
+        "Cryptopals.CollisionDynamicHerding.default_complete_query_bound",
+        "Cryptopals.CollisionDynamicHerding.failure_subset",
+        "Cryptopals.CollisionDynamicHerding.failure_count",
+        "Cryptopals.CollisionDynamicHerding.failure_probability",
+        "Cryptopals.CollisionDynamicHerding.default_failure_probability"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json",
+      "proofReceiptSha256": "6c74a3a68b31171e175004d334b0e20e6b9b0c30af9227b7cd7d61cd0dedebcf",
+      "wholeBadEvent": "Cryptopals.CollisionDynamicHerding.failure and the complete pairwise herdingFailure baseline",
+      "emptyWholeBadEventTheorem": null,
+      "wholeFailureAllocationTheorem": "Cryptopals.CollisionDynamicHerding.default_failure_probability",
+      "nativeEvidence": "Mathematical source only; no native source read or executed. Runtime correspondence and efficient/reference route checks remain delegated.",
       "nativeReferenceReleaseCheckOpen": true,
       "literalAstOrCompilerVerificationClaimed": false,
       "outsideDomainProbabilityClaimed": false,

@@ -1,5 +1,12 @@
 # Mathematics-first work queue
 
+## Current checkpoint: F09 accepted; continue at 55 - 2026-11-17
+
+Challenges 52-54 are mathematically accepted in the complete 49-54 component: 125 audited names and 11 new theorems, including the arbitrary supplied-target 53 solver, complete whole-failure union and full work with both target passes. There are 52 accepted rows (1-46 and 49-54), 14 open rows, 20 pending execution rounds and 61 pending theorem/release obligations. Challenges 47-48 remain deferred; next active work is F10 / challenge 55. The goal is active. See [the completed proof map](CHALLENGE_SET7_COLLISION_MATHEMATICS.md). No native source was read or executed.
+
+Remaining conditional reuse allowance: 17.75-50.5 focused hours plus builds; unresolved new theorem discovery remains unestimated. Older frontier notices below are historical and do not override this checkpoint.
+
+
 ## Current checkpoint: F08 accepted; goal paused - 2026-11-17
 
 Challenges 49-51 are accepted in challenge-finish-f08.json: 36 exact-name/standard-axiom results, including 24 new theorems. There are 49 accepted mathematical rows (1-46 and 49-51), 17 open rows, 21 pending execution rounds, and 64 pending theorem/release obligations. Challenges 47-48 remain deferred; the contiguous prefix is 1-46. Next active work when resumed: F09 / challenge 52. See [the completed proof map](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md). No native source was read or executed.

@@ -1,0 +1,64 @@
+D:\Source\Repos\cryptopals\lean\CollisionArbitraryTargetWork.lean:41:129: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  0 ≤ c ≤ 9043968
+  b ≥ 0
+  b + d - e ≥ 0
+  5*b + d - f ≤ -9043974
+  2 ≤ a ≤ 12
+where
+ a := ↑levels
+ b := ↑(CollisionConstructionCosts.dummyBlocks levels)
+ c := ↑(CollisionBridgeProbability.trials population (occupied population compress levels initial original))
+ d := ↑levels * ↑(23 * (4 * population))
+ e := ↑(CollisionRetryExpandable.build compress (CollisionRetryDiamond.scopedChoice population 23 compress 16 144)
+      levels 0 0 initial).calls
+ f := ↑(CollisionArbitraryTarget.build population compress levels initial).calls
+D:\Source\Repos\cryptopals\lean\CollisionArbitraryTargetWork.lean:47:77: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e + g ≥ 0
+  c ≥ 0
+  c - d + f - 3*g ≥ 9043974
+  0 ≤ b ≤ 9043968
+  b - c ≥ 0
+  2 ≤ a ≤ 12
+where
+ a := ↑levels
+ b := ↑(CollisionBridgeProbability.trials population (occupied population compress levels initial original))
+ c := ↑(CollisionExpandableBridge.search compress Fin.val levels initial report.state original
+      (candidates population compress levels initial original)).calls
+ d := ↑levels * ↑(23 * (4 * population))
+ e := ↑(CollisionRetryExpandable.build compress (CollisionRetryDiamond.scopedChoice population 23 compress 16 144)
+      levels 0 0 initial).calls
+ f := ↑(CollisionArbitraryTarget.build population compress levels initial).calls
+ g := ↑(original.length - 1)
+D:\Source\Repos\cryptopals\lean\CollisionArbitraryTargetWork.lean:56:10: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f + h ≥ 0
+  0 ≤ d ≤ 65535
+  c ≥ 0
+  c - e + g - h ≥ 9043970
+  0 ≤ b ≤ 9043968
+  b - c ≥ 0
+  2 ≤ a ≤ 12
+where
+ a := ↑levels
+ b := ↑(CollisionBridgeProbability.trials population (occupied population compress levels initial original))
+ c := ↑(CollisionExpandableBridge.search compress Fin.val levels initial report.state original
+      (candidates population compress levels initial original)).calls
+ d := ↑↑(Joux.iterate compress initial (original ++ CollisionExpandablePublic.padding original.length))
+ e := ↑levels * ↑(23 * (4 * population))
+ f := ↑(CollisionRetryExpandable.build compress (CollisionRetryDiamond.scopedChoice population 23 compress 16 144)
+      levels 0 0 initial).calls
+ g := ↑(CollisionArbitraryTarget.build population compress levels initial).calls
+ h := ↑(original.length - 1)

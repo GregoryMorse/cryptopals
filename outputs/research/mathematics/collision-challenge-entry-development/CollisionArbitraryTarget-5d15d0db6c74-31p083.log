@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\CollisionArbitraryTarget.lean:177:6: error: Type mismatch: After simplification, term
+  have this := trivial;
+  this
+ has type
+  True
+but is expected to have type
+  (CollisionRetryExpandable.build (compress sample)
+          (CollisionRetryDiamond.scopedChoice population 23 (compress sample) 16 144) levels 0 0
+          initial).outcome.isNone =
+    true

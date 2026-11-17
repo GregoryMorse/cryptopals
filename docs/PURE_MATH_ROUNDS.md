@@ -1,10 +1,17 @@
 # Remaining mathematics: execution rounds
 
+## Current checkpoint: F09 accepted; continue at 55 - 2026-11-17
+
+Challenges 52-54 are mathematically accepted in the complete 49-54 component: 125 audited names and 11 new theorems, including the arbitrary supplied-target 53 solver, complete whole-failure union and full work with both target passes. There are 52 accepted rows (1-46 and 49-54), 14 open rows, 20 pending execution rounds and 61 pending theorem/release obligations. Challenges 47-48 remain deferred; next active work is F10 / challenge 55. The goal is active. See [the completed proof map](CHALLENGE_SET7_COLLISION_MATHEMATICS.md). No native source was read or executed.
+
+Remaining conditional reuse allowance: 17.75-50.5 focused hours plus builds; unresolved new theorem discovery remains unestimated. Older frontier notices below are historical and do not override this checkpoint.
+
+
 ## Current checkpoint: F08 accepted; goal paused - 2026-11-17
 
 Challenges 49-51 are accepted in challenge-finish-f08.json: 36 exact-name/standard-axiom results, including 24 new theorems. There are 49 accepted mathematical rows (1-46 and 49-51), 17 open rows, 21 pending execution rounds, and 64 pending theorem/release obligations. Challenges 47-48 remain deferred; the contiguous prefix is 1-46. Next active work when resumed: F09 / challenge 52. See [the completed proof map](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md). No native source was read or executed.
 
-The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 18.75-53.5 focused hours plus builds; unresolved route discovery remains unestimated.
+The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 17.75-50.5 focused hours plus builds; unresolved route discovery remains unestimated.
 
 
 Updated 2026-11-16 after the complete fixed-block joint sampler/source-event
@@ -32,7 +39,7 @@ round rather than returning after isolated lemmas.
 
 The route-risk register names **MR47** (efficient controller convergence),
 **MR61** (general parameter generation), **MR62** (actual lattice extraction)
-and **MR66** (adaptive fault-law composition). The existing 18.75–53.5-hour
+and **MR66** (adaptive fault-law composition). The existing 17.75–50.5-hour
 sum is a conditional reuse/review allowance. It is not an unconditional
 completion estimate for unresolved mathematics. Establish and price any
 missing route at its current round before acceptance; no required theorem
@@ -52,7 +59,7 @@ The [R47-C repair](PADDING47_COMPLETION_WORK.md) now specifies the exact
 controller, convergence/full-exhaustion and original-input/byte obligations.
 A completed fixture trace does not close that general mathematical gap.
 
-Working budgets sum to **18.75-53.5 focused hours plus builds**, including
+Working budgets sum to **17.75-50.5 focused hours plus builds**, including
 F07's remaining 2.25-6-hour reserve after the checked C1 allowance is retired. These are low-confidence conditional
 allowances, not a completion deadline. Any residual convergence theorem is
 explicitly unestimated until its route is established and reforecast.
@@ -130,7 +137,7 @@ the final compositions; reopen theory only for a specific required missing
 premise, changed source or contrary evidence. No new RC4 population research
 or exhaustive experiment is part of this campaign.
 
-**Forecast:** the remaining allowance is 18.75-53.5 focused hours conditional on
+**Forecast:** the remaining allowance is 17.75-50.5 focused hours conditional on
 reuse, with the completed R39-R1 reserve retired. This is low confidence,
 not measured work or a deadline. Final build waiting remains unknown until
 R10.5/R11.1 deduplicates module timings; report unknown modules and memory
@@ -152,7 +159,7 @@ proofs and the six-paper union are checked inputs. Follow
 with fifteen registration/build/publication units in R11. Do not pause for
 routine confirmation or replace a whole-round exit with a short turn.
 Commit checked components while retaining the unfinished parent gate.
-The existing **18.75-53.5 focused-hour allowance plus build waits** remains a
+The existing **17.75-50.5 focused-hour allowance plus build waits** remains a
 low-confidence reuse estimate; newly evidenced theorems get bounded repair
 packets and an explicit reforecast. No deadline is inferred from that sum.
 
@@ -254,7 +261,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining allowance, with the completed P29-R1 repair retired,
-is **18.75-53.5 focused hours plus build waits**, low confidence.
+is **17.75-50.5 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -319,7 +326,7 @@ composition, followed by the final combined publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4e | 15.25–44.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
+| R10.4e | 14.25–41.0 | Complete exact 43-ID coverage plus confirmed/suspected errata classification. For every probability claim record event, law, constants, trial budget, union split and conditional/delegated status. Repair required missing pure mathematics before accepting its row. |
 | R10.5 | 1.0–3.0 | Close A6e.2; asymptotics map/receipt, consistent paper/errata/cost ledgers and commit. No required paper row can be closed merely by documenting a missing proof. |
 | R11.1 | 0.5–1.0 | Complete registration manifest of roots, exact endpoints and dependency closure. Definition-only files compiled without dummy theorems; delegated drafts excluded. |
 | R11.2 | 0.5–1.5 | Unique names, no placeholders/custom axioms, consistent hashes/configuration and explicit assumptions; preflight the combined build graph before paying for it. |
@@ -354,14 +361,14 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4e | 15.25–44.0 | Exact 43-ID coverage, errata and reliability split |
+| R10.4e | 14.25–41.0 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 1.0–3.0 | Complete complexity/paper acceptance audit |
 | R11.1 | 0.5–1.0 | Accumulated unpublished inventory, shared names |
 | R11.2 | 0.5–1.5 | Exact source/configuration/dependency preflight |
 | R11.3 | 0.5–1.5 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1.5 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1.0 | All ledgers and exact delegated handoff |
-| **Total** | **18.75–53.5 plus build waits** | Low confidence and conditional on reuse; earlier entry reserves retired; R47-C is pending; build waits forecast after deduplication |
+| **Total** | **17.75–50.5 plus build waits** | Low confidence and conditional on reuse; earlier entry reserves retired; R47-C is pending; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -373,7 +380,7 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 
 | Execute in order | Unchecked task IDs | Pending units | Acceptance artifact |
 | --- | --- | ---: | --- |
-| R10.4e | 15.25–44.0 | 2 | `paper-scope-all-43.json` |
+| R10.4e | 14.25–41.0 | 2 | `paper-scope-all-43.json` |
 | R10.5 | 1.0–3.0 | 3 | `curve-counter-complexity-source-checkpoint.json` |
 | R11.1 | 0.5–1.0 | 3 | `mathematics-release-registration.json` |
 | R11.2 | 0.5–1.5 | 3 | `mathematics-release-preflight.json` |
