@@ -57,7 +57,7 @@ for file in files:
             assert row['emptyWholeBadEventTheorem']==prob['emptyEventTheorem']
             assert prob['emptyEventTheorem'] in proof_names
         else:
-            assert kind in ['finite-uniform-count','conditional-finite-count','conditional-measure-bound','measure-bound']
+            assert kind in ['finite-uniform-count','conditional-finite-count','conditional-finite-pair-count','conditional-measure-bound','measure-bound']
             assert row['emptyWholeBadEventTheorem'] is None and prob['emptyEventTheorem'] is None
             assert row['wholeFailureAllocationTheorem']==prob['wholeAllocationTheorem']
             assert prob['wholeAllocationTheorem'] in proof_names
@@ -68,6 +68,13 @@ for file in files:
             elif kind=='conditional-finite-count':
                 assert prob['uniformReachedHistoryLawRequired'] and not prob['concreteCompressionPopulationLawProved']
                 assert prob['conditionalLawPremises'] and prob['countBoundTheorem'] in proof_names
+                assert prob['allRejectedAndExhaustedBranchesIncluded']
+                allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
+                assert allocation<=Fraction(1,2**128)
+            elif kind=='conditional-finite-pair-count':
+                assert prob['fullDerivedTagPairLawRequired'] and prob['kdfAndMacTermsIncluded']
+                assert not prob['concreteShaHmacPopulationLawProved']
+                assert prob['countBoundTheorem'] in proof_names and prob['pairCountTheorem'] in proof_names
                 assert prob['allRejectedAndExhaustedBranchesIncluded']
                 allocation=sum(Fraction(part['numerator'],part['denominator']) for part in prob['allocationComponents'])
                 assert allocation<=Fraction(1,2**128)

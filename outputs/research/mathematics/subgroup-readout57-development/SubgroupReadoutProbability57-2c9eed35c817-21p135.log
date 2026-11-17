@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutProbability57.lean:39:89: error: Tactic `decide` proved that the proposition
+  ∑ order ∈ factors.toFinset, order - 1 = 268057
+is false
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutProbability57.lean:42:72: error: unexpected token 'omit'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutProbability57.lean:73:60: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ order ∈ factors.toFinset, order - 1
+in the target expression
+  (∑ i ∈ factors.toFinset, (i - 1)) * (2 * Fintype.card Ω) = 536114 * Fintype.card Ω
+
+Ω G Tag : Type
+inst✝³ : Fintype Ω
+inst✝² : DecidableEq Ω
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq Tag
+bases : ℕ → G
+tags : Ω → ℕ → G → Tag
+observed : Ω → ℕ → Tag
+secret : ℕ
+pairLaw :
+  ∀ order ∈ factors,
+    ∀ guess < order,
+      guess ≠ secret % order → (collision bases tags observed order guess).card * 2 ^ 256 ≤ 2 * Fintype.card Ω
+cardBound :
+  (tagFailure bases tags observed secret).card ≤
+    ∑ order ∈ factors.toFinset, ∑ guess ∈ wrongGuesses secret order, (collision bases tags observed order guess).card
+⊢ (∑ i ∈ factors.toFinset, (i - 1)) * (2 * Fintype.card Ω) = 536114 * Fintype.card Ω
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutProbability57.lean:76:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound`:
+  [CommGroup G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommGroup G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

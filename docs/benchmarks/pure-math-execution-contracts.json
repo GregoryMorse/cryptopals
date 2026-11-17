@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 7,
   "remainingWorkUnits": 20,
   "provisionalFocusedHours": [
-    16.25,
-    46.0
+    15.75,
+    44.0
   ],
   "buildWaitHours": null,
   "forecastConfidence": "low; explicit per-finish-round budgets, conditional on accepted theory reuse; builds and newly evidenced research are separately forecast",
@@ -92,8 +92,8 @@
         "docs/benchmarks/paper-scope-all-43.json"
       ],
       "focusedHours": [
-        12.25,
-        35.0
+        11.75,
+        33.0
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
@@ -129,7 +129,8 @@
         "docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md",
         "docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md",
         "docs/CHALLENGE55_MATHEMATICS.md",
-        "docs/CHALLENGE56_MATHEMATICS.md"
+        "docs/CHALLENGE56_MATHEMATICS.md",
+        "docs/CHALLENGE57_MATHEMATICS.md"
       ],
       "requiredStatements": [
         "Construct exactly 66 challenge rows, with manual route, reference route, mathematical claim/domain, paper IDs and exact checked evidence.",
@@ -162,8 +163,8 @@
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
       "finishTarget": "Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.",
       "baseFocusedHours": [
-        11.0,
-        32.0
+        10.5,
+        30.0
       ],
       "requiredMathematicalRepairs": [
         {
@@ -979,7 +980,13 @@
           ],
           "status": "pending",
           "acceptsByPlanning": false,
-          "requiredExit": "Group orders, bounded logs, both curve counters, twist and sign reconstruction. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof."
+          "requiredExit": "Group orders, bounded logs, both curve counters, twist and sign reconstruction. For each challenge in this interval produce its actual manual algorithm and domain, exact theorem/source receipt, reference-route disposition, complete bad event and finite total allocation or deterministic zero-failure theorem; stop on an evidenced missing proof.",
+          "acceptedSubrangeIds": [
+            57
+          ],
+          "acceptedSubcomponentReceiptSha256": {
+            "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536"
+          }
         },
         {
           "id": "D1.10",
@@ -1023,12 +1030,15 @@
         },
         {
           "challenge": 57,
-          "status": "pending",
+          "status": "checked",
           "requiredCheck": "Check exact subgroup orders, element admission, CRT range/uniqueness and complete candidate mathematics. Separate the concrete tag/hash population law and delegated host interpretation; do not inspect or import the protected host draft or classify its unknown behavior as proved.",
           "inputAnchors": [
             "docs/RESEARCH_PAPERS.md",
             "docs/benchmarks/paper-scope-p25-p36.json"
-          ]
+          ],
+          "receipt": "docs/benchmarks/challenge-finish-f12.json",
+          "receiptSha256": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536",
+          "acceptanceField": "completeF12MathematicalDispositions"
         },
         {
           "challenge": 58,
@@ -4195,8 +4205,8 @@
       47,
       48
     ],
-    "activeNextFinishRound": "F12",
-    "nextChallenge": 57,
+    "activeNextFinishRound": "F13",
+    "nextChallenge": 58,
     "doesNotAcceptDeferredRows": true
   }
 }

@@ -1,0 +1,9 @@
+{
+  "allowedModules": [
+    "SubgroupReadout57",
+    "SubgroupReadoutWork57",
+    "SubgroupReadoutProbability57",
+    "AuditSubgroupReadout57"
+  ],
+  "completeGoal": false
+}

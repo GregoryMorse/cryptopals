@@ -1,0 +1,36 @@
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:28:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.SubgroupReadout57.collection_work`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:37:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.SubgroupReadout57.collection_recovers`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:66:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a % ?n % ?n
+in the target expression
+  ↑(secret % order) = ↑(secret % order) % ↑order
+
+orders : List ℕ
+secret : ℕ
+positive : ∀ order ∈ orders, 0 < order
+order : ℕ
+present : order ∈ orders
+member : (↑(secret % order), order) ∈ records secret orders
+⊢ ↑(secret % order) = ↑(secret % order) % ↑order
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:69:48: error: unexpected token 'public'; expected ')'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:69:55: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:72:95: error: unexpected token 'then'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:76:55: error: unexpected token 'public'; expected ')'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:76:62: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:83:25: error: unexpected token '='; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:84:59: error: unexpected token '='; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:107:29: error: unexpected token 'public'; expected ')'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:107:36: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:108:75: error: unexpected token '='; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:114:52: error: unexpected token '='; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:117:57: error: unexpected token '('; expected 'lemma'

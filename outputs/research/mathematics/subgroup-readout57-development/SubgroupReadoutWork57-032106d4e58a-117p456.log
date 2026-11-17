@@ -1,0 +1,35 @@
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutWork57.lean:57:101: error: Application type mismatch: The argument
+  next
+has type
+  step state first = some next✝
+of sort `Prop` but is expected to have type
+  State
+of sort `Type` in the application
+  ih next
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutWork57.lean:80:44: error: Type mismatch: After simplification, term
+  returned
+ has type
+  (if SubgroupPlan57.seedAccepted order candidate then (some candidate, 1)
+      else ((countedSeed order fuel (candidate + 1)).1, (countedSeed order fuel (candidate + 1)).2 + 1)).1 =
+    some found
+but is expected to have type
+  candidate = found
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutWork57.lean:80:6: error: unsolved goals
+case pos
+order fuel candidate : ℕ
+accepted : SubgroupPlan57.seedAccepted order candidate
+ih :
+  ∀ (candidate_1 : ℕ),
+    (countedSeed order fuel candidate_1).1 = some candidate →
+      candidate_1 ≤ candidate ∧ (countedSeed order fuel candidate_1).2 = candidate - candidate_1 + 1
+returned : (countedSeed order (fuel + 1) candidate).1 = some candidate
+⊢ (if SubgroupPlan57.seedAccepted order candidate then (some candidate, 1)
+      else ((countedSeed order fuel (candidate + 1)).1, (countedSeed order fuel (candidate + 1)).2 + 1)).2 =
+    1
+D:\Source\Repos\cryptopals\lean\SubgroupReadoutWork57.lean:82:27: warning: This simp argument is unused:
+  accepted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [countedSeed]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

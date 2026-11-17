@@ -1,9 +1,9 @@
 # Cryptopals 1–66: release status and handoff
 
 Status checked 2026-11-17. **The goal is active; the project is not at final validation.** The
-[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 54 accepted
-challenge rows (1–46 and 49–56), 12 open rows, 18 open execution rounds
-(F07 and F12–F28), and 55 pending theorem or release obligations. Forty-three paper
+[mathematics finish schedule](MATHEMATICS_FINISH_ROUNDS.md) records 55 accepted
+challenge rows (1–46 and 49–57), 11 open rows, 17 open execution rounds
+(F07 and F13–F28), and 52 pending theorem or release obligations. Forty-three paper
 scope bundles are accepted, but their acceptance does not establish the missing
 challenge-level algorithms, full failure events, or release checks. The
 published combined proof baseline is 8,691 endpoints; a fresh full build and
@@ -13,7 +13,7 @@ follows from the current receipts.
 ## User-directed execution exception
 
 Challenges 47–48 (Bleichenbacher) are **deferred, not accepted**. The next
-mathematical work continues at F12 / challenge 57. F08–F11 (49–56) are accepted.
+mathematical work continues at F13 / challenge 58. F08–F12 (49–57) are accepted.
 The accepted *contiguous*
 prefix remains 1–46 even if later rows are individually completed. Return to
 F07 before claiming all 66 rows or starting final release acceptance. This
@@ -34,7 +34,7 @@ or a passing fixture is not a complete row.
 | F09 (accepted) | 52–54 | [Complete collision constructors and supplied-target second preimage](CHALLENGE_SET7_COLLISION_MATHEMATICS.md): 125 audited names, 11 new theorems. |
 | F10 (accepted) | 55 | [Complete measured Wang/Naito program](CHALLENGE55_MATHEMATICS.md), distinct full padded-digest collision, deterministic computed completion and full word-step bound. |
 | F11 (accepted conditionally) | 56 | [Whole-cookie failure including calibration rejection](CHALLENGE56_MATHEMATICS.md) is at most 3*2^-130 < 2^-128 under explicit H_RC4 and sampling premises; cached evidence revalidated, zero new RC4 queries. |
-| F12 | 57 | Exact subgroup admission, observation-derived residues, and complete CRT readout. |
+| F12 (accepted conditionally) | 57 | [Complete public-input subgroup/CRT client](CHALLENGE57_MATHEMATICS.md), computed seeds, all-match preservation, whole failure and finite work; explicit full-derived-tag pair law includes the KDF term. |
 | F13 | 58 | Both interval-log routes, verified kangaroo output, and complete BSGS fallback. |
 | F14 | 59 | Schoof and SEA return the original curve cardinality through computed admissions and retries. |
 | F15 | 60 | Curve/twist orders, correlated signs, ladder exceptions, and final readout. |
@@ -95,8 +95,8 @@ is spelled out in F24–F28.
 ## Validation at this checkpoint
 
 - `scripts/check_mathematics_finish_rounds.py`: passed; independently reports
-  contiguous prefix 1–46, 18 remaining rounds, 55 pending obligations. The
-  challenge/probability ledgers also accept 49–56 while preserving the deferral.
+  contiguous prefix 1–46, 17 remaining rounds, 52 pending obligations. The
+  challenge/probability ledgers also accept 49–57 while preserving the deferral.
 - `scripts/check_mac_compression_rows.py verify`: accepts the full 49–51
   mathematical dispositions on their displayed domains; 36 exact names use
   only the allowed standard axioms. No native source was read or executed.
@@ -112,6 +112,10 @@ is spelled out in F24–F28.
   exact sampling law, reusing the verified 265-name P21–P24 scope. Calibration
   rejection and absent output are included; the population hypothesis remains
   unproved and no new RC4 sampling was performed.
+- `scripts/check_subgroup57_mathematics.py verify`: accepts 57 from 77 audited
+  names, including 25 new theorems. Full failure is covered by 268,057 wrong
+  comparisons, allowing one 2^-256 KDF term and one 2^-256 final-tag term per
+  pair. All protected file hashes remain unchanged.
 - `scripts/render_pure_math_execution_plan.py verify`: passed.
 - `outputs/research/mathematics/snapshot_round_plan.py verify`: passed.
 - `outputs/research/mathematics/validate_round_plan.py`: passed.

@@ -1,0 +1,8 @@
+{
+  "module": "SubgroupReadout57",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 2496.91,
+  "peakProcessMemoryMiB": 2444.828
+}

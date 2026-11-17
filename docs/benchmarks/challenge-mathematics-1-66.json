@@ -124,7 +124,8 @@
     53,
     54,
     55,
-    56
+    56,
+    57
   ],
   "acceptedContiguousChallengeIds": [
     1,
@@ -181,7 +182,6 @@
   "remainingChallengeIds": [
     47,
     48,
-    57,
     58,
     59,
     60,
@@ -192,7 +192,7 @@
     65,
     66
   ],
-  "nextChallenge": 57,
+  "nextChallenge": 58,
   "firstUnacceptedChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
@@ -209,7 +209,8 @@
     "docs/benchmarks/challenge-finish-f08.json": "912cf76fd0020193263a30848714162e8f393f0f0fae758b22b833dcaf9c795b",
     "docs/benchmarks/challenge-prefix-55-56.json": "1abb21d9b3ed3809f2987be24a52f7e981a80304434584fdfb6ed9989d9b48b2",
     "docs/benchmarks/challenge-finish-f10.json": "6dd6c57e37f7bca928ab81a9b6ba8545590d083a4acbe4099ad382d2ecad86da",
-    "docs/benchmarks/challenge-finish-f11.json": "86350dfd35cfeb2a13d370df5cdcb00a57e67f92bb2dc58a00d3eb64913177cf"
+    "docs/benchmarks/challenge-finish-f11.json": "86350dfd35cfeb2a13d370df5cdcb00a57e67f92bb2dc58a00d3eb64913177cf",
+    "docs/benchmarks/challenge-finish-f12.json": "c13fbd8413d474b2d48fc7176420fb065cd27d3c2cae8f950f62a12770d97536"
   },
   "sourceSha256": {
     "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
@@ -1110,7 +1111,16 @@
     "lean/RC4MomentCalibrationDecision.lean": "9ff8aa88c2536464e20f7402be72d7057e85264525fae20f1c29bd06b246c9f3",
     "lean/RC4HostResult56.lean": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
     "lean/RC4L2Transfer.lean": "99d713633dc5a611cadd2b19e3e07824092650c7eacff4132b050eedd715b247",
-    "lean/AuditRC4PaperScope.lean": "cedb080b75767a7c214cacb57dc65972aa4b8f5a43da24982b72064664169b83"
+    "lean/AuditRC4PaperScope.lean": "cedb080b75767a7c214cacb57dc65972aa4b8f5a43da24982b72064664169b83",
+    "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+    "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+    "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+    "lean/AuditSubgroupReadout57.lean": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac"
   },
   "nativeRouteSourceSha256": {
     "Python/Set1/Solution1_1.py": "722261bb085f6dd1e91c3581e62bc22eaf7db13f0cce822e72d072f0251d192d",
@@ -1232,7 +1242,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "1ac2d797c38e1dbfdecd01544ec6e665dd0606fd2362e7558302765eefdb848e"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "ad1f08c9129399aedfc7b204350243bbcb7d000d0dbf98492cce3fe219fd64ed"
   },
   "rows": [
     {
@@ -4124,6 +4134,70 @@
       "emptyWholeBadEventTheorem": null,
       "wholeFailureAllocationTheorem": "Cryptopals.RC4HostResult56.conditional_finish_failure_128",
       "nativeEvidence": "Mathematical source/name, integer cache and probability evidence only; no native code read or executed.",
+      "nativeReferenceReleaseCheckOpen": true,
+      "literalAstOrCompilerVerificationClaimed": false,
+      "outsideDomainProbabilityClaimed": false,
+      "completeWholeChallengeGoal": false
+    },
+    {
+      "challenge": 57,
+      "mathematicalDispositionAccepted": true,
+      "status": "complete-manual-mathematics-under-explicit-full-derived-tag-pair-law",
+      "claim": "Computed subgroup admissions, observed finite scans, manual generalized CRT, canonical range and public-power checks return the exact scalar outside the full wrong-tag union, with conditional whole failure <=2^-128.",
+      "domain": [
+        "The public official factor/cofactor plan, computed accepted seeds and exact subgroup-order certificates; canonical scalar secret < baseOrder.",
+        "The mathematical client receives observed complete tags, bases, generator/public value and public bounds, with no secret or successful-candidate input.",
+        "Honest observations equal the complete tag of the actual subgroup power, and the public value equals generator^secret.",
+        "All matches retain the actual residue. On the no-wrong-versus-true-match domain, finite first matches plus manual generalized CRT and range/public checks return the exact scalar.",
+        "A finite nonempty uniform whole-input model gives each distinct wrong/true full-derived-service pair collision mass at most 2*2^-256, either directly or through separate KDF and unequal-key final-tag allocations.",
+        "No independence between comparisons is assumed. The conditional full-service model is not a proof of SHA-256/HMAC collision resistance or a physical randomness law.",
+        "Finite counts are at most 48 seed tests, 268069 tag comparisons, twelve observations and twelve manual CRT updates; Euclid/inverse and trial-divisor programs retain their separate finite operation units.",
+        "Native interpretation, runtime/reference parity and the six protected challenge-57 files remain outside this mathematical pass."
+      ],
+      "researchPaperIds": [
+        "P7",
+        "P26"
+      ],
+      "exactTheoremNames": [
+        "Cryptopals.SubgroupReadout57.collection_recovers",
+        "Cryptopals.SubgroupReadout57.collection_work",
+        "Cryptopals.SubgroupReadout57.records_consistent",
+        "Cryptopals.SubgroupReadout57.complete_client",
+        "Cryptopals.SubgroupReadout57.official_lcm_wide",
+        "Cryptopals.SubgroupReadout57.official_complete",
+        "Cryptopals.SubgroupReadoutWork57.actual_residue_retained",
+        "Cryptopals.SubgroupReadoutWork57.every_match_is_actual",
+        "Cryptopals.SubgroupReadoutWork57.fold_result",
+        "Cryptopals.SubgroupReadoutWork57.fold_work",
+        "Cryptopals.SubgroupReadoutWork57.seed_result",
+        "Cryptopals.SubgroupReadoutWork57.official_seed_work",
+        "Cryptopals.SubgroupReadoutWork57.computed_seed_base_value",
+        "Cryptopals.SubgroupReadoutWork57.official_total_seed_tests",
+        "Cryptopals.SubgroupReadoutWork57.official_crt_steps",
+        "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons",
+        "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound",
+        "Cryptopals.SubgroupReadoutProbability57.tag_failure_count",
+        "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered",
+        "Cryptopals.SubgroupReadoutProbability57.whole_count_bound",
+        "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound",
+        "Cryptopals.SubgroupPlan57.official_factor_plan",
+        "Cryptopals.SubgroupPlan57.official_plan_query_count",
+        "Cryptopals.SubgroupPlan57.official_plan_comparison_budget",
+        "Cryptopals.SubgroupPlan57.computed_seed_exact_order",
+        "Cryptopals.GeneralizedCrtCorrectness.run_none_iff_unsatisfiable",
+        "Cryptopals.GeneralizedCrtCorrectness.solution_set",
+        "Cryptopals.GeneralizedCrtCorrectness.unique_canonical_solution",
+        "Cryptopals.SubgroupSource57.scan_completes_with_cost",
+        "Cryptopals.SubgroupSource57.distinct_wrong_power",
+        "Cryptopals.SubgroupSource57.encode_integer_injective",
+        "Cryptopals.SubgroupSource57.unit_value_power"
+      ],
+      "proofReceipt": "docs/benchmarks/challenge57-readout-math-proofs.json",
+      "proofReceiptSha256": "df2627212040b9777a85b3d0f06adba963f89ddaa581566de1f0bff975ee78ca",
+      "wholeBadEvent": "Cryptopals.SubgroupReadoutProbability57.wholeFailure",
+      "emptyWholeBadEventTheorem": null,
+      "wholeFailureAllocationTheorem": "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound",
+      "nativeEvidence": "Mathematical source and exact hash/axiom evidence only; protected files were hash-checked without reading, importing or executing them.",
       "nativeReferenceReleaseCheckOpen": true,
       "literalAstOrCompilerVerificationClaimed": false,
       "outsideDomainProbabilityClaimed": false,

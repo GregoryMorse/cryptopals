@@ -1,0 +1,1120 @@
+{
+  "recordedAtUtc": "2026-11-17T02:38:52.247664+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.SubgroupReadout57.collection_work",
+    "Cryptopals.SubgroupReadout57.collection_recovers",
+    "Cryptopals.SubgroupReadout57.records_consistent",
+    "Cryptopals.SubgroupReadout57.complete_client",
+    "Cryptopals.SubgroupReadout57.official_lcm_wide",
+    "Cryptopals.SubgroupReadout57.official_complete",
+    "Cryptopals.SubgroupReadoutWork57.actual_residue_retained",
+    "Cryptopals.SubgroupReadoutWork57.every_match_is_actual",
+    "Cryptopals.SubgroupReadoutWork57.fold_result",
+    "Cryptopals.SubgroupReadoutWork57.fold_work",
+    "Cryptopals.SubgroupReadoutWork57.seed_result",
+    "Cryptopals.SubgroupReadoutWork57.seed_return_work",
+    "Cryptopals.SubgroupReadoutWork57.official_seed_work",
+    "Cryptopals.SubgroupReadoutWork57.computed_seed_base_value",
+    "Cryptopals.SubgroupReadoutWork57.selected_seed_tests",
+    "Cryptopals.SubgroupReadoutWork57.official_total_seed_tests",
+    "Cryptopals.SubgroupReadoutWork57.official_crt_steps",
+    "Cryptopals.SubgroupReadoutProbability57.wrong_guess_count",
+    "Cryptopals.SubgroupReadoutProbability57.no_false_match",
+    "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons",
+    "Cryptopals.SubgroupReadoutProbability57.tag_failure_count",
+    "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered",
+    "Cryptopals.SubgroupReadoutProbability57.whole_count_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound",
+    "Cryptopals.SubgroupSource57.difference_zero_iff",
+    "Cryptopals.SubgroupSource57.bytes_equal_iff",
+    "Cryptopals.SubgroupSource57.encode_integer_injective",
+    "Cryptopals.SubgroupSource57.scan_count_bounded",
+    "Cryptopals.SubgroupSource57.scan_result_eq_first",
+    "Cryptopals.SubgroupSource57.scan_return_cost",
+    "Cryptopals.SubgroupSource57.scan_eq_model",
+    "Cryptopals.SubgroupSource57.scan_recovers_no_false_match",
+    "Cryptopals.SubgroupSource57.scan_completes_with_cost",
+    "Cryptopals.SubgroupSource57.distinct_wrong_power",
+    "Cryptopals.SubgroupSource57.unit_value_product",
+    "Cryptopals.SubgroupSource57.unit_value_power",
+    "Cryptopals.SubgroupPlan57.candidate_initial",
+    "Cryptopals.SubgroupPlan57.candidate_successor",
+    "Cryptopals.SubgroupPlan57.candidate_budget_complete",
+    "Cryptopals.SubgroupPlan57.candidate_before_budget",
+    "Cryptopals.SubgroupPlan57.candidate_counter_safe",
+    "Cryptopals.SubgroupPlan57.trial_result_length",
+    "Cryptopals.SubgroupPlan57.selected_prefix_length",
+    "Cryptopals.SubgroupPlan57.official_factor_plan",
+    "Cryptopals.SubgroupPlan57.selected_prefix_not_wide_early",
+    "Cryptopals.SubgroupPlan57.official_plan_query_count",
+    "Cryptopals.SubgroupPlan57.official_plan_comparison_budget",
+    "Cryptopals.SubgroupPlan57.seed_success_stable",
+    "Cryptopals.SubgroupPlan57.four_candidates_suffice",
+    "Cryptopals.SubgroupPlan57.first_seed_eq_host",
+    "Cryptopals.SubgroupPlan57.computed_seed_exact_order",
+    "Cryptopals.SubgroupCrt57.reduced_period_eq_lcm",
+    "Cryptopals.SubgroupCrt57.compatibility_of_actual",
+    "Cryptopals.SubgroupCrt57.updated_congruences",
+    "Cryptopals.SubgroupCrt57.step_succeeds_of_compatible",
+    "Cryptopals.SubgroupCrt57.step_rejects_conflict",
+    "Cryptopals.SubgroupCrt57.step_recovers_actual",
+    "Cryptopals.SubgroupCrt57.step_none_iff_conflict",
+    "Cryptopals.SubgroupCrt57.normalized_tmod_eq_emod",
+    "Cryptopals.SubgroupCrt57.remainder_zero_agrees",
+    "Cryptopals.SubgroupCrt57.compatible_signed_quotient",
+    "Cryptopals.SubgroupCrt57.signed_step_rejects_nonpositive",
+    "Cryptopals.SubgroupCrt57.period_positive",
+    "Cryptopals.SubgroupCrt57.canonical_remainder",
+    "Cryptopals.SubgroupCrt57.fold_recovers_actual",
+    "Cryptopals.SubgroupCrt57.run_empty",
+    "Cryptopals.SubgroupCrt57.run_recovers_actual",
+    "Cryptopals.SubgroupCrt57.period_of_mapped_records",
+    "Cryptopals.GeneralizedCrtCorrectness.step_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.fold_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.run_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.run_some_iff",
+    "Cryptopals.GeneralizedCrtCorrectness.run_none_iff_unsatisfiable",
+    "Cryptopals.GeneralizedCrtCorrectness.input_modulus_divides_period",
+    "Cryptopals.GeneralizedCrtCorrectness.solution_set",
+    "Cryptopals.GeneralizedCrtCorrectness.unique_canonical_solution"
+  ],
+  "checkedExactNames": 77,
+  "newProofNames": [
+    "Cryptopals.SubgroupReadout57.collection_work",
+    "Cryptopals.SubgroupReadout57.collection_recovers",
+    "Cryptopals.SubgroupReadout57.records_consistent",
+    "Cryptopals.SubgroupReadout57.complete_client",
+    "Cryptopals.SubgroupReadout57.official_lcm_wide",
+    "Cryptopals.SubgroupReadout57.official_complete",
+    "Cryptopals.SubgroupReadoutWork57.actual_residue_retained",
+    "Cryptopals.SubgroupReadoutWork57.every_match_is_actual",
+    "Cryptopals.SubgroupReadoutWork57.fold_result",
+    "Cryptopals.SubgroupReadoutWork57.fold_work",
+    "Cryptopals.SubgroupReadoutWork57.seed_result",
+    "Cryptopals.SubgroupReadoutWork57.seed_return_work",
+    "Cryptopals.SubgroupReadoutWork57.official_seed_work",
+    "Cryptopals.SubgroupReadoutWork57.computed_seed_base_value",
+    "Cryptopals.SubgroupReadoutWork57.selected_seed_tests",
+    "Cryptopals.SubgroupReadoutWork57.official_total_seed_tests",
+    "Cryptopals.SubgroupReadoutWork57.official_crt_steps",
+    "Cryptopals.SubgroupReadoutProbability57.wrong_guess_count",
+    "Cryptopals.SubgroupReadoutProbability57.no_false_match",
+    "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons",
+    "Cryptopals.SubgroupReadoutProbability57.tag_failure_count",
+    "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered",
+    "Cryptopals.SubgroupReadoutProbability57.whole_count_bound",
+    "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound"
+  ],
+  "newProofDeclarations": 25,
+  "sourceSha256": {
+    "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+    "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+    "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+    "lean/AuditSubgroupReadout57.lean": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac"
+  },
+  "sourceChecks": {
+    "SubgroupReadout57": {
+      "module": "SubgroupReadout57",
+      "exitCode": 0,
+      "compilerSeconds": 11.743,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+      },
+      "importGraph": {
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa"
+      },
+      "setupSha256": "6da12baf421ddaadb0bea7f02d3b744228fac2bbce2199271148c41bdfdae6d3",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\SubgroupReadout57.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\SubgroupReadout57.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\artifacts\\SubgroupReadout57.olean"
+      ]
+    },
+    "SubgroupReadoutProbability57": {
+      "module": "SubgroupReadoutProbability57",
+      "exitCode": 0,
+      "compilerSeconds": 19.844,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+      },
+      "importGraph": {
+        "SubgroupReadoutProbability57": [
+          "SubgroupReadout57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean": "9bb920af1e3bab6a90923a90e9e734e052a02ac2c3260dd831ffd16d13ba7844",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.server": "a5f60a9d498d7a379f734b6f5520be15f81d61b4cd2854b225f3aace64a65d6a",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean.private": "68c1395349fae086242cb4e7840161f19bd989d5f2ecdbf6299a9e423d17e1ba",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean": "c91a60744656cfc1044bcfcb3ec2062195bc989498c3f467d5f558bf35034e3a",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean.server": "25280ea0cf5f4561a92a4d00919d755786b9e8ecbd6d4f0cd664aa61f18d8376",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean.private": "5f87bcb64b66c26f40cba589fd12b55c5756cc2b587560407066866f0437f53e"
+      },
+      "setupSha256": "5db9926672bff53b7ac94b5b2175026d8c93f21a9cced99f907fc6119b0298ec",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\SubgroupReadoutProbability57.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\SubgroupReadoutProbability57.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\artifacts\\SubgroupReadoutProbability57.olean"
+      ]
+    },
+    "SubgroupReadoutWork57": {
+      "module": "SubgroupReadoutWork57",
+      "exitCode": 0,
+      "compilerSeconds": 29.09,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0"
+      },
+      "importGraph": {
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc"
+      },
+      "setupSha256": "51c3f9797ff28c1457824581c4bfc3bb864ff14d8935c47f48a62bec46a663fc",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\SubgroupReadoutWork57.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\SubgroupReadoutWork57.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\artifacts\\SubgroupReadoutWork57.olean"
+      ]
+    },
+    "AuditSubgroupReadout57": {
+      "module": "AuditSubgroupReadout57",
+      "exitCode": 0,
+      "compilerSeconds": 38.405,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditSubgroupReadout57.lean": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac",
+        "lean/SubgroupReadoutWork57.lean": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+        "lean/SubgroupReadout57.lean": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+        "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+        "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+        "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+        "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/SubgroupReadoutProbability57.lean": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2"
+      },
+      "importGraph": {
+        "AuditSubgroupReadout57": [
+          "SubgroupReadoutWork57",
+          "SubgroupReadoutProbability57"
+        ],
+        "SubgroupReadoutWork57": [
+          "SubgroupReadout57"
+        ],
+        "SubgroupReadout57": [
+          "SubgroupSource57",
+          "SubgroupPlan57",
+          "GeneralizedCrtCorrectness"
+        ],
+        "SubgroupSource57": [
+          "Solution8_57",
+          "Solution5_36"
+        ],
+        "Solution8_57": [
+          "ModularArithmetic",
+          "Mathlib.Data.Nat.ChineseRemainder",
+          "Mathlib.Data.ZMod.Units",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.NormNum.Prime",
+          "Reliability"
+        ],
+        "ModularArithmetic": [
+          "Std"
+        ],
+        "Reliability": [
+          "Std"
+        ],
+        "Solution5_36": [
+          "ModularArithmetic",
+          "SHA256"
+        ],
+        "SHA256": [
+          "MerkleDamgard",
+          "Solution1_3"
+        ],
+        "MerkleDamgard": [
+          "Solution1_2"
+        ],
+        "Solution1_2": [
+          "Std",
+          "Hex"
+        ],
+        "Hex": [
+          "Std"
+        ],
+        "Solution1_3": [
+          "Solution1_2",
+          "Search"
+        ],
+        "Search": [
+          "Std",
+          "Init.Data.Rat.Lemmas"
+        ],
+        "SubgroupPlan57": [
+          "Solution8_57"
+        ],
+        "GeneralizedCrtCorrectness": [
+          "SubgroupCrt57"
+        ],
+        "SubgroupCrt57": [
+          "SubgroupArithmetic57",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.Ring"
+        ],
+        "SubgroupArithmetic57": [
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "SubgroupReadoutProbability57": [
+          "SubgroupReadout57",
+          "Mathlib.Data.Fintype.BigOperators",
+          "Mathlib.Data.Rat.Cast.Order"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Reliability.olean": "a99a985ff4734878011c9701da43bb0da1a2a1cc6ec977e6db63034c74557032",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution8_57.olean": "c2ccf3c126fa2f9b2d1455a524d2b86e4a13617fc04927096f8d6f03e0d64e1f",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Hex.olean": "e297e632ee9b8fdc629298aea18a23f2976dd5c62191d9ce220e835e65cca437",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_2.olean": "34397601e71bcc420314f5750347ab94bd7ad37e893cb1d1dfc167df325c206f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/MerkleDamgard.olean": "c89e933a76e9b9673149dbb60f0efbd0ab81414fc8af0d196c1a1cddd5943931",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Search.olean": "60edc8e79e022004da60ef83595cf6d772746b117934e0350237d668e124b1be",
+        "outputs/research/mathematics/challenge-ledger-source/artifacts/Solution1_3.olean": "b22ec498a0f73f25bfa0794c16e932b1cee8e1ddbdc0096da77ab7fda8581b96",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SHA256.olean": "fdad8858f45c510cd19504f21a38d2de7b974e5fb8ea2340b191e16fd611d56c",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/Solution5_36.olean": "1a8525eb8a30d11e5d0422b2e4fb239939749a81db0bb44a2204ba8f8d4a4786",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupSource57.olean": "5f34c3030885bc8c168ee2ff08f37ad3ddf14cc2228a485478134f5f815160d8",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupPlan57.olean": "c30e5c4d8b4841e30d0a753d1f34697edd99d8a3f915345cd90142ac9363cfec",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "outputs/research/mathematics/paper-p1-p15-source/artifacts/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadout57.olean": "d07656907acfd05d537c8f36299a775162c24c99f54ce0e25a04910423a659fc",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutWork57.olean": "bade9c5cad54f8c024c39de883d9e33c213dc209ed2e2f483c70c4d796e8df1a",
+        "outputs/research/mathematics/subgroup-readout57-source/artifacts/SubgroupReadoutProbability57.olean": "5d2d981808d769a429b5247d8696284ff96575e5d32962b75c31f33810437110"
+      },
+      "setupSha256": "bd3da5a535efc0eff865c689c6e9d8015ef0be5b4269d71abe5ad9edb5574d49",
+      "diagnosticLines": 89,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditSubgroupReadout57.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\AuditSubgroupReadout57.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\subgroup-readout57-source\\artifacts\\AuditSubgroupReadout57.olean"
+      ]
+    }
+  },
+  "windowsMemoryChecks": {
+    "SubgroupReadout57": {
+      "module": "SubgroupReadout57",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2514.605,
+      "peakProcessMemoryMiB": 2463.133
+    },
+    "SubgroupReadoutProbability57": {
+      "module": "SubgroupReadoutProbability57",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2517.781,
+      "peakProcessMemoryMiB": 2466.098
+    },
+    "SubgroupReadoutWork57": {
+      "module": "SubgroupReadoutWork57",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2517.352,
+      "peakProcessMemoryMiB": 2466.785
+    },
+    "AuditSubgroupReadout57": {
+      "module": "AuditSubgroupReadout57",
+      "exitCode": 0,
+      "internalMemoryCapMiB": 2048,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2546.164,
+      "peakProcessMemoryMiB": 2495.965
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadout57.json": "1a8375c7fa199633406565474e90d80d0e02783df84f82ed91d275a104d14ad2",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadout57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadout57.lean.txt": "84ce9d61666a42b686dfde00f6bb6301d9e93623fab6a8b7740043567230b03c",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadout57-windows-memory-2048.json": "11ba8bd679274355e3647213f2746684067bbcdaefbb699613b79bfa9a0f9ca1",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadout57-windows-memory-3072.json": "a166e5d5df80c781459af829fcf526968ba685155bc0cc0ca2ebdcecad62aca9",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutProbability57.json": "cb1ba05b82f5d76f193c68f1e630df83f8fe3c1be2181a8d44c3c8b4c407d7dc",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutProbability57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutProbability57.lean.txt": "47151fc04eabfba899b69710f0a7b7daa02046e100078cbd31747f1a467196b2",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutProbability57-windows-memory-3072.json": "b1f65bfa40e0321fe13a629465b62b9084179fbba1db5b1e0b704be9905f25fa",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutWork57.json": "17d7c3eff8a7f7a0b0796504a534b5a71de72edc3aad45ee765a79f46dddf225",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutWork57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutWork57.lean.txt": "d6c1c7d283c8db43b9350fd8a5dc11a49c9e961d2903380dc0ca6e1e83f967f4",
+    "outputs/research/mathematics/subgroup-readout57-source/SubgroupReadoutWork57-windows-memory-3072.json": "22e377ad77dd9a8a6050742340a70dd71c55718bbf389df61494ed9a6a7b85a2",
+    "outputs/research/mathematics/subgroup-readout57-source/AuditSubgroupReadout57.json": "0d0b41f694520e893f512aee87702e9db57a6bcdc00e92ba0cb4dbe88ea283b2",
+    "outputs/research/mathematics/subgroup-readout57-source/AuditSubgroupReadout57.log": "9f1d30f791943c256d91fbaea64e1f87437a23a7119d0b8a81b80bddf5fd3990",
+    "outputs/research/mathematics/subgroup-readout57-source/AuditSubgroupReadout57.lean.txt": "ee6bd78a0ba3b8cb5c608a32fa70d8879a1bff3ad7cd69fa45e01eebacb06bac",
+    "outputs/research/mathematics/subgroup-readout57-source/AuditSubgroupReadout57-windows-memory-3072.json": "817786e8c677f4a60ebd62a1391c57fe016187934d6a9608c2a6fce02b1c21fb"
+  },
+  "reusedExactSourceReceiptSha256": {
+    "docs/benchmarks/paper-scope-all-43.json": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d"
+  },
+  "axiomDependencies": {
+    "Cryptopals.SubgroupReadout57.collection_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadout57.collection_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadout57.records_consistent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadout57.complete_client": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadout57.official_lcm_wide": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadout57.official_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.actual_residue_retained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.every_match_is_actual": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.fold_result": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.fold_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.seed_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.seed_return_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.official_seed_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.computed_seed_base_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.selected_seed_tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.official_total_seed_tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutWork57.official_crt_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.wrong_guess_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.no_false_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.total_wrong_comparisons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.tag_failure_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.derived_service_pair_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_failure_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupReadoutProbability57.whole_probability_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.difference_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.bytes_equal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.encode_integer_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_count_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_result_eq_first": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_return_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_eq_model": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_recovers_no_false_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.scan_completes_with_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.distinct_wrong_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.unit_value_product": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupSource57.unit_value_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.candidate_initial": [],
+    "Cryptopals.SubgroupPlan57.candidate_successor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.candidate_budget_complete": [],
+    "Cryptopals.SubgroupPlan57.candidate_before_budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.candidate_counter_safe": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.trial_result_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.selected_prefix_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.official_factor_plan": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.selected_prefix_not_wide_early": [],
+    "Cryptopals.SubgroupPlan57.official_plan_query_count": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.official_plan_comparison_budget": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.seed_success_stable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.four_candidates_suffice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.first_seed_eq_host": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupPlan57.computed_seed_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.reduced_period_eq_lcm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.compatibility_of_actual": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.updated_congruences": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_succeeds_of_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_rejects_conflict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_none_iff_conflict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.normalized_tmod_eq_emod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.remainder_zero_agrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.compatible_signed_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.signed_step_rejects_nonpositive": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.period_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.canonical_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.fold_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.run_empty": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.run_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.period_of_mapped_records": [],
+    "Cryptopals.GeneralizedCrtCorrectness.step_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.fold_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_some_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_none_iff_unsatisfiable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.input_modulus_divides_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.solution_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.unique_canonical_solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-4a9237246ab5-25p231.json": "3693ecf18bac80c60938217ee247bbc191ed89a05d0d5d118e8866bae4d6b4df",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-4a9237246ab5-25p231.lean.txt": "4a9237246ab5c376892eba28c77b64942a4cad8004bfc0fd9ec6e1d398822a61",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-4a9237246ab5-25p231.log": "502facfdaf72e8add2097e77eb3025e1ee10ad287b9808cd8fb78f1204f52e7d",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-4a9237246ab5-6da12baf421d-internal-2048-windows-memory-3072.json": "10376d50b1205cf6ee5e1e3e8e98f3a6081037129cf43d5e948c7810bb75bbff",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-51p072.json": "d99d925d0e592b41f12b590f9f7ce59f8419ca68f111442fee813804308fb75a",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-51p072.lean.txt": "b76d94a22d60f18d1d0dda5c36d24ccc431c6eed7cb88f0de368ee5448d6ea40",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-51p072.log": "13c3b83995ae0a00dc4977595d6ff4ed25ad987c6fa5af2e5bb694dee5a5dccf",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-6da12baf421d-internal-2048-windows-memory-2048.json": "11ba8bd679274355e3647213f2746684067bbcdaefbb699613b79bfa9a0f9ca1",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-6da12baf421d-internal-2048-windows-memory-3072.json": "9634cd10b1733ee6c0a8bc61edae456b48b0d054bca1beefb7b44ee461195d59",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-81p654.json": "32834afda444ca7bf8dc012793061fb3da396c05ee36bfdd607f32e4fbf9fdab",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-81p654.lean.txt": "b76d94a22d60f18d1d0dda5c36d24ccc431c6eed7cb88f0de368ee5448d6ea40",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadout57-b76d94a22d60-81p654.log": "82382e0ac197a2ee69d84c66e525f7fb4156e55cfda2dd21876b053c50bd88cf",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutProbability57-2c9eed35c817-21p135.json": "bbb7719fc0d0c7066e545597db9f99de6409f4d267c3e5b4ce3279063741f069",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutProbability57-2c9eed35c817-21p135.lean.txt": "2c9eed35c81788d032d0905d328f0ad8038d336261f35a1c681649d8430477e0",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutProbability57-2c9eed35c817-21p135.log": "1c08a5cd3a3361cf0e0f7def117e53b61a479f2f442aa4e082115a07e2004aac",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutProbability57-2c9eed35c817-5db9926672bf-internal-2048-windows-memory-3072.json": "3eb831041ea6aa5ae25291a1813b66914f00448867c056264af3c3894848d44c",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-032106d4e58a-117p456.json": "668527be3bb69914171daeaa5bf88551a598041580e9c7e934070979ed37dbe8",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-032106d4e58a-117p456.lean.txt": "032106d4e58ad7c41461118bc8dad22c2d4d226954f4ee32f8834d03fa61954b",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-032106d4e58a-117p456.log": "5b39bb6da339381abc07724bed8488d41f2adf39dd742d60df2cd062a9fd54c5",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-032106d4e58a-51c3f9797ff2-internal-2048-windows-memory-3072.json": "c392edca73bb220a59c325b7fbc2bb6d527351b3cf0b100dc6d9bed1ff791d65",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-a9b7c7ff24aa-40p292.json": "9a00d0f7188548b053dd42e0068056904b0d8021cae0d62bc127c5e2a6945c0d",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-a9b7c7ff24aa-40p292.lean.txt": "a9b7c7ff24aae0b7e22b0ba0c8fe7e0324681d90bfe76e17f5b790e68c2b5ff7",
+    "outputs/research/mathematics/subgroup-readout57-development/SubgroupReadoutWork57-a9b7c7ff24aa-40p292.log": "9d984f93678d1701b8763e9c91f346ee476ec18b3de88af78492ab6b051842bb"
+  },
+  "retainedEvidenceSha256": {
+    "scripts/check_subgroup_readout57.py": "4c62df4694cae4f17ecc703ea77b46c8bb85086238fc2bb75ca2b26022ca8c6e",
+    "docs/CHALLENGE57_MATHEMATICS.md": "1f9307630c45392be6b43f93cf22748847c909ad92409b4bbc5320b05b2d134e",
+    "outputs/research/mathematics/run_subgroup_readout57_source.py": "6c727d636d2b74aa439575df177eeebaa70c39b64c440bb6bc741a9803ec4f81",
+    "outputs/research/mathematics/run_subgroup_readout57_with_os_cap.py": "68b8f7d3fe3591a8c125a94525f294e9e191bacde918a53dd93a2e949bc71a8f",
+    "outputs/research/mathematics/subgroup-readout57-registration.json": "49b6525da58a32ed91132106598c9bd5ec9ca488af883346c66e0429f1bf3b47"
+  },
+  "completeF12MathematicalDispositions": true,
+  "completePublicInputManualCrtReadout": true,
+  "completeObservedResidueScan": true,
+  "exactSeedConstructionConnected": true,
+  "completeFiniteScanAndFoldWork": true,
+  "conditionalWholeFailureBoundProved": true,
+  "fullDerivedTagPairPremiseExplicit": true,
+  "kdfAndTagFailureUnionProved": true,
+  "concreteShaHmacPopulationLawProved": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "freshCombinedSourceBuild": false,
+  "publishedCombinedBaseline": 8691,
+  "completeR104e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "deferredChallengeIds": [
+    47,
+    48
+  ],
+  "nextTask": "R10.4e.2/D1/F13/58"
+}

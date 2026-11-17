@@ -1,0 +1,89 @@
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:88:60: error: unsolved goals
+G Tag : Type
+inst✝² : CommGroup G
+inst✝¹ : DecidableEq G
+inst✝ : DecidableEq Tag
+bases : ℕ → G
+tag : ℕ → G → Tag
+observed : ℕ → Tag
+orders : List ℕ
+bound secret : ℕ
+generator publicElement : G
+nonempty : orders ≠ []
+positive : ∀ order ∈ orders, 0 < order
+exactOrder : ∀ order ∈ orders, orderOf (bases order) = order
+honest : ∀ order ∈ orders, observed order = tag order (bases order ^ secret)
+separated : ∀ order ∈ orders, ∀ guess < order, guess ≠ secret % order → tag order (bases order ^ guess) ≠ observed order
+wide : bound ≤ List.foldl Nat.lcm 1 orders
+within : secret < bound
+publicValue : publicElement = generator ^ secret
+collected : (collect bases tag observed orders).1 = some (records secret orders)
+constraints : Consistent (↑secret) (records secret orders)
+nonemptyRecords : records secret orders ≠ []
+assembled : run (records secret orders) = some (↑secret, List.foldl Nat.lcm 1 orders)
+period : periodFrom (records secret orders) 1 = List.foldl Nat.lcm 1 orders
+positiveSecret : 0 ≤ ↑secret
+limit : ↑secret < ↑(List.foldl Nat.lcm 1 orders)
+⊢ ((run (records secret orders)).bind fun state =>
+      if bound ≤ state.2 ∧ 0 ≤ state.1 ∧ state.1.toNat < bound ∧ generator ^ state.1.toNat = generator ^ secret then
+        some state.1.toNat
+      else none) =
+    some secret
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:100:32: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, collected, assembled, Int.toNat_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:100:50: warning: This simp argument is unused:
+  assembled
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, collected, Option.bind_some, Int.toNat_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:100:61: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [client, collected, Option.bind_some, assembled]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:101:8: warning: This simp argument is unused:
+  wide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [within, publicValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:101:14: warning: This simp argument is unused:
+  within
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [wide, publicValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:123:27: error(lean.unknownIdentifier): Unknown identifier `exact`
+D:\Source\Repos\cryptopals\lean\SubgroupReadout57.lean:122:32: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  SubgroupPlan57.factorPlan
+in the target expression
+  ?m.69 ≠ 0 → 0 < ?m.69
+
+Tag : Type
+inst✝ : DecidableEq Tag
+tag : ℕ → (ZMod SubgroupConfinement.fieldModulus)ˣ → Tag
+observed : ℕ → Tag
+secret : ℕ
+generator publicElement : (ZMod SubgroupConfinement.fieldModulus)ˣ
+within : secret < SubgroupConfinement.baseOrder
+publicValue : publicElement = generator ^ secret
+honest :
+  ∀ order ∈ SubgroupPlan57.factorPlan, observed order = tag order (SubgroupConfinement.certifiedHostBase order ^ secret)
+separated :
+  ∀ order ∈ SubgroupPlan57.factorPlan,
+    ∀ guess < order,
+      guess ≠ secret % order → tag order (SubgroupConfinement.certifiedHostBase order ^ guess) ≠ observed order
+order : ?m.62
+member : ?m.69 ≠ 0 → 0 < ?m.69
+⊢ ?m.67 order member

@@ -14,7 +14,7 @@ A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
 The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the
-remaining challenge work into 18 ordered execution rounds inside these
+remaining challenge work into 17 ordered execution rounds inside these
 seven acceptance gates. Every challenge 55-66 has a dedicated round.
 Next substantive round: F07. Checked components retain their own receipts.
 
@@ -62,14 +62,14 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4e | 2 | 12.75–36.5 |
+| R10.4e | 2 | 12.25–34.5 |
 | R10.5 | 3 | 1.0–3.0 |
 | R11.1 | 3 | 0.5–1.0 |
 | R11.2 | 3 | 0.5–1.5 |
 | R11.3 | 3 | 0.5–1.5 |
 | R11.4 | 3 | 0.5–1.5 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **20** | **16.25–46.0 plus build waits** |
+| **Total** | **20** | **15.75–44.0 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -172,9 +172,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-all-43.json`.
 
-**Allowance including named repair:** 12.25–35.0 focused hours.
+**Allowance including named repair:** 11.75–33.0 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`, `docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`, `docs/benchmarks/padding-search-completion-math-proofs.json`, `docs/PADDING47_QUANTITATIVE_WORK.md`, `docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md`, `docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md`, `docs/CHALLENGE55_MATHEMATICS.md`, `docs/CHALLENGE56_MATHEMATICS.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`, `docs/CHALLENGE_SET1_ENTRY_WORK.md`, `docs/CHALLENGE_ECB_ENTRY_WORK.md`, `docs/CHALLENGE_SET2_ENTRY_WORK.md`, `docs/CHALLENGE_SET3_ENTRY_WORK.md`, `docs/CHALLENGE_SET4_ENTRY_WORK.md`, `docs/MATHEMATICS_FINISH_ROUNDS.md`, `docs/CHALLENGE_SET4_D25_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_D29_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_ENTRY_ACCEPTANCE.md`, `docs/CHALLENGE_SET4_MATHEMATICS.md`, `docs/CHALLENGE_SET5_GROUP_WORK.md`, `docs/CHALLENGE_SET5_GROUP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_SRP_MATHEMATICS.md`, `docs/CHALLENGE_SET5_RSA_WORK.md`, `docs/CHALLENGE_SET5_RSA_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_WORK.md`, `docs/CHALLENGE_SET6_SIGNATURE_MATHEMATICS.md`, `docs/CHALLENGE_SET6_SIGNATURE_BYTES_WORK.md`, `docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`, `docs/benchmarks/padding-search-completion-math-proofs.json`, `docs/PADDING47_QUANTITATIVE_WORK.md`, `docs/CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md`, `docs/CHALLENGE_SET7_COLLISION_MATHEMATICS.md`, `docs/CHALLENGE55_MATHEMATICS.md`, `docs/CHALLENGE56_MATHEMATICS.md`, `docs/CHALLENGE57_MATHEMATICS.md`.
 
 **Precise finish target:** Produce exactly one mathematical disposition for each challenge 1-66, keeping manual and reference routes visible. At every randomized parent bound the union of wrong answer, no answer, true-candidate rejection, calibration rejection, exhaustion and fallback failure by at most 2^-128 under the actual stated law; deterministic parents must have an empty bad event on their admitted domain.
 
