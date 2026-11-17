@@ -2839,7 +2839,17 @@
       },
       "executionOrdinal": 4,
       "executionSummary": "62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability.",
-      "estimateClass": "route discovery + composition"
+      "estimateClass": "route discovery + composition",
+      "checkedPartialEvidence": [
+        {
+          "receipt": "docs/benchmarks/lll-quality-slack62-proofs.json",
+          "receiptSha256": "6a158bead19be961ca9a049ac4f2e97dc9f7cd244da28c7c3324343b6528f3da",
+          "acceptanceField": "completeGeneralLllRowFactorSlack",
+          "checkedExactNames": 3,
+          "completeParent": false
+        }
+      ],
+      "resultScope": "General LLL row-quality factor has an exact difference from the usual power bound, with strict inequality for positive row indices. Challenge-specific readout and the whole failure bound remain open."
     },
     {
       "id": "F18",

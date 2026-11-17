@@ -847,6 +847,10 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
+**Checked partial dependencies; parent remains pending:**
+
+- `docs/benchmarks/lll-quality-slack62-proofs.json` (3 exact names; `completeGeneralLllRowFactorSlack`).
+
 **Working budget:** 2–5 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
 **Principal review risk:** LLL short-vector existence does not establish extraction. The disproved fixed-target direction gap cannot be reused as a premise.

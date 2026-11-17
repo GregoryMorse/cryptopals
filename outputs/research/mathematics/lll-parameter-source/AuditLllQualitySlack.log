@@ -1,0 +1,3 @@
+'Cryptopals.LllQualitySlack62.factor_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllQualitySlack62.factor_lt_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LllQualitySlack62.row_norm_lt_power' depends on axioms: [propext, Classical.choice, Quot.sound]

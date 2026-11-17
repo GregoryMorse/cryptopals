@@ -2,7 +2,9 @@
 
 ## Active mathematical work for challenge 62
 
-Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
+Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows and the checked mathematics for 60 and 61.
+
+Lean checked the exact difference between the geometric LLL row factor and its standard power bound for every rational parameter between 1/4 and 1. It also verified the strict squared-norm bound for rows after the first. The three theorem endpoints use only standard Lean axioms. The challenge-specific readout and whole failure bound remain open. [Proof receipt](benchmarks/lll-quality-slack62-proofs.json)
 
 ## Historical challenge 61 checkpoint
 
