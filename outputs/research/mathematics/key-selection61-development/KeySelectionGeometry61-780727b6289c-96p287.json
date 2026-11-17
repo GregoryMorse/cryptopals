@@ -1,0 +1,43 @@
+{
+  "module": "KeySelectionGeometry61",
+  "exitCode": 1,
+  "compilerSeconds": 96.287,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "780727b6289c78ce17dfccc966293718be7bdba79b97b71f74a38101d11fc560",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/KeySelectionGeometry61.lean": "780727b6289c78ce17dfccc966293718be7bdba79b97b71f74a38101d11fc560"
+  },
+  "importGraph": {
+    "KeySelectionGeometry61": [
+      "Mathlib.Algebra.Module.Basic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean": "f4a26d2f806af6ffed8c110fd02a899b1d7f703b671eb6d2e9ae8f93b9a554a7",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server": "57b8ef1cddb7078ef6e8afe19f6f4c2e1c573f81e4e1e2849e2c44e8fb6296ac",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private": "47ea9e5f89d08c04f4d5b1a020349fae95877c77d40fd1a31ed4abd3f6738cc1",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean": "9562b843075802ec147187205b6916bcf89262d536ccc28d2d7de58f4a1134f8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean.server": "e3afd0a79baaeda87b9cc88879e2e15aea32e28d2230b47aee48c5b5f7b23b74",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean.private": "db0454a1b99d2c66fabf4ec6151aa81cfffdfe37968c597e95f64a4557409ae9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean": "2ce0717d5dc18d2427fde27e16a1ccbd82bcd4cf138d1eb6f5d4fdc94f55bb10",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.server": "b3f840670232f7fcb43403f27267e679e65094a20a17b07a7509ffe15ecc2d09",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.private": "cb0025f2a12e815f5000fe4d7c62a73150eab9cbf1aa1612bd56de4cddcf215e"
+  },
+  "setupSha256": "a9c183500017b8a89434603844454fb62dabbf08e0c49a5dfb4f76f4415d594b",
+  "diagnosticLines": 48,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\KeySelectionGeometry61.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\KeySelectionGeometry61.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\KeySelectionGeometry61.olean"
+  ]
+}

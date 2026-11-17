@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\TwistComputedEntry60.lean:68:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\TwistComputedEntry60.lean:92:40: error: Type mismatch: After simplification, term
+  member
+ has type
+  order = first ∨ order ∈ rest
+but is expected to have type
+  order ∈ rest
+D:\Source\Repos\cryptopals\lean\TwistComputedEntry60.lean:93:35: error(lean.unknownIdentifier): Unknown constant `List.lookup_cons_ne`
+D:\Source\Repos\cryptopals\lean\TwistComputedEntry60.lean:93:8: error: Type mismatch: After simplification, term
+  ih later
+ has type
+  (List.lookup order (List.map (fun query => (query, value query)) rest)).getD 0 = value order
+but is expected to have type
+  (List.lookup order ((first, value first) :: List.map (fun query => (query, value query)) rest)).getD 0 = value order

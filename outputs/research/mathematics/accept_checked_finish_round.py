@@ -34,7 +34,11 @@ for item in row['executionPacket']['obligations']:
         acceptanceField=proof_acceptance, theoremNames=sorted(set(names)))])
 pending = [r for r in plan['rounds'] if r['status'] == 'pending']
 for index, r in enumerate(pending, 1): r['executionOrdinal'] = index
-next_round = next(r['id'] for r in pending if r['id'] != 'F07')
+deferred_ids = set(plan['deferredChallengeIds'])
+def is_deferred(row):
+    remaining = set(row['challenges']) - set(ledger['acceptedChallengeIds'])
+    return bool(remaining) and remaining <= deferred_ids
+next_round = next(r['id'] for r in pending if not is_deferred(r))
 count = len(ledger['acceptedChallengeIds'])
 obligations = sum(item['status'] == 'pending' for r in pending for item in r['executionPacket']['obligations'])
 plan.update(date='2026-11-17', remainingExecutionRounds=len(pending), acceptedChallengeIds=ledger['acceptedChallengeIds'],

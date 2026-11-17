@@ -1,0 +1,13 @@
+{
+  "allowedModules": [
+    "TwistComputedEntry60",
+    "TwistCombined60",
+    "TwistClient60",
+    "TwistService60",
+    "TwistAllWork60",
+    "AuditTwistClient60",
+    "TwistManualCompletion60",
+    "TwistManualClient60",
+    "TwistWeightedWork60"
+  ]
+}

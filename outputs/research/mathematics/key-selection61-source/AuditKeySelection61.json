@@ -1,0 +1,47 @@
+{
+  "module": "AuditKeySelection61",
+  "exitCode": 0,
+  "compilerSeconds": 7.084,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/AuditKeySelection61.lean": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
+    "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+    "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+  },
+  "importGraph": {
+    "AuditKeySelection61": [
+      "KeySelectionChoice61"
+    ],
+    "KeySelectionChoice61": [
+      "KeySelectionGeometry61",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "KeySelectionGeometry61": [
+      "Mathlib.Algebra.Module.Basic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionGeometry61.olean": "1ab55b6975111333e629de7c4c39cbfda16dadef758e8fb3f64a14e3f36b0c56",
+    "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionChoice61.olean": "a4cabe3c21ef9e15a5bcb86f2d832fb04499631b357667cd6172505b5c216461"
+  },
+  "setupSha256": "b0b86f77f8e60a73643945f07e19b6df3e0c14878ffda01f002fa856848cc048",
+  "diagnosticLines": 14,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\AuditKeySelection61.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\AuditKeySelection61.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\AuditKeySelection61.olean"
+  ]
+}

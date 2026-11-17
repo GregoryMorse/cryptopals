@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:107:4: error: Type mismatch: After simplification, term
+  rejected
+ has type
+  (!decide (Good u v point originalBase originalPublic ↑(index + 1))) = true
+but is expected to have type
+  False

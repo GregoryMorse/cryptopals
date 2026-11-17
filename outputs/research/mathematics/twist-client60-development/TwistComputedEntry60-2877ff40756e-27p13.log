@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\TwistComputedEntry60.lean:105:8: error: Type mismatch: After simplification, term
+  ih later
+ has type
+  (List.lookup order (List.map (fun query => (query, value query)) rest)).getD 0 = value order
+but is expected to have type
+  (match order == first with
+        | true => some (value first)
+        | false => List.lookup order (List.map (fun query => (query, value query)) rest)).getD
+      0 =
+    value order

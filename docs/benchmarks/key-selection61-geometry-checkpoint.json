@@ -1,0 +1,254 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceChecks": {
+    "KeySelectionGeometry61": {
+      "module": "KeySelectionGeometry61",
+      "exitCode": 0,
+      "compilerSeconds": 7.107,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+      },
+      "importGraph": {
+        "KeySelectionGeometry61": [
+          "Mathlib.Algebra.Module.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean": "f4a26d2f806af6ffed8c110fd02a899b1d7f703b671eb6d2e9ae8f93b9a554a7",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server": "57b8ef1cddb7078ef6e8afe19f6f4c2e1c573f81e4e1e2849e2c44e8fb6296ac",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private": "47ea9e5f89d08c04f4d5b1a020349fae95877c77d40fd1a31ed4abd3f6738cc1",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean": "2ce0717d5dc18d2427fde27e16a1ccbd82bcd4cf138d1eb6f5d4fdc94f55bb10",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.server": "b3f840670232f7fcb43403f27267e679e65094a20a17b07a7509ffe15ecc2d09",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.private": "cb0025f2a12e815f5000fe4d7c62a73150eab9cbf1aa1612bd56de4cddcf215e",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean": "9562b843075802ec147187205b6916bcf89262d536ccc28d2d7de58f4a1134f8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean.server": "e3afd0a79baaeda87b9cc88879e2e15aea32e28d2230b47aee48c5b5f7b23b74",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Basic.olean.private": "db0454a1b99d2c66fabf4ec6151aa81cfffdfe37968c597e95f64a4557409ae9"
+      },
+      "setupSha256": "8682adfd272a3fe7761c3f8865c4c40858524c529e73a6260cfdca31e8096d7b",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\KeySelectionGeometry61.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\KeySelectionGeometry61.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\KeySelectionGeometry61.olean"
+      ]
+    },
+    "KeySelectionChoice61": {
+      "module": "KeySelectionChoice61",
+      "exitCode": 0,
+      "compilerSeconds": 7.691,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+        "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+      },
+      "importGraph": {
+        "KeySelectionChoice61": [
+          "KeySelectionGeometry61",
+          "Mathlib.Algebra.Field.ZMod",
+          "Mathlib.Data.Finset.Card",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "KeySelectionGeometry61": [
+          "Mathlib.Algebra.Module.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionGeometry61.olean": "1ab55b6975111333e629de7c4c39cbfda16dadef758e8fb3f64a14e3f36b0c56",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean": "b99ba3f1cd86e5dc7e70af257b55f6d74377e3ba670feced1beb907f2993fcad",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.server": "f85bad44461df9adc1a394452a17c7020a4553caf69932b51d0ce0dc3c7d66ad",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.private": "94eac3406f069f417363f1fe88eb16f1070e29dd2753fb138bec48bcf4d8c007",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean": "517e0a27a676e4b21666ace66318b8db5dc6963e9e16fc29899d39297b20ff15",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.server": "d1bc55312701e316f1f1d230f4cea71b36a3d1d4ab7a5e46be7b9c2f64c3d4e9",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.private": "c8405f8f1d5f8973529966977a0462c29b0a9dc595b13bc3bb39da873a2f1a80",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean": "69de4bbb053d9b68c4e22d552b0fe8a2afa01e4588c712df3826f3b30d703d5a",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean.server": "18992646b6c952d2b8970d645db2cce59b9d254f9cb324affff197f685ad6ef8",
+        "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean.private": "300d227db78fe0ebad1a8ec8e59d725edbd5a566e90ff64c325bdba3d382c66d"
+      },
+      "setupSha256": "3d738e0a05fa53a5e946ed221b918fe43880ed7fe3ad64ce8bb28b0e4761730c",
+      "diagnosticLines": 0,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\KeySelectionChoice61.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\KeySelectionChoice61.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\KeySelectionChoice61.olean"
+      ]
+    },
+    "AuditKeySelection61": {
+      "module": "AuditKeySelection61",
+      "exitCode": 0,
+      "compilerSeconds": 7.084,
+      "memoryCapMiB": 2048,
+      "sourceSha256": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/AuditKeySelection61.lean": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c",
+        "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+        "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+      },
+      "importGraph": {
+        "AuditKeySelection61": [
+          "KeySelectionChoice61"
+        ],
+        "KeySelectionChoice61": [
+          "KeySelectionGeometry61",
+          "Mathlib.Algebra.Field.ZMod",
+          "Mathlib.Data.Finset.Card",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "KeySelectionGeometry61": [
+          "Mathlib.Algebra.Module.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.LinearCombination"
+        ]
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionGeometry61.olean": "1ab55b6975111333e629de7c4c39cbfda16dadef758e8fb3f64a14e3f36b0c56",
+        "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionChoice61.olean": "a4cabe3c21ef9e15a5bcb86f2d832fb04499631b357667cd6172505b5c216461"
+      },
+      "setupSha256": "b0b86f77f8e60a73643945f07e19b6df3e0c14878ffda01f002fa856848cc048",
+      "diagnosticLines": 14,
+      "command": [
+        "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+        "-M",
+        "2048",
+        "-D",
+        "exponentiation.threshold=2048",
+        "D:\\Source\\Repos\\cryptopals\\lean\\AuditKeySelection61.lean",
+        "--setup",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\AuditKeySelection61.setup.json",
+        "-o",
+        "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\AuditKeySelection61.olean"
+      ]
+    }
+  },
+  "sourceSha256": {
+    "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28",
+    "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+    "lean/AuditKeySelection61.lean": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/key-selection61-source/KeySelectionGeometry61.json": "b44ff3acafce40497a8c2e1af3ebb20da706afdc3218bcae8a29bbaea800d181",
+    "outputs/research/mathematics/key-selection61-source/KeySelectionGeometry61.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/key-selection61-source/KeySelectionGeometry61.lean.txt": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28",
+    "outputs/research/mathematics/key-selection61-source/KeySelectionChoice61.json": "ead3536f030010d63905f588d34033f748c50211434dcbf8b1f082747ddfae25",
+    "outputs/research/mathematics/key-selection61-source/KeySelectionChoice61.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/key-selection61-source/KeySelectionChoice61.lean.txt": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+    "outputs/research/mathematics/key-selection61-source/AuditKeySelection61.json": "236663a439c3ff800cf12880d0150f47d4c7016391fa6d2889aec15d56aaf99b",
+    "outputs/research/mathematics/key-selection61-source/AuditKeySelection61.log": "1c00f86d0bb08b1e2d34ee15a90da0395b0258df98c677e4615b5ceed600a66d",
+    "outputs/research/mathematics/key-selection61-source/AuditKeySelection61.lean.txt": "49595e187229bed7f243c915d622e6c5caad1aefe78668ea4b7e06597f6bd49c"
+  },
+  "theoremNames": [
+    "Cryptopals.KeySelectionGeometry61.scalar_action_injective",
+    "Cryptopals.KeySelectionGeometry61.coefficient_zero_unique",
+    "Cryptopals.KeySelectionGeometry61.selected_base_injective",
+    "Cryptopals.KeySelectionGeometry61.selected_public_injective",
+    "Cryptopals.KeySelectionGeometry61.verification_recovers",
+    "Cryptopals.KeySelectionGeometry61.selected_base_nonzero",
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_public",
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public",
+    "Cryptopals.KeySelectionChoice61.four_candidates_suffice",
+    "Cryptopals.KeySelectionChoice61.candidate_card",
+    "Cryptopals.KeySelectionChoice61.candidate_nonzero",
+    "Cryptopals.KeySelectionChoice61.choose_complete"
+  ],
+  "checkedExactNames": 12,
+  "axiomDependencies": {
+    "Cryptopals.KeySelectionGeometry61.scalar_action_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.coefficient_zero_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_base_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_public_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.verification_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_base_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_public": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionChoice61.four_candidates_suffice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionChoice61.candidate_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionChoice61.candidate_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.KeySelectionChoice61.choose_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "nonzeroCoefficientFourCandidateSelectionProved": true,
+  "zeroCoefficientAlgebraProved": true,
+  "signedZeroCoefficientEntryComplete": false,
+  "manualArithmeticRefinementComplete": false,
+  "rsaEntryComplete": false,
+  "completeF16MathematicalDispositions": false,
+  "acceptsChallenge61": false,
+  "userDeferredChallengeIds": [
+    47,
+    48,
+    60
+  ],
+  "completeGoal": false,
+  "nextStep": "F16: signed zero-coefficient branch and manual inverse/scalar refinement; then RSA input/search and whole failure/work composition"
+}

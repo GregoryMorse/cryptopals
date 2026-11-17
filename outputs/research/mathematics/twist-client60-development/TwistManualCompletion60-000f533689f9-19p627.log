@@ -1,0 +1,68 @@
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:82:2: error(lean.unknownIdentifier): Unknown identifier `classical`
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:101:12: error: Tactic `rfl` failed: The left-hand side
+  finish split hash stride publicCoordinate residues none proposals
+is not definitionally equal to the right-hand side
+  none.bind fun bit =>
+    (CompleteSignParity.finishPublic field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base baseOrder stride
+        (TwistCompletion60.publicInput publicCoordinate) residues proposals bit).1
+
+case none
+split : Bool
+hash : TwistCompletion60.CPoint → ℕ
+stride publicCoordinate : ℕ
+residues : List ℕ
+proposals : TwistCompletion60.CPoint → ℕ → Option ℕ
+⊢ finish split hash stride publicCoordinate residues none proposals =
+    none.bind fun bit =>
+      (CompleteSignParity.finishPublic field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base baseOrder stride
+          (TwistCompletion60.publicInput publicCoordinate) residues proposals bit).1
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:104:13: error: unsolved goals
+case some.none
+split : Bool
+hash : TwistCompletion60.CPoint → ℕ
+stride publicCoordinate : ℕ
+residues : List ℕ
+proposals : TwistCompletion60.CPoint → ℕ → Option ℕ
+bit : ℕ
+inputEq : TwistCompletion60.publicInput publicCoordinate = none
+⊢ sorry = if bit = 0 then some 0 else none
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:105:19: error: unsolved goals
+case some.some
+split : Bool
+hash : TwistCompletion60.CPoint → ℕ
+stride publicCoordinate : ℕ
+residues : List ℕ
+proposals : TwistCompletion60.CPoint → ℕ → Option ℕ
+bit : ℕ
+input : ℤ
+inputEq : TwistCompletion60.publicInput publicCoordinate = some input
+⊢ sorry =
+    (FiniteResidueGroupCompletion.search
+            (CanonicalResidueCompletion.parameters field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base
+              baseOrder stride input)
+            (CanonicalPointSigns.points field (-95051) 11279326 input) residues proposals).1.bind
+      fun candidate => CrossOrderSignSeparation.select baseOrder candidate bit
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:104:35: warning: This simp argument is unused:
+  inputEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finish, Option.bind_some, CompleteSignParity.finishPublic]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:106:29: warning: This simp argument is unused:
+  inputEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finish, Option.bind_some, CompleteSignParity.finishPublic, CompleteSignParity.finish,
+    CanonicalResidueCompletion.complete, search_reference]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:107:76: warning: This simp argument is unused:
+  search_reference
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finish, inputEq, Option.bind_some, CompleteSignParity.finishPublic, CompleteSignParity.finish,
+    CanonicalResidueCompletion.complete]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:104:27: warning: declaration uses `sorry`

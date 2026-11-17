@@ -1,0 +1,59 @@
+D:\Source\Repos\cryptopals\lean\TwistClient60.lean:144:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+    (TwistParityTags60.response (fun value input => derive value 1 input) (fun value key => mac value 1 key) secret
+      sample)
+in the target expression
+  TwistCompletion60.finish (ProjectiveIntegerLadder.ladder field 534 4 secret width)
+      (TwistCombined60.filter derive mac sample referenceCount normal
+        (TwistCombined60.tags derive mac sample referenceCount normal secret)
+        (SignedCrtRepresentatives.rawRepresentatives
+          (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))))
+      (TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+        (response derive mac sample referenceCount normal secret).parity)
+      jump tameFuel wildFuel =
+    some secret
+
+Ω Key Tag : Type
+inst✝ : DecidableEq Tag
+derive : Ω → ℕ → ℕ → Key
+mac : Ω → ℕ → Key → Tag
+sample : Ω
+secret : ℕ
+within : secret < baseOrder
+jump : TwistCompletion60.CPoint → ℕ
+tameFuel wildFuel : ℕ
+separated :
+  ∀ order ∈ orders referenceCount,
+    ∀ guess < TwistReadoutScan60.halfBudget order,
+      guess ≠ TwistUnsignedOracle.unsignedResidue order secret →
+        TwistObserved60.tags derive mac sample order guess ≠ TwistObserved60.response derive mac secret sample order
+parityDistinct :
+  TwistParityTags60.tags (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample 0 ≠
+    TwistParityTags60.tags (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample 1
+collection :
+  TwistReadoutScan60.collect (candidates derive mac sample normal)
+      (response derive mac sample referenceCount normal secret).small (orders referenceCount) =
+    TwistReadoutScan60.collect (TwistObserved60.tags derive mac sample)
+      (TwistObserved60.response derive mac secret sample) (orders referenceCount)
+found :
+  (TwistReadoutScan60.collect (TwistObserved60.tags derive mac sample)
+        (TwistObserved60.response derive mac secret sample) (orders referenceCount)).1 =
+    some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))
+scanned :
+  (TwistReadoutScan60.collect (candidates derive mac sample normal)
+        (response derive mac sample referenceCount normal secret).small (orders referenceCount)).1 =
+    some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))
+parity :
+  TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+      (TwistParityTags60.response (fun value input => derive value 1 input) (fun value key => mac value 1 key) secret
+        sample) =
+    some (secret % 2)
+⊢ TwistCompletion60.finish (ProjectiveIntegerLadder.ladder field 534 4 secret width)
+      (TwistCombined60.filter derive mac sample referenceCount normal
+        (TwistCombined60.tags derive mac sample referenceCount normal secret)
+        (SignedCrtRepresentatives.rawRepresentatives
+          (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))))
+      (TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+        (response derive mac sample referenceCount normal secret).parity)
+      jump tameFuel wildFuel =
+    some secret

@@ -1,0 +1,71 @@
+D:\Source\Repos\cryptopals\lean\TwistClient60.lean:78:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.TwistClient60.candidates_reference`:
+  [DecidableEq Tag]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Tag] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\TwistClient60.lean:139:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  finish (modulus referenceCount) ?publicCoordinate ?residues ?parity ?jump ?tameFuel ?wildFuel
+in the target expression
+  (match some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount)) with
+    | none => none
+    | some inputs =>
+      have values := SignedCrtRepresentatives.rawRepresentatives inputs;
+      have retained :=
+        TwistCombined60.filter derive mac sample referenceCount normal
+          (response derive mac sample referenceCount normal secret).combined values;
+      have parity :=
+        TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+          (response derive mac sample referenceCount normal secret).parity;
+      finish (modulus referenceCount) (ProjectiveIntegerLadder.ladder field 534 4 secret width) retained parity jump
+        tameFuel wildFuel) =
+    some secret
+
+Ω Key Tag : Type
+inst✝ : DecidableEq Tag
+derive : Ω → ℕ → ℕ → Key
+mac : Ω → ℕ → Key → Tag
+sample : Ω
+secret : ℕ
+within : secret < baseOrder
+jump : TwistCompletion60.CPoint → ℕ
+tameFuel wildFuel : ℕ
+separated :
+  ∀ order ∈ orders referenceCount,
+    ∀ guess < TwistReadoutScan60.halfBudget order,
+      guess ≠ TwistUnsignedOracle.unsignedResidue order secret →
+        TwistObserved60.tags derive mac sample order guess ≠ TwistObserved60.response derive mac secret sample order
+parityDistinct :
+  TwistParityTags60.tags (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample 0 ≠
+    TwistParityTags60.tags (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample 1
+collection :
+  TwistReadoutScan60.collect (candidates derive mac sample normal)
+      (response derive mac sample referenceCount normal secret).small (orders referenceCount) =
+    TwistReadoutScan60.collect (TwistObserved60.tags derive mac sample)
+      (TwistObserved60.response derive mac secret sample) (orders referenceCount)
+found :
+  (TwistReadoutScan60.collect (TwistObserved60.tags derive mac sample)
+        (TwistObserved60.response derive mac secret sample) (orders referenceCount)).1 =
+    some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))
+scanned :
+  (TwistReadoutScan60.collect (candidates derive mac sample normal)
+        (response derive mac sample referenceCount normal secret).small (orders referenceCount)).1 =
+    some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount))
+parity :
+  TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+      (TwistParityTags60.response (fun value input => derive value 1 input) (fun value key => mac value 1 key) secret
+        sample) =
+    some (secret % 2)
+⊢ (match some (TwistReadoutScan60.unsignedRecords secret (orders referenceCount)) with
+    | none => none
+    | some inputs =>
+      have values := SignedCrtRepresentatives.rawRepresentatives inputs;
+      have retained :=
+        TwistCombined60.filter derive mac sample referenceCount normal
+          (response derive mac sample referenceCount normal secret).combined values;
+      have parity :=
+        TwistParityTags60.classify (fun value input => derive value 1 input) (fun value key => mac value 1 key) sample
+          (response derive mac sample referenceCount normal secret).parity;
+      finish (modulus referenceCount) (ProjectiveIntegerLadder.ladder field 534 4 secret width) retained parity jump
+        tameFuel wildFuel) =
+    some secret

@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:101:11: error: unexpected token 'public'; expected term
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:101:6: error: Tactic `cases` failed: major premise type is not an inductive type
+  ?m.45
+
+Explanation: the `cases` tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@[cases_eliminator]' theorem. The above type neither is an inductive type nor has a registered theorem.
+
+case some
+split : Bool
+hash : TwistCompletion60.CPoint → ℕ
+stride publicCoordinate : ℕ
+residues : List ℕ
+proposals : TwistCompletion60.CPoint → ℕ → Option ℕ
+bit : ℕ
+x✝ : ?m.45
+⊢ finish split hash stride publicCoordinate residues (some bit) proposals =
+    (some bit).bind fun bit =>
+      (CompleteSignParity.finishPublic field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base baseOrder stride
+          (TwistCompletion60.publicInput publicCoordinate) residues proposals bit).1
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:101:18: error: unexpected token ':'; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:102:41: error: unexpected token ','; expected 'lemma'
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:104:35: error: unexpected token ','; expected 'lemma'

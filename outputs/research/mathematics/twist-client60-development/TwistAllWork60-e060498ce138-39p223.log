@@ -1,0 +1,61 @@
+D:\Source\Repos\cryptopals\lean\TwistAllWork60.lean:35:23: error: unsolved goals
+case cons.none
+first : SubgroupCrt57.Congruence
+rest : List SubgroupCrt57.Congruence
+ih : ∀ (state : SubgroupCrt57.State), (crtFold rest state).1 = SubgroupCrt57.fold rest state
+state : SubgroupCrt57.State
+next : SubgroupCrt57.step state first = none
+⊢ none = do
+    let next ← none
+    SubgroupCrt57.fold rest next
+
+case cons.some
+first : SubgroupCrt57.Congruence
+rest : List SubgroupCrt57.Congruence
+ih : ∀ (state : SubgroupCrt57.State), (crtFold rest state).1 = SubgroupCrt57.fold rest state
+state val✝ : SubgroupCrt57.State
+next : SubgroupCrt57.step state first = some val✝
+⊢ SubgroupCrt57.fold rest val✝ = do
+    let next ← some val✝
+    SubgroupCrt57.fold rest next
+D:\Source\Repos\cryptopals\lean\TwistAllWork60.lean:37:54: warning: This simp argument is unused:
+  Option.bind_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crtFold, SubgroupCrt57.fold, next, Option.bind_some, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistAllWork60.lean:37:72: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crtFold, SubgroupCrt57.fold, next, Option.bind_none, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\TwistAllWork60.lean:132:2: error: linarith failed to find a contradiction
+split : Bool
+hash : Point → ℕ
+params : Parameters Point (Option ℕ)
+jump : Point → ℕ
+tameFuel wildFuel : ℕ
+pair : Point × ℕ
+limit : params.limit = baseOrder
+stride : params.modulus = modulus referenceCount
+walk :
+  (CompleteIntervalWalk.trial (Multiplicative.ofAdd (params.modulus • params.base))
+        (Multiplicative.ofAdd (pair.1 - pair.2 • params.base)) (fun value => jump (Multiplicative.toAdd value)) 0
+        (upper params.limit params.modulus pair.2) tameFuel wildFuel).2 ≤
+    tameFuel + wildFuel
+probes :
+  attemptProbes split hash params pair.1 pair.2
+      (proposal (modulus referenceCount) jump tameFuel wildFuel pair.1 pair.2) ≤
+    8 * ((upper baseOrder (modulus referenceCount) pair.2).sqrt + 1) ^ 2
+width : (upper baseOrder (modulus referenceCount) pair.2).sqrt + 1 ≤ 886434
+a✝ :
+  tameFuel + wildFuel + 8 * 886434 ^ 2 <
+    (CompleteIntervalWalk.trial (Multiplicative.ofAdd (params.modulus • params.base))
+          (Multiplicative.ofAdd (pair.1 - pair.2 • params.base)) (fun value => jump (Multiplicative.toAdd value)) 0
+          (upper params.limit params.modulus pair.2) tameFuel wildFuel).2 +
+      attemptProbes split hash params pair.1 pair.2 (proposal params.modulus jump tameFuel wildFuel pair.1 pair.2)
+⊢ False
+failed

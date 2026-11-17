@@ -1,0 +1,14 @@
+'Cryptopals.KeySelectionGeometry61.scalar_action_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.coefficient_zero_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.selected_base_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.selected_public_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.verification_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.selected_base_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.zero_coefficient_public' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.KeySelectionChoice61.four_candidates_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionChoice61.candidate_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionChoice61.candidate_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.KeySelectionChoice61.choose_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

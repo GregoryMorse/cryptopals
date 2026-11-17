@@ -1,0 +1,51 @@
+{
+  "module": "KeySelectionChoice61",
+  "exitCode": 0,
+  "compilerSeconds": 7.691,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+    "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28"
+  },
+  "importGraph": {
+    "KeySelectionChoice61": [
+      "KeySelectionGeometry61",
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "KeySelectionGeometry61": [
+      "Mathlib.Algebra.Module.Basic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.LinearCombination"
+    ]
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/key-selection61-source/artifacts/KeySelectionGeometry61.olean": "1ab55b6975111333e629de7c4c39cbfda16dadef758e8fb3f64a14e3f36b0c56",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean": "b99ba3f1cd86e5dc7e70af257b55f6d74377e3ba670feced1beb907f2993fcad",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.server": "f85bad44461df9adc1a394452a17c7020a4553caf69932b51d0ce0dc3c7d66ad",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.private": "94eac3406f069f417363f1fe88eb16f1070e29dd2753fb138bec48bcf4d8c007",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean": "517e0a27a676e4b21666ace66318b8db5dc6963e9e16fc29899d39297b20ff15",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.server": "d1bc55312701e316f1f1d230f4cea71b36a3d1d4ab7a5e46be7b9c2f64c3d4e9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.private": "c8405f8f1d5f8973529966977a0462c29b0a9dc595b13bc3bb39da873a2f1a80",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean": "69de4bbb053d9b68c4e22d552b0fe8a2afa01e4588c712df3826f3b30d703d5a",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean.server": "18992646b6c952d2b8970d645db2cce59b9d254f9cb324affff197f685ad6ef8",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Field/ZMod.olean.private": "300d227db78fe0ebad1a8ec8e59d725edbd5a566e90ff64c325bdba3d382c66d"
+  },
+  "setupSha256": "3d738e0a05fa53a5e946ed221b918fe43880ed7fe3ad64ce8bb28b0e4761730c",
+  "diagnosticLines": 0,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\KeySelectionChoice61.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\KeySelectionChoice61.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\key-selection61-source\\artifacts\\KeySelectionChoice61.olean"
+  ]
+}

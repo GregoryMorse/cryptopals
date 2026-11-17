@@ -4216,10 +4216,12 @@
   "executionException": {
     "deferredChallengeIds": [
       47,
-      48
+      48,
+      60
     ],
-    "activeNextFinishRound": "F15",
-    "nextChallenge": 60,
-    "doesNotAcceptDeferredRows": true
+    "activeNextFinishRound": "F16",
+    "nextChallenge": 61,
+    "doesNotAcceptDeferredRows": true,
+    "challenge60Reason": "Explicit user request on 2026-11-17: Skip 60 and move on in that case."
   }
 }

@@ -20,9 +20,14 @@ def check():
     assert accepted['passed'] and data['acceptedOrderedChallengeIds'] == accepted.get('acceptedContiguousChallengeIds', accepted['acceptedChallengeIds'])
     if 'acceptedChallengeIds' in data:
         assert data['acceptedChallengeIds'] == accepted['acceptedChallengeIds']
-        assert data['deferredChallengeIds'] == accepted['deferredChallengeIds'] == [47,48]
+        deferred = data['deferredChallengeIds']
+        assert deferred == accepted['deferredChallengeIds']
+        assert deferred in [[47,48], [47,48,60]]
+        def is_deferred(row):
+            remaining = set(row['challenges']) - set(accepted['acceptedChallengeIds'])
+            return bool(remaining) and remaining <= set(deferred)
         assert data['activeNextRound'] == next(r['id'] for r in data['rounds']
-            if r['status'] == 'pending' and r['id'] != 'F07')
+            if r['status'] == 'pending' and not is_deferred(r))
     assert data['acceptedOrderedChallengeIds'] == list(range(1, len(data['acceptedOrderedChallengeIds']) + 1))
     rows = data['rounds']
     assert [r['id'] for r in rows] == [f'F{i:02}' for i in range(29)]

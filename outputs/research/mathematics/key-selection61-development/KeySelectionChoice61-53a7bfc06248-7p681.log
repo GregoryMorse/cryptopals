@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:92:36: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (Good u v point originalBase originalPublic ↑(index + 1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:112:52: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (Good u v point originalBase originalPublic ↑(result + 1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

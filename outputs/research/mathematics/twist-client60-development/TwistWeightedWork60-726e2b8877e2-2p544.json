@@ -1,0 +1,59 @@
+{
+  "module": "TwistWeightedWork60",
+  "exitCode": 1,
+  "compilerSeconds": 2.544,
+  "memoryCapMiB": 2048,
+  "sourceSha256": "726e2b8877e26981335e1300d31d845c4319fade7055b57bcacd3a3eb41abe60",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/TwistWeightedWork60.lean": "726e2b8877e26981335e1300d31d845c4319fade7055b57bcacd3a3eb41abe60",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689"
+  },
+  "importGraph": {
+    "TwistWeightedWork60": [
+      "BoundedSearchBudget",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog",
+      "Mathlib.GroupTheory.OrderOfElement"
+    ],
+    "BoundedDiscreteLog": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Tactic"
+    ]
+  },
+  "importedArtifactSha256": {
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean": "517e0a27a676e4b21666ace66318b8db5dc6963e9e16fc29899d39297b20ff15",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.server": "d1bc55312701e316f1f1d230f4cea71b36a3d1d4ab7a5e46be7b9c2f64c3d4e9",
+    "lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean.private": "c8405f8f1d5f8973529966977a0462c29b0a9dc595b13bc3bb39da873a2f1a80"
+  },
+  "setupSha256": "7fd6f3ca6263198e258f95c7df888302068baea9b17a7938025d65ddba0b26f9",
+  "diagnosticLines": 1,
+  "command": [
+    "C:\\Users\\Gregory\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe",
+    "-M",
+    "2048",
+    "-D",
+    "exponentiation.threshold=2048",
+    "D:\\Source\\Repos\\cryptopals\\lean\\TwistWeightedWork60.lean",
+    "--setup",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-client60-source\\TwistWeightedWork60.setup.json",
+    "-o",
+    "D:\\Source\\Repos\\cryptopals\\outputs\\research\\mathematics\\twist-client60-source\\artifacts\\TwistWeightedWork60.olean"
+  ]
+}

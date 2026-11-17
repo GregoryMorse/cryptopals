@@ -11,12 +11,13 @@ def render():
     data = json.loads((ROOT / 'docs/benchmarks/mathematics-finish-rounds.json').read_text(encoding='utf8'))
     pending = [r for r in data['rounds'] if r['status'] == 'pending']
     lines = ['# Finish all remaining mathematics: substantive execution rounds', '',
-             f'Updated {data["date"]}. **{len(pending)} execution rounds remain; next {data["nextRound"]}.**', '',
+             f'Updated {data["date"]}. **{len(pending)} execution rounds remain; active next {data.get("activeNextRound", data["nextRound"])}.**', '',
              data['scope'], '', data['countingRule'], '', data['currentEvidence'], '',
              '## Execution and completion rules', '']
     if data.get('activeNextRound'):
         lines[4:4] = [f'**Active next round on resume: {data["activeNextRound"]}.** '
-                      + 'F07 / challenges 47–48 remain user-deferred; the contiguous prefix remains 1–46.', '']
+                      + 'User-deferred challenges: ' + ', '.join(map(str, data['deferredChallengeIds']))
+                      + '; the contiguous prefix remains 1–46.', '']
     lines.extend(f'{i}. {rule}' for i, rule in enumerate(data['rules'], 1))
     lines.extend(['', '## Estimate and critical path', '', data['estimate'], '',
                   data['criticalPath'], '', '**Measured current checkpoint:** ' + data['measuredCheckpoint'], '',

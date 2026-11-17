@@ -1,0 +1,8 @@
+{
+  "module": "TwistClient60",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 8192,
+  "peakJobMemoryMiB": 5950.492,
+  "peakProcessMemoryMiB": 5883.117
+}

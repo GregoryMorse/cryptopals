@@ -1,6 +1,20 @@
 # Cryptopals 1–66: release status and handoff
 
-## Active checkpoint: challenge 60 foundations, 2026-11-17
+## Active checkpoint: challenge 61, with 60 user-deferred, 2026-11-17
+
+The user explicitly requested skipping 60 and moving on. Challenges 47, 48
+and 60 are now deferred and unaccepted; the active next round is F16 / 61.
+The ledger still accepts 57 rows. Eight additional mathematical sources for
+60 passed, including its full conditional failure and all-branch work sources,
+but its final endpoint/axiom audit and acceptance publication were deferred.
+Their saved record is `outputs/research/mathematics/twist-client60-wip.json`.
+
+The [challenge-61 mathematical work order](KEY_SELECTION61_MATH_WORK.md)
+starts with deterministic generator/private-scalar choice, including the
+zero-message-coefficient case, then the RSA arithmetic/selection join. Native
+sources remain outside this pass. Deferral does not count as completion.
+
+## Historical challenge-60 foundations checkpoint
 
 57 mathematical rows remain accepted: 1–46 and 49–59. Nine rows remain open;
 47–48 are user-deferred, and 60–66 are pending. This is not final validation.

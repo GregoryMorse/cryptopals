@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\TwistWeightedWork60.lean:67:17: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.130 = ?m.130
+but is expected to have type
+  True
+in the application
+  And.intro rfl

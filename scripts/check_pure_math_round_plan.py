@@ -336,7 +336,7 @@ def check_execution_contracts(ids, pending, allowances):
             else:
                 deferred = set(contracts.get('executionException', {}).get('deferredChallengeIds', []))
                 remaining = set(item['challenges']) - set(item.get('acceptedSubrangeIds', []))
-                authorized_deferment = item['id'] == 'D1.6' and deferred == remaining == {47, 48}
+                authorized_deferment = item['id'] == 'D1.6' and {47,48} <= deferred and remaining == {47,48}
                 if authorized_deferment:
                     ledger = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
                     assert set(item['acceptedSubrangeIds']) <= set(ledger['acceptedChallengeIds'])

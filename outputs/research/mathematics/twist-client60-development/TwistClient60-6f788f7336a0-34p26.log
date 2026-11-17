@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\TwistClient60.lean:152:4: error: Type mismatch
+  TwistCombined60.true_retained derive mac sample secret within
+    (SignedCrtRepresentatives.rawRepresentatives (TwistReadoutScan60.unsignedRecords secret (orders referenceCount)))
+    (reference_residues secret).left
+has type
+  secret % modulus referenceCount ∈
+    TwistCombined60.filter derive mac sample referenceCount normal
+      (TwistCombined60.tags derive mac sample referenceCount normal secret)
+      (SignedCrtRepresentatives.rawRepresentatives (TwistReadoutScan60.unsignedRecords secret (orders referenceCount)))
+but is expected to have type
+  secret % TwistCompletion60.stride ∈
+    TwistCombined60.filter derive mac sample referenceCount normal
+      (TwistCombined60.tags derive mac sample referenceCount normal secret)
+      (SignedCrtRepresentatives.rawRepresentatives (TwistReadoutScan60.unsignedRecords secret (orders referenceCount)))

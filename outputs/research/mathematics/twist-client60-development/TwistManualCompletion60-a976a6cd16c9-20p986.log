@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:103:19: error: unsolved goals
+case some.some
+split : Bool
+hash : TwistCompletion60.CPoint → ℕ
+stride publicCoordinate : ℕ
+residues : List ℕ
+proposals : TwistCompletion60.CPoint → ℕ → Option ℕ
+bit : ℕ
+input : ℤ
+inputEq : TwistCompletion60.publicInput publicCoordinate = some input
+⊢ ((search split hash
+            (CanonicalResidueCompletion.parameters field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base
+              baseOrder stride input)
+            (CanonicalPointSigns.points field (-95051) 11279326 input) residues proposals).1.bind
+      fun candidate => CrossOrderSignSeparation.select baseOrder candidate bit) =
+    (FiniteResidueGroupCompletion.search
+            (CanonicalResidueCompletion.parameters field (-95051) 11279326 ConcreteCanonicalResidueCompletion.base
+              baseOrder stride input)
+            (CanonicalPointSigns.points field (-95051) 11279326 input) residues proposals).1.bind
+      fun candidate => CrossOrderSignSeparation.select baseOrder candidate bit
+D:\Source\Repos\cryptopals\lean\TwistManualCompletion60.lean:105:76: warning: This simp argument is unused:
+  search_reference
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finish, inputEq, Option.bind_some, CompleteSignParity.finishPublic, CompleteSignParity.finish,
+    CanonicalResidueCompletion.complete]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

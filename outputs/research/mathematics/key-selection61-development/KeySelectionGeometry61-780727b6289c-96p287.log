@@ -1,0 +1,48 @@
+D:\Source\Repos\cryptopals\lean\KeySelectionGeometry61.lean:21:61: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun scalar => scalar • point) left
+in the target expression
+  left • point - right • point = 0
+
+F G : Type
+inst✝² : Field F
+inst✝¹ : AddCommGroup G
+inst✝ : Module F G
+point : G
+nonzero : point ≠ 0
+left right : F
+same : (fun scalar => scalar • point) left = (fun scalar => scalar • point) right
+different : ¬left = right
+scalarNonzero : left - right ≠ 0
+⊢ left • point - right • point = 0
+D:\Source\Repos\cryptopals\lean\KeySelectionGeometry61.lean:45:2: error: 'change' tactic failed, pattern
+  left / coefficient u v left = right / coefficient u v right
+is not definitionally equal to target
+  left * (coefficient u v left)⁻¹ = right * (coefficient u v right)⁻¹
+D:\Source\Repos\cryptopals\lean\KeySelectionGeometry61.lean:54:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?r • ?x + ?s • ?x
+in the target expression
+  (u * (coefficient u v chosen)⁻¹) • point + v • chosen • (coefficient u v chosen)⁻¹ • point = point
+
+F G : Type
+inst✝² : Field F
+inst✝¹ : AddCommGroup G
+inst✝ : Module F G
+u v chosen : F
+point : G
+valid : coefficient u v chosen ≠ 0
+⊢ (u * (coefficient u v chosen)⁻¹) • point + v • chosen • (coefficient u v chosen)⁻¹ • point = point
+D:\Source\Repos\cryptopals\lean\KeySelectionGeometry61.lean:74:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  chosen * ((v * chosen)⁻¹ * v)
+in the target expression
+  (chosen * (v * chosen)⁻¹ * v) • publicPoint = publicPoint
+
+F G : Type
+inst✝² : Field F
+inst✝¹ : AddCommGroup G
+inst✝ : Module F G
+v chosen : F
+publicPoint : G
+vNonzero : v ≠ 0
+chosenNonzero : chosen ≠ 0
+scalar : chosen * ((v * chosen)⁻¹ * v) = 1
+⊢ (chosen * (v * chosen)⁻¹ * v) • publicPoint = publicPoint

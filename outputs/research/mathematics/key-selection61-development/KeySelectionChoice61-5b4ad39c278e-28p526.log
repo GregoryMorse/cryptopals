@@ -1,0 +1,42 @@
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:66:4: error: failed to compile definition, compiler IR check failed at `Cryptopals.KeySelectionChoice61.candidates._lam_0`. Error: depends on declaration 'Nat.cast._at_.ZMod.unitOfCoprime.spec_0', which has no executable code; consider marking definition as 'noncomputable'
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:76:4: error: 'change' tactic failed, pattern
+  (left + 1) % q = (right + 1) % q
+is not definitionally equal to target
+  ((fun index => ↑(index + 1)) left).val = ((fun index => ↑(index + 1)) right).val
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:85:2: error: 'change' tactic failed, pattern
+  (index + 1) % q = 0
+is not definitionally equal to target
+  (↑(index + 1)).val = ZMod.val 0
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:93:5: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field (ZMod q)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:98:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field (ZMod q)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:99:35: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field (ZMod q)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\KeySelectionChoice61.lean:101:4: error: Application type mismatch: The argument
+  candidate_nonzero q large
+has type
+  ∀ value ∈ candidates q,
+    value ≠
+      @OfNat.ofNat (ZMod q) 0
+        (@Zero.toOfNat0 (ZMod q)
+          (@MulZeroClass.toZero (ZMod q)
+            (@instMulZeroClassOfSemiring (ZMod q) (@CommSemiring.toSemiring (ZMod q) CommRing.toCommSemiring))))
+but is expected to have type
+  ∀ value ∈ candidates q,
+    value ≠
+      @OfNat.ofNat (ZMod q) 0
+        (@Zero.toOfNat0 (ZMod q)
+          (@MulZeroClass.toZero (ZMod q)
+            (@instMulZeroClassOfSemiring (ZMod q)
+              (@CommSemiring.toSemiring (ZMod q) Field.toSemifield.toCommSemiring))))
+in the application
+  four_candidates_suffice u v point originalBase originalPublic ?m.46 ?m.47 pointNonzero (candidates q)
+    (Eq.mpr (id (congrArg (fun _a => 3 < _a) (candidate_card q large))) (of_decide_eq_true (id (Eq.refl true))))
+    (candidate_nonzero q large)

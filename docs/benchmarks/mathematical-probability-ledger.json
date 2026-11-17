@@ -179,7 +179,8 @@
   ],
   "deferredChallengeIds": [
     47,
-    48
+    48,
+    60
   ],
   "remainingChallengeIds": [
     47,
@@ -192,7 +193,7 @@
     65,
     66
   ],
-  "nextChallenge": 60,
+  "nextChallenge": 61,
   "firstUnacceptedChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
@@ -3292,7 +3293,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "ad1f08c9129399aedfc7b204350243bbcb7d000d0dbf98492cce3fe219fd64ed"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "ab7facfb5d5ee154f2d7b1e8a81eda8b464dbce06eafcfdb1317028b9cabf15a"
   },
   "rows": [
     {
