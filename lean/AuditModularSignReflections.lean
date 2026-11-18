@@ -1,0 +1,13 @@
+import ModularSignReflections
+
+#print axioms Cryptopals.ModularSignReflections.group_reflection_iff
+#print axioms Cryptopals.ModularSignReflections.preserves_sign_iff
+#print axioms Cryptopals.ModularSignReflections.preserves_every_sign_iff
+#print axioms Cryptopals.ModularSignReflections.active_period_pos
+#print axioms Cryptopals.ModularSignReflections.active_period_dvd
+#print axioms Cryptopals.ModularSignReflections.active_period_iff
+#print axioms Cryptopals.ModularSignReflections.simultaneous_iff
+#print axioms Cryptopals.ModularSignReflections.congruence_card_one_period
+#print axioms Cryptopals.ModularSignReflections.congruence_card_full_periods
+#print axioms Cryptopals.ModularSignReflections.joint_card
+#print axioms Cryptopals.ModularSignReflections.joint_preserves_every_sign_iff

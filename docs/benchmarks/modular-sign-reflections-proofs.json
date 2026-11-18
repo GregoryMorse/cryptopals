@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact law for preserving sign classes under reflection, with simultaneous counts on complete common periods.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 6,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.ModularSignReflections.group_reflection_iff",
+    "Cryptopals.ModularSignReflections.preserves_sign_iff",
+    "Cryptopals.ModularSignReflections.preserves_every_sign_iff",
+    "Cryptopals.ModularSignReflections.active_period_pos",
+    "Cryptopals.ModularSignReflections.active_period_dvd",
+    "Cryptopals.ModularSignReflections.active_period_iff",
+    "Cryptopals.ModularSignReflections.simultaneous_iff",
+    "Cryptopals.ModularSignReflections.congruence_card_one_period",
+    "Cryptopals.ModularSignReflections.congruence_card_full_periods",
+    "Cryptopals.ModularSignReflections.joint_card",
+    "Cryptopals.ModularSignReflections.joint_preserves_every_sign_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.ModularSignReflections.group_reflection_iff": [
+      "propext"
+    ],
+    "Cryptopals.ModularSignReflections.preserves_sign_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.preserves_every_sign_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.active_period_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.active_period_dvd": [
+      "propext"
+    ],
+    "Cryptopals.ModularSignReflections.active_period_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.simultaneous_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.congruence_card_one_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.congruence_card_full_periods": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.joint_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularSignReflections.joint_preserves_every_sign_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/CanonicalResidueMultiplication.lean": "b781eb0aa47a5b1e3c15a0ea29400523be3eaee5c151d6d874660dc0f2675a8d",
+    "lean/BoundedCongruenceCounts.lean": "7395cec285696c3eb908946beb3d81138dd71382658cf8ac4034d515c9114e4a",
+    "lean/CrtJointResidueCounts.lean": "582c900236ee8e62b48da3b5367fbe67a4e24574410c294bbb7fff4b9aba50de",
+    "lean/ModularSignReflections.lean": "9d4f89deb4a16a60384ced2282cdb6bf66aaf4ae096e2d16090b028bc68fe5e3",
+    "lean/AuditModularSignReflections.lean": "11dd91dbeff345aeb51760f315d1a3666b001c01f497014c2abcbe8f98b1d506"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2342.77,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/canonical-residue-multiplication-proofs.json": "ea87193efef779ebeb7e9870f262e115a50b110c86227fb2f0b5cfbf01677a44",
+    "docs/benchmarks/crt-joint-residue-counts-proofs.json": "721ecb3d8775170e2bcf8ef36d4128c91b531062f5f76d1fa1521151058bab3b"
+  },
+  "completeF22": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "moduliInclusive": [
+      1,
+      12
+    ],
+    "shiftRange": "From zero through twice the least common multiple, inclusive.",
+    "checkedModulusAndShiftCases": 8688
+  }
+}
