@@ -41,8 +41,8 @@ class Declaration:
     qualified_name: str
 
 
-def without_comments(source: str) -> str:
-    """Mask Lean's nested comments while preserving declarations' line starts."""
+def without_comments(source: str, *, mask_strings: bool = True) -> str:
+    """Mask Lean's nested comments and optionally strings, preserving line starts."""
     output: list[str] = []
     index = 0
     depth = 0
@@ -64,12 +64,12 @@ def without_comments(source: str) -> str:
             output.append("\n" if char == "\n" else " ")
         elif quoted:
             if char == "\\" and index + 1 < len(source):
-                output.extend("  ")
+                output.extend("  " if mask_strings else source[index : index + 2])
                 index += 2
                 continue
             if char == '"':
                 quoted = False
-            output.append("\n" if char == "\n" else " ")
+            output.append(" " if mask_strings and char != "\n" else char)
         elif pair == "/-":
             depth = 1
             output.extend("  ")
@@ -82,7 +82,7 @@ def without_comments(source: str) -> str:
             continue
         elif char == '"':
             quoted = True
-            output.append(" ")
+            output.append(" " if mask_strings else char)
         else:
             output.append(char)
         index += 1

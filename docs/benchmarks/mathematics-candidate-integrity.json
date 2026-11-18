@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Candidate Lean marker scan and exact retained axiom reconciliation.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "candidateInventorySha256": "d45b2fd30c4e666ed7d559e9857d7acf792d21544dbe014e0f494c0c3173f729",
+  "candidateSourceGraphReceiptSha256": "0fb540fa4ab371653424335e28c5d6d7f05af6d63dae75260c612bfabf97e802",
+  "candidateNameCount": 17338,
+  "sourceMarkerScan": {
+    "leanFilesScanned": 5563,
+    "filesWithRawMatches": 16,
+    "violations": []
+  },
+  "sourceMarkers": [
+    "sorry",
+    "admit",
+    "axiom",
+    "native_decide",
+    "sorryAx",
+    "ofReduceBool"
+  ],
+  "currentAuditNames": 11654,
+  "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
+  "publishedBaselineReceipt": "docs/benchmarks/mathematics-first-proofs.json",
+  "publishedBaselineReceiptSha256": "44d278ca4d267730580fea8b330dd31edd46056d84c0027e9488667d0f4c148d",
+  "publishedBaselineNames": 8691,
+  "baselineNamesWithCurrentAudit": 3007,
+  "baselineNamesWithoutCurrentAudit": 5684,
+  "publishedBaselineLeanPinsMatched": 3524,
+  "publishedBaselineArchivePinsMatched": 3531,
+  "publishedBaselineArchivePinsSha256": "ac2a98f1e3c2189cc65d7ba23fb3dbdafbe58f0a10963d7a1fda80baeee3d292",
+  "publishedMixedNewlineLayouts": {
+    "lean/ConcreteCurve.lean": {
+      "defaultCRLF": true,
+      "exceptions": [
+        0,
+        1
+      ]
+    },
+    "lean/ConcreteCurveBaseOrder.lean": {
+      "defaultCRLF": false,
+      "exceptions": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        64,
+        65
+      ]
+    },
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean": {
+      "defaultCRLF": true,
+      "exceptions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "lean/TauCeti/FieldTheory/Galois/FixedField.lean": {
+      "defaultCRLF": true,
+      "exceptions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "lean/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean": {
+      "defaultCRLF": true,
+      "exceptions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "expectedAxiomSetSizes": {
+    "0": 501,
+    "1": 1433,
+    "2": 3211,
+    "3": 12193
+  },
+  "expectedAxiomEvidenceSha256": "38b8d6782413549c5ac1fd3a3392e761727bbf6372fa82545ca5fd9076e0f00f",
+  "protectedHashesMatched": 6,
+  "freshCombinedSourceBuild": false,
+  "freshCombinedExactNameAudit": false,
+  "allStatementPremisesReconciled": false,
+  "completeF25": false,
+  "completeGoal": false
+}

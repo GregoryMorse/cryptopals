@@ -63,6 +63,14 @@ def test_private_proof_placeholders_are_rejected() -> None:
         coverage.reject_unproved_markers("Scratch.lean", source)
 
 
+def test_comment_mask_can_keep_interpolation_text() -> None:
+    source = 'def message := s!"{by sorry}" -- admit\n/- axiom hidden : True -/\n'
+    masked = without_comments(source, mask_strings=False)
+    assert "by sorry" in masked
+    assert "admit" not in masked and "axiom" not in masked
+    assert masked.count("\n") == source.count("\n")
+
+
 def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr(coverage, "ROOT", tmp_path)
     coverage.module_needs_build.cache_clear()
