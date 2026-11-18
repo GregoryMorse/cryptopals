@@ -69,6 +69,7 @@
     "docs/benchmarks/lll-quality-slack62-proofs.json": "6a158bead19be961ca9a049ac4f2e97dc9f7cd244da28c7c3324343b6528f3da",
     "docs/benchmarks/lll-source-quality62-proofs.json": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778",
     "docs/benchmarks/modular-interval-fragmentation-proofs.json": "3c97b7d32fef784d879c68b649f2dcd6197ca07ff4ee909b727d273751659b09",
+    "docs/benchmarks/modular-sign-reflections-proofs.json": "16ef3dc389fe6e414543201cf85518d41e1a38374540572d9c8ad7f2dcfa3827",
     "docs/benchmarks/montgomery-affine-addition-proofs.json": "42d22e61ee33bb61eef96027935873fe6b4fecfc6dc236d19c69ff54234ffda8",
     "docs/benchmarks/montgomery-order-reports-proofs.json": "a21c0ac5de0711e63cfacfd314f092b9345370b47fff2e4ab527c0291cb669b4",
     "docs/benchmarks/montgomery-reduced-fibers-proofs.json": "a5375382479fbdd4b29dc5e7dae891eee60700e26c3789aa767d72c874b0eb77",
@@ -337,6 +338,10 @@
       "exactNames": 7,
       "pinnedLeanSources": 3
     },
+    "docs/benchmarks/modular-sign-reflections-proofs.json": {
+      "exactNames": 11,
+      "pinnedLeanSources": 6
+    },
     "docs/benchmarks/montgomery-affine-addition-proofs.json": {
       "exactNames": 5,
       "pinnedLeanSources": 4
@@ -434,12 +439,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11676,
-  "auditNameClaims": 20625,
+  "distinctAuditedNames": 11687,
+  "auditNameClaims": 20636,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4744,
+  "pinnedTrackedLeanSources": 4746,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6169,
+  "namesWithoutExplicitDeclarationSource": 6180,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -474,8 +479,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "852983c60ceb6d927477410995ea98bc35597a7cbeaa97b97aac5034af12f9ae",
-  "sourcePinProvenanceSha256": "d27468836b65cd998b6bac087d1f5ad55e3a7cf348e3f120a39fe66ff687e200",
+  "nameProvenanceSha256": "ac613a6f4278151e336fd6c7ec010b12af3ba0ba7a03165974ab5be7a63f731d",
+  "sourcePinProvenanceSha256": "aa40baf625df513412ed27a5eeb40572316c80512a7104f1b99719ac06de691f",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1288,13 +1293,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17360,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17371,
   "provisionalSourceGraph": {
-    "directModules": 5547,
+    "directModules": 5549,
     "dependencyOnlyModules": 20,
-    "serialModules": 5567,
-    "graphSha256": "ed89da790fcab8bda9fb74268aa3f5e6476b0c59f34391fe06ac48c89422144d",
-    "serialOrderSha256": "f06d78fa191050dab7187c677cf3feca7fba0dc5f0f02731306bb4f011c5e9f3",
+    "serialModules": 5569,
+    "graphSha256": "17800cff4566c5f5029a9f994db5aec3309a4883e6cb293265758e3be29847f6",
+    "serialOrderSha256": "7eca94cbd992f0ecb497e95de6ee84c2f5f2f10e9b340c699266d0e8a695d133",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
