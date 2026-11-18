@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Recursive Lucas-Pratt primality verification, universal finite certificate existence, and logarithmic tree and modular-check bounds.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PrattTree.local_check_iff",
+    "Cryptopals.PrattTree.validate_node_iff",
+    "Cryptopals.PrattTree.residue_test_iff",
+    "Cryptopals.PrattTree.validate_sound",
+    "Cryptopals.PrattTree.certificate_exists",
+    "Cryptopals.PrattTree.power_checks_eq",
+    "Cryptopals.PrattTree.child_halves_difference",
+    "Cryptopals.PrattTree.node_count_bound",
+    "Cryptopals.PrattTree.bounded_certificate_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PrattTree.local_check_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.validate_node_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.residue_test_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.validate_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.certificate_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.power_checks_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.child_halves_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.node_count_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattTree.bounded_certificate_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PrattTree.lean": "1cc940faccb1bd8a2e2e7684de28fb42f495aca4e9b8ecb96ba9f027ae3ebe8e",
+    "lean/AuditPrattTree.lean": "44a199a0722ac708734c3ebd70b4e715e956ff2d04a31ecdd0f50422ed6ee41f"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2830.586,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json": "0536de8fe6133e0cebe15172fa32b126360981f174dd4808b615e3c27bec6277"
+  },
+  "completeF16": false,
+  "completeGoal": false,
+  "leanThreads": 1,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "acceptedTrees": 96,
+    "malformedTrees": 287,
+    "localCandidateCases": 9157,
+    "largeExamplePrime": 65537,
+    "largeExampleNodes": 17
+  },
+  "conclusionScope": {
+    "soundness": "Every accepted root label is prime. The local binary modular powers agree with the Lucas equations in the corresponding residue ring.",
+    "existence": "Each prime admits an accepted finite recursive certificate with canonical witnesses.",
+    "nodeBudget": "For prime p, every accepted tree has at most (floor(log2(p-1))+1)*floor(log2(p)) nodes.",
+    "powerChecks": "A complete walk of a V-node tree schedules 2*V-1 modular-power checks. The evaluator uses the existing checked square-and-multiply routine."
+  },
+  "pending": [
+    "Connect the original-input arithmetic to the admitted domain",
+    "Prove the whole sampling and failure law for F16"
+  ]
+}
