@@ -1,0 +1,12 @@
+import UniformBelowAdaptive
+
+#print axioms Cryptopals.UniformBelowAdaptive.used_le_budget
+#print axioms Cryptopals.UniformBelowAdaptive.run_prefix_determines
+#print axioms Cryptopals.UniformBelowAdaptive.run_words_prefix_determines
+#print axioms Cryptopals.UniformBelowAdaptive.next_window
+#print axioms Cryptopals.UniformBelowAdaptive.exhausted_iff_step
+#print axioms Cryptopals.UniformBelowAdaptive.conditional_event_count
+#print axioms Cryptopals.UniformBelowAdaptive.conditional_report_count
+#print axioms Cryptopals.UniformBelowAdaptive.exhaustion_state_count
+#print axioms Cryptopals.UniformBelowAdaptive.exhaustion_power_bound
+#print axioms Cryptopals.UniformBelowAdaptive.half_acceptance_power_bound

@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact conditional event and report counts and a whole-run exhaustion budget for adaptive capped requests over a shared finite word stream.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 8,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.UniformBelowAdaptive.used_le_budget",
+    "Cryptopals.UniformBelowAdaptive.run_prefix_determines",
+    "Cryptopals.UniformBelowAdaptive.run_words_prefix_determines",
+    "Cryptopals.UniformBelowAdaptive.next_window",
+    "Cryptopals.UniformBelowAdaptive.exhausted_iff_step",
+    "Cryptopals.UniformBelowAdaptive.conditional_event_count",
+    "Cryptopals.UniformBelowAdaptive.conditional_report_count",
+    "Cryptopals.UniformBelowAdaptive.exhaustion_state_count",
+    "Cryptopals.UniformBelowAdaptive.exhaustion_power_bound",
+    "Cryptopals.UniformBelowAdaptive.half_acceptance_power_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.UniformBelowAdaptive.used_le_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.run_prefix_determines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.run_words_prefix_determines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.next_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.exhausted_iff_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.conditional_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.conditional_report_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.exhaustion_state_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.exhaustion_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowAdaptive.half_acceptance_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/UniformBelowStoppedWindow.lean": "6b349be59cf1176f2d00242c7d900f608563257406578b6c3b198391877b8719",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FiniteCappedSamplerCounts.lean": "e0ed5bd6e8c2b9886ac65ab4451288a9ebb4c0a12bb9fcbe3f9877df328863be",
+    "lean/UniformBelowSchedule.lean": "3b2fa922a59d45c24abdeacf20ae45397092974508d837f079c28cffb54b8eaf",
+    "lean/UniformBelowAdaptive.lean": "e796ff70e01b21bae68af3db10adc44fd57e20061f55e62d17878ab0f9dbd17e",
+    "lean/AuditUniformBelowAdaptive.lean": "801105b0c196ed3ac30fa3ba317a41fe6e5581646ebc177d8235e70b9c923aa4"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2378.652,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
+    "docs/benchmarks/finite-capped-sampler-counts-proofs.json": "c90de23c0cdd003d3c0635820be2e2716a604cd1414d5c435f339fec0eb54e5f",
+    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
