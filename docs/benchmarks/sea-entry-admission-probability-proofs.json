@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Original SEA prime admission and exact order reliability in the finite uniform masked-word model.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "windowsJobMemoryMiB": 7168,
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 14,
+  "theoremNames": [
+    "Cryptopals.SEAEntryPrimeCompleteness.loop_none_iff",
+    "Cryptopals.SEAEntryPrimeCompleteness.sampler_some_iff",
+    "Cryptopals.SEAEntryPrimeCompleteness.screen_prime",
+    "Cryptopals.SEAEntryPrimeCompleteness.arbitrary_witness_prime",
+    "Cryptopals.SEAEntryPrimeCompleteness.sampled_prime_iff",
+    "Cryptopals.SEAEntryPrimeCompleteness.prime_value_iff",
+    "Cryptopals.SEAEntryPrimeCompleteness.admission_prime_iff",
+    "Cryptopals.SEAEntryAdmissionProbability.half_range",
+    "Cryptopals.SEAEntryAdmissionProbability.draw_iff",
+    "Cryptopals.SEAEntryAdmissionProbability.rejection_iff",
+    "Cryptopals.SEAEntryAdmissionProbability.mask_failure_budget",
+    "Cryptopals.SEAEntryAdmissionProbability.prime_admission_bound",
+    "Cryptopals.SEAEntryAdmissionProbability.returned_order_iff",
+    "Cryptopals.SEAEntryAdmissionProbability.prime_order_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SEAEntryPrimeCompleteness.loop_none_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.sampler_some_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.screen_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.arbitrary_witness_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.sampled_prime_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.prime_value_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryPrimeCompleteness.admission_prime_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.half_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.draw_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.rejection_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.mask_failure_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.prime_admission_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.returned_order_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryAdmissionProbability.prime_order_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SEAEntryPrimeCompleteness.lean": "20fef37f1ba6d32b274ab05964369af920120ed774f40f1b21f79431b0b5a7e5",
+    "lean/SEAEntryAdmissionProbability.lean": "8eda412f71da71c021a05dbd83f62528e291af3dcc7e0be11a7946efbdd1f5af",
+    "lean/AuditSEAEntryAdmissionProbability.lean": "97e8f3f764cfb15fbfd2afbe3e1bc9cebba6e543b5d8549220b7ab76f08f6545"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/CollisionUniformCounting.lean": "77be4c593803f057a00126c72170e211b3b0733153bac062d5051cf08c5f2b0a",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/UniformBelowCounting.lean": "c7be94f0aeedd4c27e4cd1d2d5ad51ecbbe0c85d3626c7294c1ce42adc0185a7",
+    "lean/UniformBelowProduct.lean": "d3c6289a304eea4cfa1d8dbc6ddf698c9d9a1b1574920c4af0722cea902014ed",
+    "lean/UniformBelowTransfer.lean": "6c5390ca2fd1e08db6505128a7b406cca6d28bc5bed490d6d6a1a1a9431e20f6",
+    "lean/SEAObservationEntryWork.lean": "28cabef40a51ffa4f1514e10e8b7f193507f3eb7d8caf575a2746b43b13b5af2",
+    "lean/Rsa39PrimeWitnessCompleteness.lean": "f4c06c980800825dc583b83f5289caaaa50c70a397f7f86394a5581a8565acf7",
+    "lean/Rsa39FirstPrimeLaw.lean": "66e058c4ed563aec0b3ca4cf834e34df63e186e05ee81882c940cad3eb03a3ca",
+    "lean/SEACompactOriginalBudget.lean": "1dafe6e8b90401276e796821f0a8d5d51ed3dd58d5e359ccaf86a7beecd2ebc5"
+  },
+  "cachedInputObjectSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "outputs/research/mathematics/paper-p1-p15-source/artifacts/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+    "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "outputs/research/mathematics/padding-sampler-source/artifacts/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "outputs/research/mathematics/padding-sampler-joint-source/artifacts/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "outputs/research/mathematics/padding-sampler-joint-source/artifacts/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/SEAObservationEntryWork.olean": "f2dd0379fbdc614f6b4684158326bd4803d820e01d4422371b8b4b6f3ec5b6d8",
+    "lean/.lake/build/lib/lean/Rsa39PrimeWitnessCompleteness.olean": "0926c8ddb8f343944207b294079d534c4dbcf30c8713bc441d0d6dc75fd2811b",
+    "lean/.lake/build/lib/lean/Rsa39FirstPrimeLaw.olean": "73cf86c84e93a7fa7459be5db477793fe980dd7487bc4ff9c521266ad4f79fe1",
+    "lean/.lake/build/lib/lean/SEACompactOriginalBudget.olean": "d8760b4e11cfab4bd14499665fb2cac8ee8d3175d12cf3e469611ef16259fb04"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711",
+    "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json": "9d1b239d15a8d4f53ceb7c0cda50cbf8e78c33ff558b3c90fc792b4f987182d2",
+    "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+    "docs/benchmarks/padding-sampler-joint-math-proofs.json": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
+    "docs/benchmarks/sea-compact-original-budget-proofs.json": "cfe10f34d59ec2bfb7b04acb3314559f0d7994802f9aae13e97361e04536da73"
+  },
+  "modulePeakJobMiB": {
+    "SEAEntryPrimeCompleteness": 5470.871,
+    "SEAEntryAdmissionProbability": 5869.426,
+    "AuditSEAEntryAdmissionProbability": 5865.66
+  },
+  "peakJobMiB": 5869.426,
+  "validationModuleElapsedSeconds": {
+    "SEAEntryPrimeCompleteness": 27.186,
+    "SEAEntryAdmissionProbability": 57.825,
+    "AuditSEAEntryAdmissionProbability": 27.45
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/SEAEntryAdmissionProbability.olean": "5cbc56d80dfb6ccac54c8b96057dbb31c9b2a42288096d9580d9976ebb591d6e",
+    "lean/.lake/build/lib/lean/AuditSEAEntryAdmissionProbability.olean": "94f6124d3ee2a9cbfe0dec3484dd46af2964d12b5c41fe0ab8720f5015181b0b"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "Prime modulus, positive rounds, passing curve and matching guards, and compact selector room for signed C# inputs.",
+    "Uniform distribution on the full finite table of independent masked words. Each supplied source byte table realizes the corresponding masked words via the original decoder.",
+    "For a target of bits, rounds <= 2^slack and cap >= bits + slack. In particular, rounds <= 256 and cap >= 136 suffice for 128 bits."
+  ],
+  "compositeInputSoundnessChecked": false,
+  "hostEntropyLawChecked": false,
+  "installedProofPrerequisitesSha256": {
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41"
+  }
+}
