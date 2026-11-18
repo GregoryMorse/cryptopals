@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Amortized generator charges and counted cursor visits for the finite on-demand interval sweep.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 6,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalWork.initialize_spec",
+    "Cryptopals.FiniteIntervalWork.update_view",
+    "Cryptopals.FiniteIntervalWork.update_work",
+    "Cryptopals.FiniteIntervalWork.loop_answer",
+    "Cryptopals.FiniteIntervalWork.loop_work",
+    "Cryptopals.FiniteIntervalWork.solve_with_work_spec",
+    "Cryptopals.FiniteIntervalWork.affordable_of_per_call"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalWork.initialize_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalWork.update_view": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWork.update_work": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalWork.loop_answer": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalWork.loop_work": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalWork.solve_with_work_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalWork.affordable_of_per_call": [
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalSweep.lean": "7311bef7a07c3fe313bb2dc861d17ce26196a1faaa466398ef30ebbdc4e5812e",
+    "lean/FiniteIntervalSupply.lean": "13740c028914d1a9809ed187ddbd0f67c7f030eee0252c4721c44980fa878a84",
+    "lean/FiniteIntervalWork.lean": "8857ee678c968f4b648fc703d49e16d6ade0bb492cdbbda8bed200a1fbc40d31",
+    "lean/AuditFiniteIntervalWork.lean": "c6f1a2e28da99ae9c888d8a8dbbd43828b986872edf62ecb1f47a0a5ef1f298a"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2121.25,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-interval-supply-proofs.json": "0975cf2b1b658f9f0e6857f672d9e81658290a6deee14e55e9dcc261d61b89f9",
+    "docs/benchmarks/finite-interval-sweep-proofs.json": "1f655a9dc531b9d9009b084a0318ea5fcea3eca8cad49f3cfc0b032040ac9ef0"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "totalCases": 75842,
+    "configurations": [
+      {
+        "domainSize": 5,
+        "inputListCounts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cases": 67650
+      },
+      {
+        "domainSize": 3,
+        "inputListCounts": [
+          4
+        ],
+        "cases": 8192
+      }
+    ],
+    "chargeModes": [
+      "variable per-state charges",
+      "cost concentrated on exhaustion calls"
+    ]
+  },
+  "conclusionScope": {
+    "semantics": "The charged sweep computes the same count and least point as the certified generated sweep.",
+    "generatorWork": "Each pull spends its charge and transfers any successor potential. The sum of initial potential covers successful and exhausted pulls together.",
+    "accountedTotal": "Generator charges plus head reads plus cursor-slot visits are bounded by P + k*(2*r+1) for initial potential P, k inputs and r completed rounds.",
+    "perCall": "A per-call cap L and strictly decreasing quota q admit potential (q+1)*L, including the exhaustion call."
+  },
+  "pending": [
+    "Certified source generation with cost premises on the admitted recurrence domain",
+    "Termination and total failure bound of the full admitted recurrence"
+  ]
+}
