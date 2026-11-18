@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "On-demand normalization of sorted closed integer intervals and bounded exact intersection over those raw rows.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 7,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalNormalize.scan_accounting",
+    "Cryptopals.FiniteIntervalNormalize.scan_spec",
+    "Cryptopals.FiniteIntervalNormalize.pull_progress",
+    "Cryptopals.FiniteIntervalNormalize.pull_affordable",
+    "Cryptopals.FiniteIntervalNormalize.pull_follows",
+    "Cryptopals.FiniteIntervalNormalize.normalize_spec",
+    "Cryptopals.FiniteIntervalNormalize.family_points",
+    "Cryptopals.FiniteIntervalNormalize.family_size",
+    "Cryptopals.FiniteIntervalNormalize.potential_sum",
+    "Cryptopals.FiniteIntervalNormalize.solve_rows_spec"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalNormalize.scan_accounting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.scan_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.pull_progress": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.pull_affordable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.pull_follows": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.normalize_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.family_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.family_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.potential_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalNormalize.solve_rows_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalSweep.lean": "7311bef7a07c3fe313bb2dc861d17ce26196a1faaa466398ef30ebbdc4e5812e",
+    "lean/FiniteIntervalSupply.lean": "13740c028914d1a9809ed187ddbd0f67c7f030eee0252c4721c44980fa878a84",
+    "lean/FiniteIntervalWork.lean": "8857ee678c968f4b648fc703d49e16d6ade0bb492cdbbda8bed200a1fbc40d31",
+    "lean/FiniteIntervalNormalize.lean": "ae8b4cbd7ce155eb7d4ecd1dd5c18f20fba4fc454983263fecceee4efc204beb",
+    "lean/AuditFiniteIntervalNormalize.lean": "be0df43a87d2c7c69296583d0f194d58de2a39f95a4fd2ebd3cdc98bc3213976"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2119.996,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-interval-work-proofs.json": "0e73a1b9b03f85c3dc5c915dc8f880af8bd8dfa78379a2b9c1d1c013b8f88c97",
+    "docs/benchmarks/finite-interval-supply-proofs.json": "0975cf2b1b658f9f0e6857f672d9e81658290a6deee14e55e9dcc261d61b89f9"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "normalizationCases": 8157,
+    "normalizationDomainSize": 5,
+    "maximumRawRowLength": 4,
+    "sweepFamilies": [
+      {
+        "domainSize": 4,
+        "inputListCount": 2,
+        "cases": 5776
+      },
+      {
+        "domainSize": 3,
+        "inputListCount": 3,
+        "cases": 32768
+      }
+    ],
+    "sweepCases": 38544,
+    "tightSeparatedLength": 5000
+  },
+  "conclusionScope": {
+    "domain": "Valid closed intervals with natural endpoints. Each raw input row is already sorted by lower endpoint.",
+    "semantics": "Each pull coalesces one overlapping or adjacent run. The resulting rows preserve coverage, and the sweep returns the exact common-point count and least point of the original rows.",
+    "generatorWork": "Across k input rows with N raw intervals total, at most 2*N+k generator inspections including boundary and exhaustion probes. Raw list lengths supply the initial fuel.",
+    "accountedTotal": "The sum of recorded generator inspections, head reads and cursor-slot visits is at most 2*N+k+k*(2*r+1) for r completed sweep rounds."
+  },
+  "pending": [
+    "Connection from admitted recurrence to the production and certified size of its sorted input rows",
+    "Termination and joint failure bound for the full admitted recurrence"
+  ]
+}

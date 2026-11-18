@@ -1,0 +1,12 @@
+import FiniteIntervalNormalize
+
+#print axioms Cryptopals.FiniteIntervalNormalize.scan_accounting
+#print axioms Cryptopals.FiniteIntervalNormalize.scan_spec
+#print axioms Cryptopals.FiniteIntervalNormalize.pull_progress
+#print axioms Cryptopals.FiniteIntervalNormalize.pull_affordable
+#print axioms Cryptopals.FiniteIntervalNormalize.pull_follows
+#print axioms Cryptopals.FiniteIntervalNormalize.normalize_spec
+#print axioms Cryptopals.FiniteIntervalNormalize.family_points
+#print axioms Cryptopals.FiniteIntervalNormalize.family_size
+#print axioms Cryptopals.FiniteIntervalNormalize.potential_sum
+#print axioms Cryptopals.FiniteIntervalNormalize.solve_rows_spec
