@@ -271,14 +271,18 @@ def main():
     if args.mode == "record":
         TARGET.write_bytes((json.dumps(result, indent=2) + "\n").replace("\n", "\r\n").encode("utf-8"))
     else:
-        recorded = load(TARGET)
-        raw_match_field = "historicalDirectFilesMatchingRawBytes"
-        assert 0 <= recorded[raw_match_field] <= recorded["historicalDirectFilesMatched"]
-        recorded[raw_match_field] = result[raw_match_field]
-        assert recorded == result, "The source graph differs from the checked candidate receipt."
+        verify_receipt(result)
     fields = ("passed", "historicalDirectFilesMatched", "candidateNameCount", "serialModules",
               "projectLocalDependencyEdges", "modulesAddedToDraft", "modulesRemovedFromDraft")
     print(json.dumps({field: result[field] for field in fields}))
+
+
+def verify_receipt(result):
+    recorded = load(TARGET)
+    raw_match_field = "historicalDirectFilesMatchingRawBytes"
+    assert 0 <= recorded[raw_match_field] <= recorded["historicalDirectFilesMatched"]
+    recorded[raw_match_field] = result[raw_match_field]
+    assert recorded == result, "The source graph differs from the checked candidate receipt."
 
 
 if __name__ == "__main__":

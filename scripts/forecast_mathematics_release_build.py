@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 from statistics import median_high
+import subprocess
 import tomllib
 
 from build_lean_serial import source_path
@@ -80,50 +81,47 @@ def build_graph(registered, known_imports, protected):
     return order, graph
 
 
-def forecast():
-    plan = load(PLAN)
-    protected = set(load(STATE)["protectedSourceSha256"])
-    toolchain = (LEAN / "lean-toolchain").read_text(encoding="utf-8").strip()
-    assert toolchain == "leanprover/lean4:v4.35.0-rc3"
+def published_receipts():
+    from inventory_mathematics_proofs import BASELINE_COMMIT, baseline_blobs
+
+    paths = subprocess.check_output(
+        ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", BASELINE_COMMIT, "--", "docs/benchmarks"],
+        cwd=ROOT, encoding="utf-8",
+    ).splitlines()
+    for path, raw in baseline_blobs([path for path in paths if path.endswith(".json")]):
+        yield path, sha256(raw).hexdigest(), json.loads(raw)
+
+
+def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_sha256):
+    toolchain = source_graph["toolchain"]
+    protected = {path.casefold() for path in load(STATE)["protectedSourceSha256"]}
     hashes = {}
-    lean_root = LEAN.resolve()
 
     def source_hashes(path):
         if path not in hashes:
-            assert path not in protected
+            assert path.casefold() not in protected, path
             source = (ROOT / path).resolve(strict=True)
-            assert source.is_relative_to(lean_root), path
+            assert source.is_relative_to(LEAN) and relative(source) == path, path
             raw = source.read_bytes()
-            hashes[path] = (sha256(raw).hexdigest(), sha256(raw.replace(b"\r\n", b"\n")).hexdigest())
+            lf = raw.replace(b"\r\n", b"\n")
+            lf_hash = sha256(lf).hexdigest()
+            if path in source_pins:
+                assert lf_hash == source_pins[path]["sha256Lf"], path
+            hashes[path] = {sha256(raw).hexdigest(), lf_hash, sha256(lf.replace(b"\n", b"\r\n")).hexdigest()}
         return hashes[path]
 
-    registered = set()
-    root_receipt_hashes = {}
-    for path in registered_receipts(plan):
-        raw = path.read_bytes()
-        receipt = json.loads(raw)
-        if not receipt.get("passed") or not receipt.get("pureMathematicsOnly"):
-            continue
-        pinned = False
-        for layer in proof_layers(receipt):
-            for field in ("sourceSha256", "sourceSha256Lf", "prerequisiteSourceSha256"):
-                for source, expected in layer.get(field, {}).items():
-                    if source.startswith("lean/") and source.endswith(".lean"):
-                        assert expected in source_hashes(source), (relative(path), source)
-                        registered.add(source[5:-5].replace("/", "."))
-                        pinned = True
-        if pinned:
-            root_receipt_hashes[relative(path)] = sha256(raw).hexdigest()
-    papers = load(BENCH / ROOT_RECEIPTS[0])
-    challenges = load(BENCH / ROOT_RECEIPTS[1])
-    assert papers["passed"] and papers["allRequiredPaperSubsetsAccepted"] and challenges["passed"]
-    order, graph = build_graph(registered, papers["importGraph"], protected)
+    def matching_context_pin(path, expected):
+        return (
+            path.startswith("lean/") and path.endswith(".lean") and path.casefold() not in protected
+            and (ROOT / path).is_file() and expected in source_hashes(path)
+        )
+
     source_by_module = {module: relative(source_path(module)) for module in order}
-    scoped_hashes = {module: set(source_hashes(path)) for module, path in source_by_module.items()}
 
     timings = defaultdict(dict)
     memory = {}
     historical_cap_failures = defaultdict(set)
+    exact_name_query_times = {}
     for path in sorted(BENCH.glob("*.json")):
         if path == TARGET:
             continue
@@ -139,22 +137,41 @@ def forecast():
             for module, check in checks.items():
                 if module not in graph or not isinstance(check, dict):
                     continue
-                if check.get("module", module) != module or check.get("sourceSha256") not in scoped_hashes[module]:
+                if check.get("module", module) != module or check.get("sourceSha256") not in source_hashes(source_by_module[module]):
                     continue
                 if check.get("exitCode") != 0 or not check.get("sourceStableDuringCompilation"):
                     continue
                 pins = check.get("projectDependencySha256", {})
-                if any(p in protected or not p.startswith("lean/") or not (ROOT / p).is_file()
-                       or expected not in source_hashes(p) for p, expected in pins.items()):
+                if any(not matching_context_pin(p, expected) for p, expected in pins.items()):
                     continue
                 seconds = check.get("compilerSeconds", check.get("seconds"))
                 cap = check.get("memoryCapMiB")
                 if isinstance(seconds, (int, float)) and seconds > 0 and isinstance(cap, int):
-                    timings[module].setdefault((seconds, cap), relative(path))
+                    timings[module].setdefault((seconds, cap), {
+                        "receipt": relative(path),
+                        "observation": "current-source receipt",
+                        "verifiedDependencyPinsInObservation": len(pins),
+                        "contextPinsOutsideCandidate": sorted(pins.keys() - source_pins.keys()),
+                    })
                 peak = receipt.get("windowsMemoryChecks", {}).get(module, {}).get("peakJobMemoryMiB")
                 if isinstance(peak, (int, float)) and peak > BASE_MEMORY_MIB:
                     if peak > memory.get(module, {}).get("peakJobMemoryMiB", 0):
                         memory[module] = {"peakJobMemoryMiB": peak, "receipt": relative(path)}
+        query = receipt.get("exactNameAxiomQuery")
+        query = query if isinstance(query, dict) else {}
+        module = query.get("module")
+        seconds = query.get("seconds")
+        query_names = receipt.get("theoremNames")
+        if (module in graph and query.get("exitCode") == 0 and query.get("sourceStableDuringCompilation")
+                and isinstance(seconds, (int, float)) and seconds > 0
+                and isinstance(query_names, list) and query_names
+                and query.get("sourceSha256") in source_hashes(source_by_module[module])):
+            exact_name_query_times.setdefault(module, {
+                "seconds": seconds,
+                "reportedNames": len(query_names),
+                "leanCapMiB": query["memoryCapMiB"],
+                "receipt": relative(path),
+            })
         for check in receipt.get("lowerCapFailureEvidence", {}).values():
             if not isinstance(check, dict):
                 continue
@@ -163,37 +180,88 @@ def forecast():
                 if check.get("windowsJobMemoryCapMiB", BASE_MEMORY_MIB + 1) <= BASE_MEMORY_MIB:
                     historical_cap_failures[module].add(relative(path))
 
+    baseline_batch_structure = None
+    baseline_count = inventory["publishedCombinedBaseline"]
+    current_timed_modules = set(timings)
+    baseline_receipt_hashes = {}
+    for path, digest, receipt in published_receipts():
+        if (receipt.get("combinedMathematicalEndpoints") != baseline_count or not receipt.get("passed")
+                or receipt.get("toolchain", toolchain) != toolchain):
+            continue
+        if path.endswith("/affine-arithmetic-work-proofs.json"):
+            batches = receipt["axiomQueryBatches"]
+            assert all(batch["exitCode"] == 0 for batch in batches)
+            assert sum(batch["theorems"] for batch in batches) == baseline_count
+            baseline_batch_structure = {
+                "receipt": path,
+                "receiptSha256": digest,
+                "successfulBatchCount": len(batches),
+                "reportedNames": baseline_count,
+                "batchesWithElapsedSeconds": sum(isinstance(batch.get("seconds"), (int, float)) for batch in batches),
+            }
+        for module, check in receipt.get("directCompilation", {}).items():
+            if module in current_timed_modules or module not in graph or not isinstance(check, dict):
+                continue
+            seconds, cap = check.get("seconds"), check.get("memoryCapMiB")
+            if (check.get("module") != module or check.get("exitCode") != 0
+                    or not isinstance(seconds, (int, float)) or seconds <= 0 or not isinstance(cap, int)
+                    or check.get("sourceSha256") not in source_hashes(source_by_module[module])):
+                continue
+            timings[module].setdefault((seconds, cap), {
+                "receipt": path,
+                "observation": "published-baseline target-source match",
+                "verifiedDependencyPinsInObservation": 0,
+                "contextPinsOutsideCandidate": [],
+            })
+            baseline_receipt_hashes[path] = digest
+    assert baseline_batch_structure is not None
+
     selected = {}
     for module in order:
         if module in timings:
             seconds, cap = median_high(timings[module])
-            selected[module] = {"seconds": seconds, "leanCapMiB": cap, "receipt": timings[module][seconds, cap]}
+            selected[module] = {"seconds": seconds, "leanCapMiB": cap, **timings[module][seconds, cap]}
     untimed = [module for module in order if module not in selected]
     observed = [row["seconds"] for row in selected.values()]
     assert observed and len(selected) + len(untimed) == len(order)
-    config_pins = {relative(path): sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
-                   for path in (LEAN / "lakefile.toml", LEAN / "lake-manifest.json", LEAN / "lean-toolchain")}
+    compiler_seconds = round(sum(observed), 3)
+    untimed_projection = round(len(untimed) * median_high(observed), 3)
+    current_seconds = round(sum(selected[module]["seconds"] for module in sorted(current_timed_modules)), 3)
     return {
         "passed": True,
         "pureMathematicsOnly": True,
-        "scope": "Provisional serial forecast for currently checked Lean sources and their local dependencies.",
+        "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
         "toolchain": toolchain,
-        "buildConfigurationSha256Lf": config_pins,
-        "registeredSourceCount": len(registered),
-        "dependencyOnlySourceCount": len(graph) - len(registered),
+        "candidateSourceGraphReceiptSha256": graph_receipt_sha256,
+        "candidateInventorySha256": source_graph["candidateInventorySha256"],
+        "candidateNameCount": source_graph["candidateNameCount"],
+        "buildConfigurationSha256Lf": source_graph["buildConfigurationSha256Lf"],
+        "registeredSourceCount": source_graph["directModules"],
+        "dependencyOnlySourceCount": len(graph) - source_graph["directModules"],
         "serialModuleCount": len(order),
         "serialOrder": order,
-        "graphSha256": sha256(json.dumps(graph, sort_keys=True).encode()).hexdigest(),
-        "acceptedChallengeRows": len(challenges["acceptedChallengeIds"]),
-        "openChallengeIds": challenges["remainingChallengeIds"],
-        "rootReceiptSha256": root_receipt_hashes,
+        "graphSha256": source_graph["projectGraphSha256"],
+        "acceptedChallengeRows": inventory["acceptedChallengeRows"],
+        "openChallengeIds": inventory["openChallengeIds"],
+        "rootReceiptSha256": inventory["receiptSha256"],
+        "publishedBaselineCompileReceiptSha256": baseline_receipt_hashes,
         "timedModuleCount": len(selected),
-        "retainedCompilerSecondsSubtotal": round(sum(observed), 3),
+        "timedFromCurrentSourceReceipts": len(current_timed_modules),
+        "timedFromPublishedBaselineTargetSource": len(selected) - len(current_timed_modules),
+        "retainedCompilerSecondsFromCurrentSourceReceipts": current_seconds,
+        "retainedCompilerSecondsFromPublishedBaselineTargetSource": round(compiler_seconds - current_seconds, 3),
+        "retainedCompilerSecondsSubtotal": compiler_seconds,
         "selectedExactSourceTimings": selected,
         "untimedModuleCount": len(untimed),
         "untimedModules": untimed,
         "observedMedianHighSeconds": median_high(observed),
-        "illustrativeUntimedMedianProjectionSeconds": round(len(untimed) * median_high(observed), 3),
+        "illustrativeUntimedMedianProjectionSeconds": untimed_projection,
+        "illustrativeSerialCompilerSeconds": round(compiler_seconds + untimed_projection, 3),
+        "exactNameAudit": {
+            "publishedBaselineBatchStructure": baseline_batch_structure,
+            "retainedQueryObservationsByModule": exact_name_query_times,
+            "completeCandidateAuditRuntimeMeasured": False,
+        },
         "memory": {
             "referenceMiB": BASE_MEMORY_MIB,
             "observedJobPeaksAboveReference": memory,
@@ -201,7 +269,8 @@ def forecast():
                                               if timing["leanCapMiB"] > BASE_MEMORY_MIB],
             "retainedLowerCapFailureHistoryByModule": {module: sorted(paths) for module, paths in sorted(historical_cap_failures.items())},
         },
-        "publishedCombinedBaseline": 8691,
+        "publishedCombinedBaseline": baseline_count,
+        "publishedBaselineCommit": inventory["publishedBaselineCommit"],
         "freshCombinedSourceBuild": False,
         "finalReleaseInventoryFrozen": False,
         "completeF23T3": False,
@@ -210,16 +279,25 @@ def forecast():
 
 
 def main():
+    from audit_mathematics_source_graph import TARGET as GRAPH_RECEIPT, audit, verify_receipt
+    from inventory_mathematics_proofs import TARGET as INVENTORY_RECEIPT
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("record", "verify"))
+    parser.add_argument("--lean", type=Path)
     args = parser.parse_args()
-    result = forecast()
+    source_graph, pins, _, _, graph, order = audit(args.lean)
+    verify_receipt(source_graph)
+    inventory_raw = INVENTORY_RECEIPT.read_bytes()
+    assert sha256(inventory_raw).hexdigest() == source_graph["candidateInventorySha256"]
+    result = forecast(source_graph, pins, graph, order, json.loads(inventory_raw),
+                      sha256(GRAPH_RECEIPT.read_bytes()).hexdigest())
     if args.mode == "record":
         TARGET.write_bytes((json.dumps(result, indent=2) + "\n").replace("\n", "\r\n").encode("utf-8"))
     else:
         assert result == load(TARGET), "The forecast differs from the current checked-source inventory or measurements."
-    fields = ("passed", "serialModuleCount", "timedModuleCount", "retainedCompilerSecondsSubtotal",
-              "illustrativeUntimedMedianProjectionSeconds", "finalReleaseInventoryFrozen")
+    fields = ("passed", "serialModuleCount", "timedModuleCount", "timedFromPublishedBaselineTargetSource",
+              "retainedCompilerSecondsSubtotal", "illustrativeSerialCompilerSeconds", "finalReleaseInventoryFrozen")
     print(json.dumps({field: result[field] for field in fields}))
 
 
