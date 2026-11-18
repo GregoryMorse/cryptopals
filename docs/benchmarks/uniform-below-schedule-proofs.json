@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact joint and conditional finite counts for a fixed schedule of capped requests sharing a uniformly chosen finite stream.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModules": 6,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.UniformBelowSchedule.run_outputs_length",
+    "Cryptopals.UniformBelowSchedule.run_used_le_budget",
+    "Cryptopals.UniformBelowSchedule.run_used_le_length",
+    "Cryptopals.UniformBelowSchedule.run_append",
+    "Cryptopals.UniformBelowSchedule.run_prefix_determines",
+    "Cryptopals.UniformBelowSchedule.run_words_prefix_determines",
+    "Cryptopals.UniformBelowSchedule.after_schedule_count",
+    "Cryptopals.UniformBelowSchedule.run_words_append_request",
+    "Cryptopals.UniformBelowSchedule.next_sample_window",
+    "Cryptopals.UniformBelowSchedule.next_request_count",
+    "Cryptopals.UniformBelowScheduleJoint.joint_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.UniformBelowSchedule.run_outputs_length": [
+      "propext"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_used_le_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_used_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_append": [
+      "propext"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_prefix_determines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_words_prefix_determines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.after_schedule_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.run_words_append_request": [
+      "propext"
+    ],
+    "Cryptopals.UniformBelowSchedule.next_sample_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowSchedule.next_request_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowScheduleJoint.joint_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/UniformBelowStoppedWindow.lean": "6b349be59cf1176f2d00242c7d900f608563257406578b6c3b198391877b8719",
+    "lean/UniformBelowSchedule.lean": "3b2fa922a59d45c24abdeacf20ae45397092974508d837f079c28cffb54b8eaf",
+    "lean/UniformBelowScheduleJoint.lean": "7657b49b7904dca9b04d643b7afe543f74a4413ceef63a3e9b726d4cc4607c3c",
+    "lean/AuditUniformBelowSchedule.lean": "1e03492b83a60e25037af4e189251615f768512d34ee78d259b6fb364035df15"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
