@@ -1,0 +1,10 @@
+import BoundedCongruenceCounts
+
+#print axioms Cryptopals.BoundedCongruenceCounts.count_eq_zero_iff
+#print axioms Cryptopals.BoundedCongruenceCounts.count_eq_one_iff
+#print axioms Cryptopals.BoundedCongruenceCounts.count_le_ceiling
+#print axioms Cryptopals.BoundedCongruenceCounts.fiber_card
+#print axioms Cryptopals.BoundedCongruenceCounts.matches_card
+#print axioms Cryptopals.BoundedCongruenceCounts.matches_card_le
+#print axioms Cryptopals.BoundedCongruenceCounts.matches_empty_iff
+#print axioms Cryptopals.BoundedCongruenceCounts.matches_unique_iff

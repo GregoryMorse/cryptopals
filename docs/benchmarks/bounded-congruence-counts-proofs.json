@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact counts, a uniform finite bound and the exact empty and unique cases for supplied canonical residue classes in any finite initial segment.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.BoundedCongruenceCounts.count_eq_zero_iff",
+    "Cryptopals.BoundedCongruenceCounts.count_eq_one_iff",
+    "Cryptopals.BoundedCongruenceCounts.count_le_ceiling",
+    "Cryptopals.BoundedCongruenceCounts.fiber_card",
+    "Cryptopals.BoundedCongruenceCounts.matches_card",
+    "Cryptopals.BoundedCongruenceCounts.matches_card_le",
+    "Cryptopals.BoundedCongruenceCounts.matches_empty_iff",
+    "Cryptopals.BoundedCongruenceCounts.matches_unique_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BoundedCongruenceCounts.count_eq_zero_iff": [
+      "propext"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.count_eq_one_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.count_le_ceiling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.matches_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.matches_card_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.matches_empty_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedCongruenceCounts.matches_unique_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BoundedCongruenceCounts.lean": "7395cec285696c3eb908946beb3d81138dd71382658cf8ac4034d515c9114e4a",
+    "lean/AuditBoundedCongruenceCounts.lean": "06b6838abc4c58108118c4b2bc241200efe2327541bafde1f9e29357bef95277"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2112.91,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7",
+    "docs/benchmarks/montgomery-affine-addition-proofs.json": "42d22e61ee33bb61eef96027935873fe6b4fecfc6dc236d19c69ff54234ffda8"
+  },
+  "completeF15": false,
+  "completeGoal": false
+}
