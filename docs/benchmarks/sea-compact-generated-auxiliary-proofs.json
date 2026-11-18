@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Compact cutoff for the generated typed SEA prefix, original relation-generator work and signed native-input domains.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "leanThreads": 1,
+  "localModulesChecked": 4,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.SEACompactGeneratedAuxiliary.allocation_room",
+    "Cryptopals.SEACompactGeneratedAuxiliary.typed_complete",
+    "Cryptopals.SEACompactGeneratedAuxiliary.selected_ready",
+    "Cryptopals.SEACompactGeneratedAuxiliary.selected_bound",
+    "Cryptopals.SEACompactGeneratedAuxiliary.generator_work",
+    "Cryptopals.SEACompactGeneratedAuxiliary.generator_native",
+    "Cryptopals.SEACompactGeneratedAuxiliary.native_prefix_supported"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SEACompactGeneratedAuxiliary.allocation_room": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.typed_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.selected_ready": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.selected_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.generator_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.generator_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactGeneratedAuxiliary.native_prefix_supported": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SchoofCompactPrimeBound.lean": "17f0a8c28b87b4eb574e22a4dd755f82bf9f6330afc2fc2faeac15b4c43c8756",
+    "lean/SchoofCompactSelectorCompletion.lean": "3463c14afe7b62f6ddf62fe37a85281d506063b29f6158efd0408a93ff5d9620",
+    "lean/SEACompactGeneratedAuxiliary.lean": "06505adace60ec99e4ad159b8807d5a7f14813367fa21dfd94649a8dc4d534ca",
+    "lean/AuditSEACompactGeneratedAuxiliary.lean": "9c3e844bc05971a0a9df843f08cc153d05688a2a802b0ad318c6c47bffbd0b59"
+  },
+  "moduleMemoryCapsMiB": {
+    "SchoofCompactPrimeBound": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "SchoofCompactSelectorCompletion": {
+      "lean": 2048,
+      "windowsJob": 5120
+    },
+    "SEACompactGeneratedAuxiliary": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditSEACompactGeneratedAuxiliary": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "peakJobMiB": 5853.25,
+  "modulePeakJobMiB": {
+    "SchoofCompactPrimeBound": 3650.883,
+    "SchoofCompactSelectorCompletion": 4351.852,
+    "SEACompactGeneratedAuxiliary": 5853.25,
+    "AuditSEACompactGeneratedAuxiliary": 5853.07
+  },
+  "validationModuleElapsedSeconds": {
+    "SchoofCompactPrimeBound": 168.474,
+    "SchoofCompactSelectorCompletion": 85.452,
+    "SEACompactGeneratedAuxiliary": 122.107,
+    "AuditSEACompactGeneratedAuxiliary": 28.638
+  },
+  "cachedDependencies": {
+    "moduleCount": 1971,
+    "matchedPriorObjectPins": 44,
+    "canonicalSourceTableSha256": "527533ffda147463729526935b9616498c441ee628320f44763ab84dae07511b",
+    "canonicalOleanTableSha256": "e23f7d23772c424b125987a754dc1c25b89d985995fd2086eaee45a9ecd3b1ea",
+    "rootObjectSha256": {
+      "SEAControllerGeneratedEntry": "c83898326b77e75b0888d9dc4c300fc956ba8f0836d9542c6d8aadd56b10f5de",
+      "CurveGeneratorLayoutBounds": "162e6cbe5403455eee4fc45b78d9a4901ce6e1a828e6aa936466a77d2b194917",
+      "CurveGeneratorNativeInputs": "1b7fd343b49b5d0c4c373e038358eb174ce849f1f964cdf49f2bce91c5c63514",
+      "SchoofClassicalSelectorPublic": "b5c1dba4fc182b4733b4d3431eb5f066eebf32d74a06d77a933dfd876e052ed1"
+    },
+    "priorReceiptsSha256": {
+      "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json": "f0099afec1dda6c7547ca521261e74ba27e01098f96082ee766c5ee428fcafa0",
+      "docs/benchmarks/curve-generated-entry-source-checkpoint.json": "f1aaf631684e2787c4714f03b5100225a00592421101ebed7943c03d6e4ac2af",
+      "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json": "7a8129f9632a2044a3984a4b9cdcf91353d0c9afd31ac6abce7af340d5631ca1",
+      "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711",
+      "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+      "docs/benchmarks/schoof-selectors-source-checkpoint.json": "782460c20aa4580dac3352b8c39ce223a5736e4c21dd3bf5e52bc8e51fbd6205",
+      "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1"
+    }
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "checkedExpandedLayouts": 419920,
+    "fieldWidthSettings": [
+      3,
+      64,
+      168,
+      169,
+      192,
+      256,
+      384,
+      1024,
+      3815,
+      3816,
+      3817
+    ],
+    "verificationSettings": [
+      0,
+      1,
+      64,
+      511,
+      512
+    ]
+  },
+  "memoryBasis": {
+    "priorReceipt": "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
+    "priorGeneratedModule": "CurveAuxiliarySharpGenerated",
+    "priorUnsuccessfulLeanCapMiB": 2048,
+    "priorSuccessfulLeanCapMiB": 3072
+  },
+  "supportedNativeDomain": {
+    "maximumFieldBitWidth": 3817,
+    "maximumVerificationTerms": 512,
+    "maximumSignedCellCount": 2147483647
+  }
+}

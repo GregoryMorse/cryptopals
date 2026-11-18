@@ -1,0 +1,9 @@
+import SEACompactGeneratedAuxiliary
+
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.allocation_room
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.typed_complete
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.selected_ready
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.selected_bound
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.generator_work
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.generator_native
+#print axioms Cryptopals.SEACompactGeneratedAuxiliary.native_prefix_supported
