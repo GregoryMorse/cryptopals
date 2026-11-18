@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact bounded run encoding for supplied Boolean predicates, sharp storage bounds and counted normalized intersection.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalEncoding.scan_spec",
+    "Cryptopals.FiniteIntervalEncoding.scan_set",
+    "Cryptopals.FiniteIntervalEncoding.scan_length",
+    "Cryptopals.FiniteIntervalEncoding.scan_length_bound",
+    "Cryptopals.FiniteIntervalEncoding.scan_length_bound_attained",
+    "Cryptopals.FiniteIntervalEncoding.scan_intersection"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalEncoding.scan_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalEncoding.scan_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalEncoding.scan_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalEncoding.scan_length_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalEncoding.scan_length_bound_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalEncoding.scan_intersection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalEncoding.lean": "8d8710399b433b3fa00ac09901d5952b21a2db03cb9f51efd3dac5684e8ed35c",
+    "lean/AuditFiniteIntervalEncoding.lean": "e1670ed9c3f41bbd4e8d6672ea2d723d51d6c2eaeda57a22fda8a7b9993a78dd"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2120.906,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/finite-interval-intersection-proofs.json": "a20b3111fc11886822ef558fdb12c265e0aaf7ea5e4e6ce58b56b225f55278b6",
+    "docs/benchmarks/finite-interval-rank-proofs.json": "208e347583ebcc83340657dee915db8a519ccfc83af56e23ac6fade91d231905"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
