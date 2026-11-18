@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Canonical fixed-width modular products and powers for all residues, with exact preservation under zero extension and power-permutation event counts.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.FixedWidthResidueArithmetic.product_value",
+    "Cryptopals.FixedWidthResidueArithmetic.encode_product",
+    "Cryptopals.FixedWidthResidueArithmetic.product_residue",
+    "Cryptopals.FixedWidthResidueArithmetic.product_agrees_with_unit",
+    "Cryptopals.FixedWidthResidueArithmetic.power_residue",
+    "Cryptopals.FixedWidthResidueArithmetic.power_product",
+    "Cryptopals.FixedWidthResidueArithmetic.two_prime_power_event_count",
+    "Cryptopals.FixedWidthResidueArithmetic.wider_fit",
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_value",
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_bytes",
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_product",
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_power"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthResidueArithmetic.product_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.encode_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.product_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.product_agrees_with_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.power_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.power_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.two_prime_power_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.wider_fit": [
+      "propext"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_bytes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthResidueArithmetic.zero_extend_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthModularPermutation.lean": "a160345e56eec6b3e0c59d4bb56be896cd4042526f975c6712d51f7a2788712d",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/FixedWidthPowerRoundtrip.lean": "624d77213805f53ea723a0116dceea3e52f46abdbcf328d89a1a9b2709e57392",
+    "lean/FixedWidthResidueArithmetic.lean": "17e5a0d0134b18519c765acfa0650a9aa1e194c88386b925595b2681120e602b",
+    "lean/AuditFixedWidthResidueArithmetic.lean": "9d01eb7a5f37045b0cd6ad5bcf7fbe3e48b3d7ffd425b0520ec1d911944334dc"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
+    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
+    "docs/benchmarks/key-selection61-rsa-roundtrip.json": "c9f1b2e2bf4a5ceb7213665dc1a1de48698ce5ac3cb14fc19bdd2abf87793f1d"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}

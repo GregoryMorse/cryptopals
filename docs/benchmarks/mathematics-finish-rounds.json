@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open. Seven F07 declarations prove exact conditional counts for state-dependent finite windows and compose locally bounded events on a shared stream without an independence premise. The finite interval progress theorem and its concrete event allocation remain open. Six F07 declarations give the sharp number of separated runs for every finite range and occupancy, identify the length of any normalized interval representation, and bound the number of proper-subset steps by the cardinality lost.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open. Seven F07 declarations prove exact conditional counts for state-dependent finite windows and compose locally bounded events on a shared stream without an independence premise. The finite interval progress theorem and its concrete event allocation remain open. Six F07 declarations give the sharp number of separated runs for every finite range and occupancy, identify the length of any normalized interval representation, and bound the number of proper-subset steps by the cardinality lost. Twelve declarations verify multiplication, exponentiation and leading-zero extension together on canonical fixed-width blocks. They also verify exact event counts under the two-prime power permutation. The full F07 and F16 joins remain open.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect local theorem signatures and domains first, then reuse exact-hash evidence. State each result over mathematical objects with explicit hypotheses. Audit universal claims separately from literal examples and certificates.",
@@ -162,7 +162,8 @@
     "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
     "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
     "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
-    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be"
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json": "0536de8fe6133e0cebe15172fa32b126360981f174dd4808b615e3c27bec6277"
   },
   "rounds": [
     {
@@ -549,7 +550,8 @@
         "docs/benchmarks/fixed-width-modular-permutation-proofs.json",
         "docs/benchmarks/fixed-width-power-roundtrip-proofs.json",
         "docs/benchmarks/finite-prefix-budget-proofs.json",
-        "docs/benchmarks/finite-run-bounds-proofs.json"
+        "docs/benchmarks/finite-run-bounds-proofs.json",
+        "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -748,7 +750,7 @@
           "exit": "The mathematical receipt and ordered rows agree on the exact extent of the verified composition and its failure and work bounds."
         }
       ],
-      "resultScope": "Checked finite interval geometry, stopped-window and adaptive event counts, exact powers-of-two budget arithmetic, and the canonical interval count of a finite set as a function of its occupied and missing points. A strict-descent theorem bounds the length of any chain of proper subsets. A bound on progress across stages that may stall, a stronger component bound if needed for practical work, concrete event allocations and the complete modular composition remain open."
+      "resultScope": "Checked finite interval geometry, stopped-window and adaptive event counts, exact powers-of-two budget arithmetic, and the canonical interval count of a finite set as a function of its occupied and missing points. A strict-descent theorem bounds the length of any chain of proper subsets. A bound on progress across stages that may stall, a stronger component bound if needed for practical work, the concrete event allocation and its join to the arithmetic result remain open. Canonical blocks now have checked compatible modular products and powers, exact counts under the two-prime power permutation, and preservation of arithmetic under zero extension."
     },
     {
       "id": "F08",
@@ -2679,7 +2681,8 @@
         "docs/KEY_SELECTION61_MATH_WORK.md",
         "docs/benchmarks/key-selection61-geometry-checkpoint.json",
         "docs/benchmarks/key-selection61-rsa-roundtrip.json",
-        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json"
+        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json",
+        "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f16.json"
@@ -2750,7 +2753,7 @@
       "executionOrdinal": 3,
       "executionSummary": "61: finite cyclic-group identities, modular powers, CRT and arithmetic certificates.",
       "estimateClass": "composition + generation audit",
-      "resultScope": "Checked standalone two-prime arithmetic, its exact fixed-width byte round-trip criterion, and the repeated-prime boundary witness. Exact generator and point-order relations, local periods and CRT, and finite search completion with all rejected candidates remain open.",
+      "resultScope": "Checked standalone two-prime arithmetic, its exact fixed-width byte round-trip criterion, and the repeated-prime boundary witness. Exact generator and point-order relations, local periods and CRT, and finite search completion with all rejected candidates remain open. Canonical modular products and powers now compose on every represented residue, and leading-zero extension preserves both operations.",
       "userDeferred": true
     },
     {

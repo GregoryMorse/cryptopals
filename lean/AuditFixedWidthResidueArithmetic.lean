@@ -1,0 +1,14 @@
+import FixedWidthResidueArithmetic
+
+#print axioms Cryptopals.FixedWidthResidueArithmetic.product_value
+#print axioms Cryptopals.FixedWidthResidueArithmetic.encode_product
+#print axioms Cryptopals.FixedWidthResidueArithmetic.product_residue
+#print axioms Cryptopals.FixedWidthResidueArithmetic.product_agrees_with_unit
+#print axioms Cryptopals.FixedWidthResidueArithmetic.power_residue
+#print axioms Cryptopals.FixedWidthResidueArithmetic.power_product
+#print axioms Cryptopals.FixedWidthResidueArithmetic.two_prime_power_event_count
+#print axioms Cryptopals.FixedWidthResidueArithmetic.wider_fit
+#print axioms Cryptopals.FixedWidthResidueArithmetic.zero_extend_value
+#print axioms Cryptopals.FixedWidthResidueArithmetic.zero_extend_bytes
+#print axioms Cryptopals.FixedWidthResidueArithmetic.zero_extend_product
+#print axioms Cryptopals.FixedWidthResidueArithmetic.zero_extend_power
