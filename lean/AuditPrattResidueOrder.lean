@@ -1,0 +1,8 @@
+import PrattResidueOrder
+
+#print axioms Cryptopals.PrattResidueOrder.checked_order
+#print axioms Cryptopals.PrattResidueOrder.modular_powers_equal_iff
+#print axioms Cryptopals.PrattResidueOrder.nonzero_power_bounds
+#print axioms Cryptopals.PrattResidueOrder.canonical_power_unique
+#print axioms Cryptopals.PrattResidueOrder.affine_residue_fiber_card
+#print axioms Cryptopals.PrattResidueOrder.constructed_order_iff

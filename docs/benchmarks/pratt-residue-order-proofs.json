@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact primitive order, canonical nonzero residue enumeration and affine exponent fiber counts from the validated Lucas-Pratt constructor.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "leanThreads": 1,
+  "localModulesChecked": 6,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PrattResidueOrder.checked_order",
+    "Cryptopals.PrattResidueOrder.modular_powers_equal_iff",
+    "Cryptopals.PrattResidueOrder.nonzero_power_bounds",
+    "Cryptopals.PrattResidueOrder.canonical_power_unique",
+    "Cryptopals.PrattResidueOrder.affine_residue_fiber_card",
+    "Cryptopals.PrattResidueOrder.constructed_order_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PrattResidueOrder.checked_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattResidueOrder.modular_powers_equal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattResidueOrder.nonzero_power_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattResidueOrder.canonical_power_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattResidueOrder.affine_residue_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattResidueOrder.constructed_order_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PrattTree.lean": "1cc940faccb1bd8a2e2e7684de28fb42f495aca4e9b8ecb96ba9f027ae3ebe8e",
+    "lean/PrattConstruct.lean": "e2a57b6ac8795291ccc1ce7cdc81e5b6cb985cfb06981e79d142f392e93de712",
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/PrattResidueOrder.lean": "67333e41739b535b73f37456e3d4f2d18881f55ca7bdacdd338e2d1eef4ced00",
+    "lean/AuditPrattResidueOrder.lean": "c5db0923fae361d6887d30743969e6177430f9111ace9a951475772afcd24ffd"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/pratt-construct-proofs.json": "a4ab8b017b855d6ac21ee99344e41f25da4aa4a48fa708fdc3764e2a97156d31",
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2782.98,
+  "modulePeakJobMiB": {
+    "ModularArithmetic": 812.121,
+    "PrattTree": 2782.98,
+    "PrattConstruct": 2782.715,
+    "CyclicAffineFibers": 2240.855,
+    "PrattResidueOrder": 2780.168,
+    "AuditPrattResidueOrder": 2741.371,
+    "RuntimeProbe": 2723.969
+  },
+  "moduleElapsedSeconds": {
+    "ModularArithmetic": 1.054,
+    "PrattTree": 13.461,
+    "PrattConstruct": 13.455,
+    "CyclicAffineFibers": 11.457,
+    "PrattResidueOrder": 12.863,
+    "AuditPrattResidueOrder": 12.388,
+    "RuntimeProbe": 12.471
+  },
+  "runtimeProbePassed": true,
+  "runtimePrimeInputs": [
+    2,
+    3,
+    5,
+    17,
+    257
+  ],
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "primeCases": 55,
+    "canonicalPowerCases": 6283,
+    "affineFiberCases": 175848
+  },
+  "completeF16": false,
+  "completeGoal": false
+}
