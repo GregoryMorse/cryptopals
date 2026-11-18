@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open. Seven F07 declarations prove exact conditional counts for state-dependent finite windows and compose locally bounded events on a shared stream without an independence premise. The finite interval progress theorem and its concrete event allocation remain open.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect local theorem signatures and domains first, then reuse exact-hash evidence. State each result over mathematical objects with explicit hypotheses. Audit universal claims separately from literal examples and certificates.",
@@ -19,7 +19,7 @@
     "Inspect each challenge in order within the active round. Later accepted rows retain their receipts while the contiguous accepted prefix waits for challenges 47-48."
   ],
   "estimate": "The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.",
-  "criticalPath": "Start with the interval, counting and modular arithmetic statements in F07 for 47?48. Continue in the recorded order through the local mathematical packets. Preserve every open row until its required conclusion is checked.",
+  "criticalPath": "Start with the interval, counting and modular arithmetic statements in F07 for 47 and 48. Continue in the recorded order through the local mathematical packets. Preserve every open row until its required conclusion is checked.",
   "parentAcceptanceRounds": [
     "R10.4e",
     "R10.5",
@@ -160,7 +160,8 @@
     "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
     "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
     "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
-    "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063"
+    "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41"
   },
   "rounds": [
     {
@@ -545,7 +546,8 @@
         "docs/benchmarks/uniform-below-schedule-proofs.json",
         "docs/benchmarks/fixed-width-unsigned-byte-proofs.json",
         "docs/benchmarks/fixed-width-modular-permutation-proofs.json",
-        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json"
+        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json",
+        "docs/benchmarks/finite-prefix-budget-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -716,7 +718,7 @@
         }
       ],
       "executionOrdinal": 1,
-      "executionSummary": "47?48: integer intervals, bounded finite sampling, failure-event sums and fixed-width modular identities.",
+      "executionSummary": "47 and 48: integer intervals, bounded finite sampling, failure-event sums and fixed-width modular identities.",
       "estimateClass": "route discovery + composition",
       "internalWorkOrder": [
         {
@@ -744,7 +746,7 @@
           "exit": "The mathematical receipt and ordered rows agree on the exact extent of the verified composition and its failure and work bounds."
         }
       ],
-      "resultScope": "Checked finite controller work, consecutive empty-window termination, and conditional and joint sampler counts for fixed finite schedules, including exhaustion. The byte codec, unit permutation and two-prime exponent round-trip proofs cover exact canonical encoding and all residues. The applicable dependence law, full finite recovery cap and failure bound, and composition with the complete result remain open."
+      "resultScope": "Checked finite interval geometry, exact stopped-window counts, joint counts for fixed sampler schedules, and adaptive finite tests whose state, window and local event are determined by the prefix. Conditional per-state counts yield a dependence-safe union bound with exact powers-of-two budget arithmetic. The finite recurrence progress and work bound, its actual per-state event bounds and the complete modular composition remain open."
     },
     {
       "id": "F08",

@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact conditional counts for state-dependent finite windows and a union bound for prefix-determined tests on a shared uniform stream.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FinitePrefixBudget.state_count",
+    "Cryptopals.FinitePrefixBudget.count_by_value",
+    "Cryptopals.FinitePrefixBudget.weighted_budget",
+    "Cryptopals.FinitePrefixBudget.uniform_budget",
+    "Cryptopals.FinitePrefixBudget.union_count_le",
+    "Cryptopals.FinitePrefixBudget.prefix_union_budget",
+    "Cryptopals.FinitePrefixBudget.prefix_union_power_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FinitePrefixBudget.state_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.count_by_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.weighted_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.uniform_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.union_count_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.prefix_union_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixBudget.prefix_union_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/AuditFinitePrefixBudget.lean": "3da2604497ad5c8a75a36f0c1f88da2f3026991d67a7d1f11cc611eef1cd8ca7"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}

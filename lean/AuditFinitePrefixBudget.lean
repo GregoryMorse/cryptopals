@@ -1,0 +1,9 @@
+import FinitePrefixBudget
+
+#print axioms Cryptopals.FinitePrefixBudget.state_count
+#print axioms Cryptopals.FinitePrefixBudget.count_by_value
+#print axioms Cryptopals.FinitePrefixBudget.weighted_budget
+#print axioms Cryptopals.FinitePrefixBudget.uniform_budget
+#print axioms Cryptopals.FinitePrefixBudget.union_count_le
+#print axioms Cryptopals.FinitePrefixBudget.prefix_union_budget
+#print axioms Cryptopals.FinitePrefixBudget.prefix_union_power_bound
