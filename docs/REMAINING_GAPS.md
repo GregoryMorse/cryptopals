@@ -8,6 +8,8 @@ Lean has checked an exact count for a window selected by its preceding words. If
 
 A second proof covers any fixed finite schedule of capped requests. Each request starts after the words actually consumed by the previous requests. When a uniform finite stream is long enough to cover the sum of the caps, the joint probability of per-request events is the product of their single-request probabilities. The events can specify accepted values, exhaustion or consumption counts. Eleven new declarations passed Lean 4.35.0-rc3 at `-M 2048`. Applying the sampler law to the admitted F07 process, proving its finite recovery cap and proving its whole failure bound remain open. [Schedule proof receipt](benchmarks/uniform-below-schedule-proofs.json)
 
+F07-T4 has a checked fixed-width byte codec. Encoding and decoding are inverse on their accepted domains. The encoder rejects overflow, and the decoder rejects lists of the wrong length or elements outside the byte range. Widening adds exactly the requested number of leading zero bytes. For every limit `L` that fits the width, exactly `L` valid blocks decode below `L`. The eleven declarations passed Lean 4.35.0-rc3 at `-M 2048`. Composition with the full arithmetic result remains open. [Byte proof receipt](benchmarks/fixed-width-unsigned-byte-proofs.json)
+
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
 | F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |

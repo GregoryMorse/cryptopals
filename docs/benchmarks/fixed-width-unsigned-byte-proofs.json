@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModules": 36,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.FixedWidthUnsignedBytes.valid_iff",
+    "Cryptopals.FixedWidthUnsignedBytes.digits_of_code",
+    "Cryptopals.FixedWidthUnsignedBytes.encode_none_iff",
+    "Cryptopals.FixedWidthUnsignedBytes.decode_some_iff",
+    "Cryptopals.FixedWidthUnsignedBytes.decode_none_iff",
+    "Cryptopals.FixedWidthUnsignedBytes.decode_encoded",
+    "Cryptopals.FixedWidthUnsignedBytes.encode_decoded",
+    "Cryptopals.FixedWidthUnsignedBytes.encode_zero_extend",
+    "Cryptopals.FixedWidthUnsignedBytes.blockEquiv",
+    "Cryptopals.FixedWidthUnsignedBytes.canonicalBlockEquiv",
+    "Cryptopals.FixedWidthUnsignedBytes.canonical_block_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthUnsignedBytes.valid_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.digits_of_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.encode_none_iff": [
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.decode_some_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.decode_none_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.decode_encoded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.encode_decoded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.encode_zero_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.blockEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.canonicalBlockEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FixedWidthUnsignedBytes.canonical_block_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthUnsignedBytes.lean": "593ab8477aa07c9b97c6d77df4e241c802b34029d972bbda54f91dca20f4f76f",
+    "lean/AuditFixedWidthUnsignedBytes.lean": "cfd9ff300ea7d77fcd3b29e36188c02699a967b335c93ed01e3c0499cd615720"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "scope": "Fixed-width big-endian unsigned encoding and decoding, exact rejection, leading-zero extension, and a cardinality-preserving bijection for blocks below any fitting limit."
+}

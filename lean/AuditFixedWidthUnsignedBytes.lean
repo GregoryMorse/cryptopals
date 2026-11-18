@@ -1,0 +1,13 @@
+import FixedWidthUnsignedBytes
+
+#print axioms Cryptopals.FixedWidthUnsignedBytes.valid_iff
+#print axioms Cryptopals.FixedWidthUnsignedBytes.digits_of_code
+#print axioms Cryptopals.FixedWidthUnsignedBytes.encode_none_iff
+#print axioms Cryptopals.FixedWidthUnsignedBytes.decode_some_iff
+#print axioms Cryptopals.FixedWidthUnsignedBytes.decode_none_iff
+#print axioms Cryptopals.FixedWidthUnsignedBytes.decode_encoded
+#print axioms Cryptopals.FixedWidthUnsignedBytes.encode_decoded
+#print axioms Cryptopals.FixedWidthUnsignedBytes.encode_zero_extend
+#print axioms Cryptopals.FixedWidthUnsignedBytes.blockEquiv
+#print axioms Cryptopals.FixedWidthUnsignedBytes.canonicalBlockEquiv
+#print axioms Cryptopals.FixedWidthUnsignedBytes.canonical_block_count

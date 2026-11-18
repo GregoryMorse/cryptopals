@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the remaining finite mathematics lane: algebraic identities, algorithm invariants, exact counts, probability laws and formal Lean proofs. Work from existing local theorem sources and pinned receipts. Do not download papers or initiate external literature research for these challenge rounds. Protocol and host execution findings belong in docs/FINAL_OPEN_ENTRY_AUDIT.md.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -155,7 +155,8 @@
     "docs/benchmarks/polynomial-factor-root-proofs.json": "d01266c8080e02327515bbb94dbdd26a8f8567ed128b46586d76b089fa249318",
     "docs/benchmarks/polynomial-computed-root-proofs.json": "f667823b3e50f304eb46559dd74cfdbebb5dc7c167eb799d1fdfa84bb7ad09ec",
     "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
-    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef"
+    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef",
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b"
   },
   "rounds": [
     {
@@ -537,7 +538,8 @@
         "docs/benchmarks/padding-sampler-joint-math-proofs.json",
         "docs/PADDING47_JOINT_SAMPLER_WORK.md",
         "docs/benchmarks/finite-stopped-window-proofs.json",
-        "docs/benchmarks/uniform-below-schedule-proofs.json"
+        "docs/benchmarks/uniform-below-schedule-proofs.json",
+        "docs/benchmarks/fixed-width-unsigned-byte-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -736,7 +738,7 @@
           "exit": "The complete F07 receipt, ordered challenge rows and full failure/work budgets pass; commit and continue immediately into F08."
         }
       ],
-      "resultScope": "Checked finite controller work and consecutive empty-window termination. Lean proves the exact conditional count for the next capped request after any fixed finite schedule and the joint count for arbitrary per-request events, including exhaustion. The link to the admitted process, the full finite recovery cap and failure bound, and arithmetic composition with fixed-width encoding remain open. See docs/benchmarks/uniform-below-schedule-proofs.json."
+      "resultScope": "Checked finite controller work and consecutive empty-window termination. Lean proves exact conditional and joint sampler counts for fixed finite schedules, including exhaustion. The fixed-width byte codec has both round trips, exact rejection, leading-zero extension, and an exact count of blocks below a fitting limit. Applying the sampler law to the admitted process, the full finite recovery cap and failure bound, and composition with the full arithmetic result remain open."
     },
     {
       "id": "F08",
