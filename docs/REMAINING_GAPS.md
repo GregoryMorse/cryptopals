@@ -4,6 +4,8 @@ The ledger has 57 accepted mathematical rows and nine open rows. All are active.
 
 F07 still needs the finite recovery cap, the applicable dependent-sampling law and a whole wrong-or-no-result probability bound at most `2^-128`. F15 and F16 retain their recorded curve and integer-arithmetic obligations. See the [mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07).
 
+Lean has checked an exact count for a window selected by its preceding words. If a history event depends only on those words, the count of streams satisfying that history and a window event, multiplied by the number of possible windows, equals the history count times the count of windows in the event. This gives the uniform window law whenever the history has positive mass. The capped sampler determines its answer and consumption count from the words it consumes, so the law applies immediately after one request, including exhaustion. Eleven declarations passed Lean 4.35.0-rc3 at `-M 2048`. Repeated request composition and the complete F07 failure bound remain open. [Proof receipt](benchmarks/finite-stopped-window-proofs.json)
+
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
 | F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |

@@ -1,0 +1,13 @@
+import UniformBelowStoppedWindow
+
+#print axioms Cryptopals.FiniteStoppedWindow.overwrite_before
+#print axioms Cryptopals.FiniteStoppedWindow.window_overwrite
+#print axioms Cryptopals.FiniteStoppedWindow.overwrite_overwrite
+#print axioms Cryptopals.FiniteStoppedWindow.overwrite_window
+#print axioms Cryptopals.FiniteStoppedWindow.observed_overwrite
+#print axioms Cryptopals.FiniteStoppedWindow.overwrite_restore
+#print axioms Cryptopals.FiniteStoppedWindow.stopped_window_count
+#print axioms Cryptopals.UniformBelowStoppedWindow.sample_prefix_determines
+#print axioms Cryptopals.UniformBelowStoppedWindow.capped_prefix_determines
+#print axioms Cryptopals.UniformBelowStoppedWindow.sample_words_prefix_determines
+#print axioms Cryptopals.UniformBelowStoppedWindow.after_request_count
