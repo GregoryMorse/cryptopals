@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Totient density, exact cyclic order counts and explicit finite draw budgets for specified divisor orders, including prime-field units.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 10,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.CyclicOrderDrawBudget.prod_le_card_mul_predecessors",
+    "Cryptopals.CyclicOrderDrawBudget.totient_support_bound",
+    "Cryptopals.CyclicOrderDrawBudget.prime_factor_count_le_log",
+    "Cryptopals.CyclicOrderDrawBudget.totient_log_bound",
+    "Cryptopals.CyclicOrderDrawBudget.divisor_order_power_bound",
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_exact_order_card",
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_order_exists",
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_miss_tuple_card",
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_draw_bound",
+    "Cryptopals.CyclicOrderDrawBudget.prime_field_order_exists",
+    "Cryptopals.CyclicOrderDrawBudget.prime_field_draw_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CyclicOrderDrawBudget.prod_le_card_mul_predecessors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.totient_support_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.prime_factor_count_le_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.totient_log_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.divisor_order_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_exact_order_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_order_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_miss_tuple_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.cyclic_draw_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.prime_field_order_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicOrderDrawBudget.prime_field_draw_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteBlockProgress.lean": "fe0d3c1e2a7ca0c0a814aa28540df9c9f849a52d456d0630f9babb2ebf320683",
+    "lean/FiniteRationalProgress.lean": "aeab3047f2a815a01e040484f307ca004d664e95d966ebe73cb53b0afb1f6f5f",
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/CyclicExactOrderIndices.lean": "57f7d52581df9244a3d6c495a15fe7f48b275f58ea0ca74b7744d42b3d6ab1a8",
+    "lean/CyclicOrderDrawBudget.lean": "1f67e8fc1c4a6f2edaa090017807499bf1b5f02ba6bfd9a11a549aa60d9b52f2",
+    "lean/AuditCyclicOrderDrawBudget.lean": "da4fdbda02bfcb4b30addae1583c994794b64c4457d01411e392463be802e4d4"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2680.496,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/cyclic-exact-order-indices-proofs.json": "c971b0a01cf7f6dd1ce8c29b688ef99595ff3b2d06a799c7ec5ab2c4c3235e86",
+    "docs/benchmarks/finite-rational-progress-proofs.json": "d81a9b8b9e56a679757a01aa7e28daf94b194064c5e9c1b7f53366f7d807ade1"
+  },
+  "completeF16": false,
+  "completeGoal": false,
+  "memoryComparison": {
+    "broaderImportPeakJobMiB": 2980.969,
+    "finalPeakJobMiB": 2680.496
+  },
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "predecessorSets": 16384,
+    "totientCases": 4096,
+    "cyclicOrderCases": 8384,
+    "drawBudgetCases": 2580,
+    "primeFieldOrderCases": 1035,
+    "maxTestedPrime": 97,
+    "drawBits": [
+      0,
+      1,
+      7,
+      128
+    ]
+  },
+  "conclusionScope": {
+    "domain": "Finite cyclic groups of order N and prime-field unit groups of order p-1, including p=2.",
+    "exactOrders": "Every positive divisor d of N occurs in exactly phi(d) elements. Inadmissible orders occur zero times.",
+    "density": "For d>0, d is at most (1+number of distinct prime factors of d)*phi(d) and at most (1+floor(log2(d)))*phi(d).",
+    "budget": "For positive d dividing N, (N/d)*(1+floor(log2(d)))*bits independent uniform full-group draws have all-miss fraction at most 2^-bits."
+  },
+  "pending": [
+    "Original-input arithmetic admission and completion theorem",
+    "Challenge-wide sampling and failure law"
+  ]
+}
