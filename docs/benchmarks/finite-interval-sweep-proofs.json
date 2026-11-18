@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact count and least point of the common set of supplied normalized finite interval lists, with bounded cursor rounds and head visits.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalSweep.read_visits_le",
+    "Cryptopals.FiniteIntervalSweep.read_none_iff",
+    "Cryptopals.FiniteIntervalSweep.read_frontier",
+    "Cryptopals.FiniteIntervalSweep.frontier_size",
+    "Cryptopals.FiniteIntervalSweep.frontier_partition",
+    "Cryptopals.FiniteIntervalSweep.mem_points",
+    "Cryptopals.FiniteIntervalSweep.frontier_points",
+    "Cryptopals.FiniteIntervalSweep.sweep_accumulator",
+    "Cryptopals.FiniteIntervalSweep.sweep_spec",
+    "Cryptopals.FiniteIntervalSweep.solve_spec"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalSweep.read_visits_le": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalSweep.read_none_iff": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalSweep.read_frontier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSweep.frontier_size": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalSweep.frontier_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSweep.mem_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSweep.frontier_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSweep.sweep_accumulator": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalSweep.sweep_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSweep.solve_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalSweep.lean": "7311bef7a07c3fe313bb2dc861d17ce26196a1faaa466398ef30ebbdc4e5812e",
+    "lean/AuditFiniteIntervalSweep.lean": "5948c19f1a109422acae93691d35736a89616a112bcc2433f6641a8304701296"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2122.379,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-interval-intersection-proofs.json": "a20b3111fc11886822ef558fdb12c265e0aaf7ea5e4e6ce58b56b225f55278b6",
+    "docs/benchmarks/finite-interval-refinement-work-proofs.json": "026f0ab8816fa428f606e27bfaf940b45a74bf033bdb959e3ddafd5206bfeb49"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "configurations": [
+      {
+        "domainSize": 5,
+        "inputListCounts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cases": 33825
+      },
+      {
+        "domainSize": 4,
+        "inputListCounts": [
+          4
+        ],
+        "cases": 65536
+      },
+      {
+        "domainSize": 3,
+        "inputListCounts": [
+          5
+        ],
+        "cases": 32768
+      }
+    ],
+    "totalCases": 132129
+  },
+  "conclusionScope": {
+    "semantics": "For every supplied family of normalized finite interval lists, the report gives the exact number of common points and the least common point when one exists.",
+    "work": "Each successful round removes exactly one head and leaves the other suffixes unchanged. A report uses at most the total input interval count in successful rounds and at most the number of lists times one plus the number of successful rounds in head visits.",
+    "state": "One current suffix per input list and a scalar report. Its computation does not form any output list or intermediate intersection."
+  },
+  "pending": [
+    "Work for generating and supplying the lists in the admitted recurrence",
+    "Termination and total failure bounds for the admitted recurrence"
+  ]
+}
