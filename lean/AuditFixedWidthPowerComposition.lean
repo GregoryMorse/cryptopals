@@ -1,0 +1,9 @@
+import FixedWidthPowerComposition
+
+#print axioms Cryptopals.FixedWidthPowerComposition.power_multiply
+#print axioms Cryptopals.FixedWidthPowerComposition.zero_extend_residue
+#print axioms Cryptopals.FixedWidthPowerComposition.zero_extend_multiply
+#print axioms Cryptopals.FixedWidthPowerComposition.decode_extended_power_multiply
+#print axioms Cryptopals.FixedWidthPowerComposition.two_prime_commuting_equiv
+#print axioms Cryptopals.FixedWidthPowerComposition.two_prime_widening_equiv
+#print axioms Cryptopals.FixedWidthPowerComposition.composed_event_count

@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Canonical byte-level composition of unit multiplications, power permutations and width extension on all residues.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 6,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FixedWidthPowerComposition.power_multiply",
+    "Cryptopals.FixedWidthPowerComposition.zero_extend_residue",
+    "Cryptopals.FixedWidthPowerComposition.zero_extend_multiply",
+    "Cryptopals.FixedWidthPowerComposition.decode_extended_power_multiply",
+    "Cryptopals.FixedWidthPowerComposition.two_prime_commuting_equiv",
+    "Cryptopals.FixedWidthPowerComposition.two_prime_widening_equiv",
+    "Cryptopals.FixedWidthPowerComposition.composed_event_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthPowerComposition.power_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.zero_extend_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.zero_extend_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.decode_extended_power_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.two_prime_commuting_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.two_prime_widening_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerComposition.composed_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthModularPermutation.lean": "a160345e56eec6b3e0c59d4bb56be896cd4042526f975c6712d51f7a2788712d",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/FixedWidthPowerRoundtrip.lean": "624d77213805f53ea723a0116dceea3e52f46abdbcf328d89a1a9b2709e57392",
+    "lean/FixedWidthResidueArithmetic.lean": "17e5a0d0134b18519c765acfa0650a9aa1e194c88386b925595b2681120e602b",
+    "lean/FixedWidthPowerComposition.lean": "981e00b6975dc3537e4f0b7242c591d793e88119adf2a375b2cb18a0bee07fb3",
+    "lean/AuditFixedWidthPowerComposition.lean": "0c760b252cd3493e14669cf6ec8443255399e871d91db3064b1c00d2b66a6a94"
+  },
+  "windowsJobCapMiB": 4096,
+  "peakJobMiB": 3222.551,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
+    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
+    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
+    "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json": "0536de8fe6133e0cebe15172fa32b126360981f174dd4808b615e3c27bec6277"
+  },
+  "cachedOleanSha256": {
+    "lean/.lake/build/lib/lean/FixedWidthRadixOrder63.olean": "1d18d50ca9f98a83c1d2e442986b0ddf8af500b6964b881e1aa44687849a3f40",
+    "lean/.lake/build/lib/lean/FixedWidthUnsignedBytes.olean": "71abf6976595e5e63f2967ad59a0aa3fbdfd8d78ce994d8d27cc0bac8ac6c39d",
+    "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf"
+  },
+  "completeFixedWidthComposition": true,
+  "completeF07": false,
+  "completeGoal": false
+}
