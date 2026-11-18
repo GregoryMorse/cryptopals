@@ -44,6 +44,7 @@
     "docs/benchmarks/finite-alternative-budget-proofs.json": "0380f04938f9862e7d50ad6b21eee2607cbac890906a053ab5b8db2305939b43",
     "docs/benchmarks/finite-block-progress-proofs.json": "52ed2d5f6b9b05a270b06268ee6237785000f6f59266fdb7168724658e0d990a",
     "docs/benchmarks/finite-capped-sampler-counts-proofs.json": "c90de23c0cdd003d3c0635820be2e2716a604cd1414d5c435f339fec0eb54e5f",
+    "docs/benchmarks/finite-conditional-moment-proofs.json": "a899c4feb47102e311114edf004e13a5cce2445508015ba76f53ddc8431530fe",
     "docs/benchmarks/finite-interval-encoding-proofs.json": "cc4f37239d801477c7cbbaf983fbd75a1d0695fae92f412c2a2cec540e18224f",
     "docs/benchmarks/finite-interval-intersection-proofs.json": "a20b3111fc11886822ef558fdb12c265e0aaf7ea5e4e6ce58b56b225f55278b6",
     "docs/benchmarks/finite-interval-normalize-proofs.json": "1774caa9009c560b50a93de07c12ba7bc4a255aa0e96f10f1dfb27f524168607",
@@ -243,6 +244,10 @@
     "docs/benchmarks/finite-capped-sampler-counts-proofs.json": {
       "exactNames": 5,
       "pinnedLeanSources": 6
+    },
+    "docs/benchmarks/finite-conditional-moment-proofs.json": {
+      "exactNames": 10,
+      "pinnedLeanSources": 8
     },
     "docs/benchmarks/finite-interval-encoding-proofs.json": {
       "exactNames": 6,
@@ -469,12 +474,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11742,
-  "auditNameClaims": 20691,
+  "distinctAuditedNames": 11752,
+  "auditNameClaims": 20701,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4758,
+  "pinnedTrackedLeanSources": 4760,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6235,
+  "namesWithoutExplicitDeclarationSource": 6245,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -509,8 +514,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "f09589bd6f8f6e96b0dd4de6848cf8897a47c809f130b953b57a757a981752f9",
-  "sourcePinProvenanceSha256": "6e4e99d6f7efafba3d35ab73c4cbc038428dfe8c191b67e3cea37b0706e8b40c",
+  "nameProvenanceSha256": "cc6a8600c0980c4b8fdd43bb6732bda688fe37d4992e3885884d1a7051225b55",
+  "sourcePinProvenanceSha256": "43dada7e5ff1da6888005be17a03bc814502c2a37101ea8a89f2909a32c2710b",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1323,13 +1328,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17426,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17436,
   "provisionalSourceGraph": {
-    "directModules": 5561,
+    "directModules": 5563,
     "dependencyOnlyModules": 20,
-    "serialModules": 5581,
-    "graphSha256": "29d088ed988b17febaaba1230aac7a5601eb449009bc65e77b3b8c92c3d1a204",
-    "serialOrderSha256": "f69d1d2f247b3d246162a707d4ed8a031979fb54e62ec270b925fb45e54bdfb7",
+    "serialModules": 5583,
+    "graphSha256": "ad2d48238411a28d0d19a63679c8c422eb0a2f89911f5d0d34d2905be5109500",
+    "serialOrderSha256": "0a70f4ba4af6edb83fa49dbec3d4c5e83826838a340ea21bff7af8d697736d01",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
