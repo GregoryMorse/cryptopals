@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact entry and affine system semantics for supplied binary rows in arbitrary finite bases, with a kernel equivalence and exact basis transport.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.BinaryBasisRows.row_map_apply",
+    "Cryptopals.BinaryBasisRows.represents_iff_entries",
+    "Cryptopals.BinaryBasisRows.row_system_iff",
+    "Cryptopals.BinaryBasisRows.row_kernel_eq",
+    "Cryptopals.BinaryBasisRows.coordinate_kernel_apply",
+    "Cryptopals.BinaryBasisRows.transport_basis_coordinates"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BinaryBasisRows.row_map_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BinaryBasisRows.represents_iff_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BinaryBasisRows.row_system_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BinaryBasisRows.row_kernel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BinaryBasisRows.coordinate_kernel_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BinaryBasisRows.transport_basis_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BinaryBasisRows.lean": "cf6547583b9d53ebd0736cbc189dfd62202da3ace5d402a8cbbee3413b4724c2",
+    "lean/AuditBinaryBasisRows.lean": "0b4c2e57e05b3e2cea8ead9dd3d8b4c1c5522cab11617d7fb7cde71ac222e01d"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2394.289,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/affine-row-refinement-proofs.json": "1ecdedd2a2f5fbc23d1dbb808258f3023e46e1c816c0939b5c41f88a9bf2e863",
+    "docs/benchmarks/affine-row-scan-proofs.json": "9bbbba6680239fcd35ba1bd8e28d07c90778f0dbf2a5478420acd60408f162cb"
+  },
+  "completeF19": false,
+  "completeGoal": false
+}
