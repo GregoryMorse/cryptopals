@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact reduced-coordinate affine addition on the scaled Montgomery family, with infinity, inverse and tangent cases and compatibility with short-form translation.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.MontgomeryAffineAddition.tangent_denominator_ne_zero",
+    "Cryptopals.MontgomeryAffineAddition.finite_add_correct",
+    "Cryptopals.MontgomeryAffineAddition.add_correct",
+    "Cryptopals.MontgomeryAffineAddition.translated_reduced",
+    "Cryptopals.MontgomeryAffineAddition.translated_sum"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.MontgomeryAffineAddition.tangent_denominator_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryAffineAddition.finite_add_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryAffineAddition.add_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryAffineAddition.translated_reduced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryAffineAddition.translated_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineGroupTranslation.lean": "3fbd457ddb6907358e3752eb442b93549f7a7447106952fc12a2a6c30096f105",
+    "lean/MontgomeryShortGroup.lean": "b4d2cc6317660ccfa512e35f856adbabd7b0183ed36afa133c18683f0451207d",
+    "lean/MontgomeryAffineAddition.lean": "e64e73686b6f3b24e2d58170faf88c767be9b98cd94e5fa50e7bdd580aec728a",
+    "lean/AuditMontgomeryAffineAddition.lean": "4700f9a92e4292d37a5fd7ec744a4f694b5574efddb457259e7d81589d5e354d"
+  },
+  "windowsJobCapMiB": 4608,
+  "peakJobMiB": 4056.965,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/projective-integer-ladder-proofs.json": "59fe142d66b97cac4938f508a9c1995adc4caeed5733a63a4e074fa7a88ca810",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+    "docs/benchmarks/montgomery-short-group-proofs.json": "429c4db13ecd4d7e4e63fd9ad9a4562c52e53b23fdd9fcf7eb432f7895a03253"
+  },
+  "directDependencyArtifactSha256": {
+    "lean/.lake/build/lib/lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.olean": "832f3150758445cea0888af0ef87090cd9ff417096105e6aebe86132bd9ebabf"
+  },
+  "completeMontgomeryAffineAddition": true,
+  "completeF15": false,
+  "completeGoal": false
+}
