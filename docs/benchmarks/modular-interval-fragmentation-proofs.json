@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact exponential lower bound for explicit interval covers of a modular interval preimage, with matching singleton cover and a proper-subset counterexample for run-count monotonicity.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.ModularIntervalFragmentation.preimage_eq_inverse_image",
+    "Cryptopals.ModularIntervalFragmentation.odd_preimage_eq_even_image",
+    "Cryptopals.ModularIntervalFragmentation.even_image_starts",
+    "Cryptopals.ModularIntervalFragmentation.even_cover_lower",
+    "Cryptopals.ModularIntervalFragmentation.even_cover_attained",
+    "Cryptopals.ModularIntervalFragmentation.more_runs_in_proper_subset",
+    "Cryptopals.ModularIntervalFragmentation.exponential_interval_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.ModularIntervalFragmentation.preimage_eq_inverse_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.odd_preimage_eq_even_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.even_image_starts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.even_cover_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.even_cover_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.more_runs_in_proper_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ModularIntervalFragmentation.exponential_interval_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/ModularIntervalFragmentation.lean": "a6b2e59a0ea61a3016f4280fcba11646ca3c434f72cc0eb386438861de98d9dd",
+    "lean/AuditModularIntervalFragmentation.lean": "0dc08161e0a730e675567a110e950a2a38514bc1fd76aed5fde292146cdacb4a"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2132.199,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/finite-rational-progress-proofs.json": "d81a9b8b9e56a679757a01aa7e28daf94b194064c5e9c1b7f53366f7d807ade1"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
