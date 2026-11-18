@@ -1,0 +1,7 @@
+import ErrataArithmeticChecks
+
+#print axioms Cryptopals.ErrataArithmeticChecks.normalization_changes_cube
+#print axioms Cryptopals.ErrataArithmeticChecks.odd_product_nonprime
+#print axioms Cryptopals.ErrataArithmeticChecks.group_order_can_exceed_power_period
+#print axioms Cryptopals.ErrataArithmeticChecks.affine_tangent_slope_iff
+#print axioms Cryptopals.ErrataArithmeticChecks.doubling_precedence_counterexample

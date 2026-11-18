@@ -5,6 +5,8 @@ errors in the Wang and Naito papers.  An entry here concerns the Cryptopals
 challenge text itself.  Substantive errors are separated from harmless prose
 typos so a viewer can tell whether an implementation must change.
 
+The [local evidence review](ERRATA_EVIDENCE.md#challenge-text-errata) records the checked mathematics and the remaining edition checks.
+
 ## Substantive corrections
 
 ### Challenge 17: a valid first padding guess is ambiguous
@@ -113,20 +115,25 @@ base-coordinate sign pair. The solution now returns the unique scalar.
 
 Official text: <https://cryptopals.com/sets/8/challenges/60.txt>
 
-### Challenge 61: the Pohlig–Hellman residues are modulo `p-1` and `q-1`
+### Challenge 61: the exponent moduli are the orders of the local bases
 
 Step 3 describes `ep = e' mod p` and `eq = e' mod q`, but Step 4 immediately
-combines them with moduli `p-1` and `q-1`.  A discrete logarithm in
-`GF(p)^*` is defined modulo the order `p-1`, and similarly for `q`.  The
-correct congruences are:
+combines them with moduli `p-1` and `q-1`. A nonzero base modulo `p` has
+an exact positive-power period equal to its multiplicative order, which
+divides `p-1`. The same holds modulo `q`. When both bases generate their
+full groups, the exponent classes are:
 
 ```text
 ep = e' mod (p-1)
 eq = e' mod (q-1)
 ```
 
-Because both group orders are even, the final operation is generalized CRT
-with consistency modulo their gcd, rather than the pairwise-coprime shortcut.
+For a base of smaller order, the modulus is that smaller order. For example,
+`2^1` and `2^4` agree modulo 7, while 1 and 4 represent distinct classes modulo
+6. Compatible local classes combine by generalized CRT, with agreement
+modulo the gcd of their exact periods. A zero base gives a constant for
+positive exponents and has period one on that domain.
+[Exact exponent-period proof](benchmarks/fixed-width-power-periods-proofs.json)
 
 Official text: <https://cryptopals.com/sets/8/challenges/61.txt>
 

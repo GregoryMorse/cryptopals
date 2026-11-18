@@ -1,0 +1,432 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Local edition identity, precise disposition boundaries and additional arithmetic errata proofs.",
+  "verifiedRawPrimaryEditions": {
+    "wang-earlier": {
+      "path": "outputs/research/mathematics/paper-primary-sources/P19-Wang-MD4.pdf",
+      "sha256": "351741d8a4f46a4779b7c46b6a10788ffe3cc1d8ecc42f7aa814c86dfa98dbbb"
+    },
+    "wang-current-cache": {
+      "path": "tmp/pdfs/wang-md4-eurocrypt2005.pdf",
+      "sha256": "0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4"
+    },
+    "naito-japanese-report": {
+      "path": "tmp/pdfs/naito-md4-technical-report.pdf",
+      "sha256": "7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4"
+    },
+    "p17-author-hosted": {
+      "path": "outputs/research/mathematics/paper-primary-sources/P17-author-preimages.pdf",
+      "sha256": "0b1d55647208e9181c4b616c4a4c2d38c754d5431d13d0cf122c64ab507379e4"
+    }
+  },
+  "retainedIndexedEditionsRawAndVisualOpen": [
+    "naito-english-summary",
+    "naito-published-chapter"
+  ],
+  "p18RawEditionOpen": true,
+  "md4Dispositions": [
+    {
+      "id": "P19-E1",
+      "classification": "confirmed-table-error",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P19-06"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Collision.wang_table2_step10_shift"
+      ]
+    },
+    {
+      "id": "P19-A1",
+      "classification": "author-reported-correction",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P19-02",
+        "P20-01"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Paper124Collision55.corrected_paper_collision",
+        "Cryptopals.MD4Paper124Path55.conditions_count",
+        "Cryptopals.MD4Paper124Path55.corrected_path_inhabited",
+        "Cryptopals.MD4Paper124Path55.modifier_shields_absent",
+        "Cryptopals.MD4PaperTable55.printed_count",
+        "Cryptopals.MD4Probability55.majority_independent_iff"
+      ]
+    },
+    {
+      "id": "P19-A2",
+      "classification": "author-reported-correction",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-03",
+        "P20-05",
+        "P19-05"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4C5LowLoop55.initially_ready_low_branches_succeed",
+        "Cryptopals.MD4C5M6Fallback55.correction_c2_replayed",
+        "Cryptopals.MD4C5M6Fallback55.correction_meets_c5_bit25",
+        "Cryptopals.MD4C5M6Fallback55.correction_meets_c5_bit26",
+        "Cryptopals.MD4C5M6Fallback55.correction_rejoins_first_round",
+        "Cryptopals.MD4D5HighLoop55.prepared_complete_d5_loop_meets_targets",
+        "Cryptopals.MD4D5M1Correction55.correction_meets_d5_bit18_of_guards",
+        "Cryptopals.MD4D5M1Correction55.correction_rejoins_first_round_of_guards",
+        "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282",
+        "Cryptopals.MD4Probability55.c5_repair_seven_of_eight",
+        "Cryptopals.MD4Probability55.c6_repair_three_of_four",
+        "Cryptopals.MD4Probability55.wang_model_21_of_1024"
+      ]
+    },
+    {
+      "id": "P19-A3",
+      "classification": "author-reported-correction",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-08",
+        "P20-14",
+        "P19-05"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4C5Bit32Correction55.correction_meets_c5_bit32",
+        "Cryptopals.MD4C5Bit32Correction55.correction_trace",
+        "Cryptopals.MD4C5M14Tail55.signed_tail_prepares_table3",
+        "Cryptopals.MD4C5M14Tail55.signed_tail_then_checked31_accepts",
+        "Cryptopals.MD4C5M8Loop55.correct30_sets_bit",
+        "Cryptopals.MD4C6Bit32Correction55.special_correction_meets_c6_bit32",
+        "Cryptopals.MD4C6Bit32Correction55.special_correction_preserves_first_round",
+        "Cryptopals.MD4C6Bit32Correction55.special_correction_preserves_through_d6",
+        "Cryptopals.MD4C6HighOrdered55.ready_run_c6_high",
+        "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282",
+        "Cryptopals.MD4Probability55.c5_repair_seven_of_eight",
+        "Cryptopals.MD4Probability55.c6_repair_three_of_four",
+        "Cryptopals.MD4Probability55.wang_model_21_of_1024"
+      ]
+    },
+    {
+      "id": "P19-A4",
+      "classification": "author-reported-correction",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-06"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4C5Bit29Correction55.correction_meets_c5_bit29",
+        "Cryptopals.MD4C5Bit29Correction55.correction_trace",
+        "Cryptopals.MD4Probability55.toggled_equal_bit_breaks_condition"
+      ]
+    },
+    {
+      "id": "P20-E1",
+      "classification": "confirmed-table-error",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-16",
+        "P20-23"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Collision.f_independent_of_third_iff",
+        "Cryptopals.MD4Collision.naito_table7_printed_zero_fails",
+        "Cryptopals.MD4ExecutableSource55.source_program_succeeds_with_path_and_shields",
+        "Cryptopals.MD4NaitoThird55.free_mask_has_nineteen_bits",
+        "Cryptopals.MD4NaitoThird55.naito_candidate_preserves_first_round",
+        "Cryptopals.MD4NaitoThird55.naito_candidate_preserves_through_c6",
+        "Cryptopals.MD4NaitoThird55.selected_free_bits_exact_mask",
+        "Cryptopals.MD4PaperCorrections55.c2_selector_independent_iff",
+        "Cryptopals.MD4PaperCorrections55.english_b2_shield_counterexample",
+        "Cryptopals.MD4PaperVersionErrata55.printed_constant_changes_third_step"
+      ]
+    },
+    {
+      "id": "P20-E2",
+      "classification": "confirmed-prose-conflict",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-05",
+        "P20-23"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4C5LowLoop55.initially_ready_low_branches_succeed",
+        "Cryptopals.MD4C5M6Fallback55.correction_c2_replayed",
+        "Cryptopals.MD4C5M6Fallback55.correction_meets_c5_bit25",
+        "Cryptopals.MD4C5M6Fallback55.correction_meets_c5_bit26",
+        "Cryptopals.MD4C5M6Fallback55.correction_rejoins_first_round",
+        "Cryptopals.MD4Collision.f_independent_of_third_iff",
+        "Cryptopals.MD4Collision.naito_table7_printed_zero_fails",
+        "Cryptopals.MD4PaperCorrections55.c2_selector_independent_iff",
+        "Cryptopals.MD4PaperCorrections55.english_b2_shield_counterexample",
+        "Cryptopals.MD4PaperVersionErrata55.printed_constant_changes_third_step"
+      ]
+    },
+    {
+      "id": "P20-E3",
+      "classification": "confirmed-constant-error",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-23"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Collision.f_independent_of_third_iff",
+        "Cryptopals.MD4Collision.naito_table7_printed_zero_fails",
+        "Cryptopals.MD4PaperCorrections55.c2_selector_independent_iff",
+        "Cryptopals.MD4PaperCorrections55.english_b2_shield_counterexample",
+        "Cryptopals.MD4PaperVersionErrata55.printed_constant_changes_third_step"
+      ]
+    },
+    {
+      "id": "P20-T1",
+      "classification": "unresolved-layout-or-transcription",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-16",
+        "P20-23"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Collision.f_independent_of_third_iff",
+        "Cryptopals.MD4Collision.naito_table7_printed_zero_fails",
+        "Cryptopals.MD4ExecutableSource55.source_program_succeeds_with_path_and_shields",
+        "Cryptopals.MD4NaitoThird55.free_mask_has_nineteen_bits",
+        "Cryptopals.MD4NaitoThird55.naito_candidate_preserves_first_round",
+        "Cryptopals.MD4NaitoThird55.naito_candidate_preserves_through_c6",
+        "Cryptopals.MD4NaitoThird55.selected_free_bits_exact_mask",
+        "Cryptopals.MD4PaperCorrections55.c2_selector_independent_iff",
+        "Cryptopals.MD4PaperCorrections55.english_b2_shield_counterexample",
+        "Cryptopals.MD4PaperVersionErrata55.printed_constant_changes_third_step"
+      ]
+    },
+    {
+      "id": "P20-T2",
+      "classification": "unresolved-layout-or-transcription",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-04"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4D5HighLoop55.complete_d5_loop_meets_targets",
+        "Cryptopals.MD4D5HighLoop55.complete_d5_loop_preserves_a5",
+        "Cryptopals.MD4D5HighLoop55.complete_d5_loop_preserves_first_round",
+        "Cryptopals.MD4D5HighLoop55.high_loop_meets_high_targets"
+      ]
+    },
+    {
+      "id": "P20-T3",
+      "classification": "unresolved-layout-or-transcription",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-12"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4D6Ordered55.checked_preserves_a6_targets",
+        "Cryptopals.MD4D6Ordered55.ready_run_d6",
+        "Cryptopals.MD4D6Ordered55.signed_candidate_meets_d6_target",
+        "Cryptopals.MD4ExecutableSource55.source_program_succeeds_with_path_and_shields"
+      ]
+    },
+    {
+      "id": "P20-T4",
+      "classification": "unresolved-layout-or-transcription",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-18"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4Collision.naito_messages_are_distinct",
+        "Cryptopals.MD4Collision.naito_paper_collision",
+        "Cryptopals.MD4Collision.naito_paper_compression_state",
+        "Cryptopals.MD4Generated55.generated_fixture_collision"
+      ]
+    },
+    {
+      "id": "P20-L1",
+      "classification": "explicit-model-limitation",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P19-05",
+        "P20-19"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4PaperTrialLaws55.naito_conditional_309",
+        "Cryptopals.MD4PaperTrialLaws55.naito_conditional_inner",
+        "Cryptopals.MD4PaperTrialLaws55.wang_conditional_4282",
+        "Cryptopals.MD4Probability55.c5_repair_seven_of_eight",
+        "Cryptopals.MD4Probability55.c6_repair_three_of_four",
+        "Cryptopals.MD4Probability55.naito_two_remaining_bits_one_of_four",
+        "Cryptopals.MD4Probability55.wang_model_21_of_1024",
+        "Cryptopals.MD4WangReliabilityModel55.uniform_source_gives_quarter"
+      ]
+    },
+    {
+      "id": "P20-L2",
+      "classification": "explicit-model-limitation",
+      "primaryOccurrenceRecorded": true,
+      "resultBundleIds": [
+        "P20-20",
+        "P20-22"
+      ],
+      "mappedExactTheoremNames": [
+        "Cryptopals.MD4CompleteSchedule55.complete_fallback_work",
+        "Cryptopals.MD4CompleteSchedule55.complete_work",
+        "Cryptopals.MD4CompleteSchedule55.reference_complete_work",
+        "Cryptopals.MD4PaperCorrections55.complete_paper_ledger",
+        "Cryptopals.MD4PaperTrialLaws55.weighted_count_tail_sum",
+        "Cryptopals.MD4PaperTrialLaws55.weighted_expected_extra_bound",
+        "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_bound",
+        "Cryptopals.MD4PaperTrialLaws55.weighted_expected_work_less_three",
+        "Cryptopals.MD4SelectorStepWork55.unit_price",
+        "Cryptopals.MD4TrialStepWork55.candidate_unit_price",
+        "Cryptopals.MD4TrialStepWork55.tail_unit_price"
+      ]
+    }
+  ],
+  "md4UnresolvedObservationIds": [
+    "P20-T1",
+    "P20-T2",
+    "P20-T3",
+    "P20-T4"
+  ],
+  "constructionErrataIds": [
+    "P17-E1",
+    "P17-E2"
+  ],
+  "p18QualificationTheorems": [
+    "Cryptopals.CollisionHerdingPublic.constant_map_duplicate_parent",
+    "Cryptopals.CollisionReliabilityPublic.whole_count_bound"
+  ],
+  "substantiveChallengeEntriesReviewed": [
+    17,
+    28,
+    40,
+    41,
+    45,
+    46,
+    59,
+    60,
+    61
+  ],
+  "challengePublicEditionAttributionOpen": [
+    17,
+    28,
+    40,
+    41,
+    45,
+    46,
+    59,
+    60,
+    61
+  ],
+  "proseAndNotationChallengeEntries": [
+    16,
+    23,
+    57,
+    61,
+    66
+  ],
+  "historicalNumberingEntries": [
+    65,
+    66
+  ],
+  "challengeExactMathMatchStillOpen": [
+    17,
+    28,
+    41,
+    60
+  ],
+  "reusedExactChallengeTheorems": {
+    "41": {
+      "receipt": "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json",
+      "theoremNames": [
+        "Cryptopals.FixedWidthResidueArithmetic.product_agrees_with_unit"
+      ]
+    },
+    "45": {
+      "receipt": "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json",
+      "theoremNames": [
+        "Cryptopals.DsaParameterEntry.zero_case_exact"
+      ]
+    },
+    "61": {
+      "receipt": "docs/benchmarks/fixed-width-power-periods-proofs.json",
+      "theoremNames": [
+        "Cryptopals.FixedWidthPowerPeriods.local_period_dvd",
+        "Cryptopals.FixedWidthPowerPeriods.local_power_iff",
+        "Cryptopals.FixedWidthPowerPeriods.compatible_positive_exponent_iff"
+      ]
+    }
+  },
+  "freshArithmeticAudit": {
+    "passed": true,
+    "pureMathematicsOnly": true,
+    "scope": "Arithmetic-only checks for canonical representatives, odd composite products, exact local power periods and the doubling tangent denominator.",
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "leanMemoryMiB": 2048,
+    "localModulesChecked": 2,
+    "checkedExactNames": 5,
+    "theoremNames": [
+      "Cryptopals.ErrataArithmeticChecks.normalization_changes_cube",
+      "Cryptopals.ErrataArithmeticChecks.odd_product_nonprime",
+      "Cryptopals.ErrataArithmeticChecks.group_order_can_exceed_power_period",
+      "Cryptopals.ErrataArithmeticChecks.affine_tangent_slope_iff",
+      "Cryptopals.ErrataArithmeticChecks.doubling_precedence_counterexample"
+    ],
+    "axiomDependencies": {
+      "Cryptopals.ErrataArithmeticChecks.normalization_changes_cube": [
+        "propext"
+      ],
+      "Cryptopals.ErrataArithmeticChecks.odd_product_nonprime": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Cryptopals.ErrataArithmeticChecks.group_order_can_exceed_power_period": [
+        "propext"
+      ],
+      "Cryptopals.ErrataArithmeticChecks.affine_tangent_slope_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Cryptopals.ErrataArithmeticChecks.doubling_precedence_counterexample": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sourceSha256Lf": {
+      "lean/ErrataArithmeticChecks.lean": "7182e358f0c6540517fbec032fd93ceeed4f3e543dedf158be9d4a2f93b1e1ac",
+      "lean/AuditErrataArithmeticChecks.lean": "2f1ecfa9add5f48fdd8755373e8bbc8cdc83aaf61de4cf6d8c299204cad76545"
+    },
+    "windowsJobCapMiB": 3072,
+    "peakJobMiB": 2067.539,
+    "reusedReceiptSha256": {
+      "docs/benchmarks/fixed-width-power-periods-proofs.json": "3e01254c3b2defc9fece1f068a935ad5c3fc9c62e64b3d6edfbcb312e426a859",
+      "docs/benchmarks/research-ledger-reconciliation.json": "eb14185a079cec4722964587a70bc24b6ccd5c2277d20b132e9986d663e8f3ec"
+    },
+    "completeF22": false,
+    "completeGoal": false
+  },
+  "theoremNames": [
+    "Cryptopals.ErrataArithmeticChecks.normalization_changes_cube",
+    "Cryptopals.ErrataArithmeticChecks.odd_product_nonprime",
+    "Cryptopals.ErrataArithmeticChecks.group_order_can_exceed_power_period",
+    "Cryptopals.ErrataArithmeticChecks.affine_tangent_slope_iff",
+    "Cryptopals.ErrataArithmeticChecks.doubling_precedence_counterexample"
+  ],
+  "inputSha256Lf": {
+    "docs/benchmarks/paper-scope-p19-p20.json": "0e5cd4642a4df23fae83280f94d3c7f22584a29d50251a56bd00944d72dec53d",
+    "docs/benchmarks/paper-scope-p16-p18.json": "395ec29076f956dd80eeab0818d194d42659227f63d2c0c3e5567917c47c83e5",
+    "docs/benchmarks/collision-paper-errata-source-checkpoint.json": "038e4b9475d6d4f01d3a842c72ce554f5bcf436baf607abba4d2410058f9b0b3",
+    "docs/CRYPTOPALS_ERRATA.md": "8aea33af7f6632ef49c78824329c2d8ca581627db54293e1252ea1b990990d08",
+    "docs/ERRATA_EVIDENCE.md": "1704a792d93fae6f9ca5e4ac15d4926ff4ee85b6bf3800fb4dda40eb00e7f5be",
+    "docs/MD4_ERRATA.md": "793a9100c7b307fe3653e8bb2f6adf26ce095c36d08eb6f4ac0a1c803f8f7240",
+    "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
+    "docs/HASH_CONSTRUCTION_ERRATA.md": "3d6b1d8cc6bc566bd68493f7fc4d901eb8035c3ea3470883d68e2a529193bd9e",
+    "docs/benchmarks/montgomery-reduced-fibers-proofs.json": "6d8a2030f5832a38e97a0cf2158d1244ce4eb50390dd57bd8acba11c60da3c51",
+    "docs/benchmarks/challenge-set3-entry-math-proofs.json": "af718c8b99abbc823111d888d7d7c181d651ddde61cbd48b6b8f2f98953e27b7",
+    "docs/benchmarks/challenge-set4-entry-math-proofs.json": "eb9b71e1abf699ca094e47f1c4be94266335c9ac5306c4a89d6aa8e0325073a1",
+    "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json": "752a50100c83bdec55f9f3f67edc588f598bb2f5f7555cd343f4c0af95015087",
+    "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json": "20fe7a2b96ac7376b521a18b6ee5aa398f937a8df21721d90c6836c5d5aa7f91",
+    "docs/benchmarks/fixed-width-power-periods-proofs.json": "fbe9ecfac1d96a7b5f09d7950756a7eac899471eb78ad168afa9362f3ae50777"
+  },
+  "completeF22T2": false,
+  "completeF22": false,
+  "completeGoal": false
+}
