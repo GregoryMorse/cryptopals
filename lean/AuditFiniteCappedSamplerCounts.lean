@@ -1,0 +1,7 @@
+import FiniteCappedSamplerCounts
+
+#print axioms Cryptopals.FiniteCappedSamplerCounts.sampler_cons
+#print axioms Cryptopals.FiniteCappedSamplerCounts.valid_length
+#print axioms Cryptopals.FiniteCappedSamplerCounts.acceptance_count
+#print axioms Cryptopals.FiniteCappedSamplerCounts.exhaustion_count
+#print axioms Cryptopals.FiniteCappedSamplerCounts.exact_report_count

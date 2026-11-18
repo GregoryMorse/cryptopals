@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact closed-form counts for every accepted or exhausted capped-sampler report, including source shortage and impossible lengths.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 6,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.FiniteCappedSamplerCounts.sampler_cons",
+    "Cryptopals.FiniteCappedSamplerCounts.valid_length",
+    "Cryptopals.FiniteCappedSamplerCounts.acceptance_count",
+    "Cryptopals.FiniteCappedSamplerCounts.exhaustion_count",
+    "Cryptopals.FiniteCappedSamplerCounts.exact_report_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteCappedSamplerCounts.sampler_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCappedSamplerCounts.valid_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCappedSamplerCounts.acceptance_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCappedSamplerCounts.exhaustion_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCappedSamplerCounts.exact_report_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/UniformBelowStoppedWindow.lean": "6b349be59cf1176f2d00242c7d900f608563257406578b6c3b198391877b8719",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FiniteCappedSamplerCounts.lean": "e0ed5bd6e8c2b9886ac65ab4451288a9ebb4c0a12bb9fcbe3f9877df328863be",
+    "lean/AuditFiniteCappedSamplerCounts.lean": "cbdf58264c6529627ce680cbd8deb8cb97ab31b511725867188a57ee9fc5c857"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2368.551,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
+    "docs/benchmarks/finite-prefix-transcript-proofs.json": "32cf59105a89fbfdd432a537f5a91ecd27f017e1a175c9ce04f72802cbfda7e6"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
