@@ -1,0 +1,8 @@
+import FinitePrefixTranscripts
+
+#print axioms Cryptopals.FinitePrefixTranscripts.transcript_eq_of_agrees
+#print axioms Cryptopals.FinitePrefixTranscripts.matches_iff_transcript
+#print axioms Cryptopals.FinitePrefixTranscripts.transcriptCode
+#print axioms Cryptopals.FinitePrefixTranscripts.transcript_event_count
+#print axioms Cryptopals.FinitePrefixTranscripts.cappedRule
+#print axioms Cryptopals.FinitePrefixTranscripts.capped_event_count
