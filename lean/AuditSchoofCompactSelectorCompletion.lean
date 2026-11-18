@@ -1,0 +1,10 @@
+import SchoofCompactSelectorCompletion
+
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.prime_product_eq
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.cutoff_below_sharp
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.target_wide
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.selector_fuel_fits
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.odd_complete
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.classical_complete
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.allocation_at_512_iff
+#print axioms Cryptopals.SchoofCompactSelectorCompletion.allocation_supported

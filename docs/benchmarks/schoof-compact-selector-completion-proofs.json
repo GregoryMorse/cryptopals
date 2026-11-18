@@ -1,0 +1,320 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Compact cutoff completion and counted work for both existing Schoof selectors, plus the exact signed layout threshold.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.SchoofCompactSelectorCompletion.prime_product_eq",
+    "Cryptopals.SchoofCompactSelectorCompletion.cutoff_below_sharp",
+    "Cryptopals.SchoofCompactSelectorCompletion.target_wide",
+    "Cryptopals.SchoofCompactSelectorCompletion.selector_fuel_fits",
+    "Cryptopals.SchoofCompactSelectorCompletion.odd_complete",
+    "Cryptopals.SchoofCompactSelectorCompletion.classical_complete",
+    "Cryptopals.SchoofCompactSelectorCompletion.allocation_at_512_iff",
+    "Cryptopals.SchoofCompactSelectorCompletion.allocation_supported"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SchoofCompactSelectorCompletion.prime_product_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.cutoff_below_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.target_wide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.selector_fuel_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.odd_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.classical_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.allocation_at_512_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactSelectorCompletion.allocation_supported": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SchoofCompactPrimeBound.lean": "17f0a8c28b87b4eb574e22a4dd755f82bf9f6330afc2fc2faeac15b4c43c8756",
+    "lean/SchoofCompactSelectorCompletion.lean": "3463c14afe7b62f6ddf62fe37a85281d506063b29f6158efd0408a93ff5d9620",
+    "lean/AuditSchoofCompactSelectorCompletion.lean": "336934e96ed3dbc72d3d78db84f56bd0744fb993af229b7cde2911ce309fabe9"
+  },
+  "windowsJobCapMiB": 5120,
+  "peakJobMiB": 4351.754,
+  "modulePeakJobMiB": {
+    "SchoofCompactPrimeBound": 3649.051,
+    "SchoofCompactSelectorCompletion": 4351.754,
+    "AuditSchoofCompactSelectorCompletion": 4351.641,
+    "RuntimeProbe": 4339.426
+  },
+  "cachedDependencyInputs": {
+    "SchoofPrimeProductAnalytic": {
+      "sourceSha256Lf": "6b7cc260dfe4608fcdfc7bb3b117b1b91ba2c07ba988093bcb1714b6b13cbc7d",
+      "objectSha256": "71d0b84938c9d6a90494cb00402540136296e8b7cb21eaa1f1f328cc14e74c01",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofPrimeProductFinite": {
+      "sourceSha256Lf": "71c5216dd1d577693728f2b427e1ffbf0bbea959b1bb3c8941ba38edf8b7838d",
+      "objectSha256": "3582106d37b8485cd794ada447fb435cfaec953485b6ed84eb09a25e097096d3",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofPrimeProductBound": {
+      "sourceSha256Lf": "ac5c58313289ff7b6efec9a115dc8e5144dcbf91ddf9183a6a3a810f4bb083a4",
+      "objectSha256": "05ec7edc4cff426a283c07bed0c5045fe28ed59bd03cc6c00a8a1d9be04a5fd2",
+      "matchesPriorObjectPin": false
+    },
+    "SubgroupArithmetic57": {
+      "sourceSha256Lf": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+      "objectSha256": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+      "matchesPriorObjectPin": false
+    },
+    "EuclideanWorkBound": {
+      "sourceSha256Lf": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+      "objectSha256": "419458dca4fa3af6ebcde271f1ff1f0f6df89259bf83dda7c2f240380c2127e0",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTrialPrimeProgram": {
+      "sourceSha256Lf": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+      "objectSha256": "c1b2bb6f12a3cf9e795f78e57d84ee3c24baa20f2eba1f73e054337bcd114ae5",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTrialPrimeMeaning": {
+      "sourceSha256Lf": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+      "objectSha256": "aba06916f65ce9fdc91d1a7806182eea81d125081fe72e6222e2ce1e87340381",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTrialPrimeWork": {
+      "sourceSha256Lf": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+      "objectSha256": "702c48f2eb245b021b17813ae3bca5d9b441d40c2fad31f106fc04684610fe3c",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofPrimeSearch": {
+      "sourceSha256Lf": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32",
+      "objectSha256": "a129a4967d81feeb9ebf90b0b95d0301db37b32041e7f77c44932ab0d167f2c8",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTrialPrimeHost": {
+      "sourceSha256Lf": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472",
+      "objectSha256": "0396be4d0937b26c017cb8c3525737f5b6f697d3623389650f46280932c46f4a",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextPrimeProgram": {
+      "sourceSha256Lf": "8e1cdd3168c19ff9aad93809f71daa7e74f122c34abaa0ea81defd662a57d3ba",
+      "objectSha256": "d9e6b370328e92c39b9feb0808cf093e093ce290989da8aed17cc6769fff2982",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextPrimeMeaning": {
+      "sourceSha256Lf": "7a24b35a7f15d6eb81884c8014bb3507acb4d02eeaef27ff73dc41db0e135678",
+      "objectSha256": "3ebe148d646c0ff47f6d6c4135e0919f97e7ec9ca95f55ce3840eb2650f5acd1",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextPrimeWork": {
+      "sourceSha256Lf": "0f005e41fbf5783c2eb4959e98890764d4ad32c51a89c6b43cf9052ff78e2189",
+      "objectSha256": "b03b8cd2d1e085d22a1202b00d4fd2160be0d8b7594acf84e772acf1c2d0d90d",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextAuxiliaryProgram": {
+      "sourceSha256Lf": "ea636933ece0aae86aab2a5a2ecb360eab6a32fbc9860ae5e92b68a30afc2c28",
+      "objectSha256": "d2c11c3c5496fd123832e99bd308977ea8eba7b492f3b7c525e6e1fd5f53a45d",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextAuxiliaryMeaning": {
+      "sourceSha256Lf": "711d0828a7ed3a2f3116ab516feb84a3ef4d388f0714cca2a5bbae8fce09c99d",
+      "objectSha256": "cd8c26e804976b4858cde98552e3fb7ccd77b72cfcb3e477bc584a137f49cf32",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextAuxiliaryWork": {
+      "sourceSha256Lf": "21c1e2084fb346c4fb0d23e0cd40b97c523fbebc9aa723c9b3c84dc13dad6156",
+      "objectSha256": "02ec8ee9578dfb57d4dec3b94828e396d2a8e0210abafc21814bc51d1eb771fa",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofNextPrimeHost": {
+      "sourceSha256Lf": "e96e557b45a5e8a4649db6da0abf510c4770494214632a549eecd3484a1e0954",
+      "objectSha256": "125d08f28ccb0cab49f2bf8dac4f32839255febe3b98b4710e586e6e8e6758d4",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofSelectorPrimeProducts": {
+      "sourceSha256Lf": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+      "objectSha256": "ce76c1162562e90a0831334fb7aee7117e5ac4ba0d7187610a6722abd25f6efb",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalPrimeProducts": {
+      "sourceSha256Lf": "e9d0c9ff88eb2862f87ea17005d60cd3b41effb06775edc0a774850010beb217",
+      "objectSha256": "24aa481b0db1d04d492d5ad0c2a06e2e5457633242a3f6de84c33a557696c1a7",
+      "matchesPriorObjectPin": true
+    },
+    "EuclidCoefficientInvariant": {
+      "sourceSha256Lf": "c92a46898caa5b449e5c3ed71638927939b06708d2e6126751d60bf2e67aa6c5",
+      "objectSha256": "ba31b736ffe2fa5dc160b61315021933f29af7164ba7efb68429edec3395222c",
+      "matchesPriorObjectPin": false
+    },
+    "EuclidInverseTrace": {
+      "sourceSha256Lf": "9e18325ec3697c0c5763d74c4c8acc0c523fb9295e479a001d2c165d57fd3b6c",
+      "objectSha256": "7a5239b4dbdf3fec608792c86877daa4db20053f7ce266ea05afd7a4fe0c3462",
+      "matchesPriorObjectPin": false
+    },
+    "EuclidInverseWork": {
+      "sourceSha256Lf": "065a66d302426147d7ee58bcef62d455bc16f35fb9156e45183909d490a5bc96",
+      "objectSha256": "1479ec8b22d614f78f73c201a9d6f6ff154c3fef35ef465a74887ae0f77dddcc",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTorsionRing": {
+      "sourceSha256Lf": "eeb8e7e9ae2dca64fe8c51480316a29979eaaa771aa2f3ab802c3fd7c14ec005",
+      "objectSha256": "c406d3acd490783dc3d486c69a6318d695d3071dbbedbc913fcd88d658bd7de7",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofIntBridge": {
+      "sourceSha256Lf": "911346cb5fc86cbf2102cec6546679af1c180c57a6f0c84e49be745b65c01d2a",
+      "objectSha256": "02f430efc6fdd13cb157df68c4c3f0178e7bb6b0f063b15f03437f1f6c103b4d",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofCrtInverseWork": {
+      "sourceSha256Lf": "938f1a8e14935ee031337fc1cd93b4624ac26871d10fa686a0c4414df82a8984",
+      "objectSha256": "3deaa85f128c76e3fdf17d5c5edde16bdc774cd2fdfd8eca09a272aae519f6bb",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofTraceCRT": {
+      "sourceSha256Lf": "5266f5c97dda71f6bbecf1106c04726b920ea35a668e749bca1aca6a54daad21",
+      "objectSha256": "3d0b0468d7a03e87158ce5bc868f75193fc7a0a2405e1e9eef1cf221febbe169",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofCrtStepWork": {
+      "sourceSha256Lf": "4f05e7c65688dac91c850f2b1236fd5723729d2bd359e2df886b18f19a7e57a8",
+      "objectSha256": "d5d8a8c6db11a49dac899b89dab207f6f12479af3de2ddc864c2bec177398406",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofCounterSelectionWork": {
+      "sourceSha256Lf": "a031327f47461a0b084d3bbd98b00d61193efc34fb226cc23e4a6fe871d0b7c2",
+      "objectSha256": "9145ee0391d7a1e136d29a8163279dbcb8eec9773ed20e3db8d6fad80cee5ff2",
+      "matchesPriorObjectPin": false
+    },
+    "SchoofClassicalSelectorProgram": {
+      "sourceSha256Lf": "4ce335b20bf31e5d8797f11e8b23427d7a4ef75016a3f87e090addcca7a6ab23",
+      "objectSha256": "c3bc09a1079fa810a66be7808c8391262627d0610dd94b20ee32c8fef332b167",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalSelectorDomain": {
+      "sourceSha256Lf": "8c28f24b085ea485e67d92042ed1588760d5648eb1450349fb7650f068c21123",
+      "objectSha256": "94d9426bbe68558acbe444a4aa95eae5a85d428254d67a2c931e3dc17f7be859",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalSelectorMeaning": {
+      "sourceSha256Lf": "c53748988128334710e77e53b7fd446766b15b6016946f250982fd276b0a833c",
+      "objectSha256": "0acfcdd21ffeb184427de363231ade98f9c6716cd8e5b095be1508de81820504",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofOddSelectorProgram": {
+      "sourceSha256Lf": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+      "objectSha256": "9b59f84a95d9266b04d6ff8ab8dfe1c9fde8b60827b6b8313b95e1632fd8aa76",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofOddSelectorDomain": {
+      "sourceSha256Lf": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+      "objectSha256": "5644b3f004a44a3b3a231724a0a43c49c16a772a846716c55d0bce9e194d3c32",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofSelectorUniformPrices": {
+      "sourceSha256Lf": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+      "objectSha256": "222e3e5e4f6b21a1a28737967037a4f0f4990d2394d5e59a4adf08d690e69f68",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalSelectorWork": {
+      "sourceSha256Lf": "fa22497ecccdf6f0f18755b62cdf04551e2ee2483287913fc162bc8e2acd6e94",
+      "objectSha256": "1a4e4eafd3997cce777d5513415373f1c29f8a8c6b391b7f73e0d5b52b505776",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofSelectorSearchBounds": {
+      "sourceSha256Lf": "5a66be4ca3c99cb0eff34cc060c1a4f8a3239863b37c5fd0fff6fc492c3ebab5",
+      "objectSha256": "0281ed1d8bf41b08fb8245bc87864f92ad17d71bc4ac1f8af9748424f8477b79",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalSelectorCounters": {
+      "sourceSha256Lf": "0dc7473225bbfa6f7cb7519e0faff26a28930b9f9bcec256000d9b59dede4b99",
+      "objectSha256": "2ab7bcb1631105269cc652d8e604fcd776892afb93387b941961e560839aa278",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofOddSelectorMeaning": {
+      "sourceSha256Lf": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+      "objectSha256": "3c9c6bef4fd8e95b92b59d479ae5087532b8bd80d88c01bdf4338f8333ceb7ed",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofOddSelectorWork": {
+      "sourceSha256Lf": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+      "objectSha256": "20033fc95832cb6e55bc48c498275790e865eb212f56a24895a9c39e5073b78c",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofOddSelectorPublic": {
+      "sourceSha256Lf": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+      "objectSha256": "2accf4bd2df86102cf2c8595920a2fea00ed6da466757a4d09fcb171f7a48ba3",
+      "matchesPriorObjectPin": true
+    },
+    "SchoofClassicalSelectorPublic": {
+      "sourceSha256Lf": "7b8661f7d391939c8d63c0b87545b22bbb1ad26f122226560c15c9a6dab0c44c",
+      "objectSha256": "b5c1dba4fc182b4733b4d3431eb5f066eebf32d74a06d77a933dfd876e052ed1",
+      "matchesPriorObjectPin": true
+    }
+  },
+  "cachedDependencySourceReceiptSha256": {
+    "docs/benchmarks/schoof-selectors-source-checkpoint.json": "782460c20aa4580dac3352b8c39ce223a5736e4c21dd3bf5e52bc8e51fbd6205"
+  },
+  "runtimeProbePassed": true,
+  "completeF23": false,
+  "completeGoal": false,
+  "validationModuleElapsedSeconds": {
+    "SchoofCompactPrimeBound": 290.651,
+    "SchoofCompactSelectorCompletion": 81.098,
+    "AuditSchoofCompactSelectorCompletion": 24.091,
+    "RuntimeProbe": 24.283
+  },
+  "cachedObjectPinsMatched": 15,
+  "timingScope": "New sources were rebuilt against the recorded cached selector closure. These are mixed-cache validation timings.",
+  "runtimeProbeInputs": {
+    "field": 5,
+    "target": 10,
+    "hostFlags": [
+      false,
+      true
+    ],
+    "oddPrefix": [
+      3,
+      7
+    ],
+    "classicalPrefix": [
+      2,
+      3,
+      7
+    ],
+    "verificationTerms": 512,
+    "largestSupportedWidth": 3817,
+    "allocationAt3817": 2147316768,
+    "allocationAt3818": 2148429120
+  },
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "checkedWidths": 4097,
+    "maxVerificationTerms": 512,
+    "largestWidth": 3817
+  }
+}
