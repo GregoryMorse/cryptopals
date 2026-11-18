@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "255a7618efb53cd5b44a2ff9910034416646fa6353ab26bf28ca8b0004e2f990",
-  "candidateInventorySha256": "cb55360976a4b9885f0d49ee40c17f52d0a2c74419f09bf10bdd76d0b17209ca",
-  "candidateNameCount": 17409,
+  "candidateSourceGraphReceiptSha256": "7764553d23eb397c7a2e576011b3f274a9dd3910e53da09c598e5e33d4fa0af9",
+  "candidateInventorySha256": "38c71b19574407e9e727da5716ef30ac2006494d10186150c7a738e8f391b5d2",
+  "candidateNameCount": 17416,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5557,
+  "registeredSourceCount": 5559,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5577,
+  "serialModuleCount": 5579,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -768,6 +768,7 @@
     "SEAComplexityInputSizes",
     "AuditFiniteIntervalRefinementWork",
     "AuditFiniteIntervalSupply",
+    "FiniteIntervalWork",
     "GroupEntry",
     "Solution6_48",
     "AuditLllGramSchmidtConstruction62",
@@ -882,6 +883,7 @@
     "SchoofTrialPrimeHost",
     "AuditSignedCrtRepresentatives",
     "TwistReadoutScan60",
+    "AuditFiniteIntervalWork",
     "GroupFailureLedger",
     "PaddingOracleHostMerge",
     "AuditLllGramSchmidtState62",
@@ -5593,7 +5595,7 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "cde7516708dbf2af3c97a24563a97a5ebffae288e266edb066c0d340cc28901b",
+  "graphSha256": "de170d2023da994e85f9eba56145a5d5b7c280efb5b9640c820e549dc78c015f",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5653,6 +5655,7 @@
     "docs/benchmarks/finite-interval-refinement-work-proofs.json": "026f0ab8816fa428f606e27bfaf940b45a74bf033bdb959e3ddafd5206bfeb49",
     "docs/benchmarks/finite-interval-supply-proofs.json": "0975cf2b1b658f9f0e6857f672d9e81658290a6deee14e55e9dcc261d61b89f9",
     "docs/benchmarks/finite-interval-sweep-proofs.json": "1f655a9dc531b9d9009b084a0318ea5fcea3eca8cad49f3cfc0b032040ac9ef0",
+    "docs/benchmarks/finite-interval-work-proofs.json": "0e73a1b9b03f85c3dc5c915dc8f880af8bd8dfa78379a2b9c1d1c013b8f88c97",
     "docs/benchmarks/finite-joint-work-budget-proofs.json": "57c6b5811f70fa4004c19e3a80a4b7f3c0077b4f3641856105f785b9cdce368b",
     "docs/benchmarks/finite-polynomial-common-roots-proofs.json": "a56eec402f1e0fae108023c09f385bd1fd7cb0981234323b7339355f8ac0d67a",
     "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
@@ -17912,7 +17915,7 @@
       "contextPinsOutsideCandidate": []
     }
   },
-  "untimedModuleCount": 4064,
+  "untimedModuleCount": 4066,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -18476,6 +18479,7 @@
     "AuditSignedCongruenceEnumeration",
     "AuditFiniteIntervalRefinementWork",
     "AuditFiniteIntervalSupply",
+    "FiniteIntervalWork",
     "AuditLllGramSchmidtConstruction62",
     "LllGramSchmidtState62",
     "AuditP256DoubleSource",
@@ -18542,6 +18546,7 @@
     "TauCeti.NumberTheory.EllipticDivisibilitySequence.ReducedInvariant",
     "AuditEuclidInverseWork",
     "AuditSignedCrtRepresentatives",
+    "AuditFiniteIntervalWork",
     "AuditLllGramSchmidtState62",
     "LllGramSchmidtGuard62",
     "AuditP256TableProgram",
@@ -21980,8 +21985,8 @@
     "AuditSEAComplexityCheckpoint"
   ],
   "observedMedianHighSeconds": 12.158,
-  "illustrativeUntimedMedianProjectionSeconds": 49410.112,
-  "illustrativeSerialCompilerSeconds": 95740.803,
+  "illustrativeUntimedMedianProjectionSeconds": 49434.428,
+  "illustrativeSerialCompilerSeconds": 95765.119,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
