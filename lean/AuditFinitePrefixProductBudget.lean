@@ -1,0 +1,6 @@
+import FinitePrefixProductBudget
+
+#print axioms Cryptopals.FinitePrefixProductBudget.history_budget
+#print axioms Cryptopals.FinitePrefixProductBudget.iterated_product_bound
+#print axioms Cryptopals.FinitePrefixProductBudget.prefix_product_budget
+#print axioms Cryptopals.FinitePrefixProductBudget.prefix_streak_power_bound

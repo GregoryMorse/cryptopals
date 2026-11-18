@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Multiplicative conditional count bounds for a finite sequence of state-dependent tests, including the geometric power-of-two bound.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.FinitePrefixProductBudget.history_budget",
+    "Cryptopals.FinitePrefixProductBudget.iterated_product_bound",
+    "Cryptopals.FinitePrefixProductBudget.prefix_product_budget",
+    "Cryptopals.FinitePrefixProductBudget.prefix_streak_power_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FinitePrefixProductBudget.history_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixProductBudget.iterated_product_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixProductBudget.prefix_product_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixProductBudget.prefix_streak_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/AuditFinitePrefixProductBudget.lean": "1f2fcda514db98e6a4baa2ba463d9bdf4814867afe63f31962a6759604195470"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2190.383,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
