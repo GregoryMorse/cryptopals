@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Divisor orders on a supplied finite cyclic orbit, with complete ordered search and exact uniform-product failure mass.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.CyclicExactOrderIndices.index_order_dvd",
+    "Cryptopals.CyclicExactOrderIndices.index_order_pos",
+    "Cryptopals.CyclicExactOrderIndices.order_parameterization",
+    "Cryptopals.CyclicExactOrderIndices.exact_order_card",
+    "Cryptopals.CyclicExactOrderIndices.cyclic_order_card",
+    "Cryptopals.CyclicExactOrderIndices.least_index_valid",
+    "Cryptopals.CyclicExactOrderIndices.least_index_le",
+    "Cryptopals.CyclicExactOrderIndices.first_index_complete",
+    "Cryptopals.CyclicExactOrderIndices.examined_count",
+    "Cryptopals.CyclicExactOrderIndices.all_miss_tuple_card",
+    "Cryptopals.CyclicExactOrderIndices.whole_tuple_card",
+    "Cryptopals.CyclicExactOrderIndices.uniform_failure_mass"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CyclicExactOrderIndices.index_order_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.index_order_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.order_parameterization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.exact_order_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.cyclic_order_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.least_index_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.least_index_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.first_index_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.examined_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.all_miss_tuple_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.whole_tuple_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicExactOrderIndices.uniform_failure_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/CyclicExactOrderIndices.lean": "57f7d52581df9244a3d6c495a15fe7f48b275f58ea0ca74b7744d42b3d6ab1a8",
+    "lean/AuditCyclicExactOrderIndices.lean": "64a018f16a5b1f00958257805b2f908be08e0fd969a53003bc8493922e80e055"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2386.477,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7",
+    "docs/benchmarks/fixed-width-power-periods-proofs.json": "3e01254c3b2defc9fece1f068a935ad5c3fc9c62e64b3d6edfbcb312e426a859"
+  },
+  "completeF16": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "orderAndFirstIndex": {
+      "periodsInclusive": [
+        1,
+        96
+      ],
+      "orderRange": "From zero through the period plus two, inclusive.",
+      "observedOrderMethod": "Repeated addition of the index modulo the period.",
+      "checkedCases": 4944
+    },
+    "uniformTupleCardinality": {
+      "periodsInclusive": [
+        1,
+        8
+      ],
+      "drawsInclusive": [
+        0,
+        4
+      ],
+      "checkedCases": 300
+    }
+  }
+}

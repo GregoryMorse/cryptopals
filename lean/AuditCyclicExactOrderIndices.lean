@@ -1,0 +1,14 @@
+import CyclicExactOrderIndices
+
+#print axioms Cryptopals.CyclicExactOrderIndices.index_order_dvd
+#print axioms Cryptopals.CyclicExactOrderIndices.index_order_pos
+#print axioms Cryptopals.CyclicExactOrderIndices.order_parameterization
+#print axioms Cryptopals.CyclicExactOrderIndices.exact_order_card
+#print axioms Cryptopals.CyclicExactOrderIndices.cyclic_order_card
+#print axioms Cryptopals.CyclicExactOrderIndices.least_index_valid
+#print axioms Cryptopals.CyclicExactOrderIndices.least_index_le
+#print axioms Cryptopals.CyclicExactOrderIndices.first_index_complete
+#print axioms Cryptopals.CyclicExactOrderIndices.examined_count
+#print axioms Cryptopals.CyclicExactOrderIndices.all_miss_tuple_card
+#print axioms Cryptopals.CyclicExactOrderIndices.whole_tuple_card
+#print axioms Cryptopals.CyclicExactOrderIndices.uniform_failure_mass
