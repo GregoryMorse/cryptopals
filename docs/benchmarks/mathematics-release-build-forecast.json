@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "259ee9acdba4f1b021f2c284c2c42c7e34038f1f0224e037442d71fc7d0aba8e",
-  "candidateInventorySha256": "d8e6856cb7e0fee1d37ce0d308344d2bf6ed55a6c038de690e771fdabe524320",
-  "candidateNameCount": 17483,
+  "candidateSourceGraphReceiptSha256": "5f1972910f514ee906621eb9adf88ae41e36da007821d0cd424238a470d841e6",
+  "candidateInventorySha256": "74744b569f6f2a736317e1647ed01182d0bebacda195e33b115c626436f18981",
+  "candidateNameCount": 17491,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5576,
+  "registeredSourceCount": 5578,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5596,
+  "serialModuleCount": 5598,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -44,6 +44,7 @@
     "RationalCommonDenominator",
     "SEAElkiesHomogeneousHorner",
     "SchoofCandidateListWork",
+    "SchoofCompactPrimeBound",
     "SchoofPartialRetryWork",
     "SchoofReachedWork",
     "SchoofRecurrenceSchedule",
@@ -203,6 +204,7 @@
     "AuditRationalCommonDenominator",
     "AuditSet8SEAElkiesHomogeneousHorner",
     "AuditSchoofCandidateListWork",
+    "AuditSchoofCompactPrimeBound",
     "AuditSchoofPartialRetryWork",
     "AuditSchoofReachedWork",
     "AuditSchoofRecurrenceSchedule",
@@ -5612,7 +5614,7 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "727f253861600a393f7eb00aa2eec659319662a58fe54c908d6996fb47658515",
+  "graphSha256": "af8c14d4aa5d4809cbc940989485ec83dca8e9ddb8d825848692c6f193dbb465",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5726,6 +5728,7 @@
     "docs/benchmarks/pratt-residue-order-proofs.json": "b0aaf4f32fafaaef130273add9600958ead1c27d9da8b0f39ec6093e297b8ce2",
     "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a",
     "docs/benchmarks/research-ledger-reconciliation.json": "eb14185a079cec4722964587a70bc24b6ccd5c2277d20b132e9986d663e8f3ec",
+    "docs/benchmarks/schoof-compact-prime-bound-proofs.json": "5289402f299cfd5c53ba5e7c77e09bce865a8eeef144776409d7e36f9d4661f1",
     "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
     "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
     "docs/benchmarks/twist60-foundations-math-proofs.json": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d",
@@ -5814,12 +5817,12 @@
     "docs/benchmarks/sea-target-program-proofs.json": "5f346923aaae03e81e6d61b57635afc568d0fb92e32b71ee08b7bd327e5d1960",
     "docs/benchmarks/sea-velu-validation-proofs.json": "a69c8341bac21decd329f205e0fd255c83670dac40ebd4a369c019c8c360a5f7"
   },
-  "timedModuleCount": 1526,
-  "timedFromCurrentSourceReceipts": 771,
+  "timedModuleCount": 1528,
+  "timedFromCurrentSourceReceipts": 773,
   "timedFromPublishedBaselineTargetSource": 755,
-  "retainedCompilerSecondsFromCurrentSourceReceipts": 21195.516,
+  "retainedCompilerSecondsFromCurrentSourceReceipts": 21234.537,
   "retainedCompilerSecondsFromPublishedBaselineTargetSource": 25275.334,
-  "retainedCompilerSecondsSubtotal": 46470.85,
+  "retainedCompilerSecondsSubtotal": 46509.871,
   "selectedExactSourceTimings": {
     "SubgroupArithmetic57": {
       "seconds": 11.576,
@@ -5922,6 +5925,14 @@
       "leanCapMiB": 2048,
       "receipt": "docs/benchmarks/schoof-point-loop-work-proofs.json",
       "observation": "published-baseline target-source match",
+      "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "SchoofCompactPrimeBound": {
+      "seconds": 23.379,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/schoof-compact-prime-bound-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
       "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
@@ -6325,6 +6336,14 @@
       "receipt": "docs/benchmarks/p256-point-double-proofs.json",
       "observation": "published-baseline target-source match",
       "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "AuditSchoofCompactPrimeBound": {
+      "seconds": 15.642,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/schoof-compact-prime-bound-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 1,
       "contextPinsOutsideCandidate": []
     },
     "WordMontgomeryReduction": {
@@ -18077,6 +18096,13 @@
         "PrattResidueOrder",
         "PrattTree"
       ]
+    },
+    "docs/benchmarks/schoof-compact-prime-bound-proofs.json": {
+      "sha256": "5289402f299cfd5c53ba5e7c77e09bce865a8eeef144776409d7e36f9d4661f1",
+      "sourceVerifiedModules": [
+        "AuditSchoofCompactPrimeBound",
+        "SchoofCompactPrimeBound"
+      ]
     }
   },
   "untimedModuleCount": 4070,
@@ -22152,9 +22178,9 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "observedMedianHighSeconds": 12.307,
-  "illustrativeUntimedMedianProjectionSeconds": 50089.49,
-  "illustrativeSerialCompilerSeconds": 96560.34,
+  "observedMedianHighSeconds": 12.336,
+  "illustrativeUntimedMedianProjectionSeconds": 50207.52,
+  "illustrativeSerialCompilerSeconds": 96717.391,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
@@ -23340,6 +23366,16 @@
       "FrobeniusFactorCycles": {
         "peakJobMemoryMiB": 4024.148,
         "receipt": "docs/benchmarks/projective-parity-proofs.json"
+      },
+      "SchoofCompactPrimeBound": {
+        "peakJobMemoryMiB": 3650.426,
+        "receipt": "docs/benchmarks/schoof-compact-prime-bound-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "AuditSchoofCompactPrimeBound": {
+        "peakJobMemoryMiB": 3634.781,
+        "receipt": "docs/benchmarks/schoof-compact-prime-bound-proofs.json",
+        "windowsJobCapMiB": 4096
       },
       "TwistParameters60": {
         "peakJobMemoryMiB": 2654.965,
