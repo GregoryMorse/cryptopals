@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "completeF18T2": true,
+  "completeGoal": false,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModules": 44,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PolynomialComputedRoots.denote_entries_product",
+    "Cryptopals.PolynomialComputedRoots.computed_factorization",
+    "Cryptopals.PolynomialComputedRoots.result_roots",
+    "Cryptopals.PolynomialComputedRoots.result_nodup",
+    "Cryptopals.PolynomialComputedRoots.result_positive",
+    "Cryptopals.PolynomialComputedRoots.result_root_iff",
+    "Cryptopals.PolynomialComputedRoots.result_multiplicity",
+    "Cryptopals.PolynomialComputedRoots.result_length_bound",
+    "Cryptopals.PolynomialComputedRoots.roots_none_iff",
+    "Cryptopals.PolynomialComputedRoots.roots_constant",
+    "Cryptopals.PolynomialComputedRoots.roots_correct"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PolynomialComputedRoots.denote_entries_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.computed_factorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_root_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.result_length_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.roots_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.roots_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialComputedRoots.roots_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/PolynomialComputedRoots.lean": "a963dc5a1ac4e544add2f7740f31e79a7bd3d59a01b577dbfd5ff35bfea7c4f6",
+    "lean/AuditPolynomialComputedRoots.lean": "d7b38e3acbe94c11b5a1775a5b5c6ffab8990445de5faa88bbe10572a723ce75"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/paper-scope-p40-p40a.json": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+    "docs/benchmarks/polynomial-factor-root-proofs.json": "d01266c8080e02327515bbb94dbdd26a8f8567ed128b46586d76b089fa249318"
+  },
+  "scope": "Complete computed factorization to root readout, multiplicity, uniqueness, zero and constant handling, and bounded root-list size. Observation and selection contracts remain open."
+}

@@ -901,7 +901,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Numbered theorem/check obligations:**
 
 - **F18-T1 (pending):** Construct the exact observation polynomial and prove the true authentication word is a root using the complete GHASH/length and reused-mask equations.
-- **F18-T2 (pending):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
+- **F18-T2 (checked):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
 - **F18-T3 (pending):** The actual candidate filter and chosen-input uniqueness construction return the authentic word and a valid fresh forged tag, with exact framing, exceptional branches, finite work and the whole failure event.
 
 **Accepted paper bundles to compose:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.

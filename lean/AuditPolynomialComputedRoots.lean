@@ -1,0 +1,13 @@
+import PolynomialComputedRoots
+
+#print axioms Cryptopals.PolynomialComputedRoots.denote_entries_product
+#print axioms Cryptopals.PolynomialComputedRoots.computed_factorization
+#print axioms Cryptopals.PolynomialComputedRoots.result_roots
+#print axioms Cryptopals.PolynomialComputedRoots.result_nodup
+#print axioms Cryptopals.PolynomialComputedRoots.result_positive
+#print axioms Cryptopals.PolynomialComputedRoots.result_root_iff
+#print axioms Cryptopals.PolynomialComputedRoots.result_multiplicity
+#print axioms Cryptopals.PolynomialComputedRoots.result_length_bound
+#print axioms Cryptopals.PolynomialComputedRoots.roots_none_iff
+#print axioms Cryptopals.PolynomialComputedRoots.roots_constant
+#print axioms Cryptopals.PolynomialComputedRoots.roots_correct
