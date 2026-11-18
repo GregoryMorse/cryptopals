@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "40419c0193bba2dbc31ad59c9368d48a73b3b6b5a9fa5708198bd4727735cbd8",
-  "candidateInventorySha256": "0c962816211bf1e07707b3e3b293b9428bd5f7cceb087e3cbf1ac2c2c6d30c4f",
-  "candidateNameCount": 17447,
+  "candidateSourceGraphReceiptSha256": "96d7ed606cb9e50c866b87dd3015160705b5aa93a49fcb6c7e482a5004037876",
+  "candidateInventorySha256": "3e7e77164fe58341011ba6c41cba60e6c79dc98168dfab79902668f055d0d3ec",
+  "candidateNameCount": 17456,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5565,
+  "registeredSourceCount": 5567,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5585,
+  "serialModuleCount": 5587,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -177,6 +177,7 @@
     "FiniteIntervalIntersection",
     "ModularIntervalFragmentation",
     "AuditFiniteSignedSelection",
+    "PrattTree",
     "Solution5_33",
     "Solution5_39",
     "TwoPrimePowerRoundtrip",
@@ -479,6 +480,7 @@
     "FiniteIntervalRank",
     "FiniteIntervalSweep",
     "AuditModularIntervalFragmentation",
+    "AuditPrattTree",
     "Solution5_34",
     "Solution5_40",
     "AuditTwoPrimePowerRoundtrip",
@@ -5601,7 +5603,7 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "e27a2d1014cb58b5dd64346be1f05ec266e2014118a893c6a1cfc08c985a12e0",
+  "graphSha256": "0443cc46df8f8049408c0398b3b391db2bc86dd69dba80960474e54ff58eb76b",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5709,6 +5711,7 @@
     "docs/benchmarks/paper-scope-p25-p36.json": "387f8d8f1e8b5135565faac2a72e9e31653a665f6c1ab5701f0cbfe20f8f6c34",
     "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
     "docs/benchmarks/polynomial-computed-root-proofs.json": "f667823b3e50f304eb46559dd74cfdbebb5dc7c167eb799d1fdfa84bb7ad09ec",
+    "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a",
     "docs/benchmarks/research-ledger-reconciliation.json": "eb14185a079cec4722964587a70bc24b6ccd5c2277d20b132e9986d663e8f3ec",
     "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
     "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
@@ -17924,7 +17927,7 @@
       "contextPinsOutsideCandidate": []
     }
   },
-  "untimedModuleCount": 4072,
+  "untimedModuleCount": 4074,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -18036,6 +18039,7 @@
     "FiniteIntervalIntersection",
     "ModularIntervalFragmentation",
     "AuditFiniteSignedSelection",
+    "PrattTree",
     "AuditIntegerLatticeRowOperations",
     "AuditJacobianScalarBits",
     "AuditLllBasisFullRank62",
@@ -18299,6 +18303,7 @@
     "FiniteIntervalRank",
     "FiniteIntervalSweep",
     "AuditModularIntervalFragmentation",
+    "AuditPrattTree",
     "AuditJacobianScalarWork",
     "AuditLllProjectionLoop62",
     "LllOrthogonalProjection62",
@@ -22000,8 +22005,8 @@
     "AuditSEAComplexityCheckpoint"
   ],
   "observedMedianHighSeconds": 12.158,
-  "illustrativeUntimedMedianProjectionSeconds": 49507.376,
-  "illustrativeSerialCompilerSeconds": 95838.067,
+  "illustrativeUntimedMedianProjectionSeconds": 49531.692,
+  "illustrativeSerialCompilerSeconds": 95862.383,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
