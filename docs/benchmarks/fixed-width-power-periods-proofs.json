@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact per-residue positive power periods, CRT compatibility and reconstruction, and exact inverse exponent criteria on canonical fixed-width blocks.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.FixedWidthPowerPeriods.local_period_dvd",
+    "Cryptopals.FixedWidthPowerPeriods.local_period_positive",
+    "Cryptopals.FixedWidthPowerPeriods.period_dvd_global",
+    "Cryptopals.FixedWidthPowerPeriods.local_power_iff",
+    "Cryptopals.FixedWidthPowerPeriods.product_power_iff",
+    "Cryptopals.FixedWidthPowerPeriods.compatible_positive_exponent_iff",
+    "Cryptopals.FixedWidthPowerPeriods.product_power_from_local_classes",
+    "Cryptopals.FixedWidthPowerPeriods.residue_roundtrip_iff",
+    "Cryptopals.FixedWidthPowerPeriods.block_roundtrip_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthPowerPeriods.local_period_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.local_period_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.period_dvd_global": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.local_power_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.product_power_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.compatible_positive_exponent_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.product_power_from_local_classes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.residue_roundtrip_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerPeriods.block_roundtrip_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthModularPermutation.lean": "a160345e56eec6b3e0c59d4bb56be896cd4042526f975c6712d51f7a2788712d",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/FixedWidthPowerRoundtrip.lean": "624d77213805f53ea723a0116dceea3e52f46abdbcf328d89a1a9b2709e57392",
+    "lean/FixedWidthPowerPeriods.lean": "765c3bface940f3f90299e36543590288ba6ddf843d606c7e59a1bd4a544ff91",
+    "lean/AuditFixedWidthPowerPeriods.lean": "8cad78ee8552ab0c2fab0ec4a3290764a950b0cd7b2d6abbc5c855f7d0128fdf"
+  },
+  "windowsJobCapMiB": 4096,
+  "peakJobMiB": 3217.094,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
+    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
+    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
+    "docs/benchmarks/fixed-width-power-composition-proofs.json": "6ee9140969f86fdeac209415372abfc1c83555f58e839e3e6cc95c2c99d72ab1"
+  },
+  "cachedOleanSha256": {
+    "lean/.lake/build/lib/lean/FixedWidthRadixOrder63.olean": "1d18d50ca9f98a83c1d2e442986b0ddf8af500b6964b881e1aa44687849a3f40",
+    "lean/.lake/build/lib/lean/FixedWidthUnsignedBytes.olean": "71abf6976595e5e63f2967ad59a0aa3fbdfd8d78ce994d8d27cc0bac8ac6c39d",
+    "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf"
+  },
+  "completeFixedWidthPowerPeriods": true,
+  "completeF16": false,
+  "completeGoal": false
+}

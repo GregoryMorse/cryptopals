@@ -1,0 +1,11 @@
+import FixedWidthPowerPeriods
+
+#print axioms Cryptopals.FixedWidthPowerPeriods.local_period_dvd
+#print axioms Cryptopals.FixedWidthPowerPeriods.local_period_positive
+#print axioms Cryptopals.FixedWidthPowerPeriods.period_dvd_global
+#print axioms Cryptopals.FixedWidthPowerPeriods.local_power_iff
+#print axioms Cryptopals.FixedWidthPowerPeriods.product_power_iff
+#print axioms Cryptopals.FixedWidthPowerPeriods.compatible_positive_exponent_iff
+#print axioms Cryptopals.FixedWidthPowerPeriods.product_power_from_local_classes
+#print axioms Cryptopals.FixedWidthPowerPeriods.residue_roundtrip_iff
+#print axioms Cryptopals.FixedWidthPowerPeriods.block_roundtrip_iff
