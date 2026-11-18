@@ -71,7 +71,7 @@ def render():
             lines.extend(f'- **{item["id"]} ({item["status"]}):** {item["statement"]}'
                          for item in packet['obligations'])
             if packet['reuseResultBundleIds']:
-                lines.extend(['', '**Accepted paper bundles to compose:** ' +
+                lines.extend(['', '**Accepted local theorem bundles:** ' +
                               ', '.join('`' + value + '`' for value in packet['reuseResultBundleIds']) + '.', '',
                               '**Exact existing anchor declarations (inspect signatures first):**', ''])
                 lines.extend('- `' + name + '`' for name in packet['exactReuseAnchorNames'])

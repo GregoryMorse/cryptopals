@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Public paired elliptic-curve cardinalities and bounded trial factorization from an exact reported main count, with signed report rejection and candidate test bounds.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.CurveOrderFactorization.attach_none",
+    "Cryptopals.CurveOrderFactorization.attach_rejects_iff",
+    "Cryptopals.CurveOrderFactorization.attach_exact",
+    "Cryptopals.CurveOrderFactorization.scaled_discriminant",
+    "Cryptopals.CurveOrderFactorization.paired_curve_elliptic",
+    "Cryptopals.CurveOrderFactorization.report_work",
+    "Cryptopals.CurveOrderFactorization.attach_curve_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CurveOrderFactorization.attach_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.attach_rejects_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.attach_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.scaled_discriminant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.paired_curve_elliptic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.report_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderFactorization.attach_curve_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/TrialPrimePowers.lean": "2cd5b558ff03204ad2aece7214375639f1793d62b51e05ea18900f292b8dce6f",
+    "lean/BoundedTrialPrimePowers.lean": "42fa923f78141f1b7dcc7e62ede626700574ecb15f7fa6cd216a7e1c62bc6ee8",
+    "lean/CurveOrderFactorization.lean": "3033c1076925d13101663af7de71d9ee9058b1f8446e8bf725b70e61359d5d2b",
+    "lean/AuditCurveOrderFactorization.lean": "04b8f3d548b07d3b93a65992dc9cb9beca574e88d3f65c4881409040f368d127"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/paper-scope-p40-p40a.json": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+    "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e"
+  },
+  "completedCounterWrappersInstantiated": false,
+  "completeF15": false,
+  "completeGoal": false
+}

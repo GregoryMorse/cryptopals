@@ -4,18 +4,18 @@ Updated 2026-11-18. **15 execution rounds remain; active next F07.**
 
 **Active next mathematical round: F07.** The contiguous accepted prefix has 46 challenges.
 
-This is the remaining finite mathematics lane: algebraic identities, algorithm invariants, exact counts, probability laws and formal Lean proofs. Work from existing local theorem sources and pinned receipts. Do not download papers or initiate external literature research for these challenge rounds. Protocol and host execution findings belong in docs/FINAL_OPEN_ENTRY_AUDIT.md.
+Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
 57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.
 
-F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests.
+F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open.
 
 ## Execution and completion rules
 
 1. Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.
-2. Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.
+2. Inspect local theorem signatures and domains first, then reuse exact-hash evidence. State each result over mathematical objects with explicit hypotheses. Audit universal claims separately from literal examples and certificates.
 3. For every randomized claim define the union of all applicable wrong output, no output, true rejection, calibration rejection, exhaustion and fallback failures; prove its total at most 2^-128 under the visible sampling/dependence law. Deterministic routes prove the whole bad event empty on their actual domain.
-4. Keep empirical support and literature hypotheses explicit, including H_RC4. Do not restart exhaustive RC4 runs or silently claim empirical data proves a physical population law. Do not hide rank, separation, sign, primality, prime-growth or oracle assumptions.
+4. State empirical and literature hypotheses explicitly using the local record, including H_RC4. Preserve the exact rank, separation, sign, primality and dependence assumptions. Reuse recorded computations and identify any unsupported premise without starting a new external investigation.
 5. When a required new theorem is evidenced, record its exact quantified statement, counterexample/missing premise, reusable dependencies and finite acceptance test; split a bounded repair before this round can close and revise the estimate. Do not reopen accepted theory without contrary evidence.
 6. Use Lean 4.35.0-rc3, one owned compiler and stable live source/import closure. Prefer 2 GiB; a larger measured cap needs retained exact-source or contained-import failure evidence. Never restart merely because a wait timed out.
 7. Retain all proof sources, failures, snapshots, cap measurements and exact-name/standard-axiom results. Commit exact owned whitelists promptly, excluding credentials, compiled artifacts and protected delegated work.
@@ -25,7 +25,7 @@ F07 has checked source-controller and consecutive empty-window mathematics, whil
 
 The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.
 
-Start with F07 for challenges 47-48, then complete the remaining mathematical rounds in order. Use local theorem sources and pinned receipts. The all-66 release requires a mathematical disposition for every row.
+Start with the interval, counting and modular arithmetic statements in F07 for 47?48. Continue in the recorded order through the local mathematical packets. Preserve every open row until its required conclusion is checked.
 
 **Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job. The 41-name joint checkpoint passes five fresh source/audit checks at internal 2048 MiB and justified OS 3072 MiB; largest final peak is 2358.629 MiB.
 
@@ -35,15 +35,15 @@ There are 15 remaining full-result rounds covering nine open mathematical challe
 
 | Execution | Round | Required result | Estimate class |
 | ---: | --- | --- | --- |
-| 1 | [F07](#f07) | 47-48: efficient controller convergence, complete bounded sampling, full failure join, RSA/byte composition. | route discovery + composition |
-| 2 | [F15](#f15) | 60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout. | conditional reuse/composition |
-| 3 | [F16](#f16) | 61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee. | composition + generation audit |
-| 4 | [F17](#f17) | 62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability. | route discovery + composition |
-| 5 | [F18](#f18) | 63: complete manual field factorization, all root candidates and verified GHASH reconstruction. | conditional reuse/composition |
-| 6 | [F19](#f19) | 64: computed binary matrices and complete adaptive rank controller with full counted work. | conditional reuse/composition |
-| 7 | [F20](#f20) | 65: all-word affine length edits, inconsistency handling and complete 64 fallback. | conditional reuse/composition |
-| 8 | [F21](#f21) | 66: official operation faults and historical signed carry faults, full adaptive law and readout. | conditional-law audit + composition |
-| 9 | [F22](#f22) | All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled. | evidence reconciliation |
+| 1 | [F07](#f07) | 47?48: integer intervals, bounded finite sampling, failure-event sums and fixed-width modular identities. | route discovery + composition |
+| 2 | [F15](#f15) | 60: paired cardinalities, exceptional coordinates, signed fibers and compatible congruences. | conditional reuse/composition |
+| 3 | [F16](#f16) | 61: finite cyclic-group identities, modular powers, CRT and arithmetic certificates. | composition + generation audit |
+| 4 | [F17](#f17) | 62: lattice membership, reducedness, vector separation and finite bit work. | route discovery + composition |
+| 5 | [F18](#f18) | 63: polynomial identities, irreducible factors, multiplicities and exact root sets. | conditional reuse/composition |
+| 6 | [F19](#f19) | 64: binary matrices, kernel preservation, rank descent and terminal dimensions. | conditional reuse/composition |
+| 7 | [F20](#f20) | 65: affine offsets, exact solver completeness and finite work composition. | conditional reuse/composition |
+| 8 | [F21](#f21) | 66: group and word identities, exhaustive signed cases and finite event laws. | conditional-law audit + composition |
+| 9 | [F22](#f22) | Reconcile the existing 43-paper and 66-challenge indices from local mathematical evidence. | evidence reconciliation |
 | 10 | [F23](#f23) | Both curve-counter complexity results and A6e.2; deduplicated measured final-build forecast. | conditional reuse/composition |
 | 11 | [F24](#f24) | Exact release source/name union, complete import graph and serial build registration. | release engineering |
 | 12 | [F25](#f25) | Reproducible Git/checkout bytes, complete premise/axiom audit and frozen preflight. | release engineering |
@@ -57,29 +57,29 @@ There are 15 remaining full-result rounds covering nine open mathematical challe
 
 ## Mathematical route risks requiring explicit resolution
 
-These are mathematical obligations, not reasons to stop working or pass them to native-code verification. The 19.75-55.5-hour sum below is a conditional reuse/review allowance, not a forecast for solving an unknown theorem. Establish the stated route, record its premises and full computational cost, then reforecast before claiming completion. No silent new heuristic or vacuous successful-run premise closes a risk.
+Each risk states a local mathematical obligation. Record the exact quantified conclusion, premises and costs before updating the forecast. The recorded hours cover conditional reuse and review. Leave a theorem open when the local evidence does not establish it.
 
-### MR47: Efficient complete interval-controller readout
+### MR47: Finite integer interval recurrence bounds
 
 **Owner:** F07. **State:** open.
 
-**Exact remaining requirement:** Derive a finite useful recovery/work cap for an actual public-input controller on the admitted byte-width domain, including the no-result event. Uniform query separation is already proved; it does not bound interval fragmentation or the original adaptive controller convergence.
+**Exact remaining requirement:** Prove a useful bound on steps and maximum interval component count on the precise local modulus and width domain. Exact marginal separation counts do not give a recurrence or storage bound.
 
-**Next investigation:** Inspect the actual controller/refinement recurrence and prove a sufficient progress potential or choose a complete represented readout with justified operation/storage bounds. Test the intended statement against the retained reflection and long-gap families before formalization. Preserve the optimized route; do not assume that IID queries describe its adaptive choices.
+**Next investigation:** Read the local recurrence and retained reflection and long-gap examples. State a quantified progress measure or identify the precise counterexample or missing hypothesis.
 
-**Accepted exit:** A source-derived return/no-return theorem and full work bounds, joined to the actual sampler/dependence law; no exponential enumeration or numerical query count alone substitutes for the required route.
+**Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
 **Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
 
-### MR61: Generated key-selection parameter completion
+### MR61: Arithmetic certificates and quantified existence
 
 **Owner:** F16. **State:** audit required.
 
-**Exact remaining requirement:** For every retained claim about generated/search parameters, distinguish a certificate for one input from a general finite search or <=2^-128 whole failure theorem. Include prime/order admission and all rejected candidates.
+**Exact remaining requirement:** Separate local primality and exact-order certificates from universal integer and group existence claims. State the finite counting or probability premise for any wider claim.
 
-**Next investigation:** Read both accepted variant endpoints and list whether each input is a public certified parameter or is actually produced by a claimed general search. Reuse the accepted generation result only if its quantified domain and exact event match.
+**Next investigation:** Read the local algebraic endpoints and list the exact certificates and group and integer domains they admit. Check which quantified statements follow from those premises.
 
-**Accepted exit:** Both variants have complete mathematical dispositions; any general parameter search has its own proved finite completion/failure budget rather than a supplied successful certificate.
+**Accepted exit:** Each mathematical variant has a checked identity over its exact domain and an explicit status for every broader existence, work or failure bound.
 
 **Forecast:** The 1-3-hour allowance covers reuse/audit. If a required general generation theorem is absent, state and reforecast that repair before accepting F16.
 
@@ -121,9 +121,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 ## Starting and finishing each round
 
-1. Read the active mathematical round card, its existing local theorem sources and pinned proof receipts. State the finite algebraic, counting or probability claim and its exact domain before changing a proof. Do not download papers or begin external research.
-2. For each numbered obligation, record the existing exact theorem that suffices or the precise new quantified statement. Work through the packet in order. Keep supplied witnesses/certificates, runtime inputs and correctness-only secret variables distinct.
-3. Compose the whole mathematical result and failure/work event before broad verification. Reuse immutable accepted evidence by exact source hash and freshly compile only new or changed affected closures during the round.
+1. Read the current mathematical packet, existing local theorem sources and pinned proof receipts. Write the quantified claim, its domain and its premises before changing a proof. Use local counterexamples and Lean checks. Leave any claim that needs an external source open.
+2. For each numbered obligation record the exact local theorem that suffices or the missing quantified statement. Work through the packet in order. Keep quantified inputs, certificate premises and witnesses distinct.
+3. Join the mathematical conclusions and count all relevant work and failure events. Reuse accepted evidence by exact hash and freshly compile the changed mathematical proof closure.
 4. Query every new literal theorem name and standard axioms, retain failed source snapshots and resource evidence, and commit owned progress promptly. A helper checkpoint is progress, not a closed parent round.
 5. Close the round only when its full receipt, domains, whole failure allocation and ordered ledger update pass; then continue directly into the next round. A chat turn, compiler wait or context boundary is not a round.
 6. If a required statement is false or lacks a proved route, retain the counterexample or exact missing premise, replace the vague task with a bounded repair at the same frontier, and reforecast its remaining work. Do not invent a probability law, assume convergence or promise a deadline for unknown mathematics.
@@ -142,7 +142,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | checked | accepted |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | checked | accepted |
 | [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | checked | accepted |
-| [F07](#f07) | Complete parity and padding interval mathematics; accept 41-48 (46-48) | R10.4e.2 | pending | 2.25–6 |
+| [F07](#f07) | Finite interval bounds, sampling laws and fixed-width modular arithmetic | R10.4e.2 | pending | 2.25–6 |
 | [F08](#f08) | Complete MAC algebra and compression-length recovery mathematics (49-51) | R10.4e.2 | checked | accepted |
 | [F09](#f09) | Complete multicollision, expandable-message and diamond composition; accept 49-54 (52-54) | R10.4e.2 | checked | accepted |
 | [F10](#f10) | Wang/Naito: complete modifier, collision and finite work | R10.4e.2 | checked | accepted |
@@ -150,14 +150,14 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F12](#f12) | Subgroup orders, admission and complete CRT readout | R10.4e.2 | checked | accepted |
 | [F13](#f13) | Bounded logarithms, kangaroo intervals and complete fallback | R10.4e.2 | checked | accepted |
 | [F14](#f14) | Both original-input Schoof and SEA curve-order routes | R10.4e.2 | checked | accepted |
-| [F15](#f15) | Curve/twist orders, reduced ladder and all correlated signs | R10.4e.2 | pending | 1–3 |
-| [F16](#f16) | Both signature key-selection variants and certified arithmetic | R10.4e.2 | pending | 1–3 |
-| [F17](#f17) | LLL reduction, hidden-number lattice and justified full readout | R10.4e.2 | pending | 2–5 |
-| [F18](#f18) | Complete field factorization and GHASH candidate reconstruction | R10.4e.2 | pending | 1–3 |
-| [F19](#f19) | Computed editable matrix and full adaptive rank controller | R10.4e.2 | pending | 1–3 |
-| [F20](#f20) | All-word affine length edit and complete challenge-64 fallback | R10.4e.2 | pending | 0.5–2 |
-| [F21](#f21) | Official operation fault and historical signed carry-fault extension | R10.4e.2 | pending | 1–3 |
-| [F22](#f22) | Paper/challenge errata reconciliation and complete 43/66 scope gate | R10.4e.3 | pending | 0.5–1.5 |
+| [F15](#f15) | Curve cardinalities, reduced group arithmetic and signed congruences | R10.4e.2 | pending | 1–3 |
+| [F16](#f16) | Cyclic-group equations and certified modular arithmetic | R10.4e.2 | pending | 1–3 |
+| [F17](#f17) | Integer lattices, LLL invariants and finite extraction bounds | R10.4e.2 | pending | 2–5 |
+| [F18](#f18) | Finite-field polynomial identities, factorization and root sets | R10.4e.2 | pending | 1–3 |
+| [F19](#f19) | Binary-linear maps, rank descent and finite recurrence bounds | R10.4e.2 | pending | 1–3 |
+| [F20](#f20) | Affine length identities and complete linear solution sets | R10.4e.2 | pending | 0.5–2 |
+| [F21](#f21) | Finite arithmetic transitions, signed representatives and conditional counts | R10.4e.2 | pending | 1–3 |
+| [F22](#f22) | Reconcile local mathematical scope, corrections and hypotheses | R10.4e.3 | pending | 0.5–1.5 |
 | [F23](#f23) | Supported Schoof/SEA complexity, A6e.2 and deduplicated build forecast | R10.5.1, R10.5.2, R10.5.3 | pending | 1–3 |
 | [F24](#f24) | Complete source/name inventory and serial build registration | R11.1.1, R11.1.2, R11.1.3 | pending | 0.5–1 |
 | [F25](#f25) | Checkout transport, premise/axiom audit and frozen preflight | R11.2.1, R11.2.2, R11.2.3 | pending | 0.5–1.5 |
@@ -372,47 +372,47 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 ## F07
 
-**Deliverable:** Complete parity and padding interval mathematics; accept 41-48 (46-48).
+**Deliverable:** Finite interval bounds, sampling laws and fixed-width modular arithmetic.
 
 **Depends on:** F06.
 
-**Exact mathematical/release exit:** Prove full interval updates, integer endpoint rounding, finite search/reconstruction and complete accepted readout, including every optimized branch and fallback. Accept the eight rows 41-48 with no omitted exhaustion event.
+**Exact mathematical/release exit:** Prove the required finite interval recurrence and convergence bound over its explicit domain, the applicable sampling law and event sum, and the fixed-width modular composition. Record each unsupported premise and consequence for acceptance.
 
 **Reuse:** `docs/benchmarks/paper-scope-p1-p15.json`, `docs/benchmarks/challenge-finish-f06.json`, `docs/benchmarks/challenge-set6-signature-entry-math-proofs.json`, `docs/benchmarks/challenge-set6-signature-byte-math-proofs.json`, `docs/benchmarks/challenge-prefix-46-46.json`, `docs/benchmarks/challenge-set6-parity-entry-math-proofs.json`, `docs/benchmarks/padding-domain-boundary-math-proofs.json`, `docs/PADDING47_COMPLETION_WORK.md`, `docs/benchmarks/padding-band-progress-math-proofs.json`, `docs/PADDING47_BAND_PROGRESS.md`, `docs/benchmarks/padding-search-primitives-math-proofs.json`, `docs/PADDING47_SEARCH_PRIMITIVES.md`, `docs/benchmarks/padding-controller47-entry-math-proofs.json`, `docs/PADDING47_SOURCE_CONTROLLER_WORK.md`, `docs/benchmarks/padding-search-completion-math-proofs.json`, `docs/PADDING47_QUANTITATIVE_WORK.md`, `docs/benchmarks/padding-bounded-sampler-math-proofs.json`, `docs/PADDING47_SAMPLER_WORK.md`, `docs/benchmarks/padding-sampler-joint-math-proofs.json`, `docs/PADDING47_JOINT_SAMPLER_WORK.md`, `docs/benchmarks/finite-stopped-window-proofs.json`, `docs/benchmarks/uniform-below-schedule-proofs.json`, `docs/benchmarks/fixed-width-unsigned-byte-proofs.json`, `docs/benchmarks/fixed-width-modular-permutation-proofs.json`, `docs/benchmarks/fixed-width-power-roundtrip-proofs.json`.
 
 **Numbered checkpoints:**
 
-1. **F07.1:** Preserve the accepted complete challenge 46 client and exact query count. Reuse the padding range/refinement/merge and source-trace primitives; inspect their exact actual byte-width and initial-blinding admissions.
-2. **F07.2:** R47-C1 is checked: reuse its complete public-input source controller, generated SourceExecution, exact pending/initial query accounting, safe geometry and no-result/exhaustion equivalence. Do not repeat its proof or claim C2/C3 completion.
-3. **F07.3:** Execute R47-C2-SOURCE and JOIN using the checked complete fixed-block sampler/separation law: prove the actual efficient bounded controller/readout, source-event containment and all work costs. The sampler law is accepted; no count/identifiability certificate alone accepts interval computation, a practical fallback or the native two-million-query cap.
-4. **F07.4:** Execute R47-C3: compose original RSA input, initial/final blinding and byte framing; accept 47 then 48 only after the complete failure gate passes, then accept and commit the unchanged 41-46 rows joined with 47-48.
+1. **F07.1:** Read the local interval bounds, exact integer division, merging and set-membership lemmas. Check the modulus, width and endpoint hypotheses for the recurrence before composing them.
+2. **F07.2:** Reuse the checked finite recurrence and empty-window geometry, with exact transition counts and clear domain guards. Record which lower and upper bounds follow from the local theorem signatures.
+3. **F07.3:** State a work or convergence bound for the existing abstract interval recurrence. Check the local counterexamples and prove the applicable conditional count or event sum on the exact capped sampling space.
+4. **F07.4:** Compose unit multiplication, modular exponent round trips and fixed-width encodings, including nonunits and leading zeros. Record the remaining joins and preserve ordered acceptance of 47 and 48.
 
 **Execution ordinal:** 1 of 15.
 
-**Remaining result:** 47-48: efficient controller convergence, complete bounded sampling, full failure join, RSA/byte composition.
+**Remaining result:** 47?48: integer intervals, bounded finite sampling, failure-event sums and fixed-width modular identities.
 
 **Estimate class:** route discovery + composition.
 
-**Work type:** mathematical repair.
+**Work type:** integer intervals and finite probability.
 
-**Input domain:** Actual positive byte-width RSA padding parameters, canonical residues and the honest Boolean prefix callback; retain all initial-blinding and interval-domain guards.
+**Input domain:** Finite unions of integer intervals with explicit modulus and width bounds, capped requests on finite uniform words, and canonical fixed-width integer encodings.
 
-**First concrete action:** Prove the actual bounded controller/readout and full time/space bound on the chosen configuration. The checked uniform separation count does not justify explicit random-multiplier interval refinement, which can fragment exponentially. Preserve the optimized route; no exponential candidate enumeration or supplied successful trace may close this source/work bridge.
+**First concrete action:** Read the local interval bounds, exact integer division, merging and set-membership lemmas. Check the modulus, width and endpoint hypotheses for the recurrence before composing them.
 
 **Numbered theorem/check obligations:**
 
-- **F07-T1 (checked):** From public n, B, ciphertext observations and remaining budget, the computed initial/linear/multiple-interval/single-interval controller emits SourceExecution with exact rejected, accepted and terminal-pending query counts. No secret message or successful trace is a runtime input.
-- **F07-T2 (checked):** For every admitted interval, consecutive empty-window processing terminates without an extra oracle query. Compose the checked 3B-window milestone and bounded scan through the entire recursive controller, not just one window.
-- **F07-T3 (pending):** On the actual byte-width/configuration, derive a justified finite recovery cap and bound the entire wrong-or-none event by 2^-128 under the actual dependence law. Source soundness alone does not bound exhaustion; the two-million-query setting is a claim to prove, not a premise.
-- **F07-T4 (pending):** Compose RSA blinding/unblinding and fixed-width bytes with the full result; accept ordered rows 47 and 48 and the complete 41-48 join only after the whole failure gate.
+- **F07-T1 (checked):** The locally checked recurrence witnesses the initial and subsequent interval cases and preserves exact counts of accepted, rejected and pending steps on its admitted domain.
+- **F07-T2 (checked):** The locally checked finite interval geometry carries the bound for consecutive empty windows through the recursive recurrence, with the original size and endpoint guards.
+- **F07-T3 (pending):** For the existing abstract interval recurrence on the recorded width and modulus domain, prove a finite progress and work bound and bound the joint failure event by 2^-128 under the stated dependence law. Identify exactly where a missing recurrence bound or probability premise prevents this conclusion.
+- **F07-T4 (pending):** For the stated fixed-width domain, compose modular unit multiplication, power-map inversion and canonical byte encoding. Prove the equality on every admissible residue and record any missing theorem needed to join it to the finite result.
 
-**Accepted paper bundles to compose:** `P13.1`, `P13.2`, `P13.3`, `P13.4`, `P13.5`, `P13.6`, `P13.7`, `P13.8`, `P13.9`.
+**Accepted local theorem bundles:** `P13.1`, `P13.2`, `P13.3`, `P13.4`, `P13.5`, `P13.6`, `P13.7`, `P13.8`, `P13.9`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.PaddingOracleHistory.singleton_representation_recovers`
 
-**Specific false-closure check:** The verified n=5B-1 reflection example rules out uniqueness on the coarse 3B<=n domain only. A nonempty quotient band, heuristic mean or successful fixture is not a convergence theorem.
+**Specific false-closure check:** The local reflection example limits the coarse modulus domain. Nonempty windows, marginal counts and isolated successful runs do not establish finite convergence and a joint failure bound.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -432,10 +432,10 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Concrete remaining work order within this round:**
 
-1. **R47-C2-SOURCE:** Resolve MR47: produce the actual bounded efficient controller/readout and prove its recovery progress plus complete query, time and storage costs. **Exit:** The source result exists independently of a supplied successful trace; its no-result event is quantitatively covered. Numerical uniform-query counts alone are insufficient.
-2. **R47-C2-SAMPLER:** Checked in the 41-name joint sampler receipt: reuse exact accepted-tuple fibers, the concrete disjoint fixed-block stream layout, complete request-exhaustion allocation and consumed/reserved-word bounds. Preserve these accepted sources and archives unchanged. **Exit:** Already accepted for the fixed-block mathematical source policy. C2-SOURCE/JOIN must use that exact policy; a variable-consumption alternative still needs its own source-law bridge.
-3. **R47-C2-JOIN:** Contain actual wrong/no-result events in the proved separation/exhaustion union and compose the two 129-bit allocations. Include every fallback query/word/operation/storage term. **Exit:** A complete source-level <=2^-128 failure theorem on the selected domain, without assuming recovery or ignoring exhaustion.
-4. **R47-C3:** Compose original RSA input, blinding/unblinding, nonunit cases and fixed-width byte framing; accept 47, then 48, then the 41-48 component. **Exit:** The complete F07 receipt, ordered challenge rows and full failure/work budgets pass; commit and continue immediately into F08.
+1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.
+2. **R47-C2-SAMPLER:** Reuse the checked local finite counting theorem for fixed disjoint blocks. Retain its accepted-tuple fibers, exact exhaustion event and reserved and consumed word bounds. **Exit:** The evidence remains pinned to its fixed-block domain. Any additional law for variable consumption has an explicit statement and checked premises.
+3. **R47-C2-JOIN:** State the two finite bad events on a common sample space, prove the required inclusion and sum the two 129-bit allocations. Account for all abstract branches in the work bound. **Exit:** The 2^-128 conclusion follows from the precise finite input law, and the proof accounts for all applicable events.
+4. **R47-C3:** Compose the checked modular unit permutation, exponent round trips on nonunits and fixed-width encodings. State the whole mathematical equality and record every unproved premise. **Exit:** The mathematical receipt and ordered rows agree on the exact extent of the verified composition and its failure and work bounds.
 
 **Working budget:** 2.25–6 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
@@ -445,12 +445,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-prefix-41-48.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F08
@@ -665,47 +665,47 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 ## F15
 
-**Deliverable:** Curve/twist orders, reduced ladder and all correlated signs.
+**Deliverable:** Curve cardinalities, reduced group arithmetic and signed congruences.
 
 **Depends on:** F14.
 
-**Exact mathematical/release exit:** Check the complete reduced Montgomery ladder, curve and twist order, exceptional points, x-only sign ambiguity, correlated signs, CRT residues and the remaining bounded logarithm. Require all admissible sign branches and finite fallback costs, rather than assuming the correct sign. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Check the reduced group formulas across the stated domain, paired cardinalities and factorization, and the completeness of signed finite candidate sets and congruence joins. Derive only work and failure bounds supported by explicit finite premises.
 
-**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/CURVE60_READOUT_WORK.md`, `docs/TWIST60_FOUNDATIONS.md`, `docs/benchmarks/twist60-foundations-math-proofs.json`, `docs/benchmarks/bounded-trial-prime-powers-proofs.json`.
+**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/CURVE60_READOUT_WORK.md`, `docs/TWIST60_FOUNDATIONS.md`, `docs/benchmarks/twist60-foundations-math-proofs.json`, `docs/benchmarks/bounded-trial-prime-powers-proofs.json`, `docs/benchmarks/curve-order-factorization-proofs.json`.
 
 **Numbered checkpoints:**
 
-1. **F15.1:** Match the reduced Montgomery ladder and curve/twist cardinalities to the actual input domain, including exceptional coordinates, identity cases and denominator conditions.
-2. **F15.2:** Enumerate every admissible x-only sign branch and prove correlated-sign equations and CRT residue compatibility; never supply the correct signs to the client.
-3. **F15.3:** Compose each surviving branch with the remaining bounded logarithm and candidate verification, including complete finite fallback and all wrong/no-answer or exhaustion events.
-4. **F15.4:** Accept full mathematical recovery or the exact complete candidate set under the displayed uniqueness domain, retaining both curve counters as admitted order producers.
+1. **F15.1:** Match the paired cardinality identity, positive order, exact bounded factors and reduced group formulas to their checked local domains, including identity and exceptional coordinates.
+2. **F15.2:** Prove the complete fibers of the reduced coordinate map and the exact compatible signed CRT classes. Track coincident zero roots and nonunique signs explicitly.
+3. **F15.3:** Check completeness of the abstract finite candidate set under the local bounded group and congruence lemmas. Count the branches and state any missing completeness or probability premise.
+4. **F15.4:** Pin the exact theorem names, field and group assumptions and derived bounds. Preserve the open entry until all required mathematical conclusions join.
 
 **Execution ordinal:** 2 of 15.
 
-**Remaining result:** 60: curve/twist orders, every correlated sign, ladder exceptions and complete final readout.
+**Remaining result:** 60: paired cardinalities, exceptional coordinates, signed fibers and compatible congruences.
 
 **Estimate class:** conditional reuse/composition.
 
-**Work type:** ladder, twist and signed readout composition.
+**Work type:** finite-field and finite group algebra.
 
-**Input domain:** The admitted Montgomery curve/twist, canonical scalar range, actual x-only ladder including infinity/zero/exceptional coordinates and exact group orders from the curve counters.
+**Input domain:** Admitted finite fields and curves, bounded integers, reduced coordinate maps with exceptional elements, and exact signed congruence systems.
 
-**First concrete action:** Join accepted ladder, twist, correlated-sign/parity and bounded-completion endpoints for challenge 60.
+**First concrete action:** Match the paired cardinality identity, positive order, exact bounded factors and reduced group formulas to their checked local domains, including identity and exceptional coordinates.
 
 **Numbered theorem/check obligations:**
 
-- **F15-T1 (pending):** The reduced ladder and coordinate change compute the specified group multiple for every admitted scalar and retained exceptional case; curve and twist orders compose correctly.
-- **F15-T2 (pending):** The computed root fibers, sign correlations, parity discriminator and signed CRT retain every admissible branch, including coincident zero roots and ambiguous base signs.
-- **F15-T3 (pending):** Complete each surviving branch through the bounded logarithm and final public verification; derive the exact scalar or supported full candidate set with all branch/fallback work and the whole failure event.
+- **F15-T1 (pending):** On the admitted domains, verify the reduced group operation and coordinate change for every bounded input and exceptional element. Join the exact curve and paired cardinalities to the bounded factor lists.
+- **F15-T2 (pending):** For the given reduced coordinate maps and congruence classes, prove the full signed fibers and characterize every compatible CRT class, including coincident zero roots and ambiguous representatives.
+- **F15-T3 (pending):** For a supplied bounded finite set and its stated group predicates, prove completeness and the precise condition for uniqueness. Account for the number of branches and record each failure bound conditional on the explicit input law.
 
-**Accepted paper bundles to compose:** `P27-01`, `P27-02`, `P27-03`, `P27-04`, `P27-05`, `P31-01`, `P31-02`, `P31-03`, `P31-04`, `P31-05`, `P31-06`, `P31-07`, `P31-08`, `P31-09`.
+**Accepted local theorem bundles:** `P27-01`, `P27-02`, `P27-03`, `P27-04`, `P27-05`, `P31-01`, `P31-02`, `P31-03`, `P31-04`, `P31-05`, `P31-06`, `P31-07`, `P31-08`, `P31-09`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.PublishedCurveOrdersCertified.all_published_orders`
 - `Cryptopals.SignParityBudget.conditional_total_tag_budget`
 
-**Specific false-closure check:** A guessed sign, discarded true branch, assumed order or omitted infinity case invalidates full recovery.
+**Specific false-closure check:** A supplied sign, unchecked group order or omitted exceptional element cannot establish a complete signed fiber or its computed cardinality.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -715,10 +715,10 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Concrete remaining work order within this round:**
 
-1. **F15-R1:** Join reduced coordinate fibers, zero/infinity behavior, all scalar widths and the actual parity ladder before imposing any tag-collision law. **Exit:** Checked pure algebra: odd-period reduced encodings identify exactly the two signs and have no extra zero alias.
-2. **F15-R2:** Derive actual twist orders from completed counters; compute the factor plan and execute manual coordinate/projection/order admissions without supplied successful points. **Exit:** Computed counts/factors and source points, with exact orders and finite prefix/work proofs.
-3. **F15-R3:** Feed observed public tag scans through every compatible signed CRT branch, combined filtering, both public lifts, complete logarithm fallback and actual parity-tag classification. **Exit:** Complete exact-scalar client with no secret/residue/sign or successful proposal input.
-4. **F15-R4:** Prove the composed wrong-or-absent event <=2^-128 under explicit finite canonical KDF/MAC laws; include every rejection, exhaustion, branch and discarded fallback cost. **Exit:** Literal-name/standard-axiom and complete challenge-60 receipt passes before moving to 61.
+1. **F15-R1:** Join reduced coordinate fibers, zero and infinity cases and finite scalar widths under the recorded field and group assumptions. **Exit:** Checked odd-period encodings identify the two signs with no extra zero alias.
+2. **F15-R2:** Relate paired cardinalities and bounded factor lists to the existing exact count and finite field proofs. Keep each counted predicate on its verified domain. **Exit:** Reuse the checked finite field arithmetic, exact order and finite scan evidence with its existing premises.
+3. **F15-R3:** Prove the compatibility equations for signed residue classes and count the resulting finite set, with explicit empty and singleton cases. **Exit:** A checked statement retains every admissible representative under the stated congruence and group predicates.
+4. **F15-R4:** Compose cardinality and work bounds for the stated finite mathematical events. Prove the required allocation where the local dependence law is sufficient. **Exit:** The evidence lists every hypothesis, every checked equality and every remaining failure bound.
 
 **Working budget:** 1–3 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
@@ -728,57 +728,57 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f15.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F16
 
-**Deliverable:** Both signature key-selection variants and certified arithmetic.
+**Deliverable:** Cyclic-group equations and certified modular arithmetic.
 
 **Depends on:** F15.
 
-**Exact mathematical/release exit:** Audit both ECDSA and RSA key-selection variants, changed generator/public-key equations, local logs, exact periods, generalized CRT and primality certificates. Separate literal successful certificates from a general bounded search/recovery theorem and its total failure allocation. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Check the point and exponent identities, nonidentity and exact periods, generalized CRT and primality certificates. Record any unsupported existence, finite work or probability theorem with its exact premises.
 
 **Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/KEY_SELECTION61_MATH_WORK.md`, `docs/benchmarks/key-selection61-geometry-checkpoint.json`, `docs/benchmarks/key-selection61-rsa-roundtrip.json`, `docs/benchmarks/fixed-width-power-roundtrip-proofs.json`.
 
 **Numbered checkpoints:**
 
-1. **F16.1:** Inspect both ECDSA and RSA key-selection constructions, with changed generator/public-key equations, local logs, exact periods and all admissibility checks.
-2. **F16.2:** Compose generalized CRT and every modular inverse, group-order and primality certificate into the complete final verification statement for the constructed public parameters.
-3. **F16.3:** Separate literal certificate verification from a general search theorem; account for selection rejection, prime-search retries, no candidate and finite exhaustion wherever generated inputs are claimed.
-4. **F16.4:** Accept both variants with complete finite work/failure statements and explicit input domains; do not claim a verified successful fixture proves all search inputs.
+1. **F16.1:** Read the local point and exponent equations. Prove their identities for supplied admissible group elements and coefficients, including zero coefficients and exceptional points.
+2. **F16.2:** Join the local periods, modular inverse and generalized CRT identities. Verify the exact scope of the existing primality and group-order certificates.
+3. **F16.3:** Check whether each required arithmetic existence claim follows on the quantified input domain. Record missing assumptions or finite work and failure bounds.
+4. **F16.4:** Record the exact Lean declarations and their input, domain and arithmetic premises for both mathematical variants.
 
 **Execution ordinal:** 3 of 15.
 
-**Remaining result:** 61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.
+**Remaining result:** 61: finite cyclic-group identities, modular powers, CRT and arithmetic certificates.
 
 **Estimate class:** composition + generation audit.
 
-**Work type:** two key-selection entry compositions.
+**Work type:** cyclic groups and modular arithmetic.
 
-**Input domain:** Both admitted ECDSA and RSA variants, exact point/group orders, invertibility/period guards and certified local primes.
+**Input domain:** Finite cyclic groups with stated order, squarefree moduli, compatible congruence classes and integer inputs with explicit invertibility and primality premises.
 
-**First concrete action:** Prove deterministic finite ECDSA parameter choice, including the separate zero-message-coefficient sign branch, then compose the RSA manual arithmetic and audit its parameter-search domain.
+**First concrete action:** Read the local point and exponent equations. Prove their identities for supplied admissible group elements and coefficients, including zero coefficients and exceptional points.
 
 **Numbered theorem/check obligations:**
 
-- **F16-T1 (pending):** Construct the changed ECDSA generator/public point and prove copied-signature verification, nonidentity, required changed-point inequalities and exact-order admissions.
-- **F16-T2 (pending):** Construct the RSA local logarithms/periods and generalized CRT exponent, proving the copied-signature verification and private roundtrip with all inverse and primality certificates.
-- **F16-T3 (pending):** For every claimed generated/search input, prove actual finite search completion or its full bounded failure law. Keep literal successful certificate checks separate from general parameter-search theorems and charge all rejected candidates.
+- **F16-T1 (pending):** In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case.
+- **F16-T2 (pending):** For supplied prime factors and compatible exponent congruences, derive the modular-power equality and canonical round-trip property using exact periods, CRT and inverse certificates.
+- **F16-T3 (pending):** Distinguish the exact finite domain of a literal arithmetic certificate from a general existence or finite completion theorem. State each missing quantified claim and any applicable probability bound with its premises.
 
-**Accepted paper bundles to compose:** `P26-01`, `P26-02`, `P26-03`, `P26-04`, `P26-05`, `P32-01`, `P32-02`, `P32-03`, `P32-04`, `P32-05`, `P32-06`, `P32-07`.
+**Accepted local theorem bundles:** `P26-01`, `P26-02`, `P26-03`, `P26-04`, `P26-05`, `P32-01`, `P32-02`, `P32-03`, `P32-04`, `P32-05`, `P32-06`, `P32-07`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.SquarefreeSourceReconstruction.returned_power_is_exact`
 - `Cryptopals.SquarefreeSourceReconstruction.full_source_reconstruction`
 
-**Specific false-closure check:** The literal replacement-prime certificates establish those primes only; they do not prove arbitrary prime-search completion.
+**Specific false-closure check:** Primality certificates for individual integers do not establish a uniform prime-existence claim or a finite work and failure bound on a wider domain.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -790,51 +790,51 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f16.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F17
 
-**Deliverable:** LLL reduction, hidden-number lattice and justified full readout.
+**Deliverable:** Integer lattices, LLL invariants and finite extraction bounds.
 
 **Depends on:** F16.
 
-**Exact mathematical/release exit:** Match the exact hidden-number lattice, sentinels, source LLL invariants, finite reduction and bit-work theorem to the actual readout domain. Do not infer extraction from short-vector existence or the disproved fixed-target direction gap. Any required wider extraction or input bridge needs an explicit new bounded mathematical repair. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`.
 
 **Numbered checkpoints:**
 
-1. **F17.1:** Inspect the actual hidden-number embedding, sentinels, dimensions and rational/integer conventions; match the accepted LLL source invariants and potential-decrease/finite-work theorem.
-2. **F17.2:** Trace every reduction and vector readout step from the supplied observations to candidate verification; short-vector existence alone does not prove that this client returns it.
-3. **F17.3:** Check the exact extraction domain, uniqueness/separation premises and finite completion. Do not reuse the disproved fixed-target direction gap or assume the true vector is returned.
-4. **F17.4:** Accept only the complete supported recovery statement and whole failure budget. If wider extraction is required, register its exact missing mathematical theorem as a bounded repair before advancing.
+1. **F17.1:** Check the integer lattice embedding and exact sentinel scalings under the stated signed-coordinate conventions.
+2. **F17.2:** Relate the reduced basis to lattice preservation, potential decrease and counted bit work using existing Lean declarations.
+3. **F17.3:** State the exact separation or extraction property for the finite set of vectors. Retain the local counterexample to the unrestricted direction gap.
+4. **F17.4:** Join the local finite work and conditional event bounds. List each missing mathematical premise and the domain it affects.
 
 **Execution ordinal:** 4 of 15.
 
-**Remaining result:** 62: actual LLL basis/reducer/readout, proved extraction and whole recovery probability.
+**Remaining result:** 62: lattice membership, reducedness, vector separation and finite bit work.
 
 **Estimate class:** route discovery + composition.
 
-**Work type:** lattice readout repair and composition.
+**Work type:** local mathematical verification.
 
-**Input domain:** The actual nonce congruences and hidden-number embedding, independent integer basis, rational delta and the explicitly supported extraction/separation or sampling law.
+**Input domain:** Use supplied integer basis data, explicit sentinel coordinates and the checked local reduction theorem.
 
-**First concrete action:** Trace the accepted P34 readout and P35 probability boundary back to their exact hypotheses before attempting any broader recovery claim.
+**First concrete action:** Check the integer lattice embedding and exact sentinel scalings under the stated signed-coordinate conventions.
 
 **Numbered theorem/check obligations:**
 
-- **F17-T1 (pending):** Compute the actual embedded integer basis from the observations and prove the signed target witness belongs to its lattice, including sentinel scaling and canonical scalar conventions.
-- **F17-T2 (pending):** Apply the complete actual LLL reducer with lattice preservation, reducedness, initialization and finite bit-work, then derive what the actual full-row/sentinel readout returns rather than merely proving a short vector exists.
-- **F17-T3 (pending):** Discharge the exact extraction/separation condition on the promised domain, or register and prove the needed wider extraction method. The already-disproved fixed-first-vector direction-gap claim cannot be reused.
-- **F17-T4 (pending):** Compose final public verification and the whole wrong-or-none/exhaustion budget under all explicit nonce/message/hash laws; a supplied orthogonal certificate must not silently become a general random-input theorem.
+- **F17-T1 (pending):** For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities.
+- **F17-T2 (pending):** For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates.
+- **F17-T3 (pending):** Prove the stated finite extraction and separation theorem, or register the quantified claim and missing premise. Preserve the local direction-gap counterexample.
+- **F17-T4 (pending):** Bound the stated finite failure event under explicit input distribution assumptions and separate a literal certificate from the universal conclusion.
 
-**Accepted paper bundles to compose:** `P33-01`, `P34-01`, `P34-02`, `P34-03`, `P34-04`, `P34-05`, `P34-06`, `P35-01`, `P36-01`, `P36-02`, `P36-03`, `P36-04`, `P36-05`, `P36-06`, `P36-07`, `P36-08`, `P36-09`, `P36-10`, `P36-11`, `P36-12`, `P36-13`, `P36-14`.
+**Accepted local theorem bundles:** `P33-01`, `P34-01`, `P34-02`, `P34-03`, `P34-04`, `P34-05`, `P34-06`, `P35-01`, `P36-01`, `P36-02`, `P36-03`, `P36-04`, `P36-05`, `P36-06`, `P36-07`, `P36-08`, `P36-09`, `P36-10`, `P36-11`, `P36-12`, `P36-13`, `P36-14`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
@@ -843,7 +843,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `Cryptopals.LatticeProbabilityBoundary62.squared_inverse_order_within_target`
 - `Cryptopals.LllTraceVerification62.unfinished_rejected`
 
-**Specific false-closure check:** LLL approximation and lattice membership do not by themselves imply the target is exposed by the client. This is a named high-risk mathematical repair, not routine Lean transcription.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -861,50 +861,50 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f17.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F18
 
-**Deliverable:** Complete field factorization and GHASH candidate reconstruction.
+**Deliverable:** Finite-field polynomial identities, factorization and root sets.
 
 **Depends on:** F17.
 
-**Exact mathematical/release exit:** Check the full field/byte convention and GHASH equations, square-free/distinct/equal-degree factorization, multiplicities, inseparability, zero and multiple roots, complete reconstruction and deterministic candidate selection. Include splitter exhaustion or the exact complete fallback budget. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`.
 
 **Numbered checkpoints:**
 
-1. **F18.1:** Match the field basis/byte convention, full GHASH and nonce equations, polynomial construction and tag readout to the accepted exact finite-field results.
-2. **F18.2:** Compose square-free, distinct-degree and equal-degree factorization, covering multiplicities, inseparability, zero/constant polynomials, exceptional and multiple roots.
-3. **F18.3:** Derive complete candidate reconstruction and terminal selection from the actual finite factorization route; include splitter exhaustion or charge the complete deterministic fallback.
-4. **F18.4:** Accept the full mathematical result/candidate set and finite budget under the exact observation/uniqueness domain, retaining every exceptional branch.
+1. **F18.1:** Verify the local field representation and length-encoding identities as polynomial equalities over the stated field.
+2. **F18.2:** Reuse the checked complete factorization and root readout, including zero, constants, multiplicities and inseparability.
+3. **F18.3:** Prove the corresponding finite root-set inclusion and completeness under explicit hypotheses, including degeneracy and duplicated roots.
+4. **F18.4:** Record the exact polynomial domain, finite work and any remaining uniqueness or probability premise.
 
 **Execution ordinal:** 5 of 15.
 
-**Remaining result:** 63: complete manual field factorization, all root candidates and verified GHASH reconstruction.
+**Remaining result:** 63: polynomial identities, irreducible factors, multiplicities and exact root sets.
 
 **Estimate class:** conditional reuse/composition.
 
-**Work type:** field factorization and candidate composition.
+**Work type:** local mathematical verification.
 
-**Input domain:** The concrete GF(2^128) byte/bit convention, manual AES/GHASH equations and all supported raw authentication polynomials including zero, constants and inseparable inputs.
+**Input domain:** Use polynomials over an explicitly presented finite field, with a fixed coefficient and byte convention.
 
-**First concrete action:** Reuse the complete P40/P40a factorizer and P38 chosen one-block uniqueness/composition; close the full 63 entry.
+**First concrete action:** Verify the local field representation and length-encoding identities as polynomial equalities over the stated field.
 
 **Numbered theorem/check obligations:**
 
-- **F18-T1 (pending):** Construct the exact observation polynomial and prove the true authentication word is a root using the complete GHASH/length and reused-mask equations.
+- **F18-T1 (pending):** Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality.
 - **F18-T2 (checked):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
-- **F18-T3 (pending):** The actual candidate filter and chosen-input uniqueness construction return the authentic word and a valid fresh forged tag, with exact framing, exceptional branches, finite work and the whole failure event.
+- **F18-T3 (pending):** For the supplied finite polynomial system, characterize its common roots and prove the exact hypothesis under which the computed set is empty, singleton or larger.
 
-**Accepted paper bundles to compose:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
+**Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
@@ -913,7 +913,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `Cryptopals.PolynomialPostcondition63.complete_nonzero`
 - `Cryptopals.GF128Rabin.trace_power_basis_separates`
 
-**Specific false-closure check:** A probabilistic splitter prefix, one successful factor certificate or a unique-root premise without its chosen-input proof cannot close the entire pipeline.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -925,57 +925,57 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f18.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F19
 
-**Deliverable:** Computed editable matrix and full adaptive rank controller.
+**Deliverable:** Binary-linear maps, rank descent and finite recurrence bounds.
 
 **Depends on:** F18.
 
-**Exact mathematical/release exit:** Reuse the computed editable matrix and finite controller: candidate preservation, actual rank progress, canonical terminal readout, zero-versus-nonzero final probe and the full 16646018-query cap. Preserve observation meanings; a recovered fixture is not a whole adaptive-controller proof. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`.
 
 **Numbered checkpoints:**
 
-1. **F19.1:** Reuse the computed editable-word matrix and complete finite controller; check the actual observation equations, candidate preservation and rank-progress endpoints.
-2. **F19.2:** Trace all rank/packed-linear-algebra updates and terminal canonical readout, including deficient matrices and zero-versus-nonzero final probes.
-3. **F19.3:** Compose the entire adaptive controller with its 16646018-query cap and whole wrong-or-none event under the actual oracle domain; a recovered fixture is not a controller theorem.
-4. **F19.4:** Accept the complete mathematical disposition with exact names, rank/admission premises and every finite work term; preserve the meaning of accepted/rejected observations.
+1. **F19.1:** Verify the exact meanings of local binary matrix rows, packed elimination operations and kernel basis computations.
+2. **F19.2:** Prove the dimension changes under the stated informative row conditions, including zero rows and rank-deficient systems.
+3. **F19.3:** Join exact step counts, preservation of the solution set and terminal dimensions for the finite abstract recurrence.
+4. **F19.4:** Record the exact rank and dependence premises needed for any recurrence work or probability bound.
 
 **Execution ordinal:** 6 of 15.
 
-**Remaining result:** 64: computed binary matrices and complete adaptive rank controller with full counted work.
+**Remaining result:** 64: binary matrices, kernel preservation, rank descent and terminal dimensions.
 
 **Estimate class:** conditional reuse/composition.
 
-**Work type:** binary-linear adaptive controller composition.
+**Work type:** local mathematical verification.
 
-**Input domain:** The actual computed editable-word matrix, transmitted tag-bit convention, honest Boolean observations and the full rank/candidate-state domain.
+**Input domain:** Use finite vector spaces over the binary field, explicit row equations and a finite abstract recurrence.
 
-**First concrete action:** Compose P39-01 through P39-08 and the actual optimized/finite controller reports into the full challenge-64 entry result.
+**First concrete action:** Verify the exact meanings of local binary matrix rows, packed elimination operations and kernel basis computations.
 
 **Numbered theorem/check obligations:**
 
-- **F19-T1 (pending):** Every computed matrix row, packed elimination/provenance operation and free-column kernel basis has the exact original binary-linear field meaning; no rank/RREF certificate is supplied.
-- **F19-T2 (pending):** Every accepted informative edit preserves the true authentication word and strictly reduces the computed remaining dimension; rejected edits, Gray traversal and zero/nonzero terminal probes have their original meanings.
-- **F19-T3 (pending):** The whole source-shaped adaptive controller starts from its empty state, returns the authentic word and valid edit, and respects the full 16646018-query cap, counting selection, rejected probes and terminal work.
+- **F19-T1 (pending):** Relate each computed row, packed elimination and free-column basis to the binary-linear transformation. State the full kernel equality.
+- **F19-T2 (pending):** For any supplied informative row satisfying the stated rank criterion, prove the constrained affine space retains precisely the solutions and that its dimension drops.
+- **F19-T3 (pending):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged.
 
-**Accepted paper bundles to compose:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
+**Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference`
 - `Cryptopals.GCM65CompleteComposition.whole_bad_event_empty`
 
-**Specific false-closure check:** A fixture, assumed identity minor, merely existing nullspace vector or successful final probe cannot replace computed rank progress and complete return.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
@@ -987,191 +987,190 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f19.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F20
 
-**Deliverable:** All-word affine length edit and complete challenge-64 fallback.
+**Deliverable:** Affine length identities and complete linear solution sets.
 
 **Depends on:** F19.
 
-**Exact mathematical/release exit:** Check the actual length encoding and affine delta, all-word matrix/solver composition, forced cancellation, retained accepted edit and rejected/no-success behavior. Compose the entire affine attempt with the Challenge 64 fallback and charge both work and every applicable failure event. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`.
 
 **Numbered checkpoints:**
 
-1. **F20.1:** Match actual length encoding, affine delta and editable-word matrix conventions to the accepted solver and GHASH/length equations for arbitrary supported words.
-2. **F20.2:** Compose the affine solver, forced cancellation, retained accepted edit and final tag verification; include inconsistent systems, rejected probes and no-success branches.
-3. **F20.3:** Compose the whole affine attempt with the challenge-64 complete fallback, charging both work and all applicable failure events rather than only a successful affine attempt.
-4. **F20.4:** Accept the full finite mathematical result and budget with explicit observation/rank/field domains and exact checked parent endpoints.
+1. **F20.1:** Verify the all-word length-polynomial identity and matrix offset under the precise field and coefficient conventions.
+2. **F20.2:** Compose the affine solver with its input encodings and prove exact solution-set equality, including inconsistent systems.
+3. **F20.3:** State the generic finite work and failure-event composition over the two permitted mathematical branches.
+4. **F20.4:** Record the exact domain, solver assumptions, cost terms and any missing joint probability premise.
 
 **Execution ordinal:** 7 of 15.
 
-**Remaining result:** 65: all-word affine length edits, inconsistency handling and complete 64 fallback.
+**Remaining result:** 65: affine offsets, exact solver completeness and finite work composition.
 
 **Estimate class:** conditional reuse/composition.
 
-**Work type:** affine length-edit and fallback composition.
+**Work type:** local mathematical verification.
 
-**Input domain:** Every supported old/new encoded length word and actual 17-by-128 affine edit system, with the same field/tag conventions as challenge 64.
+**Input domain:** Use binary affine spaces, explicit length polynomials and the admitted local field and word representations.
 
-**First concrete action:** Compose accepted P39-09 through P39-11 with the full F19 controller theorem and exact length-byte identities.
+**First concrete action:** Verify the all-word length-polynomial identity and matrix offset under the precise field and coefficient conventions.
 
 **Numbered theorem/check obligations:**
 
-- **F20-T1 (pending):** The computed all-word length delta and affine matrix have the intended GHASH effect, and the source affine solver returns exactly all solutions or correctly rejects inconsistency.
-- **F20-T2 (pending):** The actual square-system edit, byte/block decoders and retained accepted probe give forced cancellation and the final verified tag for the complete supported word domain.
-- **F20-T3 (pending):** Compose failed/no-success affine attempts with the actual complete challenge-64 fallback, charging both work budgets and every terminal failure event rather than assuming a successful affine attempt.
+- **F20-T1 (pending):** Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency.
+- **F20-T2 (pending):** Prove the stated cancellation equality for any solution of the square affine system. Join the byte and block encodings with their exact bounds.
+- **F20-T3 (pending):** Under explicit abstract completion and cost hypotheses, compose the first finite attempt and its alternative, counting both costs and every terminal event.
 
-**Accepted paper bundles to compose:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
+**Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference`
 - `Cryptopals.GCM65CompleteComposition.whole_bad_event_empty`
 
-**Specific false-closure check:** Zero-leading-word fixtures and a solved supplied matrix cannot substitute for arbitrary supported length words and the computed all-word system.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
 **Working budget:** 0.5–2 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** Charge the unsuccessful affine attempt and full challenge-64 fallback; accepted edits, rejected probes and inconsistent systems remain explicit.
+**Principal review risk:** An inconsistent affine system has the empty solution set. A joint finite work bound must count both the first attempt and the alternative.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f20.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F21
 
-**Deliverable:** Official operation fault and historical signed carry-fault extension.
+**Deliverable:** Finite arithmetic transitions, signed representatives and conditional counts.
 
 **Depends on:** F20.
 
-**Exact mathematical/release exit:** Keep the official artificial operation-fault oracle and historical carry-fault extension distinct. Check raw/group observation arithmetic, complete signed candidates, zero/leading ambiguity, finite source-prefix coverage, wrong-or-none law and work; do not infer adaptive density from a single primitive pair count. Accept a complete ordered mathematical disposition with exact source/name evidence and all applicable whole-failure and work terms.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`.
 
 **Numbered checkpoints:**
 
-1. **F21.1:** Keep the official artificial operation-fault oracle distinct from the historical carry-fault extension; match both mathematical observations to their exact raw/group equations.
-2. **F21.2:** Enumerate complete signed candidates and every zero/leading/sign ambiguity; compose finite source-prefix coverage and actual terminal candidate readout.
-3. **F21.3:** Check the whole adaptive wrong-or-none and finite-work statements under the actual conditional law; a single primitive pair count cannot supply an adaptive density premise.
-4. **F21.4:** Accept both required scoped variants with precise distribution/domain/failure terms and exact source/name evidence, then verify the complete 1-66 mathematical ledger.
+1. **F21.1:** Keep the two arithmetic models separate and check their exact field, group and signed-word transition equations.
+2. **F21.2:** Prove completeness of the representative sets, including zero, leading-zero and sign cases and all exceptional coordinates.
+3. **F21.3:** Check the abstract finite-prefix recurrence and its conditional counting hypotheses. Record costs for all permitted transitions.
+4. **F21.4:** State any 2^-128 bound only for the complete finite union under explicit dependence premises and retain the exact unsupported conditions.
 
 **Execution ordinal:** 8 of 15.
 
-**Remaining result:** 66: official operation faults and historical signed carry faults, full adaptive law and readout.
+**Remaining result:** 66: group and word identities, exhaustive signed cases and finite event laws.
 
 **Estimate class:** conditional-law audit + composition.
 
-**Work type:** signed fault arithmetic and whole-event composition.
+**Work type:** local mathematical verification.
 
-**Input domain:** Keep the official artificial operation-fault oracle and historical signed P-256 carry-fault extension separate, with their actual raw/group and conditional observation laws.
+**Input domain:** Use the two recorded finite arithmetic models, with explicit word widths, group operations and bounded signed representatives.
 
-**First concrete action:** Compose the accepted P41 source, signed-prefix, full-budget and hazard-tree endpoints into two clearly scoped challenge-66 results.
+**First concrete action:** Keep the two arithmetic models separate and check their exact field, group and signed-word transition equations.
 
 **Numbered theorem/check obligations:**
 
-- **F21-T1 (pending):** The official artificial oracle and finite observation classifier have exact operation/prefix semantics; partial scans and offline completion cover every scalar boundary and full public verification.
-- **F21-T2 (pending):** For the historical extension, reached raw field/point operations and visible signed scalar words preserve the proved source meaning, including invalid/infinite outputs, both signs, zero runs and leading ambiguity.
-- **F21-T3 (pending):** The computed signed candidate controller retains all true representatives, counts every attempted proposal and derives terminal scalar readout from public values, including the finite-prefix fallback.
-- **F21-T4 (pending):** The entire adaptive wrong-or-none event is contained in the proved true-label loss/rival-exhaustion union and sums to at most 2^-128 under the actual conditional law, with complete counted work. A marginal primitive-pair density is not an adaptive hazard theorem.
+- **F21-T1 (pending):** Prove the arithmetic transition equations and finite prefix identities for the first model over every admitted word or group input.
+- **F21-T2 (pending):** For the second model, relate the documented word and field operations to their mathematical values, including exceptional coordinates and zero and sign cases.
+- **F21-T3 (pending):** For the stated finite signed sets and prefix predicates, prove preservation of all admissible representatives and exact empty, singleton and ambiguous outcomes.
+- **F21-T4 (pending):** Give the complete finite-event containment and work bound under the explicit conditional probability law. A marginal pair count does not imply the needed conditional law.
 
-**Accepted paper bundles to compose:** `P41-01`, `P41-02`, `P41-03`, `P41-04`, `P41-05`, `P41-06`, `P41-07`, `P41-08`, `P41-09`, `P41-10`, `P41-11`, `P41-12`, `P41-13`, `P41-14`, `P41-15`.
+**Accepted local theorem bundles:** `P41-01`, `P41-02`, `P41-03`, `P41-04`, `P41-05`, `P41-06`, `P41-07`, `P41-08`, `P41-09`, `P41-10`, `P41-11`, `P41-12`, `P41-13`, `P41-14`, `P41-15`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.P256ProducerPriceExpansion.raw_table_copy_budget`
 
-**Specific false-closure check:** Do not conflate the official oracle with the historical bug or reuse an unconditional pair count as a conditional adaptive guarantee.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
 **Working budget:** 1–3 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** Primitive pair counts do not establish an adaptive fault-density law. Official operation faults and historical carry faults stay separate.
+**Principal review risk:** Marginal counts for one pair do not imply a conditional probability along a finite recurrence. Retain the two distinct arithmetic models and their exact assumptions.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/challenge-finish-f21.json`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F22
 
-**Deliverable:** Paper/challenge errata reconciliation and complete 43/66 scope gate.
+**Deliverable:** Reconcile local mathematical scope, corrections and hypotheses.
 
 **Depends on:** F21.
 
-**Exact mathematical/release exit:** Reconcile every paper/challenge erratum with the exact primary version, formula, effect, corrected result and confirmed-or-suspected status. The 43-paper, 66-challenge and probability ledgers must agree, and an unresolved required mathematical row prevents all-scope acceptance.
+**Exact mathematical/release exit:** Record the exact local Lean declarations, quantified domains and domain-dependent costs. Leave required mathematical statements open wherever the local evidence or hypotheses do not establish them.
 
 **Reuse:** `docs/benchmarks/paper-scope-all-43.json`, `docs/PURE_MATH_EXECUTION.md`.
 
 **Numbered checkpoints:**
 
-1. **F22.1:** Reconcile paper and challenge errata independently, with primary evidence, corrected formula, effect and confirmed/suspected classification.
-2. **F22.2:** Ensure the all-paper, challenge and probability ledgers use the same scope/domain/status.
-3. **F22.3:** Commit the complete all-scope ledger; an evidenced new omission gets an explicit bounded repair rather than false closure.
+1. **F22.1:** Reconcile recorded mathematical corrections using existing local edition records, formulas and counterexamples. Leave claims with missing local edition evidence unverified.
+2. **F22.2:** Cross-check scope, hypotheses and theorem status across the local mathematical, research and probability ledgers.
+3. **F22.3:** Record each unsupported claim with its exact formula or premise and retain the corresponding open status.
 
 **Execution ordinal:** 9 of 15.
 
-**Remaining result:** All 43 paper scopes, 66 challenge clauses, bonuses, hypotheses and confirmed errata reconciled.
+**Remaining result:** Reconcile the existing 43-paper and 66-challenge indices from local mathematical evidence.
 
 **Estimate class:** evidence reconciliation.
 
-**Work type:** scope and errata reconciliation.
+**Work type:** local mathematical verification.
 
-**Input domain:** Every accepted required subset in the 43-paper ledger and every challenge row 1-66, preserving primary version and historical evidence identity.
+**Input domain:** Use only repository-local edition records, pinned evidence, Lean declarations and checked counterexamples.
 
-**First concrete action:** Join F07-F21 challenge receipts with the all-43 scope receipt and reconcile RESEARCH_PAPERS.md and both errata indexes.
+**First concrete action:** Reconcile recorded mathematical corrections using existing local edition records, formulas and counterexamples. Leave claims with missing local edition evidence unverified.
 
 **Numbered theorem/check obligations:**
 
-- **F22-T1 (pending):** Every required paper/challenge clause maps to exact accepted source declarations, supported domain, cost/failure law and documented disposition; unrelated paper sections are explicitly outside scope.
-- **F22-T2 (pending):** Every claimed erratum has the pinned edition/location, exact printed issue, checked correction or counterexample and affected implementation/proof endpoints. Distinguish a real error from a missing assumption, heuristic or unproved extension.
-- **F22-T3 (pending):** Research, challenge and probability ledgers agree on all 66 ordered rows, required bonuses and conditional boundaries, including Wang/Naito corrections and H_RC4. No pending mathematical theorem is hidden in a native handoff.
+- **F22-T1 (pending):** Map each recorded in-scope mathematical clause to exact local declarations, their domain, work or failure laws and its current verified or unverified status.
+- **F22-T2 (pending):** For each correction, check the local edition reference, formula and counterexample or corrected result. Keep missing edition evidence and unproved extensions explicitly open.
+- **F22-T3 (pending):** Verify that the local ledgers agree on challenge coverage, bonus mathematics and conditional bounds, including the recorded Wang/Naito corrections and H_RC4.
 
-**Specific false-closure check:** A scope spreadsheet cannot prove a missing theorem or upgrade a conditional result to an unconditional one.
+**Specific false-closure check:** A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.
 
 **Packet acceptance:** Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance.
 
 **Working budget:** 0.5–1.5 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** A suspected typo is not confirmed errata; all 43 paper scopes, 66 challenge domains and probability statements must reconcile exactly.
+**Principal review risk:** A reported correction requires its existing local edition record and mathematical evidence. Keep unsupported claims explicitly unverified and reconcile the scope indices.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 
 **Reject acceptance if:**
 
-- A fixture or supplied successful candidate replaces the general manual-route returned-result theorem.
-- The whole bad event omits wrong output, no output, rejection, exhaustion or fallback failure applicable to this configuration; a required premise is hidden.
-- A suspected typo is published as confirmed or a required missing proof is merely documented as closed.
+- A literal fixture or successful certificate is treated as a proof over all admitted inputs.
+- The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
 **Evidence:** `docs/benchmarks/paper-scope-all-43.json`, `docs/CRYPTOPALS_ERRATA.md`, `docs/MD4_ERRATA.md`.
 
-**Completion/continuation:** Retain exact sources, theorem signatures, literal-name/standard-axiom reports and failure/cap evidence; commit this complete component, update the ordered frontier and proceed immediately. A helper lemma or elapsed turn does not close this round.
+**Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
 
 ## F23
@@ -1214,7 +1213,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - **F23-T2 (pending):** The accepted curve/paper map and all R10 predecessors establish the full supported A6e.2 statement without substituting a sharper literature exponent or concealing a prime-growth/cost assumption.
 - **F23-T3 (pending):** Deduplicate remaining source roots/dependencies and forecast the final serial build from measured module times, listing unknown-cost and memory-retry exposure separately from focused proof work.
 
-**Accepted paper bundles to compose:** `P28-01`, `P28-02`, `P28-03`, `P28-04`, `P28-05`, `P28-06`, `P28-07`, `P29-01`, `P29-02`, `P29-03`, `P29-04`, `P29-05`, `P29-06`, `P29-07`, `P30-01`, `P30-02`, `P30-03`, `P30-04`, `P30-05`, `P30-06`, `P30-07`, `P30-08`, `P30a-01`, `P30a-02`, `P30a-03`, `P30a-04`, `P36-01`, `P36-02`, `P36-03`, `P36-04`, `P36-05`, `P36-06`, `P36-07`, `P36-08`, `P36-09`, `P36-10`, `P36-11`, `P36-12`, `P36-13`, `P36-14`.
+**Accepted local theorem bundles:** `P28-01`, `P28-02`, `P28-03`, `P28-04`, `P28-05`, `P28-06`, `P28-07`, `P29-01`, `P29-02`, `P29-03`, `P29-04`, `P29-05`, `P29-06`, `P29-07`, `P30-01`, `P30-02`, `P30-03`, `P30-04`, `P30-05`, `P30-06`, `P30-07`, `P30-08`, `P30a-01`, `P30a-02`, `P30a-03`, `P30a-04`, `P36-01`, `P36-02`, `P36-03`, `P36-04`, `P36-05`, `P36-06`, `P36-07`, `P36-08`, `P36-09`, `P36-10`, `P36-11`, `P36-12`, `P36-13`, `P36-14`.
 
 **Exact existing anchor declarations (inspect signatures first):**
 

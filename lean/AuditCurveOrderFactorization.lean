@@ -1,0 +1,9 @@
+import CurveOrderFactorization
+
+#print axioms Cryptopals.CurveOrderFactorization.attach_none
+#print axioms Cryptopals.CurveOrderFactorization.attach_rejects_iff
+#print axioms Cryptopals.CurveOrderFactorization.attach_exact
+#print axioms Cryptopals.CurveOrderFactorization.scaled_discriminant
+#print axioms Cryptopals.CurveOrderFactorization.paired_curve_elliptic
+#print axioms Cryptopals.CurveOrderFactorization.report_work
+#print axioms Cryptopals.CurveOrderFactorization.attach_curve_count
