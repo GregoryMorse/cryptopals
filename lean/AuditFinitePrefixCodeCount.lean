@@ -1,0 +1,9 @@
+import FinitePrefixCodeCount
+
+#print axioms Cryptopals.FinitePrefixCodeCount.head_count
+#print axioms Cryptopals.FinitePrefixCodeCount.head_and_event_count
+#print axioms Cryptopals.FinitePrefixCodeCount.disjoint_union_count
+#print axioms Cryptopals.FinitePrefixCodeCount.matching_index_unique
+#print axioms Cryptopals.FinitePrefixCodeCount.code_head_count
+#print axioms Cryptopals.FinitePrefixCodeCount.code_event_count
+#print axioms Cryptopals.FinitePrefixCodeCount.uncovered_count

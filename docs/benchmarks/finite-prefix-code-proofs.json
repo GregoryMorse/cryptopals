@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact head, marked suffix, and uncovered counts for a finite prefix-free family of varying lengths.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FinitePrefixCodeCount.head_count",
+    "Cryptopals.FinitePrefixCodeCount.head_and_event_count",
+    "Cryptopals.FinitePrefixCodeCount.disjoint_union_count",
+    "Cryptopals.FinitePrefixCodeCount.matching_index_unique",
+    "Cryptopals.FinitePrefixCodeCount.code_head_count",
+    "Cryptopals.FinitePrefixCodeCount.code_event_count",
+    "Cryptopals.FinitePrefixCodeCount.uncovered_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FinitePrefixCodeCount.head_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.head_and_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.disjoint_union_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.matching_index_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.code_head_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.code_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixCodeCount.uncovered_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixCodeCount.lean": "241a43d3908164b71ef97444badd739d19e02088349da2354834feb9394dda13",
+    "lean/AuditFinitePrefixCodeCount.lean": "ee79984a8501364191416fcb2de0b8654022e80257196b0a0b1eb6bd398113d2"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2197.23,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
