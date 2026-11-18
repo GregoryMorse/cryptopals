@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open. Seven F07 declarations prove exact conditional counts for state-dependent finite windows and compose locally bounded events on a shared stream without an independence premise. The finite interval progress theorem and its concrete event allocation remain open.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests. Seven F15 declarations derive both curve cardinalities and exact bounded factor lists from an exact optional main count. This reusable algebraic result leaves both direct count-wrapper instantiations open. Seven F07 declarations prove exact conditional counts for state-dependent finite windows and compose locally bounded events on a shared stream without an independence premise. The finite interval progress theorem and its concrete event allocation remain open. Six F07 declarations give the sharp number of separated runs for every finite range and occupancy, identify the length of any normalized interval representation, and bound the number of proper-subset steps by the cardinality lost.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect local theorem signatures and domains first, then reuse exact-hash evidence. State each result over mathematical objects with explicit hypotheses. Audit universal claims separately from literal examples and certificates.",
@@ -161,7 +161,8 @@
     "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
     "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
     "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
-    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41"
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be"
   },
   "rounds": [
     {
@@ -547,7 +548,8 @@
         "docs/benchmarks/fixed-width-unsigned-byte-proofs.json",
         "docs/benchmarks/fixed-width-modular-permutation-proofs.json",
         "docs/benchmarks/fixed-width-power-roundtrip-proofs.json",
-        "docs/benchmarks/finite-prefix-budget-proofs.json"
+        "docs/benchmarks/finite-prefix-budget-proofs.json",
+        "docs/benchmarks/finite-run-bounds-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -746,7 +748,7 @@
           "exit": "The mathematical receipt and ordered rows agree on the exact extent of the verified composition and its failure and work bounds."
         }
       ],
-      "resultScope": "Checked finite interval geometry, exact stopped-window counts, joint counts for fixed sampler schedules, and adaptive finite tests whose state, window and local event are determined by the prefix. Conditional per-state counts yield a dependence-safe union bound with exact powers-of-two budget arithmetic. The finite recurrence progress and work bound, its actual per-state event bounds and the complete modular composition remain open."
+      "resultScope": "Checked finite interval geometry, stopped-window and adaptive event counts, exact powers-of-two budget arithmetic, and the canonical interval count of a finite set as a function of its occupied and missing points. A strict-descent theorem bounds the length of any chain of proper subsets. A bound on progress across stages that may stall, a stronger component bound if needed for practical work, concrete event allocations and the complete modular composition remain open."
     },
     {
       "id": "F08",
@@ -4045,7 +4047,7 @@
       "title": "Finite integer interval recurrence bounds",
       "status": "open",
       "requirement": "Prove a useful bound on steps and maximum interval component count on the precise local modulus and width domain. Exact marginal separation counts do not give a recurrence or storage bound.",
-      "nextInvestigation": "Read the local recurrence and retained reflection and long-gap examples. State a quantified progress measure or identify the precise counterexample or missing hypothesis.",
+      "nextInvestigation": "Use the checked tight general run bound and strict-descent measure to identify the stronger property needed on the stated recurrence domain. Compare that property with the local counterexamples and separate proper-subset transitions from stages that can leave the set unchanged.",
       "exit": "A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.",
       "forecast": "Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time."
     },

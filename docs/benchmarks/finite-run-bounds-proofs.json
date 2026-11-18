@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Sharp count of consecutive runs inside a finite range, exact normalized interval counts, and a cardinality bound for strictly descending finite sets.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.FiniteRunBounds.starts_le",
+    "Cryptopals.FiniteRunBounds.starts_covered",
+    "Cryptopals.FiniteRunBounds.starts_covered_card",
+    "Cryptopals.FiniteRunBounds.interval_count_le",
+    "Cryptopals.FiniteRunBounds.starts_bound_attained",
+    "Cryptopals.FiniteRunBounds.strict_descent_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteRunBounds.starts_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRunBounds.starts_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRunBounds.starts_covered_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRunBounds.interval_count_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRunBounds.starts_bound_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRunBounds.strict_descent_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/AuditFiniteRunBounds.lean": "eec4da409a67a335782a625fc528c10df3badf186f1f5b1c07193b93298aea07"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
