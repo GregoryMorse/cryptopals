@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact normalized intersection of closed natural-number interval lists, with sharp endpoint-pair and output-length bounds.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalIntersection.covers_finset",
+    "Cryptopals.FiniteIntervalIntersection.intersection_spec",
+    "Cryptopals.FiniteIntervalIntersection.covered_intersection",
+    "Cryptopals.FiniteIntervalIntersection.intersect_covering_interval"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalIntersection.covers_finset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalIntersection.intersection_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalIntersection.covered_intersection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalIntersection.intersect_covering_interval": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/AuditFiniteIntervalIntersection.lean": "f25c08ad4f3166e9282820cb439da5cf13275732644b499fb3b15e35d39d193e"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2110.199,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/modular-interval-fragmentation-proofs.json": "3c97b7d32fef784d879c68b649f2dcd6197ca07ff4ee909b727d273751659b09",
+    "docs/benchmarks/finite-joint-work-budget-proofs.json": "57c6b5811f70fa4004c19e3a80a4b7f3c0077b4f3641856105f785b9cdce368b"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
