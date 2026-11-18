@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact retention and terminal classification for supplied finite signed sets and predicates, including when canonical sign compression is valid.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.FiniteSignedSelection.mem_signed_iff",
+    "Cryptopals.FiniteSignedSelection.mem_scan_iff",
+    "Cryptopals.FiniteSignedSelection.mem_signed_scan_iff",
+    "Cryptopals.FiniteSignedSelection.blind_scan_closed",
+    "Cryptopals.FiniteSignedSelection.classify_empty_iff",
+    "Cryptopals.FiniteSignedSelection.classify_unique_iff",
+    "Cryptopals.FiniteSignedSelection.classify_ambiguous_iff",
+    "Cryptopals.FiniteSignedSelection.signed_scan_outcomes",
+    "Cryptopals.FiniteSignedSelection.canonical_eq_iff",
+    "Cryptopals.FiniteSignedSelection.canonical_scan",
+    "Cryptopals.FiniteSignedSelection.one_orbit_exact",
+    "Cryptopals.FiniteSignedSelection.one_orbit_classification"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteSignedSelection.mem_signed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.mem_scan_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.mem_signed_scan_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.blind_scan_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.classify_empty_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.classify_unique_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.classify_ambiguous_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.signed_scan_outcomes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.canonical_eq_iff": [
+      "propext"
+    ],
+    "Cryptopals.FiniteSignedSelection.canonical_scan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.one_orbit_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteSignedSelection.one_orbit_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteSignedSelection.lean": "66cfaddeeae83b8f985f3b5dfe5ec9d4532bc368d4ca4442985fdb35586cdd47",
+    "lean/AuditFiniteSignedSelection.lean": "268941dfd00ae24a33b04649b2b41a11913c26a61fb34246649fecda48eeaf55"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2012.613,
+  "reusedReceiptSha256": {},
+  "completeF21T3": true,
+  "completeF21": false,
+  "completeGoal": false
+}

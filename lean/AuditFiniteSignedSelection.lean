@@ -1,0 +1,14 @@
+import FiniteSignedSelection
+
+#print axioms Cryptopals.FiniteSignedSelection.mem_signed_iff
+#print axioms Cryptopals.FiniteSignedSelection.mem_scan_iff
+#print axioms Cryptopals.FiniteSignedSelection.mem_signed_scan_iff
+#print axioms Cryptopals.FiniteSignedSelection.blind_scan_closed
+#print axioms Cryptopals.FiniteSignedSelection.classify_empty_iff
+#print axioms Cryptopals.FiniteSignedSelection.classify_unique_iff
+#print axioms Cryptopals.FiniteSignedSelection.classify_ambiguous_iff
+#print axioms Cryptopals.FiniteSignedSelection.signed_scan_outcomes
+#print axioms Cryptopals.FiniteSignedSelection.canonical_eq_iff
+#print axioms Cryptopals.FiniteSignedSelection.canonical_scan
+#print axioms Cryptopals.FiniteSignedSelection.one_orbit_exact
+#print axioms Cryptopals.FiniteSignedSelection.one_orbit_classification
