@@ -1,0 +1,13 @@
+import BoundedTrialPrimePowers
+
+#print axioms Cryptopals.TrialPrimePowers.remove_cofactor
+#print axioms Cryptopals.TrialPrimePowers.remove_reconstruct
+#print axioms Cryptopals.TrialPrimePowers.remove_positive
+#print axioms Cryptopals.TrialPrimePowers.remove_not_divisible
+#print axioms Cryptopals.TrialPrimePowers.remove_exponent_iff
+#print axioms Cryptopals.TrialPrimePowers.remove_prime_exponent
+#print axioms Cryptopals.TrialPrimePowers.remove_preserves_other_exponents
+#print axioms Cryptopals.TrialPrimePowers.remove_division_bound
+#print axioms Cryptopals.BoundedTrialPrimePowers.scan_correct
+#print axioms Cryptopals.BoundedTrialPrimePowers.factor_correct
+#print axioms Cryptopals.BoundedTrialPrimePowers.factor_complete

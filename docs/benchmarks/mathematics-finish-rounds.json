@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the remaining finite mathematics lane: algebraic identities, algorithm invariants, exact counts, probability laws and formal Lean proofs. Work from existing local theorem sources and pinned receipts. Do not download papers or initiate external literature research for these challenge rounds. Protocol and host execution findings belong in docs/FINAL_OPEN_ENTRY_AUDIT.md.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks. F15 also has an eleven-declaration audit for generic bounded trial factorization with exact prime exponents, full eligible support, a verified residual cofactor and counted candidate tests.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -158,7 +158,8 @@
     "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef",
     "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
     "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
-    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584"
+    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584",
+    "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f"
   },
   "rounds": [
     {
@@ -2525,7 +2526,8 @@
         "docs/benchmarks/paper-scope-all-43.json",
         "docs/CURVE60_READOUT_WORK.md",
         "docs/TWIST60_FOUNDATIONS.md",
-        "docs/benchmarks/twist60-foundations-math-proofs.json"
+        "docs/benchmarks/twist60-foundations-math-proofs.json",
+        "docs/benchmarks/bounded-trial-prime-powers-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f15.json"
@@ -2641,7 +2643,7 @@
           "completeParent": false
         }
       ],
-      "resultScope": "Checked several curve, scan, parity and union components. Open mathematics: full ladder and coordinate-change group meaning, signed root and CRT completeness, bounded logarithm completion, and a whole failure/work theorem for all branches.",
+      "resultScope": "Checked several curve, scan, parity and union components. The bounded trial factorizer now proves exact prime powers and a cofactor for arbitrary positive inputs, all eligible prime support, and counted candidate tests. The join to the computed curve counts, full ladder and coordinate-change group meaning, signed root and CRT completeness, bounded logarithm completion and a whole failure/work theorem remain open.",
       "unacceptedSourceCheckpoint": "outputs/research/mathematics/twist-client60-wip.json",
       "userDeferred": true
     },

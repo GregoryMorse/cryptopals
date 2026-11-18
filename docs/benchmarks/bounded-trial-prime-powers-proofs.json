@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact bounded trial division on positive inputs, with the odd-candidate schedule, prime exponents, ordered support, cofactor reconstruction and a finite work bound.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.TrialPrimePowers.remove_cofactor",
+    "Cryptopals.TrialPrimePowers.remove_reconstruct",
+    "Cryptopals.TrialPrimePowers.remove_positive",
+    "Cryptopals.TrialPrimePowers.remove_not_divisible",
+    "Cryptopals.TrialPrimePowers.remove_exponent_iff",
+    "Cryptopals.TrialPrimePowers.remove_prime_exponent",
+    "Cryptopals.TrialPrimePowers.remove_preserves_other_exponents",
+    "Cryptopals.TrialPrimePowers.remove_division_bound",
+    "Cryptopals.BoundedTrialPrimePowers.scan_correct",
+    "Cryptopals.BoundedTrialPrimePowers.factor_correct",
+    "Cryptopals.BoundedTrialPrimePowers.factor_complete"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.TrialPrimePowers.remove_cofactor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_reconstruct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_not_divisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_exponent_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_prime_exponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_preserves_other_exponents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TrialPrimePowers.remove_division_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedTrialPrimePowers.scan_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedTrialPrimePowers.factor_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.BoundedTrialPrimePowers.factor_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/TrialPrimePowers.lean": "2cd5b558ff03204ad2aece7214375639f1793d62b51e05ea18900f292b8dce6f",
+    "lean/BoundedTrialPrimePowers.lean": "42fa923f78141f1b7dcc7e62ede626700574ecb15f7fa6cd216a7e1c62bc6ee8",
+    "lean/AuditBoundedTrialPrimePowers.lean": "5ab7dfa3532cc8da3c31b8e309d91d64a0fcada84d563b2cdc6a33fcb1878be9"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/paper-scope-p40-p40a.json": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c"
+  },
+  "completeF15": false,
+  "completeGoal": false
+}
