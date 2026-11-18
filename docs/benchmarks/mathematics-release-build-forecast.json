@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "0ed3aaee5a3d59acf310dc47a6baaeaf09ee62c23c3771b73fa3d4acf236ee2f",
-  "candidateInventorySha256": "347c395aeacdf558afa9938a4b4a52baddfa447309aa1d36d0a0ab7b60f0f0dd",
-  "candidateNameCount": 17514,
+  "candidateSourceGraphReceiptSha256": "b2f4b4b6541c6e287a97dadb969024308ac74e9d9f3b80d2d8c6fe3e98fef4b7",
+  "candidateInventorySha256": "2898a8d156e0e6e1c9a8bf03fc98b95e0c840c277093a421131a2d76a60fa684",
+  "candidateNameCount": 17528,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5584,
+  "registeredSourceCount": 5587,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5604,
+  "serialModuleCount": 5607,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -5440,6 +5440,7 @@
     "SEAAtkinParentProgram",
     "SEAElkiesRelationPrefixMeaning",
     "CurveCounterEntryDomains",
+    "SEAEntryPrimeCompleteness",
     "SEAElkiesInitializedRetry",
     "CurveQuotientQueryInputPrices",
     "CurveArithmeticAtkinControls",
@@ -5571,6 +5572,7 @@
     "CurveCountFactorization",
     "CurveCountFailure59",
     "AuditSEACompactOriginalBudget",
+    "SEAEntryAdmissionProbability",
     "CurveAuxiliaryOriginalPrices",
     "CurveKernelOriginalInputBounds",
     "AuditCurveCountFactorization",
@@ -5578,6 +5580,7 @@
     "AuditCurveCountReadout59",
     "CurveCounterFamily59",
     "TwistOrder60",
+    "AuditSEAEntryAdmissionProbability",
     "CurveRegularProposalInputPrices",
     "AuditMontgomeryOrderReports",
     "CurveFamilyAdmission59",
@@ -5620,7 +5623,7 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "066b53836541ac8bd8fb031e3a34323e95a9f8e0d88e46baeb0c8093c114138f",
+  "graphSha256": "a6bdb8e50c223d54c28f15fcabe1c2e110efb13e325fd53702139227637870b8",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5740,6 +5743,7 @@
     "docs/benchmarks/sea-compact-generated-auxiliary-proofs.json": "dfd765bdb325498c1a8e3c10a3e11d4bcd5a6888ed2f6e7cd72b7ce60b88f4c0",
     "docs/benchmarks/sea-compact-original-budget-proofs.json": "cfe10f34d59ec2bfb7b04acb3314559f0d7994802f9aae13e97361e04536da73",
     "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
     "docs/benchmarks/twist60-foundations-math-proofs.json": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d",
     "docs/benchmarks/uniform-below-adaptive-proofs.json": "e896f6d149dd85d94441dd3c9a3a4ff54ed83e9bd10ffd72df238bbebd1bec6f",
     "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef"
@@ -18114,7 +18118,7 @@
       ]
     }
   },
-  "untimedModuleCount": 4076,
+  "untimedModuleCount": 4079,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -22140,6 +22144,7 @@
     "AuditSEAElkiesInitialDomain",
     "SEAAtkinParentProgram",
     "SEAElkiesRelationPrefixMeaning",
+    "SEAEntryPrimeCompleteness",
     "SEAElkiesInitializedRetry",
     "SEAAtkinParentGeometry",
     "SEAAtkinParentWork",
@@ -22186,16 +22191,18 @@
     "SEACompactOriginalBudget",
     "CurveCountFactorization",
     "AuditSEACompactOriginalBudget",
+    "SEAEntryAdmissionProbability",
     "AuditCurveCountFactorization",
     "MontgomeryOrderReports",
+    "AuditSEAEntryAdmissionProbability",
     "AuditMontgomeryOrderReports",
     "AuditCurveArithmeticModelCheckpoint",
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
   "observedMedianHighSeconds": 12.336,
-  "illustrativeUntimedMedianProjectionSeconds": 50281.536,
-  "illustrativeSerialCompilerSeconds": 96791.407,
+  "illustrativeUntimedMedianProjectionSeconds": 50318.544,
+  "illustrativeSerialCompilerSeconds": 96828.415,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",

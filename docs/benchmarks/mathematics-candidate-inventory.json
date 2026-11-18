@@ -110,6 +110,7 @@
     "docs/benchmarks/sea-compact-generated-auxiliary-proofs.json": "dfd765bdb325498c1a8e3c10a3e11d4bcd5a6888ed2f6e7cd72b7ce60b88f4c0",
     "docs/benchmarks/sea-compact-original-budget-proofs.json": "cfe10f34d59ec2bfb7b04acb3314559f0d7994802f9aae13e97361e04536da73",
     "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
     "docs/benchmarks/twist60-foundations-math-proofs.json": "ca3f63d68bf2f16f9b5e190f725b9e0eda928fe00b88477b2733e1a95568c39d",
     "docs/benchmarks/uniform-below-adaptive-proofs.json": "e896f6d149dd85d94441dd3c9a3a4ff54ed83e9bd10ffd72df238bbebd1bec6f",
     "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef"
@@ -511,6 +512,10 @@
       "exactNames": 24,
       "pinnedLeanSources": 2729
     },
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": {
+      "exactNames": 14,
+      "pinnedLeanSources": 3
+    },
     "docs/benchmarks/twist60-foundations-math-proofs.json": {
       "exactNames": 93,
       "pinnedLeanSources": 2084
@@ -524,12 +529,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11830,
-  "auditNameClaims": 20779,
+  "distinctAuditedNames": 11844,
+  "auditNameClaims": 20793,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4781,
+  "pinnedTrackedLeanSources": 4784,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6323,
+  "namesWithoutExplicitDeclarationSource": 6337,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -564,8 +569,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "2632d1bb2519988d8df5baf1dd049fa356da19edcb1d890bb7d2e51d217dad2c",
-  "sourcePinProvenanceSha256": "8642e74dbd694b4080e98ed33e09d6260a67c67191f128451d9aa9795a009fec",
+  "nameProvenanceSha256": "08c9341a95089a42925a8ea6ca87dc35c9d9061d1d21258fd1c2c2e9b048fc11",
+  "sourcePinProvenanceSha256": "22ae2820f4efe8005bd1f862b1abaef3ceecd641e784de1e170873b0a3137c72",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1378,13 +1383,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17514,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17528,
   "provisionalSourceGraph": {
-    "directModules": 5584,
+    "directModules": 5587,
     "dependencyOnlyModules": 20,
-    "serialModules": 5604,
-    "graphSha256": "066b53836541ac8bd8fb031e3a34323e95a9f8e0d88e46baeb0c8093c114138f",
-    "serialOrderSha256": "df94f080a9cace388897a47d3f99ba543708e1d9b605076a79e94a972cf90418",
+    "serialModules": 5607,
+    "graphSha256": "a6bdb8e50c223d54c28f15fcabe1c2e110efb13e325fd53702139227637870b8",
+    "serialOrderSha256": "3bdb1426e6016ca8274abe8a7a7db08d65fbbd0c439769730c5fa83425a221bd",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
