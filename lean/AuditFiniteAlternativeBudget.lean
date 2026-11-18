@@ -1,0 +1,11 @@
+import FiniteAlternativeBudget
+
+#print axioms Cryptopals.FiniteAlternativeBudget.work_exact
+#print axioms Cryptopals.FiniteAlternativeBudget.work_le
+#print axioms Cryptopals.FiniteAlternativeBudget.terminal_event
+#print axioms Cryptopals.FiniteAlternativeBudget.complete_of_attempts
+#print axioms Cryptopals.FiniteAlternativeBudget.terminal_event_count
+#print axioms Cryptopals.FiniteAlternativeBudget.failure_count
+#print axioms Cryptopals.FiniteAlternativeBudget.alternative_bound
+#print axioms Cryptopals.FiniteAlternativeBudget.failure_bound
+#print axioms Cryptopals.FiniteAlternativeBudget.failure_bound_128

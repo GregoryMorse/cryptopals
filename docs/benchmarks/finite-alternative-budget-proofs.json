@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact counted work and every terminal event of two finite attempts, with a power-of-two bound from explicit conditional counts on a shared finite population.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.FiniteAlternativeBudget.work_exact",
+    "Cryptopals.FiniteAlternativeBudget.work_le",
+    "Cryptopals.FiniteAlternativeBudget.terminal_event",
+    "Cryptopals.FiniteAlternativeBudget.complete_of_attempts",
+    "Cryptopals.FiniteAlternativeBudget.terminal_event_count",
+    "Cryptopals.FiniteAlternativeBudget.failure_count",
+    "Cryptopals.FiniteAlternativeBudget.alternative_bound",
+    "Cryptopals.FiniteAlternativeBudget.failure_bound",
+    "Cryptopals.FiniteAlternativeBudget.failure_bound_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteAlternativeBudget.work_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.terminal_event": [
+      "propext"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.complete_of_attempts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.terminal_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.failure_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.alternative_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.failure_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAlternativeBudget.failure_bound_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteAlternativeBudget.lean": "b8b38b1f1aeb5e2310c768e51b42c0cd11952cf694401aa7221c2531721ffb6c",
+    "lean/AuditFiniteAlternativeBudget.lean": "2212b7050b2373f21486a95e90bf98fd7641fa584483881d11effb3913234c4d"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 1970.723,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/affine-solver-proofs.json": "014a825f07e290daab78c775789cc92651106e7e084d27067c4c6cc7ba0da5da",
+    "docs/benchmarks/finite-joint-work-budget-proofs.json": "57c6b5811f70fa4004c19e3a80a4b7f3c0077b4f3641856105f785b9cdce368b"
+  },
+  "completeF20T3": true,
+  "completeF20": false,
+  "completeGoal": false
+}
