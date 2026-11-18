@@ -1,0 +1,10 @@
+import SchoofCompactPrimeBound
+
+#print axioms Cryptopals.SchoofCompactPrimeBound.theta_linear
+#print axioms Cryptopals.SchoofCompactPrimeBound.product_wide
+#print axioms Cryptopals.SchoofCompactPrimeBound.stopping_targets
+#print axioms Cryptopals.SchoofCompactPrimeBound.generic_stopping_target
+#print axioms Cryptopals.SchoofCompactPrimeBound.odd_selector_next
+#print axioms Cryptopals.SchoofCompactPrimeBound.classical_selector_candidate
+#print axioms Cryptopals.SchoofCompactPrimeBound.cutoff_strictly_smaller
+#print axioms Cryptopals.SchoofCompactPrimeBound.int32_search_domain

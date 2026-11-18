@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "An explicit Chebyshev cutoff for the ordinary auxiliary prime product and both finite selector invariants.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.SchoofCompactPrimeBound.theta_linear",
+    "Cryptopals.SchoofCompactPrimeBound.product_wide",
+    "Cryptopals.SchoofCompactPrimeBound.stopping_targets",
+    "Cryptopals.SchoofCompactPrimeBound.generic_stopping_target",
+    "Cryptopals.SchoofCompactPrimeBound.odd_selector_next",
+    "Cryptopals.SchoofCompactPrimeBound.classical_selector_candidate",
+    "Cryptopals.SchoofCompactPrimeBound.cutoff_strictly_smaller",
+    "Cryptopals.SchoofCompactPrimeBound.int32_search_domain"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SchoofCompactPrimeBound.theta_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.product_wide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.stopping_targets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.generic_stopping_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.odd_selector_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.classical_selector_candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.cutoff_strictly_smaller": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofCompactPrimeBound.int32_search_domain": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SchoofCompactPrimeBound.lean": "17f0a8c28b87b4eb574e22a4dd755f82bf9f6330afc2fc2faeac15b4c43c8756",
+    "lean/AuditSchoofCompactPrimeBound.lean": "fc74a653ca788b48a3e41f75e10bf7708b86a27db386cb6b4759ec9f57c2ef1a"
+  },
+  "windowsJobCapMiB": 4096,
+  "peakJobMiB": 3650.426,
+  "modulePeakJobMiB": {
+    "SchoofCompactPrimeBound": 3650.426,
+    "AuditSchoofCompactPrimeBound": 3634.781,
+    "RuntimeProbe": 3617.73
+  },
+  "moduleElapsedSeconds": {
+    "SchoofCompactPrimeBound": 23.379,
+    "AuditSchoofCompactPrimeBound": 15.642,
+    "RuntimeProbe": 17.239
+  },
+  "runtimeProbePassed": true,
+  "completeF23": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "distinctIntegerFields": 287,
+    "primeProductComparisons": 861,
+    "targetCrossings": 861,
+    "example256BitCutoff": 1548,
+    "previous256BitCutoff": 69632
+  },
+  "stoppedImportHeavyAttempt": {
+    "observedPrivateBytes": 4283404288,
+    "leanMemoryMiB": 2048,
+    "proofResultRecorded": false
+  },
+  "runtimeCutoffChecks": [
+    {
+      "inputBitLength": 2,
+      "cutoff": 1024
+    },
+    {
+      "inputBitLength": 168,
+      "cutoff": 1024
+    },
+    {
+      "inputBitLength": 169,
+      "cutoff": 1026
+    },
+    {
+      "inputBitLength": 256,
+      "cutoff": 1548
+    }
+  ],
+  "scopePremises": {
+    "fieldMinimum": 3,
+    "scaleAtLeastField": true,
+    "ordinaryPrimeProductExcludesTwoAndCharacteristic": true,
+    "selectorPrefixInvariantRequired": true,
+    "hostIntegrationChecked": false
+  }
+}
