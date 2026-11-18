@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Finite affine feasibility on supplied scalar equations, exact visited-prefix semantics, exact dimension loss and counted work including redundant and inconsistent rows.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.AffineRowScan.scan_spec",
+    "Cryptopals.AffineRowScan.inconsistent_iff_empty",
+    "Cryptopals.AffineRowScan.singleton_iff_full_drop",
+    "Cryptopals.AffineRowScan.scan_work_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.AffineRowScan.scan_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowScan.inconsistent_iff_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowScan.singleton_iff_full_drop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowScan.scan_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineRowRefinement.lean": "083c8487b9cb9b12bcbe1229ab5008c729c5acf5e39ae3b09d28a0eb6284088e",
+    "lean/AffineRowScan.lean": "ded60c5549848257c351f03830d4b69b26fd88397f44852e29efcb931fcef2f2",
+    "lean/AuditAffineRowScan.lean": "17500dc12b8edcba8d7dc0919b1815f994f7b75eb10d0586136251abc5a5d227"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2751.461,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/affine-row-refinement-proofs.json": "1ecdedd2a2f5fbc23d1dbb808258f3023e46e1c816c0939b5c41f88a9bf2e863"
+  },
+  "completeF19T3": true,
+  "completeF19": false,
+  "completeGoal": false
+}
