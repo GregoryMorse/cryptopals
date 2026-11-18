@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "From raw byte strings, independently pad and pack both streams, append exact bit lengths, and evaluate the field polynomial with exact block work.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "leanThreads": 1,
+  "localModulesChecked": 7,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.ByteBlock128.block_count",
+    "Cryptopals.ByteBlock128.minimal_width",
+    "Cryptopals.ByteBlock128.block_bit",
+    "Cryptopals.ByteBlock128.payload_bit",
+    "Cryptopals.ByteBlock128.padding_bit_zero",
+    "Cryptopals.GHashByteInput.from_bytes_accepts",
+    "Cryptopals.GHashByteInput.from_bytes_exact"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.ByteBlock128.block_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.ByteBlock128.minimal_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ByteBlock128.block_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.ByteBlock128.payload_bit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ByteBlock128.padding_bit_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashByteInput.from_bytes_accepts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashByteInput.from_bytes_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/ByteBlock128.lean": "3f21ddbedd0ba3b6e7e7576cc7cc8b573d992b1a5997af81b2ada27c31fa3c11",
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GHashFraming.lean": "e624a94e2f4ecabb1502f9251a8387458a30e4d47189c8f3036f53c19e63a766",
+    "lean/GHashByteInput.lean": "6d0bd985969b018321759dfe7be30b35ea1079b99baf8b3c6fa75ad98d9e3913",
+    "lean/AuditGHashByteInput.lean": "751976f2be06f2abd286953740e103744ce940b35c471b5560e76fa8735128cb"
+  },
+  "windowsJobCapMiB": 4096,
+  "peakJobMiB": 3213.344,
+  "modulePeakJobMiB": {
+    "ByteBlock128": 829.387,
+    "GF128Bit": 1109.668,
+    "GF128Polynomial": 2717.617,
+    "GF128Rabin": 3213.344,
+    "GHashFraming": 3186.531,
+    "GHashByteInput": 3148.621,
+    "AuditGHashByteInput": 3138.539,
+    "RuntimeProbe": 3122.977
+  },
+  "moduleElapsedSeconds": {
+    "ByteBlock128": 1.194,
+    "GF128Bit": 4.598,
+    "GF128Polynomial": 7.908,
+    "GF128Rabin": 7.442,
+    "GHashFraming": 7.164,
+    "GHashByteInput": 7.09,
+    "AuditGHashByteInput": 7.079,
+    "RuntimeProbe": 7.061
+  },
+  "runtimeProbePassed": true,
+  "completeF18": false,
+  "completeGoal": false,
+  "runtimeProbeCases": [
+    "empty byte input",
+    "two-byte partial block",
+    "aligned 16-byte input",
+    "17-byte input",
+    "independent two-byte and 17-byte payloads",
+    "one aligned payload with the other empty",
+    "two empty payloads"
+  ],
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "bufferCases": 130,
+    "originalBytes": 8385,
+    "paddingBytes": 975
+  }
+}
