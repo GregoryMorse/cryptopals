@@ -39,6 +39,7 @@
     "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
     "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
     "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7",
+    "docs/benchmarks/cyclic-exact-order-indices-proofs.json": "c971b0a01cf7f6dd1ce8c29b688ef99595ff3b2d06a799c7ec5ab2c4c3235e86",
     "docs/benchmarks/errata-evidence-reconciliation.json": "78911a68b990da5c309e14d10aebca3f8a4ca32cff5bcf34e6fabb2429cc5f5b",
     "docs/benchmarks/finite-alternative-budget-proofs.json": "0380f04938f9862e7d50ad6b21eee2607cbac890906a053ab5b8db2305939b43",
     "docs/benchmarks/finite-block-progress-proofs.json": "52ed2d5f6b9b05a270b06268ee6237785000f6f59266fdb7168724658e0d990a",
@@ -217,6 +218,10 @@
     "docs/benchmarks/cyclic-affine-fibers-proofs.json": {
       "exactNames": 11,
       "pinnedLeanSources": 2
+    },
+    "docs/benchmarks/cyclic-exact-order-indices-proofs.json": {
+      "exactNames": 12,
+      "pinnedLeanSources": 3
     },
     "docs/benchmarks/errata-evidence-reconciliation.json#freshArithmeticAudit": {
       "exactNames": 5,
@@ -439,12 +444,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11687,
-  "auditNameClaims": 20636,
+  "distinctAuditedNames": 11699,
+  "auditNameClaims": 20648,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4746,
+  "pinnedTrackedLeanSources": 4748,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6180,
+  "namesWithoutExplicitDeclarationSource": 6192,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -479,8 +484,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "ac613a6f4278151e336fd6c7ec010b12af3ba0ba7a03165974ab5be7a63f731d",
-  "sourcePinProvenanceSha256": "aa40baf625df513412ed27a5eeb40572316c80512a7104f1b99719ac06de691f",
+  "nameProvenanceSha256": "c82aad8b76dffac93ed3b50945b9c8541adf481b200f1b42f239e7fc31a660c0",
+  "sourcePinProvenanceSha256": "e3d20ef8bac41922798187ad95c9aaedf29e053dd6c7ef53afa39762ed4ea35f",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1293,13 +1298,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17371,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17383,
   "provisionalSourceGraph": {
-    "directModules": 5549,
+    "directModules": 5551,
     "dependencyOnlyModules": 20,
-    "serialModules": 5569,
-    "graphSha256": "17800cff4566c5f5029a9f994db5aec3309a4883e6cb293265758e3be29847f6",
-    "serialOrderSha256": "7eca94cbd992f0ecb497e95de6ee84c2f5f2f10e9b340c699266d0e8a695d133",
+    "serialModules": 5571,
+    "graphSha256": "4f7c5aeba4a500fadf81f419e6c3ed30a66a287ace74198f1c67a7ff98d399ba",
+    "serialOrderSha256": "ece9cf181e47da46fc41abd69bd7c344b485fe5f4dec786ca7874d4ae0b45864",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
