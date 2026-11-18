@@ -4,6 +4,8 @@ Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in
 
 The four acceptance requirements and the evidence covering each are listed in the [current gap table](REMAINING_GAPS.md#active-mathematical-work-for-challenge-62).
 
+From the repository root, run `python -X utf8 scripts/check_lll_git_evidence.py` to verify the eight committed F17 receipts from Git. The checker verifies archived SHA-256 pins, including exact CRLF reconstruction of normalized text, and checks the recorded theorem names and axioms. The Lake commands below rerun the proof checks.
+
 Lean checked the exact difference between the geometric LLL row factor and its standard power bound for every rational parameter between 1/4 and 1. It also verified the strict squared-norm bound for rows after the first. The three theorem endpoints use only standard Lean axioms. The challenge-specific readout and whole failure bound remain open. [Proof receipt](benchmarks/lll-quality-slack62-proofs.json)
 
 For every allowed rational LLL parameter and every rank, Lean constructed a reduced integer basis in dimension four times the rank that attains the geometric bound at each row. The product of the row factors gives a sharp bound on the squared orthogonality defect of every prefix. [Proof receipt](benchmarks/lll-quality-sharp62-proofs.json)
