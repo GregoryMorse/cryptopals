@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact endpoint cardinality and a decreasing rank for nonempty interval refinements, with exact loss, stall criterion and strict-step cap.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalRank.point_count_eq_card",
+    "Cryptopals.FiniteIntervalRank.intervals_le_point_count",
+    "Cryptopals.FiniteIntervalRank.rank_le_range",
+    "Cryptopals.FiniteIntervalRank.rank_zero_iff_singleton",
+    "Cryptopals.FiniteIntervalRank.refinement_rank",
+    "Cryptopals.FiniteIntervalRank.intersection_rank",
+    "Cryptopals.FiniteIntervalRank.strict_refinements_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalRank.point_count_eq_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.intervals_le_point_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.rank_le_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.rank_zero_iff_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.refinement_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.intersection_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRank.strict_refinements_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalRank.lean": "5cde9ed23b2727779b3270261b726fe6b26d21d961c6e023389947d6c2898970",
+    "lean/AuditFiniteIntervalRank.lean": "1093e9b103c2a8dde766707395fcdd5f52d547d0e59e5c7a7e4248d723ee91ee"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2115.621,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/finite-interval-intersection-proofs.json": "a20b3111fc11886822ef558fdb12c265e0aaf7ea5e4e6ce58b56b225f55278b6",
+    "docs/benchmarks/modular-interval-fragmentation-proofs.json": "3c97b7d32fef784d879c68b649f2dcd6197ca07ff4ee909b727d273751659b09",
+    "docs/benchmarks/finite-joint-work-budget-proofs.json": "57c6b5811f70fa4004c19e3a80a4b7f3c0077b4f3641856105f785b9cdce368b"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
