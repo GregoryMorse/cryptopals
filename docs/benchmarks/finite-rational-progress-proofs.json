@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Explicit finite step cap for a monotone natural-valued rank with a uniform positive rational conditional chance of a strict decrease.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 7,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.FiniteRationalProgress.half_power_bound",
+    "Cryptopals.FiniteRationalProgress.block_power_bound",
+    "Cryptopals.FiniteRationalProgress.block_allocation",
+    "Cryptopals.FiniteRationalProgress.prefix_stall_block_bound",
+    "Cryptopals.FiniteRationalProgress.prefix_rational_work_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteRationalProgress.half_power_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRationalProgress.block_power_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRationalProgress.block_allocation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRationalProgress.prefix_stall_block_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteRationalProgress.prefix_rational_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteBlockProgress.lean": "fe0d3c1e2a7ca0c0a814aa28540df9c9f849a52d456d0630f9babb2ebf320683",
+    "lean/FiniteRationalProgress.lean": "aeab3047f2a815a01e040484f307ca004d664e95d966ebe73cb53b0afb1f6f5f",
+    "lean/AuditFiniteRationalProgress.lean": "c262d0f74f8bd8149f09d9cbefa583754fc4035721bc25268e954746a379f675"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2234.973,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
+    "docs/benchmarks/finite-prefix-product-budget-proofs.json": "644fb751a5807d417d6c219d24f7a0bd8fea985ea36015e4dd77d68e8e1f47f4",
+    "docs/benchmarks/finite-run-bounds-proofs.json": "9642b02dd66361eb029c2bf2782d427f8b7d0f67c148a111fdb31760a05bf3be",
+    "docs/benchmarks/finite-block-progress-proofs.json": "52ed2d5f6b9b05a270b06268ee6237785000f6f59266fdb7168724658e0d990a",
+    "docs/benchmarks/finite-prefix-tail-budget-proofs.json": "4736d7e6e9e58b6ed05a8af8c2ab680bd34885e98aee8b03e4d397eb78bc6609"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}

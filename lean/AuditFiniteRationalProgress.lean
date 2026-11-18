@@ -1,0 +1,7 @@
+import FiniteRationalProgress
+
+#print axioms Cryptopals.FiniteRationalProgress.half_power_bound
+#print axioms Cryptopals.FiniteRationalProgress.block_power_bound
+#print axioms Cryptopals.FiniteRationalProgress.block_allocation
+#print axioms Cryptopals.FiniteRationalProgress.prefix_stall_block_bound
+#print axioms Cryptopals.FiniteRationalProgress.prefix_rational_work_bound
