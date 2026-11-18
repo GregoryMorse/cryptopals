@@ -1,0 +1,13 @@
+import CanonicalResidueMultiplication
+
+#print axioms Cryptopals.CanonicalResidueMultiplication.residue_injective
+#print axioms Cryptopals.CanonicalResidueMultiplication.scale_residue
+#print axioms Cryptopals.CanonicalResidueMultiplication.same_output_iff
+#print axioms Cryptopals.CanonicalResidueMultiplication.fiber_card
+#print axioms Cryptopals.CanonicalResidueMultiplication.image_iff
+#print axioms Cryptopals.CanonicalResidueMultiplication.image_card
+#print axioms Cryptopals.CanonicalResidueMultiplication.nonunit_collision
+#print axioms Cryptopals.CanonicalResidueMultiplication.scale_injective_iff
+#print axioms Cryptopals.CanonicalResidueMultiplication.scale_bijective_iff
+#print axioms Cryptopals.CanonicalResidueMultiplication.inverse_exists_iff
+#print axioms Cryptopals.CanonicalResidueMultiplication.factor_counterexample

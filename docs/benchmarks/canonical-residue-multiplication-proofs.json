@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact multiplication fibers, image size, inverse criterion and nonunit collisions on all canonical residues.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.CanonicalResidueMultiplication.residue_injective",
+    "Cryptopals.CanonicalResidueMultiplication.scale_residue",
+    "Cryptopals.CanonicalResidueMultiplication.same_output_iff",
+    "Cryptopals.CanonicalResidueMultiplication.fiber_card",
+    "Cryptopals.CanonicalResidueMultiplication.image_iff",
+    "Cryptopals.CanonicalResidueMultiplication.image_card",
+    "Cryptopals.CanonicalResidueMultiplication.nonunit_collision",
+    "Cryptopals.CanonicalResidueMultiplication.scale_injective_iff",
+    "Cryptopals.CanonicalResidueMultiplication.scale_bijective_iff",
+    "Cryptopals.CanonicalResidueMultiplication.inverse_exists_iff",
+    "Cryptopals.CanonicalResidueMultiplication.factor_counterexample"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CanonicalResidueMultiplication.residue_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.scale_residue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.same_output_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.image_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.nonunit_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.scale_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.scale_bijective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.inverse_exists_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CanonicalResidueMultiplication.factor_counterexample": [
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/CanonicalResidueMultiplication.lean": "b781eb0aa47a5b1e3c15a0ea29400523be3eaee5c151d6d874660dc0f2675a8d",
+    "lean/AuditCanonicalResidueMultiplication.lean": "d61e8f275ea17cdd7c17b9860465c49271b40054a0f2f91e407c07d86d7a463c"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2317.273,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7",
+    "docs/benchmarks/fixed-width-residue-arithmetic-proofs.json": "0536de8fe6133e0cebe15172fa32b126360981f174dd4808b615e3c27bec6277"
+  },
+  "completeF22": false,
+  "completeGoal": false
+}
