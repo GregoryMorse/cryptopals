@@ -1,6 +1,16 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current first-24 mathematical disposition acceptance - 2026-11-16
+## Current ledger reconciliation
+
+The local ledgers agree on **43 accepted paper scopes** and **57 accepted challenge rows**. There are **9 open challenge rows** and challenge 47 is next in order. The open rows are 47, 48, 60, 61, 62, 63, 64, 65, 66. All nine are active. [Paper scope index](PAPER_SCOPE_ALL_43.md) · [Challenge ledger](benchmarks/challenge-mathematics-1-66.json) · [Open work](REMAINING_GAPS.md)
+
+- **Challenge 55.** The Wang and Naito ledger records 14 edition-specific dispositions, including four unresolved observations about layout or transcription. The deterministic completion theorem gives an empty whole failure event for every finite starting-block prefix. The historical paper probabilities keep their stated model premises. [MD4 errata](MD4_ERRATA.md)
+- **Challenge 56.** `H_RC4` remains an explicit premise, together with the stated sampling law. Under those premises the whole-cookie bound is `3 * 2^-130`, including calibration rejection, wrong output and no release. The retained empirical evidence supports the population premise. [Probability ledger](benchmarks/mathematical-probability-ledger.json)
+- **Challenge 59.** Both independent bonus counters, Schoof and SEA, have checked results and work bounds on the certified prime-field domain. The counter proof accounts for all finite sampler transcripts. The full challenge bound uses its separate conditional finite pair law for the derived tags. [Counter proof receipt](benchmarks/curve-count59-completion-proofs.json) · [Family proof receipt](benchmarks/curve-family59-math-proofs.json)
+
+The [reconciliation receipt](benchmarks/research-ledger-reconciliation.json) records the exact local ledgers and theorem names. The full 66-row acceptance and release remain open.
+
+## Historical first-24 mathematical disposition acceptance - 2026-11-16
 
 [Challenges 17-24](CHALLENGE_SET3_MATHEMATICS.md) join the earlier sixteen:
 **24 ordered mathematical rows accepted, 42 remaining, next Challenge 25**.
