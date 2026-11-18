@@ -1,0 +1,4 @@
+import CurveCountFactorization
+
+#print axioms Cryptopals.CurveCountFactorization.schoof_correct
+#print axioms Cryptopals.CurveCountFactorization.sea_correct

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Both completed prime-field curve counts yield exact paired cardinalities, exact bounded factor lists, and a bound on factor candidate tests.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "localModulesChecked": 5,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.CurveCountFactorization.schoof_correct",
+    "Cryptopals.CurveCountFactorization.sea_correct"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CurveCountFactorization.schoof_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveCountFactorization.sea_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/TrialPrimePowers.lean": "2cd5b558ff03204ad2aece7214375639f1793d62b51e05ea18900f292b8dce6f",
+    "lean/BoundedTrialPrimePowers.lean": "42fa923f78141f1b7dcc7e62ede626700574ecb15f7fa6cd216a7e1c62bc6ee8",
+    "lean/CurveOrderFactorization.lean": "3033c1076925d13101663af7de71d9ee9058b1f8446e8bf725b70e61359d5d2b",
+    "lean/CurveCountFactorization.lean": "0a1bdf8fe035e0a585f6ccd9d855ec60198d5a54fbeee802722dbb7e6de8acc3",
+    "lean/AuditCurveCountFactorization.lean": "7dd21288c59a4fcd49016f9acbbe18f03c3345ba9b6525801e8da3f751fcc68a"
+  },
+  "windowsJobCapMiB": 6144,
+  "peakJobMiB": 5905.82,
+  "archivedCountModuleSha256": {
+    "outputs/research/mathematics/curve-count-readout59-source/artifacts/CurveCountReadout59.olean": "0e79b16f71fa43ffcc36e94576d7f298bdfa16222263f3a82ae7dc2f48689e8a"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+    "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
+    "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f"
+  },
+  "completedCounterWrappersInstantiated": true,
+  "completeF15": false,
+  "completeGoal": false,
+  "priorMemoryChecks": [
+    {
+      "module": "CurveOrderFactorization.lean",
+      "leanMemoryMiB": 2048,
+      "windowsJobCapMiB": 3584,
+      "peakJobMiB": 3584.066,
+      "outcome": "Failed to read an existing Mathlib private import at the Windows job limit."
+    },
+    {
+      "module": "CurveCountFactorization.lean",
+      "leanMemoryMiB": 2048,
+      "windowsJobCapMiB": 6144,
+      "peakJobMiB": 5793.352,
+      "outcome": "Lean reported excessive memory consumption at the interpreter."
+    }
+  ]
+}
