@@ -1,0 +1,12 @@
+import PolynomialFactorRoots
+
+#print axioms Cryptopals.PolynomialFactorRoots.linear_root_some
+#print axioms Cryptopals.PolynomialFactorRoots.product_ne_zero
+#print axioms Cryptopals.PolynomialFactorRoots.product_roots
+#print axioms Cryptopals.PolynomialFactorRoots.factorization_roots
+#print axioms Cryptopals.PolynomialFactorRoots.mem_expand
+#print axioms Cryptopals.PolynomialFactorRoots.factorization_root_iff
+#print axioms Cryptopals.PolynomialFactorRoots.entries_length_le
+#print axioms Cryptopals.PolynomialFactorRoots.entries_nodup
+#print axioms Cryptopals.PolynomialFactorRoots.count_expand
+#print axioms Cryptopals.PolynomialFactorRoots.entry_multiplicity

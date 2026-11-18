@@ -1,6 +1,6 @@
 ## Active mathematical work for challenge 62
 
-The ledger has 57 accepted mathematical rows and nine open rows. Challenges 47, 48, 60 and 61 are deferred. Challenge 62 is the active round F17, followed in order by 63 through 66.
+The ledger has 57 accepted mathematical rows and nine open rows. Challenges 47, 48, 60 and 61 are deferred. Challenge 62 is first in acceptance order. Work on independent obligations can proceed across 62 through 66.
 
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
@@ -12,6 +12,17 @@ The ledger has 57 accepted mathematical rows and nine open rows. Challenges 47, 
 A combined Lake recheck found all seven LLL audits current and verified 118 distinct theorem names with standard axioms across 108 local modules.
 
 F17 and all four requirements remain pending. [Formal round card](MATHEMATICS_FINISH_ROUNDS.md#f17)
+
+## Checked foundations and open gates for challenges 63 through 66
+
+| Challenge | Checked mathematical foundation | Remaining acceptance gate |
+| --- | --- | --- |
+| 63 | The computed factorizer covers normalization, square-free layers, cached distinct-degree splitting, complete deterministic equal-degree splitting, irreducibility, and exact factor exponents. The generic root theorem reads every root and its exact multiplicity, with one entry per root for pairwise coprime factors. [Factorization receipt](benchmarks/paper-scope-p40-p40a.json) [Root proof receipt](benchmarks/polynomial-factor-root-proofs.json) | Discharge the challenge-specific observation and candidate-selection contracts and connect the verified factorization to the actual candidate route. |
+| 64 | The packed controller computes pivots, preserves the original row space and kernel, and returns a complete independent basis with bounded provenance and counted work. [Binary elimination receipt](benchmarks/binary-elimination-proofs.json) | Discharge the challenge-specific observation, adaptive controller and terminal contracts, including all counted work and the complete failure event. |
+| 65 | The packed affine solver rejects exactly inconsistent systems and characterizes all bounded solutions by its particular solution and computed binary basis. [Affine solver receipt](benchmarks/affine-solver-proofs.json) | Discharge the challenge-specific end-to-end contract and compose the affine attempt with the fallback, including both work budgets and all failure branches. |
+| 66 | The acceptance card separates the two source routes and the conditional probability obligation. [Formal round card](MATHEMATICS_FINISH_ROUNDS.md#f21) | Verify the official and historical source contracts, complete readout, and the joint bound for every terminal failure under a proved applicable law. |
+
+Lean 4.35.0-rc3 checked the ten new root declarations at `-M 2048` with standard axioms. The factorization receipt recheck verified 387 declarations across 11 result bundles. The binary and affine receipt rechecks verified 371 and 115 axiom reports respectively. Their pinned Lean sources matched the working tree after checkout line-ending normalization. Three shared build and test pins matched historical Git blobs. These are evidence rechecks of the recorded builds.
 
 ## Historical challenge 61 checkpoint
 

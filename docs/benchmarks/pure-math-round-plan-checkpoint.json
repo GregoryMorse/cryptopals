@@ -626,7 +626,7 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-18T00:23:43.031859+00:00",
+  "recordedAtUtc": "2026-11-18T02:18:34.383103+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
@@ -766,7 +766,7 @@
     "docs/PURE_MATH_EXECUTION.md": "3e70a78dbdb85e790380d29d2867e81571604c083ba62ee7596bebcb5a589f36",
     "scripts/render_pure_math_execution_plan.py": "d3a7ab4d089183dcfc92bf4929618a08feb4cb9e063f05556619fe9c1806ba81",
     "docs/MATHEMATICS_FINISH_ROUNDS.md": "4efadbccc284801170293e903cab0cf84f2fe90a98a5e04f40349076750587ed",
-    "docs/benchmarks/mathematics-finish-rounds.json": "a92711591b3fc16364a97ac232b8d2e57dddf68927921fb518e6e4dad0337578",
+    "docs/benchmarks/mathematics-finish-rounds.json": "d40196efc87f140737d7e99d5845725e44d95f22ce5b045959dadf4aa5f0f122",
     "scripts/render_mathematics_finish_rounds.py": "7492cdf2145e0df6042ce3a794c6501dfd06dcd5d3536d43203fd2c390bcce47",
     "scripts/check_mathematics_finish_rounds.py": "b686e09b79b0f8a39a0791898e49a5b6b33c34dfc3c8a03fc14e6548dad114cc",
     "scripts/check_pinned_math_evidence.py": "56882f9d66f6b51d50010a9f9d4209716fb77eff8cfb26333a226b177cef67d4",
@@ -779,7 +779,7 @@
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
     "docs/MATHEMATICAL_GAPS.md": "184acb057bda3016413970f77285e4b76bcf5b6d29e3f5fdabe5a5c6edc2c381",
-    "docs/REMAINING_GAPS.md": "cdd0667a9596741a07cf2be57bc6c762f02d02b8a716f49c05523b73dea6610f",
+    "docs/REMAINING_GAPS.md": "4ab6a2434cccfca96ef48507bd6c500580668c5396d4e62d80a0c1459fe17823",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "8b54015305a2b54ff1070aafec568440cc5b32dba7693343e660bdf04655e6d2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
@@ -798,7 +798,7 @@
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
     "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "7414e20c65d613f1a6d6eaf1cb3423cb5c69ca00",
+  "sourceCheckpointCommit": "e168e530b2ce98f619ff68fd24ebef48e3e1d25b",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,

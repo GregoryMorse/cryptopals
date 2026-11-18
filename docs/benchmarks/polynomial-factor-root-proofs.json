@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact compressed root readout for any complete monic irreducible factorization over a field.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorRoots.linear_root_some",
+    "Cryptopals.PolynomialFactorRoots.product_ne_zero",
+    "Cryptopals.PolynomialFactorRoots.product_roots",
+    "Cryptopals.PolynomialFactorRoots.factorization_roots",
+    "Cryptopals.PolynomialFactorRoots.mem_expand",
+    "Cryptopals.PolynomialFactorRoots.factorization_root_iff",
+    "Cryptopals.PolynomialFactorRoots.entries_length_le",
+    "Cryptopals.PolynomialFactorRoots.entries_nodup",
+    "Cryptopals.PolynomialFactorRoots.count_expand",
+    "Cryptopals.PolynomialFactorRoots.entry_multiplicity"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PolynomialFactorRoots.linear_root_some": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.product_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.product_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.factorization_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.mem_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.factorization_root_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.entries_length_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.entries_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.count_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialFactorRoots.entry_multiplicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/PolynomialFactorRoots.lean": "382a77e64dd293acdc4d8949d828d89c311f8184af5cb50b38c6ab30e2b1dad0",
+    "lean/AuditPolynomialFactorRoots.lean": "1f5243eed91e91bb4905a660163e3884a85c8c5236b6528f3098b49091c69235"
+  }
+}
