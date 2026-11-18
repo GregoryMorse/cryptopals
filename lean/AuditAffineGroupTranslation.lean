@@ -1,0 +1,9 @@
+module
+
+import all AffineGroupTranslation
+
+#print axioms Cryptopals.AffineGroupTranslation.translate
+#print axioms Cryptopals.AffineGroupTranslation.discriminant
+#print axioms Cryptopals.AffineGroupTranslation.translated_coordinates
+#print axioms Cryptopals.AffineGroupTranslation.translated_nsmul_coordinates
+#print axioms Cryptopals.AffineGroupTranslation.translated_zsmul_coordinates

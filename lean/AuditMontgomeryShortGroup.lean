@@ -1,0 +1,12 @@
+import MontgomeryShortGroup
+
+#print axioms Cryptopals.MontgomeryShortGroup.base_model
+#print axioms Cryptopals.MontgomeryShortGroup.base_model_of_coefficient
+#print axioms Cryptopals.MontgomeryShortGroup.scaled_equation
+#print axioms Cryptopals.MontgomeryShortGroup.translated_model
+#print axioms Cryptopals.MontgomeryShortGroup.discriminant_preserved
+#print axioms Cryptopals.MontgomeryShortGroup.toShort
+#print axioms Cryptopals.MontgomeryShortGroup.translated_coordinates
+#print axioms Cryptopals.MontgomeryShortGroup.point_cardinality
+#print axioms Cryptopals.MontgomeryShortGroup.decoded_u
+#print axioms Cryptopals.MontgomeryShortGroup.decoded_scalar_u

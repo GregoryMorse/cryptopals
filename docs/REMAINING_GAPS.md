@@ -26,6 +26,8 @@ An exact optional signed main count now gives a verified report for both curves.
 
 Both completed counter wrappers now feed this report directly. Under the certified prime-field and nonsingularity hypotheses, each route returns exact curve and twist orders, the bounded prime powers of both orders, and the bound on trial candidates. The two endpoints passed Lean 4.35.0-rc3 at `-M 3072` with a measured Windows job peak of 5905.8 MiB. The rest of F15 remains open. [Counter integration proof receipt](benchmarks/curve-count-factorization-proofs.json)
 
+The scaled Montgomery model and the corresponding short Weierstrass model now have a checked additive equivalence. On finite points the translation adds the horizontal shift and preserves the ordinate. It preserves the discriminant and fixes infinity, so the point counts agree. The general coordinate theorem covers natural and signed scalar multiples. The specialized theorem identifies the existing decoded Montgomery coordinate for every natural scalar. Fifteen declarations passed Lean 4.35.0-rc3 at `-M 2048` with a measured Windows job peak of 4053.4 MiB. [Group translation proof receipt](benchmarks/montgomery-short-group-proofs.json)
+
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
 | F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |

@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Affine translation is an additive equivalence, including the scaled Montgomery and short Weierstrass family, with matching discriminants, point counts and scalar coordinates.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 15,
+  "theoremNames": [
+    "Cryptopals.AffineGroupTranslation.translate",
+    "Cryptopals.AffineGroupTranslation.discriminant",
+    "Cryptopals.AffineGroupTranslation.translated_coordinates",
+    "Cryptopals.AffineGroupTranslation.translated_nsmul_coordinates",
+    "Cryptopals.AffineGroupTranslation.translated_zsmul_coordinates",
+    "Cryptopals.MontgomeryShortGroup.base_model",
+    "Cryptopals.MontgomeryShortGroup.base_model_of_coefficient",
+    "Cryptopals.MontgomeryShortGroup.scaled_equation",
+    "Cryptopals.MontgomeryShortGroup.translated_model",
+    "Cryptopals.MontgomeryShortGroup.discriminant_preserved",
+    "Cryptopals.MontgomeryShortGroup.toShort",
+    "Cryptopals.MontgomeryShortGroup.translated_coordinates",
+    "Cryptopals.MontgomeryShortGroup.point_cardinality",
+    "Cryptopals.MontgomeryShortGroup.decoded_u",
+    "Cryptopals.MontgomeryShortGroup.decoded_scalar_u"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.AffineGroupTranslation.translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineGroupTranslation.discriminant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineGroupTranslation.translated_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineGroupTranslation.translated_nsmul_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineGroupTranslation.translated_zsmul_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.base_model": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.base_model_of_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.scaled_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.translated_model": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.discriminant_preserved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.toShort": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.translated_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.point_cardinality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.decoded_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryShortGroup.decoded_scalar_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineGroupTranslation.lean": "3fbd457ddb6907358e3752eb442b93549f7a7447106952fc12a2a6c30096f105",
+    "lean/AuditAffineGroupTranslation.lean": "7a757888efcf303ea08a5ce4ec0ba38d3e52e366792dcc7ee0955d088f972c0c",
+    "lean/MontgomeryShortGroup.lean": "b4d2cc6317660ccfa512e35f856adbabd7b0183ed36afa133c18683f0451207d",
+    "lean/AuditMontgomeryShortGroup.lean": "60f9e22684fceea870bab399bee4fd2d995e8ed6b7aa957e78d32a2c582ec38f"
+  },
+  "windowsJobCapMiB": 6144,
+  "peakJobMiB": 4053.402,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/projective-integer-ladder-proofs.json": "59fe142d66b97cac4938f508a9c1995adc4caeed5733a63a4e074fa7a88ca810",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e"
+  },
+  "directDependencyArtifactSha256": {
+    "lean/.lake/build/lib/lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.olean": "832f3150758445cea0888af0ef87090cd9ff417096105e6aebe86132bd9ebabf"
+  },
+  "completeF15": false,
+  "completeGoal": false,
+  "priorMemoryChecks": [
+    {
+      "module": "AffineGroupTranslation.lean",
+      "leanMemoryMiB": 1024,
+      "windowsJobCapMiB": 1536,
+      "peakJobMiB": 1536.074,
+      "outcome": "Failed to read an existing Lean private import at the Windows job limit."
+    }
+  ]
+}
