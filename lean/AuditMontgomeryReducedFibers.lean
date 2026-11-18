@@ -1,0 +1,8 @@
+import MontgomeryReducedFibers
+
+#print axioms Cryptopals.MontgomeryReducedFibers.decoded_reduced_abscissa
+#print axioms Cryptopals.MontgomeryReducedFibers.same_reduced_abscissa_iff
+#print axioms Cryptopals.MontgomeryReducedFibers.finiteFiberEquiv
+#print axioms Cryptopals.MontgomeryReducedFibers.finite_fiber_card
+#print axioms Cryptopals.MontgomeryReducedFibers.infinity_fiber_card
+#print axioms Cryptopals.MontgomeryReducedFibers.zero_abscissa_fiber_card

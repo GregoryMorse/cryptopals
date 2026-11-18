@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Every reduced Montgomery coordinate fiber, with an exact quadratic-root equivalence, signed points and separate finite-zero and infinity fibers.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.MontgomeryReducedFibers.decoded_reduced_abscissa",
+    "Cryptopals.MontgomeryReducedFibers.same_reduced_abscissa_iff",
+    "Cryptopals.MontgomeryReducedFibers.finiteFiberEquiv",
+    "Cryptopals.MontgomeryReducedFibers.finite_fiber_card",
+    "Cryptopals.MontgomeryReducedFibers.infinity_fiber_card",
+    "Cryptopals.MontgomeryReducedFibers.zero_abscissa_fiber_card"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.MontgomeryReducedFibers.decoded_reduced_abscissa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryReducedFibers.same_reduced_abscissa_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryReducedFibers.finiteFiberEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryReducedFibers.finite_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryReducedFibers.infinity_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryReducedFibers.zero_abscissa_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineGroupTranslation.lean": "3fbd457ddb6907358e3752eb442b93549f7a7447106952fc12a2a6c30096f105",
+    "lean/MontgomeryShortGroup.lean": "b4d2cc6317660ccfa512e35f856adbabd7b0183ed36afa133c18683f0451207d",
+    "lean/AffineAbscissaFibers.lean": "440aca7a3365e48faa02cd11fe7daf9c0550072d2edf196170bc822c155f8cc8",
+    "lean/MontgomeryReducedFibers.lean": "69c3f424f8e8726450e5dd56e22e6475007f586f5a14e891df54c5ccc59affab",
+    "lean/AuditMontgomeryReducedFibers.lean": "eff3f2a3c70a40c51a412ecee26dcc1180bd213eec25e91bdc3c2e752bf4ac35"
+  },
+  "windowsJobCapMiB": 4608,
+  "peakJobMiB": 4053.16,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/projective-integer-ladder-proofs.json": "59fe142d66b97cac4938f508a9c1995adc4caeed5733a63a4e074fa7a88ca810",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+    "docs/benchmarks/montgomery-short-group-proofs.json": "429c4db13ecd4d7e4e63fd9ad9a4562c52e53b23fdd9fcf7eb432f7895a03253",
+    "docs/benchmarks/affine-abscissa-fibers-proofs.json": "fe41c8b5c5f12fd30b26eb446ae6688cea8691c0bb7b8fbbf3bcf734ad1befb1"
+  },
+  "directDependencyArtifactSha256": {
+    "lean/.lake/build/lib/lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.olean": "832f3150758445cea0888af0ef87090cd9ff417096105e6aebe86132bd9ebabf"
+  },
+  "completeMontgomeryReducedFibers": true,
+  "completeF15": false,
+  "completeGoal": false
+}
