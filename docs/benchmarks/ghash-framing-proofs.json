@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Checked 64-bit bit lengths, exact coefficient ordering, and counted word-level GHASH evaluation for supplied padded blocks.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "leanThreads": 1,
+  "localModulesChecked": 5,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.GHashFraming.length_block_exists",
+    "Cryptopals.GHashFraming.length_block_exact",
+    "Cryptopals.GHashFraming.coefficient_above",
+    "Cryptopals.GHashFraming.coefficient_at",
+    "Cryptopals.GHashFraming.constant_coefficient",
+    "Cryptopals.GHashFraming.horner_eval",
+    "Cryptopals.GHashFraming.word_fold_spec",
+    "Cryptopals.GHashFraming.frame_spec"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GHashFraming.length_block_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.length_block_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.coefficient_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.coefficient_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.constant_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.horner_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.word_fold_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GHashFraming.frame_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
+    "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
+    "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
+    "lean/GHashFraming.lean": "e624a94e2f4ecabb1502f9251a8387458a30e4d47189c8f3036f53c19e63a766",
+    "lean/AuditGHashFraming.lean": "c2ac0e08ec0962b95dd0b7060539258470e0751d00e32f0cbc20cb54aae638a0"
+  },
+  "windowsJobCapMiB": 4096,
+  "peakJobMiB": 3207.387,
+  "firstMemoryAttempt": {
+    "windowsJobCapMiB": 3072,
+    "failedModule": "GF128Rabin",
+    "peakJobMiB": 3073.898,
+    "outcome": "out of memory"
+  },
+  "modulePeakJobMiB": {
+    "GF128Bit": 1104.508,
+    "GF128Polynomial": 2723.855,
+    "GF128Rabin": 3207.387,
+    "GHashFraming": 3195.5,
+    "AuditGHashFraming": 3139.117,
+    "RuntimeProbe": 3123.473
+  },
+  "moduleElapsedSeconds": {
+    "GF128Bit": 6.36,
+    "GF128Polynomial": 14.925,
+    "GF128Rabin": 13.599,
+    "GHashFraming": 13.451,
+    "AuditGHashFraming": 12.837,
+    "RuntimeProbe": 13.36
+  },
+  "runtimeProbePassed": true,
+  "runtimeProbeCases": [
+    "zero lengths",
+    "distinct in-range lengths",
+    "both largest whole-byte lengths",
+    "overflow in each half",
+    "three-block fold with field base one",
+    "length-only fold with field base zero"
+  ],
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "lengthBlockCases": 225,
+    "acceptedLengthBlocks": 169,
+    "rejectedLengthBlocks": 56,
+    "hornerCasesOverZMod17": 4624
+  },
+  "completeF18": false,
+  "completeGoal": false
+}
