@@ -1,0 +1,10 @@
+import SEACompactOriginalBudget
+
+#print axioms Cryptopals.SEACompactOriginalBudget.selector_budget_mono
+#print axioms Cryptopals.SEACompactOriginalBudget.relation_work_sum
+#print axioms Cryptopals.SEACompactOriginalBudget.controller_complete_cost
+#print axioms Cryptopals.SEACompactOriginalBudget.controller_budget_le
+#print axioms Cryptopals.SEACompactOriginalBudget.complete_cost
+#print axioms Cryptopals.SEACompactOriginalBudget.budget_le
+#print axioms Cryptopals.SEACompactOriginalBudget.accepted_completes
+#print axioms Cryptopals.SEACompactOriginalBudget.accepted_native_selection

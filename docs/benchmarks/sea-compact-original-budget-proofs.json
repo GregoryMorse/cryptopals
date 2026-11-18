@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Compact all-outcome budget, exact admitted point count and native input-domain prefix for the existing raw SEA entry.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "leanThreads": 1,
+  "localModulesChecked": 5,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.SEACompactOriginalBudget.selector_budget_mono",
+    "Cryptopals.SEACompactOriginalBudget.relation_work_sum",
+    "Cryptopals.SEACompactOriginalBudget.controller_complete_cost",
+    "Cryptopals.SEACompactOriginalBudget.controller_budget_le",
+    "Cryptopals.SEACompactOriginalBudget.complete_cost",
+    "Cryptopals.SEACompactOriginalBudget.budget_le",
+    "Cryptopals.SEACompactOriginalBudget.accepted_completes",
+    "Cryptopals.SEACompactOriginalBudget.accepted_native_selection"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SEACompactOriginalBudget.selector_budget_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.relation_work_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.controller_complete_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.controller_budget_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.complete_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.budget_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.accepted_completes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEACompactOriginalBudget.accepted_native_selection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SchoofCompactPrimeBound.lean": "17f0a8c28b87b4eb574e22a4dd755f82bf9f6330afc2fc2faeac15b4c43c8756",
+    "lean/SchoofCompactSelectorCompletion.lean": "3463c14afe7b62f6ddf62fe37a85281d506063b29f6158efd0408a93ff5d9620",
+    "lean/SEACompactGeneratedAuxiliary.lean": "06505adace60ec99e4ad159b8807d5a7f14813367fa21dfd94649a8dc4d534ca",
+    "lean/SEACompactOriginalBudget.lean": "1dafe6e8b90401276e796821f0a8d5d51ed3dd58d5e359ccaf86a7beecd2ebc5",
+    "lean/AuditSEACompactOriginalBudget.lean": "af94cc3f03cfbb2cca03f87304b48e38a328e34f10c0fb913cdbd0dfdc7be718"
+  },
+  "moduleMemoryCapsMiB": {
+    "SchoofCompactPrimeBound": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "SchoofCompactSelectorCompletion": {
+      "lean": 2048,
+      "windowsJob": 5120
+    },
+    "SEACompactGeneratedAuxiliary": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "SEACompactOriginalBudget": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditSEACompactOriginalBudget": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "peakJobMiB": 5865.016,
+  "modulePeakJobMiB": {
+    "SchoofCompactPrimeBound": 3653.805,
+    "SchoofCompactSelectorCompletion": 4351.766,
+    "SEACompactGeneratedAuxiliary": 5852.055,
+    "SEACompactOriginalBudget": 5865.016,
+    "AuditSEACompactOriginalBudget": 5855.555
+  },
+  "validationModuleElapsedSeconds": {
+    "SchoofCompactPrimeBound": 118.779,
+    "SchoofCompactSelectorCompletion": 74.515,
+    "SEACompactGeneratedAuxiliary": 133.526,
+    "SEACompactOriginalBudget": 25.065,
+    "AuditSEACompactOriginalBudget": 24.572
+  },
+  "cachedDependencies": {
+    "moduleCount": 1973,
+    "matchedPriorObjectPins": 46,
+    "canonicalSourceTableSha256": "5de8ddcc9a4d293b8c8ed565d007e1994631cf47be38cc1a47b0414ac1974322",
+    "canonicalOleanTableSha256": "25cbaffbeebe23e50f5be78ab1f76618951e9d1ab75c8d62f22bf7254f9aab5b",
+    "rootObjectSha256": {
+      "SEAControllerGeneratedEntry": "c83898326b77e75b0888d9dc4c300fc956ba8f0836d9542c6d8aadd56b10f5de",
+      "CurveGeneratorLayoutBounds": "162e6cbe5403455eee4fc45b78d9a4901ce6e1a828e6aa936466a77d2b194917",
+      "CurveGeneratorNativeInputs": "1b7fd343b49b5d0c4c373e038358eb174ce849f1f964cdf49f2bce91c5c63514",
+      "SchoofClassicalSelectorPublic": "b5c1dba4fc182b4733b4d3431eb5f066eebf32d74a06d77a933dfd876e052ed1",
+      "SEAOriginalGeneratedEntry": "763c4b54c21423df038a87eea77c7c496b62e1c97f80aa418b11e7a75dfeec57"
+    },
+    "priorReceiptsSha256": {
+      "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json": "f0099afec1dda6c7547ca521261e74ba27e01098f96082ee766c5ee428fcafa0",
+      "docs/benchmarks/curve-generated-entry-source-checkpoint.json": "f1aaf631684e2787c4714f03b5100225a00592421101ebed7943c03d6e4ac2af",
+      "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json": "7a8129f9632a2044a3984a4b9cdcf91353d0c9afd31ac6abce7af340d5631ca1",
+      "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711",
+      "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+      "docs/benchmarks/schoof-selectors-source-checkpoint.json": "782460c20aa4580dac3352b8c39ce223a5736e4c21dd3bf5e52bc8e51fbd6205",
+      "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1"
+    }
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/SchoofCompactPrimeBound.olean": "d35331c4a231eadf2514d0f22686b80fe29ea575e2bdd1cbcfc62e2f032fe00b",
+    "lean/.lake/build/lib/lean/SchoofCompactSelectorCompletion.olean": "53720c5a614fe103130bf5743d885c10ed3186d20f70f0710e353ea8afbbe7df",
+    "lean/.lake/build/lib/lean/SEACompactGeneratedAuxiliary.olean": "1fb7dc00636f48492775b24e39a8b7c0b0fb4ff6276a5bca8f37c3aba312eea0",
+    "lean/.lake/build/lib/lean/SEACompactOriginalBudget.olean": "d8760b4e11cfab4bd14499665fb2cac8ee8d3175d12cf3e469611ef16259fb04",
+    "lean/.lake/build/lib/lean/AuditSEACompactOriginalBudget.olean": "e6f577f49132e97095a48bb798061f68a890f9092b0564fcaa98b49f75a28428"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "Prime modulus and exact admission sampler table-word widths for the all-outcome cost bound. The C# selector must fit its signed range at the compact cutoff.",
+    "The exact point count also uses actual admission acceptance. The native selection theorem uses at most 3817 field bits and at most 512 verification terms."
+  ]
+}
