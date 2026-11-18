@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Canonical short-form inputs, exact admission equivalence, and the completed Schoof and SEA reports for the Montgomery and scaled paired point groups.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "localModulesChecked": 8,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.MontgomeryOrderReports.coefficient_values",
+    "Cryptopals.MontgomeryOrderReports.coefficient_discriminant",
+    "Cryptopals.MontgomeryOrderReports.guard_iff",
+    "Cryptopals.MontgomeryOrderReports.schoofInput",
+    "Cryptopals.MontgomeryOrderReports.base_cardinality",
+    "Cryptopals.MontgomeryOrderReports.correct_iff_short_report",
+    "Cryptopals.MontgomeryOrderReports.schoof_correct",
+    "Cryptopals.MontgomeryOrderReports.sea_correct"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.MontgomeryOrderReports.coefficient_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.coefficient_discriminant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.guard_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.schoofInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.base_cardinality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.correct_iff_short_report": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.schoof_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.MontgomeryOrderReports.sea_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/TrialPrimePowers.lean": "2cd5b558ff03204ad2aece7214375639f1793d62b51e05ea18900f292b8dce6f",
+    "lean/BoundedTrialPrimePowers.lean": "42fa923f78141f1b7dcc7e62ede626700574ecb15f7fa6cd216a7e1c62bc6ee8",
+    "lean/CurveOrderFactorization.lean": "3033c1076925d13101663af7de71d9ee9058b1f8446e8bf725b70e61359d5d2b",
+    "lean/CurveCountFactorization.lean": "0a1bdf8fe035e0a585f6ccd9d855ec60198d5a54fbeee802722dbb7e6de8acc3",
+    "lean/AffineGroupTranslation.lean": "3fbd457ddb6907358e3752eb442b93549f7a7447106952fc12a2a6c30096f105",
+    "lean/MontgomeryShortGroup.lean": "b4d2cc6317660ccfa512e35f856adbabd7b0183ed36afa133c18683f0451207d",
+    "lean/MontgomeryOrderReports.lean": "669ddb52bb917172ab7c799cafbcee9f732355ea2cba9686c402b86faa19d5cb",
+    "lean/AuditMontgomeryOrderReports.lean": "399bcad779088c2452d9e89a621068450307df985fc70ac75f8140ac23b1a68b"
+  },
+  "windowsJobCapMiB": 6144,
+  "peakJobMiB": 5916.992,
+  "archivedCountModuleSha256": {
+    "outputs/research/mathematics/curve-count-readout59-source/artifacts/CurveCountReadout59.olean": "0e79b16f71fa43ffcc36e94576d7f298bdfa16222263f3a82ae7dc2f48689e8a"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
+    "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
+    "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
+    "docs/benchmarks/curve-count-factorization-proofs.json": "da82649c8afe0802de421e9bcd48f09a6dbf341c1a81eed0bffaec01b43b8cec",
+    "docs/benchmarks/montgomery-short-group-proofs.json": "429c4db13ecd4d7e4e63fd9ad9a4562c52e53b23fdd9fcf7eb432f7895a03253"
+  },
+  "completedCounterWrappersInstantiated": true,
+  "completeF15": false,
+  "completeGoal": false
+}

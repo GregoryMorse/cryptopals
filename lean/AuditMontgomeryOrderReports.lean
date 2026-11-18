@@ -1,0 +1,10 @@
+import MontgomeryOrderReports
+
+#print axioms Cryptopals.MontgomeryOrderReports.coefficient_values
+#print axioms Cryptopals.MontgomeryOrderReports.coefficient_discriminant
+#print axioms Cryptopals.MontgomeryOrderReports.guard_iff
+#print axioms Cryptopals.MontgomeryOrderReports.schoofInput
+#print axioms Cryptopals.MontgomeryOrderReports.base_cardinality
+#print axioms Cryptopals.MontgomeryOrderReports.correct_iff_short_report
+#print axioms Cryptopals.MontgomeryOrderReports.schoof_correct
+#print axioms Cryptopals.MontgomeryOrderReports.sea_correct
