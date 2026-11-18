@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: the compact default LLL checker has verified result equivalence and a structural work bound. Challenge-specific readout and whole failure remain open. Challenges 47, 48, 60 and 61 are deferred.",
+  "nextConcreteAction": "R10.4e.2/D1/F17: the gap table distinguishes verified LLL and scoped paper evidence from the remaining challenge-specific input, readout and whole-failure obligations. Challenge 62 remains active.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",

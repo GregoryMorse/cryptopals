@@ -12,7 +12,7 @@ Challenge 46 checks 32 exact names and adds eight theorems in five fresh source/
 
 ## Execution and completion rules
 
-1. Execute active rounds in order; user-deferred F07 (47-48) remains pending while work resumes at F15. Each round requires its complete checked receipt and commit. A deferred round is never accepted by skipping it.
+1. Execute active rounds in order. Challenges 47, 48, 60 and 61 are user-deferred, and F17 is active for challenge 62. Each completed round requires its checked receipt and commit.
 2. Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.
 3. For every randomized claim define the union of all applicable wrong output, no output, true rejection, calibration rejection, exhaustion and fallback failures; prove its total at most 2^-128 under the visible sampling/dependence law. Deterministic routes prove the whole bad event empty on their actual domain.
 4. Keep empirical support and literature hypotheses explicit, including H_RC4. Do not restart exhaustive RC4 runs or silently claim empirical data proves a physical population law. Do not hide rank, separation, sign, primality, prime-growth or oracle assumptions.

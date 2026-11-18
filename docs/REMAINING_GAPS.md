@@ -1,8 +1,17 @@
-> **Current mathematics checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
-
 ## Active mathematical work for challenge 62
 
-Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
+The ledger has 57 accepted mathematical rows and nine open rows. Challenges 47, 48, 60 and 61 are deferred. Challenge 62 is the active round F17, followed in order by 63 through 66.
+
+| Requirement | Checked evidence | Remaining gate |
+| --- | --- | --- |
+| F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |
+| F17-T2 | Lean checks initialization, lattice preservation, reducedness, and finite work for the default reducer. The compact verifier checks the exact basis and iteration count, and its structural work theorem counts operations on parsed traces. The four Python and C# routes matched on 13,929 bounded inputs. [Reducer proofs](benchmarks/lll-source-quality62-proofs.json) [Compact verifier](benchmarks/lll-compact-trace62-proofs.json) [Work bound](benchmarks/lll-compact-trace-work62-proofs.json) [Host checks](benchmarks/lll-host-quality.json) | Connect the verified reduction to a complete challenge-specific readout proof. The fixed fixture establishes its own result. |
+| F17-T3 | The paper audit records a result under explicit separation premises and a counterexample to the fixed-first-vector premise. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Establish a sufficient readout condition on the promised challenge domain. |
+| F17-T4 | The probability audit checks the arithmetic of the literature's comparison term under its stated premises. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Establish the applicable sampling and dependence law, then bound wrong output, absence of output, rejection, and exhaustion together by 2^-128. |
+
+A combined Lake recheck found all seven LLL audits current and verified 118 distinct theorem names with standard axioms across 108 local modules.
+
+F17 and all four requirements remain pending. [Formal round card](MATHEMATICS_FINISH_ROUNDS.md#f17)
 
 ## Historical challenge 61 checkpoint
 
@@ -13,6 +22,8 @@ The user has explicitly deferred challenges 47, 48 and 60, without accepting the
 
 57 mathematical challenge rows are accepted; 9 remain. Challenges 47-48 remain deferred; next active work is F15, challenge 60. The plan has 15 pending execution rounds and 46 pending theorem/release obligations. See [the accepted result](CURVE_FAMILY59_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
+
+> **Historical F14 checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
 
 # Remaining work, in challenge order
 
