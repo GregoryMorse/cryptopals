@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact common roots of arbitrary supplied finite polynomial systems, degree classification and composition of exact single-polynomial root reports.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 13,
+  "theoremNames": [
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_spec",
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_ne_zero",
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_monic",
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_split_nodup",
+    "Cryptopals.FinitePolynomialCommonRoots.mem_common_roots",
+    "Cryptopals.FinitePolynomialCommonRoots.card_common_roots",
+    "Cryptopals.FinitePolynomialCommonRoots.card_common_roots_le",
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_empty_iff",
+    "Cryptopals.FinitePolynomialCommonRoots.common_root_unique_iff",
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_multiple_iff",
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_all_zero",
+    "Cryptopals.FinitePolynomialCommonRoots.intersect_readouts_eq",
+    "Cryptopals.FinitePolynomialCommonRoots.intersect_reports_eq"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_monic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_divisor_split_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.mem_common_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.card_common_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.card_common_roots_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_empty_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_root_unique_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_multiple_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.common_roots_all_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.intersect_readouts_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePolynomialCommonRoots.intersect_reports_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FinitePolynomialCommonRoots.lean": "ef30a9fd385491db4b94a5424a0aaccd6acbd8e3501dac150b2eb8ac6ddcc72e",
+    "lean/AuditFinitePolynomialCommonRoots.lean": "c10e3391bb2d90a0d6a2bfa3d1cf5e15c46b2ce1d56894bbb5a36325e4d52d05"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2949.645,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/polynomial-computed-root-proofs.json": "f667823b3e50f304eb46559dd74cfdbebb5dc7c167eb799d1fdfa84bb7ad09ec"
+  },
+  "completeF18T3": true,
+  "completeF18": false,
+  "completeGoal": false
+}

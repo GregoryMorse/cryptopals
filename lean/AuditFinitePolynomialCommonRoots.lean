@@ -1,0 +1,15 @@
+import FinitePolynomialCommonRoots
+
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_divisor_spec
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_divisor_ne_zero
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_divisor_monic
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_divisor_split_nodup
+#print axioms Cryptopals.FinitePolynomialCommonRoots.mem_common_roots
+#print axioms Cryptopals.FinitePolynomialCommonRoots.card_common_roots
+#print axioms Cryptopals.FinitePolynomialCommonRoots.card_common_roots_le
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_roots_empty_iff
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_root_unique_iff
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_roots_multiple_iff
+#print axioms Cryptopals.FinitePolynomialCommonRoots.common_roots_all_zero
+#print axioms Cryptopals.FinitePolynomialCommonRoots.intersect_readouts_eq
+#print axioms Cryptopals.FinitePolynomialCommonRoots.intersect_reports_eq
