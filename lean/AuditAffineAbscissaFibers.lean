@@ -1,0 +1,12 @@
+module
+
+import all AffineAbscissaFibers
+
+#print axioms Cryptopals.AffineAbscissaFibers.abscissa_neg
+#print axioms Cryptopals.AffineAbscissaFibers.same_abscissa_iff
+#print axioms Cryptopals.AffineAbscissaFibers.finite_point_fixed_iff
+#print axioms Cryptopals.AffineAbscissaFibers.occupied_fiber_card
+#print axioms Cryptopals.AffineAbscissaFibers.infinity_fiber_card
+#print axioms Cryptopals.AffineAbscissaFibers.fiber_card
+#print axioms Cryptopals.AffineAbscissaFibers.translated_abscissa
+#print axioms Cryptopals.AffineAbscissaFibers.occupied_card

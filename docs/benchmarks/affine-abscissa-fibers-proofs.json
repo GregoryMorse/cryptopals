@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact affine abscissa fibers, their fixed points under negation, and the finite count of occupied optional coordinates.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.AffineAbscissaFibers.abscissa_neg",
+    "Cryptopals.AffineAbscissaFibers.same_abscissa_iff",
+    "Cryptopals.AffineAbscissaFibers.finite_point_fixed_iff",
+    "Cryptopals.AffineAbscissaFibers.occupied_fiber_card",
+    "Cryptopals.AffineAbscissaFibers.infinity_fiber_card",
+    "Cryptopals.AffineAbscissaFibers.fiber_card",
+    "Cryptopals.AffineAbscissaFibers.translated_abscissa",
+    "Cryptopals.AffineAbscissaFibers.occupied_card"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.AffineAbscissaFibers.abscissa_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.same_abscissa_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.finite_point_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.occupied_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.infinity_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.translated_abscissa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineAbscissaFibers.occupied_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineGroupTranslation.lean": "3fbd457ddb6907358e3752eb442b93549f7a7447106952fc12a2a6c30096f105",
+    "lean/AffineAbscissaFibers.lean": "440aca7a3365e48faa02cd11fe7daf9c0550072d2edf196170bc822c155f8cc8",
+    "lean/AuditAffineAbscissaFibers.lean": "0e8d4862c95014dde91b5f3ef6f678804a8456e49accc5682a8927863045db4e"
+  },
+  "windowsJobCapMiB": 4608,
+  "peakJobMiB": 2825.973,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/montgomery-short-group-proofs.json": "429c4db13ecd4d7e4e63fd9ad9a4562c52e53b23fdd9fcf7eb432f7895a03253",
+    "docs/benchmarks/projective-integer-ladder-proofs.json": "59fe142d66b97cac4938f508a9c1995adc4caeed5733a63a4e074fa7a88ca810",
+    "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e"
+  },
+  "directDependencyArtifactSha256": {
+    "lean/.lake/build/lib/lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.olean": "832f3150758445cea0888af0ef87090cd9ff417096105e6aebe86132bd9ebabf"
+  },
+  "completeF15": false,
+  "completeGoal": false
+}

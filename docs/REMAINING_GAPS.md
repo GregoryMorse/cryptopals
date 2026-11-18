@@ -28,6 +28,8 @@ Both completed counter wrappers now feed this report directly. Under the certifi
 
 The scaled Montgomery model and the corresponding short Weierstrass model now have a checked additive equivalence. On finite points the translation adds the horizontal shift and preserves the ordinate. It preserves the discriminant and fixes infinity, so the point counts agree. The general coordinate theorem covers natural and signed scalar multiples. The specialized theorem identifies the existing decoded Montgomery coordinate for every natural scalar. Fifteen declarations passed Lean 4.35.0-rc3 at `-M 2048` with a measured Windows job peak of 4053.4 MiB. [Group translation proof receipt](benchmarks/montgomery-short-group-proofs.json)
 
+The optional abscissa now has an exact fiber classification over any field. An empty fiber has no points, a point fixed by negation gives a singleton, and every other occupied fiber contains a point and its distinct negative. Infinity has its own singleton. For any finite point group, twice the number of occupied coordinates equals the point count plus the count fixed by negation. This optional coordinate agrees with the proved affine translation. Eight declarations passed Lean 4.35.0-rc3 at `-M 2048` with a measured Windows job peak of 2826.0 MiB. [Abscissa fiber proof receipt](benchmarks/affine-abscissa-fibers-proofs.json)
+
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
 | F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |
