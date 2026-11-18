@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Relative run storage, amortized creation of new runs, and counted endpoint visits for repeated normalized finite interval intersections.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalRefinementWork.new_starts_le_deleted",
+    "Cryptopals.FiniteIntervalRefinementWork.relative_run_bound",
+    "Cryptopals.FiniteIntervalRefinementWork.relative_storage_bound",
+    "Cryptopals.FiniteIntervalRefinementWork.normalized_run_count",
+    "Cryptopals.FiniteIntervalRefinementWork.interval_storage_bound",
+    "Cryptopals.FiniteIntervalRefinementWork.component_storage_bound",
+    "Cryptopals.FiniteIntervalRefinementWork.component_storage_attained",
+    "Cryptopals.FiniteIntervalRefinementWork.refine_spec",
+    "Cryptopals.FiniteIntervalRefinementWork.cumulative_new_starts_le_deleted"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalRefinementWork.new_starts_le_deleted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.relative_run_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.relative_storage_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.normalized_run_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.interval_storage_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.component_storage_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.component_storage_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.refine_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalRefinementWork.cumulative_new_starts_le_deleted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalRank.lean": "5cde9ed23b2727779b3270261b726fe6b26d21d961c6e023389947d6c2898970",
+    "lean/FiniteIntervalRefinementWork.lean": "c979872e5c98df08204c3638e6c6c3699cac35f3c07adcc50728209735925f7e",
+    "lean/AuditFiniteIntervalRefinementWork.lean": "9a154a63ea0abc40754bca21d94e21414a4c0ca52b1ba43e4b6799a7d78dacd1"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2131.754,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-interval-intersection-proofs.json": "a20b3111fc11886822ef558fdb12c265e0aaf7ea5e4e6ce58b56b225f55278b6",
+    "docs/benchmarks/finite-interval-rank-proofs.json": "208e347583ebcc83340657dee915db8a519ccfc83af56e23ac6fade91d231905"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "nestedPairs": {
+      "domainSize": 8,
+      "cases": 6561
+    },
+    "exactComponentStorage": {
+      "domainSize": 8,
+      "cases": 256
+    },
+    "threeStageChains": {
+      "domainSize": 7,
+      "cases": 16384
+    },
+    "twoMaskSchedules": {
+      "domainSize": 4,
+      "cases": 4096
+    }
+  },
+  "conclusionScope": {
+    "storage": "Exact maximum number of retained interval components, over all subsets of a supplied normalized initial list. The maximum is the sum of the rounded-up half lengths of its intervals.",
+    "amortization": "All new run starts in a nested sequence are charged to points deleted at their respective steps.",
+    "work": "Endpoint-pair visits for the complete intersection of any supplied finite sequence of normalized masks."
+  },
+  "pending": [
+    "Mask-generation and termination bounds for the admitted recurrence",
+    "Joint failure law for the admitted recurrence"
+  ]
+}

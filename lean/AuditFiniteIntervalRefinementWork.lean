@@ -1,0 +1,11 @@
+import FiniteIntervalRefinementWork
+
+#print axioms Cryptopals.FiniteIntervalRefinementWork.new_starts_le_deleted
+#print axioms Cryptopals.FiniteIntervalRefinementWork.relative_run_bound
+#print axioms Cryptopals.FiniteIntervalRefinementWork.relative_storage_bound
+#print axioms Cryptopals.FiniteIntervalRefinementWork.normalized_run_count
+#print axioms Cryptopals.FiniteIntervalRefinementWork.interval_storage_bound
+#print axioms Cryptopals.FiniteIntervalRefinementWork.component_storage_bound
+#print axioms Cryptopals.FiniteIntervalRefinementWork.component_storage_attained
+#print axioms Cryptopals.FiniteIntervalRefinementWork.refine_spec
+#print axioms Cryptopals.FiniteIntervalRefinementWork.cumulative_new_starts_le_deleted
