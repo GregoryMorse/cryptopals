@@ -1,0 +1,13 @@
+import CyclicAffineFibers
+
+#print axioms Cryptopals.CyclicAffineFibers.scaled_order
+#print axioms Cryptopals.CyclicAffineFibers.unit_scale_order
+#print axioms Cryptopals.CyclicAffineFibers.unit_scale_nonidentity
+#print axioms Cryptopals.CyclicAffineFibers.point_equation_iff
+#print axioms Cryptopals.CyclicAffineFibers.point_equation_solvable_iff
+#print axioms Cryptopals.CyclicAffineFibers.affine_equal_iff
+#print axioms Cryptopals.CyclicAffineFibers.congruence_fiber_card
+#print axioms Cryptopals.CyclicAffineFibers.affine_fiber_card
+#print axioms Cryptopals.CyclicAffineFibers.point_equation_card
+#print axioms Cryptopals.CyclicAffineFibers.affine_injective_iff
+#print axioms Cryptopals.CyclicAffineFibers.zero_coefficient_card

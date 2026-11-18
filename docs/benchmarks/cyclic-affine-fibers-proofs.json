@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact affine scalar equations, orders, canonical fiber counts and zero-coefficient cases on a supplied finite cyclic orbit.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.CyclicAffineFibers.scaled_order",
+    "Cryptopals.CyclicAffineFibers.unit_scale_order",
+    "Cryptopals.CyclicAffineFibers.unit_scale_nonidentity",
+    "Cryptopals.CyclicAffineFibers.point_equation_iff",
+    "Cryptopals.CyclicAffineFibers.point_equation_solvable_iff",
+    "Cryptopals.CyclicAffineFibers.affine_equal_iff",
+    "Cryptopals.CyclicAffineFibers.congruence_fiber_card",
+    "Cryptopals.CyclicAffineFibers.affine_fiber_card",
+    "Cryptopals.CyclicAffineFibers.point_equation_card",
+    "Cryptopals.CyclicAffineFibers.affine_injective_iff",
+    "Cryptopals.CyclicAffineFibers.zero_coefficient_card"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CyclicAffineFibers.scaled_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.unit_scale_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.unit_scale_nonidentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.point_equation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.point_equation_solvable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.affine_equal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.congruence_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.affine_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.point_equation_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.affine_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CyclicAffineFibers.zero_coefficient_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/AuditCyclicAffineFibers.lean": "7cdb8719f0b9818a6405662b442b1aa43296ceda16463c4876aceb83d09d4522"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2282.117,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-power-periods-proofs.json": "3e01254c3b2defc9fece1f068a935ad5c3fc9c62e64b3d6edfbcb312e426a859",
+    "docs/benchmarks/montgomery-affine-addition-proofs.json": "42d22e61ee33bb61eef96027935873fe6b4fecfc6dc236d19c69ff54234ffda8"
+  },
+  "completeF16": false,
+  "completeGoal": false
+}
