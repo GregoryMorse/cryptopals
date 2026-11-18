@@ -5814,12 +5814,12 @@
     "docs/benchmarks/sea-target-program-proofs.json": "5f346923aaae03e81e6d61b57635afc568d0fb92e32b71ee08b7bd327e5d1960",
     "docs/benchmarks/sea-velu-validation-proofs.json": "a69c8341bac21decd329f205e0fd255c83670dac40ebd4a369c019c8c360a5f7"
   },
-  "timedModuleCount": 1513,
-  "timedFromCurrentSourceReceipts": 758,
+  "timedModuleCount": 1526,
+  "timedFromCurrentSourceReceipts": 771,
   "timedFromPublishedBaselineTargetSource": 755,
-  "retainedCompilerSecondsFromCurrentSourceReceipts": 21055.357,
+  "retainedCompilerSecondsFromCurrentSourceReceipts": 21195.516,
   "retainedCompilerSecondsFromPublishedBaselineTargetSource": 25275.334,
-  "retainedCompilerSecondsSubtotal": 46330.691,
+  "retainedCompilerSecondsSubtotal": 46470.85,
   "selectedExactSourceTimings": {
     "SubgroupArithmetic57": {
       "seconds": 11.576,
@@ -5842,6 +5842,14 @@
       "leanCapMiB": 2048,
       "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
       "observation": "current-source receipt",
+      "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "CyclicAffineFibers": {
+      "seconds": 11.457,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
       "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
@@ -5965,6 +5973,14 @@
       "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
+    "ByteBlock128": {
+      "seconds": 1.194,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
     "FiniteCollisionSearch": {
       "seconds": 8.777,
       "leanCapMiB": 2048,
@@ -6059,6 +6075,14 @@
       "receipt": "docs/benchmarks/gcm-computed-rank-proofs.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 1,
+      "contextPinsOutsideCandidate": []
+    },
+    "GF128Bit": {
+      "seconds": 6.36,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
     "Hex": {
@@ -6237,6 +6261,14 @@
       "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "PrattTree": {
+      "seconds": 13.461,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 1,
       "contextPinsOutsideCandidate": []
     },
     "Solution5_33": {
@@ -6435,6 +6467,14 @@
       "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
+    "GF128Polynomial": {
+      "seconds": 14.925,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 1,
+      "contextPinsOutsideCandidate": []
+    },
     "Solution1_1": {
       "seconds": 3.835,
       "leanCapMiB": 2048,
@@ -6553,6 +6593,14 @@
       "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "PrattConstruct": {
+      "seconds": 13.455,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 2,
       "contextPinsOutsideCandidate": []
     },
     "Solution5_34": {
@@ -6795,6 +6843,14 @@
       "verifiedDependencyPinsInObservation": 3,
       "contextPinsOutsideCandidate": []
     },
+    "GF128Rabin": {
+      "seconds": 13.599,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 2,
+      "contextPinsOutsideCandidate": []
+    },
     "Base64Inverse": {
       "seconds": 5.307,
       "leanCapMiB": 2048,
@@ -6969,6 +7025,14 @@
       "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "PrattResidueOrder": {
+      "seconds": 12.863,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 4,
       "contextPinsOutsideCandidate": []
     },
     "Solution5_35": {
@@ -7147,6 +7211,14 @@
       "receipt": "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 0,
+      "contextPinsOutsideCandidate": []
+    },
+    "GHashFraming": {
+      "seconds": 13.451,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 3,
       "contextPinsOutsideCandidate": []
     },
     "AES": {
@@ -7357,6 +7429,14 @@
       "verifiedDependencyPinsInObservation": 0,
       "contextPinsOutsideCandidate": []
     },
+    "AuditPrattResidueOrder": {
+      "seconds": 12.388,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 5,
+      "contextPinsOutsideCandidate": []
+    },
     "GroupEntry": {
       "seconds": 1.513,
       "leanCapMiB": 2048,
@@ -7525,6 +7605,22 @@
       "receipt": "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 6,
+      "contextPinsOutsideCandidate": []
+    },
+    "AuditGHashFraming": {
+      "seconds": 12.837,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 4,
+      "contextPinsOutsideCandidate": []
+    },
+    "GHashByteInput": {
+      "seconds": 7.09,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 5,
       "contextPinsOutsideCandidate": []
     },
     "Solution1_7": {
@@ -7885,6 +7981,14 @@
       "receipt": "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json",
       "observation": "current-source receipt",
       "verifiedDependencyPinsInObservation": 9,
+      "contextPinsOutsideCandidate": []
+    },
+    "AuditGHashByteInput": {
+      "seconds": 7.079,
+      "leanCapMiB": 2048,
+      "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+      "observation": "fresh batch with transitive local source pins",
+      "verifiedDependencyPinsInObservation": 6,
       "contextPinsOutsideCandidate": []
     },
     "Solution1_8": {
@@ -17940,12 +18044,46 @@
       "contextPinsOutsideCandidate": []
     }
   },
-  "untimedModuleCount": 4083,
+  "retainedFreshBatchReceipts": {
+    "docs/benchmarks/ghash-byte-input-proofs.json": {
+      "sha256": "ecd0ba2b353730f5d58044b31cb3f180f8c6cd1420a1e3dadd6646d84f090937",
+      "sourceVerifiedModules": [
+        "AuditGHashByteInput",
+        "ByteBlock128",
+        "GF128Bit",
+        "GF128Polynomial",
+        "GF128Rabin",
+        "GHashByteInput",
+        "GHashFraming"
+      ]
+    },
+    "docs/benchmarks/ghash-framing-proofs.json": {
+      "sha256": "6724abff4cb51c311c2ed5eb900fb437ab33b0bf0e85591f3f805237814e34dd",
+      "sourceVerifiedModules": [
+        "AuditGHashFraming",
+        "GF128Bit",
+        "GF128Polynomial",
+        "GF128Rabin",
+        "GHashFraming"
+      ]
+    },
+    "docs/benchmarks/pratt-residue-order-proofs.json": {
+      "sha256": "b0aaf4f32fafaaef130273add9600958ead1c27d9da8b0f39ec6093e297b8ce2",
+      "sourceVerifiedModules": [
+        "AuditPrattResidueOrder",
+        "CyclicAffineFibers",
+        "ModularArithmetic",
+        "PrattConstruct",
+        "PrattResidueOrder",
+        "PrattTree"
+      ]
+    }
+  },
+  "untimedModuleCount": 4070,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
     "BoundedCongruenceCounts",
-    "CyclicAffineFibers",
     "ErrataArithmeticChecks",
     "FiniteAlternativeBudget",
     "FinitePolynomialCommonRoots",
@@ -17971,7 +18109,6 @@
     "SchoofPrimeSearch",
     "BiasedECDSALatticeWitness",
     "BoundedDiscreteLog",
-    "ByteBlock128",
     "FiniteIntervalWalk",
     "ConcreteDuplicateECDSA61Arithmetic",
     "TwistFiniteCoordinateSearch",
@@ -17987,7 +18124,6 @@
     "GCM64GreedyWindow",
     "GCMGray",
     "GCM64RrefNullspace",
-    "GF128Bit",
     "GCM65MooreBound",
     "GroupPrimePowerDigits",
     "SchoofProjective",
@@ -18053,7 +18189,6 @@
     "FiniteIntervalIntersection",
     "ModularIntervalFragmentation",
     "AuditFiniteSignedSelection",
-    "PrattTree",
     "AuditIntegerLatticeRowOperations",
     "AuditJacobianScalarBits",
     "AuditLllBasisFullRank62",
@@ -18266,7 +18401,6 @@
     "GCM64RowProvenanceCertificate",
     "GCM65Coordinates",
     "GF128Bytes",
-    "GF128Polynomial",
     "GCM65SparseCoeff",
     "IntegerNewtonRoot",
     "SchoofSpecialization",
@@ -18318,7 +18452,6 @@
     "FiniteIntervalSweep",
     "AuditModularIntervalFragmentation",
     "AuditPrattTree",
-    "PrattConstruct",
     "AuditJacobianScalarWork",
     "AuditLllProjectionLoop62",
     "LllOrthogonalProjection62",
@@ -18367,7 +18500,6 @@
     "UniformBelowSchedule",
     "GCM64PackedSignatureSpan",
     "BinaryRowSpan",
-    "GF128Rabin",
     "GCM65MooreInjective",
     "Solution7_56",
     "SchoofComponentSplit",
@@ -18412,7 +18544,6 @@
     "AuditFiniteIntervalSweep",
     "FiniteIntervalSupply",
     "AuditPrattConstruct",
-    "PrattResidueOrder",
     "IntegerNewtonBroadcast",
     "AuditLllOrthogonalProjection62",
     "LllGramSchmidtConstruction62",
@@ -18476,7 +18607,6 @@
     "BinaryPivotSweep",
     "GF128Power",
     "GF128Trace",
-    "GHashFraming",
     "Solution8_64",
     "GCM64MooreInterpolation",
     "GCM65RankObstruction",
@@ -18512,7 +18642,6 @@
     "AuditFiniteIntervalRefinementWork",
     "AuditFiniteIntervalSupply",
     "FiniteIntervalWork",
-    "AuditPrattResidueOrder",
     "AuditLllGramSchmidtConstruction62",
     "LllGramSchmidtState62",
     "AuditP256DoubleSource",
@@ -18554,8 +18683,6 @@
     "AuditBinaryPivotSweep",
     "BinaryPivotSearch",
     "GF128PolynomialTrace",
-    "AuditGHashFraming",
-    "GHashByteInput",
     "GCM65AbstractFullRank",
     "MD4CollisionBridge55",
     "MD4DigestWork55",
@@ -18618,7 +18745,6 @@
     "AuditBinaryPivotSearch",
     "BinaryColumnController",
     "GF128WordPolynomial",
-    "AuditGHashByteInput",
     "GCM65WordColumns",
     "CollisionCounterEncoding",
     "MD4Generated55",
@@ -22026,9 +22152,9 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "observedMedianHighSeconds": 12.158,
-  "illustrativeUntimedMedianProjectionSeconds": 49641.114,
-  "illustrativeSerialCompilerSeconds": 95971.805,
+  "observedMedianHighSeconds": 12.307,
+  "illustrativeUntimedMedianProjectionSeconds": 50089.49,
+  "illustrativeSerialCompilerSeconds": 96560.34,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
@@ -22840,6 +22966,36 @@
         "peakJobMemoryMiB": 3216.809,
         "receipt": "docs/benchmarks/gcm-paper-legacy-proofs.json"
       },
+      "GF128Polynomial": {
+        "peakJobMemoryMiB": 2723.855,
+        "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "GF128Rabin": {
+        "peakJobMemoryMiB": 3213.344,
+        "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "GHashFraming": {
+        "peakJobMemoryMiB": 3195.5,
+        "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "GHashByteInput": {
+        "peakJobMemoryMiB": 3148.621,
+        "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "AuditGHashByteInput": {
+        "peakJobMemoryMiB": 3138.539,
+        "receipt": "docs/benchmarks/ghash-byte-input-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
+      "AuditGHashFraming": {
+        "peakJobMemoryMiB": 3139.117,
+        "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+        "windowsJobCapMiB": 4096
+      },
       "Pratt58": {
         "peakJobMemoryMiB": 2689.559,
         "receipt": "docs/benchmarks/group-curve-legacy-name-checkpoint.json"
@@ -23140,6 +23296,31 @@
         "peakJobMemoryMiB": 4749.668,
         "receipt": "docs/benchmarks/paper-scope-p21-p24.json"
       },
+      "PrattTree": {
+        "peakJobMemoryMiB": 2782.98,
+        "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+        "windowsJobCapMiB": 3072
+      },
+      "PrattConstruct": {
+        "peakJobMemoryMiB": 2782.715,
+        "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+        "windowsJobCapMiB": 3072
+      },
+      "CyclicAffineFibers": {
+        "peakJobMemoryMiB": 2240.855,
+        "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+        "windowsJobCapMiB": 3072
+      },
+      "PrattResidueOrder": {
+        "peakJobMemoryMiB": 2780.168,
+        "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+        "windowsJobCapMiB": 3072
+      },
+      "AuditPrattResidueOrder": {
+        "peakJobMemoryMiB": 2741.371,
+        "receipt": "docs/benchmarks/pratt-residue-order-proofs.json",
+        "windowsJobCapMiB": 3072
+      },
       "FiniteFieldScalingSign": {
         "peakJobMemoryMiB": 2968.812,
         "receipt": "docs/benchmarks/projective-parity-proofs.json"
@@ -23438,6 +23619,16 @@
       ],
       "SEAElkiesVeluInvariantDifferential": [
         "docs/benchmarks/curve-paper-scope-audit-checkpoint.json"
+      ]
+    },
+    "retainedBatchJobMemoryFailuresByModule": {
+      "GF128Rabin": [
+        {
+          "receipt": "docs/benchmarks/ghash-framing-proofs.json",
+          "failedWindowsJobCapMiB": 3072,
+          "failedPeakJobMiB": 3073.898,
+          "successfulRetryWindowsJobCapMiB": 4096
+        }
       ]
     }
   },

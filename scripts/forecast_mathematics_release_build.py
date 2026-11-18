@@ -5,6 +5,7 @@ from collections import defaultdict
 from graphlib import TopologicalSorter
 from hashlib import sha256
 import json
+from math import inf
 from pathlib import Path
 import re
 from statistics import median_high
@@ -92,6 +93,33 @@ def published_receipts():
         yield path, sha256(raw).hexdigest(), json.loads(raw)
 
 
+def exact_batch_timings(receipt, graph, sources, source_pins, toolchain):
+    """Yield measurements whose target and transitive local sources match."""
+    elapsed = receipt.get("moduleElapsedSeconds")
+    pins = receipt.get("sourceSha256Lf")
+    lean_cap = receipt.get("leanMemoryMiB")
+    if (receipt.get("toolchain") != toolchain or not isinstance(elapsed, dict)
+            or not isinstance(pins, dict) or type(lean_cap) is not int or lean_cap <= 0):
+        return
+    for module, seconds in elapsed.items():
+        if module not in graph or type(seconds) not in (int, float) or not 0 < seconds < inf:
+            continue
+        pending = [module]
+        checked = set()
+        while pending:
+            dependency = pending.pop()
+            if dependency in checked:
+                continue
+            path = sources[dependency]
+            expected = source_pins.get(path)
+            if expected is None or pins.get(path) != expected["sha256Lf"]:
+                break
+            checked.add(dependency)
+            pending.extend(graph[dependency])
+        else:
+            yield module, seconds, lean_cap, len(checked) - 1
+
+
 def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_sha256):
     toolchain = source_graph["toolchain"]
     protected = {path.casefold() for path in load(STATE)["protectedSourceSha256"]}
@@ -121,7 +149,18 @@ def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_s
     timings = defaultdict(dict)
     memory = {}
     historical_cap_failures = defaultdict(set)
+    batch_cap_failures = defaultdict(list)
+    batch_sources = {}
     exact_name_query_times = {}
+
+    def retain_peak(module, peak, receipt_path, windows_cap=None):
+        if (type(peak) not in (int, float) or not BASE_MEMORY_MIB < peak < inf
+                or peak <= memory.get(module, {}).get("peakJobMemoryMiB", 0)):
+            return
+        memory[module] = {"peakJobMemoryMiB": peak, "receipt": receipt_path}
+        if type(windows_cap) is int and windows_cap > 0:
+            memory[module]["windowsJobCapMiB"] = windows_cap
+
     for path in sorted(BENCH.glob("*.json")):
         if path == TARGET:
             continue
@@ -154,9 +193,40 @@ def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_s
                         "contextPinsOutsideCandidate": sorted(pins.keys() - source_pins.keys()),
                     })
                 peak = receipt.get("windowsMemoryChecks", {}).get(module, {}).get("peakJobMemoryMiB")
-                if isinstance(peak, (int, float)) and peak > BASE_MEMORY_MIB:
-                    if peak > memory.get(module, {}).get("peakJobMemoryMiB", 0):
-                        memory[module] = {"peakJobMemoryMiB": peak, "receipt": relative(path)}
+                retain_peak(module, peak, relative(path))
+        batch = list(exact_batch_timings(receipt, graph, source_by_module, source_pins, toolchain))
+        if batch:
+            receipt_path = relative(path)
+            batch_sources[receipt_path] = {
+                "sha256": sha256(path.read_bytes()).hexdigest(),
+                "sourceVerifiedModules": sorted(module for module, *_ in batch),
+            }
+            windows_cap = receipt.get("windowsJobCapMiB")
+            peaks = receipt.get("modulePeakJobMiB")
+            peaks = peaks if isinstance(peaks, dict) else {}
+            for module, seconds, lean_cap, pin_count in batch:
+                timings[module].setdefault((seconds, lean_cap), {
+                    "receipt": receipt_path,
+                    "observation": "fresh batch with transitive local source pins",
+                    "verifiedDependencyPinsInObservation": pin_count,
+                    "contextPinsOutsideCandidate": [],
+                })
+                retain_peak(module, peaks.get(module), receipt_path, windows_cap)
+            failure = receipt.get("firstMemoryAttempt")
+            if isinstance(failure, dict) and failure.get("outcome") == "out of memory":
+                failed = failure.get("failedModule")
+                failed_cap = failure.get("windowsJobCapMiB")
+                peak = failure.get("peakJobMiB")
+                if (failed in batch_sources[receipt_path]["sourceVerifiedModules"]
+                        and type(failed_cap) is int and type(windows_cap) is int
+                        and 0 < failed_cap < windows_cap
+                        and type(peak) in (int, float) and 0 < peak < inf):
+                    batch_cap_failures[failed].append({
+                        "receipt": receipt_path,
+                        "failedWindowsJobCapMiB": failed_cap,
+                        "failedPeakJobMiB": peak,
+                        "successfulRetryWindowsJobCapMiB": windows_cap,
+                    })
         query = receipt.get("exactNameAxiomQuery")
         query = query if isinstance(query, dict) else {}
         module = query.get("module")
@@ -252,6 +322,7 @@ def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_s
         "retainedCompilerSecondsFromPublishedBaselineTargetSource": round(compiler_seconds - current_seconds, 3),
         "retainedCompilerSecondsSubtotal": compiler_seconds,
         "selectedExactSourceTimings": selected,
+        "retainedFreshBatchReceipts": batch_sources,
         "untimedModuleCount": len(untimed),
         "untimedModules": untimed,
         "observedMedianHighSeconds": median_high(observed),
@@ -268,6 +339,7 @@ def forecast(source_graph, source_pins, graph, order, inventory, graph_receipt_s
             "selectedRunsWithHigherLeanCap": [module for module, timing in selected.items()
                                               if timing["leanCapMiB"] > BASE_MEMORY_MIB],
             "retainedLowerCapFailureHistoryByModule": {module: sorted(paths) for module, paths in sorted(historical_cap_failures.items())},
+            "retainedBatchJobMemoryFailuresByModule": dict(sorted(batch_cap_failures.items())),
         },
         "publishedCombinedBaseline": baseline_count,
         "publishedBaselineCommit": inventory["publishedBaselineCommit"],
