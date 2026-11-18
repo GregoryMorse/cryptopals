@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Certified finite interval generators, locally decreasing fuel quotas, and exact pull accounting for the on-demand intersection sweep.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FiniteIntervalSupply.view_advance",
+    "Cryptopals.FiniteIntervalSupply.choose_matches",
+    "Cryptopals.FiniteIntervalSupply.map_modify_advance",
+    "Cryptopals.FiniteIntervalSupply.demand_matches",
+    "Cryptopals.FiniteIntervalSupply.length_le_quota",
+    "Cryptopals.FiniteIntervalSupply.size_le_quota_sum",
+    "Cryptopals.FiniteIntervalSupply.solve_generated_spec"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteIntervalSupply.view_advance": [],
+    "Cryptopals.FiniteIntervalSupply.choose_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSupply.map_modify_advance": [
+      "propext"
+    ],
+    "Cryptopals.FiniteIntervalSupply.demand_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSupply.length_le_quota": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSupply.size_le_quota_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteIntervalSupply.solve_generated_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteIntervalIntersection.lean": "057fbcc6f08702c8a12daebd966a5676d16d744af0bc74a01b90664621055900",
+    "lean/FiniteIntervalSweep.lean": "7311bef7a07c3fe313bb2dc861d17ce26196a1faaa466398ef30ebbdc4e5812e",
+    "lean/FiniteIntervalSupply.lean": "13740c028914d1a9809ed187ddbd0f67c7f030eee0252c4721c44980fa878a84",
+    "lean/AuditFiniteIntervalSupply.lean": "96be452d91456f60b7669363415045296bd92b5dff06ef6d647b63939af92a74"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2114.41,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-interval-sweep-proofs.json": "1f655a9dc531b9d9009b084a0318ea5fcea3eca8cad49f3cfc0b032040ac9ef0",
+    "docs/benchmarks/finite-interval-refinement-work-proofs.json": "026f0ab8816fa428f606e27bfaf940b45a74bf033bdb959e3ddafd5206bfeb49"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "configurations": [
+      {
+        "domainSize": 5,
+        "inputListCounts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cases": 67650
+      },
+      {
+        "domainSize": 4,
+        "inputListCounts": [
+          4
+        ],
+        "cases": 131072
+      }
+    ],
+    "totalCases": 198722,
+    "quotaModes": [
+      "exact total interval count",
+      "exact total interval count plus two"
+    ],
+    "virtualSourceLength": 1000000000,
+    "virtualSourcePulls": 1,
+    "totalPullsOnVirtualCase": 3
+  },
+  "conclusionScope": {
+    "semantics": "The generator-backed sweep returns the exact common-point count and least common point specified for the certified normalized finite lists.",
+    "termination": "A supplied natural quota strictly decreases after each produced interval. The sum of initial quotas bounds the fuel required for the sweep.",
+    "work": "One generator call per input source plus one per completed sweep round, counting exhausted calls. The inherited sweep bound counts all head visits."
+  },
+  "pending": [
+    "Generator and per-call work bound for the admitted recurrence domain",
+    "Termination and total failure bound for the admitted recurrence"
+  ]
+}

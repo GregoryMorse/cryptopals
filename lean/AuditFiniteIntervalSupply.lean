@@ -1,0 +1,9 @@
+import FiniteIntervalSupply
+
+#print axioms Cryptopals.FiniteIntervalSupply.view_advance
+#print axioms Cryptopals.FiniteIntervalSupply.choose_matches
+#print axioms Cryptopals.FiniteIntervalSupply.map_modify_advance
+#print axioms Cryptopals.FiniteIntervalSupply.demand_matches
+#print axioms Cryptopals.FiniteIntervalSupply.length_le_quota
+#print axioms Cryptopals.FiniteIntervalSupply.size_le_quota_sum
+#print axioms Cryptopals.FiniteIntervalSupply.solve_generated_spec
