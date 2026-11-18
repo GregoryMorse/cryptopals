@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact affine solution fibers, rank changes and cardinalities for an independently supplied linear row.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.AffineRowRefinement.informative_iff_unit_direction",
+    "Cryptopals.AffineRowRefinement.informative_nonempty",
+    "Cryptopals.AffineRowRefinement.constrain_translate",
+    "Cryptopals.AffineRowRefinement.dependent_constrain",
+    "Cryptopals.AffineRowRefinement.constrain_old_system",
+    "Cryptopals.AffineRowRefinement.informative_finrank",
+    "Cryptopals.AffineRowRefinement.strict_drop_iff",
+    "Cryptopals.AffineRowRefinement.informative_rank_increase",
+    "Cryptopals.AffineRowRefinement.informative_fiber_card",
+    "Cryptopals.AffineRowRefinement.binary_fiber_halves"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.AffineRowRefinement.informative_iff_unit_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.informative_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.constrain_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.dependent_constrain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.constrain_old_system": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.informative_finrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.strict_drop_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.informative_rank_increase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.informative_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.AffineRowRefinement.binary_fiber_halves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/AffineRowRefinement.lean": "083c8487b9cb9b12bcbe1229ab5008c729c5acf5e39ae3b09d28a0eb6284088e",
+    "lean/AuditAffineRowRefinement.lean": "243ffb660928212d31cfaa4761a2f1a25da5d0b0bbf80a645c8b475d2f5db5b3"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2745.195,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/binary-elimination-proofs.json": "14595d679a5042cb639da9745810e49e2490d100d27398b330d9cba8d767376f"
+  },
+  "completeF19T2": true,
+  "completeF19": false,
+  "completeGoal": false
+}
