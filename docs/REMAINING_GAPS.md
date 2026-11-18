@@ -69,6 +69,16 @@ A combined Lake recheck found all seven LLL audits current and verified 118 dist
 
 F17 and all four requirements remain pending. [Formal round card](MATHEMATICS_FINISH_ROUNDS.md#f17)
 
+### Reproduce the source-pinned F07 proofs
+
+```text
+python -X utf8 scripts/check_f07_math.py
+```
+
+The checker reads F07's source-pinned mathematics receipts from the round ledger, checks their hashes, compiles the listed sources serially with Lean 4.35.0-rc3 at `-M 2048`, and compares the exact theorem names and axiom sets. It uses a temporary build directory and the installed Lean package artifacts. Pass `--scope finite` to replay the finite counting and interval proofs using only package artifacts, or `--scope fixed-width` to replay the arithmetic proofs using the pinned project imports `FixedWidthRadixOrder63` and `ModularArithmetic`. [Replay script](../scripts/check_f07_math.py)
+
+The full local replay checked 21 receipts, 46 source modules and 148 distinct theorem names. A separate fixed-width replay peaked at 3.19 GiB under a 4 GiB Windows job cap. F07-T3 remains open for the recurrence-specific proofs and the whole failure bound.
+
 ## Checked foundations and open gates for challenges 63 through 66
 
 | Challenge | Checked mathematical foundation | Remaining acceptance gate |
