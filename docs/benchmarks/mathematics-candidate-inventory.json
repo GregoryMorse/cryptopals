@@ -10,6 +10,7 @@
     "docs/benchmarks/binary-basis-rows-proofs.json": "b56bc4013da63d84827e851640663c225dd8e52b40f2c464fb8be5d829f5ea04",
     "docs/benchmarks/bounded-congruence-counts-proofs.json": "aed9d716ea704cc663487312e37b7a996a2cd991122834606dce3236479a0dcf",
     "docs/benchmarks/bounded-trial-prime-powers-proofs.json": "8e3b0928ed3636edd731ab45d786b664a1ea5ca53c9fe83cff399a83b5023c9f",
+    "docs/benchmarks/canonical-residue-multiplication-proofs.json": "ea87193efef779ebeb7e9870f262e115a50b110c86227fb2f0b5cfbf01677a44",
     "docs/benchmarks/challenge-ecb-entry-math-proofs.json": "baaecf05117be150ac09d596d8a43b2bde017d4af159c4b738309b46ab9ceda3",
     "docs/benchmarks/challenge-finish-f06.json": "f8081ea3b1f7e71b5b6275f0a7d5af1b061a71c03fb2ed5d24ed1a79ae770b8f",
     "docs/benchmarks/challenge-mathematics-1-66.json": "4a0b83d95186c201ab48e7992e3253f3ea7796e0cd9eceb7b0e382216134f89b",
@@ -117,6 +118,10 @@
       "pinnedLeanSources": 2
     },
     "docs/benchmarks/bounded-trial-prime-powers-proofs.json": {
+      "exactNames": 11,
+      "pinnedLeanSources": 3
+    },
+    "docs/benchmarks/canonical-residue-multiplication-proofs.json": {
       "exactNames": 11,
       "pinnedLeanSources": 3
     },
@@ -429,12 +434,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11665,
-  "auditNameClaims": 20614,
+  "distinctAuditedNames": 11676,
+  "auditNameClaims": 20625,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4742,
+  "pinnedTrackedLeanSources": 4744,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6158,
+  "namesWithoutExplicitDeclarationSource": 6169,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -469,8 +474,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "81fc240ea39525aa11fc0868c926242eaff943b7aeef40d8c8a00a8a0738ddbb",
-  "sourcePinProvenanceSha256": "9b332a9d01b8bbb61da6c7c02338659acd1b3823fe7ef1a566ec058099cf20a7",
+  "nameProvenanceSha256": "852983c60ceb6d927477410995ea98bc35597a7cbeaa97b97aac5034af12f9ae",
+  "sourcePinProvenanceSha256": "d27468836b65cd998b6bac087d1f5ad55e3a7cf348e3f120a39fe66ff687e200",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1283,13 +1288,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17349,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17360,
   "provisionalSourceGraph": {
-    "directModules": 5545,
+    "directModules": 5547,
     "dependencyOnlyModules": 20,
-    "serialModules": 5565,
-    "graphSha256": "a13465f1a5e7f7cb601afca8e45468769130e9b1ca493470aa5d7b387ff61885",
-    "serialOrderSha256": "cd5abe8ee4afce4db6e9769ec0b26ac1952f0e6eff6baabf2e303ead95a60879",
+    "serialModules": 5567,
+    "graphSha256": "ed89da790fcab8bda9fb74268aa3f5e6476b0c59f34391fe06ac48c89422144d",
+    "serialOrderSha256": "f06d78fa191050dab7187c677cf3feca7fba0dc5f0f02731306bb4f011c5e9f3",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
