@@ -1,0 +1,8 @@
+import PrattConstruct
+
+#print axioms Cryptopals.PrattConstruct.complete_factors_spec
+#print axioms Cryptopals.PrattConstruct.witness_scan_spec
+#print axioms Cryptopals.PrattConstruct.checked_witness_prime
+#print axioms Cryptopals.PrattConstruct.canonical_witness_exists
+#print axioms Cryptopals.PrattConstruct.generate_spec
+#print axioms Cryptopals.PrattConstruct.prime_construction_bound

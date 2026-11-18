@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Deterministic Lucas-Pratt construction from an integer with exact rejection, least-witness scan, and complete work bounds in counted units.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PrattConstruct.complete_factors_spec",
+    "Cryptopals.PrattConstruct.witness_scan_spec",
+    "Cryptopals.PrattConstruct.checked_witness_prime",
+    "Cryptopals.PrattConstruct.canonical_witness_exists",
+    "Cryptopals.PrattConstruct.generate_spec",
+    "Cryptopals.PrattConstruct.prime_construction_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PrattConstruct.complete_factors_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattConstruct.witness_scan_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattConstruct.checked_witness_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattConstruct.canonical_witness_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattConstruct.generate_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PrattConstruct.prime_construction_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PrattTree.lean": "1cc940faccb1bd8a2e2e7684de28fb42f495aca4e9b8ecb96ba9f027ae3ebe8e",
+    "lean/PrattConstruct.lean": "e2a57b6ac8795291ccc1ce7cdc81e5b6cb985cfb06981e79d142f392e93de712",
+    "lean/AuditPrattConstruct.lean": "90b8debc2c3e6e44323e72f87014b0f038437316beb82d594ff747c340187a13"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2833.211,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a"
+  },
+  "runtimeProbePassed": true,
+  "completeF16": false,
+  "completeGoal": false,
+  "leanThreads": 1,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "completeFactorCases": 4096,
+    "constructionCases": 517,
+    "acceptedCases": 98,
+    "rejectedCases": 419,
+    "largeExamplePrime": 65537,
+    "largeExampleLeastWitness": 3,
+    "largeExampleNodes": 17,
+    "largeExampleFactorTests": 15,
+    "largeExamplePowerBudget": 100
+  },
+  "runtimeProbe": {
+    "passed": true,
+    "inputs": [
+      0,
+      1,
+      561,
+      65537
+    ],
+    "largeExample": {
+      "verified": true,
+      "leastWitness": 3,
+      "nodes": 17,
+      "factorTests": 15,
+      "powerBudget": 100
+    }
+  },
+  "conclusionScope": {
+    "factorization": "The standalone integer trial scan returns the full prime factor list of every positive input and counts candidate divisibility tests.",
+    "success": "The constructor accepts exactly the primes and streams canonical witness candidates in order. A successful output satisfies the recursive Lucas-Pratt checker.",
+    "primeBudget": "For a prime n and node cap B, at most n*B factor candidate tests and at most n*(2*B-1) reserved modular-power checks.",
+    "rejectionBudget": "For rejected n>=2, at most n factor candidate tests and n*(floor(log2(n-1))+1) reserved modular-power checks. Inputs zero and one return with both counts zero."
+  },
+  "pending": [
+    "Connect the challenge's original-input arithmetic to its admitted domain",
+    "Prove the full sampling and failure law for F16"
+  ]
+}
