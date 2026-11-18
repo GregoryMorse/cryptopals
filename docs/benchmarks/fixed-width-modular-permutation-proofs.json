@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Unit multiplication as a permutation of fixed-width representations of all canonical residues, with exact numeric action, inverse and event counts.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 2,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.FixedWidthModularPermutation.residue_value",
+    "Cryptopals.FixedWidthModularPermutation.multiply_residue",
+    "Cryptopals.FixedWidthModularPermutation.multiply_value",
+    "Cryptopals.FixedWidthModularPermutation.encode_multiply",
+    "Cryptopals.FixedWidthModularPermutation.multiply_coprime_value",
+    "Cryptopals.FixedWidthModularPermutation.multiply_inverse",
+    "Cryptopals.FixedWidthModularPermutation.multiply_preserves_unit_status",
+    "Cryptopals.FixedWidthModularPermutation.multiply_event_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthModularPermutation.residue_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.encode_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_coprime_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_preserves_unit_status": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthModularPermutation.multiply_event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthModularPermutation.lean": "a160345e56eec6b3e0c59d4bb56be896cd4042526f975c6712d51f7a2788712d",
+    "lean/AuditFixedWidthModularPermutation.lean": "7293011532b51581555e3034133af7f88702d8f4b653842a1b92e02867de9106"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
+    "docs/benchmarks/paper-scope-p40-p40a.json": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}

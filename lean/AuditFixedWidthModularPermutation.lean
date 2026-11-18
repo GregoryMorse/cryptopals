@@ -1,0 +1,10 @@
+import FixedWidthModularPermutation
+
+#print axioms Cryptopals.FixedWidthModularPermutation.residue_value
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_residue
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_value
+#print axioms Cryptopals.FixedWidthModularPermutation.encode_multiply
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_coprime_value
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_inverse
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_preserves_unit_status
+#print axioms Cryptopals.FixedWidthModularPermutation.multiply_event_count
