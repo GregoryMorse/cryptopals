@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Finite history-conditioned first moments and exact first-fault allocation for a joint failure budget.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 8,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.FiniteConditionalMoment.sum_fiber_mass",
+    "Cryptopals.FiniteConditionalMoment.conditional_contraction",
+    "Cryptopals.FiniteConditionalMoment.iterated_contraction",
+    "Cryptopals.FiniteConditionalMoment.mass_indicator",
+    "Cryptopals.FiniteConditionalMoment.first_fault_count",
+    "Cryptopals.FiniteConditionalMoment.failed_count",
+    "Cryptopals.FiniteConditionalMoment.unfinished_count_le_mass",
+    "Cryptopals.FiniteConditionalMoment.conditioned_rank_bound",
+    "Cryptopals.FiniteConditionalMoment.first_fault_bound",
+    "Cryptopals.FiniteConditionalMoment.joint_failure_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteConditionalMoment.sum_fiber_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.conditional_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.iterated_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.mass_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.first_fault_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.failed_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.unfinished_count_le_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.conditioned_rank_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.first_fault_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteConditionalMoment.joint_failure_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteBlockProgress.lean": "fe0d3c1e2a7ca0c0a814aa28540df9c9f849a52d456d0630f9babb2ebf320683",
+    "lean/FiniteRationalProgress.lean": "aeab3047f2a815a01e040484f307ca004d664e95d966ebe73cb53b0afb1f6f5f",
+    "lean/FiniteConditionalMoment.lean": "f6e027d94d1504bbaa769e483f81e91938e74af2e5acbed557b176d13484c973",
+    "lean/AuditFiniteConditionalMoment.lean": "edd4e42548f9832300aa74a9026265f439a8edef0737f26c83e569f6ec5bf005"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2254.77,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-rational-progress-proofs.json": "d81a9b8b9e56a679757a01aa7e28daf94b194064c5e9c1b7f53366f7d807ade1"
+  },
+  "completeF07": false,
+  "completeGoal": false,
+  "directFiniteCrossCheck": {
+    "passed": true,
+    "firstFaultCases": 65536,
+    "fiberCases": 65536,
+    "eligibleFiberCases": 9842,
+    "eligibleWithIndividualIncrease": 2028,
+    "jointCompressedChecks": [
+      {
+        "rankCap": 1,
+        "scale": 2,
+        "retain": 1,
+        "allocationBits": 2,
+        "steps": 6,
+        "populationBitLength": 13
+      },
+      {
+        "rankCap": 3,
+        "scale": 3,
+        "retain": 2,
+        "allocationBits": 5,
+        "steps": 24,
+        "populationBitLength": 36
+      },
+      {
+        "rankCap": 19,
+        "scale": 10,
+        "retain": 9,
+        "allocationBits": 10,
+        "steps": 160,
+        "populationBitLength": 180
+      },
+      {
+        "rankCap": 1,
+        "scale": 2,
+        "retain": 1,
+        "allocationBits": 128,
+        "steps": 258,
+        "populationBitLength": 397
+      }
+    ]
+  },
+  "conclusionScope": {
+    "domain": "A finite uniform seed space and a supplied finite observation partition at each step.",
+    "rankPremise": "On each observed fiber, scale times the next live-rank mass is at most retain times the current live-rank mass, with retain < scale and the initial rank at most cap.",
+    "horizon": "For target bits, (retain/(scale-retain)+1)*(bits+1+clog2(cap)), with natural-number division.",
+    "faultPremise": "On every observed fiber within the horizon, the first-fault count times 2^(bits+1+clog2(horizon)) is at most the fiber size.",
+    "conclusion": "Failure is the disjoint union of first faults before the horizon and a positive final rank on a fault-free seed. The failure fraction on a nonempty seed space is at most 2^-bits, including exhaustion if represented as a fault."
+  },
+  "pending": [
+    "Live-rank contraction or a substitute progress theorem on the admitted recurrence",
+    "Conditional first-fault law for the admitted recurrence",
+    "Certified production work for the sorted rows"
+  ]
+}
