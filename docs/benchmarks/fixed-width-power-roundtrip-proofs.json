@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Manual modular exponentiation on canonical fixed-width representations, exact two-prime round-trip criterion and repeated-prime boundary witness.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 4,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.FixedWidthPowerRoundtrip.power_value",
+    "Cryptopals.FixedWidthPowerRoundtrip.encode_power",
+    "Cryptopals.FixedWidthPowerRoundtrip.roundtrip_iff_residues",
+    "Cryptopals.FixedWidthPowerRoundtrip.two_prime_roundtrip_iff",
+    "Cryptopals.FixedWidthPowerRoundtrip.twoPrimePowerEquiv",
+    "Cryptopals.FixedWidthPowerRoundtrip.repeated_prime_block_witness"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FixedWidthPowerRoundtrip.power_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerRoundtrip.encode_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerRoundtrip.roundtrip_iff_residues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerRoundtrip.two_prime_roundtrip_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerRoundtrip.twoPrimePowerEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FixedWidthPowerRoundtrip.repeated_prime_block_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FixedWidthModularPermutation.lean": "a160345e56eec6b3e0c59d4bb56be896cd4042526f975c6712d51f7a2788712d",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/FixedWidthPowerRoundtrip.lean": "624d77213805f53ea723a0116dceea3e52f46abdbcf328d89a1a9b2709e57392",
+    "lean/AuditFixedWidthPowerRoundtrip.lean": "01df557a75a94b6eddf52d66ef976ca0d167bef26e161b3e719a3c4614825146"
+  },
+  "reusedReceiptSha256": {
+    "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
+    "docs/benchmarks/paper-scope-p40-p40a.json": "649cb3807f98f68e81d7158936b14d4c65b06594d586aa93fa5f13be0f1d529c",
+    "docs/benchmarks/key-selection61-rsa-roundtrip.json": "c9f1b2e2bf4a5ceb7213665dc1a1de48698ce5ac3cb14fc19bdd2abf87793f1d",
+    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8"
+  },
+  "completeF07": false,
+  "completeF16": false,
+  "completeGoal": false
+}

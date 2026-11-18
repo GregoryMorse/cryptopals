@@ -12,6 +12,8 @@ F07-T4 has a checked fixed-width byte codec. Encoding and decoding are inverse o
 
 Lean also verifies modular multiplication on canonical fixed-width blocks for every positive modulus that fits the width. A multiplier that is a unit permutes all canonical blocks. Its image is the exact encoding of the reduced product, the inverse restores every block, and the permutation preserves unit status and finite event counts. The proof includes all represented residues, including zero and nonunits. The eight declarations passed Lean 4.35.0-rc3 at `-M 2048`. The complete F07 result and whole failure bound remain open. [Modular permutation proof receipt](benchmarks/fixed-width-modular-permutation-proofs.json)
 
+The fixed-width codec now also composes with manual modular exponentiation. For distinct primes `p` and `q`, a width that fits `p*q`, and positive exponents `e` and `d`, the two powers restore every canonical block exactly when `e*d` is congruent to `1` modulo `lcm(p-1, q-1)`. This includes all nonunits and both directions of the inverse. For a repeated prime, the block representing `p` witnesses failure modulo `p*p` for every power above one. Six declarations passed Lean 4.35.0-rc3 at `-M 2048`. This supplies an arithmetic dependency for F07 and F16, whose complete mathematical results remain open. [Power round-trip proof receipt](benchmarks/fixed-width-power-roundtrip-proofs.json)
+
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |
 | F17-T1 | The scoped paper audit checks the mathematical embedding and witness equations on their stated domains. [Paper scope](LATTICE_SIGNATURE_PAPER_ACCEPTANCE.md) | Match those domains and equations to the complete admitted challenge inputs. |

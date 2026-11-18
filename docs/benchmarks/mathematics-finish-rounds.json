@@ -7,7 +7,7 @@
   "completeMathematics": false,
   "scope": "This is the remaining finite mathematics lane: algebraic identities, algorithm invariants, exact counts, probability laws and formal Lean proofs. Work from existing local theorem sources and pinned receipts. Do not download papers or initiate external literature research for these challenge rounds. Protocol and host execution findings belong in docs/FINAL_OPEN_ENTRY_AUDIT.md.",
   "countingRule": "57 mathematical rows are accepted and nine remain. No challenge is deferred. The first open round is F07 for challenges 47-48. Fifteen finish rounds and the recorded theorem or release obligations remain.",
-  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts.",
+  "currentEvidence": "F07 has checked source-controller and consecutive empty-window mathematics, while its finite recovery cap and whole failure law remain open. F15 and F16 retain checked curve and integer-arithmetic components. F18-T2 is checked with full finite-field factorization and computed root readout. Fifty-seven challenge mathematics rows are accepted; nine remain. Exact sources, names and axioms are pinned in their receipts. F07 additionally has an eleven-declaration Lean receipt for finite window counts after a capped sampler request, including exhaustion. A further eleven-declaration audit proves the joint and conditional finite counts for a fixed schedule of capped requests with variable consumption. F07-T4 also has an eleven-declaration byte codec audit with exact round trips, rejection, zero extension and bounded block counts. Eight further declarations connect the fixed-width codec to unit multiplication on all canonical residues, with exact inversion and preservation of event counts. Six further declarations lift the exact two-prime exponent round-trip criterion and repeated-prime boundary from canonical integers to fixed-width byte blocks.",
   "rules": [
     "Execute pending mathematical rounds in order, starting with F07. Every completed round requires its checked theorem receipt and commit; prior accepted rows retain their evidence.",
     "Inspect actual signatures and domains first, then reuse exact-hash accepted sources. Derive complete client results from observations and public inputs. A successful fixture, expected answer or supplied successful guess is not a general algorithm proof.",
@@ -157,7 +157,8 @@
     "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
     "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef",
     "docs/benchmarks/fixed-width-unsigned-byte-proofs.json": "8b4e3dc6ee60fa1319a059a2db63b2c5eb22281f5a27605a6a6633f7936b1b0b",
-    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8"
+    "docs/benchmarks/fixed-width-modular-permutation-proofs.json": "2962e61070a46ddec99ab96d61752af60bc38b5c2fba1d61d1ddf3e624cf41d8",
+    "docs/benchmarks/fixed-width-power-roundtrip-proofs.json": "5b22ef267c69648c85d4e4c7b23fb409a38e1106a06a8a2e0302bcbb57df8584"
   },
   "rounds": [
     {
@@ -541,7 +542,8 @@
         "docs/benchmarks/finite-stopped-window-proofs.json",
         "docs/benchmarks/uniform-below-schedule-proofs.json",
         "docs/benchmarks/fixed-width-unsigned-byte-proofs.json",
-        "docs/benchmarks/fixed-width-modular-permutation-proofs.json"
+        "docs/benchmarks/fixed-width-modular-permutation-proofs.json",
+        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-prefix-41-48.json"
@@ -740,7 +742,7 @@
           "exit": "The complete F07 receipt, ordered challenge rows and full failure/work budgets pass; commit and continue immediately into F08."
         }
       ],
-      "resultScope": "Checked finite controller work and consecutive empty-window termination. Lean proves exact conditional and joint sampler counts for fixed finite schedules, including exhaustion. The fixed-width codec has both round trips, exact rejection, and leading-zero extension. The modular permutation proof adds exact reduced products and encodings, an inverse on all canonical blocks, and preservation of unit status and event counts. The applicable dependence law, full finite recovery cap and failure bound, and composition with the complete result remain open."
+      "resultScope": "Checked finite controller work, consecutive empty-window termination, and conditional and joint sampler counts for fixed finite schedules, including exhaustion. The byte codec, unit permutation and two-prime exponent round-trip proofs cover exact canonical encoding and all residues. The applicable dependence law, full finite recovery cap and failure bound, and composition with the complete result remain open."
     },
     {
       "id": "F08",
@@ -2668,7 +2670,8 @@
         "docs/benchmarks/paper-scope-all-43.json",
         "docs/KEY_SELECTION61_MATH_WORK.md",
         "docs/benchmarks/key-selection61-geometry-checkpoint.json",
-        "docs/benchmarks/key-selection61-rsa-roundtrip.json"
+        "docs/benchmarks/key-selection61-rsa-roundtrip.json",
+        "docs/benchmarks/fixed-width-power-roundtrip-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f16.json"
@@ -2739,7 +2742,7 @@
       "executionOrdinal": 3,
       "executionSummary": "61: both key-selection variants, arithmetic certificates and any claimed generated-input guarantee.",
       "estimateClass": "composition + generation audit",
-      "resultScope": "Checked standalone two-prime arithmetic. Open mathematics: exact generator/public-point order and inequality relations, copied-signature identities, RSA local periods and CRT, and finite search completion with all rejected candidates.",
+      "resultScope": "Checked standalone two-prime arithmetic, its exact fixed-width byte round-trip criterion, and the repeated-prime boundary witness. Exact generator and point-order relations, local periods and CRT, and finite search completion with all rejected candidates remain open.",
       "userDeferred": true
     },
     {

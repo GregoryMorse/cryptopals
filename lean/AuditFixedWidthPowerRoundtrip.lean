@@ -1,0 +1,8 @@
+import FixedWidthPowerRoundtrip
+
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.power_value
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.encode_power
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.roundtrip_iff_residues
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.two_prime_roundtrip_iff
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.twoPrimePowerEquiv
+#print axioms Cryptopals.FixedWidthPowerRoundtrip.repeated_prime_block_witness
