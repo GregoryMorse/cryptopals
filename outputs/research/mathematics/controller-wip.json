@@ -63,7 +63,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "adbcdef9d578232fdfccb334465d62ebd6976f14c2e50e5a6f1dba47af8ab3d9",
+  "planSha256": "e4cb28f238d51afffe4ae095b63fdc4cd63b8ec824b77a999945d5a5a4bfc9fe",
   "completedRounds": [
     "R0",
     "R1",
@@ -465,7 +465,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4e.2/D1/F17: the gap table distinguishes verified LLL and scoped paper evidence from the remaining challenge-specific input, readout and whole-failure obligations. Challenge 62 remains active.",
+  "nextConcreteAction": "R10.4e.2/D1/F07: prove the remaining finite mathematical controller, dependence-law and whole-failure obligations for challenges 47?48 using local sources and pinned receipts.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1457,7 +1457,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "R10.4e.2: the user deferred challenges 60 and 61. Challenge 62 is active in F17.",
+  "planRevision": "R10.4e.2: all challenge deferrals were withdrawn; F07 is the active mathematical round, followed by F15 and F16 in recorded order. Challenge 47 is next.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2865,7 +2865,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "bbea5b208e8b715c3545f7d56deb177de1ab25a4d5872e152343b9cefedcae05",
+  "executionContractsSha256": "835655220dd42ea0f2af5d88c33d7d59590ef98f5e1db5a7280798304c3f49f1",
   "currentMathematicalSubstep": "R10.4e.2/D1",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,

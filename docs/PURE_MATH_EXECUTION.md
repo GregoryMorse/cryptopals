@@ -7,6 +7,8 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
+Use existing local mathematical definitions and pinned receipts. Do not download papers or start external research in the challenge rounds. Prove finite algebra, counting, probability and source-shaped arithmetic statements. Keep protocol and host runtime work in the separate audit.
+
 **7 acceptance rounds / 20 pending units / 60 ordered actions.**
 **Included proof repairs: 1 internal rounds / 3 additional detailed actions.**
 **Start at R10.4e.2/D1.** Finish each unit before its successor.

@@ -1,6 +1,8 @@
-## Active mathematical work for challenge 62
+## Active mathematical work
 
-The ledger has 57 accepted mathematical rows and nine open rows. Challenges 47, 48, 60 and 61 are deferred. Challenge 62 is first in acceptance order. Work on independent obligations can proceed across 62 through 66.
+The ledger has 57 accepted mathematical rows and nine open rows. All are active. F07 for challenges 47 and 48 is first, followed by F15 for 60, F16 for 61 and F17 for 62. Use the local mathematical sources and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs.
+
+F07 still needs the finite recovery cap, the applicable dependent-sampling law and a whole wrong-or-no-result probability bound at most `2^-128`. F15 and F16 retain their recorded curve and integer-arithmetic obligations. See the [mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07).
 
 | Requirement | Checked evidence | Remaining gate |
 | --- | --- | --- |

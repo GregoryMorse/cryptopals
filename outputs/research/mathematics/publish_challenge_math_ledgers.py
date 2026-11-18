@@ -1,4 +1,4 @@
-"""Project accepted mathematics, preserving explicitly user-deferred gaps."""
+"""Project accepted mathematics and the first open challenge."""
 from fractions import Fraction
 from hashlib import sha256
 import json
@@ -22,7 +22,10 @@ assert state['liveOwnedProcess'] is None
 for path,expected in state['protectedSourceSha256'].items(): assert digest(path)==expected
 exception=read('docs/benchmarks/pure-math-execution-contracts.json')['executionException']
 authorized_deferred=exception['deferredChallengeIds']
-assert authorized_deferred in [[47,48], [47,48,60,61]]
+assert authorized_deferred == []
+finish = read('docs/benchmarks/mathematics-finish-rounds.json')
+pending_challenges = {challenge for round_card in finish['rounds']
+    if round_card['status'] == 'pending' for challenge in round_card['challenges']}
 files=[p for p in BENCH.iterdir() if re.fullmatch(r'challenge-(?:prefix-\d\d-\d\d|finish-f\d\d)\.json',p.name)]
 files.sort(key=lambda p:(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds'][0],
     -len(read(p.relative_to(ROOT).as_posix())['acceptedChallengeIds']),p.name))
@@ -100,7 +103,7 @@ for file in files:
             assert mathematics[row['challenge']]==row and probability[row['challenge']]==prob,('Conflicting accepted overlap',path,row['challenge'])
         else:
             skipped=set(range(1,row['challenge']))-set(mathematics)
-            assert skipped <= set(authorized_deferred),('Unauthorized skipped challenge',path,row['challenge'])
+            assert skipped <= pending_challenges,('Unplanned skipped challenge',path,row['challenge'])
             mathematics[row['challenge']]=row
             probability[row['challenge']]=prob
     prefixes[path]=digest(path)
@@ -114,7 +117,7 @@ remaining=[i for i in range(1,67) if i not in mathematics]
 deferred=[i for i in authorized_deferred if i in remaining]
 actionable=[i for i in remaining if i not in deferred]
 complete=len(ids)==66
-common=dict(passed=True,pureMathematicsOnly=True,status='complete' if complete else 'partial-with-explicit-deferrals',
+common=dict(passed=True,pureMathematicsOnly=True,status='complete' if complete else 'partial',
     requiredChallengeIds=list(range(1,67)),acceptedChallengeIds=ids,
     acceptedContiguousChallengeIds=contiguous, deferredChallengeIds=deferred,
     remainingChallengeIds=remaining,nextChallenge=actionable[0] if actionable else None,

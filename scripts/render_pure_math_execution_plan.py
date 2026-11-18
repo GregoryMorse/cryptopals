@@ -27,6 +27,7 @@ def render() -> str:
         'This schedule covers the entire pending pure-mathematics and publication lane,',
         'including required repairs discovered while checking a paper subset. It does',
         'not authorize native protocol/oracle work or new population-law research.', '',
+        contracts['executionException']['focus'], '',
         f'**{len(contracts["roundOrder"])} acceptance rounds / {len(rows)} pending units / {action_count} ordered actions.**',
         f'**Included proof repairs: {len(proof_rounds)} internal rounds / {repair_actions} additional detailed actions.**',
         f'**Start at {contracts["currentInternalTask"]}.** Finish each unit before its successor.',

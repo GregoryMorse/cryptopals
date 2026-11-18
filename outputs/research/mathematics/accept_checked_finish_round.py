@@ -1,5 +1,6 @@
 """Project a checked mathematical round into the remaining-work records."""
 from hashlib import sha256
+from datetime import UTC, datetime
 import json
 from pathlib import Path
 import sys
@@ -34,26 +35,25 @@ for item in row['executionPacket']['obligations']:
         acceptanceField=proof_acceptance, theoremNames=sorted(set(names)))])
 pending = [r for r in plan['rounds'] if r['status'] == 'pending']
 for index, r in enumerate(pending, 1): r['executionOrdinal'] = index
-deferred_ids = set(plan['deferredChallengeIds'])
-def is_deferred(row):
-    remaining = set(row['challenges']) - set(ledger['acceptedChallengeIds'])
-    return bool(remaining) and remaining <= deferred_ids
-next_round = next(r['id'] for r in pending if not is_deferred(r))
+assert plan['deferredChallengeIds'] == []
+next_round = pending[0]['id']
 count = len(ledger['acceptedChallengeIds'])
 obligations = sum(item['status'] == 'pending' for r in pending for item in r['executionPacket']['obligations'])
-plan.update(date='2026-11-17', remainingExecutionRounds=len(pending), acceptedChallengeIds=ledger['acceptedChallengeIds'],
+today = datetime.now(UTC).date().isoformat()
+plan.update(date=today, remainingExecutionRounds=len(pending), acceptedChallengeIds=ledger['acceptedChallengeIds'],
     activeNextRound=next_round, provisionalFocusedHours=[previous_hours[i] - hours[i] for i in range(2)])
-plan['countingRule'] = (f'{count} mathematical rows are accepted; {66-count} remain. The contiguous prefix stays 1-46 '
-    f'while 47-48 are user-deferred. {len(pending)} execution rounds and {obligations} theorem/release obligations remain. '
-    f'Next active round is {next_round}, challenge {ledger["nextChallenge"]}; F07 remains the first unresolved round.')
+plan['countingRule'] = (f'{count} mathematical rows are accepted; {66-count} remain. '
+    f'The contiguous accepted prefix has {len(ledger["acceptedContiguousChallengeIds"])} rows. '
+    f'{len(pending)} execution rounds and {obligations} theorem/release obligations remain. '
+    f'Next mathematical round is {next_round}, challenge {ledger["nextChallenge"]}.')
 plan['currentEvidence'] += f' {round_id} is accepted by {receipt_path}, using the exact source/name evidence in {proof_path}.'
-plan['criticalPath'] = (f'F07 (47-48) remains user-deferred. Continue at {next_round}, challenge {ledger["nextChallenge"]}. '
+plan['criticalPath'] = (f'Continue at {next_round}, challenge {ledger["nextChallenge"]}. '
     'All accepted rows retain their displayed mathematical domains, full failure/work contracts and exact receipt hashes; '
     'F22-F28 still own errata/complexity reconciliation and the fresh release.')
 plan['executionPolicy']['roundMeaning'] = (f'There are {len(pending)} remaining full-result rounds covering {66-count} open challenge rows '
     f'and the final research/complexity/release gates. Their {obligations} pending obligations are checkpoints, '
     'not a count of chat turns. A compiler wait, helper lemma or elapsed context does not finish a round. '
-    'Only F07 is deferred by explicit user instruction; no missing theorem is accepted by deferral.')
+    'All remaining mathematical rounds are active in their recorded order.')
 plan['estimate'] = (f'The conditional reuse/review allowance is {plan["provisionalFocusedHours"][0]:g}-'
     f'{plan["provisionalFocusedHours"][1]:g} focused hours plus builds. This is not an unconditional completion forecast: '
     'MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. '
@@ -106,9 +106,9 @@ for hotspot in unit['advancedMathematicalChecks']:
 unit['inputAnchors'].append(proof_map)
 contracts['executionException'].update(activeNextFinishRound=next_round, nextChallenge=ledger['nextChallenge'])
 write(contracts_path, contracts)
-notice = (f'## Current checkpoint: {round_id} accepted - 2026-11-17\n\n'
+notice = (f'## Current checkpoint: {round_id} accepted - {today}\n\n'
     f'{count} mathematical challenge rows are accepted; {66-count} remain. '
-    f'Challenges 47-48 remain deferred; next active work is {next_round}, challenge {ledger["nextChallenge"]}. '
+    f'Next mathematical work is {next_round}, challenge {ledger["nextChallenge"]}. '
     f'The plan has {len(pending)} pending execution rounds and {obligations} pending theorem/release obligations. '
     f'See [the accepted result]({Path(proof_map).name}). The goal is active; no native source was read or executed. '
     'Earlier notices below are historical.\n\n')
@@ -130,8 +130,8 @@ state = read(state_path)
 assert state['liveOwnedProcess'] is None
 state.update(planSha256=digest('docs/PURE_MATH_ROUNDS.md'), executionContractsSha256=digest(contracts_path),
     provisionalFocusedHours=plan['provisionalFocusedHours'], currentGoalTurnClassification='progress',
-    nextConcreteAction=f'R10.4e.2/D1: {round_id} accepted; continue {next_round}, challenge {ledger["nextChallenge"]}; F07/47-48 remain deferred.',
-    planRevision=f'R10.4e.2: {count} mathematical rows accepted. Next {next_round}; F07 is user-deferred.')
+    nextConcreteAction=f'R10.4e.2/D1: {round_id} accepted; continue {next_round}, challenge {ledger["nextChallenge"]}.',
+    planRevision=f'R10.4e.2: {count} mathematical rows accepted. Next {next_round}.')
 state['currentAcceptedFinishRoundCheckpoint'] = dict(round=round_id, receipt=receipt_path,
     acceptedChallengeIds=receipt['acceptedChallengeIds'], nextRound=next_round, nextChallenge=ledger['nextChallenge'])
 write(state_path, state)

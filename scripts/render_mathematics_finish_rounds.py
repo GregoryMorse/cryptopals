@@ -15,9 +15,8 @@ def render():
              data['scope'], '', data['countingRule'], '', data['currentEvidence'], '',
              '## Execution and completion rules', '']
     if data.get('activeNextRound'):
-        lines[4:4] = [f'**Active next round on resume: {data["activeNextRound"]}.** '
-                      + 'User-deferred challenges: ' + ', '.join(map(str, data['deferredChallengeIds']))
-                      + '; the contiguous prefix remains 1–46.', '']
+        lines[4:4] = [f'**Active next mathematical round: {data["activeNextRound"]}.** '
+                      + f'The contiguous accepted prefix has {len(data["acceptedOrderedChallengeIds"])} challenges.', '']
     lines.extend(f'{i}. {rule}' for i, rule in enumerate(data['rules'], 1))
     lines.extend(['', '## Estimate and critical path', '', data['estimate'], '',
                   data['criticalPath'], '', '**Measured current checkpoint:** ' + data['measuredCheckpoint'], '',

@@ -1,8 +1,8 @@
-## Active mathematical work for challenge 62
+## Active mathematical work for challenges 47 and 48
 
-Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows and the checked mathematics for 60 and 61.
+All nine open challenges are active in mathematical round order. Start with F07 for challenges 47 and 48, then continue through F15 for 60, F16 for 61 and F17 for 62. The ledger retains 57 accepted rows and the checked mathematical components for later rounds. Work from local theorem sources and pinned receipts. These rounds require finite algebra, exact counting, probability and Lean proof, without downloading papers or starting external research.
 
-The four acceptance requirements and the evidence covering each are listed in the [current gap table](REMAINING_GAPS.md#active-mathematical-work-for-challenge-62).
+The open mathematical requirements are listed in the [current gap table](REMAINING_GAPS.md#active-mathematical-work).
 
 From the repository root, run `python -X utf8 scripts/check_lll_git_evidence.py` to verify the eight committed F17 receipts from Git. The checker verifies archived SHA-256 pins, including exact CRLF reconstruction of normalized text, and checks the recorded theorem names and axioms. The Lake commands below rerun the proof checks.
 

@@ -1,7 +1,7 @@
 {
   "passed": true,
   "pureMathematicsOnly": true,
-  "status": "partial-with-explicit-deferrals",
+  "status": "partial",
   "requiredChallengeIds": [
     1,
     2,
@@ -177,12 +177,7 @@
     45,
     46
   ],
-  "deferredChallengeIds": [
-    47,
-    48,
-    60,
-    61
-  ],
+  "deferredChallengeIds": [],
   "remainingChallengeIds": [
     47,
     48,
@@ -194,7 +189,7 @@
     65,
     66
   ],
-  "nextChallenge": 62,
+  "nextChallenge": 47,
   "firstUnacceptedChallenge": 47,
   "prefixReceiptSha256": {
     "docs/benchmarks/challenge-prefix-01-08.json": "865975b91aece2e9fe8200ddbf7ce977791ad07b920dce7d62b017abdb7a562f",
@@ -3294,7 +3289,7 @@
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
   "projectionHelperSha256": {
-    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "cb887a8605a070524645cfd177a3fea4838ed4e9dfc9e84f767f0ce757af0dea"
+    "outputs/research/mathematics/publish_challenge_math_ledgers.py": "a4f71b71b9dea5c1e29d1aa26fd77c3ae54beab5b3993fe3c704bc64e7f26c9e"
   },
   "rows": [
     {

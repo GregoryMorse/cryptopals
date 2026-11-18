@@ -323,26 +323,18 @@ def check_execution_contracts(ids, pending, allowances):
         passes = rows[0]['orderedChallengeReview']
         assert [challenge for item in passes for challenge in item['challenges']] == list(range(1, 67))
         assert [item['id'] for item in passes] == ['D1.'+str(i) for i in range(1, 11)]
-        seen_pending=False
         for item in passes:
             assert item['status'] in ['pending','checked'] and len(item['requiredExit']) >= 120
             if item['status']=='checked':
-                assert not seen_pending
                 path=ROOT/item['receipt']
                 assert sha256(path.read_bytes()).hexdigest()==item['receiptSha256']
                 receipt=json.loads(path.read_text(encoding='utf8'))
                 assert receipt['passed'] and receipt[item['acceptanceField']] and not receipt['completeGoal']
                 assert set(item['challenges'])<=set(receipt['acceptedChallengeIds'])
             else:
-                deferred = set(contracts.get('executionException', {}).get('deferredChallengeIds', []))
-                remaining = set(item['challenges']) - set(item.get('acceptedSubrangeIds', []))
-                authorized_deferment = item['id'] == 'D1.6' and {47,48} <= deferred and remaining == {47,48}
-                if authorized_deferment:
-                    ledger = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
-                    assert set(item['acceptedSubrangeIds']) <= set(ledger['acceptedChallengeIds'])
-                    assert not deferred.intersection(ledger['acceptedChallengeIds'])
-                else:
-                    seen_pending=True
+                ledger = json.loads((ROOT / 'docs/benchmarks/challenge-mathematics-1-66.json').read_text(encoding='utf8'))
+                assert set(item.get('acceptedSubrangeIds', [])) <= set(ledger['acceptedChallengeIds'])
+                assert set(item['challenges']) - set(item.get('acceptedSubrangeIds', []))
                 assert not item.get('receipt')
         assert all(not item.get('acceptsByPlanning') for item in passes)
         hotspots = rows[0]['advancedMathematicalChecks']
