@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Weighted finite upper-tail counts for marked prefix-dependent tests a terminal bound for monotone natural-valued rank, and a joint power-of-two risk bound with distinct denominators.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 5,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FinitePrefixTailBudget.tailWeight_zero",
+    "Cryptopals.FinitePrefixTailBudget.tailWeight_above",
+    "Cryptopals.FinitePrefixTailBudget.step_tail_budget",
+    "Cryptopals.FinitePrefixTailBudget.prefix_tail_budget",
+    "Cryptopals.FinitePrefixTailBudget.terminal_rank_requires_marks",
+    "Cryptopals.FinitePrefixTailBudget.prefix_terminal_tail_budget",
+    "Cryptopals.FinitePrefixTailBudget.two_event_power_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FinitePrefixTailBudget.tailWeight_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.tailWeight_above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.step_tail_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.prefix_tail_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.terminal_rank_requires_marks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.prefix_terminal_tail_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FinitePrefixTailBudget.two_event_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/FinitePrefixTailBudget.lean": "84dae01ec30c42207e82857311ff8f3a0a06624fd7498e22bf53feddbb7cb8b3",
+    "lean/AuditFinitePrefixTailBudget.lean": "660677e87406390ff2f4c53312671c807833145b0e2550653707519ea3b7bc85"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2204.926,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/finite-stopped-window-proofs.json": "5f3b4230fc6afe64e1455c2a16a9309df74acd54e814b8d591acf3e6da155164",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41",
+    "docs/benchmarks/finite-prefix-product-budget-proofs.json": "644fb751a5807d417d6c219d24f7a0bd8fea985ea36015e4dd77d68e8e1f47f4",
+    "docs/benchmarks/finite-block-progress-proofs.json": "52ed2d5f6b9b05a270b06268ee6237785000f6f59266fdb7168724658e0d990a"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}
