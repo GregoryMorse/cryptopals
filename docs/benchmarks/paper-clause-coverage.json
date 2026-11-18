@@ -1,0 +1,597 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Every registered mathematical paper clause and its exact local proof and interpretation boundary.",
+  "scopeReceipt": "docs/benchmarks/paper-scope-all-43.json",
+  "paperIds": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P28",
+    "P29",
+    "P30",
+    "P30a",
+    "P31",
+    "P32",
+    "P33",
+    "P34",
+    "P35",
+    "P36",
+    "P37",
+    "P38",
+    "P39",
+    "P40",
+    "P40a",
+    "P41"
+  ],
+  "registeredClauseCount": 256,
+  "verifiedScopedClauseCount": 256,
+  "distinctMappedTheoremNames": 5507,
+  "declarationReferences": 5737,
+  "normalizedCostScopeBundles": 82,
+  "bundlesWithRetainedPrimaryLocator": 237,
+  "editionLevelLocators": {
+    "P16-1": {
+      "paperId": "P16",
+      "reviewedEditionSections": [
+        "3",
+        "4.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P16-2": {
+      "paperId": "P16",
+      "reviewedEditionSections": [
+        "3",
+        "4.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P16-3": {
+      "paperId": "P16",
+      "reviewedEditionSections": [
+        "3",
+        "4.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P16-4": {
+      "paperId": "P16",
+      "reviewedEditionSections": [
+        "3",
+        "4.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P16-5": {
+      "paperId": "P16",
+      "reviewedEditionSections": [
+        "3",
+        "4.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-1": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-2": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-3": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-4": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-5": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P17-6": {
+      "paperId": "P17",
+      "reviewedEditionSections": [
+        "3.2",
+        "4.2"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-1": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-2": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-3": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-4": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-5": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-6": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-7": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    },
+    "P18-8": {
+      "paperId": "P18",
+      "reviewedEditionSections": [
+        "2",
+        "3",
+        "3.1"
+      ],
+      "editionRecord": "docs/benchmarks/paper-scope-p16-p18.json",
+      "exactBundleLocatorVerified": false
+    }
+  },
+  "verifiedClauseIdsByPaper": {
+    "P1": [
+      "P1.1"
+    ],
+    "P2": [
+      "P2.1",
+      "P2.2"
+    ],
+    "P3": [
+      "P3.1",
+      "P3.2",
+      "P3.3",
+      "P3.4",
+      "P3.5"
+    ],
+    "P4": [
+      "P4.1",
+      "P4.2",
+      "P4.3"
+    ],
+    "P5": [
+      "P5.1",
+      "P5.2",
+      "P5.3",
+      "P5.4"
+    ],
+    "P6": [
+      "P6.1",
+      "P6.2",
+      "P6.3"
+    ],
+    "P7": [
+      "P7.1",
+      "P7.2",
+      "P7.3",
+      "P7.4",
+      "P7.5"
+    ],
+    "P8": [
+      "P8.1",
+      "P8.2",
+      "P8.3"
+    ],
+    "P9": [
+      "P9.1",
+      "P9.2",
+      "P9.3"
+    ],
+    "P10": [
+      "P10.1",
+      "P10.2",
+      "P10.3"
+    ],
+    "P11": [
+      "P11.1",
+      "P11.2",
+      "P11.3",
+      "P11.4"
+    ],
+    "P12": [
+      "P12.1",
+      "P12.2"
+    ],
+    "P13": [
+      "P13.1",
+      "P13.2",
+      "P13.3",
+      "P13.4",
+      "P13.5",
+      "P13.6",
+      "P13.7",
+      "P13.8",
+      "P13.9"
+    ],
+    "P14": [
+      "P14.1",
+      "P14.2",
+      "P14.3"
+    ],
+    "P15": [
+      "P15.1",
+      "P15.2",
+      "P15.3",
+      "P15.4",
+      "P15.5",
+      "P15.6",
+      "P15.7",
+      "P15.8",
+      "P15.9",
+      "P15.10",
+      "P15.11",
+      "P15.12"
+    ],
+    "P16": [
+      "P16-1",
+      "P16-2",
+      "P16-3",
+      "P16-4",
+      "P16-5"
+    ],
+    "P17": [
+      "P17-1",
+      "P17-2",
+      "P17-3",
+      "P17-4",
+      "P17-5",
+      "P17-6"
+    ],
+    "P18": [
+      "P18-1",
+      "P18-2",
+      "P18-3",
+      "P18-4",
+      "P18-5",
+      "P18-6",
+      "P18-7",
+      "P18-8"
+    ],
+    "P19": [
+      "P19-01",
+      "P19-02",
+      "P19-03",
+      "P19-04",
+      "P19-05",
+      "P19-06"
+    ],
+    "P20": [
+      "P20-01",
+      "P20-02",
+      "P20-03",
+      "P20-04",
+      "P20-05",
+      "P20-06",
+      "P20-07",
+      "P20-08",
+      "P20-09",
+      "P20-10",
+      "P20-11",
+      "P20-12",
+      "P20-13",
+      "P20-14",
+      "P20-15",
+      "P20-16",
+      "P20-17",
+      "P20-18",
+      "P20-19",
+      "P20-20",
+      "P20-21",
+      "P20-22",
+      "P20-23"
+    ],
+    "P21": [
+      "P21-01",
+      "P21-02",
+      "P21-03",
+      "P21-04",
+      "P21-05",
+      "P21-06",
+      "P21-07",
+      "P21-08",
+      "P21-09",
+      "P21-10",
+      "P21-11",
+      "P21-12",
+      "P21-13",
+      "P21-14",
+      "P21-15"
+    ],
+    "P22": [
+      "P22-01",
+      "P22-02"
+    ],
+    "P23": [
+      "P23-01",
+      "P23-02"
+    ],
+    "P24": [
+      "P24-01"
+    ],
+    "P25": [
+      "P25-01",
+      "P25-02",
+      "P25-03",
+      "P25-04",
+      "P25-05"
+    ],
+    "P26": [
+      "P26-01",
+      "P26-02",
+      "P26-03",
+      "P26-04",
+      "P26-05"
+    ],
+    "P27": [
+      "P27-01",
+      "P27-02",
+      "P27-03",
+      "P27-04",
+      "P27-05"
+    ],
+    "P31": [
+      "P31-01",
+      "P31-02",
+      "P31-03",
+      "P31-04",
+      "P31-05",
+      "P31-06",
+      "P31-07",
+      "P31-08",
+      "P31-09"
+    ],
+    "P28": [
+      "P28-01",
+      "P28-02",
+      "P28-03",
+      "P28-04",
+      "P28-05",
+      "P28-06",
+      "P28-07"
+    ],
+    "P29": [
+      "P29-01",
+      "P29-02",
+      "P29-03",
+      "P29-04",
+      "P29-05",
+      "P29-06",
+      "P29-07"
+    ],
+    "P30": [
+      "P30-01",
+      "P30-02",
+      "P30-03",
+      "P30-04",
+      "P30-05",
+      "P30-06",
+      "P30-07",
+      "P30-08"
+    ],
+    "P30a": [
+      "P30a-01",
+      "P30a-02",
+      "P30a-03",
+      "P30a-04"
+    ],
+    "P32": [
+      "P32-01",
+      "P32-02",
+      "P32-03",
+      "P32-04",
+      "P32-05",
+      "P32-06",
+      "P32-07"
+    ],
+    "P33": [
+      "P33-01"
+    ],
+    "P34": [
+      "P34-01",
+      "P34-02",
+      "P34-03",
+      "P34-04",
+      "P34-05",
+      "P34-06"
+    ],
+    "P35": [
+      "P35-01"
+    ],
+    "P36": [
+      "P36-01",
+      "P36-02",
+      "P36-03",
+      "P36-04",
+      "P36-05",
+      "P36-06",
+      "P36-07",
+      "P36-08",
+      "P36-09",
+      "P36-10",
+      "P36-11",
+      "P36-12",
+      "P36-13",
+      "P36-14"
+    ],
+    "P37": [
+      "P37-01",
+      "P37-02",
+      "P37-03",
+      "P37-04",
+      "P37-05"
+    ],
+    "P38": [
+      "P38-01",
+      "P38-02",
+      "P38-03",
+      "P38-04",
+      "P38-05"
+    ],
+    "P39": [
+      "P39-01",
+      "P39-02",
+      "P39-03",
+      "P39-04",
+      "P39-05",
+      "P39-06",
+      "P39-07",
+      "P39-08",
+      "P39-09",
+      "P39-10",
+      "P39-11"
+    ],
+    "P40": [
+      "P40-01",
+      "P40-02",
+      "P40-03",
+      "P40-04",
+      "P40-05",
+      "P40-06",
+      "P40-07",
+      "P40-08"
+    ],
+    "P40a": [
+      "P40a-01",
+      "P40a-02",
+      "P40a-03"
+    ],
+    "P41": [
+      "P41-01",
+      "P41-02",
+      "P41-03",
+      "P41-04",
+      "P41-05",
+      "P41-06",
+      "P41-07",
+      "P41-08",
+      "P41-09",
+      "P41-10",
+      "P41-11",
+      "P41-12",
+      "P41-13",
+      "P41-14",
+      "P41-15"
+    ]
+  },
+  "allOriginalPaperClaimsAccepted": false,
+  "standaloneWorkBoundInferredFromScopeText": false,
+  "freshCombinedSourceBuild": false,
+  "theoremNames": [
+    "Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch",
+    "Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length",
+    "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length"
+  ],
+  "inputSha256Lf": {
+    "docs/benchmarks/paper-scope-all-43.json": "807ebefaf728f3ba90742f15eade966bada4f346859d2498621eb9a9a69c21d3",
+    "docs/benchmarks/paper-scope-p16-p18.json": "395ec29076f956dd80eeab0818d194d42659227f63d2c0c3e5567917c47c83e5"
+  },
+  "completeF22T1": true,
+  "completeF22": false,
+  "completeGoal": false
+}
