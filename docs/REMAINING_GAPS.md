@@ -8,6 +8,8 @@ F22-T1 verifies that all 256 registered mathematical clauses have a stated domai
 
 F22-T2 now has a local edition comparison and five fresh arithmetic proofs. The challenge 61 erratum uses the exact local base order and states the full-group generator case separately. The audit retains the open public-edition attributions and exact mathematical matches. [Errata evidence review](ERRATA_EVIDENCE.md)
 
+F23-T1 is checked for the actual original-entry Schoof and SEA work reports. Their full-radius degrees are 14 and 29. On canonical bounded-setting inputs, the field-width degrees are 14 for Schoof and 58 for default SEA. The supplied-limit SEA theorem keeps its explicit growth premises. The full A6e.2 join and final serial-build forecast remain open. [Curve complexity](CURVE_COUNTER_COMPLEXITY_WORK.md)
+
 F07 still needs a finite progress and work bound for the integer interval recurrence, the applicable dependent-sampling law and a joint failure bound at most `2^-128`. F15 and F16 retain their recorded curve and integer-arithmetic obligations. See the [mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07).
 
 Lean has checked an exact count for a window selected by its preceding words. If a history event depends only on those words, the count of streams satisfying that history and a window event, multiplied by the number of possible windows, equals the history count times the count of windows in the event. This gives the uniform window law whenever the history has positive mass. The capped sampler determines its answer and consumption count from the words it consumes, so the law applies immediately after one request, including exhaustion. [One-request proof receipt](benchmarks/finite-stopped-window-proofs.json)

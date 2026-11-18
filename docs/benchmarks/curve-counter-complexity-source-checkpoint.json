@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "The actual original-entry arithmetic-model work and retained-state charges for both counters, with explicit finite and family bounds.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.SchoofOriginalComplexity.work_bound",
+    "Cryptopals.SchoofOriginalComplexity.order_and_work",
+    "Cryptopals.SchoofOriginalComplexity.canonical_work_bound",
+    "Cryptopals.SchoofComplexityFamilies.signed_isBigO",
+    "Cryptopals.SchoofComplexityFamilies.original_growth_isBigO",
+    "Cryptopals.SchoofComplexityFamilies.canonical_order_and_asymptotic",
+    "Cryptopals.SEAOriginalComplexity.work_bound",
+    "Cryptopals.SEAOriginalComplexity.order_and_work",
+    "Cryptopals.SEAOriginalComplexity.canonical_default_work_bound",
+    "Cryptopals.SEAOriginalComplexity.canonical_supplied_work_bound",
+    "Cryptopals.SEAComplexityFamilies.signed_isBigO",
+    "Cryptopals.SEAComplexityFamilies.original_growth_isBigO",
+    "Cryptopals.SEAComplexityFamilies.canonical_default_order_and_asymptotic",
+    "Cryptopals.SEAComplexityFamilies.canonical_supplied_order_and_asymptotic"
+  ],
+  "sourceCheckedNamesReused": 52,
+  "distinctComponentPrerequisites": 2725,
+  "Schoof": {
+    "receipt": "docs/benchmarks/schoof-complexity-source-checkpoint.json",
+    "degreeInOriginalRadius": 14,
+    "coefficient": "141833868333170326800595796773813542387041339749024956467548253125936",
+    "generalRadius": "p.size + max(p.size, abs(a).size, abs(b).size) + 4 + rounds + cap + 1",
+    "generalBound": "C*(R+1)^14; C*2^14*R^14 for R>=1",
+    "canonicalBound": "C*(r+c+6)^14*(p.size+1)^14 when coefficient widths<=p.size, rounds<=r, cap<=c",
+    "premises": [
+      "prime modulus",
+      "sampler word shape",
+      "actual admission for cardinality only",
+      "host=true implies p.size<=33550335",
+      "canonical coefficient widths and bounded settings for field-bit-only bound"
+    ],
+    "exactNameQueryMemoryCapMiB": 3072,
+    "exactNames": [
+      "Cryptopals.SchoofOriginalComplexity.work_bound",
+      "Cryptopals.SchoofOriginalComplexity.order_and_work",
+      "Cryptopals.SchoofOriginalComplexity.canonical_work_bound",
+      "Cryptopals.SchoofComplexityFamilies.signed_isBigO",
+      "Cryptopals.SchoofComplexityFamilies.original_growth_isBigO",
+      "Cryptopals.SchoofComplexityFamilies.canonical_order_and_asymptotic"
+    ]
+  },
+  "SEA": {
+    "receipt": "docs/benchmarks/sea-complexity-source-checkpoint.json",
+    "degreeInOriginalRadius": 29,
+    "coefficient": "1205497093882504204696525781119239814204445320695442175574082688038817289215930730703634350854512785615336417257109782940183082184945194440721344642515122321583231972",
+    "generalBound": "C*(R+1)^29; C*2^29*R^29 for every original input radius R>=1",
+    "canonicalDefaultBound": "C*(v+r+c+6)^29*(p.size+1)^58 under canonical widths and bounded verification/rounds/cap",
+    "canonicalSuppliedBound": "C*(m+w+s+8)^29*(p.size+1)^(29*d) under explicit effective/raw-width/settings growth, d>=1",
+    "premises": [
+      "prime field",
+      "actual admission acceptance",
+      "sampler word shape",
+      "native supported-input domain"
+    ],
+    "fastSuccessPremises": [],
+    "exactNameQueryMemoryCapMiB": 3072,
+    "exactNames": [
+      "Cryptopals.SEAOriginalComplexity.work_bound",
+      "Cryptopals.SEAOriginalComplexity.order_and_work",
+      "Cryptopals.SEAOriginalComplexity.canonical_default_work_bound",
+      "Cryptopals.SEAOriginalComplexity.canonical_supplied_work_bound",
+      "Cryptopals.SEAComplexityFamilies.signed_isBigO",
+      "Cryptopals.SEAComplexityFamilies.original_growth_isBigO",
+      "Cryptopals.SEAComplexityFamilies.canonical_default_order_and_asymptotic",
+      "Cryptopals.SEAComplexityFamilies.canonical_supplied_order_and_asymptotic"
+    ]
+  },
+  "paperMap": {
+    "adoptedPapers": [
+      "P28",
+      "P29",
+      "P30",
+      "P30a"
+    ],
+    "scopeReceipt": "docs/benchmarks/paper-scope-all-43.json",
+    "originalPaperExponentsClaimedForImplementation": false
+  },
+  "finiteWorkIncludesRejectedAndDiscardedWork": true,
+  "cardinalityRequiresAcceptedAdmission": true,
+  "freshCombinedSourceBuild": false,
+  "completeF23T1": true,
+  "completeF23": false,
+  "completeA6e2": false,
+  "completeGoal": false,
+  "inputSha256": {
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
+    "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json": "eb97bde12cfeebbce5e6165a4c677959d8dfc41ea3a62f748cdee0357646afb4",
+    "docs/benchmarks/paper-scope-all-43.json": "f39e981ba3f2da852ffda229cc1efd3cd12b3e36e82824ddb24da99a7729c30d",
+    "docs/benchmarks/paper-clause-coverage.json": "2977705a97a5ee5b1a26a76ea73d4a6a49e57a531f59ed7409e2fcb0274fcd86",
+    "docs/benchmarks/challenge-mathematics-1-66.json": "4a0b83d95186c201ab48e7992e3253f3ea7796e0cd9eceb7b0e382216134f89b"
+  },
+  "scopeDocumentSha256Lf": {
+    "docs/CURVE_COUNTER_COMPLEXITY_WORK.md": "7385f2c4a72c9429bcfe33ea54cc6baf55f34c2316f7f0455181ab88afd287bc"
+  }
+}
