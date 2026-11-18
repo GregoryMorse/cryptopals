@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact joint counts and conditionals for two residue projections over one common period, with an explicit gcd compatibility law.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 3,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.CrtJointResidueCounts.pair_agrees",
+    "Cryptopals.CrtJointResidueCounts.pair_equiv_apply",
+    "Cryptopals.CrtJointResidueCounts.joint_card",
+    "Cryptopals.CrtJointResidueCounts.compatible_card_by_gcd",
+    "Cryptopals.CrtJointResidueCounts.joint_card_by_gcd",
+    "Cryptopals.CrtJointResidueCounts.joint_singleton_card",
+    "Cryptopals.CrtJointResidueCounts.full_fiber_card",
+    "Cryptopals.CrtJointResidueCounts.fixed_left_card",
+    "Cryptopals.CrtJointResidueCounts.conditional_singleton_mass",
+    "Cryptopals.CrtJointResidueCounts.coprime_joint_card",
+    "Cryptopals.CrtJointResidueCounts.joint_card_factors_iff_coprime"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CrtJointResidueCounts.pair_agrees": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.pair_equiv_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.joint_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.compatible_card_by_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.joint_card_by_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.joint_singleton_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.full_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.fixed_left_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.conditional_singleton_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.coprime_joint_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CrtJointResidueCounts.joint_card_factors_iff_coprime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BoundedCongruenceCounts.lean": "7395cec285696c3eb908946beb3d81138dd71382658cf8ac4034d515c9114e4a",
+    "lean/CrtJointResidueCounts.lean": "582c900236ee8e62b48da3b5367fbe67a4e24574410c294bbb7fff4b9aba50de",
+    "lean/AuditCrtJointResidueCounts.lean": "7f82990ca85b9d33f4aad91c3bd9e5d5084b92de3320ffecfc1545e1bba2388d"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2167.539,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/bounded-congruence-counts-proofs.json": "aed9d716ea704cc663487312e37b7a996a2cd991122834606dce3236479a0dcf",
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7"
+  },
+  "completeF15": false,
+  "completeGoal": false
+}

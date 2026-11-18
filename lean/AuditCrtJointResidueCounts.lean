@@ -1,0 +1,13 @@
+import CrtJointResidueCounts
+
+#print axioms Cryptopals.CrtJointResidueCounts.pair_agrees
+#print axioms Cryptopals.CrtJointResidueCounts.pair_equiv_apply
+#print axioms Cryptopals.CrtJointResidueCounts.joint_card
+#print axioms Cryptopals.CrtJointResidueCounts.compatible_card_by_gcd
+#print axioms Cryptopals.CrtJointResidueCounts.joint_card_by_gcd
+#print axioms Cryptopals.CrtJointResidueCounts.joint_singleton_card
+#print axioms Cryptopals.CrtJointResidueCounts.full_fiber_card
+#print axioms Cryptopals.CrtJointResidueCounts.fixed_left_card
+#print axioms Cryptopals.CrtJointResidueCounts.conditional_singleton_mass
+#print axioms Cryptopals.CrtJointResidueCounts.coprime_joint_card
+#print axioms Cryptopals.CrtJointResidueCounts.joint_card_factors_iff_coprime
