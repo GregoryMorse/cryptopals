@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Shared-stream union of unfinished rank and adaptive exhaustion, with deterministic consumed-word and metered-work bounds under explicit hypotheses.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "localModulesChecked": 14,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.FiniteJointWorkBudget.bounded_by_two_events",
+    "Cryptopals.FiniteJointWorkBudget.sampler_work_le",
+    "Cryptopals.FiniteJointWorkBudget.shared_stream_budget"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteJointWorkBudget.bounded_by_two_events": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteJointWorkBudget.sampler_work_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteJointWorkBudget.shared_stream_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/UniformBelowStoppedWindow.lean": "6b349be59cf1176f2d00242c7d900f608563257406578b6c3b198391877b8719",
+    "lean/FinitePrefixBudget.lean": "8327d821aea812ad0217d95b61e0108a870803a8447291ff4d7e5c3be64e137f",
+    "lean/FiniteCappedSamplerCounts.lean": "e0ed5bd6e8c2b9886ac65ab4451288a9ebb4c0a12bb9fcbe3f9877df328863be",
+    "lean/UniformBelowSchedule.lean": "3b2fa922a59d45c24abdeacf20ae45397092974508d837f079c28cffb54b8eaf",
+    "lean/UniformBelowAdaptive.lean": "e796ff70e01b21bae68af3db10adc44fd57e20061f55e62d17878ab0f9dbd17e",
+    "lean/FinitePrefixProductBudget.lean": "b0b47f5c07f0f8a5adf7e9d24086846f7d0742af26b32e48f58d7588679e70a5",
+    "lean/FinitePrefixTailBudget.lean": "84dae01ec30c42207e82857311ff8f3a0a06624fd7498e22bf53feddbb7cb8b3",
+    "lean/FiniteRunBounds.lean": "f9104d0bbbf0d2b6881b9219f1a4a3a66fbddb54d9c8f8150bdcf1940b849ecb",
+    "lean/FiniteBlockProgress.lean": "fe0d3c1e2a7ca0c0a814aa28540df9c9f849a52d456d0630f9babb2ebf320683",
+    "lean/FiniteRationalProgress.lean": "aeab3047f2a815a01e040484f307ca004d664e95d966ebe73cb53b0afb1f6f5f",
+    "lean/FiniteJointWorkBudget.lean": "bbeeae1f830f62aa127d44948d01eb3aa383b565adfcabe249b3924755068b25",
+    "lean/AuditFiniteJointWorkBudget.lean": "f046858715c347dd5c189a6d1070b247b6f8c1c968e7dd9e5c99beb07af90838"
+  },
+  "windowsJobCapMiB": 3072,
+  "peakJobMiB": 2378.016,
+  "reusedReceiptSha256": {
+    "docs/benchmarks/uniform-below-adaptive-proofs.json": "e896f6d149dd85d94441dd3c9a3a4ff54ed83e9bd10ffd72df238bbebd1bec6f",
+    "docs/benchmarks/finite-rational-progress-proofs.json": "d81a9b8b9e56a679757a01aa7e28daf94b194064c5e9c1b7f53366f7d807ade1",
+    "docs/benchmarks/finite-prefix-tail-budget-proofs.json": "4736d7e6e9e58b6ed05a8af8c2ab680bd34885e98aee8b03e4d397eb78bc6609",
+    "docs/benchmarks/finite-capped-sampler-counts-proofs.json": "c90de23c0cdd003d3c0635820be2e2716a604cd1414d5c435f339fec0eb54e5f",
+    "docs/benchmarks/finite-prefix-budget-proofs.json": "30a17850d7a6647344cfbf7421d07b235d0ddb5a1d6d0f9c2f96166659393a41"
+  },
+  "completeF07": false,
+  "completeGoal": false
+}

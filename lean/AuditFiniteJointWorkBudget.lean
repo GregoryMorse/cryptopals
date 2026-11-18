@@ -1,0 +1,5 @@
+import FiniteJointWorkBudget
+
+#print axioms Cryptopals.FiniteJointWorkBudget.bounded_by_two_events
+#print axioms Cryptopals.FiniteJointWorkBudget.sampler_work_le
+#print axioms Cryptopals.FiniteJointWorkBudget.shared_stream_budget
