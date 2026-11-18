@@ -99,6 +99,7 @@
     "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
     "docs/benchmarks/polynomial-computed-root-proofs.json": "f667823b3e50f304eb46559dd74cfdbebb5dc7c167eb799d1fdfa84bb7ad09ec",
     "docs/benchmarks/pratt-construct-proofs.json": "a4ab8b017b855d6ac21ee99344e41f25da4aa4a48fa708fdc3764e2a97156d31",
+    "docs/benchmarks/pratt-residue-order-proofs.json": "b0aaf4f32fafaaef130273add9600958ead1c27d9da8b0f39ec6093e297b8ce2",
     "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a",
     "docs/benchmarks/research-ledger-reconciliation.json": "eb14185a079cec4722964587a70bc24b6ccd5c2277d20b132e9986d663e8f3ec",
     "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
@@ -464,6 +465,10 @@
       "exactNames": 6,
       "pinnedLeanSources": 4
     },
+    "docs/benchmarks/pratt-residue-order-proofs.json": {
+      "exactNames": 6,
+      "pinnedLeanSources": 6
+    },
     "docs/benchmarks/pratt-tree-proofs.json": {
       "exactNames": 9,
       "pinnedLeanSources": 3
@@ -489,12 +494,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11778,
-  "auditNameClaims": 20727,
+  "distinctAuditedNames": 11784,
+  "auditNameClaims": 20733,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4766,
+  "pinnedTrackedLeanSources": 4768,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6271,
+  "namesWithoutExplicitDeclarationSource": 6277,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -529,8 +534,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "ca5a9c048d36241c617c8c2097efccc11ed4ff5a6bbaf33348c19dbd54b6a678",
-  "sourcePinProvenanceSha256": "fd49db80d4d2abc4a79a9c064abad71c71861b3bdf6093d36a939ce392ced398",
+  "nameProvenanceSha256": "636a9dd34001014898deb55542cf12a9d670955c6f4629b39354659b62afafbd",
+  "sourcePinProvenanceSha256": "cdd447463e2fd48d4638ca2b5d47576b3a79218af52bfffd5a4ad4163f6a2586",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1343,13 +1348,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17462,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17468,
   "provisionalSourceGraph": {
-    "directModules": 5569,
+    "directModules": 5571,
     "dependencyOnlyModules": 20,
-    "serialModules": 5589,
-    "graphSha256": "c85b7fa0db356015239465d4acecede5f7f9b787c7d1b3ef2455878ecc7fd654",
-    "serialOrderSha256": "d86a2f121fd6c1025fcab93fec069b16533df8444be95bb903e1c7c67b3363e5",
+    "serialModules": 5591,
+    "graphSha256": "863bc4290858f7bfe3e81786811a894c13f299f7faad5a0cf01692d9398dbf14",
+    "serialOrderSha256": "25776b1306c42fb83f7cde8046f0fef86c26e7c875001939c4818abfa036929b",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,

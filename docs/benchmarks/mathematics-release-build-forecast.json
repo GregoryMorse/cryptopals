@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "4bf75f0745603892af3cfa8687d95be29522345fc54182457d9942f81b76631c",
-  "candidateInventorySha256": "183523dd86d39cc60606a9c1fb64368cb38da8e9a90f065f44c7d83e4f4625a1",
-  "candidateNameCount": 17462,
+  "candidateSourceGraphReceiptSha256": "c24ce47af4e27fc81e762e9f8266289af7f1ea4b29c1362a96561809ca8f700b",
+  "candidateInventorySha256": "dc7c97aa42ff7957ee7777dba27e68f1adf13d65ee8b699feb2ace5d9b744c5a",
+  "candidateNameCount": 17468,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5569,
+  "registeredSourceCount": 5571,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5589,
+  "serialModuleCount": 5591,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -627,6 +627,7 @@
     "AuditFiniteIntervalSweep",
     "FiniteIntervalSupply",
     "AuditPrattConstruct",
+    "PrattResidueOrder",
     "Solution5_35",
     "IntegerNewtonBroadcast",
     "Solution6_41",
@@ -773,6 +774,7 @@
     "AuditFiniteIntervalRefinementWork",
     "AuditFiniteIntervalSupply",
     "FiniteIntervalWork",
+    "AuditPrattResidueOrder",
     "GroupEntry",
     "Solution6_48",
     "AuditLllGramSchmidtConstruction62",
@@ -5605,7 +5607,7 @@
     "AuditSchoofComplexityCheckpoint",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "c85b7fa0db356015239465d4acecede5f7f9b787c7d1b3ef2455878ecc7fd654",
+  "graphSha256": "863bc4290858f7bfe3e81786811a894c13f299f7faad5a0cf01692d9398dbf14",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5714,6 +5716,7 @@
     "docs/benchmarks/paper-scope-p37-p41.json": "d548c3db9f19ae2668268f2e878a303c13d9423568d23f47db53a2694e29a061",
     "docs/benchmarks/polynomial-computed-root-proofs.json": "f667823b3e50f304eb46559dd74cfdbebb5dc7c167eb799d1fdfa84bb7ad09ec",
     "docs/benchmarks/pratt-construct-proofs.json": "a4ab8b017b855d6ac21ee99344e41f25da4aa4a48fa708fdc3764e2a97156d31",
+    "docs/benchmarks/pratt-residue-order-proofs.json": "b0aaf4f32fafaaef130273add9600958ead1c27d9da8b0f39ec6093e297b8ce2",
     "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a",
     "docs/benchmarks/research-ledger-reconciliation.json": "eb14185a079cec4722964587a70bc24b6ccd5c2277d20b132e9986d663e8f3ec",
     "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
@@ -17930,7 +17933,7 @@
       "contextPinsOutsideCandidate": []
     }
   },
-  "untimedModuleCount": 4076,
+  "untimedModuleCount": 4078,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -18401,6 +18404,7 @@
     "AuditFiniteIntervalSweep",
     "FiniteIntervalSupply",
     "AuditPrattConstruct",
+    "PrattResidueOrder",
     "IntegerNewtonBroadcast",
     "AuditLllOrthogonalProjection62",
     "LllGramSchmidtConstruction62",
@@ -18499,6 +18503,7 @@
     "AuditFiniteIntervalRefinementWork",
     "AuditFiniteIntervalSupply",
     "FiniteIntervalWork",
+    "AuditPrattResidueOrder",
     "AuditLllGramSchmidtConstruction62",
     "LllGramSchmidtState62",
     "AuditP256DoubleSource",
@@ -22010,8 +22015,8 @@
     "AuditSEAComplexityCheckpoint"
   ],
   "observedMedianHighSeconds": 12.158,
-  "illustrativeUntimedMedianProjectionSeconds": 49556.008,
-  "illustrativeSerialCompilerSeconds": 95886.699,
+  "illustrativeUntimedMedianProjectionSeconds": 49580.324,
+  "illustrativeSerialCompilerSeconds": 95911.015,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
