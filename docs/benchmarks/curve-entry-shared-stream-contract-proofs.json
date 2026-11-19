@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "The original Schoof and SEA order and modeled work on one uniformly sampled finite stream. The second admission starts after the first admission's consumed prefix. Both supported prime-field counters succeed on every small-field input table and have at most 2^-128 probability of a wrong or missing order or excess modeled work on the stated large-field domain.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "CurveEntrySharedStreamContract": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveEntrySharedStreamContract": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.CurveEntrySharedStreamContract.succeeds_iff_raw_decisions",
+    "Cryptopals.CurveEntrySharedStreamContract.small_prime_succeeds",
+    "Cryptopals.CurveEntrySharedStreamContract.stream_work_bound",
+    "Cryptopals.CurveEntrySharedStreamContract.succeeds_iff_stream_decisions",
+    "Cryptopals.CurveEntrySharedStreamContract.prime_read_failure_bound",
+    "Cryptopals.CurveEntrySharedStreamContract.shared_order_and_work_bound",
+    "Cryptopals.CurveEntrySharedStreamContract.shared_order_and_work_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CurveEntrySharedStreamContract.succeeds_iff_raw_decisions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.small_prime_succeeds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.stream_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.succeeds_iff_stream_decisions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.prime_read_failure_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.shared_order_and_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntrySharedStreamContract.shared_order_and_work_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CurveEntrySharedStreamContract.lean": "8f8415c21e542c6bee93830203e33a41b71768fcd98bf455ceed879f41a908cf",
+    "lean/AuditCurveEntrySharedStreamContract.lean": "79b71964ee12a92286159cf7cad42b69b27ddddc20774b051cd70004e703806d"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/CurveEntryPairedContract.lean": "961db663c0cf619322481452f7c10875f734eb60a2a0074f6abf2d7ffeb2cfbc",
+    "lean/CurveFieldSharedStream.lean": "56685b178f0ad595cc5b9ad4f589207d4841dcd6cb29fd205b635b12add2989c"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/FiniteProductFailures.olean": "07ec2e3f48a713b7e100e9f73147905aa9571cbf2120442d21f853d40675e373",
+    "lean/.lake/build/lib/lean/CurveEntryPairedContract.olean": "d410950f5a9657c0612facb546f8dfd3d4c20483b6fe755640d6fb091667d22f",
+    "lean/.lake/build/lib/lean/AuditCurveEntryPairedContract.olean": "fbe776e38f1582134bba48c32ed3ef46634c3f30e7d358914958491915a90fa0",
+    "lean/.lake/build/lib/lean/CurveEntryCertifiedPrimality.olean": "48518717a3a9f7910d2b8abe06258709ed1dd0c0832b16bc59695ee6a29817ea",
+    "lean/.lake/build/lib/lean/SchoofOriginalComplexity.olean": "c1e4d77dcfdff8fb4cd99dbe78e101bb6155059095047a8756e9f5d4695d536c",
+    "lean/.lake/build/lib/lean/SEAOriginalComplexity.olean": "ad1505e1034762a2b49264cc463e2cc07d89348c81056f45ef11d26149a0dfec",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/CurveOriginalSignedInputs.olean": "a740ed0ef37913c29785ba8cddfd657d9b257e1fe342825fb8e6fd594abc7b62",
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+    "lean/.lake/build/lib/lean/UniformBelowEarlyStop.olean": "3158228ec60f6f58d75f88f77cb26157b4947f4f47e8a0cb820536678ca2cffc",
+    "lean/.lake/build/lib/lean/FinitePrefixPair.olean": "df88a707073a71179e8b5a45166f564e8568fd2f4c1563d9cb96e615b4dec229",
+    "lean/.lake/build/lib/lean/CurveFieldSharedStream.olean": "3d4652e55886aca33203acb19a1c33926a323f2142f63e504964ab35de313717",
+    "lean/.lake/build/lib/lean/AuditCurveFieldSharedStream.olean": "ca78f50c06844d144d854d9654d15283e2bf5767ea07022afbfad794e6c37403",
+    "lean/.lake/build/lib/lean/FiniteStoppedWindow.olean": "6009dded5c0b4e33b310449371f3347f4de86a6e7bc519d881a5f1b0df6ef250",
+    "lean/.lake/build/lib/lean/UniformBelowStoppedWindow.olean": "f01d4f97e63f033dc0de7c805f29d465eeb1390030208fb9ef5cad29571c9788",
+    "lean/.lake/build/lib/lean/UniformBelowSchedule.olean": "b52130f593c7cce43f60c5fa52f2d0746e7a5cd4b9e6cb0e2f1b6bfe341133f6",
+    "lean/.lake/build/lib/lean/UniformBelowStreamLayout.olean": "1d6a5a010788a625032be992022967adf644553fca73d2759e646030cb062246",
+    "lean/.lake/build/lib/lean/UniformBelowStreamEquiv.olean": "e06b5d73878e8d898dbcb122d5faec4fc8ac1989028eedd43b91a0981511b531",
+    "lean/.lake/build/lib/lean/CurveFieldSequentialLaw.olean": "c02b006b94eb33d850e48cd664c191cc14069896adf161e90488fa4a58ba40d5",
+    "lean/.lake/build/lib/lean/CurveFieldSequentialProbability.olean": "48a147399c05af10073adea23eba2cb90b6bd6eecacaf0bf12729c6f1a0c413c",
+    "lean/.lake/build/lib/lean/AuditCurveFieldSequentialProbability.olean": "317840c83a9c7b4a7ef90cbd476700e2702dec10bfa25c951e447ecbc1be7e74",
+    "lean/.lake/build/lib/lean/SEAEntryPrimalityWork.olean": "0d34b5fee149d924b6f1eceb13b3d91c292064f4167cb67f28d93dfe87e2c2cc",
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/Rsa39StrongQuarter.olean": "67edb39d9bc00af7b9e43bf049bd60c405512e3003d3a97a8c843e63cf1b8679",
+    "lean/.lake/build/lib/lean/SEAEntryByteLaw.olean": "7dbc9e66ccc0034095760d3b8e141c2a2f50cd9e8800fe5d4cea31a8be7322cd",
+    "lean/.lake/build/lib/lean/SEAEntrySampledValue.olean": "a2c2da3581a4662d9ac3adc40c70252d2d15a0850bf175ec797a060c34370ec4",
+    "lean/.lake/build/lib/lean/CurveEntryCompositeSoundness.olean": "894357d962795450e408151d0340f3dbede642600ded7b003e06445df82e76b8"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/curve-entry-paired-contract-proofs.json": "69fd98cfb582001645a8658629412ca68de630bdfdd5c607175baca8b2a1afd0",
+    "docs/benchmarks/curve-field-shared-stream-proofs.json": "cab5bcf0f4c0205cda7bdf48c95c13270da31f4f8e4ac8164b2bb865da2929ef"
+  },
+  "modulePeakJobMiB": {
+    "CurveEntrySharedStreamContract": 6183.832,
+    "AuditCurveEntrySharedStreamContract": 6183.961
+  },
+  "peakJobMiB": 6183.961,
+  "validationModuleElapsedSeconds": {
+    "CurveEntrySharedStreamContract": 33.7,
+    "AuditCurveEntrySharedStreamContract": 31.452
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/CurveEntrySharedStreamContract.olean": "618587ba98cdf3f4d9d22f62e2196150c1ba7f5a7bac374605cfd793a3f7739b",
+    "lean/.lake/build/lib/lean/AuditCurveEntrySharedStreamContract.olean": "28928cdf2f708d9e13b3afb6cd1e0dfc2d12a4891a209e21a2ac804041abe031"
+  },
+  "uniformFiniteRawStream": true,
+  "nativeHostRunPerformed": false,
+  "hostEntropyValidated": false,
+  "completeF23": false,
+  "completeGoal": false
+}
