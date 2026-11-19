@@ -3,11 +3,11 @@
   "pureMathematicsOnly": true,
   "scope": "Candidate Lean marker scan and exact retained axiom reconciliation.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateInventorySha256": "41dc29b187b1f77b559f2bb5d1e75e2af12411f535aa358769392ebdb1ce908c",
-  "candidateSourceGraphReceiptSha256": "e1c0cbb2e59d043cbb7331da913f03ff27ef563ceb644b6a59b9ceb51ef9ef98",
-  "candidateNameCount": 17560,
+  "candidateInventorySha256": "769ebcd59d62794f9b30903f27e29bc1f873123581ec4872c862ec21d70988f6",
+  "candidateSourceGraphReceiptSha256": "433f7d82c19e06b2ac231a054bed4f91929530367ce58f5996a2ab55cbfd70d9",
+  "candidateNameCount": 17577,
   "sourceMarkerScan": {
-    "leanFilesScanned": 5613,
+    "leanFilesScanned": 5616,
     "filesWithRawMatches": 16,
     "violations": []
   },
@@ -19,7 +19,7 @@
     "sorryAx",
     "ofReduceBool"
   ],
-  "currentAuditNames": 11876,
+  "currentAuditNames": 11893,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineReceipt": "docs/benchmarks/mathematics-first-proofs.json",
   "publishedBaselineReceiptSha256": "44d278ca4d267730580fea8b330dd31edd46056d84c0027e9488667d0f4c148d",
@@ -104,10 +104,10 @@
   "expectedAxiomSetSizes": {
     "0": 502,
     "1": 1444,
-    "2": 3261,
-    "3": 12353
+    "2": 3262,
+    "3": 12369
   },
-  "expectedAxiomEvidenceSha256": "eb93151e5b2a3d81621aeeb7357952d02b76d38ded66d027c8968d83cc581e19",
+  "expectedAxiomEvidenceSha256": "fa33f86b85cf66660e19388c8c19b09ecbeaa802092b90ed60e8ac07685e6e6e",
   "protectedHashesMatched": 6,
   "freshCombinedSourceBuild": false,
   "freshCombinedExactNameAudit": false,

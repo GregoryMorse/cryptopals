@@ -36,6 +36,7 @@
     "docs/benchmarks/curve-count-factorization-proofs.json": "da82649c8afe0802de421e9bcd48f09a6dbf341c1a81eed0bffaec01b43b8cec",
     "docs/benchmarks/curve-count59-completion-proofs.json": "a01597138bb858230d1dbf6ed002a31ad4abf09c9887762727d40f852de31f6e",
     "docs/benchmarks/curve-counter-complexity-source-checkpoint.json": "a68e50229ba7f5f640aa4ea3f05c78197686ba1d1ca44a1e07a5c360980b9a57",
+    "docs/benchmarks/curve-entry-certified-primality-proofs.json": "52dbb60cce7dd0aab8c6a919a0484948ba7b51ddef170e34c38bc7925efc41f0",
     "docs/benchmarks/curve-entry-composite-soundness-proofs.json": "9ba9aa9825875d4bc2a1023708828951f19e7b818906ee54ce02132db7a568b6",
     "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
     "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
@@ -225,6 +226,10 @@
     "docs/benchmarks/curve-count59-completion-proofs.json": {
       "exactNames": 14,
       "pinnedLeanSources": 1977
+    },
+    "docs/benchmarks/curve-entry-certified-primality-proofs.json": {
+      "exactNames": 17,
+      "pinnedLeanSources": 5
     },
     "docs/benchmarks/curve-entry-composite-soundness-proofs.json": {
       "exactNames": 16,
@@ -539,12 +544,12 @@
       "pinnedLeanSources": 6
     }
   },
-  "distinctAuditedNames": 11876,
-  "auditNameClaims": 20825,
+  "distinctAuditedNames": 11893,
+  "auditNameClaims": 20842,
   "overlappingAuditNameClaims": 8949,
-  "pinnedTrackedLeanSources": 4790,
+  "pinnedTrackedLeanSources": 4793,
   "namesWithExplicitDeclarationSource": 5507,
-  "namesWithoutExplicitDeclarationSource": 6369,
+  "namesWithoutExplicitDeclarationSource": 6386,
   "acceptedChallengeRows": 57,
   "acceptedChallengeNameReferences": 543,
   "supplementalAuditEvidenceByChallenge": {
@@ -579,8 +584,8 @@
     65,
     66
   ],
-  "nameProvenanceSha256": "4e6e23f679a27d2b98c169ae7e96705298330b99d7764b6fc2c98dd579a75d25",
-  "sourcePinProvenanceSha256": "d5113998827e90e96091092992d454b5c661951811f5dccbcd7a18403ffb8cf5",
+  "nameProvenanceSha256": "d779a77f7104e5c983ec260860a96da4f4a2bfa65d28c3e63a6046e488fbbfb8",
+  "sourcePinProvenanceSha256": "88ca94cb93057257129132aa08a1b2dac4b2d82c9600ef81de0f2c1163df0899",
   "publishedCombinedBaseline": 8691,
   "publishedBaselineCommit": "558723326fba4f6851232fc377ddb4c938544268",
   "publishedBaselineNameProvenanceSha256": "6879b8074e9d4e752b8a1f03a8ab44f0dbb4e131661abfacd8d5642d0e3f5223",
@@ -1393,13 +1398,13 @@
     "lean/WordRegisterClear.lean",
     "lean/ZeroAwareBatchInverseWork.lean"
   ],
-  "distinctCandidateNamesIncludingHistoricalBaseline": 17560,
+  "distinctCandidateNamesIncludingHistoricalBaseline": 17577,
   "provisionalSourceGraph": {
-    "directModules": 5593,
+    "directModules": 5596,
     "dependencyOnlyModules": 20,
-    "serialModules": 5613,
-    "graphSha256": "5e8042684e47f68fe11086f2165b7ade843af681c630d799294cbe2d48fdffaa",
-    "serialOrderSha256": "97068474731c1b4d953c310423482124385914ffeed4488313eba3a9714bd928",
+    "serialModules": 5616,
+    "graphSha256": "e6987f897b44f7093089fd82d42e80ce06bd8643b512bd2fd9dfe4b095ac522a",
+    "serialOrderSha256": "64517d5cfae5461bfe9485878d01314ee7d37ea802f74cd8e380c2fe12ba0cbe",
     "completeImportHeaderAudit": false
   },
   "freshCombinedSourceBuild": false,
