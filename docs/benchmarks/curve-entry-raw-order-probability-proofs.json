@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact raw-byte table law and wrong-or-missing order bounds for the original Schoof and SEA reports.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "SEAEntryByteLaw": {
+      "lean": 2048,
+      "windowsJob": 5120
+    },
+    "CurveEntryRawOrderProbability": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveEntryRawOrderProbability": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 16,
+  "theoremNames": [
+    "Cryptopals.SEAEntryByteLaw.byte_word_value",
+    "Cryptopals.SEAEntryByteLaw.radix_factor",
+    "Cryptopals.SEAEntryByteLaw.split_word_low",
+    "Cryptopals.SEAEntryByteLaw.source_table_width",
+    "Cryptopals.SEAEntryByteLaw.source_table_mask",
+    "Cryptopals.SEAEntryByteLaw.mem_raw_event",
+    "Cryptopals.SEAEntryByteLaw.raw_event_card",
+    "Cryptopals.SEAEntryByteLaw.raw_mass_bound",
+    "Cryptopals.CurveEntryRawOrderProbability.all_draws_iff",
+    "Cryptopals.CurveEntryRawOrderProbability.failure_event",
+    "Cryptopals.CurveEntryRawOrderProbability.raw_failure_bound",
+    "Cryptopals.CurveEntryRawOrderProbability.sea_order_iff",
+    "Cryptopals.CurveEntryRawOrderProbability.sea_raw_order_bound",
+    "Cryptopals.CurveEntryRawOrderProbability.schoof_order_iff",
+    "Cryptopals.CurveEntryRawOrderProbability.schoof_raw_order_bound",
+    "Cryptopals.CurveEntryRawOrderProbability.shared_raw_order_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SEAEntryByteLaw.byte_word_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.radix_factor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.split_word_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.source_table_width": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.source_table_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.mem_raw_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.raw_event_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntryByteLaw.raw_mass_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.all_draws_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.failure_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.raw_failure_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.sea_order_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.sea_raw_order_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.schoof_order_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.schoof_raw_order_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryRawOrderProbability.shared_raw_order_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SEAEntryByteLaw.lean": "e2efc32d27b81a1681cc1d22894a658cd38cec6be95843a362e819686207af1f",
+    "lean/CurveEntryRawOrderProbability.lean": "00d78e0b437b187877e9aa658cae7f76f172412caed2220438a768c927bcb7e7",
+    "lean/AuditCurveEntryRawOrderProbability.lean": "d68933e5122d9e7514f40a6d55cbb350c440634581ffcc9fd1cef82bdba9fd13"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/SEAEntrySamplerWork.lean": "b8770d79f9195e791dce042c308ce1b400be648e0b1f5b01034119783dfe69bd",
+    "lean/SEAEntryPrimeCompleteness.lean": "20fef37f1ba6d32b274ab05964369af920120ed774f40f1b21f79431b0b5a7e5",
+    "lean/SEAEntryAdmissionProbability.lean": "8eda412f71da71c021a05dbd83f62528e291af3dcc7e0be11a7946efbdd1f5af",
+    "lean/SchoofOriginalGeneratedEntry.lean": "7c7b5de6cf536ca7228bb4a7bb385cb87b8e539ee28ef4f35010ff1ea9350dba",
+    "lean/SEACompactOriginalBudget.lean": "1dafe6e8b90401276e796821f0a8d5d51ed3dd58d5e359ccaf86a7beecd2ebc5"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/SEAEntrySamplerWork.olean": "fff97446e48fb4450837134730ddc5ed25dcab441008df244be4c9946c503440",
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/SEAEntryAdmissionProbability.olean": "5cbc56d80dfb6ccac54c8b96057dbb31c9b2a42288096d9580d9976ebb591d6e",
+    "lean/.lake/build/lib/lean/SchoofOriginalGeneratedEntry.olean": "c03cc1304370305fb663b1e977a0a2a6149f790e86eeac60c4d4ba6c1231d515",
+    "lean/.lake/build/lib/lean/SEACompactOriginalBudget.olean": "d8760b4e11cfab4bd14499665fb2cac8ee8d3175d12cf3e469611ef16259fb04",
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711",
+    "docs/benchmarks/curve-generated-entry-source-checkpoint.json": "f1aaf631684e2787c4714f03b5100225a00592421101ebed7943c03d6e4ac2af",
+    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+    "docs/benchmarks/sea-compact-original-budget-proofs.json": "cfe10f34d59ec2bfb7b04acb3314559f0d7994802f9aae13e97361e04536da73",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54"
+  },
+  "modulePeakJobMiB": {
+    "SEAEntryByteLaw": 4029.043,
+    "CurveEntryRawOrderProbability": 5861.273,
+    "AuditCurveEntryRawOrderProbability": 5873.25
+  },
+  "peakJobMiB": 5873.25,
+  "validationModuleElapsedSeconds": {
+    "SEAEntryByteLaw": 21.376,
+    "CurveEntryRawOrderProbability": 30.584,
+    "AuditCurveEntryRawOrderProbability": 28.847
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/SEAEntryByteLaw.olean": "7dbc9e66ccc0034095760d3b8e141c2a2f50cd9e8800fe5d4cea31a8be7322cd",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/AuditCurveEntryRawOrderProbability.olean": "9ad076bb2cce3e17f95691ec891b864ad197057862fbec0028d8906291ebaca8"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "Prime modulus, positive rounds and passing deterministic guards. Classical Schoof uses its supported field-width and coefficient domain. SEA uses its matching guard and the compact signed-selector room.",
+    "Uniform choice of the complete table of raw bytes. Each word has the sampler's fixed width. The joint theorem uses the same table for both original counters.",
+    "For target bits, rounds <= 2^slack and cap >= bits + slack. Up to 256 rounds and cap >= 136 suffice for 128 bits."
+  ],
+  "compositeInputSoundnessChecked": false,
+  "hostEntropyLawChecked": false
+}
