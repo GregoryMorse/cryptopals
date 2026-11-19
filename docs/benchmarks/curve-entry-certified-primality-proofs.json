@@ -1,0 +1,208 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact certified small-field alternative, bounded large-field test, and original curve-order readout for certified small primes.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "PrattTree": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "PrattConstruct": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "FieldCertificateDecision": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "CurveEntryCertifiedPrimality": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveEntryCertifiedPrimality": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 5,
+  "checkedExactNames": 17,
+  "theoremNames": [
+    "Cryptopals.FieldCertificateDecision.factor_singleton_iff",
+    "Cryptopals.FieldCertificateDecision.verdict_iff",
+    "Cryptopals.FieldCertificateDecision.exact_verdict",
+    "Cryptopals.FieldCertificateDecision.complete_budget",
+    "Cryptopals.FieldCertificateDecision.valid_certificate_fast_path",
+    "Cryptopals.FieldCertificateDecision.generated_certificate_fast_path",
+    "Cryptopals.CurveEntryCertifiedPrimality.original_screened_composite",
+    "Cryptopals.CurveEntryCertifiedPrimality.original_value_below_screen_limit",
+    "Cryptopals.CurveEntryCertifiedPrimality.small_value",
+    "Cryptopals.CurveEntryCertifiedPrimality.large_value",
+    "Cryptopals.CurveEntryCertifiedPrimality.certification_budget",
+    "Cryptopals.CurveEntryCertifiedPrimality.small_prime_iff",
+    "Cryptopals.CurveEntryCertifiedPrimality.full_decision_bound",
+    "Cryptopals.CurveEntryCertifiedPrimality.full_decision_128",
+    "Cryptopals.CurveEntryCertifiedPrimality.small_composite_rejected",
+    "Cryptopals.CurveEntryCertifiedPrimality.small_sea_order",
+    "Cryptopals.CurveEntryCertifiedPrimality.small_schoof_order"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FieldCertificateDecision.factor_singleton_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FieldCertificateDecision.verdict_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FieldCertificateDecision.exact_verdict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FieldCertificateDecision.complete_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FieldCertificateDecision.valid_certificate_fast_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FieldCertificateDecision.generated_certificate_fast_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.original_screened_composite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.original_value_below_screen_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.small_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.large_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.certification_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.small_prime_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.full_decision_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.full_decision_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.small_composite_rejected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.small_sea_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCertifiedPrimality.small_schoof_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/PrattTree.lean": "1cc940faccb1bd8a2e2e7684de28fb42f495aca4e9b8ecb96ba9f027ae3ebe8e",
+    "lean/PrattConstruct.lean": "e2a57b6ac8795291ccc1ce7cdc81e5b6cb985cfb06981e79d142f392e93de712",
+    "lean/FieldCertificateDecision.lean": "7a05d7adf92362a6bfcba4a763cdc385602182633cc61cf35d717b532c2c76e5",
+    "lean/CurveEntryCertifiedPrimality.lean": "6692cf4a82e9fc59336c3b4f370a58f4357d3e931faf21852ae0ae570e29506d",
+    "lean/AuditCurveEntryCertifiedPrimality.lean": "522a6a133b0c2fab80d3a4d389e666e1c6872690dcdc395e5940d888ecdb3761"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/SEAEntryPrimeCompleteness.lean": "20fef37f1ba6d32b274ab05964369af920120ed774f40f1b21f79431b0b5a7e5",
+    "lean/CurveEntryCompositeSoundness.lean": "cc510a52b554b7a15d053cb6a45cb650d4de5a2134f6be7873d44274b28bdc06",
+    "lean/CurveEntryRawOrderProbability.lean": "00d78e0b437b187877e9aa658cae7f76f172412caed2220438a768c927bcb7e7",
+    "lean/SEAEntryPrimalityWork.lean": "06c49f930640887fbd15451f260997e26d1bf5777cbc27482aa2e7769b4d8f8b"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/CurveEntryCompositeSoundness.olean": "894357d962795450e408151d0340f3dbede642600ded7b003e06445df82e76b8",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/SEAEntryPrimalityWork.olean": "0d34b5fee149d924b6f1eceb13b3d91c292064f4167cb67f28d93dfe87e2c2cc",
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/pratt-construct-proofs.json": "a4ab8b017b855d6ac21ee99344e41f25da4aa4a48fa708fdc3764e2a97156d31",
+    "docs/benchmarks/pratt-residue-order-proofs.json": "b0aaf4f32fafaaef130273add9600958ead1c27d9da8b0f39ec6093e297b8ce2",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
+    "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
+    "docs/benchmarks/curve-entry-composite-soundness-proofs.json": "9ba9aa9825875d4bc2a1023708828951f19e7b818906ee54ce02132db7a568b6",
+    "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711"
+  },
+  "modulePeakJobMiB": {
+    "PrattTree": 2789.215,
+    "PrattConstruct": 2791.59,
+    "FieldCertificateDecision": 2740.312,
+    "CurveEntryCertifiedPrimality": 5904.426,
+    "AuditCurveEntryCertifiedPrimality": 5895.465
+  },
+  "peakJobMiB": 5904.426,
+  "validationModuleElapsedSeconds": {
+    "PrattTree": 14.402,
+    "PrattConstruct": 15.125,
+    "FieldCertificateDecision": 14.392,
+    "CurveEntryCertifiedPrimality": 30.605,
+    "AuditCurveEntryCertifiedPrimality": 29.313
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PrattTree.olean": "c9a90113dab5357beddcda2a81926bb276ae78e6279aa5cd11a480bdf55c2c2a",
+    "lean/.lake/build/lib/lean/PrattConstruct.olean": "0f55d7669f9c881d307255a65e355ca0d5de6609aacab0c727b3eb8773b6ca6f",
+    "lean/.lake/build/lib/lean/FieldCertificateDecision.olean": "5fa018d80b689883a22860903618760c98474c2ace33acc95abf33d9d0c4b5df",
+    "lean/.lake/build/lib/lean/CurveEntryCertifiedPrimality.olean": "48518717a3a9f7910d2b8abe06258709ed1dd0c0832b16bc59695ee6a29817ea",
+    "lean/.lake/build/lib/lean/AuditCurveEntryCertifiedPrimality.olean": "fe3a38f57f576f317a1dd6caf7e73d8a09ff62aaf679c49898942d6d0287d2fc"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "Positive rounds for the exact small-field alternative. It works with any supplied certificate or none. A valid Pratt certificate bypasses fallback factor tests, and all other cases are resolved by the exact fallback or an original rejection.",
+    "The all-modulus 128-bit result uses uniform raw byte tables, 65 to 256 rounds and a draw cap of at least 137. It counts wrong and missing verdicts.",
+    "The original order readouts additionally require the stated curve guards, supported selector domain and, for SEA, the matching guard."
+  ],
+  "alternateFullDecisionIncludingExhaustion": true,
+  "originalDeterministicVerdictBelowExclusive": 1681,
+  "fullOriginalSevenBaseSoundnessChecked": false,
+  "hostAlternativeIntegrated": false,
+  "hostEntropyLawChecked": false
+}
