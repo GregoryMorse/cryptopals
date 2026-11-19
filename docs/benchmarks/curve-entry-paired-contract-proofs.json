@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Full finite paired-order reliability and work under independent original byte tables, including the optional certified field classifier pair.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "FiniteProductFailures": {
+      "lean": 2048,
+      "windowsJob": 3072
+    },
+    "CurveEntryPairedContract": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveEntryPairedContract": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.FiniteProductFailures.mem_either",
+    "Cryptopals.FiniteProductFailures.card_either",
+    "Cryptopals.FiniteProductFailures.bound_from_halves",
+    "Cryptopals.CurveEntryPairedContract.combined_work_bound",
+    "Cryptopals.CurveEntryPairedContract.canonical_default_work_bound",
+    "Cryptopals.CurveEntryPairedContract.joint_failure_product",
+    "Cryptopals.CurveEntryPairedContract.joint_order_bound",
+    "Cryptopals.CurveEntryPairedContract.joint_order_128",
+    "Cryptopals.CurveEntryPairedContract.joint_certified_decision_bound",
+    "Cryptopals.CurveEntryPairedContract.joint_certified_decision_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteProductFailures.mem_either": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteProductFailures.card_either": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteProductFailures.bound_from_halves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.combined_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.canonical_default_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.joint_failure_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.joint_order_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.joint_order_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.joint_certified_decision_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryPairedContract.joint_certified_decision_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteProductFailures.lean": "dc2e9dda1292f4990be3cc56c33a33b7586a6754a62de9e0ad574a64d66ca131",
+    "lean/CurveEntryPairedContract.lean": "961db663c0cf619322481452f7c10875f734eb60a2a0074f6abf2d7ffeb2cfbc",
+    "lean/AuditCurveEntryPairedContract.lean": "0e6828852f466c19e55aa3233ba5434541a642d30cb3709dec13143b8ee543f6"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/CurveEntryCertifiedPrimality.lean": "6692cf4a82e9fc59336c3b4f370a58f4357d3e931faf21852ae0ae570e29506d",
+    "lean/SchoofOriginalComplexity.lean": "7b4c0a424f1162d720384320ef9e2b1fd44c8b3f3e8685b639032c758c5e844f",
+    "lean/SEAOriginalComplexity.lean": "e9292ae58353b2a3a59baef16ef7391d9b527116b111b34b2f6bb7bb80195b0c",
+    "lean/CurveEntryRawOrderProbability.lean": "00d78e0b437b187877e9aa658cae7f76f172412caed2220438a768c927bcb7e7",
+    "lean/CurveOriginalSignedInputs.lean": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/CurveEntryCertifiedPrimality.olean": "48518717a3a9f7910d2b8abe06258709ed1dd0c0832b16bc59695ee6a29817ea",
+    "lean/.lake/build/lib/lean/SchoofOriginalComplexity.olean": "c1e4d77dcfdff8fb4cd99dbe78e101bb6155059095047a8756e9f5d4695d536c",
+    "lean/.lake/build/lib/lean/SEAOriginalComplexity.olean": "ad1505e1034762a2b49264cc463e2cc07d89348c81056f45ef11d26149a0dfec",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/CurveOriginalSignedInputs.olean": "a740ed0ef37913c29785ba8cddfd657d9b257e1fe342825fb8e6fd594abc7b62",
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
+    "docs/benchmarks/curve-counter-complexity-source-checkpoint.json": "a68e50229ba7f5f640aa4ea3f05c78197686ba1d1ca44a1e07a5c360980b9a57",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
+    "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
+    "docs/benchmarks/curve-entry-certified-primality-proofs.json": "52dbb60cce7dd0aab8c6a919a0484948ba7b51ddef170e34c38bc7925efc41f0"
+  },
+  "modulePeakJobMiB": {
+    "FiniteProductFailures": 1969.582,
+    "CurveEntryPairedContract": 6190.336,
+    "AuditCurveEntryPairedContract": 6185.207
+  },
+  "peakJobMiB": 6190.336,
+  "validationModuleElapsedSeconds": {
+    "FiniteProductFailures": 56.787,
+    "CurveEntryPairedContract": 254.071,
+    "AuditCurveEntryPairedContract": 72.755
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteProductFailures.olean": "07ec2e3f48a713b7e100e9f73147905aa9571cbf2120442d21f853d40675e373",
+    "lean/.lake/build/lib/lean/CurveEntryPairedContract.olean": "d410950f5a9657c0612facb546f8dfd3d4c20483b6fe755640d6fb091667d22f",
+    "lean/.lake/build/lib/lean/AuditCurveEntryPairedContract.olean": "fbe776e38f1582134bba48c32ed3ef46634c3f30e7d358914958491915a90fa0"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "A common prime field and the same signed curve coefficients for the original Schoof and SEA reports. The work term includes both original reports' work and retained-state counts on every table. The probability theorem uses each counter's passing curve and matching guards and supported entry domain.",
+    "Uniform choice of a pair of independent fixed-width raw byte tables. The original joint order bound uses 1 to 256 witness rounds and a draw cap of at least 137 per row for each run. Missing orders and exceeded modeled budgets belong to the event.",
+    "Two independently sampled instances of the optional certified field decision use 65 to 256 rounds and a cap of at least 138 per row for the same 128-bit bound on either wrong or missing verdict."
+  ],
+  "independentOriginalPairAndWorkChecked": true,
+  "independentCertifiedDecisionPairChecked": true,
+  "hostJointEntropyLawChecked": false
+}
