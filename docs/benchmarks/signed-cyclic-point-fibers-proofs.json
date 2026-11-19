@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Signed affine equations on actual points of a supplied finite cyclic subgroup. Exact order, nonidentity, existence and fiber size include zero and negative coefficients, arbitrary ambient offsets and targets, and identity points.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "moduleMemoryCapsMiB": {
+    "CyclicAffineFibers": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "SignedCyclicPointFibers": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "AuditSignedCyclicPointFibers": {
+      "lean": 2048,
+      "windowsJob": 4096
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 13,
+  "theoremNames": [
+    "Cryptopals.SignedCyclicPointFibers.signed_equation_iff",
+    "Cryptopals.SignedCyclicPointFibers.solvable_iff",
+    "Cryptopals.SignedCyclicPointFibers.scaled_subgroup_eq_iff",
+    "Cryptopals.SignedCyclicPointFibers.signed_membership_iff",
+    "Cryptopals.SignedCyclicPointFibers.representative_smul",
+    "Cryptopals.SignedCyclicPointFibers.point_of_index_bijective",
+    "Cryptopals.SignedCyclicPointFibers.signed_scale_order",
+    "Cryptopals.SignedCyclicPointFibers.unit_scale_nonidentity",
+    "Cryptopals.SignedCyclicPointFibers.point_fiber_card",
+    "Cryptopals.SignedCyclicPointFibers.signed_coordinate_fiber_card",
+    "Cryptopals.SignedCyclicPointFibers.zero_coefficient_card",
+    "Cryptopals.SignedCyclicPointFibers.unique_fiber_iff",
+    "Cryptopals.SignedCyclicPointFibers.unit_fiber_unique"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SignedCyclicPointFibers.signed_equation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.solvable_iff": [
+      "propext"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.scaled_subgroup_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.signed_membership_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.representative_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.point_of_index_bijective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.signed_scale_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.unit_scale_nonidentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.point_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.signed_coordinate_fiber_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.zero_coefficient_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.unique_fiber_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SignedCyclicPointFibers.unit_fiber_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CyclicAffineFibers.lean": "950ca760e9d25bf60392589a87aadefaa85bb4a49290072be91aefd74e0f47ad",
+    "lean/SignedCyclicPointFibers.lean": "831aa10824b7b4cf3647f4785aae82c10af76321130358e7a33fa4e96f337b82",
+    "lean/AuditSignedCyclicPointFibers.lean": "753eb42a58f9489d2c585f00d24f7e49559c675e8c96f1294f4ba2b2db009b70"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7"
+  },
+  "modulePeakJobMiB": {
+    "CyclicAffineFibers": 2240.688,
+    "SignedCyclicPointFibers": 2241.691,
+    "AuditSignedCyclicPointFibers": 2242.23
+  },
+  "peakJobMiB": 2242.23,
+  "validationModuleElapsedSeconds": {
+    "CyclicAffineFibers": 100.663,
+    "SignedCyclicPointFibers": 11.665,
+    "AuditSignedCyclicPointFibers": 10.145
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/CyclicAffineFibers.olean": "0bfd91b2696f3ad9f6e9987bb523d66286e423e0ff12ac5e4ba20d7878073520",
+    "lean/.lake/build/lib/lean/SignedCyclicPointFibers.olean": "f57379c6094797f8545f2b449fc516c7e0fbfbccddbf24ac6b97c74c52f92caa",
+    "lean/.lake/build/lib/lean/AuditSignedCyclicPointFibers.olean": "573b8c98866fde2e5078facda5ec0f54e0c56ca42a9c5289633dd9289f3f91c0"
+  },
+  "nativeHostRunPerformed": false,
+  "challengeSpecificInstantiationChecked": false,
+  "completeF16": false,
+  "completeGoal": false
+}
