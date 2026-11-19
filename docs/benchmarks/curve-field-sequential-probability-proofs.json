@@ -1,0 +1,203 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "A finite bijection between independent padded rows and sequential byte words preserves complete bounded-sampler reports. It transfers the original large-field decision's wrong-or-missing verdict bound to one uniform byte stream under the same round and draw limits.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "FiniteStoppedWindow": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "UniformBelowStoppedWindow": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "UniformBelowSchedule": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "UniformBelowStreamLayout": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "UniformBelowStreamEquiv": {
+      "lean": 2048,
+      "windowsJob": 4096
+    },
+    "CurveFieldSequentialLaw": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "CurveFieldSequentialProbability": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveFieldSequentialProbability": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 8,
+  "checkedExactNames": 14,
+  "theoremNames": [
+    "Cryptopals.UniformBelowStreamLayout.packed_length",
+    "Cryptopals.UniformBelowStreamLayout.unpacked_shape",
+    "Cryptopals.UniformBelowStreamLayout.unpack_pack",
+    "Cryptopals.UniformBelowStreamLayout.pack_unpack",
+    "Cryptopals.UniformBelowStreamLayout.packed_trace",
+    "Cryptopals.UniformBelowStreamEquiv.trace_preserved",
+    "Cryptopals.UniformBelowStreamEquiv.stream_event_card",
+    "Cryptopals.CurveFieldSequentialLaw.row_sample_report",
+    "Cryptopals.CurveFieldSequentialLaw.sampled_report",
+    "Cryptopals.CurveFieldSequentialLaw.raw_trace_eq",
+    "Cryptopals.CurveFieldSequentialLaw.sampled_stream_report",
+    "Cryptopals.CurveFieldSequentialProbability.classify_stream_value",
+    "Cryptopals.CurveFieldSequentialProbability.stream_failures_map",
+    "Cryptopals.CurveFieldSequentialProbability.large_field_stream_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.UniformBelowStreamLayout.packed_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamLayout.unpacked_shape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamLayout.unpack_pack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamLayout.pack_unpack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamLayout.packed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamEquiv.trace_preserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.UniformBelowStreamEquiv.stream_event_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialLaw.row_sample_report": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialLaw.sampled_report": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialLaw.raw_trace_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialLaw.sampled_stream_report": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialProbability.classify_stream_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialProbability.stream_failures_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveFieldSequentialProbability.large_field_stream_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteStoppedWindow.lean": "5b4bf22123db5befed8e0aab296c347f1cf33f927afe5b380cdc0e768b5ebfa8",
+    "lean/UniformBelowStoppedWindow.lean": "6b349be59cf1176f2d00242c7d900f608563257406578b6c3b198391877b8719",
+    "lean/UniformBelowSchedule.lean": "3b2fa922a59d45c24abdeacf20ae45397092974508d837f079c28cffb54b8eaf",
+    "lean/UniformBelowStreamLayout.lean": "1bde65431ed6a12bedacb2e3cfcfb646201d44851d710230766cd4d9ac4f7303",
+    "lean/UniformBelowStreamEquiv.lean": "dbd5f96d68c36c938529dd9db7bcd2a62b3e44da6a36ace5c1f7740703bf4c0a",
+    "lean/CurveFieldSequentialLaw.lean": "c88561d3744ac83266da94446bc105c162e4a14e283d01582f4c3ee4f5ab8388",
+    "lean/CurveFieldSequentialProbability.lean": "72feda49ea6c37f25dd7d52358abc52df234b4344e44ea65b3753b4133e04479",
+    "lean/AuditCurveFieldSequentialProbability.lean": "a7cdbdabe8e32c9e1eec725b8864a97f87f09749e4c9f6202aeb627292e343e1"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/SEAEntrySampledValue.lean": "1477572824a56b4b51b849107de810d8d712c749c0cc27caf230e891193a6427",
+    "lean/SEAEntryByteLaw.lean": "e2efc32d27b81a1681cc1d22894a658cd38cec6be95843a362e819686207af1f",
+    "lean/CurveEntryCompositeSoundness.lean": "cc510a52b554b7a15d053cb6a45cb650d4de5a2134f6be7873d44274b28bdc06"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41",
+    "lean/.lake/build/lib/lean/SEAEntryPrimalityWork.olean": "0d34b5fee149d924b6f1eceb13b3d91c292064f4167cb67f28d93dfe87e2c2cc",
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/Rsa39StrongQuarter.olean": "67edb39d9bc00af7b9e43bf049bd60c405512e3003d3a97a8c843e63cf1b8679",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/SEAEntryByteLaw.olean": "7dbc9e66ccc0034095760d3b8e141c2a2f50cd9e8800fe5d4cea31a8be7322cd",
+    "lean/.lake/build/lib/lean/SEAEntrySampledValue.olean": "a2c2da3581a4662d9ac3adc40c70252d2d15a0850bf175ec797a060c34370ec4",
+    "lean/.lake/build/lib/lean/CurveEntryCompositeSoundness.olean": "894357d962795450e408151d0340f3dbede642600ded7b003e06445df82e76b8"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/uniform-below-schedule-proofs.json": "347facd78406da3d8bc37200db247cbea7168313391c1e32870102f55806f6ef",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
+    "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
+    "docs/benchmarks/curve-entry-composite-soundness-proofs.json": "9ba9aa9825875d4bc2a1023708828951f19e7b818906ee54ce02132db7a568b6"
+  },
+  "modulePeakJobMiB": {
+    "FiniteStoppedWindow": 2144.383,
+    "UniformBelowStoppedWindow": 2275.145,
+    "UniformBelowSchedule": 2292.086,
+    "UniformBelowStreamLayout": 2276.059,
+    "UniformBelowStreamEquiv": 2268.402,
+    "CurveFieldSequentialLaw": 4179.0,
+    "CurveFieldSequentialProbability": 5891.715,
+    "AuditCurveFieldSequentialProbability": 5902.387
+  },
+  "peakJobMiB": 5902.387,
+  "validationModuleElapsedSeconds": {
+    "FiniteStoppedWindow": 88.371,
+    "UniformBelowStoppedWindow": 18.823,
+    "UniformBelowSchedule": 9.148,
+    "UniformBelowStreamLayout": 10.263,
+    "UniformBelowStreamEquiv": 11.73,
+    "CurveFieldSequentialLaw": 20.004,
+    "CurveFieldSequentialProbability": 191.495,
+    "AuditCurveFieldSequentialProbability": 28.31
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteStoppedWindow.olean": "6009dded5c0b4e33b310449371f3347f4de86a6e7bc519d881a5f1b0df6ef250",
+    "lean/.lake/build/lib/lean/UniformBelowStoppedWindow.olean": "f01d4f97e63f033dc0de7c805f29d465eeb1390030208fb9ef5cad29571c9788",
+    "lean/.lake/build/lib/lean/UniformBelowSchedule.olean": "b52130f593c7cce43f60c5fa52f2d0746e7a5cd4b9e6cb0e2f1b6bfe341133f6",
+    "lean/.lake/build/lib/lean/UniformBelowStreamLayout.olean": "1d6a5a010788a625032be992022967adf644553fca73d2759e646030cb062246",
+    "lean/.lake/build/lib/lean/UniformBelowStreamEquiv.olean": "e06b5d73878e8d898dbcb122d5faec4fc8ac1989028eedd43b91a0981511b531",
+    "lean/.lake/build/lib/lean/CurveFieldSequentialLaw.olean": "c02b006b94eb33d850e48cd664c191cc14069896adf161e90488fa4a58ba40d5",
+    "lean/.lake/build/lib/lean/CurveFieldSequentialProbability.olean": "48a147399c05af10073adea23eba2cb90b6bd6eecacaf0bf12729c6f1a0c413c",
+    "lean/.lake/build/lib/lean/AuditCurveFieldSequentialProbability.olean": "317840c83a9c7b4a7ef90cbd476700e2702dec10bfa25c951e447ecbc1be7e74"
+  },
+  "uniformFiniteRawStream": true,
+  "nativeHostRunPerformed": false,
+  "hostEntropyValidated": false,
+  "completeF23": false,
+  "completeGoal": false
+}
