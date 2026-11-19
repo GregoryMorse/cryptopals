@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "a6461445ffe86163cb1e6cfdc99aad3e0bce1bbd897c2a1a4c75e096225551b3",
-  "candidateInventorySha256": "ce8df14a8351c56fc410e626fbb9de71657e31f823f897a9884495826570be4d",
-  "candidateNameCount": 17619,
+  "candidateSourceGraphReceiptSha256": "5c4f47bdcb7e4858b1bae82670ffa92302f6565d869065fc019fca10de44460e",
+  "candidateInventorySha256": "e20f3c0d702048728d415700470f369d5da5ae27370fa3aa802f525b8413f8ae",
+  "candidateNameCount": 17626,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5608,
+  "registeredSourceCount": 5610,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5628,
+  "serialModuleCount": 5630,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -5642,9 +5642,11 @@
     "SEAComplexityFamilies",
     "AuditSchoofComplexityCheckpoint",
     "AuditCurveEntryPairedContract",
-    "AuditSEAComplexityCheckpoint"
+    "CurveEntrySharedStreamContract",
+    "AuditSEAComplexityCheckpoint",
+    "AuditCurveEntrySharedStreamContract"
   ],
-  "graphSha256": "eb872b5f734252fa866350e8d2f3114ea1b094a4537de1937494e8ad2ab6b6e1",
+  "graphSha256": "af680905564f834f7382449a395aaafba045b07c6d6b67c06d0dfe65a6cfd4a5",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5694,6 +5696,7 @@
     "docs/benchmarks/curve-entry-composite-soundness-proofs.json": "9ba9aa9825875d4bc2a1023708828951f19e7b818906ee54ce02132db7a568b6",
     "docs/benchmarks/curve-entry-paired-contract-proofs.json": "69fd98cfb582001645a8658629412ca68de630bdfdd5c607175baca8b2a1afd0",
     "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
+    "docs/benchmarks/curve-entry-shared-stream-contract-proofs.json": "f4697a7c63f4d715c01637d84f71e00e1655b92d2f404142a03f5d0019573128",
     "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
     "docs/benchmarks/curve-field-sequential-probability-proofs.json": "87489693c39ccb05d6d84cb21622a7be8a4c4fbe52f09270023d11c8cd6678a6",
     "docs/benchmarks/curve-field-shared-stream-proofs.json": "cab5bcf0f4c0205cda7bdf48c95c13270da31f4f8e4ac8164b2bb865da2929ef",
@@ -18145,7 +18148,7 @@
       ]
     }
   },
-  "untimedModuleCount": 4100,
+  "untimedModuleCount": 4102,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -22246,11 +22249,13 @@
     "CurveEntryPairedContract",
     "AuditSchoofComplexityCheckpoint",
     "AuditCurveEntryPairedContract",
-    "AuditSEAComplexityCheckpoint"
+    "CurveEntrySharedStreamContract",
+    "AuditSEAComplexityCheckpoint",
+    "AuditCurveEntrySharedStreamContract"
   ],
   "observedMedianHighSeconds": 12.336,
-  "illustrativeUntimedMedianProjectionSeconds": 50577.6,
-  "illustrativeSerialCompilerSeconds": 97087.471,
+  "illustrativeUntimedMedianProjectionSeconds": 50602.272,
+  "illustrativeSerialCompilerSeconds": 97112.143,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
