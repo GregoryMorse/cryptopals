@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "988e606f1079c50daaf4c49f0d55cdd3c1b9883e7e359b97fd68eeee69d75963",
-  "candidateInventorySha256": "b37a2e96f2c6454673dc97acd7fb0e2be06a638d30486e0939ae23a17f2211f2",
-  "candidateNameCount": 17601,
+  "candidateSourceGraphReceiptSha256": "a6461445ffe86163cb1e6cfdc99aad3e0bce1bbd897c2a1a4c75e096225551b3",
+  "candidateInventorySha256": "ce8df14a8351c56fc410e626fbb9de71657e31f823f897a9884495826570be4d",
+  "candidateNameCount": 17619,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5604,
+  "registeredSourceCount": 5608,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5624,
+  "serialModuleCount": 5628,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -412,6 +412,7 @@
     "Solution6_43",
     "Solution6_45",
     "FinitePrefixBudget",
+    "FinitePrefixPair",
     "UniformBelowStoppedWindow",
     "GCM64ExplicitSpan",
     "GCM64GrayScan",
@@ -711,6 +712,7 @@
     "FinitePrefixTailBudget",
     "AuditFiniteCappedSamplerCounts",
     "UniformBelowAdaptive",
+    "UniformBelowEarlyStop",
     "UniformBelowScheduleJoint",
     "UniformBelowStreamLayout",
     "GCM64PairedSelector",
@@ -5608,9 +5610,11 @@
     "TwistPointExact60",
     "AuditCurveEntryCertifiedPrimality",
     "AuditCurveFieldSequentialProbability",
+    "CurveFieldSharedStream",
     "CurveAtkinQuotientInputPrices",
     "AuditCurveFamily59",
     "TwistObserved60",
+    "AuditCurveFieldSharedStream",
     "CurveAtkinDegreeInputPrices",
     "AuditTwistFoundations60",
     "CurveAtkinCandidateInputPrices",
@@ -5640,7 +5644,7 @@
     "AuditCurveEntryPairedContract",
     "AuditSEAComplexityCheckpoint"
   ],
-  "graphSha256": "278c8e833aaea29a2e56959df5047a44a6a8b3022eaf0b493efabc17708d974b",
+  "graphSha256": "eb872b5f734252fa866350e8d2f3114ea1b094a4537de1937494e8ad2ab6b6e1",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5692,6 +5696,7 @@
     "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d",
     "docs/benchmarks/curve-family59-math-proofs.json": "eff0b7dbf18396231f64f25350c300d8bf4ec1d97fe3f433bff3221f6306c65f",
     "docs/benchmarks/curve-field-sequential-probability-proofs.json": "87489693c39ccb05d6d84cb21622a7be8a4c4fbe52f09270023d11c8cd6678a6",
+    "docs/benchmarks/curve-field-shared-stream-proofs.json": "cab5bcf0f4c0205cda7bdf48c95c13270da31f4f8e4ac8164b2bb865da2929ef",
     "docs/benchmarks/curve-order-factorization-proofs.json": "a804b450317e666c1d544730b06d417712a5b22b3b340b0cfb9f78afe9d22063",
     "docs/benchmarks/cyclic-affine-fibers-proofs.json": "9586eeae6abb5059c7b3baab3f42ee0137cc64a9153b9bc0f33dbd7a459c03c7",
     "docs/benchmarks/cyclic-exact-order-indices-proofs.json": "c971b0a01cf7f6dd1ce8c29b688ef99595ff3b2d06a799c7ec5ab2c4c3235e86",
@@ -18140,7 +18145,7 @@
       ]
     }
   },
-  "untimedModuleCount": 4096,
+  "untimedModuleCount": 4100,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -18457,6 +18462,7 @@
     "LllArrayLattice62",
     "LllRawReceiptComposition62",
     "FinitePrefixBudget",
+    "FinitePrefixPair",
     "UniformBelowStoppedWindow",
     "GCM64ExplicitSpan",
     "GCM64GrayScan",
@@ -18663,6 +18669,7 @@
     "FinitePrefixTailBudget",
     "AuditFiniteCappedSamplerCounts",
     "UniformBelowAdaptive",
+    "UniformBelowEarlyStop",
     "UniformBelowScheduleJoint",
     "UniformBelowStreamLayout",
     "GCM64PairedSelector",
@@ -22233,6 +22240,8 @@
     "CurveFieldSequentialProbability",
     "AuditCurveEntryCertifiedPrimality",
     "AuditCurveFieldSequentialProbability",
+    "CurveFieldSharedStream",
+    "AuditCurveFieldSharedStream",
     "AuditCurveArithmeticModelCheckpoint",
     "CurveEntryPairedContract",
     "AuditSchoofComplexityCheckpoint",
@@ -22240,8 +22249,8 @@
     "AuditSEAComplexityCheckpoint"
   ],
   "observedMedianHighSeconds": 12.336,
-  "illustrativeUntimedMedianProjectionSeconds": 50528.256,
-  "illustrativeSerialCompilerSeconds": 97038.127,
+  "illustrativeUntimedMedianProjectionSeconds": 50577.6,
+  "illustrativeSerialCompilerSeconds": 97087.471,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
