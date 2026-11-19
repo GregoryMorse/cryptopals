@@ -626,7 +626,7 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-19T01:03:01.136137+00:00",
+  "recordedAtUtc": "2026-11-19T01:32:36.451944+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4e",
   "statePlanningProjection": {
@@ -765,8 +765,8 @@
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "e13885cbdc6ceb9c30dfc535d50deb9efb5f2b9c11ac6ae8cadf12c02e0779c4",
     "docs/PURE_MATH_EXECUTION.md": "e1429d1ca281e753efe6816471170925c975174b7f7b1d2fa0c959919c90367c",
     "scripts/render_pure_math_execution_plan.py": "1470bf519e0fcb23e6e879148f61bff0c5bfba05819ca9d47f3f9e2dc55940d1",
-    "docs/MATHEMATICS_FINISH_ROUNDS.md": "de1caa783ee18fb00815b8c643410bedaaf44abaaca04b88f653a7bf9e2736d5",
-    "docs/benchmarks/mathematics-finish-rounds.json": "1f1dd74048301c9cdd4c81f67eaa48eef9287e384b27544670074ff9b343414c",
+    "docs/MATHEMATICS_FINISH_ROUNDS.md": "f661e5dbe5a683b9871e118ec032114eebef3ffefd7e936de258c0a82769c3f7",
+    "docs/benchmarks/mathematics-finish-rounds.json": "dd90526a2b6d00d1142d3942c9861cf9d2b8bc498b975c9e81313c3e5c47980d",
     "scripts/render_mathematics_finish_rounds.py": "8c70493c2a1558efed3c35c6a0847576d87715a4bb60c31acc2c4d43d2ed1f93",
     "scripts/check_mathematics_finish_rounds.py": "8b84c31e5fbb5e48124a7ce1283dc4dd66d6287ed770c754fdff6cc1f2b467cc",
     "scripts/check_pinned_math_evidence.py": "56882f9d66f6b51d50010a9f9d4209716fb77eff8cfb26333a226b177cef67d4",
@@ -779,7 +779,7 @@
     "docs/CHALLENGE_SET4_D25_ACCEPTANCE.md": "02b31dbefa7e40d4849fa3ff4460c495bbf33a385623e8ff8598b314413f163f",
     "docs/benchmarks/challenge-set4-d25-entry-math-proofs.json": "eb7dacd81845ee7e8f838507ed877e72e1a3de90fd3b765784c0b2aae3008c62",
     "docs/MATHEMATICAL_GAPS.md": "184acb057bda3016413970f77285e4b76bcf5b6d29e3f5fdabe5a5c6edc2c381",
-    "docs/REMAINING_GAPS.md": "6b6256b5ac5a4af73253e320de4385cbae47a2b891f2dd3f39033071be9ad87f",
+    "docs/REMAINING_GAPS.md": "4767d912ca99e09360f34d6c7ffcf804c7fc2b94e367eb43d0c5028c1a7a54ac",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
     "docs/RESEARCH_PAPERS.md": "57c199b843cc69296dbb050027fbc93763302300d09d6424c116223cca283796",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
@@ -798,7 +798,7 @@
     "docs/benchmarks/challenge-prefix-46-46.json": "1da68afcd5ed8159bbc9a290a1d068a43f72f7733ef24dbc36053e9e54a03c9c",
     "docs/CHALLENGE_SET6_PARITY_MATHEMATICS.md": "ef5bb65df909a9eb294ca1e56bdfd051f90c30fc0138bf577f53eca7f614f4ad"
   },
-  "sourceCheckpointCommit": "af098ba6e185d8a166a2e9f92475d0b5a7e0c714",
+  "sourceCheckpointCommit": "ea06cd37057d7a75ad9e8ca39bfb55badfc3cb9c",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 2,
