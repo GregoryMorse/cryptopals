@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Actual large-field primality classification with strong-liar soundness and sampler exhaustion under uniform raw byte tables.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 3072,
+  "moduleMemoryCapsMiB": {
+    "SEAEntrySampledValue": {
+      "lean": 2048,
+      "windowsJob": 5120
+    },
+    "CurveEntryCompositeSoundness": {
+      "lean": 3072,
+      "windowsJob": 7168
+    },
+    "AuditCurveEntryCompositeSoundness": {
+      "lean": 3072,
+      "windowsJob": 7168
+    }
+  },
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 16,
+  "theoremNames": [
+    "Cryptopals.SEAEntrySampledValue.sampler_loop_value",
+    "Cryptopals.SEAEntrySampledValue.sampler_value",
+    "Cryptopals.SEAEntrySampledValue.sampled_success_iff",
+    "Cryptopals.SEAEntrySampledValue.sampled_none",
+    "Cryptopals.SEAEntrySampledValue.large_screen",
+    "Cryptopals.SEAEntrySampledValue.large_even_rejected",
+    "Cryptopals.CurveEntryCompositeSoundness.row_value",
+    "Cryptopals.CurveEntryCompositeSoundness.sampled_selected_iff",
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_value",
+    "Cryptopals.CurveEntryCompositeSoundness.accepted_mask",
+    "Cryptopals.CurveEntryCompositeSoundness.exhausted_mask",
+    "Cryptopals.CurveEntryCompositeSoundness.composite_passing_masks_bound",
+    "Cryptopals.CurveEntryCompositeSoundness.composite_failure_subset",
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_decision_bound",
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_decision_128",
+    "Cryptopals.CurveEntryCompositeSoundness.original_admissions_reject"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SEAEntrySampledValue.sampler_loop_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntrySampledValue.sampler_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntrySampledValue.sampled_success_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntrySampledValue.sampled_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntrySampledValue.large_screen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEntrySampledValue.large_even_rejected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.row_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.sampled_selected_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.accepted_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.exhausted_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.composite_passing_masks_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.composite_failure_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_decision_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.large_field_decision_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEntryCompositeSoundness.original_admissions_reject": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/SEAEntrySampledValue.lean": "1477572824a56b4b51b849107de810d8d712c749c0cc27caf230e891193a6427",
+    "lean/CurveEntryCompositeSoundness.lean": "cc510a52b554b7a15d053cb6a45cb650d4de5a2134f6be7873d44274b28bdc06",
+    "lean/AuditCurveEntryCompositeSoundness.lean": "034b100e95da5ed69d6c74b7f4be2804f6a05d11a95e2190cf0d2ff1dbb349c2"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/SEAEntryPrimalityWork.lean": "06c49f930640887fbd15451f260997e26d1bf5777cbc27482aa2e7769b4d8f8b",
+    "lean/SEAEntryPrimeCompleteness.lean": "20fef37f1ba6d32b274ab05964369af920120ed774f40f1b21f79431b0b5a7e5",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/Rsa39StrongQuarter.lean": "f1927bfe534aaf2be8c395ebe632aa1143c071079d4436c0695844ac913a1a8b",
+    "lean/CurveEntryRawOrderProbability.lean": "00d78e0b437b187877e9aa658cae7f76f172412caed2220438a768c927bcb7e7",
+    "lean/SEAEntryByteLaw.lean": "e2efc32d27b81a1681cc1d22894a658cd38cec6be95843a362e819686207af1f"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/SEAEntryPrimalityWork.olean": "0d34b5fee149d924b6f1eceb13b3d91c292064f4167cb67f28d93dfe87e2c2cc",
+    "lean/.lake/build/lib/lean/SEAEntryPrimeCompleteness.olean": "5e4f4eb488c219f61bd6fc98c037f8768680cb0dd98288797439a8a57935b967",
+    "lean/.lake/build/lib/lean/UniformBelowSource.olean": "ffa12bb2a9338730d73159dccd572d4debf8a680de84ddfa30a2ed29d104cacb",
+    "lean/.lake/build/lib/lean/Rsa39StrongQuarter.olean": "67edb39d9bc00af7b9e43bf049bd60c405512e3003d3a97a8c843e63cf1b8679",
+    "lean/.lake/build/lib/lean/CurveEntryRawOrderProbability.olean": "47ea51f02250a1897bb92a1bea034a7621a7c61d929dbe6c4d77c652bc809f6c",
+    "lean/.lake/build/lib/lean/SEAEntryByteLaw.olean": "7dbc9e66ccc0034095760d3b8e141c2a2f50cd9e8800fe5d4cea31a8be7322cd",
+    "lean/.lake/build/lib/lean/UniformBelowProduct.olean": "e2c2932686c8f114e4c644e0ddfcf3802d37eb1efd7bd966c302480bdb2c0555",
+    "lean/.lake/build/lib/lean/UniformBelowTransfer.olean": "83ba3a8477653a7aed5f04df9b9796fa07ea41a19548e36a274b8b056010e05c",
+    "lean/.lake/build/lib/lean/UniformBelowCounting.olean": "01c51d21801d5e44efb84735224339e4ac13371da2f8dbd6651dcdedd709c555",
+    "lean/.lake/build/lib/lean/CollisionProbabilityBudget.olean": "4750d20dc5068fe7de28a76d1d77ba3eb9e0c38f5d9fcefc12522b684e43f757",
+    "lean/.lake/build/lib/lean/CollisionSearchProbability.olean": "31e7614f7c288c3fedab7131b59f1054455c8a8605ed99b1d73b5ae0ac670790",
+    "lean/.lake/build/lib/lean/CollisionUniformCounting.olean": "13d617ffae58124d86c0c220c25e58a74f177ea170b8a49b2b2f3a8bb4a34c41"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json": "9d1b239d15a8d4f53ceb7c0cda50cbf8e78c33ff558b3c90fc792b4f987182d2",
+    "docs/benchmarks/curve-original-entries-source-checkpoint.json": "bb717dadec2726b6d80af619968509ce2ab86c0897f898d2ff76eef3a4d37711",
+    "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
+    "docs/benchmarks/sea-entry-admission-probability-proofs.json": "acb62aace5f7de0e36540a6371fe3666fb2d103205766da039a4ad10b226dc54",
+    "docs/benchmarks/curve-entry-raw-order-probability-proofs.json": "34021abe33541203028d5b2b93501cd86fc902ae56414b34227ea35293de299d"
+  },
+  "modulePeakJobMiB": {
+    "SEAEntrySampledValue": 4176.191,
+    "CurveEntryCompositeSoundness": 5900.465,
+    "AuditCurveEntryCompositeSoundness": 5904.383
+  },
+  "peakJobMiB": 5904.383,
+  "validationModuleElapsedSeconds": {
+    "SEAEntrySampledValue": 21.523,
+    "CurveEntryCompositeSoundness": 29.825,
+    "AuditCurveEntryCompositeSoundness": 28.137
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/SEAEntrySampledValue.olean": "a2c2da3581a4662d9ac3adc40c70252d2d15a0850bf175ec797a060c34370ec4",
+    "lean/.lake/build/lib/lean/CurveEntryCompositeSoundness.olean": "894357d962795450e408151d0340f3dbede642600ded7b003e06445df82e76b8",
+    "lean/.lake/build/lib/lean/AuditCurveEntryCompositeSoundness.olean": "43137bd4db05351fd5b348af71af71f9eaa90525675d6db203b0cd9618b2ed68"
+  },
+  "nativeHostRunPerformed": false,
+  "completeF23": false,
+  "completeGoal": false,
+  "scopePremises": [
+    "Modulus at least 2^64. The expected result is its mathematical primality verdict. A report with no verdict due to sampler exhaustion is counted as a failure.",
+    "Uniform choice of the complete table of raw bytes at the original decoder's fixed word width.",
+    "For bits of total reliability, positive rounds must fit 2^slack, 2*rounds must be at least bits+1 and the per-round draw cap must be at least bits+1+slack. In particular, 65 to 256 rounds and cap >= 137 suffice for 128 bits."
+  ],
+  "largeFieldClassificationIncludingExhaustion": true,
+  "fixedBaseBelow64CompositeSoundnessChecked": false,
+  "hostEntropyLawChecked": false
+}
