@@ -1,0 +1,39 @@
+{
+  "scope": "F07-T4 all nonunit residues, including zero",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingNonunitRecovery48.positive_nonunit_ciphertext_ne_zero",
+    "Cryptopals.PaddingNonunitRecovery48.nonunit_recovers_including_zero"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingNonunitRecovery48.positive_nonunit_ciphertext_ne_zero": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingNonunitRecovery48.nonunit_recovers_including_zero": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3062.273,
+  "modulePeakJobMiB": {
+    "PaddingNonunitRecovery48": 3062.273,
+    "AuditPaddingNonunitRecovery48": 3057.371
+  },
+  "moduleElapsedSeconds": {
+    "PaddingNonunitRecovery48": 15.784,
+    "AuditPaddingNonunitRecovery48": 14.064
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a",
+    "lean/AuditPaddingNonunitRecovery48.lean": "b3edb5f7b2e3c5df158717096dff0d07d16dbd69e8e7fb3e555ac5601e3262e1"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingFactorRecovery48.lean": "728710ce92312998f9141e9785f153316799ec1f2cae08a206d412499f263fd8"
+  },
+  "checkedObjectSha256": {
+    "PaddingNonunitRecovery48": "b09877ffc9bc29e0813019d341aa3725a2ab671cdb71859eb7fae1bbb11712ec",
+    "AuditPaddingNonunitRecovery48": "2f471619ee52e8068ea4ab94b4de4dbae3c0649e7e54208ff4e6c845db531d8e"
+  },
+  "limitation": "This theorem assumes distinct prime factors, a positive exponent, the stated exponent-period coprimality, and a period greater than one. It closes recovery for all nonunit residues, including zero, but does not identify the concrete implementation branch or discharge the separate unit route and source/oracle joins. F07 remains open."
+}

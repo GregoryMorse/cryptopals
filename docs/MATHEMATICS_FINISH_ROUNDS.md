@@ -485,6 +485,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-factor-recovery48-proofs.json` (4 exact names; a nonunit internal message under a positive exponent yields a prime factor from the ciphertext gcd, and the factor-derived period gives a computed Euclidean inverse that recovers the original residue). The all-residue modular round trip covers the nonunit branch without a probabilistic assumption. This closes the previously noted factor-to-recovery mathematical step, but not the concrete Python/C# branch, the unit route, or the actual source/oracle join; F07 remains open.
 
+- `docs/benchmarks/padding-nonunit-recovery48-proofs.json` (2 exact names; the zero ciphertext recovers zero, and any positive nonunit residue strictly below a distinct-prime modulus has nonzero powered ciphertext). Together with the factor-derived inverse theorem, Lean proves exact recovery for every nonunit residue, including zero. This closes the nonunit mathematical branch under the stated exponent relation; the unit route and concrete source/oracle joins remain open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

@@ -1,0 +1,4 @@
+import PaddingNonunitRecovery48
+
+#print axioms Cryptopals.PaddingNonunitRecovery48.positive_nonunit_ciphertext_ne_zero
+#print axioms Cryptopals.PaddingNonunitRecovery48.nonunit_recovers_including_zero
