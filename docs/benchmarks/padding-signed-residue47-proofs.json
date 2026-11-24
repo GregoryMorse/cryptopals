@@ -1,0 +1,91 @@
+{
+  "acceptedUnitFamilyReflectedCountOne": true,
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingSignedResidue47.accepted_unit_reflection_work_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedResidue47.edge_reflected_prefix_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedResidue47.edge_reflected_quotient_count_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedResidue47.reflected_count_eq_range_length": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSignedResidue47.reflected_mod_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedResidue47.reflected_prefix_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 6,
+  "completeF07": false,
+  "completeF07T3": false,
+  "csharpRouteUsesSignedRepresentative": false,
+  "domainPremises": [
+    "positive modulus and width with 3*b <= modulus for prefix reflection",
+    "t > 0, b = 32767*t, n = 65536*b + 1 for the one-position family"
+  ],
+  "executableControllerUsesSignedRepresentative": false,
+  "generalizedHighWindowRefinementExactnessProved": false,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingSignedResidue47": 1.7,
+    "PaddingSignedResidue47": 1.858
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingSignedResidue47": 796.062,
+    "PaddingSignedResidue47": 812.473
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingQuotientLower47.lean": "224228db208c870cc20783c097dc2e472e02defca1d0f41674c5a44abb72ce77",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede"
+  },
+  "passed": true,
+  "peakJobMiB": 812.473,
+  "planSha256Lf": "4ced56fa896821d9a2f68de8318574d0fe4173f0ae9c616784eaa5fc5d641750",
+  "prefixReflectedWindowEquivalenceProved": true,
+  "priorReceiptSha256": {
+    "docs/benchmarks/padding-quotient-lower47-proofs.json": "8fbacba1bd659c456577e58eb1cdb9cac65fe7a9e267cded7673132e4795f5ba"
+  },
+  "pureMathematicsOnly": true,
+  "pythonRouteUsesSignedRepresentative": false,
+  "reflectedRangeLengthEqualsCount": true,
+  "reflectedResidueIncludingZeroProved": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingSignedResidue47.olean": "88a6b4de6aa893a093d1c44c8d26fa6f32af6b3fdb4a44bb802633d1a3177ffa",
+    "lean/.lake/build/lib/lean/PaddingSignedResidue47.olean": "992b6a1206b6b0e559870dce73c97ec108ce5b87565bac023c17de6b069e66bb"
+  },
+  "scope": "F07-T3 signed-residue reflection and one-position quotient range in the accepted-unit lower-bound family",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingSignedResidue47.lean": "9c580a1076040152eb72f72df0935246b960ae62ce21673169ddbe30d29190d5",
+    "lean/PaddingSignedResidue47.lean": "b061caf3a6e0d27c13ef556e0d1d4cba831ee6125ce7b67df4ecfc380c007620"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingSignedResidue47.reflected_mod_eq",
+    "Cryptopals.PaddingSignedResidue47.reflected_prefix_iff",
+    "Cryptopals.PaddingSignedResidue47.edge_reflected_prefix_iff",
+    "Cryptopals.PaddingSignedResidue47.reflected_count_eq_range_length",
+    "Cryptopals.PaddingSignedResidue47.edge_reflected_quotient_count_one",
+    "Cryptopals.PaddingSignedResidue47.accepted_unit_reflection_work_family"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerWorkBoundProved": false,
+  "windowsJobMemoryMiB": 5120
+}

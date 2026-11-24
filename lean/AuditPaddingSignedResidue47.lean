@@ -1,0 +1,8 @@
+import PaddingSignedResidue47
+
+#print axioms Cryptopals.PaddingSignedResidue47.reflected_mod_eq
+#print axioms Cryptopals.PaddingSignedResidue47.reflected_prefix_iff
+#print axioms Cryptopals.PaddingSignedResidue47.edge_reflected_prefix_iff
+#print axioms Cryptopals.PaddingSignedResidue47.reflected_count_eq_range_length
+#print axioms Cryptopals.PaddingSignedResidue47.edge_reflected_quotient_count_one
+#print axioms Cryptopals.PaddingSignedResidue47.accepted_unit_reflection_work_family
