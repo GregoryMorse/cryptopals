@@ -1,0 +1,6 @@
+import PaddingSelectedAllResidues48
+
+#print axioms Cryptopals.PaddingSelectedAllResidues48.branch_bad_count
+#print axioms Cryptopals.PaddingSelectedAllResidues48.wholeSourceBad
+#print axioms Cryptopals.PaddingSelectedAllResidues48.whole_source_bad_count_128
+#print axioms Cryptopals.PaddingSelectedAllResidues48.observed_nonunit_recovers

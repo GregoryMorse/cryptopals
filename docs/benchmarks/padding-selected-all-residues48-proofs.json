@@ -1,0 +1,55 @@
+{
+  "scope": "F07 observed-ciphertext all-residue source event and deterministic nonunit recovery",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingSelectedAllResidues48.branch_bad_count",
+    "Cryptopals.PaddingSelectedAllResidues48.wholeSourceBad",
+    "Cryptopals.PaddingSelectedAllResidues48.whole_source_bad_count_128",
+    "Cryptopals.PaddingSelectedAllResidues48.observed_nonunit_recovers"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSelectedAllResidues48.branch_bad_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllResidues48.wholeSourceBad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllResidues48.whole_source_bad_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllResidues48.observed_nonunit_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSelectedAllResidues48": {
+      "sourceSha256Lf": "44c682a0ea9227dca91d8e87660646c115f7f1ed31833bbe8839be14579785ad",
+      "objectSha256": "7a13b0a439b58b0f63697687c02f0d25026e36b56c3fbfd84e77c64213f064d4",
+      "peakJobMiB": 3063.406,
+      "elapsedSeconds": 13.23
+    },
+    "AuditPaddingSelectedAllResidues48": {
+      "sourceSha256Lf": "8643974308111ad0268651302b78334a65b765f4f6f509bc3d9b652d077517c5",
+      "objectSha256": "0be96ac916333ba51ee30bbaa712dd1100b737fef4190be274a018359f42984a",
+      "peakJobMiB": 3059.809,
+      "elapsedSeconds": 12.912
+    }
+  },
+  "claim": "The powered ciphertext's observable coprimality test selects the unit finite-source event, whose count is at most 2^-128 under the canonical selected-factor theorem. On the nonunit branch the source bad set is empty, and the previously proved manual factor recovery returns every nonunit residue including zero under the stated exponent relation.",
+  "limits": [
+    "The unit-route event count is not yet a proof of final unblinding to the original residue.",
+    "The exact oracle is mathematical; concrete Python/C# oracle and source correspondence remain open.",
+    "The fixed blinding search may use 33,816,576 draws; practical full work bounds remain open.",
+    "The Lean job peak here was about 3.06 GiB, above the preferred 2 GiB, because the nonunit recovery dependency was imported."
+  ]
+}
