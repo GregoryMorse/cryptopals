@@ -1,0 +1,45 @@
+{
+  "scope": "F07-T4 nonunit factor recovery over two distinct primes",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingFactorRecovery48.left_factor_quotient",
+    "Cryptopals.PaddingFactorRecovery48.right_factor_quotient",
+    "Cryptopals.PaddingFactorRecovery48.computed_all_residue_roundtrip",
+    "Cryptopals.PaddingFactorRecovery48.nonunit_factor_recovers"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingFactorRecovery48.left_factor_quotient": ["propext"],
+    "Cryptopals.PaddingFactorRecovery48.right_factor_quotient": ["propext"],
+    "Cryptopals.PaddingFactorRecovery48.computed_all_residue_roundtrip": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingFactorRecovery48.nonunit_factor_recovers": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3060.07,
+  "modulePeakJobMiB": {
+    "PaddingFactorRecovery48": 3060.07,
+    "AuditPaddingFactorRecovery48": 3057.242
+  },
+  "moduleElapsedSeconds": {
+    "PaddingFactorRecovery48": 13.484,
+    "AuditPaddingFactorRecovery48": 13.011
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingFactorRecovery48.lean": "728710ce92312998f9141e9785f153316799ec1f2cae08a206d412499f263fd8",
+    "lean/AuditPaddingFactorRecovery48.lean": "9292ad225831d27594c15a518c5ca652b0cdf7827ff3e63721eaefba41da6b20"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingNonunitPower48.lean": "09f252e2ad0603c7bda671c0d376dc35b6be804ebe46f4cda6397e40cbb3967c",
+    "lean/RSAProductPrime.lean": "78bc8273744824cc03c7eeb462c8b4fc354bfa98b64830e1a0999144f1ba6c32",
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838"
+  },
+  "checkedObjectSha256": {
+    "PaddingFactorRecovery48": "542c2333704962d379162a63bde41320f3a4e9ad1a2c905557857545f5f4bfc3",
+    "AuditPaddingFactorRecovery48": "fad835f1fff34e3c5a8666388272817111c939321817f9b944446565b6d05976"
+  },
+  "limitation": "The theorem assumes distinct primes, a positive exponent and message, the stated exponent-period coprimality, and a period greater than one. It reconstructs a nonunit internal residue from the gcd-derived factor. It does not connect to the concrete Python/C# branch, the unit hybrid, or the actual oracle/source event; F07 remains open."
+}

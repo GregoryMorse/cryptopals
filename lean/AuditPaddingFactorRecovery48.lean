@@ -1,0 +1,6 @@
+import PaddingFactorRecovery48
+
+#print axioms Cryptopals.PaddingFactorRecovery48.left_factor_quotient
+#print axioms Cryptopals.PaddingFactorRecovery48.right_factor_quotient
+#print axioms Cryptopals.PaddingFactorRecovery48.computed_all_residue_roundtrip
+#print axioms Cryptopals.PaddingFactorRecovery48.nonunit_factor_recovers
