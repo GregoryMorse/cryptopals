@@ -1,0 +1,5 @@
+import TwistReadoutComposition60
+
+#print axioms Cryptopals.TwistReadoutComposition60.collected_signed_class_complete
+#print axioms Cryptopals.TwistReadoutComposition60.seven_factor_period
+#print axioms Cryptopals.TwistReadoutComposition60.seven_factor_signed_class_complete

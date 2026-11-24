@@ -2,7 +2,7 @@
 
 Challenge 59 is accepted in commit `44004f76`. Challenge 60 is pending.
 This pass inspects and changes mathematical sources only. Challenges 47 and 48
-remain deferred; native protocol sources and execution remain separate.
+remain open; native protocol sources and execution remain separate.
 
 The official specification is https://cryptopals.com/sets/8/challenges/60.txt.
 The accepted P27/P31 scope supplies the reduced integer/projective ladder,
@@ -36,6 +36,14 @@ Derive exact orders from actual projection and order screens. Charge rejected
 coordinates and every counter admission/fallback branch.
 
 ## F15-R3: observed residues, all signs and complete recovery
+
+The checked [readout composition](benchmarks/twist60-readout-composition-proofs.json)
+bridge now proves the public finite
+scan collects the true unsigned residues under explicit per-order separation,
+and the seven-factor signed CRT list contains the true class modulo
+37220200115549684379403037 among at most 128 branches. Its scan work is at
+most the sum of the seven half-order budgets. The separation premise and the
+whole candidate readout remain open.
 
 Implement a public first-match scan taking observed tags, with no secret in
 its program arguments. Derive unsigned residues using the actual ladder and

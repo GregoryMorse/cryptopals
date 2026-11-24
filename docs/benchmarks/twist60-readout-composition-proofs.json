@@ -1,0 +1,74 @@
+{
+  "scope": "F15-R3 finite group readout, complete signed CRT class, seven-factor period and branch count",
+  "domainPremises": [
+    "nonempty positive order list",
+    "each supplied base has its stated exact additive order",
+    "tag is invariant under negation",
+    "each observed tag is the stated group value",
+    "earlier guesses in each half-order scan do not collide with the observed tag"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "trueSignedClassUnderPremisesProved": true,
+  "sevenFactorPeriodProved": true,
+  "branchBound128Proved": true,
+  "wholeObservedTagLawProved": false,
+  "wholeCandidateReadoutProved": false,
+  "completeF15R3": false,
+  "completeF15": false,
+  "acceptsChallenge60": false,
+  "theoremNames": [
+    "Cryptopals.TwistReadoutComposition60.collected_signed_class_complete",
+    "Cryptopals.TwistReadoutComposition60.seven_factor_period",
+    "Cryptopals.TwistReadoutComposition60.seven_factor_signed_class_complete"
+  ],
+  "checkedExactNames": 3,
+  "axiomDependencies": {
+    "Cryptopals.TwistReadoutComposition60.collected_signed_class_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistReadoutComposition60.seven_factor_period": [],
+    "Cryptopals.TwistReadoutComposition60.seven_factor_signed_class_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2295.805,
+  "modulePeakJobMiB": {
+    "TwistReadoutScan60": 2295.805,
+    "TwistReadoutComposition60": 2279.656,
+    "AuditTwistReadoutComposition60": 2276.82
+  },
+  "moduleElapsedSeconds": {
+    "TwistReadoutScan60": 84.273,
+    "TwistReadoutComposition60": 8.288,
+    "AuditTwistReadoutComposition60": 7.203
+  },
+  "localModulesChecked": [
+    "TwistReadoutScan60",
+    "TwistReadoutComposition60",
+    "AuditTwistReadoutComposition60"
+  ],
+  "parentSourceSha256": {
+    "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
+    "lean/TwistSignedCRT.lean": "8379e57a95e3ba8401d95e95daa0c840d2773113baaabf9115d1ca5bdf3a84df"
+  },
+  "planSha256Lf": "7757c7e2b418bdcd11813e9c18da1e32d7beb3c91c57ec3f9a6677b414966ce0",
+  "readoutWorkSha256Lf": "5a5cff1fb1fa129cc91ad4a29c340275459a65c3ff525d7e1aef52c2271292f7",
+  "sourceSha256Lf": {
+    "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
+    "lean/TwistReadoutComposition60.lean": "dae58a122d9305a71411ab2a3d563c07c0d3024a74799d6e6c99d66d18d4146a",
+    "lean/AuditTwistReadoutComposition60.lean": "ceb90d6c9293effc0a30a05879abe5af3c40e672cf2bcbeed2038f78ca75e690"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/TwistReadoutScan60.olean": "8e3b97b2da2b39b3d44150075ee13023afd7d049983b586e6e044e0559ec8cac",
+    "lean/.lake/build/lib/lean/TwistReadoutComposition60.olean": "9d7f5661fe0eaab60c813294b93855b032d86a4b0d5d9bd3f13d3a8f3ce92197",
+    "lean/.lake/build/lib/lean/AuditTwistReadoutComposition60.olean": "20e3df5e48d933eecb011ff46650f5d24389b137e551ca1b82bc1bf6a206bac7"
+  }
+}

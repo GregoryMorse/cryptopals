@@ -696,7 +696,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - **F15-T1 (checked):** On the admitted domains, verify the reduced group operation and coordinate change for every bounded input and exceptional element. Join the exact curve and paired cardinalities to the bounded factor lists.
 - **F15-T2 (checked):** For the given reduced coordinate maps and congruence classes, prove the full signed fibers and characterize every compatible CRT class, including coincident zero roots and ambiguous representatives.
-- **F15-T3 (pending):** For a supplied bounded finite set and its stated group predicates, prove completeness and the precise condition for uniqueness. Account for the number of branches and record each failure bound conditional on the explicit input law.
+- **F15-T3 (partial; whole failure and work law open):** `Cryptopals.TwistReadoutComposition60.collected_signed_class_complete` joins the finite group scan with raw signed CRT representatives under explicit exact-order, sign-invariance, honest-observation and collision-separation hypotheses. `seven_factor_period` computes the exact combined period, and `seven_factor_signed_class_complete` proves that the recorded seven-factor list contains the correct residue class among at most 128 branches, with scan work at most the sum of half-order budgets. The hypotheses for the actual observed tags, the complete finite candidate readout, every fallback and the whole failure/work law remain to be established.
 
 **Accepted local theorem bundles:** `P27-01`, `P27-02`, `P27-03`, `P27-04`, `P27-05`, `P31-01`, `P31-02`, `P31-03`, `P31-04`, `P31-05`, `P31-06`, `P31-07`, `P31-08`, `P31-09`.
 
@@ -712,6 +712,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Checked partial dependencies; parent remains pending:**
 
 - `docs/benchmarks/twist60-foundations-math-proofs.json` (93 exact names; `completeTwistFoundations60`).
+- `docs/benchmarks/twist60-readout-composition-proofs.json` (3 exact names; signed class and 128-branch bound under explicit observation and separation premises).
 
 **Concrete remaining work order within this round:**
 
