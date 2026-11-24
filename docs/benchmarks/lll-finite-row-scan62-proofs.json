@@ -1,0 +1,70 @@
+{
+  "scope": "F17-T3 executable finite row scan and sound unique result under an explicitly exposed row",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "allRowsScanned": true,
+  "signedSentinelBothSignsProved": true,
+  "sourceRowExposureProved": false,
+  "completeF17T3": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.LllFiniteRowScan62.checked_row_sound",
+    "Cryptopals.LllFiniteRowScan62.positive_signed_row_candidate",
+    "Cryptopals.LllFiniteRowScan62.negative_signed_row_candidate",
+    "Cryptopals.LllFiniteRowScan62.first_verified_sound",
+    "Cryptopals.LllFiniteRowScan62.first_verified_isSome_of_row",
+    "Cryptopals.LllFiniteRowScan62.first_verified_eq_some_of_row"
+  ],
+  "checkedExactNames": 6,
+  "axiomDependencies": {
+    "Cryptopals.LllFiniteRowScan62.checked_row_sound": [
+      "propext"
+    ],
+    "Cryptopals.LllFiniteRowScan62.positive_signed_row_candidate": [
+      "propext"
+    ],
+    "Cryptopals.LllFiniteRowScan62.negative_signed_row_candidate": [
+      "propext"
+    ],
+    "Cryptopals.LllFiniteRowScan62.first_verified_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllFiniteRowScan62.first_verified_isSome_of_row": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllFiniteRowScan62.first_verified_eq_some_of_row": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 3956.023,
+  "modulePeakJobMiB": {
+    "LllFiniteRowScan62": 3956.023,
+    "AuditLllFiniteRowScan62": 3951.039
+  },
+  "moduleElapsedSeconds": {
+    "LllFiniteRowScan62": 17.016,
+    "AuditLllFiniteRowScan62": 16.527
+  },
+  "localModulesChecked": [
+    "LllFiniteRowScan62",
+    "AuditLllFiniteRowScan62"
+  ],
+  "parentSourceSha256": {
+    "lean/LllPlanarReadout62.lean": "ff5128e0c0a6c0c9f1d2e3502185ade2f0b2905c6e3bf1d89f6604002564495a"
+  },
+  "sourceSha256Lf": {
+    "lean/LllFiniteRowScan62.lean": "ff3e1a278ac160be1ecb7e2c05126f07fe7689b9aaee78d9edc66b73cbb9ad6e",
+    "lean/AuditLllFiniteRowScan62.lean": "cef453f97190bfcccda682d906257ad557487855ee15045d7ade694da75a9902"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/LllFiniteRowScan62.olean": "ae29a2641ce5accf8a42383cfd0f35459bcf7658bc12ffaabe631d79d7767479",
+    "lean/.lake/build/lib/lean/AuditLllFiniteRowScan62.olean": "9ac4a1544bb1e5be6a02c69e48f4a98682dc12d2420e1e7595dd7beda7949027"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "F17-T3 actual initialized LLL output row scan conditional on row exposure",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "allRowsScanned": true,
+  "rowExposureProved": false,
+  "completeF17T3": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedLllRowScan62.computed_row_scan_recovers"
+  ],
+  "checkedExactNames": 1,
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllRowScan62.computed_row_scan_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3977.207,
+  "modulePeakJobMiB": {
+    "BiasedLllRowScan62": 3977.207,
+    "AuditBiasedLllRowScan62": 3976.656
+  },
+  "moduleElapsedSeconds": {
+    "BiasedLllRowScan62": 18.533,
+    "AuditBiasedLllRowScan62": 15.901
+  },
+  "localModulesChecked": [
+    "BiasedLllRowScan62",
+    "AuditBiasedLllRowScan62"
+  ],
+  "parentReceiptSha256": {
+    "docs/benchmarks/lll-finite-row-scan62-proofs.json": "4e1060934d245e7db935b411e9a770d621b8c1bd4a3728fcd12eb5d2e494ec10"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedLllIndependence62.lean": "ac1b96f3c530bcffef7810564239d568cf906f6516bdd10c26916a0f7f5f7bbd"
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedLllRowScan62.lean": "4efdc09d64d08d3d5c110ec1d85743b7491335259d02607a03531c29f0fddcae",
+    "lean/AuditBiasedLllRowScan62.lean": "324fa6bd65b2e8068e2039a5a451766fb6d2437773fe0c9b808136b44020a013"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllRowScan62.olean": "cbfe5f07a64e2ea96ea052552d33dd19d5e1c2b485f38704f8e0ec2b71d586e5",
+    "lean/.lake/build/lib/lean/AuditBiasedLllRowScan62.olean": "52b91b355dd55fef510dc2cbd0208ac3f24aad225193a06b58602de67a746d2a"
+  }
+}
