@@ -1,0 +1,9 @@
+import PaddingSourceResource48
+
+#print axioms Cryptopals.PaddingSourceResource48.recovery_trials_lower
+#print axioms Cryptopals.PaddingSourceResource48.sampler_attempts_lower
+#print axioms Cryptopals.PaddingSourceResource48.reserved_raw_words_lower
+#print axioms Cryptopals.PaddingSourceResource48.reserved_words_exceed_u32
+#print axioms Cryptopals.PaddingSourceResource48.stream_output_block_congr
+#print axioms Cryptopals.PaddingSourceResource48.stream_outputs_prefix_congr
+#print axioms Cryptopals.PaddingSourceResource48.reserved_words_below_2pow38

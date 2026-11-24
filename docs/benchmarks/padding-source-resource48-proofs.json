@@ -1,0 +1,70 @@
+{
+  "scope": "F07 fixed-block source address and locality mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingSourceResource48.recovery_trials_lower",
+    "Cryptopals.PaddingSourceResource48.sampler_attempts_lower",
+    "Cryptopals.PaddingSourceResource48.reserved_raw_words_lower",
+    "Cryptopals.PaddingSourceResource48.reserved_words_exceed_u32",
+    "Cryptopals.PaddingSourceResource48.stream_output_block_congr",
+    "Cryptopals.PaddingSourceResource48.stream_outputs_prefix_congr",
+    "Cryptopals.PaddingSourceResource48.reserved_words_below_2pow38"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSourceResource48.recovery_trials_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.sampler_attempts_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.reserved_raw_words_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.reserved_words_exceed_u32": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.stream_output_block_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.stream_outputs_prefix_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSourceResource48.reserved_words_below_2pow38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSourceResource48": {
+      "sourceSha256Lf": "bd6fe5bc38e1652c6d4002e0f033f82590bffa36563b0e32a556355e3cbed8b2",
+      "objectSha256": "16f3227d3c97f88c73f38908c096b7ba33f21012f5722b3601cbffba0c4549ed",
+      "peakJobMiB": 2271.953,
+      "elapsedSeconds": 63.481
+    },
+    "AuditPaddingSourceResource48": {
+      "sourceSha256Lf": "b19c5a969a0b06d560f2136ebebd4f6af65131d8e9d7f5262c5a53e791e85cc9",
+      "objectSha256": "8bf818e11d4d5b8132fab51913b424d32564491aea0451a155ee86b9b7d284e8",
+      "peakJobMiB": 2263.871,
+      "elapsedSeconds": 9.803
+    }
+  },
+  "claim": "At the 130-bit source budget, at least 34,078,720 observations and 4,430,233,600 reserved raw-word coordinates are scheduled, so a flat coordinate exceeds 32 bits. For a population with Nat.size at most 4096, reserved coordinates are fewer than 2^38 and fit a 64-bit index. Each fixed-block output depends only on its own block; agreeing on blocks before a cutoff gives the same output prefix.",
+  "limits": [
+    "Reserved source positions are not necessarily consumed raw words and do not imply a 4.43-billion-word in-memory allocation.",
+    "The 4096-bit condition bounds the population argument, not the number of actual controller queries.",
+    "No practical controller runtime or memory bound follows; an existing fixture has at least 2^238 quotient positions in one refinement configuration.",
+    "This is a Lean source-layout result, not a Python/C# implementation correspondence or a complete F07 certificate."
+  ]
+}
