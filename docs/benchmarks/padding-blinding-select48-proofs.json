@@ -1,0 +1,97 @@
+{
+  "scope": "F07 first successful canonical blinding-factor selector and integer 129-bit exhaustion bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingBlindingSelect48.blinding_bad_count_129",
+    "Cryptopals.PaddingBlindingSelect48.goodIndices",
+    "Cryptopals.PaddingBlindingSelect48.firstGoodIndex",
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_sound",
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_minimal",
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_none_iff",
+    "Cryptopals.PaddingBlindingSelect48.badBlindingWords",
+    "Cryptopals.PaddingBlindingSelect48.not_bad_blinding_words_iff",
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_exists_of_not_bad",
+    "Cryptopals.PaddingBlindingSelect48.bad_blinding_words_card_eq",
+    "Cryptopals.PaddingBlindingSelect48.selected_blinding_bad_count_129"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingBlindingSelect48.blinding_bad_count_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.goodIndices": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.firstGoodIndex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_minimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_none_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.badBlindingWords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.not_bad_blinding_words_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.first_good_index_exists_of_not_bad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.bad_blinding_words_card_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSelect48.selected_blinding_bad_count_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingBlindingSelect48": {
+      "sourceSha256Lf": "0fdd5726d29823c846a35d7a755fd233e9aa12d89b5b534731ee29e879a78c29",
+      "objectSha256": "ead586c5632948f41eb644ff882170070b93ad4e7ff14e83e39900f681f2f614",
+      "peakJobMiB": 2330.055,
+      "elapsedSeconds": 12.992
+    },
+    "AuditPaddingBlindingSelect48": {
+      "sourceSha256Lf": "da0ab94a781eea9f3a579f1bbdff82744f3464a957ba291f951e3485a5b3a3a4",
+      "objectSha256": "998068be6c033d3fefb7723c84216a93976cb62061a1e4b9a983166894008fea",
+      "peakJobMiB": 2320.359,
+      "elapsedSeconds": 10.724
+    }
+  },
+  "claim": "The selector chooses the least successful raw factor index; it returns none exactly when every draw misses. Its no-result event has the proved integer finite-count bound at most 2^-129 under the stated prime, unit, and width premises.",
+  "limits": [
+    "The selected target has not yet been composed with the controller/source theorem.",
+    "The first-factor run has 33,816,576 worst-case draws; a practical work bound is open.",
+    "Concrete Python/C# source correspondence remains open."
+  ]
+}
