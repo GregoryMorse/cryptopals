@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "For an integer lattice and a fixed direction, the gcd of each mixed minor over any generating rows generates its full image, independently of the basis. The two-vector Gram determinant bounds every squared minor and gives a coordinatewise sufficient condition for lying on the primitive lattice line.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.IntegerLatticeMinorContent.minor_image_iff",
+    "Cryptopals.IntegerLatticeMinorContent.minor_content_dvd_of_lattice_le",
+    "Cryptopals.IntegerLatticeMinorContent.minor_content_eq_of_lattice_eq",
+    "Cryptopals.IntegerLatticeMinorContent.twice_gram_det",
+    "Cryptopals.IntegerLatticeMinorContent.minor_square_le_gram_det",
+    "Cryptopals.IntegerLatticeMinorContent.nonzero_minor_gram_bound",
+    "Cryptopals.IntegerLatticeMinorContent.below_minor_contents_on_line"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.IntegerLatticeMinorContent.minor_image_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.minor_content_dvd_of_lattice_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.minor_content_eq_of_lattice_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.twice_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.minor_square_le_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.nonzero_minor_gram_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorContent.below_minor_contents_on_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/IntegerLatticeMinorContent.lean": "22ff551969b4625300d1fd71fbf088c836fd9e78427a42f66ba4f17857ed943d",
+    "lean/AuditIntegerLatticeMinorContent.lean": "d11189676b43d3a92cf88181a4077ecdababc3dd41d0a3d8511b1ba466603f90"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/IntegerLatticeLine.lean": "94599bf389dae415a7501ed1ec571128a1ff53c077a4d7add0e04e515cf3629e"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/LllIntegerCoordinates62.olean": "6e14424d72295d0ab649ba41e6fc1d42f0d1640c102ec8fd96cb02ce0b1504bb",
+    "lean/.lake/build/lib/lean/IntegerLatticeMinorGap.olean": "8a805bd1e1cb8a1d8aec9ecdfa02948f5e98f10278815f17dce26712667a7aba",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeMinorGap.olean": "0a7d4ecaab0f561f99cbd0045369075ae2ec0e4b37e7af9d23af0eca39f6736f",
+    "lean/.lake/build/lib/lean/IntegerLatticeLine.olean": "9e8c42a8ddff7d831fd850007b96ebd935de60f2c2ebb280173b81a950a843de",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeLine.olean": "f37fea7e47a975b08cfc0deb5742faee344655db52c5bab84c844331e6bf4f16"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/integer-lattice-line-proofs.json": "fedede9093f5788530dcb36c9ee25db4cd2a42117bb838677f48e17e91072b69"
+  },
+  "modulePeakJobMiB": {
+    "IntegerLatticeMinorContent": 2743.746,
+    "AuditIntegerLatticeMinorContent": 2726.375
+  },
+  "peakJobMiB": 2743.746,
+  "validationModuleElapsedSeconds": {
+    "IntegerLatticeMinorContent": 11.914,
+    "AuditIntegerLatticeMinorContent": 10.867
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/IntegerLatticeMinorContent.olean": "ea249bbc11c355e979fd8fcda5e70da374b6320238817733f1a3c77f826e3859",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeMinorContent.olean": "2553e5b278447acaaac39953bb269010a565e03df221896ccbaa5daa0a1c80d4"
+  },
+  "acceptsChallenge62": false,
+  "completeF17": false,
+  "nativeHostRunPerformed": false
+}
