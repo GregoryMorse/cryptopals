@@ -1,0 +1,103 @@
+{
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingWindowRefine47.signedRefine_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.windowCandidateAfter_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.windowRange_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.windowRawRefine_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.windowRefine_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.windowRefine_residue_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowRefine47.window_quotient_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 7,
+  "completeF07": false,
+  "completeF07T3": false,
+  "csharpRouteUsesSignedRefine": false,
+  "domainPremises": [
+    "positive multiplier and modulus",
+    "nonnegative candidate value",
+    "inclusive target lower >= 0 and upper < modulus",
+    "positive prefix width with 3*b <= modulus for signed refinement"
+  ],
+  "executableControllerUsesSignedRefine": false,
+  "filteredSortedMergedWindowCandidateSetExact": true,
+  "finiteWindowScanExact": true,
+  "generalizedWindowFormulaExact": true,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingWindowRefine47": 1.399,
+    "PaddingWindowRefine47": 6.397
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingWindowRefine47": 796.531,
+    "PaddingWindowRefine47": 816.789
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingSignedResidue47.lean": "b061caf3a6e0d27c13ef556e0d1d4cba831ee6125ce7b67df4ecfc380c007620"
+  },
+  "passed": true,
+  "peakJobMiB": 816.789,
+  "planSha256Lf": "50aa081dd312970648bd1ec2879fe3828b38615b9cbc2101c6c6005aec1b0752",
+  "priorReceiptSha256": {
+    "docs/benchmarks/padding-signed-residue47-proofs.json": "94cc9556823fbbbf1e6fcc18b8b8c7731e856826806745f5d804572beb1da857"
+  },
+  "pureMathematicsOnly": true,
+  "pythonRouteUsesSignedRefine": false,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingWindowRefine47.olean": "3759612d111f5a7d899cffd908dee95a2d1467cc167e964218ba95ff6f8fda46",
+    "lean/.lake/build/lib/lean/PaddingWindowRefine47.olean": "dfd4ff60126adcf3b40675589d1d5cac8864fd09d56e7929a889bb81400dd8f7"
+  },
+  "scope": "F07-T3 generalized inclusive-window finite refinement and signed-residue candidate-set exactness",
+  "signedRefineCandidateSetExact": true,
+  "signedWindowWorkBoundProved": false,
+  "sourceSha256Lf": {
+    "lean/AuditPaddingWindowRefine47.lean": "ea40fbe4bd4d38881af98348ea4d58556da9425579785a070d8add5e2d6fcf64",
+    "lean/PaddingWindowRefine47.lean": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingWindowRefine47.windowRange_exact",
+    "Cryptopals.PaddingWindowRefine47.window_quotient_bounds",
+    "Cryptopals.PaddingWindowRefine47.windowCandidateAfter_iff",
+    "Cryptopals.PaddingWindowRefine47.windowRawRefine_exact",
+    "Cryptopals.PaddingWindowRefine47.windowRefine_exact",
+    "Cryptopals.PaddingWindowRefine47.windowRefine_residue_iff",
+    "Cryptopals.PaddingWindowRefine47.signedRefine_exact"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerWorkBoundProved": false,
+  "windowsJobMemoryMiB": 5120
+}

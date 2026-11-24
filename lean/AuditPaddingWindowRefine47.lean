@@ -1,0 +1,9 @@
+import PaddingWindowRefine47
+
+#print axioms Cryptopals.PaddingWindowRefine47.windowRange_exact
+#print axioms Cryptopals.PaddingWindowRefine47.window_quotient_bounds
+#print axioms Cryptopals.PaddingWindowRefine47.windowCandidateAfter_iff
+#print axioms Cryptopals.PaddingWindowRefine47.windowRawRefine_exact
+#print axioms Cryptopals.PaddingWindowRefine47.windowRefine_exact
+#print axioms Cryptopals.PaddingWindowRefine47.windowRefine_residue_iff
+#print axioms Cryptopals.PaddingWindowRefine47.signedRefine_exact
