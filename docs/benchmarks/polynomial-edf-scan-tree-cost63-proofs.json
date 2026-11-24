@@ -1,0 +1,97 @@
+{
+  "scope": "F18-T4 exact first-match predicate accounting and finite EDF scan-tree bound",
+  "domainPremises": [
+    "well-formed EDF bucket with positive polynomial degree",
+    "natural-number recursion fuel",
+    "the existing executable firstProperTraceSplit and edfRun definitions"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "countedScanMatchesExecutableResult": true,
+  "perScanPredicateCountProved": true,
+  "scanCallsLessThanTwiceDegreeProved": true,
+  "totalPredicateCountPlus128DegreeLe256DegreeSquaredProved": true,
+  "perCandidateFieldWorkProved": false,
+  "totalFactorSearchCostProved": false,
+  "completeF18T4": false,
+  "completeF18": false,
+  "acceptsChallenge63": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFScanCount63.findWithCount_result",
+    "Cryptopals.PolynomialEDFScanCount63.findWithCount_work",
+    "Cryptopals.PolynomialEDFScanCount63.scanWithCount_result",
+    "Cryptopals.PolynomialEDFScanCount63.scanWithCount_work",
+    "Cryptopals.PolynomialEDFTreeCost63.scanCalls_le_degree",
+    "Cryptopals.PolynomialEDFTreeCost63.testedCandidates_le_degree_square"
+  ],
+  "checkedExactNames": 6,
+  "axiomDependencies": {
+    "Cryptopals.PolynomialEDFScanCount63.findWithCount_result": [
+      "propext"
+    ],
+    "Cryptopals.PolynomialEDFScanCount63.findWithCount_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFScanCount63.scanWithCount_result": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFScanCount63.scanWithCount_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeCost63.scanCalls_le_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeCost63.testedCandidates_le_degree_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3156.582,
+  "modulePeakJobMiB": {
+    "PolynomialEDFScanCount63": 3140.773,
+    "AuditPolynomialEDFScanCount63": 3132.312,
+    "PolynomialEDFTreeCost63": 3156.582,
+    "AuditPolynomialEDFTreeCost63": 3132.871
+  },
+  "moduleElapsedSeconds": {
+    "PolynomialEDFScanCount63": 14.267,
+    "AuditPolynomialEDFScanCount63": 13.738,
+    "PolynomialEDFTreeCost63": 16.627,
+    "AuditPolynomialEDFTreeCost63": 12.459
+  },
+  "localModulesChecked": [
+    "PolynomialEDFScanCount63",
+    "AuditPolynomialEDFScanCount63",
+    "PolynomialEDFTreeCost63",
+    "AuditPolynomialEDFTreeCost63"
+  ],
+  "parentSourceSha256Lf": {
+    "lean/PolynomialEDFTreeBound63.lean": "04cc8911f3f9e1cf1185e876276076eb21137373f40bb9ce4ca1f0dcc722a59e",
+    "lean/GF128WordEDF.lean": "243db64468eb797780f20679c4bd910352b9c9d6884c73f6bb244e187d02f241"
+  },
+  "planSha256Lf": "3d5d54162cf95020a7b13b9a1f5b3fb6947382a3704b1537ba7894b5ad46b060",
+  "sourceSha256Lf": {
+    "lean/PolynomialEDFScanCount63.lean": "5803e6575577f9453a9a0f83d6b8a492b1f7c0f37d9732615643120a9d442d42",
+    "lean/AuditPolynomialEDFScanCount63.lean": "20b6533d254c595c98d580b0a2a9e86526a11bb5dc74797df71da396fb7d4fe9",
+    "lean/PolynomialEDFTreeCost63.lean": "d236a0df763159a1150dd5c9005ae1a4a2807671461e61469e5fe48e6f66a97f",
+    "lean/AuditPolynomialEDFTreeCost63.lean": "ef029c98e275c2949c0fd2bd015d8805f9568785ea54cbba1e59b07b5edbee9a"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PolynomialEDFScanCount63.olean": "17f4d13a20e4a5c4dad39b2ddbbfe14a928641cfcd43af847435c4c8a7056413",
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFScanCount63.olean": "80918d7a891ab0d1b9d961ea9ae04cf3e961a78146b6e6d2bc8ed0cdd921b0b8",
+    "lean/.lake/build/lib/lean/PolynomialEDFTreeCost63.olean": "c7b5b1a4c2cef3de6b2970de4b14c85a31281397e4d423412749b152bb6ff26f",
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFTreeCost63.olean": "b94b831adb4291e2563a35d5592b76ec2d1f478824a56b5b210287b9cabc6d15"
+  }
+}

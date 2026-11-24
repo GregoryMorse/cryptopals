@@ -1,0 +1,4 @@
+import PolynomialEDFTreeCost63
+
+#print axioms Cryptopals.PolynomialEDFTreeCost63.scanCalls_le_degree
+#print axioms Cryptopals.PolynomialEDFTreeCost63.testedCandidates_le_degree_square

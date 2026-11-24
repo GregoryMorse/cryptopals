@@ -1,0 +1,6 @@
+import PolynomialEDFScanCount63
+
+#print axioms Cryptopals.PolynomialEDFScanCount63.findWithCount_result
+#print axioms Cryptopals.PolynomialEDFScanCount63.findWithCount_work
+#print axioms Cryptopals.PolynomialEDFScanCount63.scanWithCount_result
+#print axioms Cryptopals.PolynomialEDFScanCount63.scanWithCount_work
