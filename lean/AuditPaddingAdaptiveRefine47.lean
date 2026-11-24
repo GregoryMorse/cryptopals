@@ -1,6 +1,7 @@
 import PaddingAdaptiveRefine47
 
 #print axioms Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_exact
+#print axioms Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_represents
 #print axioms Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_length_le
 #print axioms Cryptopals.PaddingAdaptiveRefine47.adaptiveSort_comparisons_le
 #print axioms Cryptopals.PaddingAdaptiveRefine47.edge_adaptive_selects_signed

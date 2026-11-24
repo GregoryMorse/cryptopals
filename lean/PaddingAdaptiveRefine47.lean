@@ -47,6 +47,32 @@ theorem adaptiveRefine_exact (intervals : List Interval)
     exact candidate_after_iff intervals multiplier modulus b message
       positiveMultiplier (by omega) nonnegativeMessage positiveB threeB
 
+/-- The cheaper representation can replace the ordinary one at any finite
+    successful transition without changing the complete history invariant. -/
+theorem adaptiveRefine_represents (intervals : List Interval)
+    (history : List Int) (multiplier modulus b : Int)
+    (positiveMultiplier : 0 < multiplier)
+    (belowModulus : multiplier < modulus)
+    (positiveB : 0 < b) (threeB : 3 * b ≤ modulus)
+    (old : Represents intervals history modulus b) :
+    Represents (adaptiveRefine intervals multiplier modulus b)
+      (multiplier :: history) modulus b := by
+  intro message range
+  rw [adaptiveRefine_exact intervals multiplier modulus b message
+    positiveMultiplier belowModulus positiveB threeB range.1,
+    old message range]
+  simp only [Matches, List.mem_cons]
+  constructor
+  · rintro ⟨⟨initial, previous⟩, current⟩
+    exact ⟨initial, by
+      intro value member
+      rcases member with equal | tail
+      · simpa [equal] using current
+      · exact previous value tail⟩
+  · rintro ⟨initial, all⟩
+    exact ⟨⟨initial, fun value member => all value (Or.inr member)⟩,
+      all multiplier (Or.inl rfl)⟩
+
 theorem adaptiveRefine_length_le (intervals : List Interval)
     (multiplier modulus b : Int) :
     (adaptiveRefine intervals multiplier modulus b).length ≤

@@ -3,15 +3,21 @@
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "passed": true,
-  "checkedExactNames": 4,
+  "checkedExactNames": 5,
   "theoremNames": [
     "Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_exact",
+    "Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_represents",
     "Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_length_le",
     "Cryptopals.PaddingAdaptiveRefine47.adaptiveSort_comparisons_le",
     "Cryptopals.PaddingAdaptiveRefine47.edge_adaptive_selects_signed"
   ],
   "axiomDependencies": {
     "Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveRefine47.adaptiveRefine_represents": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -32,28 +38,28 @@
   },
   "leanMemoryMiB": 2048,
   "windowsJobMemoryMiB": 5120,
-  "peakJobMiB": 812.484,
+  "peakJobMiB": 812.984,
   "modulePeakJobMiB": {
-    "PaddingAdaptiveRefine47": 812.484,
-    "AuditPaddingAdaptiveRefine47": 796.898
+    "PaddingAdaptiveRefine47": 812.984,
+    "AuditPaddingAdaptiveRefine47": 796.949
   },
   "moduleElapsedSeconds": {
-    "PaddingAdaptiveRefine47": 1.507,
-    "AuditPaddingAdaptiveRefine47": 1.466
+    "PaddingAdaptiveRefine47": 39.769,
+    "AuditPaddingAdaptiveRefine47": 1.313
   },
   "sourceSha256Lf": {
-    "lean/PaddingAdaptiveRefine47.lean": "b8e269d83f02a513048701235d3a7753a22fd02bc30b6efdc7d3240c387cf707",
-    "lean/AuditPaddingAdaptiveRefine47.lean": "23e2c3f6e5bf5879a0559d87880b18aeadb4932f37227d17d6a17ed2d84e2add"
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/AuditPaddingAdaptiveRefine47.lean": "98fcfe8f53c307053dc313f35ee867f6e082f23c8a77ef45358ea6cc2211c316"
   },
   "parentSourceSha256Lf": {
     "lean/PaddingWindowWork47.lean": "b73e3da48cb333dc45ca568a4300ad3ec34885a6d56cf1245f9440531645366d",
     "lean/PaddingWindowRefine47.lean": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14"
   },
   "retainedBuildArtifactsSha256": {
-    "lean/.lake/build/lib/lean/PaddingAdaptiveRefine47.olean": "0be69d2ecf55539b5bdcf3479546699baa5771d1aa3401b8a6e84c9473d4db8b",
+    "lean/.lake/build/lib/lean/PaddingAdaptiveRefine47.olean": "e92340178679443ff1ac058481bcb34bb388c62c6fdf73cd25b5233ebd818e8b",
     "lean/.lake/build/lib/lean/AuditPaddingAdaptiveRefine47.olean": "fc21379789d921766d1d88a1b89a712da7236fac69abb9c8b2be4a61ad4661d9"
   },
-  "planSha256Lf": "58f6c305e2eef4e8b77263c3178d036519945a0ee51ac1c4dd478a1eb98f05b9",
+  "planSha256Lf": "68a9b7e45a8d773e7fffd35aa21e267f2da62f75739e1ab577ec10ab6602df0e",
   "priorReceiptSha256": "573cf5b0f470ee9f6fd6e17b40915cf4742e65de4606fca1a532e7d5d561e858",
   "adaptiveExactCandidateSet": true,
   "adaptiveStoredIntervalsLeMinProposalCount": true,
@@ -65,5 +71,6 @@
   "wholeControllerWorkBoundProved": false,
   "jointFailureBoundProved": false,
   "completeF07T3": false,
-  "completeF07": false
+  "completeF07": false,
+  "adaptivePreservesFullHistoryInvariant": true
 }
