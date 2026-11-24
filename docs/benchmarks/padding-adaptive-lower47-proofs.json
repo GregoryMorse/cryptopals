@@ -1,0 +1,88 @@
+{
+  "scope": "F07-T3 accepted-unit lower bound for both ordinary and reflected quotient enumeration",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveLower47.family_parameters",
+    "Cryptopals.PaddingAdaptiveLower47.family_product",
+    "Cryptopals.PaddingAdaptiveLower47.family_accepted",
+    "Cryptopals.PaddingAdaptiveLower47.family_unit_witness",
+    "Cryptopals.PaddingAdaptiveLower47.family_raw_count_lower",
+    "Cryptopals.PaddingAdaptiveLower47.family_signed_count_lower",
+    "Cryptopals.PaddingAdaptiveLower47.family_adaptive_count_lower",
+    "Cryptopals.PaddingAdaptiveLower47.accepted_unit_adaptive_width_work_family"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingAdaptiveLower47.family_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_product": [
+      "propext"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_unit_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_raw_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_signed_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.family_adaptive_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveLower47.accepted_unit_adaptive_width_work_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2179.805,
+  "modulePeakJobMiB": {
+    "PaddingAdaptiveLower47": 2179.805,
+    "AuditPaddingAdaptiveLower47": 2130.219
+  },
+  "moduleElapsedSeconds": {
+    "PaddingAdaptiveLower47": 10.837,
+    "AuditPaddingAdaptiveLower47": 8.252
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingAdaptiveLower47.lean": "cb96782f7be0b04544ee8ecf53dedda5bfef399caadc2e7669f4012eb79f3827",
+    "lean/AuditPaddingAdaptiveLower47.lean": "891bfd397b7bb1cb9eb4426ade1b7f2760f1706daf21cf551ea7579324b1e039"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingAdaptiveLower47.olean": "7eb99635343c43228e4d5c0f1e49adf40e0ffb85edc459c5cda77d8f6bfa4e7b",
+    "lean/.lake/build/lib/lean/AuditPaddingAdaptiveLower47.olean": "3373b1cf083cbc760789c5ee1f451cb0d0e6602e1a3d894cdd370ea2e7b8879f"
+  },
+  "planSha256Lf": "eff5948c8b81730e63645f083db83d0ae4b3d516caa556755942712d876f07fb",
+  "priorReceiptSha256": "f9b52cce58db212835aa3da7fbd8a7a7a8e8509a28b2d9b0c238f26209fb42e7",
+  "familyAccepted": true,
+  "familyExplicitModularInverse": true,
+  "familyMinQuotientPositionsAtLeast3tPlus1": true,
+  "actualControllerSelectsFamilyProved": false,
+  "controllerSpecificWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}

@@ -1,0 +1,10 @@
+import PaddingAdaptiveLower47
+
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_parameters
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_product
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_accepted
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_unit_witness
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_raw_count_lower
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_signed_count_lower
+#print axioms Cryptopals.PaddingAdaptiveLower47.family_adaptive_count_lower
+#print axioms Cryptopals.PaddingAdaptiveLower47.accepted_unit_adaptive_width_work_family
