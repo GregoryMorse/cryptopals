@@ -1,0 +1,9 @@
+import IntegerLatticeLine
+
+#print axioms Cryptopals.IntegerLatticeLine.content_bezout
+#print axioms Cryptopals.IntegerLatticeLine.content_dvd
+#print axioms Cryptopals.IntegerLatticeLine.scaled_primitive_vector
+#print axioms Cryptopals.IntegerLatticeLine.primitive_vector_mem
+#print axioms Cryptopals.IntegerLatticeLine.primitive_eq_of_content_one
+#print axioms Cryptopals.IntegerLatticeLine.lattice_line_iff
+#print axioms Cryptopals.IntegerLatticeLine.short_lattice_vector_on_primitive_line

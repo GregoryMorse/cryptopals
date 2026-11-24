@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Rational line intersection in an integer lattice supplied by a rationally independent basis. The gcd of the signed basis coordinates gives the exact primitive direction. A common divisor of the mixed basis minors yields an explicit squared-norm threshold for membership on that line.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.IntegerLatticeLine.content_bezout",
+    "Cryptopals.IntegerLatticeLine.content_dvd",
+    "Cryptopals.IntegerLatticeLine.scaled_primitive_vector",
+    "Cryptopals.IntegerLatticeLine.primitive_vector_mem",
+    "Cryptopals.IntegerLatticeLine.primitive_eq_of_content_one",
+    "Cryptopals.IntegerLatticeLine.lattice_line_iff",
+    "Cryptopals.IntegerLatticeLine.short_lattice_vector_on_primitive_line"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.IntegerLatticeLine.content_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.content_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.scaled_primitive_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.primitive_vector_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.primitive_eq_of_content_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.lattice_line_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeLine.short_lattice_vector_on_primitive_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/IntegerLatticeLine.lean": "94599bf389dae415a7501ed1ec571128a1ff53c077a4d7add0e04e515cf3629e",
+    "lean/AuditIntegerLatticeLine.lean": "4aa5e23b003c1e3e3035998d137e51d65a4563d9562e6740d1e2b7c58b955cfd"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/IntegerLatticeMinorGap.lean": "86506eca652459b3c04f18ad88ef6d177fbe1a736cf21be315fe9c6659e894bb"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/LllIntegerCoordinates62.olean": "6e14424d72295d0ab649ba41e6fc1d42f0d1640c102ec8fd96cb02ce0b1504bb",
+    "lean/.lake/build/lib/lean/IntegerLatticeMinorGap.olean": "8a805bd1e1cb8a1d8aec9ecdfa02948f5e98f10278815f17dce26712667a7aba",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeMinorGap.olean": "0a7d4ecaab0f561f99cbd0045369075ae2ec0e4b37e7af9d23af0eca39f6736f"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/integer-lattice-minor-gap-proofs.json": "3ec11d8fc593ee77f94978f638f359ea2f8a4721a09aae21c5351e2c08247480"
+  },
+  "modulePeakJobMiB": {
+    "IntegerLatticeLine": 2743.758,
+    "AuditIntegerLatticeLine": 2725.652
+  },
+  "peakJobMiB": 2743.758,
+  "validationModuleElapsedSeconds": {
+    "IntegerLatticeLine": 41.73,
+    "AuditIntegerLatticeLine": 11.129
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/IntegerLatticeLine.olean": "9e8c42a8ddff7d831fd850007b96ebd935de60f2c2ebb280173b81a950a843de",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeLine.olean": "f37fea7e47a975b08cfc0deb5742faee344655db52c5bab84c844331e6bf4f16"
+  },
+  "acceptsChallenge62": false,
+  "completeF17": false,
+  "nativeHostRunPerformed": false
+}
