@@ -1,0 +1,76 @@
+{
+  "scope": "F07-T3 adaptive run plus source-driven fallback mathematical join",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveResumeJoin47.source_execution_domain",
+    "Cryptopals.PaddingAdaptiveResumeJoin47.run_domain_and_retains",
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_query_schedule_caps",
+    "Cryptopals.PaddingAdaptiveResumeJoin47.good_stream_hybrid_recovers",
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_failure_count_128",
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_failure_fraction_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingAdaptiveResumeJoin47.source_execution_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin47.run_domain_and_retains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_query_schedule_caps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin47.good_stream_hybrid_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin47.hybrid_failure_fraction_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2314.277,
+  "modulePeakJobMiB": {
+    "PaddingAdaptiveResumeJoin47": 2314.277,
+    "AuditPaddingAdaptiveResumeJoin47": 2297.848
+  },
+  "moduleElapsedSeconds": {
+    "PaddingAdaptiveResumeJoin47": 74.03,
+    "AuditPaddingAdaptiveResumeJoin47": 9.985
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingAdaptiveResumeJoin47.lean": "2c9a520aedfcc21f4e6bd693796771362a3fd1dae5d35920543e8d0b65437705",
+    "lean/AuditPaddingAdaptiveResumeJoin47.lean": "5c603a697fde6900a952f5d6364dd5363b0084653f301cf7e0f745592b315eb3"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingSampledResume47.lean": "73b3c7524477459ea8ec0384f6461e6bc04c0acd73e2bf3e59f30189b0be41f9"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingAdaptiveResumeJoin47.olean": "defec09a6bc786ec068aad3f25db1b0bbd7b2160e7a100be787a355f6e166354",
+    "lean/.lake/build/lib/lean/AuditPaddingAdaptiveResumeJoin47.olean": "7cb85fa5bf32c56072e738a562cdc1d01496ee15b64e140c62e034d0ccce8d91"
+  },
+  "limitation": "This is a checked Lean adaptive-first hybrid: the existing run is followed by the mathematical finite-source fallback only when it has no answer. It does not prove the native adaptive selector converges alone, establish a practical fallback runtime, or link Python/C# to the hybrid."
+}
