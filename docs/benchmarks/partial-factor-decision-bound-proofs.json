@@ -63,7 +63,7 @@
     "lean/AuditPartialFactorDecisionBound.lean": "272d13d60f1672b3d1b99903490d25fbb01b99768757d926109737800c72f96f"
   },
   "parentReceiptSha256": {
-    "docs/benchmarks/partial-factor-primality-proofs.json": "049b3268c2057aea89c706e785689252887f18ad25a78461241a492521914928"
+    "docs/benchmarks/partial-factor-primality-proofs.json": "32b6648bc9c68cca3de2e57f48c818775d9b5b0eabe6a003e3f65bc655f78457"
   },
   "parentObjectSha256": "a1e1f036ef40ac6a1ab1f0e05f1f1b03e7e447e25f9ad77ecd19557d8979c0d2",
   "modulePeakJobMiB": {
@@ -79,6 +79,5 @@
     "lean/.lake/build/lib/lean/PartialFactorDecisionBound.olean": "0b07c6dd0a260fb7aa82da394ee5c9688f9f5e98adfb1814837d991bb5d0e2b9",
     "lean/.lake/build/lib/lean/AuditPartialFactorDecisionBound.olean": "d3208a77ca457b45a7f4bc31e8ea29bfe78a46b3c4e6bd4904ec2aa66279a0fd"
   },
-  "concreteCurveEntryInstantiation": false,
-  "completeF23": false
+  "concreteCurveEntryInstantiation": false
 }

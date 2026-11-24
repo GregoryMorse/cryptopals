@@ -97,6 +97,5 @@
     "lean/.lake/build/lib/lean/AuditPartialFactorPrimality.olean": "b3dd18b0ee8f9be677e0d92b3158532e2a853a65be39f397697c1b2c8ee80304"
   },
   "acceptsCurveCounterInputs": false,
-  "completeF23": false,
   "nativeHostRunPerformed": false
 }

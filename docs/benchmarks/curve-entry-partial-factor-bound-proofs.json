@@ -39,7 +39,7 @@
     "lean/AuditCurveEntryPartialFactorBound.lean": "0c5f9458e142706cb6a7cb5cfca88a52874d0f6d44875e63f312b8428dddf9d6"
   },
   "parentReceiptsSha256": {
-    "docs/benchmarks/partial-factor-decision-bound-proofs.json": "3403f6f78812cca72260f56bad1f1a0f7f5fc3fcc6227543314c4515a3a63a64",
+    "docs/benchmarks/partial-factor-decision-bound-proofs.json": "ddaad86ec684ece01e69e411871a3da3998c9cf128afa8e9c21f5e0dc2363417",
     "docs/benchmarks/curve-entry-certified-primality-proofs.json": "52dbb60cce7dd0aab8c6a919a0484948ba7b51ddef170e34c38bc7925efc41f0"
   },
   "parentObjectSha256": {
@@ -60,6 +60,5 @@
     "lean/.lake/build/lib/lean/AuditCurveEntryPartialFactorBound.olean": "eac9db384ecc272dc2c5d99d0e5e5de1640221eb58c893e309123d15ae19d2ce"
   },
   "curveEntryDecisionBoundProved": true,
-  "hostImplementationAligned": false,
-  "completeF23": false
+  "hostImplementationAligned": false
 }
