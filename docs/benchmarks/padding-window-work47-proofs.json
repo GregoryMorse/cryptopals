@@ -1,0 +1,101 @@
+{
+  "acceptedUnitFamilyRetainsDesignatedValueWithAtMostOneInterval": true,
+  "acceptedUnitFamilySignedQuotientCountOne": true,
+  "acceptedUnitFamilySortComparisonsLeOne": true,
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingWindowWork47.edge_signed_proposal_count_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.edge_signed_sort_comparisons_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.edge_signed_step_small_and_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.signedRefine_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.windowRawRefine_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.windowRefineOne_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.windowRefine_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWindowWork47.windowSort_comparisons_le": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 8,
+  "completeF07": false,
+  "completeF07T3": false,
+  "csharpRouteUsesSignedRefine": false,
+  "domainPremises": [
+    "arbitrary finite input interval list and integer window for generic counted bounds",
+    "b >= 2, n = 65536*b + 1 and multiplier 32767 for the one-position family"
+  ],
+  "executableControllerUsesSignedRefine": false,
+  "genericSortComparisonsLeCountSquared": true,
+  "genericStoredIntervalsLeQuotientCount": true,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingWindowWork47": 1.248,
+    "PaddingWindowWork47": 1.457
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingWindowWork47": 796.762,
+    "PaddingWindowWork47": 811.281
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingQuotientLower47.lean": "224228db208c870cc20783c097dc2e472e02defca1d0f41674c5a44abb72ce77",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede",
+    "lean/PaddingSignedResidue47.lean": "b061caf3a6e0d27c13ef556e0d1d4cba831ee6125ce7b67df4ecfc380c007620",
+    "lean/PaddingWindowRefine47.lean": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14"
+  },
+  "passed": true,
+  "peakJobMiB": 811.281,
+  "planSha256Lf": "2581f34f56ebb4546db393a243827b8d54bb68810d3a66ce811a5def8bbfbf9d",
+  "priorReceiptSha256": {
+    "docs/benchmarks/padding-window-refine47-proofs.json": "ee6f12b24772b05e11cab65ab6901d5d50b196d3781a3f0548e591247ff44dbf"
+  },
+  "pureMathematicsOnly": true,
+  "pythonRouteUsesSignedRefine": false,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingWindowWork47.olean": "72da798a8877f8fad600d228b1779af95e026d571573c7d7686c576c78323db0",
+    "lean/.lake/build/lib/lean/PaddingWindowWork47.olean": "22aa184be3b9d2f1a70223f490d6a5dfdeece27848af46b5fefed814cf65ca53"
+  },
+  "scope": "F07-T3 generalized signed-window quotient, interval-storage and insertion-sort work bounds",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingWindowWork47.lean": "17bd37c285cd86da6dd3d39e7e2f38c6624fb8264b8193d28a18500832aa07b9",
+    "lean/PaddingWindowWork47.lean": "b73e3da48cb333dc45ca568a4300ad3ec34885a6d56cf1245f9440531645366d"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingWindowWork47.windowRefineOne_length_le",
+    "Cryptopals.PaddingWindowWork47.windowRawRefine_length_le",
+    "Cryptopals.PaddingWindowWork47.windowRefine_length_le",
+    "Cryptopals.PaddingWindowWork47.windowSort_comparisons_le",
+    "Cryptopals.PaddingWindowWork47.signedRefine_length_le",
+    "Cryptopals.PaddingWindowWork47.edge_signed_proposal_count_one",
+    "Cryptopals.PaddingWindowWork47.edge_signed_sort_comparisons_le_one",
+    "Cryptopals.PaddingWindowWork47.edge_signed_step_small_and_sound"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerWorkBoundProved": false,
+  "windowsJobMemoryMiB": 5120
+}

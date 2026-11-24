@@ -1,0 +1,10 @@
+import PaddingWindowWork47
+
+#print axioms Cryptopals.PaddingWindowWork47.windowRefineOne_length_le
+#print axioms Cryptopals.PaddingWindowWork47.windowRawRefine_length_le
+#print axioms Cryptopals.PaddingWindowWork47.windowRefine_length_le
+#print axioms Cryptopals.PaddingWindowWork47.windowSort_comparisons_le
+#print axioms Cryptopals.PaddingWindowWork47.signedRefine_length_le
+#print axioms Cryptopals.PaddingWindowWork47.edge_signed_proposal_count_one
+#print axioms Cryptopals.PaddingWindowWork47.edge_signed_sort_comparisons_le_one
+#print axioms Cryptopals.PaddingWindowWork47.edge_signed_step_small_and_sound
