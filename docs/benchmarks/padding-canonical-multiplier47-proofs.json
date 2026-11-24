@@ -1,0 +1,103 @@
+{
+  "acceptanceModuloMultiplierProved": true,
+  "acceptedRemainderNonzeroProved": true,
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "arithmeticBitCostBoundProved": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingCanonicalMultiplier47.accepted_multiplier_remainder_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_exact_of_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_length_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_sort_comparisons_le_capacity_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalSelectedStep_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalSelectedStep_membership": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalMultiplier47.prefix_multiplier_mod": [
+      "propext"
+    ]
+  },
+  "checkedExactNames": 8,
+  "completeF07": false,
+  "completeF07T3": false,
+  "csharpRouteUsesNormalizedTransition": false,
+  "domainPremises": [
+    "positive multiplier, width and modulus",
+    "3*b <= modulus",
+    "designated witness accepted at the multiplier",
+    "nonnegative candidate values for membership equivalence",
+    "valid input intervals and b <= modulus for capacity"
+  ],
+  "executableControllerUsesNormalizedTransition": false,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingCanonicalMultiplier47": 1.149,
+    "PaddingCanonicalMultiplier47": 1.266
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingCanonicalMultiplier47": 795.59,
+    "PaddingCanonicalMultiplier47": 805.098
+  },
+  "normalizedTransitionCapacityProved": true,
+  "normalizedTransitionMembershipProved": true,
+  "parentSourceSha256Lf": {
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingQuotientWidth47.lean": "07dc333fe5b94a4a1ed8e106244a758b0aa78a294d6c16c0a15fc44a1fe458df",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "passed": true,
+  "peakJobMiB": 805.098,
+  "planSha256Lf": "1eedb4787500460239b0298e3ded8ec1b5a79d6a4266aa1d1ae13dc71d842a99",
+  "polynomialCapacityRecurrenceProved": false,
+  "pureMathematicsOnly": true,
+  "pythonRouteUsesNormalizedTransition": false,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingCanonicalMultiplier47.olean": "f362f49a7a706e2ffb7281a4e19aa1836c5840eb3e9ecde1e94640ee011792b8",
+    "lean/.lake/build/lib/lean/PaddingCanonicalMultiplier47.olean": "7e6441255105964e868b5637639932f284f0da5625e5a803730f7ff4adcf3769"
+  },
+  "scope": "F07-T3 accepted multiplier normalization and mathematically equivalent capacity-bounded selected transition",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingCanonicalMultiplier47.lean": "4ea0c10b8562ff348e7d59ebe8366592cd91b91aadb96e34351dc98c2387b9f9",
+    "lean/PaddingCanonicalMultiplier47.lean": "63b6d3e8f090b45f9119348a9f468149a57af646ebb7a926d4bb3cd5fe569360"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingCanonicalMultiplier47.prefix_multiplier_mod",
+    "Cryptopals.PaddingCanonicalMultiplier47.accepted_multiplier_remainder_positive",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_exact",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_exact_of_accepted",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_length_le_capacity",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalRefine_sort_comparisons_le_capacity_square",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalSelectedStep_capacity",
+    "Cryptopals.PaddingCanonicalMultiplier47.canonicalSelectedStep_membership"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "windowsJobMemoryMiB": 5120
+}
