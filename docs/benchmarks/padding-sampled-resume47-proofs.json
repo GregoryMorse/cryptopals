@@ -1,0 +1,58 @@
+{
+  "scope": "F07-T3 source-dependent interval resume from any valid true-retaining state",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingSampledResume47.good_stream_resume_singleton",
+    "Cryptopals.PaddingSampledResume47.good_stream_resume_head",
+    "Cryptopals.PaddingSampledResume47.resume_head_failure_count_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSampledResume47.good_stream_resume_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume47.good_stream_resume_head": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume47.resume_head_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2306.418,
+  "modulePeakJobMiB": {
+    "PaddingSampledResume47": 2306.418,
+    "AuditPaddingSampledResume47": 2297.605
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSampledResume47": 179.644,
+    "AuditPaddingSampledResume47": 9.319
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingSampledResume47.lean": "73b3c7524477459ea8ec0384f6461e6bc04c0acd73e2bf3e59f30189b0be41f9",
+    "lean/AuditPaddingSampledResume47.lean": "cb6c4041b47190039f04ce4df0505708a775ba396cc9bf3976dd5088754def0e"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingSampledIntervals47.lean": "55d73c1f643cc55e7f223336cc19ad3eea18161a01af692b0f6bee75a3145533"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSampledResume47.olean": "b7af77979c59014dbf7d3a79e615854ed3666da31ff877906ff591b4a12b7fc1",
+    "lean/.lake/build/lib/lean/AuditPaddingSampledResume47.olean": "67a31dbfb4f9aaace89c256ed2c57ed1700ac5fd5ca49b8510e168f26a50397e"
+  },
+  "limitation": "The theorem admits a source-dependent prefix interval state only under explicit valid-domain and true-candidate-retention premises. The existing adaptive controller has not yet been joined to those premises or to the fallback implementation."
+}

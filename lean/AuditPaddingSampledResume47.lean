@@ -1,0 +1,5 @@
+import PaddingSampledResume47
+
+#print axioms Cryptopals.PaddingSampledResume47.good_stream_resume_singleton
+#print axioms Cryptopals.PaddingSampledResume47.good_stream_resume_head
+#print axioms Cryptopals.PaddingSampledResume47.resume_head_failure_count_128
