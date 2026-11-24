@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Concrete curve-entry partial-factor certificate transfer of the existing 2^-128 sampled decision bound",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 4096,
+  "windowsJobMemoryMiB": 7168,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.CurveEntryPartialFactorBound.failures_subset",
+    "Cryptopals.CurveEntryPartialFactorBound.full_decision_128",
+    "Cryptopals.CurveEntryPartialFactorBound.zero_failures_of_certificate",
+    "Cryptopals.CurveEntryPartialFactorBound.composite_value_eq_fallback"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CurveEntryPartialFactorBound.failures_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveEntryPartialFactorBound.full_decision_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveEntryPartialFactorBound.zero_failures_of_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveEntryPartialFactorBound.composite_value_eq_fallback": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/CurveEntryPartialFactorBound.lean": "524067ee82498202a622bc7f35afd35d6b0cdbaa8ec30fe11191cab3b1ec4d9f",
+    "lean/AuditCurveEntryPartialFactorBound.lean": "0c5f9458e142706cb6a7cb5cfca88a52874d0f6d44875e63f312b8428dddf9d6"
+  },
+  "parentReceiptsSha256": {
+    "docs/benchmarks/partial-factor-decision-bound-proofs.json": "3403f6f78812cca72260f56bad1f1a0f7f5fc3fcc6227543314c4515a3a63a64",
+    "docs/benchmarks/curve-entry-certified-primality-proofs.json": "52dbb60cce7dd0aab8c6a919a0484948ba7b51ddef170e34c38bc7925efc41f0"
+  },
+  "parentObjectSha256": {
+    "lean/.lake/build/lib/lean/PartialFactorDecisionBound.olean": "0b07c6dd0a260fb7aa82da394ee5c9688f9f5e98adfb1814837d991bb5d0e2b9",
+    "lean/.lake/build/lib/lean/CurveEntryCertifiedPrimality.olean": "48518717a3a9f7910d2b8abe06258709ed1dd0c0832b16bc59695ee6a29817ea"
+  },
+  "modulePeakJobMiB": {
+    "CurveEntryPartialFactorBound": 5888.191,
+    "AuditCurveEntryPartialFactorBound": 5883.383
+  },
+  "peakJobMiB": 5888.191,
+  "moduleElapsedSeconds": {
+    "CurveEntryPartialFactorBound": 12.814,
+    "AuditCurveEntryPartialFactorBound": 12.315
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/CurveEntryPartialFactorBound.olean": "98abf1d3e42d872f2bf65bb1e62cb8a0d9053f650f0a746dfd8ba11171f98d66",
+    "lean/.lake/build/lib/lean/AuditCurveEntryPartialFactorBound.olean": "eac9db384ecc272dc2c5d99d0e5e5de1640221eb58c893e309123d15ae19d2ce"
+  },
+  "curveEntryDecisionBoundProved": true,
+  "hostImplementationAligned": false,
+  "completeF23": false
+}

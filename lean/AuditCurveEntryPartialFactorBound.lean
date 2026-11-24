@@ -1,0 +1,8 @@
+import CurveEntryPartialFactorBound
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.CurveEntryPartialFactorBound.failures_subset
+#print axioms Cryptopals.CurveEntryPartialFactorBound.full_decision_128
+#print axioms Cryptopals.CurveEntryPartialFactorBound.zero_failures_of_certificate
+#print axioms Cryptopals.CurveEntryPartialFactorBound.composite_value_eq_fallback
