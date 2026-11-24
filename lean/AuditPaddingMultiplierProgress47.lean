@@ -1,0 +1,8 @@
+import PaddingMultiplierProgress47
+
+#print axioms Cryptopals.PaddingMultiplierProgress47.single_search_hit_gt_previous
+#print axioms Cryptopals.PaddingMultiplierProgress47.choose_hit_gt_previous
+#print axioms Cryptopals.PaddingMultiplierProgress47.run_strict_multipliers
+#print axioms Cryptopals.PaddingMultiplierProgress47.strict_trace_all_gt_previous
+#print axioms Cryptopals.PaddingMultiplierProgress47.strict_trace_multiplier_nodup
+#print axioms Cryptopals.PaddingMultiplierProgress47.run_multiplier_nodup

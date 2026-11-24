@@ -71,6 +71,8 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 **Checked strict-descent component:** The finite candidate set has at most `b` values. Executable refinement intersects it with the acceptance predicate. If each recorded successful step rejects a then-current candidate, at most `b` such steps occur; with an honest oracle preserving the true candidate, at most `b-1` occur. A longer honest run contains an explicit plateau step that retains every then-current candidate. A probability bound on plateaus or a controller invariant excluding them remains open.
 
+**Checked multiplier-progress component:** On an unresolved valid state, a successful selected multiplier is strictly greater than the previous multiplier, including in the single-interval quotient branch. The recorded successful multipliers of the executable run are strictly increasing and pairwise distinct. This excludes repeating the same integer multiplier on plateau steps, but does not exclude plateau steps at different multipliers or establish finite convergence.
+
 **Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
 **Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
@@ -458,6 +460,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-whole-work47-proofs.json` (5 exact names; count the quotient positions, measured insertion-sort comparisons and merge-fold invocations made along the executable source trace). For the standard entry route, with `C = cap(modulus,b,fuel,fuel)` and `U = b.toNat * (C.toNat + 1)`, the three counts are bounded respectively by `fuel * U`, `fuel * (U * U)` and `fuel * U`. These are input-only finite loop counts for arbitrary Boolean oracle responses. They do not establish an operationally useful complexity bound, big-integer bit costs, recovery convergence or the joint failure law.
 
 - `docs/benchmarks/padding-candidate-descent47-proofs.json` (11 exact names; finite candidate-set refinement is exact intersection with the selected acceptance predicate, and a rejected represented rival makes that step a strict subset). A strictly separating source trace has at most `b` successful transitions; an honest trace retaining its true candidate has at most `b-1`. Any longer honest trace contains a plateau step that retains all then-current candidates. This is a deterministic reduction of the convergence gap to the plateau event, not a bound on that event's probability or on no-result exhaustion.
+
+- `docs/benchmarks/padding-multiplier-progress47-proofs.json` (6 exact names; the successful single-interval search begins beyond the previous multiplier whenever the interval has not become a singleton). The executable branch selector, whole run trace and mapped multiplier list have checked strict increase and no-duplicate theorems on the valid domain. This removes identical repeated selections from the plateau analysis; it does not bound the number or probability of distinct plateau steps.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 

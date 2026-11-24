@@ -1,0 +1,77 @@
+{
+  "scope": "F07-T3 strict growth and pairwise distinctness of executable controller multipliers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingMultiplierProgress47.single_search_hit_gt_previous",
+    "Cryptopals.PaddingMultiplierProgress47.choose_hit_gt_previous",
+    "Cryptopals.PaddingMultiplierProgress47.run_strict_multipliers",
+    "Cryptopals.PaddingMultiplierProgress47.strict_trace_all_gt_previous",
+    "Cryptopals.PaddingMultiplierProgress47.strict_trace_multiplier_nodup",
+    "Cryptopals.PaddingMultiplierProgress47.run_multiplier_nodup"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingMultiplierProgress47.single_search_hit_gt_previous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierProgress47.choose_hit_gt_previous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierProgress47.run_strict_multipliers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierProgress47.strict_trace_all_gt_previous": [
+      "propext"
+    ],
+    "Cryptopals.PaddingMultiplierProgress47.strict_trace_multiplier_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierProgress47.run_multiplier_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2268.141,
+  "modulePeakJobMiB": {
+    "PaddingMultiplierProgress47": 2268.141,
+    "AuditPaddingMultiplierProgress47": 2249.223
+  },
+  "moduleElapsedSeconds": {
+    "PaddingMultiplierProgress47": 9.335,
+    "AuditPaddingMultiplierProgress47": 28.039
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingMultiplierProgress47.lean": "13af6175ebacc85b711524e1d0bde0b26bb31d34770b229b9889b882354fc8be",
+    "lean/AuditPaddingMultiplierProgress47.lean": "b38fadc08c73c706224ce3f82023d7d5cd4a3334ecd3281a625de79cfdce6721"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingMultiplierProgress47.olean": "4bd22d411ff703de646d0c76674869eb9d08d05e8d6bd0d99eb94ca44e585934",
+    "lean/.lake/build/lib/lean/AuditPaddingMultiplierProgress47.olean": "c7660e68710f64ee122bdbfad7a49bef09c11ca3454fd3d16b934c768de75dbe"
+  },
+  "planSha256Lf": "db2cbcb19b46ed865527aca1e9f00b68bc004e5ebd8ac731a3c9a99db914264d",
+  "singleSearchHitStrictlyAbovePrevious": true,
+  "actualChooseHitStrictlyAbovePrevious": true,
+  "runSuccessfulMultipliersPairwiseDistinct": true,
+  "distinctPlateauCountBoundProved": false,
+  "plateauProbabilityBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
