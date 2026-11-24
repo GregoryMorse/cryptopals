@@ -1,0 +1,74 @@
+{
+  "scope": "F07-T4 exact unit-or-factor mathematics for powered residues",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingNonunitPower48.residue_gcd",
+    "Cryptopals.PaddingNonunitPower48.powered_residue_coprime_iff",
+    "Cryptopals.PaddingNonunitPower48.nonunit_power_exposes_proper_divisor",
+    "Cryptopals.PaddingNonunitPower48.two_prime_modulus_squarefree",
+    "Cryptopals.PaddingNonunitPower48.two_prime_nonunit_reveals_factor",
+    "Cryptopals.PaddingNonunitPower48.padded_power_unit_or_factor"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingNonunitPower48.residue_gcd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingNonunitPower48.powered_residue_coprime_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingNonunitPower48.nonunit_power_exposes_proper_divisor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingNonunitPower48.two_prime_modulus_squarefree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingNonunitPower48.two_prime_nonunit_reveals_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingNonunitPower48.padded_power_unit_or_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2428.547,
+  "modulePeakJobMiB": {
+    "PaddingNonunitPower48": 2428.547,
+    "AuditPaddingNonunitPower48": 2419.098
+  },
+  "moduleElapsedSeconds": {
+    "PaddingNonunitPower48": 152.673,
+    "AuditPaddingNonunitPower48": 11.538
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingNonunitPower48.lean": "09f252e2ad0603c7bda671c0d376dc35b6be804ebe46f4cda6397e40cbb3967c",
+    "lean/AuditPaddingNonunitPower48.lean": "189d41234a57a86a75a02bf3a20b4fea910d16451b347f9b1aed400014256a5c"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingNonunitPower48.olean": "8272c0128a97673aba7cd30ddf7ea480cd55a540853e56aa00f3bf1bb22a9274",
+    "lean/.lake/build/lib/lean/AuditPaddingNonunitPower48.olean": "012c7fb19e8c4b47e416894fde610fb9825ed22d2722458f0a0152924c87031e"
+  },
+  "limitation": "The mathematical dichotomy reveals a proper prime factor for nonunit internal messages under a positive exponent and distinct prime factors. It does not yet compose the factor with full decryption/recovery, establish the concrete source-code branch, or discharge the separate unit-hybrid oracle assumptions."
+}

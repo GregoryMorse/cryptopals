@@ -1,0 +1,8 @@
+import PaddingNonunitPower48
+
+#print axioms Cryptopals.PaddingNonunitPower48.residue_gcd
+#print axioms Cryptopals.PaddingNonunitPower48.powered_residue_coprime_iff
+#print axioms Cryptopals.PaddingNonunitPower48.nonunit_power_exposes_proper_divisor
+#print axioms Cryptopals.PaddingNonunitPower48.two_prime_modulus_squarefree
+#print axioms Cryptopals.PaddingNonunitPower48.two_prime_nonunit_reveals_factor
+#print axioms Cryptopals.PaddingNonunitPower48.padded_power_unit_or_factor
