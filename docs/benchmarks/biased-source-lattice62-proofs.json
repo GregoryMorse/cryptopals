@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "F17-T1 explicit integer row lattice and signed vector membership under coordinate identities",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "localModulesChecked": [
+    "BiasedSourceLattice62",
+    "AuditBiasedSourceLattice62"
+  ],
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.BiasedSourceLattice62.exact_combination",
+    "Cryptopals.BiasedSourceLattice62.source_combination_mem",
+    "Cryptopals.BiasedSourceLattice62.signed_bias_vector_mem"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BiasedSourceLattice62.exact_combination": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedSourceLattice62.source_combination_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedSourceLattice62.signed_bias_vector_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedSourceLattice62.lean": "b27be0e82282688b09917db999b59663a2f7fba154e4a933247e31ad2a1de465",
+    "lean/AuditBiasedSourceLattice62.lean": "e7a686593c4a2e59279e57bd23c5f6e51e39786f445c5e917a94b80844ab86c8"
+  },
+  "parentReceiptSha256": {
+    "docs/benchmarks/lattice-paper-source-checkpoint.json": "75a121f9102f72a78f74bd98d11cc22a8a31dbaf936b2e0d4761f4255955f5c9"
+  },
+  "parentSourceSha256": "f0c41f9ecea09d58ad175850573db6dc2ed952f24298d1ef62ed4c5030fbf01f",
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/BiasedECDSALatticeWitness.olean": "c31e34d60dd9ae541f077d6c38743c9f0b2731cbe45e07151577da6b0c968bac"
+  },
+  "modulePeakJobMiB": {
+    "BiasedSourceLattice62": 2307.023,
+    "AuditBiasedSourceLattice62": 2296.637
+  },
+  "peakJobMiB": 2307.023,
+  "moduleElapsedSeconds": {
+    "BiasedSourceLattice62": 11.78,
+    "AuditBiasedSourceLattice62": 10.876
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedSourceLattice62.olean": "f8478070fb0ac90881e8377867351911047e7140c24978d7c0b4401205daf0f6",
+    "lean/.lake/build/lib/lean/AuditBiasedSourceLattice62.olean": "8a0adbd54cb0cddd4d0f5fbbadb2abc83dc28f1574cf529fea7eba2d6a7f724c"
+  },
+  "completeF17T1": true,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "nativeHostRunPerformed": false
+}
