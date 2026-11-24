@@ -1,0 +1,78 @@
+{
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingMilestoneSeekBudget47.seek_within_three_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 1,
+  "completeF07": false,
+  "completeF07T3": false,
+  "dependencySourceSha256Lf": {
+    "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+    "lean/PaddingBandProgress.lean": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingSourceScan.lean": "65e9969c7f403dc852e2ebb9b00bc7cdcbb6b078f3caac6d72894d9ff219fe0f",
+    "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
+    "lean/PaddingSourceSingle.lean": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815"
+  },
+  "domainPremises": [
+    "canonical designated value inside a valid interval",
+    "positive width and modulus",
+    "nonnegative starting quotient"
+  ],
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingMilestoneSeekBudget47": 1.128,
+    "PaddingAcceptedMilestone": 1.501,
+    "PaddingBandProgress": 1.466,
+    "PaddingMilestoneSeekBudget47": 1.265,
+    "PaddingSourceController": 2.626,
+    "PaddingSourceScan": 1.911,
+    "PaddingSourceSeek": 1.51,
+    "PaddingSourceSingle": 1.775
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingMilestoneSeekBudget47": 794.508,
+    "PaddingAcceptedMilestone": 809.535,
+    "PaddingBandProgress": 802.582,
+    "PaddingMilestoneSeekBudget47": 804.25,
+    "PaddingSourceController": 847.398,
+    "PaddingSourceScan": 816.859,
+    "PaddingSourceSeek": 817.75,
+    "PaddingSourceSingle": 825.75
+  },
+  "passed": true,
+  "peakJobMiB": 847.398,
+  "perIntervalSeekWindowsLeThreeB": true,
+  "planSha256Lf": "7c7728150dafd9036019c331e88848aa604b1419eeeab96274e7740e35163dc1",
+  "pureMathematicsOnly": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingMilestoneSeekBudget47.olean": "5f08ccb6bcc3a130341334ac9bb23cbf7ede10ddc50c69cece2be91c34ba6e4f",
+    "lean/.lake/build/lib/lean/PaddingAcceptedMilestone.olean": "1958c917b2cf8c43341d925155d401d59f338a403d73c7ac569684f78ec59d6d",
+    "lean/.lake/build/lib/lean/PaddingBandProgress.olean": "f72d48781ff2d1043b6475f48f0dd4d97307d9c2adb6ce9a8af6fd47217a944f",
+    "lean/.lake/build/lib/lean/PaddingMilestoneSeekBudget47.olean": "b5c4818e52d4a5318ad108a533cad48788f0471da22371c6e86d9d0a137103fa",
+    "lean/.lake/build/lib/lean/PaddingSourceController.olean": "a7e1c20876984da42634b7bf061b35a54a74ef7d92422f6b00b211c84c692314",
+    "lean/.lake/build/lib/lean/PaddingSourceScan.olean": "35e20e4c161f48bdd1e7a0174851f5e2c4268a3eeade0acd389f81fd1d77d520",
+    "lean/.lake/build/lib/lean/PaddingSourceSeek.olean": "2381627089cc1a81f5d4a80b400637bcd832f133ee61ab9bc35bb2de4cdc4676",
+    "lean/.lake/build/lib/lean/PaddingSourceSingle.olean": "72ebf9948c8c6d1044f2b590182662af029f66ba3491351a65510155bc10b103"
+  },
+  "reusedPriorProofReceiptSha256": {
+    "docs/benchmarks/padding-search-completion-math-proofs.json": "66de09d110803243f9c669cc5562826097cbc37cbbd453d6624ae990abb942c6"
+  },
+  "scope": "F07-T3 per-interval executable quotient-window scan bound only",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingMilestoneSeekBudget47.lean": "52399356c08e973bfab4a97f37f0fe0c299c1d3edccc1494ead5dc22bd9f11c2",
+    "lean/PaddingMilestoneSeekBudget47.lean": "352f52a420a62930ffab2cd22c1a30ebb51b9505e6cddac8297b1ab44f71535e"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingMilestoneSeekBudget47.seek_within_three_b"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeRecurrenceConvergenceProved": false,
+  "windowsJobMemoryMiB": 5120
+}

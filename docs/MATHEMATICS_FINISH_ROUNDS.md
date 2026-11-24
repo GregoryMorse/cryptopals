@@ -423,6 +423,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-search-completion-math-proofs.json` (55 exact names; `acceptedPartialC2MathematicsOnly`).
 - `docs/benchmarks/padding-bounded-sampler-math-proofs.json` (23 exact names; `acceptedPartialSamplerMathematicsOnly`).
 - `docs/benchmarks/padding-sampler-joint-math-proofs.json` (41 exact names; `acceptedJointSamplerMathematicsOnly`).
+- `docs/benchmarks/padding-milestone-seek-budget47-proofs.json` (1 exact name; a valid interval's executable quotient-window scan returns a nonempty window in at most `3b` visits). This is a per-scan work bound; F07-T3's whole recurrence and joint failure law remain pending.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 
