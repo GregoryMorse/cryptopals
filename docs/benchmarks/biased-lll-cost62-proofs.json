@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "F17-T2 actual initialized LLL reducedness, signed lattice membership, and polynomial cost under explicit input premises",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "localModulesChecked": [
+    "BiasedLllCost62",
+    "AuditBiasedLllCost62"
+  ],
+  "checkedExactNames": 1,
+  "theoremNames": [
+    "Cryptopals.BiasedLllCost62.reduced_member_and_polynomial_work"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllCost62.reduced_member_and_polynomial_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedLllCost62.lean": "0fe8405488aa41f44ca15b1b967dcdc26230f5c20894d9c0f4f2e43970a8ac59",
+    "lean/AuditBiasedLllCost62.lean": "59b44d28a312a872a3f98d44b580464fabb49763d9aa586c06e2e3ec1d8945e7"
+  },
+  "parentReceiptsSha256": {
+    "docs/benchmarks/biased-flat-embedding62-proofs.json": "9088c9e1e30ae303964f4a40f703da71cbb6ebf80db9478d8f8b4bd8aa9d7d08",
+    "docs/benchmarks/lattice-paper-source-checkpoint.json": "75a121f9102f72a78f74bd98d11cc22a8a31dbaf936b2e0d4761f4255955f5c9"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedFlatEmbedding62.lean": "8714def769835f4cf3e9d0f3ec915de9e86d07fe9a8cb8dca3ac047bed2722a2",
+    "lean/LllPolynomialWork62.lean": "db62942ac543f180add9196086ad5233280d04dbbbe566ee49b2622730bf88c1"
+  },
+  "modulePeakJobMiB": {
+    "BiasedLllCost62": 2741.336,
+    "AuditBiasedLllCost62": 2740.148
+  },
+  "peakJobMiB": 2741.336,
+  "moduleElapsedSeconds": {
+    "BiasedLllCost62": 12.994,
+    "AuditBiasedLllCost62": 12.863
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllCost62.olean": "842b4d5c99f93531129de3850347a280a9d9a95f2eb3814c805d19f5c53efd8b",
+    "lean/.lake/build/lib/lean/AuditBiasedLllCost62.olean": "2a9e792d4182d2768fb946bcd1cd59fdbfc17491e1d62d49db8d2ce401d73e35"
+  },
+  "actualLllReductionContractProved": true,
+  "independencePremiseDischarged": false,
+  "entryHeightPremiseDischarged": false,
+  "completeF17T2": false,
+  "completeF17": false,
+  "acceptsChallenge62": false
+}

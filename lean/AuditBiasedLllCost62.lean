@@ -1,0 +1,5 @@
+import BiasedLllCost62
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.BiasedLllCost62.reduced_member_and_polynomial_work
