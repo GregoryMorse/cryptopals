@@ -1,0 +1,7 @@
+import PaddingAdaptiveDomain47
+
+#print axioms Cryptopals.PaddingAdaptiveDomain47.windowRawRefine_domain
+#print axioms Cryptopals.PaddingAdaptiveDomain47.windowRefine_domain
+#print axioms Cryptopals.PaddingAdaptiveDomain47.adaptiveRefine_domain
+#print axioms Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonicalRefine_domain
+#print axioms Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonical_selected_step_domain

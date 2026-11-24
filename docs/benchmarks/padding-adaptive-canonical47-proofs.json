@@ -1,0 +1,96 @@
+{
+  "scope": "F07-T3 mathematical adaptive canonical bridge",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveProposalCount_le_capacity",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveRefine_length_le_capacity",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveSort_comparisons_le_capacity_square",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_exact_of_accepted",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_represents",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_length_le_capacity",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalSort_comparisons_le_capacity_square",
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonical_next_state_frame"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveProposalCount_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveRefine_length_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveSort_comparisons_le_capacity_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_exact_of_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_represents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalRefine_length_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonicalSort_comparisons_le_capacity_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveCanonical47.adaptiveCanonical_next_state_frame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 803.117,
+  "modulePeakJobMiB": {
+    "PaddingAdaptiveCanonical47": 803.117,
+    "AuditPaddingAdaptiveCanonical47": 797.223
+  },
+  "moduleElapsedSeconds": {
+    "PaddingAdaptiveCanonical47": 1.77,
+    "AuditPaddingAdaptiveCanonical47": 1.296
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingAdaptiveCanonical47.lean": "c7d0e703558219101c50d316a59bab04f9c45e603c57960008a26edb8a366b84",
+    "lean/AuditPaddingAdaptiveCanonical47.lean": "0308f6a8469f06c1ad70359a1f325dece741d39f248e1eab7e79d66b01fe1c9d"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingAdaptiveCanonical47.olean": "bcc43ab62614f346ce95052c3bdecaf4887e0a197185cb5487adebf2a9880ef2",
+    "lean/.lake/build/lib/lean/AuditPaddingAdaptiveCanonical47.olean": "f3c26e274afc933f42d53572a1174911d07092b072e5dca92866c1b499d63ba3"
+  },
+  "planSha256Lf": "b9e9b70debed312dd60a47b78f55a05ddaf5766d627654c8075aa033295b110e",
+  "priorReceiptSha256": "f9b52cce58db212835aa3da7fbd8a7a7a8e8509a28b2d9b0c238f26209fb42e7",
+  "executableControllerUsesAdaptiveRefine": false,
+  "pythonRouteUsesAdaptiveRefine": false,
+  "csharpRouteUsesAdaptiveRefine": false,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false,
+  "acceptedHitCanonicalSetExact": true,
+  "historyInvariantPreserved": true,
+  "oneStepCapacityBound": true,
+  "oneStepSortWorkBound": true,
+  "selectedStateFramePreserved": true
+}

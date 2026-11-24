@@ -1,0 +1,75 @@
+{
+  "scope": "F07-T3 mathematical adaptive domain bridge",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveDomain47.windowRawRefine_domain",
+    "Cryptopals.PaddingAdaptiveDomain47.windowRefine_domain",
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveRefine_domain",
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonicalRefine_domain",
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonical_selected_step_domain"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingAdaptiveDomain47.windowRawRefine_domain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveDomain47.windowRefine_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveRefine_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonicalRefine_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveDomain47.adaptiveCanonical_selected_step_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 801.742,
+  "modulePeakJobMiB": {
+    "PaddingAdaptiveDomain47": 801.742,
+    "AuditPaddingAdaptiveDomain47": 797.289
+  },
+  "moduleElapsedSeconds": {
+    "PaddingAdaptiveDomain47": 8.953,
+    "AuditPaddingAdaptiveDomain47": 1.318
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingAdaptiveDomain47.lean": "ac3d2924d84ab45e4d1127c836ae8c48458df19398efee267de6dc5d1f14d0d1",
+    "lean/AuditPaddingAdaptiveDomain47.lean": "3d41a2a832734fcd09fdd3ec3f299bb89e2c82a576dc752da97c8c075f7ae9b3"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingAdaptiveDomain47.olean": "3d0a65e7f7e8392851590e6bfb46f76ced8d1357261d9cbb51041ba0dbbecd51",
+    "lean/.lake/build/lib/lean/AuditPaddingAdaptiveDomain47.olean": "69fa44f0d5568a037297f6e79d7b2604d232544a822faf3a59dae79d93297210"
+  },
+  "planSha256Lf": "b9e9b70debed312dd60a47b78f55a05ddaf5766d627654c8075aa033295b110e",
+  "priorReceiptSha256": "f9b52cce58db212835aa3da7fbd8a7a7a8e8509a28b2d9b0c238f26209fb42e7",
+  "executableControllerUsesAdaptiveRefine": false,
+  "pythonRouteUsesAdaptiveRefine": false,
+  "csharpRouteUsesAdaptiveRefine": false,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false,
+  "windowProposalsPreserveIntervalDomain": true,
+  "adaptiveRefinePreservesIntervalDomain": true,
+  "adaptiveSelectedStateDomainPreserved": true
+}
