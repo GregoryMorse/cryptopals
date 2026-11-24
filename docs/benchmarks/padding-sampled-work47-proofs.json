@@ -1,0 +1,93 @@
+{
+  "scope": "F07-T3 explicit measured work bound for adaptive-first finite-source hybrid",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingSampledWork47.sampled_step_domain_and_length",
+    "Cryptopals.PaddingSampledWork47.replay_work_le",
+    "Cryptopals.PaddingSampledWork47.source_observation_value_lt",
+    "Cryptopals.PaddingSampledWork47.source_replay_work_le",
+    "Cryptopals.PaddingSampledWork47.adaptive_fallback_work_le",
+    "Cryptopals.PaddingSampledWork47.hybrid_whole_work_le",
+    "Cryptopals.PaddingSampledWork47.merge_cost_le_proposal_cost",
+    "Cryptopals.PaddingSampledWork47.merge_work_le_proposal_work",
+    "Cryptopals.PaddingSampledWork47.hybrid_merge_work_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSampledWork47.sampled_step_domain_and_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.replay_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.source_observation_value_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.source_replay_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.adaptive_fallback_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.hybrid_whole_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.merge_cost_le_proposal_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.merge_work_le_proposal_work": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledWork47.hybrid_merge_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2318.68,
+  "modulePeakJobMiB": {
+    "PaddingSampledWork47": 2318.68,
+    "AuditPaddingSampledWork47": 2298.34
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSampledWork47": 11.051,
+    "AuditPaddingSampledWork47": 9.566
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingSampledWork47.lean": "e2dab9af7e3815b618e3508c6925623663a5a5fd7b795800a1fc148e8efc5abd",
+    "lean/AuditPaddingSampledWork47.lean": "26fce1921a890ae4ae84dd3dd04368c4415d72c442961766b7e9cf03b43d0a11"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveResumeJoin47.lean": "2c9a520aedfcc21f4e6bd693796771362a3fd1dae5d35920543e8d0b65437705",
+    "lean/PaddingMultiLinearWork47.lean": "8a68fbe808da612fec79ecc81c9ae3d12ccf55175ef5d648e68358f2e6e8e29a"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSampledWork47.olean": "4c7d800d427650b8d6fc05a7042b50f3f4bc30db87107f7243af103692e5394f",
+    "lean/.lake/build/lib/lean/AuditPaddingSampledWork47.olean": "c81a2795a530ee16ccb677e1fabd3a4a89eeea9359866045d6dc2d8cbd282674"
+  },
+  "limitation": "Explicit bound: adaptive proposals <= fuel*adaptiveUnit; fallback proposals <= recoveryTrials(population)*fallbackUnit, where adaptiveUnit=b.toNat*(cap(population,b,fuel,fuel).toNat+1) and fallbackUnit=b.toNat*(population+1). Sort comparisons use squared units; merge touches are bounded by proposals. Bounds are finite but astronomically conservative and do not show the native adaptive selector converges or that the Python/C# routes implement the hybrid."
+}

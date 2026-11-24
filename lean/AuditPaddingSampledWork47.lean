@@ -1,0 +1,11 @@
+import PaddingSampledWork47
+
+#print axioms Cryptopals.PaddingSampledWork47.sampled_step_domain_and_length
+#print axioms Cryptopals.PaddingSampledWork47.replay_work_le
+#print axioms Cryptopals.PaddingSampledWork47.source_observation_value_lt
+#print axioms Cryptopals.PaddingSampledWork47.source_replay_work_le
+#print axioms Cryptopals.PaddingSampledWork47.adaptive_fallback_work_le
+#print axioms Cryptopals.PaddingSampledWork47.hybrid_whole_work_le
+#print axioms Cryptopals.PaddingSampledWork47.merge_cost_le_proposal_cost
+#print axioms Cryptopals.PaddingSampledWork47.merge_work_le_proposal_work
+#print axioms Cryptopals.PaddingSampledWork47.hybrid_merge_work_le
