@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "A general finite certificate for Euclidean separation in an integer lattice. The certificate comprises a common divisor of the mixed basis minors and a supplied rational functional with value one on the direction and integral basis values. Every vector within the proved squared-norm threshold is an integer multiple of the direction.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.IntegerLatticeMinorGap.minor_square_le",
+    "Cryptopals.IntegerLatticeMinorGap.minor_combination",
+    "Cryptopals.IntegerLatticeMinorGap.lattice_minor_divisible",
+    "Cryptopals.IntegerLatticeMinorGap.nonzero_minor_lower_bound",
+    "Cryptopals.IntegerLatticeMinorGap.evaluate_combination",
+    "Cryptopals.IntegerLatticeMinorGap.integer_multiple_of_vanishing_minors",
+    "Cryptopals.IntegerLatticeMinorGap.short_vector_is_multiple",
+    "Cryptopals.IntegerLatticeMinorGap.outside_line_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.IntegerLatticeMinorGap.minor_square_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.minor_combination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.lattice_minor_divisible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.nonzero_minor_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.evaluate_combination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.integer_multiple_of_vanishing_minors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.short_vector_is_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.IntegerLatticeMinorGap.outside_line_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/IntegerLatticeMinorGap.lean": "86506eca652459b3c04f18ad88ef6d177fbe1a736cf21be315fe9c6659e894bb",
+    "lean/AuditIntegerLatticeMinorGap.lean": "e6636bb16c783672c788074ebc21b11d5052614d42bdd78734d861df18d2b9f2"
+  },
+  "cachedInputSourceSha256Lf": {
+    "lean/LllIntegerCoordinates62.lean": "bcea723e039cb419f9a481736cb7278a7151822355ba386b301ad233e6a0a723"
+  },
+  "cachedInputObjectSha256": {
+    "lean/.lake/build/lib/lean/LllIntegerCoordinates62.olean": "6e14424d72295d0ab649ba41e6fc1d42f0d1640c102ec8fd96cb02ce0b1504bb"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/lll-source-quality62-proofs.json": "8f624779a4df46819771d0ba08c798358899e57995f2ec598e07d9462dfe1778"
+  },
+  "modulePeakJobMiB": {
+    "IntegerLatticeMinorGap": 2742.449,
+    "AuditIntegerLatticeMinorGap": 2725.75
+  },
+  "peakJobMiB": 2742.449,
+  "validationModuleElapsedSeconds": {
+    "IntegerLatticeMinorGap": 100.655,
+    "AuditIntegerLatticeMinorGap": 7.119
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/IntegerLatticeMinorGap.olean": "8a805bd1e1cb8a1d8aec9ecdfa02948f5e98f10278815f17dce26712667a7aba",
+    "lean/.lake/build/lib/lean/AuditIntegerLatticeMinorGap.olean": "0a7d4ecaab0f561f99cbd0045369075ae2ec0e4b37e7af9d23af0eca39f6736f"
+  },
+  "acceptsChallenge62": false,
+  "completeF17": false,
+  "nativeHostRunPerformed": false
+}
