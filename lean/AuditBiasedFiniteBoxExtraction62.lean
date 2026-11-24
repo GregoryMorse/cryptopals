@@ -1,0 +1,3 @@
+import BiasedFiniteBoxExtraction62
+
+#print axioms Cryptopals.BiasedFiniteBoxExtraction62.finite_box_check_recovers_scalar

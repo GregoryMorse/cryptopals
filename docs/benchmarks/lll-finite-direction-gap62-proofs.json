@@ -1,0 +1,66 @@
+{
+  "scope": "F17-T3 finite integer-coordinate box contains every vector under the squared-norm radius and suffices to establish DirectionGap",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "finiteBoxReductionProved": true,
+  "finiteBoxSourceCheckProved": false,
+  "completeF17T3": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.LllFiniteDirectionGap62.mem_coordinateBox_of_bounds",
+    "Cryptopals.LllFiniteDirectionGap62.coordinate_square_le_norm",
+    "Cryptopals.LllFiniteDirectionGap62.bounded_coordinates_of_norm_lt_square",
+    "Cryptopals.LllFiniteDirectionGap62.direction_gap_of_finite_box"
+  ],
+  "checkedExactNames": 4,
+  "axiomDependencies": {
+    "Cryptopals.LllFiniteDirectionGap62.mem_coordinateBox_of_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllFiniteDirectionGap62.coordinate_square_le_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllFiniteDirectionGap62.bounded_coordinates_of_norm_lt_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllFiniteDirectionGap62.direction_gap_of_finite_box": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 2736.707,
+  "modulePeakJobMiB": {
+    "LllFiniteDirectionGap62": 2736.707,
+    "AuditLllFiniteDirectionGap62": 2726.867
+  },
+  "moduleElapsedSeconds": {
+    "LllFiniteDirectionGap62": 12.648,
+    "AuditLllFiniteDirectionGap62": 11.962
+  },
+  "localModulesChecked": [
+    "LllFiniteDirectionGap62",
+    "AuditLllFiniteDirectionGap62"
+  ],
+  "parentSourceSha256": {
+    "lean/LllPrimitiveExposure62.lean": "fb42930315a07ebfa3384261f55f152e884b528c096775f15624ae2545807e13"
+  },
+  "sourceSha256Lf": {
+    "lean/LllFiniteDirectionGap62.lean": "673fc5d4aef9e2ac98fad41c29f4b6af546885e37fd0f71a5790176a18bfa98e",
+    "lean/AuditLllFiniteDirectionGap62.lean": "d4b2cc3e19722f1624ce96d69793a9801c2ea2e2747b7be47234b2d0be88a2df"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/LllFiniteDirectionGap62.olean": "e0c54463f5db7c592e61d5e0bb0af0cc48ebae2aa9757c0cc1d852fca0a236d6",
+    "lean/.lake/build/lib/lean/AuditLllFiniteDirectionGap62.olean": "0fc85312bacd6cbd8af9777a6b619105c2adb81e4c30f5f51cddcd421d122532"
+  }
+}

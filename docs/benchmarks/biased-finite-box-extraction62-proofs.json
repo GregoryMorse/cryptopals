@@ -1,0 +1,63 @@
+{
+  "scope": "F17-T3 finite-box condition composed with the actual challenge 62 LLL output and canonical scalar readout",
+  "domainPremises": [
+    "scale != 0",
+    "0 < q",
+    "0 <= d < q",
+    "coordinate identities",
+    "0 < radius",
+    "threshold < radius^2",
+    "finite box check for the output lattice"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "finiteBoxConditionalExtractionProved": true,
+  "finiteBoxSourceCheckProved": false,
+  "completeF17T3": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedFiniteBoxExtraction62.finite_box_check_recovers_scalar"
+  ],
+  "checkedExactNames": 1,
+  "axiomDependencies": {
+    "Cryptopals.BiasedFiniteBoxExtraction62.finite_box_check_recovers_scalar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3978.383,
+  "modulePeakJobMiB": {
+    "BiasedFiniteBoxExtraction62": 3977.602,
+    "AuditBiasedFiniteBoxExtraction62": 3978.383
+  },
+  "moduleElapsedSeconds": {
+    "BiasedFiniteBoxExtraction62": 17.027,
+    "AuditBiasedFiniteBoxExtraction62": 15.338
+  },
+  "localModulesChecked": [
+    "BiasedFiniteBoxExtraction62",
+    "AuditBiasedFiniteBoxExtraction62"
+  ],
+  "parentReceiptsSha256": {
+    "docs/benchmarks/lll-finite-direction-gap62-proofs.json": "0f50f8ef159685d51098aefe935fe1ac3165576f0cb5f066c0babad533456d79",
+    "docs/benchmarks/biased-lll-gap-extraction62-proofs.json": "3fe4c31cfb4c494ec7f8cdcc351a2d9c42f2fa1a6f1a9ec8f1587edae61ff9c7"
+  },
+  "parentSourceSha256": {
+    "lean/LllFiniteDirectionGap62.lean": "673fc5d4aef9e2ac98fad41c29f4b6af546885e37fd0f71a5790176a18bfa98e",
+    "lean/BiasedLllGapExtraction62.lean": "c319eb6154d3061edb304abcf061f1e8ec4892c0d046ee566b9f085df61c67f9"
+  },
+  "planSha256Lf": "b9a1c16c5f54831ef05bb07fe22d0c2d616fa6da166b893d52982e924a7de9f6",
+  "sourceSha256Lf": {
+    "lean/BiasedFiniteBoxExtraction62.lean": "58639345c221a3090907b0cd0fb4ca7aaf85c53641ab405d2ae348a827880a15",
+    "lean/AuditBiasedFiniteBoxExtraction62.lean": "77893ba004e713db1bccc2a040b96d43cecae6bc3676850fbedf9cc4ef8d21fd"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedFiniteBoxExtraction62.olean": "f321aaf6f7ff7bdccec3399b7d98617b43d10dfeafad9d3db985b5012cc555c6",
+    "lean/.lake/build/lib/lean/AuditBiasedFiniteBoxExtraction62.olean": "185d040220f0e89ada0bb7d2733f31b98a49d9ae435640497dbbc60daf67551f"
+  }
+}
