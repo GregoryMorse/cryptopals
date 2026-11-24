@@ -1,0 +1,79 @@
+{
+  "scope": "F07 exact encrypted RSA-query oracle substituted into selected all-residue mathematical recovery",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingEncryptedSelected48.rsaOracle",
+    "Cryptopals.PaddingEncryptedSelected48.rsa_oracle_eq_ideal",
+    "Cryptopals.PaddingEncryptedSelected48.encryptedSelectedReadout",
+    "Cryptopals.PaddingEncryptedSelected48.encrypted_selected_readout_eq_ideal",
+    "Cryptopals.PaddingEncryptedAllRecovery48.encryptedAllReadout",
+    "Cryptopals.PaddingEncryptedAllRecovery48.encrypted_all_readout_eq_ideal",
+    "Cryptopals.PaddingEncryptedAllRecovery48.encrypted_all_recovery_certificate"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingEncryptedSelected48.rsaOracle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedSelected48.rsa_oracle_eq_ideal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedSelected48.encryptedSelectedReadout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedSelected48.encrypted_selected_readout_eq_ideal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedAllRecovery48.encryptedAllReadout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedAllRecovery48.encrypted_all_readout_eq_ideal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedAllRecovery48.encrypted_all_recovery_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingEncryptedSelected48": {
+      "sourceSha256Lf": "767aaef5eec8492e2e3884002d7a109425cf48fa4a71725e943dfa72d6075a59",
+      "objectSha256": "ef1c430cbdee81d519e50d6f03ed5fd830e33273acd34eba1284866946df9cc6",
+      "peakJobMiB": 3061.949,
+      "elapsedSeconds": 13.753
+    },
+    "PaddingEncryptedAllRecovery48": {
+      "sourceSha256Lf": "a813d01d38ecedefeb01145950effde3f6c637ecec2e3c26fade6d7e139fe288",
+      "objectSha256": "4a7c9a68f6dd5e55cb35276807b04a258bccfe388234428408d420777602a92b",
+      "peakJobMiB": 3063.293,
+      "elapsedSeconds": 13.761
+    },
+    "AuditPaddingEncryptedRecovery48": {
+      "sourceSha256Lf": "21deec1d7c11f1c7b5701ee591c9f929eae2a72cd9004fbc0cdbebf766989faa",
+      "objectSha256": "237f68d832dbb3f3af78035acf23c9f7e4a5b874592594d06daa066c3b34ceef",
+      "peakJobMiB": 3059.992,
+      "elapsedSeconds": 13.078
+    }
+  },
+  "claim": "Under the stated distinct-prime, exponent-inverse, canonical-message, width, and independent uniform raw-source premises, the ciphertext-multiplication/decryption prefix oracle has the same selected and all-residue readouts as the ideal predicate. Every source pair outside the previously counted bad set returns the original residue; that bad set has count at most 2^-128 of the full source space.",
+  "limits": [
+    "The result concerns mathematical RSA operations, not concrete Python/C# controller, byte codec, source, or oracle service code correspondence.",
+    "The practical full query, time, and storage bound for the selected configuration remains open.",
+    "The certificate takes the exponent relation and coprime exponent premise explicitly; their implication is not eliminated here.",
+    "The Lean import graph peaked near 3.06 GiB, above the preferred 2 GiB."
+  ]
+}
