@@ -487,6 +487,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-nonunit-recovery48-proofs.json` (2 exact names; the zero ciphertext recovers zero, and any positive nonunit residue strictly below a distinct-prime modulus has nonzero powered ciphertext). Together with the factor-derived inverse theorem, Lean proves exact recovery for every nonunit residue, including zero. This closes the nonunit mathematical branch under the stated exponent relation; the unit route and concrete source/oracle joins remain open.
 
+- `docs/benchmarks/padding-all-residues48-proofs.json` (2 exact names; a common finite source space combines the bounded unit hybrid with deterministic recovery for every nonunit residue). Unit-route inverse, conforming-prefix, and honest-oracle premises are required only in the unit case. The all-residue bad-source count is at most one in `2^128` under the pinned source law; the nonunit bad-source set is empty. This is a mathematical composition, not a concrete oracle/source-code connection or practical fallback bound, so F07 remains open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

@@ -1,0 +1,4 @@
+import PaddingAllResidues48
+
+#print axioms Cryptopals.PaddingAllResidues48.nonunit_failure_empty
+#print axioms Cryptopals.PaddingAllResidues48.all_residue_failure_count_128
