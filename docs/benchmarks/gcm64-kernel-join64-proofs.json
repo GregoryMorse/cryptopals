@@ -1,0 +1,121 @@
+{
+  "scope": "F19 computed packed rows and free-column basis full-kernel mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.GCM64ControllerRows.row_functional_apply",
+    "Cryptopals.GCM64ControllerRows.single_row_effect",
+    "Cryptopals.GCM64ControllerRows.assembled_row_effect",
+    "Cryptopals.GCM64ControllerRows.appended_kernel",
+    "Cryptopals.GCM64CandidateBasis.computed_independent",
+    "Cryptopals.GCM64CandidateBasis.computed_spans",
+    "Cryptopals.GCM64CandidateBasis.count_eq_nullity",
+    "Cryptopals.GCM64KernelJoin64.appended_computed_basis_exact",
+    "Cryptopals.GCM64KernelJoin64.appended_computed_nullity"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCM64ControllerRows.row_functional_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64ControllerRows.single_row_effect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64ControllerRows.assembled_row_effect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64ControllerRows.appended_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64CandidateBasis.computed_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64CandidateBasis.computed_spans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64CandidateBasis.count_eq_nullity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64KernelJoin64.appended_computed_basis_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64KernelJoin64.appended_computed_nullity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "GCM64ComputedWindow": {
+      "sourceSha256Lf": "e2cd4639b41fede2d0c74c23f57c995432824b244c7ad6f428db37635ece6be7",
+      "objectSha256": "516d8dad9dd9b3aef733cc2c1491ea01f4b8dd4642a85b50f1b71e159676bd98",
+      "peakJobMiB": 4114.695,
+      "elapsedSeconds": 185.155
+    },
+    "FiniteFirstAccepted": {
+      "sourceSha256Lf": "d2b3ea78312a75a5b3445023c5113b52ab08646ad7a28a5754bb413861b3c726",
+      "objectSha256": "cdb840b3b4040f2e7f43393d52a08915f85b0bab3fa570f09071ccd0969fe9de",
+      "peakJobMiB": 1211.156,
+      "elapsedSeconds": 1.773
+    },
+    "GCM64ComputedScan": {
+      "sourceSha256Lf": "575fb86a00124a122d1e842c7d10f3c7bc4bef5408f9895e11a558d8d8320977",
+      "objectSha256": "e82fb48929bead2ae9dfa8b2200ab53e193fce1f5f8f9c2806da7527596ba030",
+      "peakJobMiB": 4126.262,
+      "elapsedSeconds": 19.899
+    },
+    "GCM64RankRefinement": {
+      "sourceSha256Lf": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
+      "objectSha256": "08e3344313a441e13014d38bcfc0ac72d9f2830f58c9b8eabbea13b18b4a5d02",
+      "peakJobMiB": 4135.633,
+      "elapsedSeconds": 22.193
+    },
+    "GCM64CandidateBasis": {
+      "sourceSha256Lf": "cdc82fe8f8ae1caf528ddd72997cad3d03e8962c486c81dc5616e1e3552b8835",
+      "objectSha256": "05f1e2dcb056b79a4e304e07628c6a4c5850ba214fcc3de7fabf80485798e333",
+      "peakJobMiB": 4123.156,
+      "elapsedSeconds": 20.96
+    },
+    "GCM64ControllerRows": {
+      "sourceSha256Lf": "21e7902c3880853e6a6b3d704d8576f111237cb2eaaf11974778a2c18657b204",
+      "objectSha256": "d58fa3ac3b1ca76a2d8e0864ed3126e251c69ca26c7f9adf823a01d1edbefcd3",
+      "peakJobMiB": 4188.059,
+      "elapsedSeconds": 26.883
+    },
+    "GCM64KernelJoin64": {
+      "sourceSha256Lf": "09dbc6bd936556524a53187221ae3fd7cfaa7c83ab9a2ffb4f206c2606d5e7d9",
+      "objectSha256": "41af0d3120cc9bb5eca53b00e14570c3f15b70fde8113493849d624b33d7ade4",
+      "peakJobMiB": 4114.469,
+      "elapsedSeconds": 20.386
+    },
+    "AuditGCM64KernelJoin64": {
+      "sourceSha256Lf": "29276984d205f16bc062f7034be3408c6e3b4b69fe6042a13ba338865a23885f",
+      "objectSha256": "b81fcac4a3c6cf84bb7cdb0f72e0c935d21eced9b24587c03896c7780ee76fe2",
+      "peakJobMiB": 4112.852,
+      "elapsedSeconds": 20.347
+    }
+  },
+  "claim": "For every list of packed binary rows and every tweak, the assembled row functional equals the corresponding field-linear effect at every output coordinate. The computed free-column vectors are linearly independent and span exactly the kernel of the packed equations. After the controller appends its generated rows, those vectors span exactly the simultaneous kernel of the old equations and the new field-linear effect; their number is the exact nullity, including zero rows and rank-deficient systems.",
+  "limits": [
+    "This closes the mathematical row/packed-elimination/free-column kernel equality in F19-T1, not the concrete Python/C# host implementation correspondence.",
+    "The whole challenge still needs the actual observation semantics, adaptive source/rank-progress composition and any complete failure/work law on its intended domain.",
+    "The serial import closure peaked near 4.19 GiB, above the preferred 2 GiB convenience target."
+  ]
+}
