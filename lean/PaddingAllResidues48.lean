@@ -7,8 +7,16 @@ namespace Cryptopals.PaddingAllResidues48
 open Cryptopals.ModularArithmetic
 open Cryptopals.PaddingBlindedHybrid48
 open Cryptopals.PaddingNonunitRecovery48
+open Cryptopals.PaddingNonunitPower48
 open PaddingIntervals PaddingAdaptiveResumeJoin47 PaddingSampledResume47
 open PaddingSampler128 PaddingUniformBudget
+
+theorem observed_unit_iff (message exponent modulus : Nat)
+    (positiveExponent : 0 < exponent) :
+    Nat.Coprime (powMod message exponent modulus) modulus ↔
+      Nat.Coprime message modulus := by
+  simpa only [powMod_eq] using
+    powered_residue_coprime_iff message modulus exponent positiveExponent
 
 /-- A common source space for the unit hybrid and the deterministic nonunit
     recovery branch. The latter does not consume source words. -/
@@ -16,7 +24,7 @@ noncomputable def allResidueFailure (message exponent p q space fuel : Nat)
     (inverseFactor b : Int) (oracle : Int → Bool) :
     Finset (SourceWords (p * q) space) := by
   classical
-  exact if Nat.Coprime message (p * q) then
+  exact if Nat.Coprime (powMod message exponent (p * q)) (p * q) then
     unblindedFailure (message : Int) inverseFactor b oracle (p * q) space fuel
   else
     Finset.univ.filter (fun _ =>
@@ -32,7 +40,10 @@ theorem nonunit_failure_empty (message exponent p q space fuel : Nat)
     allResidueFailure message exponent p q space fuel inverseFactor b oracle = ∅ := by
   have recovered := nonunit_recovers_including_zero message exponent p q
     primeP primeQ distinct positiveExponent inside nonunit largePeriod coprimeExponent
-  simp [allResidueFailure, nonunit, recovered]
+  have observedNonunit : ¬Nat.Coprime (powMod message exponent (p * q)) (p * q) :=
+    fun observed => nonunit ((observed_unit_iff message exponent (p * q)
+      positiveExponent).mp observed)
+  simp [allResidueFailure, observedNonunit, recovered]
 
 /-- The same finite source law bounds failure for every canonical residue.
     Unit-route premises are conditional on the input actually being a unit. -/
@@ -63,14 +74,16 @@ theorem all_residue_failure_count_128
         2 ^ 128 ≤
       space ^ (recoveryTrials (p * q) * samplerAttempts (recoveryTrials (p * q))) := by
   by_cases unit : Nat.Coprime message (p * q)
-  · have canonical : 0 ≤ (message : Int) ∧
+  · have observedUnit : Nat.Coprime (powMod message exponent (p * q)) (p * q) :=
+      (observed_unit_iff message exponent (p * q) positiveExponent).mpr unit
+    have canonical : 0 ≤ (message : Int) ∧
         (message : Int) < ((p * q : Nat) : Int) := by omega
     have counted := unblinded_failure_count_128
       (message : Int) factor inverseMessage inverseFactor b
       (p * q) space fuel largeB even wide byteWidth canonical
       (unitInverse unit) (factorInverse unit) (blindedPrefix unit)
       within half oracle (honest unit)
-    simpa only [allResidueFailure, ite_eq_left unit] using counted
+    simpa only [allResidueFailure, ite_eq_left observedUnit] using counted
   · have empty := nonunit_failure_empty message exponent p q space fuel
       inverseFactor b oracle primeP primeQ distinct positiveExponent inside
       unit largePeriod coprimeExponent

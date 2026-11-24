@@ -490,6 +490,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-all-residues48-proofs.json` (2 exact names; a common finite source space combines the bounded unit hybrid with deterministic recovery for every nonunit residue). Unit-route inverse, conforming-prefix, and honest-oracle premises are required only in the unit case. The all-residue bad-source count is at most one in `2^128` under the pinned source law; the nonunit bad-source set is empty. This is a mathematical composition, not a concrete oracle/source-code connection or practical fallback bound, so F07 remains open.
 
+- The all-residue failure model now branches on the observable powered ciphertext gcd, with `PaddingAllResidues48.observed_unit_iff` proving this has exactly the internal message's unit status for positive exponents. The bound therefore no longer relies on an unobservable branch test; its unit-route and concrete-realization premises remain as recorded above.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

@@ -3,38 +3,40 @@
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "passed": true,
-  "checkedExactNames": 2,
+  "checkedExactNames": 3,
   "theoremNames": [
+    "Cryptopals.PaddingAllResidues48.observed_unit_iff",
     "Cryptopals.PaddingAllResidues48.nonunit_failure_empty",
     "Cryptopals.PaddingAllResidues48.all_residue_failure_count_128"
   ],
   "axiomDependencies": {
+    "Cryptopals.PaddingAllResidues48.observed_unit_iff": ["propext", "Quot.sound"],
     "Cryptopals.PaddingAllResidues48.nonunit_failure_empty": ["propext", "Classical.choice", "Quot.sound"],
     "Cryptopals.PaddingAllResidues48.all_residue_failure_count_128": ["propext", "Classical.choice", "Quot.sound"]
   },
   "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
   "leanMemoryMiB": 2048,
   "windowsJobMemoryMiB": 5120,
-  "peakJobMiB": 3061.562,
+  "peakJobMiB": 3062.117,
   "modulePeakJobMiB": {
-    "PaddingAllResidues48": 3061.562,
-    "AuditPaddingAllResidues48": 3057.445
+    "PaddingAllResidues48": 3062.117,
+    "AuditPaddingAllResidues48": 3057.461
   },
   "moduleElapsedSeconds": {
-    "PaddingAllResidues48": 13.509,
-    "AuditPaddingAllResidues48": 12.928
+    "PaddingAllResidues48": 13.488,
+    "AuditPaddingAllResidues48": 14.097
   },
   "sourceSha256Lf": {
-    "lean/PaddingAllResidues48.lean": "7ad79f595f85740fa8f57c33ba793542805279dd68cf798745e21686859e9716",
-    "lean/AuditPaddingAllResidues48.lean": "eb99894786c34c3b1677ff80bab6a64b624d2f62024021ac58d13f85a151daa6"
+    "lean/PaddingAllResidues48.lean": "25955d6d6f6129c32a663a8f23ccad57c382e12cde9eee305da013d721cb76bc",
+    "lean/AuditPaddingAllResidues48.lean": "f2324e5a9225256332ac61279662a27b56ba91e5e79a1704d75ca5c733bf2012"
   },
   "parentSourceSha256Lf": {
     "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23",
     "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a"
   },
   "checkedObjectSha256": {
-    "PaddingAllResidues48": "b1164184d48f1430cd844f1e9fa1649b2e4682f3e1d0123e26f4439e5bc04c44",
+    "PaddingAllResidues48": "4617dff666fa8a61b49ab345d76e3c23fe16fbb0108dfa0030aba5a94b016827",
     "AuditPaddingAllResidues48": "aa73087249595dfce6573ae1c8fe9678755e21731aa44037262dcb604c44db86"
   },
-  "limitation": "The finite count bound uses the existing unit-hybrid source law and conditional inverse, conforming-prefix, and honest-oracle premises for unit messages. It is exact for all canonical residues under the stated two-prime exponent conditions. It does not establish these premises for concrete Python/C# code or a concrete oracle, native adaptive convergence, or practical fallback work. F07 remains open."
+  "limitation": "The route is selected by the observable ciphertext gcd, proved equivalent to the internal message's unit status for positive exponents. The finite count bound uses the existing unit-hybrid source law and conditional inverse, conforming-prefix, and honest-oracle premises for unit messages. It does not establish these premises for concrete Python/C# code or a concrete oracle, native adaptive convergence, or practical fallback work. F07 remains open."
 }
