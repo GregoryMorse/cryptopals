@@ -1,0 +1,12 @@
+import PaddingSelectorSkipFixture47
+
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.fixture_modulus
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.fixture_primes
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.fixture_width
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.fixture_inverse
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.fixture_honest
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.first_selection
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.first_intervals
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.second_selection
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.second_band
+#print axioms Cryptopals.PaddingSelectorSkipFixture47.accepted_multiplier_skipped

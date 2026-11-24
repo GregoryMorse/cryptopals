@@ -1,0 +1,80 @@
+{
+  "scope": "F07-T3 exact two-prime byte-width selector skip fixture",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_modulus",
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_primes",
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_width",
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_inverse",
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_honest",
+    "Cryptopals.PaddingSelectorSkipFixture47.first_selection",
+    "Cryptopals.PaddingSelectorSkipFixture47.first_intervals",
+    "Cryptopals.PaddingSelectorSkipFixture47.second_selection",
+    "Cryptopals.PaddingSelectorSkipFixture47.second_band",
+    "Cryptopals.PaddingSelectorSkipFixture47.accepted_multiplier_skipped"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_modulus": [],
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_primes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_width": [],
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_inverse": [],
+    "Cryptopals.PaddingSelectorSkipFixture47.fixture_honest": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.first_selection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.first_intervals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.second_selection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.second_band": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectorSkipFixture47.accepted_multiplier_skipped": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2277.934,
+  "modulePeakJobMiB": {
+    "PaddingSelectorSkipFixture47": 2277.934,
+    "AuditPaddingSelectorSkipFixture47": 2252.434
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSelectorSkipFixture47": 9.856,
+    "AuditPaddingSelectorSkipFixture47": 9.365
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingSelectorSkipFixture47.lean": "002ef2026375f873ae184b91538863d04a4358b742649abb9c3f51c8e2fe332a",
+    "lean/AuditPaddingSelectorSkipFixture47.lean": "8dee78b0fa60ebae5c3358b2869a86c23bc3c189dcc8fa880c910343c4c6cc41"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingPlateauFixture47.lean": "d03ed2e29966f6156a4e5ae2359433f2890eac1a7d8d76c2c6cc83ec0d04ba59"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSelectorSkipFixture47.olean": "c973b04c5fc96c93966b3fa03931fbe7d90d216c7f3ae093f115729e508229f0",
+    "lean/.lake/build/lib/lean/AuditPaddingSelectorSkipFixture47.olean": "6a58cae70c2914460b3fe86300fe3d67d782a2e179c6293ffd271015e4f1c564"
+  },
+  "limitation": "This proves a finite selector skip, not nonconvergence. It disproves the proposed lemma that the single-interval selector enumerates every true-accepted multiplier in increasing order; a different native convergence argument is required."
+}
