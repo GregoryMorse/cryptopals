@@ -1,0 +1,4 @@
+import PaddingSpanTrace48
+
+#print axioms Cryptopals.PaddingSpanTrace48.source_execution_span_work_le
+#print axioms Cryptopals.PaddingSpanTrace48.run_span_work_le

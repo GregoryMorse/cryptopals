@@ -524,6 +524,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-quotient-span48-proofs.json` (4 exact names; the raw quotient positions for a valid interval are at most `floor(((upper-lower)*multiplier+b-1)/modulus)+1`, summed over the current interval list). The checked controller selected step, explicit output-list length and insertion-sort comparison count inherit this width-sensitive cap. It is useful when the current intervals are narrow relative to the selected multiplier; F07 still needs an invariant connecting those two quantities along actual controller choices, plus bit-operation and concrete Python/C# bounds. No skipped round is deferred.
 
+- `docs/benchmarks/padding-span-trace48-proofs.json` (2 exact names; on every valid `SourceExecution` and every actual Lean `run`, total raw quotient proposals and merge-input touches are bounded by the sum of the current width-ratio caps, and measured insertion-sort comparisons by the sum of their squares). This identifies the remaining mathematical bridge precisely: prove an input-only practical upper bound for those sums along controller choices, including plateaus and single-interval window jumps, or implement and prove a bulk representation. The path-sensitive theorem alone does not close F07.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

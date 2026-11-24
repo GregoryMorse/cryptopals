@@ -1,0 +1,43 @@
+{
+  "scope": "F07 path-level width-sensitive work accounting for the Lean interval controller",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingSpanTrace48.source_execution_span_work_le",
+    "Cryptopals.PaddingSpanTrace48.run_span_work_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSpanTrace48.source_execution_span_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSpanTrace48.run_span_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSpanTrace48": {
+      "sourceSha256Lf": "68f18a1a2b23c8c26f1a025d7b87136d14e52250759534a033a4de9c523dbd7f",
+      "objectSha256": "a49b97eab143ae0d32985be4d84b3aa3f985d4b9e532d298f894836db6ef4057",
+      "peakJobMiB": 2257.289,
+      "elapsedSeconds": 9.576
+    },
+    "AuditPaddingSpanTrace48": {
+      "sourceSha256Lf": "e6e2290d2b13f99a913b579f0eb9913076cd69d143ef69fdb647a695927460fc",
+      "objectSha256": "0ef2b69797693778196aac9ebca050bb21825bd437a39e9b30376093e2288ce4",
+      "peakJobMiB": 2248.902,
+      "elapsedSeconds": 8.93
+    }
+  },
+  "claim": "For every valid source-execution trace and for every run of the local Lean controller from a valid state, the total explicit quotient enumeration and merge input touches are bounded by the sum over actual intermediate states of the per-interval width-ratio caps. The measured insertion-sort comparisons are bounded by the sum of their squares.",
+  "limits": [
+    "These are path-sensitive measured-count bounds; they are not practical input-only total time or space bounds.",
+    "The missing mathematical invariant relates later selected multipliers to current interval widths and bounds the resulting sums for every intended execution.",
+    "Arbitrary-precision bit-operation costs, concrete Python/C# implementation correspondence and finite convergence remain open."
+  ]
+}
