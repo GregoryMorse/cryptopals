@@ -1,0 +1,58 @@
+{
+  "scope": "F17-T3 conditional exposure of the signed vector by the computed LLL first row",
+  "domainPremises": [
+    "scale != 0",
+    "q != 0",
+    "for all i, d*t_i = u_i + bias_i + m_i*q",
+    "DirectionGap for the computed output lattice and signed vector"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "conditionalExtractionProved": true,
+  "finiteDirectionGapProved": false,
+  "completeF17T3": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row"
+  ],
+  "checkedExactNames": 1,
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 3978.293,
+  "modulePeakJobMiB": {
+    "BiasedLllGapExtraction62": 3978.293,
+    "AuditBiasedLllGapExtraction62": 3977.594
+  },
+  "moduleElapsedSeconds": {
+    "BiasedLllGapExtraction62": 167.803,
+    "AuditBiasedLllGapExtraction62": 79.751
+  },
+  "localModulesChecked": [
+    "BiasedLllGapExtraction62",
+    "AuditBiasedLllGapExtraction62"
+  ],
+  "parentReceiptSha256": {
+    "docs/benchmarks/biased-lll-independence62-proofs.json": "f6776a539f91057a8e4387f339cee300794984eacf44d75387d76a708a4020a6"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedLllIndependence62.lean": "ac1b96f3c530bcffef7810564239d568cf906f6516bdd10c26916a0f7f5f7bbd"
+  },
+  "planSha256Lf": "3d54e9052cc824bbb38484b998a6699d4c6bda355bd8be6ad680911a1f2c171e",
+  "sourceSha256Lf": {
+    "lean/BiasedLllGapExtraction62.lean": "ae17acef5d6cffe585094757e77eeae0c0446065c4d031c9c617cb478c733c04",
+    "lean/AuditBiasedLllGapExtraction62.lean": "b456a0e26c05c5a3a5c884fdb0fe592811bba380b84fa47e9dc9278c3fb6cbc7"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllGapExtraction62.olean": "4d962d7832e0752ed0f0f81b0d10faf1caf61b45ed159a42911ccf0dd2b1acf6",
+    "lean/.lake/build/lib/lean/AuditBiasedLllGapExtraction62.olean": "a21b57efef657b40223a7387f46378f3c91cbe57b8a88a28ce254db5cb3eb0ef"
+  }
+}
