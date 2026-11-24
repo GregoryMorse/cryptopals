@@ -1,0 +1,69 @@
+{
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingCanonicalHistory47.canonical_next_state_frame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCanonicalHistory47.canonical_step_represents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 2,
+  "completeF07": false,
+  "completeF07T3": false,
+  "domainPremises": [
+    "old state exactly represents its successful multiplier history",
+    "positive hit, width and modulus with 3*b <= modulus",
+    "designated witness accepted at hit",
+    "valid input intervals for the storage bound"
+  ],
+  "executableControllerUsesNormalizedTransition": false,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingCanonicalHistory47": 1.369,
+    "PaddingCanonicalHistory47": 61.283
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingCanonicalHistory47": 795.348,
+    "PaddingCanonicalHistory47": 798.41
+  },
+  "normalizedNextStateIntervalStorageLePriorCapacity": true,
+  "normalizedNextStateQueryAndMultiplierFrame": true,
+  "normalizedStepPreservesHistoryRepresentation": true,
+  "parentSourceSha256Lf": {
+    "lean/PaddingCanonicalMultiplier47.lean": "63b6d3e8f090b45f9119348a9f468149a57af646ebb7a926d4bb3cd5fe569360",
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "passed": true,
+  "peakJobMiB": 798.41,
+  "planSha256Lf": "a9e234811e27e79d9cedce306ad3c9c3e97a6774a9b0d26f4058bf959a041d46",
+  "priorReceiptSha256": {
+    "docs/benchmarks/padding-canonical-multiplier47-proofs.json": "db1376a5155312ab9ed6612cec5bf5d15b51e15def52c4c3963c81681013b3fe"
+  },
+  "pureMathematicsOnly": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingCanonicalHistory47.olean": "ae1da4e411874cbac8c4f2c71f14e60a116e036daab6b9d40b88337753ca1c15",
+    "lean/.lake/build/lib/lean/PaddingCanonicalHistory47.olean": "cbf03c6a9725ff9a89e9dcd83e3745c4f130a6e05b31ca29ac732e9940d6f623"
+  },
+  "scope": "F07-T3 normalized selected-step history representation and one-step state frame",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingCanonicalHistory47.lean": "934e539da911ce9b33c3700a7956b50d6faa0d05d77d509dcf714497600be826",
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingCanonicalHistory47.canonical_step_represents",
+    "Cryptopals.PaddingCanonicalHistory47.canonical_next_state_frame"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeRecurrenceProgressProved": false,
+  "wholeRecurrenceWorkProved": false,
+  "windowsJobMemoryMiB": 5120
+}

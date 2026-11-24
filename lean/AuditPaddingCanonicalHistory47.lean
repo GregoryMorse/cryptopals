@@ -1,0 +1,4 @@
+import PaddingCanonicalHistory47
+
+#print axioms Cryptopals.PaddingCanonicalHistory47.canonical_step_represents
+#print axioms Cryptopals.PaddingCanonicalHistory47.canonical_next_state_frame
