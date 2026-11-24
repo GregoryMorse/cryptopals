@@ -1,3 +1,4 @@
 import BiasedLllGapExtraction62
 
 #print axioms Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row
+#print axioms Cryptopals.BiasedLllGapExtraction62.direction_gap_recovers_canonical_scalar

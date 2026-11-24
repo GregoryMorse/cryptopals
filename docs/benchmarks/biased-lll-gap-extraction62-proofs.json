@@ -14,11 +14,17 @@
   "completeF17": false,
   "acceptsChallenge62": false,
   "theoremNames": [
-    "Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row"
+    "Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row",
+    "Cryptopals.BiasedLllGapExtraction62.direction_gap_recovers_canonical_scalar"
   ],
-  "checkedExactNames": 1,
+  "checkedExactNames": 2,
   "axiomDependencies": {
     "Cryptopals.BiasedLllGapExtraction62.gap_exposes_computed_first_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllGapExtraction62.direction_gap_recovers_canonical_scalar": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -27,14 +33,14 @@
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "leanMemoryMiB": 2048,
   "windowsJobMemoryMiB": 4096,
-  "peakJobMiB": 3978.293,
+  "peakJobMiB": 3984.367,
   "modulePeakJobMiB": {
-    "BiasedLllGapExtraction62": 3978.293,
-    "AuditBiasedLllGapExtraction62": 3977.594
+    "BiasedLllGapExtraction62": 3984.367,
+    "AuditBiasedLllGapExtraction62": 3978.215
   },
   "moduleElapsedSeconds": {
-    "BiasedLllGapExtraction62": 167.803,
-    "AuditBiasedLllGapExtraction62": 79.751
+    "BiasedLllGapExtraction62": 140.62,
+    "AuditBiasedLllGapExtraction62": 16.856
   },
   "localModulesChecked": [
     "BiasedLllGapExtraction62",
@@ -46,13 +52,14 @@
   "parentSourceSha256": {
     "lean/BiasedLllIndependence62.lean": "ac1b96f3c530bcffef7810564239d568cf906f6516bdd10c26916a0f7f5f7bbd"
   },
-  "planSha256Lf": "3d54e9052cc824bbb38484b998a6699d4c6bda355bd8be6ad680911a1f2c171e",
+  "planSha256Lf": "60160fc587ce750f94647e3773d6989adfd211f3c3fcb001065acc49479e8e0e",
   "sourceSha256Lf": {
-    "lean/BiasedLllGapExtraction62.lean": "ae17acef5d6cffe585094757e77eeae0c0446065c4d031c9c617cb478c733c04",
-    "lean/AuditBiasedLllGapExtraction62.lean": "b456a0e26c05c5a3a5c884fdb0fe592811bba380b84fa47e9dc9278c3fb6cbc7"
+    "lean/BiasedLllGapExtraction62.lean": "c319eb6154d3061edb304abcf061f1e8ec4892c0d046ee566b9f085df61c67f9",
+    "lean/AuditBiasedLllGapExtraction62.lean": "9bde7a2c6ba102fa438060dab035fe8263ee064c19b504654239d1caf83b2292"
   },
   "retainedBuildArtifactsSha256": {
-    "lean/.lake/build/lib/lean/BiasedLllGapExtraction62.olean": "4d962d7832e0752ed0f0f81b0d10faf1caf61b45ed159a42911ccf0dd2b1acf6",
+    "lean/.lake/build/lib/lean/BiasedLllGapExtraction62.olean": "7c5c6920bd910fdf5bde9e85ce408dc6126a2ff1a386f56189f05da9a79faa1b",
     "lean/.lake/build/lib/lean/AuditBiasedLllGapExtraction62.olean": "a21b57efef657b40223a7387f46378f3c91cbe57b8a88a28ce254db5cb3eb0ef"
-  }
+  },
+  "canonicalReadoutProved": true
 }
