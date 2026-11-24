@@ -1076,11 +1076,13 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open.
 - **F19-T2 (checked):** For any supplied informative row satisfying the stated rank criterion, prove the constrained affine space retains precisely the solutions and that its dimension drops.
-- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged.
+- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. The exact finite ideal-observation model additionally has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word; its mathematical failure probability is zero.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
 
 **New local mathematical receipt:** `docs/benchmarks/gcm64-kernel-join64-proofs.json` checks nine exact declarations under standard Lean axioms. The isolated build peaked at 4,188 MiB, above the preferred 2 GiB convenience target.
+
+**Exact observation-model receipt:** `docs/benchmarks/gcm64-ideal-observation64-proofs.json` checks four exact declarations under standard Lean axioms. Its `idealObservation` is a noncomputable mathematical specification; the real observation law and Python/C# implementation correspondence remain open. The isolated build peaked at 4,135 MiB.
 
 **Exact existing anchor declarations (inspect signatures first):**
 

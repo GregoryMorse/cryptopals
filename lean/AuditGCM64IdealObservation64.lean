@@ -1,0 +1,6 @@
+import GCM64IdealObservation64
+
+#print axioms Cryptopals.GCM64IdealObservation64.ideal_correct
+#print axioms Cryptopals.GCM64IdealObservation64.ideal_recover_exact
+#print axioms Cryptopals.GCM64IdealObservation64.ideal_recover_resources
+#print axioms Cryptopals.GCM64IdealObservation64.ideal_bad_event_empty

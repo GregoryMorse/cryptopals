@@ -1,0 +1,67 @@
+{
+  "scope": "F19 exact finite ideal-observation mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.GCM64IdealObservation64.ideal_correct",
+    "Cryptopals.GCM64IdealObservation64.ideal_recover_exact",
+    "Cryptopals.GCM64IdealObservation64.ideal_recover_resources",
+    "Cryptopals.GCM64IdealObservation64.ideal_bad_event_empty"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCM64IdealObservation64.ideal_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64IdealObservation64.ideal_recover_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64IdealObservation64.ideal_recover_resources": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64IdealObservation64.ideal_bad_event_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "GCM64TerminalReadout": {
+      "sourceSha256Lf": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
+      "objectSha256": "b836ac346a721c729bf381c5ab6f70df722379a5b65f7471d3cb756581bc7ff9",
+      "peakJobMiB": 4134.723,
+      "elapsedSeconds": 70.212
+    },
+    "GCM64FiniteController": {
+      "sourceSha256Lf": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e",
+      "objectSha256": "58e970b66e1d3d1b3e70789efb6f394cf610232f70e8ac79a0976cea499be879",
+      "peakJobMiB": 4132.766,
+      "elapsedSeconds": 20.267
+    },
+    "GCM64IdealObservation64": {
+      "sourceSha256Lf": "dde957348937a9e7bf6184c698604d18858c8858526bfae142bda961452d94b0",
+      "objectSha256": "145da159ceecdc9c166af9f3d1d32402972ecde92fa9244077157439263f046e",
+      "peakJobMiB": 4115.547,
+      "elapsedSeconds": 18.561
+    },
+    "AuditGCM64IdealObservation64": {
+      "sourceSha256Lf": "10926d8b787d83cd9369b9c97fa604f6b557dd87a3f4767ef3f3bc0972e4d3be",
+      "objectSha256": "296028d6b0c5d2e0ec0cb21423ee4edb20efad4a6d4d58fd51e95c90d965a740",
+      "peakJobMiB": 4113.676,
+      "elapsedSeconds": 19.358
+    }
+  },
+  "claim": "For every 128-bit word, the exact key-effect observation satisfies the controller law; recovery has an empty bad event, at most 16,646,018 queries and at most 127 rounds. The finite ideal-model failure probability is zero and therefore at most 2^-128.",
+  "limits": [
+    "idealObservation is a noncomputable mathematical specification using keyEffect, not an executable observation implementation.",
+    "The connection to actual challenge observations, Python/C# source behavior and any observation noise law remains open.",
+    "The isolated Lean build peaked above the preferred 2 GiB convenience target."
+  ]
+}
