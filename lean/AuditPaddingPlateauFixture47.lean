@@ -1,0 +1,12 @@
+import PaddingPlateauFixture47
+
+#print axioms Cryptopals.PaddingPlateauFixture47.fixture_modulus
+#print axioms Cryptopals.PaddingPlateauFixture47.fixture_primes
+#print axioms Cryptopals.PaddingPlateauFixture47.fixture_width
+#print axioms Cryptopals.PaddingPlateauFixture47.fixture_inverse
+#print axioms Cryptopals.PaddingPlateauFixture47.fixture_honest
+#print axioms Cryptopals.PaddingPlateauFixture47.first_selection
+#print axioms Cryptopals.PaddingPlateauFixture47.first_intervals
+#print axioms Cryptopals.PaddingPlateauFixture47.second_selection
+#print axioms Cryptopals.PaddingPlateauFixture47.second_plateau
+#print axioms Cryptopals.PaddingPlateauFixture47.entry_trace_plateau

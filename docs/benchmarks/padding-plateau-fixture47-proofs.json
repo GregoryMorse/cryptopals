@@ -1,0 +1,92 @@
+{
+  "scope": "F07-T3 exact byte-width two-prime plateau in executable controller",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PaddingPlateauFixture47.fixture_modulus",
+    "Cryptopals.PaddingPlateauFixture47.fixture_primes",
+    "Cryptopals.PaddingPlateauFixture47.fixture_width",
+    "Cryptopals.PaddingPlateauFixture47.fixture_inverse",
+    "Cryptopals.PaddingPlateauFixture47.fixture_honest",
+    "Cryptopals.PaddingPlateauFixture47.first_selection",
+    "Cryptopals.PaddingPlateauFixture47.first_intervals",
+    "Cryptopals.PaddingPlateauFixture47.second_selection",
+    "Cryptopals.PaddingPlateauFixture47.second_plateau",
+    "Cryptopals.PaddingPlateauFixture47.entry_trace_plateau"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingPlateauFixture47.fixture_modulus": [],
+    "Cryptopals.PaddingPlateauFixture47.fixture_primes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.fixture_width": [],
+    "Cryptopals.PaddingPlateauFixture47.fixture_inverse": [],
+    "Cryptopals.PaddingPlateauFixture47.fixture_honest": [
+      "propext"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.first_selection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.first_intervals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.second_selection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.second_plateau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingPlateauFixture47.entry_trace_plateau": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2309.707,
+  "modulePeakJobMiB": {
+    "PaddingPlateauFixture47": 2309.707,
+    "AuditPaddingPlateauFixture47": 2252.082
+  },
+  "moduleElapsedSeconds": {
+    "PaddingPlateauFixture47": 10.856,
+    "AuditPaddingPlateauFixture47": 9.992
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingPlateauFixture47.lean": "d03ed2e29966f6156a4e5ae2359433f2890eac1a7d8d76c2c6cc83ec0d04ba59",
+    "lean/AuditPaddingPlateauFixture47.lean": "fff76565d4e32786c48919225db4ea90b6a4e683b4720a86642af4c6399f94c7"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingMultiplierProgress47.lean": "13af6175ebacc85b711524e1d0bde0b26bb31d34770b229b9889b882354fc8be",
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingPlateauFixture47.olean": "55415bc4f4754206b66d0a31c514fff8261bc4848853e08f731a9bbf6bec0940",
+    "lean/.lake/build/lib/lean/AuditPaddingPlateauFixture47.olean": "8db8d6ed0adf9efa4df1f39989097a31fafeeb8a0f1b05217d24a8426c3bf9e7"
+  },
+  "planSha256Lf": "12d9051d20608b9ae734e506dff6fb08138588cc837e1f30b4d58c6820680f96",
+  "threeByteTwoPrimeModulus": 67591,
+  "blockWidthParameter": 256,
+  "invertibleConformingMessage": 565,
+  "firstSelectedMultiplier": 360,
+  "plateauSelectedMultiplier": 719,
+  "survivingCandidates": [
+    565,
+    753
+  ],
+  "universalStrictDescentRefuted": true,
+  "nonconvergenceProved": false,
+  "plateauProbabilityBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}

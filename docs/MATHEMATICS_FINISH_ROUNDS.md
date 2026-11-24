@@ -73,6 +73,8 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 **Checked multiplier-progress component:** On an unresolved valid state, a successful selected multiplier is strictly greater than the previous multiplier, including in the single-interval quotient branch. The recorded successful multipliers of the executable run are strictly increasing and pairwise distinct. This excludes repeating the same integer multiplier on plateau steps, but does not exclude plateau steps at different multipliers or establish finite convergence.
 
+**Checked plateau counterexample:** A three-byte modulus `67591 = 257 * 263`, width parameter `b = 256`, and invertible conforming message `565` meet the local width conditions. Under its honest Boolean oracle, the executable entry route selects multipliers `360` and `719`; both leave the same represented candidates `{565, 753}` after their respective refinements. The second selected step is a plateau despite strict multiplier growth. Any convergence proof must handle plateau steps rather than assume that every successful step shrinks the candidate set. This fixture does not establish nonconvergence with a larger budget.
+
 **Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
 **Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
@@ -462,6 +464,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-candidate-descent47-proofs.json` (11 exact names; finite candidate-set refinement is exact intersection with the selected acceptance predicate, and a rejected represented rival makes that step a strict subset). A strictly separating source trace has at most `b` successful transitions; an honest trace retaining its true candidate has at most `b-1`. Any longer honest trace contains a plateau step that retains all then-current candidates. This is a deterministic reduction of the convergence gap to the plateau event, not a bound on that event's probability or on no-result exhaustion.
 
 - `docs/benchmarks/padding-multiplier-progress47-proofs.json` (6 exact names; the successful single-interval search begins beyond the previous multiplier whenever the interval has not become a singleton). The executable branch selector, whole run trace and mapped multiplier list have checked strict increase and no-duplicate theorems on the valid domain. This removes identical repeated selections from the plateau analysis; it does not bound the number or probability of distinct plateau steps.
+
+- `docs/benchmarks/padding-plateau-fixture47-proofs.json` (10 exact names; the two factors of `67591` are prime, `b=256` has a valid three-byte modulus range, and message `565` has a modular inverse). The honest oracle and full executable entry trace are kernel checked: after multiplier `360` the interval list is `[(565,565),(753,753)]`, and multiplier `719` leaves it identical. This refutes universal strict descent on the byte-width two-prime domain; it does not bound the probability or count of plateau steps, nor show failure with more fuel.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 
