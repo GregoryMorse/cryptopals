@@ -1,0 +1,186 @@
+{
+  "scope": "F07 abstract fixed-block controller/source 129-bit allocation",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 20,
+  "theoremNames": [
+    "Cryptopals.PaddingSecurityBudget47.recoveryTrialsFor",
+    "Cryptopals.PaddingSecurityBudget47.samplerAttemptsFor",
+    "Cryptopals.PaddingSecurityBudget47.recovery_count_budget_bits",
+    "Cryptopals.PaddingSecurityBudget47.sampler_count_budget_bits",
+    "Cryptopals.PaddingSecurityBudget47.survivingRivalEventFor",
+    "Cryptopals.PaddingSecurityBudget47.all_rivals_count_budget_bits",
+    "Cryptopals.PaddingSource129.badStreams129",
+    "Cryptopals.PaddingSource129.source_bad_count_129",
+    "Cryptopals.PaddingSource129.bad_streams_mem129",
+    "Cryptopals.PaddingSource129.good_stream_separates129",
+    "Cryptopals.PaddingSource129.good_stream_identifies129",
+    "Cryptopals.PaddingSampledResume129.sourceObservations129",
+    "Cryptopals.PaddingSampledResume129.source_observation_mem129",
+    "Cryptopals.PaddingSampledResume129.good_stream_resume_singleton129",
+    "Cryptopals.PaddingSampledResume129.good_stream_resume_head129",
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybridReadout129",
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybrid_query_schedule_caps129",
+    "Cryptopals.PaddingAdaptiveResumeJoin129.good_stream_hybrid_recovers129",
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybridFailure129",
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybrid_failure_count_129"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSecurityBudget47.recoveryTrialsFor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSecurityBudget47.samplerAttemptsFor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSecurityBudget47.recovery_count_budget_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSecurityBudget47.sampler_count_budget_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSecurityBudget47.survivingRivalEventFor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSecurityBudget47.all_rivals_count_budget_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSource129.badStreams129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSource129.source_bad_count_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSource129.bad_streams_mem129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSource129.good_stream_separates129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSource129.good_stream_identifies129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume129.sourceObservations129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume129.source_observation_mem129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume129.good_stream_resume_singleton129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledResume129.good_stream_resume_head129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybridReadout129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybrid_query_schedule_caps129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin129.good_stream_hybrid_recovers129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybridFailure129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAdaptiveResumeJoin129.hybrid_failure_count_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSecurityBudget47": {
+      "sourceSha256Lf": "70b0033bbec90eebd7a025f19b06d06857db8377f745a37ecaf77f043e641aa1",
+      "objectSha256": "0322efed8c381155e37279a97430264e0a1455c0424251b536a0d7e9ba184138",
+      "peakJobMiB": 2272.203,
+      "elapsedSeconds": 37.278
+    },
+    "PaddingSource129": {
+      "sourceSha256Lf": "b521c741c7cd5053da381ad92c1602445b87bca3fcccee7e4b027606c74e3a9e",
+      "objectSha256": "7db67a8012c17e933fa677b55ba179b8fb83a72f606f501500b65e01b0f9c531",
+      "peakJobMiB": 2278.617,
+      "elapsedSeconds": 13.549
+    },
+    "PaddingSampledResume129": {
+      "sourceSha256Lf": "52684d748f544fb454efdf1d0de58b5e64dd69390b616e7db42611c9cf13dea2",
+      "objectSha256": "fff78a709987ea9e4b2d246bfb3d7dd63b0f625ed15e01dcf579c840dccf83ec",
+      "peakJobMiB": 2301.73,
+      "elapsedSeconds": 12.561
+    },
+    "PaddingAdaptiveResumeJoin129": {
+      "sourceSha256Lf": "a4c1fbc8dee39a2666829f2d55bebf64398d827793e732770b08daabdb06b87f",
+      "objectSha256": "5f76413e93a1546990dc78ddf2d752d4684ee93de43c1787f06ff9052d7ee6cd",
+      "peakJobMiB": 2311.863,
+      "elapsedSeconds": 12.821
+    },
+    "AuditPaddingSecurityBudget47": {
+      "sourceSha256Lf": "99540782f9031b8c563c47d3bf3588ea27421b0f3b73f85c9ec9ae9e3045c53d",
+      "objectSha256": "d1460ad39912875fc686f80eb4e07b61f4c026cbc248f537723c38f70b856129",
+      "peakJobMiB": 2260.707,
+      "elapsedSeconds": 10.057
+    },
+    "AuditPaddingSource129": {
+      "sourceSha256Lf": "08818821c0dcf8ce4c36380c9f35403dc9e170d2f85dd6596325035e8b325a97",
+      "objectSha256": "813b32ab80445f3be20484e2ffffad4e90c54fc176d78a16480a38ad7dd13945",
+      "peakJobMiB": 2264.113,
+      "elapsedSeconds": 9.873
+    },
+    "AuditPaddingSampledResume129": {
+      "sourceSha256Lf": "a36446bcace2f1a434be7c12f2f154df5b3cd7def5625eb8e078407d60905746",
+      "objectSha256": "abc20925a52962b7bc59cd662653ee67eaacb8b69f11e29d6b11ba3d52f4d44e",
+      "peakJobMiB": 2297.898,
+      "elapsedSeconds": 10.878
+    },
+    "AuditPaddingAdaptiveResumeJoin129": {
+      "sourceSha256Lf": "6d14086465e613bcfa98222c88af23287f0840d899828d7b17f9421f2e15707e",
+      "objectSha256": "58bd0a921b473da98072c6d80fb25575fdf5dd8308cb3edc030d6c4faa9a4486",
+      "peakJobMiB": 2299.168,
+      "elapsedSeconds": 10.315
+    }
+  },
+  "claim": "For a canonical unit message, honest abstract prefix oracle, and stated modulus/source parameters, the adaptive-first finite-source hybrid has returned-result or no-result failure count at most one in 2^129. Fixed-block rejection exhaustion and rival survival are included.",
+  "limits": [
+    "Abstract source/controller model; no concrete Python/C# source and oracle correspondence.",
+    "Blinding factor source and selected first-good-factor composition are separate.",
+    "The 130-bit component profile increases the worst-case raw draw count; practical time and space bounds remain open.",
+    "This receipt does not establish the whole challenge 2^-128 bound."
+  ]
+}

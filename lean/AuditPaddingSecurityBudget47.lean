@@ -1,0 +1,8 @@
+import PaddingSecurityBudget47
+
+#print axioms Cryptopals.PaddingSecurityBudget47.recoveryTrialsFor
+#print axioms Cryptopals.PaddingSecurityBudget47.samplerAttemptsFor
+#print axioms Cryptopals.PaddingSecurityBudget47.recovery_count_budget_bits
+#print axioms Cryptopals.PaddingSecurityBudget47.sampler_count_budget_bits
+#print axioms Cryptopals.PaddingSecurityBudget47.survivingRivalEventFor
+#print axioms Cryptopals.PaddingSecurityBudget47.all_rivals_count_budget_bits
