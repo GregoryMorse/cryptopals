@@ -1,0 +1,58 @@
+{
+  "absentSingleIntervalSpendsAllFuel": true,
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingSingleExactBudget47.absent_spends_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 1,
+  "completeF07": false,
+  "completeF07T3": false,
+  "domainPremises": [
+    "valid interval in the width-3b domain",
+    "positive width and modulus",
+    "nonnegative initial quotient",
+    "no answer from the finite single-interval search"
+  ],
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingSingleExactBudget47": 1.805,
+    "PaddingSingleExactBudget47": 57.95
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingSingleExactBudget47": 794.594,
+    "PaddingSingleExactBudget47": 796.105
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingMilestoneSeekBudget47.lean": "352f52a420a62930ffab2cd22c1a30ebb51b9505e6cddac8297b1ab44f71535e",
+    "lean/PaddingSourceSingle.lean": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815"
+  },
+  "passed": true,
+  "peakJobMiB": 796.105,
+  "planSha256Lf": "58691884de678a26817da361f1c4494e86a656264d12b4b0305d4adf03cd045d",
+  "priorReceiptSha256": {
+    "docs/benchmarks/padding-milestone-seek-budget47-proofs.json": "bbe2346d775e0ea97021daf261de6e1b32c79bf26f35eda8959cb0305b78874b"
+  },
+  "pureMathematicsOnly": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingSingleExactBudget47.olean": "f24296f710ff771075fb17b7d70ab69bc7109e8d016d8c7050b09e4a2ed34b15",
+    "lean/.lake/build/lib/lean/PaddingSingleExactBudget47.olean": "74fbe8bd86e1086e5ec3283ca15ccd63b3833c1d50da2e8571759f7a951b064f"
+  },
+  "scope": "F07-T3 exact finite work for absent single-interval search only",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingSingleExactBudget47.lean": "3a0d45d6c72a55a3f6a688d119a082260ec6f12c14f922614dd104044b61669e",
+    "lean/PaddingSingleExactBudget47.lean": "1237ecb8b24cabf4adf7523a79f60e3cc327337c8168dfbe2353d29b0bea4a59"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingSingleExactBudget47.absent_spends_budget"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerConvergenceProved": false,
+  "windowsJobMemoryMiB": 5120,
+  "windowsLeThreeBProductFuel": true
+}
