@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact counts of injective and noninjective matrices over a finite field, with the density of noninjective matrices under the uniform law. For binary matrices with n columns and at least n+b independently uniform rows the failure fraction is below 2^-b. The zero- and insufficient-row cases and the unique consistent fiber criterion are included.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.FiniteFieldMatrixRankProbability.unique_fiber_iff_injective",
+    "Cryptopals.FiniteFieldMatrixRankProbability.injective_matrix_count",
+    "Cryptopals.FiniteFieldMatrixRankProbability.no_injective_matrix_of_lt",
+    "Cryptopals.FiniteFieldMatrixRankProbability.noninjective_matrix_count",
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_of_lt",
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_eq_product",
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_le_sum",
+    "Cryptopals.FiniteFieldMatrixRankProbability.binary_failure_fraction_le",
+    "Cryptopals.FiniteFieldMatrixRankProbability.binary_failure_fraction_lt_power"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteFieldMatrixRankProbability.unique_fiber_iff_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.injective_matrix_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.no_injective_matrix_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.noninjective_matrix_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_eq_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.failure_fraction_le_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.binary_failure_fraction_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteFieldMatrixRankProbability.binary_failure_fraction_lt_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteFieldMatrixRankProbability.lean": "4536c56814efba7869e8ef0c1ecae2e43d79c86b7f571683c6bb03b851e7d188",
+    "lean/AuditFiniteFieldMatrixRankProbability.lean": "e46ebbf200f32939b4f885da2153f90d6f8d64bac8855db84b3901cf7b0bfc90"
+  },
+  "mathlibRevision": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "directMathlibImportObjectSha256": {
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card": "0202a8eff0f263058e942154582339b34d744fc6545fa8781a11453104c79023",
+    "Mathlib.Algebra.Field.ZMod": "69de4bbb053d9b68c4e22d552b0fe8a2afa01e4588c712df3826f3b30d703d5a"
+  },
+  "modulePeakJobMiB": {
+    "FiniteFieldMatrixRankProbability": 2824.656,
+    "AuditFiniteFieldMatrixRankProbability": 2806.078
+  },
+  "peakJobMiB": 2824.656,
+  "validationModuleElapsedSeconds": {
+    "FiniteFieldMatrixRankProbability": 14.63,
+    "AuditFiniteFieldMatrixRankProbability": 10.931
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteFieldMatrixRankProbability.olean": "e07da4e8c413874dcfa6b64c014d22f4af35f051ad2f852082f03ff4765e3670",
+    "lean/.lake/build/lib/lean/AuditFiniteFieldMatrixRankProbability.olean": "e51094b279886f97fdcc0d593412abacced654285256a52284da66e150d57b21"
+  },
+  "acceptsChallenge64": false,
+  "completeF19": false,
+  "nativeHostRunPerformed": false
+}
