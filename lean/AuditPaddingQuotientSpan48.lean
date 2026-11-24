@@ -1,0 +1,6 @@
+import PaddingQuotientSpan48
+
+#print axioms Cryptopals.PaddingQuotientSpan48.quotient_count_le_span_ratio
+#print axioms Cryptopals.PaddingQuotientSpan48.proposal_count_le_span_budget
+#print axioms Cryptopals.PaddingQuotientSpan48.refine_work_le_span_budget
+#print axioms Cryptopals.PaddingQuotientSpan48.selected_step_after_le_span_budget

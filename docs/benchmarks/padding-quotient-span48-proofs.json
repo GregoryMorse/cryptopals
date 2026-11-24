@@ -1,0 +1,56 @@
+{
+  "scope": "F07 explicit interval quotient-scan width mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingQuotientSpan48.quotient_count_le_span_ratio",
+    "Cryptopals.PaddingQuotientSpan48.proposal_count_le_span_budget",
+    "Cryptopals.PaddingQuotientSpan48.refine_work_le_span_budget",
+    "Cryptopals.PaddingQuotientSpan48.selected_step_after_le_span_budget"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingQuotientSpan48.quotient_count_le_span_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientSpan48.proposal_count_le_span_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientSpan48.refine_work_le_span_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientSpan48.selected_step_after_le_span_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingQuotientSpan48": {
+      "sourceSha256Lf": "e6e54b59380829eaa4319b04d21afbf1ee64fc4f6a040df7c92e50dc92d8159b",
+      "objectSha256": "17c63974ed4918b2c96a3da9db91d0d5dd9b5e899a1192b067bc4956e0f767ce",
+      "peakJobMiB": 2148.781,
+      "elapsedSeconds": 27.476
+    },
+    "AuditPaddingQuotientSpan48": {
+      "sourceSha256Lf": "b4c8df90915a92726ce53b6ca0fc1622f5fce1cc9f339c3182a31ac3af4c96a4",
+      "objectSha256": "bd076c134d646b84cf70cdb6f30f58d8468535955e863f222c298330a739416b",
+      "peakJobMiB": 2128.184,
+      "elapsedSeconds": 26.824
+    }
+  },
+  "claim": "For each valid integer interval, nonnegative multiplier, positive modulus and positive prefix width, the exact pre-filter quotient count is at most floor(((upper-lower)*multiplier+width-1)/modulus)+1. The sum of these bounds caps the explicit proposal count, refined interval-list length and the square sorting-comparison count. The actual selected controller step inherits its after-list bound.",
+  "limits": [
+    "The theorem is a per-step upper bound. It does not bound the controller-selected multiplier relative to the current interval widths.",
+    "The ratio may still be enormous on some valid configurations; this does not establish practical total runtime, memory or finite convergence.",
+    "The explicit sort-comparison bound omits arbitrary-precision integer bit-operation costs.",
+    "This is local mathematical controller work, not Python/C# implementation correspondence or a completed F07 certificate."
+  ]
+}
