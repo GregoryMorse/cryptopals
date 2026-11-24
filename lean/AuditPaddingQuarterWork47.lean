@@ -1,0 +1,12 @@
+import PaddingQuarterWork47
+
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_parameters
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_accepted
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_unit
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_raw_count_lower
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_signed_count_lower
+#print axioms Cryptopals.PaddingQuarterWork47.quarter_adaptive_count_lower
+#print axioms Cryptopals.PaddingQuarterWork47.fixture_dimensions
+#print axioms Cryptopals.PaddingQuarterWork47.fixture_accepted_unit_width_work
+#print axioms Cryptopals.PaddingQuarterWork47.fixture_quarter_width
+#print axioms Cryptopals.PaddingQuarterWork47.fixture_adaptive_count_at_least_pow238

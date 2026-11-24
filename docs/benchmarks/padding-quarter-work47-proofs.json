@@ -1,0 +1,104 @@
+{
+  "scope": "F07-T3 quarter-modulus accepted-unit quotient lower bound, instantiated on pinned RSA modulus",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PaddingQuarterWork47.quarter_parameters",
+    "Cryptopals.PaddingQuarterWork47.quarter_accepted",
+    "Cryptopals.PaddingQuarterWork47.quarter_unit",
+    "Cryptopals.PaddingQuarterWork47.quarter_raw_count_lower",
+    "Cryptopals.PaddingQuarterWork47.quarter_signed_count_lower",
+    "Cryptopals.PaddingQuarterWork47.quarter_adaptive_count_lower",
+    "Cryptopals.PaddingQuarterWork47.fixture_dimensions",
+    "Cryptopals.PaddingQuarterWork47.fixture_accepted_unit_width_work",
+    "Cryptopals.PaddingQuarterWork47.fixture_quarter_width",
+    "Cryptopals.PaddingQuarterWork47.fixture_adaptive_count_at_least_pow238"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingQuarterWork47.quarter_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.quarter_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.quarter_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.quarter_raw_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.quarter_signed_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.quarter_adaptive_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.fixture_dimensions": [],
+    "Cryptopals.PaddingQuarterWork47.fixture_accepted_unit_width_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuarterWork47.fixture_quarter_width": [
+      "propext"
+    ],
+    "Cryptopals.PaddingQuarterWork47.fixture_adaptive_count_at_least_pow238": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2160.211,
+  "modulePeakJobMiB": {
+    "PaddingQuarterWork47": 2160.211,
+    "AuditPaddingQuarterWork47": 2132.293
+  },
+  "moduleElapsedSeconds": {
+    "PaddingQuarterWork47": 6.306,
+    "AuditPaddingQuarterWork47": 5.513
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingQuarterWork47.lean": "2495b5867700a8415131706cf3e132428a4732efeb8544b6e21a4e910a39d8e1",
+    "lean/AuditPaddingQuarterWork47.lean": "4b5c431d29d2b3b8e30ca263ab5dcd79251e608f443a8f9b265f81a86b58f810"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/PaddingOracleConcrete47.lean": "0c792c36fc77069bae19bd3887a6e2d0219d82b348a9fad0364eb9e5e183ec96",
+    "lean/PaddingOracleRsa47.lean": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingQuarterWork47.olean": "33a0152fb1ed9c69bf16e4b983c2361a35bcbe9641e5e841dcdd9d1db1a6f9ce",
+    "lean/.lake/build/lib/lean/AuditPaddingQuarterWork47.olean": "9752121996570c98d397d55d8d78b44ef59b84ff6cd0994197fd79375b0397b2"
+  },
+  "planSha256Lf": "b040cc05212075a88bf49409d6a7d6158f429feecac6f41941db5dc6aa6ca6a4",
+  "priorReceiptSha256": "4a1bbbc84b2bbb882e557901f3d926bfed32e442621a7869fd8071cef9dcec35",
+  "pinnedRsaModulusAndPrimeFactorProvenance": [
+    "Cryptopals.SimplePaddingOracle.fixture_modulus",
+    "Cryptopals.PaddingOracleRsa47.fixture_factors_prime"
+  ],
+  "fixtureFixedWidthBoundProved": true,
+  "fixtureWidthBEquals2pow240": true,
+  "fixtureMessageAccepted": true,
+  "fixtureMultiplierExplicitInverse": true,
+  "fixtureMinProposalCountAtLeast2pow238": true,
+  "actualControllerSelectsThisMultiplierAtFullWidthProved": false,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
