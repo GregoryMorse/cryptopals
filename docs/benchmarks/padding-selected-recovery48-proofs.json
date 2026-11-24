@@ -1,0 +1,149 @@
+{
+  "scope": "F07 selected-factor unblinding and all-residue abstract mathematical recovery",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 18,
+  "theoremNames": [
+    "Cryptopals.PaddingBranchGood48.branchReadout",
+    "Cryptopals.PaddingJointGood48.good_pair_components",
+    "Cryptopals.PaddingBranchGood48.branchBad",
+    "Cryptopals.PaddingBranchGood48.branch_bad_count_128",
+    "Cryptopals.PaddingBranchGood48.good_branch_recovers",
+    "Cryptopals.PaddingSelectedUnblind48.accepted_factor_coprime",
+    "Cryptopals.PaddingSelectedUnblind48.selected_blinded_value_eq",
+    "Cryptopals.PaddingSelectedUnblind48.selected_unblind_roundtrip",
+    "Cryptopals.PaddingSelectedUnblind48.selectedUnblindedReadout",
+    "Cryptopals.PaddingSelectedUnblind48.good_pair_unblinds",
+    "Cryptopals.PaddingSelectedUnblind48.unitReadoutFailure",
+    "Cryptopals.PaddingSelectedUnblind48.not_unit_failure_recovers",
+    "Cryptopals.PaddingSelectedUnblind48.unit_failure_subset_bad_pairs",
+    "Cryptopals.PaddingSelectedUnblind48.unit_recovery_failure_count_128",
+    "Cryptopals.PaddingSelectedAllRecovery48.allResidueReadout",
+    "Cryptopals.PaddingSelectedAllRecovery48.allResidueRecoveryFailure",
+    "Cryptopals.PaddingSelectedAllRecovery48.all_residue_recovery_failure_count_128",
+    "Cryptopals.PaddingSelectedAllRecovery48.good_all_residue_source_recovers"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingBranchGood48.branchReadout": [],
+    "Cryptopals.PaddingJointGood48.good_pair_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBranchGood48.branchBad": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBranchGood48.branch_bad_count_128": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBranchGood48.good_branch_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.accepted_factor_coprime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.selected_blinded_value_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.selected_unblind_roundtrip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.selectedUnblindedReadout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.good_pair_unblinds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.unitReadoutFailure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.not_unit_failure_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.unit_failure_subset_bad_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedUnblind48.unit_recovery_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllRecovery48.allResidueReadout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllRecovery48.allResidueRecoveryFailure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllRecovery48.all_residue_recovery_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedAllRecovery48.good_all_residue_source_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingJointGood48": {
+      "sourceSha256Lf": "25fd346efbbf24ef841ec9bfaa1f590fdb4f2006470c92cb1342eb50fa969d3e",
+      "objectSha256": "808c5763b5b6d7caa80e619db373ecae48988ec305dd802f1aefe06514e00f42",
+      "peakJobMiB": 2299.621,
+      "elapsedSeconds": 10.056
+    },
+    "PaddingBranchGood48": {
+      "sourceSha256Lf": "5053968fcd7e3175a28cc841619d3d4ce2419034011eba98cfff9eb115759587",
+      "objectSha256": "806d5b3d92e98750a20aa0e2be9c1899d66a9a27bb3a8c9b0fa2bddd2e48a623",
+      "peakJobMiB": 1909.617,
+      "elapsedSeconds": 7.485
+    },
+    "PaddingSelectedUnblind48": {
+      "sourceSha256Lf": "fb6226556ef62a2ebc137f148e1ee54aa012a54f8dff5370b059454966faa446",
+      "objectSha256": "98b65722ca75bff7d2b56a4d24c394604cbca9a1c2def917c0735b2f248bfa2c",
+      "peakJobMiB": 2328.199,
+      "elapsedSeconds": 10.693
+    },
+    "PaddingSelectedAllRecovery48": {
+      "sourceSha256Lf": "74b86026707386cc8dd85a13dfadfb3ad897cdb20a21baa8ef9ff4edac208f2d",
+      "objectSha256": "ae0e04949bdb1104b456dafcee2854fa97004262c20a76be008365da77c1771b",
+      "peakJobMiB": 3063.379,
+      "elapsedSeconds": 35.887
+    },
+    "AuditPaddingSelectedRecovery48": {
+      "sourceSha256Lf": "a58cf54d0be9f35db794d872f5510eb7df21f767a2b101aea4bdd75799e3ee5e",
+      "objectSha256": "c46afff1bf45cb26ae545dee9c5d54d5fd1d61ebd62cb4de9c63af8665804b5c",
+      "peakJobMiB": 3060.281,
+      "elapsedSeconds": 13.414
+    }
+  },
+  "claim": "For every canonical residue under the stated distinct-prime exponent relation, exact abstract prefix oracle, manual Euclidean inverse, and independent uniform raw factor/controller source law, the actual all-residue readout returns the original residue outside a finite bad event whose count is at most 2^-128 of the full source space. The nonunit branch is deterministic and includes zero.",
+  "limits": [
+    "The theorem does not identify a concrete Python/C# implementation and its source policy with the abstract readout.",
+    "The factor source has 33,816,576 maximum draws; practical full query, time, and storage bounds remain open.",
+    "The Lean job peak was about 3.06 GiB for the all-residue import graph, above the preferred 2 GiB."
+  ]
+}
