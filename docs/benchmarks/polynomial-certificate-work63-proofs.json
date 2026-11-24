@@ -1,0 +1,60 @@
+{
+  "scope": "F18-T4 accepted and computed polynomial factor-list reconstruction multiplication count",
+  "domainPremises": [
+    "certificate accepted or computed nonzero factorization",
+    "finite coefficient list over the stated 128-bit field"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "reconstructionWorkProved": true,
+  "totalFactorSearchCostProved": false,
+  "completeF18T4": false,
+  "completeF18": false,
+  "acceptsChallenge63": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateWork63.certified_reconstruction_work",
+    "Cryptopals.PolynomialCertificateWork63.computed_reconstruction_work"
+  ],
+  "checkedExactNames": 2,
+  "axiomDependencies": {
+    "Cryptopals.PolynomialCertificateWork63.certified_reconstruction_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PolynomialCertificateWork63.computed_reconstruction_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3145.473,
+  "modulePeakJobMiB": {
+    "PolynomialCertificateWork63": 3145.473,
+    "AuditPolynomialCertificateWork63": 3143.543
+  },
+  "moduleElapsedSeconds": {
+    "PolynomialCertificateWork63": 12.465,
+    "AuditPolynomialCertificateWork63": 12.194
+  },
+  "localModulesChecked": [
+    "PolynomialCertificateWork63",
+    "AuditPolynomialCertificateWork63"
+  ],
+  "parentSourceSha256": {
+    "lean/GF128HostCertificate63.lean": "4e2d6d72c8c330f24a6bc89445323643ab4cb8723df0897360f8959e4261c71a",
+    "lean/PolynomialPostcondition63.lean": "8a28b8b87386d459fa0873815e63ed33089814b2999e44f930aa9e657d3967cf"
+  },
+  "planSha256Lf": "8659822911cf6d9b9e3c45de92cab2d1df66e0a2fd36be22dd745506f74fb881",
+  "sourceSha256Lf": {
+    "lean/PolynomialCertificateWork63.lean": "f9bb0ced995ad58d8dd38e788c220c28c3ddb65c5f479c7306bf307d4b66f60a",
+    "lean/AuditPolynomialCertificateWork63.lean": "5a500c4a7a91a02e5e18254bcbadad21d35045c1cc364612b23fd6d22da22e29"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PolynomialCertificateWork63.olean": "bbe03c86933afc4a437e5b86e1d1641bb642bb2b67e08e03b5efc8cfe1addf7a",
+    "lean/.lake/build/lib/lean/AuditPolynomialCertificateWork63.olean": "e6246fdd370f4991585c7c8e218eb762125e87a61212eb534f475205c7f89761"
+  }
+}

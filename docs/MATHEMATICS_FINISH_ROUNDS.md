@@ -900,9 +900,10 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F18-T1 (pending):** Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality.
+- **F18-T1 (proved under explicit framing and authentication identities):** `Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root` uses the network-order length word, equal byte lengths and block counts, and the common field representation of both host word conversions to show that the designated field element satisfies the exact coefficient polynomial.
 - **F18-T2 (checked):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
 - **F18-T3 (checked):** For the supplied finite polynomial system, characterize its common roots and prove the exact hypothesis under which the computed set is empty, singleton or larger.
+- **F18-T4 (partial; total factor-search work open):** `Cryptopals.PolynomialCertificateWork63.certified_reconstruction_work` and `computed_reconstruction_work` bound the repeated-product reconstruction loop by the input polynomial degree for every accepted or computed nonzero factorization. `Cryptopals.GF128OneBlockUnique.candidateConsistent_oneBlock_unique` gives deterministic uniqueness under its stated distinct-block and consistency premises. A single checked bound covering normalization, square-free decomposition, distinct-degree and equal-degree splitting, deterministic fallback, certificate work and host conversion remains to be composed; keep the premises explicit.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

@@ -1,0 +1,4 @@
+import PolynomialCertificateWork63
+
+#print axioms Cryptopals.PolynomialCertificateWork63.certified_reconstruction_work
+#print axioms Cryptopals.PolynomialCertificateWork63.computed_reconstruction_work

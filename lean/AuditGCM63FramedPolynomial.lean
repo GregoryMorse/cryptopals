@@ -1,0 +1,6 @@
+import GCM63FramedPolynomial
+
+#print axioms Cryptopals.GCM63FramedPolynomial.host_field_words_agree
+#print axioms Cryptopals.GCM63FramedPolynomial.framed_lengths_agree
+#print axioms Cryptopals.GCM63FramedPolynomial.length_field_word_agrees
+#print axioms Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root

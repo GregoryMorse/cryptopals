@@ -1,0 +1,71 @@
+{
+  "scope": "F18-T1 explicit field-word conversion, network-order length word, and exact polynomial root under stated identities",
+  "domainPremises": [
+    "same raw block count",
+    "same ciphertext byte length",
+    "equal-authentication equations under one mask and key",
+    "raw 128-bit blocks use the stated network-order convention"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "completeF18T1": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "acceptsChallenge63": false,
+  "theoremNames": [
+    "Cryptopals.GCM63FramedPolynomial.host_field_words_agree",
+    "Cryptopals.GCM63FramedPolynomial.framed_lengths_agree",
+    "Cryptopals.GCM63FramedPolynomial.length_field_word_agrees",
+    "Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root"
+  ],
+  "checkedExactNames": 4,
+  "axiomDependencies": {
+    "Cryptopals.GCM63FramedPolynomial.host_field_words_agree": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GCM63FramedPolynomial.framed_lengths_agree": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GCM63FramedPolynomial.length_field_word_agrees": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3137.781,
+  "modulePeakJobMiB": {
+    "GCM63FramedPolynomial": 3137.781,
+    "AuditGCM63FramedPolynomial": 3134.465
+  },
+  "moduleElapsedSeconds": {
+    "GCM63FramedPolynomial": 26.955,
+    "AuditGCM63FramedPolynomial": 12.516
+  },
+  "localModulesChecked": [
+    "GCM63FramedPolynomial",
+    "AuditGCM63FramedPolynomial"
+  ],
+  "parentSourceSha256": {
+    "lean/GF128WordRoot.lean": "e9423f2dfc472ea01536ac222e378ccda105f89615b777df2840afadaf359f75",
+    "lean/GF128Bytes.lean": "08d2a65966cce669f6f144b3e9b5671b596db0a30e29b9335884a0fae3f59e74",
+    "lean/GCM65ByteChunks.lean": "b60ff5afeb31ce0cef838db5c8333b9e933378b83766b27b12df276664dfbc2e"
+  },
+  "planSha256Lf": "24aad70ec3eab51b0f72329d6c0d43cb150d8192436c4caaacde95b0f9ccd3b0",
+  "sourceSha256Lf": {
+    "lean/GCM63FramedPolynomial.lean": "0d2acb587aae6cdcbad6dc6f0d6ebcf6b6915eb2f58deed2a0dcdcf5bcda31ae",
+    "lean/AuditGCM63FramedPolynomial.lean": "dc9de9155f4e4a653b6449b2b28c3ddec89b3f22b0565322e237179f0aca638b"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/GCM63FramedPolynomial.olean": "956d6eaa13515fc98bced5d7eb7c315f637d37b055ba85531c34b915f38870b2",
+    "lean/.lake/build/lib/lean/AuditGCM63FramedPolynomial.olean": "82ee5545fb0a6eac2b71f0258f0092a8d2236c8a10aaeb11b220f3da84ac09fa"
+  }
+}
