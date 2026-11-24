@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Pocklington primality verification from a certified factor F of n-1 with F^2 > n. Each distinct prime factor can have its own modular witness. Accepted certificates are sound and every prime admits one. The checker reuses the verified modular power and Pratt subcertificates.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 4,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PartialFactorPrimality.valuation_of_excluded_quotient",
+    "Cryptopals.PartialFactorPrimality.shifted_residue_coprime_iff",
+    "Cryptopals.PartialFactorPrimality.witness_valuation",
+    "Cryptopals.PartialFactorPrimality.partial_factor_divides_prime_predecessor",
+    "Cryptopals.PartialFactorPrimality.prime_of_partial_factor",
+    "Cryptopals.PartialFactorPrimality.prime_has_uniform_witness",
+    "Cryptopals.PartialFactorPrimality.check_sound",
+    "Cryptopals.PartialFactorPrimality.certificate_exists_of_prime",
+    "Cryptopals.PartialFactorPrimality.prime_iff_certificate"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PartialFactorPrimality.valuation_of_excluded_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.shifted_residue_coprime_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.witness_valuation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.partial_factor_divides_prime_predecessor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.prime_of_partial_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.prime_has_uniform_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.check_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.certificate_exists_of_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PartialFactorPrimality.prime_iff_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PrattTree.lean": "1cc940faccb1bd8a2e2e7684de28fb42f495aca4e9b8ecb96ba9f027ae3ebe8e",
+    "lean/PartialFactorPrimality.lean": "3965de29562b2fde174f474f4e84892e12dcd5784ba0c89020358ae648038dd5",
+    "lean/AuditPartialFactorPrimality.lean": "8aa3a25f2851d54dabc8b3a90c23a07a99df2a2e5b88154534f707bdd3c246a2"
+  },
+  "freshInputObjectSha256": {
+    "ModularArithmetic": "37332b75d2e12f80ffa31f497c5b7040f6c30e6fa3c589525d07501f4c66bed2",
+    "PrattTree": "c9a90113dab5357beddcda2a81926bb276ae78e6279aa5cd11a480bdf55c2c2a"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/pratt-tree-proofs.json": "25b38ad22adb0f521c615dbc455b7dc19b0be4eb2e7350e7332ef8c22399831a"
+  },
+  "modulePeakJobMiB": {
+    "ModularArithmetic": 801.766,
+    "PrattTree": 2757.031,
+    "PartialFactorPrimality": 3057.305,
+    "AuditPartialFactorPrimality": 3034.535
+  },
+  "peakJobMiB": 3057.305,
+  "validationModuleElapsedSeconds": {
+    "ModularArithmetic": 28.472,
+    "PrattTree": 119.398,
+    "PartialFactorPrimality": 164.264,
+    "AuditPartialFactorPrimality": 7.654
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PartialFactorPrimality.olean": "a1e1f036ef40ac6a1ab1f0e05f1f1b03e7e447e25f9ad77ecd19557d8979c0d2",
+    "lean/.lake/build/lib/lean/AuditPartialFactorPrimality.olean": "b3dd18b0ee8f9be677e0d92b3158532e2a853a65be39f397697c1b2c8ee80304"
+  },
+  "acceptsCurveCounterInputs": false,
+  "completeF23": false,
+  "nativeHostRunPerformed": false
+}
