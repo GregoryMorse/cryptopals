@@ -1,0 +1,6 @@
+import LatticeTwoTrialBound62
+
+#print axioms Cryptopals.LatticeTwoTrialBound62.product_bad_count_bound
+#print axioms Cryptopals.LatticeTwoTrialBound62.concrete_squared_order
+#print axioms Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_count_bound
+#print axioms Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_probability

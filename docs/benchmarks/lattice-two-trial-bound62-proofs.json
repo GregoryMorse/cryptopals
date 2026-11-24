@@ -1,0 +1,72 @@
+{
+  "scope": "F17-T4 uniform finite product probability for two bad events at the concrete modulus",
+  "domainPremises": [
+    "nonempty finite uniform trial space",
+    "independent uniform product of two trials",
+    "bad.card * q.toNat <= Fintype.card ?"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "uniformProductProbabilityProved": true,
+  "actualSamplerLawProved": false,
+  "perTrialBadCountProved": false,
+  "validResultSelectionProved": false,
+  "completeF17T4": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.LatticeTwoTrialBound62.product_bad_count_bound",
+    "Cryptopals.LatticeTwoTrialBound62.concrete_squared_order",
+    "Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_count_bound",
+    "Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_probability"
+  ],
+  "checkedExactNames": 4,
+  "axiomDependencies": {
+    "Cryptopals.LatticeTwoTrialBound62.product_bad_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LatticeTwoTrialBound62.concrete_squared_order": [
+      "propext"
+    ],
+    "Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LatticeTwoTrialBound62.concrete_product_bad_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 2302.797,
+  "modulePeakJobMiB": {
+    "LatticeTwoTrialBound62": 2302.797,
+    "AuditLatticeTwoTrialBound62": 2299.715
+  },
+  "moduleElapsedSeconds": {
+    "LatticeTwoTrialBound62": 9.884,
+    "AuditLatticeTwoTrialBound62": 9.401
+  },
+  "localModulesChecked": [
+    "LatticeTwoTrialBound62",
+    "AuditLatticeTwoTrialBound62"
+  ],
+  "parentSourceSha256": {
+    "lean/ConcreteBiasedECDSA62.lean": "6a80619a2657f3a55b55ea5bd88035e8575b80014f2c3784e169500a6c8fe6a2"
+  },
+  "planSha256Lf": "ebca6dbec63c5feb63b257c2bd3ffd56c5706b023b08fdbffb8735c42fb9fd28",
+  "sourceSha256Lf": {
+    "lean/LatticeTwoTrialBound62.lean": "893182c2f4ad37533187cc3552e7c694fe145d658c79f4109e45faaff1fbb641",
+    "lean/AuditLatticeTwoTrialBound62.lean": "c45fa748eafef5f0e1ee6ad77438f1c035b48ea073be21a56ccf1ffc133a8243"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/LatticeTwoTrialBound62.olean": "d399922aa587addd2b767019757670c2a7d339880c576f39f5e1b7d9c3a52315",
+    "lean/.lake/build/lib/lean/AuditLatticeTwoTrialBound62.olean": "00223d512773a6e316408c6eb6bd4f8bdb37a32aceb6eb119243f9504b06e610"
+  }
+}
