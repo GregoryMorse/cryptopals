@@ -1,0 +1,5 @@
+import PaddingJointSource48
+
+#print axioms Cryptopals.PaddingJointSource48.badPairs
+#print axioms Cryptopals.PaddingJointSource48.bad_pairs_count_128
+#print axioms Cryptopals.PaddingJointSource48.bad_pairs_good_fibers_count_128

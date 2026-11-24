@@ -502,6 +502,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-source129-proofs.json` (20 exact names; a longer fixed-block source profile allocates 130 bits each to rejection exhaustion and rival survival, then proves the adaptive-first hybrid's combined returned-result or no-result failure count at most `2^-129`). This closes the matching **abstract controller/source allocation**. The two `2^-129` allocations still need a finite product-source and first-good-factor selection theorem to establish a whole mathematical `2^-128` count. Concrete source/oracle correspondence and a practical full work bound remain open. F07 stays open.
 
+- `docs/benchmarks/padding-joint-source48-proofs.json` (3 exact names; a finite product-source count combines a `2^-129` first-source bad event with a `2^-129` controller bad event conditional on each successful first-source outcome). The controller bad set may depend on the selected first-source outcome. The generic count gives `2^-128` for the union, including either kind of failure. Instantiating the first-good-factor selector, converting the proved rational blinding tail to the integer count, and identifying the selected factor's oracle with the abstract controller remain open. F07 stays open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

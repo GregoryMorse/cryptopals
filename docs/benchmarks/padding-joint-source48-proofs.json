@@ -1,0 +1,48 @@
+{
+  "scope": "F07 finite product-source count, conditional on first-source success",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingJointSource48.badPairs",
+    "Cryptopals.PaddingJointSource48.bad_pairs_count_128",
+    "Cryptopals.PaddingJointSource48.bad_pairs_good_fibers_count_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingJointSource48.badPairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingJointSource48.bad_pairs_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingJointSource48.bad_pairs_good_fibers_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingJointSource48": {
+      "sourceSha256Lf": "27c71ca40d1a58294a6bd264b69306e019d9b7ba4a70080e3c8fe738948baeec",
+      "objectSha256": "26c75814ffe8ca2200a4634651d1ccd01e53138fd0fa681a6481c3079a12efa3",
+      "peakJobMiB": 2310.227,
+      "elapsedSeconds": 11.366
+    },
+    "AuditPaddingJointSource48": {
+      "sourceSha256Lf": "03074d0cd504848203b93e3e3e317a87c910c09a6dac734387d9da703b60a881",
+      "objectSha256": "3178911391453e7073c33b0d5c7fc0d71116d3e1a24ad623748d0df5bb9be2a4",
+      "peakJobMiB": 2298.566,
+      "elapsedSeconds": 9.479
+    }
+  },
+  "claim": "For independent uniform finite first and second sources, a 2^-129 first-source bad count and a 2^-129 conditional controller bad count on each good first-source outcome give a whole product bad count at most 2^-128. The second bad set may depend arbitrarily on the first draw.",
+  "limits": [
+    "Generic finite count; the selected first-good factor, controller oracle, and respective source types are not yet instantiated here.",
+    "Concrete Python/C# source correspondence and practical work bounds remain open."
+  ]
+}
