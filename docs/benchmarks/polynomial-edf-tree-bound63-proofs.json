@@ -1,0 +1,66 @@
+{
+  "scope": "F18-T4 deterministic equal-degree splitter candidate and leaf-count bounds",
+  "domainPremises": [
+    "well-formed equal-degree bucket supplied by the existing executable Lean definition",
+    "natural-number recursion fuel"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "candidateListBoundProved": true,
+  "leafCountBoundByFuelProved": true,
+  "leafCountBoundByInputDegreeProved": true,
+  "totalFactorSearchCostProved": false,
+  "completeF18T4": false,
+  "completeF18": false,
+  "acceptsChallenge63": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFTreeBound63.scan_order_length_le",
+    "Cryptopals.PolynomialEDFTreeBound63.leaves_le_two_pow",
+    "Cryptopals.PolynomialEDFTreeBound63.leaves_le_degree"
+  ],
+  "checkedExactNames": 3,
+  "axiomDependencies": {
+    "Cryptopals.PolynomialEDFTreeBound63.scan_order_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeBound63.leaves_le_two_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeBound63.leaves_le_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3140.078,
+  "modulePeakJobMiB": {
+    "PolynomialEDFTreeBound63": 3140.078,
+    "AuditPolynomialEDFTreeBound63": 3132.125
+  },
+  "moduleElapsedSeconds": {
+    "PolynomialEDFTreeBound63": 76.837,
+    "AuditPolynomialEDFTreeBound63": 13.837
+  },
+  "localModulesChecked": [
+    "PolynomialEDFTreeBound63",
+    "AuditPolynomialEDFTreeBound63"
+  ],
+  "parentSourceSha256": {
+    "lean/GF128WordEDF.lean": "243db64468eb797780f20679c4bd910352b9c9d6884c73f6bb244e187d02f241"
+  },
+  "planSha256Lf": "477a9073d5c4301ce6c57577d09f77b70bf97005f30b8f9105b45c50cfc74338",
+  "sourceSha256Lf": {
+    "lean/PolynomialEDFTreeBound63.lean": "04cc8911f3f9e1cf1185e876276076eb21137373f40bb9ce4ca1f0dcc722a59e",
+    "lean/AuditPolynomialEDFTreeBound63.lean": "ed885a0dff5113b03d3fbc191b9e2036c95f2affd2eda476443b9f4dac51c639"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PolynomialEDFTreeBound63.olean": "4961c4157b186a5b24c4050cef98de26fe28b674ee9cdf6bb35c01dba049af2c",
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFTreeBound63.olean": "83393bf66212e74f567d89e784e9caee3bdda664ae5a04909499549d0c033358"
+  }
+}
