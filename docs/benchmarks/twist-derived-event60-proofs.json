@@ -1,0 +1,44 @@
+{
+  "scope": "F15 derived finite-tag law and seven-factor signed readout failure allocation",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.TwistDerivedEvent60.derived_pair_bound",
+    "Cryptopals.TwistDerivedEvent60.derived_seven_factor_readout_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.TwistDerivedEvent60.derived_pair_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistDerivedEvent60.derived_seven_factor_readout_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "TwistDerivedEvent60": {
+      "sourceSha256Lf": "45de594cd02aa4d09266ca5483f62764881556e1915ed6367bbd3bd6c881a21c",
+      "objectSha256": "5b9e18d52328ce55eb7ca836c885ed68307d7c3b6fdc3a61a6494d27be63890e",
+      "peakJobMiB": 2290.75,
+      "elapsedSeconds": 10.799
+    },
+    "AuditTwistDerivedEvent60": {
+      "sourceSha256Lf": "fd0a67ab43295ccba1160030e1d33aee08ffff2022c5d45f8258dacd4b338384",
+      "objectSha256": "4e03cf218dd11ef10364b4ac4b27691abeaddc11a610fabeae68d486763ca917",
+      "peakJobMiB": 2278.199,
+      "elapsedSeconds": 11.178
+    }
+  },
+  "claim": "A derived-tag equality is contained in the union of KDF-key equality and post-KDF tag equality with unequal keys. Finite 256-bit laws for those two events on distinct canonical coordinates imply the per-comparison two-term bound. For the seven recorded group orders, geometric distinctness of every wrong half-range coordinate, sign invariance, exact order and honest observations then yield the correct signed class outside one finite bad set of relative size at most 2^-128; the same proof includes a separate parity-coordinate collision event, at most 128 signed branches and 1,417,913 scan positions.",
+  "limits": [
+    "The finite KDF/tag laws, coordinate bounds, sign invariance and wrong-coordinate distinctness are explicit premises, not derived for a concrete source here.",
+    "The parity event is the derived-tag comparison of canonical coordinates 0 and 1; the actual parity classifier and complete client still require a checked connection.",
+    "The theorem certifies generic finite mathematical readout and scan work, not full client fallback work or Python/C# implementation correspondence.",
+    "Challenge 60 and F15 remain open."
+  ]
+}

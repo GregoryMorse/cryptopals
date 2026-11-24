@@ -1,0 +1,4 @@
+import TwistDerivedEvent60
+
+#print axioms Cryptopals.TwistDerivedEvent60.derived_pair_bound
+#print axioms Cryptopals.TwistDerivedEvent60.derived_seven_factor_readout_128
