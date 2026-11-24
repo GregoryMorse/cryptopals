@@ -1,0 +1,108 @@
+{
+  "scope": "F07-T3 executable merge and whole-run interval-component bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingMergedComponentBound47.mergeStep_reverse_strict",
+    "Cryptopals.PaddingMergedComponentBound47.mergeFold_reverse_strict",
+    "Cryptopals.PaddingMergedComponentBound47.reverse_strict_lower_nodup",
+    "Cryptopals.PaddingMergedComponentBound47.mergeSorted_lower_nodup",
+    "Cryptopals.PaddingMergedComponentBound47.interval_domain_count_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.refine_components_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.source_execution_final_components_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.source_execution_steps_components_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.run_final_components_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.run_all_steps_components_le_width",
+    "Cryptopals.PaddingMergedComponentBound47.entry_final_components_le_width"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingMergedComponentBound47.mergeStep_reverse_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.mergeFold_reverse_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.reverse_strict_lower_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.mergeSorted_lower_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.interval_domain_count_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.refine_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.source_execution_final_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.source_execution_steps_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.run_final_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.run_all_steps_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMergedComponentBound47.entry_final_components_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2262.941,
+  "modulePeakJobMiB": {
+    "PaddingMergedComponentBound47": 2262.941,
+    "AuditPaddingMergedComponentBound47": 2247.609
+  },
+  "moduleElapsedSeconds": {
+    "PaddingMergedComponentBound47": 9.347,
+    "AuditPaddingMergedComponentBound47": 9.264
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/AuditPaddingMergedComponentBound47.lean": "acaeea17099c7778d682ffec7b1264c957074c14234356d2120bbec8dc61fe1e"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingRunStepBudget47.lean": "e6fbd61026af2e93a2546acad1b23e9dcc878e4fc56a156eb2664bc3812fc421",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingMergedComponentBound47.olean": "5b8a0d53b30ccd07cef5369d1cb726598c92a59857e79b773e7fe19ba7c73289",
+    "lean/.lake/build/lib/lean/AuditPaddingMergedComponentBound47.olean": "ed41cea1705b2f16d42a937a715ccfd3d75298b19882075c73be3daf3d39be86"
+  },
+  "planSha256Lf": "837b12cc341825d376ca8aaf9917c7ad842677bbc5a037e27ac3fccd060fa5b0",
+  "mergedLowerEndpointsDistinct": true,
+  "refinementComponentsLeWidth": true,
+  "allControllerStepComponentsLeWidth": true,
+  "finalControllerComponentsLeWidth": true,
+  "wholeControllerArithmeticWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
