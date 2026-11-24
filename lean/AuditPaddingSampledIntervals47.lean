@@ -1,0 +1,13 @@
+import PaddingSampledIntervals47
+
+#print axioms Cryptopals.PaddingSampledIntervals47.candidates_sampled_step_iff
+#print axioms Cryptopals.PaddingSampledIntervals47.candidates_replay_iff
+#print axioms Cryptopals.PaddingSampledIntervals47.source_observation_mem
+#print axioms Cryptopals.PaddingSampledIntervals47.initial_candidates_iff
+#print axioms Cryptopals.PaddingSampledIntervals47.replay_domain
+#print axioms Cryptopals.PaddingSampledIntervals47.head_of_singleton_candidates
+#print axioms Cryptopals.PaddingSampledIntervals47.good_stream_interval_singleton
+#print axioms Cryptopals.PaddingSampledIntervals47.good_stream_interval_head
+#print axioms Cryptopals.PaddingSampledIntervals47.head_readout_failure_count_128
+#print axioms Cryptopals.PaddingSampledIntervals47.interval_readout_failure_count_128
+#print axioms Cryptopals.PaddingSampledIntervals47.interval_readout_failure_fraction_128

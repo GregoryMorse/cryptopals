@@ -1,0 +1,107 @@
+{
+  "scope": "F07-T3 exact interval replay of finite uniform source observations",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingSampledIntervals47.candidates_sampled_step_iff",
+    "Cryptopals.PaddingSampledIntervals47.candidates_replay_iff",
+    "Cryptopals.PaddingSampledIntervals47.source_observation_mem",
+    "Cryptopals.PaddingSampledIntervals47.initial_candidates_iff",
+    "Cryptopals.PaddingSampledIntervals47.replay_domain",
+    "Cryptopals.PaddingSampledIntervals47.head_of_singleton_candidates",
+    "Cryptopals.PaddingSampledIntervals47.good_stream_interval_singleton",
+    "Cryptopals.PaddingSampledIntervals47.good_stream_interval_head",
+    "Cryptopals.PaddingSampledIntervals47.head_readout_failure_count_128",
+    "Cryptopals.PaddingSampledIntervals47.interval_readout_failure_count_128",
+    "Cryptopals.PaddingSampledIntervals47.interval_readout_failure_fraction_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSampledIntervals47.candidates_sampled_step_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.candidates_replay_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.source_observation_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.initial_candidates_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.replay_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.head_of_singleton_candidates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.good_stream_interval_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.good_stream_interval_head": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.head_readout_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.interval_readout_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSampledIntervals47.interval_readout_failure_fraction_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2319.828,
+  "modulePeakJobMiB": {
+    "PaddingSampledIntervals47": 2319.828,
+    "AuditPaddingSampledIntervals47": 2297.551
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSampledIntervals47": 13.753,
+    "AuditPaddingSampledIntervals47": 9.893
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingSampledIntervals47.lean": "55d73c1f643cc55e7f223336cc19ad3eea18161a01af692b0f6bee75a3145533",
+    "lean/AuditPaddingSampledIntervals47.lean": "02f5ba97ed39a6e80c3a59684b613e1965f33c9dfdd2da3c914900239b71ed84"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/PaddingSampler128.lean": "7552f907f78c03034e3893c9c4887d815eca0bae85480f8cea12414eeb7b2a06"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSampledIntervals47.olean": "4957df0683ffc1fefde45369efc91a72ed27cd59f76a7d41d27ecfd891a1806e",
+    "lean/.lake/build/lib/lean/AuditPaddingSampledIntervals47.olean": "45a2ef39bb15679d64066223627fe26b8c28aac887cddfff25159bd4e7bf6376"
+  },
+  "limitation": "This source-driven replay uses the existing interval refinement and a finite uniform raw-word source. It proves singleton head readout and total failure probability <= 2^-128 but does not prove the present adaptive selector converges, bound its runtime, or link Python/C# implementations to this alternative route."
+}
