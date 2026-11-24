@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "recordedAtUtc": "2026-11-24T07:56:01+00:00",
+  "pureMathematicsOnly": true,
+  "scope": "Current source integrity of the previously proved F23-T1 Schoof and SEA complexity endpoints",
+  "jointInputHashesChecked": 7,
+  "uniqueSourceHashesChecked": 2732,
+  "crossReceiptSourceHashConflicts": 0,
+  "sourceReceiptSha256": {
+    "docs/benchmarks/curve-counter-complexity-source-checkpoint.json": "a68e50229ba7f5f640aa4ea3f05c78197686ba1d1ca44a1e07a5c360980b9a57",
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed"
+  },
+  "exactSchoofNamesPreviouslyAudited": 28,
+  "exactSeaNamesPreviouslyAudited": 24,
+  "freshLeanBuildPerformed": false,
+  "completeF23T1SourceIntegrity": true,
+  "completeF23": false,
+  "completeA6e2": false
+}
