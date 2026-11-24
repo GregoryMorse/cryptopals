@@ -1,0 +1,39 @@
+{
+  "scope": "F07 selected-factor abstract mathematical theorem with manual inverse and exact oracle",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingSelectedCanonical48.idealOracle",
+    "Cryptopals.PaddingSelectedCanonical48.canonical_selected_bad_count_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSelectedCanonical48.idealOracle": [],
+    "Cryptopals.PaddingSelectedCanonical48.canonical_selected_bad_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSelectedCanonical48": {
+      "sourceSha256Lf": "f62ed7b84974fdc416bc6fe5334f86e4f19542bd7474b0396d7b40ab03d29d40",
+      "objectSha256": "d2f319b81d4bea8d025700151c3f1129b550841b71c16ae4c5f8f0dee334eb43",
+      "peakJobMiB": 2322.684,
+      "elapsedSeconds": 10.64
+    },
+    "AuditPaddingSelectedCanonical48": {
+      "sourceSha256Lf": "ddddf3316e5fe8d507352eb80e754ee1d225ab4137e0f318c4ee691c614e07e0",
+      "objectSha256": "2367e2460c6bc1b20c5eb3365a79fc32b00d8788ff1940879c0578e2356fa409",
+      "peakJobMiB": 2320.457,
+      "elapsedSeconds": 9.723
+    }
+  },
+  "claim": "For a unit internal message under the stated distinct-prime, width, and independent uniform source conditions, the first-successful-factor policy and adaptive controller have total finite-source failure count at most 2^-128. The inverse is the repository's manual extended-Euclidean routine; the oracle is the exact prefix predicate.",
+  "limits": [
+    "This is a mathematical oracle, not a proof that a concrete padding-oracle implementation behaves identically.",
+    "The fixed first-factor source requires up to 33,816,576 draws; practical time and storage bounds remain open.",
+    "Concrete Python/C# source-policy and all-residue composition are not established by this receipt."
+  ]
+}

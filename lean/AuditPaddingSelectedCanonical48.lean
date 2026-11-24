@@ -1,0 +1,4 @@
+import PaddingSelectedCanonical48
+
+#print axioms Cryptopals.PaddingSelectedCanonical48.idealOracle
+#print axioms Cryptopals.PaddingSelectedCanonical48.canonical_selected_bad_count_128
