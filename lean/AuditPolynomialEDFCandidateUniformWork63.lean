@@ -1,0 +1,3 @@
+import PolynomialEDFCandidateUniformWork63
+
+#print axioms Cryptopals.PolynomialEDFCandidateUniformWork63.candidate_divisions_le

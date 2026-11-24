@@ -1,0 +1,12 @@
+import PolynomialEDFCandidateWork63
+
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_result
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_count
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.traceModWork_result
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.traceModWork_count
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_result
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_count
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_result
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_count
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_result
+#print axioms Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_work

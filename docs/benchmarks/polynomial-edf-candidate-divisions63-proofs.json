@@ -1,0 +1,172 @@
+{
+  "scope": "F18-T4 exact EDF trace/gcd instrumentation and per-candidate polynomial division bound",
+  "domainPremises": [
+    "well-formed EDF bucket with canonical nonempty modulus",
+    "natural-number trace steps and gcd fuel",
+    "existing executable traceLoopWords, gcdLoop and traceSplitWords definitions"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "traceLoopSquareAndReduceCountProved": true,
+  "gcdDivisionCountProved": true,
+  "instrumentedCandidateMatchesExecutableResult": true,
+  "traceLengthBelowModulusProved": true,
+  "perCandidatePolynomialDivisionsLeOnePlus128BucketDegreePlusPolynomialDegree": true,
+  "coefficientOperationBoundProved": false,
+  "wholeTreeDivisionCountProved": false,
+  "totalFactorSearchCostProved": false,
+  "completeF18T4": false,
+  "completeF18": false,
+  "acceptsChallenge63": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_result",
+    "Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_count",
+    "Cryptopals.PolynomialEDFCandidateWork63.traceModWork_result",
+    "Cryptopals.PolynomialEDFCandidateWork63.traceModWork_count",
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_result",
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_count",
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_result",
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_count",
+    "Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_result",
+    "Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_work",
+    "Cryptopals.GF128WordTraceLength63.trimWords_length_le",
+    "Cryptopals.GF128WordTraceLength63.addWords_length_le_max",
+    "Cryptopals.GF128WordTraceLength63.seedRemainderWords_length_lt",
+    "Cryptopals.GF128WordTraceLength63.squareModWords_length_lt",
+    "Cryptopals.GF128WordTraceLength63.traceLoopWords_length_lt",
+    "Cryptopals.GF128WordTraceLength63.traceModWords_length_lt",
+    "Cryptopals.PolynomialEDFCandidateUniformWork63.candidate_divisions_le"
+  ],
+  "checkedExactNames": 17,
+  "axiomDependencies": {
+    "Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.traceLoopWork_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.traceModWork_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.traceModWork_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdLoopWork_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.gcdWordsWork_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_result": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateWork63.candidateWithDivisionCount_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.trimWords_length_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.addWords_length_le_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.seedRemainderWords_length_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.squareModWords_length_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.traceLoopWords_length_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GF128WordTraceLength63.traceModWords_length_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFCandidateUniformWork63.candidate_divisions_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3146.738,
+  "modulePeakJobMiB": {
+    "PolynomialEDFCandidateWork63": 3146.738,
+    "AuditPolynomialEDFCandidateWork63": 3133.141,
+    "GF128WordTraceLength63": 3144.078,
+    "AuditGF128WordTraceLength63": 3131.477,
+    "PolynomialEDFCandidateUniformWork63": 3136.379,
+    "AuditPolynomialEDFCandidateUniformWork63": 3133.262
+  },
+  "moduleElapsedSeconds": {
+    "PolynomialEDFCandidateWork63": 8.791,
+    "AuditPolynomialEDFCandidateWork63": 8.057,
+    "GF128WordTraceLength63": 8.442,
+    "AuditGF128WordTraceLength63": 8.567,
+    "PolynomialEDFCandidateUniformWork63": 8.834,
+    "AuditPolynomialEDFCandidateUniformWork63": 8.544
+  },
+  "localModulesChecked": [
+    "PolynomialEDFCandidateWork63",
+    "AuditPolynomialEDFCandidateWork63",
+    "GF128WordTraceLength63",
+    "AuditGF128WordTraceLength63",
+    "PolynomialEDFCandidateUniformWork63",
+    "AuditPolynomialEDFCandidateUniformWork63"
+  ],
+  "parentSourceSha256Lf": {
+    "lean/PolynomialEDFTreeCost63.lean": "d236a0df763159a1150dd5c9005ae1a4a2807671461e61469e5fe48e6f66a97f",
+    "lean/GF128WordTrace.lean": "a5b3849c40de8a7e11d743bb0330c616e149926354d584b764655abed31a4d03",
+    "lean/GF128WordDivision.lean": "79ac8d46dc8f2b13864471cd2e4f002a2d4537a2f4b087594dfef14932295ab7"
+  },
+  "planSha256Lf": "6b0178f332680f228b6099e2bf7433c5ca413e6eee5e8a928bf01cf560b446b8",
+  "sourceSha256Lf": {
+    "lean/PolynomialEDFCandidateWork63.lean": "60051500d0614ecd33ddd9a764c900cd761997720eaf005539d0aa05c7c31bbe",
+    "lean/AuditPolynomialEDFCandidateWork63.lean": "0d4a5d56ca28db47698555422a6085dd4bbcf4098d971a8d1d66b30f9b0e29fd",
+    "lean/GF128WordTraceLength63.lean": "17e06cbae5f8ade8462a83b4f5a95caa1b1e0d5da8c412a3fdefd0ce9a02641d",
+    "lean/AuditGF128WordTraceLength63.lean": "dd6d69351811d9e213db1555d0058eb705d913ed4255ad604b76527444e193ff",
+    "lean/PolynomialEDFCandidateUniformWork63.lean": "16791486bef1262e6cd7c8257b479518fd3e203ff17cf3ec4970f31f807f14d5",
+    "lean/AuditPolynomialEDFCandidateUniformWork63.lean": "51778b91cf7b4b1fdcb7e5ea6bfaab1e4e5dcf451504d55de4306303c5c4ebb8"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PolynomialEDFCandidateWork63.olean": "d87997d41e0af1441341ea81ba790742bec58c7218fc9d8f016af7b4fca28ed1",
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFCandidateWork63.olean": "e57a255bb3adaf5b184c19c1b3e37ceaf9c053b57457cae0e9edbeffed2892e0",
+    "lean/.lake/build/lib/lean/GF128WordTraceLength63.olean": "7fb7e9e7aac1b8266bd209b24375081858f55e46de54c5f895f9567c3ef7f81a",
+    "lean/.lake/build/lib/lean/AuditGF128WordTraceLength63.olean": "7ab37cfa85896ccbcc739d408b62ce7473acc47d72712d5d080aefdebe3fa5fb",
+    "lean/.lake/build/lib/lean/PolynomialEDFCandidateUniformWork63.olean": "7d2d4bd4ee4d8cffc4fd772695f5fa9514375ace15268962f864027a19da7bbc",
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFCandidateUniformWork63.olean": "c713540aaff816725e79ef29f59090c7b188eedb7b6179d159e21113ffe7aab4"
+  }
+}

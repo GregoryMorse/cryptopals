@@ -1,0 +1,8 @@
+import GF128WordTraceLength63
+
+#print axioms Cryptopals.GF128WordTraceLength63.trimWords_length_le
+#print axioms Cryptopals.GF128WordTraceLength63.addWords_length_le_max
+#print axioms Cryptopals.GF128WordTraceLength63.seedRemainderWords_length_lt
+#print axioms Cryptopals.GF128WordTraceLength63.squareModWords_length_lt
+#print axioms Cryptopals.GF128WordTraceLength63.traceLoopWords_length_lt
+#print axioms Cryptopals.GF128WordTraceLength63.traceModWords_length_lt
