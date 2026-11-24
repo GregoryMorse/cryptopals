@@ -1,0 +1,112 @@
+{
+  "scope": "F07-T3 finite candidate strict descent and explicit plateau event on executable source trace",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateDescent47.candidates_card_le_width",
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_iff",
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_subset",
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_strict_of_rejected",
+    "Cryptopals.PaddingCandidateDescent47.source_execution_strict_descent",
+    "Cryptopals.PaddingCandidateDescent47.source_execution_strict_steps_le_width",
+    "Cryptopals.PaddingCandidateDescent47.run_strict_steps_le_width",
+    "Cryptopals.PaddingCandidateDescent47.not_separating_iff_plateau",
+    "Cryptopals.PaddingCandidateDescent47.run_more_than_width_has_plateau",
+    "Cryptopals.PaddingCandidateDescent47.run_honest_strict_steps_lt_width",
+    "Cryptopals.PaddingCandidateDescent47.run_honest_width_steps_has_plateau"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingCandidateDescent47.candidates_card_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.candidates_refine_strict_of_rejected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.source_execution_strict_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.source_execution_strict_steps_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.run_strict_steps_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.not_separating_iff_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.run_more_than_width_has_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.run_honest_strict_steps_lt_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingCandidateDescent47.run_honest_width_steps_has_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2266.891,
+  "modulePeakJobMiB": {
+    "PaddingCandidateDescent47": 2266.891,
+    "AuditPaddingCandidateDescent47": 2248.938
+  },
+  "moduleElapsedSeconds": {
+    "PaddingCandidateDescent47": 9.894,
+    "AuditPaddingCandidateDescent47": 14.925
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/AuditPaddingCandidateDescent47.lean": "d62e5423e7b5ddd53c65de580972c1cbdd9e42d06b54fc71e2da5f8b179d24dd"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingWholeWork47.lean": "182b1ac43f5ee5c5756da797e4bff52db066979ed420fb97208576a83ab5712c",
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingCandidateDescent47.olean": "06d0e52e444e60d39298f675749633ae657846aa7d4ef58f3689809450d8787c",
+    "lean/.lake/build/lib/lean/AuditPaddingCandidateDescent47.olean": "6e6a728e524e3d6383e93aa5045f03d2a7ebe908daa2b7591e49b5c1aa206bd6"
+  },
+  "planSha256Lf": "db166e2b6d0caf3d223ead1c67acde4656bc4f30b1b6190494c6e9b89d72f1bc",
+  "finiteCandidateRefinementEqualsIntersection": true,
+  "strictStepConsumesAtLeastOneCandidate": true,
+  "honestStrictStepsLessThanWidth": true,
+  "honestWidthStepsImpliesPlateau": true,
+  "plateauProbabilityBoundProved": false,
+  "noResultExhaustionBoundProved": false,
+  "practicalComplexityBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
