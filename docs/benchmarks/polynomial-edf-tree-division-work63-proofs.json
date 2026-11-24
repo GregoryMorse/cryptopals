@@ -1,0 +1,58 @@
+{
+  "scope": "F18 deterministic EDF-tree polynomial-division call budget",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_result",
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_bound",
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_result",
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_bound",
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.treeDivisionBudget_le_cubic"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_result": [
+      "propext"
+    ],
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_bound": [
+      "propext"
+    ],
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_result": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFTreeDivisionWork63.treeDivisionBudget_le_cubic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PolynomialEDFTreeDivisionWork63": {
+      "sourceSha256Lf": "01778778baeaa16464ef83b8b1f693cb54ae58d2ffb976927773fd6a980f9346",
+      "objectSha256": "b9d35f7a55ada9ba3d53e658ceb9645627e5666c963c230019302f670204d473",
+      "peakJobMiB": 3151.129,
+      "elapsedSeconds": 15.825
+    },
+    "AuditPolynomialEDFTreeDivisionWork63": {
+      "sourceSha256Lf": "3a090bdce1a01562de21ec9912244c9d8a384c7df019e908f090ba440b42b5b6",
+      "objectSha256": "6399b553cb91e363fa02615248242f58b543c74b70e7bb48d4c4903603b7e15a",
+      "peakJobMiB": 3133.684,
+      "elapsedSeconds": 53.89
+    }
+  },
+  "claim": "A cost-instrumented first-match scan returns the same candidate as the executable splitter. It charges each tested candidate at most twice its independently counted single-trace polynomial-division calls, accounting for two syntactic trace occurrences in the predicate. For every valid EDF bucket of polynomial degree D and every recursion fuel, the resulting full-tree charged division budget is at most [2*(1+129D)*(128D)]*(2D-1). The proof uses the exact child degree sum and does not assume favorable split positions.",
+  "limits": [
+    "This is a source-level charged budget for polynomial division calls, not a compiler-level instruction count.",
+    "Coefficient-level operations and bit complexity inside each polynomial division are not included.",
+    "Normalization, square-free decomposition, distinct-degree splitting, deterministic fallback, certificates and host conversion are outside this tree budget; F18 remains open.",
+    "The checked import graph peaked above the preferred 2 GiB, at about 3.15 GiB."
+  ]
+}

@@ -1,0 +1,7 @@
+import PolynomialEDFTreeDivisionWork63
+
+#print axioms Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_result
+#print axioms Cryptopals.PolynomialEDFTreeDivisionWork63.findWithCost_bound
+#print axioms Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_result
+#print axioms Cryptopals.PolynomialEDFTreeDivisionWork63.scanWithDivisionBudget_bound
+#print axioms Cryptopals.PolynomialEDFTreeDivisionWork63.treeDivisionBudget_le_cubic
