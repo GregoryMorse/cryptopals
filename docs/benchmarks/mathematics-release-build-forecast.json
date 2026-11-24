@@ -3,17 +3,17 @@
   "pureMathematicsOnly": true,
   "scope": "Provisional serial compiler forecast for the verified current Lean source graph.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "candidateSourceGraphReceiptSha256": "cf11d52e631df3fe888fb974ebee0f56c345f2468a4a8e2b54900a00cfa62fb4",
-  "candidateInventorySha256": "e86daab84eb5fea885efc92509ab46131d00ef254631b8ca6f83cbc96514b047",
-  "candidateNameCount": 17654,
+  "candidateSourceGraphReceiptSha256": "a2eb84938d8b73d7e00641a09b11eb9f7028fc6266c8cb2d894d5d639c5c07b9",
+  "candidateInventorySha256": "06bcae9a7d2071254dd9fbdd1a000ded96d36e29a80c7b67330de93fa6a609ff",
+  "candidateNameCount": 17661,
   "buildConfigurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415"
   },
-  "registeredSourceCount": 5616,
+  "registeredSourceCount": 5618,
   "dependencyOnlySourceCount": 20,
-  "serialModuleCount": 5636,
+  "serialModuleCount": 5638,
   "serialOrder": [
     "SubgroupArithmetic57",
     "AffineRowRefinement",
@@ -2205,6 +2205,7 @@
     "SchoofOddSelectorWork",
     "AuditPaddingSamplerJoint",
     "AuditIntegerLatticeLine",
+    "IntegerLatticeMinorContent",
     "AuditLllIndependentCompetitors62",
     "LllSuccessiveMinima62",
     "AuditConcreteLll62InitialTables",
@@ -2365,6 +2366,7 @@
     "SchoofClassicalSelectorCounters",
     "SchoofClassicalSelectorWork",
     "SchoofOddSelectorPublic",
+    "AuditIntegerLatticeMinorContent",
     "AuditLllSuccessiveMinima62",
     "LllPrimitiveExposure62",
     "AuditConcreteLll62InitialCertificate",
@@ -5652,7 +5654,7 @@
     "AuditSEAComplexityCheckpoint",
     "AuditCurveEntrySharedStreamContract"
   ],
-  "graphSha256": "0c269c1d9d820a5312bf879e6dca7d6a3040c88c662df8a2b3f2038adfe10e1b",
+  "graphSha256": "dfa3bb600d5b2a2d26bf26812957f75b77f36c2d037ae298c4ed3ec623dc06d8",
   "acceptedChallengeRows": 57,
   "openChallengeIds": [
     47,
@@ -5743,6 +5745,7 @@
     "docs/benchmarks/ghash-byte-input-proofs.json": "ecd0ba2b353730f5d58044b31cb3f180f8c6cd1420a1e3dadd6646d84f090937",
     "docs/benchmarks/ghash-framing-proofs.json": "6724abff4cb51c311c2ed5eb900fb437ab33b0bf0e85591f3f805237814e34dd",
     "docs/benchmarks/integer-lattice-line-proofs.json": "fedede9093f5788530dcb36c9ee25db4cd2a42117bb838677f48e17e91072b69",
+    "docs/benchmarks/integer-lattice-minor-content-proofs.json": "ec4eda23fc90ed36d3c6f68e099cb34703cb7422743cb25ddb1371d232e2c0eb",
     "docs/benchmarks/integer-lattice-minor-gap-proofs.json": "3ec11d8fc593ee77f94978f638f359ea2f8a4721a09aae21c5351e2c08247480",
     "docs/benchmarks/key-selection61-geometry-checkpoint.json": "4c7991612ccf3d701232f97008bab5ccbc20c2ce1a930f09f4cc677a5dabb145",
     "docs/benchmarks/key-selection61-rsa-roundtrip.json": "c9f1b2e2bf4a5ceb7213665dc1a1de48698ce5ac3cb14fc19bdd2abf87793f1d",
@@ -18157,7 +18160,7 @@
       ]
     }
   },
-  "untimedModuleCount": 4108,
+  "untimedModuleCount": 4110,
   "untimedModules": [
     "AffineRowRefinement",
     "BinaryBasisRows",
@@ -19700,6 +19703,7 @@
     "TauCeti.FieldTheory.FunctionField.Basic",
     "AuditSEASeriesModularWork",
     "AuditIntegerLatticeLine",
+    "IntegerLatticeMinorContent",
     "AuditLllIndependentCompetitors62",
     "LllSuccessiveMinima62",
     "AuditConcreteLll62InitialTables",
@@ -19847,6 +19851,7 @@
     "AuditJacobianScalarAPI",
     "AuditConcreteCompletionValidation",
     "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank",
+    "AuditIntegerLatticeMinorContent",
     "AuditLllSuccessiveMinima62",
     "LllPrimitiveExposure62",
     "AuditConcreteLll62InitialCertificate",
@@ -22269,8 +22274,8 @@
     "AuditCurveEntrySharedStreamContract"
   ],
   "observedMedianHighSeconds": 12.336,
-  "illustrativeUntimedMedianProjectionSeconds": 50676.288,
-  "illustrativeSerialCompilerSeconds": 97186.159,
+  "illustrativeUntimedMedianProjectionSeconds": 50700.96,
+  "illustrativeSerialCompilerSeconds": 97210.831,
   "exactNameAudit": {
     "publishedBaselineBatchStructure": {
       "receipt": "docs/benchmarks/affine-arithmetic-work-proofs.json",
