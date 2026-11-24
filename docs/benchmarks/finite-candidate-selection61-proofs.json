@@ -1,0 +1,56 @@
+{
+  "scope": "F16 finite generated-candidate selection and exact exhaustion mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.FiniteCandidateSelection61.all_invalid_card",
+    "Cryptopals.FiniteCandidateSelection61.half_density_128",
+    "Cryptopals.FiniteCandidateSelection61.arithmetic_certificate_128",
+    "Cryptopals.FiniteCandidateSelection61.no_admitted_certain_exhaustion"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteCandidateSelection61.all_invalid_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCandidateSelection61.half_density_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCandidateSelection61.arithmetic_certificate_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteCandidateSelection61.no_admitted_certain_exhaustion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "FiniteCandidateSelection61": {
+      "sourceSha256Lf": "77e60dc6fa49ac3069987079db19b193a9f7cc44fc612509d849b4baa6653a67",
+      "objectSha256": "de7e993c2fe26a88be3b807f33224132d2e30a22f90717097a904bc64cced19b",
+      "peakJobMiB": 2022.145,
+      "elapsedSeconds": 8.608
+    },
+    "AuditFiniteCandidateSelection61": {
+      "sourceSha256Lf": "7f32e51de635b80142c4b8ee7a2169814624332d03443a7ae38dfea34513f563",
+      "objectSha256": "f7b3146706ed7ad92db18d21ca070c65acbeb56273debc3f9c822820f8502713",
+      "peakJobMiB": 2012.996,
+      "elapsedSeconds": 8.036
+    }
+  },
+  "claim": "For a finite candidate type A and admitted subset, the number of t-draw product-source streams containing no admitted value is exactly (card A - admitted.card)^t. Any verified arithmetic inequality on that expression transfers to a whole-source 2^-128 exhaustion bound. If at least half the candidates are admitted, 128 uniform draws suffice. If the admitted set is empty and A nonempty, exhaustion is certain and no 2^-128 claim is possible.",
+  "limits": [
+    "The theorem does not establish that any concrete generated parameter domain contains an admissible value, much less that half its values are admissible.",
+    "Uniform independent draws are built into the product source; no claim is made for a different concrete sampling policy.",
+    "This counts selection exhaustion only. It does not cover arithmetic/admission errors, complete challenge work, or Python/C# correspondence.",
+    "Challenge 61 and F16 remain open."
+  ]
+}

@@ -1,0 +1,6 @@
+import FiniteCandidateSelection61
+
+#print axioms Cryptopals.FiniteCandidateSelection61.all_invalid_card
+#print axioms Cryptopals.FiniteCandidateSelection61.half_density_128
+#print axioms Cryptopals.FiniteCandidateSelection61.arithmetic_certificate_128
+#print axioms Cryptopals.FiniteCandidateSelection61.no_admitted_certain_exhaustion

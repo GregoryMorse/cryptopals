@@ -84,6 +84,15 @@ The arithmetic theorem is independent of parameter discovery and signature
 inputs. Challenge 61's generated-parameter completion and failure bound
 remain open.
 
+`FiniteCandidateSelection61` proves the exact mathematical exhaustion count
+for independent uniform draws from any finite candidate pool: if `v` of `N`
+candidates are admitted, `t` draws have `(N-v)^t` failing source streams out
+of `N^t`. An explicit arithmetic inequality certifies a `2^-128` exhaustion
+allocation, while an admission-free nonempty pool fails with certainty. The
+checked [finite-selection receipt](benchmarks/finite-candidate-selection61-proofs.json)
+does not establish an admitted-count or density bound for the concrete
+generated parameters, and it does not join the remaining result events.
+
 The statements and proofs are in `lean/TwoPrimePowerRoundtrip.lean`.
 The seven endpoint names, the Lean version and the measured memory are recorded
 in [the arithmetic receipt](benchmarks/key-selection61-rsa-roundtrip.json).
