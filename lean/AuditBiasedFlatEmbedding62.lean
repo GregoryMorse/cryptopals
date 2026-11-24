@@ -1,0 +1,7 @@
+import BiasedFlatEmbedding62
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.BiasedFlatEmbedding62.range_flat_basis
+#print axioms Cryptopals.BiasedFlatEmbedding62.mapped_lattice
+#print axioms Cryptopals.BiasedFlatEmbedding62.flattened_signed_mem

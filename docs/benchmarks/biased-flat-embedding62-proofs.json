@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact additive flattening of the signed integer source lattice into Fin (n + 2) coordinates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "localModulesChecked": [
+    "BiasedFlatEmbedding62",
+    "AuditBiasedFlatEmbedding62"
+  ],
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.BiasedFlatEmbedding62.range_flat_basis",
+    "Cryptopals.BiasedFlatEmbedding62.mapped_lattice",
+    "Cryptopals.BiasedFlatEmbedding62.flattened_signed_mem"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BiasedFlatEmbedding62.range_flat_basis": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedFlatEmbedding62.mapped_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedFlatEmbedding62.flattened_signed_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedFlatEmbedding62.lean": "8714def769835f4cf3e9d0f3ec915de9e86d07fe9a8cb8dca3ac047bed2722a2",
+    "lean/AuditBiasedFlatEmbedding62.lean": "0fb78a410693063fef790872fe2718e00b9327da743590fc7ba66a8fbfbfdacc"
+  },
+  "parentReceiptSha256": {
+    "docs/benchmarks/biased-lattice-row-operations62-proofs.json": "955b507c82b966febe6b3ce94eb81215976835f146a2dff8f7fd1db4df0932ae"
+  },
+  "parentSourceSha256": "b8cecafcc50ff0582610fe9995986ebedef82fd6de841e8e080e397cb4f51355",
+  "modulePeakJobMiB": {
+    "BiasedFlatEmbedding62": 2333.613,
+    "AuditBiasedFlatEmbedding62": 2325.609
+  },
+  "peakJobMiB": 2333.613,
+  "moduleElapsedSeconds": {
+    "BiasedFlatEmbedding62": 11.928,
+    "AuditBiasedFlatEmbedding62": 11.622
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedFlatEmbedding62.olean": "408bbc2e871e3399f0d4b71cf6ceb870fcb023b7633935be0fa7027b6efc22b4",
+    "lean/.lake/build/lib/lean/AuditBiasedFlatEmbedding62.olean": "fb41a80a728404800bbf00464aa175901146a7885080d5d96a5dc0edcc3c72f1"
+  },
+  "exactFinCoordinateLattice": true,
+  "completeF17T2": false,
+  "completeF17": false,
+  "acceptsChallenge62": false
+}
