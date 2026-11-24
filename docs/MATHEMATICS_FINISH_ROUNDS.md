@@ -449,7 +449,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-merged-component-bound47-proofs.json` (11 exact names; the executable sort-and-merge refinement has distinct lower endpoints in the admissible width, hence stores at most `b` components). This bound holds at every recorded controller step and at the final state, for arbitrary Boolean oracle responses on a valid initial domain. It closes the maximum-component-count subgoal; total arithmetic work, convergence and the joint failure law remain open.
 
-- `docs/benchmarks/padding-multiplier-growth47-proofs.json` (3 exact names; the single-interval quotient start is at most twice the positive previous multiplier). A successful single-interval search is bounded by `3b - 1 + (2·previous + 3b·fuel)·modulus`; the executable `choose` function has a state-dependent cap that covers all three selecting branches. This does not yet bound every multiplier by a function of the initial input and total budget, and therefore does not close whole-run arithmetic work.
+- `docs/benchmarks/padding-multiplier-growth47-proofs.json` (3 exact names; the single-interval quotient start is at most twice the positive previous multiplier). A successful single-interval search is bounded by `3b - 1 + (2·previous + 3b·fuel)·modulus`; the executable `choose` function has a state-dependent cap that covers all three selecting branches. The following input-only recurrence closes the multiplier-cap subgoal; arithmetic-work aggregation remains open.
+
+- `docs/benchmarks/padding-whole-multiplier-cap47-proofs.json` (9 exact names; define `cap(0)=0` and `cap(k+1)=choiceBound(modulus,b,totalFuel,some(cap(k)))`). The executable controller and standard entry route bound every recorded successful multiplier by `cap(totalFuel)` under `0 < b` and `3b ≤ modulus`, for arbitrary Boolean oracle responses. This is a finite input-only bound, possibly enormous. Combining it with the proved step and component caps into an exact whole-run work bound remains open, as do convergence and the joint failure law.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 

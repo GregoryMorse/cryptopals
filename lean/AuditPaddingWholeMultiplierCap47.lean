@@ -1,0 +1,11 @@
+import PaddingWholeMultiplierCap47
+
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.choiceBound_some_mono
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.choiceBound_none_eq_zero
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.cap_step
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.cap_le_next
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.cap_mono
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.cap_nonnegative
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.choose_hit_le_next_cap
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.run_multipliers_le_cap
+#print axioms Cryptopals.PaddingWholeMultiplierCap47.entry_multipliers_le_cap

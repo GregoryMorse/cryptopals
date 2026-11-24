@@ -1,0 +1,88 @@
+{
+  "scope": "F07-T3 input-only primitive-recursive bound on every executable controller multiplier",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingWholeMultiplierCap47.choiceBound_some_mono",
+    "Cryptopals.PaddingWholeMultiplierCap47.choiceBound_none_eq_zero",
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_step",
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_le_next",
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_mono",
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_nonnegative",
+    "Cryptopals.PaddingWholeMultiplierCap47.choose_hit_le_next_cap",
+    "Cryptopals.PaddingWholeMultiplierCap47.run_multipliers_le_cap",
+    "Cryptopals.PaddingWholeMultiplierCap47.entry_multipliers_le_cap"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingWholeMultiplierCap47.choiceBound_some_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.choiceBound_none_eq_zero": [
+      "propext"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_step": [],
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_le_next": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.cap_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.choose_hit_le_next_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.run_multipliers_le_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeMultiplierCap47.entry_multipliers_le_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2268.129,
+  "modulePeakJobMiB": {
+    "PaddingWholeMultiplierCap47": 2268.129,
+    "AuditPaddingWholeMultiplierCap47": 2248.516
+  },
+  "moduleElapsedSeconds": {
+    "PaddingWholeMultiplierCap47": 11.806,
+    "AuditPaddingWholeMultiplierCap47": 8.935
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingWholeMultiplierCap47.lean": "a9d73bb60c611faa00ebfd0dd8c2a9dc55375fd25c5a41a42b36a7a28d29bb71",
+    "lean/AuditPaddingWholeMultiplierCap47.lean": "8e3c216d78fe003ff52edb1dbb9cccf5159708a621b9c12b3d48ae5e7102e5d3"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingMultiplierGrowth47.lean": "ea79c37c192fb632c07890cdbb407363810275f2779e81be45332db95fccbb4f",
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingWholeMultiplierCap47.olean": "576f3701b1a3081fb16a6487ba0abc0c62aa53a383aeed9b7225c20ea1819e9f",
+    "lean/.lake/build/lib/lean/AuditPaddingWholeMultiplierCap47.olean": "00d00089c7075705d3ec82c43eaa9259df57da7f6980312dff2b343603f0776b"
+  },
+  "planSha256Lf": "8c15f0e9cd6405a185d8d5ee79d47e09f250a6ce2aaebc7130ba821f0bfaa9f7",
+  "inputOnlyFiniteMultiplierCapProved": true,
+  "allRecordedRunMultipliersBounded": true,
+  "standardEntryMultipliersBounded": true,
+  "wholeControllerArithmeticWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
