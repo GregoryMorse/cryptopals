@@ -49,6 +49,15 @@ point distinct from its negative. The checked abstract group model still needs
 the concrete point/coordinate entry and manual modular-arithmetic refinement.
 The exact [case proof receipt](benchmarks/key-selection61-case-math-proofs.json)
 records all fifteen audited declarations and their measured build limits.
+The [concrete coordinate receipt](benchmarks/key-selection61-concrete-coordinate-proofs.json)
+checks the residue-to-curve map for the certified prime-order base point. The
+map is additive, respects scalar action, and is injective. Its actual affine
+x-coordinate is unchanged by negation. Under explicit nonzero verification
+point, public scalar, signature coefficients and field-size conditions, the
+four-entry selector yields distinct new curve points with the same verification
+x-coordinate. The host/manual implementation and complete input/failure law
+remain open. The concrete import closure peaked near 4 GiB despite the Lean
+process setting of 2 GiB; this exceeds the preferred convenience target.
 Neither mathematical checkpoint accepts the full ECDSA or RSA variant.
 
 The prime-order field condition is `q > 4`. Step 3 has a separate obligation

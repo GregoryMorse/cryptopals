@@ -1,0 +1,6 @@
+import ConcreteCyclicAction61
+
+#print axioms Cryptopals.ConcreteCyclicAction61.scalarPoint_mul
+#print axioms Cryptopals.ConcreteCyclicAction61.scalarPoint_injective
+#print axioms Cryptopals.ConcreteCyclicAction61.scalarPoint_smul
+#print axioms Cryptopals.ConcreteCyclicAction61.curveCoordinate_linear

@@ -1,0 +1,175 @@
+{
+  "scope": "F16-T1 actual prime-order base-point coordinate bridge and finite two-case selection",
+  "domainPremises": [
+    "certified prime challenge60Order and exact base-point order",
+    "r and s are nonzero field elements",
+    "original public scalar and verification point are nonzero",
+    "the finite four-entry selector uses the stated residue scalar group"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "concreteBasePointTransportProved": true,
+  "concreteXNegationProved": true,
+  "scalarTransportInjectiveProved": true,
+  "actualCurvePointDistinctnessProved": true,
+  "actualCurveXEqualityUnderPremisesProved": true,
+  "hostManualRefinementProved": false,
+  "allConcreteInputsAdmitted": false,
+  "wholeFailureAndWorkProved": false,
+  "completeF16T1": false,
+  "completeF16": false,
+  "acceptsChallenge61": false,
+  "theoremNames": [
+    "Cryptopals.KeySelectionCoordinate61.finite_choice_preserves_coordinate",
+    "Cryptopals.ConcreteCurveX61.xCoordinate_neg",
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_zero",
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_add",
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_neg",
+    "Cryptopals.ConcreteCyclicCoordinate61.curveCoordinate_neg",
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_mul",
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_injective",
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_smul",
+    "Cryptopals.ConcreteCyclicAction61.curveCoordinate_linear",
+    "Cryptopals.ConcreteKeySelectionBridge61.chosen_curve_x_matches",
+    "Cryptopals.ConcreteKeySelectionBridge61.public_opposite_distinct"
+  ],
+  "checkedExactNames": 12,
+  "axiomDependencies": {
+    "Cryptopals.KeySelectionCoordinate61.finite_choice_preserves_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCurveX61.xCoordinate_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicCoordinate61.scalarPoint_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicCoordinate61.curveCoordinate_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicAction61.scalarPoint_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteCyclicAction61.curveCoordinate_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteKeySelectionBridge61.chosen_curve_x_matches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.ConcreteKeySelectionBridge61.public_opposite_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3991.859,
+  "modulePeakJobMiB": {
+    "DuplicateSignatureECDSA": 2235.656,
+    "KeySelectionCoordinate61": 2320.18,
+    "AuditKeySelectionCoordinate61": 2315.484,
+    "ConcreteCurveX61": 2953.02,
+    "AuditConcreteCurveX61": 2951.941,
+    "ConcreteCyclicCoordinate61": 3991.859,
+    "AuditConcreteCyclicCoordinate61": 3987.223,
+    "ConcreteCyclicAction61": 3986.938,
+    "AuditConcreteCyclicAction61": 3987.262,
+    "ConcreteKeySelectionBridge61": 3989.52,
+    "AuditConcreteKeySelectionBridge61": 3989.219
+  },
+  "moduleElapsedSeconds": {
+    "DuplicateSignatureECDSA": 6.734,
+    "KeySelectionCoordinate61": 6.486,
+    "AuditKeySelectionCoordinate61": 6.611,
+    "ConcreteCurveX61": 41.659,
+    "AuditConcreteCurveX61": 7.739,
+    "ConcreteCyclicCoordinate61": 63.552,
+    "AuditConcreteCyclicCoordinate61": 9.915,
+    "ConcreteCyclicAction61": 11.985,
+    "AuditConcreteCyclicAction61": 11.496,
+    "ConcreteKeySelectionBridge61": 10.317,
+    "AuditConcreteKeySelectionBridge61": 10.312
+  },
+  "localModulesChecked": [
+    "DuplicateSignatureECDSA",
+    "KeySelectionCoordinate61",
+    "AuditKeySelectionCoordinate61",
+    "ConcreteCurveX61",
+    "AuditConcreteCurveX61",
+    "ConcreteCyclicCoordinate61",
+    "AuditConcreteCyclicCoordinate61",
+    "ConcreteCyclicAction61",
+    "AuditConcreteCyclicAction61",
+    "ConcreteKeySelectionBridge61",
+    "AuditConcreteKeySelectionBridge61"
+  ],
+  "parentSourceSha256Lf": {
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/KeySelectionCases61.lean": "b75baa173939c73f161bf0183fa6beaae310e784764bc06e1533b6aca91878a5"
+  },
+  "planSha256Lf": "798a35168e46ac7ea8c596622a5dc31cf48e6ffbe606ccbcd7919316338dae47",
+  "workDocumentSha256Lf": "8f7aca01c5289f60c4bb5813e23720510531ceafd29f86334ea7b3a3b26e8d15",
+  "sourceSha256Lf": {
+    "lean/DuplicateSignatureECDSA.lean": "5ab70a5eaecf09dca59044a9f793ba3ba8bf4cfc28291cb5aec808b9579ab1da",
+    "lean/KeySelectionCoordinate61.lean": "62f75f5b60fa5c41426767311cdc0aa84a093ecf054b2ae6694dc03e2ac35946",
+    "lean/AuditKeySelectionCoordinate61.lean": "d6ad241a613509e5173781892a5b0a5fcc80316060d135f7a553416700d5afc0",
+    "lean/ConcreteCurveX61.lean": "08bd449dea40e45e37439b7090d5cb208ee5dfa062786cad6f125c0f0442f802",
+    "lean/AuditConcreteCurveX61.lean": "b039220fc5a97dfda2d2294414553cdba41b1cd9a258096d3784e8f99df0c917",
+    "lean/ConcreteCyclicCoordinate61.lean": "4d4c903cef98bcf42ee299d176540b4b5ffdf868678fd8786074ed0e19178c06",
+    "lean/AuditConcreteCyclicCoordinate61.lean": "6d279baedc07295258ec00c21b1310e441de50e3dbdef49deffc6694690f9dd8",
+    "lean/ConcreteCyclicAction61.lean": "7237f1972f6680dc23932327387ad3a4173ab7c503a169cf2527743cf78b0926",
+    "lean/AuditConcreteCyclicAction61.lean": "e1b45ec09909e60e4cedd6655da16fb3c4d0d0d1a7b696048377bd88adad5d88",
+    "lean/ConcreteKeySelectionBridge61.lean": "31351844a17cc7aa59b51b90144fe9a4187cbc254379cad425b923213c97fd8c",
+    "lean/AuditConcreteKeySelectionBridge61.lean": "72dc0c3df5662eb7d537a2535fd80f7b79cbb1e53ac6f7b97106aa6e781baed8"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/DuplicateSignatureECDSA.olean": "211ead0d597639e4d379a2413a86c904ea025e7415f216e5f25e5e2eceaa4e48",
+    "lean/.lake/build/lib/lean/KeySelectionCoordinate61.olean": "db62b7632b7a68f8674c7603f37e7bf4b0fe71e55c866668fc5335b005fd9a12",
+    "lean/.lake/build/lib/lean/AuditKeySelectionCoordinate61.olean": "0d198358fcedf377fe6514094462453105a0dd9cde02610048ff9b9e74f876bc",
+    "lean/.lake/build/lib/lean/ConcreteCurveX61.olean": "79d22d341d7dfacdb84306c645cf90a08a9ab821fe0301ac85f33f1fa053b5da",
+    "lean/.lake/build/lib/lean/AuditConcreteCurveX61.olean": "2c032b036b853462b960b0ad5ce6be1fdd9e37eadf03b5696eb06ffa9f0ef426",
+    "lean/.lake/build/lib/lean/ConcreteCyclicCoordinate61.olean": "5e1e3902bce1c076489cb9c373fa63c02605a42584a3ed525d0982d76c1f1be2",
+    "lean/.lake/build/lib/lean/AuditConcreteCyclicCoordinate61.olean": "d27fea393222aa00c129344ef54b13a48f4bd982e967eb9364f43f094fb805a3",
+    "lean/.lake/build/lib/lean/ConcreteCyclicAction61.olean": "0c5184fee8e7896d26a5b8541f76d2ce566bf28536165f83ee4b6251169db4d1",
+    "lean/.lake/build/lib/lean/AuditConcreteCyclicAction61.olean": "567409a5ca8a5095eba039fe66b46c66c414aeee0f5ed09786f95b7b71ce1722",
+    "lean/.lake/build/lib/lean/ConcreteKeySelectionBridge61.olean": "d01dfd178814e278e7767f69e347c67f2831e0a61829ec7237856f62e914ac42",
+    "lean/.lake/build/lib/lean/AuditConcreteKeySelectionBridge61.olean": "751c900199dc03e957c65cb783bf9ccf9350ca2ac5e1da92927056e321257aaa"
+  }
+}
