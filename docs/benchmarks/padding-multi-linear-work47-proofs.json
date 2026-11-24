@@ -1,0 +1,88 @@
+{
+  "scope": "F07-T3 controller-selected multi-interval linear-branch quotient and sort-work bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingMultiLinearWork47.interval_quotient_count_le_multiplier_succ",
+    "Cryptopals.PaddingMultiLinearWork47.interval_list_proposal_count_bound",
+    "Cryptopals.PaddingMultiLinearWork47.interval_list_adaptive_canonical_count_bound",
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_linear",
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_count_bound",
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_refinement_work_bound",
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_adaptive_work_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingMultiLinearWork47.interval_quotient_count_le_multiplier_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.interval_list_proposal_count_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.interval_list_adaptive_canonical_count_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_count_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_refinement_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiLinearWork47.multibranch_choose_adaptive_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2155.031,
+  "modulePeakJobMiB": {
+    "PaddingMultiLinearWork47": 2155.031,
+    "AuditPaddingMultiLinearWork47": 2132.457
+  },
+  "moduleElapsedSeconds": {
+    "PaddingMultiLinearWork47": 11.533,
+    "AuditPaddingMultiLinearWork47": 9.61
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingMultiLinearWork47.lean": "8a68fbe808da612fec79ecc81c9ae3d12ccf55175ef5d648e68358f2e6e8e29a",
+    "lean/AuditPaddingMultiLinearWork47.lean": "5845b84f682e84d13d72d078185c22ad66d28ff51d684b398b1c8978944c9062"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingFirstStepWork47.lean": "eee3231ee4883c5e6aa3a8a78e38324a96b280a175cbaf5f1e6774ed3a747f54",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingMultiLinearWork47.olean": "8278435d7aa9cb38522636b02aab43abc03e3ae3e7ec9eb7032a33a5634615f5",
+    "lean/.lake/build/lib/lean/AuditPaddingMultiLinearWork47.olean": "45fdcb6814fd8d620bc855e6ccda9aa59983ac3620206ea5af0b58712d34f2b7"
+  },
+  "planSha256Lf": "6361f05db6a74fc7a959b4543b644c53455f6945f31b18b7c2ebe07349486a15",
+  "priorReceiptSha256": "50bdcb0e8d53207368b66054da64ee856f888729db5ab85d61cefe7c0e293742",
+  "actualMultiLinearChooseBranchUsed": true,
+  "perIntervalQuotientCountLeHitPlusOne": true,
+  "multiBranchStoredIntervalsLeComponentsTimesPreviousPlusOnePlusFuel": true,
+  "multiBranchSortComparisonsLeThatBoundSquared": true,
+  "adaptiveCanonicalVariantIncluded": true,
+  "singleIntervalWorkBoundProved": false,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
