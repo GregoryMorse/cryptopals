@@ -1,0 +1,78 @@
+{
+  "scope": "F07-T3 conditional single-interval search window and refinement work bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingSingleWindowWork47.singleShape_terminal_bounds",
+    "Cryptopals.PaddingSingleWindowWork47.seek_absent_windows_eq_skipped_length",
+    "Cryptopals.PaddingSingleWindowWork47.search_windows_eq_bands_length",
+    "Cryptopals.PaddingSingleWindowWork47.search_found_terminal_bounds",
+    "Cryptopals.PaddingSingleWindowWork47.search_found_window_bounds",
+    "Cryptopals.PaddingSingleWindowWork47.search_found_window_budget",
+    "Cryptopals.PaddingSingleWindowWork47.search_found_refinement_work_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSingleWindowWork47.singleShape_terminal_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSingleWindowWork47.seek_absent_windows_eq_skipped_length": [],
+    "Cryptopals.PaddingSingleWindowWork47.search_windows_eq_bands_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSingleWindowWork47.search_found_terminal_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSingleWindowWork47.search_found_window_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSingleWindowWork47.search_found_window_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSingleWindowWork47.search_found_refinement_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2160.172,
+  "modulePeakJobMiB": {
+    "PaddingSingleWindowWork47": 2160.172,
+    "AuditPaddingSingleWindowWork47": 2132.793
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSingleWindowWork47": 10.37,
+    "AuditPaddingSingleWindowWork47": 8.981
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a",
+    "lean/AuditPaddingSingleWindowWork47.lean": "84727b40963cac65d0af3df29a0a31a9d15ca54a4bb3608c3ae0ab122f698a9d"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingMultiLinearWork47.lean": "8a68fbe808da612fec79ecc81c9ae3d12ccf55175ef5d648e68358f2e6e8e29a",
+    "lean/PaddingSourceSingle.lean": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSingleWindowWork47.olean": "7f2a0a916e0ef268cd8f9e5e2615d5a424ff3157b3208c8f24f5bcee033d308e",
+    "lean/.lake/build/lib/lean/AuditPaddingSingleWindowWork47.olean": "fb30b402463eb48e5a2b2423a28fb33148750afa1fd27b107caa1c8e9b13a133"
+  },
+  "planSha256Lf": "006650ceea055a008a9f7c7e74cfef47b4c3d43fe00bcffdecc6caaaf0747b25",
+  "successfulSearchBandCountEqualsVisitedWindows": true,
+  "finalAcceptedBandIndexedByVisitedWindows": true,
+  "visitedWindowsLessThanThreeBPerQueryBudget": true,
+  "conditionalSingleStepRefinementWorkBound": true,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}

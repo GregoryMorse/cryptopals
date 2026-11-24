@@ -1,0 +1,9 @@
+import PaddingSingleWindowWork47
+
+#print axioms Cryptopals.PaddingSingleWindowWork47.singleShape_terminal_bounds
+#print axioms Cryptopals.PaddingSingleWindowWork47.seek_absent_windows_eq_skipped_length
+#print axioms Cryptopals.PaddingSingleWindowWork47.search_windows_eq_bands_length
+#print axioms Cryptopals.PaddingSingleWindowWork47.search_found_terminal_bounds
+#print axioms Cryptopals.PaddingSingleWindowWork47.search_found_window_bounds
+#print axioms Cryptopals.PaddingSingleWindowWork47.search_found_window_budget
+#print axioms Cryptopals.PaddingSingleWindowWork47.search_found_refinement_work_bound
