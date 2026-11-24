@@ -1,0 +1,9 @@
+import PaddingFirstStepWork47
+
+#print axioms Cryptopals.PaddingFirstStepWork47.initial_quotient_count_le_multiplier_succ
+#print axioms Cryptopals.PaddingFirstStepWork47.initial_adaptive_canonical_count_le_multiplier_succ
+#print axioms Cryptopals.PaddingFirstStepWork47.linear_hit_within_fuel
+#print axioms Cryptopals.PaddingFirstStepWork47.initial_choose_count_bounded
+#print axioms Cryptopals.PaddingFirstStepWork47.initial_choose_refinement_work_bounded
+#print axioms Cryptopals.PaddingFirstStepWork47.fixture_initial_start
+#print axioms Cryptopals.PaddingFirstStepWork47.fixture_initial_refinement_work_bounded

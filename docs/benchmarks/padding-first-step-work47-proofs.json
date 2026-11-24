@@ -1,0 +1,86 @@
+{
+  "scope": "F07-T3 controller-selected first-refinement query-budget-to-work bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingFirstStepWork47.initial_quotient_count_le_multiplier_succ",
+    "Cryptopals.PaddingFirstStepWork47.initial_adaptive_canonical_count_le_multiplier_succ",
+    "Cryptopals.PaddingFirstStepWork47.linear_hit_within_fuel",
+    "Cryptopals.PaddingFirstStepWork47.initial_choose_count_bounded",
+    "Cryptopals.PaddingFirstStepWork47.initial_choose_refinement_work_bounded",
+    "Cryptopals.PaddingFirstStepWork47.fixture_initial_start",
+    "Cryptopals.PaddingFirstStepWork47.fixture_initial_refinement_work_bounded"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingFirstStepWork47.initial_quotient_count_le_multiplier_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFirstStepWork47.initial_adaptive_canonical_count_le_multiplier_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFirstStepWork47.linear_hit_within_fuel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFirstStepWork47.initial_choose_count_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFirstStepWork47.initial_choose_refinement_work_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFirstStepWork47.fixture_initial_start": [],
+    "Cryptopals.PaddingFirstStepWork47.fixture_initial_refinement_work_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2155.473,
+  "modulePeakJobMiB": {
+    "PaddingFirstStepWork47": 2155.473,
+    "AuditPaddingFirstStepWork47": 2132.211
+  },
+  "moduleElapsedSeconds": {
+    "PaddingFirstStepWork47": 11.182,
+    "AuditPaddingFirstStepWork47": 9.344
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingFirstStepWork47.lean": "eee3231ee4883c5e6aa3a8a78e38324a96b280a175cbaf5f1e6774ed3a747f54",
+    "lean/AuditPaddingFirstStepWork47.lean": "9a99c2879e008f30ea2d1f10667ff268c7a947b04b3817806ef78506f7425ebf"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveCanonical47.lean": "c7d0e703558219101c50d316a59bab04f9c45e603c57960008a26edb8a366b84",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingOracleConcrete47.lean": "0c792c36fc77069bae19bd3887a6e2d0219d82b348a9fad0364eb9e5e183ec96"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingFirstStepWork47.olean": "d24ed8de1d4be082ee575db90ecfc82efd14cc63e6ebe4a6997fc17bf3c37c78",
+    "lean/.lake/build/lib/lean/AuditPaddingFirstStepWork47.olean": "3e8289716dce7a359f4116715f1b99e8bc82be090459473de1665509c3471896"
+  },
+  "planSha256Lf": "d03077068ee9c618292f6d0d0df837b21c495cc383927afb67d8267af3497f3f",
+  "priorReceiptSha256": "4affee9c2bbccb552a7599ff7bc99c033d46598de07fcf5847d663785d9719c2",
+  "actualInitialChooseBranchUsed": true,
+  "firstStepOrdinaryAndAdaptiveCountLeStartPlusFuel": true,
+  "firstStepIntervalLengthLeStartPlusFuel": true,
+  "firstStepSortComparisonsLeStartPlusFuelSquared": true,
+  "fixtureInitialStart": 14235,
+  "firstStepFoundRequired": true,
+  "laterBranchesWorkBoundProved": false,
+  "queryBudgetExhaustionProbabilityProved": false,
+  "wholeControllerWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
