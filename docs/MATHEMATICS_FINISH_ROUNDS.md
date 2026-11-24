@@ -912,6 +912,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Checked partial dependency:** `docs/benchmarks/polynomial-edf-scan-tree-cost63-proofs.json` (6 exact names; counted first-match scan and quadratic EDF predicate-count bound). F18 remains open.
 **Checked candidate dependency:** `docs/benchmarks/polynomial-edf-candidate-divisions63-proofs.json` (17 exact names; trace and gcd instrumentation, trace-length invariant, and uniform per-candidate polynomial division count). F18 remains open.
 
+**Checked bucket-degree dependency:** `docs/benchmarks/polynomial-edf-bucket-degree63-proofs.json` (2 exact names; every valid EDF bucket has prescribed factor degree at most its polynomial degree, hence each candidate uses at most `1 + 129D` polynomial division calls for bucket degree `D`). The whole-tree division and coefficient-operation bounds remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

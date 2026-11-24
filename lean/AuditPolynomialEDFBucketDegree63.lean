@@ -1,0 +1,4 @@
+import PolynomialEDFBucketDegree63
+
+#print axioms Cryptopals.PolynomialEDFBucketDegree63.bucket_degree_le_natDegree
+#print axioms Cryptopals.PolynomialEDFBucketDegree63.candidate_divisions_le_degree

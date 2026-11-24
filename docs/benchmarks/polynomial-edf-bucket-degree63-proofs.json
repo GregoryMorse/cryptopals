@@ -1,0 +1,58 @@
+{
+  "acceptsChallenge63": false,
+  "axiomDependencies": {
+    "Cryptopals.PolynomialEDFBucketDegree63.bucket_degree_le_natDegree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PolynomialEDFBucketDegree63.candidate_divisions_le_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bucketDegreeLePolynomialDegreeProved": true,
+  "candidatePolynomialDivisionsLeOnePlus129PolynomialDegree": true,
+  "checkedExactNames": 2,
+  "coefficientOperationBoundProved": false,
+  "completeF18": false,
+  "completeF18T4": false,
+  "domainPremises": [
+    "valid EDF bucket and its irreducible-factor-degree invariant",
+    "positive polynomial degree and monic nonzero polynomial"
+  ],
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPolynomialEDFBucketDegree63": 15.015,
+    "PolynomialEDFBucketDegree63": 13.421
+  },
+  "modulePeakJobMiB": {
+    "AuditPolynomialEDFBucketDegree63": 3133.355,
+    "PolynomialEDFBucketDegree63": 3135.949
+  },
+  "parentSourceSha256Lf": {
+    "lean/GF128WordEDF.lean": "243db64468eb797780f20679c4bd910352b9c9d6884c73f6bb244e187d02f241",
+    "lean/PolynomialEDFCandidateUniformWork63.lean": "16791486bef1262e6cd7c8257b479518fd3e203ff17cf3ec4970f31f807f14d5"
+  },
+  "passed": true,
+  "peakJobMiB": 3135.949,
+  "planSha256Lf": "b766ba4e6a4c08eff1deaf45fc25b20a3411f19e36494ee517ce3bf220105b65",
+  "pureMathematicsOnly": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPolynomialEDFBucketDegree63.olean": "a8e29251094bf4f115e71cc1822ea7f2b6793e29e7a123aba8642b16b81bcfa9",
+    "lean/.lake/build/lib/lean/PolynomialEDFBucketDegree63.olean": "067c392b529a0916c17419c4e497cfc4c6c699c398428562f1bb1d1ca397274d"
+  },
+  "scope": "F18-T4 exact EDF bucket degree and uniform candidate polynomial-division bound",
+  "sourceSha256Lf": {
+    "lean/AuditPolynomialEDFBucketDegree63.lean": "aff0fa02e8da70037c64a66b80128bb706a47f61346a820ed3eae84c9f672536",
+    "lean/PolynomialEDFBucketDegree63.lean": "45daceef469161a10ecde450ced70bd70de149501a9dd60326b0d30bdeb4138d"
+  },
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFBucketDegree63.bucket_degree_le_natDegree",
+    "Cryptopals.PolynomialEDFBucketDegree63.candidate_divisions_le_degree"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeTreeDivisionCountProved": false,
+  "windowsJobMemoryMiB": 5120
+}
