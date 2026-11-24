@@ -1,0 +1,86 @@
+{
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "arithmeticBitCostBoundProved": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingQuotientWidth47.proposalCount_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientWidth47.quotientCount_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientWidth47.refine_length_le_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientWidth47.refine_sort_comparisons_le_capacity_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientWidth47.selectedStep_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedExactNames": 5,
+  "completeF07": false,
+  "completeF07T3": false,
+  "controllerMultiplierCanonicalityProved": false,
+  "domainPremises": [
+    "every input interval has ordered endpoints",
+    "positive modulus",
+    "0 <= multiplier < modulus",
+    "b <= modulus"
+  ],
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingQuotientWidth47": 1.16,
+    "PaddingQuotientWidth47": 1.428
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingQuotientWidth47": 795.012,
+    "PaddingQuotientWidth47": 813.527
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "passed": true,
+  "peakJobMiB": 813.527,
+  "perIntervalQuotientCountLeCapacity": true,
+  "planSha256Lf": "0b85b44fb1f673afc5735e9536f4490aa621178de92126dbc2332d35c9d75aa8",
+  "polynomialCapacityRecurrenceProved": false,
+  "pureMathematicsOnly": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingQuotientWidth47.olean": "a3c25d4caeda04de1918153afa1feb97662e8919096bcaf72e64cb303537ff89",
+    "lean/.lake/build/lib/lean/PaddingQuotientWidth47.olean": "08594016db7b1dfc94d63b13b781d92db07a084d34f6fbbc52a67a34ecee634f"
+  },
+  "scope": "F07-T3 finite quotient-width, interval-capacity and one-step work bound under canonical multiplier",
+  "selectedTransitionConditionalCapacity": true,
+  "sortComparisonsLeCapacitySquared": true,
+  "sourceSha256Lf": {
+    "lean/AuditPaddingQuotientWidth47.lean": "dc677f1c8cc37e7d90814d88c2406000e37cbe362a0217a364fe3340f88c00c2",
+    "lean/PaddingQuotientWidth47.lean": "07dc333fe5b94a4a1ed8e106244a758b0aa78a294d6c16c0a15fc44a1fe458df"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingQuotientWidth47.quotientCount_le_capacity",
+    "Cryptopals.PaddingQuotientWidth47.proposalCount_le_capacity",
+    "Cryptopals.PaddingQuotientWidth47.refine_length_le_capacity",
+    "Cryptopals.PaddingQuotientWidth47.refine_sort_comparisons_le_capacity_square",
+    "Cryptopals.PaddingQuotientWidth47.selectedStep_capacity"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeRefinementCountLeCapacity": true,
+  "windowsJobMemoryMiB": 5120
+}

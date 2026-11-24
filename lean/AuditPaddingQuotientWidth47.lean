@@ -1,0 +1,7 @@
+import PaddingQuotientWidth47
+
+#print axioms Cryptopals.PaddingQuotientWidth47.quotientCount_le_capacity
+#print axioms Cryptopals.PaddingQuotientWidth47.proposalCount_le_capacity
+#print axioms Cryptopals.PaddingQuotientWidth47.refine_length_le_capacity
+#print axioms Cryptopals.PaddingQuotientWidth47.refine_sort_comparisons_le_capacity_square
+#print axioms Cryptopals.PaddingQuotientWidth47.selectedStep_capacity
