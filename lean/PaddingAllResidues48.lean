@@ -98,4 +98,36 @@ theorem all_residue_failure_count_128
       unit largePeriod coprimeExponent
     simp [empty]
 
+/-- For a canonical unit blinding factor, both inverses used by the unit
+    route are computed by the checked Euclidean algorithm. -/
+theorem computed_factor_failure_count_128
+    (message exponent p q space fuel factor : Nat)
+    (b : Int) (oracle : Int → Bool)
+    (primeP : p.Prime) (primeQ : q.Prime) (distinct : p ≠ q)
+    (positiveExponent : 0 < exponent) (inside : message < p * q)
+    (largePeriod : 1 < (p - 1) * (q - 1))
+    (coprimeExponent : Nat.gcd exponent ((p - 1) * (q - 1)) = 1)
+    (factorUnit : Nat.Coprime factor (p * q))
+    (largeB : 2 ≤ b) (even : b % 2 = 0)
+    (wide : 6 * b ≤ ((p * q : Nat) : Int))
+    (byteWidth : ((p * q : Nat) : Int) < 65536 * b)
+    (within : p * q ≤ space) (half : space ≤ 2 * (p * q))
+    (blindedPrefix : Nat.Coprime message (p * q) →
+      2 * b ≤ blindedValue (message : Int) (factor : Int) ((p * q : Nat) : Int) ∧
+      blindedValue (message : Int) (factor : Int) ((p * q : Nat) : Int) < 3 * b)
+    (honest : Nat.Coprime message (p * q) → ∀ multiplier,
+      oracle multiplier = true ↔
+        PrefixAccepted
+          (blindedValue (message : Int) (factor : Int) ((p * q : Nat) : Int) * multiplier)
+          ((p * q : Nat) : Int) b) :
+    (allResidueFailure message exponent p q space fuel
+        (inverse factor (p * q)) b oracle).card * 2 ^ 128 ≤
+      space ^ (recoveryTrials (p * q) * samplerAttempts (recoveryTrials (p * q))) := by
+  exact all_residue_failure_count_128 message exponent p q space fuel
+    (factor : Int) (inverse factor (p * q)) b oracle primeP primeQ distinct
+    positiveExponent inside largePeriod coprimeExponent largeB even wide
+    byteWidth within half
+    (fun _ => canonical_unit_inverse factor p q primeP primeQ factorUnit)
+    blindedPrefix honest
+
 end Cryptopals.PaddingAllResidues48
