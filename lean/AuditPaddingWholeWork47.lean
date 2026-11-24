@@ -1,0 +1,7 @@
+import PaddingWholeWork47
+
+#print axioms Cryptopals.PaddingWholeWork47.mergePassesAlong_le_proposalsAlong
+#print axioms Cryptopals.PaddingWholeWork47.source_execution_work_le
+#print axioms Cryptopals.PaddingWholeWork47.run_work_le
+#print axioms Cryptopals.PaddingWholeWork47.entry_work_le
+#print axioms Cryptopals.PaddingWholeWork47.entry_merge_passes_le

@@ -1,0 +1,75 @@
+{
+  "scope": "F07-T3 finite input-only whole-run quotient, insertion-sort and merge-fold loop counts",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingWholeWork47.mergePassesAlong_le_proposalsAlong",
+    "Cryptopals.PaddingWholeWork47.source_execution_work_le",
+    "Cryptopals.PaddingWholeWork47.run_work_le",
+    "Cryptopals.PaddingWholeWork47.entry_work_le",
+    "Cryptopals.PaddingWholeWork47.entry_merge_passes_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingWholeWork47.mergePassesAlong_le_proposalsAlong": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeWork47.source_execution_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeWork47.run_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeWork47.entry_work_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingWholeWork47.entry_merge_passes_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2264.926,
+  "modulePeakJobMiB": {
+    "PaddingWholeWork47": 2264.926,
+    "AuditPaddingWholeWork47": 2248.449
+  },
+  "moduleElapsedSeconds": {
+    "PaddingWholeWork47": 10.296,
+    "AuditPaddingWholeWork47": 8.908
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingWholeWork47.lean": "182b1ac43f5ee5c5756da797e4bff52db066979ed420fb97208576a83ab5712c",
+    "lean/AuditPaddingWholeWork47.lean": "f8a8074dc527f6b3e4affd0bc3b51d403d6e9fb0a5ff3342bd7edac9aeffa848"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingWholeMultiplierCap47.lean": "a9d73bb60c611faa00ebfd0dd8c2a9dc55375fd25c5a41a42b36a7a28d29bb71",
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingWholeWork47.olean": "e22e5a584e6462288ed3b3274c3851be2829c84bbd4d68ac43c64997e36705e6",
+    "lean/.lake/build/lib/lean/AuditPaddingWholeWork47.olean": "46f715f5fbcbeeea60102b82920f361bfb9ab697cdec311600550d6905dd1fa1"
+  },
+  "planSha256Lf": "0143de79c9bbb27313799993bee5af3a783ec8234bdddc7b8784b25e7b793074",
+  "entryProposalBound": "fuel * (b.toNat * (cap(modulus,b,fuel,fuel).toNat + 1))",
+  "entryInsertionSortComparisonBound": "fuel * unit * unit",
+  "entryMergeFoldInvocationBound": "fuel * unit",
+  "arbitraryBooleanOracle": true,
+  "practicalComplexityBoundProved": false,
+  "bitOperationBoundProved": false,
+  "convergenceProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
