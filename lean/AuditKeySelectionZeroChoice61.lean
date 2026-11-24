@@ -1,0 +1,4 @@
+import KeySelectionZeroChoice61
+
+#print axioms Cryptopals.KeySelectionZeroChoice61.two_choices_suffice
+#print axioms Cryptopals.KeySelectionZeroChoice61.choose_complete_zero

@@ -1,8 +1,7 @@
 # Challenge 61: ordered mathematical work
 
-Challenge 61 is deferred at the user?s request. The active round is F17,
-challenge 62. The proofs and evidence below record the completed mathematical
-work on 61 for a later pass.
+Challenge 61 remains open. The proofs and evidence below record checked
+mathematical components; the full F16 result is pending.
 
 This work inspects mathematical sources only. Existing P32 verification
 identities, exact-order certificates, RSA prime/local-log certificates and
@@ -40,11 +39,17 @@ is not a general parameter-search completion theorem.
    complete failure allocations. Keep the published combined baseline and
    native execution/release gates separate.
 
-Steps 1 and 2 now have zero-diagnostic source checks in
-`KeySelectionGeometry61.lean` and `KeySelectionChoice61.lean`. Step 2 includes
-the actual four-entry first-match selector's completion theorem; the generic
-field model still needs its manual modular-arithmetic refinement in step 3.
-Neither source check accepts the full ECDSA or RSA variant.
+The geometry and first-match choice sources now have exact-name, standard-axiom
+checks. `KeySelectionZeroChoice61` proves a separate two-choice argument for
+the zero message coefficient. `KeySelectionCases61.choose_complete_both_cases`
+joins both coefficient cases to the actual four-entry selector and the exact
+group equation. The explicit premises include prime-field size, nonzero
+verification point and coefficient, the original point equation, and a public
+point distinct from its negative. The checked abstract group model still needs
+the concrete point/coordinate entry and manual modular-arithmetic refinement.
+The exact [case proof receipt](benchmarks/key-selection61-case-math-proofs.json)
+records all fifteen audited declarations and their measured build limits.
+Neither mathematical checkpoint accepts the full ECDSA or RSA variant.
 
 The prime-order field condition is `q > 4`. Step 3 has a separate obligation
 for the zero message coefficient. Its behavior is algebraic and applies

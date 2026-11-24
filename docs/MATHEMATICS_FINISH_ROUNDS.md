@@ -768,9 +768,11 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F16-T1 (pending):** In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case.
+- **F16-T1 (partial; concrete entry join open):** `Cryptopals.KeySelectionCases61.choose_complete_both_cases` proves the actual four-entry finite selector returns a nonzero admissible coefficient, changed base and public point, and the exact verification-point equation over a prime field for both zero and nonzero message coefficients. The zero case negates the point and requires the stated nonidentity and distinct-opposite premises; `KeySelectionZeroChoice61` proves why two nonzero choices suffice there. Fifteen exact geometry, choice and case declarations have standard-axiom checks. The concrete point/coordinate entry, manual scalar arithmetic refinement, and total failure/work claim remain open.
 - **F16-T2 (checked):** For supplied prime factors and compatible exponent congruences, derive the modular-power equality and canonical round-trip property using exact periods, CRT and inverse certificates.
 - **F16-T3 (pending):** Distinguish the exact finite domain of a literal arithmetic certificate from a general existence or finite completion theorem. State each missing quantified claim and any applicable probability bound with its premises.
+
+**Checked partial dependency:** `docs/benchmarks/key-selection61-case-math-proofs.json` (15 exact names; abstract two-case finite selector and group equation). F16 remains open.
 
 **Accepted local theorem bundles:** `P26-01`, `P26-02`, `P26-03`, `P26-04`, `P26-05`, `P32-01`, `P32-02`, `P32-03`, `P32-04`, `P32-05`, `P32-06`, `P32-07`.
 

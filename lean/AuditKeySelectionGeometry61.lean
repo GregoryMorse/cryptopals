@@ -1,0 +1,14 @@
+import KeySelectionChoice61
+
+#print axioms Cryptopals.KeySelectionGeometry61.scalar_action_injective
+#print axioms Cryptopals.KeySelectionGeometry61.coefficient_zero_unique
+#print axioms Cryptopals.KeySelectionGeometry61.selected_base_injective
+#print axioms Cryptopals.KeySelectionGeometry61.selected_public_injective
+#print axioms Cryptopals.KeySelectionGeometry61.verification_recovers
+#print axioms Cryptopals.KeySelectionGeometry61.selected_base_nonzero
+#print axioms Cryptopals.KeySelectionGeometry61.zero_coefficient_public
+#print axioms Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public
+#print axioms Cryptopals.KeySelectionChoice61.four_candidates_suffice
+#print axioms Cryptopals.KeySelectionChoice61.candidate_card
+#print axioms Cryptopals.KeySelectionChoice61.candidate_nonzero
+#print axioms Cryptopals.KeySelectionChoice61.choose_complete

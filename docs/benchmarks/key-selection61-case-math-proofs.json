@@ -1,0 +1,167 @@
+{
+  "scope": "F16-T1 abstract finite choice, nonzero and zero coefficient point equations",
+  "domainPremises": [
+    "q prime and q>4",
+    "additive group with ZMod q module action",
+    "nonzero second coefficient and verification point",
+    "original point equals the stated linear combination",
+    "original public point differs from its negative"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "abstractBothCasesProved": true,
+  "actualFourChoiceSelectorProved": true,
+  "zeroCoefficientCaseProved": true,
+  "manualModularArithmeticRefinementProved": false,
+  "concretePointEntryProved": false,
+  "wholeFailureAndWorkProved": false,
+  "completeF16T1": false,
+  "completeF16": false,
+  "acceptsChallenge61": false,
+  "theoremNames": [
+    "Cryptopals.KeySelectionGeometry61.scalar_action_injective",
+    "Cryptopals.KeySelectionGeometry61.coefficient_zero_unique",
+    "Cryptopals.KeySelectionGeometry61.selected_base_injective",
+    "Cryptopals.KeySelectionGeometry61.selected_public_injective",
+    "Cryptopals.KeySelectionGeometry61.verification_recovers",
+    "Cryptopals.KeySelectionGeometry61.selected_base_nonzero",
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_public",
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public",
+    "Cryptopals.KeySelectionChoice61.four_candidates_suffice",
+    "Cryptopals.KeySelectionChoice61.candidate_card",
+    "Cryptopals.KeySelectionChoice61.candidate_nonzero",
+    "Cryptopals.KeySelectionChoice61.choose_complete",
+    "Cryptopals.KeySelectionZeroChoice61.two_choices_suffice",
+    "Cryptopals.KeySelectionZeroChoice61.choose_complete_zero",
+    "Cryptopals.KeySelectionCases61.choose_complete_both_cases"
+  ],
+  "checkedExactNames": 15,
+  "axiomDependencies": {
+    "Cryptopals.KeySelectionGeometry61.scalar_action_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.coefficient_zero_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_base_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_public_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.verification_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.selected_base_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_public": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionGeometry61.zero_coefficient_opposite_public": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionChoice61.four_candidates_suffice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionChoice61.candidate_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionChoice61.candidate_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionChoice61.choose_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionZeroChoice61.two_choices_suffice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionZeroChoice61.choose_complete_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.KeySelectionCases61.choose_complete_both_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2329.707,
+  "modulePeakJobMiB": {
+    "KeySelectionGeometry61": 2032.867,
+    "KeySelectionChoice61": 2329.707,
+    "AuditKeySelectionGeometry61": 2315.148,
+    "KeySelectionZeroChoice61": 2319.883,
+    "AuditKeySelectionZeroChoice61": 2315.68,
+    "KeySelectionCases61": 2321.203,
+    "AuditKeySelectionCases61": 2315.363
+  },
+  "moduleElapsedSeconds": {
+    "KeySelectionGeometry61": 6.368,
+    "KeySelectionChoice61": 7.516,
+    "AuditKeySelectionGeometry61": 6.162,
+    "KeySelectionZeroChoice61": 9.181,
+    "AuditKeySelectionZeroChoice61": 6.792,
+    "KeySelectionCases61": 6.915,
+    "AuditKeySelectionCases61": 6.481
+  },
+  "localModulesChecked": [
+    "KeySelectionGeometry61",
+    "KeySelectionChoice61",
+    "AuditKeySelectionGeometry61",
+    "KeySelectionZeroChoice61",
+    "AuditKeySelectionZeroChoice61",
+    "KeySelectionCases61",
+    "AuditKeySelectionCases61"
+  ],
+  "planSha256Lf": "5941c48224a3e87796f1ffc71f69632a72e65633be13e014d7191cb88fc9be54",
+  "workDocumentSha256Lf": "29fe2431005de0b7e5de37f49ddfb272ca6236161ea299f074908b23b10c80bc",
+  "sourceSha256Lf": {
+    "lean/KeySelectionGeometry61.lean": "e33f41d0bea55bd8279ddeff8f76e459f4dfb9e44cea7748088736e1bb7dec28",
+    "lean/KeySelectionChoice61.lean": "8a1e37823ec55e069bd27d444d66b8ffddcc8c35f32dda45b8c1266e1a50c8e0",
+    "lean/AuditKeySelectionGeometry61.lean": "9fe65210b2db362964ba6fdb026df591f1126039dfaa6b525731add6175b0bf8",
+    "lean/KeySelectionZeroChoice61.lean": "eea27a13f2d06b4596487cf98462a398ecc95234729910c6fc2dfa7d4ea1000f",
+    "lean/AuditKeySelectionZeroChoice61.lean": "770c934d2f985b8b6abd2e8351ca55dfb57179d4ed96e95c2ef80c6c13609efa",
+    "lean/KeySelectionCases61.lean": "b75baa173939c73f161bf0183fa6beaae310e784764bc06e1533b6aca91878a5",
+    "lean/AuditKeySelectionCases61.lean": "b3cfae7487f714a8425f8c5022c1087e8c1a3ebee3e5c004114e3186bda122eb"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/KeySelectionGeometry61.olean": "f5cdeb7c469d041d974ae1954bbe4015d44f9999eaeea39f4490ace0c2bc33a9",
+    "lean/.lake/build/lib/lean/KeySelectionChoice61.olean": "ed070f1602c4a21a5d8974ae0a961aeb7ee80ee33af68f69c20f37f75a257dd2",
+    "lean/.lake/build/lib/lean/AuditKeySelectionGeometry61.olean": "3eca3f778b912bd3e91c9427202153b26a790e3e0c1be0abb200ffbb55df5c85",
+    "lean/.lake/build/lib/lean/KeySelectionZeroChoice61.olean": "8a44bf35acab095f321eb2ddc2c0172822c2f41f19b59beb6b459971b8481a5d",
+    "lean/.lake/build/lib/lean/AuditKeySelectionZeroChoice61.olean": "8eab44da472b76ed78e3bfe52b7b6e714e580affd15fdd5f73544611dd75ee23",
+    "lean/.lake/build/lib/lean/KeySelectionCases61.olean": "804d0b8d2e8b3c7b81ad38f9e60395ff96800cea157a50c59cc3600db2cf26a0",
+    "lean/.lake/build/lib/lean/AuditKeySelectionCases61.olean": "cec1652668806e6cfdf5729002f65a0bdd1411de02100f41d7bd58776081f2e6"
+  }
+}

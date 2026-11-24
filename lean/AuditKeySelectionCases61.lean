@@ -1,0 +1,3 @@
+import KeySelectionCases61
+
+#print axioms Cryptopals.KeySelectionCases61.choose_complete_both_cases
