@@ -1,0 +1,58 @@
+{
+  "scope": "F07 final mathematical RSA-query recovery theorem with nonredundant exponent premises",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingExponentRelation48.exponent_relation_gcd_one",
+    "Cryptopals.PaddingExponentRelation48.exponent_relation_positive",
+    "Cryptopals.PaddingExponentRelation48.distinct_prime_period_large",
+    "Cryptopals.PaddingEncryptedFinal48.rsa_query_recovery_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingExponentRelation48.exponent_relation_gcd_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingExponentRelation48.exponent_relation_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingExponentRelation48.distinct_prime_period_large": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEncryptedFinal48.rsa_query_recovery_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingExponentRelation48": {
+      "sourceSha256Lf": "232abc6c53305e4d89d043940ec27f0222277869b88b82dd4dc3ebda720e6e90",
+      "objectSha256": "9bd34e52b36f097ce5534e6913717c34089c331ccfe65e6de7ec7344a2923244",
+      "peakJobMiB": 1905.562,
+      "elapsedSeconds": 13.075
+    },
+    "PaddingEncryptedFinal48": {
+      "sourceSha256Lf": "0d61512846639a8f80a919401e666c2c4d287565e0fd3da40a0c185c8f2087de",
+      "objectSha256": "a1d9bedaec5758fa071a25a55a7036c66b97751f7ed51b9975dc81484bc0c138",
+      "peakJobMiB": 3061.191,
+      "elapsedSeconds": 93.432
+    },
+    "AuditPaddingEncryptedFinal48": {
+      "sourceSha256Lf": "463075f7ecce7ce718e09fcd11cd4e0655a3c8377a7f109d9018cd996b8dc567",
+      "objectSha256": "720e833b0f68dffcfa7032ed741f126b94eb87dcdf869f7099e6aad4ccfa32c0",
+      "peakJobMiB": 3060.363,
+      "elapsedSeconds": 13.532
+    }
+  },
+  "claim": "The exact exponent equation entails a positive public exponent and coprimality with the two-prime period; distinct primes entail a period greater than one. Under the remaining canonical-message, width, and independent uniform raw-source premises, the encrypted RSA-query all-residue readout returns the original residue outside a source event of relative count at most 2^-128.",
+  "limits": [
+    "No concrete Python/C# controller, byte codec, source, or oracle-service implementation correspondence is proved here.",
+    "A practical query/time/storage bound for the selected finite-source policy is still open.",
+    "The all-residue Lean import graph peaked near 3.06 GiB, above the preferred 2 GiB."
+  ]
+}
