@@ -20,9 +20,10 @@
   "theoremNames": [
     "Cryptopals.TwistReadoutComposition60.collected_signed_class_complete",
     "Cryptopals.TwistReadoutComposition60.seven_factor_period",
+    "Cryptopals.TwistReadoutComposition60.seven_factor_scan_budget",
     "Cryptopals.TwistReadoutComposition60.seven_factor_signed_class_complete"
   ],
-  "checkedExactNames": 3,
+  "checkedExactNames": 4,
   "axiomDependencies": {
     "Cryptopals.TwistReadoutComposition60.collected_signed_class_complete": [
       "propext",
@@ -34,6 +35,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Cryptopals.TwistReadoutComposition60.seven_factor_scan_budget": [
+      "propext"
     ]
   },
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -42,13 +46,13 @@
   "peakJobMiB": 2295.805,
   "modulePeakJobMiB": {
     "TwistReadoutScan60": 2295.805,
-    "TwistReadoutComposition60": 2279.656,
-    "AuditTwistReadoutComposition60": 2276.82
+    "TwistReadoutComposition60": 2279.672,
+    "AuditTwistReadoutComposition60": 2275.945
   },
   "moduleElapsedSeconds": {
     "TwistReadoutScan60": 84.273,
-    "TwistReadoutComposition60": 8.288,
-    "AuditTwistReadoutComposition60": 7.203
+    "TwistReadoutComposition60": 6.042,
+    "AuditTwistReadoutComposition60": 6.137
   },
   "localModulesChecked": [
     "TwistReadoutScan60",
@@ -59,16 +63,17 @@
     "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
     "lean/TwistSignedCRT.lean": "8379e57a95e3ba8401d95e95daa0c840d2773113baaabf9115d1ca5bdf3a84df"
   },
-  "planSha256Lf": "7757c7e2b418bdcd11813e9c18da1e32d7beb3c91c57ec3f9a6677b414966ce0",
-  "readoutWorkSha256Lf": "5a5cff1fb1fa129cc91ad4a29c340275459a65c3ff525d7e1aef52c2271292f7",
+  "planSha256Lf": "e00d866c7ac45673fa2ce72f9a3a173ec45d6a06722330184d8ae512a339a63a",
+  "readoutWorkSha256Lf": "2df6eac6a76cd76d2fad7fb5b9199bba131073b6a0720c177de8d4fc792317dd",
   "sourceSha256Lf": {
     "lean/TwistReadoutScan60.lean": "c4d2da762e6b3a13667d4cf36bea4de82ab324687186869925ff590e0ebbbcf7",
-    "lean/TwistReadoutComposition60.lean": "dae58a122d9305a71411ab2a3d563c07c0d3024a74799d6e6c99d66d18d4146a",
-    "lean/AuditTwistReadoutComposition60.lean": "ceb90d6c9293effc0a30a05879abe5af3c40e672cf2bcbeed2038f78ca75e690"
+    "lean/TwistReadoutComposition60.lean": "6ee7b6acd4048a1ae2febf8461081f17497ee405104b801081054b0c8de00fef",
+    "lean/AuditTwistReadoutComposition60.lean": "30bc990d48cd35a1df6e3cf8c8e0fcb30608771283ab374974af3b655d99ab92"
   },
   "retainedBuildArtifactsSha256": {
     "lean/.lake/build/lib/lean/TwistReadoutScan60.olean": "8e3b97b2da2b39b3d44150075ee13023afd7d049983b586e6e044e0559ec8cac",
-    "lean/.lake/build/lib/lean/TwistReadoutComposition60.olean": "9d7f5661fe0eaab60c813294b93855b032d86a4b0d5d9bd3f13d3a8f3ce92197",
+    "lean/.lake/build/lib/lean/TwistReadoutComposition60.olean": "1a0f360503b55e3d3a929f3ea3331d857a3ebe8113d44d68a83a467bcd32a261",
     "lean/.lake/build/lib/lean/AuditTwistReadoutComposition60.olean": "20e3df5e48d933eecb011ff46650f5d24389b137e551ca1b82bc1bf6a206bac7"
-  }
+  },
+  "scanBudget1417913Proved": true
 }

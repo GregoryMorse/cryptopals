@@ -53,6 +53,9 @@ theorem seven_factor_period :
     TwistSignedCRT.factors.foldl Nat.lcm 1 =
       37220200115549684379403037 := by decide
 
+theorem seven_factor_scan_budget :
+    (TwistSignedCRT.factors.map halfBudget).sum = 1417913 := by decide
+
 /-- The seven recorded pairwise-coprime factors yield at most 128 signed
     representatives. Positivity follows from the verified factor list. -/
 theorem seven_factor_signed_class_complete
@@ -77,14 +80,13 @@ theorem seven_factor_signed_class_complete
         (unsignedRecords secret TwistSignedCRT.factors) ∧
     (SignedCrtRepresentatives.rawRepresentatives
       (unsignedRecords secret TwistSignedCRT.factors)).length ≤ 128 ∧
-    (collect guessTag observed TwistSignedCRT.factors).2 ≤
-      (TwistSignedCRT.factors.map halfBudget).sum := by
+    (collect guessTag observed TwistSignedCRT.factors).2 ≤ 1417913 := by
   have positive : ∀ order ∈ TwistSignedCRT.factors, 0 < order := by
     intro order present
     exact Nat.pos_of_ne_zero (TwistSignedCRT.factors_nonzero order present)
   have result := collected_signed_class_complete base tag observed
     TwistSignedCRT.factors secret (by decide) positive exactOrder tagNeg honest separated
   have count : 2 ^ TwistSignedCRT.factors.length = 128 := by decide
-  simpa only [count, seven_factor_period] using result
+  simpa only [count, seven_factor_period, seven_factor_scan_budget] using result
 
 end Cryptopals.TwistReadoutComposition60

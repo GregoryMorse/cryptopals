@@ -42,7 +42,7 @@ bridge now proves the public finite
 scan collects the true unsigned residues under explicit per-order separation,
 and the seven-factor signed CRT list contains the true class modulo
 37220200115549684379403037 among at most 128 branches. Its scan work is at
-most the sum of the seven half-order budgets. The separation premise and the
+most 1,417,913 scan positions. The separation premise and the
 whole candidate readout remain open.
 
 Implement a public first-match scan taking observed tags, with no secret in
