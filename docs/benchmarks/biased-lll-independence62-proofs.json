@@ -1,0 +1,66 @@
+{
+  "scope": "F17-T2 exact row independence and initialized LLL work bound for the explicit n+2 source matrix",
+  "domainPremises": [
+    "scale != 0",
+    "q != 0",
+    "for all i, d*t_i = u_i + bias_i + m_i*q"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "entryHeightPremiseDischarged": true,
+  "independencePremiseDischarged": true,
+  "completeF17T1": true,
+  "completeF17T2": true,
+  "finiteExtractionProved": false,
+  "failureEventBoundProved": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedLllIndependence62.row_basis_independent",
+    "Cryptopals.BiasedLllIndependence62.reduced_member_and_polynomial_bit_work"
+  ],
+  "checkedExactNames": 2,
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllIndependence62.row_basis_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllIndependence62.reduced_member_and_polynomial_bit_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 2752.113,
+  "modulePeakJobMiB": {
+    "BiasedLllIndependence62": 2752.113,
+    "AuditBiasedLllIndependence62": 2740.648
+  },
+  "moduleElapsedSeconds": {
+    "BiasedLllIndependence62": 15.358,
+    "AuditBiasedLllIndependence62": 13.522
+  },
+  "localModulesChecked": [
+    "BiasedLllIndependence62",
+    "AuditBiasedLllIndependence62"
+  ],
+  "parentReceiptSha256": {
+    "docs/benchmarks/biased-lll-height62-proofs.json": "239ff288896f300bf31e9002cac94f89a406566152bae20432f47ec0bc12bbfd"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedLllHeight62.lean": "5d5e4ab3841ce8d79bb9c0feb54c14824e2fc7300101823ec1164139d8c131ab"
+  },
+  "planSha256Lf": "dc4ae856eb72dab9b6c6be7a8694c54d0bc41608a2ea6865f2e1b1a689cbed03",
+  "sourceSha256Lf": {
+    "lean/BiasedLllIndependence62.lean": "ac1b96f3c530bcffef7810564239d568cf906f6516bdd10c26916a0f7f5f7bbd",
+    "lean/AuditBiasedLllIndependence62.lean": "ebf60312782386eefd800510425219c2715360b5c757e62855f478dd0277e766"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllIndependence62.olean": "f4aba6bf45839f964f5c6709c32800f60fdaefbe5aebc04f7f0d4b91768209d4",
+    "lean/.lake/build/lib/lean/AuditBiasedLllIndependence62.olean": "65b1e1d7a3e1f71ff1caf0e669df8832aa62b7ee37729952a5989ab3b82bbaab"
+  }
+}

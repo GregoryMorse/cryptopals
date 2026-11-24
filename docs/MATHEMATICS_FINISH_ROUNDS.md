@@ -829,8 +829,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F17-T1 (pending):** For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities.
-- **F17-T2 (pending):** For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates.
+- **F17-T1 (proved, conditional on the stated coordinate identities):** `Cryptopals.BiasedFlatEmbedding62.flattened_signed_mem` places the signed vector in the explicit `Fin (n + 2)` row lattice.
+- **F17-T2 (proved for nonzero modulus and scale):** `Cryptopals.BiasedLllIndependence62.reduced_member_and_polynomial_bit_work` composes row independence, a binary entry-height bound, the initialized LLL reducer, reducedness, lattice preservation, and the existing counted work bound. This does not assert that the signed vector appears as an output basis row.
 - **F17-T3 (pending):** Prove the stated finite extraction and separation theorem, or register the quantified claim and missing premise. Preserve the local direction-gap counterexample.
 - **F17-T4 (pending):** Bound the stated finite failure event under explicit input distribution assumptions and separate a literal certificate from the universal conclusion.
 
