@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Exact finite counts for affine images of linear maps, including unattainable outcomes, attained fibers, and arbitrary output events. After conditioning on one attainable output, the next map is restricted to the first kernel. The restricted rank gives the exact surviving fiber count and a singleton power-of-two budget.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 2,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FiniteAffineFiberCounts.attained_iff_range",
+    "Cryptopals.FiniteAffineFiberCounts.fiber_count",
+    "Cryptopals.FiniteAffineFiberCounts.event_count",
+    "Cryptopals.FiniteAffineFiberCounts.space_card_product",
+    "Cryptopals.FiniteAffineFiberCounts.singleton_budget",
+    "Cryptopals.FiniteAffineFiberCounts.conditional_fiber_count",
+    "Cryptopals.FiniteAffineFiberCounts.conditional_singleton_budget"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteAffineFiberCounts.attained_iff_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.fiber_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.space_card_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.singleton_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.conditional_fiber_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteAffineFiberCounts.conditional_singleton_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteAffineFiberCounts.lean": "110e042a404daced368f4fece81989ce8d942037276b86b1123d0149b01fc843",
+    "lean/AuditFiniteAffineFiberCounts.lean": "ecccd2307cbb6b7a11de561b6d863951e8f436fa9af8c73744e81c3be2959a8c"
+  },
+  "mathlibRevision": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "directMathlibImportObjectSha256": {
+    "Mathlib.FieldTheory.Finiteness": "591de3358dfcd9bfe463932886c2c22a4bff110eb4d1fed0d28737990b3e1385",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas": "d8f0cf9946a7b613b462b620001e050f7aefbf55f91b1834a208a0a43b15e348"
+  },
+  "modulePeakJobMiB": {
+    "FiniteAffineFiberCounts": 2685.965,
+    "AuditFiniteAffineFiberCounts": 2662.77
+  },
+  "peakJobMiB": 2685.965,
+  "validationModuleElapsedSeconds": {
+    "FiniteAffineFiberCounts": 16.911,
+    "AuditFiniteAffineFiberCounts": 16.859
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteAffineFiberCounts.olean": "8eb7019b13a26e888ad83709268d960472a14aaf4e28e840e468489e034b7d91",
+    "lean/.lake/build/lib/lean/AuditFiniteAffineFiberCounts.olean": "5987ebd37e1ece7d455c4c27f81eadbf30f2f0bfe2af8e864593d3f2af9588b5"
+  },
+  "acceptsChallenge65": false,
+  "completeF20": false,
+  "nativeHostRunPerformed": false
+}

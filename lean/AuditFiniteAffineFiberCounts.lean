@@ -1,0 +1,9 @@
+import FiniteAffineFiberCounts
+
+#print axioms Cryptopals.FiniteAffineFiberCounts.attained_iff_range
+#print axioms Cryptopals.FiniteAffineFiberCounts.fiber_count
+#print axioms Cryptopals.FiniteAffineFiberCounts.event_count
+#print axioms Cryptopals.FiniteAffineFiberCounts.space_card_product
+#print axioms Cryptopals.FiniteAffineFiberCounts.singleton_budget
+#print axioms Cryptopals.FiniteAffineFiberCounts.conditional_fiber_count
+#print axioms Cryptopals.FiniteAffineFiberCounts.conditional_singleton_budget
