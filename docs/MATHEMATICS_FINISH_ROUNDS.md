@@ -425,6 +425,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-sampler-joint-math-proofs.json` (41 exact names; `acceptedJointSamplerMathematicsOnly`).
 - `docs/benchmarks/padding-milestone-seek-budget47-proofs.json` (1 exact name; a valid interval's executable quotient-window scan returns a nonempty window in at most `3b` visits). This is a per-scan work bound; F07-T3's whole recurrence and joint failure law remain pending.
 - `docs/benchmarks/padding-single-exact-budget47-proofs.json` (1 exact name; on the valid single-interval domain, an absent answer means all `fuel` queries were spent and at most `3b * fuel` quotient windows were visited). This still does not bound whole-controller convergence or its joint failure event.
+- `docs/benchmarks/padding-refinement-work47-proofs.json` (4 exact names; for the executable interval refinement, let `Q` be the exact number of enumerated quotient positions. The resulting list stores at most `Q` intervals, and the matching insertion sort uses at most `Q²` comparisons). A bound on `Q` over the controller's recurrence, coefficient bit cost, and the joint failure law remain open.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 

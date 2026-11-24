@@ -1,0 +1,73 @@
+{
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "arithmeticBitCostBoundProved": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingRefinementWork47.refine_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingRefinementWork47.refine_sort_comparisons_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingRefinementWork47.selectedStep_interval_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingRefinementWork47.sortMeasured_fst": [
+      "propext"
+    ]
+  },
+  "checkedExactNames": 4,
+  "completeF07": false,
+  "completeF07T3": false,
+  "domainPremises": [
+    "exact executable intRange/filterMap/flatMap quotient loop",
+    "exact insertion sort and merge definitions",
+    "nonnegative natural-number cost counters"
+  ],
+  "globalQuotientCountBoundProved": false,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingRefinementWork47": 1.135,
+    "PaddingRefinementWork47": 1.393
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingRefinementWork47": 794.957,
+    "PaddingRefinementWork47": 812.59
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingSingleExactBudget47.lean": "1237ecb8b24cabf4adf7523a79f60e3cc327337c8168dfbe2353d29b0bea4a59",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "passed": true,
+  "peakJobMiB": 812.59,
+  "planSha256Lf": "f10cac990027d71826d703e01e35ba3cfd4af7ccaf333ec25c140497e820a006",
+  "pureMathematicsOnly": true,
+  "quotientPositionsExactByDefinition": true,
+  "refinedIntervalCountLeQ": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingRefinementWork47.olean": "7c5f23a09cdaac105d4cfa7b096deb49f13fedc15787aa7e1edd759ba59c6498",
+    "lean/.lake/build/lib/lean/PaddingRefinementWork47.olean": "5f557b0c8244d16ca49940886c4ef703e9008d03f021baab33df625415eb93ac"
+  },
+  "scope": "F07-T3 executable one-step refinement enumeration, storage and insertion-sort comparison cost",
+  "sortComparisonsLeQSquared": true,
+  "sortResultMatchesExecutable": true,
+  "sourceSha256Lf": {
+    "lean/AuditPaddingRefinementWork47.lean": "306f09f129729e08d56b566a73015f805a8f9fb77ce37e75af421be5017b064f",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingRefinementWork47.refine_length_le",
+    "Cryptopals.PaddingRefinementWork47.sortMeasured_fst",
+    "Cryptopals.PaddingRefinementWork47.refine_sort_comparisons_le",
+    "Cryptopals.PaddingRefinementWork47.selectedStep_interval_count"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerConvergenceProved": false,
+  "windowsJobMemoryMiB": 5120
+}
