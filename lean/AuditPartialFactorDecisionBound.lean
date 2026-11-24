@@ -1,0 +1,9 @@
+import PartialFactorDecisionBound
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PartialFactorDecisionBound.augment_certified
+#print axioms Cryptopals.PartialFactorDecisionBound.augment_failure_implies_fallback_failure
+#print axioms Cryptopals.PartialFactorDecisionBound.failures_subset
+#print axioms Cryptopals.PartialFactorDecisionBound.bound_128
+#print axioms Cryptopals.PartialFactorDecisionBound.zero_failures_of_certificate
