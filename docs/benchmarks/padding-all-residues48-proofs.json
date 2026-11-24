@@ -3,40 +3,43 @@
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "passed": true,
-  "checkedExactNames": 3,
+  "checkedExactNames": 4,
   "theoremNames": [
     "Cryptopals.PaddingAllResidues48.observed_unit_iff",
+    "Cryptopals.PaddingAllResidues48.canonical_unit_inverse",
     "Cryptopals.PaddingAllResidues48.nonunit_failure_empty",
     "Cryptopals.PaddingAllResidues48.all_residue_failure_count_128"
   ],
   "axiomDependencies": {
     "Cryptopals.PaddingAllResidues48.observed_unit_iff": ["propext", "Quot.sound"],
+    "Cryptopals.PaddingAllResidues48.canonical_unit_inverse": ["propext", "Classical.choice", "Quot.sound"],
     "Cryptopals.PaddingAllResidues48.nonunit_failure_empty": ["propext", "Classical.choice", "Quot.sound"],
     "Cryptopals.PaddingAllResidues48.all_residue_failure_count_128": ["propext", "Classical.choice", "Quot.sound"]
   },
   "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
   "leanMemoryMiB": 2048,
   "windowsJobMemoryMiB": 5120,
-  "peakJobMiB": 3062.117,
+  "peakJobMiB": 3066.805,
   "modulePeakJobMiB": {
-    "PaddingAllResidues48": 3062.117,
-    "AuditPaddingAllResidues48": 3057.461
+    "PaddingAllResidues48": 3066.805,
+    "AuditPaddingAllResidues48": 3057.539
   },
   "moduleElapsedSeconds": {
-    "PaddingAllResidues48": 13.488,
-    "AuditPaddingAllResidues48": 14.097
+    "PaddingAllResidues48": 13.93,
+    "AuditPaddingAllResidues48": 13.644
   },
   "sourceSha256Lf": {
-    "lean/PaddingAllResidues48.lean": "25955d6d6f6129c32a663a8f23ccad57c382e12cde9eee305da013d721cb76bc",
-    "lean/AuditPaddingAllResidues48.lean": "f2324e5a9225256332ac61279662a27b56ba91e5e79a1704d75ca5c733bf2012"
+    "lean/PaddingAllResidues48.lean": "a663cd90ffe27c19e8f00c9cbf2530d25ef43630d8c3c87b336ea24bbc8a9807",
+    "lean/AuditPaddingAllResidues48.lean": "111a7014abadf7041d3e3a7ddffe7bb2c72a00690e474b637bff29d37378ee03"
   },
   "parentSourceSha256Lf": {
     "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23",
-    "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a"
+    "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a",
+    "lean/Solution5_39.lean": "cb05a9b6ea8f1e46df1d85bf4fb3c8c512d1e761e30fc6b016ff0d877bad268d"
   },
   "checkedObjectSha256": {
-    "PaddingAllResidues48": "4617dff666fa8a61b49ab345d76e3c23fe16fbb0108dfa0030aba5a94b016827",
+    "PaddingAllResidues48": "5c0b15fcec101212dabf9148a65a0387f232dd74a743de141388391458fddd57",
     "AuditPaddingAllResidues48": "aa73087249595dfce6573ae1c8fe9678755e21731aa44037262dcb604c44db86"
   },
-  "limitation": "The route is selected by the observable ciphertext gcd, proved equivalent to the internal message's unit status for positive exponents. The finite count bound uses the existing unit-hybrid source law and conditional inverse, conforming-prefix, and honest-oracle premises for unit messages. It does not establish these premises for concrete Python/C# code or a concrete oracle, native adaptive convergence, or practical fallback work. F07 remains open."
+  "limitation": "The route is selected by the observable ciphertext gcd, proved equivalent to the internal message's unit status for positive exponents. The message inverse law is derived from coprimality by the checked Euclidean inverse. The finite count bound still assumes a factor inverse, conforming prefix, and honest oracle in the unit case. It does not establish those premises for concrete Python/C# code or a concrete oracle, native adaptive convergence, or practical fallback work. F07 remains open."
 }

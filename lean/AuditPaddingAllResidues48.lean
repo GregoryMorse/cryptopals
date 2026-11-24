@@ -1,5 +1,6 @@
 import PaddingAllResidues48
 
 #print axioms Cryptopals.PaddingAllResidues48.observed_unit_iff
+#print axioms Cryptopals.PaddingAllResidues48.canonical_unit_inverse
 #print axioms Cryptopals.PaddingAllResidues48.nonunit_failure_empty
 #print axioms Cryptopals.PaddingAllResidues48.all_residue_failure_count_128

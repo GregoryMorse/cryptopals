@@ -492,6 +492,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - The all-residue failure model now branches on the observable powered ciphertext gcd, with `PaddingAllResidues48.observed_unit_iff` proving this has exactly the internal message's unit status for positive exponents. The bound therefore no longer relies on an unobservable branch test; its unit-route and concrete-realization premises remain as recorded above.
 
+- `PaddingAllResidues48.canonical_unit_inverse` now derives the unit-message inverse law from the manual Euclidean inverse in `Solution5_39`, rather than taking that law as a premise. The all-residue finite-source theorem uses this computed inverse; only the blinding-factor inverse, conforming-prefix and honest-oracle premises remain in its unit branch.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.
