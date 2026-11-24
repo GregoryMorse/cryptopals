@@ -1,0 +1,5 @@
+import PaddingRunStepBudget47
+
+#print axioms Cryptopals.PaddingRunStepBudget47.run_steps_le_calls
+#print axioms Cryptopals.PaddingRunStepBudget47.run_steps_le_fuel
+#print axioms Cryptopals.PaddingRunStepBudget47.entry_steps_le_fuel

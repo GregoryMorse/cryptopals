@@ -67,6 +67,8 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 **Next investigation:** Bound the single-interval controller branch and compose all branches into a whole-run step, component, query, and arithmetic-work bound. The first and multi-interval linear branches now have checked per-step bounds; the multi-interval bound still depends on the previous multiplier and current component count. Prove a controller-specific restriction on their growth, or a bulk interval refinement whose work does not enumerate every quotient. `padding-quarter-work47-proofs.json` shows that on the pinned two-prime RSA fixture, a valid padded message and accepted unit multiplier make the cheaper scan examine at least `2^238` positions if applied to the full initial interval. No current theorem proves that the controller selects it while the interval is wide. Relate any proposed restriction to strict descent and the exact finite source law.
 
+**Checked controller step-count component:** The executable run stores at most one transition per consumed query, hence `steps.length ≤ calls ≤ fuel`; the entry route also stores at most `fuel` transitions. This is independent of the oracle's distribution. A finite interval-component and arithmetic-work bound still requires an interval-growth recurrence and a bound for every selected refinement.
+
 **Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
 **Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
@@ -442,6 +444,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-multi-linear-work47-proofs.json` (7 exact names; each valid input interval creates at most `hit + 1` ordinary quotient positions for a nonnegative selected multiplier, and the adaptive canonical count is no larger). In the actual multi-interval linear controller branch, successful selection bounds ordinary and adaptive storage by `intervals.length * (previous + 1 + fuel)` and insertion-sort comparisons by its square. This is a per-step result; no whole-run bound on the previous multiplier, component count, single-interval search, or exhaustion event follows.
 
 - `docs/benchmarks/padding-single-window-work47-proofs.json` (7 exact names; a successful single-interval search records exactly one band per visited quotient window, and its final accepted multiplier lies in the final recorded band). On the valid interval domain, the visited-window count is less than `3b * fuel`; the accepted multiplier, ordinary and adaptive proposal counts, stored intervals and insertion-sort comparisons have explicit bounds from that final quotient. This is conditional per-step work. It does not give a uniform whole-controller work or convergence cap, nor the complete failure law.
+
+- `docs/benchmarks/padding-run-step-budget47-proofs.json` (3 exact names; the executable controller stores at most one transition per consumed query, so its stored step count is at most its total calls and at most the supplied fuel; the entry route obeys the same fuel bound). This bounds transition count for every oracle, but does not bound interval growth, per-step arithmetic cost, recovery probability or the total failure event.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 

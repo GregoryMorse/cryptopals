@@ -1,0 +1,58 @@
+{
+  "scope": "F07-T3 executable controller transition-count bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingRunStepBudget47.run_steps_le_calls",
+    "Cryptopals.PaddingRunStepBudget47.run_steps_le_fuel",
+    "Cryptopals.PaddingRunStepBudget47.entry_steps_le_fuel"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingRunStepBudget47.run_steps_le_calls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingRunStepBudget47.run_steps_le_fuel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingRunStepBudget47.entry_steps_le_fuel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2141.602,
+  "modulePeakJobMiB": {
+    "PaddingRunStepBudget47": 2141.602,
+    "AuditPaddingRunStepBudget47": 2133.047
+  },
+  "moduleElapsedSeconds": {
+    "PaddingRunStepBudget47": 9.069,
+    "AuditPaddingRunStepBudget47": 8.691
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingRunStepBudget47.lean": "e6fbd61026af2e93a2546acad1b23e9dcc878e4fc56a156eb2664bc3812fc421",
+    "lean/AuditPaddingRunStepBudget47.lean": "35a519e2f567808372f4bbc0b1b2b3e65dfed362fef219fe45ceec68cd092c04"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingRunStepBudget47.olean": "0b53ddfafe1b6fd7d29f9ba8edf773e1bb94c4940998da6b48327074b19cac5c",
+    "lean/.lake/build/lib/lean/AuditPaddingRunStepBudget47.olean": "3d98efb0312e1e8a9c03b5eeda42fe0976daec3ab8e1ead74fe19b7c8b38abd9"
+  },
+  "planSha256Lf": "54c95c214d5121a664b93b7c6bf0a44d3ee24da5daed89ef91f877bb06b691a9",
+  "storedStepsLeConsumedCalls": true,
+  "storedStepsLeFuel": true,
+  "entryStepsLeFuel": true,
+  "wholeControllerArithmeticWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
