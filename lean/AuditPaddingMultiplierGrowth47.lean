@@ -1,0 +1,5 @@
+import PaddingMultiplierGrowth47
+
+#print axioms Cryptopals.PaddingMultiplierGrowth47.single_first_le_twice_previous
+#print axioms Cryptopals.PaddingMultiplierGrowth47.single_hit_le_previous_budget
+#print axioms Cryptopals.PaddingMultiplierGrowth47.choose_hit_le_choiceBound

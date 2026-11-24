@@ -1,0 +1,62 @@
+{
+  "scope": "F07-T3 state-dependent executable selector multiplier cap",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingMultiplierGrowth47.single_first_le_twice_previous",
+    "Cryptopals.PaddingMultiplierGrowth47.single_hit_le_previous_budget",
+    "Cryptopals.PaddingMultiplierGrowth47.choose_hit_le_choiceBound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingMultiplierGrowth47.single_first_le_twice_previous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierGrowth47.single_hit_le_previous_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMultiplierGrowth47.choose_hit_le_choiceBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2264.508,
+  "modulePeakJobMiB": {
+    "PaddingMultiplierGrowth47": 2264.508,
+    "AuditPaddingMultiplierGrowth47": 2247.648
+  },
+  "moduleElapsedSeconds": {
+    "PaddingMultiplierGrowth47": 10.426,
+    "AuditPaddingMultiplierGrowth47": 9.477
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingMultiplierGrowth47.lean": "ea79c37c192fb632c07890cdbb407363810275f2779e81be45332db95fccbb4f",
+    "lean/AuditPaddingMultiplierGrowth47.lean": "318316566d5055c74158c5ebc26282f1e70e8e0eaee36e9c03f981ad93ceb1a9"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingMultiplierGrowth47.olean": "90e06a622ae52ca04b164f0aff34e8f4c483ebd7644be0aa33d2856c737f3bda",
+    "lean/.lake/build/lib/lean/AuditPaddingMultiplierGrowth47.olean": "2bd84968a98fd5e3965490f8c0434d19a15a5eb50927c29f7766a7d9c1e925de"
+  },
+  "planSha256Lf": "c3fb956da304550ae5c24eea390a7c6e337e141e63ec7bd12889af9da37863f9",
+  "singleInitialQuotientLeTwicePrevious": true,
+  "singleSuccessfulHitBounded": true,
+  "actualChooseAllBranchesBounded": true,
+  "inputOnlyWholeRunMultiplierCapProved": false,
+  "wholeControllerArithmeticWorkBoundProved": false,
+  "jointFailureBoundProved": false,
+  "completeF07T3": false,
+  "completeF07": false
+}
