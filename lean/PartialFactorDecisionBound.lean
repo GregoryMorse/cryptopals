@@ -42,6 +42,17 @@ theorem augment_failure_implies_fallback_failure (n : Nat)
   · rw [same] at failure
     exact failure
 
+theorem augment_composite (n : Nat) (composite : ¬ n.Prime)
+    (candidate : Option (List FactorRow)) (fallback : Option Bool) :
+    augment n candidate fallback = fallback := by
+  cases candidate with
+  | none => rfl
+  | some rows =>
+    have rejected : PartialFactorPrimality.check n rows ≠ true := by
+      intro accepted
+      exact composite (PartialFactorPrimality.check_sound rows accepted)
+    simp [augment, rejected]
+
 noncomputable def failures {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (n : Nat)
     (candidate : Option (List FactorRow)) (fallback : Ω → Option Bool) : Finset Ω :=
   Finset.univ.filter (fun sample => augment n candidate (fallback sample) ≠ some (decide n.Prime))
@@ -69,5 +80,19 @@ theorem zero_failures_of_certificate {Ω : Type*} [Fintype Ω] [DecidableEq Ω] 
     failures n (some rows) fallback = ∅ := by
   ext sample
   simp [failures, augment_certified n rows (fallback sample) accepted]
+
+theorem composite_failures_eq {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (n : Nat)
+    (candidate : Option (List FactorRow)) (fallback : Ω → Option Bool)
+    (composite : ¬ n.Prime) :
+    failures n candidate fallback =
+      Finset.univ.filter (fun sample => fallback sample ≠ some (decide n.Prime)) := by
+  ext sample
+  simp [failures, augment_composite n composite candidate (fallback sample)]
+
+theorem prime_has_zero_failure_certificate {Ω : Type*} [Fintype Ω] [DecidableEq Ω]
+    (n : Nat) (fallback : Ω → Option Bool) (prime : n.Prime) :
+    ∃ rows, failures n (some rows) fallback = ∅ := by
+  obtain ⟨rows, accepted⟩ := PartialFactorPrimality.certificate_exists_of_prime prime
+  exact ⟨rows, zero_failures_of_certificate n rows fallback accepted⟩
 
 end Cryptopals.PartialFactorDecisionBound

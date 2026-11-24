@@ -4,6 +4,9 @@ set_option autoImplicit false
 
 #print axioms Cryptopals.PartialFactorDecisionBound.augment_certified
 #print axioms Cryptopals.PartialFactorDecisionBound.augment_failure_implies_fallback_failure
+#print axioms Cryptopals.PartialFactorDecisionBound.augment_composite
 #print axioms Cryptopals.PartialFactorDecisionBound.failures_subset
 #print axioms Cryptopals.PartialFactorDecisionBound.bound_128
 #print axioms Cryptopals.PartialFactorDecisionBound.zero_failures_of_certificate
+#print axioms Cryptopals.PartialFactorDecisionBound.composite_failures_eq
+#print axioms Cryptopals.PartialFactorDecisionBound.prime_has_zero_failure_certificate

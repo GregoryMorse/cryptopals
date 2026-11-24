@@ -5,13 +5,16 @@
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "leanMemoryMiB": 2048,
   "windowsJobMemoryMiB": 4096,
-  "checkedExactNames": 5,
+  "checkedExactNames": 8,
   "theoremNames": [
     "Cryptopals.PartialFactorDecisionBound.augment_certified",
     "Cryptopals.PartialFactorDecisionBound.augment_failure_implies_fallback_failure",
+    "Cryptopals.PartialFactorDecisionBound.augment_composite",
     "Cryptopals.PartialFactorDecisionBound.failures_subset",
     "Cryptopals.PartialFactorDecisionBound.bound_128",
-    "Cryptopals.PartialFactorDecisionBound.zero_failures_of_certificate"
+    "Cryptopals.PartialFactorDecisionBound.zero_failures_of_certificate",
+    "Cryptopals.PartialFactorDecisionBound.composite_failures_eq",
+    "Cryptopals.PartialFactorDecisionBound.prime_has_zero_failure_certificate"
   ],
   "axiomDependencies": {
     "Cryptopals.PartialFactorDecisionBound.augment_certified": [
@@ -20,6 +23,11 @@
       "propext"
     ],
     "Cryptopals.PartialFactorDecisionBound.augment_failure_implies_fallback_failure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PartialFactorDecisionBound.augment_composite": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -38,27 +46,37 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.PartialFactorDecisionBound.composite_failures_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PartialFactorDecisionBound.prime_has_zero_failure_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "sourceSha256Lf": {
-    "lean/PartialFactorDecisionBound.lean": "b1fb83e86494fe49b83543d6d2b38515968005adb6af32b0072763738fd84e4e",
-    "lean/AuditPartialFactorDecisionBound.lean": "aba519d1c2480c57840772e5a55dc9878bf7921e6d13ea87237b8a4e5054fbe0"
+    "lean/PartialFactorDecisionBound.lean": "07213936549ddec49533230192dd3066b7fd4a781e05ad772c854db97e8de10c",
+    "lean/AuditPartialFactorDecisionBound.lean": "272d13d60f1672b3d1b99903490d25fbb01b99768757d926109737800c72f96f"
   },
   "parentReceiptSha256": {
     "docs/benchmarks/partial-factor-primality-proofs.json": "049b3268c2057aea89c706e785689252887f18ad25a78461241a492521914928"
   },
   "parentObjectSha256": "a1e1f036ef40ac6a1ab1f0e05f1f1b03e7e447e25f9ad77ecd19557d8979c0d2",
   "modulePeakJobMiB": {
-    "PartialFactorDecisionBound": 3038.906,
-    "AuditPartialFactorDecisionBound": 3034.496
+    "PartialFactorDecisionBound": 3039.438,
+    "AuditPartialFactorDecisionBound": 3034.332
   },
-  "peakJobMiB": 3038.906,
+  "peakJobMiB": 3039.438,
   "moduleElapsedSeconds": {
-    "PartialFactorDecisionBound": 7.45,
-    "AuditPartialFactorDecisionBound": 7.272
+    "PartialFactorDecisionBound": 7.547,
+    "AuditPartialFactorDecisionBound": 7.761
   },
   "retainedBuildArtifactsSha256": {
-    "lean/.lake/build/lib/lean/PartialFactorDecisionBound.olean": "4a3116b2e998d2ea8c05e89b77063d41ee14567bac0a1e47b1ce0d4944a1bba6",
+    "lean/.lake/build/lib/lean/PartialFactorDecisionBound.olean": "0b07c6dd0a260fb7aa82da394ee5c9688f9f5e98adfb1814837d991bb5d0e2b9",
     "lean/.lake/build/lib/lean/AuditPartialFactorDecisionBound.olean": "d3208a77ca457b45a7f4bc31e8ea29bfe78a46b3c4e6bd4904ec2aa66279a0fd"
   },
   "concreteCurveEntryInstantiation": false,
