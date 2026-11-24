@@ -1,0 +1,5 @@
+import PaddingAcceptedSeparation47
+
+#print axioms Cryptopals.PaddingAcceptedSeparation47.accepted_queries_card_le_width
+#print axioms Cryptopals.PaddingAcceptedSeparation47.separating_query_is_accepted
+#print axioms Cryptopals.PaddingAcceptedSeparation47.accepted_queries_one_in_four

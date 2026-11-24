@@ -1,0 +1,63 @@
+{
+  "scope": "F07-T3 finite uniform accepted-multiplier separation count; adaptive controller bridge remains open",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingAcceptedSeparation47.accepted_queries_card_le_width",
+    "Cryptopals.PaddingAcceptedSeparation47.separating_query_is_accepted",
+    "Cryptopals.PaddingAcceptedSeparation47.accepted_queries_one_in_four"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingAcceptedSeparation47.accepted_queries_card_le_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAcceptedSeparation47.separating_query_is_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingAcceptedSeparation47.accepted_queries_one_in_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2266.48,
+  "modulePeakJobMiB": {
+    "PaddingSingleCompletion": 824.215,
+    "PaddingSearchBoundary": 834.941,
+    "PaddingSeparationCount": 835.281,
+    "PaddingAcceptedSeparation47": 2266.48,
+    "AuditPaddingAcceptedSeparation47": 2251.973
+  },
+  "moduleElapsedSeconds": {
+    "PaddingSingleCompletion": 2.014,
+    "PaddingSearchBoundary": 2.158,
+    "PaddingSeparationCount": 2.515,
+    "PaddingAcceptedSeparation47": 11.197,
+    "AuditPaddingAcceptedSeparation47": 10.441
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingAcceptedSeparation47.lean": "7d7e915c007d94c4d0314c84b6624c57c321e8fe7dbb03a1f0570837c33763b7",
+    "lean/AuditPaddingAcceptedSeparation47.lean": "ee75c186f19622428081b919c49814c5384e9b0c02c5cb757f004c89081d5f28"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingSingleCompletion.lean": "b315967fb2e6f1c3eb9d2072b300595abb8b0b1b65e410a649871c7ed84f92f8",
+    "lean/PaddingSearchBoundary.lean": "b4d5fc15b680df0281807d37fa79ef31104c5db83acde444b128012cb89d7373",
+    "lean/PaddingSeparationCount.lean": "83461b4c123f5fa1ad0228e32b89150d04063572030406af5ea9d28b92161a21"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingSingleCompletion.olean": "f87fa924d54ceadb99237fd5f1e5f11db54ad8b2cd3f98fdc84fa1382de00663",
+    "lean/.lake/build/lib/lean/PaddingSearchBoundary.olean": "0704f43ea328b6040b69af14da799665af2f3a66fe14d9f3a14f141979346d8c",
+    "lean/.lake/build/lib/lean/PaddingSeparationCount.olean": "ebc0e5d7f20cb5c90c5434e8c87e0f20808b82519aea02f21c20ed4f24083967",
+    "lean/.lake/build/lib/lean/PaddingAcceptedSeparation47.olean": "91b04a25bc05dea732415591c58d247ab62615adcaf1527f40a7c44ecc48fb78",
+    "lean/.lake/build/lib/lean/AuditPaddingAcceptedSeparation47.olean": "cf3cfb9d76b70a49bbcb5b5f5d58b09e3119b0f0c8c455e3b263f1f00ff631b8"
+  },
+  "limitation": "The proof counts uniform accepted multipliers for a fixed rival. The executable adaptive interval controller is not shown to sample this set uniformly, nor to finish within the engineering failure budget."
+}
