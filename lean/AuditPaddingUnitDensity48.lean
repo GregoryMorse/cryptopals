@@ -1,0 +1,12 @@
+import PaddingUnitDensity48
+
+#print axioms Cryptopals.PaddingUnitDensity48.nonunit_two_primes_iff
+#print axioms Cryptopals.PaddingUnitDensity48.large_prime_cannot_divide_two_close
+#print axioms Cryptopals.PaddingUnitDensity48.two_large_primes_cannot_cover_four
+#print axioms Cryptopals.PaddingUnitDensity48.two_and_large_cannot_cover_four
+#print axioms Cryptopals.PaddingUnitDensity48.three_and_large_cannot_cover_four
+#print axioms Cryptopals.PaddingUnitDensity48.two_three_cannot_cover_four
+#print axioms Cryptopals.PaddingUnitDensity48.ordered_primes_cannot_cover_four
+#print axioms Cryptopals.PaddingUnitDensity48.four_consecutive_contains_unit
+#print axioms Cryptopals.PaddingUnitDensity48.four_consecutive_unit_offset
+#print axioms Cryptopals.PaddingUnitDensity48.unit_prefix_card_lower

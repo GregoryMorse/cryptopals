@@ -498,6 +498,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-unit-permutation48-proofs.json` (5 exact names; multiplication by a unit is a bijection of canonical residues, and the exact finite count of factors hitting any target predicate is unchanged). In particular, uniformly sampled canonical factors hit a unit prefix with numerator equal to the number of unit targets in that prefix. This removes the secret-dependent witness from the counting step, but a quantitative lower bound on prefix-unit density and a concrete source/selection join remain open.
 
+- `docs/benchmarks/padding-blinding-density48-proofs.json` (22 exact names; among every four consecutive integers one is coprime to `p*q` for distinct primes, yielding at least `B/4` unit targets in a prefix of width `B=4*blocks`). Uniform multiplication by a unit preserves that count, and `n<65536B` gives per-draw success at least `1/262144`. For 129 blocks of 262144 independent uniform canonical factor draws, Lean counts all-bad tuples exactly and bounds blinding exhaustion by `2^-129`. **This is only the blinding allocation:** the concrete factor source is not joined, the existing controller/source theorem is at `2^-128` rather than the remaining `2^-129`, and 33,816,576 worst-case draws may be impractical. F07 stays open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

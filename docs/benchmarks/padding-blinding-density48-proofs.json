@@ -1,0 +1,191 @@
+{
+  "scope": "F07-T4 prefix-unit density, exact uniform-factor count, and 129-bit blinding exhaustion",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 22,
+  "theoremNames": [
+    "Cryptopals.PaddingUnitDensity48.nonunit_two_primes_iff",
+    "Cryptopals.PaddingUnitDensity48.large_prime_cannot_divide_two_close",
+    "Cryptopals.PaddingUnitDensity48.two_large_primes_cannot_cover_four",
+    "Cryptopals.PaddingUnitDensity48.two_and_large_cannot_cover_four",
+    "Cryptopals.PaddingUnitDensity48.three_and_large_cannot_cover_four",
+    "Cryptopals.PaddingUnitDensity48.two_three_cannot_cover_four",
+    "Cryptopals.PaddingUnitDensity48.ordered_primes_cannot_cover_four",
+    "Cryptopals.PaddingUnitDensity48.four_consecutive_contains_unit",
+    "Cryptopals.PaddingUnitDensity48.four_consecutive_unit_offset",
+    "Cryptopals.PaddingUnitDensity48.unit_prefix_card_lower",
+    "Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_count_lower",
+    "Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_ratio_262144",
+    "Cryptopals.PaddingBlindingTail48.one_block_failure_half",
+    "Cryptopals.PaddingBlindingTail48.full_failure_chunks",
+    "Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_chunks",
+    "Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_129",
+    "Cryptopals.PaddingBlindingSource48.all_bad_tuple_count",
+    "Cryptopals.PaddingBlindingSource48.all_bad_tuple_complement_count",
+    "Cryptopals.PaddingBlindingSource48.goodFactorCount",
+    "Cryptopals.PaddingBlindingSource48.allBadDrawCount",
+    "Cryptopals.PaddingBlindingSource48.all_bad_draw_count_eq",
+    "Cryptopals.PaddingBlindingSource48.uniform_blinding_exhaustion_129"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingUnitDensity48.nonunit_two_primes_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.large_prime_cannot_divide_two_close": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.two_large_primes_cannot_cover_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.two_and_large_cannot_cover_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.three_and_large_cannot_cover_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.two_three_cannot_cover_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.ordered_primes_cannot_cover_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.four_consecutive_contains_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.four_consecutive_unit_offset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingUnitDensity48.unit_prefix_card_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_ratio_262144": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingTail48.one_block_failure_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingTail48.full_failure_chunks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_chunks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.all_bad_tuple_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.all_bad_tuple_complement_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.goodFactorCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.allBadDrawCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.all_bad_draw_count_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindingSource48.uniform_blinding_exhaustion_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-Dexponentiation.threshold=1024",
+    "-DwarningAsError=true"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2136.398,
+  "modulePeakJobMiB": {
+    "PaddingUnitDensity48": 2087.047,
+    "AuditPaddingUnitDensity48": 2043.5,
+    "PaddingBlindingDensity48": 2051.766,
+    "AuditPaddingBlindingDensity48": 2048.555,
+    "PaddingBlindingTail48": 2024.797,
+    "AuditPaddingBlindingTail48": 2021.188,
+    "PaddingBlindingSource48": 2136.398,
+    "AuditPaddingBlindingSource48": 2126.539
+  },
+  "moduleElapsedSeconds": {
+    "PaddingUnitDensity48": 11.166,
+    "AuditPaddingUnitDensity48": 8.761,
+    "PaddingBlindingDensity48": 8.875,
+    "AuditPaddingBlindingDensity48": 8.786,
+    "PaddingBlindingTail48": 10.318,
+    "AuditPaddingBlindingTail48": 8.622,
+    "PaddingBlindingSource48": 9.437,
+    "AuditPaddingBlindingSource48": 9.363
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingUnitDensity48.lean": "39b22d239f09bae53526762f3e55307561c23b7bb3bd56d75cd2fb1c5259a40f",
+    "lean/AuditPaddingUnitDensity48.lean": "228ee3fd07bff2b183433ed4d75188cab08582a0800985a6ffff567b5f9764dd",
+    "lean/PaddingBlindingDensity48.lean": "b3e68aea9187a233cf62ad42199bd45dcd7fc673bc0ac10906209cc45585d148",
+    "lean/AuditPaddingBlindingDensity48.lean": "3af1d896a8cbb07847d21b59d5029eadfe0365509c646434237ad5df9ecfda72",
+    "lean/PaddingBlindingTail48.lean": "5d5142df9452452769df787ae1181bf74496228f9153100916b03ae9176c9787",
+    "lean/AuditPaddingBlindingTail48.lean": "7dcc2befcda47914e3b50617b9f1b30ba49e7a78dda4d7f8f926907a6790da1d",
+    "lean/PaddingBlindingSource48.lean": "968732377c9fa1ab7048c09599c57d3d8385fe562e95e4f81acacfde1b82d149",
+    "lean/AuditPaddingBlindingSource48.lean": "4801c30959ca70d3058ad66828238700b3bf78873f4b20680db410a0c948d8a0"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingUnitPermutation48.lean": "db7891b71681780cc071a5ee7c8862f4f27d094a523e2260dc29ff4fe98702cd"
+  },
+  "checkedObjectSha256": {
+    "PaddingUnitDensity48": "11463fedc4bce511aeda459ee6ccb94826cd4f0aa7ea58525db20208afe862de",
+    "AuditPaddingUnitDensity48": "5dd074659b8bcb2ec8d877ea68f68bcfffc02a5b3bb82a1bb5964c77987bfa2a",
+    "PaddingBlindingDensity48": "48a43974c389da72321a8620c5eef4d7bcd064e011b4e643dcfc0dd6d5881b7b",
+    "AuditPaddingBlindingDensity48": "56d7b11955e4239904b703ccf6f7bfb13d0b2fdda5285ea0dae86d8d98e48b9a",
+    "PaddingBlindingTail48": "fcf267e71afefa26732fa4ec9819da014bd0d986f4fc1dc4af15006bdfca9498",
+    "AuditPaddingBlindingTail48": "070265ea2732285be59cb7ea8ea359c8c42ec046949082deda77d12b62362c97",
+    "PaddingBlindingSource48": "9fbc0a676d688f748b3dfab46bdce3d9d78049d86f5fb38a87ce8edd55f383b4",
+    "AuditPaddingBlindingSource48": "2f60901f9df83e6936e8f50133351a8d47c750563cdc20b053771eafdc65f533"
+  },
+  "limitation": "The 2^-129 theorem is for independent uniform raw canonical factor draws with a unit message, two distinct primes, B=4*blocks, and 3B<=n<65536B. It is a blinding-search exhaustion allocation only. The actual source implementation and honest oracle are not connected here; the controller/source event is currently bounded only at 2^-128, so the full challenge cannot yet claim <=2^-128. The conservative schedule uses 129*262144=33816576 factor draws and may be impractical."
+}

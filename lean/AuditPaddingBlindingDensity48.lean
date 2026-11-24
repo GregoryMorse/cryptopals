@@ -1,0 +1,4 @@
+import PaddingBlindingDensity48
+
+#print axioms Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_count_lower
+#print axioms Cryptopals.PaddingBlindingDensity48.uniform_factor_hit_ratio_262144

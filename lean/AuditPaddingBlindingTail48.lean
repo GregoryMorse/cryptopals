@@ -1,0 +1,6 @@
+import PaddingBlindingTail48
+
+#print axioms Cryptopals.PaddingBlindingTail48.one_block_failure_half
+#print axioms Cryptopals.PaddingBlindingTail48.full_failure_chunks
+#print axioms Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_chunks
+#print axioms Cryptopals.PaddingBlindingTail48.bounded_failure_ratio_129
