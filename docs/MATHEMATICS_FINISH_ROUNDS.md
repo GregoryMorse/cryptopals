@@ -496,6 +496,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/padding-target-blinding48-proofs.json` (7 exact names; the manual Euclidean inverse constructs a factor taking a unit message to any canonical unit target, computes its inverse, and composes the all-residue `2^-128` source count). For odd primes and byte-width `b=256^k`, the lower prefix endpoint `2b` is itself a unit target. **The witness factor depends on the hidden message.** This proves existence and algebraic consistency, not an attacker-computable blinding search or its practical success probability; F07 remains open.
 
+- `docs/benchmarks/padding-unit-permutation48-proofs.json` (5 exact names; multiplication by a unit is a bijection of canonical residues, and the exact finite count of factors hitting any target predicate is unchanged). In particular, uniformly sampled canonical factors hit a unit prefix with numerator equal to the number of unit targets in that prefix. This removes the secret-dependent witness from the counting step, but a quantitative lower bound on prefix-unit density and a concrete source/selection join remain open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

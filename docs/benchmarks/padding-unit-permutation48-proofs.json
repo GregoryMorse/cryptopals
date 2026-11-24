@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T4 finite uniform-factor permutation and exact unit-prefix hit count",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingUnitPermutation48.multiply_residue_injective",
+    "Cryptopals.PaddingUnitPermutation48.multiply_residue_bijective",
+    "Cryptopals.PaddingUnitPermutation48.multiplyResidueEquiv",
+    "Cryptopals.PaddingUnitPermutation48.predicate_hit_count",
+    "Cryptopals.PaddingUnitPermutation48.unit_prefix_hit_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingUnitPermutation48.multiply_residue_injective": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingUnitPermutation48.multiply_residue_bijective": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingUnitPermutation48.multiplyResidueEquiv": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingUnitPermutation48.predicate_hit_count": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingUnitPermutation48.unit_prefix_hit_count": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2042.789,
+  "modulePeakJobMiB": {
+    "PaddingUnitPermutation48": 2042.789,
+    "AuditPaddingUnitPermutation48": 2039.789
+  },
+  "moduleElapsedSeconds": {
+    "PaddingUnitPermutation48": 9.401,
+    "AuditPaddingUnitPermutation48": 8.447
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingUnitPermutation48.lean": "db7891b71681780cc071a5ee7c8862f4f27d094a523e2260dc29ff4fe98702cd",
+    "lean/AuditPaddingUnitPermutation48.lean": "83ff215e9100fac24d7090f383d22315ed7be176a70d93849fc5e7f6ad5ea379"
+  },
+  "checkedObjectSha256": {
+    "PaddingUnitPermutation48": "72a470d75429c34855b0f452dbb33d1c1b00ccdc6d009edafa5ceaaaf27a37ab",
+    "AuditPaddingUnitPermutation48": "9ad7ec970dd48a2d9c9f667aca17a7f8f915f98c11a466d8812aefc4ef7a62e1"
+  },
+  "limitation": "This is an exact finite counting equality for uniform factors over all canonical residues. It does not yet lower-bound the number of unit targets in the prefix, prove a practical number of factor draws, or connect the distribution to the concrete source implementation."
+}

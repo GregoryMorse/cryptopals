@@ -1,0 +1,7 @@
+import PaddingUnitPermutation48
+
+#print axioms Cryptopals.PaddingUnitPermutation48.multiply_residue_injective
+#print axioms Cryptopals.PaddingUnitPermutation48.multiply_residue_bijective
+#print axioms Cryptopals.PaddingUnitPermutation48.multiplyResidueEquiv
+#print axioms Cryptopals.PaddingUnitPermutation48.predicate_hit_count
+#print axioms Cryptopals.PaddingUnitPermutation48.unit_prefix_hit_count
