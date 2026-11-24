@@ -1,0 +1,5 @@
+import PaddingFiniteReadout47
+
+#print axioms Cryptopals.PaddingFiniteReadout47.good_stream_unique_readout
+#print axioms Cryptopals.PaddingFiniteReadout47.readout_failure_count_128
+#print axioms Cryptopals.PaddingFiniteReadout47.readout_failure_fraction_128

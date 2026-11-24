@@ -1,0 +1,69 @@
+{
+  "scope": "F07-T3 finite exhaustive readout of the checked uniform raw-word source",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingFiniteReadout47.good_stream_unique_readout",
+    "Cryptopals.PaddingFiniteReadout47.readout_failure_count_128",
+    "Cryptopals.PaddingFiniteReadout47.readout_failure_fraction_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingFiniteReadout47.good_stream_unique_readout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFiniteReadout47.readout_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFiniteReadout47.readout_failure_fraction_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2294.836,
+  "modulePeakJobMiB": {
+    "UniformBelowLayout": 2262.605,
+    "PaddingUniformBudget": 2278.93,
+    "PaddingSampler128": 2294.836,
+    "PaddingFiniteReadout47": 2278.812,
+    "AuditPaddingFiniteReadout47": 2263.977
+  },
+  "moduleElapsedSeconds": {
+    "UniformBelowLayout": 14.974,
+    "PaddingUniformBudget": 10.54,
+    "PaddingSampler128": 14.636,
+    "PaddingFiniteReadout47": 10.646,
+    "AuditPaddingFiniteReadout47": 9.468
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingFiniteReadout47.lean": "d840fe942eff35b4bea881b2f44c6d37c946fd232a5824e2f902e2041784c8ac",
+    "lean/AuditPaddingFiniteReadout47.lean": "34b3d4242f6e4634a9d5d0218368a5ee6b1dfa1d97c225652a0a954e46dc9545"
+  },
+  "parentSourceSha256Lf": {
+    "lean/UniformBelowLayout.lean": "e3beee673e0cef6a3b352a297900a5cfdc10c92e2aa6e7139f4c8b8c113c031e",
+    "lean/PaddingUniformBudget.lean": "4f3ffa9f9bd6af8836447ea0aceb52e358e8b350d4e64db33849b2f77f496bd8",
+    "lean/PaddingSampler128.lean": "7552f907f78c03034e3893c9c4887d815eca0bae85480f8cea12414eeb7b2a06"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/UniformBelowLayout.olean": "5fde1ae8887816d0641eb11a4d9c4e42cadd12d7ddf05d008290cf639c2e8701",
+    "lean/.lake/build/lib/lean/PaddingUniformBudget.olean": "e93cbb0d492a61881a07aeb1c279c3f0998ff0bcb5b4ba9f644d0f4d2223fcec",
+    "lean/.lake/build/lib/lean/PaddingSampler128.olean": "c6b5db10343831082e3210accda8af80c60342fc74455524b06d6c5946e57ab8",
+    "lean/.lake/build/lib/lean/PaddingFiniteReadout47.olean": "4f1a05668fbe7a798a0e78e5c3e2434cc6d055ce66531c03b39662beb3383355",
+    "lean/.lake/build/lib/lean/AuditPaddingFiniteReadout47.olean": "a3247f463b416b6d8bb72d09f26a9f464fc209ef37ba20a41512ffa9454c5f57"
+  },
+  "limitation": "The candidate filter enumerates the full finite population and uses a uniform raw-word source. The practical adaptive interval controller and Python/C# execution are not linked; its convergence and joint failure bound remain open."
+}
