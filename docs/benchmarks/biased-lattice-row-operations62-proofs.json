@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Explicit signed-source row basis and lattice preservation through valid finite integer row operations",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "localModulesChecked": [
+    "BiasedLatticeRowOperations62",
+    "AuditBiasedLatticeRowOperations62"
+  ],
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.BiasedLatticeRowOperations62.range_basis",
+    "Cryptopals.BiasedLatticeRowOperations62.basis_lattice",
+    "Cryptopals.BiasedLatticeRowOperations62.signed_vector_survives_replay"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.BiasedLatticeRowOperations62.range_basis": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLatticeRowOperations62.basis_lattice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLatticeRowOperations62.signed_vector_survives_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedLatticeRowOperations62.lean": "b8cecafcc50ff0582610fe9995986ebedef82fd6de841e8e080e397cb4f51355",
+    "lean/AuditBiasedLatticeRowOperations62.lean": "055d493bae74adc8312f4c524e265e0f95c385fab5582ad88ef542d04f8ba009"
+  },
+  "parentReceiptsSha256": {
+    "docs/benchmarks/biased-source-lattice62-proofs.json": "a901e293751705aa1489d83081ff3e1497015bcf68a338ed520f207b2c38ceeb",
+    "docs/benchmarks/lattice-paper-source-checkpoint.json": "75a121f9102f72a78f74bd98d11cc22a8a31dbaf936b2e0d4761f4255955f5c9"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedSourceLattice62.lean": "b27be0e82282688b09917db999b59663a2f7fba154e4a933247e31ad2a1de465",
+    "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25"
+  },
+  "modulePeakJobMiB": {
+    "BiasedLatticeRowOperations62": 2326.727,
+    "AuditBiasedLatticeRowOperations62": 2323.117
+  },
+  "peakJobMiB": 2326.727,
+  "moduleElapsedSeconds": {
+    "BiasedLatticeRowOperations62": 10.525,
+    "AuditBiasedLatticeRowOperations62": 10.076
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLatticeRowOperations62.olean": "afe8364cb7af55fc83e38f65d639c7236e8a6bb3651eee355196681c834bea03",
+    "lean/.lake/build/lib/lean/AuditBiasedLatticeRowOperations62.olean": "ec45fee9c3402a7c09c0b7826cd1ee8008a12f09945da7a158decbfa4fa3e0d3"
+  },
+  "explicitRowLatticePreserved": true,
+  "linksToActualLllTrace": false,
+  "completeF17T2": false,
+  "completeF17": false,
+  "acceptsChallenge62": false
+}
