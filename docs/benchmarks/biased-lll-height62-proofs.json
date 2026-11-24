@@ -1,0 +1,63 @@
+{
+  "scope": "F17-T2 exact finite binary entry-height and composition with initialized LLL reduction under remaining independence premise",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "entryHeightPremiseDischarged": true,
+  "independencePremiseDischarged": false,
+  "completeF17T2": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedLllHeight62.entry_le_maximum",
+    "Cryptopals.BiasedLllHeight62.entry_height_valid",
+    "Cryptopals.BiasedLllHeight62.reduced_member_and_bitlength_work"
+  ],
+  "checkedExactNames": 3,
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllHeight62.entry_le_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllHeight62.entry_height_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllHeight62.reduced_member_and_bitlength_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 2743.355,
+  "modulePeakJobMiB": {
+    "BiasedLllHeight62": 2743.355,
+    "AuditBiasedLllHeight62": 2740.438
+  },
+  "moduleElapsedSeconds": {
+    "BiasedLllHeight62": 24.94,
+    "AuditBiasedLllHeight62": 6.843
+  },
+  "localModulesChecked": [
+    "BiasedLllHeight62",
+    "AuditBiasedLllHeight62"
+  ],
+  "parentReceiptSha256": {
+    "docs/benchmarks/biased-lll-cost62-proofs.json": "2cb8648ef4d520db0e9cb0e3ae3de790fb5600ed670cc17b4ceb4b25119160a4"
+  },
+  "parentSourceSha256": {
+    "lean/BiasedLllCost62.lean": "0fe8405488aa41f44ca15b1b967dcdc26230f5c20894d9c0f4f2e43970a8ac59"
+  },
+  "sourceSha256Lf": {
+    "lean/BiasedLllHeight62.lean": "5d5e4ab3841ce8d79bb9c0feb54c14824e2fc7300101823ec1164139d8c131ab",
+    "lean/AuditBiasedLllHeight62.lean": "65f4a2c10e0c0332f63107bc26ba78a91ce98e32c66c4a0887159e4a07e113d2"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllHeight62.olean": "046bd20ab0b9b5c58e7506bfe177603b89974dea6deee09ce10d894316f0a170",
+    "lean/.lake/build/lib/lean/AuditBiasedLllHeight62.olean": "a3a7c961fec133f93e1019e20802c8ae7e05e07f7f0b6b8fe02175a67996862a"
+  }
+}
