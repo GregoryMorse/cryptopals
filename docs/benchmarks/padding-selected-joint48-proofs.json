@@ -1,0 +1,58 @@
+{
+  "scope": "F07 selected first-good-factor and adaptive controller finite product-source join",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingSelectedFiber48.FactorWords",
+    "Cryptopals.PaddingSelectedFiber48.selectedControllerBad",
+    "Cryptopals.PaddingSelectedFiber48.selected_controller_bad_count_129",
+    "Cryptopals.PaddingSelectedJoint48.selected_joint_bad_count_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSelectedFiber48.FactorWords": [],
+    "Cryptopals.PaddingSelectedFiber48.selectedControllerBad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedFiber48.selected_controller_bad_count_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSelectedJoint48.selected_joint_bad_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingSelectedFiber48": {
+      "sourceSha256Lf": "aea20a4c5de1de9bb8d61751b98a55a7f83fa3a98300f62610c114adb12fd78d",
+      "objectSha256": "eabd3edf3dab0795939478d0c9fe22360f15c60c31990595cee93d5340c6820c",
+      "peakJobMiB": 2324.574,
+      "elapsedSeconds": 10.446
+    },
+    "PaddingSelectedJoint48": {
+      "sourceSha256Lf": "0e9009b44ec92c31c6d68277ede44505f22478df49f88658abaaa630076e07f2",
+      "objectSha256": "8459b3875011e8be9ba01adeb18ae23463a0df6bf366555cfefb6d9bb12cd71d",
+      "peakJobMiB": 2324.16,
+      "elapsedSeconds": 11.636
+    },
+    "AuditPaddingSelectedJoint48": {
+      "sourceSha256Lf": "8177139b2227320ad9375ce285ae37f476d2c96b6400b72edc35646c7050f5ac",
+      "objectSha256": "a373c7823eae2f446ae024cb91b1180d006eefc520a558801d347ab1ee302516",
+      "peakJobMiB": 2320.367,
+      "elapsedSeconds": 10.056
+    }
+  },
+  "claim": "Under the stated distinct-prime, unit, width, inverse, and honest abstract oracle premises, independent uniform factor and controller raw sources have combined returned-result or no-result failure count at most 2^-128. The controller event is selected by the least successful factor in the first raw tuple.",
+  "limits": [
+    "The inverse law and honest oracle are explicit premises; a concrete implementation join has not been proved here.",
+    "The bound assumes independent uniform finite raw sources.",
+    "The worst-case factor search uses 33,816,576 draws, and practical full work bounds remain open.",
+    "This theorem covers the unit-message branch; the deterministic nonunit branch was proved separately."
+  ]
+}

@@ -1,0 +1,6 @@
+import PaddingSelectedJoint48
+
+#print axioms Cryptopals.PaddingSelectedFiber48.FactorWords
+#print axioms Cryptopals.PaddingSelectedFiber48.selectedControllerBad
+#print axioms Cryptopals.PaddingSelectedFiber48.selected_controller_bad_count_129
+#print axioms Cryptopals.PaddingSelectedJoint48.selected_joint_bad_count_128
