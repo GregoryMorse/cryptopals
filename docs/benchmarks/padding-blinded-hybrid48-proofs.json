@@ -1,0 +1,66 @@
+{
+  "scope": "F07-T4 generic unit blinding, hybrid recovery and unblinding probability composition",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingBlindedHybrid48.unblind_roundtrip",
+    "Cryptopals.PaddingBlindedHybrid48.blinded_unit",
+    "Cryptopals.PaddingBlindedHybrid48.good_stream_unblinds",
+    "Cryptopals.PaddingBlindedHybrid48.unblinded_failure_count_128",
+    "Cryptopals.PaddingBlindedHybrid48.unblinded_failure_fraction_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingBlindedHybrid48.unblind_roundtrip": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindedHybrid48.blinded_unit": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindedHybrid48.good_stream_unblinds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindedHybrid48.unblinded_failure_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingBlindedHybrid48.unblinded_failure_fraction_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "leanOptions": [
+    "-j 1",
+    "-M 2048",
+    "-DwarningAsError=true",
+    "-Dexponentiation.threshold=1024"
+  ],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 2314.488,
+  "modulePeakJobMiB": {
+    "PaddingBlindedHybrid48": 2314.488,
+    "AuditPaddingBlindedHybrid48": 2298.195
+  },
+  "moduleElapsedSeconds": {
+    "PaddingBlindedHybrid48": 11.804,
+    "AuditPaddingBlindedHybrid48": 10.551
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23",
+    "lean/AuditPaddingBlindedHybrid48.lean": "8ce7b5c1b0236d9301d9ef97ed4663856de6dedf4936a6a733f8db72123c8c2f"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAdaptiveResumeJoin47.lean": "2c9a520aedfcc21f4e6bd693796771362a3fd1dae5d35920543e8d0b65437705"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/PaddingBlindedHybrid48.olean": "1975849ba9adb8d8d75e7047ac5d66d1c6fed23e8082fcaf59443d42a5ac5fb0",
+    "lean/.lake/build/lib/lean/AuditPaddingBlindedHybrid48.olean": "400f61a18298584ebe3f83b106f082dd903c0f3985f2b64eb373653b7651756e"
+  },
+  "limitation": "The composition requires a canonical original unit, a unit blinding factor, conforming blinded value, honest abstract Boolean oracle, and finite source size assumptions. Concrete CRT-oracle equivalence and nonunit handling are not included."
+}
