@@ -1,0 +1,9 @@
+import TwistFiniteReadoutEvent60
+
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.wrong_count
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.exact_wrong_comparisons
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.no_false_match
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.scan_bad_count
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.readout_outside_scan_bad
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.scan_and_parity_count_128
+#print axioms Cryptopals.TwistFiniteReadoutEvent60.seven_factor_joint_readout_128

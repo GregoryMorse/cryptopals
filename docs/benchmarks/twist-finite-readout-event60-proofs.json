@@ -1,0 +1,74 @@
+{
+  "scope": "F15 seven-factor finite signed readout and two-event mathematical probability allocation",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.TwistFiniteReadoutEvent60.wrong_count",
+    "Cryptopals.TwistFiniteReadoutEvent60.exact_wrong_comparisons",
+    "Cryptopals.TwistFiniteReadoutEvent60.no_false_match",
+    "Cryptopals.TwistFiniteReadoutEvent60.scan_bad_count",
+    "Cryptopals.TwistFiniteReadoutEvent60.readout_outside_scan_bad",
+    "Cryptopals.TwistFiniteReadoutEvent60.scan_and_parity_count_128",
+    "Cryptopals.TwistFiniteReadoutEvent60.seven_factor_joint_readout_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.TwistFiniteReadoutEvent60.wrong_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.exact_wrong_comparisons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.no_false_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.scan_bad_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.readout_outside_scan_bad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.scan_and_parity_count_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.TwistFiniteReadoutEvent60.seven_factor_joint_readout_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "TwistFiniteReadoutEvent60": {
+      "sourceSha256Lf": "286ffa6cab3202d9cd005ce382cada290048f356f5de7fed88f0cf7c0d7a4676",
+      "objectSha256": "813b607f9f0d68740e6e3bca9fa28986084f5df4ef4319904f3a98c666553e42",
+      "peakJobMiB": 2295.137,
+      "elapsedSeconds": 12.302
+    },
+    "AuditTwistFiniteReadoutEvent60": {
+      "sourceSha256Lf": "6a796be12a18c5ae7638ba18b5aa0155e935b5890fb65553b7a0a69f52116b72",
+      "objectSha256": "da40a3de63bd1a1f65f96724827e312d70839e75e5ee63871bfa8510e079f604",
+      "peakJobMiB": 2278.074,
+      "elapsedSeconds": 11.815
+    }
+  },
+  "claim": "For the recorded seven factors, exactly 1,417,906 wrong half-range comparisons are possible. Under exact group orders, sign-invariant honest tags and an explicit per-wrong-pair finite 256-bit law, every source outside the counted scan event yields the correct unsigned records and a signed list containing the true class, at most 128 branches and at most 1,417,913 scan positions. Adding an explicitly bounded parity event on the same finite source gives a joint bad-event fraction at most 2^-128 without any independence premise.",
+  "limits": [
+    "The per-pair comparison law and parity-event bound are explicit premises; this theorem does not prove them for a concrete KDF or tag construction.",
+    "The parity event is counted, but its connection to the actual parity classifier and complete client readout is not in this theorem.",
+    "The generic group/tag model is not yet identified with the concrete Python/C# or Lean client and its full fallback work.",
+    "The proof combines finite event counts and scan work only; challenge 60 and F15 remain open."
+  ]
+}

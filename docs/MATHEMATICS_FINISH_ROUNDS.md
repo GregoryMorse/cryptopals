@@ -809,6 +809,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `docs/benchmarks/twist60-foundations-math-proofs.json` (93 exact names; `completeTwistFoundations60`).
 - `docs/benchmarks/twist60-readout-composition-proofs.json` (4 exact names; signed class, 128-branch bound and 1,417,913-position scan bound under explicit observation and separation premises).
+- `docs/benchmarks/twist-finite-readout-event60-proofs.json` (7 exact names; exactly 1,417,906 wrong half-range comparisons, a seven-factor signed list containing the true class outside one finite scan event, at most 128 branches and 1,417,913 scan positions). Under explicit per-pair 256-bit and parity-event bounds on the same finite source, the combined bad-event fraction is at most `2^-128` without independence. This is a generic group/tag theorem. F15-T3 remains partial: prove the per-pair law on the intended concrete finite source, connect the parity event and complete client readout, and join all fallback work. A direct rebuild of `TwistClient60` exceeded a 5 GiB job cap at its first missing dependency; the accepted theorem uses the already compiled smaller mathematical import graph.
 
 **Concrete remaining work order within this round:**
 
