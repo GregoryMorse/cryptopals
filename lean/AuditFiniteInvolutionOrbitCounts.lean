@@ -1,0 +1,12 @@
+import FiniteInvolutionOrbitCounts
+
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber_count
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.total_orbit_weight
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.fixed_representatives
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.card_add_fixed
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.representatives_filter
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.event_count
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.conditional_count_bound_iff
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.equal_fiber_counts_iff
+#print axioms Cryptopals.FiniteInvolutionOrbitCounts.signed_scan_count

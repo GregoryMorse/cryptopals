@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "scope": "Fixed and two-element orbit weights and exact finite event counts for an involution. Filtering by invariant predicates preserves weighted conditional counts. The orbit fibers have equal size exactly when all points are fixed or none are fixed.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "leanThreads": 1,
+  "localModulesChecked": 3,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber",
+    "Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber_count",
+    "Cryptopals.FiniteInvolutionOrbitCounts.total_orbit_weight",
+    "Cryptopals.FiniteInvolutionOrbitCounts.fixed_representatives",
+    "Cryptopals.FiniteInvolutionOrbitCounts.card_add_fixed",
+    "Cryptopals.FiniteInvolutionOrbitCounts.representatives_filter",
+    "Cryptopals.FiniteInvolutionOrbitCounts.event_count",
+    "Cryptopals.FiniteInvolutionOrbitCounts.conditional_count_bound_iff",
+    "Cryptopals.FiniteInvolutionOrbitCounts.equal_fiber_counts_iff",
+    "Cryptopals.FiniteInvolutionOrbitCounts.signed_scan_count"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.orbit_fiber_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.total_orbit_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.fixed_representatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.card_add_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.representatives_filter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.event_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.conditional_count_bound_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.equal_fiber_counts_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FiniteInvolutionOrbitCounts.signed_scan_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteSignedSelection.lean": "66cfaddeeae83b8f985f3b5dfe5ec9d4532bc368d4ca4442985fdb35586cdd47",
+    "lean/FiniteInvolutionOrbitCounts.lean": "2b50da76e86b32f9d03a3f5019247e42e25fae80949f050601f6ba06299bed4e",
+    "lean/AuditFiniteInvolutionOrbitCounts.lean": "a746c192ea64624d17e8793311e275da9e6c7b7cac6cf4a4165bd3c317a78e7a"
+  },
+  "freshInputObjectSha256": {
+    "FiniteSignedSelection": "5bd74ce803c8a33b6d5a12d7d186013ff65007d7ea1fd9564a2649fe889a5ef6"
+  },
+  "priorReceiptsSha256": {
+    "docs/benchmarks/finite-signed-selection-proofs.json": "f66a17b35b33ec737f1fc96162800efe3856f208c655f470b69b14db7e71aa4e"
+  },
+  "modulePeakJobMiB": {
+    "FiniteSignedSelection": 1968.969,
+    "FiniteInvolutionOrbitCounts": 1997.422,
+    "AuditFiniteInvolutionOrbitCounts": 1984.332
+  },
+  "peakJobMiB": 1997.422,
+  "validationModuleElapsedSeconds": {
+    "FiniteSignedSelection": 132.578,
+    "FiniteInvolutionOrbitCounts": 11.76,
+    "AuditFiniteInvolutionOrbitCounts": 11.221
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteSignedSelection.olean": "5bd74ce803c8a33b6d5a12d7d186013ff65007d7ea1fd9564a2649fe889a5ef6",
+    "lean/.lake/build/lib/lean/FiniteInvolutionOrbitCounts.olean": "5de1f0b0be2f7b7d19df998aab642c560135b367e0bba847f122a9099def13f9",
+    "lean/.lake/build/lib/lean/AuditFiniteInvolutionOrbitCounts.olean": "1aac6cd1e308e85d7c048266bcf0a8ffbe218ee05adf61812d3be6f818d7671b"
+  },
+  "acceptsChallenge66": false,
+  "completeF21": false,
+  "nativeHostRunPerformed": false
+}
