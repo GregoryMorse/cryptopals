@@ -1,0 +1,80 @@
+{
+  "scope": "F07 exact RSA multiplied-ciphertext oracle algebra for signed multipliers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingMalleabilityMath48.multipliedCiphertext",
+    "Cryptopals.PaddingMalleabilityMath48.multiplied_ciphertext_decrypts",
+    "Cryptopals.PaddingSignedOracle48.signed_multiplier_residue",
+    "Cryptopals.PaddingSignedOracle48.decryptedQuery",
+    "Cryptopals.PaddingSignedOracle48.encryptedOracle",
+    "Cryptopals.PaddingSignedOracle48.decrypted_query_eq_signed_product",
+    "Cryptopals.PaddingSignedOracle48.encrypted_prefix_iff",
+    "Cryptopals.PaddingSignedOracle48.encrypted_oracle_eq_ideal"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingMalleabilityMath48.multipliedCiphertext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingMalleabilityMath48.multiplied_ciphertext_decrypts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedOracle48.signed_multiplier_residue": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSignedOracle48.decryptedQuery": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedOracle48.encryptedOracle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedOracle48.decrypted_query_eq_signed_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedOracle48.encrypted_prefix_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedOracle48.encrypted_oracle_eq_ideal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": {
+    "PaddingMalleabilityMath48": {
+      "sourceSha256Lf": "06e962ddea26180bcaf41aa10de584b7973ea08dc97ea871fd416e28e7e583ff",
+      "objectSha256": "bb1d64ffaa4458435e34d7d2aec636c54b6c15cb83dbc250c0c88b17065a37ab",
+      "peakJobMiB": 3036.543,
+      "elapsedSeconds": 44.784
+    },
+    "PaddingSignedOracle48": {
+      "sourceSha256Lf": "fbdadb5030e079b343f2beac0390d0a0db089626f9f4e4a1583a502bd539f6b7",
+      "objectSha256": "9b3d22d57732a92103d95d45d3bc016a878a84368c8bb928d20076d4d776164f",
+      "peakJobMiB": 3062.855,
+      "elapsedSeconds": 13.045
+    },
+    "AuditPaddingSignedOracle48": {
+      "sourceSha256Lf": "d289489c677c7f60b2eb8c8c4eecc185b5eb9d99685e172f3daca8880c3c8ac9",
+      "objectSha256": "ad445adb31068e789fccb2d6b904bb6047190e7f21e2b26b2b0a3b7d4e81bdca",
+      "peakJobMiB": 3058.109,
+      "elapsedSeconds": 12.596
+    }
+  },
+  "claim": "For distinct prime factors and the stated exponent inverse relation, decrypting ciphertext multiplied by an encrypted canonical multiplier returns the modular plaintext product for every residue. Reducing any signed controller multiplier yields the same canonical residue, so the exact encrypted-query prefix oracle equals the ideal integer prefix predicate for every multiplier.",
+  "limits": [
+    "This proves arithmetic correspondence, not that concrete Python/C# service code follows the model.",
+    "The theorem is not yet substituted into the selected all-residue readout and failure-count proof.",
+    "The import graph peaked near 3.06 GiB, above the preferred 2 GiB."
+  ]
+}

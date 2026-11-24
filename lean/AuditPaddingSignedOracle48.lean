@@ -1,0 +1,10 @@
+import PaddingSignedOracle48
+
+#print axioms Cryptopals.PaddingMalleabilityMath48.multipliedCiphertext
+#print axioms Cryptopals.PaddingMalleabilityMath48.multiplied_ciphertext_decrypts
+#print axioms Cryptopals.PaddingSignedOracle48.signed_multiplier_residue
+#print axioms Cryptopals.PaddingSignedOracle48.decryptedQuery
+#print axioms Cryptopals.PaddingSignedOracle48.encryptedOracle
+#print axioms Cryptopals.PaddingSignedOracle48.decrypted_query_eq_signed_product
+#print axioms Cryptopals.PaddingSignedOracle48.encrypted_prefix_iff
+#print axioms Cryptopals.PaddingSignedOracle48.encrypted_oracle_eq_ideal
