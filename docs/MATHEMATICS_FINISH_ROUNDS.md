@@ -494,6 +494,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - `PaddingAllResidues48.canonical_unit_inverse` derives the unit-message inverse law from the manual Euclidean inverse in `Solution5_39`. `computed_factor_failure_count_128` also computes the canonical blinding-factor inverse from the same algorithm, given a coprime factor. The finite-source theorem therefore no longer assumes either inverse law; conforming-prefix and honest-oracle premises remain in its unit branch.
 
+- `docs/benchmarks/padding-target-blinding48-proofs.json` (7 exact names; the manual Euclidean inverse constructs a factor taking a unit message to any canonical unit target, computes its inverse, and composes the all-residue `2^-128` source count). For odd primes and byte-width `b=256^k`, the lower prefix endpoint `2b` is itself a unit target. **The witness factor depends on the hidden message.** This proves existence and algebraic consistency, not an attacker-computable blinding search or its practical success probability; F07 remains open.
+
 **Concrete remaining work order within this round:**
 
 1. **R47-C2-SOURCE:** State the local integer interval recurrence as a quantified theorem. Establish a progress measure and bound the number of components and elementary steps, or record the exact missing lemma in MR47. **Exit:** A checked Lean theorem gives an explicit step and storage bound over the quantified domain, with each condition listed.

@@ -1,0 +1,50 @@
+{
+  "scope": "F07-T4 target-derived unit blinding mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingTargetBlinding48.target_factor_bounds",
+    "Cryptopals.PaddingTargetBlinding48.target_factor_hits",
+    "Cryptopals.PaddingTargetBlinding48.target_factor_conforms",
+    "Cryptopals.PaddingTargetBlinding48.target_factor_inverse_law",
+    "Cryptopals.PaddingTargetBlinding48.power256_lower_endpoint_unit",
+    "Cryptopals.PaddingTargetBlinding48.target_blinded_failure_count_128",
+    "Cryptopals.PaddingTargetBlinding48.power256_endpoint_failure_count_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingTargetBlinding48.target_factor_bounds": ["propext", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.target_factor_hits": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.target_factor_conforms": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.target_factor_inverse_law": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.power256_lower_endpoint_unit": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.target_blinded_failure_count_128": ["propext", "Classical.choice", "Quot.sound"],
+    "Cryptopals.PaddingTargetBlinding48.power256_endpoint_failure_count_128": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "leanOptions": ["-j 1", "-M 2048", "-Dexponentiation.threshold=1024", "-DwarningAsError=true"],
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3075.84,
+  "modulePeakJobMiB": {
+    "PaddingTargetBlinding48": 3075.84,
+    "AuditPaddingTargetBlinding48": 3057.855
+  },
+  "moduleElapsedSeconds": {
+    "PaddingTargetBlinding48": 16.501,
+    "AuditPaddingTargetBlinding48": 13.186
+  },
+  "sourceSha256Lf": {
+    "lean/PaddingTargetBlinding48.lean": "004717e16223614621eff04e8e2ab5077e9a49b543a4b680cb52863b02d4375b",
+    "lean/AuditPaddingTargetBlinding48.lean": "890ca659b863a643d771eced46930825b09266cae401d2860f38f4655b337f33"
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingAllResidues48.lean": "4e2fb32f16ef9a1d2ca469f185cbf6ebe9e01125a6d989b8cb0bd805e0c774f4",
+    "lean/Solution5_39.lean": "cb05a9b6ea8f1e46df1d85bf4fb3c8c512d1e761e30fc6b016ff0d877bad268d"
+  },
+  "checkedObjectSha256": {
+    "PaddingTargetBlinding48": "8bd0dfdfab14716896d7cabea3b7a7a41ff6a763cd57888876a39c953e5dbd63",
+    "AuditPaddingTargetBlinding48": "fd764ef6ca6e5a8334c4c3d9afbb6e5a46131a534794b326c324d6964834f295"
+  },
+  "limitation": "The endpoint witness computes the blinding factor from the internal message. This is a mathematical existence and composition proof, not a ciphertext-only algorithm for selecting that factor. The all-residue finite-source count remains conditional on an honest oracle and the checked source law; practical factor search and controller work remain open."
+}
