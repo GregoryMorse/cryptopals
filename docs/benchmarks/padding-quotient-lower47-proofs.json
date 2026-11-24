@@ -1,0 +1,83 @@
+{
+  "acceptedDesignatedValueProved": true,
+  "acceptsChallenge47": false,
+  "acceptsChallenge48": false,
+  "axiomDependencies": {
+    "Cryptopals.PaddingQuotientLower47.accepted_unit_width_work_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientLower47.edge_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientLower47.edge_multiplier_canonical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientLower47.edge_quotient_count_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingQuotientLower47.edge_unit_witness": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "canonicalMultiplierProved": true,
+  "checkedExactNames": 5,
+  "completeF07": false,
+  "completeF07T3": false,
+  "domainPremises": [
+    "t > 0",
+    "b = 32767*t",
+    "n = 65536*b + 1",
+    "s = n - 32767",
+    "initial interval [2*b, 3*b-1]"
+  ],
+  "explicitModularInverseWitnessProved": true,
+  "jointFailureBoundProved": false,
+  "leanMemoryMiB": 2048,
+  "moduleElapsedSeconds": {
+    "AuditPaddingQuotientLower47": 1.333,
+    "PaddingQuotientLower47": 1.557
+  },
+  "modulePeakJobMiB": {
+    "AuditPaddingQuotientLower47": 795.762,
+    "PaddingQuotientLower47": 817.215
+  },
+  "parentSourceSha256Lf": {
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede"
+  },
+  "passed": true,
+  "peakJobMiB": 817.215,
+  "planSha256Lf": "7a5d0a426abe9808f1abdc765f9005120a474e922b84a4b24e99dfb2762a46db",
+  "pureMathematicsOnly": true,
+  "rawQuotientCountGeBMinusOneProved": true,
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/AuditPaddingQuotientLower47.olean": "a29531bcbb26b1967e61eacb560aeb877316516446e4588f5aad11bd77ea34af",
+    "lean/.lake/build/lib/lean/PaddingQuotientLower47.olean": "c95568355280f21910559e84860a3a0ce80263a15590c33ae7b654f898e63aa0"
+  },
+  "rsaModulusPropertyProved": false,
+  "scope": "F07-T3 width-proportional lower bound for existing raw quotient enumeration on a valid integer family",
+  "sourceSha256Lf": {
+    "lean/AuditPaddingQuotientLower47.lean": "7ca30bb7976c692a0d739eba23182985ea9b262dfdd1adb916247ec5fc88607d",
+    "lean/PaddingQuotientLower47.lean": "224228db208c870cc20783c097dc2e472e02defca1d0f41674c5a44abb72ce77"
+  },
+  "theoremNames": [
+    "Cryptopals.PaddingQuotientLower47.edge_multiplier_canonical",
+    "Cryptopals.PaddingQuotientLower47.edge_quotient_count_lower",
+    "Cryptopals.PaddingQuotientLower47.edge_accepted",
+    "Cryptopals.PaddingQuotientLower47.edge_unit_witness",
+    "Cryptopals.PaddingQuotientLower47.accepted_unit_width_work_family"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "wholeControllerWorkBoundProved": false,
+  "windowsJobMemoryMiB": 5120
+}

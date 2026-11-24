@@ -1,0 +1,7 @@
+import PaddingQuotientLower47
+
+#print axioms Cryptopals.PaddingQuotientLower47.edge_multiplier_canonical
+#print axioms Cryptopals.PaddingQuotientLower47.edge_quotient_count_lower
+#print axioms Cryptopals.PaddingQuotientLower47.edge_accepted
+#print axioms Cryptopals.PaddingQuotientLower47.edge_unit_witness
+#print axioms Cryptopals.PaddingQuotientLower47.accepted_unit_width_work_family
