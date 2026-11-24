@@ -1,0 +1,66 @@
+{
+  "scope": "F17-T4 two-run finite selector; total failure is confined to product of two bad events",
+  "domainPremises": [
+    "finite uniform independent product of two samples",
+    "accepted run results are sound",
+    "run succeeds outside explicit bad set",
+    "bad.card * q.toNat <= Fintype.card ?"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "selectorFailureEventBoundProved": true,
+  "actualExposureCountProved": false,
+  "completeF17T4": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.FiniteRetrySelection62.choose_correct_outside_bad_product",
+    "Cryptopals.FiniteRetrySelection62.failed_pairs_subset_bad_product",
+    "Cryptopals.FiniteRetrySelection62.finite_failure_probability"
+  ],
+  "checkedExactNames": 3,
+  "axiomDependencies": {
+    "Cryptopals.FiniteRetrySelection62.choose_correct_outside_bad_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteRetrySelection62.failed_pairs_subset_bad_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteRetrySelection62.finite_failure_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 4096,
+  "peakJobMiB": 2304.172,
+  "modulePeakJobMiB": {
+    "FiniteRetrySelection62": 2304.172,
+    "AuditFiniteRetrySelection62": 2299.789
+  },
+  "moduleElapsedSeconds": {
+    "FiniteRetrySelection62": 9.786,
+    "AuditFiniteRetrySelection62": 9.806
+  },
+  "localModulesChecked": [
+    "FiniteRetrySelection62",
+    "AuditFiniteRetrySelection62"
+  ],
+  "parentReceiptSha256": {
+    "docs/benchmarks/lattice-two-trial-bound62-proofs.json": "6224dd307f55094b03467efb4e6237a56bde44ee7a5cb4087fcf415bb62c2029"
+  },
+  "sourceSha256Lf": {
+    "lean/FiniteRetrySelection62.lean": "60e5fb9ab4eba0235f3735378922904578d2903df2bcd451d63c1fb3e8fb61d2",
+    "lean/AuditFiniteRetrySelection62.lean": "1f8f2cc5967402961cc65dcb2351f70b239f936622be00055f82e942a61e8db5"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/FiniteRetrySelection62.olean": "f7228a1c8b53325e678d3284c28ce91a6a3288eb230baa93a2c53587dcbb56e6",
+    "lean/.lake/build/lib/lean/AuditFiniteRetrySelection62.olean": "57dbb7a6f8b3fe1ac15a847e88e7ea91ab123a72c1abc8d3f9ae8c3011a49127"
+  }
+}

@@ -1,0 +1,5 @@
+import BiasedLllFiniteFailure62
+
+#print axioms Cryptopals.BiasedLllFiniteFailure62.run_sound
+#print axioms Cryptopals.BiasedLllFiniteFailure62.run_complete_outside_bad
+#print axioms Cryptopals.BiasedLllFiniteFailure62.two_run_failure_probability

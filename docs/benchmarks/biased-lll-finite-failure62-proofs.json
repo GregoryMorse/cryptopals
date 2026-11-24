@@ -1,0 +1,73 @@
+{
+  "scope": "F17-T4 initialized LLL plus finite row scan plus two-run selector under explicit uniform finite source and bad-count premise",
+  "domainPremises": [
+    "scale != 0",
+    "0 < q",
+    "q = concrete modulus",
+    "0 <= d < q",
+    "publicCheck accepts d and no other integer",
+    "nonempty finite uniform independent source product",
+    "bad.card * q.toNat <= Fintype.card ?"
+  ],
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "actualReducerAndScannerComposed": true,
+  "selectorFailureEventBoundProved": true,
+  "actualSourceLawProved": false,
+  "oneTrialBadCountProved": false,
+  "completeF17T4": false,
+  "completeF17": false,
+  "acceptsChallenge62": false,
+  "theoremNames": [
+    "Cryptopals.BiasedLllFiniteFailure62.run_sound",
+    "Cryptopals.BiasedLllFiniteFailure62.run_complete_outside_bad",
+    "Cryptopals.BiasedLllFiniteFailure62.two_run_failure_probability"
+  ],
+  "checkedExactNames": 3,
+  "axiomDependencies": {
+    "Cryptopals.BiasedLllFiniteFailure62.run_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllFiniteFailure62.run_complete_outside_bad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BiasedLllFiniteFailure62.two_run_failure_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanMemoryMiB": 2048,
+  "windowsJobMemoryMiB": 5120,
+  "peakJobMiB": 3979.07,
+  "modulePeakJobMiB": {
+    "BiasedLllFiniteFailure62": 3979.07,
+    "AuditBiasedLllFiniteFailure62": 3977.035
+  },
+  "moduleElapsedSeconds": {
+    "BiasedLllFiniteFailure62": 16.949,
+    "AuditBiasedLllFiniteFailure62": 17.074
+  },
+  "localModulesChecked": [
+    "BiasedLllFiniteFailure62",
+    "AuditBiasedLllFiniteFailure62"
+  ],
+  "parentReceiptsSha256": {
+    "docs/benchmarks/finite-retry-selection62-proofs.json": "165c78139e82402cbe3df0f0621aaa2b41e9b40c29f77335827e2dcc59dafc93",
+    "docs/benchmarks/biased-lll-row-scan62-proofs.json": "1d2157ac9d6ce185feecfe35e4ecee1bf5631e15e895514681def174011f2f4c"
+  },
+  "planSha256Lf": "3f139bcd43350d5d7c2cfea092c56a6edfdc64e11bf5983c2bae4cddab6595b0",
+  "sourceSha256Lf": {
+    "lean/BiasedLllFiniteFailure62.lean": "7cef07c5e3121c765e8b36fe1cc6d461d9d542c498b8f465f602574953de8914",
+    "lean/AuditBiasedLllFiniteFailure62.lean": "7a82d2c218d0aab51813c71c286e914541c2d0215b055b7e9e605b2ab51b8c1e"
+  },
+  "retainedBuildArtifactsSha256": {
+    "lean/.lake/build/lib/lean/BiasedLllFiniteFailure62.olean": "96a6b15f5cf8b0f3e9984f4f24f5b1672c20ac89deb38617da016b60100221f4",
+    "lean/.lake/build/lib/lean/AuditBiasedLllFiniteFailure62.olean": "5207d769194b2d171f395c618f73cfa7096625576780ce6bb11a9f097a4d63a0"
+  }
+}
