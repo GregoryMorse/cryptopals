@@ -1,0 +1,9 @@
+import DuplicateSignatureRSAAllResidues61
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.DuplicateSignatureRSAAllResidues61.common_period_mod_prime
+#print axioms Cryptopals.DuplicateSignatureRSAAllResidues61.common_period_mod_product
+#print axioms Cryptopals.DuplicateSignatureRSAAllResidues61.inverse_modulus_exponent_relation
+#print axioms Cryptopals.DuplicateSignatureRSAAllResidues61.rsa_lcm_all_residues
+#print axioms Cryptopals.DuplicateSignatureRSAAllResidues61.replacement_private_key_all_residues

@@ -1,0 +1,70 @@
+{
+  "scope": "F16-T3 exact finite 128-bit pair domain, certified admission and whole-source exhaustion mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.DuplicateSignatureRSAAllResidues61.common_period_mod_prime",
+    "Cryptopals.DuplicateSignatureRSAAllResidues61.common_period_mod_product",
+    "Cryptopals.DuplicateSignatureRSAAllResidues61.inverse_modulus_exponent_relation",
+    "Cryptopals.DuplicateSignatureRSAAllResidues61.rsa_lcm_all_residues",
+    "Cryptopals.DuplicateSignatureRSAAllResidues61.replacement_private_key_all_residues",
+    "Cryptopals.ConcreteFiniteSelection61.certified_pair_admitted",
+    "Cryptopals.ConcreteFiniteSelection61.admitted_pairs_nonempty",
+    "Cryptopals.ConcreteFiniteBudget61.pair_population",
+    "Cryptopals.ConcreteFiniteBudget61.admitted_all_residues",
+    "Cryptopals.ConcreteFiniteBudget61.certified_domain_exhaustion_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "DuplicateSignatureRSAAllResidues61": {
+      "sourceSha256Lf": "b119f242550ad30a6c138d898bbc0e1925322701cfa88b82c0c0a1816308b6e3",
+      "objectSha256": "57bdcf138b0dbb4021d5fd738f65210d75eedb0b96891274e74720e9de187ab5",
+      "peakWorkingSetMiB": 1347.992,
+      "elapsedSeconds": 8.247
+    },
+    "AuditDuplicateSignatureRSAAllResidues61": {
+      "sourceSha256Lf": "52f17e0dbae354e7a6b8431828586e7738984d70e48659ee0685fe5bcee9f15d",
+      "objectSha256": "183ab98eac8c52a98d9220ad222f727514f3e62272fc45b5d2891ac0649c177c",
+      "peakWorkingSetMiB": 1337.672,
+      "elapsedSeconds": 8.466
+    },
+    "ConcreteFiniteSelection61": {
+      "sourceSha256Lf": "db08216b8e5d4cdb5d8fbfe46358c71a35d10f993010033bac9e547bc4df7bab",
+      "objectSha256": "a838b7fda9cf4db24b2bb7f679ad1b37f8b8be77a5afda003c2d654ee5f15864",
+      "peakWorkingSetMiB": 1182.578,
+      "elapsedSeconds": 7.339
+    },
+    "AuditConcreteFiniteSelection61": {
+      "sourceSha256Lf": "231b5c5b15d358afb6c16ac3b33d19c3276b5efcc672fb32b28a97ff139791f1",
+      "objectSha256": "81486ac2b492d34b3cf240e9dead2cbb2517de77578aca66ec20f09d95df0774",
+      "peakWorkingSetMiB": 1167.566,
+      "elapsedSeconds": 7.053
+    },
+    "ConcreteFiniteBudget61": {
+      "sourceSha256Lf": "527af93db916ea728c79ac4c9912d632ac0effe42c3ff8847d8c17f4c359b745",
+      "objectSha256": "fdd23a7d1ff47d33758fafc6d096b1f615789eb69b2f9ea88561cee824dab2cf",
+      "peakWorkingSetMiB": 1345.949,
+      "elapsedSeconds": 8.241
+    },
+    "AuditConcreteFiniteBudget61": {
+      "sourceSha256Lf": "244a772d1f07c906071cf31228d073c8f0de3188c55986bd8788960c3e20c987",
+      "objectSha256": "950455eb703acb6faa5b0150d39ef6fce0d01fb9f23d4a33a6d8970e95664d41",
+      "peakWorkingSetMiB": 1337.91,
+      "elapsedSeconds": 7.856
+    }
+  },
+  "claim": "The full ordered pair domain of two unsigned 128-bit values has 2^256 members. The existing certified pair belongs to a mathematically defined admitted subset requiring 128-bit prime factors, distinctness, coprimality, exponent invertibility and literal signature verification. Any admitted pair yields an all-residue private roundtrip. Under independent uniform draws from the full pair domain, 128*2^256 draws bound total exhaustion by 2^-128.",
+  "limits": [
+    "The message and signature are the fixed local challenge 61 inputs; this does not establish the same admitted-pair witness for arbitrary inputs.",
+    "The 128*2^256 draw budget is astronomically impractical and is not an executable constant-free generator.",
+    "The Python/C# implementation currently uses fixed certified factors. Practical parameter generation, exact host/manual joins and remaining result events remain open; F16-T3 is not closed.",
+    "Peak memory is measured as compiler working set, not aggregate job memory."
+  ]
+}

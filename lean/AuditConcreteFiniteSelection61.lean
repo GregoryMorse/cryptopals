@@ -1,0 +1,6 @@
+import ConcreteFiniteSelection61
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteFiniteSelection61.certified_pair_admitted
+#print axioms Cryptopals.ConcreteFiniteSelection61.admitted_pairs_nonempty

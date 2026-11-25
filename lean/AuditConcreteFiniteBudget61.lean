@@ -1,0 +1,7 @@
+import ConcreteFiniteBudget61
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteFiniteBudget61.pair_population
+#print axioms Cryptopals.ConcreteFiniteBudget61.admitted_all_residues
+#print axioms Cryptopals.ConcreteFiniteBudget61.certified_domain_exhaustion_128

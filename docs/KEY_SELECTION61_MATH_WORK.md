@@ -100,6 +100,17 @@ the block inequality `2 * (N - 1)^N ≤ N^N` from the first two binomial terms.
 It does not establish that the concrete generated-parameter pool contains an
 admitted candidate; F16-T3 remains open on that premise and on the full join.
 
+`ConcreteFiniteSelection61` now defines the full ordered pair domain of
+unsigned 128-bit values and proves that the existing certified pair satisfies
+an admission predicate with prime, coprime, inverse and verification clauses.
+`ConcreteFiniteBudget61` proves that every admitted pair supports the private
+roundtrip for all residues and composes the witness with the uniform-source
+theorem. The resulting `128 * 2^256` draw budget meets `2^-128` mathematically
+but is not a practical generator. The current Python/C# variants use fixed
+certified factors; a constant-free practical route and arbitrary-input
+admission remain open. The [finite-domain receipt](benchmarks/concrete-finite-selection61-proofs.json)
+records the exact Lean checks and premises.
+
 The statements and proofs are in `lean/TwoPrimePowerRoundtrip.lean`.
 The seven endpoint names, the Lean version and the measured memory are recorded
 in [the arithmetic receipt](benchmarks/key-selection61-rsa-roundtrip.json).
