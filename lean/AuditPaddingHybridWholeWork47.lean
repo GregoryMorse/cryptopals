@@ -1,0 +1,4 @@
+import PaddingHybridWholeWork47
+
+#print axioms Cryptopals.PaddingHybridWholeWork47.hybrid_whole_work_le
+#print axioms Cryptopals.PaddingHybridWholeWork47.hybrid_failure_and_work_128

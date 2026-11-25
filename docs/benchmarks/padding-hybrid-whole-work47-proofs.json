@@ -1,0 +1,34 @@
+{
+  "scope": "F07-T3 whole-hybrid finite work and finite-source failure composition",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingHybridWholeWork47.hybrid_whole_work_le",
+    "Cryptopals.PaddingHybridWholeWork47.hybrid_failure_and_work_128"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingHybridWholeWork47": {
+      "sourceSha256Lf": "d9503c15387daeb0d229d53493e31b2194752cd3bd683491ec356d2f5bc5d345",
+      "objectSha256": "fa70de1cdbf14c3e160ed229280b0702f9f6724f176a3f338b5c829c5fabb685",
+      "peakJobMiB": 2316.273,
+      "elapsedSeconds": 131.238
+    },
+    "AuditPaddingHybridWholeWork47": {
+      "sourceSha256Lf": "c4e2d982596391e8cbf8797acb8cd49d0d4579b225e3847ea348b644ac60b3b1",
+      "objectSha256": "320915ab77545dd2132dda7c48db8fafdd8226e5d6a03dc036cb4974660e3f78",
+      "peakJobMiB": 2307.523,
+      "elapsedSeconds": 10.177
+    }
+  },
+  "claim": "For any adaptive fuel and any finite source words, the whole hybrid has explicit caps on adaptive calls, quotient proposals and insertion-sort comparisons, plus caps on the finite replay's proposals and comparisons. Under the existing honest-oracle, inverse, width, and finite-source premises, the same hybrid's recovery-failure count is at most 2^-128 of the source space.",
+  "limits": [
+    "The theorem composes existing finite-source failure and adaptive-work results with the new replay-work bound; it does not prove standalone adaptive progress before fuel exhaustion.",
+    "The finite fallback schedule has a very large recoveryTrials(population) factor and is not yet justified as an efficient operational route.",
+    "Work counts quotient proposals and insertion-sort comparisons, not big-integer bit operations or oracle latency.",
+    "The source correspondence of Python and C# and practical end-to-end challenge closure remain open.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
