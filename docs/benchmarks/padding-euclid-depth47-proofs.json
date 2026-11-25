@@ -1,0 +1,79 @@
+{
+  "scope": "F07-T3 Euclidean floor-sum evaluator call depth and bit-width bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingEuclidDepth47.log_halving",
+    "Cryptopals.PaddingEuclidDepth47.second_remainder_halves",
+    "Cryptopals.PaddingEuclidDepth47.depth_log_bound",
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_eq",
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_log_bound",
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_correct",
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_bit_bound"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingEuclidDepth47.log_halving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.second_remainder_halves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.depth_log_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_log_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingEuclidDepth47.fastWithCalls_bit_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingEuclidDepth47": {
+      "sourceSha256Lf": "cf83bfe49a516c17a725ac50f9e9a58b05cdcd7a39511c14c0c1f2c3df6c2790",
+      "objectSha256": "8e4cc35d38e61ef2e75e959595c5eb7e328beb02f3c5c37470291c39082a4f08",
+      "peakJobMiB": 2108.812,
+      "elapsedSeconds": 10.666
+    },
+    "AuditPaddingEuclidDepth47": {
+      "sourceSha256Lf": "7ef8afbcea5f1c5f467e25b61543e14c8b47b40d1bbf1a7df76f5ac9b11e9ac0",
+      "objectSha256": "90027091f7feaf6148dc0015cdb2ca7df2a44b14acd93fd033b64ccd439d29c7",
+      "peakJobMiB": 2092.656,
+      "elapsedSeconds": 9.397
+    }
+  },
+  "reusedLocalObjects": {
+    "PaddingFloorSumEuclid47": {
+      "sourceSha256Lf": "d42185e65f9fcda65c5f764fcbdc331207327bd29b4cf666db3e33bc04e1b562",
+      "importedObjectSha256": "6824ea05699b9c9b3b106a016e7fe846a52332a066407f05fc4726bc531a705f",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "An instrumented evaluator is proved to return the exact fast floor-sum value and to make exactly the calls of its Euclidean remainder-depth model. The call count is at most 2*log_2(modulus)+1, and below 2*bits+1 whenever a positive modulus is below 2^bits, independently of candidate count.",
+  "limits": [
+    "This bounds recursive calls, not the bit-operation cost of division and multiplication within each call.",
+    "The single-window count and this call bound have not yet been joined to the signed controller, efficient multiple-window singleton readout, or a full end-to-end work configuration.",
+    "The full F07-T3 probability/source-realization gate remains pending; the existing sampled-hybrid failure bound is unchanged.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target by approximately 61 MiB."
+  ]
+}

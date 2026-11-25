@@ -1,0 +1,9 @@
+import PaddingEuclidDepth47
+
+#print axioms Cryptopals.PaddingEuclidDepth47.log_halving
+#print axioms Cryptopals.PaddingEuclidDepth47.second_remainder_halves
+#print axioms Cryptopals.PaddingEuclidDepth47.depth_log_bound
+#print axioms Cryptopals.PaddingEuclidDepth47.fastWithCalls_eq
+#print axioms Cryptopals.PaddingEuclidDepth47.fastWithCalls_log_bound
+#print axioms Cryptopals.PaddingEuclidDepth47.fastWithCalls_correct
+#print axioms Cryptopals.PaddingEuclidDepth47.fastWithCalls_bit_bound
