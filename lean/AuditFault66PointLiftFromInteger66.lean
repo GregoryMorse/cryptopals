@@ -1,0 +1,6 @@
+import Fault66PointLiftFromInteger66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66PointLiftFromInteger66.integer_root_yields_point
+#print axioms Cryptopals.Fault66PointLiftFromInteger66.integer_zero_rhs_yields_point

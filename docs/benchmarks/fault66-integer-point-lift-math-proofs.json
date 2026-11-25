@@ -1,0 +1,59 @@
+{
+    "scope":  "F21-T2 integer polynomial, normalized abscissa, complete Tonelli-to-point lift",
+    "pureMathematicsOnly":  true,
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "passed":  true,
+    "checkedExactNames":  11,
+    "theoremNames":  [
+                         "Cryptopals.Fault66IntegerRhs.rhs_int_cast",
+                         "Cryptopals.Fault66IntegerRhs.rhs_reduced_eq_val",
+                         "Cryptopals.Fault66IntegerRhs.rhs_reduced_bound",
+                         "Cryptopals.Fault66IntegerRhs.rhs_reduced_cast",
+                         "Cryptopals.Fault66IntegerRhs.normalized_x_cast",
+                         "Cryptopals.Fault66IntegerRhs.normalized_rhs_cast",
+                         "Cryptopals.Fault66IntegerPointLift.point_of_integer_root_certificate",
+                         "Cryptopals.Fault66IntegerPointLift.point_of_integer_root_certificate_normalized",
+                         "Cryptopals.Fault66IntegerPointLift.point_none_of_integer_nonsquare",
+                         "Cryptopals.Fault66PointLiftFromInteger66.integer_root_yields_point",
+                         "Cryptopals.Fault66PointLiftFromInteger66.integer_zero_rhs_yields_point"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "Classical.choice",
+                                 "Quot.sound",
+                                 "propext"
+                             ],
+    "allCheckedAxiomListsWithinUnion":  true,
+    "freshCheckedModules":  {
+                                "Fault66IntegerRhs":  {
+                                                          "sourceSha256Lf":  "2a4396eddb38fd7619b2cbdeff9279489bbe01a565d8df5ed852e3b2a97f42fa",
+                                                          "objectSha256":  "ffe0a5ea967463b738c199fc23eb707e02bc207c704530f9dbd35706571458e2"
+                                                      },
+                                "AuditFault66IntegerRhs":  {
+                                                               "sourceSha256Lf":  "39ba4ba98b2a3803ee230cea91db4397c8f7bb5f69c2d8ba2e310c2114808b73",
+                                                               "objectSha256":  "768c8f5d47fa9d099fb2270d07bae834d0d079ce33465f064227a0587363f9da"
+                                                           },
+                                "Fault66IntegerPointLift":  {
+                                                                "sourceSha256Lf":  "dd7256a4785914dfd1fa1fae9652e37f502097ad04a757dcc0d8ee4c95dc928c",
+                                                                "objectSha256":  "4f84b3dc4ac801bfae4fa587f44ec619fc40ef2d3f26601bcb2b62936ad5e526"
+                                                            },
+                                "AuditFault66IntegerPointLift":  {
+                                                                     "sourceSha256Lf":  "8fa91d5698d83e567dc029b8e329ef7a3f9a3b56efbf9589716d08e3f7a3c56a",
+                                                                     "objectSha256":  "d0a2e0fd7eb05163bc4f90c6f571fca3f54daf29a77a1e10ed76dee2cfe8e168"
+                                                                 },
+                                "Fault66PointLiftFromInteger66":  {
+                                                                      "sourceSha256Lf":  "71ae1e4349b9b4b6d684be90d1f501f75d00e41e51e910287fab917d36d579df",
+                                                                      "objectSha256":  "efbc6a3541ce1a4e536ad396913fbf47273f3e420548aabe0d10eb7157d4ab1a"
+                                                                  },
+                                "AuditFault66PointLiftFromInteger66":  {
+                                                                           "sourceSha256Lf":  "84daf3a8894b6a9319e99a7b8531a90f180bfa892ee1c3c5cbd30cd080806b28",
+                                                                           "objectSha256":  "ac1cf75a29668bb7953013ffe9279a9c136761c0737dc826925db4afeb3bd2ac"
+                                                                       }
+                            },
+    "compilerMemoryLimitMiB":  2048,
+    "peakWorkingSetMiB":  null,
+    "openObligations":  [
+                            "Literal Python/C# control-flow refinement, candidate scan and shifts",
+                            "Remaining F21 word/field and first-model joins",
+                            "F21 finite-event probability containment"
+                        ]
+}

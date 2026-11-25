@@ -1,0 +1,7 @@
+import Fault66IntegerPointLift
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66IntegerPointLift.point_of_integer_root_certificate
+#print axioms Cryptopals.Fault66IntegerPointLift.point_of_integer_root_certificate_normalized
+#print axioms Cryptopals.Fault66IntegerPointLift.point_none_of_integer_nonsquare
