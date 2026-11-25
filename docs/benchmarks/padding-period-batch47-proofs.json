@@ -1,0 +1,39 @@
+{
+  "scope": "F07-T3 deterministic full-period batch fallback for exact interval refinement",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingPeriodBatch47.refine_batch_iff",
+    "Cryptopals.PaddingPeriodBatch47.budget_walk_member",
+    "Cryptopals.PaddingPeriodBatch47.budget_walk_calls_eq_fuel",
+    "Cryptopals.PaddingPeriodBatch47.full_period_batch_exact"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingPeriodBatch47": {
+      "sourceSha256Lf": "a841637135a66e1751e4a8a19a247164067eb93dbb3eee1279df5066ded3ce28",
+      "objectSha256": "bb1e9a06546801ac7913912c78cdcba9d7ee125e1e8931a9bb7e2df77256418a",
+      "peakJobMiB": 1388.23,
+      "elapsedSeconds": 2.812
+    },
+    "AuditPaddingPeriodBatch47": {
+      "sourceSha256Lf": "1eaaaf8f8c09790289367855950e9c68f7408dd66d580db53d50199094e04d4d",
+      "objectSha256": "0b3269e5cce542489de5e8bc061661b1e931b9738f2e5945900bd3aaa41e5a51",
+      "peakJobMiB": 1371.348,
+      "elapsedSeconds": 2.362
+    }
+  },
+  "claim": "A full modulus-length scan records accepted multipliers. Exact refinement by all recorded hits preserves the true canonical message and eliminates every other canonical candidate, provided the message is a unit and the stated even-B and width premises hold. The scan makes exactly modulus.toNat oracle calls.",
+  "limits": [
+    "This is an alternate deterministic mathematical fallback, not a proof that the current optimized single-interval controller automatically switches to it.",
+    "The full modulus period can be too expensive for practical execution.",
+    "The whole-controller work bound and joint 2^-128 failure bound remain pending; F07-T3 is not closed."
+  ]
+}

@@ -1,0 +1,8 @@
+import PaddingPeriodBatch47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingPeriodBatch47.refine_batch_iff
+#print axioms Cryptopals.PaddingPeriodBatch47.budget_walk_member
+#print axioms Cryptopals.PaddingPeriodBatch47.budget_walk_calls_eq_fuel
+#print axioms Cryptopals.PaddingPeriodBatch47.full_period_batch_exact
