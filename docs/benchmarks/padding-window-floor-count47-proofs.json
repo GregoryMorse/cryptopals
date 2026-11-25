@@ -1,0 +1,40 @@
+{
+  "scope": "R47-C2-SOURCE modular-window candidate count via two floor sums and Euclidean normalization",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingWindowFloorCount47.remainder_threshold_div",
+    "Cryptopals.PaddingWindowFloorCount47.shifted_quotient",
+    "Cryptopals.PaddingWindowFloorCount47.window_indicator",
+    "Cryptopals.PaddingWindowFloorCount47.window_hits_floor_identity",
+    "Cryptopals.PaddingWindowFloorCount47.shifted_floor_sum_standard",
+    "Cryptopals.PaddingWindowFloorCount47.floor_summand_normalize",
+    "Cryptopals.PaddingWindowFloorCount47.floor_sum_normalize"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingWindowFloorCount47": {
+      "sourceSha256Lf": "aa008de55c9fa2e63b93b166241e7b79c3a208431296038b14b00ac331b9d744",
+      "objectSha256": "64a847c2c100182548d1b6b2fbcd6e2b868806c4bbf61993ed51b4296b819eb7"
+    },
+    "AuditPaddingWindowFloorCount47": {
+      "sourceSha256Lf": "df7b9da842390db5fde7af427bee45eff13c68034ec9c09dd8289df0cef6f293",
+      "objectSha256": "b61e0f59ddb3a142751442d8233fe92a41b6e975985973d6a54dc312fcd6a8f1"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fresh pure arithmetic module and exact-name axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true. Peak working set was not sampled.",
+  "proven": "For any finite interval and nonnegative multiplier, the exact number of residues in a half-open modular window plus one shifted floor sum equals the other shifted floor sum. The shift converts to the standard four-parameter floor sum, and Euclidean quotient/remainder decomposition separates large slope and offset contributions while preserving the exact sum.",
+  "stillOpen": [
+    "Prove a logarithmic Euclidean recurrence and executable evaluator for the remaining normalized floor sum; the current finite-sum definition still enumerates candidate positions.",
+    "Use the evaluator to select and refine valid candidates without enumerating the potentially 2^238 quotient positions, and establish practical whole controller work and Python/C# correspondence. R47-C2-SOURCE remains pending."
+  ]
+}
