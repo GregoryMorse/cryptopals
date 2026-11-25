@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T3 signed inclusive interval list to exact natural-number readout",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingSignedMultiReadout47.signed_hit_iff",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_list_hits_iff",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_list_hits_int_iff",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_to_half_open_ordered",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_to_half_open_separated",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_multi_count_eq_card",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_readout_sound",
+    "Cryptopals.PaddingSignedMultiReadout47.signed_readout_complete"
+  ],
+  "axiomDependencies": {
+    "signed_to_half_open_ordered": ["propext", "Quot.sound"],
+    "signed_to_half_open_separated": ["propext", "Quot.sound"],
+    "allOtherCheckedNames": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "freshCheckedModules": {
+    "PaddingSignedMultiReadout47": {
+      "sourceSha256Lf": "184ac8e80a33a8a2abf2d7b88e96ecb3af21a15e9af6a8254d06c4c6ac1aeb48",
+      "objectSha256": "599827ca62a95eb3a82764245d2dd71eaafffbf60739769f324368c21e045779",
+      "peakJobMiB": 2260.82,
+      "elapsedSeconds": 50.155
+    },
+    "AuditPaddingSignedMultiReadout47": {
+      "sourceSha256Lf": "2209c848b1b57e1ab5da643dec4df34de18b1ce7f4a0e80ecc30a7fee22c3124",
+      "objectSha256": "4e1f14d7512f16d20c6b351b9ee1ad2a7e39a85b472ae336a8f3a78161a6f2fc",
+      "peakJobMiB": 2245.902,
+      "elapsedSeconds": 36.601
+    }
+  },
+  "claim": "For nonnegative ordered signed inclusive intervals, conversion to natural half-open intervals preserves exact membership. Under strict separation, the executable multi-interval count equals the candidate union cardinality, and the signed-list Option readout is sound and complete for a singleton union.",
+  "limits": [
+    "SignedDomain and SignedSeparated are explicit hypotheses; derivation from the existing merge output is still open.",
+    "The existing source-controller recurrence, total work and joint failure probability are not discharged by this receipt.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}

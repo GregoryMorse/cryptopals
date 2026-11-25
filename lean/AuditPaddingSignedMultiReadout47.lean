@@ -1,0 +1,10 @@
+import PaddingSignedMultiReadout47
+
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_hit_iff
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_list_hits_iff
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_list_hits_int_iff
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_to_half_open_ordered
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_to_half_open_separated
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_multi_count_eq_card
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_readout_sound
+#print axioms Cryptopals.PaddingSignedMultiReadout47.signed_readout_complete
