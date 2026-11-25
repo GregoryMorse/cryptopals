@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T3 answer-consuming state transition and finite shared-source 2^-128 theorem",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedStreaming47.consume_answer_subset",
+    "Cryptopals.PaddingSharedStreaming47.consume_stream_subset",
+    "Cryptopals.PaddingSharedStreaming47.consume_stream_card_le",
+    "Cryptopals.PaddingSharedStreaming47.source_answers_length",
+    "Cryptopals.PaddingSharedStreaming47.consume_answer_eq_filter_block",
+    "Cryptopals.PaddingSharedStreaming47.consume_stream_eq_ordered",
+    "Cryptopals.PaddingSharedStreaming47.consume_stream_eq_all",
+    "Cryptopals.PaddingSharedStreaming47.incorrect_stream_eq_ordered",
+    "Cryptopals.PaddingSharedStreaming47.incorrect_stream_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedStreaming47": {
+      "sourceSha256Lf": "7723c7be819adc8c31f44db88b572a17c4b165a7bce4a5004a547cb496db19ad",
+      "objectSha256": "15766894c1406759a236c972f7318917b3b43b99631514b642e705c502205380"
+    },
+    "AuditPaddingSharedStreaming47": {
+      "sourceSha256Lf": "a159d6cc12534d47ae7d9f9f3ba82bbed79ce815a88cd4f8d32681825173f361",
+      "objectSha256": "6f81caa7819a72b011b259917fe9b36ec9ebef7da079b1f8046cb83da0523066"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fresh streaming-state mathematics and axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after fresh compilation of the local shared-sampler chain. Peak working set was not sampled.",
+  "proven": "The answer-consuming transition uses only the current candidate set and one Option Nat answer, and never enlarges that set. For every finite source array, processing its ordered answer list equals the checked ordered all-block filter. The answer list has exactly 2*trials entries; every successful sampled value is in range. Thus its incorrect-result finite-source event has fraction at most 2^-128 under the same arithmetic premises.",
+  "stillOpen": [
+    "The Lean equivalence uses a full answer list as a mathematical witness; prove a concrete online generator and Python/C# transition implement the same sequence without materializing it.",
+    "Complete practical big-integer time and peak-memory evidence for the chosen implementation; F07-T3 remains pending."
+  ]
+}

@@ -1,0 +1,13 @@
+import PaddingSharedStreaming47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_answer_subset
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_stream_subset
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_stream_card_le
+#print axioms Cryptopals.PaddingSharedStreaming47.source_answers_length
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_answer_eq_filter_block
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_stream_eq_ordered
+#print axioms Cryptopals.PaddingSharedStreaming47.consume_stream_eq_all
+#print axioms Cryptopals.PaddingSharedStreaming47.incorrect_stream_eq_ordered
+#print axioms Cryptopals.PaddingSharedStreaming47.incorrect_stream_budget
