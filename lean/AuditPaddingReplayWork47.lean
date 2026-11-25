@@ -1,0 +1,5 @@
+import PaddingReplayWork47
+
+#print axioms Cryptopals.PaddingReplayWork47.replay_work_le
+#print axioms Cryptopals.PaddingReplayWork47.source_observations_below
+#print axioms Cryptopals.PaddingReplayWork47.source_replay_work_le

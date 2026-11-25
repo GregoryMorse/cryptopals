@@ -1,0 +1,34 @@
+{
+  "scope": "F07-T3 finite-source replay proposal and sorting work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingReplayWork47.replay_work_le",
+    "Cryptopals.PaddingReplayWork47.source_observations_below",
+    "Cryptopals.PaddingReplayWork47.source_replay_work_le"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingReplayWork47": {
+      "sourceSha256Lf": "f630f2da70b176f99046aeb6121a8a36d0b75e523fccfcbf1f681bcf44e47dbe",
+      "objectSha256": "8630a332fddac16c48a6442ebe1c128c5d82fcd0843644708ab883d6fab8aab0",
+      "peakJobMiB": 2321.773,
+      "elapsedSeconds": 6.223
+    },
+    "AuditPaddingReplayWork47": {
+      "sourceSha256Lf": "2efeeaf413c6cd61b61433a8dc31c7e3968696b2a75205788d61304bdfba88fb",
+      "objectSha256": "8a8afdf917ccd91bc4bef57ad9a4f15008ad4bed9c511bd0ecaffcb654b1e71c",
+      "peakJobMiB": 2307.184,
+      "elapsedSeconds": 11.581
+    }
+  },
+  "claim": "For the actual finite source-observation schedule, every accepted sampler value is below the population. Across the entire replay, quotient proposals are bounded by recoveryTrials(population) * b * (population + 1), and insertion-sort comparisons by recoveryTrials(population) * (b * (population + 1))^2. Rejected and exhausted observations add no refinement work.",
+  "limits": [
+    "These are finite upper bounds, not evidence that the fallback schedule is practical; recoveryTrials(population) is large.",
+    "The adaptive recurrence's own finite progress and the full hybrid work/probability join remain open.",
+    "The bound counts quotient proposals and insertion-sort comparisons, not bit-level arithmetic or oracle latency.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
