@@ -1,0 +1,54 @@
+{
+  "scope": "F07-T3 negative single-interval selector visitation result on history-consistent states",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 21,
+  "theoremNames": [
+    "Cryptopals.PaddingSingleStartSkip47.ceil_div_mono",
+    "Cryptopals.PaddingSingleStartSkip47.single_shape_hit_ge_first_window",
+    "Cryptopals.PaddingSingleStartSkip47.single_search_hit_ge_first_window",
+    "Cryptopals.PaddingSingleStartSkip47.state_domain",
+    "Cryptopals.PaddingSingleStartSkip47.state_represents_one_query",
+    "Cryptopals.PaddingSingleStartSkip47.start_quotient",
+    "Cryptopals.PaddingSingleStartSkip47.first_window_lower",
+    "Cryptopals.PaddingSingleStartSkip47.witness_accepted",
+    "Cryptopals.PaddingSingleStartSkip47.witness_before_first_window",
+    "Cryptopals.PaddingSingleStartSkip47.historical_choose_eq_search",
+    "Cryptopals.PaddingSingleStartSkip47.chosen_hit_skips_witness",
+    "Cryptopals.PaddingSingleStartSkip47.fixture_oracle_exact",
+    "Cryptopals.PaddingSingleStartSkip47.first_window_contains_second",
+    "Cryptopals.PaddingSingleStartSkip47.first_probe_rejected",
+    "Cryptopals.PaddingSingleStartSkip47.second_probe_accepted",
+    "Cryptopals.PaddingSingleStartSkip47.family_search_hit",
+    "Cryptopals.PaddingSingleStartSkip47.family_choose_hit",
+    "Cryptopals.PaddingSingleStartSkip47.unbounded_accepted_skip",
+    "Cryptopals.PaddingSingleStartSkip47.arbitrarily_large_history_consistent_skip",
+    "Cryptopals.PaddingSingleStartSkip47.fixture_hit",
+    "Cryptopals.PaddingSingleStartSkip47.concrete_skipped_accepted_witness"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSingleStartSkip47": {
+      "sourceSha256Lf": "ae08f3df14f80f4458bd57b82556af3528ea554b674aab48284f22ea81cb0649",
+      "objectSha256": "0f0b2f24db82c560a068f0f9cf803a5085e9c2757f6c74369e905395d53972a5"
+    },
+    "AuditPaddingSingleStartSkip47": {
+      "sourceSha256Lf": "88d9463ad7c21e9421d929ee5e2fb55a8c8e4934837388faf08e6de940a05e8a",
+      "objectSha256": "8c7f14b09cc9dc8298a64576cae9732bb98c7fdd1d9237fc9bc6eb3a914385d5"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Both new modules compiled directly with -j 1 -M 2048 -DwarningAsError=true against existing local dependencies. All 21 exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For every positive index, a domain-valid state satisfying exact one-query Represents history and an honest oracle has an accepted multiplier greater than the previous one, yet the actual single-interval choose selector with fuel 2 returns a later multiplier. The skipped gap is 58 times the index and exceeds any prescribed threshold. The first quotient window lower bound and two concrete probe results are proved in Lean.",
+  "stillOpen": [
+    "The family has not been proved reachable from the actual initial controller run; this is not a global failure counterexample.",
+    "F07-T3 needs a stronger reachability/controller invariant or a changed selector, plus a practical full-work and joint failure law."
+  ]
+}
