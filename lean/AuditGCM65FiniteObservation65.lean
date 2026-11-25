@@ -1,0 +1,12 @@
+import GCM65FiniteObservation65
+
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_correct
+#print axioms Cryptopals.GCM65CompleteComposition.solve_correct
+#print axioms Cryptopals.GCM65CompleteComposition.solve_query_count
+#print axioms Cryptopals.GCM65CompleteComposition.solve_query_cap
+#print axioms Cryptopals.GCM65CompleteComposition.whole_bad_event_empty
+#print axioms Cryptopals.GCM65FiniteObservation65.affine_correct
+#print axioms Cryptopals.GCM65FiniteObservation65.two_branch_recovers
+#print axioms Cryptopals.GCM65FiniteObservation65.two_branch_query_count
+#print axioms Cryptopals.GCM65FiniteObservation65.two_branch_query_cap
+#print axioms Cryptopals.GCM65FiniteObservation65.two_branch_bad_event_empty

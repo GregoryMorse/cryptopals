@@ -1,0 +1,130 @@
+{
+  "scope": "F20 computable finite affine and packed-fallback observation mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.GCM64PackedBoolean64.packed_correct",
+    "Cryptopals.GCM65CompleteComposition.solve_correct",
+    "Cryptopals.GCM65CompleteComposition.solve_query_count",
+    "Cryptopals.GCM65CompleteComposition.solve_query_cap",
+    "Cryptopals.GCM65CompleteComposition.whole_bad_event_empty",
+    "Cryptopals.GCM65FiniteObservation65.affine_correct",
+    "Cryptopals.GCM65FiniteObservation65.two_branch_recovers",
+    "Cryptopals.GCM65FiniteObservation65.two_branch_query_count",
+    "Cryptopals.GCM65FiniteObservation65.two_branch_query_cap",
+    "Cryptopals.GCM65FiniteObservation65.two_branch_bad_event_empty"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCM64PackedBoolean64.packed_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65CompleteComposition.solve_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65CompleteComposition.solve_query_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65CompleteComposition.solve_query_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65CompleteComposition.whole_bad_event_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65FiniteObservation65.affine_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65FiniteObservation65.two_branch_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65FiniteObservation65.two_branch_query_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65FiniteObservation65.two_branch_query_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65FiniteObservation65.two_branch_bad_event_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedModules": {
+    "GCM64VariableWindow": {
+      "sourceSha256Lf": "c34fe4e9397a5a19c357587c354fb23355bfaee06621be0b8a7a36b0bcfafa27",
+      "objectSha256": "8ba07a85604da58b5d630de54a3ea69e50b8a74f93e18c7f6a527d067747b0a2",
+      "peakJobMiB": 4134.797,
+      "elapsedSeconds": 290.71
+    },
+    "GCM64OptimizedSelection": {
+      "sourceSha256Lf": "478070149a1736b00701836c6899c2f69d256eee65d5de85cd4756dc71ae9d9c",
+      "objectSha256": "3e60abe3f36054869d7004eef9becf327b2d35ea09e5a704fd9d94e5215ade04",
+      "peakJobMiB": 4152.668,
+      "elapsedSeconds": 402.614
+    },
+    "GCM64OptimizedController": {
+      "sourceSha256Lf": "df2a528fdd66c614669e14b31979f4318b327044e0f4439dfeff0085437dd24e",
+      "objectSha256": "e9bd149241797028569127a4d684a9545218975a132628d8849f6fdbf045cee4",
+      "peakJobMiB": 4176.074,
+      "elapsedSeconds": 25.943
+    },
+    "GCM64RetainedEdit": {
+      "sourceSha256Lf": "970998dcd759f051df415d20fb17bb8fdf122f7d97a45e367fce505e51c56d4f",
+      "objectSha256": "674e1a3c1e904314e930fa6c915db22d7992e67a7d5dfdef1c7f875d78f8b6d1",
+      "peakJobMiB": 4153.742,
+      "elapsedSeconds": 20.424
+    },
+    "GCM65CompleteComposition": {
+      "sourceSha256Lf": "bfe1d4e1342f5f2f7378579bf88242e152a01f6256750a1633c99e90b2253e42",
+      "objectSha256": "531e413e3f7ca1eb991db6c2a0a9eae86ee0a476d9e6c24cadb66859fc3d24ba",
+      "peakJobMiB": 4143.883,
+      "elapsedSeconds": 21.273
+    },
+    "GCM64PackedBoolean64": {
+      "sourceSha256Lf": "141310818f9c1ff9a12fa3e645010b89f4bbb4c653e4c7c22a49fef0d1e246af",
+      "objectSha256": "9bad8eaf16abf3127c834951a1c3b6a580cf8f548662cc8dfae6817bcb8cb8b0",
+      "peakJobMiB": 4117.004,
+      "elapsedSeconds": 9.47
+    },
+    "GCM65FiniteObservation65": {
+      "sourceSha256Lf": "882f995c0ba78b51bedf521602387d8834f2ccfb35642744193b9bf80b8af4eb",
+      "objectSha256": "03b62a2ab0f6a4d14d1040836f44c8555dfa01a81e30217bc33c17c7c40b7c8d",
+      "peakJobMiB": 4126.684,
+      "elapsedSeconds": 80.108
+    },
+    "AuditGCM65FiniteObservation65": {
+      "sourceSha256Lf": "f91bfcb0605223968a614783f2bf56d55cbe556b4b7590cf2e0e891b4171225c",
+      "objectSha256": "4da712bde5324756c0c64d9489caed5f089f37417ee0336e158009e5fb4fa58b",
+      "peakJobMiB": 4128.336,
+      "elapsedSeconds": 17.879
+    }
+  },
+  "priorReceiptSha256": {
+    "gcm64-packed-boolean64-proofs.json": "2b8dd5883feeea45c2b348f5bb069e176ab37606d7ae56650509bf97d6ce9cbb",
+    "gcm65-affine-join65-proofs.json": "fbd1876fa09edb794e24204f4bb17ae7c1cb9a2cdc4e4d796ada4d3be317e11c"
+  },
+  "claim": "For every 128-bit word, the finite affine residual observation and the finite packed-parity fallback observation satisfy both exact controller laws. The two-branch controller returns a selection whose key equals the word; its bad event is empty. It uses exactly the fallback observation count plus two checks, at most 16,646,020 observations. Thus every distribution on words has zero mathematical failure probability, below 2^-128.",
+  "limits": [
+    "This is the finite mathematical observation model; equality to the Python/C# host observation interfaces remains unproved.",
+    "The controller executes the fallback recovery even when the affine observation succeeds. The query cap is a worst-case count, not a measured host runtime.",
+    "Isolated Lean job peaks exceed the preferred 2 GiB convenience target."
+  ]
+}

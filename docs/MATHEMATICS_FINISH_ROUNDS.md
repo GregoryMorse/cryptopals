@@ -1146,11 +1146,13 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - **F20-T1 (checked; exact affine mathematics):** For every 128-bit input word and valid block lengths, the Python and C# byte functions give the stated length delta. The generic packed solver rejects exactly inconsistent systems and characterizes the complete affine solution set when it accepts; the admitted 17-by-128 edit system has exactly one solution.
 - **F20-T2 (checked; low-coordinate cancellation):** Every solution cancels all 17 low coordinates for every input word, on both byte routes under the exact 8-byte half and 16-byte full-block hypotheses. Both emitted edit-block encodings decode to that solution. This does not assert cancellation of the remaining 15 coordinates.
-- **F20-T3 (checked):** Under explicit abstract completion and cost hypotheses, compose the first finite attempt and its alternative, counting both costs and every terminal event.
+- **F20-T3 (checked; finite mathematical controller):** The computable affine-residual and packed-parity observation functions satisfy both controller laws for every word. The two-branch controller returns the actual word, has an empty wrong-or-none event, and uses exactly the fallback count plus two checks, at most 16,646,020 observations. Its mathematical failure probability is zero. Host-interface correspondence and practical runtime remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
 
-**Exact affine join receipt:** `docs/benchmarks/gcm65-affine-join65-proofs.json` checks 12 exact declarations under standard Lean axioms, including the generic inconsistent-system theorem and a nonzero residual counterexample. F20 remains open: low-coordinate cancellation does not prove full acceptance, and the conditional two-branch cost theorem still needs its concrete mathematical premises. The isolated proof chain peaked at 4,176 MiB, above the preferred 2 GiB convenience target.
+**Exact affine join receipt:** `docs/benchmarks/gcm65-affine-join65-proofs.json` checks 12 exact declarations under standard Lean axioms, including the generic inconsistent-system theorem and a nonzero residual counterexample. Low-coordinate cancellation alone does not prove full acceptance; the following finite two-branch receipt supplies explicit observations and a fallback. The isolated proof chain peaked at 4,176 MiB, above the preferred 2 GiB convenience target.
+
+**Finite two-branch receipt:** `docs/benchmarks/gcm65-finite-observation65-proofs.json` checks ten exact declarations under standard Lean axioms and discharges both observation premises for explicit finite Boolean functions. The nonzero affine residual may trigger the fallback, which is included in the checked zero-failure and query-count results. F20 remains open for host correspondence, practical runtime and its preceding F19 gate. The isolated proof chain peaked above 4 GiB.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
@@ -1163,7 +1165,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Working budget:** 0.5–2 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** An inconsistent affine system has the empty solution set. The checked local nonzero residual shows that 17-coordinate cancellation cannot be promoted to full acceptance. A joint finite work bound must count both the first attempt and the alternative.
+**Principal review risk:** An inconsistent affine system has the empty solution set. The checked local nonzero residual shows that 17-coordinate cancellation cannot be promoted to full acceptance. The finite model counts the fallback plus two checks; transfer to a host route and practical time/space remain open.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 
