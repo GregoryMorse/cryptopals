@@ -1,0 +1,9 @@
+import TonelliIntegerStep66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliIntegerStep66.adjustment_cast
+#print axioms Cryptopals.TonelliIntegerStep66.integer_updates_refine
+#print axioms Cryptopals.TonelliIntegerStep66.integer_updates_bounded
+#print axioms Cryptopals.TonelliIntegerStep66.integer_scan_square_refines
+#print axioms Cryptopals.TonelliIntegerStep66.integer_initial_bounded

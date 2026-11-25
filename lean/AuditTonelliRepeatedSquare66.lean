@@ -1,0 +1,9 @@
+import TonelliRepeatedSquare66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliRepeatedSquare66.scanAux_first
+#print axioms Cryptopals.TonelliRepeatedSquare66.scanIndex_first
+#print axioms Cryptopals.TonelliRepeatedSquare66.runFuel_complete
+#print axioms Cryptopals.TonelliRepeatedSquare66.runFuel_root_square
+#print axioms Cryptopals.TonelliRepeatedSquare66.runFuel_of_Run

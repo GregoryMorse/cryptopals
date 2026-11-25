@@ -1,0 +1,76 @@
+{
+  "scope": "F21-T2 source-shaped repeated-squaring and finite outer loop plus integer modular-update joins",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.TonelliExecutableCanonical66.complete_executable_manual_root",
+    "Cryptopals.TonelliIntegerStep66.adjustment_cast",
+    "Cryptopals.TonelliIntegerStep66.integer_initial_bounded",
+    "Cryptopals.TonelliIntegerStep66.integer_scan_square_refines",
+    "Cryptopals.TonelliIntegerStep66.integer_updates_bounded",
+    "Cryptopals.TonelliIntegerStep66.integer_updates_refine",
+    "Cryptopals.TonelliRepeatedSquare66.runFuel_complete",
+    "Cryptopals.TonelliRepeatedSquare66.runFuel_of_Run",
+    "Cryptopals.TonelliRepeatedSquare66.runFuel_root_square",
+    "Cryptopals.TonelliRepeatedSquare66.scanAux_first",
+    "Cryptopals.TonelliRepeatedSquare66.scanIndex_first"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "TonelliRepeatedSquare66": {
+      "sourceSha256Lf": "216432f67d445234e13672e584312779b94ec2566849fabde1d810bc72eb28aa",
+      "objectSha256": "348ce293cabeadf915287efbbdc70bb0b3fbf94a4d81f1aa8955923bc1f48a82"
+    },
+    "AuditTonelliRepeatedSquare66": {
+      "sourceSha256Lf": "44c02d206f33848067a0f213d218db7e6e6fb35e1f796d9d31ea5e66b540e4ad",
+      "objectSha256": "d895629793f7a95376cfaa3e90050d4dd9547b937de2ff0636c4d3c00e52f286"
+    },
+    "TonelliExecutableCanonical66": {
+      "sourceSha256Lf": "0e9c48fdb6335e8821751e0658da48370c53ea451baa441bc2d298986cd077f7",
+      "objectSha256": "0962bc4f28d458b91f9a0a3522d5f36adfa53f90b7b12d5812e9b167d7bb59f7"
+    },
+    "AuditTonelliExecutableCanonical66": {
+      "sourceSha256Lf": "c3b347920284d63f8d6e48c3da6a17666cd8265009878d506f7ff9e414f994d1",
+      "objectSha256": "91135c37f8d2e6e41c89e834ae8e27a28be82c0209621d45291f84406b4d9712"
+    },
+    "TonelliIntegerStep66": {
+      "sourceSha256Lf": "40e6504ad661b04e76bae1f768476a3c232151cadbe381c86bd133ebb38fc396",
+      "objectSha256": "15628087de1bd8a0b8c4db4162bc91880d1dd4d856cc8507918d3c06d828a7df"
+    },
+    "AuditTonelliIntegerStep66": {
+      "sourceSha256Lf": "adc6e9025ec2025f00e5aba0439178ece1b6c79ec74a4746b765ff64d0f9b0ea",
+      "objectSha256": "da2bc79702e5f35683b8f0b5b8cb07d38aff344c5407be123a9ac1266ea7d65e"
+    }
+  },
+  "auditElapsedSeconds": {
+    "AuditTonelliRepeatedSquare66": 13.54,
+    "AuditTonelliExecutableCanonical66": 14.333,
+    "AuditTonelliIntegerStep66": 14.744
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "priorProofDependencies": [
+    "docs/benchmarks/tonelli-loop66-math-proofs.json",
+    "docs/benchmarks/tonelli-search66-math-proofs.json"
+  ],
+  "proved": [
+    "the finite repeated-squaring scan finds the first power index below the outer exponent under the residue invariant",
+    "an executable Lean outer loop with fuel equal to the starting exponent completes and matches the abstract trace",
+    "the finite search, manual initial powers, executable loop, and canonical sign specification compose for odd primes and nonzero square inputs under budget at least p-2",
+    "integer modular root, residue, and factor assignments cast to the exact field updates and remain below the modulus",
+    "the integer inner squaring update matches field squaring and remains below the modulus",
+    "all initial handwritten powers are below the modulus"
+  ],
+  "stillOpen": [
+    "literal Python/C# source or AST refinement to the Lean finite loop, including integer scan control flow and left-shift syntax",
+    "point lifting and remaining F21 word/field operation joins",
+    "remaining F21 conditional event and work laws"
+  ]
+}

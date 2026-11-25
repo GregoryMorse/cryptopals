@@ -1,0 +1,5 @@
+import TonelliExecutableCanonical66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliExecutableCanonical66.complete_executable_manual_root
