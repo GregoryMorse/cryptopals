@@ -1,0 +1,55 @@
+{
+  "scope": "F07-T3 merged multi-window readout Euclidean-call accounting",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingManyWindowBisection47.count_many_euclid_calls_le",
+    "Cryptopals.PaddingManyWindowBisection47.scan_unique_euclid_calls_le",
+    "Cryptopals.PaddingManyWindowBisection47.readout_many_euclid_calls_le",
+    "Cryptopals.PaddingManyWindowBisection47.signed_readout_euclid_calls_le",
+    "Cryptopals.PaddingMergedWindowWidth47.window_refine_subsets_original",
+    "Cryptopals.PaddingMergedWindowWidth47.window_refine_upper_bound",
+    "Cryptopals.PaddingMergedWindowWidth47.window_refine_half_open_width",
+    "Cryptopals.PaddingMergedReadoutWork47.merged_signed_readout_euclid_calls_le"
+  ],
+  "axiomDependenciesForEveryCheckedName": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "freshCheckedModules": {
+    "PaddingManyWindowBisection47": {
+      "sourceSha256Lf": "074d39fdf1cac7b657abc32d7e0dd4b66164ecbda6f5a6b8b21dd79d6eeebd7b",
+      "objectSha256": "3f21cb6d8a19c66c6c7337765fe9290299c201ae7e8652851efb27c143d07a1e"
+    },
+    "AuditPaddingManyWindowBisection47": {
+      "sourceSha256Lf": "60328e7e5537c3ee95922babc4d774965cdb21a92113f012a2f8de7c0058ab36",
+      "objectSha256": "d0ccf536e8ddb306c5b9c2ac3b7af767015a7018b6458a09dd943187f126b4f4"
+    },
+    "PaddingMergedWindowWidth47": {
+      "sourceSha256Lf": "e420338d20b2f3c75088cd07a383524af4055da4b2cda82ad6011b4b77006514",
+      "objectSha256": "f2757bc17ad93ea1bfeab91bdd5b3a4b01d65bc88a4e2e064f69d14bccb39a0b"
+    },
+    "AuditPaddingMergedWindowWidth47": {
+      "sourceSha256Lf": "fe40a94d474364c1fb21aff2cff7e0571708227eb365d9f5f22892323df7a6d9",
+      "objectSha256": "9d1a511d1b868e610d6ccc9418c4cb925adc277231934633c95d874bf0857479"
+    },
+    "PaddingMergedReadoutWork47": {
+      "sourceSha256Lf": "2807572adc555259a33277cab49f18631ea8736be71d9c19f33868fe17ede6cc",
+      "objectSha256": "d7f099ae6dbfb1bdb3179c4532d7879dc085aceefa1de65cec31c0bfe11139e9"
+    },
+    "AuditPaddingMergedReadoutWork47": {
+      "sourceSha256Lf": "1f7556b0d04165b297862203313fef65245b135f9c59b7b097906596d12750aa",
+      "objectSha256": "75870a9abc351666cc5fc92636c60f5d13c1afc34612891e4fcf8fc64e7426a0"
+    }
+  },
+  "claim": "The existing readout over n half-open components of width at most 2^k, with positive modulus below 2^b, makes at most (2*n+k)*4*(2*b+1) Euclidean floor-sum recurrence calls. For valid signed input intervals with upper endpoints below 2^b, the existing merged refinement yields components of width at most 2^b. Combining this with the previously proved component-count bound gives (2*windowProposalCount+ b)*4*(2*b+1) for the merged signed readout.",
+  "buildNote": "The six new modules and exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Required fast-count/readout mathematics was rebuilt in an isolated Lean path.",
+  "limits": [
+    "windowProposalCount may itself be enormous, including at least 2^238 positions in the documented fixture. This theorem does not close the practical bulk-refinement gate.",
+    "Only Euclidean recurrence calls are counted here; big-integer bit operations, materialized interval storage, full controller iteration, and Python/C# correspondence remain open.",
+    "The stated width bound requires valid nonnegative input intervals and upper endpoints below 2^b."
+  ]
+}

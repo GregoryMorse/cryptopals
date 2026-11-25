@@ -1,0 +1,6 @@
+import PaddingManyWindowBisection47
+
+#print axioms Cryptopals.PaddingManyWindowBisection47.count_many_euclid_calls_le
+#print axioms Cryptopals.PaddingManyWindowBisection47.scan_unique_euclid_calls_le
+#print axioms Cryptopals.PaddingManyWindowBisection47.readout_many_euclid_calls_le
+#print axioms Cryptopals.PaddingManyWindowBisection47.signed_readout_euclid_calls_le
