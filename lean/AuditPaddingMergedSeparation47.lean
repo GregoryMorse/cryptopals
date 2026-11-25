@@ -1,0 +1,17 @@
+import PaddingMergedSeparation47
+
+#print axioms Cryptopals.PaddingMergedSeparation47.merge_step_reverse_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.merge_step_first_le
+#print axioms Cryptopals.PaddingMergedSeparation47.merge_fold_reverse_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.mergeSorted_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.windowRefine_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.refine_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.adaptiveRefine_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.adaptiveCanonicalRefine_separated
+#print axioms Cryptopals.PaddingMergedSeparation47.windowRefine_signed_domain
+#print axioms Cryptopals.PaddingMergedSeparation47.adaptiveCanonicalRefine_signed_domain
+#print axioms Cryptopals.PaddingMergedSeparation47.interval_domain_signed
+#print axioms Cryptopals.PaddingMergedSeparation47.full_window_hits_iff
+#print axioms Cryptopals.PaddingMergedSeparation47.canonical_readout_sound
+#print axioms Cryptopals.PaddingMergedSeparation47.canonical_readout_complete
+#print axioms Cryptopals.PaddingMergedSeparation47.canonical_readout_unique

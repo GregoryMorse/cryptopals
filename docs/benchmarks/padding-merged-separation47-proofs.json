@@ -1,0 +1,47 @@
+{
+  "scope": "F07-T3 merged signed interval separation and executable canonical readout",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 15,
+  "theoremNames": [
+    "Cryptopals.PaddingMergedSeparation47.merge_step_reverse_separated",
+    "Cryptopals.PaddingMergedSeparation47.merge_step_first_le",
+    "Cryptopals.PaddingMergedSeparation47.merge_fold_reverse_separated",
+    "Cryptopals.PaddingMergedSeparation47.mergeSorted_separated",
+    "Cryptopals.PaddingMergedSeparation47.windowRefine_separated",
+    "Cryptopals.PaddingMergedSeparation47.refine_separated",
+    "Cryptopals.PaddingMergedSeparation47.adaptiveRefine_separated",
+    "Cryptopals.PaddingMergedSeparation47.adaptiveCanonicalRefine_separated",
+    "Cryptopals.PaddingMergedSeparation47.windowRefine_signed_domain",
+    "Cryptopals.PaddingMergedSeparation47.adaptiveCanonicalRefine_signed_domain",
+    "Cryptopals.PaddingMergedSeparation47.interval_domain_signed",
+    "Cryptopals.PaddingMergedSeparation47.full_window_hits_iff",
+    "Cryptopals.PaddingMergedSeparation47.canonical_readout_sound",
+    "Cryptopals.PaddingMergedSeparation47.canonical_readout_complete",
+    "Cryptopals.PaddingMergedSeparation47.canonical_readout_unique"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingMergedSeparation47": {
+      "sourceSha256Lf": "f456afc1044b3d7bc785d12b099154b96daa17c9c79e20bb2621e33144679272",
+      "objectSha256": "4429acf227288d5a5663fb8b2a50a3050585dad31387ad7a51cd13c4ddbea7ef",
+      "peakJobMiB": 2265.207,
+      "elapsedSeconds": 11.828
+    },
+    "AuditPaddingMergedSeparation47": {
+      "sourceSha256Lf": "6e1bf090d7cef6bc58072adc5749736e3f102a5ef35287e7d3e0fe8a0945b269",
+      "objectSha256": "2ebeaba575fa6034b65a95428bb89b9349b515005fb07ee23e400e0e43104430",
+      "peakJobMiB": 2246.93,
+      "elapsedSeconds": 9.376
+    }
+  },
+  "claim": "The existing sort-and-merge function produces strictly separated signed intervals. Both direct and adaptive refinement paths inherit separation, and their established domain theorem supplies nonnegative ordered endpoints. The full canonical modular window represents exactly the source interval candidate set. The executable canonical readout is sound and complete for a singleton union and returns the unique represented natural candidate.",
+  "limits": [
+    "The abstract adaptive interval recurrence still needs a finite progress and total-work bound on the recorded width/modulus domain.",
+    "The joint failure event still needs a 2^-128 bound under its stated dependence law; the existing sampled-hybrid evidence is unchanged.",
+    "This receipt is mathematical Lean proof evidence. It does not establish Python/C# source correspondence or an end-to-end controller execution guarantee.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
