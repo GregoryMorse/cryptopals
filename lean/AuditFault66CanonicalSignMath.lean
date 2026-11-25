@@ -1,0 +1,10 @@
+import Fault66CanonicalSignMath
+
+#print axioms Cryptopals.FaultOracle.canonical_square_root_sound
+#print axioms Cryptopals.FaultOracle.canonical_square_root_of_solution
+#print axioms Cryptopals.FaultOracle.canonical_root_of_any_square
+#print axioms Cryptopals.FaultOracle.canonical_root_none_iff
+#print axioms Cryptopals.FaultOracle.canonical_root_minimal
+#print axioms Cryptopals.FaultOracle.canonical_root_found_sign
+#print axioms Cryptopals.FaultOracle.canonical_root_unique
+#print axioms Cryptopals.FaultOracle.canonical_root_zero

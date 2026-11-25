@@ -1,0 +1,6 @@
+import Fault66CanonicalPointMath
+
+#print axioms Cryptopals.FaultOracle.curve_equation_neg
+#print axioms Cryptopals.FaultOracle.canonical_point_from_any_square
+#print axioms Cryptopals.FaultOracle.canonical_point_none_of_nonsquare
+#print axioms Cryptopals.FaultOracle.canonical_point_zero_ordinate

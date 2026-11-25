@@ -1,0 +1,74 @@
+{
+  "scope": "F21 canonical point-lift and exceptional-coordinate mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.FaultOracle.curve_equation_neg",
+    "Cryptopals.FaultOracle.canonical_point_from_any_square",
+    "Cryptopals.FaultOracle.canonical_point_none_of_nonsquare",
+    "Cryptopals.FaultOracle.canonical_point_zero_ordinate"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FaultOracle.curve_equation_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_point_from_any_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_point_none_of_nonsquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_point_zero_ordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "Fault66CanonicalSignMath": {
+      "sourceSha256Lf": "56a12bef379619d0dcd762a5b275b8ca5e49640948dbf5dd925c8a706e8fef83",
+      "objectSha256": "a23bbb9224e9b7b841db84ee2539c84987f032fb3d70379c60749163b125750f",
+      "peakJobMiB": 2956.109,
+      "elapsedSeconds": 16.952
+    },
+    "Fault66CanonicalPointMath": {
+      "sourceSha256Lf": "5a673490a0faccce9cfbf8a107e2b014893110c212071e8dcd4bc0ccc7c8692c",
+      "objectSha256": "2deed01a512e696ed1189f893977ba39b6253793e1a3119dd8a77da8c7e002b5",
+      "peakJobMiB": 2956.652,
+      "elapsedSeconds": 13.032
+    },
+    "AuditFault66CanonicalPointMath": {
+      "sourceSha256Lf": "3c9f7dbb2efa89ff43485bbabf55fd3eb9f71e71295767f8e4e37a01e2bdae85",
+      "objectSha256": "f30860eadfde6d4934cbf68c317df0ec360e18baa0d6b99233b588b3b3ab06d4",
+      "peakJobMiB": 2952.309,
+      "elapsedSeconds": 15.223
+    }
+  },
+  "reusedLocalObjects": {
+    "Fault66CanonicalRoot": {
+      "sourceSha256Lf": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+      "importedObjectSha256": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+      "sourcePredatesObject": true
+    },
+    "Fault66CanonicalPoint": {
+      "sourceSha256Lf": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+      "importedObjectSha256": "10a3c6bdf5163afa047af31bdf533e06273d2ed3cfe54bc63eb9d30e9efdb6a9",
+      "sourcePredatesObject": true
+    }
+  },
+  "priorSignReceiptSha256": "80eb87480edcc69a5f9a33173f5da7c0e63446e93fa1fe94dcf4494ef398e079",
+  "claim": "For the recorded nonsingular short-Weierstrass curve, negating an ordinate preserves the equation. Any point ordinate with the stated square relation yields a canonical lifted point whose ordinate is that value or its negative. A nonsquare right-hand side yields no point; a valid zero ordinate yields the zero-ordinate point.",
+  "limits": [
+    "The point lift and canonical root are noncomputable mathematical specifications. Python/C# point-lift and square-root loop refinement remains open.",
+    "The theorem does not yet prove all word/field encodings, arithmetic transitions, finite-prefix probability laws or work caps for F21.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}

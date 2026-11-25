@@ -1211,11 +1211,15 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Numbered theorem/check obligations:**
 
 - **F21-T1 (pending):** Prove the arithmetic transition equations and finite prefix identities for the first model over every admitted word or group input.
-- **F21-T2 (pending):** For the second model, relate the documented word and field operations to their mathematical values, including exceptional coordinates and zero and sign cases.
+- **F21-T2 (pending; canonical sign and point specifications checked):** For every prime modulus, the canonical-root specification returns none exactly for nonsquares, chooses the unique minimal representative among either sign of any square root, and returns zero on zero. On the recorded curve, a valid square ordinate yields a canonical point with one of those signs; nonsquare and zero-ordinate outcomes are checked. Source square-root/point-lift loop refinement and the complete word/field operation joins remain open.
 - **F21-T3 (checked):** For the stated finite signed sets and prefix predicates, prove preservation of all admissible representatives and exact empty, singleton and ambiguous outcomes.
 - **F21-T4 (pending):** Give the complete finite-event containment and work bound under the explicit conditional probability law. A marginal pair count does not imply the needed conditional law.
 
 **Accepted local theorem bundles:** `P41-01`, `P41-02`, `P41-03`, `P41-04`, `P41-05`, `P41-06`, `P41-07`, `P41-08`, `P41-09`, `P41-10`, `P41-11`, `P41-12`, `P41-13`, `P41-14`, `P41-15`.
+
+**Canonical sign receipt:** `docs/benchmarks/fault66-canonical-sign-math-proofs.json` checks eight exact declarations under standard Lean axioms, including the prior root-soundness and canonical-witness theorems. This is a mathematical specification, not a proof of the host square-root loops. The isolated build peaked at 2,956 MiB, above the preferred 2 GiB convenience target.
+
+**Canonical point receipt:** `docs/benchmarks/fault66-canonical-point-math-proofs.json` checks four exact declarations under standard Lean axioms: sign invariance of the curve equation, canonical lifting from either signed root, nonsquare rejection and the zero-ordinate case. This is a mathematical point-lift specification; F21 and its conditional probability/work obligations remain open. The isolated build peaked at 2,957 MiB.
 
 **Exact existing anchor declarations (inspect signatures first):**
 

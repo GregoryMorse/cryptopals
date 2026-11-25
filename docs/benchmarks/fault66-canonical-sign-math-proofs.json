@@ -1,0 +1,86 @@
+{
+  "scope": "F21 generic finite-field canonical square-root sign mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.FaultOracle.canonical_square_root_sound",
+    "Cryptopals.FaultOracle.canonical_square_root_of_solution",
+    "Cryptopals.FaultOracle.canonical_root_of_any_square",
+    "Cryptopals.FaultOracle.canonical_root_none_iff",
+    "Cryptopals.FaultOracle.canonical_root_minimal",
+    "Cryptopals.FaultOracle.canonical_root_found_sign",
+    "Cryptopals.FaultOracle.canonical_root_unique",
+    "Cryptopals.FaultOracle.canonical_root_zero"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.FaultOracle.canonical_square_root_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_square_root_of_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_of_any_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_none_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_minimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_found_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.FaultOracle.canonical_root_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "Fault66CanonicalSignMath": {
+      "sourceSha256Lf": "56a12bef379619d0dcd762a5b275b8ca5e49640948dbf5dd925c8a706e8fef83",
+      "objectSha256": "a23bbb9224e9b7b841db84ee2539c84987f032fb3d70379c60749163b125750f",
+      "peakJobMiB": 2956.109,
+      "elapsedSeconds": 16.952
+    },
+    "AuditFault66CanonicalSignMath": {
+      "sourceSha256Lf": "3c3ca0d0e379e45568f30a3a66e5f6b6c1566074ceeaf92db260fa72bbbc01ec",
+      "objectSha256": "3b5b59016de91ea5d0254b32a400f870afcc6fe71b92087d689603fc2b3b68b2",
+      "peakJobMiB": 2952.188,
+      "elapsedSeconds": 16.3
+    }
+  },
+  "reusedLocalObjects": {
+    "Fault66CanonicalRoot": {
+      "sourceSha256Lf": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+      "importedObjectSha256": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "For every prime modulus and every finite-field value, the canonical root specification returns none exactly for nonsquares. Every supplied square root yields a returned minimal representative equal to that root or its negative; every returned root is minimal and has one of those signs; the canonical representative is unique; zero returns zero.",
+  "limits": [
+    "The canonicalSquareRoot definition is a noncomputable mathematical specification. Refinement of Python/C# square-root loops to it remains open.",
+    "This result does not yet prove complete point lifting, word/field encoding correspondence, arithmetic transitions, conditional finite-prefix probabilities or work caps for F21.",
+    "The isolated Lean job peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
