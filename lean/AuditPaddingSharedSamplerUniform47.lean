@@ -1,0 +1,7 @@
+import PaddingSharedSamplerUniform47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedSamplerUniform47.value_on_mem
+#print axioms Cryptopals.PaddingSharedSamplerUniform47.value_on_card
+#print axioms Cryptopals.PaddingSharedSamplerUniform47.mask_value_card_independent

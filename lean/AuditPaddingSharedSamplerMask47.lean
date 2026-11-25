@@ -1,0 +1,10 @@
+import PaddingSharedSamplerMask47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedSamplerMask47.exact_mask_mem
+#print axioms Cryptopals.PaddingSharedSamplerMask47.mask_value_on_mem
+#print axioms Cryptopals.PaddingSharedSamplerMask47.mask_value_subset
+#print axioms Cryptopals.PaddingSharedSamplerMask47.exact_mask_partition
+#print axioms Cryptopals.PaddingSharedSamplerMask47.mask_value_disjoint
+#print axioms Cryptopals.PaddingSharedSamplerMask47.exact_mask_conditional_uniform

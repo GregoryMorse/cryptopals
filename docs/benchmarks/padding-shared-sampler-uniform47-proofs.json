@@ -1,0 +1,50 @@
+{
+  "scope": "F07-T3 exact accepted-output uniformity inside each fixed shared-sampler success mask",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedSamplerUniform47.value_on_mem",
+    "Cryptopals.PaddingSharedSamplerUniform47.value_on_card",
+    "Cryptopals.PaddingSharedSamplerUniform47.mask_value_card_independent",
+    "Cryptopals.PaddingSharedSamplerMask47.exact_mask_mem",
+    "Cryptopals.PaddingSharedSamplerMask47.mask_value_on_mem",
+    "Cryptopals.PaddingSharedSamplerMask47.mask_value_subset",
+    "Cryptopals.PaddingSharedSamplerMask47.exact_mask_partition",
+    "Cryptopals.PaddingSharedSamplerMask47.mask_value_disjoint",
+    "Cryptopals.PaddingSharedSamplerMask47.exact_mask_conditional_uniform"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedSamplerUniform47": {
+      "sourceSha256Lf": "24f03c5d9e6a69ee1b70808dfcbb770518ff10e72f2bba5e5fd1bde4ffe7b79f",
+      "objectSha256": "f9c512d9d4634711d852d552d1bd458c63f29904f92253016d7b685237b1c68a"
+    },
+    "AuditPaddingSharedSamplerUniform47": {
+      "sourceSha256Lf": "0c5f5bdb649fe0b733a41a2ae6360c3c552787aba3d17170b41c6644df7b7db5",
+      "objectSha256": "e68f81ee9195b55fc1ef5ca32b33b58949665849b7c8374bc95743482d1953c9"
+    },
+    "PaddingSharedSamplerMask47": {
+      "sourceSha256Lf": "b2369d1014d039583dc579227cf47f179ed185629c2d98996d90a7f5c11ecc00",
+      "objectSha256": "5b36280d828c92781f2781879cbb0abc77554f8f00d0f833826999ef114cdc26"
+    },
+    "AuditPaddingSharedSamplerMask47": {
+      "sourceSha256Lf": "9ceeee4ef328f45b79bc419b85f14c38c084e7e0879600bdc135caed77fbf4ae",
+      "objectSha256": "b6875b180c36eeb8e8c91160e07239312986803a3a161a5dd32f4dbb79ae34f9"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The two new mathematics modules and audits compiled directly with -j 1 -M 2048 -DwarningAsError=true after compiling their existing shared-tail dependency under the same cap. All nine exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For any fixed set of three-word block positions, all prescribed accepted-output tuples have equal raw-word multiplicity. More strongly, for any exact success mask and selected subset of that mask, the value fibers partition the mask source space, are pairwise disjoint, and each fiber times bound^(selected-cardinality) equals the whole mask cardinality. Thus selected accepted outputs are exactly uniform conditional on that fixed mask and position set.",
+  "stillOpen": [
+    "The rival-survival event has not yet been counted over all masks with at least T successes, nor combined with the earlier shared-budget exhaustion count.",
+    "A deterministic shared-sampler output schedule and its Python/C# realization remain open; the current hybrid still reserves the larger per-request source."
+  ]
+}
