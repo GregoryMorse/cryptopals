@@ -1,0 +1,10 @@
+import PaddingFastWindowReadout47
+
+#print axioms Cryptopals.PaddingFastWindowReadout47.window_partition
+#print axioms Cryptopals.PaddingFastWindowReadout47.window_partition_disjoint
+#print axioms Cryptopals.PaddingFastWindowReadout47.window_partition_count
+#print axioms Cryptopals.PaddingFastWindowReadout47.midpoint_between
+#print axioms Cryptopals.PaddingFastWindowReadout47.countBetween_eq_card
+#print axioms Cryptopals.PaddingFastWindowReadout47.findUnique_mem
+#print axioms Cryptopals.PaddingFastWindowReadout47.readout_sound
+#print axioms Cryptopals.PaddingFastWindowReadout47.readout_complete

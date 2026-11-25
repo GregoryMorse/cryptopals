@@ -1,0 +1,39 @@
+{
+  "scope": "F07-T3 exact one-window singleton readout by binary interval refinement",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingFastWindowReadout47.window_partition",
+    "Cryptopals.PaddingFastWindowReadout47.window_partition_disjoint",
+    "Cryptopals.PaddingFastWindowReadout47.window_partition_count",
+    "Cryptopals.PaddingFastWindowReadout47.midpoint_between",
+    "Cryptopals.PaddingFastWindowReadout47.countBetween_eq_card",
+    "Cryptopals.PaddingFastWindowReadout47.findUnique_mem",
+    "Cryptopals.PaddingFastWindowReadout47.readout_sound",
+    "Cryptopals.PaddingFastWindowReadout47.readout_complete"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingFastWindowReadout47": {
+      "sourceSha256Lf": "66a3546559024794a0c9404302f1bb2fcdce9f927983cf1077c8db2cc07f8dcf",
+      "objectSha256": "b8916b2fd0175427d1059fc38f2475b632772860752d9d9afab4d5dfcaca720a",
+      "peakJobMiB": 2111.059,
+      "elapsedSeconds": 40.506
+    },
+    "AuditPaddingFastWindowReadout47": {
+      "sourceSha256Lf": "55286ad3da44bf0bc6d93edf3405447b93493f78edb3350a5fda7563ff95106a",
+      "objectSha256": "43b8defe09b6f9a5619af59a79d6668609cc3ccd08366302800807f50fc6400c",
+      "peakJobMiB": 2090.367,
+      "elapsedSeconds": 9.15
+    }
+  },
+  "claim": "For one canonical modular residue window over a half-open natural-number candidate interval, the executable two-prefix Euclidean count equals the finite candidate count. Binary bisection returns the unique hit when the count is one; the total Option readout returns a candidate exactly in that case, and its soundness and completeness are proved.",
+  "limits": [
+    "This is one natural-number interval and one residue window. The signed multiple-window controller join and full work accounting remain open.",
+    "A quantitative bisection call bound is not yet included in this receipt.",
+    "The full F07-T3 probability and source-realization gate remains pending; the existing sampled-hybrid failure bound is unchanged.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
