@@ -1,0 +1,38 @@
+{
+  "scope": "F07-T3 exact singleton-list and fuel-boundary readout under separating progress",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveFinalReadout47.interval_lower_candidate",
+    "Cryptopals.PaddingAdaptiveFinalReadout47.singleton_list_of_candidates",
+    "Cryptopals.PaddingAdaptiveFinalReadout47.source_execution_separated",
+    "Cryptopals.PaddingAdaptiveFinalReadout47.run_separating_final_readout",
+    "Cryptopals.PaddingAdaptiveFinalReadout47.post_run_recovers_after_separating"
+  ],
+  "axiomDependencies": {
+    "source_execution_separated": ["propext", "Quot.sound"],
+    "allOtherCheckedNames": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "freshCheckedModules": {
+    "PaddingAdaptiveFinalReadout47": {
+      "sourceSha256Lf": "385ce50c886480bfacb98a5e38dd57bd839afffe9042e49ea16239af114ca420",
+      "objectSha256": "37f98e464c758f4330ed11ec8bde0a54d43fb66b5f9e1cd1a1c64be85aae0bfc",
+      "peakJobMiB": 2339.504,
+      "elapsedSeconds": 10.701
+    },
+    "AuditPaddingAdaptiveFinalReadout47": {
+      "sourceSha256Lf": "25b01fda0673b539a7fc5c2a735bd5561127e29c3842374558277bc72743fd6b",
+      "objectSha256": "d8f768b9ccb0550002dcd5c33eeb3640b94352423c55ee94a2610eae38693b8f",
+      "peakJobMiB": 2329.68,
+      "elapsedSeconds": 10.503
+    }
+  },
+  "claim": "A domain-valid, separated signed interval list whose represented candidate set is one singleton must equal the one singleton interval. Source execution preserves separation. If the adaptive run makes enough separating steps, its final state's constant-time readout returns the true candidate. A post-run wrapper rechecks that state after a fuel cutoff and also returns the true candidate under those premises.",
+  "limits": [
+    "The separating-step and enough-step premises are not established unconditionally for the adaptive selector.",
+    "The wrapper is a Lean mathematical construction; Python/C# source correspondence and use in the production route remain open.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
