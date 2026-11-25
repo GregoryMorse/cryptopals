@@ -1,0 +1,35 @@
+{
+  "scope": "F07-T3 separating query in executable single-interval quotient-window geometry",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingSeparationWindow47.separating_query_in_initial_windows",
+    "Cryptopals.PaddingSeparationWindow47.seek_reaches_window_before_separation"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSeparationWindow47": {
+      "sourceSha256Lf": "d0c53f12ef2dddeb6a55ae2182aa2f061c5129cfa2e1a1ee289447b4d8cc114c",
+      "objectSha256": "cd8d77f1c5dffb2dc792deb28f83cea3d581f3d0ed94333ea60df6264998daa9"
+    },
+    "AuditPaddingSeparationWindow47": {
+      "sourceSha256Lf": "c7fb1382322bdc3e015981e30b799d51f8704bfefe3c6d7af388f215f03b0925",
+      "objectSha256": "8df5461a7d09176eea20693a82f0f720d0d3ddcf89d60211c150e7b3a38f595a"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true. A missing local periodic-separation dependency was compiled under the same cap. Both exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "Given a canonical unit message inside a valid interval, a distinct canonical rival and the existing separation-count premises, a query that accepts the message and rejects the rival lies in a quotient window with index from first through first+3*b-1. The executable empty-window seek with 3*b window visits returns a nonempty window no later than that separating witness window.",
+  "stillOpen": [
+    "The oracle scan may return a different earlier accepted multiplier; this theorem does not prove visitation of the separating query or strict interval progress.",
+    "Repeated single-interval selector transitions, practical whole-work bounds and the joint 2^-128 failure law remain open."
+  ]
+}

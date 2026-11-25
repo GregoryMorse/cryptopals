@@ -1,0 +1,6 @@
+import PaddingSeparationWindow47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSeparationWindow47.separating_query_in_initial_windows
+#print axioms Cryptopals.PaddingSeparationWindow47.seek_reaches_window_before_separation
