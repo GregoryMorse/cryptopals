@@ -1,0 +1,5 @@
+import PaddingFloorWindowCount47
+
+#print axioms Cryptopals.PaddingFloorWindowCount47.floor_threshold
+#print axioms Cryptopals.PaddingFloorWindowCount47.floor_window_indicator
+#print axioms Cryptopals.PaddingFloorWindowCount47.window_count_floor_sum

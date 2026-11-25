@@ -1,0 +1,48 @@
+{
+  "scope": "F07-T3 exact natural-number residue-window floor thresholds and finite-prefix count",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingFloorWindowCount47.floor_threshold",
+    "Cryptopals.PaddingFloorWindowCount47.floor_window_indicator",
+    "Cryptopals.PaddingFloorWindowCount47.window_count_floor_sum"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingFloorWindowCount47.floor_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorWindowCount47.floor_window_indicator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorWindowCount47.window_count_floor_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingFloorWindowCount47": {
+      "sourceSha256Lf": "2dae598a0bd802730ba8c9bd87eab65549adb3a2a6a04605c7b71f249fa7549b",
+      "objectSha256": "38688b29da1bf6a9c580295feca2f94f2f94759927ff59b296dc72bfcd8a0aca",
+      "peakJobMiB": 1981.648,
+      "elapsedSeconds": 9.151
+    },
+    "AuditPaddingFloorWindowCount47": {
+      "sourceSha256Lf": "6f257df324537e88d8451a8ab0f1062546510b1cb44ed60fe12500ecae3d30ee",
+      "objectSha256": "535c758f64f68c0f11dd8a14eb4e0d2c5cf8885eb2ab19903737e8a6a3e95320",
+      "peakJobMiB": 1967.906,
+      "elapsedSeconds": 7.477
+    }
+  },
+  "claim": "For a positive modulus and an ordered inclusive window below it, membership of each natural-number product residue equals the difference of two integer quotients. Summing the differences over a finite prefix equals the exact number of candidates in the window.",
+  "limits": [
+    "This proof establishes the floor-sum identity, not an efficient Euclidean floor-sum evaluator or singleton readout.",
+    "The mathematical domain is nonnegative natural candidates and products; the join to signed host interval windows and the current controller is open.",
+    "The full F07-T3 practical work and source-realization gates remain pending; the existing sampled-hybrid failure bound is unchanged."
+  ],
+  "preferredPeakMiB": 2048
+}
