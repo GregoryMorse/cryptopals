@@ -1,0 +1,55 @@
+{
+  "scope": "F07-T3 merged signed interval domain and readout bridge",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PaddingMergedWindowDomain47.merge_sorted_valid",
+    "Cryptopals.PaddingMergedWindowDomain47.merge_sorted_separated",
+    "Cryptopals.PaddingMergedWindowDomain47.window_raw_valid",
+    "Cryptopals.PaddingMergedWindowDomain47.window_refine_valid",
+    "Cryptopals.PaddingMergedWindowDomain47.window_refine_separated",
+    "Cryptopals.PaddingMergedSignedReadout47.merged_refinement_domain",
+    "Cryptopals.PaddingMergedSignedReadout47.merged_refinement_separated",
+    "Cryptopals.PaddingMergedSignedReadout47.merged_refinement_readout_sound",
+    "Cryptopals.PaddingMergedSignedReadout47.merged_refinement_readout_complete",
+    "Cryptopals.PaddingMergedSignedReadout47.merged_refinement_readout_original"
+  ],
+  "axiomDependencies": {
+    "domainAndSeparation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readoutBridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingMergedWindowDomain47": {
+      "sourceSha256Lf": "050131c7b80e16d21e71ec87d1417b0d520183ed1a832ba22d41be11789a2ea5",
+      "objectSha256": "ddfc3a1e4d24950bec0120b0fe90ff0f4e4ead5c6c5e274cfb2df7fccfe8b04e"
+    },
+    "AuditPaddingMergedWindowDomain47": {
+      "sourceSha256Lf": "ae840cb6c36c611506e8ea5588d1a823e34caf05079fcbe4d6b15cff42f89cbe",
+      "objectSha256": "18da9e4ec2eeb599b658509a68c1fcc5f18952d03938df0ab891e89b9acafe48"
+    },
+    "PaddingMergedSignedReadout47": {
+      "sourceSha256Lf": "7f1d6a9adb8ed282c103c7dd9643f924b4bf5ee43bf1d6fee2d999db3420853b",
+      "objectSha256": "1ba1b892e7616492325befd9a194d7a5930c21e4316314d80645d3cca052f1f5"
+    },
+    "AuditPaddingMergedSignedReadout47": {
+      "sourceSha256Lf": "4ccc609d036044fe163357db9c11a51630d5f024bb121e22a18ab5aa973b364f",
+      "objectSha256": "7deaf6aff9fd2ae43b5c970e3f3bc6c9ebef54806c7e19de744bed2fe2306822"
+    }
+  },
+  "claim": "For valid nonnegative input intervals, the existing windowRefine sort-and-merge output is valid and pairwise strictly separated. These facts discharge the existing signedReadout domain/separation premises. A returned candidate belongs to the original interval union and satisfies both the refinement modular window and the subsequent readout modular window. Singleton-union readout completeness is inherited under the proved output premises.",
+  "buildNote": "Four new modules and exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true; imported mathematical modules were compiled in the same isolated Lean path.",
+  "limits": [
+    "The input ValidIntervals/SignedDomain premise remains explicit.",
+    "No full controller iteration theorem, interval-count bound, practical big-integer bit-cost bound, or Python/C# implementation correspondence is claimed.",
+    "The full F07-T3 source and recovery gate remains pending."
+  ]
+}
