@@ -1,0 +1,77 @@
+{
+    "scope":  "F21-T4 signed-recovery first-bad event uniqueness, exact count, and conditional 2^-128 finite-source bound",
+    "pureMathematicsOnly":  true,
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "passed":  true,
+    "checkedExactNames":  8,
+    "theoremNames":  [
+                         "Cryptopals.P256FirstBadStage66.first_bad_index_unique",
+                         "Cryptopals.P256FirstBadStage66.stage_events_disjoint",
+                         "Cryptopals.P256FirstBadStage66.failure_mem_iff_stage",
+                         "Cryptopals.P256FirstBadStage66.stage_event_first",
+                         "Cryptopals.P256FirstBadStage66.failure_event_eq_failed",
+                         "Cryptopals.P256FirstBadStage66.failure_card_exact",
+                         "Cryptopals.P256FirstBadStage66.failure_card_128",
+                         "Cryptopals.P256FirstBadStage66.reported_error_128"
+                     ],
+    "noAxiomTheorems":  [
+                            "Cryptopals.P256FirstBadStage66.first_bad_index_unique"
+                        ],
+    "axiomDependencyUnion":  [
+                                 "Classical.choice",
+                                 "Quot.sound",
+                                 "propext"
+                             ],
+    "allCheckedAxiomListsWithinUnion":  true,
+    "freshCheckedModules":  {
+                                "P256FirstBadStage66":  {
+                                                            "sourceSha256Lf":  "6b0f2c49309bffb57f8b48646ab1a64047b31f75949e58f21448d10ef62d5c5f",
+                                                            "objectSha256":  "74554c26b00a50596ff071ef5427ca2009ffbe0129547f2ae6729080a7394015"
+                                                        },
+                                "AuditP256FirstBadStage66":  {
+                                                                 "sourceSha256Lf":  "6edd96a9e4474447f57712bc894ebeab2bcf78c6160f38b09451cb4638b7ad75",
+                                                                 "objectSha256":  "d39ac10feeec8d86b14b6339296a7cc1ee6e28e4c515401c3cbce69b237993a0"
+                                                             }
+                            },
+    "recompiledDependencyModules":  {
+                                        "FiniteAdaptiveFirstBad66":  {
+                                                                         "sourceSha256Lf":  "98c7cd7d12762c3feceb08b99cf7cb61c50e6c5d0e42db7c1ef81aeadc6bc09e",
+                                                                         "objectSha256":  "3c5265daa082f5706af87d4399367050cfcd9dbc2d7cb8157d15e96f88202646"
+                                                                     },
+                                        "P256SignedSequence":  {
+                                                                   "sourceSha256Lf":  "86f5e708adc61efb8617e5057b5c6682070f78ab5555ce33ecdbf4a7846f4719",
+                                                                   "objectSha256":  "31a4091690488b8101fddab92061c47f54efb4541d00f5d50aefa59db38a8c5c"
+                                                               },
+                                        "P256SignedCandidateScan":  {
+                                                                        "sourceSha256Lf":  "20d4c97440dad4e9ed1856f3c6ba1a33d65d16ea91bd7611e93aafb389e18119",
+                                                                        "objectSha256":  "1f8c4292d7f922c3531d75127e644486875d32aa1df6696830ed939dc8657edd"
+                                                                    },
+                                        "P256SignedScanPrefix":  {
+                                                                     "sourceSha256Lf":  "61a1b4b1c78fb2a6c2465fd1c54241b090abb9c68ee3433f54bba651d72d6316",
+                                                                     "objectSha256":  "915dec5fcfdf88bec97094cc9b85e134fc02f1b2279274a61781f136b6218606"
+                                                                 },
+                                        "P256SignedCompatibility":  {
+                                                                        "sourceSha256Lf":  "895a51ff4b9361ddd27d7fada86f1f96446636a96f7a957a07f5e03608492b54",
+                                                                        "objectSha256":  "a1d63f0391e16dfe355330ed5349d85de1cafc46f0c1439ca40aacbfb356ba1d"
+                                                                    },
+                                        "P256SignedRecovery":  {
+                                                                   "sourceSha256Lf":  "5be2dc36e59d7c6bbde3969f1f6111d0e0133eb8fedf726c646b8a8475b4a67b",
+                                                                   "objectSha256":  "f5f2a57813fba4f934dadab99e1eec3400602535fbcbf1aaf7662887e5081d64"
+                                                               },
+                                        "P256SignedRecoveryWord":  {
+                                                                       "sourceSha256Lf":  "4dd29c90f8301f0b35540edca4b143a898ac03d30ebbd9f2730580c48bae6766",
+                                                                       "objectSha256":  "59511e1ea86e047abafcd71a180d547b937b276a45f6a935df31261c4c8463e6"
+                                                                   },
+                                        "P256SignedFailureEvents":  {
+                                                                        "sourceSha256Lf":  "651ab6e72607f93ec2b72fa804fd18ad43dc9b7cb9d5a2082e769da9725fbe8a",
+                                                                        "objectSha256":  "4841501372781e82bf5207ca48a7039197a1c2d149085a49730ff79e3dcfb043"
+                                                                    }
+                                    },
+    "compilerMemoryLimitMiB":  2048,
+    "peakWorkingSetMiB":  null,
+    "openObligations":  [
+                            "Prove concrete first-bad stage count allocations under a source law",
+                            "Include all challenge-reported error and exhaustion events",
+                            "Join the full input-only work bound"
+                        ]
+}

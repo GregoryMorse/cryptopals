@@ -3,6 +3,7 @@ import FiniteAdaptiveFirstBad66
 set_option autoImplicit false
 
 #print axioms Cryptopals.FiniteAdaptiveFirstBad66.failed_succ
+#print axioms Cryptopals.FiniteAdaptiveFirstBad66.surviving_mem_iff
 #print axioms Cryptopals.FiniteAdaptiveFirstBad66.failed_disjoint_first
 #print axioms Cryptopals.FiniteAdaptiveFirstBad66.failed_card_exact
 #print axioms Cryptopals.FiniteAdaptiveFirstBad66.failed_mem_iff_first_bad

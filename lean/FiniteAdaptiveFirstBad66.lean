@@ -15,6 +15,26 @@ def surviving (bad : Nat → Finset Ω) : Nat → Finset Ω
   | 0 => Finset.univ
   | index + 1 => surviving bad index \ bad index
 
+/-- A source survives a prefix exactly when no earlier step is bad for it. -/
+theorem surviving_mem_iff (bad : Nat → Finset Ω) (steps : Nat) (sample : Ω) :
+    sample ∈ surviving bad steps ↔
+      ∀ index < steps, sample ∉ bad index := by
+  induction steps with
+  | zero => simp [surviving]
+  | succ steps ih =>
+      simp only [surviving, Finset.mem_sdiff, ih]
+      constructor
+      · rintro ⟨prior, current⟩ index within
+        by_cases earlier : index < steps
+        · exact prior index earlier
+        · have same : index = steps := by omega
+          subst index
+          exact current
+      · intro noBad
+        exact ⟨(fun index within =>
+          noBad index (Nat.lt_succ_of_lt within)),
+          noBad steps (Nat.lt_succ_self steps)⟩
+
 def firstBad (bad : Nat → Finset Ω) (index : Nat) : Finset Ω :=
   surviving bad index ∩ bad index
 

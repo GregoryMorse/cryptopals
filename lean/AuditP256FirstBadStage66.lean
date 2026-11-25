@@ -1,0 +1,12 @@
+import P256FirstBadStage66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256FirstBadStage66.first_bad_index_unique
+#print axioms Cryptopals.P256FirstBadStage66.stage_events_disjoint
+#print axioms Cryptopals.P256FirstBadStage66.failure_mem_iff_stage
+#print axioms Cryptopals.P256FirstBadStage66.stage_event_first
+#print axioms Cryptopals.P256FirstBadStage66.failure_event_eq_failed
+#print axioms Cryptopals.P256FirstBadStage66.failure_card_exact
+#print axioms Cryptopals.P256FirstBadStage66.failure_card_128
+#print axioms Cryptopals.P256FirstBadStage66.reported_error_128
