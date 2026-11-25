@@ -1,0 +1,77 @@
+{
+    "scope":  "F21-T4 finite source-dependent local failure decomposition and exact allocation bounds",
+    "pureMathematicsOnly":  true,
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "passed":  true,
+    "checkedExactNames":  7,
+    "theoremNames":  [
+                         "Cryptopals.P256LocalBadCauses66.nonfinal_local_bad_causes",
+                         "Cryptopals.P256LocalBadCauses66.final_local_bad_causes",
+                         "Cryptopals.P256FiniteBadScan66.bad_scan_covered",
+                         "Cryptopals.P256FiniteBadScan66.bad_scan_count",
+                         "Cryptopals.P256FiniteBadScan66.nonfinal_local_bad_eq_scan",
+                         "Cryptopals.P256FiniteBadScan66.nonfinal_local_bad_count",
+                         "Cryptopals.P256FiniteBadScan66.final_local_bad_count"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "Classical.choice",
+                                 "Quot.sound",
+                                 "propext"
+                             ],
+    "allCheckedAxiomListsWithinUnion":  true,
+    "freshCheckedModules":  {
+                                "P256LocalBadCauses66":  {
+                                                             "sourceSha256Lf":  "60f7aacdea1bfa36e8d70bd3fa43cb78d6062cc0167de6558cf5af220c489c17",
+                                                             "objectSha256":  "6f45092faa2f1099900140742554e9cbc8b1b5ebdfa9ff369bbf4802e95347ac"
+                                                         },
+                                "AuditP256LocalBadCauses66":  {
+                                                                  "sourceSha256Lf":  "2d6df5821b744db5cf8ed1c3b817795a3fdf2f4049f44ad4d7756376a47a95d6",
+                                                                  "objectSha256":  "eb6bacc1cc2cdb128ee7c776da762bb2526b911fde33d10d0c7270d0ff0526e2"
+                                                              },
+                                "P256FiniteBadScan66":  {
+                                                            "sourceSha256Lf":  "ed1fdb460d6937df47e3d4e1b43e940da1ce51f226e02e197806d876d99bdc26",
+                                                            "objectSha256":  "70cd56d2fd98af2d0aecf5525d806e7f2567bdc268a8e9c153998fb4cda5d39e"
+                                                        },
+                                "AuditP256FiniteBadScan66":  {
+                                                                 "sourceSha256Lf":  "b26d3fed497476393968772e6fa5153222738c577ab9dcbb2c4c414ce62d00f4",
+                                                                 "objectSha256":  "0164483ac87bc3490e555a71c4542157dce497eb1ebd6738e7caa379caac7076"
+                                                             }
+                            },
+    "recompiledDependencyModules":  {
+                                        "P256SignedSequence":  {
+                                                                   "sourceSha256Lf":  "86f5e708adc61efb8617e5057b5c6682070f78ab5555ce33ecdbf4a7846f4719",
+                                                                   "objectSha256":  "31a4091690488b8101fddab92061c47f54efb4541d00f5d50aefa59db38a8c5c"
+                                                               },
+                                        "P256SignedCandidateScan":  {
+                                                                        "sourceSha256Lf":  "20d4c97440dad4e9ed1856f3c6ba1a33d65d16ea91bd7611e93aafb389e18119",
+                                                                        "objectSha256":  "1f8c4292d7f922c3531d75127e644486875d32aa1df6696830ed939dc8657edd"
+                                                                    },
+                                        "P256SignedScanPrefix":  {
+                                                                     "sourceSha256Lf":  "61a1b4b1c78fb2a6c2465fd1c54241b090abb9c68ee3433f54bba651d72d6316",
+                                                                     "objectSha256":  "915dec5fcfdf88bec97094cc9b85e134fc02f1b2279274a61781f136b6218606"
+                                                                 },
+                                        "P256SignedCompatibility":  {
+                                                                        "sourceSha256Lf":  "895a51ff4b9361ddd27d7fada86f1f96446636a96f7a957a07f5e03608492b54",
+                                                                        "objectSha256":  "a1d63f0391e16dfe355330ed5349d85de1cafc46f0c1439ca40aacbfb356ba1d"
+                                                                    },
+                                        "P256SignedRecovery":  {
+                                                                   "sourceSha256Lf":  "5be2dc36e59d7c6bbde3969f1f6111d0e0133eb8fedf726c646b8a8475b4a67b",
+                                                                   "objectSha256":  "f5f2a57813fba4f934dadab99e1eec3400602535fbcbf1aaf7662887e5081d64"
+                                                               },
+                                        "P256SignedRecoveryWord":  {
+                                                                       "sourceSha256Lf":  "4dd29c90f8301f0b35540edca4b143a898ac03d30ebbd9f2730580c48bae6766",
+                                                                       "objectSha256":  "59511e1ea86e047abafcd71a180d547b937b276a45f6a935df31261c4c8463e6"
+                                                                   },
+                                        "P256SignedFailureEvents":  {
+                                                                        "sourceSha256Lf":  "651ab6e72607f93ec2b72fa804fd18ad43dc9b7cb9d5a2082e769da9725fbe8a",
+                                                                        "objectSha256":  "4841501372781e82bf5207ca48a7039197a1c2d149085a49730ff79e3dcfb043"
+                                                                    }
+                                    },
+    "compilerMemoryLimitMiB":  2048,
+    "peakWorkingSetMiB":  null,
+    "openObligations":  [
+                            "Prove conditional call/rival event counts on reached active prefix sets",
+                            "Join local stage bounds to the source-wide first-bad allocations",
+                            "Cover every full-challenge error and exhaustion event and the input-only work bound"
+                        ]
+}

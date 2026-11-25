@@ -1,0 +1,6 @@
+import P256LocalBadCauses66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256LocalBadCauses66.nonfinal_local_bad_causes
+#print axioms Cryptopals.P256LocalBadCauses66.final_local_bad_causes

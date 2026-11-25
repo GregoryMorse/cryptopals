@@ -1,0 +1,9 @@
+import P256FiniteBadScan66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256FiniteBadScan66.bad_scan_covered
+#print axioms Cryptopals.P256FiniteBadScan66.bad_scan_count
+#print axioms Cryptopals.P256FiniteBadScan66.nonfinal_local_bad_eq_scan
+#print axioms Cryptopals.P256FiniteBadScan66.nonfinal_local_bad_count
+#print axioms Cryptopals.P256FiniteBadScan66.final_local_bad_count
