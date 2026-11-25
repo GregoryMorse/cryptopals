@@ -1,0 +1,7 @@
+import P256ExceptionalScalarGroup66
+
+#print axioms Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_packed
+#print axioms Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_checked
+#print axioms Cryptopals.P256ExceptionalScalarGroup66.infinity_checked
+#print axioms Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_group
+#print axioms Cryptopals.P256ExceptionalScalarGroup66.infinity_scalar_group

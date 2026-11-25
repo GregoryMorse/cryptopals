@@ -1210,7 +1210,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F21-T1 (pending):** Prove the arithmetic transition equations and finite prefix identities for the first model over every admitted word or group input.
+- **F21-T1 (pending; exceptional branches checked):** The zero scalar and projective-infinity inputs satisfy the finite checker automatically and their source-shaped scalar outputs denote the group identity. Prove the arithmetic transition equations and finite prefix identities for the general first-model path over every admitted word or group input.
 - **F21-T2 (pending; canonical sign and point specifications checked):** For every prime modulus, the canonical-root specification returns none exactly for nonsquares, chooses the unique minimal representative among either sign of any square root, and returns zero on zero. On the recorded curve, a valid square ordinate yields a canonical point with one of those signs; nonsquare and zero-ordinate outcomes are checked. Source square-root/point-lift loop refinement and the complete word/field operation joins remain open.
 - **F21-T3 (checked):** For the stated finite signed sets and prefix predicates, prove preservation of all admissible representatives and exact empty, singleton and ambiguous outcomes.
 - **F21-T4 (pending):** Give the complete finite-event containment and work bound under the explicit conditional probability law. A marginal pair count does not imply the needed conditional law.
@@ -1220,6 +1220,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Canonical sign receipt:** `docs/benchmarks/fault66-canonical-sign-math-proofs.json` checks eight exact declarations under standard Lean axioms, including the prior root-soundness and canonical-witness theorems. This is a mathematical specification, not a proof of the host square-root loops. The isolated build peaked at 2,956 MiB, above the preferred 2 GiB convenience target.
 
 **Canonical point receipt:** `docs/benchmarks/fault66-canonical-point-math-proofs.json` checks four exact declarations under standard Lean axioms: sign invariance of the curve equation, canonical lifting from either signed root, nonsquare rejection and the zero-ordinate case. This is a mathematical point-lift specification; F21 and its conditional probability/work obligations remain open. The isolated build peaked at 2,957 MiB.
+
+**First-model exceptional-branch receipt:** `docs/benchmarks/p256-exceptional-scalar-group66-proofs.json` checks five exact declarations under standard Lean axioms. Zero scalar and projective infinity bypass the finite checker, and the checked group theorem gives the group identity on those source-shaped paths. The general finite-point/nonzero-scalar checker, complete arithmetic transition, source refinement and conditional probability law remain open. The isolated build peaked at 4,029 MiB.
 
 **Exact existing anchor declarations (inspect signatures first):**
 

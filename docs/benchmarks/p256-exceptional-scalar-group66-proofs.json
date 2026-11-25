@@ -1,0 +1,63 @@
+{
+  "scope": "F21-T1 P256 first-model exceptional scalar and projective-infinity group mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_packed",
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_checked",
+    "Cryptopals.P256ExceptionalScalarGroup66.infinity_checked",
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_group",
+    "Cryptopals.P256ExceptionalScalarGroup66.infinity_scalar_group"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_packed": [
+      "propext"
+    ],
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_checked": [
+      "propext"
+    ],
+    "Cryptopals.P256ExceptionalScalarGroup66.infinity_checked": [
+      "propext"
+    ],
+    "Cryptopals.P256ExceptionalScalarGroup66.zero_scalar_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.P256ExceptionalScalarGroup66.infinity_scalar_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "P256ExceptionalScalarGroup66": {
+      "sourceSha256Lf": "40d46bacf59e5c3062c18a9f0989c59b8c528deb758e25f73df68bd094e8770c",
+      "objectSha256": "49a7bac63f979cda002f060e86cf0cb7f38cfcba4361624f082cfe2f5c547099",
+      "peakJobMiB": 4028.008,
+      "elapsedSeconds": 67.588
+    },
+    "AuditP256ExceptionalScalarGroup66": {
+      "sourceSha256Lf": "46c764459b39311c7b0d4758a7a1b797b40f7a2411ee45b13b3ab2d82bfd7413",
+      "objectSha256": "0ee59b4afa3f7f26460c5cb488ce4bee90bb804c9751ec65d09232a90db275eb",
+      "peakJobMiB": 4028.766,
+      "elapsedSeconds": 15.729
+    }
+  },
+  "reusedLocalObjects": {
+    "P256ScalarGroupComplete": {
+      "sourceSha256Lf": "bb76301927be0e01bc98f3a2fe0a06ee1671ea680934b4e48050998dd7e065e9",
+      "importedObjectSha256": "bcd17b987ac3f0ada0874ff67ea7d93e6a08842bf6598ce68841341eee527e3e",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "The four-limb zero scalar is bounded and packed to zero. Zero scalar and projective infinity satisfy the finite checker automatically; the existing checked group theorem then identifies their source-shaped scalar outputs with the group identity.",
+  "limits": [
+    "The general nonzero scalar and finite-point checker branches remain premises, not discharged results.",
+    "The source-shaped theorem depends on the imported group correctness theorem; this receipt checks only the exceptional branch composition.",
+    "Full F21 first-model arithmetic transitions, finite prefix identities, host code correspondence, conditional probability law, and work bound remain open.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
