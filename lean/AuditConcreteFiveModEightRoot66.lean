@@ -1,0 +1,10 @@
+import ConcreteFiveModEightRoot66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.field_five_mod_eight
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.two_correction_square
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.correction_square
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.concrete_root_sound
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.concrete_canonical_root
+#print axioms Cryptopals.ConcreteFiveModEightRoot66.short_root_eq_spec

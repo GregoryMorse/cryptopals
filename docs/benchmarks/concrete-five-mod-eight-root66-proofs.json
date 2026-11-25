@@ -1,0 +1,48 @@
+{
+  "scope": "F21-T2 p=5 mod 8 square-root mathematics for the recorded curve prime",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.FiveModEightRoot66.root_candidate_sound",
+    "Cryptopals.ConcreteFiveModEightRoot66.field_five_mod_eight",
+    "Cryptopals.ConcreteFiveModEightRoot66.two_correction_square",
+    "Cryptopals.ConcreteFiveModEightRoot66.correction_square",
+    "Cryptopals.ConcreteFiveModEightRoot66.concrete_root_sound",
+    "Cryptopals.ConcreteFiveModEightRoot66.concrete_canonical_root",
+    "Cryptopals.ConcreteFiveModEightRoot66.short_root_eq_spec"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "FiveModEightRoot66": {
+      "sourceSha256Lf": "25ca5490e34cb54a63edb0c1065d0dee8f9064ee3244d939454d15369f5ea183",
+      "objectSha256": "1e3e8c606bb5e8590907258025af92d2e2068016426a7a5d762ddd0652090013"
+    },
+    "AuditFiveModEightRoot66": {
+      "sourceSha256Lf": "3f149a41f87cfb6a38035d3ca5091a940d341a2a752754d1e01d62eef403dfc8",
+      "objectSha256": "7fddc7e6fa9cf516124b3d1154e49be1c926f28e42a3423973e21186d9f4690e"
+    },
+    "ConcreteFiveModEightRoot66": {
+      "sourceSha256Lf": "dd6b8e9f2a6159d0ad8362fcc9b0003729f19607e4e02520483cc4e83d8f46d1",
+      "objectSha256": "30442b5f0a114daa6d23a058c0051b32adcdac2e2b40a741fbf9f4318faa8c8d"
+    },
+    "AuditConcreteFiveModEightRoot66": {
+      "sourceSha256Lf": "cbc319823758afbf991f23e69aa541c1b2675f18c4c6f6ca2ebcbd98348cd43f",
+      "objectSha256": "399893305c04f004b47fabd4b01ca870a3484447abc3058e9768bde9b098425a"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Four modules compiled with -j 1 -M 2048 -DwarningAsError=true using existing certified dependencies; both audit modules reported only standard Lean axioms. Peak working set was not sampled.",
+  "proven": "For a prime p=8k+5, a supplied correction whose square is -1 yields a correct short exponent root for every square input. At the recorded curve prime, the correction is certified by kernel-checked modular arithmetic, and the guarded minimal-sign field result equals the canonical square-root specification on every field input.",
+  "stillOpen": [
+    "Literal Python/C# control-flow refinement and integer representation join for this short route",
+    "Remaining F21 finite arithmetic and conditional event obligations"
+  ]
+}
