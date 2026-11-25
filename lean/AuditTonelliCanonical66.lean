@@ -1,0 +1,6 @@
+import TonelliCanonical66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliCanonical66.canonical_of_trace
+#print axioms Cryptopals.TonelliCanonical66.prime_field_loop_canonical

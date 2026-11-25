@@ -1,0 +1,15 @@
+import TonelliStepInvariant66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliStepInvariant66.initial_square_relation
+#print axioms Cryptopals.TonelliStepInvariant66.square_relation_preserved
+#print axioms Cryptopals.TonelliStepInvariant66.terminal_root_square
+#print axioms Cryptopals.TonelliStepInvariant66.adjustment_power
+#print axioms Cryptopals.TonelliStepInvariant66.least_index_penultimate
+#print axioms Cryptopals.TonelliStepInvariant66.next_factor_penultimate
+#print axioms Cryptopals.TonelliStepInvariant66.next_residue_power
+#print axioms Cryptopals.TonelliStepInvariant66.least_index_exists
+#print axioms Cryptopals.TonelliStepInvariant66.run_exists
+#print axioms Cryptopals.TonelliStepInvariant66.run_sound
+#print axioms Cryptopals.TonelliStepInvariant66.prime_field_loop_terminates

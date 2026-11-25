@@ -1,0 +1,6 @@
+import TonelliManualPower66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliManualPower66.manual_adjustment_eq
+#print axioms Cryptopals.TonelliManualPower66.manual_power_loop_canonical

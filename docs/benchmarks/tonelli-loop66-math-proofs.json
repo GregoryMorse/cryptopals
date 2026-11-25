@@ -1,0 +1,82 @@
+{
+  "scope": "F21-T2 abstract odd-prime Tonelli-Shanks loop, manual powers, and canonical sign result",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 15,
+  "theoremNames": [
+    "Cryptopals.TonelliCanonical66.canonical_of_trace",
+    "Cryptopals.TonelliCanonical66.prime_field_loop_canonical",
+    "Cryptopals.TonelliManualPower66.manual_adjustment_eq",
+    "Cryptopals.TonelliManualPower66.manual_power_loop_canonical",
+    "Cryptopals.TonelliStepInvariant66.adjustment_power",
+    "Cryptopals.TonelliStepInvariant66.initial_square_relation",
+    "Cryptopals.TonelliStepInvariant66.least_index_exists",
+    "Cryptopals.TonelliStepInvariant66.least_index_penultimate",
+    "Cryptopals.TonelliStepInvariant66.next_factor_penultimate",
+    "Cryptopals.TonelliStepInvariant66.next_residue_power",
+    "Cryptopals.TonelliStepInvariant66.prime_field_loop_terminates",
+    "Cryptopals.TonelliStepInvariant66.run_exists",
+    "Cryptopals.TonelliStepInvariant66.run_sound",
+    "Cryptopals.TonelliStepInvariant66.square_relation_preserved",
+    "Cryptopals.TonelliStepInvariant66.terminal_root_square"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "TonelliStepInvariant66": {
+      "sourceSha256Lf": "615be6bd0cc9f1d73f63b1914a7d1ccab6b40fb997c8bd92a3295bd32e47d59c",
+      "objectSha256": "e446868aa7c620efb6544f21f51080783a25eb30c394b358ab3e8e3da6463304"
+    },
+    "AuditTonelliStepInvariant66": {
+      "sourceSha256Lf": "c1ca6806888c6256b71491cfb20fad4fb87782985960243e794527a41912fd9d",
+      "objectSha256": "5ecebfdd3640948143cdad4ab37e9e00769d03791579e1242fd7833d09a17d64"
+    },
+    "TonelliCanonical66": {
+      "sourceSha256Lf": "302243160a8c9bd56769e6245eeba047a02c74d0925326e995aba937904495e1",
+      "objectSha256": "26e17cb17836f4ecb73788a2fea75dda742ce8d4c321098ed25f5a756f2be352"
+    },
+    "AuditTonelliCanonical66": {
+      "sourceSha256Lf": "9a0cded7bfeedf9d6a23bc7f7d82cadfe8483d124ad50a968b49a87f1ff1126e",
+      "objectSha256": "56fed820d74fd2391103a7466dff04228c30f5970afdd2db6ebe189c39e51667"
+    },
+    "TonelliManualPower66": {
+      "sourceSha256Lf": "8f7e32746939f6a98d22f3a9cd457eba8ad726ec5be6e6d3d698a9cce82300d5",
+      "objectSha256": "2000debcae81b97e47b177f44818b7776aa8170d433598c79bd5410f59326673"
+    },
+    "AuditTonelliManualPower66": {
+      "sourceSha256Lf": "2cc0872fc0fcc1506f9a69de68fd5c45bfd4a2670792bb2cae32a345e647caa8",
+      "objectSha256": "15814b68dc0611a00d8fa070f0cd2593a0040bdcfe07ae64f13f0c80fe67a8ab"
+    }
+  },
+  "auditElapsedSeconds": {
+    "AuditTonelliStepInvariant66": 13.857,
+    "AuditTonelliCanonical66": 13.432,
+    "AuditTonelliManualPower66": 14.004
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "assumptions": [
+    "p is prime; exponent is positive; odd is odd; p-1 = odd*2^exponent",
+    "input is a nonzero square and a nonsquare field element is supplied"
+  ],
+  "proved": [
+    "the initial root-square relation",
+    "the exact adjustment exponent and preservation of the root-square relation",
+    "existence and minimality of the next power index",
+    "strictly descending finite abstract loop and sound terminal root",
+    "Euler-criterion initialization of residue and factor order invariants",
+    "canonical minimal-sign output equals the existing root specification",
+    "handwritten modular powers denote all initial and adjustment field powers"
+  ],
+  "stillOpen": [
+    "prove finite deterministic nonresidue search and its optional budget behavior",
+    "refine Python/C# integer operations and control flow to the abstract Run relation",
+    "connect point lifting and remaining F21 word/field operations",
+    "remaining F21 conditional event and work laws"
+  ]
+}
