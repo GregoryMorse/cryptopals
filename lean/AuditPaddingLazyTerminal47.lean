@@ -1,0 +1,7 @@
+import PaddingLazyTerminal47
+
+#print axioms Cryptopals.PaddingLazyTerminal47.lazy_refinement_mem_iff
+#print axioms Cryptopals.PaddingLazyTerminal47.lazy_terminal_sound
+#print axioms Cryptopals.PaddingLazyTerminal47.lazy_terminal_complete
+#print axioms Cryptopals.PaddingLazyTerminal47.input_half_open_width
+#print axioms Cryptopals.PaddingLazyTerminal47.lazy_terminal_euclid_calls_le

@@ -1,0 +1,36 @@
+{
+  "scope": "F07-T3 lazy singleton terminal refinement mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingLazyTerminal47.lazy_refinement_mem_iff",
+    "Cryptopals.PaddingLazyTerminal47.lazy_terminal_sound",
+    "Cryptopals.PaddingLazyTerminal47.lazy_terminal_complete",
+    "Cryptopals.PaddingLazyTerminal47.input_half_open_width",
+    "Cryptopals.PaddingLazyTerminal47.lazy_terminal_euclid_calls_le"
+  ],
+  "axiomDependenciesForEveryCheckedName": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "freshCheckedModules": {
+    "PaddingLazyTerminal47": {
+      "sourceSha256Lf": "94296b7a91ff013558197a2892be57bc6d4bf9f66bb289e45470582ebc48160d",
+      "objectSha256": "c79b49e1b507476106a8c1fe1a55a59318938355722f000b8478dd4338fbeacb"
+    },
+    "AuditPaddingLazyTerminal47": {
+      "sourceSha256Lf": "c077cc2e6ff757909cd60978c50b2103c779ca6104b791782874e80c201a75e7",
+      "objectSha256": "fddfb3ce0dea0edf31c24f5beb2bc7d34e6c9375b8fc40dc92132148e28f47d1"
+    }
+  },
+  "claim": "For valid nonnegative and strictly separated signed input intervals, a positive multiplier, a positive modulus and an ordered canonical residue window, direct signedReadout returns a candidate exactly when the eager windowRefine has a unique natural candidate, and returns that same candidate. Membership in the direct finite hit union is equivalent to membership in the eager merged refinement. With input endpoints below 2^b and modulus below 2^b, the direct readout uses at most (2*n+b)*4*(2*b+1) Euclidean floor-sum calls for n input intervals, independent of the eager quotient proposal count.",
+  "buildNote": "The new module and exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Prerequisite mathematical modules were freshly rebuilt in an isolated Lean path.",
+  "limits": [
+    "The direct bulk path applies to terminal singleton readout; iterative non-singleton refinement still requires a practical symbolic or bounded representation.",
+    "The input intervals must already be valid and strictly separated.",
+    "Big-integer bit cost, Python/C# implementation correspondence, and the full source/controller recovery-work gate remain open."
+  ]
+}
