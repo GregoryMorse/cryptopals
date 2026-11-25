@@ -1,0 +1,7 @@
+import FiniteOneWitnessBudget61
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.FiniteOneWitnessBudget61.power_first_two
+#print axioms Cryptopals.FiniteOneWitnessBudget61.one_witness_block_half
+#print axioms Cryptopals.FiniteOneWitnessBudget61.one_witness_exhaustion_128

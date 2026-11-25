@@ -93,6 +93,13 @@ checked [finite-selection receipt](benchmarks/finite-candidate-selection61-proof
 does not establish an admitted-count or density bound for the concrete
 generated parameters, and it does not join the remaining result events.
 
+`FiniteOneWitnessBudget61` proves a witness-only alternative: for a finite
+pool of size `N` with at least one admitted candidate, `128 * N` independent
+uniform draws have exhaustion probability at most `2^-128`. The proof derives
+the block inequality `2 * (N - 1)^N ≤ N^N` from the first two binomial terms.
+It does not establish that the concrete generated-parameter pool contains an
+admitted candidate; F16-T3 remains open on that premise and on the full join.
+
 The statements and proofs are in `lean/TwoPrimePowerRoundtrip.lean`.
 The seven endpoint names, the Lean version and the measured memory are recorded
 in [the arithmetic receipt](benchmarks/key-selection61-rsa-roundtrip.json).

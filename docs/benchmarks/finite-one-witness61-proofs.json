@@ -1,0 +1,39 @@
+{
+  "scope": "F16-T3 pure finite one-witness exhaustion budget for challenge 61 parameter selection",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.FiniteOneWitnessBudget61.power_first_two",
+    "Cryptopals.FiniteOneWitnessBudget61.one_witness_block_half",
+    "Cryptopals.FiniteOneWitnessBudget61.one_witness_exhaustion_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "FiniteOneWitnessBudget61": {
+      "sourceSha256Lf": "8f55eafd0617e953964969b30381bb03ef60b5a390bb640a544876c74ed47f0f",
+      "objectSha256": "47bc188367357d5bd02235d513f50ce752de0064200d324cf1149db3df6d346b",
+      "peakJobMiB": 2156.883,
+      "elapsedSeconds": 12.153
+    },
+    "AuditFiniteOneWitnessBudget61": {
+      "sourceSha256Lf": "6ba3415ab158281f07778980f00ed050d91e858968bc452db022260c08acc85f",
+      "objectSha256": "87c3767b71d79961037d7a69bd64a62864c2829ca052d18210c0cdd7d023dfbd",
+      "peakJobMiB": 2142.512,
+      "elapsedSeconds": 10.101
+    }
+  },
+  "claim": "For a finite population of N values with at least one admitted candidate, 128*N independent uniform draws have full-exhaustion count times 2^128 at most the full source count. The elementary block inequality is proved without a supplied density or arithmetic budget certificate.",
+  "limits": [
+    "An admitted witness for the concrete generated-parameter pool has not been proved here; the theorem does not assert general prime/curve-parameter existence.",
+    "The 128*N draw budget is finite but may be impractical for a large pool.",
+    "The remaining challenge 61 result events and host/manual joins are not composed; F16-T3 remains pending.",
+    "The source and audit peaks modestly exceed the preferred 2 GiB Lean RAM target."
+  ]
+}
