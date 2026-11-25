@@ -1,0 +1,6 @@
+import PaddingFastWindowCount47
+
+#print axioms Cryptopals.PaddingFastWindowCount47.fast_window_count_correct
+#print axioms Cryptopals.PaddingFastWindowCount47.window_hits_subset
+#print axioms Cryptopals.PaddingFastWindowCount47.window_hits_between_mem
+#print axioms Cryptopals.PaddingFastWindowCount47.fast_window_interval_correct

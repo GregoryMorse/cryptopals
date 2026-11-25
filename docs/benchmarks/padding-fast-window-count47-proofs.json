@@ -1,0 +1,136 @@
+{
+  "scope": "F07-T3 exact Euclidean floor-sum evaluation and half-open residue-window interval count",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 16,
+  "theoremNames": [
+    "Cryptopals.PaddingFloorSumEuclid47.div_normalize",
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_normalize",
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_normalize_closed",
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_zero",
+    "Cryptopals.PaddingFloorSumEuclid47.reciprocal_threshold",
+    "Cryptopals.PaddingFloorSumEuclid47.sum_lt_indicator",
+    "Cryptopals.PaddingFloorSumEuclid47.threshold_count",
+    "Cryptopals.PaddingFloorSumEuclid47.source_quotient_le",
+    "Cryptopals.PaddingFloorSumEuclid47.reciprocal_value_le",
+    "Cryptopals.PaddingFloorSumEuclid47.reflected_inner_sum",
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_reciprocal",
+    "Cryptopals.PaddingFloorSumEuclid47.fastFloorSum_correct",
+    "Cryptopals.PaddingFastWindowCount47.fast_window_count_correct",
+    "Cryptopals.PaddingFastWindowCount47.window_hits_subset",
+    "Cryptopals.PaddingFastWindowCount47.window_hits_between_mem",
+    "Cryptopals.PaddingFastWindowCount47.fast_window_interval_correct"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingFloorSumEuclid47.div_normalize": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_normalize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_normalize_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.reciprocal_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.sum_lt_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.threshold_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.source_quotient_le": [
+      "propext"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.reciprocal_value_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.reflected_inner_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.floor_sum_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFloorSumEuclid47.fastFloorSum_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFastWindowCount47.fast_window_count_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFastWindowCount47.window_hits_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFastWindowCount47.window_hits_between_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingFastWindowCount47.fast_window_interval_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingFloorSumEuclid47": {
+      "sourceSha256Lf": "d42185e65f9fcda65c5f764fcbdc331207327bd29b4cf666db3e33bc04e1b562",
+      "objectSha256": "6824ea05699b9c9b3b106a016e7fe846a52332a066407f05fc4726bc531a705f",
+      "peakJobMiB": 2118.492,
+      "elapsedSeconds": 11.501
+    },
+    "AuditPaddingFloorSumEuclid47": {
+      "sourceSha256Lf": "9d49bd3821e85e6ae3e17d9e7d3bab15efce816d4cbe2871cf2b001030bc351a",
+      "objectSha256": "459bb303da99e792c1f813863bf31fbe38a85cf2270c2943a5f62e0574c6ae85",
+      "peakJobMiB": 2089.934,
+      "elapsedSeconds": 9.207
+    },
+    "PaddingFastWindowCount47": {
+      "sourceSha256Lf": "b2630ab97fc8e340b7fd64a0675808ffd1510904551270f15510a3af63401682",
+      "objectSha256": "5c725768f8590e16634f140be2874424f766ce2bb89c23767d0e8585fbcac422",
+      "peakJobMiB": 2106.918,
+      "elapsedSeconds": 9.569
+    },
+    "AuditPaddingFastWindowCount47": {
+      "sourceSha256Lf": "2ea03533d47e89882d19d51eb1f72291f9ba56f1127dd88424c3585c01d03d08",
+      "objectSha256": "fc0858872dc569c60f7fcfe2ba31525f822aa1f6d736ff5405436d3ee732eab0",
+      "peakJobMiB": 2090.656,
+      "elapsedSeconds": 9.199
+    }
+  },
+  "claim": "Normalization and lattice-index reciprocity prove a structurally terminating Euclidean floor-sum evaluator equal to the full finite sum for every positive modulus. Two such evaluators compute exactly the number of natural candidates in any half-open interval whose product residue falls in a specified inclusive window.",
+  "limits": [
+    "The evaluator makes one recursive call on the strictly smaller slope remainder, but this receipt does not formalize an explicit bit-length step or big-integer cost bound.",
+    "The result counts one modular window on a natural-number interval. Efficient singleton readout for multiple constraints, the signed-integer/controller correspondence, and a practical full attack work configuration remain open.",
+    "The full F07-T3 probability/source-realization gate remains pending; the existing sampled-hybrid failure bound is unchanged.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
