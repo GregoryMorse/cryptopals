@@ -1,0 +1,37 @@
+{
+  "scope": "F07-T3 exact multi-interval modular-window singleton readout",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingMultiWindowCount47.hitUnion_mem_iff",
+    "Cryptopals.PaddingMultiWindowCount47.separated_head_disjoint",
+    "Cryptopals.PaddingMultiWindowCount47.countMany_eq_card",
+    "Cryptopals.PaddingMultiWindowCount47.scanUnique_sound",
+    "Cryptopals.PaddingMultiWindowCount47.scanUnique_complete",
+    "Cryptopals.PaddingMultiWindowCount47.readoutMany_sound",
+    "Cryptopals.PaddingMultiWindowCount47.readoutMany_complete"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingMultiWindowCount47": {
+      "sourceSha256Lf": "04bc7475dcdc053e3b0489a12c3dc974e747725fb37a9f7ce621475e6424214f",
+      "objectSha256": "710fef6db21e81546e56006c2082d084af636fae838c2148baeaecf05d25336d",
+      "peakJobMiB": 2108.281,
+      "elapsedSeconds": 10.056
+    },
+    "AuditPaddingMultiWindowCount47": {
+      "sourceSha256Lf": "b5cc3df627bb46f97a4217d2aa4ed6dc5749b54fbcddac24281849ff679bc862",
+      "objectSha256": "6695d88f61867327e2d63284d2fb72465d50fff6d404ee4c89e1df858d1f5d0a",
+      "peakJobMiB": 2090.625,
+      "elapsedSeconds": 8.929
+    }
+  },
+  "claim": "For a finite list of ordered, separated half-open natural-number intervals, the sum of executable Euclidean modular-window counts is exactly the cardinality of the union of candidate hits. A total Option readout is sound and complete for the union's singleton case.",
+  "limits": [
+    "Separation and ordering are explicit hypotheses. A proof that the existing signed refinement's merge output satisfies these hypotheses is still required.",
+    "The bridge from signed inclusive intervals to this natural-number half-open interface, source-controller correspondence and total work/probability gate remain open.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}

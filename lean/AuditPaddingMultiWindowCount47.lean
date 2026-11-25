@@ -1,0 +1,9 @@
+import PaddingMultiWindowCount47
+
+#print axioms Cryptopals.PaddingMultiWindowCount47.hitUnion_mem_iff
+#print axioms Cryptopals.PaddingMultiWindowCount47.separated_head_disjoint
+#print axioms Cryptopals.PaddingMultiWindowCount47.countMany_eq_card
+#print axioms Cryptopals.PaddingMultiWindowCount47.scanUnique_sound
+#print axioms Cryptopals.PaddingMultiWindowCount47.scanUnique_complete
+#print axioms Cryptopals.PaddingMultiWindowCount47.readoutMany_sound
+#print axioms Cryptopals.PaddingMultiWindowCount47.readoutMany_complete
