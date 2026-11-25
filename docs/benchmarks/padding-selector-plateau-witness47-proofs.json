@@ -1,0 +1,43 @@
+{
+  "scope": "F07-T3 finite honest-selector plateau counterexample",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_oracle_honest",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_first_hit",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_first_progress",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_state_intervals",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_state_previous",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_state_domain",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_candidates",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_second_hit",
+    "Cryptopals.PaddingSelectorPlateauWitness47.fixture_second_hit_is_plateau",
+    "Cryptopals.PaddingSelectorPlateauWitness47.reachable_honest_plateau",
+    "Cryptopals.PaddingSelectorPlateauWitness47.universal_selector_separation_false"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSelectorPlateauWitness47": {
+      "sourceSha256Lf": "6c5ff624f2bc383b9141e2a650f221c9ef54bf981cefbec8d4cf4282b8203dcb",
+      "objectSha256": "87bb85512d60b15707ffa4c6e1f301460aff3c46f603b6c971ce8626d346632d",
+      "peakJobMiB": 2316.25,
+      "elapsedSeconds": 11.805
+    },
+    "AuditPaddingSelectorPlateauWitness47": {
+      "sourceSha256Lf": "7ad92eac62c7bf3854e4f1e5f0dcc8d53963f21580f4fc8b19e794cdb727290b",
+      "objectSha256": "8d3c94f0e515fab0b4bde3d16596f816364d57e5108f6a21801f23b6db9dd9a6",
+      "peakJobMiB": 2307.551,
+      "elapsedSeconds": 11.017
+    }
+  },
+  "claim": "For block-width parameter b=8, modulus 58, and true candidate 21, the Boolean oracle exactly matches the prefix-acceptance law. Its first positive selected hit is multiplier 12 and produces the domain-valid state with candidates {16,21}; a subsequent selected hit is multiplier 23, which both candidates satisfy. Hence the universal claim that every selected honest hit separates a current rival is false.",
+  "limits": [
+    "This is a counterexample to a proposed unconditional selector premise, not a proof that the adaptive algorithm cannot eventually recover. The temporary exhaustive probe also observed recovery in this instance but is not part of the theorem claim.",
+    "A total adaptive progress proof must bound or escape plateaus and reach the separating-step threshold; the finite-source hybrid guarantee remains valid independently.",
+    "The temporary probe source and its scratch outputs were removed after this formal witness was checked.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
