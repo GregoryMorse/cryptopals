@@ -1,0 +1,6 @@
+import PaddingPeriodicScan47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingPeriodicScan47.scan_finds_before_witness
+#print axioms Cryptopals.PaddingPeriodicScan47.scan_finds_accepted_in_period

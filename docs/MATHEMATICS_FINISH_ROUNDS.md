@@ -508,6 +508,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-selector-plateau-witness47-proofs.json` (11 exact names; a valid honest finite fixture with `b=8`, modulus `58`, true candidate `21`, and first selected multiplier `12` reaches candidates `{16,21}`; the next selected multiplier `23` retains both. Lean proves the universal every-hit-separates premise false). The isolated Lean peak was 2,316 MiB. F07-T3 now requires a plateau-escape or amortized separating-progress bound, not a no-plateau premise; it remains pending.
 
 - `docs/benchmarks/padding-periodic-separation47-proofs.json` (6 exact names; the exact separation-count witness lifts into every full modulus-length multiplier interval while preserving acceptance for the true candidate and rejection for a fixed rival). The isolated Lean peak was 1,213 MiB. This establishes periodic witness existence, not selector visitation or a plateau-escape work bound; F07-T3 stays pending.
+- `docs/benchmarks/padding-periodic-scan47-proofs.json` (2 exact names; a full-period finite linear scan returns its first accepted hit no later than a known separating witness). Isolated Lean peak 1,212 MiB. The first hit may be a plateau, so this does not yet establish repeated selector visitation or close F07-T3.
 
 **C2 task register; the first unchecked dependency controls advancement:**
 

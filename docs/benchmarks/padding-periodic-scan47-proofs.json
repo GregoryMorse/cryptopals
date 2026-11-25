@@ -1,0 +1,36 @@
+{
+  "scope": "F07-T3 first-hit placement in a full-period finite scan",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.PaddingPeriodicScan47.scan_finds_before_witness",
+    "Cryptopals.PaddingPeriodicScan47.scan_finds_accepted_in_period"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingPeriodicScan47": {
+      "sourceSha256Lf": "0ad973e3fd2adbe1d3fb0553b1c6d11ef3847f8ed5e3a109ed2eb30700e0e2c1",
+      "objectSha256": "b01e82958d7226e0ed9106c318ae89abc7694234cabfc0bac95a16bf60689ab1",
+      "peakJobMiB": 1212.457,
+      "elapsedSeconds": 1.516
+    },
+    "AuditPaddingPeriodicScan47": {
+      "sourceSha256Lf": "4f1bb2d40f98a290620ad37aa61eeedaa179d55f02d5e8c677b3d6c7a5a9e1a6",
+      "objectSha256": "f6c0828d041d64798ce283e0a49d5783253de98923a9e5b95ed17fbf4f8e4ff9",
+      "peakJobMiB": 1203.688,
+      "elapsedSeconds": 1.293
+    }
+  },
+  "claim": "Given an accepted witness inside a finite linear scan budget, the scan returns its earliest accepted hit no later than that witness. The periodic separation theorem supplies such a witness in every full modulus-length scan under its stated hypotheses.",
+  "limits": [
+    "The earliest accepted hit may be a plateau hit and need not reject the rival.",
+    "This does not yet prove repeated controller visits reach a separating witness before changing selection branches or exhausting fuel; F07-T3 remains pending."
+  ]
+}
