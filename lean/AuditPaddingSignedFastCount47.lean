@@ -1,0 +1,8 @@
+import PaddingSignedFastCount47
+
+#print axioms Cryptopals.PaddingSignedFastCount47.residue_cast
+#print axioms Cryptopals.PaddingSignedFastCount47.signed_window_iff
+#print axioms Cryptopals.PaddingSignedFastCount47.refined_candidate_iff
+#print axioms Cryptopals.PaddingSignedFastCount47.signed_refined_hits_eq
+#print axioms Cryptopals.PaddingSignedFastCount47.signed_refined_count_eq_fast
+#print axioms Cryptopals.PaddingSignedFastCount47.signed_refined_count_int

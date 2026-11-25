@@ -1,0 +1,76 @@
+{
+  "scope": "F07-T3 exact signed-interval to natural Euclidean window-count join",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingSignedFastCount47.residue_cast",
+    "Cryptopals.PaddingSignedFastCount47.signed_window_iff",
+    "Cryptopals.PaddingSignedFastCount47.refined_candidate_iff",
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_hits_eq",
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_count_eq_fast",
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_count_int"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingSignedFastCount47.residue_cast": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSignedFastCount47.signed_window_iff": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSignedFastCount47.refined_candidate_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_hits_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_count_eq_fast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSignedFastCount47.signed_refined_count_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingSignedFastCount47": {
+      "sourceSha256Lf": "7c475e8ad0f7f4b60e0b8d9a5d8f6e2706e369a15f18e750bb48fec52f2dd0cf",
+      "objectSha256": "f08bb90755a159624e454ea817508c68b7c8db1081231d0f35687c3cb91d1d85",
+      "peakJobMiB": 2259.773,
+      "elapsedSeconds": 10.906
+    },
+    "AuditPaddingSignedFastCount47": {
+      "sourceSha256Lf": "24eefff816ac6a244e3b5e06897375e7eaef69bb73e73c9af5b91145ed74c254",
+      "objectSha256": "f70e76f21721f72c53722b81bae81135e3a70f62c1b8f3a181f66d361e6b2129",
+      "peakJobMiB": 2244.68,
+      "elapsedSeconds": 9.545
+    }
+  },
+  "reusedLocalObjects": {
+    "PaddingFastWindowCount47": {
+      "sourceSha256Lf": "b2630ab97fc8e340b7fd64a0675808ffd1510904551270f15510a3af63401682",
+      "importedObjectSha256": "5c725768f8590e16634f140be2874424f766ce2bb89c23767d0e8585fbcac422",
+      "sourcePredatesObject": true
+    },
+    "PaddingWindowRefine47": {
+      "sourceSha256Lf": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14",
+      "importedObjectSha256": "dfd4ff60126adcf3b40675589d1d5cac8864fd09d56e7929a889bb81400dd8f7",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "On positive signed multiplier and modulus, nonnegative ordered interval endpoints, and a canonical inclusive residue window below the modulus, the finite candidate set of the existing exact signed interval refinement has precisely the count returned by the two-call natural-number Euclidean evaluator.",
+  "limits": [
+    "The signed refined-candidate Finset is a noncomputable mathematical specification; the count evaluator is executable.",
+    "The theorem covers one input interval and one residue window. Efficient multiple-window singleton readout, controller source correspondence and total work remain open.",
+    "The full F07-T3 probability/source-realization gate remains pending; the existing sampled-hybrid failure bound is unchanged.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
