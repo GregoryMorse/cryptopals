@@ -1,0 +1,38 @@
+{
+  "scope": "F07-T3 optimized-controller prefix joined to deterministic full-period mathematical fallback",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingPeriodBatchResume47.run_then_batch_recovers",
+    "Cryptopals.PaddingPeriodBatchResume47.run_then_batch_work_le",
+    "Cryptopals.PaddingPeriodBatchResume47.hybrid_calls_le"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingPeriodBatchResume47": {
+      "sourceSha256Lf": "dc4458db89c4f6242ee9f68d4d9af01ac1ec411cae565f0c2c9d4547d5a18361",
+      "objectSha256": "5afa5f478e666c129d01260a45f5a60ada94fce119905fa87ea13f37d375536b",
+      "peakJobMiB": 1381.207,
+      "elapsedSeconds": 2.223
+    },
+    "AuditPaddingPeriodBatchResume47": {
+      "sourceSha256Lf": "c93bf07fda39ac7ada9916dc2922b59e9c800d2e9b1c40f22dd1dfd1cb3e7aac",
+      "objectSha256": "2448a559e29cfbf4eeef8929331e4416bcc55668921f6ce2862132e8c962013e",
+      "peakJobMiB": 1371.516,
+      "elapsedSeconds": 2.076
+    }
+  },
+  "claim": "For an honest oracle, a canonical unit message retained by the starting intervals, even b >= 2, and modulus >= 6b, the actual optimized run followed on failure by one full-period accepted-query batch retains exactly the true canonical candidate. The branch-aware hybrid call counter is at most optimized fuel plus modulus.toNat.",
+  "limits": [
+    "The fallback is a mathematical candidate relation, not yet an executable Python/C# controller branch or a Lean proof that the optimized single-interval selector converges by itself.",
+    "The modulus-length worst-case fallback is finite but potentially impractical.",
+    "This theorem assumes an honest oracle and a unit message. It does not discharge the joint 2^-128 failure law or the practical whole-work gate; F07-T3 remains pending."
+  ]
+}

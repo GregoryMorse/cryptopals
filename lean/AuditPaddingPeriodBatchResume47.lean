@@ -1,0 +1,7 @@
+import PaddingPeriodBatchResume47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingPeriodBatchResume47.run_then_batch_recovers
+#print axioms Cryptopals.PaddingPeriodBatchResume47.run_then_batch_work_le
+#print axioms Cryptopals.PaddingPeriodBatchResume47.hybrid_calls_le
