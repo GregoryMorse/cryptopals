@@ -1,0 +1,48 @@
+{
+  "scope": "F07-T3 finite shared-source joint rival-survival and exhaustion probability",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedMaskAggregation47.exact_masks_disjoint",
+    "Cryptopals.PaddingSharedMaskAggregation47.survivor_in_mask_subset",
+    "Cryptopals.PaddingSharedMaskAggregation47.survivor_across_masks_budget",
+    "Cryptopals.PaddingSharedJoint47.rival_survivors_budget",
+    "Cryptopals.PaddingSharedJoint47.shared_source_card",
+    "Cryptopals.PaddingSharedJoint47.joint_bad_budget",
+    "Cryptopals.PaddingSharedCandidate47.candidate_joint_bad_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedMaskAggregation47": {
+      "sourceSha256Lf": "a9626efa91e375814cbc92f0b36d19de4be06e6c6279002c93c06b23b1bc4374",
+      "objectSha256": "d3ef8da025a01d8fd96e65e74f06144d11316d6040116b91ed46b3d161e07637"
+    },
+    "PaddingSharedJoint47": {
+      "sourceSha256Lf": "46572c89d007e5b43b079369de4d6964c8adf3d274ee66ab677836d4c5bf56d5",
+      "objectSha256": "41298333774ade09bf80b1d04813ca060961d17c80aad0d250746eb4ce10404a"
+    },
+    "PaddingSharedCandidate47": {
+      "sourceSha256Lf": "381a8cfe5397aed1037b58964c2f619c9d69212c8c4318384a5f297918aac84f",
+      "objectSha256": "ff6477633b6570e5723dfe07865fe2f45ae918ea2ab72eff6809f2624b72f994"
+    },
+    "AuditPaddingSharedJoint47": {
+      "sourceSha256Lf": "741d335f0fbd0c5d193b60bc917e0c8ea57d27de0dd5aae8e057bf3599e30aee",
+      "objectSha256": "aabf9c613ea1e7f7fb9ba053e0a9c0d6a4ab3b6b6e63ad8c1edc5b35b6c750ca"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Four fresh modules and the exact-name axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true; prerequisite shared-sampler and candidate-budget modules were also compiled under this cap. Peak working set was not sampled.",
+  "proven": "Exact masks are disjoint. Summing the fixed-mask rival counts over all eligible masks and all finite rivals stays within one 2^-129 share of the shared three-word raw source, given the candidate-count budget. The independent exhaustion count gets the other 2^-129 share. Lean proves the union jointBad is at most 2^-128 of the finite raw source, and specializes its arithmetic premises to all candidates distinct from the canonical message using the existing separating-query theorem.",
+  "stillOpen": [
+    "Prove that the executable shared sampler and its candidate elimination event are contained in this counted jointBad set, including the actual observed success mask and deterministic output schedule.",
+    "Implement and validate the shared sampler path consistently in Python and C#, with practical whole-work accounting."
+  ]
+}

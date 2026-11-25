@@ -1,0 +1,11 @@
+import PaddingSharedCandidate47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedMaskAggregation47.exact_masks_disjoint
+#print axioms Cryptopals.PaddingSharedMaskAggregation47.survivor_in_mask_subset
+#print axioms Cryptopals.PaddingSharedMaskAggregation47.survivor_across_masks_budget
+#print axioms Cryptopals.PaddingSharedJoint47.rival_survivors_budget
+#print axioms Cryptopals.PaddingSharedJoint47.shared_source_card
+#print axioms Cryptopals.PaddingSharedJoint47.joint_bad_budget
+#print axioms Cryptopals.PaddingSharedCandidate47.candidate_joint_bad_budget
