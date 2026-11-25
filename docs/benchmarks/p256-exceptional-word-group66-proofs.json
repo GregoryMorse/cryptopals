@@ -1,0 +1,35 @@
+{
+    "scope":  "F21-T1 zero-scalar and projective-infinity word/API group joins",
+    "pureMathematicsOnly":  true,
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "passed":  true,
+    "checkedExactNames":  4,
+    "theoremNames":  [
+                         "Cryptopals.P256ExceptionalWordGroup66.zero_scalar_word_group",
+                         "Cryptopals.P256ExceptionalWordGroup66.infinity_scalar_word_group",
+                         "Cryptopals.P256ExceptionalWordGroup66.zero_scalar_api_group",
+                         "Cryptopals.P256ExceptionalWordGroup66.infinity_scalar_api_group"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "Classical.choice",
+                                 "Quot.sound",
+                                 "propext"
+                             ],
+    "allCheckedAxiomListsWithinUnion":  true,
+    "freshCheckedModules":  {
+                                "P256ExceptionalWordGroup66":  {
+                                                                   "sourceSha256Lf":  "a83b88636ca841df4d3b299e636e96891687fa489baeb8a10e2d1a87e5971d40",
+                                                                   "objectSha256":  "816bb668a55df31cf2b713d47ad38afa6cc26a6bd2167a3edbad99c24a054a69"
+                                                               },
+                                "AuditP256ExceptionalWordGroup66":  {
+                                                                        "sourceSha256Lf":  "ed418795818c1e57d4c27126cee442b759397d56180b12673add667d207c7da7",
+                                                                        "objectSha256":  "7cc17523ddc91050bc8e531fa788e6ac959c8d1d5407febb5111f4388e60881b"
+                                                                    }
+                            },
+    "compilerMemoryLimitMiB":  2048,
+    "peakWorkingSetMiB":  null,
+    "openObligations":  [
+                            "General finite-input checker and prefix identities",
+                            "Remaining F21 word/field joins"
+                        ]
+}

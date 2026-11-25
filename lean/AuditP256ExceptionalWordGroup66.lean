@@ -1,0 +1,8 @@
+import P256ExceptionalWordGroup66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256ExceptionalWordGroup66.zero_scalar_word_group
+#print axioms Cryptopals.P256ExceptionalWordGroup66.infinity_scalar_word_group
+#print axioms Cryptopals.P256ExceptionalWordGroup66.zero_scalar_api_group
+#print axioms Cryptopals.P256ExceptionalWordGroup66.infinity_scalar_api_group
