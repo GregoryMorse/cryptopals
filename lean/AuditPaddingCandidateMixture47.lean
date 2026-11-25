@@ -1,0 +1,5 @@
+import PaddingCandidateMixture47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateMixture47.weighted_fresh_source_failure_128

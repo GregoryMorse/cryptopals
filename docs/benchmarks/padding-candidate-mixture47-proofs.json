@@ -1,0 +1,34 @@
+{
+  "scope": "F07-T3 finite mixture of candidate-sized fresh-source conditional failure laws",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 1,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateMixture47.weighted_fresh_source_failure_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCandidateMixture47": {
+      "sourceSha256Lf": "2f6f5be63e57010216530f5c5d1e69603a13fea7c889206f0a1eadfa141df595",
+      "objectSha256": "aa4494527231d84bcc796a548c1ff07651392b3790cc63a438758f3976a33b53"
+    },
+    "AuditPaddingCandidateMixture47": {
+      "sourceSha256Lf": "c834262faa07ce30e9014e6155e00c4940f48f9c6853ccb296e7f4e707d8a54f",
+      "objectSha256": "d69d14ae0d390a650864adc1b002ccde127c32450cef2cd531e0ffa76cec1573"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after compiling their three new dependencies under the same cap. The exact name reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For any finite normalized nonnegative rational weight distribution on valid prior interval states retaining the true message, the weighted average of the candidate-sized fixed-state head-failure fractions is at most 2^-128. Each conditional fraction is computed on a fresh uniform finite raw-word source and includes bounded-sampler exhaustion. No independence among the prior states is required.",
+  "stillOpen": [
+    "The theorem models conditional fresh-source uniformity explicitly; a concrete Python/C# random-source implementation and its coupling to the actual adaptive controller have not been proved.",
+    "Even candidate-sized fallback trial counts remain large; practical optimized whole-work and full F07-T3 acceptance remain open."
+  ]
+}
