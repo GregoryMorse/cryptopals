@@ -1,0 +1,9 @@
+import PaddingPeriodicWalk47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingPeriodicWalk47.budget_walk_length_le
+#print axioms Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_witness
+#print axioms Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_separating_query
+#print axioms Cryptopals.PaddingPeriodicWalk47.rejecting_refinement_excludes_rival
+#print axioms Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_eliminating_query

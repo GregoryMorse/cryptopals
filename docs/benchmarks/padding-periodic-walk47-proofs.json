@@ -1,0 +1,39 @@
+{
+  "scope": "F07-T3 budget-preserving periodic scan and fixed-rival elimination",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingPeriodicWalk47.budget_walk_length_le",
+    "Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_witness",
+    "Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_separating_query",
+    "Cryptopals.PaddingPeriodicWalk47.rejecting_refinement_excludes_rival",
+    "Cryptopals.PaddingPeriodicWalk47.budget_walk_reaches_eliminating_query"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingPeriodicWalk47": {
+      "sourceSha256Lf": "7ca81edf824525501c7ac925c3534f04111632e693ec34d213a3b31f6c05e721",
+      "objectSha256": "f968f47f373718f38e4f7e007c9b66e659bc8c2ff85185488935816f0cc2617b",
+      "peakJobMiB": 1388.723,
+      "elapsedSeconds": 2.727
+    },
+    "AuditPaddingPeriodicWalk47": {
+      "sourceSha256Lf": "e4dc9668ee85b45fa0719858b7d3050c54fc3e24a9a37da9cbd3f33d73663fac",
+      "objectSha256": "16dd9816c5c200c21ade69ddd77752f4347aed2e019988e00dcb9f252e6cb848",
+      "peakJobMiB": 1370.969,
+      "elapsedSeconds": 2.276
+    }
+  },
+  "claim": "A recursive linear scan subtracts exactly the calls spent from its remaining query budget. An accepted witness within that budget is eventually visited even after plateau hits. Under the existing exact separation count, a full modulus-length budget visits a query whose exact interval refinement excludes any fixed different canonical rival.",
+  "limits": [
+    "This abstract budget walk matches the arithmetic of the multi-interval linear branch but is not yet proved equivalent to the complete state-dependent controller across interval-count branch changes.",
+    "The theorem eliminates one fixed rival; a joint whole-controller work bound and the stated dependence-law probability bound remain open. F07-T3 stays pending."
+  ]
+}
