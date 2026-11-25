@@ -1,5 +1,5 @@
 {
-  "scope": "F07-T3 canonical post-run readout arithmetic bound over domain-valid controller states",
+  "scope": "F07-T3 canonical readout after an extra adaptive refinement over domain-valid controller states",
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "passed": true,
@@ -37,6 +37,8 @@
   "stillOpen": [
     "The worst-case component factor 256^bytes is not a practical whole-controller complexity bound",
     "Controller progress, earlier query/refinement work and big-integer bit-operation costs",
-    "Literal Python/C# controller, codec and source realization correspondence"
-  ]
+    "Literal Python/C# controller, codec and source realization correspondence",
+    "Adoption of this extra-refinement readout by an executable route, if desired"
+  ],
+  "interpretation": "This instrumented route performs another adaptive refinement after the controller run. It is not the built-in postRunReadout singleton-list check."
 }

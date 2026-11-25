@@ -1,0 +1,11 @@
+import PaddingFinalReadoutWork47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingFinalReadoutWork47.final_readout_value
+#print axioms Cryptopals.PaddingFinalReadoutWork47.final_readout_work_bound
+#print axioms Cryptopals.PaddingFinalReadoutWork47.run_final_readout_work_bound
+#print axioms Cryptopals.PaddingFinalReadoutWork47.singleton_half_open_width
+#print axioms Cryptopals.PaddingFinalReadoutWork47.singleton_final_readout_work_bound
+#print axioms Cryptopals.PaddingFinalReadoutWork47.singleton_final_readout_exact_and_work
+#print axioms Cryptopals.PaddingFinalReadoutWork47.run_separating_final_readout_exact_and_work

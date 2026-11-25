@@ -1,0 +1,41 @@
+{
+  "scope": "F07-T3 alternative full-window readout of the controller final state and conditional singleton work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingFinalReadoutWork47.final_readout_value",
+    "Cryptopals.PaddingFinalReadoutWork47.final_readout_work_bound",
+    "Cryptopals.PaddingFinalReadoutWork47.run_final_readout_work_bound",
+    "Cryptopals.PaddingFinalReadoutWork47.singleton_half_open_width",
+    "Cryptopals.PaddingFinalReadoutWork47.singleton_final_readout_work_bound",
+    "Cryptopals.PaddingFinalReadoutWork47.singleton_final_readout_exact_and_work",
+    "Cryptopals.PaddingFinalReadoutWork47.run_separating_final_readout_exact_and_work"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingFinalReadoutWork47": {
+      "sourceSha256Lf": "3f61a028d28b03eeeb0554f7bc6bec0c6815d870d391f8f9fa6d6db2ce1397ad",
+      "objectSha256": "78f2f4da9a8d4c2e0bf0b6b5fd21157bab0e0812b2ea5f5ee2b82149bf776187"
+    },
+    "AuditPaddingFinalReadoutWork47": {
+      "sourceSha256Lf": "e62aae3926f049f30b2bdff6071c4ca51fefc2b09547a7d2565e86ed4120871b",
+      "objectSha256": "a2a7fd07f801efac8e1c632b530bb801004db3ace8445ab2f527b5c6ee8da27b"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fourteen missing local dependencies, the new mathematics module and its audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true. All seven exact names reported only standard Lean axioms. Peak working set was not sampled.",
+  "proven": "The instrumented alternative readout uses the current final intervals without another refinement and returns the same Option Nat as signedReadout. Every domain-valid controller run has the stated byte-width input-only Euclidean-call bound for this alternative. Under the existing explicit separating-progress and retention premises, the final candidate set is singleton and the alternative returns the true candidate with at most 12*(2*log2(modulus.toNat)+1) Euclidean recursion calls.",
+  "stillOpen": [
+    "The alternative has not been adopted in the Python/C# executable routes; the built-in post-run readout remains a direct singleton-list check",
+    "A quantitative law establishing the separating-progress premise and a practical bound on earlier controller work",
+    "Concrete source realization and full F07 acceptance"
+  ]
+}
