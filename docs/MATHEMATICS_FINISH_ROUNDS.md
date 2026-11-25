@@ -1076,7 +1076,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 - **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open.
 - **F19-T2 (checked):** For any supplied informative row satisfying the stated rank criterion, prove the constrained affine space retains precisely the solutions and that its dimension drops.
-- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. The exact finite ideal-observation model additionally has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word; its mathematical failure probability is zero.
+- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows now satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. The Python/C# observation interface is not yet identified with this loop.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
 
@@ -1084,7 +1084,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact observation-model receipt:** `docs/benchmarks/gcm64-ideal-observation64-proofs.json` checks four exact declarations under standard Lean axioms. Its `idealObservation` is a noncomputable mathematical specification; the real observation law and Python/C# implementation correspondence remain open. The isolated build peaked at 4,135 MiB.
 
-**Manual packed-parity receipt:** `docs/benchmarks/gcm64-packed-observation64-proofs.json` checks two exact declarations under standard Lean axioms, with fresh source/object receipts for the parity and effect dependencies. Every one of the 32 manual parity outputs equals its field-linear output for every word and tweak, so their all-zero conditions coincide. A computable Boolean wrapper over the 32 symbolic rows exceeded the isolated interpreter budget; its controller join and the Python/C# observation interface remain open. The successful isolated build peaked at 4,136 MiB.
+**Manual packed-parity receipt:** `docs/benchmarks/gcm64-packed-observation64-proofs.json` checks two exact declarations under standard Lean axioms, with fresh source/object receipts for the parity and effect dependencies. Every one of the 32 manual parity outputs equals its field-linear output for every word and tweak, so their all-zero conditions coincide. A direct symbolic `decide` wrapper exceeded the isolated interpreter budget; the finite-loop solution is recorded separately. The successful isolated build peaked at 4,136 MiB.
+
+**Finite Boolean observation receipt:** `docs/benchmarks/gcm64-packed-boolean64-proofs.json` checks five exact declarations under standard Lean axioms. A computable `List.all` loop over the manual packed rows satisfies the controller law and gives exact recovery, an empty bad event and finite query/round caps. The Python/C# implementation join and the full F19 packet remain open. The isolated build peaked at 4,136 MiB.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
@@ -1097,7 +1099,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Working budget:** 1–3 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** Adaptive rank progress and observation semantics must be proved for the computed matrix; a fixture or independent-rank assumption is insufficient.
+**Principal review risk:** The finite parity-loop model has checked adaptive progress and an empty bad event. Transferring that result to any other observation function requires a proved functional equality; a fixture or independent-rank assumption is insufficient.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 

@@ -1,0 +1,7 @@
+import GCM64PackedBoolean64
+
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_observation_iff
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_correct
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_recover_exact
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_recover_resources
+#print axioms Cryptopals.GCM64PackedBoolean64.packed_bad_event_empty

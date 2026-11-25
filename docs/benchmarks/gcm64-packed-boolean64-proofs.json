@@ -1,0 +1,91 @@
+{
+  "scope": "F19 finite computable packed parity observation and exact controller mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.GCM64PackedBoolean64.packed_observation_iff",
+    "Cryptopals.GCM64PackedBoolean64.packed_correct",
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_exact",
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_resources",
+    "Cryptopals.GCM64PackedBoolean64.packed_bad_event_empty"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCM64PackedBoolean64.packed_observation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64PackedBoolean64.packed_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_resources": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64PackedBoolean64.packed_bad_event_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedModules": {
+    "GCM64CandidateEffect": {
+      "sourceSha256Lf": "4cba135bf193c9bfccec9e7d674c883839ba8cf28c77052037599d98248d4319",
+      "objectSha256": "0212323b43993ec53ab5860a70b09ee6152036f205aa3ed4337001071f1056ef",
+      "peakJobMiB": 3152.238,
+      "elapsedSeconds": 8.413
+    },
+    "GCM64RankRefinement": {
+      "sourceSha256Lf": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
+      "objectSha256": "08e3344313a441e13014d38bcfc0ac72d9f2830f58c9b8eabbea13b18b4a5d02",
+      "peakJobMiB": 4135.66,
+      "elapsedSeconds": 10.444
+    },
+    "GCM64PackedObservation64": {
+      "sourceSha256Lf": "51ebf43f739ac71dbfcdd537ce900b950c77c6c00886cc771578e6b4e0e596bf",
+      "objectSha256": "01d5cd3fe19b0c8a0b8cfd2655edad450e3a6a9637df1ac17ad6fceb78086342",
+      "peakJobMiB": 4115.559,
+      "elapsedSeconds": 9.528
+    },
+    "GCM64TerminalReadout": {
+      "sourceSha256Lf": "3e57f500217c8de35fed43c09cbdecd86336b393f33904821b9840a93c63b530",
+      "objectSha256": "b836ac346a721c729bf381c5ab6f70df722379a5b65f7471d3cb756581bc7ff9",
+      "peakJobMiB": 4134.723,
+      "elapsedSeconds": 70.212
+    },
+    "GCM64FiniteController": {
+      "sourceSha256Lf": "7a89af2cc66934120dc587e466ffc83422ec6bc69d0b25887978c208da43305e",
+      "objectSha256": "58e970b66e1d3d1b3e70789efb6f394cf610232f70e8ac79a0976cea499be879",
+      "peakJobMiB": 4132.766,
+      "elapsedSeconds": 20.267
+    },
+    "GCM64PackedBoolean64": {
+      "sourceSha256Lf": "141310818f9c1ff9a12fa3e645010b89f4bbb4c653e4c7c22a49fef0d1e246af",
+      "objectSha256": "9bad8eaf16abf3127c834951a1c3b6a580cf8f548662cc8dfae6817bcb8cb8b0",
+      "peakJobMiB": 4117.004,
+      "elapsedSeconds": 9.47
+    },
+    "AuditGCM64PackedBoolean64": {
+      "sourceSha256Lf": "4a34214ec350f78e94015f2efdcae08ae8b3607d98ac6554d5028f9fbb962496",
+      "objectSha256": "d255c35482e158575cb8e45360fd9b060d1d8fb62fb36c4698e772f261182062",
+      "peakJobMiB": 4113.648,
+      "elapsedSeconds": 9.342
+    }
+  },
+  "claim": "A finite List.all loop over 32 manual parity rows is exactly the field-linear observation for every 128-bit word and tweak. The existing adaptive finite controller using this computable observation recovers every word, has an empty wrong-or-none event, and uses at most 16,646,018 observations and 127 rounds. The mathematical failure probability is zero, hence at most 2^-128.",
+  "limits": [
+    "The theorem does not identify the Python/C# observation interface with this Lean Boolean function or prove host program correspondence.",
+    "The bound is a finite worst-case observation cap, not a practical runtime claim for the host implementation.",
+    "Lean build peaks near 4.14 GiB, above the preferred 2 GiB convenience target."
+  ]
+}
