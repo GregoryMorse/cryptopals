@@ -1,0 +1,8 @@
+import TonelliNaturalComplete66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliNaturalComplete66.complete_integer_root
+#print axioms Cryptopals.TonelliNaturalComplete66.zero_branch
+#print axioms Cryptopals.TonelliNaturalComplete66.nonsquare_branch
+#print axioms Cryptopals.TonelliNaturalComplete66.two_branch

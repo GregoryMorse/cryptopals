@@ -1,0 +1,8 @@
+import TonelliNaturalScan66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliNaturalScan66.cast_one_iff
+#print axioms Cryptopals.TonelliNaturalScan66.scanAuxNat_refines
+#print axioms Cryptopals.TonelliNaturalScan66.scanIndexNat_refines
+#print axioms Cryptopals.TonelliNaturalScan66.scanIndexNat_first

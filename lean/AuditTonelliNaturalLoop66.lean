@@ -1,0 +1,7 @@
+import TonelliNaturalLoop66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliNaturalLoop66.runFuelNat_refines
+#print axioms Cryptopals.TonelliNaturalLoop66.runFuelNat_result_bounded
+#print axioms Cryptopals.TonelliNaturalLoop66.natural_min_cast

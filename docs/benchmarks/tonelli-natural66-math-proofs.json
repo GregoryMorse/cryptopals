@@ -1,0 +1,76 @@
+{
+  "scope": "F21-T2 integer repeated-squaring scan, integer outer loop, and canonical root case split",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.TonelliNaturalComplete66.complete_integer_root",
+    "Cryptopals.TonelliNaturalComplete66.nonsquare_branch",
+    "Cryptopals.TonelliNaturalComplete66.two_branch",
+    "Cryptopals.TonelliNaturalComplete66.zero_branch",
+    "Cryptopals.TonelliNaturalLoop66.natural_min_cast",
+    "Cryptopals.TonelliNaturalLoop66.runFuelNat_refines",
+    "Cryptopals.TonelliNaturalLoop66.runFuelNat_result_bounded",
+    "Cryptopals.TonelliNaturalScan66.cast_one_iff",
+    "Cryptopals.TonelliNaturalScan66.scanAuxNat_refines",
+    "Cryptopals.TonelliNaturalScan66.scanIndexNat_first",
+    "Cryptopals.TonelliNaturalScan66.scanIndexNat_refines"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "TonelliNaturalScan66": {
+      "sourceSha256Lf": "e69daa4f5f59b808213752172f1599dfdee67340757cf65554d2f28d1ddc77ca",
+      "objectSha256": "611645e5a3e954119814bbe363a8347f778643c5df996f4e63f939331dff31db"
+    },
+    "AuditTonelliNaturalScan66": {
+      "sourceSha256Lf": "d55181fa17110e4fe47c9b6d3227155299ef761b7e9c43d53670d4015b68cd05",
+      "objectSha256": "e5e5cb77a5b6b0f0efd6ca57e57d74c0d90ed735f7789af24914fe51e41b31e0"
+    },
+    "TonelliNaturalLoop66": {
+      "sourceSha256Lf": "a7c804d3642bb0e0e9fbdd60cf41aaa657252051d22f5c109126ff25337e4838",
+      "objectSha256": "3fcb5ee740ce55b2c007af6150fe04b30a6f38b9e5dde0fe366964c3287c621e"
+    },
+    "AuditTonelliNaturalLoop66": {
+      "sourceSha256Lf": "6300a54dc03ff271b9e5bd7e75709ff16355de414f3cc985ef15e9d09d42af51",
+      "objectSha256": "36400efe7fb60683c1854b14afc922a2a0467877485655cf546d589eb4859b88"
+    },
+    "TonelliNaturalComplete66": {
+      "sourceSha256Lf": "e1398a4c086ec4973cf2b710db658216e8d45b94fda41f56988c679776dbb385",
+      "objectSha256": "a1e1db688f204f652483ab7de1ecb74d35979e262b3958603fee556b390e99e5"
+    },
+    "AuditTonelliNaturalComplete66": {
+      "sourceSha256Lf": "dffc978cac3489c85e52bfada7fd24a285c3cca9cc05328c04b82466ba77fb0c",
+      "objectSha256": "a055e893a98c2a768e8f980fdeda9aa72f87d30d0daa3e5eb7934e1166b8f06d"
+    }
+  },
+  "auditElapsedSeconds": {
+    "AuditTonelliNaturalScan66": 14.262,
+    "AuditTonelliNaturalLoop66": 13.715,
+    "AuditTonelliNaturalComplete66": 13.888
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "priorProofDependencies": [
+    "docs/benchmarks/tonelli-loop66-math-proofs.json",
+    "docs/benchmarks/tonelli-search66-math-proofs.json",
+    "docs/benchmarks/tonelli-executable66-math-proofs.json"
+  ],
+  "proved": [
+    "bounded integer repeated-squaring scans refine the field scan and find the first valid index before the exponent guard",
+    "bounded integer outer loops refine the field outer loop for every state and return canonical residues",
+    "the integer min(root,p-root) choice casts to the canonical field sign, including zero",
+    "for every odd prime, nonzero square input and budget at least p-2, the mathematical integer route terminates and its output is the canonical root",
+    "zero, nonsquare and p=2 return branches agree with the canonical specification"
+  ],
+  "stillOpen": [
+    "literal Python/C# source or AST correspondence, including finite candidate scan and left-shift syntax",
+    "point lifting and remaining F21 word/field operation joins",
+    "remaining F21 conditional event and work laws"
+  ]
+}
