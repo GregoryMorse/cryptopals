@@ -1,0 +1,33 @@
+{
+  "scope": "F07-T3 exact conditional adaptive-descent threshold and plateau obstruction",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingAdaptiveProgressConditional47.run_separating_reaches_singleton",
+    "Cryptopals.PaddingAdaptiveProgressConditional47.run_separating_reaches_head",
+    "Cryptopals.PaddingAdaptiveProgressConditional47.unresolved_enough_has_plateau"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingAdaptiveProgressConditional47": {
+      "sourceSha256Lf": "c96c8f449f5a6c4d244e4e1cb4af1fc26478fa8e69845ad70d0cd2f2907d8b37",
+      "objectSha256": "a3c8e925323200ca382c1ef4db4fa4be613584ac653c24a82d2f36de29cf6e4a",
+      "peakJobMiB": 2311.152,
+      "elapsedSeconds": 9.876
+    },
+    "AuditPaddingAdaptiveProgressConditional47": {
+      "sourceSha256Lf": "93329778067d60eb464f0770254acaad09a7b8960aa820f3146b34db62cc288e",
+      "objectSha256": "0841bf1d51fda0639cc0c7ff7866edabd3ed5039044c2e90d93eba7d868c07d1",
+      "peakJobMiB": 2307.359,
+      "elapsedSeconds": 9.996
+    }
+  },
+  "claim": "For an honest adaptive run that retains the true candidate, if every recorded transition separates a current rival and the number of transitions is at least the initial candidate count minus one, the final candidate set is exactly the true singleton and its first interval is the singleton. If that threshold is met but the final first interval is unresolved, the trace necessarily contains a plateau.",
+  "limits": [
+    "The selector is not yet proved to choose separating multipliers or to make enough transitions within a practical query budget.",
+    "A final singleton state need not be reported as the run's answer when the fuel cutoff occurs at that transition.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}

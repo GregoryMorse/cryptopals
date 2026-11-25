@@ -1,0 +1,5 @@
+import PaddingAdaptiveProgressConditional47
+
+#print axioms Cryptopals.PaddingAdaptiveProgressConditional47.run_separating_reaches_singleton
+#print axioms Cryptopals.PaddingAdaptiveProgressConditional47.run_separating_reaches_head
+#print axioms Cryptopals.PaddingAdaptiveProgressConditional47.unresolved_enough_has_plateau
