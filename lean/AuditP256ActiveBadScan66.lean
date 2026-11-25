@@ -1,0 +1,9 @@
+import P256ActiveBadScan66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256ActiveBadScan66.active_bad_scan_covered
+#print axioms Cryptopals.P256ActiveBadScan66.active_bad_scan_count
+#print axioms Cryptopals.P256ActiveBadScan66.active_nonfinal_local_bad_count
+#print axioms Cryptopals.P256ActiveBadScan66.active_final_local_bad_covered
+#print axioms Cryptopals.P256ActiveBadScan66.active_final_local_bad_count

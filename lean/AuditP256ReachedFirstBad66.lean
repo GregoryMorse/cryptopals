@@ -1,0 +1,12 @@
+import P256ReachedFirstBad66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256ReachedFirstBad66.reached_mem_iff_first_bad
+#print axioms Cryptopals.P256ReachedFirstBad66.reached_univ_eq_stage
+#print axioms Cryptopals.P256ReachedFirstBad66.reached_card_bound
+#print axioms Cryptopals.P256ReachedFirstBad66.stage_event_card_bound
+#print axioms Cryptopals.P256ReachedFirstBad66.word_failure_128
+#print axioms Cryptopals.P256ReachedFirstBad66.active_law_ready_step
+#print axioms Cryptopals.P256ReachedFirstBad66.active_law_nonfinal_step
+#print axioms Cryptopals.P256ReachedFirstBad66.active_law_final_step
