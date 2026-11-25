@@ -1,0 +1,52 @@
+{
+  "scope": "F07-T3 mathematical symbolic bulk window history and exact candidate-set replay",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingBulkHistory47.add_exact",
+    "Cryptopals.PaddingBulkHistory47.history_length",
+    "Cryptopals.PaddingBulkHistory47.replay_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.PaddingBulkHistory47.add_exact": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBulkHistory47.history_length": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBulkHistory47.replay_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingBulkHistory47": {
+      "sourceSha256Lf": "492bd8ec3ca74531084b5336a2f7d7e276e9e6b3ff00af1ddb138709bf5ee2a7",
+      "objectSha256": "1baf98aa8c0f2d9c8349a67a228a7c201bc24ffaf9aa9d6b5525e47dd0a90207",
+      "peakJobMiB": 806.281,
+      "elapsedSeconds": 1.346
+    },
+    "AuditPaddingBulkHistory47": {
+      "sourceSha256Lf": "c9fbdbaa4118175bcd002f5c938c2bf907df295c26784ecc838293a314874be0",
+      "objectSha256": "9a21781eb9c7090b2619220a1fa60b8a424a1a4d64e15fd092e2e7c98c28721a",
+      "peakJobMiB": 796.746,
+      "elapsedSeconds": 1.265
+    }
+  },
+  "reusedLocalObjects": {
+    "PaddingWindowRefine47": {
+      "sourceSha256Lf": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14",
+      "importedObjectSha256": "dfd4ff60126adcf3b40675589d1d5cac8864fd09d56e7929a889bb81400dd8f7",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "For any finite list of valid positive-multiplier residue windows, symbolic membership in the initial interval set plus all recorded windows is equivalent to membership after the existing exact quotient-enumerating interval refinement is replayed. Each symbolic update stores one additional window record.",
+  "limits": [
+    "The symbolic form avoids quotient enumeration when recording a positive observation but does not furnish an efficient singleton candidate readout, state transition for the current selector, or practical full time/space bound.",
+    "F07-T3 and the Python/C# realization remain open.",
+    "The finite failure bound already checked for the sampled hybrid is not upgraded by this representation theorem."
+  ]
+}
