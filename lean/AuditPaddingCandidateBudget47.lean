@@ -1,0 +1,8 @@
+import PaddingCandidateBudget47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateBudget47.two_candidate_trials
+#print axioms Cryptopals.PaddingCandidateBudget47.two_candidate_less_than_full_768
+#print axioms Cryptopals.PaddingCandidateBudget47.candidate_recovery_count_budget
+#print axioms Cryptopals.PaddingCandidateBudget47.candidate_union_count_budget

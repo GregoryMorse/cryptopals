@@ -1,0 +1,6 @@
+import PaddingCandidateSampler47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateSampler47.candidate_source_bad_count_128
+#print axioms Cryptopals.PaddingCandidateSampler47.candidate_source_bad_fraction_128

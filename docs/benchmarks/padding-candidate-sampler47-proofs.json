@@ -1,0 +1,47 @@
+{
+  "scope": "F07-T3 candidate-cardinality allocation for finite uniform raw-word fallback",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateBudget47.two_candidate_trials",
+    "Cryptopals.PaddingCandidateBudget47.two_candidate_less_than_full_768",
+    "Cryptopals.PaddingCandidateBudget47.candidate_recovery_count_budget",
+    "Cryptopals.PaddingCandidateBudget47.candidate_union_count_budget",
+    "Cryptopals.PaddingCandidateSampler47.candidate_source_bad_count_128",
+    "Cryptopals.PaddingCandidateSampler47.candidate_source_bad_fraction_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCandidateBudget47": {
+      "sourceSha256Lf": "8ecb29692360c13a43e8b35b25829b63c8ac4937215fd49d91acbd3832696462",
+      "objectSha256": "a12e00ec7872907425d41413a40c7a52256357877dca5afb4980a04047cbf406"
+    },
+    "AuditPaddingCandidateBudget47": {
+      "sourceSha256Lf": "1dc7778a98cef180db77dfee8ca4e19af222114db0464184fc171a1893ae81d7",
+      "objectSha256": "15babe7959ed683ad56b032d81db319bb8ccdf50158557a8ec7c684edfc136ab"
+    },
+    "PaddingCandidateSampler47": {
+      "sourceSha256Lf": "954899d09377724783e223bbdff24b4573f1d68fdc764e0ab8cfe4b43a5bcda5",
+      "objectSha256": "a1ac820f72e9855afdedb37b38ca271d12d2b421eab43149700da8c366d93d65"
+    },
+    "AuditPaddingCandidateSampler47": {
+      "sourceSha256Lf": "2c6e6afdacebd0b5d3648247542d5ae40737a5b04301a094a78a2fd7d55a0311",
+      "objectSha256": "2444908e0274c35e3b6c5156d93f573efee00e46e72180cadbd39ee02e91420d"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Four new modules compiled directly with -j 1 -M 2048 -DwarningAsError=true against existing local dependencies. All six exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For any supplied finite candidate subset, rival survival under exact uniform finite draws is charged only to max(1,candidate count), using candidateTrials=count-block*(129+unionBits(max(1,candidate count))). Combining this exact 2^-129 survivor allocation with bounded-sampler exhaustion gives a whole raw-word source bad-event fraction at most 2^-128, including both events. Lean also proves that two candidates require 34,078,720 trials, fewer than the existing 235,143,168 trials for a 768-bit population profile.",
+  "stillOpen": [
+    "The supplied candidate set has not been joined to the actual adaptive controller final intervals and a fresh source; this receipt does not prove an executable hybrid route.",
+    "Even the reduced worst-case trial count is large; a practical whole-work bound for the optimized selector and full F07-T3 acceptance remain open."
+  ]
+}
