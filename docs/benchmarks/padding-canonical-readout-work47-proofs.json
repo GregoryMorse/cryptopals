@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T3 canonical post-run readout arithmetic bound over domain-valid controller states",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingCanonicalReadoutWork47.separated_lower_nodup",
+    "Cryptopals.PaddingCanonicalReadoutWork47.adaptive_components_le_width",
+    "Cryptopals.PaddingCanonicalReadoutWork47.half_open_width_le",
+    "Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_with_calls_value",
+    "Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_euclid_calls_bound",
+    "Cryptopals.PaddingCanonicalReadoutWork47.byte_width_pow",
+    "Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_byte_width_bound",
+    "Cryptopals.PaddingCanonicalReadoutWork47.run_final_readout_byte_width_bound"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCanonicalReadoutWork47": {
+      "sourceSha256Lf": "60bdf3d60dc90d4fe87a8371367ec9c956ec56d9832a13548f1ae15ce46c6f71",
+      "objectSha256": "8ea564b6ba55358304d212dc241d1517918263179589b1c9b83ae25a2d47fa9d"
+    },
+    "AuditPaddingCanonicalReadoutWork47": {
+      "sourceSha256Lf": "e5e391902208d72d40a7cfcd75d4f6f684682324af935397ef5737fbbbb10058",
+      "objectSha256": "dbe49df502611f2dfbea976f9440bc2a0baa9c739e96fb0946ec887f02354dae"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Eleven missing local dependency modules, the new mathematics module and its audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true. Existing compiled imports were reused. All eight exact-name axiom reports contained only standard Lean axioms; peak working set was not sampled.",
+  "proven": "The domain-valid adaptive canonical refinement has distinct lower endpoints and at most b.toNat components; every mapped half-open component has width at most b.toNat. The instrumented canonical readout equals the existing readout. For b=256^bytes, its Euclidean recursion calls are at most 4*(2*log2(modulus.toNat)+1)*(2*256^bytes+8*bytes+1). The same post-run bound holds after any domain-valid Lean controller run.",
+  "stillOpen": [
+    "The worst-case component factor 256^bytes is not a practical whole-controller complexity bound",
+    "Controller progress, earlier query/refinement work and big-integer bit-operation costs",
+    "Literal Python/C# controller, codec and source realization correspondence"
+  ]
+}

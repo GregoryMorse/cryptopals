@@ -1,0 +1,12 @@
+import PaddingCanonicalReadoutWork47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.separated_lower_nodup
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.adaptive_components_le_width
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.half_open_width_le
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_with_calls_value
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_euclid_calls_bound
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.byte_width_pow
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.canonical_readout_byte_width_bound
+#print axioms Cryptopals.PaddingCanonicalReadoutWork47.run_final_readout_byte_width_bound
