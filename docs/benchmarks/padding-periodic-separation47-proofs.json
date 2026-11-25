@@ -1,0 +1,37 @@
+{
+  "scope": "F07-T3 periodic placement of an accepted separating multiplier",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingPeriodicSeparation47.lift_query_range",
+    "Cryptopals.PaddingPeriodicSeparation47.lift_query_residue",
+    "Cryptopals.PaddingPeriodicSeparation47.lift_query_product_residue",
+    "Cryptopals.PaddingPeriodicSeparation47.lift_query_prefix_iff",
+    "Cryptopals.PaddingPeriodicSeparation47.separating_query_in_period",
+    "Cryptopals.PaddingPeriodicSeparation47.separating_query_exists_in_every_period"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingPeriodicSeparation47": {
+      "sourceSha256Lf": "4bb2169bac68de63f29c04d688efced00bcc4a87b454dade4ceb004d41261180",
+      "objectSha256": "be516dfdee6f2c5bcbc4bc39710eb4edfa09a57f7ea3d4371d8c42cb411a4277",
+      "peakJobMiB": 1212.711,
+      "elapsedSeconds": 1.508
+    },
+    "AuditPaddingPeriodicSeparation47": {
+      "sourceSha256Lf": "f5096807ddd6091f8db0c9513db87d2dde9ddd19f132bbb64d02b777c5cadc10",
+      "objectSha256": "a9595869e3b1bba2fa2ac7310ba84c93f8812120a1aa69ce55b50a31792183a1",
+      "peakJobMiB": 1203.102,
+      "elapsedSeconds": 1.398
+    }
+  },
+  "claim": "The modular lift start + (base - start) mod modulus lies in any requested full period [start,start+modulus) and preserves both true-message and rival prefix-acceptance outcomes. The existing exact separation-count theorem therefore supplies an accepted query rejecting any fixed different canonical rival in every full period, under its inverse, width, and modulus premises.",
+  "limits": [
+    "This is an existence theorem for a separating query in a full period. It does not yet prove that the state-dependent selector visits that query before changing branches or exhausting fuel.",
+    "The counterexample to every-hit separation remains valid; a progress proof must amortize plateau hits against visits to periodic witnesses.",
+    "The isolated Lean peak remained below the preferred 2 GiB convenience target."
+  ]
+}

@@ -1,0 +1,8 @@
+import PaddingPeriodicSeparation47
+
+#print axioms Cryptopals.PaddingPeriodicSeparation47.lift_query_range
+#print axioms Cryptopals.PaddingPeriodicSeparation47.lift_query_residue
+#print axioms Cryptopals.PaddingPeriodicSeparation47.lift_query_product_residue
+#print axioms Cryptopals.PaddingPeriodicSeparation47.lift_query_prefix_iff
+#print axioms Cryptopals.PaddingPeriodicSeparation47.separating_query_in_period
+#print axioms Cryptopals.PaddingPeriodicSeparation47.separating_query_exists_in_every_period
