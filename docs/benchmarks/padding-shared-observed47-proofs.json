@@ -1,0 +1,39 @@
+{
+  "scope": "F07-T3 observed shared-sampler failure event within the finite joint 2^-128 bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedObserved47.observed_mask_exact",
+    "Cryptopals.PaddingSharedObserved47.observed_mask_enough",
+    "Cryptopals.PaddingSharedObserved47.avoiding_observed_values_survive",
+    "Cryptopals.PaddingSharedObserved47.observed_failure_subset_joint",
+    "Cryptopals.PaddingSharedObserved47.observed_failure_budget",
+    "Cryptopals.PaddingSharedObserved47.candidate_observed_failure_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedObserved47": {
+      "sourceSha256Lf": "fcdccd42cdb62bcd6e1865108bddbe57b1b910f30fda62c9ab50bd53717278dc",
+      "objectSha256": "0e9da4af6ab5ae1d9952cbafdfa39f0a58a6d7e1a49a0edd289a296e874b2d23"
+    },
+    "AuditPaddingSharedObserved47": {
+      "sourceSha256Lf": "7f68b19aab9d66ed7f6a9438d474b8ae2f060ef1ce77e595ea18b5542a538482",
+      "objectSha256": "28b5fcbe6873ead0732ab524598148df396de2418394a2c6991a1863fced1ec9"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Observed-event mathematics and exact-name axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true; peak working set was not sampled.",
+  "proven": "For any raw-word array outside the source-exhaustion event, its actual observed success mask contains at least the required number of blocks. If a distinct candidate survives all observed outputs, its word array lies in the exact-mask survivor fiber. Therefore the actual abstract observed failure event is a subset of the previously counted joint bad set. In the canonical challenge arithmetic setting, Lean proves this finite-source failure event has probability at most 2^-128.",
+  "stillOpen": [
+    "Identify the concrete Python/C# source policy, candidate elimination, and returned answer with this checked observed event and a deterministic accepted-output schedule.",
+    "Prove practical whole query, word, time, and memory bounds for the concrete route; F07-T3 remains pending."
+  ]
+}
