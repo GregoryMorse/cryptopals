@@ -1,0 +1,9 @@
+import PrimeRootManualCriterion66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PrimeRootManualCriterion66.pow_mod_cast
+#print axioms Cryptopals.PrimeRootManualCriterion66.pow_mod_one_iff
+#print axioms Cryptopals.PrimeRootManualCriterion66.manual_legendre_values
+#print axioms Cryptopals.PrimeRootManualCriterion66.manual_legendre_square_iff
+#print axioms Cryptopals.PrimeRootManualCriterion66.canonical_root3_manual_eq_spec

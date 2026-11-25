@@ -1,0 +1,50 @@
+{
+  "scope": "F21-T2 handwritten modular power and Legendre acceptance on primes p congruent to 3 mod 4, instantiated at P-256",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PrimeRootManualCriterion66.pow_mod_cast",
+    "Cryptopals.PrimeRootManualCriterion66.pow_mod_one_iff",
+    "Cryptopals.PrimeRootManualCriterion66.manual_legendre_values",
+    "Cryptopals.PrimeRootManualCriterion66.manual_legendre_square_iff",
+    "Cryptopals.PrimeRootManualCriterion66.canonical_root3_manual_eq_spec",
+    "Cryptopals.P256PrimeRootManual66.manual_legendre_expected_values",
+    "Cryptopals.P256PrimeRootManual66.manual_legendre_accepts_iff_square",
+    "Cryptopals.P256PrimeRootManual66.manual_root_matches_spec"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PrimeRootManualCriterion66": {
+      "sourceSha256Lf": "25c815d1c64d03220975e736f30d9e88f5c7a06a745774f3f3b74e020f983a11",
+      "objectSha256": "62c6510b9a1a703ddef673087b91a669d7d70486988d2483a44e8209731dffc6"
+    },
+    "AuditPrimeRootManualCriterion66": {
+      "sourceSha256Lf": "9a3902426fc874b2f6e79bff0c15cf3fd77325f2e41a7fa0982bb45a20dd935f",
+      "objectSha256": "6b615c9417634a7cba8f5b96bfba8a57b2fda3277df2a1cf970c2fcbd29cc27f"
+    },
+    "P256PrimeRootManual66": {
+      "sourceSha256Lf": "a12d007d21430187f622402123aa936642f17597e4074f7029bd18a272d64db0",
+      "objectSha256": "e16e4ec1898c604faef52605b504ae43b860fbc08bae08aeebf7cfd71b7eff4c"
+    },
+    "AuditP256PrimeRootManual66": {
+      "sourceSha256Lf": "d8fcd76a7d978708142ff058ef38d35ad351b13b2d2eb18c431afe6609ce17eb",
+      "objectSha256": "b288d745e9b210f880c78d92910671b8c7d14ec91b49b06ce904b0c26690c76d"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Four modules compiled with -j 1 -M 2048 -DwarningAsError=true using existing certified dependencies; both audit modules were rerun and all eight exact declarations reported only standard Lean axioms. Peak working set was not sampled.",
+  "proven": "The handwritten modular-power result is the field exponent; its Legendre output is 0, 1 or p-1; zero or 1 is equivalent to existence of a square root; the p=3 mod 4 canonical root branch equals the abstract minimal-sign specification on every input, including P-256.",
+  "stillOpen": [
+    "Host Python/C# control-flow and integer representation refinement to this field model",
+    "General Tonelli-Shanks branch for primes p=1 mod 4",
+    "Remaining F21 finite arithmetic and conditional event obligations"
+  ]
+}

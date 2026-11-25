@@ -1,0 +1,7 @@
+import P256PrimeRootManual66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.P256PrimeRootManual66.manual_legendre_accepts_iff_square
+#print axioms Cryptopals.P256PrimeRootManual66.manual_legendre_expected_values
+#print axioms Cryptopals.P256PrimeRootManual66.manual_root_matches_spec
