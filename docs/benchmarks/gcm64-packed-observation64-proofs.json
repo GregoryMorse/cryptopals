@@ -1,0 +1,56 @@
+{
+  "scope": "F19 all-output manual packed parity versus field-linear effect",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 2,
+  "theoremNames": [
+    "Cryptopals.GCM64PackedObservation64.packed_effect_cell",
+    "Cryptopals.GCM64PackedObservation64.packed_effect_iff"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCM64PackedObservation64.packed_effect_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64PackedObservation64.packed_effect_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "GCM64CandidateEffect": {
+      "sourceSha256Lf": "4cba135bf193c9bfccec9e7d674c883839ba8cf28c77052037599d98248d4319",
+      "objectSha256": "0212323b43993ec53ab5860a70b09ee6152036f205aa3ed4337001071f1056ef",
+      "peakJobMiB": 3152.238,
+      "elapsedSeconds": 8.413
+    },
+    "GCM64RankRefinement": {
+      "sourceSha256Lf": "be19cd4675498c64d6d142d7955bfd2a8fed88ce953f0dc38ff754429a5b6a51",
+      "objectSha256": "08e3344313a441e13014d38bcfc0ac72d9f2830f58c9b8eabbea13b18b4a5d02",
+      "peakJobMiB": 4135.66,
+      "elapsedSeconds": 10.444
+    },
+    "GCM64PackedObservation64": {
+      "sourceSha256Lf": "51ebf43f739ac71dbfcdd537ce900b950c77c6c00886cc771578e6b4e0e596bf",
+      "objectSha256": "01d5cd3fe19b0c8a0b8cfd2655edad450e3a6a9637df1ac17ad6fceb78086342",
+      "peakJobMiB": 4115.559,
+      "elapsedSeconds": 9.528
+    },
+    "AuditGCM64PackedObservation64": {
+      "sourceSha256Lf": "7b4eb8d4cfdc2c6c04da21e017de6468d97a8ae2385d0a56831d6e183dc8daeb",
+      "objectSha256": "e3c70e95e72380bc77300f86c948e9d67f0b990180b317540aeb7c1d44e8dca4",
+      "peakJobMiB": 4115.504,
+      "elapsedSeconds": 9.903
+    }
+  },
+  "claim": "For every 128-bit word and every natural tweak, each of the 32 manually packed parity outputs equals the corresponding field-linear key effect, and all 32 vanish if and only if the effect is zero.",
+  "limits": [
+    "The Boolean wrapper and its controller join are not proved; the checked statement is the exact thirty-two-output parity/effect equivalence.",
+    "The actual Python/C# observation interface remains outside this mathematical theorem.",
+    "The isolated build peaked above the preferred 2 GiB convenience target."
+  ],
+  "failedAttempt": "A separate computable Bool wrapper using decide over all 32 symbolic rows first reached recursion and heartbeat limits, then exceeded the 5 GiB isolated job cap at the Lean interpreter. That wrapper and downstream controller theorems were removed; only the checked parity/effect equality is claimed."
+}

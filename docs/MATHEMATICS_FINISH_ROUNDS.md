@@ -1084,6 +1084,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Exact observation-model receipt:** `docs/benchmarks/gcm64-ideal-observation64-proofs.json` checks four exact declarations under standard Lean axioms. Its `idealObservation` is a noncomputable mathematical specification; the real observation law and Python/C# implementation correspondence remain open. The isolated build peaked at 4,135 MiB.
 
+**Manual packed-parity receipt:** `docs/benchmarks/gcm64-packed-observation64-proofs.json` checks two exact declarations under standard Lean axioms, with fresh source/object receipts for the parity and effect dependencies. Every one of the 32 manual parity outputs equals its field-linear output for every word and tweak, so their all-zero conditions coincide. A computable Boolean wrapper over the 32 symbolic rows exceeded the isolated interpreter budget; its controller join and the Python/C# observation interface remain open. The successful isolated build peaked at 4,136 MiB.
+
 **Exact existing anchor declarations (inspect signatures first):**
 
 - `Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference`

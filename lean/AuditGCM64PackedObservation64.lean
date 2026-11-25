@@ -1,0 +1,4 @@
+import GCM64PackedObservation64
+
+#print axioms Cryptopals.GCM64PackedObservation64.packed_effect_cell
+#print axioms Cryptopals.GCM64PackedObservation64.packed_effect_iff
