@@ -1,0 +1,91 @@
+{
+  "scope": "F07-T3 symbolic non-singleton modular-window refinement semantics and storage",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_contains_iff",
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_storage",
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_storage_words",
+    "Cryptopals.PaddingSymbolicRefinement47.add_windows_storage_words",
+    "Cryptopals.PaddingSymbolicRefinement47.add_windows_contains_iff",
+    "Cryptopals.PaddingSymbolicRefinement47.base_any_bool_correct",
+    "Cryptopals.PaddingSymbolicRefinement47.windows_all_bool_correct",
+    "Cryptopals.PaddingSymbolicRefinement47.contains_bool_correct",
+    "Cryptopals.PaddingSymbolicRefinement47.refine_eager_correct",
+    "Cryptopals.PaddingSymbolicRefinement47.materialize_correct",
+    "Cryptopals.PaddingSymbolicRefinement47.contains_bool_materialize_iff",
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_materialize_correct"
+  ],
+  "perTheoremAxioms": {
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_contains_iff": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_storage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_storage_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.add_windows_storage_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.add_windows_contains_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.base_any_bool_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.windows_all_bool_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.contains_bool_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.refine_eager_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.materialize_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.contains_bool_materialize_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PaddingSymbolicRefinement47.add_window_materialize_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "PaddingSymbolicRefinement47": {
+      "sourceSha256Lf": "9b679cc022624895b93205ea433a24bcc30732097adc3cf295d6c03a30462daa",
+      "objectSha256": "b62fe1e5fe2d4bb780aa5069f026c973fa6e44f24856bf581118e60c2bd2e791"
+    },
+    "AuditPaddingSymbolicRefinement47": {
+      "sourceSha256Lf": "e59b86c9bb65ecd95d95cb57107785a1685e26c8cca66a2dbc0a9537a48281e0",
+      "objectSha256": "ca28718e2350e6ba93b7d9d05cfb3e42379d5eb6204e7d533b733bed9325be24"
+    }
+  },
+  "claim": "A symbolic state stores base signed intervals and a list of positive canonical modular-window constraints. Adding any number of windows is semantically exact for every nonnegative candidate relative to repeated eager windowRefine, while a computable Boolean membership check agrees with that eager result. Adding t windows adds exactly 4*t natural-number value fields, excluding list pointers and big-integer bit storage.",
+  "buildNote": "The new module and exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true against the repository mathematical imports.",
+  "limits": [
+    "This does not give an efficient count, rank/select, or next-multiplier search over multiple symbolic constraints. Materialize is a specification, not the proposed runtime path.",
+    "The storage theorem counts value fields, not bit-level memory.",
+    "Python/C# correspondence and the full controller probability/work gate remain open."
+  ]
+}
