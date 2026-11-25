@@ -1,0 +1,53 @@
+{
+  "scope": "F21-T2 field-level executable square-root branch for primes congruent to 3 modulo 4, instantiated at P-256",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PrimeRootModFour66.exponent_four",
+    "Cryptopals.PrimeRootModFour66.candidate_square_of_square",
+    "Cryptopals.PrimeRootModFour66.canonical_root3_eq_spec",
+    "Cryptopals.P256PrimeRoot66.field_prime_mod_four",
+    "Cryptopals.P256PrimeRoot66.canonical_root_matches_spec"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PrimeRootModFour66": {
+      "sourceSha256Lf": "1967b74209fb5fc32677bc650ff5fa8d8c3d2291bc54c1ce91487e627a653f04",
+      "objectSha256": "b8fe241655e9645f7e245f7313ba521f5f70ec58d087c7f1cf9b5ef7c84631ac",
+      "peakWorkingSetMiB": 1319.367,
+      "elapsedSeconds": 14.464
+    },
+    "AuditPrimeRootModFour66": {
+      "sourceSha256Lf": "61a099a9b3e8f801f9cee7488936ac3c84ecc77c79d5e40f912e7b75d07b1d96",
+      "objectSha256": "4b96c06b2ba7f15dc79370b3a837ffa4dafbe9e719085fbaf098ff4e86437c12",
+      "peakWorkingSetMiB": 1297.543,
+      "elapsedSeconds": 14.164
+    },
+    "P256PrimeRoot66": {
+      "sourceSha256Lf": "37d02275b83aacbd86f8852a138fb44d3ba7b1cfbcd3519c61253ed0524f0589",
+      "objectSha256": "ee5586ad7f8cb8031d0418ed2865144792c0dfb5507b8060056aaf3ef5bcd664",
+      "peakWorkingSetMiB": 1302.73,
+      "elapsedSeconds": 13.645
+    },
+    "AuditP256PrimeRoot66": {
+      "sourceSha256Lf": "475b97ca7b1a940caaf3078db1b2367767a2cf85b6bb1a15507950f40981a0fc",
+      "objectSha256": "1acaa7a5568098f98488885f6b80606afb9474b0904bb34bafb8ee5560ef1e1d",
+      "peakWorkingSetMiB": 1298.977,
+      "elapsedSeconds": 13.175
+    }
+  },
+  "claim": "For every prime p with p mod 4 = 3 and every ZMod p element, the computable exponent candidate value^((p+1)/4), checked by squaring and reduced to its minimal sign, equals the existing canonical-square-root specification. The theorem covers zero, squares and nonsquares. A separately checked P-256 instance proves that the challenge field satisfies p mod 4 = 3 and inherits the equality.",
+  "limits": [
+    "The Lean function models the exponent/square-check/minimal-sign field branch; it is not a literal Python/C# AST refinement.",
+    "The host Legendre-test and manual modular-power implementation are not joined here.",
+    "The general Tonelli-Shanks branch for primes congruent to 1 modulo 4, compressed-point lifting and full challenge 66 result remain open; F21-T2 stays pending.",
+    "Peak memory is measured as compiler working set, not aggregate job memory."
+  ]
+}

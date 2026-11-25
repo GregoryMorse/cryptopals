@@ -1,0 +1,7 @@
+import PrimeRootModFour66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PrimeRootModFour66.exponent_four
+#print axioms Cryptopals.PrimeRootModFour66.candidate_square_of_square
+#print axioms Cryptopals.PrimeRootModFour66.canonical_root3_eq_spec
