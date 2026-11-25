@@ -1,0 +1,8 @@
+import PaddingWindowCountSelect47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingWindowCountSelect47.window_hits_split
+#print axioms Cryptopals.PaddingWindowCountSelect47.window_hits_one
+#print axioms Cryptopals.PaddingWindowCountSelect47.select_one_of_unique
+#print axioms Cryptopals.PaddingWindowCountSelect47.select_cost_pow_bound

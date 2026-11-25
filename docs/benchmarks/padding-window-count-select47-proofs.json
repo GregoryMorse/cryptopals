@@ -1,0 +1,37 @@
+{
+  "scope": "R47-C2-SOURCE count-guided unique modular-window candidate selection and logarithmic count-query bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingWindowCountSelect47.window_hits_split",
+    "Cryptopals.PaddingWindowCountSelect47.window_hits_one",
+    "Cryptopals.PaddingWindowCountSelect47.select_one_of_unique",
+    "Cryptopals.PaddingWindowCountSelect47.select_cost_pow_bound"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingWindowCountSelect47": {
+      "sourceSha256Lf": "8b8dfcd01d381729aab3784e0908f622f3e5603c4df58c5475ad1dadafb2920a",
+      "objectSha256": "b2aa3765825020b142930eb18f245db6d9ea3a358c4e40768b1f6176c8f7118a"
+    },
+    "AuditPaddingWindowCountSelect47": {
+      "sourceSha256Lf": "a10bfb9dae401e6436a72ad4246fcc006f3f76b7a254aafb1a0c455bf1d46e61",
+      "objectSha256": "5718909210f9f40feadda92a3763c63e73c25f064b636a693c3421c551b1848c"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fresh count-guided selector module and axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after fresh compilation of its floor-count prerequisite. Peak working set was not sampled.",
+  "proven": "Exact modular-window counts add across adjacent candidate intervals. When an interval has exactly one hit, a recursively halved selector returns a hit inside that interval. For every interval length at most 2^k, a matching cost recurrence counts at most k+1 exact count evaluations along the chosen branch.",
+  "stillOpen": [
+    "The current exact count is a finite sum over candidate positions. A logarithmic Euclidean reciprocity recurrence and verified evaluator for its floor sums are required before the selector is computationally practical.",
+    "Connect this count-guided selector to the actual interval controller and extend it to all surviving candidates, then establish whole-work and implementation correspondence. R47-C2-SOURCE remains pending."
+  ]
+}
