@@ -1,0 +1,37 @@
+{
+  "scope": "F07-T3 abstract adaptive controller joined directly to candidate-sized fresh-source replay",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_query_schedule_caps",
+    "Cryptopals.PaddingCandidateHybrid47.good_candidate_hybrid_recovers",
+    "Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_failure_count_128",
+    "Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_failure_fraction_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCandidateHybrid47": {
+      "sourceSha256Lf": "d137c0cd8e09cd229c5972ae06a759a8d56aecee939e5625a0e6cb72d7ed4daa",
+      "objectSha256": "4f820ded6f092fe2f5e5bbbf9648677aa954bf91699bbbfebe5240b8bad9098a"
+    },
+    "AuditPaddingCandidateHybrid47": {
+      "sourceSha256Lf": "b06601e5ef781b94d9244940be53709203ba084e09a03a79800627fc91319ab4",
+      "objectSha256": "69030c3aad85dd65ef4a0e00e22bc973157569461b10db50c8edacfd3978de0e"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after compiling their three new dependencies under the same cap. All four exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "The actual abstract adaptive run selects a final interval state whose exact candidate count sizes a fresh finite-source replay. A good stream recovers the true message whether the adaptive run already found it or the replay does. The whole hybrid failure count and fraction on that fresh uniform raw-word source are at most 2^-128, including bounded-sampler exhaustion. Adaptive calls are at most fuel and replay observations exactly equal the candidate-sized trial count.",
+  "stillOpen": [
+    "The candidate-sized fallback is a mathematical finite-source route; concrete Python/C# source coupling and implementation have not been verified.",
+    "The certified candidate-sized trial count remains large and no practical optimized whole-work guarantee has been established; F07-T3 stays pending."
+  ]
+}

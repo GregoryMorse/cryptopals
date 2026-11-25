@@ -1,0 +1,8 @@
+import PaddingCandidateHybrid47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_query_schedule_caps
+#print axioms Cryptopals.PaddingCandidateHybrid47.good_candidate_hybrid_recovers
+#print axioms Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_failure_count_128
+#print axioms Cryptopals.PaddingCandidateHybrid47.candidate_hybrid_failure_fraction_128
