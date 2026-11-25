@@ -1,0 +1,5 @@
+import PaddingReadoutDepth47
+
+#print axioms Cryptopals.PaddingReadoutDepth47.midpoint_halves
+#print axioms Cryptopals.PaddingReadoutDepth47.findUniqueWithCalls_value
+#print axioms Cryptopals.PaddingReadoutDepth47.findUniqueWithCalls_bound

@@ -1,0 +1,33 @@
+{
+  "scope": "F07-T3 binary singleton readout call bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingReadoutDepth47.midpoint_halves",
+    "Cryptopals.PaddingReadoutDepth47.findUniqueWithCalls_value",
+    "Cryptopals.PaddingReadoutDepth47.findUniqueWithCalls_bound"
+  ],
+  "axiomDependenciesForEveryCheckedName": ["propext", "Classical.choice", "Quot.sound"],
+  "freshCheckedModules": {
+    "PaddingReadoutDepth47": {
+      "sourceSha256Lf": "130a8c1c0b6d9ec0dd5aa9ec605ed305acebe7f442b77865ff987a11421b0b2a",
+      "objectSha256": "2c63f3c15e79020b13a75bf5fb7fd881f620f2e88ca90031791d57a6c7f6cc4a",
+      "peakJobMiB": 2106.926,
+      "elapsedSeconds": 10.877
+    },
+    "AuditPaddingReadoutDepth47": {
+      "sourceSha256Lf": "2a675e8d81d6b6a3be32b99a0cad84a0370b26efe32c41177437439011d457a8",
+      "objectSha256": "fc64e6b9dd4a8b7265d34b025075f54177843209948f3084991f6485eb74d4e4",
+      "peakJobMiB": 2091.035,
+      "elapsedSeconds": 8.934
+    }
+  },
+  "claim": "The instrumented binary readout returns exactly the same candidate as the executable singleton search. For a candidate interval of width at most 2^bits it visits at most bits + 1 intervals, regardless of the modular-window contents.",
+  "limits": [
+    "Each visited nonterminal interval calls the existing exact Euclidean counter; this receipt bounds bisection visits, not big-integer arithmetic cost.",
+    "Multiple-window signed-controller integration, total controller work and the full F07-T3 probability/source-realization gate remain pending.",
+    "The isolated Lean peak exceeded the preferred 2 GiB convenience target."
+  ]
+}
