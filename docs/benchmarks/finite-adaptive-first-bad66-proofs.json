@@ -1,0 +1,38 @@
+{
+    "scope":  "F21-T4 exact first-bad partition and conditional finite-source 2^-128 accounting",
+    "pureMathematicsOnly":  true,
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "passed":  true,
+    "checkedExactNames":  6,
+    "theoremNames":  [
+                         "Cryptopals.FiniteAdaptiveFirstBad66.failed_succ",
+                         "Cryptopals.FiniteAdaptiveFirstBad66.failed_disjoint_first",
+                         "Cryptopals.FiniteAdaptiveFirstBad66.failed_card_exact",
+                         "Cryptopals.FiniteAdaptiveFirstBad66.failed_mem_iff_first_bad",
+                         "Cryptopals.FiniteAdaptiveFirstBad66.failed_card_128",
+                         "Cryptopals.FiniteAdaptiveFirstBad66.covered_error_128"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "Classical.choice",
+                                 "Quot.sound",
+                                 "propext"
+                             ],
+    "allCheckedAxiomListsWithinUnion":  true,
+    "freshCheckedModules":  {
+                                "FiniteAdaptiveFirstBad66":  {
+                                                                 "sourceSha256Lf":  "d292c27c3c84aa5fdc289ee4bb1dec5aa28b49e9d74a24ffc52f29e7c05328f1",
+                                                                 "objectSha256":  "2e0ec9e11a8e91a817c4b92ec2f738de7994ece622a4ebf0d78ccfb2654ae580"
+                                                             },
+                                "AuditFiniteAdaptiveFirstBad66":  {
+                                                                      "sourceSha256Lf":  "ee39787bac7e8e15804db083143ae9e1837d1932a5e00a8dfa4d938c7a278471",
+                                                                      "objectSha256":  "cee3d848abc6f8d94e7c4ba62e948151fb079847dc727281719e68f4109e2d79"
+                                                                  }
+                            },
+    "compilerMemoryLimitMiB":  2048,
+    "peakWorkingSetMiB":  null,
+    "openObligations":  [
+                            "Identify challenge-specific reported errors and exhaustion with the first-bad events",
+                            "Prove the per-step conditional finite-source count allocations",
+                            "Compose the input-only full work bound"
+                        ]
+}
