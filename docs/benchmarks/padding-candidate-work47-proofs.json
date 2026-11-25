@@ -1,0 +1,40 @@
+{
+  "scope": "F07-T3 input-only mathematical source-work cap for the candidate-sized adaptive hybrid",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateWork47.union_bits_mono",
+    "Cryptopals.PaddingCandidateWork47.candidate_trials_mono",
+    "Cryptopals.PaddingCandidateWork47.sampler_attempts_mono",
+    "Cryptopals.PaddingCandidateWork47.two_candidate_word_budget",
+    "Cryptopals.PaddingCandidateWork47.candidate_word_budget_mono",
+    "Cryptopals.PaddingCandidateWork47.interval_candidate_card_le_width",
+    "Cryptopals.PaddingCandidateWork47.adaptive_candidate_schedule_input_bound"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCandidateWork47": {
+      "sourceSha256Lf": "4c25a4606dd2235d44d19344cf23b8de790e326982a493a67250e2ca877db7ed",
+      "objectSha256": "5b8c6ab3c9e9338fe7ed56de7fe0df7328c5013b062d3414ac4d4138b3f9dbb9"
+    },
+    "AuditPaddingCandidateWork47": {
+      "sourceSha256Lf": "0547769e57cca8738ea4e41cc9228ceccca05eba44833233b23b6daa84981d96",
+      "objectSha256": "f60161f9fdafd4dae8d13a9b7bce52636cc149ac9bc779efbd35bf790027d413"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after compiling their four new dependencies under the same cap. All seven exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "The final finite candidate set encoded as residues has cardinality at most the initial block-window width b.toNat. Candidate trial, sampler-attempt and reserved raw-word budgets are monotone in that cardinality. Hence the actual adaptive controller has at most fuel calls, at most candidateTrials(b.toNat) fallback observations, and at most candidateWordBudget(b.toNat) reserved raw words, independent of its path or outcome. Lean computes the two-candidate reserved word budget as 5,282,201,600.",
+  "stillOpen": [
+    "This is a finite input-only reserved-word cap, not a practical optimized execution bound; even two candidates have a very large certified fallback budget.",
+    "Concrete Python/C# source coupling and full F07-T3 acceptance remain open."
+  ]
+}

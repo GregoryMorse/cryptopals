@@ -1,0 +1,11 @@
+import PaddingCandidateWork47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateWork47.union_bits_mono
+#print axioms Cryptopals.PaddingCandidateWork47.candidate_trials_mono
+#print axioms Cryptopals.PaddingCandidateWork47.sampler_attempts_mono
+#print axioms Cryptopals.PaddingCandidateWork47.two_candidate_word_budget
+#print axioms Cryptopals.PaddingCandidateWork47.candidate_word_budget_mono
+#print axioms Cryptopals.PaddingCandidateWork47.interval_candidate_card_le_width
+#print axioms Cryptopals.PaddingCandidateWork47.adaptive_candidate_schedule_input_bound
