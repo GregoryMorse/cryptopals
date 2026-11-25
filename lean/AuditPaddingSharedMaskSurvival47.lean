@@ -1,0 +1,8 @@
+import PaddingSharedMaskSurvival47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedMaskSurvival47.avoiding_mask_values_card
+#print axioms Cryptopals.PaddingSharedMaskSurvival47.survivor_in_mask_count_identity
+#print axioms Cryptopals.PaddingSharedMaskSurvival47.avoidance_budget_extra
+#print axioms Cryptopals.PaddingSharedMaskSurvival47.survivor_in_mask_budget

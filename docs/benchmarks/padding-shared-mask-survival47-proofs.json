@@ -1,0 +1,37 @@
+{
+  "scope": "F07-T3 fixed-mask raw-word survivor counts and lifted candidate budget",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedMaskSurvival47.avoiding_mask_values_card",
+    "Cryptopals.PaddingSharedMaskSurvival47.survivor_in_mask_count_identity",
+    "Cryptopals.PaddingSharedMaskSurvival47.avoidance_budget_extra",
+    "Cryptopals.PaddingSharedMaskSurvival47.survivor_in_mask_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedMaskSurvival47": {
+      "sourceSha256Lf": "2658f4152f361aea5626262bab136986b54cd01639fa158294a14da1d398d95e",
+      "objectSha256": "33b042d2c6daa5f7b7742f0fe407683612f71e36409b36927e2c8f0d84940125"
+    },
+    "AuditPaddingSharedMaskSurvival47": {
+      "sourceSha256Lf": "2d2efc295eddd400f361ccf9e546942031af0d138666620c7ad2a1f866b2e7e8",
+      "objectSha256": "93f2d42a5491a6d9a8c4665210b95cbadb5fea2e73c52ef49c14717dc00a080d"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fresh mathematics module and axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true using compiled shared-sampler prerequisites. Peak working set was not sampled.",
+  "proven": "For any fixed exact success mask, the raw-word survivor count times bound^mask.card equals (bound-good.card)^mask.card times the entire mask count. A base rival-budget inequality extends to every larger successful mask; hence each such survivor fiber spends at most its own exact-mask raw-word mass under that explicit base-budget premise.",
+  "stillOpen": [
+    "Instantiate the base budget for the actual candidate and separating-query set, sum fixed-mask bounds over all masks and rivals, and combine with the shared sampler exhaustion event.",
+    "Connect a deterministic output schedule to Python and C# and bound practical whole work."
+  ]
+}
