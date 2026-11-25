@@ -1,0 +1,60 @@
+{
+  "scope": "F07-T3 multi-interval arithmetic readout Euclidean-call bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 17,
+  "theoremNames": [
+    "Cryptopals.PaddingReadoutWork47.scan_unique_with_visits_value",
+    "Cryptopals.PaddingReadoutWork47.fast_window_count_with_calls_value",
+    "Cryptopals.PaddingReadoutWork47.fast_window_count_with_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.count_between_with_calls_value",
+    "Cryptopals.PaddingReadoutWork47.count_between_with_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.find_unique_euclid_calls_value",
+    "Cryptopals.PaddingReadoutWork47.find_unique_euclid_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.count_many_euclid_calls_value",
+    "Cryptopals.PaddingReadoutWork47.count_many_euclid_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.scan_unique_euclid_calls_value",
+    "Cryptopals.PaddingReadoutWork47.scan_unique_euclid_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.readout_many_euclid_calls_value",
+    "Cryptopals.PaddingReadoutWork47.readout_many_euclid_calls_bound",
+    "Cryptopals.PaddingReadoutWork47.scan_unique_with_visits_bound",
+    "Cryptopals.PaddingReadoutWork47.readout_many_with_visits_value",
+    "Cryptopals.PaddingReadoutWork47.readout_many_with_visits_bound",
+    "Cryptopals.PaddingReadoutWork47.readout_euclid_envelope"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingReadoutWork47": {
+      "sourceSha256Lf": "aeac9ea7975c082716039621f579d7d01033c52a1cf44bf6ce0da2ac9fbe1e37",
+      "objectSha256": "5a7498bffa73c4df2802f1576c51132ecc68e2a920e5a4efc8d5143a95e0320b"
+    },
+    "AuditPaddingReadoutWork47": {
+      "sourceSha256Lf": "e731389767067d496030a37cd29ab35e0fb2d925ca20f62c63893f06d733a6b5",
+      "objectSha256": "4e672ca183e6fa158f1ca957e668e30ec97b7825fd8d3f0733434907bc5827df"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildDependencies": [
+    "PaddingFloorWindowCount47",
+    "PaddingFloorSumEuclid47",
+    "PaddingFastWindowCount47",
+    "PaddingFastWindowReadout47",
+    "PaddingMultiWindowCount47",
+    "PaddingReadoutDepth47",
+    "PaddingEuclidDepth47"
+  ],
+  "buildNote": "Seven local dependency modules, the new mathematics module and its audit were compiled sequentially with -j 1 -M 2048 -DwarningAsError=true. The 17 exact-name axiom audit reported only standard Lean axioms. Peak working set was not sampled.",
+  "proven": "The instrumented multi-interval readout returns exactly the existing readout value. Its second component counts Euclidean recursion calls in each of four floor sums per interval count. If every half-open component has width at most 2^bits, the whole instrumented readout makes at most 4*(2*log2(modulus)+1)*(2*components+bits+1) such calls, including the conditional singleton scan and binary search.",
+  "stillOpen": [
+    "A practical bound on component count, interval width and other work across the full adaptive controller trace",
+    "Big-integer bit-operation costs, concrete host implementation correspondence and source realization",
+    "The complete F07-T3 progress and joint-work acceptance gate"
+  ]
+}

@@ -1,0 +1,21 @@
+import PaddingReadoutWork47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingReadoutWork47.scan_unique_with_visits_value
+#print axioms Cryptopals.PaddingReadoutWork47.fast_window_count_with_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.fast_window_count_with_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.count_between_with_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.count_between_with_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.find_unique_euclid_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.find_unique_euclid_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.count_many_euclid_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.count_many_euclid_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.scan_unique_euclid_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.scan_unique_euclid_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.readout_many_euclid_calls_value
+#print axioms Cryptopals.PaddingReadoutWork47.readout_many_euclid_calls_bound
+#print axioms Cryptopals.PaddingReadoutWork47.scan_unique_with_visits_bound
+#print axioms Cryptopals.PaddingReadoutWork47.readout_many_with_visits_value
+#print axioms Cryptopals.PaddingReadoutWork47.readout_many_with_visits_bound
+#print axioms Cryptopals.PaddingReadoutWork47.readout_euclid_envelope
