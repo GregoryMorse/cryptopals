@@ -1,0 +1,9 @@
+import PaddingSharedReadout47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedReadout47.true_candidate_retained
+#print axioms Cryptopals.PaddingSharedReadout47.retained_candidate_avoids_good
+#print axioms Cryptopals.PaddingSharedReadout47.retained_candidates_singleton
+#print axioms Cryptopals.PaddingSharedReadout47.incorrect_readout_subset_observed
+#print axioms Cryptopals.PaddingSharedReadout47.incorrect_readout_budget

@@ -1,0 +1,38 @@
+{
+  "scope": "F07-T3 finite all-block honest-oracle candidate readout and 2^-128 failure bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedReadout47.true_candidate_retained",
+    "Cryptopals.PaddingSharedReadout47.retained_candidate_avoids_good",
+    "Cryptopals.PaddingSharedReadout47.retained_candidates_singleton",
+    "Cryptopals.PaddingSharedReadout47.incorrect_readout_subset_observed",
+    "Cryptopals.PaddingSharedReadout47.incorrect_readout_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedReadout47": {
+      "sourceSha256Lf": "814c81bb4a7d1ec0ad233bc52e065e8fa7908036ae3f8fe816b2d011db9a3ee2",
+      "objectSha256": "e8b37cdab123767e35a8019019605866164b1a75ad0ee44fa7116057e4d54cc0"
+    },
+    "AuditPaddingSharedReadout47": {
+      "sourceSha256Lf": "da21153ad0b955bf99e2db02b98312d55912e5521051aa1f5a1216255858f8b9",
+      "objectSha256": "c0097cb05623e7f4495f2f527a809f5348e0c5c732b4179ba2a430482d2048de"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Readout mathematics and exact-name axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after fresh compilation of the local shared-sampler dependency chain. Peak working set was not sampled.",
+  "proven": "The all-block finite readout retains exactly candidates whose predicted oracle result matches the honest result at every successful sampled value. The true candidate remains; any retained distinct rival avoids the true-accepted/rival-rejected separating set. Outside the counted observed failure event, the retained set is the true singleton. Its incorrect-readout event has finite-source probability at most 2^-128 under the canonical unit, even-width, and source-space arithmetic premises.",
+  "stillOpen": [
+    "A concrete deterministic streaming traversal and Python/C# implementation must be identified with this all-block filter and checked source policy.",
+    "Practical whole-work accounting for that realization remains open; F07-T3 remains pending."
+  ]
+}
