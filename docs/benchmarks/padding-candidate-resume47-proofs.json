@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T3 candidate-sized fresh-source replay from a fixed valid interval state",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingCandidateResume47.candidate_observation_mem",
+    "Cryptopals.PaddingCandidateResume47.candidate_bad_streams_mem",
+    "Cryptopals.PaddingCandidateResume47.good_candidate_stream_separates",
+    "Cryptopals.PaddingCandidateResume47.good_candidate_stream_identifies",
+    "Cryptopals.PaddingCandidateResume47.interval_candidate_member",
+    "Cryptopals.PaddingCandidateResume47.good_candidate_resume_singleton",
+    "Cryptopals.PaddingCandidateResume47.good_candidate_resume_head",
+    "Cryptopals.PaddingCandidateResume47.candidate_resume_head_failure_count_128",
+    "Cryptopals.PaddingCandidateResume47.candidate_resume_head_failure_fraction_128"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingCandidateResume47": {
+      "sourceSha256Lf": "5d711ebb88596c3d6d5564c23d38ff6a762738217fbd2349c909cdfbe9daaece",
+      "objectSha256": "8ebc0ca8feaeb550bd5c226f0a5b5fcb436cd0829ed9b8fdd537ccc0e64f3a75"
+    },
+    "AuditPaddingCandidateResume47": {
+      "sourceSha256Lf": "50c096675453a0d404e3eed7d0ab8a44a0c2abdfb2d7ad46958029cf6936b906",
+      "objectSha256": "ae8d8f5c898942ae8943d8767b1d86b5c45bb30fdc57c9f63e3041039291ece6"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after compiling their two new dependencies under the same cap. All nine exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For a fixed domain-valid interval list retaining the true message, the exact candidate set determines the fresh-source trial allocation. Outside the candidate-sized bad event, each source request succeeds and every rival in that set is separated; exact interval replay yields a singleton and the true singleton head. The finite uniform raw-word head-failure count and fraction are at most 2^-128, including bounded-sampler exhaustion.",
+  "stillOpen": [
+    "The prior optimized controller state may vary with earlier draws; a product/conditional counting theorem for a fresh source after that state has not yet been formalized.",
+    "Concrete Python/C# integration, a practical whole-work bound, and full F07-T3 acceptance remain open."
+  ]
+}

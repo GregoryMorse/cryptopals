@@ -1,0 +1,13 @@
+import PaddingCandidateResume47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingCandidateResume47.candidate_observation_mem
+#print axioms Cryptopals.PaddingCandidateResume47.candidate_bad_streams_mem
+#print axioms Cryptopals.PaddingCandidateResume47.good_candidate_stream_separates
+#print axioms Cryptopals.PaddingCandidateResume47.good_candidate_stream_identifies
+#print axioms Cryptopals.PaddingCandidateResume47.interval_candidate_member
+#print axioms Cryptopals.PaddingCandidateResume47.good_candidate_resume_singleton
+#print axioms Cryptopals.PaddingCandidateResume47.good_candidate_resume_head
+#print axioms Cryptopals.PaddingCandidateResume47.candidate_resume_head_failure_count_128
+#print axioms Cryptopals.PaddingCandidateResume47.candidate_resume_head_failure_fraction_128
