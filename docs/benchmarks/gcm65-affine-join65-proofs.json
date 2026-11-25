@@ -1,0 +1,159 @@
+{
+  "scope": "F20 all-word affine length, exact solution set and cancellation mathematics",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.GCMLengthExtension.official_python_byte_length_difference",
+    "Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference",
+    "Cryptopals.PackedAffineSolver.rejected_iff_no_solution",
+    "Cryptopals.PackedAffineSolver.accepted_solution_set",
+    "Cryptopals.GCM65AffineJoin65.python_all_word_length_delta",
+    "Cryptopals.GCM65AffineJoin65.csharp_all_word_length_delta",
+    "Cryptopals.GCM65AffineJoin65.exact_edit_solution_set",
+    "Cryptopals.GCM65AffineJoin65.every_solution_cancels",
+    "Cryptopals.GCM65AffineJoin65.every_solution_byte_cancels",
+    "Cryptopals.GCM65AffineJoin65.every_solution_edit_blocks",
+    "Cryptopals.GCMLengthExtension.official_affine_residual",
+    "Cryptopals.GCMLengthExtension.official_affine_rejected"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GCMLengthExtension.official_python_byte_length_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PackedAffineSolver.rejected_iff_no_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.PackedAffineSolver.accepted_solution_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.python_all_word_length_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.csharp_all_word_length_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.exact_edit_solution_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.every_solution_cancels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.every_solution_byte_cancels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM65AffineJoin65.every_solution_edit_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCMLengthExtension.official_affine_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCMLengthExtension.official_affine_rejected": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "freshCheckedModules": {
+    "GCM64VariableWindow": {
+      "sourceSha256Lf": "c34fe4e9397a5a19c357587c354fb23355bfaee06621be0b8a7a36b0bcfafa27",
+      "objectSha256": "8ba07a85604da58b5d630de54a3ea69e50b8a74f93e18c7f6a527d067747b0a2",
+      "peakJobMiB": 4134.797,
+      "elapsedSeconds": 290.71
+    },
+    "GCM64OptimizedSelection": {
+      "sourceSha256Lf": "478070149a1736b00701836c6899c2f69d256eee65d5de85cd4756dc71ae9d9c",
+      "objectSha256": "3e60abe3f36054869d7004eef9becf327b2d35ea09e5a704fd9d94e5215ade04",
+      "peakJobMiB": 4152.668,
+      "elapsedSeconds": 402.614
+    },
+    "GCM64OptimizedController": {
+      "sourceSha256Lf": "df2a528fdd66c614669e14b31979f4318b327044e0f4439dfeff0085437dd24e",
+      "objectSha256": "e9bd149241797028569127a4d684a9545218975a132628d8849f6fdbf045cee4",
+      "peakJobMiB": 4176.074,
+      "elapsedSeconds": 25.943
+    },
+    "GCM64RetainedEdit": {
+      "sourceSha256Lf": "970998dcd759f051df415d20fb17bb8fdf122f7d97a45e367fce505e51c56d4f",
+      "objectSha256": "674e1a3c1e904314e930fa6c915db22d7992e67a7d5dfdef1c7f875d78f8b6d1",
+      "peakJobMiB": 4153.742,
+      "elapsedSeconds": 20.424
+    },
+    "GCM65CompleteComposition": {
+      "sourceSha256Lf": "bfe1d4e1342f5f2f7378579bf88242e152a01f6256750a1633c99e90b2253e42",
+      "objectSha256": "531e413e3f7ca1eb991db6c2a0a9eae86ee0a476d9e6c24cadb66859fc3d24ba",
+      "peakJobMiB": 4143.883,
+      "elapsedSeconds": 21.273
+    },
+    "GCM65AffineJoin65": {
+      "sourceSha256Lf": "9c532b3e3d48864a35701d3608ef1d9cb90a532bbaf8a8fffbd9fb2767e40306",
+      "objectSha256": "0c1eca0a5ee16aea75bae9d140f21fb89ae2b1c9f17debf3adb5f56fa9995d3f",
+      "peakJobMiB": 4127.082,
+      "elapsedSeconds": 20.496
+    },
+    "AuditGCM65AffineJoin65": {
+      "sourceSha256Lf": "b113585357250d7bf9b8eaeaf2a86390c9a1d92fbf3c92f040db5ca7976399e3",
+      "objectSha256": "45acf4ab051903432a033933bb60b8743bd7d69c30799164f70d8dd318ac6d7a",
+      "peakJobMiB": 4127.598,
+      "elapsedSeconds": 17.484
+    }
+  },
+  "reusedLocalObjects": {
+    "PackedAffineSolver": {
+      "sourceSha256Lf": "3d96ed52f91dbb8eb666430f2f24c83ba5dde69ca3bbf157f480ddd9557359c0",
+      "importedObjectSha256": "c74912afe859f7af56fb95ab722ec57d43ab8f98519407eeffe768ce39ab5197",
+      "sourcePredatesObject": true
+    },
+    "PackedAffineUnique65": {
+      "sourceSha256Lf": "4332b7f67514963a4e84239cdeb9791cf5b7cc3f1a2bfdb5b4c6a8e59719ae64",
+      "importedObjectSha256": "1bb256a91584e0268ca633f14a02fee08a584f85d5395dce57ed6351e7831813",
+      "sourcePredatesObject": true
+    },
+    "PackedAffineLength65": {
+      "sourceSha256Lf": "77b0b7b7783d2b128f3e0a58fe5a64af030abe0fa0aea21860afccbd73571368",
+      "importedObjectSha256": "857f09036f20c72fc24401f3c7df05c9f000f0d677e2b367c4a830b981e08b78",
+      "sourcePredatesObject": true
+    },
+    "GCM65ByteEncoding": {
+      "sourceSha256Lf": "7d18af2a5c1e21457094be4a260efa1008f191af177955d1aebcd1d3663ccab8",
+      "importedObjectSha256": "24748c2e7a0eb8f5b8519383023bd7a3f6bc35f96a4609686a2c00068f4ab01e",
+      "sourcePredatesObject": true
+    },
+    "GCM65AffineRejection": {
+      "sourceSha256Lf": "c2c4bd29953a5cbf7559658d8a4a3d1898bb8865cbf183c4020a093867c424ea",
+      "importedObjectSha256": "af15118fc1337ccbdcf20f4fa7fd9dc12ac069cde16b4fd56a0d89d769ba0194",
+      "sourcePredatesObject": true
+    }
+  },
+  "claim": "For any 128-bit word and valid 8-byte half and 16-byte full blocks, both byte routes have the stated length delta. The generic packed affine solver rejects exactly inconsistent systems and describes the full solution set when it accepts. The admitted 17-by-128 edit system has exactly one edit solution; every solution cancels all 17 low coordinates for every word and round-trips through both edit-block encodings. A checked local counterexample has nonzero remaining affine residual, so low-coordinate cancellation alone does not prove full acceptance.",
+  "limits": [
+    "The generic solver objects were reused from the local Lean build; this receipt hashes their current source and object and records that the sources predate the objects.",
+    "The theorem joins mathematical byte and block functions; it does not establish Python/C# host program correspondence or a real observation law.",
+    "The largest isolated job peak was above the preferred 2 GiB convenience target.",
+    "The checked local residual counterexample prevents inferring full 32-coordinate cancellation or acceptance from the 17-coordinate theorem."
+  ]
+}

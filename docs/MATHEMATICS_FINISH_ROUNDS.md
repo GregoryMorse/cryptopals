@@ -1144,11 +1144,13 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F20-T1 (pending):** Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency.
-- **F20-T2 (pending):** Prove the stated cancellation equality for any solution of the square affine system. Join the byte and block encodings with their exact bounds.
+- **F20-T1 (checked; exact affine mathematics):** For every 128-bit input word and valid block lengths, the Python and C# byte functions give the stated length delta. The generic packed solver rejects exactly inconsistent systems and characterizes the complete affine solution set when it accepts; the admitted 17-by-128 edit system has exactly one solution.
+- **F20-T2 (checked; low-coordinate cancellation):** Every solution cancels all 17 low coordinates for every input word, on both byte routes under the exact 8-byte half and 16-byte full-block hypotheses. Both emitted edit-block encodings decode to that solution. This does not assert cancellation of the remaining 15 coordinates.
 - **F20-T3 (checked):** Under explicit abstract completion and cost hypotheses, compose the first finite attempt and its alternative, counting both costs and every terminal event.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P39-01`, `P39-02`, `P39-03`, `P39-04`, `P39-05`, `P39-06`, `P39-07`, `P39-08`, `P39-09`, `P39-10`, `P39-11`.
+
+**Exact affine join receipt:** `docs/benchmarks/gcm65-affine-join65-proofs.json` checks 12 exact declarations under standard Lean axioms, including the generic inconsistent-system theorem and a nonzero residual counterexample. F20 remains open: low-coordinate cancellation does not prove full acceptance, and the conditional two-branch cost theorem still needs its concrete mathematical premises. The isolated proof chain peaked at 4,176 MiB, above the preferred 2 GiB convenience target.
 
 **Exact existing anchor declarations (inspect signatures first):**
 
@@ -1161,7 +1163,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Working budget:** 0.5–2 focused hours, conditional on accepted theory reuse. Build waiting is separate.
 
-**Principal review risk:** An inconsistent affine system has the empty solution set. A joint finite work bound must count both the first attempt and the alternative.
+**Principal review risk:** An inconsistent affine system has the empty solution set. The checked local nonzero residual shows that 17-coordinate cancellation cannot be promoted to full acceptance. A joint finite work bound must count both the first attempt and the alternative.
 
 **Build/verification boundary:** Reuse unchanged exact-hash source/name receipts. Freshly compile new or changed affected mathematical sources and query exact names/standard axioms; retain failures, measured caps and build seconds separately.
 

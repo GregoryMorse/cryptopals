@@ -1,0 +1,15 @@
+import GCM65AffineJoin65
+import GCM65AffineRejection
+
+#print axioms Cryptopals.GCMLengthExtension.official_python_byte_length_difference
+#print axioms Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference
+#print axioms Cryptopals.PackedAffineSolver.rejected_iff_no_solution
+#print axioms Cryptopals.PackedAffineSolver.accepted_solution_set
+#print axioms Cryptopals.GCM65AffineJoin65.python_all_word_length_delta
+#print axioms Cryptopals.GCM65AffineJoin65.csharp_all_word_length_delta
+#print axioms Cryptopals.GCM65AffineJoin65.exact_edit_solution_set
+#print axioms Cryptopals.GCM65AffineJoin65.every_solution_cancels
+#print axioms Cryptopals.GCM65AffineJoin65.every_solution_byte_cancels
+#print axioms Cryptopals.GCM65AffineJoin65.every_solution_edit_blocks
+#print axioms Cryptopals.GCMLengthExtension.official_affine_residual
+#print axioms Cryptopals.GCMLengthExtension.official_affine_rejected
