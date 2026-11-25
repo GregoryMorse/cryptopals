@@ -1,0 +1,5 @@
+import TonelliSearchComplete66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliSearchComplete66.finite_search_and_manual_loop

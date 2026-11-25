@@ -1,0 +1,6 @@
+import OddPrimeFactorization66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.OddPrimeFactorization66.factor_power_two
+#print axioms Cryptopals.OddPrimeFactorization66.prime_minus_one_decompose

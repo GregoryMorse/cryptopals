@@ -1,0 +1,6 @@
+import TonelliHostMathematics66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliHostMathematics66.bounded_manual_tonelli
+#print axioms Cryptopals.TonelliHostMathematics66.odd_prime_manual_root

@@ -1,0 +1,6 @@
+import TonelliNonresidueSearch66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.TonelliNonresidueSearch66.first_nonresidue
+#print axioms Cryptopals.TonelliNonresidueSearch66.sufficient_budget

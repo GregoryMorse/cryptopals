@@ -1,0 +1,8 @@
+import OddPrimeManualLegendre66
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.OddPrimeManualLegendre66.manual_legendre_classes
+#print axioms Cryptopals.OddPrimeManualLegendre66.symbol_of_nonsquare
+#print axioms Cryptopals.OddPrimeManualLegendre66.symbol_of_nonzero_square
+#print axioms Cryptopals.OddPrimeManualLegendre66.first_manual_symbol

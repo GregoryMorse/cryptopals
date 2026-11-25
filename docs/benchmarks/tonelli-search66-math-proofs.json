@@ -1,0 +1,95 @@
+{
+  "scope": "F21-T2 finite odd-prime nonsquare scan, manual Legendre classification, power-of-two decomposition, and canonical Tonelli composition",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.OddPrimeFactorization66.factor_power_two",
+    "Cryptopals.OddPrimeFactorization66.prime_minus_one_decompose",
+    "Cryptopals.OddPrimeManualLegendre66.first_manual_symbol",
+    "Cryptopals.OddPrimeManualLegendre66.manual_legendre_classes",
+    "Cryptopals.OddPrimeManualLegendre66.symbol_of_nonsquare",
+    "Cryptopals.OddPrimeManualLegendre66.symbol_of_nonzero_square",
+    "Cryptopals.TonelliHostMathematics66.bounded_manual_tonelli",
+    "Cryptopals.TonelliHostMathematics66.odd_prime_manual_root",
+    "Cryptopals.TonelliNonresidueSearch66.first_nonresidue",
+    "Cryptopals.TonelliNonresidueSearch66.sufficient_budget",
+    "Cryptopals.TonelliSearchComplete66.finite_search_and_manual_loop"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "TonelliNonresidueSearch66": {
+      "sourceSha256Lf": "0bf99ce86a74ccbf5826514d3cc4eeab362ec0da1c5f516ba7dcfed3fe7e50b5",
+      "objectSha256": "f05253b92e9a91b07fd78465cae2b1e0489e75851f3d96a52c2df473cb1f2dcf"
+    },
+    "AuditTonelliNonresidueSearch66": {
+      "sourceSha256Lf": "30fb75afaffb14f30225e3a16aeede2bce49e42df31546a96df5516dcfc5dc6e",
+      "objectSha256": "405a308f2a4416ded04aeb929122e10b60ca79765197e6ab27a9d6b7ba90ccf9"
+    },
+    "OddPrimeManualLegendre66": {
+      "sourceSha256Lf": "cb3e5eb2a0f83c6204ef06faf1a9219731c1f97d08027cbff0b925841d61a430",
+      "objectSha256": "a9428bb0184e3eff387f482431d56e1ad88c98d29523645b0dcc141d714164d8"
+    },
+    "AuditOddPrimeManualLegendre66": {
+      "sourceSha256Lf": "b93a6a60bb118b3d59f9f645c3e44d90850bbec6f85600b10c5803804aba9edc",
+      "objectSha256": "c30688cb14e52b130b1005959285b067926dad70522c78918f20bae4bbd7101b"
+    },
+    "TonelliSearchComplete66": {
+      "sourceSha256Lf": "513e6c45c058d15731b0df0ad7d010931d3e7a443f425dcf2bab88efa7fd628d",
+      "objectSha256": "197d9c4fb64a986a85e7853967724c350ec9890b0a3e07d86a1caa1e08bcbe36"
+    },
+    "AuditTonelliSearchComplete66": {
+      "sourceSha256Lf": "1669873778f369bfe480c2ad9e833de544c97adc6a765fbfeb54815586a97c8d",
+      "objectSha256": "f59414d70915d4c7e04224dcb65315c2c69852a77071f4406c3395b4a0956a6f"
+    },
+    "TonelliHostMathematics66": {
+      "sourceSha256Lf": "813dca74c609bc87ed6356e7af6780216c7430423012fdc6e5d2f55091e8be37",
+      "objectSha256": "43f4ecbcbfa6a2b5faabf45895d39d726b4aa78b690c1901d3d49e412f78431e"
+    },
+    "AuditTonelliHostMathematics66": {
+      "sourceSha256Lf": "ce18280516b6f786acae1eb7eb38ec42b70f88b7b4b9b8cd262d53a1bed8c092",
+      "objectSha256": "c50c2da17a9f893b954a2950de4f27b80b80a1d8262ee816fc9ccf19418161ec"
+    },
+    "OddPrimeFactorization66": {
+      "sourceSha256Lf": "b2ab5b154547463cabb72c75c6528529a97991ff28a8037dfbe25bb42609b1a6",
+      "objectSha256": "34d6aa56d4eface32b944df400779cdb9baa165e17578d61c96008c77724306d"
+    },
+    "AuditOddPrimeFactorization66": {
+      "sourceSha256Lf": "e0dacf576c7cd7bce5ea9cb7e7db15cd9e16803ebcfe414a3b820f8246305afe",
+      "objectSha256": "1960329d7be0cc25990638bb411e85f4c57dd01447b70f75cdbc2ae8af377446"
+    }
+  },
+  "auditElapsedSeconds": {
+    "AuditTonelliNonresidueSearch66": 13.649,
+    "AuditOddPrimeManualLegendre66": 14.173,
+    "AuditTonelliSearchComplete66": 14.318,
+    "AuditTonelliHostMathematics66": 14.326,
+    "AuditOddPrimeFactorization66": 13.166
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "priorProofDependency": "docs/benchmarks/tonelli-loop66-math-proofs.json",
+  "assumptions": [
+    "p is an odd prime; input is a nonzero square",
+    "optional scan budget is at least p-2"
+  ],
+  "proved": [
+    "a first nonsquare integer representative exists in [2,p) and all earlier tested representatives are squares",
+    "the first candidate is reached in at most p-2 attempts",
+    "handwritten Legendre power yields 0 for zero, 1 for nonzero squares, and p-1 for nonsquares for every odd prime",
+    "every positive natural number factors as odd*2^exponent; for odd prime p, p-1 has positive exponent",
+    "the manual scan yields exactly 1 for earlier candidates and p-1 for its first nonsquare",
+    "the finite scan, computed factorization, manual powers, abstract Tonelli loop, and canonical sign specification compose"
+  ],
+  "stillOpen": [
+    "refine Python/C# integer operations and control flow to the abstract mathematical scan, factorization, and Run relation",
+    "connect point lifting and remaining F21 word/field operations",
+    "remaining F21 conditional event and work laws"
+  ]
+}
