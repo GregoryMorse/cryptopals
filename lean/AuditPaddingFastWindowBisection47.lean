@@ -1,0 +1,5 @@
+import PaddingFastWindowBisection47
+
+#print axioms Cryptopals.PaddingFastWindowBisection47.count_between_euclid_calls_le
+#print axioms Cryptopals.PaddingFastWindowBisection47.find_unique_euclid_calls_pow_bound
+#print axioms Cryptopals.PaddingFastWindowBisection47.readout_unique_euclid_calls_pow_bound

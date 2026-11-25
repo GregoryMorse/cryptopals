@@ -1,0 +1,33 @@
+{
+  "scope": "F07-T3 one-window fast readout Euclidean-call bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PaddingFastWindowBisection47.count_between_euclid_calls_le",
+    "Cryptopals.PaddingFastWindowBisection47.find_unique_euclid_calls_pow_bound",
+    "Cryptopals.PaddingFastWindowBisection47.readout_unique_euclid_calls_pow_bound"
+  ],
+  "axiomDependenciesForEveryCheckedName": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "freshCheckedModules": {
+    "PaddingFastWindowBisection47": {
+      "sourceSha256Lf": "5773d1cc96477e32a6a878ad911466fd90ebfd549702e28c28c5be86c7628680",
+      "objectSha256": "231bed6d1f941f0eecd3128e3c9ea03db0ed35bb2245b05724531edaa476d02e"
+    },
+    "AuditPaddingFastWindowBisection47": {
+      "sourceSha256Lf": "8c463e66ea34b6311b6b0c5516c075bb1e27c208fcbda01a1093d14c66549f5e",
+      "objectSha256": "80a668f8d32b28384471da78d4af2a4a32b6eec9cc660d1f00a4964540df7bb4"
+    }
+  },
+  "claim": "The existing one-window readout, when the candidate interval has width at most 2^k and the positive modulus is below 2^b, makes at most (k+1)*4*(2*b+1) Euclidean floor-sum calls. The cost instrument mirrors the existing count and bisection control flow. Correctness of the count and readout is established in their earlier receipts.",
+  "buildNote": "The new module and exact-name axiom audit compiled with -j 1 -M 2048 -DwarningAsError=true; existing imports were built in the same isolated Lean path.",
+  "limits": [
+    "This bounds Euclidean recurrence calls, not big-integer bit operations or peak storage.",
+    "The bound covers one modular window and one candidate interval; signed multiple-window controller integration and concrete Python/C# correspondence remain open."
+  ]
+}
