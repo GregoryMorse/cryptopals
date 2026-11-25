@@ -1,0 +1,42 @@
+{
+  "scope": "F07-T3 fixed-order finite shared-sampler readout, source and comparison work, and 2^-128 failure bound",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedFold47.foldl_filter_mem",
+    "Cryptopals.PaddingSharedFold47.ordered_readout_eq_all",
+    "Cryptopals.PaddingSharedFold47.ordered_readout_subset",
+    "Cryptopals.PaddingSharedFold47.ordered_visit_count",
+    "Cryptopals.PaddingSharedFold47.ordered_reserved_word_count",
+    "Cryptopals.PaddingSharedFold47.scan_comparisons_le",
+    "Cryptopals.PaddingSharedFold47.ordered_scan_comparisons_le",
+    "Cryptopals.PaddingSharedFold47.incorrect_ordered_eq_all",
+    "Cryptopals.PaddingSharedFold47.incorrect_ordered_budget"
+  ],
+  "axiomDependencyUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedFold47": {
+      "sourceSha256Lf": "8110bd9eb946be2a00c21a41d41b389b2c35ae9fb0b17c034f707264719ba36c",
+      "objectSha256": "9d95ebf29dc07367b9367f6d5a41a92bd3b3303e12298bf78baaa6a1f61287d2"
+    },
+    "AuditPaddingSharedFold47": {
+      "sourceSha256Lf": "5796de08deb6df2285905a67311dcd5908c9725dc6cbf4c9541f756051477fe2",
+      "objectSha256": "2b64b229ad4dc5a6d9607d9786b0f71b2a1b19d80c33fbf018c7826fe543417e"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "Fresh ordered-fold module and axiom audit compiled directly with -j 1 -M 2048 -DwarningAsError=true after fresh compilation of the local shared-sampler proof chain. Peak working set was not sampled.",
+  "proven": "A left fold over the canonical Fin-index list, filtering by the honest oracle response at each successful three-word block, equals the previously proved all-block candidate predicate. The ordered incorrect-readout event therefore has finite-source probability at most 2^-128 under the canonical unit and width premises. The schedule visits exactly 2*trials blocks, reserves exactly 6*trials raw words, never enlarges the candidate set, and scans at most 2*trials*initial-candidate-count candidate entries under the defined scan comparison cost.",
+  "stillOpen": [
+    "Identify the concrete Python/C# source generator and candidate filter with this fixed-order Lean fold, including actual branch and exhaustion behavior.",
+    "Account for big-integer bit costs and establish a practical time and peak-memory configuration; F07-T3 remains pending."
+  ]
+}

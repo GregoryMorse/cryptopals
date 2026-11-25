@@ -1,0 +1,13 @@
+import PaddingSharedFold47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedFold47.foldl_filter_mem
+#print axioms Cryptopals.PaddingSharedFold47.ordered_readout_eq_all
+#print axioms Cryptopals.PaddingSharedFold47.ordered_readout_subset
+#print axioms Cryptopals.PaddingSharedFold47.ordered_visit_count
+#print axioms Cryptopals.PaddingSharedFold47.ordered_reserved_word_count
+#print axioms Cryptopals.PaddingSharedFold47.scan_comparisons_le
+#print axioms Cryptopals.PaddingSharedFold47.ordered_scan_comparisons_le
+#print axioms Cryptopals.PaddingSharedFold47.incorrect_ordered_eq_all
+#print axioms Cryptopals.PaddingSharedFold47.incorrect_ordered_budget
