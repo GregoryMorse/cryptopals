@@ -1,0 +1,12 @@
+import PaddingSharedSamplerTail47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingSharedSamplerTail47.failed_on_mem
+#print axioms Cryptopals.PaddingSharedSamplerTail47.failed_on_card
+#print axioms Cryptopals.PaddingSharedSamplerTail47.many_failed_covered
+#print axioms Cryptopals.PaddingSharedSamplerTail47.subset_count_le
+#print axioms Cryptopals.PaddingSharedSamplerTail47.many_failed_count_le
+#print axioms Cryptopals.PaddingSharedSamplerTail47.many_failed_fraction_count
+#print axioms Cryptopals.PaddingSharedSamplerTail47.many_failed_count_129
+#print axioms Cryptopals.PaddingSharedSamplerTail47.enough_successful_blocks

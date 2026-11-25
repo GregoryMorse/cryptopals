@@ -1,0 +1,41 @@
+{
+  "scope": "F07-T3 shared-budget sampler exhaustion tail on an exact finite uniform raw-word source",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingSharedSamplerTail47.failed_on_mem",
+    "Cryptopals.PaddingSharedSamplerTail47.failed_on_card",
+    "Cryptopals.PaddingSharedSamplerTail47.many_failed_covered",
+    "Cryptopals.PaddingSharedSamplerTail47.subset_count_le",
+    "Cryptopals.PaddingSharedSamplerTail47.many_failed_count_le",
+    "Cryptopals.PaddingSharedSamplerTail47.many_failed_fraction_count",
+    "Cryptopals.PaddingSharedSamplerTail47.many_failed_count_129",
+    "Cryptopals.PaddingSharedSamplerTail47.enough_successful_blocks"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingSharedSamplerTail47": {
+      "sourceSha256Lf": "c4f583862b4fb0e5a4a80c52eba1cb9474baa866ef2aed128442c69f07c38bbc",
+      "objectSha256": "5ce032c3fe708056374ccefc118058fec22804f6b8421ea708110a30c0176cbd"
+    },
+    "AuditPaddingSharedSamplerTail47": {
+      "sourceSha256Lf": "9c43aa6db264b855e0ad0a34b066b699e7da7a63f70c2ccae85c313872463853",
+      "objectSha256": "f2b9b23de5276ef86d8ad10ef5237159c844b25a44e5789f8ad0685e3e856022"
+    }
+  },
+  "compilerMemoryLimitMiB": 2048,
+  "peakWorkingSetMiB": null,
+  "buildNote": "The new mathematics module and audit compiled directly with -j 1 -M 2048 -DwarningAsError=true against existing local dependencies. All eight exact names reported only standard Lean axioms; peak working set was not sampled.",
+  "proven": "For 2*T independent blocks of three uniform raw words, if the accepted-word range covers at least half the word space, the event that at least T blocks exhaust has finite-space fraction at most 2^-T. In particular, T>=129 gives an exact 2^-129 exhaustion allocation. Outside the event, Lean constructs T distinct non-exhausted blocks. This model reserves 6*T raw words.",
+  "stillOpen": [
+    "A deterministic executable selection of T successful blocks and proof that their outputs form the required exact uniform accepted tuple have not been added.",
+    "The shared-budget sampler is not yet joined to the candidate-sized rival-survival law or Python/C# routes; the present hybrid still uses the larger per-request reservation."
+  ]
+}
