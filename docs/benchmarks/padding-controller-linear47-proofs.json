@@ -1,0 +1,43 @@
+{
+  "scope": "F07-T3 actual-controller multi-interval plateau escape to branch boundary",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PaddingControllerLinear47.readout_none_of_many",
+    "Cryptopals.PaddingControllerLinear47.choose_multiinterval_eq_linear",
+    "Cryptopals.PaddingControllerLinear47.choose_multiinterval_finds_before_witness",
+    "Cryptopals.PaddingControllerLinear47.choose_multiinterval_hit_calls",
+    "Cryptopals.PaddingControllerLinear47.run_multiinterval_step",
+    "Cryptopals.PaddingControllerLinear47.run_reaches_witness_or_leaves_many",
+    "Cryptopals.PaddingControllerLinear47.source_step_has_exact_refinement",
+    "Cryptopals.PaddingControllerLinear47.run_periodic_eliminates_or_leaves_many"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allCheckedAxiomListsWithinUnion": true,
+  "freshCheckedModules": {
+    "PaddingControllerLinear47": {
+      "sourceSha256Lf": "5e5b310895b310293cb227b5d1609408ac32a88ddf44239d63bbe089aa35ec5d",
+      "objectSha256": "9c830ab0d358ed40e2272ada93c8e00db20982cc49a3e1da83389f5143d1d927",
+      "peakJobMiB": 1395.188,
+      "elapsedSeconds": 2.736
+    },
+    "AuditPaddingControllerLinear47": {
+      "sourceSha256Lf": "0e36d08fed54d78617727a807f9956a117fd1a5ad79178bb9b9bfc3cdaedf0ff",
+      "objectSha256": "2491fce32b5b742aafb2533e8eb665838693cab2bca14f46fcdfb717ee85a46a",
+      "peakJobMiB": 1371.59,
+      "elapsedSeconds": 2.439
+    }
+  },
+  "claim": "For a fixed different canonical rival, a full-period run of the actual state-dependent controller from a multi-interval state either records a step whose exact interval refinement excludes that rival or first reaches at most one interval. The proof accounts for earlier plateau hits and the actual query-budget subtraction.",
+  "limits": [
+    "This result stops at the branch boundary. It does not establish progress or a practical work bound for the single-interval selector.",
+    "A full modulus-length budget can be enormous; this is a finite mathematical bound, not a practical bound.",
+    "The joint whole-controller failure event and 2^-128 dependence-law bound are not discharged; F07-T3 remains pending."
+  ]
+}

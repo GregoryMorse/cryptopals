@@ -1,0 +1,12 @@
+import PaddingControllerLinear47
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.PaddingControllerLinear47.readout_none_of_many
+#print axioms Cryptopals.PaddingControllerLinear47.choose_multiinterval_eq_linear
+#print axioms Cryptopals.PaddingControllerLinear47.choose_multiinterval_finds_before_witness
+#print axioms Cryptopals.PaddingControllerLinear47.choose_multiinterval_hit_calls
+#print axioms Cryptopals.PaddingControllerLinear47.run_multiinterval_step
+#print axioms Cryptopals.PaddingControllerLinear47.run_reaches_witness_or_leaves_many
+#print axioms Cryptopals.PaddingControllerLinear47.source_step_has_exact_refinement
+#print axioms Cryptopals.PaddingControllerLinear47.run_periodic_eliminates_or_leaves_many
