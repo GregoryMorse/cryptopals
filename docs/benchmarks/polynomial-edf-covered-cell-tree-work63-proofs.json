@@ -1,0 +1,38 @@
+{
+  "scope": "F18-T4 corrected covered-list-cell work for the finite EDF trace-split tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.covered_candidate_results_agree",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.quotient_node_cell_cost_le",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.split_recompute_cell_cap_mono",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.split_recompute_cell_cost_le",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.covered_edf_node_cap_mono",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.covered_edf_node_cells_le",
+    "Cryptopals.PolynomialEDFCoveredCellTreeWork63.tree_covered_edf_cells_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFCoveredCellTreeWork63": {
+      "sourceSha256Lf": "2560efed0c0b39cbad446ea40ac39c5b279e1500891af1093654fc7220fd1224",
+      "objectSha256": "e690bffbcfd15d7431b273baf06ff214c3d209dd3157fa188e233c13b8cd4b99"
+    },
+    "AuditPolynomialEDFCoveredCellTreeWork63": {
+      "sourceSha256Lf": "bbfbbf93db9aa5a745dfba3afe96b4d2d3390fba92cef74939299ef2b7368011",
+      "objectSha256": "0031362bf0b696b7beb211a4f6896766cdd7c79b054c6e701c4d7cc1cd213581"
+    }
+  },
+  "claim": "For root degree D, the finite EDF tree visits at most coveredEDFNodeCap(D)*(2*D-1) covered coefficient-list cells, including the selected candidate recomputed by constructTraceChildren and the successful-split quotient division.",
+  "buildNote": "Both new modules and the exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imports. All seven audited names depend only on standard Lean axioms.",
+  "limits": [
+    "This is a bound on named, source-shaped covered list operations; it does not count scan-order construction, trace accumulation, all other list bookkeeping or BitVec library internals.",
+    "The earlier scan/quotient receipts describe narrower cost functions and do not include the selected-candidate recomputation. Use this receipt for the corrected covered-cell aggregate.",
+    "Non-EDF factorization stages and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}
