@@ -1,0 +1,55 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 19,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-factor trial-prime and Rabin target-list work.",
+  "claim": "For each positive factor degree d, active trial rounds and repeated quotient divisions are each <= d. For an accepted degree budget D, their combined covered cost with target-map cells is <= 4D; Rabin target-membership scan cells are <= 2D^2.",
+  "limits": [
+    "The final failed trial guard, repeated found-list append traversals, and integer bit costs are not charged.",
+    "Membership cells are a logical upper bound from round count times target-list length, not a precise instrumentation of each List.mem.",
+    "Rejected inputs, other certificate checks, and total factor-search work remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.TrialPrimeDivisorsWork63.counted_strip_result",
+    "Cryptopals.TrialPrimeDivisorsWork63.counted_strip_divisions_le_value",
+    "Cryptopals.TrialPrimeDivisorsWork63.counted_strip_divisions_le_drop",
+    "Cryptopals.TrialPrimeDivisorsWork63.trial_rounds_le_degree",
+    "Cryptopals.TrialPrimeDivisorsWork63.step_divisions_le_drop",
+    "Cryptopals.TrialPrimeDivisorsWork63.loop_remaining_le",
+    "Cryptopals.TrialPrimeDivisorsWork63.division_work_le_drop",
+    "Cryptopals.TrialPrimeDivisorsWork63.trial_divisions_le_degree",
+    "Cryptopals.TrialPrimeDivisorsWork63.trial_rounds_and_divisions_le",
+    "Cryptopals.TrialPrimeDivisorsWork63.next_found_length_le",
+    "Cryptopals.TrialPrimeDivisorsWork63.loop_found_growth_le_rounds",
+    "Cryptopals.TrialPrimeDivisorsWork63.primes_length_le_degree",
+    "Cryptopals.PolynomialCertificatePrimeWork63.factor_targets_length_le_twice_degree",
+    "Cryptopals.PolynomialCertificatePrimeWork63.covered_prime_work_for_le",
+    "Cryptopals.PolynomialCertificatePrimeWork63.covered_prime_work_sum_le_weight",
+    "Cryptopals.PolynomialCertificatePrimeWork63.accepted_covered_prime_work_le_degree",
+    "Cryptopals.PolynomialCertificatePrimeWork63.member_degree_le_weight",
+    "Cryptopals.PolynomialCertificatePrimeWork63.membership_cells_sum_le_uniform",
+    "Cryptopals.PolynomialCertificatePrimeWork63.accepted_membership_cells_le_degree_square"
+  ],
+  "freshCheckedModules": {
+    "TrialPrimeDivisorsWork63": {
+      "objectSha256": "6ad2290fc3c35c7c57e23d672a6f6250d491d3ff0a5d66514002e32c56045c87",
+      "sourceSha256Lf": "d42c2f6cdaf947e3a4255bb89689e41881341cbb156f2baf653f0306d06c3b59"
+    },
+    "PolynomialCertificatePrimeWork63": {
+      "objectSha256": "79cf545edb24688de65010f6cc33f241f106058c5f3fc1575ff910ff347b040f",
+      "sourceSha256Lf": "c8b21bc617b5f46972f4d49c8ed7d3c2bf7972c87368dec3480da48522e28cf4"
+    },
+    "AuditPolynomialCertificatePrimeWork63": {
+      "objectSha256": "26abd79be4e7ac123f26677eb0830d38e8c0d369cedd50a45cc843e827e88803",
+      "sourceSha256Lf": "bd75e9d8e9dc69069765042144b9880776a59d6d88f828b5fcbd7d1fcc804921"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

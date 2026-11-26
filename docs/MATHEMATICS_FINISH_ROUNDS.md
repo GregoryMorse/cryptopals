@@ -1199,6 +1199,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **F18-T4 accepted certificate Rabin work (checked):** `docs/benchmarks/polynomial-certificate-rabin-work63-proofs.json` audits 12 exact names. For an accepted certificate with degree budget D, the counted per-factor result equals the source Rabin irreducibility result; summed rounds and GCD calls are each at most D, and 128-bit squaring steps are at most 128D. This closes only the accepted factors' Rabin-loop counts. Prime-divisor target preprocessing, per-round field/bit arithmetic, rejected inputs, other certificate checks, factor search, and whole-challenge cost remain open.
 
+**F18-T4 accepted certificate prime-target work (checked):** `docs/benchmarks/polynomial-certificate-prime-work63-proofs.json` audits 19 exact names. For each checked factor of degree d, the source-shaped trial loop uses at most d active rounds and d repeated quotient divisions. The accepted-list aggregate of these operations and prime-to-target map cells is at most 4D for degree budget D. Rabin target-membership scans have a logical upper bound of 2D² list cells. The final failed trial guard, integer bit costs, repeated found-list append traversals, rejected inputs, other certificate checks, and total factor-search work remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
