@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 60 concrete finite-field and exact-order base instantiation of the seven-factor uniform-function readout model.",
+  "claim": "The seven checked point-source witnesses furnish exact-order points on the published finite field. Canonical ZMod values are injective and below the field cardinal, and projective scale 2 is nonzero. For their chosen bases, the full finite uniform-function model yields a <=2^-128 bad-event count and correct signed readout outside it, with at most 128 branches and 1,417,913 scan positions.",
+  "limits": [
+    "Base selection is noncomputable Lean choice from checked finite source witnesses; no executable source-policy equivalence is claimed.",
+    "The shared uniform-function model does not prove the concrete deterministic derivation/tag distribution, fallback completeness or whole implementation/work law. F15-T3 remains partial."
+  ],
+  "theoremNames": [
+    "Cryptopals.TwistConcreteModelJoin60.factor_source_exact",
+    "Cryptopals.TwistConcreteModelJoin60.selected_base_exact",
+    "Cryptopals.TwistConcreteModelJoin60.field_encoding_facts",
+    "Cryptopals.TwistConcreteModelJoin60.concrete_model_bad_count_128",
+    "Cryptopals.TwistConcreteModelJoin60.concrete_model_readout_128"
+  ],
+  "freshCheckedModules": {
+    "TwistConcreteModelJoin60": {
+      "objectSha256": "89e47cea9a37ff807a11749bc2c373e7cb8f124b2325303847af93a71eda442e",
+      "sourceSha256Lf": "416c714337a39b6a82cf7a9a7e7d7c77c3bfa15e8855132cde240724e6584dc6"
+    },
+    "AuditTwistConcreteModelJoin60": {
+      "objectSha256": "ea93f630e1bdd0947457385be65e91e20559a6dcffc3ebfcc94f04c1e2f899bb",
+      "sourceSha256Lf": "46e28466fdb5a669dc0c8ac99efb5c889ea0dcf73c915d63fc37ca140fcc8ac0"
+    }
+  },
+  "memoryNote": "Sequential -j 1 builds used -M 3072 MiB for CurveCountReadout59, CurveCountFailure59, TwistOrder60, TwistTrialCertificates60, TwistPlan60, TwistPointSource60, TwistPointExact60 and the new concrete/audit modules. The -M 2048 MiB attempt failed on the first four and the new concrete module; prior receipts specified 3072 MiB for Plan, PointSource and PointExact. Other prerequisites passed at 2048 MiB.",
+  "buildNote": "Compiled local prerequisites and these modules sequentially with Lean 4.35.0-rc3 and -DwarningAsError=true. Exact-name axiom audit passed."
+}

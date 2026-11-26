@@ -1,0 +1,7 @@
+import TwistConcreteModelJoin60
+
+#print axioms Cryptopals.TwistConcreteModelJoin60.factor_source_exact
+#print axioms Cryptopals.TwistConcreteModelJoin60.selected_base_exact
+#print axioms Cryptopals.TwistConcreteModelJoin60.field_encoding_facts
+#print axioms Cryptopals.TwistConcreteModelJoin60.concrete_model_bad_count_128
+#print axioms Cryptopals.TwistConcreteModelJoin60.concrete_model_readout_128
