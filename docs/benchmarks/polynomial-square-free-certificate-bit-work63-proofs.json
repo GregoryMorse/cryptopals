@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 final square-free certificate GCD pass.",
+  "claim": "The bit-costed wrapper returns exactly squareFreeCheckedCertified. If the accepted layers and their derivative lists each have length at most width, the GCD pass costs at most natDegree(input) * monicGcdBitCap width bits.",
+  "limits": [
+    "The per-layer width premise is explicit; a bound from input degree to this width remains to be established.",
+    "Derivative construction, list traversal, square-free decomposition, DDF, EDF, and complete factor-search work are not charged.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialSquareFreeCertificateBitWork63.layers_certified_bit_result",
+    "Cryptopals.PolynomialSquareFreeCertificateBitWork63.accepted_layers_check_bit_charge_le_degree",
+    "Cryptopals.PolynomialSquareFreeCertificateBitWork63.checked_certified_bit_result",
+    "Cryptopals.PolynomialSquareFreeCertificateBitWork63.accepted_checked_certified_bit_charge_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialSquareFreeCertificateBitWork63": {
+      "sourceSha256Lf": "d172d9dee307ff0fb21e3178d836ba6b64f2523562cac0601585148727b54216",
+      "objectSha256": "001a391cfc3d853dc884ee11305f1668152db57ae3e2c17cc09942a85cabdb74"
+    },
+    "AuditPolynomialSquareFreeCertificateBitWork63": {
+      "sourceSha256Lf": "6d96bc5fb6b4ab1f9b39add91ba83ea5dd03e51f48e6db622bef4c9c8bd2d983",
+      "objectSha256": "9e584978b27a02cd8025ffa69613efea2fef9293cecadab3e60ef9ab99d8cb62"
+    }
+  },
+  "memoryNote": "Nine missing local prerequisite modules, then fresh module and exact-name audit, compiled sequentially with -j 1 -M 2048 -DwarningAsError=true."
+}

@@ -1266,6 +1266,15 @@ has positive multiplicity and positive polynomial degree, and the product of
 all layer powers reconstructs the input. This theorem applies to the exact
 `certifiedSquareFreeLayers` output used by `factorMonicWords`. It bounds the
 number of later per-layer calls, not their internal work.
+**F18-T4 checked square-free certificate GCD bit charge (checked):**
+`docs/benchmarks/polynomial-square-free-certificate-bit-work63-proofs.json`
+(4 exact names). A source-shaped, bit-costed wrapper for the final
+`squareFreeLayersCertified` GCD pass returns exactly
+`squareFreeCheckedCertified`'s result. For accepted layers whose factor and
+derivative word-list lengths are each at most `width`, its Euclidean GCD bit
+charge is at most `natDegree(input) * monicGcdBitCap width`. The derivative
+construction, list traversal, square-free decomposition, DDF, EDF and full
+factor-search work are not included in this charge.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
