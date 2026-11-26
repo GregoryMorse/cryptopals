@@ -1,0 +1,5 @@
+import ConcreteKeySelectionCriterion61
+
+#print axioms Cryptopals.ConcreteKeySelectionCriterion61.CoordinateCriterion
+#print axioms Cryptopals.ConcreteKeySelectionCriterion61.original_point_nonzero_of_criterion
+#print axioms Cryptopals.ConcreteKeySelectionCriterion61.chosen_curve_preserves_criterion

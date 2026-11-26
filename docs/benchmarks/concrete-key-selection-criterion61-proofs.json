@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 variable-input affine coordinate criterion and complete four-choice selection in the certified prime-order curve subgroup.",
+  "claim": "CoordinateCriterion requires nonzero r and s plus an actual affine x-coordinate whose canonical residue modulo the subgroup order equals r. The criterion implies the original verification scalar is nonzero. For any original base scalar 1 and nonzero public scalar satisfying it, the complete four-choice selector returns an index below four, selected base and public curve points each of exact prime order and distinct from their originals, and the same coordinate criterion. This includes zero message coefficient.",
+  "limits": [
+    "The original mathematical criterion and nonzero original public scalar are premises, not universally established.",
+    "The theorem does not relate the manual Python/C# implementation to the Lean selector or prove a whole-input failure probability.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.ConcreteKeySelectionCriterion61.CoordinateCriterion",
+    "Cryptopals.ConcreteKeySelectionCriterion61.original_point_nonzero_of_criterion",
+    "Cryptopals.ConcreteKeySelectionCriterion61.chosen_curve_preserves_criterion"
+  ],
+  "freshCheckedModules": {
+    "ConcreteKeySelectionCriterion61": {
+      "sourceSha256Lf": "4286e8f76cefcb7b372c2b077c3a5d953d15f0c11b2eecac4655462b6845bbad",
+      "objectSha256": "f29b7d300e9339609090f1fcb1268ec5186b3cb74b3c7b01efd528ffa1972352"
+    },
+    "AuditConcreteKeySelectionCriterion61": {
+      "sourceSha256Lf": "763bd57c953515d48c7d4e4451e1bf677c08738437ad3ffeebba316a1cd7568f",
+      "objectSha256": "eeb946c509d227602eaf959aa599e6cabcdb09df4b268436e425dda408054cec"
+    }
+  },
+  "memoryNote": "The source and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true; the unchanged exact-period prerequisite was rebuilt in the isolated scratch directory."
+}

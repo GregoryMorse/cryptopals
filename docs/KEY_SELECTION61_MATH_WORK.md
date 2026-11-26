@@ -62,6 +62,8 @@ Neither mathematical checkpoint accepts the full ECDSA or RSA variant.
 
 The checked [concrete exact-period receipt](benchmarks/concrete-key-selection-period61-proofs.json) strengthens the four-choice coordinate bridge. Any nonzero scalar produces a point of the certified full prime order; the chosen base and public point have that exact order and differ from their originals on the actual curve, and the actual x-coordinate is preserved in both coefficient cases. The theorem assumes nonzero signature coordinates, public scalar and original verification point. It does not establish manual host arithmetic or a full input/failure law.
 
+The checked [coordinate-criterion receipt](benchmarks/concrete-key-selection-criterion61-proofs.json) gives the variable-input acceptance transfer: nonzero `r` and `s`, an actual affine x-coordinate with residue `r`, and a nonzero original public scalar suffice for the four-choice selector to preserve that same criterion while changing both exact-order curve points. A defined affine coordinate proves the original verification point is nonzero, so that is no longer an independent premise. The theorem remains a mathematical statement; manual arithmetic and a whole-input failure law are pending.
+
 The prime-order field condition is `q > 4`. Step 3 has a separate obligation
 for the zero message coefficient. Its behavior is algebraic and applies
 regardless of the parameter sampling law.
