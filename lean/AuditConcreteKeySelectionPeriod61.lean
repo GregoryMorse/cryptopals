@@ -1,0 +1,4 @@
+import ConcreteKeySelectionPeriod61
+
+#print axioms Cryptopals.ConcreteKeySelectionPeriod61.scalar_point_exact_order
+#print axioms Cryptopals.ConcreteKeySelectionPeriod61.chosen_curve_base_full_order

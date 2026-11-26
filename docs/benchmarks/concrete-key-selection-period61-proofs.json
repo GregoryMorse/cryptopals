@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 2,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 exact prime-order period of the selected elliptic-curve base and concrete coordinate preservation.",
+  "claim": "For every nonzero scalar, scalarPoint has the certified prime order. With nonzero r, s, public scalar and original verification point, the complete four-choice selection, including zero message coefficient, yields a selected curve base of that exact order, distinct selected base and public curve points, and equality of the actual curve x-coordinate.",
+  "limits": [
+    "The theorem carries the listed nonzero and fixed certified-subgroup premises.",
+    "It does not prove executable host/manual arithmetic correspondence or the complete failure law.",
+    "The Lean -M 2048 setting passed; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.ConcreteKeySelectionPeriod61.scalar_point_exact_order",
+    "Cryptopals.ConcreteKeySelectionPeriod61.chosen_curve_base_full_order"
+  ],
+  "freshCheckedModules": {
+    "ConcreteKeySelectionPeriod61": {
+      "sourceSha256Lf": "8886320aae2de231110b7c07b3ad6a629e9a8f67e00e42c4b6f7103cd543d0bf",
+      "objectSha256": "df42658c975ace8cbe7b6f22f8bc8dc891a3cceffafda5523e4dd24f6742aeef"
+    },
+    "AuditConcreteKeySelectionPeriod61": {
+      "sourceSha256Lf": "b729b0772c327b802491099c876e99d74767488075dd14c17a2d3dccdbea7bd9",
+      "objectSha256": "efe2af6b6876e81cdf1225d06bb05213cec99b1aaeaf732fc9f0e7e5bbeb1614"
+    }
+  },
+  "memoryNote": "Both fresh modules compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using existing exact import oleans; OS peak memory was not measured."
+}
