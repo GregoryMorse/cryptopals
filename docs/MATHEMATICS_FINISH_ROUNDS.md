@@ -1250,6 +1250,14 @@ The units are field-operation bits plus one unit per counted control/list
 operation; the bit cost of integer division is not included. This is a
 certificate component. Total factor-search work and host conversion remain
 open.
+**F18-T4 factorization entry normalization bit charge (checked):**
+`docs/benchmarks/polynomial-factor-entry-monic-bit-work63-proofs.json`
+(3 exact names). `factorWordsWithMonicBits` passes the bit-costed, source-shaped
+monic normalization result into the complete monic factorization. Its result
+equals `factorWords`; the existing reconstruction and irreducibility theorem
+therefore applies. Normalization charges at most
+`(input length + 256) * (770 * 128)` bits. This covers only the entry-point
+normalization. Total factor-search work and host conversion remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

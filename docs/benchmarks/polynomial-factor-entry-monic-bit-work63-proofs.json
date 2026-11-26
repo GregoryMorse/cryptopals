@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 factorization entry-point monic normalization bit work.",
+  "claim": "The instrumented entry normalization passes its result into factorMonicWords, gives exactly factorWords output and retains the existing reconstruction and irreducibility theorem; normalization costs at most (input length + 256) * (770 * 128) bits.",
+  "limits": [
+    "Only top-level monic normalization is charged; the complete factor-search work and host conversion remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_result",
+    "Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_charge_le",
+    "Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_correct"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorEntryMonicBitWork63": {
+      "sourceSha256Lf": "a1ea57585c620fc470181fb76f576b1b0746c0be24fd88f0a2987f740d4575e1",
+      "objectSha256": "229e7cf5ea46444a7e82bfcfc9e58e0167d3b22e32a091fa635076c29bbfac01"
+    },
+    "AuditPolynomialFactorEntryMonicBitWork63": {
+      "sourceSha256Lf": "7b797272bfd938af2ccb98c3aad0dc9908a48d5d121b2ef4660d5d286a189a12",
+      "objectSha256": "594c9498c40ab74761c8455a4aad4861fa088af08cabbc3b4b16fced562db329"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}

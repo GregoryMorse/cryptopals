@@ -1,0 +1,5 @@
+import PolynomialFactorEntryMonicBitWork63
+
+#print axioms Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_result
+#print axioms Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_charge_le
+#print axioms Cryptopals.PolynomialFactorEntryMonicBitWork63.factor_words_with_monic_bits_correct
