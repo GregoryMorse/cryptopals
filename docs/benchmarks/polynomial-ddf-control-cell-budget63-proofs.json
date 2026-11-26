@@ -1,0 +1,44 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 14,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 cached-DDF controller linked-list length, unit-guard, and emitted-entry cons charges, combined with enumerated arithmetic list-cell visits.",
+  "claim": "For input degree D, the source controller costs at most D*(2*D+13) linked-list cells, including each final inactive running check. The combined theorem adds source-shaped arithmetic, schoolbook, and bucket-add list-cell charges.",
+  "limits": [
+    "The model charges linked-list traversal and cons operations, not machine runtime or natural-number comparison bit complexity.",
+    "EDF, certificates, normalization, host conversion, and unenumerated allocations remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfControlCellBudget63.length_with_cells_result",
+    "Cryptopals.PolynomialDdfControlCellBudget63.length_with_cells_cost",
+    "Cryptopals.PolynomialDdfControlCellBudget63.unit_guard_with_cells_result",
+    "Cryptopals.PolynomialDdfControlCellBudget63.unit_guard_with_cells_le",
+    "Cryptopals.PolynomialDdfControlCellBudget63.running_with_cells_result",
+    "Cryptopals.PolynomialDdfControlCellBudget63.running_with_cells_cost",
+    "Cryptopals.PolynomialDdfControlCellBudget63.unit_guard_cells_le",
+    "Cryptopals.PolynomialDdfControlCellBudget63.source_round_control_cells_unit",
+    "Cryptopals.PolynomialDdfControlCellBudget63.source_round_control_cells_nonunit",
+    "Cryptopals.PolynomialDdfControlCellBudget63.source_round_control_cells_le",
+    "Cryptopals.PolynomialDdfControlCellBudget63.source_loop_control_cells_le",
+    "Cryptopals.PolynomialDdfControlCellBudget63.control_cell_sum_le",
+    "Cryptopals.PolynomialDdfControlCellBudget63.total_control_cells_le_degree",
+    "Cryptopals.PolynomialDdfControlCellBudget63.total_listed_cell_visits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfControlCellBudget63": {
+      "objectSha256": "862a6cd2d1e1f68ba348d5e1374983d32c315ebb2e502e615e7c52d565cbc832",
+      "sourceSha256Lf": "80d928088c90aac8a09096e7c6d99f2059b6ea7780dc3f3c9b3e438be01bd1c7"
+    },
+    "AuditPolynomialDdfControlCellBudget63": {
+      "objectSha256": "d3cb760e948970a21711a24a3d5a8f5a9fe4a10cf801144934730dbf99a4ca81",
+      "sourceSha256Lf": "1f9e6d4e5beb689314a531eee236bcd7f6fceabefdf4dfbca3ebe1b618231558"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
