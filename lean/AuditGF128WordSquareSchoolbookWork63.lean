@@ -1,0 +1,8 @@
+import GF128WordSquareSchoolbookWork63
+
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_cell_cap_mono
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_work_result
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_work_cells_le_length
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_work_cells_le_modulus
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_work_field_mul_le_modulus
+#print axioms Cryptopals.GF128WordSquareSchoolbookWork63.square_work_xor_le_modulus

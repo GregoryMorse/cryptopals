@@ -1,0 +1,6 @@
+import GF128WordTraceSchoolbookWork63
+
+#print axioms Cryptopals.GF128WordTraceSchoolbookWork63.trace_loop_schoolbook_result
+#print axioms Cryptopals.GF128WordTraceSchoolbookWork63.trace_loop_schoolbook_bounds
+#print axioms Cryptopals.GF128WordTraceSchoolbookWork63.trace_mod_schoolbook_result
+#print axioms Cryptopals.GF128WordTraceSchoolbookWork63.trace_mod_schoolbook_bounds

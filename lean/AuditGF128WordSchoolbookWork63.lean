@@ -1,0 +1,7 @@
+import GF128WordSchoolbookWork63
+
+#print axioms Cryptopals.GF128WordSchoolbookWork63.xor_rows_visits_le
+#print axioms Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_result
+#print axioms Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_cells_le
+#print axioms Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_field_mul_le
+#print axioms Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_coefficient_xor_le

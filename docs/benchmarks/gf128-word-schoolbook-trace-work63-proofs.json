@@ -1,0 +1,62 @@
+{
+  "scope": "F18-T4 GF(2^128) schoolbook polynomial multiplication and trace work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 15,
+  "theoremNames": [
+    "Cryptopals.GF128WordSchoolbookWork63.xor_rows_visits_le",
+    "Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_result",
+    "Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_cells_le",
+    "Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_field_mul_le",
+    "Cryptopals.GF128WordSchoolbookWork63.schoolbook_work_coefficient_xor_le",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_cell_cap_mono",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_work_result",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_work_cells_le_length",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_work_cells_le_modulus",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_work_field_mul_le_modulus",
+    "Cryptopals.GF128WordSquareSchoolbookWork63.square_work_xor_le_modulus",
+    "Cryptopals.GF128WordTraceSchoolbookWork63.trace_loop_schoolbook_result",
+    "Cryptopals.GF128WordTraceSchoolbookWork63.trace_loop_schoolbook_bounds",
+    "Cryptopals.GF128WordTraceSchoolbookWork63.trace_mod_schoolbook_result",
+    "Cryptopals.GF128WordTraceSchoolbookWork63.trace_mod_schoolbook_bounds"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordSchoolbookWork63": {
+      "sourceSha256Lf": "61f550c98658ee9b30efa429233c083cbd451ae0cece80f61de3452c7aaa27b4",
+      "objectSha256": "71bfbd009c56a7f18fa77ae33dd9205e799ddc590e8622de92562b8a85792cd1"
+    },
+    "AuditGF128WordSchoolbookWork63": {
+      "sourceSha256Lf": "7955b3514f13317985a44a4daa3d6ee1d82f10d356f361ed593ff8fc9aa68997",
+      "objectSha256": "3e1a12148f56fd695f9b3aca3c85d4ae3b5f5b73d3decc289789aad7cf10d0a8"
+    },
+    "GF128WordSquareSchoolbookWork63": {
+      "sourceSha256Lf": "c47ceaf22a71781f518bb137f5ad3db69eac1d0cd6e64931f8be3c54a9be57e7",
+      "objectSha256": "bb55c8c1a7cc0741cce80b0c3dafb9a18589b946c4c9b2db05e5dc70c692f985"
+    },
+    "AuditGF128WordSquareSchoolbookWork63": {
+      "sourceSha256Lf": "cb888a8eb10722a37e096154a3dd845ab5351b4c849c3b7c3307b9ca9aec3574",
+      "objectSha256": "fa79b42fcc8244c76e7497b71ff29d2adc4d5f5c9e6cac0a7940ab5ce0092f68"
+    },
+    "GF128WordTraceSchoolbookWork63": {
+      "sourceSha256Lf": "e74a6839a99921403249df245f38976802d036c5c27ea72043ccc0bb17d82fbd",
+      "objectSha256": "8f83c513959f42e5d26353cdc4f248fbd611e1c282ffe3abf4827c6503f12a1b"
+    },
+    "AuditGF128WordTraceSchoolbookWork63": {
+      "sourceSha256Lf": "4d8064ed25dbd3bd89fe8d293393c46817822d5a98904d251547cc3a220ef58f",
+      "objectSha256": "f673a19a5fbc2048eb199aeec20fcc77433d64ce1f1fb58f9ea16d2b229f2daf"
+    }
+  },
+  "claim": "The charged nested row recursion returns executable schoolbookMultiply. Its list-cell charge counts output allocation and trim, outer and inner row traversal and all indexed-XOR list visits; fixed-width field multiplication and coefficient XOR calls are counted separately. Set S(M)=4*M+M+M*M+M*M*(2*M) for modulus raw length M. A source-shaped trace recurrence of T steps returns traceModWords and charges at most T*S(M) schoolbook list-cell visits, T*M*M fixed-width field multiplications and T*M*M coefficient XORs.",
+  "buildNote": "Six new modules and their three exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Existing word-division step and cell dependencies were rebuilt in the same scratch LEAN_PATH. All fifteen audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The schoolbook trace charge excludes the seed reduction and polynomial divisions; those are covered by separate checked receipts.",
+    "The schoolbook charge is not yet aggregated over EDF candidate scans and the whole EDF tree. Fixed-width field multiplication bit costs are separate.",
+    "Factorization stages outside EDF and host Python/C# correspondence remain open. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}
