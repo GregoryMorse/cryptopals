@@ -1,0 +1,58 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 19,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-certificate Rabin witness input addition and Euclidean coefficient XOR calls.",
+  "claim": "For accepted degree budget D, source-shaped witness input cells are <= 2D(D+1), coefficient XOR calls are <= D*witnessXorCap(D+1), and charged bit positions are <= 128D*witnessXorCap(D+1). The counter follows target selection and early rejection.",
+  "limits": [
+    "Field multiplication and inversion bit costs, other Rabin and certificate operations, rejected certificates, and total factor-search work remain open.",
+    "The 128-bit charge counts bit positions of coefficient XORs, not machine-runtime cycles."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128WordAddWork63.add_words_work_result",
+    "Cryptopals.GF128WordAddWork63.add_words_xors_le_right",
+    "Cryptopals.GF128WordAddWork63.add_words_cells_le_right",
+    "Cryptopals.GF128WordAddWork63.add_words_bit_xors_le_right",
+    "Cryptopals.RabinWitnessXorWork63.witness_xor_work_result",
+    "Cryptopals.RabinWitnessXorWork63.witness_added_length_le",
+    "Cryptopals.RabinWitnessXorWork63.witness_input_cells_le",
+    "Cryptopals.RabinWitnessXorWork63.division_xor_cap_mono",
+    "Cryptopals.RabinWitnessXorWork63.witness_xor_calls_le",
+    "Cryptopals.RabinWitnessXorWork63.selected_work_le_counted_gcds",
+    "Cryptopals.RabinWitnessXorWork63.input_cells_run_le_counted",
+    "Cryptopals.RabinWitnessXorWork63.xor_calls_run_le_counted",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.factor_width_le",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.factor_input_cells_le_counted",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.factor_xor_calls_le_counted",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.metric_sum_le_gcds",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.accepted_input_cells_le_degree",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.accepted_xor_calls_le_degree",
+    "Cryptopals.PolynomialCertificateRabinXorWork63.accepted_xor_bit_charge_le_degree"
+  ],
+  "freshCheckedModules": {
+    "GF128WordAddWork63": {
+      "objectSha256": "e8fd3ac21584433d6386760baaaee1979fc7446ed6dc7435613f4c917882a59f",
+      "sourceSha256Lf": "bdf83a52f2c488a68a15d87725d6594ebfcafe3c3217decafd8f300696b9fcf3"
+    },
+    "RabinWitnessXorWork63": {
+      "objectSha256": "4c039a189c887f1281a0d448d2018fe1ecb4bb82f862d6a1fa8ceb33ab2afe3b",
+      "sourceSha256Lf": "7c09cd8889d52c8bd04732341642d436fb408c27045623d98a380297efe4b57d"
+    },
+    "PolynomialCertificateRabinXorWork63": {
+      "objectSha256": "77e64e194ad562d6abd721388cc4150155839b2f06dce3b9b0c7ed3809631899",
+      "sourceSha256Lf": "02f5e62603b1205c109a12b35b9719b0cbdcbcaa2f9477134f3a6f2de8a14a87"
+    },
+    "AuditPolynomialCertificateRabinXorWork63": {
+      "objectSha256": "16748d8233157537a6935bad75e56bae91e9cce5e661d6782f3af80aac986716",
+      "sourceSha256Lf": "b982673d86c15d2ba70b386aa4e732dd8cecc986bebbd24f2d24713cf89500e9"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
