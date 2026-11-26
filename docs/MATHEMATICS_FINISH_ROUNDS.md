@@ -1138,6 +1138,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked recursive root field bit work:** `docs/benchmarks/squarefree-root-bit-work63-proofs.json` (12 exact names). The counted 127-squaring iterator returns `GF128Bit.squareIter`; its parity-indexed list recursion and canonical trim return the executable `rootInput` coefficients. For initial degree `D` and multiplication bit cap `B=770*128`, all nonterminal square-root layers charge at most `4*(127*B)*(D+1)` field bit units, using the proved degree-halving recurrence. Derivative and root list-cell work is covered by the primitive-work receipt; total factor-search work remains open.
 
+**Checked initial square-free quotient work:** `docs/benchmarks/squarefree-initial-division-work63-proofs.json` (17 exact names). At each recursive root layer, `YunSource63.initial` divides the layer input by its repeated part before any active Yun rounds. The counted quotient is identified with the executable remaining polynomial. For initial degree `D`, width `M=D+2`, and field bit cap `B=770*128`, the at-most-`D+1` initial divisions together visit at most `M*(M*M+2*M+1)*(D+1)` list cells, charge at most `M*(M+2)*(D+1)` field multiplications, `2*M*(D+1)` inversions, and `M*((M+514)*B)*(D+1)` field bit units. This completes the source-shaped division-call accounting of the square-free stage; total factor-search work remains open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

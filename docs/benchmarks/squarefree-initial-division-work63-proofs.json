@@ -1,0 +1,48 @@
+{
+  "scope": "F18-T4 initial repeated-part quotient work at every square-free root layer",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 17,
+  "theoremNames": [
+    "Cryptopals.SquareFreeInitialDivisionWork63.repeated_part_length_le_input",
+    "Cryptopals.SquareFreeInitialDivisionWork63.initial_division_quotient_is_source",
+    "Cryptopals.SquareFreeInitialDivisionWork63.initial_cells_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.initial_multiplications_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.initial_inversions_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.initial_bit_charge_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.run_inputs_length",
+    "Cryptopals.SquareFreeInitialDivisionWork63.run_inputs_width",
+    "Cryptopals.SquareFreeInitialDivisionWork63.sum_charge_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_cells_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_multiplications_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_inversions_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_bit_charge_le",
+    "Cryptopals.GF128WordDivisionCellWork63.manual_division_work_bound",
+    "Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_result",
+    "Cryptopals.YunSource63.initial_exact",
+    "Cryptopals.SquareFreeSource63.run_root_degree_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeInitialDivisionWork63": {
+      "sourceSha256Lf": "2912b94f5d0a820fd381bdf86b3673793a47b0bfb3ac1c5ecbea4ea638e173cd",
+      "objectSha256": "eec707b166f5dc1487c13b9b052e2cf756ceff2ed3b855a74c3d1993d17bb671"
+    },
+    "AuditSquareFreeInitialDivisionWork63": {
+      "sourceSha256Lf": "3e73138d88a41aaa5efe2d5538cbe4b24969c0931672e45dba591874ac34bbce",
+      "objectSha256": "5d31622fd2db3e99c11903804a9e3537637383646e7bbfae640f2f8177df444d"
+    }
+  },
+  "claim": "The counted initial quotient is the executable YunSource63.initial remaining polynomial. One initial division occurs at each of roots+1 recursive square-free layers. For input degree D, M=D+2, and fixed-width field bit cap B=770*128, aggregate list-cell visits are at most M*(M*M+2*M+1)*(D+1); field multiplications at most M*(M+2)*(D+1); inversions at most 2*M*(D+1); and field bit units at most M*((M+514)*B)*(D+1).",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Nineteen direct prerequisites compiled sequentially in a temporary object directory.",
+  "limits": [
+    "Counts the initial repeated-part quotient division at every source root layer. Per-active-round Yun divisions and monic GCDs are bounded in separate receipts.",
+    "Other square-free list bookkeeping, sorting, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
