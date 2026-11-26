@@ -1,0 +1,13 @@
+import SquareFreeBitWork63
+
+#print axioms Cryptopals.SquareFreeBitWork63.monic_gcd_bit_result
+#print axioms Cryptopals.SquareFreeBitWork63.monic_gcd_bit_charge_le
+#print axioms Cryptopals.SquareFreeBitWork63.total_gcd_bit_charge_le
+#print axioms Cryptopals.SquareFreeBitWork63.yun_division_bit_charge_le
+#print axioms Cryptopals.SquareFreeBitWork63.total_yun_division_bit_charge_le
+#print axioms Cryptopals.SquareFreeBitWork63.total_square_free_bit_charge_le
+#print axioms Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_result
+#print axioms Cryptopals.GF128WordMonicBitWork63.monic_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_result
+#print axioms Cryptopals.GF128BitWork63.multiply_work_bit_units_le
+#print axioms Cryptopals.GF128PowerWork63.inverse_work_bit_charge_le

@@ -1,0 +1,42 @@
+{
+  "scope": "F18-T4 source-shaped GF(2^128) field bit work for all square-free monic GCDs and Yun divisions",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.SquareFreeBitWork63.monic_gcd_bit_result",
+    "Cryptopals.SquareFreeBitWork63.monic_gcd_bit_charge_le",
+    "Cryptopals.SquareFreeBitWork63.total_gcd_bit_charge_le",
+    "Cryptopals.SquareFreeBitWork63.yun_division_bit_charge_le",
+    "Cryptopals.SquareFreeBitWork63.total_yun_division_bit_charge_le",
+    "Cryptopals.SquareFreeBitWork63.total_square_free_bit_charge_le",
+    "Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_result",
+    "Cryptopals.GF128WordMonicBitWork63.monic_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_result",
+    "Cryptopals.GF128BitWork63.multiply_work_bit_units_le",
+    "Cryptopals.GF128PowerWork63.inverse_work_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeBitWork63": {
+      "sourceSha256Lf": "dc266d56d4caad5cd2ad4a992e191c476d0da64aa3f0ad1dc3af947e771b72f3",
+      "objectSha256": "9eefaa3ee8c3e00dda3c003187f956d8234b34e561d4f81f6cca0e44516d4bdc"
+    },
+    "AuditSquareFreeBitWork63": {
+      "sourceSha256Lf": "13de708db15cdb89af8529da1e66f003f4631a1990f81584d9f9313c8331cdf4",
+      "objectSha256": "1d9fceb220fb2566e6ecde21290afbaec88ab5f1e5c924a3d7117d1973e090a4"
+    }
+  },
+  "claim": "The instrumented monic GCD returns monicGcdWords. For initial degree D, M=D+2 and B=770*128, all source-shaped monic GCD and Yun-division field bit charges sum to at most [M*(M*((M+514)*B))+(M+256)*B]*(5*D+1) + [2*M*((M+514)*B)]*(2*D). Each field multiplication/inversion charge comes from the checked fixed-width executable bit-work models.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Twenty direct prerequisites compiled sequentially in a temporary object directory.",
+  "limits": [
+    "Counts GF(2^128) word-operation bit units in source-shaped GCD divisions, monic scaling, and the two Yun divisions per active round. Coefficient-list cells are bounded separately.",
+    "Derivative/root primitive bit work, sorting, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
