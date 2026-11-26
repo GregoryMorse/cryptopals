@@ -1,0 +1,32 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 2,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 checked square-free layer count for complete monic factorization.",
+  "claim": "An accepted checked square-free certificate has at most natDegree(input) layers; this applies to the exact certifiedSquareFreeLayers result consumed by factorMonicWords.",
+  "limits": [
+    "This bounds the number of emitted layers, not the internal work of square-free decomposition, DDF, EDF, or certificate checking.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertifiedLayerDegreeWork63.checked_certified_layer_count_le_degree",
+    "Cryptopals.PolynomialCertifiedLayerDegreeWork63.factor_monic_certified_layer_count_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertifiedLayerDegreeWork63": {
+      "sourceSha256Lf": "60bfa27574097a535f140d1bef2204e6491ea8ef2105e24786722899d68920ff",
+      "objectSha256": "85ecb89aa4ddf4f3dff6369902995b529574aa99704b9c16165418f32c97ce42"
+    },
+    "AuditPolynomialCertifiedLayerDegreeWork63": {
+      "sourceSha256Lf": "a93092334ba8a4d75f0e5f8808a73e988f905c8e3fff06bf7236f01769417687",
+      "objectSha256": "05c18d509f9b9e1242098e896dea1408c2f4ec12063f2d2b60ef627749e0b347"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}

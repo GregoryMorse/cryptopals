@@ -1258,6 +1258,14 @@ equals `factorWords`; the existing reconstruction and irreducibility theorem
 therefore applies. Normalization charges at most
 `(input length + 256) * (770 * 128)` bits. This covers only the entry-point
 normalization. Total factor-search work and host conversion remain open.
+**F18-T4 checked square-free layer count (checked):**
+`docs/benchmarks/polynomial-certified-layer-degree-work63-proofs.json`
+(2 exact names). For every accepted checked square-free certificate, the
+number of emitted layers is at most the input polynomial's degree: each layer
+has positive multiplicity and positive polynomial degree, and the product of
+all layer powers reconstructs the input. This theorem applies to the exact
+`certifiedSquareFreeLayers` output used by `factorMonicWords`. It bounds the
+number of later per-layer calls, not their internal work.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

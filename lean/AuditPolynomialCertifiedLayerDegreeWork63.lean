@@ -1,0 +1,4 @@
+import PolynomialCertifiedLayerDegreeWork63
+
+#print axioms Cryptopals.PolynomialCertifiedLayerDegreeWork63.checked_certified_layer_count_le_degree
+#print axioms Cryptopals.PolynomialCertifiedLayerDegreeWork63.factor_monic_certified_layer_count_le_degree
