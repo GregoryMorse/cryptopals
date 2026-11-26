@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 6,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 60 finite random-function pairwise collision model; F15-T3 dependency.",
+  "claim": "A uniform finite function collides on two distinct inputs with fraction at most 2^-256. The same count holds when the distinct indices depend on a separate finite sample. Independent uniform derivation and tag functions satisfy separate 256-bit first- and second-stage pairwise event bounds.",
+  "limits": [
+    "This product-function probability model is not proved for any deterministic derivation or tag implementation.",
+    "No finite factor-order instantiation, fallback completeness or whole Challenge 60 failure/work bound is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.FiniteFunctionCollision60.collision_count_bound",
+    "Cryptopals.FiniteFunctionCollision60.collision_count_256",
+    "Cryptopals.FiniteFunctionCollision60.dependent_collision_count_bound",
+    "Cryptopals.FiniteFunctionCollision60.side_collision_count_bound",
+    "Cryptopals.FiniteFunctionCollision60.two_stage_first_collision_256",
+    "Cryptopals.FiniteFunctionCollision60.two_stage_second_collision_256"
+  ],
+  "freshCheckedModules": {
+    "FiniteFunctionCollision60": {
+      "objectSha256": "2602c0c536516bde6c89af6f7e586cb631f45a6a775bf05311b411099a62a2af",
+      "sourceSha256Lf": "b1b7816349e663ef0fe545a88060dec12757dab30b1fd8281f433a630e90b780"
+    },
+    "AuditFiniteFunctionCollision60": {
+      "objectSha256": "62738ff0aec3906294214ed0b24ee71064f436f82a5025302d7865f1b3c85010",
+      "sourceSha256Lf": "4227a398d04142699bee1380d35f90831a461bb0bc6e2352e4c44625e7086c3a"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true. Exact-name axiom audit passed."
+}

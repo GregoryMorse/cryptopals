@@ -1,0 +1,8 @@
+import FiniteFunctionCollision60
+
+#print axioms Cryptopals.FiniteFunctionCollision60.collision_count_bound
+#print axioms Cryptopals.FiniteFunctionCollision60.collision_count_256
+#print axioms Cryptopals.FiniteFunctionCollision60.dependent_collision_count_bound
+#print axioms Cryptopals.FiniteFunctionCollision60.side_collision_count_bound
+#print axioms Cryptopals.FiniteFunctionCollision60.two_stage_first_collision_256
+#print axioms Cryptopals.FiniteFunctionCollision60.two_stage_second_collision_256
