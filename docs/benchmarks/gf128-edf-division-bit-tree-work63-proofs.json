@@ -1,0 +1,74 @@
+{
+  "scope": "F18-T4 source-shaped trace and GCD polynomial-division bit work through the finite EDF candidate tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 19,
+  "theoremNames": [
+    "Cryptopals.GF128WordTraceDivisionBitWork63.square_division_bit_result",
+    "Cryptopals.GF128WordTraceDivisionBitWork63.square_division_bit_charge_le",
+    "Cryptopals.GF128WordTraceDivisionBitWork63.trace_loop_division_bit_result",
+    "Cryptopals.GF128WordTraceDivisionBitWork63.trace_loop_division_bit_charge_le",
+    "Cryptopals.GF128WordTraceDivisionBitWork63.trace_mod_division_bit_result",
+    "Cryptopals.GF128WordTraceDivisionBitWork63.trace_mod_division_bit_charge_le",
+    "Cryptopals.GF128WordGCDBitWork63.division_bit_charge_le_cap",
+    "Cryptopals.GF128WordGCDBitWork63.gcd_loop_division_bit_result",
+    "Cryptopals.GF128WordGCDBitWork63.gcd_loop_division_bit_charge_le",
+    "Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_result",
+    "Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_charge_le",
+    "Cryptopals.PolynomialEDFCandidateDivisionBitWork63.candidate_division_bit_result",
+    "Cryptopals.PolynomialEDFCandidateDivisionBitWork63.candidate_division_bit_charge_le",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.candidate_division_bit_cap_mono",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.scanned_candidate_division_bit_charge_le",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.scan_division_bit_result",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.node_division_bit_cap_mono",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.scan_division_bit_charge_le",
+    "Cryptopals.PolynomialEDFDivisionBitTreeWork63.tree_division_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordTraceDivisionBitWork63": {
+      "sourceSha256Lf": "04c7b06884fc9c9fa43d979fb5a95848fac3695b4d16b2ebf9d2655e65c9b7f1",
+      "objectSha256": "d7fda85a74c84df14e4cb5bbbcd7ed415fefe4cd82a230370db9953d86306bcd"
+    },
+    "AuditGF128WordTraceDivisionBitWork63": {
+      "sourceSha256Lf": "77648ed85d35cf2286a0971cdf1539514c98793e3d186aace27d72136c84516c",
+      "objectSha256": "d9bd90bfb5bb3843d25ca78cc49a5b70d9e74a84ac3d96f391feb24d0e6e3734"
+    },
+    "GF128WordGCDBitWork63": {
+      "sourceSha256Lf": "c0b380bf534c2c3ce33da67459e8bb93ff195a59f1e4a1cca8619e658028c58f",
+      "objectSha256": "be5e4b64f9afff475fe65f30d5eac14213494f69b6241066427483d386b2d0e7"
+    },
+    "AuditGF128WordGCDBitWork63": {
+      "sourceSha256Lf": "cd8fc2ce2c92a27f832171c091513164ade46937eec49b9226e559c565ce8e4c",
+      "objectSha256": "2b0e1662aa53a29f96edc9c8dabda9da675c04b03187a6a013414c7cfed314eb"
+    },
+    "PolynomialEDFCandidateDivisionBitWork63": {
+      "sourceSha256Lf": "ec1c01c0d3990f7af59e5941ec19e5c97f0835e3e8d98d594a32514f5be1d79a",
+      "objectSha256": "20297d2b13652ec547e3caad94486a8afac36d210e8e3d436acc66e390ff788b"
+    },
+    "AuditPolynomialEDFCandidateDivisionBitWork63": {
+      "sourceSha256Lf": "8f8bb32c535509f4a017a1fb15ae753bf6f46ea4e7379e4c8706b16c69600edd",
+      "objectSha256": "c5cea4b2dec1f9692b16acad52785fcd31acfd264a4cab87515cb6758441c49e"
+    },
+    "PolynomialEDFDivisionBitTreeWork63": {
+      "sourceSha256Lf": "f4edd3dbabd72c60ab4fa3a2e08329cd55ad7ef8f686776c74c2f646fabf2370",
+      "objectSha256": "c7ef2f98d1b2c3158435cb3dc4b5d8673a5fdd29067c32379c67a991b36aa5bf"
+    },
+    "AuditPolynomialEDFDivisionBitTreeWork63": {
+      "sourceSha256Lf": "2cb4eb53fc777c98a06b62792111abd8e6931215aeb0f8aeb62dcfcb0f7e23b6",
+      "objectSha256": "63f355353f9111400cc8780c375d0537ce0864a354a7f50c72f7de16114987a8"
+    }
+  },
+  "claim": "For M=D+1, K=770*128, and C(D)=M*(M+514)*K+(128*D)*(2*M)*((M+514)*K)+M*M*((M+514)*K), trace and GCD divisions at tested candidates across the finite EDF tree cost at most 2*C(D)*(128*D)*(2*D-1) bit-position units.",
+  "buildNote": "Eight new modules and exact-name audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imports. All 19 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The bit-position charge model does not verify BitVec library internals or CPU timing.",
+    "This counts seed, trace-square and GCD divisions at tested EDF candidates, including both syntactic evaluations. Quotient divisions at successful splits are not included.",
+    "Other EDF bookkeeping, non-EDF factorization stages, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}

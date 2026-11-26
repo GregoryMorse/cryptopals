@@ -1,0 +1,7 @@
+import GF128WordGCDBitWork63
+
+#print axioms Cryptopals.GF128WordGCDBitWork63.division_bit_charge_le_cap
+#print axioms Cryptopals.GF128WordGCDBitWork63.gcd_loop_division_bit_result
+#print axioms Cryptopals.GF128WordGCDBitWork63.gcd_loop_division_bit_charge_le
+#print axioms Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_result
+#print axioms Cryptopals.GF128WordGCDBitWork63.gcd_words_division_bit_charge_le

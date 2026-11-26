@@ -1,0 +1,4 @@
+import PolynomialEDFCandidateDivisionBitWork63
+
+#print axioms Cryptopals.PolynomialEDFCandidateDivisionBitWork63.candidate_division_bit_result
+#print axioms Cryptopals.PolynomialEDFCandidateDivisionBitWork63.candidate_division_bit_charge_le

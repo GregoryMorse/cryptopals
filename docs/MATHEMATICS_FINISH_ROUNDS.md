@@ -1108,6 +1108,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked word-division bit-work dependency:** `docs/benchmarks/gf128-word-division-bit-work63-proofs.json` (11 exact names). The instrumented `divideWords` route preserves the executable quotient/remainder and explicitly charges both independently computed leading coefficients plus the shifted divisor row at every active cancellation. For raw dividend length `D` and divisor length `V`, its field-operation charge is at most `D*(V+514)*(770*128)` bit-position units. Trimming, coefficient XORs and list visits have separate cell bounds; summing division bit charges across trace, GCD and all factorization stages remains open, so F18-T4 is partial.
 
+**Checked trace/GCD division bit-tree dependency:** `docs/benchmarks/gf128-edf-division-bit-tree-work63-proofs.json` (19 exact names). The charged trace and Euclidean GCD recurrences return the executable results, and their joined candidate returns the executable trace split. Let `M=D+1`, `K=770*128`, and `C(D)=M*(M+514)*K+(128*D)*(2*M)*((M+514)*K)+M*M*((M+514)*K)`. The first-match scan charges both syntactic candidate evaluations, and the finite EDF tree charges at most `2*C(D)*(128*D)*(2*D-1)` bit-position units for seed, trace-square and GCD divisions at tested candidates. Quotient division at successful splits, other EDF bookkeeping, and non-EDF stages remain open; F18-T4 is partial.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
