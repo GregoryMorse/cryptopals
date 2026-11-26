@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 7,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 cached DDF square-and-reduce division XOR-call upper charge and its combination with known XOR charges.",
+  "claim": "For input degree D, source-shaped cached-square division XOR calls are at most D * 8 * 128 * ((2 * (D+1)) * ((D+1)+1)); the combined theorem prices these and previously checked named word XORs at 128 bits each.",
+  "limits": [
+    "A bounded source-shaped call count, not an exact execution trace or machine runtime.",
+    "Direct quotient/cache and GCD division XORs, branch/list overhead, EDF, certificates, normalization, and host conversion remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.division_xor_calls_le",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.square_division_xor_calls_le_cap",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.source_round_square_division_xors_le",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.source_loop_square_division_xors_le",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.source_square_division_xor_sum_le_round_sum",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.total_square_division_xors_le_degree",
+    "Cryptopals.PolynomialDdfSquareDivisionXorBudget63.total_known_with_square_xor_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfSquareDivisionXorBudget63": {
+      "objectSha256": "68f27bbf4bd0487233c59a1a0ac0ab5463de4930adaad283983cfdbebd675f46",
+      "sourceSha256Lf": "fd3f3b33ece24c92ad2856476ca5ff71b9437af14885725955af11ff31c386e6"
+    },
+    "AuditPolynomialDdfSquareDivisionXorBudget63": {
+      "objectSha256": "148477d0ec0240ce6d8be97bfcec02826d93cbc499dec97a4d73a6f5548fa5db",
+      "sourceSha256Lf": "aec5798887b00363438758d3d90fb781d1ee8de8e7e3d1c73cdc27a36407469d"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
