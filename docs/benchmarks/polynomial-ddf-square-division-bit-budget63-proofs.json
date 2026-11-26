@@ -1,0 +1,36 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  6,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 cached-DDF manual-division fixed-width bit work",
+    "claim":  "For input degree D, the divisions inside all source-counted cached squares charge at most D*8*128*squareDivisionBitCap(D+1) fixed-width bit units. Combined with direct DDF divisions, the total named division bit charge is at most D*(4*divisionBitCap(D+3)+8*128*squareDivisionBitCap(D+1)).",
+    "limits":  [
+                   "The result is a source-shaped bit-cost bound, not compiler-level runtime.",
+                   "Bucket GCD bit work, XOR/list overhead, remaining factorization stages, and full F18-T4 remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.square_division_bits_le_cap",
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.source_round_square_division_bits_le",
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.source_loop_square_division_bits_le",
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.source_square_division_bit_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.total_square_division_bits_le_degree",
+                         "Cryptopals.PolynomialDdfSquareDivisionBitBudget63.total_all_division_bits_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfSquareDivisionBitBudget63":  {
+                                                                               "objectSha256":  "6b6ae67456d1db055e667879a07d7e748ba77fc59fc38ead0d5262467fc65d1f",
+                                                                               "sourceSha256Lf":  "f68953b0f8f9f8b61beeafd47aa044c634a11ef60dfe3d596f20d86e9ed2ab08"
+                                                                           },
+                                "AuditPolynomialDdfSquareDivisionBitBudget63":  {
+                                                                                    "objectSha256":  "58267600e4215f6cf9082d327ab86f8fcc387b621ea95af86fad72f4b94ca9ce",
+                                                                                    "sourceSha256Lf":  "9bc1ea41a0491bfa6eb1c03f19613a7a9c487670b19e28f04e625d1c9e68055c"
+                                                                                }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

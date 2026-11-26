@@ -1,0 +1,39 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  9,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 cached-DDF manual-division fixed-width bit work",
+    "claim":  "For input degree D, source-shaped direct DDF divisions charge at most D*4*divisionBitCap(D+3) fixed-width bit units, including one initialization remainder per computed square-free layer, two quotient calls and one cache reduction per nonunit round.",
+    "limits":  [
+                   "The result is a source-shaped bit-cost bound, not compiler-level runtime.",
+                   "Bucket GCD bit work, XOR/list overhead, remaining factorization stages, and full F18-T4 remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.division_bits_le_cap",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.current_division_bits_le",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.cache_division_bits_le",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.source_round_division_bits_le",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.source_loop_division_bits_le",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.source_division_bit_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.initial_division_bits_le",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.initial_division_bit_sum_le_length",
+                         "Cryptopals.PolynomialDdfDirectDivisionBitBudget63.total_direct_division_bits_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPolynomialDdfDirectDivisionBitBudget63":  {
+                                                                                    "objectSha256":  "8c8bb4c5372d00943b3ec7e159903f8618374fc54fa28008a5a6ed1c0ec54ea9",
+                                                                                    "sourceSha256Lf":  "c0181083b99e9daec58cd6e7c5e82c4d5579d7745fd5e611ac1a566733207c5a"
+                                                                                },
+                                "PolynomialDdfDirectDivisionBitBudget63":  {
+                                                                               "objectSha256":  "90fee585aaa8b08d456b67a389c1657e8a08ee6c2712493a82f992f017709133",
+                                                                               "sourceSha256Lf":  "91e77510a9a55285278d2f58ad9c9a6e57c5976c38e77d12d417c09b4d5b4580"
+                                                                           }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
