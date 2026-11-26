@@ -1102,6 +1102,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked fixed-width inversion dependency:** `docs/benchmarks/gf128-power-work63-proofs.json` (7 exact names; the instrumented square-and-multiply recurrence returns the executable `inverseWord`). The exponent `2^128 - 2` has exactly 128 halving steps, so the recurrence uses at most 256 field multiplications and charges at most `256*770*128 = 25,231,360` bit-position units. This is a mathematical charge for the source-shaped fixed-width recurrence; aggregate field-operation costs in EDF and the rest of F18-T4 remain open.
 
+**Checked monic bit-work dependency:** `docs/benchmarks/gf128-monic-bit-tree-work63-proofs.json` (11 exact names). The instrumented coefficient scaling and inversion return the executable `monicWords` result, and their bit-position charge is bounded by the existing field-multiplication and inversion counts. The charged trace-split candidate returns the executable result; the first-match EDF scan charges both syntactic evaluations. For root degree `D`, monic normalization across its finite EDF tree is at most `[2*(D+1+256)*(770*128)*(128*D)]*(2*D-1)` bit-position units. Division, GCD, trace squaring and other factorization stages still require aggregate field-operation charges; F18-T4 remains partial.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

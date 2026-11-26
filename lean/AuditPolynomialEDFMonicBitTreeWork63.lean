@@ -1,0 +1,8 @@
+import PolynomialEDFMonicBitTreeWork63
+
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.candidate_monic_bit_result
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.candidate_monic_bit_charge_le
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.scan_monic_bit_result
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.node_monic_bit_cap_mono
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.scan_monic_bit_charge_le
+#print axioms Cryptopals.PolynomialEDFMonicBitTreeWork63.tree_monic_bit_charge_le

@@ -1,0 +1,7 @@
+import GF128WordMonicBitWork63
+
+#print axioms Cryptopals.GF128WordMonicBitWork63.scale_bit_result
+#print axioms Cryptopals.GF128WordMonicBitWork63.scale_bit_charge_le
+#print axioms Cryptopals.GF128WordMonicBitWork63.monic_bit_result
+#print axioms Cryptopals.GF128WordMonicBitWork63.monic_bit_charge_le_counts
+#print axioms Cryptopals.GF128WordMonicBitWork63.monic_bit_charge_le_length

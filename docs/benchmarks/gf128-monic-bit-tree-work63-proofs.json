@@ -1,0 +1,50 @@
+{
+  "scope": "F18-T4 source-shaped GF(2^128) monic-normalization bit-position work through the finite EDF tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.GF128WordMonicBitWork63.scale_bit_result",
+    "Cryptopals.GF128WordMonicBitWork63.scale_bit_charge_le",
+    "Cryptopals.GF128WordMonicBitWork63.monic_bit_result",
+    "Cryptopals.GF128WordMonicBitWork63.monic_bit_charge_le_counts",
+    "Cryptopals.GF128WordMonicBitWork63.monic_bit_charge_le_length",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.candidate_monic_bit_result",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.candidate_monic_bit_charge_le",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.scan_monic_bit_result",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.node_monic_bit_cap_mono",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.scan_monic_bit_charge_le",
+    "Cryptopals.PolynomialEDFMonicBitTreeWork63.tree_monic_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordMonicBitWork63": {
+      "sourceSha256Lf": "4d51bfc85359c390e33f729001d28c509dc43f46bf8f5a98266981a54f029365",
+      "objectSha256": "8ff9278dd45de20114fdbcacf1ee36aacb92b81d393b0c41b7af05789a0e2593"
+    },
+    "AuditGF128WordMonicBitWork63": {
+      "sourceSha256Lf": "e3a9c8cdcc6f959024d49102133b62cce25bec5e2dc92a8ff16e1f09648a3c35",
+      "objectSha256": "861c8169d0b30aa9eff296576381f7ef4288135babaf1b75301037928e36f885"
+    },
+    "PolynomialEDFMonicBitTreeWork63": {
+      "sourceSha256Lf": "f7cb0b72b8bf88e5b92c94c147f222077f204f725b1cc7c63fb731011f9e3887",
+      "objectSha256": "e388a1ab189174aaceea5badeb1fe946e9b56cbd2be2811c316cfae578ad5f02"
+    },
+    "AuditPolynomialEDFMonicBitTreeWork63": {
+      "sourceSha256Lf": "7d33e0bf0216b2ceac63a6cd41aaef7a9f9749535b3164198143f414fc0e38c0",
+      "objectSha256": "55c3e82b572e1b68a0b71f229a8a30440d328477e7e494eafbe00d6e08c5662b"
+    }
+  },
+  "claim": "Executable monic normalization and trace-split candidate results are preserved. For root degree D, monic normalization across the finite EDF tree costs at most [2*(D+1+256)*(770*128)*(128*D)]*(2*D-1) bit-position units under the fixed-width field-operation charge model.",
+  "buildNote": "Four new modules and exact-name audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imported modules. All 11 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The bit-position charge model does not verify BitVec library internals or CPU timing.",
+    "This bounds the monic-normalization part of the EDF trace-split tree only; field-operation bit charges for division, GCD, trace squaring, and other factorization stages remain open.",
+    "Other EDF list bookkeeping, non-EDF factorization stages, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}
