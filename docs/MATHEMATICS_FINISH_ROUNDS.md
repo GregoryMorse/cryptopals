@@ -1146,6 +1146,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked square-free emitted-entry work:** `docs/benchmarks/squarefree-emission-work63-proofs.json` (11 exact names). The counted optional singleton and source append return the executable `YunSource63.loop` result. Each active Yun round constructs at most one emitted cons cell and copies at most one prefix cell, costing at most three cells. Across every recursive root layer, the charge is at most `6*D` for initial degree `D`. Emitted-layer GCD and quotient work are covered separately; F18-T4 remains partial.
 
+**Checked aggregate of covered square-free work:** `docs/benchmarks/squarefree-covered-work63-proofs.json` (16 exact names). `covered_square_free_charge_le` sums the checked source-shaped derivative/root primitive units, monic GCD and all three division-site list cells, sort/candidate/emission list cells, field bit units, sort comparisons and multiplicity-doubling calls into the explicit polynomial `coveredSquareFreeCap(D)`. Repeated charges make this a conservative bound. The theorem covers its named charge function; public input normalization, remaining structural operations, DDF/EDF, certificate work and host conversion still prevent closure of F18-T4.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

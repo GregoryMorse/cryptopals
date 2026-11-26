@@ -1,0 +1,47 @@
+{
+  "scope": "F18-T4 conservative aggregate of covered source-shaped square-free operation charges",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 16,
+  "theoremNames": [
+    "Cryptopals.SquareFreeCoveredWork63.covered_unit_charge_le",
+    "Cryptopals.SquareFreeCoveredWork63.covered_field_bit_charge_le",
+    "Cryptopals.SquareFreeCoveredWork63.covered_control_calls_le",
+    "Cryptopals.SquareFreeCoveredWork63.covered_square_free_charge_le",
+    "Cryptopals.SquareFreePrimitiveRunWork63.primitive_run_work_le",
+    "Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_cells_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_cells_le",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.total_division_cells_le",
+    "Cryptopals.SquareFreeSortCellWork63.whole_sort_cells_le",
+    "Cryptopals.SquareFreeCandidateListWork63.whole_candidate_cells_le",
+    "Cryptopals.SquareFreeEmissionWork63.run_emission_cells_le_degree",
+    "Cryptopals.SquareFreeBitWork63.total_square_free_bit_charge_le",
+    "Cryptopals.SquareFreeInitialDivisionWork63.total_initial_bit_charge_le",
+    "Cryptopals.SquareFreeRootBitWork63.root_run_bit_charge_le",
+    "Cryptopals.SquareFreeDegreeBudget63.whole_sort_comparisons",
+    "Cryptopals.SquareFreeCandidateListWork63.candidate_double_calls_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeCoveredWork63": {
+      "sourceSha256Lf": "f429e47cc4c9ab80f287f29a282a74c2a45bed9bb60a195cbfcb7fa1a62654bd",
+      "objectSha256": "6f9730aa0499497ced21798a692159c900cc28475792b422fae5f6ce29f68365"
+    },
+    "AuditSquareFreeCoveredWork63": {
+      "sourceSha256Lf": "dd5a3a5703a6f2fa28fc8e78ce585392f4428dcbd9f8490c1cef8e348102b48c",
+      "objectSha256": "d5f6973a488f679ad6887f062550c3d43d56049d77be23ac5b16bc4d436c4230"
+    }
+  },
+  "claim": "For every SquareFreeSource63.Input of degree D, coveredSquareFreeCharge input <= coveredSquareFreeCap D. The charge sums derivative/root primitive units; all source-shaped monic-GCD, initial-quotient and active Yun-quotient list cells; stable-sort, candidate-list and emission cells; fixed-width field bit units for GCDs, quotients and roots; and sort-comparison plus multiplicity-doubling calls. The explicit polynomial cap is defined in Lean by coveredUnitCap, coveredFieldBitCap and coveredControlCap.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Twenty-seven direct prerequisites compiled sequentially in a temporary object directory.",
+  "limits": [
+    "The aggregate is conservative and intentionally double-charges some primitives as both source units and field bit units. It is a bound on the explicitly covered charge function, not yet a complete machine-runtime theorem.",
+    "Unpriced arbitrary Nat arithmetic, remaining structural list/branch work, public input monic normalization, distinct-degree and equal-degree stages, certificates and host conversion remain outside the aggregate.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
