@@ -1,0 +1,39 @@
+{
+  "scope": "F18-T4 finite EDF predicate list and scan schedule charge over the recursive factor tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFPredicateListWork63.trace_split_length_le",
+    "Cryptopals.PolynomialEDFPredicateListWork63.predicate_list_cost_le",
+    "Cryptopals.PolynomialEDFPredicateListWork63.scan_predicate_list_work_result",
+    "Cryptopals.PolynomialEDFPredicateListWork63.scan_predicate_list_work_le",
+    "Cryptopals.PolynomialEDFPredicateListWork63.node_predicate_list_work_le",
+    "Cryptopals.PolynomialEDFPredicateListWork63.node_schedule_predicate_cost_le",
+    "Cryptopals.PolynomialEDFPredicateListWork63.node_schedule_predicate_cap_mono",
+    "Cryptopals.PolynomialEDFPredicateListWork63.schedule_predicate_tree_cost_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFPredicateListWork63": {
+      "sourceSha256Lf": "55ce88f64351f2eb4ed48a29c83ac2e1cc30b4391915ca216210e42ea2fad7bb",
+      "objectSha256": "5ce15d3815fba6c989f354d38f21d60124a93596b3b257860cdda657ae1a6e26"
+    },
+    "AuditPolynomialEDFPredicateListWork63": {
+      "sourceSha256Lf": "9a361bf987a645f56612df4d4c459bd05829e9db2b14035aedec592b4fc03ff2",
+      "objectSha256": "3e6ba33b75290504d3ab8bec109da991e1a1389c9d3c5b8572002caace9cdb7e"
+    }
+  },
+  "claim": "The monic trace gcd has at most M canonical coefficients for modulus width M. Each tested first-match predicate is charged at most 5*M+1 list operations. For root degree D, schedule construction, initial trim/length, and predicate list work are bounded by nodeSchedulePredicateCap(D)*(2*D-1) over the finite EDF tree.",
+  "buildNote": "The two new modules and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The 15 missing prerequisite modules were compiled locally under the same settings.",
+  "limits": [
+    "The charge counts source-shaped list visits and constructions, not Lean List implementation internals or CPU timing.",
+    "This covers first-match predicate length/trim overhead and finite scan schedule; trace, GCD, and monic arithmetic are in separate checked components. A single complete EDF cost expression remains open.",
+    "Non-EDF factorization stages and Python/C# correspondence remain open. F18-T4 and challenge 63 remain partial."
+  ]
+}
