@@ -1,0 +1,39 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 7,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 manual extended-Euclid coefficient inversion composed with the abstract four-choice cyclic-group selector.",
+  "claim": "For any prime-order ZMod scalar field and additive module, the manual inverse from AffineManualInverse, implemented by SubgroupArithmetic57.inverseLoop, returns the same selected base and public point as the abstract field inverse when the coefficient is nonzero. It returns no base exactly when the coefficient is zero. The complete four-choice selector has a manual-inverse realization and preserves the exact group equation in both coefficient cases under its displayed premises.",
+  "limits": [
+    "The theorem assumes a prime scalar field, q > 4, nonzero public coefficient and verification point, the original group equation, and a public point distinct from its negative.",
+    "Manual scalar and elliptic-curve operations are not yet composed with this route.",
+    "No Python/C# implementation equivalence or whole-input failure bound follows from this component.",
+    "The Lean -M 2048 setting passed; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.KeySelectionEuclid61.manualSelectedBase",
+    "Cryptopals.KeySelectionEuclid61.manualSelectedPublic",
+    "Cryptopals.KeySelectionEuclid61.manual_selected_base_some",
+    "Cryptopals.KeySelectionEuclid61.manual_base_rejects_zero",
+    "Cryptopals.KeySelectionEuclid61.manual_base_none_iff",
+    "Cryptopals.KeySelectionEuclid61.manual_selected_public_some",
+    "Cryptopals.KeySelectionEuclid61.four_choice_manual_inverse_complete"
+  ],
+  "freshCheckedModules": {
+    "KeySelectionEuclid61": {
+      "sourceSha256Lf": "611bc12091c09a7214bad274a8bbbc43d7714ff6939438ae81a0e02f454a4a66",
+      "objectSha256": "db9e9b2f61ec63f9efc5c1475d70c19fb547090c142242bdbfe1c3808177b11c"
+    },
+    "AuditKeySelectionEuclid61": {
+      "sourceSha256Lf": "ce8ecb92e3d5f209c6054dc7415ab3ef105ffd5deca8824d199ed09bda12e1b6",
+      "objectSha256": "91b496018a6cc6b00cff668aeacc07551cd97aefad4aeb267754cfae06f6196b"
+    }
+  },
+  "memoryNote": "Source and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using existing local proof objects."
+}

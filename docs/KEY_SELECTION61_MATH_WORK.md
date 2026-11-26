@@ -64,6 +64,8 @@ The checked [concrete exact-period receipt](benchmarks/concrete-key-selection-pe
 
 The checked [coordinate-criterion receipt](benchmarks/concrete-key-selection-criterion61-proofs.json) gives the variable-input acceptance transfer: nonzero `r` and `s`, an actual affine x-coordinate with residue `r`, and a nonzero original public scalar suffice for the four-choice selector to preserve that same criterion while changing both exact-order curve points. A defined affine coordinate proves the original verification point is nonzero, so that is no longer an independent premise. The theorem remains a mathematical statement; manual arithmetic and a whole-input failure law are pending.
 
+The checked [manual Euclid bridge](benchmarks/key-selection-euclid61-proofs.json) replaces the abstract coefficient inverse with `SubgroupArithmetic57.inverseLoop` through `AffineManualInverse.inverse`. For every valid coefficient it returns the same selected base and public point; coefficient zero returns no base. The four-choice theorem composes this route with the exact group equation in both message-coefficient branches. The remaining manual scalar/curve operations and host-code equivalence are separate obligations.
+
 The prime-order field condition is `q > 4`. Step 3 has a separate obligation
 for the zero message coefficient. Its behavior is algebraic and applies
 regardless of the parameter sampling law.

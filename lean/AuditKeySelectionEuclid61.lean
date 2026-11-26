@@ -1,0 +1,9 @@
+import KeySelectionEuclid61
+
+#print axioms Cryptopals.KeySelectionEuclid61.manualSelectedBase
+#print axioms Cryptopals.KeySelectionEuclid61.manualSelectedPublic
+#print axioms Cryptopals.KeySelectionEuclid61.manual_selected_base_some
+#print axioms Cryptopals.KeySelectionEuclid61.manual_base_rejects_zero
+#print axioms Cryptopals.KeySelectionEuclid61.manual_base_none_iff
+#print axioms Cryptopals.KeySelectionEuclid61.manual_selected_public_some
+#print axioms Cryptopals.KeySelectionEuclid61.four_choice_manual_inverse_complete
