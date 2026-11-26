@@ -7,3 +7,9 @@ import PaddingWindowThreshold48
 #print axioms Cryptopals.PaddingWindowThreshold48.threshold_window_proposals_le_four
 #print axioms Cryptopals.PaddingWindowThreshold48.threshold_first_nonempty
 #print axioms Cryptopals.PaddingWindowThreshold48.threshold_first_proposals_le_four
+#print axioms Cryptopals.PaddingWindowThreshold48.guaranteed_range
+#print axioms Cryptopals.PaddingWindowThreshold48.seek_guaranteed_complete
+#print axioms Cryptopals.PaddingWindowThreshold48.seek_windows_le_target
+#print axioms Cryptopals.PaddingWindowThreshold48.seek_width_sensitive_windows
+#print axioms Cryptopals.PaddingWindowThreshold48.guaranteed_fuel_le_source_budget
+#print axioms Cryptopals.PaddingWindowThreshold48.source_seek_width_sensitive_windows

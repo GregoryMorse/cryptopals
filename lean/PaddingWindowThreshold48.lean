@@ -203,4 +203,112 @@ theorem threshold_first_proposals_le_four (lower upper modulus b : Int)
   exact ⟨le_rfl, threshold_first_nonempty lower upper modulus b
     positiveB positiveWidth lowerBound upperBound modulusBound⟩
 
+/-- A width-dependent target that never goes backward from the current
+    quotient. -/
+def guaranteedQuotient (lower upper b first : Int) : Int :=
+  max first (ceilDiv (3 * b) (upper - lower))
+
+def guaranteedFuel (lower upper b first : Int) : Nat :=
+  (guaranteedQuotient lower upper b first - first + 1).toNat
+
+theorem guaranteed_range (lower upper b first : Int) :
+    first ≤ guaranteedQuotient lower upper b first ∧
+      guaranteedQuotient lower upper b first <
+        first + (guaranteedFuel lower upper b first : Int) := by
+  have lower : first ≤ guaranteedQuotient lower upper b first := by
+    simp [guaranteedQuotient]
+  unfold guaranteedFuel
+  omega
+
+theorem seek_guaranteed_complete (lower upper modulus b first : Int)
+    (positiveB : 0 < b) (positiveWidth : lower < upper)
+    (lowerBound : 2 * b ≤ lower) (upperBound : upper < 3 * b)
+    (modulusBound : 3 * b ≤ modulus) :
+    (seek (lower, upper) modulus b first
+      (guaranteedFuel lower upper b first)).answer ≠ none := by
+  apply seek_complete (lower, upper) modulus b first
+    (guaranteedQuotient lower upper b first)
+    (guaranteedFuel lower upper b first)
+    (guaranteed_range lower upper b first)
+  exact window_nonempty_after_threshold lower upper modulus b
+    (guaranteedQuotient lower upper b first)
+    positiveB positiveWidth lowerBound upperBound modulusBound
+    (by simp [guaranteedQuotient])
+
+/-- If any target window is nonempty and lies inside the fuel range, the
+    sequential source seek examines no more than its distance from `first`.
+    This bounds the actual source's empty-window loop, not just a new policy. -/
+theorem seek_windows_le_target (interval : Interval) (modulus b first target : Int)
+    (fuel : Nat) (range : first ≤ target ∧ target < first + (fuel : Int))
+    (nonempty : (window interval modulus b target).first ≤
+      (window interval modulus b target).last) :
+    (seek interval modulus b first fuel).windows ≤ (target - first + 1).toNat := by
+  induction fuel generalizing first with
+  | zero => omega
+  | succ fuel ih =>
+      rw [seek]
+      dsimp only
+      split
+      · change 1 ≤ (target - first + 1).toNat
+        omega
+      · rename_i invalid
+        have strict : first < target := by
+          have unequal : first ≠ target := by
+            intro same
+            subst target
+            exact invalid nonempty
+          omega
+        have later := ih (first + 1) ⟨by omega, by omega⟩
+        change (seek interval modulus b (first + 1) fuel).windows + 1 ≤
+          (target - first + 1).toNat
+        omega
+
+theorem seek_width_sensitive_windows (lower upper modulus b first : Int)
+    (fuel : Nat) (positiveB : 0 < b) (positiveWidth : lower < upper)
+    (lowerBound : 2 * b ≤ lower) (upperBound : upper < 3 * b)
+    (modulusBound : 3 * b ≤ modulus)
+    (enough : guaranteedFuel lower upper b first ≤ fuel) :
+    (seek (lower, upper) modulus b first fuel).windows ≤
+      guaranteedFuel lower upper b first := by
+  have baseRange := guaranteed_range lower upper b first
+  have range : first ≤ guaranteedQuotient lower upper b first ∧
+      guaranteedQuotient lower upper b first < first + (fuel : Int) := by
+    omega
+  have nonempty := window_nonempty_after_threshold lower upper modulus b
+    (guaranteedQuotient lower upper b first)
+    positiveB positiveWidth lowerBound upperBound modulusBound
+    (by simp [guaranteedQuotient])
+  have result := seek_windows_le_target (lower, upper) modulus b first
+    (guaranteedQuotient lower upper b first) fuel range nonempty
+  simpa only [guaranteedFuel] using result
+
+theorem guaranteed_fuel_le_source_budget (lower upper b first : Int)
+    (positiveB : 0 < b) (positiveWidth : lower < upper)
+    (lowerBound : 2 * b ≤ lower) (upperBound : upper < 3 * b)
+    (firstPositive : 0 < first) :
+    guaranteedFuel lower upper b first ≤ (3 * b).toNat := by
+  let width := upper - lower
+  have positiveWidth' : 0 < width := by dsimp [width]; omega
+  have widthAtLeastOne : 1 ≤ width := by omega
+  have thresholdLe : ceilDiv (3 * b) width ≤ 3 * b := by
+    apply (ceiling_division (3 * b) width (3 * b) positiveWidth').mpr
+    nlinarith [mul_nonneg (show 0 ≤ 3 * b by omega)
+      (show 0 ≤ width - 1 by omega)]
+  unfold guaranteedFuel guaranteedQuotient
+  dsimp [width] at thresholdLe
+  omega
+
+/-- For the source's fixed `3b` window fuel, the actual sequential seek has
+    a sharper width-dependent cap whenever its starting quotient is positive. -/
+theorem source_seek_width_sensitive_windows (lower upper modulus b first : Int)
+    (positiveB : 0 < b) (positiveWidth : lower < upper)
+    (lowerBound : 2 * b ≤ lower) (upperBound : upper < 3 * b)
+    (modulusBound : 3 * b ≤ modulus) (firstPositive : 0 < first) :
+    (seek (lower, upper) modulus b first (3 * b).toNat).windows ≤
+      guaranteedFuel lower upper b first := by
+  exact seek_width_sensitive_windows lower upper modulus b first
+    (3 * b).toNat positiveB positiveWidth lowerBound upperBound modulusBound
+    (guaranteed_fuel_le_source_budget lower upper b first
+      positiveB positiveWidth lowerBound upperBound firstPositive)
+
 end Cryptopals.PaddingWindowThreshold48
