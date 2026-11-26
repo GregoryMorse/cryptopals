@@ -1,0 +1,45 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  15,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 global logical cached-DDF manual-division and combined coefficient-list work",
+    "claim":  "The instrumented manual division charges initialization once per computed square-free layer and both nonunit DDF step divisions. For degree D, all such division cells are bounded by D*3*divisionCellCap(D+3), where divisionCellCap(M)=M*(M*M+2*M+1). Combined with the checked logical cached-square and bucket-GCD charges, the named three-component list-cell charge is at most D*(128*squareCellCap(D+1)+gcdCellCap(D+3)+3*divisionCellCap(D+3)).",
+    "limits":  [
+                   "The theorem counts named logical operations, not repeated source reevaluations.",
+                   "Schoolbook multiplication, fixed-width field bit costs, branch/list overhead, other factorization stages, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.monic_words_length_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.monic_gcd_words_length_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.layer_length_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.division_cells_le_cap",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.current_division_cells_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.cache_division_cells_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.round_division_cells_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.loop_division_cells_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.division_cell_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.total_division_cells_le_degree",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.initial_division_cells_le",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.initial_cell_sum_le_length",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.total_initial_division_cells_le_degree",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.total_all_division_cells_le_degree",
+                         "Cryptopals.PolynomialDdfDivisionCellBudget63.total_covered_ddf_cells_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfDivisionCellBudget63":  {
+                                                                          "objectSha256":  "b4fa8b0fe7be2c45a1552f7a4def757c699c1046ced71e8c8c941c193c6aef84",
+                                                                          "sourceSha256Lf":  "7d531eb4ea71385015a919a4f5f061b2d077a00ca9de6230714ef6d72aeffe52"
+                                                                      },
+                                "AuditPolynomialDdfDivisionCellBudget63":  {
+                                                                               "objectSha256":  "3580a5daae399e20b7cf34d212683fb1fe570e6fb386d3f66dd4636f3c63050e",
+                                                                               "sourceSha256Lf":  "9b51b24d49a1b9b42bea5b9ae4fc0645127dec8ad72093e75a05b1ce58d7513e"
+                                                                           }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
