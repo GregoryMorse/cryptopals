@@ -1286,6 +1286,17 @@ certificate's Euclidean GCD bit charge is at most
 `natDegree(input) * monicGcdBitCap (natDegree(input) + 1)`, without an external
 width premise. This excludes derivative construction, list traversal, the
 decomposition itself, DDF, EDF and the full factor-search controller.
+**F18-T4 instrumented factorization entry and certificate charge (checked):**
+`docs/benchmarks/polynomial-factor-certificate-bit-entry63-proofs.json`
+(9 exact names). A bit-costed checked certificate supplies the actual accepted
+layers to `certifiedLayersRun`; its factor list equals `factorMonicWords` and
+retains reconstruction and irreducibility. The public nonmonic entry also
+uses bit-costed monic normalization and returns exactly `factorWords`. Its
+combined normalization-plus-final-certificate Euclidean GCD bit charge is at
+most `(input length + 256) * (770 * 128) + natDegree(input) *
+monicGcdBitCap (natDegree(input) + 1)`. This is a source-linked partial charge,
+not a bound for square-free decomposition, DDF, EDF or total factor-search
+work.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

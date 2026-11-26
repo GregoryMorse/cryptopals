@@ -1,0 +1,39 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 9,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 public factorization entry: monic normalization and final square-free certificate GCD pass.",
+  "claim": "The bit-costed checked certificate supplies the accepted layers to certifiedLayersRun. The public instrumented entry returns exactly factorWords with reconstruction and irreducible factors. Its normalization plus final certificate Euclidean GCD bit charge is at most (input length + 256) * (770 * 128) + natDegree(input) * monicGcdBitCap (natDegree(input) + 1).",
+  "limits": [
+    "This partial charge excludes derivative construction, list traversal, square-free decomposition, DDF, EDF, and the complete factor-search controller.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.certified_layers_with_check_bits_result",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.certified_layers_with_check_bits_charge",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_monic_words_with_check_bits_result",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_monic_words_with_check_bits_charge_le",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_monic_words_with_check_bits_correct",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.monic_words_degree_eq",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_words_with_entry_and_check_bits_result",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_words_with_entry_and_check_bits_charge_le",
+    "Cryptopals.PolynomialFactorCertificateBitEntry63.factor_words_with_entry_and_check_bits_correct"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorCertificateBitEntry63": {
+      "sourceSha256Lf": "d7bf192293169fac42cc4c428b203188011be88c9f9784a6882e18c782c34a48",
+      "objectSha256": "252c1c7f8084ce3c8c2555ad621f03acd2b5775eb306e4065ed4ab8c9eba3336"
+    },
+    "AuditPolynomialFactorCertificateBitEntry63": {
+      "sourceSha256Lf": "e4331f3525d355ff9a7a509b7a6992e3ebf83292dd85ab6250b1d1c7496e2e9e",
+      "objectSha256": "460d7a98f3df5e69f18de28a6fe6da9212e3cb5f9e948013f03ecaf6b07fcce2"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}
