@@ -1,0 +1,40 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  10,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 cached-DDF source-shaped schoolbook multiplication list-cell and bit work",
+    "claim":  "The counted schoolbook polynomial multiplication returns the source value. For input degree D, the source-shaped four/eight-advance budget bounds multiplication coefficient-list visits by D*8*128*schoolbookCellCap(D+1) and fixed-width multiplication bit work by D*8*128*schoolbookBitCap(D+1), where schoolbookCellCap(M)=5M+M^2+2M^3 and schoolbookBitCap(M)=M^2*(770*128).",
+    "limits":  [
+                   "The bounds cover schoolbook multiplication within each cached square, not the division and GCD field bit costs.",
+                   "XOR/list overhead, EDF, certificates, normalization, host conversion, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.schoolbook_cells_result",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.schoolbook_bits_result",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.schoolbook_cells_le_cap",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.schoolbook_bits_le_cap",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.square_iter_work_le",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.source_round_work_le",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.source_loop_work_le",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.source_work_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.total_schoolbook_cells_le_degree",
+                         "Cryptopals.PolynomialDdfSchoolbookBudget63.total_schoolbook_bits_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPolynomialDdfSchoolbookBudget63":  {
+                                                                             "objectSha256":  "8dda2f7e27d2f35ee05307b041ddea1ef83763f8672cd52ab02590365f66ed06",
+                                                                             "sourceSha256Lf":  "5069dac489cb7728f0dfd5db03cf3310e5a729dbdf896f5d1d21378db86a0bc9"
+                                                                         },
+                                "PolynomialDdfSchoolbookBudget63":  {
+                                                                        "objectSha256":  "10b9218635f8396c576c24eb7e9cb34d6441073b6582d62d03029099a83630b2",
+                                                                        "sourceSha256Lf":  "0f2218707dcc78ca7830822b87372639d67cfb4bd5e4158d3a555d31ed91cc13"
+                                                                    }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
