@@ -1,0 +1,3 @@
+import PolynomialCertificateCombinedWork63
+
+#print axioms Cryptopals.PolynomialCertificateCombinedWork63.accepted_certificate_mixed_charge_le_degree

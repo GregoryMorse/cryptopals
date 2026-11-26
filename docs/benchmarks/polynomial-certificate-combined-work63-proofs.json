@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 1,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 accepted factor-certificate mixed field-bit and control/list work model.",
+  "claim": "When budgetCheck entries D = true, the defined sum of checked Rabin field bit charges and source-shaped prime-target, append, membership and guard counters is bounded by D * (128 * squareBitCap (D + 1) + witnessBitCap (D + 1) + 128 * witnessXorCap (D + 1)) + 3 * D * D + 11 * D.",
+  "limits": [
+    "The sum is a mixed model: field-operation bits plus one unit per counted control/list operation.",
+    "No theorem yet identifies this sum with one instrumented total certificate routine, and Nat division bit cost is not charged.",
+    "The full factor-search controller, other stages, and host conversion remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateCombinedWork63.accepted_certificate_mixed_charge_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateCombinedWork63": {
+      "sourceSha256Lf": "f032aa19080b8e497fd5c2e8b8be329527aee9499b5fbfb1a8eb6526065b754f",
+      "objectSha256": "e9c6bdc60aff69159d4f02600bfeb65178c153aad3802dbe2013f650d79758b4"
+    },
+    "AuditPolynomialCertificateCombinedWork63": {
+      "sourceSha256Lf": "c05fb6b27daa5b049be02167dfbbc456a6117baabcef8743eec7ad5768a66bc1",
+      "objectSha256": "c9f874d910e83ce81b48bec643e3eb6f5fc119eb6ee7922edf026278fe55b419"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true after rebuilding 30 local prerequisite modules in 6.9 MiB of temporary proof objects."
+}

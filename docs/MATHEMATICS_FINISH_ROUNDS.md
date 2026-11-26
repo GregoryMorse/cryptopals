@@ -1240,6 +1240,16 @@ and selected-XOR bounds gives a conservative accepted Rabin field bit charge of
 `D * (128 * squareBitCap (D + 1) + witnessBitCap (D + 1) +
 128 * witnessXorCap (D + 1))` when `budgetCheck entries D = true`. This covers the Rabin certificate component; total factor-search work,
 other stages, and host conversion remain open.
+**F18-T4 accepted certificate mixed-charge composition (checked):**
+`docs/benchmarks/polynomial-certificate-combined-work63-proofs.json` (1 exact name).
+When `budgetCheck entries D = true`, the sum of the checked Rabin field bit
+charge and source-shaped prime-target, append, membership, and guard counts is
+at most `D * (128 * squareBitCap (D + 1) + witnessBitCap (D + 1) +
+128 * witnessXorCap (D + 1)) + (3 * D * D + 11 * D)`.
+The units are field-operation bits plus one unit per counted control/list
+operation; the bit cost of integer division is not included. This is a
+certificate component. Total factor-search work and host conversion remain
+open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
