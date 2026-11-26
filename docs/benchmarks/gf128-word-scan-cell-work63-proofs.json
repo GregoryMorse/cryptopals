@@ -1,0 +1,45 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF first-match scan division-cell work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCandidateUniformCellWork63.scan_order_power_lt",
+    "Cryptopals.PolynomialEDFCandidateUniformCellWork63.scanned_seed_length_le",
+    "Cryptopals.PolynomialEDFCandidateUniformCellWork63.scanned_candidate_cells_le",
+    "Cryptopals.PolynomialEDFScanCellWork63.scan_with_cell_budget_result",
+    "Cryptopals.PolynomialEDFScanCellWork63.scan_with_cell_budget_bound",
+    "Cryptopals.PolynomialEDFScanCellWork63.scan_with_cell_budget_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFCandidateUniformCellWork63": {
+      "sourceSha256Lf": "4827a61bade2a4327a0e1167e713b006a5ebe3eaafec049be04d691b92914607",
+      "objectSha256": "a2887a8d0a072cc11a652047a55daf8e965c85cd799642641fd2b6b27538a4e1"
+    },
+    "AuditPolynomialEDFCandidateUniformCellWork63": {
+      "sourceSha256Lf": "4ebb8d11cc1911014b8cd8f3aa7c13aa9ad4cbc3050161311182f78f9ac405bc",
+      "objectSha256": "9bb23c34ccc10a7810f8880784f1fc5d73c20b74d28818be0eb8c7220162ad84"
+    },
+    "PolynomialEDFScanCellWork63": {
+      "sourceSha256Lf": "0d5b9778afe4f36247f0f511b8e338b48d4390178329c1ecba38cd661bbe770b",
+      "objectSha256": "01d1fdc429d0c4a5c8c45bf3ae0ef5cdc64440270323037db43444e520174f99"
+    },
+    "AuditPolynomialEDFScanCellWork63": {
+      "sourceSha256Lf": "0e9b356ef890f03c2484831895630ff166967acba69d3d34de4191081e077615",
+      "objectSha256": "09193bdecd7ec68110cdb4d92dfe9dc70dfd26ac0ecf576c3d66eafe6bee1f0f"
+    }
+  },
+  "claim": "Every monomial seed in the actual scan order has length at most bucket polynomial length M. With T=128*bucket.degree and U(M,T)=M*(M*M+2*M+1)+T*(2*M)*(M*(2*M)+4*M+1)+M*M*(M*M+2*M+1), every tested candidate costs at most U(M,T) charged polynomial-division list-cell visits. The source-shaped first-match scan returns the executable split and costs at most 2*U(M,T)*128*bucket.natDegree, charging both syntactic split evaluations.",
+  "buildNote": "Four new modules and both exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The existing reusable first-match cost dependency PolynomialEDFTreeDivisionWork63 was rebuilt in the same scratch LEAN_PATH with -M 4096 because its recorded import closure exceeds the preferred 2 GiB. All six audited names depend only on standard Lean axioms.",
+  "limits": [
+    "This is a per-node EDF scan bound, not yet a whole-tree factorization bound.",
+    "It excludes schoolbook polynomial multiplication, monic normalization, field-operation bit costs and other factorization stages.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

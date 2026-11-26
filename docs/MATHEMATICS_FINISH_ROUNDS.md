@@ -1084,6 +1084,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked EDF candidate division-cell dependency:** `docs/benchmarks/gf128-word-candidate-cell-work63-proofs.json` (7 exact names; charged Euclidean GCD and whole-candidate recurrences return the executable results). For seed length `S`, bucket polynomial length `M`, and `T = 128 * bucket.degree`, one candidate's seed reduction, trace squaring divisions and GCD divisions visit at most `S*(M*S+2*S+1) + T*(2*M)*(M*(2*M)+4*M+1) + M*M*(M*M+2*M+1)` coefficient-list cells. This excludes monic normalization, schoolbook multiplication, field-operation bit costs and the other factorization stages; F18-T4 remains partial.
 
+**Checked EDF scan division-cell dependency:** `docs/benchmarks/gf128-word-scan-cell-work63-proofs.json` (6 exact names; every enumerated monomial seed has length at most bucket length `M`, and the charged first-match scan returns the executable split). Set `T = 128 * bucket.degree` and `U(M,T) = M*(M*M+2*M+1) + T*(2*M)*(M*(2*M)+4*M+1) + M*M*(M*M+2*M+1)`. Every tested candidate costs at most `U(M,T)` charged division list-cell visits, and a node scan costs at most `2*U(M,T)*(128*bucket.natDegree)` because the predicate contains two syntactic split evaluations. This is a per-node bound; the EDF tree join and remaining factorization work stay open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

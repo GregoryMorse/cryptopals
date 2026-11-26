@@ -1,0 +1,5 @@
+import PolynomialEDFCandidateUniformCellWork63
+
+#print axioms Cryptopals.PolynomialEDFCandidateUniformCellWork63.scan_order_power_lt
+#print axioms Cryptopals.PolynomialEDFCandidateUniformCellWork63.scanned_seed_length_le
+#print axioms Cryptopals.PolynomialEDFCandidateUniformCellWork63.scanned_candidate_cells_le
