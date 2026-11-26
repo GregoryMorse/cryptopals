@@ -1,0 +1,7 @@
+import FiniteRsaExponentSearch61
+
+#print axioms Cryptopals.FiniteRsaExponentSearch61.normalized_exponent_facts
+#print axioms Cryptopals.FiniteRsaExponentSearch61.bounded_exponent_and_inverse
+#print axioms Cryptopals.FiniteRsaExponentSearch61.boundedAdmittedDecision
+#print axioms Cryptopals.FiniteRsaExponentSearch61.bounded_witness_population
+#print axioms Cryptopals.FiniteRsaExponentSearch61.admitted_iff_bounded

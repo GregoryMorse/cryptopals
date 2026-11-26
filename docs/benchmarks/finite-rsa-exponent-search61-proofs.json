@@ -1,0 +1,36 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 finite exponent and inverse search for the fixed 128-bit prime-pair admission predicate.",
+  "claim": "For every pair in the 128-bit domain, an admitted positive exponent and inverse can be normalized to Fin (2 * period) and Fin period while preserving the fixed signature modular-power equation, positivity, and exclusion of literal exponent 3. The bounded admission predicate is decidable and equivalent to the original. Its exponent/inverse witness domain has cardinality (2 * period) * period.",
+  "limits": [
+    "This counts all possible witness pairs, not accepted witnesses.",
+    "The finite bound is not a practical search-time bound.",
+    "Prime-pair generation, executable host equivalence, whole-result joins, and a total 2^-128 failure bound remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.FiniteRsaExponentSearch61.normalized_exponent_facts",
+    "Cryptopals.FiniteRsaExponentSearch61.bounded_exponent_and_inverse",
+    "Cryptopals.FiniteRsaExponentSearch61.boundedAdmittedDecision",
+    "Cryptopals.FiniteRsaExponentSearch61.bounded_witness_population",
+    "Cryptopals.FiniteRsaExponentSearch61.admitted_iff_bounded"
+  ],
+  "freshCheckedModules": {
+    "FiniteRsaExponentSearch61": {
+      "sourceSha256Lf": "c59709fbf471d59f3b802226255928b17be2cf9389bb92aa752fe873b77a8fd3",
+      "objectSha256": "5c0bc2806e004d6479d786649da7da2f16fa470daadd75226a084d73a3765734"
+    },
+    "AuditFiniteRsaExponentSearch61": {
+      "sourceSha256Lf": "73996d9cb1788907820d22c0cc094d63d69734549f1f7cac1e646e79c6fdff62",
+      "objectSha256": "eee99e170a8e2af8c2900f47759f36080f23639311af35e1284361323e220f7b"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true, against previously checked prerequisites."
+}
