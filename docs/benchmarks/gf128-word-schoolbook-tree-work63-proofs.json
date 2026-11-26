@@ -1,0 +1,40 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF schoolbook scan and tree work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.scan_schoolbook_cost_result",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.scan_schoolbook_cost_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.scan_schoolbook_cells_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.scan_schoolbook_field_mul_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.scan_schoolbook_xors_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.tree_schoolbook_cells_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.tree_schoolbook_field_mul_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.tree_schoolbook_xors_le",
+    "Cryptopals.PolynomialEDFSchoolbookTreeWork63.tree_edf_with_schoolbook_cells_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFSchoolbookTreeWork63": {
+      "sourceSha256Lf": "3cfc9f21ac325e489de1f93fbe7d5309bce337a4faf5618c3b31c280dfe9b680",
+      "objectSha256": "0d2f8583b3bc40e620bc05c0db9d6a1ef385a675aca5cad469eedefb0e4f11c2"
+    },
+    "AuditPolynomialEDFSchoolbookTreeWork63": {
+      "sourceSha256Lf": "b69cd5906523453b1943377494d3f072dbed56ef2ad62a0b5275b1e576428174",
+      "objectSha256": "8671e8950e52663cebd8843e4cdd06089ba865ea8cd53c8c6f2150716127368b"
+    }
+  },
+  "claim": "The charged first-match scan returns the executable split and counts both syntactic trace evaluations. Let S(M)=4*M+M+M*M+M*M*(2*M), B(D)=2*(128*D)*S(D+1)*(128*D), and F(D)=2*(128*D)*(D+1)*(D+1)*(128*D). For finite EDF recursion at root degree D, schoolbook trace squaring charges at most B(D)*(2*D-1) list visits, F(D)*(2*D-1) fixed-width field multiplication calls and F(D)*(2*D-1) coefficient XOR calls. Combined with earlier checked division, child quotient and monic charges, the covered EDF list operations have the theorem-bound (nodeWithQuotientCap D + nodeMonicCellsCap D + nodeSchoolbookCellsCap D)*(2*D-1).",
+  "buildNote": "Two new modules and the exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Existing word, candidate, scan and tree dependencies were rebuilt in the same scratch LEAN_PATH; PolynomialEDFTreeDivisionWork63 used its recorded -M 4096 cap. All nine audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The combined theorem covers the charged operations named above; it is not a complete EDF list-operation bound. Scan-order construction, trace accumulation and other list bookkeeping remain separate.",
+    "Fixed-width field multiplication bit costs and factorization stages outside EDF remain open.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}
