@@ -1,0 +1,47 @@
+{
+    "freshCheckedModules":  {
+                                "PolynomialDdfDegreeBudget63":  {
+                                                                    "objectSha256":  "564d865d052ccb5394d814d8b4164ef5b4ac1af75f75c0fc34306115f5fff5d4",
+                                                                    "sourceSha256Lf":  "65cebcad9111e24c2187da931ba25a33ad12d4a6639cfdd6a72b6d2be9131f16"
+                                                                },
+                                "AuditPolynomialDdfDegreeBudget63":  {
+                                                                         "objectSha256":  "84c385025bd9e87c362219a7516df5e931da9057882f802a396b97fe65e3c617",
+                                                                         "sourceSha256Lf":  "8ba7db14626ac5c0b8e27027614e45a5ca13267fa3d1e7c1a32bdd20cf02d23c"
+                                                                     }
+                            },
+    "buildNote":  "Two modules compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using already-built local prerequisites. Exact-name axiom audit passed.",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 global cached-DDF and EDF-degree potential over computed square-free layers",
+    "checkedExactNames":  16,
+    "limits":  [
+                   "These bounds count controller rounds and emitted bucket degrees, not bit operations or runtime.",
+                   "Frobenius squarings, GCD and division cell/bit charges, source EDF selection, normalization, certificates and host conversion remain to be joined.",
+                   "F18-T4 and challenge 63 remain partial."
+               ],
+    "claim":  "For actual SquareFreeSource63.run input of degree D, total cached DDF rounds \u003c= D, total emitted degree buckets \u003c= 2D, sum of bucket polynomial degrees \u003c= D, and sum of squared bucket degrees \u003c= D^2. The lemmas use the actual DDF loop and factorDegrees result and the multiplicity-weighted degree of Yun output.",
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfDegreeBudget63.rounds_le_layer_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.loop_entries_le_rounds",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.factor_degrees_length_le",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.classified_length",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.product_monic",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.degree_weight_eq_product_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.factor_degrees_weight",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.layer_bucket_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.round_sum_le_weight",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.bucket_sum_le_twice_weight",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.bucket_degree_sum_le_weight",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.bucket_degree_square_sum_le",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.total_rounds_le_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.total_buckets_le_twice_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.total_bucket_degree_le_degree",
+                         "Cryptopals.PolynomialDdfDegreeBudget63.total_bucket_degree_squares_le_square"
+                     ],
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3"
+}
