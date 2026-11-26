@@ -1,0 +1,39 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  9,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 cached-DDF source-shaped bucket-GCD and combined fixed-width bit work",
+    "claim":  "The counted Euclidean GCD plus monic normalization returns the source bucket. For input degree D, the source-shaped three/seven-bucket call budget gives at most D*7*gcdBitCap(D+3) fixed-width bit units, with gcdBitCap(M)=M*(M*((M+514)*(770*128)))+(M+256)*(770*128). A further theorem combines this with checked schoolbook and all manual-division bit charges.",
+    "limits":  [
+                   "This bounds named field-operation bit charges, not compiler-level runtime or all XOR/list/branch work.",
+                   "EDF, certificates, public normalization, host conversion, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.monic_gcd_bit_result",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.monic_gcd_bit_charge_le",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.bucket_gcd_bit_result",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.bucket_gcd_bits_le",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.source_round_gcd_bits_le",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.source_loop_gcd_bits_le",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.source_gcd_bit_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.total_gcd_bits_le_degree",
+                         "Cryptopals.PolynomialDdfGcdBitBudget63.total_ddf_bits_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPolynomialDdfGcdBitBudget63":  {
+                                                                         "objectSha256":  "f6482ce91b80fd2d39c20cae3e22589fc6a04ac275ff60bacaf825106b446b29",
+                                                                         "sourceSha256Lf":  "b0ee121dc2930b2d674fc3c236b9baf6091340c9af18ee4eda86c8c04742920f"
+                                                                     },
+                                "PolynomialDdfGcdBitBudget63":  {
+                                                                    "objectSha256":  "bcc3190ce6e38200393468d85e52ddab31e5cef4ec4b66bfa924e5b26a67dca6",
+                                                                    "sourceSha256Lf":  "324c2227371b8de025f3797c70730368ebe502d361a5172454ea01352f9d3187"
+                                                                }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

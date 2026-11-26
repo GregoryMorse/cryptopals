@@ -1,0 +1,11 @@
+import PolynomialDdfGcdBitBudget63
+
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.monic_gcd_bit_result
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.monic_gcd_bit_charge_le
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.bucket_gcd_bit_result
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.bucket_gcd_bits_le
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.source_round_gcd_bits_le
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.source_loop_gcd_bits_le
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.source_gcd_bit_sum_le_round_sum
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.total_gcd_bits_le_degree
+#print axioms Cryptopals.PolynomialDdfGcdBitBudget63.total_ddf_bits_le_degree
