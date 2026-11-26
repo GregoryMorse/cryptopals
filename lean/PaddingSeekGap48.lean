@@ -1,5 +1,7 @@
 import PaddingSourceSeek
 import Mathlib.Tactic.Linarith
+import Mathlib.Data.Nat.Prime.Basic
+import Mathlib.Tactic.NormNum.Prime
 
 set_option autoImplicit false
 
@@ -199,5 +201,36 @@ theorem byte_source_seek_windows_unbounded (bound : Nat) :
     omega
   have result := byte_source_seek_long_empty_prefix bound
   exact ⟨size.trans result.1, result.2⟩
+
+/-- One concrete six-byte modulus in the family is a product of two distinct
+    primes. The long empty prefix is still a property of a valid interval,
+    without a claim that the full controller reaches that interval. -/
+theorem concrete_semiprime_gap :
+    (familyModulus (byteScale 2)).toNat = 645737 * 5088217 ∧
+      Nat.Prime 645737 ∧ Nat.Prime 5088217 ∧ 645737 ≠ 5088217 ∧
+      256 * familyB (byteScale 2) ≤ familyModulus (byteScale 2) ∧
+      familyModulus (byteScale 2) < 65536 * familyB (byteScale 2) ∧
+      33554430 ≤
+        (seek (familyLower (byteScale 2), familyUpper (byteScale 2))
+          (familyModulus (byteScale 2)) (familyB (byteScale 2))
+          2 (3 * familyB (byteScale 2)).toNat).windows := by
+  have count := source_seek_long_empty_prefix (byteScale 2)
+  have range := byte_modulus_range 2
+  have numeric : 33554430 = familyFuel (byteScale 2) := by
+    norm_num [familyFuel, byteScale]
+  constructor
+  · norm_num [familyModulus, familyLower, familyB, byteScale]
+  constructor
+  · norm_num
+  constructor
+  · norm_num
+  constructor
+  · norm_num
+  constructor
+  · exact range.1
+  constructor
+  · exact range.2
+  · rw [numeric]
+    exact count
 
 end Cryptopals.PaddingSeekGap48
