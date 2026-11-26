@@ -1156,6 +1156,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **F18-T4 cached-DDF squaring dependency (checked):** `docs/benchmarks/ddf-cached-square-work63-proofs.json` audits 10 exact names. The cache remains shorter than the current modulus after initialization and each controller step. An instrumented 128-fold modular square charges at most `128 * squareCellCap(M)` coefficient-list cells at modulus width `M`; one canonical advance per active round costs at most `D * 128 * squareCellCap(D+1)` for a square-free layer of degree `D`. This charges the named logical advances; source reevaluations, GCD, other divisions, field bit operations, and the all-layer factor-search join remain open. F18-T4 is partial.
 
+**F18-T4 global cached-DDF squaring dependency (checked):** `docs/benchmarks/polynomial-ddf-square-cell-budget63-proofs.json` audits 3 exact names. For input polynomial degree `D`, the sum of the canonical 128-square advance charge over every active round of every computed square-free layer is at most `D * 128 * squareCellCap(D+1)` coefficient-list cells. The proof derives each layer's width from the multiplicity-weighted Yun degree identity and pays for all rounds with the global DDF degree budget. This is still a logical-advance charge; exact source reevaluations, remaining DDF operations, and the other factorization stages are outside the theorem. F18-T4 remains partial.
+
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

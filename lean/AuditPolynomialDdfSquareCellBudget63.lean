@@ -1,0 +1,5 @@
+import PolynomialDdfSquareCellBudget63
+
+#print axioms Cryptopals.PolynomialDdfSquareCellBudget63.layer_length_le_weight_add_one
+#print axioms Cryptopals.PolynomialDdfSquareCellBudget63.square_cell_sum_le_round_sum
+#print axioms Cryptopals.PolynomialDdfSquareCellBudget63.total_square_cells_le_degree

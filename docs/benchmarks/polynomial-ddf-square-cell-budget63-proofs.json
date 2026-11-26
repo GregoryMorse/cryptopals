@@ -1,0 +1,33 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  3,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 global logical cached-DDF modular-square coefficient-list work",
+    "claim":  "For input polynomial degree D, the sum of one canonical cached 128-square advance per active round across every computed square-free layer is at most D*128*squareCellCap(D+1). Each layer width is bounded by the multiplicity-weighted Yun degree, and all DDF rounds are paid by the global degree budget.",
+    "limits":  [
+                   "The sum counts one logical cached advance per active round, not every source reevaluation.",
+                   "Other DDF operations, field bit costs, remaining factorization stages, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfSquareCellBudget63.layer_length_le_weight_add_one",
+                         "Cryptopals.PolynomialDdfSquareCellBudget63.square_cell_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfSquareCellBudget63.total_square_cells_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfSquareCellBudget63":  {
+                                                                        "objectSha256":  "0b6eb8004a6e2da3740c06111f37f5215a4c3e4eb60e2310773619e9f4b6e1cb",
+                                                                        "sourceSha256Lf":  "15886da67b0a172bf385ee0fd19476559621f630a4bdcf84f396a8f2d656740c"
+                                                                    },
+                                "AuditPolynomialDdfSquareCellBudget63":  {
+                                                                             "objectSha256":  "93d52551dd7ccc3c136ebb80e9b27e52285cca951cdd7991485cee200cdf2829",
+                                                                             "sourceSha256Lf":  "c237f07868f07aa58566f67e18e462d9805a9957c12d104fea5309c9bb7ea152"
+                                                                         }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
