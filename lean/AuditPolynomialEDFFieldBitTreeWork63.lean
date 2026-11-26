@@ -1,0 +1,9 @@
+import PolynomialEDFFieldBitTreeWork63
+
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.charged_scans_agree
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.recomputed_left_child_result
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.split_recompute_bit_cap_mono
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.split_recompute_bit_cost_le
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.edf_field_bit_node_cap_mono
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.edf_field_bit_node_cost_le
+#print axioms Cryptopals.PolynomialEDFFieldBitTreeWork63.tree_edf_field_bit_charge_le

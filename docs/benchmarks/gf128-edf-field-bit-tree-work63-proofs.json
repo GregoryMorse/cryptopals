@@ -1,0 +1,51 @@
+{
+  "scope": "F18-T4 complete modeled GF(2^128) field-operation bit charge for the finite EDF trace-split tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFQuotientBitTreeWork63.right_child_bit_result",
+    "Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_bit_charge_le",
+    "Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_node_bit_cap_mono",
+    "Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_node_bit_cost_le",
+    "Cryptopals.PolynomialEDFQuotientBitTreeWork63.tree_quotient_bit_charge_le",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.charged_scans_agree",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.recomputed_left_child_result",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.split_recompute_bit_cap_mono",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.split_recompute_bit_cost_le",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.edf_field_bit_node_cap_mono",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.edf_field_bit_node_cost_le",
+    "Cryptopals.PolynomialEDFFieldBitTreeWork63.tree_edf_field_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFQuotientBitTreeWork63": {
+      "sourceSha256Lf": "df13dbb0503418e8fa822b9a014783df0b0e2a9ab480b423ab2407d80687837c",
+      "objectSha256": "454104e817b3a80da263749624ed7ffd5f12a1fdf3dab3868a5a6e2e934378b5"
+    },
+    "AuditPolynomialEDFQuotientBitTreeWork63": {
+      "sourceSha256Lf": "279cf51c3212aa2f11fda2336d444e9b1215e79e6254cf87519b3d399620d6aa",
+      "objectSha256": "0c81ebf4f2bbfb16c0a6f8f1cb1c241b2fc6f3b36b7595c4d73a03e6a94d88c4"
+    },
+    "PolynomialEDFFieldBitTreeWork63": {
+      "sourceSha256Lf": "99d1f896566c96a5351d3379ed9c6696a4825bfa19e224e2cbc0fd8f3ca40f29",
+      "objectSha256": "cce1dbbb01632ca68afc45f14b4e4f0f36d4b2a2fc335bce01f87cb07ec7f728"
+    },
+    "AuditPolynomialEDFFieldBitTreeWork63": {
+      "sourceSha256Lf": "1b951ec5e9139a20e8ed958ea2b42e39531e1503d07f840cf7b639729ed58063",
+      "objectSha256": "9e1aef2d93adb0b2b23661ce1922900f7a84254c8cef86b85491602dbbc0d8b8"
+    }
+  },
+  "claim": "For a root EDF bucket of degree D, the sum of source-shaped monic, schoolbook, trace/GCD division, successful-split quotient division, and selected-candidate recomputation field bit charges is at most edfFieldBitNodeCap(D)*(2*D-1).",
+  "buildNote": "Four new modules and exact-name audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imports. All 12 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The bit-position charge model does not verify BitVec library internals or CPU timing.",
+    "This is the finite EDF trace-split tree field-operation charge. List visits, coefficient XORs and other non-field overhead are separate.",
+    "Non-EDF factorization stages, total all-stage work, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}

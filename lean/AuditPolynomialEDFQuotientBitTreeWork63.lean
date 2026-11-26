@@ -1,0 +1,7 @@
+import PolynomialEDFQuotientBitTreeWork63
+
+#print axioms Cryptopals.PolynomialEDFQuotientBitTreeWork63.right_child_bit_result
+#print axioms Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_bit_charge_le
+#print axioms Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_node_bit_cap_mono
+#print axioms Cryptopals.PolynomialEDFQuotientBitTreeWork63.quotient_node_bit_cost_le
+#print axioms Cryptopals.PolynomialEDFQuotientBitTreeWork63.tree_quotient_bit_charge_le
