@@ -1,0 +1,8 @@
+import PolynomialEDFTreeQuotientCellWork63
+
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.right_child_is_quotient
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.quotient_cells_le
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.quotient_node_cap_mono
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.node_with_quotient_cap_mono
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.scan_and_quotient_le_node_cap
+#print axioms Cryptopals.PolynomialEDFTreeQuotientCellWork63.tree_with_quotient_budget_le

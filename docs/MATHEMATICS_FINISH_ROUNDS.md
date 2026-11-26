@@ -1088,6 +1088,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked EDF-tree division-cell dependency:** `docs/benchmarks/gf128-word-tree-cell-work63-proofs.json` (6 exact names; the root-degree bound now joins the node scans over the finite binary EDF tree). For root polynomial degree `D` and the `U` above, all tested candidates across the tree charge at most `[2*U(D+1,128*D)*(128*D)]*(2*D-1)` polynomial-division list-cell visits. This includes candidate seed reductions, trace squaring divisions and Euclidean GCD divisions, with both syntactic split evaluations charged. It excludes child quotient construction, monic normalization, schoolbook multiplication, field-operation bit costs and factorization stages outside EDF. F18-T4 remains partial.
 
+**Checked EDF-tree quotient-division dependency:** `docs/benchmarks/gf128-word-tree-quotient-cell-work63-proofs.json` (6 exact names; the right child is proved equal to the executable manual quotient, and every successful split's quotient division is charged). Let `Q(D) = (D+1)*((D+1)*(D+1)+2*(D+1)+1)`. The candidate scans and child quotient constructions across any finite EDF tree of root degree `D` together visit at most `[2*U(D+1,128*D)*(128*D)+Q(D)]*(2*D-1)` polynomial-division list cells. Monic normalization, schoolbook multiplication, field-operation bit costs and factorization stages outside EDF remain open; F18-T4 is partial.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

@@ -1,0 +1,37 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF whole-tree child quotient division-cell work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.right_child_is_quotient",
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.quotient_cells_le",
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.quotient_node_cap_mono",
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.node_with_quotient_cap_mono",
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.scan_and_quotient_le_node_cap",
+    "Cryptopals.PolynomialEDFTreeQuotientCellWork63.tree_with_quotient_budget_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFTreeQuotientCellWork63": {
+      "sourceSha256Lf": "61ba9c5c1c1d31d8062b174a1c01f938c7096045056063879044d99ea23f2620",
+      "objectSha256": "48aa29bb9abf6cf640a534089eb7991de389c175c1431629d76057ffad850ca6"
+    },
+    "AuditPolynomialEDFTreeQuotientCellWork63": {
+      "sourceSha256Lf": "05f4045e13f00be1ba29adea4aa8484178e2ca6dd971c82c9d0d3caeb9b9bd24",
+      "objectSha256": "47625d41fb8aba5ca49f625ec9044ebf59f14252beec26e403a2e48b4e447612"
+    }
+  },
+  "claim": "For a proper EDF split, the right child equals the executable manual quotient of the parent by its left child. Let U(M,T)=M*(M*M+2*M+1)+T*(2*M)*(M*(2*M)+4*M+1)+M*M*(M*M+2*M+1) and Q(D)=(D+1)*((D+1)*(D+1)+2*(D+1)+1). For any finite EDF recursion with root polynomial degree D, tested candidates and successful child quotient constructions together visit at most [2*U(D+1,128*D)*(128*D)+Q(D)]*(2*D-1) polynomial-division list cells.",
+  "buildNote": "Two new modules and their exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The existing PolynomialEDFTreeDivisionWork63 dependency was rebuilt in the same scratch LEAN_PATH with -M 4096, matching its earlier recorded import-cap requirement. All six audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The charged recursion includes candidate seed reductions, trace squaring divisions, Euclidean GCD divisions, both syntactic split evaluations and one manual quotient division for each successful split.",
+    "It excludes monic normalization, schoolbook polynomial multiplication, field-operation bit costs and factorization stages outside EDF.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}
