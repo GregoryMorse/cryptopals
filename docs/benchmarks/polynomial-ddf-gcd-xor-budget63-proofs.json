@@ -1,0 +1,45 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 11,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 cached DDF Euclidean GCD manual-division coefficient XOR calls over all square-free layers.",
+  "claim": "For input degree D, the DDF bucket GCD divisions charge at most D * ((D+3) * ((D+3) * ((D+3)+1))) coefficient XOR calls; the combined theorem prices this and previously checked named word XORs at 128 bits each.",
+  "limits": [
+    "A source-shaped counted-call upper bound, not an exact execution trace or machine runtime.",
+    "Branch/list overhead, EDF, certificates, normalization, and host conversion remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128WordGCDXorWork63.division_xor_calls_le_cap",
+    "Cryptopals.GF128WordGCDXorWork63.gcd_loop_with_xors_result",
+    "Cryptopals.GF128WordGCDXorWork63.gcd_loop_with_xors_le",
+    "Cryptopals.GF128WordGCDXorWork63.gcd_words_with_xors_result",
+    "Cryptopals.GF128WordGCDXorWork63.gcd_words_with_xors_le",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.bucket_gcd_xors_result",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.bucket_gcd_xors_le",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.loop_gcd_xors_le",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.gcd_xor_sum_le_round_sum",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.total_gcd_xors_le_degree",
+    "Cryptopals.PolynomialDdfGcdXorBudget63.total_named_xor_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "GF128WordGCDXorWork63": {
+      "objectSha256": "adf4dac3dbce2c967dc9e2eec7459f7e6125abc941b16c1ec0e0209b968372dc",
+      "sourceSha256Lf": "e71ebe2c6cd73ab2e3a74bcb3d96e0f4797c1742f5e5ed3b5e188c744dde0134"
+    },
+    "PolynomialDdfGcdXorBudget63": {
+      "objectSha256": "87b005fb76c90d2d8ea7b3e8929514ab8ef584fba39df3ce2ae85f3753ae249f",
+      "sourceSha256Lf": "9c112e8dfadeb2d08b414181e3fa0ac46b8a65a05833d63b67cc5945a00c997a"
+    },
+    "AuditPolynomialDdfGcdXorBudget63": {
+      "objectSha256": "3e481601620a68aff934af53eed3a15ac3ab24f9c95e9880229a8f0e1286301d",
+      "sourceSha256Lf": "457f050d1deeb632421569430b1a36d7f0e1957c401c3a63708ce87a52fcf70b"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

@@ -1,0 +1,13 @@
+import PolynomialDdfGcdXorBudget63
+
+#print axioms Cryptopals.GF128WordGCDXorWork63.division_xor_calls_le_cap
+#print axioms Cryptopals.GF128WordGCDXorWork63.gcd_loop_with_xors_result
+#print axioms Cryptopals.GF128WordGCDXorWork63.gcd_loop_with_xors_le
+#print axioms Cryptopals.GF128WordGCDXorWork63.gcd_words_with_xors_result
+#print axioms Cryptopals.GF128WordGCDXorWork63.gcd_words_with_xors_le
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.bucket_gcd_xors_result
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.bucket_gcd_xors_le
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.loop_gcd_xors_le
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.gcd_xor_sum_le_round_sum
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.total_gcd_xors_le_degree
+#print axioms Cryptopals.PolynomialDdfGcdXorBudget63.total_named_xor_bits_le_degree
