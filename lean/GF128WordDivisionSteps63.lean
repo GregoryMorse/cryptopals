@@ -1,4 +1,4 @@
-import GF128WordDivision
+import GF128WordTraceLength63
 
 set_option autoImplicit false
 
@@ -67,14 +67,8 @@ theorem loop_with_steps_le_fuel (fuel : Nat) (divisor : List GF128Bit.Word)
       · simp [loopWithSteps, enough]
 
 theorem trim_words_length_le (value : List GF128Bit.Word) :
-    (trimWords value).length ≤ value.length := by
-  induction value with
-  | nil => simp [trimWords]
-  | cons coefficient rest ih =>
-      by_cases drop : coefficient = 0 ∧ trimWords rest = []
-      · simp [trimWords, drop]
-      · simp only [trimWords, drop, ite_false, List.length_cons]
-        omega
+    (trimWords value).length ≤ value.length :=
+  GF128WordTraceLength63.trimWords_length_le value
 
 def divideWordsWithSteps (dividend divisor : List GF128Bit.Word)
     (divisorNonempty : trimWords divisor ≠ []) :

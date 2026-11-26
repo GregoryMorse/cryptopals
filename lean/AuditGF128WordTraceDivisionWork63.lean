@@ -1,0 +1,7 @@
+import GF128WordTraceDivisionWork63
+
+#print axioms Cryptopals.GF128WordTraceDivisionWork63.square_division_cells_le_modulus
+#print axioms Cryptopals.GF128WordTraceDivisionWork63.trace_loop_with_division_cells_result
+#print axioms Cryptopals.GF128WordTraceDivisionWork63.trace_loop_division_cells_le
+#print axioms Cryptopals.GF128WordTraceDivisionWork63.trace_mod_with_division_cells_result
+#print axioms Cryptopals.GF128WordTraceDivisionWork63.trace_mod_division_cells_le

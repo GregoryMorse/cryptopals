@@ -1,0 +1,50 @@
+{
+  "scope": "F18-T4 GF(2^128) trace polynomial-division cell work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.GF128WordSquareModDivisionWork63.schoolbook_length_le",
+    "Cryptopals.GF128WordSquareModDivisionWork63.square_mod_division_result",
+    "Cryptopals.GF128WordSquareModDivisionWork63.square_mod_division_steps_le",
+    "Cryptopals.GF128WordSquareModDivisionWork63.square_mod_division_cells_le",
+    "Cryptopals.GF128WordSquareModDivisionWork63.square_mod_division_field_mul_le",
+    "Cryptopals.GF128WordSquareModDivisionWork63.square_mod_division_field_inverse_le",
+    "Cryptopals.GF128WordTraceDivisionWork63.square_division_cells_le_modulus",
+    "Cryptopals.GF128WordTraceDivisionWork63.trace_loop_with_division_cells_result",
+    "Cryptopals.GF128WordTraceDivisionWork63.trace_loop_division_cells_le",
+    "Cryptopals.GF128WordTraceDivisionWork63.trace_mod_with_division_cells_result",
+    "Cryptopals.GF128WordTraceDivisionWork63.trace_mod_division_cells_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordSquareModDivisionWork63": {
+      "sourceSha256Lf": "a7ca3c82de117134a05631899b29a0a1ccb9b2ad13c45937e76c422d9d3ba154",
+      "objectSha256": "804ade1cf4bc63610d9e51090ceac475eef0bcb42746c7f8973fc328ff96e6aa"
+    },
+    "AuditGF128WordSquareModDivisionWork63": {
+      "sourceSha256Lf": "a0ff5ccc53c9814d6533599b72efef1f8b09058612dc0062df3601edf50bdde8",
+      "objectSha256": "60ffbaae54bcde105fe7a3979561e17799d002309b95f184d16105f6fa2eb027"
+    },
+    "GF128WordTraceDivisionWork63": {
+      "sourceSha256Lf": "5fefad4b1473daa0f665ada197e5cb6029c661a6c71d9a14dbae1ec6c2336fd8",
+      "objectSha256": "a8936cf12a036a5563fe5a83e801d9298def720ce221dfa7eac70f26ce878083"
+    },
+    "AuditGF128WordTraceDivisionWork63": {
+      "sourceSha256Lf": "4e9e2a97f95f672db176462f33031f4cfcfbabc5f3eedeb154033c0c1a5b6c54",
+      "objectSha256": "a72df685c19b886e59e2c048cc90c2e4231471ab9442f7b9308f1540d8b4d46d"
+    }
+  },
+  "claim": "The instrumented square-and-reduce and trace recurrences return the executable results. For seed raw length S, modulus raw length M and T trace steps, seed reduction plus all squaring divisions visit at most S*(M*S+2*S+1) + T*(2*M)*(M*(2*M)+4*M+1) coefficient-list cells.",
+  "buildNote": "Four new modules and the two exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true using the recompiled word-division dependencies in the same scratch LEAN_PATH. All 11 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "This counts polynomial division list-cell visits within the trace, including seed reduction. It does not count schoolbook multiplication work or field-operation bit costs.",
+    "GCD, normalization, square-free and distinct-degree stages, deterministic fallback and certificates still need the all-stage factorization join.",
+    "Host Python/C# correspondence remains a separate obligation. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

@@ -29,8 +29,8 @@
   ],
   "freshCheckedModules": {
     "GF128WordDivisionSteps63": {
-      "sourceSha256Lf": "e43cfca780169f2d6240c9b69290f34b65e257c0f5043526e924b338e272e862",
-      "objectSha256": "f8718fb653facc872a6392271fa6a451154ffde2c495711fef4058bda4a8066b"
+      "sourceSha256Lf": "22f8b46a6f6edd19aded65bee6000633771371dc9fa23032685bb4bccd55b3df",
+      "objectSha256": "4370c21c90c3f8244f846d0c8915dca32e2ade6d31fafefe2cfb9b34142df9a7"
     },
     "AuditGF128WordDivisionSteps63": {
       "sourceSha256Lf": "4c5c1a16cf5f7c733e6764ca470e51ddd0aa02b133b1b29adc4a410a26d658b3",
@@ -46,7 +46,7 @@
     }
   },
   "claim": "Source-shaped division-loop instrumentation returns the same quotient/remainder as the existing divideWords and executes at most D cancellation steps for raw dividend length D. An instrumented coefficient-list cost model charges the divisor-row indexed XORs, remainder trim pass and quotient indexed XOR. For raw divisor length V, one division charges at most D*(V*D+2*D+1) visited list cells, D*(V+2) fixed-width field multiplications and 2*D inversions.",
-  "buildNote": "The two new modules and their exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The imported manual word-division module was the existing checked repository build.",
+  "buildNote": "The four modules and both exact-name axiom audits were recompiled with Lean -j 1 -M 2048 -DwarningAsError=true. The trim-length lemma in GF128WordDivisionSteps63 now reuses the existing GF128WordTraceLength63 theorem; all 16 audited names retain only standard Lean axioms.",
   "limits": [
     "This is a per-division charged model. It does not yet join all factorization stages or prove that every division input has the required degree cap.",
     "The fixed-width field multiplication and inversion bit costs, list allocation costs, and host Python/C# correspondence are separate obligations.",
