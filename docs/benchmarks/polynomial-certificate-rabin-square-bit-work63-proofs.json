@@ -1,0 +1,49 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 14,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-certificate Rabin modular-square field-operation bit charge.",
+  "claim": "The charged square returns the executable modular-square result, the charged 128-square iteration returns the cached Rabin step, and the source-shaped early-stop counter charges at most D*128*squareBitCap(D+1) bit positions for an accepted certificate of degree budget D.",
+  "limits": [
+    "Only modular-square field-operation bit positions are covered. Witness-GCD field bits, initial remainder, final comparison and other certificate costs remain open.",
+    "The bit charge is a logical count of verified primitive operations, not a machine-runtime bound."
+  ],
+  "theoremNames": [
+    "Cryptopals.RabinSquareBitWork63.square_bit_result",
+    "Cryptopals.RabinSquareBitWork63.square_bit_charge_le",
+    "Cryptopals.RabinSquareBitWork63.square_iter_bit_result",
+    "Cryptopals.RabinSquareBitWork63.square_iter_result_length_le",
+    "Cryptopals.RabinSquareBitWork63.square_iter_bit_charge_le",
+    "Cryptopals.RabinSquareBitWork63.initial_cache_width",
+    "Cryptopals.RabinSquareBitWork63.step_cache_width",
+    "Cryptopals.RabinSquareBitWork63.step_bit_charge_le",
+    "Cryptopals.RabinSquareBitWork63.step_bit_result",
+    "Cryptopals.RabinSquareBitWork63.bit_charge_run_le_input_rounds",
+    "Cryptopals.PolynomialCertificateRabinSquareBitWork63.square_bit_cap_mono",
+    "Cryptopals.PolynomialCertificateRabinSquareBitWork63.factor_square_bits_le_uniform",
+    "Cryptopals.PolynomialCertificateRabinSquareBitWork63.factor_square_bits_sum_le_uniform",
+    "Cryptopals.PolynomialCertificateRabinSquareBitWork63.accepted_rabin_square_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "RabinSquareBitWork63": {
+      "objectSha256": "c7661d5ec50af2321ecc7ab212e9e8511c5bc87cbe525c4f40185de1ca550de3",
+      "sourceSha256Lf": "b214855cb5e0ae05e4c754384bfbf30d243d0376cdcbd6c15484ec22ac92859c"
+    },
+    "PolynomialCertificateRabinSquareBitWork63": {
+      "objectSha256": "67e1342cd3b4bee189ec74e7306e3cb02593ab62d9786c4d4a33561397100cbb",
+      "sourceSha256Lf": "82a70bf93d69f7b04896770c5b54009a2ab653d37a157f58cd6ccbc7142bbb55"
+    },
+    "AuditPolynomialCertificateRabinSquareBitWork63": {
+      "objectSha256": "aa05c8ad22cfa113a12bbb3b1f25409c9e347ca8a9c045f3b52c91f85d7f0936",
+      "sourceSha256Lf": "80f5a08a7a3609ac015706730350f9005d6d6d9c37c97e9609f5a7e57c10a268"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
