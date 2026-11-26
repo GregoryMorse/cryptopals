@@ -1,0 +1,41 @@
+{
+  "scope": "F18-T4 source-shaped stable insertion-sort list-cell work across recursive square-free root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.SquareFreeSortCellWork63.insert_with_cells_result",
+    "Cryptopals.SquareFreeSortCellWork63.insert_with_cells_le",
+    "Cryptopals.SquareFreeSortCellWork63.sort_with_cells_result",
+    "Cryptopals.SquareFreeSortCellWork63.sort_with_cells_le",
+    "Cryptopals.SquareFreeSortCellWork63.node_sort_cells_le",
+    "Cryptopals.SquareFreeSortCellWork63.whole_sort_cells_le",
+    "Cryptopals.StableMultiplicitySort63.sort_stable",
+    "Cryptopals.SquareFreeDegreeBudget63.run_layer_bound",
+    "Cryptopals.SquareFreeDegreeBudget63.run_entries_sorted",
+    "Cryptopals.SquareFreeSource63.root_degree_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeSortCellWork63": {
+      "sourceSha256Lf": "33e5a821ff1966946d74a151b023e08be87606811092076764aaaba6afc663b5",
+      "objectSha256": "55ce3c657a98dcffbc7458e048129c827e7ac006d9e44d5a42d8a86d0f38495a"
+    },
+    "AuditSquareFreeSortCellWork63": {
+      "sourceSha256Lf": "38cb4fd722c8470d545370ab538e078a844c31459763ea4e99fdc29c81bb7dbc",
+      "objectSha256": "851e3153d608baf18a65c2e42989813cc11ce631d858b6293af1fcae13f8f5dd"
+    }
+  },
+  "claim": "The counted insert and sort recursions return the executable stable insertion-sort result. Charging each inspected list head and each constructed cons cell, one sort uses at most 3*n^2 cells for n entries. Across all square-free root layers for initial degree D, the source-shaped sorting charge is at most 4*D^2 cells.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true in a temporary object directory; existing locally built prerequisites were reused.",
+  "limits": [
+    "The charge covers head visits and cons construction in the stable insertion sort, separate from its already proved comparison count.",
+    "Candidate-list concatenation, multiplicity doubling, other square-free bookkeeping, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}

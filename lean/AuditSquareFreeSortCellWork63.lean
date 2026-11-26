@@ -1,0 +1,12 @@
+import SquareFreeSortCellWork63
+
+#print axioms Cryptopals.SquareFreeSortCellWork63.insert_with_cells_result
+#print axioms Cryptopals.SquareFreeSortCellWork63.insert_with_cells_le
+#print axioms Cryptopals.SquareFreeSortCellWork63.sort_with_cells_result
+#print axioms Cryptopals.SquareFreeSortCellWork63.sort_with_cells_le
+#print axioms Cryptopals.SquareFreeSortCellWork63.node_sort_cells_le
+#print axioms Cryptopals.SquareFreeSortCellWork63.whole_sort_cells_le
+#print axioms Cryptopals.StableMultiplicitySort63.sort_stable
+#print axioms Cryptopals.SquareFreeDegreeBudget63.run_layer_bound
+#print axioms Cryptopals.SquareFreeDegreeBudget63.run_entries_sorted
+#print axioms Cryptopals.SquareFreeSource63.root_degree_bound
