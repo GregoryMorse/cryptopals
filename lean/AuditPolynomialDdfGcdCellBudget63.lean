@@ -1,0 +1,8 @@
+import PolynomialDdfGcdCellBudget63
+
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.bucket_gcd_work_result
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.add_x_length_le
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.bucket_gcd_cells_le
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.loop_gcd_cells_le
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.gcd_cell_sum_le_round_sum
+#print axioms Cryptopals.PolynomialDdfGcdCellBudget63.total_gcd_cells_le_degree

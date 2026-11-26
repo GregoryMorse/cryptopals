@@ -1,0 +1,36 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  6,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 global logical cached-DDF bucket-GCD coefficient-list work",
+    "claim":  "The counted monic Euclidean GCD returns the source DDF bucket. For input polynomial degree D, one charged bucket GCD per active DDF round across every computed square-free layer visits at most D*gcdCellCap(D+3) coefficient-list cells, with gcdCellCap(M)=M*(M*(M*M+2*M+1))+4*M.",
+    "limits":  [
+                   "The sum charges one bucket-GCD evaluation per active round, not every source reevaluation.",
+                   "Other DDF divisions, field bit costs, remaining factorization stages, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.bucket_gcd_work_result",
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.add_x_length_le",
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.bucket_gcd_cells_le",
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.loop_gcd_cells_le",
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.gcd_cell_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfGcdCellBudget63.total_gcd_cells_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfGcdCellBudget63":  {
+                                                                     "objectSha256":  "236539551690c33dbbcc4c5542a38cbaf004623e791fa50b165720a4a539e280",
+                                                                     "sourceSha256Lf":  "479b9983130d01788a50d2ce89a3bf5b9b7c28f97bf833025e2ccaa0040d1592"
+                                                                 },
+                                "AuditPolynomialDdfGcdCellBudget63":  {
+                                                                          "objectSha256":  "17adc42b4e6f957c9e108863d691268d394bb9d23884f93ced4c7d9b182e3cc6",
+                                                                          "sourceSha256Lf":  "ba61529a32081c88b9b39de844cc5fe430a7a0e0e240fd3d0e50a3291abbba08"
+                                                                      }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

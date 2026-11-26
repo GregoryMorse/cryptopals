@@ -1158,6 +1158,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **F18-T4 global cached-DDF squaring dependency (checked):** `docs/benchmarks/polynomial-ddf-square-cell-budget63-proofs.json` audits 3 exact names. For input polynomial degree `D`, the sum of the canonical 128-square advance charge over every active round of every computed square-free layer is at most `D * 128 * squareCellCap(D+1)` coefficient-list cells. The proof derives each layer's width from the multiplicity-weighted Yun degree identity and pays for all rounds with the global DDF degree budget. This is still a logical-advance charge; exact source reevaluations, remaining DDF operations, and the other factorization stages are outside the theorem. F18-T4 remains partial.
 
+**F18-T4 global cached-DDF bucket-GCD dependency (checked):** `docs/benchmarks/polynomial-ddf-gcd-cell-budget63-proofs.json` audits 6 exact names. The counted Euclidean and monic GCD returns the source bucket value. For input degree `D`, one charged bucket GCD per active DDF round across all computed square-free layers visits at most `D * gcdCellCap(D+3)` coefficient-list cells, where `gcdCellCap(M) = M * (M * (M * M + 2 * M + 1)) + 4 * M`. The added width covers the source's linear `X` term. Repeated evaluation of `layer`, other DDF divisions, field bit costs, and the complete factor-search join remain open. F18-T4 is partial.
+
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
