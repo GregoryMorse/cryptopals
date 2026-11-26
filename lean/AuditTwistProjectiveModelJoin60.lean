@@ -1,0 +1,4 @@
+import TwistProjectiveModelJoin60
+
+#print axioms Cryptopals.TwistProjectiveModelJoin60.projective_coordinate_facts
+#print axioms Cryptopals.TwistProjectiveModelJoin60.projective_model_readout_128

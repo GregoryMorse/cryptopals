@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 2,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 60 projective coordinate facts joined to the finite uniform-function readout model.",
+  "claim": "For seven odd factor orders, exact-order projective bases, nonzero scale and an injective bounded field encoding discharge the sign, range and wrong-half-candidate coordinate premises. The finite product-function model then gives a <=2^-128 scan bad-event bound and full signed readout with at most 128 branches and 1,417,913 scan positions.",
+  "limits": [
+    "Exact-order bases and bounded injective field encoding are premises; concrete source-selected witnesses are not yet joined.",
+    "Uniform-function sampling is a mathematical model, not a proof about deterministic derivation/tag functions. Full fallback and work law remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.TwistProjectiveModelJoin60.projective_coordinate_facts",
+    "Cryptopals.TwistProjectiveModelJoin60.projective_model_readout_128"
+  ],
+  "freshCheckedModules": {
+    "TwistProjectiveModelJoin60": {
+      "objectSha256": "16f7e6bb0764d7027c73054ff9c576a0f869460ac69a188feaf514ff0933af6f",
+      "sourceSha256Lf": "ddfec7d72b52d6bcdb7a5658333e3626aec1c1d40ccabf3c138d705696eec212"
+    },
+    "AuditTwistProjectiveModelJoin60": {
+      "objectSha256": "30db2c94a443fd44e25dd0c41da3006c7f804b1a4b9ee2208d2f93086326b260",
+      "sourceSha256Lf": "f56de588b982434d9d516e21ed98a2bbf824691478dbfd297ed2ef80bd1eb5ff"
+    }
+  },
+  "buildNote": "Compiled local prerequisites and these modules sequentially with Lean -j 1 -M 2048 -DwarningAsError=true. Exact-name axiom audit passed."
+}
