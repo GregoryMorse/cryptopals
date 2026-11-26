@@ -1,0 +1,8 @@
+import PolynomialEDFTreeCellWork63
+
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.numeric_cell_cap_mono
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.bucket_length_eq_degree_add_one
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.candidate_cell_cap_le_degree
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.node_cell_cap_mono
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.scan_cell_budget_le_node_cap
+#print axioms Cryptopals.PolynomialEDFTreeCellWork63.tree_cell_budget_le

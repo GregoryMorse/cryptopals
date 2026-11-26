@@ -1,0 +1,37 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF whole-tree division-cell work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFTreeCellWork63.numeric_cell_cap_mono",
+    "Cryptopals.PolynomialEDFTreeCellWork63.bucket_length_eq_degree_add_one",
+    "Cryptopals.PolynomialEDFTreeCellWork63.candidate_cell_cap_le_degree",
+    "Cryptopals.PolynomialEDFTreeCellWork63.node_cell_cap_mono",
+    "Cryptopals.PolynomialEDFTreeCellWork63.scan_cell_budget_le_node_cap",
+    "Cryptopals.PolynomialEDFTreeCellWork63.tree_cell_budget_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFTreeCellWork63": {
+      "sourceSha256Lf": "beff793dc48aff3752bc70564a5be094ac139b3a73ff646c8a0b0b693da9c189",
+      "objectSha256": "c522f3a769e42ac59ff46e531abfa59c80b7bc185f7cfc65dafc436aa96c8902"
+    },
+    "AuditPolynomialEDFTreeCellWork63": {
+      "sourceSha256Lf": "583f7e2c8c4fddffcd0fec4be469cf8bfa8f6ab35d6a2b93586b56de2999bcf0",
+      "objectSha256": "9ad044694b83049a501c1012fe3784b0ec547d367e468d7bf918cbbd57afee94"
+    }
+  },
+  "claim": "For any finite EDF recursion with root polynomial degree D, the instrumented binary tree charges all tested candidates across all visited nodes at most [2*U(D+1,128*D)*(128*D)]*(2*D-1) polynomial-division list-cell visits, where U(M,T)=M*(M*M+2*M+1)+T*(2*M)*(M*(2*M)+4*M+1)+M*M*(M*M+2*M+1). The proof uses child-degree conservation, canonical bucket lengths, the bucket-degree invariant and monotonicity of the numeric charge.",
+  "buildNote": "Two new modules and the exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The existing PolynomialEDFTreeDivisionWork63 dependency was rebuilt in the same scratch LEAN_PATH with -M 4096, matching its earlier recorded import-cap requirement. All six audited names depend only on standard Lean axioms.",
+  "limits": [
+    "This charged model covers candidate seed reductions, trace squaring divisions and Euclidean GCD divisions, including both syntactic split evaluations in the predicate.",
+    "It excludes child quotient construction, monic normalization, schoolbook polynomial multiplication, field-operation bit costs and factorization stages outside EDF.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}
