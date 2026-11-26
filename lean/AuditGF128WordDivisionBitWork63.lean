@@ -1,0 +1,13 @@
+import GF128WordDivisionBitWork63
+
+#print axioms Cryptopals.GF128WordDivisionBitWork63.coefficient_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.coefficient_bit_charge_le
+#print axioms Cryptopals.GF128WordDivisionBitWork63.remainder_step_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.remainder_step_bit_charge_le
+#print axioms Cryptopals.GF128WordDivisionBitWork63.quotient_step_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.quotient_step_bit_charge_le
+#print axioms Cryptopals.GF128WordDivisionBitWork63.both_steps_bit_charge_le
+#print axioms Cryptopals.GF128WordDivisionBitWork63.loop_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.loop_bit_charge_le
+#print axioms Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_result
+#print axioms Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_charge_le

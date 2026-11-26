@@ -1,0 +1,42 @@
+{
+  "scope": "F18-T4 source-shaped GF(2^128) polynomial-division field bit-position work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.GF128WordDivisionBitWork63.coefficient_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.coefficient_bit_charge_le",
+    "Cryptopals.GF128WordDivisionBitWork63.remainder_step_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.remainder_step_bit_charge_le",
+    "Cryptopals.GF128WordDivisionBitWork63.quotient_step_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.quotient_step_bit_charge_le",
+    "Cryptopals.GF128WordDivisionBitWork63.both_steps_bit_charge_le",
+    "Cryptopals.GF128WordDivisionBitWork63.loop_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.loop_bit_charge_le",
+    "Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_result",
+    "Cryptopals.GF128WordDivisionBitWork63.divide_words_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordDivisionBitWork63": {
+      "sourceSha256Lf": "df22cd1527c24035fef17fa5a84b2b7f2f4a477466cc34f5190a4beccb2c2785",
+      "objectSha256": "14b461e2c284d12e0354c7e8b517d402d4f4b0bbade271e2c9f38796fc3af124"
+    },
+    "AuditGF128WordDivisionBitWork63": {
+      "sourceSha256Lf": "1fbc551e18477c5ac458b9763bad0386fc2f6f79aae009608918f36d05fb76a3",
+      "objectSha256": "22b547f6d12e2a68bebdf2cb29b8d52856a72fd9bd854144f9388a2e4c5604aa"
+    }
+  },
+  "claim": "The instrumented divideWords route preserves the executable quotient and remainder. For raw dividend length D and divisor length V, its field-operation bit charge is at most D*(V+514)*(770*128).",
+  "buildNote": "Both new modules and the exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imports. All 11 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The bit-position charge model does not verify BitVec library internals or CPU timing.",
+    "This counts field operations in polynomial division. Coefficient XORs, trimming and list visits are covered separately by existing cell charges.",
+    "The full trace/GCD/EDF aggregation, non-EDF factorization stages, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}
