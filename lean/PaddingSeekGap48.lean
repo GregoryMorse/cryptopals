@@ -10,10 +10,10 @@ namespace Cryptopals.PaddingSeekGap48
 
 open PaddingIntervals PaddingSourceSeek
 
-def familyB (scale : Nat) : Int := 257 * (scale + 2)
+def familyB (scale : Nat) : Int := 256 * (scale + 2)
 def familyLower (scale : Nat) : Int := 3 * familyB scale - 2
 def familyUpper (scale : Nat) : Int := 3 * familyB scale - 1
-def familyModulus (scale : Nat) : Int := 256 * familyLower scale - 1
+def familyModulus (scale : Nat) : Int := 255 * familyLower scale - 1
 def familyFuel (scale : Nat) : Nat := 2 * scale + 2
 
 theorem family_domain (scale : Nat) :
@@ -25,26 +25,26 @@ theorem family_domain (scale : Nat) :
   simp only [familyB, familyLower, familyUpper, familyModulus]
   omega
 
-/-- For quotient at least two, the right endpoint is at most `256*q`, while
-    `257*q < 2*b` places the left endpoint strictly above `256*q`. -/
+/-- For quotient at least two, the right endpoint is at most `255*q`, while
+    `256*q < 2*b` places the left endpoint strictly above `255*q`. -/
 theorem family_window_empty (b quotient : Int) (large : 2 ≤ b)
-    (two : 2 ≤ quotient) (short : 257 * quotient < 2 * b) :
-    (window (3 * b - 2, 3 * b - 1) (256 * (3 * b - 2) - 1) b quotient).last <
-      (window (3 * b - 2, 3 * b - 1) (256 * (3 * b - 2) - 1) b quotient).first := by
+    (two : 2 ≤ quotient) (short : 256 * quotient < 2 * b) :
+    (window (3 * b - 2, 3 * b - 1) (255 * (3 * b - 2) - 1) b quotient).last <
+      (window (3 * b - 2, 3 * b - 1) (255 * (3 * b - 2) - 1) b quotient).first := by
   let lower := 3 * b - 2
   let upper := 3 * b - 1
-  let modulus := 256 * lower - 1
+  let modulus := 255 * lower - 1
   let numerator := 2 * b + quotient * modulus
   let endpoint := 3 * b - 1 + quotient * modulus
   have lowerPositive : 0 < lower := by dsimp [lower]; omega
   have upperPositive : 0 < upper := by dsimp [upper]; omega
-  have leftAbove : 256 * quotient < ceilDiv numerator upper := by
+  have leftAbove : 255 * quotient < ceilDiv numerator upper := by
     by_contra notAbove
-    have tooLow : ceilDiv numerator upper ≤ 256 * quotient := by omega
-    have bound := (ceiling_division numerator upper (256 * quotient) upperPositive).mp tooLow
+    have tooLow : ceilDiv numerator upper ≤ 255 * quotient := by omega
+    have bound := (ceiling_division numerator upper (255 * quotient) upperPositive).mp tooLow
     dsimp [numerator, modulus, lower, upper] at bound
     nlinarith
-  have rightBelow : endpoint / lower < 256 * quotient + 1 := by
+  have rightBelow : endpoint / lower < 255 * quotient + 1 := by
     apply (Int.ediv_lt_iff_lt_mul lowerPositive).mpr
     dsimp [endpoint, modulus, lower, upper]
     nlinarith
@@ -59,7 +59,7 @@ theorem family_prefix_empty (scale : Nat) (offset : Nat)
         (familyB scale) (2 + (offset : Int))).first := by
   have domain := family_domain scale
   have large : 2 ≤ familyB scale := by omega
-  have bound : 257 * (2 + (offset : Int)) < 2 * familyB scale := by
+  have bound : 256 * (2 + (offset : Int)) < 2 * familyB scale := by
     unfold familyFuel at within
     unfold familyB
     omega
@@ -128,5 +128,76 @@ theorem source_seek_windows_unbounded (bound : Nat) :
     omega
   exact ⟨domain.1, domain.2.1, neighbor, domain.2.2.2.1,
     domain.2.2.2.2, enough.trans windows⟩
+
+/-- Select a subsequence whose prefix width is an exact power of 256. -/
+def byteScale (index : Nat) : Nat := 256 ^ (index + 1) - 2
+
+theorem byte_scale_power (index : Nat) :
+    familyB (byteScale index) = ((256 : Nat) ^ (index + 2) : Int) := by
+  have positive : 0 < (256 : Nat) ^ index := pow_pos (by decide) _
+  have atLeastTwo : 2 ≤ (256 : Nat) ^ (index + 1) := by
+    rw [pow_succ]
+    omega
+  have cancel : (256 : Nat) ^ (index + 1) - 2 + 2 =
+      (256 : Nat) ^ (index + 1) := Nat.sub_add_cancel atLeastTwo
+  have castCancel : (((256 : Nat) ^ (index + 1) - 2 : Nat) : Int) + 2 =
+      ((256 : Nat) ^ (index + 1) : Int) := by
+    exact_mod_cast cancel
+  simp only [familyB, byteScale]
+  rw [castCancel]
+  norm_num [pow_succ]
+  ac_rfl
+
+theorem byte_modulus_range (index : Nat) :
+    let b := familyB (byteScale index)
+    256 * b ≤ familyModulus (byteScale index) ∧
+      familyModulus (byteScale index) < 65536 * b := by
+  have large : 512 ≤ familyB (byteScale index) := by
+    unfold familyB
+    omega
+  simp only [familyModulus, familyLower]
+  omega
+
+/-- The long empty scan persists for exact byte-power prefix widths and a
+    modulus within the corresponding byte-length range. -/
+theorem byte_source_seek_long_empty_prefix (index : Nat) :
+    let b : Int := ((256 : Nat) ^ (index + 2) : Int)
+    let lower := 3 * b - 2
+    let upper := 3 * b - 1
+    let modulus := 255 * lower - 1
+    familyFuel (byteScale index) ≤
+      (seek (lower, upper) modulus b 2 (3 * b).toNat).windows ∧
+      256 * b ≤ modulus ∧ modulus < 65536 * b := by
+  have same := byte_scale_power index
+  have windows := source_seek_long_empty_prefix (byteScale index)
+  have range := byte_modulus_range index
+  simpa only [same, familyLower, familyUpper, familyModulus] using
+    And.intro windows range
+
+theorem byte_power_growth (index : Nat) :
+    index + 3 ≤ (256 : Nat) ^ (index + 1) := by
+  induction index with
+  | zero => norm_num
+  | succ index ih =>
+      have step : (256 : Nat) ^ (index + 1 + 1) =
+          (256 : Nat) ^ (index + 1) * 256 := pow_succ _ _
+      rw [step]
+      omega
+
+/-- The valid-domain lower bound is unbounded even when `b` is exactly a
+    power of 256 and the modulus occupies the corresponding byte range. -/
+theorem byte_source_seek_windows_unbounded (bound : Nat) :
+    let b : Int := ((256 : Nat) ^ (bound + 2) : Int)
+    let lower := 3 * b - 2
+    let upper := 3 * b - 1
+    let modulus := 255 * lower - 1
+    bound ≤ (seek (lower, upper) modulus b 2 (3 * b).toNat).windows ∧
+      256 * b ≤ modulus ∧ modulus < 65536 * b := by
+  have growth := byte_power_growth bound
+  have size : bound ≤ familyFuel (byteScale bound) := by
+    unfold familyFuel byteScale
+    omega
+  have result := byte_source_seek_long_empty_prefix bound
+  exact ⟨size.trans result.1, result.2⟩
 
 end Cryptopals.PaddingSeekGap48

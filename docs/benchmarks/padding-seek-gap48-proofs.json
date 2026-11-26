@@ -1,15 +1,15 @@
 {
     "freshCheckedModules":  {
                                 "PaddingSeekGap48":  {
-                                                         "objectSha256":  "793be9ac869684e592ee79645ac89d0fbde7a7a3c67bf7c24ed072a28878bb03",
-                                                         "sourceSha256Lf":  "3c745bff0c8ce1aaebf4f245a604ef5fe5c1bb5d707e0cb0f1b2d4cbb3e214e4"
+                                                         "objectSha256":  "24bac8b0bca56bf99409b32a5626c8044e4be49a69a82904c21ddd510b25ad3a",
+                                                         "sourceSha256Lf":  "31397f97171d32b6553473fb4ae3f728b41c033449ea1e46b028245700d5d0f7"
                                                      },
                                 "AuditPaddingSeekGap48":  {
                                                               "objectSha256":  "e8f714a3924b5ad3a4a5ec88c107295bccec04ce65cba426027a17e5b8c1a3fe",
-                                                              "sourceSha256Lf":  "244aafe2e3128267a7f083ebee67087f9daea2954520ad04437e964544fbefb4"
+                                                              "sourceSha256Lf":  "35946c73c6f8a293d58d047a6e86e2662db417fe88fdafcdb88de3afdfbfe451"
                                                           }
                             },
-    "buildNote":  "Two modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true using existing local prerequisites.",
+    "buildNote":  "Two changed modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true using existing local prerequisites.",
     "pureMathematicsOnly":  true,
     "passed":  true,
     "allowedAxiomDependencies":  [
@@ -17,21 +17,26 @@
                                      "Classical.choice",
                                      "Quot.sound"
                                  ],
-    "scope":  "F07 valid-domain lower-bound family for the source sequential quotient seek",
-    "checkedExactNames":  6,
+    "scope":  "F07 byte-power valid-domain lower-bound family for the source sequential quotient seek",
+    "checkedExactNames":  11,
     "limits":  [
                    "This does not show that the family is reachable in a full controller run.",
-                   "The displayed modulus is not proved to satisfy prime-factor conditions.",
-                   "The result is a lower bound on valid-domain seek iterations, not a full-controller work bound or a replacement algorithm. F07 remains open."
+                   "The constructed modulus is not proved to satisfy prime-factor conditions.",
+                   "The result is a lower bound on valid-domain seek iterations, not a full-controller work bound or replacement algorithm. F07 remains open."
                ],
-    "claim":  "For every natural scale t, b=257(t+2), lower=3b-2, upper=3b-1, and modulus=256 lower-1 satisfy the local positive-width prefix-band and modulus inequalities. Starting at quotient 2, the existing seek with its full 3b fuel examines at least 2t+2 consecutive empty quotient windows. Hence its window count has no uniform constant cap over this valid-domain family.",
+    "claim":  "For every scale t, b=256(t+2), lower=3b-2, upper=3b-1, and modulus=255 lower-1 satisfy the local prefix-band and modulus inequalities. Starting at quotient 2, the actual 3b-fuel seek examines at least 2t+2 consecutive empty windows. A checked subsequence has b=256^(index+2), 256b\u003c=modulus\u003c65536b, and an unbounded window count as index grows.",
     "theoremNames":  [
                          "Cryptopals.PaddingSeekGap48.family_domain",
                          "Cryptopals.PaddingSeekGap48.family_window_empty",
                          "Cryptopals.PaddingSeekGap48.family_prefix_empty",
                          "Cryptopals.PaddingSeekGap48.seek_windows_ge_empty_prefix",
                          "Cryptopals.PaddingSeekGap48.source_seek_long_empty_prefix",
-                         "Cryptopals.PaddingSeekGap48.source_seek_windows_unbounded"
+                         "Cryptopals.PaddingSeekGap48.source_seek_windows_unbounded",
+                         "Cryptopals.PaddingSeekGap48.byte_scale_power",
+                         "Cryptopals.PaddingSeekGap48.byte_modulus_range",
+                         "Cryptopals.PaddingSeekGap48.byte_source_seek_long_empty_prefix",
+                         "Cryptopals.PaddingSeekGap48.byte_power_growth",
+                         "Cryptopals.PaddingSeekGap48.byte_source_seek_windows_unbounded"
                      ],
     "toolchain":  "leanprover/lean4:v4.35.0-rc3"
 }

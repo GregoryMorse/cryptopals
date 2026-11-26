@@ -6,3 +6,8 @@ import PaddingSeekGap48
 #print axioms Cryptopals.PaddingSeekGap48.seek_windows_ge_empty_prefix
 #print axioms Cryptopals.PaddingSeekGap48.source_seek_long_empty_prefix
 #print axioms Cryptopals.PaddingSeekGap48.source_seek_windows_unbounded
+#print axioms Cryptopals.PaddingSeekGap48.byte_scale_power
+#print axioms Cryptopals.PaddingSeekGap48.byte_modulus_range
+#print axioms Cryptopals.PaddingSeekGap48.byte_source_seek_long_empty_prefix
+#print axioms Cryptopals.PaddingSeekGap48.byte_power_growth
+#print axioms Cryptopals.PaddingSeekGap48.byte_source_seek_windows_unbounded
