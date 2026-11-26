@@ -1,0 +1,52 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 11,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_allocated_eq_result_length",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_inspected",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_result",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_zero_comparisons"
+  ],
+  "scope": "Challenge 63 accepted reconstruction final trim joined with source-equivalent repeated manual schoolbook work.",
+  "claim": "For accepted degree budget D, the counted final result equals reconstruct, with cells at most D*schoolbookCellCap(D+1)+2*(D+1)+1 and bit charge at most D*schoolbookBitCap(D+1)+128*(D+1).",
+  "limits": [
+    "The trim cost is a logical annotation of one source trimWords recursion, not an alternative executable trim implementation.",
+    "Each zero-word comparison is conservatively priced at 128 bit positions; this is not a machine-runtime claim.",
+    "Other certificate checks, rejected inputs, factor search, and host conversion remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_result",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_inspected",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_allocated_eq_result_length",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_allocated_le",
+    "Cryptopals.GF128WordTrimWork63.trim_with_work_zero_comparisons",
+    "Cryptopals.GF128WordTrimWork63.trim_cell_charge_le",
+    "Cryptopals.PolynomialReconstructionTrimWork63.final_trim_work_result",
+    "Cryptopals.PolynomialReconstructionTrimWork63.accepted_final_trim_input_width",
+    "Cryptopals.PolynomialReconstructionTrimWork63.accepted_final_trim_cells_le_degree",
+    "Cryptopals.PolynomialReconstructionTrimWork63.accepted_reconstruction_with_trim_cells_le_degree",
+    "Cryptopals.PolynomialReconstructionTrimWork63.accepted_reconstruction_with_trim_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "GF128WordTrimWork63": {
+      "objectSha256": "eab0bc1fefcc200eea36beafee0993bda06479e7450a5439ae61c7ac15ef5321",
+      "sourceSha256Lf": "9fd4bf6d76c0e2fd064597019b027f69704e1d7092f2f8fa00d207296e936fe2"
+    },
+    "PolynomialReconstructionTrimWork63": {
+      "objectSha256": "a4f4bfcab83052dd1e9fe07906fdf10a19c6fa7d8dcdd38ff74db1f07f4b313e",
+      "sourceSha256Lf": "0921cc0a98593969b8131e2965d025664a762ece170397e44a484809d39356c7"
+    },
+    "AuditPolynomialReconstructionTrimWork63": {
+      "objectSha256": "f6f101295118c3260bfcbf22fd6866081b961a7cfee01bea57f5fc8299d5537e",
+      "sourceSha256Lf": "cad93a8d0890ec5453dbb18e86de5baa007e35bb54c113e4e88eca55a6235149"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
