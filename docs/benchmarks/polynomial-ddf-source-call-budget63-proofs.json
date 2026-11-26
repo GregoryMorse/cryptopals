@@ -1,0 +1,36 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  6,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 source-shaped cached-DDF call multiplicity and coefficient-list work",
+    "claim":  "The source-shaped computational call tree charges a nonunit DDF round eight advances, seven bucket GCDs, two current quotient divisions, and one cache reduction; a unit round charges four advances and three GCDs. Across all computed square-free layers of input degree D, including one initialization remainder per layer, the modeled coefficient-list charge is at most D*(8*128*squareCellCap(D+1)+7*gcdCellCap(D+3)+5*divisionCellCap(D+3)).",
+    "limits":  [
+                   "This is a source-shaped cost model assuming proof erasure and let sharing, not a compiler-level cost semantics.",
+                   "Schoolbook multiplication, fixed-width field bit costs, branch/list overhead, EDF, certificates, normalization, host conversion, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.source_round_cells_unit",
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.source_round_cells_nonunit",
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.source_round_cells_le",
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.source_loop_cells_le",
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.source_cell_sum_le",
+                         "Cryptopals.PolynomialDdfSourceCallBudget63.total_source_cells_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfSourceCallBudget63":  {
+                                                                        "objectSha256":  "680712c90e9d042cfd4f47af53a11a1a8161d11d48dbe3b8029779132a81d446",
+                                                                        "sourceSha256Lf":  "5687b4189adab4758aa5e8629383d0bba6ae4760161fb917511321d6e30e57e0"
+                                                                    },
+                                "AuditPolynomialDdfSourceCallBudget63":  {
+                                                                             "objectSha256":  "c501b6b1b053f0ffb82ce451cf2f0ea2488e9799b9dc78acf62233681d384855",
+                                                                             "sourceSha256Lf":  "7ef567d715b1ed4d5254f72c49f76b6f0bd439163b537ea4559549e76f4dc3e3"
+                                                                         }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
