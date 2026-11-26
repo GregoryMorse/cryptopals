@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 60 finite two-stage uniform-function model composed with the seven-factor signed readout.",
+  "claim": "For the finite product-function sample, the two 256-bit pairwise collision laws hold for every order label. Under the explicit exact-order, sign-invariance, field-bound and coordinate-distinctness premises, the whole finite scan bad event has fraction at most 2^-128; outside it, the correct unsigned records and signed class are retained among at most 128 branches within 1,417,913 scan positions.",
+  "limits": [
+    "The uniform-function sample is a mathematical model; the concrete deterministic derivation/tag pair is not proved to have its distribution.",
+    "Remaining fallback and whole implementation/work-law joins are open. F15-T3 remains partial."
+  ],
+  "theoremNames": [
+    "Cryptopals.TwistUniformFunctionModel60.embed_injective_below",
+    "Cryptopals.TwistUniformFunctionModel60.kdf_pair_count_256",
+    "Cryptopals.TwistUniformFunctionModel60.tag_pair_count_256",
+    "Cryptopals.TwistUniformFunctionModel60.model_seven_factor_readout_128"
+  ],
+  "freshCheckedModules": {
+    "TwistUniformFunctionModel60": {
+      "objectSha256": "93aa207ab8d54ef52b92600798c6c4af2ffc626718b82c3d168829cba6299930",
+      "sourceSha256Lf": "4c65f5f3a604a6e2d93ef266fc04a8357da33cd9c553530e36954f0fcd8e233e"
+    },
+    "AuditTwistUniformFunctionModel60": {
+      "objectSha256": "d08307bc3ae8a79afb610b215238a274f5030c5e82bb1a7921eaa5bc6aa5bb98",
+      "sourceSha256Lf": "acc6d711947c8d073efc77b45aab90d088bb7b9547a4c78271462376244bf63e"
+    }
+  },
+  "buildNote": "Compiled FiniteFunctionCollision60, TwistFiniteReadoutEvent60, TwistDerivedEvent60, then these two modules sequentially with Lean -j 1 -M 2048 -DwarningAsError=true. Exact-name axiom audit passed."
+}

@@ -1,0 +1,6 @@
+import TwistUniformFunctionModel60
+
+#print axioms Cryptopals.TwistUniformFunctionModel60.embed_injective_below
+#print axioms Cryptopals.TwistUniformFunctionModel60.kdf_pair_count_256
+#print axioms Cryptopals.TwistUniformFunctionModel60.tag_pair_count_256
+#print axioms Cryptopals.TwistUniformFunctionModel60.model_seven_factor_readout_128
