@@ -1,0 +1,35 @@
+{
+  "scope": "F18-T4 finite EDF scan-order list-operation charge over the recursive factor tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFScanOrderWork63.scan_order_with_work_result",
+    "Cryptopals.PolynomialEDFScanOrderWork63.scan_order_with_work_bound",
+    "Cryptopals.PolynomialEDFScanOrderWork63.node_scan_order_cost_le",
+    "Cryptopals.PolynomialEDFScanOrderWork63.scan_order_tree_cost_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFScanOrderWork63": {
+      "sourceSha256Lf": "c69cb6a036a64069462efe774aed7508e51b1f3301d8f939c8f7bc696cd17214",
+      "objectSha256": "3d066622505515dc40b6b8bd745efb0306416244b836a1dbb071206ae0b52b2e"
+    },
+    "AuditPolynomialEDFScanOrderWork63": {
+      "sourceSha256Lf": "f29d4332f4b29f5613a4ae27c842743fe8eb2a8afa30dd08615639c6279b0c39",
+      "objectSha256": "02b55a479a38a8dc3079f85c96bda7e86cfd8082bb1adb50f63dd0c0a2aa86f8"
+    }
+  },
+  "claim": "For root degree D, construction of the finite EDF power/bit scan order is charged at most (515*D+384)*(2*D-1) source-shaped list operations over the factor tree.",
+  "buildNote": "The two new modules and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The 14 missing prerequisite modules were compiled locally under the same settings.",
+  "limits": [
+    "The charge counts source-shaped list-cell visits and constructions; it does not prove the internal implementation cost of Lean List primitives or CPU timing.",
+    "This covers schedule construction only. Predicate length/trim overhead and other EDF bookkeeping remain open.",
+    "Non-EDF factorization stages and Python/C# correspondence remain open. F18-T4 and challenge 63 remain partial."
+  ]
+}

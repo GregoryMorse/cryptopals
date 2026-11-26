@@ -1,0 +1,6 @@
+import PolynomialEDFScanOrderWork63
+
+#print axioms Cryptopals.PolynomialEDFScanOrderWork63.scan_order_with_work_result
+#print axioms Cryptopals.PolynomialEDFScanOrderWork63.scan_order_with_work_bound
+#print axioms Cryptopals.PolynomialEDFScanOrderWork63.node_scan_order_cost_le
+#print axioms Cryptopals.PolynomialEDFScanOrderWork63.scan_order_tree_cost_le

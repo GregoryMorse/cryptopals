@@ -1116,6 +1116,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked EDF trace-accumulator dependency:** `docs/benchmarks/gf128-edf-trace-accumulator-work63-proofs.json` (18 exact names). The instrumented `addWords` and trace loop return the executable results. Each trace step visits at most `2*M` list cells for addition and trimming and touches at most `128*M` XOR bit positions for modulus-list length `M`. The first-match scan charges both syntactic trace evaluations; successful child construction charges the selected candidate once more. For root degree `D`, the finite EDF tree bounds accumulator list visits by `(2*128*D+1)*(128*D)*(2*(D+1))*(2*D-1)` and accumulator XOR bit positions by `(2*128*D+1)*(128*D)*(128*(D+1))*(2*D-1)`. Scan-order construction, other list bookkeeping, non-EDF stages and host correspondence remain open; F18-T4 is partial.
 
+**Checked EDF scan-order construction dependency:** `docs/benchmarks/polynomial-edf-scan-order-work63-proofs.json` (4 exact names). `Cryptopals.PolynomialEDFScanOrderWork63.scan_order_tree_cost_le` bounds the source-shaped power/bit schedule list construction over the finite EDF recursion tree by `(515*D+384)*(2*D-1)` for root degree `D`. The proof is mathematical and charges source-level list operations; predicate length/trim overhead, remaining factorization stages, and host correspondence stay open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
