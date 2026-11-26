@@ -1,0 +1,12 @@
+import DdfCachedSquareWork63
+
+#print axioms Cryptopals.DdfCachedSquareWork63.square_iter_length_le
+#print axioms Cryptopals.DdfCachedSquareWork63.advance_length_lt
+#print axioms Cryptopals.DdfCachedSquareWork63.initial_cache_width
+#print axioms Cryptopals.DdfCachedSquareWork63.step_cache_width
+#print axioms Cryptopals.DdfCachedSquareWork63.step_current_length_le
+#print axioms Cryptopals.DdfCachedSquareWork63.square_cells_le_cap
+#print axioms Cryptopals.DdfCachedSquareWork63.square_iter_cells_le
+#print axioms Cryptopals.DdfCachedSquareWork63.cached_advance_cells_le
+#print axioms Cryptopals.DdfCachedSquareWork63.loop_square_cells_le
+#print axioms Cryptopals.DdfCachedSquareWork63.initial_loop_square_cells_le

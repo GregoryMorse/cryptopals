@@ -1,0 +1,40 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  10,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 logical cached-DDF modular-square coefficient-list work",
+    "claim":  "Initial and stepped DDF states keep the cache shorter than the current modulus. One 128-square cached advance has coefficient-list cell charge at most 128*squareCellCap(M), and the logical one-advance-per-round charge for a square-free layer of degree D is at most D*128*squareCellCap(D+1).",
+    "limits":  [
+                   "The counted loop charges one logical cached advance per active round, not every source reevaluation.",
+                   "GCD, other divisions, field bit costs, all-layer aggregation, and the full factor-search bound remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.DdfCachedSquareWork63.square_iter_length_le",
+                         "Cryptopals.DdfCachedSquareWork63.advance_length_lt",
+                         "Cryptopals.DdfCachedSquareWork63.initial_cache_width",
+                         "Cryptopals.DdfCachedSquareWork63.step_cache_width",
+                         "Cryptopals.DdfCachedSquareWork63.step_current_length_le",
+                         "Cryptopals.DdfCachedSquareWork63.square_cells_le_cap",
+                         "Cryptopals.DdfCachedSquareWork63.square_iter_cells_le",
+                         "Cryptopals.DdfCachedSquareWork63.cached_advance_cells_le",
+                         "Cryptopals.DdfCachedSquareWork63.loop_square_cells_le",
+                         "Cryptopals.DdfCachedSquareWork63.initial_loop_square_cells_le"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditDdfCachedSquareWork63":  {
+                                                                   "objectSha256":  "4a559bda92ee384e150b5643998608d975134aa0a9a9e3685dbc9c81b46c362a",
+                                                                   "sourceSha256Lf":  "729efeb1911cd6cb1b912e8856574dd84f47f2a3ffea954af21b59133c32f4d1"
+                                                               },
+                                "DdfCachedSquareWork63":  {
+                                                              "objectSha256":  "f4c0a0c2396fd075aae543e8fdb4375f5f63d5e90efcc40576acd597e4516ded",
+                                                              "sourceSha256Lf":  "f3b190967dd005d1fa4dd3f227e0f99e8e6bfab675b3dae02895fa29f039e3ac"
+                                                          }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}

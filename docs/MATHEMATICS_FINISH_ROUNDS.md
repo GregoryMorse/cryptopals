@@ -1154,6 +1154,9 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked global DDF degree budget:** `docs/benchmarks/polynomial-ddf-degree-budget63-proofs.json` (16 exact names). For the actual cached DDF controller applied to every computed square-free layer of input degree `D`, total rounds are at most `D`, emitted degree buckets at most `2D`, the sum of bucket degrees at most `D`, and the sum of squared bucket degrees at most `D²`. The proofs use DDF reconstruction and classification plus the multiplicity-weighted Yun degree identity. This supplies the global degree potential needed to aggregate per-bucket EDF work; it does not yet price the DDF Frobenius/GCD/division operations, source EDF selection, certificates, normalization, or host conversion. F18-T4 remains partial.
 
+**F18-T4 cached-DDF squaring dependency (checked):** `docs/benchmarks/ddf-cached-square-work63-proofs.json` audits 10 exact names. The cache remains shorter than the current modulus after initialization and each controller step. An instrumented 128-fold modular square charges at most `128 * squareCellCap(M)` coefficient-list cells at modulus width `M`; one canonical advance per active round costs at most `D * 128 * squareCellCap(D+1)` for a square-free layer of degree `D`. This charges the named logical advances; source reevaluations, GCD, other divisions, field bit operations, and the all-layer factor-search join remain open. F18-T4 is partial.
+
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
