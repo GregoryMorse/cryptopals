@@ -1,0 +1,65 @@
+{
+  "scope": "F18-T4 source-shaped Yun and recursive square-free GCD-call budget after explicit value reuse",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 8,
+  "theoremNames": [
+    "Cryptopals.SquareFreeGcdCallWork63.loop_with_gcd_calls_result",
+    "Cryptopals.SquareFreeGcdCallWork63.loop_with_gcd_calls_count",
+    "Cryptopals.SquareFreeGcdCallWork63.loop_gcd_calls_eq_rounds",
+    "Cryptopals.SquareFreeGcdCallWork63.run_gcd_calls_eq",
+    "Cryptopals.SquareFreeGcdCallWork63.run_gcd_calls_le_degree",
+    "Cryptopals.YunSource63.loop_eq",
+    "Cryptopals.YunSeparation63.loop_pairwise_coprime",
+    "Cryptopals.SquareFreeSource63.run_product"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "GF128WordSquareFree": {
+      "sourceSha256Lf": "318dfe1ad5295da6ec159f99f150c3d9ae4529f7e22bc2dd40ea9086ab7b18e6",
+      "objectSha256": "0460d6bf602a1fe7cd837d66f8410001ddb2938a381db40f63f8c881bd5dba6c"
+    },
+    "YunSource63": {
+      "sourceSha256Lf": "d6fc7f04b028aa752c1ddfcdb914e285b3095837e2131301f11cb819ceb8540b",
+      "objectSha256": "7a47cd3d248bceaed78fd406c73f88d6d4eb7534661aaa6d2273b0f91f55d43e"
+    },
+    "YunSeparation63": {
+      "sourceSha256Lf": "6f768f4e33f6ac4eaf8e0c5cb525ca2f4551b4ec8a8e8a89dcf6ded84332db81",
+      "objectSha256": "c7d2cb52d38a249bdb614d9445d2b7343158034c3e95e88488c00d88f455730e"
+    },
+    "SquareFreeDegreeBudget63": {
+      "sourceSha256Lf": "5625503c1aea9c235eadf08209625c9d9f03e6dba9c52a9a65fe00a1674a5001",
+      "objectSha256": "509a74d76c23550b238fc365a70cedebaa02ae9353977dca926fec2ed9c8bda2"
+    },
+    "SquareFreeGcdCallWork63": {
+      "sourceSha256Lf": "e87ead0c99c97db71bdee8aeecfdd0e85287805e51a2eddd539a515f3bcb3013",
+      "objectSha256": "ca4b9da19d75ec532e9fd70fd5b2f71b138d33d4804933d656292e9c0b51ab5c"
+    },
+    "AuditSquareFreeGcdCallWork63": {
+      "sourceSha256Lf": "a3fa84656e08ee6ae2e39a6f084de8010701e84904324efdbf4f4f45a089e522",
+      "objectSha256": "879bccf1955f74a4a6ae752f2dac02851f45d353885b989a1c532d347e3134eb"
+    }
+  },
+  "downstreamCompiledModules": [
+    "PolynomialEvenCoefficients63",
+    "StableMultiplicitySort63",
+    "SquareFreeSource63",
+    "GF128WordFrobenius",
+    "GF128WordTrace",
+    "GF128WordEDF",
+    "GF128WordFactorization",
+    "GF128WordFullFactorization"
+  ],
+  "claim": "The counted Yun loop returns the executable source result and charges two source-level monic GCD calls per active round after caching the shared step GCD and the emitted layer. The recursive square-free count is exactly 2*rounds + roots + 1, including one initial GCD per layer, and is at most 5*D+1 for input degree D.",
+  "buildNote": "Modified source modules, the new module, the exact-name audit, and affected downstream mathematical modules compiled with Lean -j 1 -M 2048 -DwarningAsError=true in a temporary object directory.",
+  "limits": [
+    "This is a source-shaped GCD-call count, not a proof of Lean compiler optimization, CPU timing, per-GCD list-cell/bit cost, or Python/C# correspondence.",
+    "The older whole_gcd_budget theorem counts algebraically distinct shared-GCD stages and omits the emitted-layer evaluation; it is now explicitly documented as such.",
+    "Yun division/monic work, certificates, non-EDF stages, and full F18-T4 remain open."
+  ]
+}

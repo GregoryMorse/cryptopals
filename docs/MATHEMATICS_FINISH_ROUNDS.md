@@ -1126,6 +1126,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked recursive square-free primitive work:** `docs/benchmarks/squarefree-primitive-run-work63-proofs.json` (5 exact names). `Cryptopals.SquareFreePrimitiveRunWork63.root_work_result` identifies the instrumented trimmed root with the executable next input; `primitive_run_work_le` uses the existing degree-halving theorem to bound derivative and root primitive charges across every recursive layer by `544*(D+1)` for initial degree `D`. Yun extraction, sorting/certification, word-multiplication bit costs, other factorization stages and F18-T4 remain open.
 
+**Checked square-free source GCD-call budget:** `docs/benchmarks/squarefree-gcd-call-work63-proofs.json` (8 exact names, including three existing correctness anchors). The initial repeated-part GCD and per-step shared GCD are now explicitly reused; Yun emission computes its layer once. `Cryptopals.SquareFreeGcdCallWork63.run_gcd_calls_eq` counts the source-shaped evaluations as `2*rounds + roots + 1`, and `run_gcd_calls_le_degree` bounds them by `5*D+1` for input degree `D`. The older `whole_gcd_budget` counts algebraically distinct stages and omits the emitted-layer evaluation. Per-GCD primitive cost, division/monic work, certificates, host correspondence and F18-T4 remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

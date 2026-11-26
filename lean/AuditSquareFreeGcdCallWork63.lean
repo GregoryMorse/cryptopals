@@ -1,0 +1,10 @@
+import SquareFreeGcdCallWork63
+
+#print axioms Cryptopals.SquareFreeGcdCallWork63.loop_with_gcd_calls_result
+#print axioms Cryptopals.SquareFreeGcdCallWork63.loop_with_gcd_calls_count
+#print axioms Cryptopals.SquareFreeGcdCallWork63.loop_gcd_calls_eq_rounds
+#print axioms Cryptopals.SquareFreeGcdCallWork63.run_gcd_calls_eq
+#print axioms Cryptopals.SquareFreeGcdCallWork63.run_gcd_calls_le_degree
+#print axioms Cryptopals.YunSource63.loop_eq
+#print axioms Cryptopals.YunSeparation63.loop_pairwise_coprime
+#print axioms Cryptopals.SquareFreeSource63.run_product

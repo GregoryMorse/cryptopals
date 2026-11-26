@@ -541,9 +541,12 @@ def yunLayer (state : YunState) : List Word :=
   layerWords state.remaining state.repeated state.remainingNonempty
 
 def yunStep (state : YunState) : YunState :=
-  { remaining := sharedWords state.remaining state.repeated
-    repeated := reducedRepeatedWords state.remaining state.repeated
-      state.remainingNonempty
+  let shared := sharedWords state.remaining state.repeated
+  let reduced := (divideWords state.repeated shared
+    (sharedWords_trim_nonempty state.remaining state.repeated
+      state.remainingNonempty)).1
+  { remaining := shared
+    repeated := reduced
     multiplicity := state.multiplicity + 1
     remainingNonempty := sharedWords_trim_nonempty state.remaining state.repeated
       state.remainingNonempty
@@ -625,7 +628,7 @@ theorem yunStep_measure_strict (state : YunState)
           state.remainingNonempty)).length <
             (trimWords state.remaining).length +
               (trimWords state.repeated).length := by omega
-  simpa only [yunMeasure, yunStep] using lengthDrop
+  simpa only [yunMeasure, yunStep, reducedRepeatedWords] using lengthDrop
 
 /-- Executable Yun multiplicity layers. The termination measure is the
     normalized total list length, which strictly falls at each iteration. The
@@ -984,7 +987,7 @@ theorem yunLoop_reconstruction (state : YunState) :
               (denote (yunStep state).remaining ^ (yunStep state).multiplicity *
                 denote (yunStep state).repeated) := by
                   rw [step]
-                  dsimp [yunLayer, yunStep]
+                  dsimp [yunLayer, yunStep, reducedRepeatedWords]
                   ring
         _ = _ := by rw [layerUnit]; simpa using ih
     · rw [yunLoop]
@@ -994,7 +997,7 @@ theorem yunLoop_reconstruction (state : YunState) :
         _ = denote (yunLayer state) ^ state.multiplicity *
               (denote (yunStep state).remaining ^ (yunStep state).multiplicity *
                 denote (yunStep state).repeated) := by
-              dsimp [yunLayer, yunStep]
+              dsimp [yunLayer, yunStep, reducedRepeatedWords]
               ring
         _ = _ := by rw [ih]; ring
   termination_by yunMeasure state
@@ -1005,8 +1008,11 @@ theorem yunLoop_reconstruction (state : YunState) :
 
 def yunInitial (value : List Word)
     (valueNonempty : trimWords value ≠ []) : YunState :=
-  { remaining := remainingWords value valueNonempty
-    repeated := repeatedPartWords value
+  let repeated := repeatedPartWords value
+  let remaining := (divideWords value repeated
+    (repeatedPart_trim_nonempty value valueNonempty)).1
+  { remaining := remaining
+    repeated := repeated
     multiplicity := 1
     remainingNonempty := remainingWords_trim_nonempty value valueNonempty
     repeatedNonempty := repeatedPart_trim_nonempty value valueNonempty }

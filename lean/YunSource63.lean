@@ -87,7 +87,8 @@ theorem step_measure_strict (state : State) (active : state.algebra.remaining �
   exact (monic_nonunit_iff_degree _ state.remainingCanonical state.remainingMonic).mp active
 
 def emitted (state : State) : List Entry :=
-  if yunLayer state.algebra = [1] then [] else [(yunLayer state.algebra, state.algebra.multiplicity)]
+  let layer := yunLayer state.algebra
+  if layer = [1] then [] else [(layer, state.algebra.multiplicity)]
 
 structure Result where
   entries : List Entry
@@ -160,7 +161,7 @@ theorem loop_entry_lower (state : State) : ∀ entry ∈ (loop state).entries, s
   · simp only [List.not_mem_nil, false_implies, implies_true]
   · intro entry member
     rcases List.mem_append.mp member with first | later
-    · unfold emitted at first
+    · dsimp only [emitted] at first
       split at first
       · cases first
       · have same := List.mem_singleton.mp first
@@ -178,7 +179,7 @@ theorem loop_increasing (state : State) : (loop state).entries.Pairwise (fun lef
   · exact List.Pairwise.nil
   · have next := loop_increasing (step state)
     dsimp only []
-    unfold emitted
+    dsimp only [emitted]
     split
     · exact next
     · apply List.pairwise_cons.mpr

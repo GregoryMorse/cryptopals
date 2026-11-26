@@ -33,7 +33,7 @@ theorem entry_divides_current (state : State) (entry : Entry) (member : entry �
   split at member
   · cases member
   · rcases List.mem_append.mp member with first | later
-    · unfold emitted at first
+    · dsimp only [emitted] at first
       split at first
       · cases first
       · have same := List.mem_singleton.mp first
@@ -48,7 +48,7 @@ theorem entry_divides_current (state : State) (entry : Entry) (member : entry �
       have nextDivides : currentProduct (step state) ∣ currentProduct state := by
         refine ⟨denote (yunLayer state.algebra) ^ state.algebra.multiplicity, ?_⟩
         rw [currentProduct, identity]
-        dsimp [currentProduct, step, yunLayer, yunStep]
+        dsimp [currentProduct, step, yunLayer, yunStep, reducedRepeatedWords]
         ring
       exact dividesNext.trans nextDivides
   termination_by measure state
@@ -68,7 +68,7 @@ theorem loop_pairwise_coprime (state : State) :
   · exact List.Pairwise.nil
   · have next := loop_pairwise_coprime (step state)
     dsimp only []
-    unfold emitted
+    dsimp only [emitted]
     split
     · exact next
     · apply List.pairwise_cons.mpr
@@ -86,7 +86,7 @@ theorem loop_layers_coprime_terminal (state : State) :
   · simp only [List.not_mem_nil, false_implies, implies_true]
   · intro entry member
     rcases List.mem_append.mp member with first | later
-    · unfold emitted at first
+    · dsimp only [emitted] at first
       split at first
       · cases first
       · have same := List.mem_singleton.mp first

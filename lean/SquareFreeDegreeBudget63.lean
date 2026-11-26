@@ -105,6 +105,8 @@ theorem whole_sort_comparisons (input : Input) : sortWork input ≤ 2 * (denote 
   termination_by input.value.length
   decreasing_by apply root_strict; assumption
 
+/-- Algebraically distinct shared-GCD stages. The source-shaped evaluation
+    count also includes the emitted-layer GCD; see `SquareFreeGcdCallWork63`. -/
 theorem whole_gcd_budget (input : Input) : (run input).rounds + (run input).roots + 1 ≤ 3 * (denote input.value).natDegree + 1 := by
   have rounds := run_round_bound input
   have roots := run_root_degree_bound input
