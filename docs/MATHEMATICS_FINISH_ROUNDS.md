@@ -1275,6 +1275,17 @@ derivative word-list lengths are each at most `width`, its Euclidean GCD bit
 charge is at most `natDegree(input) * monicGcdBitCap width`. The derivative
 construction, list traversal, square-free decomposition, DDF, EDF and full
 factor-search work are not included in this charge.
+**F18-T4 accepted layer width and unconditional monic checker cap (checked):**
+`docs/benchmarks/polynomial-square-free-layer-width63-proofs.json`
+(4 exact names). Every layer emitted by the accepted checked recursion is a
+canonical coefficient list. Its degree is at most the reconstructed input
+degree, and the derivative list cannot be longer than the factor list.
+Consequently, every factor and derivative list has length at most
+`natDegree(input) + 1`. For every nonzero monic input, the final square-free
+certificate's Euclidean GCD bit charge is at most
+`natDegree(input) * monicGcdBitCap (natDegree(input) + 1)`, without an external
+width premise. This excludes derivative construction, list traversal, the
+decomposition itself, DDF, EDF and the full factor-search controller.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
