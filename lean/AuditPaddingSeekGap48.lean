@@ -1,0 +1,8 @@
+import PaddingSeekGap48
+
+#print axioms Cryptopals.PaddingSeekGap48.family_domain
+#print axioms Cryptopals.PaddingSeekGap48.family_window_empty
+#print axioms Cryptopals.PaddingSeekGap48.family_prefix_empty
+#print axioms Cryptopals.PaddingSeekGap48.seek_windows_ge_empty_prefix
+#print axioms Cryptopals.PaddingSeekGap48.source_seek_long_empty_prefix
+#print axioms Cryptopals.PaddingSeekGap48.source_seek_windows_unbounded

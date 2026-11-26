@@ -1,0 +1,37 @@
+{
+    "freshCheckedModules":  {
+                                "PaddingSeekGap48":  {
+                                                         "objectSha256":  "793be9ac869684e592ee79645ac89d0fbde7a7a3c67bf7c24ed072a28878bb03",
+                                                         "sourceSha256Lf":  "3c745bff0c8ce1aaebf4f245a604ef5fe5c1bb5d707e0cb0f1b2d4cbb3e214e4"
+                                                     },
+                                "AuditPaddingSeekGap48":  {
+                                                              "objectSha256":  "e8f714a3924b5ad3a4a5ec88c107295bccec04ce65cba426027a17e5b8c1a3fe",
+                                                              "sourceSha256Lf":  "244aafe2e3128267a7f083ebee67087f9daea2954520ad04437e964544fbefb4"
+                                                          }
+                            },
+    "buildNote":  "Two modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true using existing local prerequisites.",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F07 valid-domain lower-bound family for the source sequential quotient seek",
+    "checkedExactNames":  6,
+    "limits":  [
+                   "This does not show that the family is reachable in a full controller run.",
+                   "The displayed modulus is not proved to satisfy prime-factor conditions.",
+                   "The result is a lower bound on valid-domain seek iterations, not a full-controller work bound or a replacement algorithm. F07 remains open."
+               ],
+    "claim":  "For every natural scale t, b=257(t+2), lower=3b-2, upper=3b-1, and modulus=256 lower-1 satisfy the local positive-width prefix-band and modulus inequalities. Starting at quotient 2, the existing seek with its full 3b fuel examines at least 2t+2 consecutive empty quotient windows. Hence its window count has no uniform constant cap over this valid-domain family.",
+    "theoremNames":  [
+                         "Cryptopals.PaddingSeekGap48.family_domain",
+                         "Cryptopals.PaddingSeekGap48.family_window_empty",
+                         "Cryptopals.PaddingSeekGap48.family_prefix_empty",
+                         "Cryptopals.PaddingSeekGap48.seek_windows_ge_empty_prefix",
+                         "Cryptopals.PaddingSeekGap48.source_seek_long_empty_prefix",
+                         "Cryptopals.PaddingSeekGap48.source_seek_windows_unbounded"
+                     ],
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3"
+}
