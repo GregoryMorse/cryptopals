@@ -1,0 +1,38 @@
+{
+    "freshCheckedModules":  {
+                                "PaddingWindowThreshold48":  {
+                                                                 "objectSha256":  "80fde2486390b1363e01739ccf9e900f1e701d468b2a9795f9642c8fe5f6f758",
+                                                                 "sourceSha256Lf":  "0a4396b9a005f62bca7806bd903b8af01371dca713980012179cb761c2fb5725"
+                                                             },
+                                "AuditPaddingWindowThreshold48":  {
+                                                                      "objectSha256":  "e49ae7e58effa8ed8afcbb7a903b30844976c09f8e56baad3d3469f31944c536",
+                                                                      "sourceSha256Lf":  "767157dfc7c1c61de2ad9a2c471c37b5567247cc015e23975a5c9f6e15bebe45"
+                                                                  }
+                            },
+    "buildNote":  "New source and exact-name audit compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true; one missing local prerequisite, PaddingQuotientSpan48, was compiled into the temporary object directory.",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F07 integer geometry of positive-width quotient windows",
+    "checkedExactNames":  7,
+    "limits":  [
+                   "The current source seek scans earlier quotient windows sequentially and does not perform this direct jump.",
+                   "No bound on current-controller total query count, window count, runtime, or storage follows from this lemma alone.",
+                   "F07 and challenges 47-48 remain open."
+               ],
+    "claim":  "For 0\u003cb, 2b\u003c=lower\u003cupper\u003c3b, and 3b\u003c=modulus, all quotient windows at or above ceil(3b/(upper-lower)) are nonempty. At that threshold, every multiplier inside its window has width times multiplier below 3 moduli and induces at most four raw quotient positions. The first endpoint is a constructive witness.",
+    "theoremNames":  [
+                         "Cryptopals.PaddingWindowThreshold48.ceil_mul_bounds",
+                         "Cryptopals.PaddingWindowThreshold48.window_nonempty_of_gap",
+                         "Cryptopals.PaddingWindowThreshold48.window_nonempty_after_threshold",
+                         "Cryptopals.PaddingWindowThreshold48.threshold_window_width_bound",
+                         "Cryptopals.PaddingWindowThreshold48.threshold_window_proposals_le_four",
+                         "Cryptopals.PaddingWindowThreshold48.threshold_first_nonempty",
+                         "Cryptopals.PaddingWindowThreshold48.threshold_first_proposals_le_four"
+                     ],
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3"
+}
