@@ -1,0 +1,42 @@
+{
+  "scope": "F18-T4 source-shaped Yun emission and singleton append list-cell work across square-free root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.SquareFreeEmissionWork63.emitted_with_cells_result",
+    "Cryptopals.SquareFreeEmissionWork63.emitted_with_cells_length",
+    "Cryptopals.SquareFreeEmissionWork63.emitted_with_cells_le",
+    "Cryptopals.SquareFreeEmissionWork63.loop_with_emission_cells_result",
+    "Cryptopals.SquareFreeEmissionWork63.loop_with_emission_cells_le",
+    "Cryptopals.SquareFreeEmissionWork63.run_emission_cells_le_rounds",
+    "Cryptopals.SquareFreeEmissionWork63.run_emission_cells_le_degree",
+    "Cryptopals.SquareFreeCandidateListWork63.append_with_cells_result",
+    "Cryptopals.SquareFreeCandidateListWork63.append_with_cells_count",
+    "Cryptopals.YunSource63.loop_eq",
+    "Cryptopals.SquareFreeSource63.run_round_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeEmissionWork63": {
+      "sourceSha256Lf": "d8f4719786bfd13b33817eda7c13ed85b2412d77e525828e7930265819a98bf8",
+      "objectSha256": "e0784ac686df3fe98247c4d8b682a124e692c70bda39eef9a0260938a9066d2a"
+    },
+    "AuditSquareFreeEmissionWork63": {
+      "sourceSha256Lf": "a3fd5e821eb7d12b9acdb9beff96bcd5df025878694a0448621b95e81da702af",
+      "objectSha256": "6cd06e0eaff27613f7bbd5096fcd93a158c0f4f426dbe2ef5dede77dab17385f"
+    }
+  },
+  "claim": "The counted optional emission and append return the executable YunSource63.loop result. Each active round constructs at most one emitted cons cell and traverses/reconstructs at most one prefix cell, for at most three list cells per round. Across all recursive root layers for initial degree D, the charge is at most 6*D.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Two direct prerequisites compiled sequentially in a temporary object directory.",
+  "limits": [
+    "The charge covers emitted-entry construction and its source append. GCD and quotient work involved in computing the emitted layer are bounded in separate receipts.",
+    "Other square-free list bookkeeping, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
