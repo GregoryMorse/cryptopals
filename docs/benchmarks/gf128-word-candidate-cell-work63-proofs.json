@@ -1,0 +1,46 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF candidate division-cell work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.GF128WordGCDCellWork63.division_cells_le",
+    "Cryptopals.GF128WordGCDCellWork63.gcd_loop_with_cells_result",
+    "Cryptopals.GF128WordGCDCellWork63.gcd_loop_with_cells_le",
+    "Cryptopals.GF128WordGCDCellWork63.gcd_words_with_cells_result",
+    "Cryptopals.GF128WordGCDCellWork63.gcd_words_with_cells_le",
+    "Cryptopals.PolynomialEDFCandidateCellWork63.candidate_with_cells_result",
+    "Cryptopals.PolynomialEDFCandidateCellWork63.candidate_with_cells_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordGCDCellWork63": {
+      "sourceSha256Lf": "325210c82ade8e2a8f07f659fa3556bb4d985db4cb168e72bda48832bc282c7c",
+      "objectSha256": "707061dfa0cefde4d08556ea4225cf5e5d46314d73bfcf63271a2bf7cbe92e63"
+    },
+    "AuditGF128WordGCDCellWork63": {
+      "sourceSha256Lf": "5d22df88906a2cedee003751ac89360e5e01f898ce60be352b85fda5569b0412",
+      "objectSha256": "821a9d07b78ff3c93d631d055af655ce13ef4a97dbaa3e244efde7aff89034d4"
+    },
+    "PolynomialEDFCandidateCellWork63": {
+      "sourceSha256Lf": "b7bd086a4db2ceae8d88174ecda6ace36a339d3cd2509187cf076f511154bb99",
+      "objectSha256": "04772a8c12cfc76bcf3b6863a8e3116edeb35b761171b0cbaf9da0cfc2327c7e"
+    },
+    "AuditPolynomialEDFCandidateCellWork63": {
+      "sourceSha256Lf": "1cff03c4111b82446658b2733b4ffc9d126c7d9f34a28e619ec5b1be7d2e2a24",
+      "objectSha256": "ac19b22f8c687de411922dc028bdb21728dcb2bf8b7d1c9aceaa5ef639e9e212"
+    }
+  },
+  "claim": "Charged Euclidean GCD and whole-candidate recurrences return their existing executable results. For seed length S, bucket polynomial length M and T = 128*bucket.degree, one candidate's seed reduction, trace squaring divisions and GCD divisions visit at most S*(M*S+2*S+1) + T*(2*M)*(M*(2*M)+4*M+1) + M*M*(M*M+2*M+1) coefficient-list cells.",
+  "buildNote": "The four new modules and their two exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Existing division-step and division-cell modules and trace-division dependencies were recompiled in the same scratch LEAN_PATH. All seven audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The charge excludes monic normalization, schoolbook polynomial multiplication and field-operation bit costs.",
+    "Other factorization stages and the whole-tree candidate aggregation need a joined work bound.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

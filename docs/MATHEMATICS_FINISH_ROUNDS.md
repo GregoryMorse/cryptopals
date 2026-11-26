@@ -1082,6 +1082,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked trace division-cell dependency:** `docs/benchmarks/gf128-word-trace-division-work63-proofs.json` (11 exact names; instrumented square-and-reduce and trace recurrences return the executable results. For a seed of raw length `S`, modulus of raw length `M`, and `T` trace steps, the seed reduction plus all trace squaring divisions visit at most `S*(M*S+2*S+1) + T*(2*M)*(M*(2*M)+4*M+1)` coefficient-list cells). This excludes the schoolbook multiplication cost, field-operation bit costs, and division work in the other factorization stages. F18-T4 remains partial.
 
+**Checked EDF candidate division-cell dependency:** `docs/benchmarks/gf128-word-candidate-cell-work63-proofs.json` (7 exact names; charged Euclidean GCD and whole-candidate recurrences return the executable results). For seed length `S`, bucket polynomial length `M`, and `T = 128 * bucket.degree`, one candidate's seed reduction, trace squaring divisions and GCD divisions visit at most `S*(M*S+2*S+1) + T*(2*M)*(M*(2*M)+4*M+1) + M*M*(M*M+2*M+1)` coefficient-list cells. This excludes monic normalization, schoolbook multiplication, field-operation bit costs and the other factorization stages; F18-T4 remains partial.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
