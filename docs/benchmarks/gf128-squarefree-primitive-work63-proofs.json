@@ -1,0 +1,45 @@
+{
+  "scope": "F18-T4 square-free derivative and inseparable square-root primitive work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 14,
+  "theoremNames": [
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.raw_derivative_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.raw_derivative_with_work_le",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.raw_derivative_length_le",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.trim_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.trim_with_work_le",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.derivative_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.derivative_with_work_le",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_iter_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_iter_with_work_count",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_root_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_root_with_work_le",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_root_length_le_ceil",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_root_trim_with_work_result",
+    "Cryptopals.GF128WordSquareFreePrimitiveWork63.square_root_trim_with_work_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "GF128WordSquareFreePrimitiveWork63": {
+      "sourceSha256Lf": "5efa573866b6d2c6b4ed9b8451d5526f2280305d7e38eaeabf71aaf39b007c1a",
+      "objectSha256": "e5d6d743dcbfe0b9edfe478d582357f3245312d20a55a34a967f242b6654242c"
+    },
+    "AuditGF128WordSquareFreePrimitiveWork63": {
+      "sourceSha256Lf": "0adab58fc221c6d570ef72258484d89932a45a90bcc00ac1432c96a24c34746d",
+      "objectSha256": "af79e4e7f8aa9f9a6657c17cafcda4d1b0b2c6a74fae7a0361de51b4780a9e93"
+    }
+  },
+  "claim": "The counted raw derivative, canonical trim, 127-step square iterator, coefficient-wise square root, and trimmed square root return the executable results. For input coefficient length n, derivative plus trim charges at most 4*n list-cell operations; trimmed square root charges at most 132*ceil(n/2) unit operations, including 127 word-squaring calls per retained coefficient.",
+  "buildNote": "The two new modules and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true using existing local prerequisite objects.",
+  "limits": [
+    "The square-root charge counts word-squaring calls as unit operations; it does not expand each GF(2^128) multiplication into bit operations or CPU timing.",
+    "The instrumented primitives are definitionally tied to the executable square-free functions, but the whole Yun loop, recursive layer count, certificate checks, and factorization stages are not yet included in one work bound.",
+    "Python/C# correspondence and full F18-T4 remain open."
+  ]
+}
