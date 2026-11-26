@@ -1,0 +1,49 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 15,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 accepted finite-degree certificate reconstruction: source-equivalent repeated schoolbook multiplication, accumulator width, list-cell cost, and fixed-width bit charge.",
+  "claim": "For accepted degree budget D, every factor and intermediate accumulator has at most D+1 coefficients. The reconstruction performs at most D schoolbook calls, with cells at most D*(5M+M^2+2M^3) and bit charge at most D*(M^2*(770*128)), where M=D+1.",
+  "limits": [
+    "This bounds the coefficient work inside accepted reconstruction multiplications, not final trim, other certificate checks, factor search, or host conversion.",
+    "A source-shaped mathematical work charge, not compiler or machine runtime."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialReconstructionWidth63.schoolbook_length_le_add_sub_one",
+    "Cryptopals.PolynomialReconstructionWidth63.repeat_multiply_length_le",
+    "Cryptopals.PolynomialReconstructionWidth63.reconstruct_loop_length_le_weight",
+    "Cryptopals.PolynomialReconstructionWidth63.accepted_reconstruct_loop_width",
+    "Cryptopals.PolynomialReconstructionWidth63.accepted_reconstruct_width",
+    "Cryptopals.PolynomialReconstructionWidth63.schoolbook_cells_le_cap",
+    "Cryptopals.PolynomialReconstructionWidth63.schoolbook_bits_le_cap",
+    "Cryptopals.PolynomialReconstructionWork63.repeat_with_work_result",
+    "Cryptopals.PolynomialReconstructionWork63.repeat_with_work_calls",
+    "Cryptopals.PolynomialReconstructionWork63.repeat_with_work_le",
+    "Cryptopals.PolynomialReconstructionWork63.reconstruct_with_work_result",
+    "Cryptopals.PolynomialReconstructionWork63.reconstruct_with_work_calls",
+    "Cryptopals.PolynomialReconstructionWork63.factor_length_le_weight_add_one",
+    "Cryptopals.PolynomialReconstructionWork63.reconstruct_with_work_le",
+    "Cryptopals.PolynomialReconstructionWork63.accepted_reconstruction_work_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialReconstructionWidth63": {
+      "objectSha256": "f7cb21afd31316adcf18a6f101c4ca92095cc1844bd0fa12bdfbeaa74c03dadd",
+      "sourceSha256Lf": "be93dfb4ee06dc195b785b6939ce4a4f6820dc1a3b20dd21e420edf4fa8e3d40"
+    },
+    "PolynomialReconstructionWork63": {
+      "objectSha256": "062ddff305769ea94bf4daafd93e76d7c42dc98b39ee340a4f0a0bd352b67fcd",
+      "sourceSha256Lf": "e290f6a6209de811c1eb165ca1036e17a45f1a94fcfc0cd8a770c7f805c4d9dd"
+    },
+    "AuditPolynomialReconstructionWork63": {
+      "objectSha256": "ae1ddf96357e211ade4a8f39829c3dcd0e2819daef336fc7dea4b20e5688aa01",
+      "sourceSha256Lf": "b215817e32cd1af28885bf4ef1a8badb719c1dbc116b46fb0c6966234db70702"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisite objects. Exact-name axiom audit passed."
+}
