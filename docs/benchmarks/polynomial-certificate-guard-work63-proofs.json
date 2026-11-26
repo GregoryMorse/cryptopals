@@ -1,0 +1,45 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-factor trial-prime guard calls and joined list-cell work.",
+  "claim": "The counted outer trial loop returns the source state, and strip guard calls equal successful quotient divisions plus one failed test. Accepted factors have at most 5D additional guard calls. Joined covered logical calls and list cells are <= 3D^2 + 11D for degree budget D.",
+  "limits": [
+    "A guard is charged as one logical call; integer and field arithmetic bit costs are not covered.",
+    "Rabin per-round arithmetic, rejected inputs, other certificate checks, and total factor-search work remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.TrialPrimeGuardWork63.strip_guard_calls_eq_divisions_plus_one",
+    "Cryptopals.TrialPrimeGuardWork63.step_strip_guards_le_divisions_plus_one",
+    "Cryptopals.TrialPrimeGuardWork63.strip_guard_work_le",
+    "Cryptopals.TrialPrimeGuardWork63.counted_loop_guard_result",
+    "Cryptopals.TrialPrimeGuardWork63.counted_loop_guard_calls",
+    "Cryptopals.TrialPrimeGuardWork63.all_prime_guards_le",
+    "Cryptopals.PolynomialCertificateGuardWork63.factor_prime_guards_le_five_degree",
+    "Cryptopals.PolynomialCertificateGuardWork63.prime_guards_sum_le_weight",
+    "Cryptopals.PolynomialCertificateGuardWork63.accepted_prime_guards_le_degree",
+    "Cryptopals.PolynomialCertificateGuardWork63.accepted_prime_control_and_list_work_le"
+  ],
+  "freshCheckedModules": {
+    "TrialPrimeGuardWork63": {
+      "objectSha256": "aef550cc5625915fd433fc3cf8a27cfee390618e25c07da6aef6191ca6befed9",
+      "sourceSha256Lf": "eaa0a7489c3e3f82fc2643540ee6b795c530f1c161fd3df883cec5db163ce901"
+    },
+    "PolynomialCertificateGuardWork63": {
+      "objectSha256": "16943bbc2c03db446b16604619863ef04f4c931bde4c0c91db9db749a8d19a36",
+      "sourceSha256Lf": "e52d8dcf1ddc2b4b28853635ce96edb363ac4368a2c0bf3c44f407ca638e2f22"
+    },
+    "AuditPolynomialCertificateGuardWork63": {
+      "objectSha256": "928fc2e2c917f5a483e7e5c8284c807b9b53990f187169b800190b3543b7f162",
+      "sourceSha256Lf": "aa3a5a8a7df94ac0fbcfdba2e1d34a26e814b5f818bb4b8a44f5ecc1e5a67bb2"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
