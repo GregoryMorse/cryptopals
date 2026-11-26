@@ -1,0 +1,53 @@
+{
+  "scope": "F18-T4 source-shaped Yun layer and reduced-repeated word-division work across all square-free root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 18,
+  "theoremNames": [
+    "Cryptopals.SquareFreeYunDivisionWork63.monic_words_length_le",
+    "Cryptopals.SquareFreeYunDivisionWork63.shared_words_length_le",
+    "Cryptopals.SquareFreeYunDivisionWork63.division_quotients_are_source",
+    "Cryptopals.SquareFreeYunDivisionWork63.division_cells_le",
+    "Cryptopals.SquareFreeYunDivisionWork63.division_multiplications_le",
+    "Cryptopals.SquareFreeYunDivisionWork63.division_inversions_le",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.loop_states_length",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.loop_states_width",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.run_states_length",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.run_states_width",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.sum_charge_le",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.total_division_cells_le",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.total_division_multiplications_le",
+    "Cryptopals.SquareFreeYunDivisionRunWork63.total_division_inversions_le",
+    "Cryptopals.GF128WordDivisionCellWork63.manual_division_work_bound",
+    "Cryptopals.YunSource63.layer_exact",
+    "Cryptopals.YunSource63.repeated_exact",
+    "Cryptopals.SquareFreeSource63.run_round_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeYunDivisionWork63": {
+      "sourceSha256Lf": "0dcd716b7ddb7a9ebe2d0f1156ac36f8c6f27a2139199a9f3a37595afd1412dc",
+      "objectSha256": "d86a5a159101a43cf14d316285ec0bcca930564da5e0fa4fb4a44363fa19248f"
+    },
+    "SquareFreeYunDivisionRunWork63": {
+      "sourceSha256Lf": "4b89a4266377259723516f9c9eb0bbdb706beadcea00dcbccb70d27b618fccc2",
+      "objectSha256": "a67d1e1ddab8039a200fb0d3d99fd3983aec746e13a03b19b0daee662cfad2bf"
+    },
+    "AuditSquareFreeYunDivisionWork63": {
+      "sourceSha256Lf": "dd0202facf80868f37c7c20e948b2c8b6307c2dd290a43d6dacd9ff57f63038f",
+      "objectSha256": "306694d563601d745d3b0f094754f06ccb4a0701fd99d6428da2d57eb71db7b4"
+    }
+  },
+  "claim": "Both Yun quotients are identified with the source layer and updated repeated part. Let D be the initial degree and M=D+2. Across all active Yun rounds in all recursive root layers, the two divisions visit at most 2*M*(M*M+2*M+1)*(2*D) coefficient-list cells; charged field multiplications are at most (2*M*(M+2))*(2*D), and charged field inversions are at most (4*M)*(2*D).",
+  "buildNote": "Three new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Sequential prerequisite builds were used after Lake parallel builds encountered transient missing Mathlib objects.",
+  "limits": [
+    "The source-shaped charge covers the two Yun divisions per active round; GCD work is bounded in separate receipts. It excludes the bit cost of field multiplication and inversion and CPU timing.",
+    "Other square-free operations, certificate work, non-EDF stages, and Python/C# correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
