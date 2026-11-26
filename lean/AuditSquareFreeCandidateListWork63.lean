@@ -1,0 +1,13 @@
+import SquareFreeCandidateListWork63
+
+#print axioms Cryptopals.SquareFreeCandidateListWork63.double_with_cells_result
+#print axioms Cryptopals.SquareFreeCandidateListWork63.double_with_cells_count
+#print axioms Cryptopals.SquareFreeCandidateListWork63.append_with_cells_result
+#print axioms Cryptopals.SquareFreeCandidateListWork63.append_with_cells_count
+#print axioms Cryptopals.SquareFreeCandidateListWork63.candidate_with_cells_result
+#print axioms Cryptopals.SquareFreeCandidateListWork63.candidate_with_cells_le
+#print axioms Cryptopals.SquareFreeCandidateListWork63.node_candidate_cells_le
+#print axioms Cryptopals.SquareFreeCandidateListWork63.whole_candidate_cells_le
+#print axioms Cryptopals.SquareFreeCandidateListWork63.candidate_double_calls_le
+#print axioms Cryptopals.SquareFreeDegreeBudget63.candidate_length
+#print axioms Cryptopals.SquareFreeSource63.root_degree_bound

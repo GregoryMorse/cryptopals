@@ -1,0 +1,42 @@
+{
+  "scope": "F18-T4 source-shaped square-free candidate-list append and multiplicity-doubling map work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.SquareFreeCandidateListWork63.double_with_cells_result",
+    "Cryptopals.SquareFreeCandidateListWork63.double_with_cells_count",
+    "Cryptopals.SquareFreeCandidateListWork63.append_with_cells_result",
+    "Cryptopals.SquareFreeCandidateListWork63.append_with_cells_count",
+    "Cryptopals.SquareFreeCandidateListWork63.candidate_with_cells_result",
+    "Cryptopals.SquareFreeCandidateListWork63.candidate_with_cells_le",
+    "Cryptopals.SquareFreeCandidateListWork63.node_candidate_cells_le",
+    "Cryptopals.SquareFreeCandidateListWork63.whole_candidate_cells_le",
+    "Cryptopals.SquareFreeCandidateListWork63.candidate_double_calls_le",
+    "Cryptopals.SquareFreeDegreeBudget63.candidate_length",
+    "Cryptopals.SquareFreeSource63.root_degree_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeCandidateListWork63": {
+      "sourceSha256Lf": "8a841fe2993267ee7f9c9744da522b4fd6b91a0d8528bf52a137d8b755c806d9",
+      "objectSha256": "9602fae271914e8aade3f0f7891778a2ab5a6475ac2f3fac911ff1375be4d899"
+    },
+    "AuditSquareFreeCandidateListWork63": {
+      "sourceSha256Lf": "349b4c710386d53699a051325f4d4f8bd2f2ead736c0548854c23ddf87e3290c",
+      "objectSha256": "766a9aaaead186a1aea76c1172afa4e29d5443d999223bf1e132c850d262591e"
+    }
+  },
+  "claim": "The counted multiplicity-doubling map and prefix append return the executable candidateEntries list. For initial degree D, the source-shaped candidate-list construction across every recursive root layer visits or constructs at most 4*D list cells and performs at most 2*D multiplicity-doubling arithmetic calls.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true in a temporary object directory; the prior sort-work object and local prerequisites were reused.",
+  "limits": [
+    "The list charge covers source map and prefix append cells. It counts multiplicity multiplication calls but does not price arbitrary Nat arithmetic in bit operations.",
+    "Stable-sort list cells are bounded in a separate receipt. Other square-free bookkeeping, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
