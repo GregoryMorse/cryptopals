@@ -1,0 +1,44 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  14,
+    "allowedAxiomDependencies":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+    "scope":  "F18-T4 cached-DDF bucket-add and schoolbook coefficient XOR work",
+    "claim":  "Counted addWords returns the source result and uses at most two coefficient XORs and four list cells for [0,1]. Source-shaped bucket calls therefore cost at most 14D XORs and 28D list cells for input degree D. Counted schoolbook multiplication costs at most D*8*128*(D+1)^2 coefficient XORs. The combined named word-XOR bit envelope charges 128 bits per XOR.",
+    "limits":  [
+                   "Quotient and remainder XORs in manual division are outside this theorem.",
+                   "Remaining branch/list overhead, EDF, certificates, normalization, host conversion, and full F18-T4 remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialDdfAddXorBudget63.add_words_work_result",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.add_words_xors_le_right",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.add_words_cells_le_right",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.bucket_add_result",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.bucket_add_cells_le",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.bucket_add_xors_le",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.source_round_add_work_le",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.source_loop_add_work_le",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.source_add_work_sum_le_round_sum",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.total_bucket_add_cells_le_degree",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.total_bucket_add_xors_le_degree",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.schoolbook_xors_le_cap",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.total_schoolbook_xors_le_degree",
+                         "Cryptopals.PolynomialDdfAddXorBudget63.total_known_xor_bits_le_degree"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialDdfAddXorBudget63":  {
+                                                                    "objectSha256":  "43b6e0c94e42b6a3b8c85784c87701e51d9cd792e97e56733fe2c3696f22b171",
+                                                                    "sourceSha256Lf":  "4c36a575e9026783a693a4f0e04f89dd9ef69fc67abd95a1d24e939af97e1c3c"
+                                                                },
+                                "AuditPolynomialDdfAddXorBudget63":  {
+                                                                         "objectSha256":  "ff0e78b6b5d933bc78c694d52d954393fe28ed34157afce8fbc8e0c29c2aa58d",
+                                                                         "sourceSha256Lf":  "dcf24d415c2800b0264af568239fb6b9ed470bf9248759b16e6fe53a821544b7"
+                                                                     }
+                            },
+    "buildNote":  "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
