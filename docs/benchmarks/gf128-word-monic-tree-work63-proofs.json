@@ -1,0 +1,41 @@
+{
+  "scope": "F18-T4 GF(2^128) EDF whole-tree monic normalization work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 10,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cost_result",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cost_bound",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cells_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_field_mul_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_field_inv_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.tree_node_cost_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_cells_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_field_mul_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_field_inv_le",
+    "Cryptopals.PolynomialEDFMonicTreeWork63.tree_edf_list_cells_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFMonicTreeWork63": {
+      "sourceSha256Lf": "383e1df5cdd0f0866d10cc2abb96575fd266bf4805351faf58470082790682b4",
+      "objectSha256": "8e9f102567fc484c2a5a4dec54c7318dbae9fe394206af18b894764c09ce9db3"
+    },
+    "AuditPolynomialEDFMonicTreeWork63": {
+      "sourceSha256Lf": "e03d9a6aa6380f62c78df1fcf82afaa4fb9ccbd05aafaff55969e13246955e85",
+      "objectSha256": "7ef3acdd74fd377c55844dd5b03d5eae29b98f3675afe12c82cb908fcaa0d7d5"
+    }
+  },
+  "claim": "A generic finite EDF tree cost theorem aggregates nonnegative per-node work under a monotone degree cap. For root polynomial degree D, monic normalization across all tested candidates charges at most 8*(D+1)*(128*D)*(2*D-1) list cells, 2*(D+1)*(128*D)*(2*D-1) fixed-width field multiplications and 2*(128*D)*(2*D-1) inversions. Let U(M,T)=M*(M*M+2*M+1)+T*(2*M)*(M*(2*M)+4*M+1)+M*M*(M*M+2*M+1), and Q(D)=(D+1)*((D+1)*(D+1)+2*(D+1)+1). Combining prior candidate and child-quotient division charges, all EDF list-cell visits covered so far are bounded by [2*U(D+1,128*D)*(128*D)+Q(D)+8*(D+1)*(128*D)]*(2*D-1).",
+  "buildNote": "Two new modules and the exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Existing word-division, candidate, scan and tree dependencies were rebuilt in the same scratch LEAN_PATH; PolynomialEDFTreeDivisionWork63 used its recorded -M 4096 cap. All ten audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The cost model counts both syntactic trace-split evaluations per tested candidate. It charges monic list traversal and fixed-width operation counts, not their bit-level implementations.",
+    "Schoolbook polynomial multiplication, field-operation bit costs and factorization stages outside EDF remain open.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

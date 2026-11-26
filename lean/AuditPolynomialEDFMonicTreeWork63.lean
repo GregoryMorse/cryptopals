@@ -1,0 +1,12 @@
+import PolynomialEDFMonicTreeWork63
+
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cost_result
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cost_bound
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_cells_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_field_mul_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.scan_monic_field_inv_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.tree_node_cost_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_cells_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_field_mul_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.tree_monic_field_inv_le
+#print axioms Cryptopals.PolynomialEDFMonicTreeWork63.tree_edf_list_cells_le
