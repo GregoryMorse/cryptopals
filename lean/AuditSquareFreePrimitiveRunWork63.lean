@@ -1,0 +1,7 @@
+import SquareFreePrimitiveRunWork63
+
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.input_length_eq_degree
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.remaining_length_le_input
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.root_work_result
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.local_primitive_work_le
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.primitive_run_work_le

@@ -1,0 +1,36 @@
+{
+  "scope": "F18-T4 recursive square-free derivative/root primitive work across all inseparable layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 5,
+  "theoremNames": [
+    "Cryptopals.SquareFreePrimitiveRunWork63.input_length_eq_degree",
+    "Cryptopals.SquareFreePrimitiveRunWork63.remaining_length_le_input",
+    "Cryptopals.SquareFreePrimitiveRunWork63.root_work_result",
+    "Cryptopals.SquareFreePrimitiveRunWork63.local_primitive_work_le",
+    "Cryptopals.SquareFreePrimitiveRunWork63.primitive_run_work_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreePrimitiveRunWork63": {
+      "sourceSha256Lf": "b81238df397c981c3baf871ef3b4d2707d80481f46a0006aa2bf6a59b8634598",
+      "objectSha256": "fe615136cedf48d6d26cf8307d3d054558830760d28e20c1d23887d97cd47b19"
+    },
+    "AuditSquareFreePrimitiveRunWork63": {
+      "sourceSha256Lf": "17c39160fa77db14cf4fc724a9e6f94558a2d0eb9668164e11617f095ad26f00",
+      "objectSha256": "f62102057cb0a793fc966fcdcd9d61ab24d698749fff0e9034f67c69b95738a4"
+    }
+  },
+  "claim": "The instrumented trimmed root returns the exact rootInput coefficient list. At each source recursion level the derivative and optional root primitive charge is at most 136*(D+1); the degree-halving theorem yields a total recursive charge at most 544*(D+1) for initial degree D.",
+  "buildNote": "The new module and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Its prior square-free primitive dependency was locally recompiled under the same settings.",
+  "limits": [
+    "The source-shaped charge covers derivative and root primitives across all square-free recursion levels; it does not charge extraction/Yun loop internals, certificate checks, sorting, or other factorization stages.",
+    "A word-squaring call has unit weight here; fixed-width bit operations for each multiplication are not included in this bound.",
+    "Python/C# correspondence and full F18-T4 remain open."
+  ]
+}

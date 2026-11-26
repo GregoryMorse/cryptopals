@@ -1124,6 +1124,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked square-free primitive work:** `docs/benchmarks/gf128-squarefree-primitive-work63-proofs.json` (14 exact names). The counted derivative, trim, 127-step square iterator, coefficient-wise square root and trimmed square root return their executable counterparts. Derivative plus trim costs at most `4*n` list-cell operations for input length `n`; trimmed square root costs at most `132*ceil(n/2)` unit charges, including the 127 word squarings per retained coefficient. Whole-loop square-free work, multiplication bit costs, certificates, other factorization stages and F18-T4 remain open.
 
+**Checked recursive square-free primitive work:** `docs/benchmarks/squarefree-primitive-run-work63-proofs.json` (5 exact names). `Cryptopals.SquareFreePrimitiveRunWork63.root_work_result` identifies the instrumented trimmed root with the executable next input; `primitive_run_work_le` uses the existing degree-halving theorem to bound derivative and root primitive charges across every recursive layer by `544*(D+1)` for initial degree `D`. Yun extraction, sorting/certification, word-multiplication bit costs, other factorization stages and F18-T4 remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
