@@ -1203,6 +1203,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **F18-T4 accepted prime guard work (checked):** `docs/benchmarks/polynomial-certificate-guard-work63-proofs.json` audits 10 exact names. The counted outer loop returns the source terminal state; each strip call charges its final failed guard, and the terminal prime-list condition is charged once. Accepted factors add at most 5D guard calls. Joined with the prior trial, append, map, and membership bounds, covered logical calls and list cells are at most 3D² + 11D. Integer and field bit costs, rejected inputs, other certificate checks, and total factor-search work remain open.
 
+**F18-T4 accepted Rabin modular-square cells (checked):** `docs/benchmarks/polynomial-certificate-rabin-square-work63-proofs.json` audits 12 exact names. A source-shaped counter follows the Rabin early-stop condition and charges manual schoolbook and remainder-division list cells for each of the 128 modular squares in a processed round. For accepted factor degree budget D, the total is at most D × 128 × C(D+1), where C is `RabinSquareCellWork63.coveredSquareCellCap`. This does not charge field-operation bit costs, the witness GCD, initial remainder, final comparison, rejected inputs, other certificate checks, or total factor-search work.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

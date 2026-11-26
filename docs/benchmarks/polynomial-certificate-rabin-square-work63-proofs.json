@@ -1,0 +1,47 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 12,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-certificate Rabin modular-square schoolbook and remainder-division list cells.",
+  "claim": "For accepted factor degree budget D, source-shaped Rabin square work is <= D * 128 * coveredSquareCellCap(D+1). The counter follows the early-stop branch and charges the manual schoolbook and division cells in each modular square.",
+  "limits": [
+    "Field-operation bit costs, witness GCD work, initial remainder, final comparison, rejected inputs, other certificate checks, and total factor-search work remain open.",
+    "The count is a source-shaped list-cell charge, not a machine-runtime claim."
+  ],
+  "theoremNames": [
+    "Cryptopals.RabinSquareCellWork63.schoolbook_iter_cells_le",
+    "Cryptopals.RabinSquareCellWork63.covered_square_iter_cells_le",
+    "Cryptopals.RabinSquareCellWork63.initial_cache_width",
+    "Cryptopals.RabinSquareCellWork63.step_cache_width",
+    "Cryptopals.RabinSquareCellWork63.step_covered_cells_le",
+    "Cryptopals.RabinSquareCellWork63.step_cached_eq_square_iter",
+    "Cryptopals.RabinSquareCellWork63.square_cells_run_le_input_rounds",
+    "Cryptopals.PolynomialCertificateRabinSquareWork63.covered_square_cell_cap_mono",
+    "Cryptopals.PolynomialCertificateRabinSquareWork63.factor_input_length_eq",
+    "Cryptopals.PolynomialCertificateRabinSquareWork63.factor_square_cells_le_uniform",
+    "Cryptopals.PolynomialCertificateRabinSquareWork63.factor_square_cells_sum_le_uniform",
+    "Cryptopals.PolynomialCertificateRabinSquareWork63.accepted_rabin_square_cells_le_degree"
+  ],
+  "freshCheckedModules": {
+    "RabinSquareCellWork63": {
+      "objectSha256": "48be906c10fe16a69467c859150766f06a2e4d51feb1546b872c2b55e1260fb3",
+      "sourceSha256Lf": "3631ac36c7a6dbb1870dfcc51739fcca2435fbca5b5c416be8d8474513fd95f6"
+    },
+    "PolynomialCertificateRabinSquareWork63": {
+      "objectSha256": "8370d6ed7dbc5f8d64933fccc3159907e57b185aee7074c43f4a05f450a2f11d",
+      "sourceSha256Lf": "e605469ba650d3db9e9188b8b51f5d1ccc89d7cedf454b6450696ec0b18fdbf8"
+    },
+    "AuditPolynomialCertificateRabinSquareWork63": {
+      "objectSha256": "b46b2adb49c3c17ba6278a59759dde8b21929d3847c15ca8594ef152bba935e8",
+      "sourceSha256Lf": "966ac03a3bd1197eb98c978e3f45ab457d6d421a72b2d81afcc717e5ee1de001"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
