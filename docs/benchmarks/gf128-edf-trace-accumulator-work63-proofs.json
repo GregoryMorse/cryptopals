@@ -1,0 +1,57 @@
+{
+  "scope": "F18-T4 source-shaped trace-accumulator list visits and XOR bit-position work through the finite EDF tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 18,
+  "theoremNames": [
+    "Cryptopals.GF128WordTraceAccumulatorWork63.add_words_count_result",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.add_words_count_le_left",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.add_words_count_le_right",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.trace_loop_accumulator_result",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.trace_loop_accumulator_bounds",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.trace_mod_accumulator_result",
+    "Cryptopals.GF128WordTraceAccumulatorWork63.trace_mod_accumulator_bounds",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.scan_accumulator_result",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.candidate_accumulator_cell_cap_mono",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.candidate_accumulator_xor_cap_mono",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.node_accumulator_cap_mono",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.candidate_accumulator_cells_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.candidate_accumulator_xors_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.node_accumulator_charge_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.node_accumulator_cells_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.node_accumulator_xors_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.tree_accumulator_cells_le",
+    "Cryptopals.PolynomialEDFTraceAccumulatorTreeWork63.tree_accumulator_xors_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordTraceAccumulatorWork63": {
+      "sourceSha256Lf": "fe9f212c4c2a9d74db4dfd527c15160ad5b28faf5144c357b6a9cc6e4bb2e7e3",
+      "objectSha256": "93ef744889caa612b09732303e430085e434af4a221a351137578e7b2b9f9390"
+    },
+    "AuditGF128WordTraceAccumulatorWork63": {
+      "sourceSha256Lf": "99d7fa6b75586cd711c5cd3449040acbefc4e73e8946ad7e1dd46c53510bd268",
+      "objectSha256": "3a0df129d304b5b1976b6a394106d0a151b45dc047250c96d9a547cf46028f5a"
+    },
+    "PolynomialEDFTraceAccumulatorTreeWork63": {
+      "sourceSha256Lf": "9a3d431c4b653f0cbde0804916c7d5aede1f6abf752fb68a9e92c9df05e9fec5",
+      "objectSha256": "a42434905d74c04d3a544e42b16c464ab351547f7fba03bea3268ae0a79ecfe6"
+    },
+    "AuditPolynomialEDFTraceAccumulatorTreeWork63": {
+      "sourceSha256Lf": "055ae8c9d26b5c99a1f68e709e0977b51efed6a19f3e6d2ce434f0ceebdfdfc6",
+      "objectSha256": "0a7f67db9ef40740b08ea7b99fe592d100b48cd05466eb4e37d82437b2cc3da7"
+    }
+  },
+  "claim": "For root degree D, the finite EDF tree trace-accumulator list visits are at most (2*128*D+1)*(128*D)*(2*(D+1))*(2*D-1), and accumulator XOR bit positions are at most (2*128*D+1)*(128*D)*(128*(D+1))*(2*D-1).",
+  "buildNote": "Four new modules and exact-name audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imports. All 18 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The charge model counts source-shaped coefficient-list visits and 128 bit positions per coefficient XOR; it does not verify BitVec library internals or CPU timing.",
+    "This covers trace accumulator additions and trims in tested EDF candidates and the selected-split recomputation. Scan-order construction and other list bookkeeping remain open.",
+    "Non-EDF factorization stages and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}
