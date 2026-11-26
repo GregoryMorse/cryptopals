@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 12,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 cached DDF direct quotient/cache and initial square-free-layer division coefficient-XOR-call upper charge.",
+  "claim": "For input degree D, the two nonunit-round divisions and one initial division per layer cost at most D * 3 * ((D+3) * ((D+3)+1)) coefficient XOR calls. The combined theorem prices these and prior named word XOR charges at 128 bits each.",
+  "limits": [
+    "A source-shaped counted-call upper bound, not an exact execution trace or machine runtime.",
+    "GCD division XORs, branch/list overhead, EDF, certificates, normalization, and host conversion remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.division_xor_calls_le_cap",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.current_division_xors_le",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.cache_division_xors_le",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.round_division_xors_le",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.loop_division_xors_le",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.division_xor_sum_le_round_sum",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.total_division_xors_le_degree",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.initial_division_xors_le",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.initial_xor_sum_le_length",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.total_initial_division_xors_le_degree",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.total_direct_division_xors_le_degree",
+    "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.total_known_with_direct_xor_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfDirectDivisionXorBudget63": {
+      "objectSha256": "1599be8756e0253ba97b9d40c4dab2b8447c2caf987e55beaabbc7ef5be88626",
+      "sourceSha256Lf": "70d9a96eef1288cd590702eb07938f3101ac75ec0683b738bfbcfb5c165b3182"
+    },
+    "AuditPolynomialDdfDirectDivisionXorBudget63": {
+      "objectSha256": "496c630bd590580b99071bc84bbbfb3999eb84c3c827129b6618332c22068af9",
+      "sourceSha256Lf": "19883175658639875800a39ff75c1298183ccd086258c4161f602b4649fc3fa0"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
