@@ -1,0 +1,3 @@
+import ConcreteKeySelectionEuclidJoin61
+
+#print axioms Cryptopals.ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid

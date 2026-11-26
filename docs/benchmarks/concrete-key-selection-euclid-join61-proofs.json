@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 1,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 concrete mathematical join of manual coefficient inversion, four-choice selection, actual curve orders and coordinate criterion.",
+  "claim": "Given a nonzero original public scalar and an original CoordinateCriterion, the four-choice selector returns an index below four. The manual extended-Euclid inverse yields the same selected base and public scalars. Their verification group equation holds; the actual selected curve base and public points each have the certified prime order and differ from their originals; the coordinate criterion holds for the selected pair, including the zero message-coefficient case.",
+  "limits": [
+    "The original CoordinateCriterion and nonzero public scalar are premises.",
+    "The manual Euclid inverse is joined, but remaining scalar/curve operations and Python/C# implementation equivalence are not.",
+    "No whole-input failure bound is claimed.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid"
+  ],
+  "freshCheckedModules": {
+    "ConcreteKeySelectionEuclidJoin61": {
+      "sourceSha256Lf": "febe2af2947accd0a1152acb872cd496d25b5c73f2f9477aa2bf599a704e740d",
+      "objectSha256": "a706b819fe6e20b4b93795089100c018d3dc22e195edbd9423221b41662a769f"
+    },
+    "AuditConcreteKeySelectionEuclidJoin61": {
+      "sourceSha256Lf": "552e41e8c633df6caa6477414c5dc6d44a48b1ba9270ced780aede76d3111e0e",
+      "objectSha256": "591b605be9cad21a79ea5593627a6be1b872d374e19fb833e0ce2dee7abd89db"
+    }
+  },
+  "memoryNote": "The two fresh modules compiled sequentially with -j 1 -M 2048 -DwarningAsError=true; unchanged period, criterion and Euclid prerequisites were rebuilt in isolated scratch."
+}

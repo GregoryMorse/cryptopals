@@ -66,6 +66,8 @@ The checked [coordinate-criterion receipt](benchmarks/concrete-key-selection-cri
 
 The checked [manual Euclid bridge](benchmarks/key-selection-euclid61-proofs.json) replaces the abstract coefficient inverse with `SubgroupArithmetic57.inverseLoop` through `AffineManualInverse.inverse`. For every valid coefficient it returns the same selected base and public point; coefficient zero returns no base. The four-choice theorem composes this route with the exact group equation in both message-coefficient branches. The remaining manual scalar/curve operations and host-code equivalence are separate obligations.
 
+The checked [concrete Euclid/coordinate join](benchmarks/concrete-key-selection-euclid-join61-proofs.json) composes the variable coordinate criterion, actual four-choice selector, manual coefficient inverse, exact verification group equation, and full-order distinct curve points in one Lean statement. Its premises are an accepted original coordinate criterion and a nonzero public scalar. The result does not yet identify the Python/C# scalar and curve operations with the Lean definitions or establish the whole-input failure law.
+
 The prime-order field condition is `q > 4`. Step 3 has a separate obligation
 for the zero message coefficient. Its behavior is algebraic and applies
 regardless of the parameter sampling law.
