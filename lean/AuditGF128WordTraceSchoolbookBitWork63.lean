@@ -1,0 +1,8 @@
+import GF128WordTraceSchoolbookBitWork63
+
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.square_dividend_bit_result
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_loop_bit_result
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_loop_bit_charge_le_counts
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_result
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_charge_le_counts
+#print axioms Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_charge_le_modulus

@@ -1,0 +1,65 @@
+{
+  "scope": "F18-T4 source-shaped GF(2^128) schoolbook squaring bit-position work through the finite EDF tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 18,
+  "theoremNames": [
+    "Cryptopals.GF128WordSchoolbookBitWork63.xor_row_bit_result",
+    "Cryptopals.GF128WordSchoolbookBitWork63.xor_row_bit_charge_le",
+    "Cryptopals.GF128WordSchoolbookBitWork63.xor_rows_bit_result",
+    "Cryptopals.GF128WordSchoolbookBitWork63.xor_rows_bit_charge_le",
+    "Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_result",
+    "Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_charge_le_counts",
+    "Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_charge_le_lengths",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.square_dividend_bit_result",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_loop_bit_result",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_loop_bit_charge_le_counts",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_result",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_charge_le_counts",
+    "Cryptopals.GF128WordTraceSchoolbookBitWork63.trace_mod_bit_charge_le_modulus",
+    "Cryptopals.PolynomialEDFSchoolbookBitTreeWork63.scan_schoolbook_bit_result",
+    "Cryptopals.PolynomialEDFSchoolbookBitTreeWork63.node_schoolbook_bit_cap_eq",
+    "Cryptopals.PolynomialEDFSchoolbookBitTreeWork63.node_schoolbook_bit_cap_mono",
+    "Cryptopals.PolynomialEDFSchoolbookBitTreeWork63.scan_schoolbook_bit_charge_le",
+    "Cryptopals.PolynomialEDFSchoolbookBitTreeWork63.tree_schoolbook_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordSchoolbookBitWork63": {
+      "sourceSha256Lf": "7f2e30b9e32b20099238eaeb8ac0a9ead1ab150d2540aea4f2374b42098bbfe1",
+      "objectSha256": "dd2d89caf75d61d0f4bce37b5250015828aad5810551b9133e73df05dd0c46c3"
+    },
+    "AuditGF128WordSchoolbookBitWork63": {
+      "sourceSha256Lf": "dedb1c0775d2830b930b811fa154a3e0ae9027ae17da8b9e5c2e9c485d5261aa",
+      "objectSha256": "0c4807aed7e6abf09fbc9a31b8917856870f29bcee22a060d67e9f1b95a26afd"
+    },
+    "GF128WordTraceSchoolbookBitWork63": {
+      "sourceSha256Lf": "7209cd3e94c122cd4b68c0d866ff729606ebdb7f06562877376646682930fe67",
+      "objectSha256": "f75864237907e5a7cb4c229e1aa94a66391ca128bce80f88bfc03bd84424b138"
+    },
+    "AuditGF128WordTraceSchoolbookBitWork63": {
+      "sourceSha256Lf": "e5b698f5c507b4d682a10f88355f4a11098cab5d14a2a19283f0c3a4a0286a76",
+      "objectSha256": "c7fe789127d3846cf4805be853b7985131aaba5c8e16b33fc105f53fac7dbe1b"
+    },
+    "PolynomialEDFSchoolbookBitTreeWork63": {
+      "sourceSha256Lf": "93720fb07874e06df19b263f2defda7eafd77fb2869c49e8844d641917753e9d",
+      "objectSha256": "06ce96f17662a5e465c4db91f092383c721cc188d12af720347248f8751cda40"
+    },
+    "AuditPolynomialEDFSchoolbookBitTreeWork63": {
+      "sourceSha256Lf": "40a1ba156fee21688a33c051451e4dd1b6af80f74167bb3893163ebaa165933b",
+      "objectSha256": "eb0842bb87c9d771ca7e45be783e0243633a2ae12977087f3c7bf1f799a67a4f"
+    }
+  },
+  "claim": "The source-shaped schoolbook multiply returns the executable result. For root degree D, schoolbook squaring across the finite EDF tree is bounded by [2*(128*D)*(D+1)^2*(128*D)*(770*128)]*(2*D-1) bit-position units.",
+  "buildNote": "Six new modules and exact-name audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true after rebuilding missing imported modules. All 18 audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The bit-position charge model does not verify BitVec library internals or CPU timing.",
+    "This charges schoolbook field multiplications in trace squaring, including both syntactic evaluations per tested EDF candidate. It excludes division and GCD field operations.",
+    "Other EDF list bookkeeping, non-EDF factorization stages, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}

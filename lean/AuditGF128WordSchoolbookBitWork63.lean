@@ -1,0 +1,9 @@
+import GF128WordSchoolbookBitWork63
+
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.xor_row_bit_result
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.xor_row_bit_charge_le
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.xor_rows_bit_result
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.xor_rows_bit_charge_le
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_result
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_charge_le_counts
+#print axioms Cryptopals.GF128WordSchoolbookBitWork63.schoolbook_bit_charge_le_lengths
