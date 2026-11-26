@@ -1,0 +1,7 @@
+import GF128WordMonicWork63
+
+#print axioms Cryptopals.GF128WordMonicWork63.scale_words_length
+#print axioms Cryptopals.GF128WordMonicWork63.monic_work_result
+#print axioms Cryptopals.GF128WordMonicWork63.monic_work_cells_le
+#print axioms Cryptopals.GF128WordMonicWork63.monic_work_field_mul_le
+#print axioms Cryptopals.GF128WordMonicWork63.monic_work_field_inverse_le

@@ -1,0 +1,51 @@
+{
+  "scope": "F18-T4 GF(2^128) word-polynomial monic normalization work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.GF128WordMonicWork63.scale_words_length",
+    "Cryptopals.GF128WordMonicWork63.monic_work_result",
+    "Cryptopals.GF128WordMonicWork63.monic_work_cells_le",
+    "Cryptopals.GF128WordMonicWork63.monic_work_field_mul_le",
+    "Cryptopals.GF128WordMonicWork63.monic_work_field_inverse_le",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.gcd_loop_length_le",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_monic_result",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_monic_division_cells",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_gcd_length_le",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_monic_cells_le",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_monic_field_mul_le",
+    "Cryptopals.PolynomialEDFCandidateMonicWork63.candidate_monic_field_inverse_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128WordMonicWork63": {
+      "sourceSha256Lf": "7f4b256c42e8767b46249caa7d0cb2148159c77d83fab39443688cad0dfbab3e",
+      "objectSha256": "74948026de97a09ced2099b3f8029c8f89f505daa46406ca818b52a75ac30d7c"
+    },
+    "AuditGF128WordMonicWork63": {
+      "sourceSha256Lf": "9629a3686bbeee574c3daa6154322d685bad3275c4bcecec0b976d7a8cd566f7",
+      "objectSha256": "25ea8d77584df933e35b805d692b82ac4b4c8fad46b2736e3c5dc75fb359dc1b"
+    },
+    "PolynomialEDFCandidateMonicWork63": {
+      "sourceSha256Lf": "79dc2a327ab41a5e03b568505d4a0f225102d40278e80c31cb47a9d88a309798",
+      "objectSha256": "a5834e0ced02ccb9e958847b9649e4a0d408d82a5282ec834e0f599ef99b3c13"
+    },
+    "AuditPolynomialEDFCandidateMonicWork63": {
+      "sourceSha256Lf": "b65b8d62f36534ca34dab663efe8ca9e1295d716f27ab438d1fe7ed3bd220952",
+      "objectSha256": "410f42a1893446323f92b2b5c959561fe558cf93e2c64e71512a986a457c1b29"
+    }
+  },
+  "claim": "The charged word-list normalization returns the executable monicWords result. For raw input length N it charges at most 4N traversed list cells, N fixed-width field multiplications and one field inversion. An EDF candidate's Euclidean GCD result has length at most its bucket length M; therefore candidate monic normalization charges at most 4M cells, M field multiplications and one inversion, while its division-cell charge equals the previously audited candidate charge.",
+  "buildNote": "The four new modules and both exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Existing division, GCD, trace and candidate-cell dependencies were rebuilt in the same scratch LEAN_PATH. All twelve audited names depend only on standard Lean axioms.",
+  "limits": [
+    "The operational cell charge counts initial trim, final-coefficient lookup, coefficient scaling and final trim. Fixed-width field multiplication and inversion bit costs are separate.",
+    "Candidate normalization charges are not yet aggregated over the EDF scan/tree. Schoolbook multiplication and factorization stages outside EDF remain open.",
+    "Host Python/C# correspondence remains separate. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}
