@@ -1120,6 +1120,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked EDF predicate-list dependency:** `docs/benchmarks/polynomial-edf-predicate-list-work63-proofs.json` (8 exact names). `Cryptopals.PolynomialEDFPredicateListWork63.trace_split_length_le` derives the monic trace-gcd coefficient bound from polynomial divisibility. The first-match predicate is charged at most `5*M+1` list operations per tested candidate of modulus width `M`; `schedule_predicate_tree_cost_le` composes that charge with scan-order construction and the initial trim/length over the finite EDF tree. The result is a source-shaped mathematical list-operation bound. Other EDF bookkeeping, non-EDF stages, host correspondence, and F18-T4 remain open.
 
+**Checked EDF covered-cost aggregate:** `docs/benchmarks/polynomial-edf-covered-total-work63-proofs.json` (3 exact names). `Cryptopals.PolynomialEDFCoveredTotalWork63.tree_covered_edf_node_work_le` sums the checked schedule/predicate, coefficient-list, trace-accumulator, coefficient-XOR and fixed-width field-operation charges over the same finite EDF recursion tree under one root-degree cap. This is the aggregate of covered source-shaped costs only; other EDF bookkeeping, non-EDF factorization stages, host correspondence and F18-T4 remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

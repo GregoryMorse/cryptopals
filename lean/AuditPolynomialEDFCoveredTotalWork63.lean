@@ -1,0 +1,5 @@
+import PolynomialEDFCoveredTotalWork63
+
+#print axioms Cryptopals.PolynomialEDFCoveredTotalWork63.covered_edf_node_work_le
+#print axioms Cryptopals.PolynomialEDFCoveredTotalWork63.covered_edf_node_work_cap_mono
+#print axioms Cryptopals.PolynomialEDFCoveredTotalWork63.tree_covered_edf_node_work_le

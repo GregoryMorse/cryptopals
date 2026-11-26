@@ -1,0 +1,34 @@
+{
+  "scope": "F18-T4 aggregate of checked EDF source-shaped operation charges over one recursive bucket tree",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCoveredTotalWork63.covered_edf_node_work_le",
+    "Cryptopals.PolynomialEDFCoveredTotalWork63.covered_edf_node_work_cap_mono",
+    "Cryptopals.PolynomialEDFCoveredTotalWork63.tree_covered_edf_node_work_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFCoveredTotalWork63": {
+      "sourceSha256Lf": "1ecc458ba2d4a20508a4c538e63f4449a474524a7b2aad2cc2c9faadcd8d7078",
+      "objectSha256": "589b3b83b4f787bbd82dc2e2209f2f3ccc8f916fc54711a7e5271449051cecff"
+    },
+    "AuditPolynomialEDFCoveredTotalWork63": {
+      "sourceSha256Lf": "42d156a0d7e5e9cfdd3d5a1a7916f398458b871412d485c4e41a97ad8d087e30",
+      "objectSha256": "b447d984a8ca32989446eee484175cb55fdac7e2b2e26404de969be7ebfa1d26"
+    }
+  },
+  "claim": "For an EDF bucket of root degree D, the sum of the checked schedule, predicate, coefficient-list, trace-accumulator, coefficient-XOR, and fixed-width field-operation charges over the finite recursion tree is at most coveredEDFNodeWorkCap(D)*(2*D-1).",
+  "buildNote": "The two new modules and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The 37 missing prerequisite modules were compiled locally under the same settings.",
+  "limits": [
+    "The aggregate is a sum of checked source-shaped charges. It does not prove library-internal costs, CPU timing, or Python/C# correspondence.",
+    "Other EDF bookkeeping and any primitive work not represented by the five summands remain outside this theorem. The named counters may conservatively overlap.",
+    "Normalization, square-free decomposition, distinct-degree splitting, deterministic fallback, and certificate/host conversion work remain open. F18-T4 and challenge 63 remain partial."
+  ]
+}
