@@ -1,0 +1,43 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 12,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted certificate factor-wise Rabin irreducibility loop work.",
+  "claim": "The counted result equals each source irreducibility check. For accepted degree budget D, total Rabin rounds <= D, GCD calls <= D, and 128-bit squaring steps <= 128D.",
+  "limits": [
+    "Prime-divisor target preprocessing and per-round field/bit arithmetic are not charged here.",
+    "Rejected inputs, other certificate checks, factor search, and whole-challenge cost remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateRabinWork63.factor_nonempty",
+    "Cryptopals.PolynomialCertificateRabinWork63.factor_input_degree",
+    "Cryptopals.PolynomialCertificateRabinWork63.factor_input_positive",
+    "Cryptopals.PolynomialCertificateRabinWork63.counted_for_result",
+    "Cryptopals.PolynomialCertificateRabinWork63.counted_for_rounds_le_degree",
+    "Cryptopals.PolynomialCertificateRabinWork63.counted_for_gcds_le_rounds",
+    "Cryptopals.PolynomialCertificateRabinWork63.rounds_sum_le_weight",
+    "Cryptopals.PolynomialCertificateRabinWork63.gcds_sum_le_rounds_sum",
+    "Cryptopals.PolynomialCertificateRabinWork63.acceptedGood",
+    "Cryptopals.PolynomialCertificateRabinWork63.accepted_rabin_rounds_le_degree",
+    "Cryptopals.PolynomialCertificateRabinWork63.accepted_rabin_gcds_le_degree",
+    "Cryptopals.PolynomialCertificateRabinWork63.accepted_rabin_squarings_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateRabinWork63": {
+      "objectSha256": "a163dc1c6d02a280d3ab756774c5ee0c4aac35abe13164994e799ad69efac71a",
+      "sourceSha256Lf": "2db64f4e8b0ab3d9cc0f4b54463fcdf3cb222f440fb95eb31eddcc435619e8b9"
+    },
+    "AuditPolynomialCertificateRabinWork63": {
+      "objectSha256": "4c4ff1f2cf3a46b68b9c2494950074325c2a6e73bc46ebe1fb4549e1b17b879f",
+      "sourceSha256Lf": "90ca5326117ab037106ab7a9adb40ffb761d3813b6e812f47ec16c48d3bcca8e"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
