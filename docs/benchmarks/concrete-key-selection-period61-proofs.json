@@ -9,7 +9,7 @@
     "propext"
   ],
   "scope": "Challenge 61 exact prime-order period of the selected elliptic-curve base and concrete coordinate preservation.",
-  "claim": "For every nonzero scalar, scalarPoint has the certified prime order. With nonzero r, s, public scalar and original verification point, the complete four-choice selection, including zero message coefficient, yields a selected curve base of that exact order, distinct selected base and public curve points, and equality of the actual curve x-coordinate.",
+  "claim": "For every nonzero scalar, scalarPoint has the certified prime order. With nonzero r, s, public scalar and original verification point, the complete four-choice selection, including zero message coefficient, yields selected curve base and public points both of that exact order, both distinct from the original curve points, and equality of the actual curve x-coordinate.",
   "limits": [
     "The theorem carries the listed nonzero and fixed certified-subgroup premises.",
     "It does not prove executable host/manual arithmetic correspondence or the complete failure law.",
@@ -21,8 +21,8 @@
   ],
   "freshCheckedModules": {
     "ConcreteKeySelectionPeriod61": {
-      "sourceSha256Lf": "8886320aae2de231110b7c07b3ad6a629e9a8f67e00e42c4b6f7103cd543d0bf",
-      "objectSha256": "df42658c975ace8cbe7b6f22f8bc8dc891a3cceffafda5523e4dd24f6742aeef"
+      "sourceSha256Lf": "d38d72f42bbdfde580a0cb8f5f16d679266e68505fe7ce72b3f4d1fda9d5e4f6",
+      "objectSha256": "a2e9071c5457b73a24614627d5708be068148106bbd5bc175de4c36c73f32b18"
     },
     "AuditConcreteKeySelectionPeriod61": {
       "sourceSha256Lf": "b729b0772c327b802491099c876e99d74767488075dd14c17a2d3dccdbea7bd9",

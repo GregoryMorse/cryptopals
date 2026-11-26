@@ -57,6 +57,7 @@ theorem chosen_curve_base_full_order
       index < 4 ∧
       Good u v target (1 : Scalar) publicScalar chosen ∧
       addOrderOf (scalarPoint newBase) = challenge60Order ∧
+      addOrderOf (scalarPoint newPublic) = challenge60Order ∧
       scalarPoint newBase ≠ scalarPoint (1 : Scalar) ∧
       scalarPoint newPublic ≠ scalarPoint publicScalar ∧
       ConcreteCurveX61.xCoordinate
@@ -80,7 +81,14 @@ theorem chosen_curve_base_full_order
       selectedBase u v target ((index + 1 : Nat) : Scalar) ≠ 0 :=
     selected_base_nonzero u v ((index + 1 : Nat) : Scalar)
       target good.2.1 targetNonzero
+  have publicPointNonzero :
+      selectedPublic u v target ((index + 1 : Nat) : Scalar) ≠ 0 := by
+    change ((index + 1 : Nat) : Scalar) *
+      selectedBase u v target ((index + 1 : Nat) : Scalar) ≠ 0
+    exact mul_ne_zero good.1 baseNonzero
   exact ⟨index, found, bound, good,
-    scalar_point_exact_order _ baseNonzero, baseDistinct, publicDistinct, mapped⟩
+    scalar_point_exact_order _ baseNonzero,
+    scalar_point_exact_order _ publicPointNonzero,
+    baseDistinct, publicDistinct, mapped⟩
 
 end Cryptopals.ConcreteKeySelectionPeriod61
