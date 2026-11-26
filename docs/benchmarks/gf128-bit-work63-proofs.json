@@ -1,0 +1,37 @@
+{
+  "scope": "F18-T4 GF(2^128) fixed-width field multiplication bit-position work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.GF128BitWork63.multiply_while_work_result",
+    "Cryptopals.GF128BitWork63.multiply_while_work_rounds_le",
+    "Cryptopals.GF128BitWork63.multiply_while_work_primitive_counts",
+    "Cryptopals.GF128BitWork63.multiply_while_bit_units_eq",
+    "Cryptopals.GF128BitWork63.multiply_work_result",
+    "Cryptopals.GF128BitWork63.multiply_work_bit_units_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128BitWork63": {
+      "sourceSha256Lf": "8db972b3eb7377d9ca44f1913bfa9af7c3dbbb0bb1cb6dc0797d206b1ab8b38c",
+      "objectSha256": "b2c6b00a0389355fd3b2257a248b649e8856d39fcf159d71c43ee89fa47c472f"
+    },
+    "AuditGF128BitWork63": {
+      "sourceSha256Lf": "5da4c95dacca61f0a387c3a99ff8dc94727b54a8cbe2b1412d8ea4af563406b4",
+      "objectSha256": "37b44e5f488f5c0b64162d977d865eca84297b3a514607915317a71671620263"
+    }
+  },
+  "claim": "The instrumented early-exit multiplyWhile recurrence returns the executable GF128Bit.multiply result and executes at most 128 active rounds. Each active round uses two 128-bit word shifts, two 128-bit word XORs, two 128-bit selections and two bit reads. Charging at most 128 bit positions per word operation gives exactly 770 units per active round and at most 770*128 = 98,560 units per field multiplication.",
+  "buildNote": "Two new modules and the exact-name axiom audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. All six audited names depend only on standard Lean axioms.",
+  "limits": [
+    "This is an explicit mathematical bit-position charge model for the source-shaped fixed-width recurrence. It does not prove a particular BitVec library implementation or CPU instruction timing.",
+    "The inverseWord exponentiation call count and cost, aggregate division/normalization/schoolbook multiplication bit costs, and other EDF list bookkeeping remain open.",
+    "Factorization stages outside EDF and host Python/C# correspondence remain open. F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

@@ -1,0 +1,8 @@
+import GF128BitWork63
+
+#print axioms Cryptopals.GF128BitWork63.multiply_while_work_result
+#print axioms Cryptopals.GF128BitWork63.multiply_while_work_rounds_le
+#print axioms Cryptopals.GF128BitWork63.multiply_while_work_primitive_counts
+#print axioms Cryptopals.GF128BitWork63.multiply_while_bit_units_eq
+#print axioms Cryptopals.GF128BitWork63.multiply_work_result
+#print axioms Cryptopals.GF128BitWork63.multiply_work_bit_units_le
