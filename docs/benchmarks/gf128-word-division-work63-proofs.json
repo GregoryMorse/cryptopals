@@ -1,0 +1,55 @@
+{
+  "scope": "F18-T4 manual GF(2^128) word-polynomial division work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 16,
+  "theoremNames": [
+    "Cryptopals.GF128WordDivisionSteps63.loop_with_steps_result",
+    "Cryptopals.GF128WordDivisionSteps63.loop_with_steps_le_fuel",
+    "Cryptopals.GF128WordDivisionSteps63.trim_words_length_le",
+    "Cryptopals.GF128WordDivisionSteps63.divide_words_with_steps_result",
+    "Cryptopals.GF128WordDivisionSteps63.divide_words_with_steps_le",
+    "Cryptopals.GF128WordDivisionCellWork63.xor_at_visits_le",
+    "Cryptopals.GF128WordDivisionCellWork63.xor_row_visits_le",
+    "Cryptopals.GF128WordDivisionCellWork63.division_step_remainder_length_le",
+    "Cryptopals.GF128WordDivisionCellWork63.step_cell_visits_le",
+    "Cryptopals.GF128WordDivisionCellWork63.loop_cell_visits_le",
+    "Cryptopals.GF128WordDivisionCellWork63.divide_words_cell_visits_le",
+    "Cryptopals.GF128WordDivisionCellWork63.quotient_size_le",
+    "Cryptopals.GF128WordDivisionCellWork63.divide_words_cell_visits_input_le",
+    "Cryptopals.GF128WordDivisionCellWork63.field_multiplication_charge_le",
+    "Cryptopals.GF128WordDivisionCellWork63.field_inverse_charge_le",
+    "Cryptopals.GF128WordDivisionCellWork63.manual_division_work_bound"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "freshCheckedModules": {
+    "GF128WordDivisionSteps63": {
+      "sourceSha256Lf": "e43cfca780169f2d6240c9b69290f34b65e257c0f5043526e924b338e272e862",
+      "objectSha256": "f8718fb653facc872a6392271fa6a451154ffde2c495711fef4058bda4a8066b"
+    },
+    "AuditGF128WordDivisionSteps63": {
+      "sourceSha256Lf": "4c5c1a16cf5f7c733e6764ca470e51ddd0aa02b133b1b29adc4a410a26d658b3",
+      "objectSha256": "abee894f73ca7c8b2b4533b752874055cb99973af631a39f670d507371006bec"
+    },
+    "GF128WordDivisionCellWork63": {
+      "sourceSha256Lf": "8be54ba174ebdf67020aa8047bad08340616da8b3b28e1a8b49bbfd09e85c358",
+      "objectSha256": "1c89400747c9db13267b96990854fd5e83884bda26a59520a70336517d4113ca"
+    },
+    "AuditGF128WordDivisionCellWork63": {
+      "sourceSha256Lf": "e3109596613a1226d99c78826ffc2f129c1615e265c5ba5264701368fab902e6",
+      "objectSha256": "09a3f3d0e04eb2ab56fd607cf8a75d383f4e4878c930d4c5b896231598c82c32"
+    }
+  },
+  "claim": "Source-shaped division-loop instrumentation returns the same quotient/remainder as the existing divideWords and executes at most D cancellation steps for raw dividend length D. An instrumented coefficient-list cost model charges the divisor-row indexed XORs, remainder trim pass and quotient indexed XOR. For raw divisor length V, one division charges at most D*(V*D+2*D+1) visited list cells, D*(V+2) fixed-width field multiplications and 2*D inversions.",
+  "buildNote": "The two new modules and their exact-name axiom audits compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The imported manual word-division module was the existing checked repository build.",
+  "limits": [
+    "This is a per-division charged model. It does not yet join all factorization stages or prove that every division input has the required degree cap.",
+    "The fixed-width field multiplication and inversion bit costs, list allocation costs, and host Python/C# correspondence are separate obligations.",
+    "F18-T4 and the complete challenge-63 work gate remain open."
+  ]
+}

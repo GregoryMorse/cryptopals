@@ -1,0 +1,13 @@
+import GF128WordDivisionCellWork63
+
+#print axioms Cryptopals.GF128WordDivisionCellWork63.xor_at_visits_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.xor_row_visits_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.division_step_remainder_length_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.step_cell_visits_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.loop_cell_visits_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.divide_words_cell_visits_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.quotient_size_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.divide_words_cell_visits_input_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.field_multiplication_charge_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.field_inverse_charge_le
+#print axioms Cryptopals.GF128WordDivisionCellWork63.manual_division_work_bound
