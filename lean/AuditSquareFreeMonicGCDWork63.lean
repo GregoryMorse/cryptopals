@@ -1,0 +1,16 @@
+import SquareFreeMonicGCDWork63
+
+#print axioms Cryptopals.GF128WordMonicGCDWork63.gcd_loop_result_length_le
+#print axioms Cryptopals.GF128WordMonicGCDWork63.gcd_words_result_length_le
+#print axioms Cryptopals.GF128WordMonicGCDWork63.monic_gcd_with_work_result
+#print axioms Cryptopals.GF128WordMonicGCDWork63.monic_gcd_cells_le
+#print axioms Cryptopals.GF128WordMonicGCDWork63.monic_gcd_field_multiplications_le
+#print axioms Cryptopals.GF128WordMonicGCDWork63.monic_gcd_field_inversions_le
+#print axioms Cryptopals.SquareFreeGcdPairTrace63.loop_pairs_length
+#print axioms Cryptopals.SquareFreeGcdPairTrace63.loop_pairs_width
+#print axioms Cryptopals.SquareFreeGcdPairTrace63.run_pairs_length
+#print axioms Cryptopals.SquareFreeGcdPairTrace63.run_pairs_width
+#print axioms Cryptopals.SquareFreeMonicGCDWork63.sum_charge_le
+#print axioms Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_cells_le
+#print axioms Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_multiplications_le
+#print axioms Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_inversions_le

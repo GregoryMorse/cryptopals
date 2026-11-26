@@ -1,0 +1,53 @@
+{
+  "scope": "F18-T4 source-shaped square-free GCD Euclidean and monic-normalization work across Yun rounds and recursive root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 14,
+  "theoremNames": [
+    "Cryptopals.GF128WordMonicGCDWork63.gcd_loop_result_length_le",
+    "Cryptopals.GF128WordMonicGCDWork63.gcd_words_result_length_le",
+    "Cryptopals.GF128WordMonicGCDWork63.monic_gcd_with_work_result",
+    "Cryptopals.GF128WordMonicGCDWork63.monic_gcd_cells_le",
+    "Cryptopals.GF128WordMonicGCDWork63.monic_gcd_field_multiplications_le",
+    "Cryptopals.GF128WordMonicGCDWork63.monic_gcd_field_inversions_le",
+    "Cryptopals.SquareFreeGcdPairTrace63.loop_pairs_length",
+    "Cryptopals.SquareFreeGcdPairTrace63.loop_pairs_width",
+    "Cryptopals.SquareFreeGcdPairTrace63.run_pairs_length",
+    "Cryptopals.SquareFreeGcdPairTrace63.run_pairs_width",
+    "Cryptopals.SquareFreeMonicGCDWork63.sum_charge_le",
+    "Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_cells_le",
+    "Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_multiplications_le",
+    "Cryptopals.SquareFreeMonicGCDWork63.total_monic_gcd_inversions_le"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "GF128WordMonicGCDWork63": {
+      "sourceSha256Lf": "b944e2e32427bc0b6723c2e1477fdacd8c7dc254e7864d4f83b9b71dd614ed28",
+      "objectSha256": "27c3cc41bb9d4e6435ac3b722e936bde26f248c3cd3595486b11030302b3f49f"
+    },
+    "SquareFreeGcdPairTrace63": {
+      "sourceSha256Lf": "5815b3ea329ba6d5882fed98bd170c16a9e70b3a330acd32080fe6db85ab34ed",
+      "objectSha256": "79bddad952608ab3bbccb8b0ba92cdc2bc0da8e016d65beabeb8029b13ca6a52"
+    },
+    "SquareFreeMonicGCDWork63": {
+      "sourceSha256Lf": "a9d659f761b86952b753a4f5f2da8770f3a2a52c6e4a7cfce8c0dc3540b263cd",
+      "objectSha256": "79967ac45f04b5e2e4b03211b14ef9ca5d7a6fafed0a3034ce41b7dfbb679bef"
+    },
+    "AuditSquareFreeMonicGCDWork63": {
+      "sourceSha256Lf": "15ac184a6e643d10237b9a20b9406b6016e480d3e36eecb03519917cc53c8cb2",
+      "objectSha256": "d9416ca0a080393f39afd61abdb785621099079471b561c251f5f45af003c5a2"
+    }
+  },
+  "claim": "The counted composition returns monicGcdWords. For input degree D, across source-shaped initial, shared-step, and emitted-layer GCD calls in all square-free root layers: Euclidean-plus-monic list cells <= (M*(M*(M*M+2*M+1))+4*M)*(5*D+1), monic field multiplications <= M*(5*D+1), and monic field inversions <= 5*D+1, where M=D+2.",
+  "buildNote": "Four new modules and exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true in an isolated temporary object directory; prerequisite modules were compiled there as needed.",
+  "limits": [
+    "Counts source-shaped GCD list cells and final monic-scaling field operations; it does not count bit cost of field multiplication/inversion or CPU timing.",
+    "Other Yun divisions, layer-list construction, square-free certificate work, non-EDF stages and Python/C# correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
