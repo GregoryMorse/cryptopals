@@ -173,4 +173,175 @@ theorem accepted_membership_cells_le_degree_square (entries : List Entry)
       Nat.mul_le_mul_left _ roundsBound
     _ = 2 * remaining * remaining := by ring
 
+def foundAppendCellsFor (entry : Entry) (good : SquareFreeSource63.Good entry) : Nat :=
+  let input := factorInput entry good
+  foundAppendWork (initial (RabinSource63.degree input)
+    (factor_input_positive entry good))
+
+theorem found_append_cells_for_le_square (entry : Entry)
+    (good : SquareFreeSource63.Good entry) :
+    foundAppendCellsFor entry good ≤
+      (entry.1.length - 1) * (entry.1.length - 1) := by
+  have per := trial_found_append_cells_le_square
+    (RabinSource63.degree (factorInput entry good))
+    (factor_input_positive entry good)
+  have degreeEq := factor_input_degree entry good
+  dsimp only [foundAppendCellsFor]
+  calc
+    _ ≤ RabinSource63.degree (factorInput entry good) *
+        RabinSource63.degree (factorInput entry good) := per
+    _ = (entry.1.length - 1) * (entry.1.length - 1) := by rw [degreeEq]
+
+def foundAppendCellsSum : (entries : List Entry) →
+    (∀ entry ∈ entries, SquareFreeSource63.Good entry) → Nat
+  | [], _ => 0
+  | entry :: rest, good =>
+      foundAppendCellsFor entry (good entry List.mem_cons_self) +
+        foundAppendCellsSum rest
+          (fun later member => good later (List.mem_cons_of_mem _ member))
+
+theorem found_append_cells_sum_le_uniform (entries : List Entry)
+    (good : ∀ entry ∈ entries, SquareFreeSource63.Good entry)
+    (limit : Nat)
+    (bound : ∀ entry ∈ entries, entry.1.length - 1 ≤ limit) :
+    foundAppendCellsSum entries good ≤
+      limit * SquareFreeDegreeBudget63.weight entries := by
+  induction entries with
+  | nil => simp [foundAppendCellsSum, SquareFreeDegreeBudget63.weight]
+  | cons entry rest ih =>
+      let first := good entry List.mem_cons_self
+      let later : ∀ e ∈ rest, SquareFreeSource63.Good e :=
+        fun e member => good e (List.mem_cons_of_mem _ member)
+      have laterBound : ∀ e ∈ rest, e.1.length - 1 ≤ limit :=
+        fun e member => bound e (List.mem_cons_of_mem _ member)
+      have headSquare := found_append_cells_for_le_square entry first
+      have degreeBound := bound entry List.mem_cons_self
+      have oneLe : 1 ≤ entry.2 := by
+        have positive := first.2.2.2.2
+        omega
+      have weighted : entry.1.length - 1 ≤
+          entry.2 * (entry.1.length - 1) := by
+        calc
+          _ = 1 * (entry.1.length - 1) := by simp
+          _ ≤ entry.2 * (entry.1.length - 1) :=
+            Nat.mul_le_mul_right _ oneLe
+      have head : foundAppendCellsFor entry first ≤
+          limit * (entry.2 * (entry.1.length - 1)) := by
+        calc
+          _ ≤ (entry.1.length - 1) * (entry.1.length - 1) := headSquare
+          _ ≤ limit * (entry.1.length - 1) :=
+            Nat.mul_le_mul_right _ degreeBound
+          _ ≤ limit * (entry.2 * (entry.1.length - 1)) :=
+            Nat.mul_le_mul_left _ weighted
+      have tail := ih later laterBound
+      simp only [foundAppendCellsSum, SquareFreeDegreeBudget63.weight]
+      calc
+        _ ≤ limit * (entry.2 * (entry.1.length - 1)) +
+            limit * SquareFreeDegreeBudget63.weight rest :=
+          Nat.add_le_add head tail
+        _ = limit * (entry.2 * (entry.1.length - 1) +
+            SquareFreeDegreeBudget63.weight rest) := by ring
+
+theorem accepted_found_append_cells_le_degree_square (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    foundAppendCellsSum entries (acceptedGood entries remaining accepted) ≤
+      remaining * remaining := by
+  let good := acceptedGood entries remaining accepted
+  have weight := (budget_check_sound entries remaining accepted).2
+  have bound : ∀ entry ∈ entries, entry.1.length - 1 ≤ remaining := by
+    intro entry member
+    have entryBound := member_degree_le_weight entries good entry member
+    rw [weight] at entryBound
+    exact entryBound
+  have work := found_append_cells_sum_le_uniform entries good remaining bound
+  rw [weight] at work
+  exact work
+
+def terminalAppendCellsFor (entry : Entry)
+    (good : SquareFreeSource63.Good entry) : Nat :=
+  (terminalAppend (RabinSource63.degree (factorInput entry good))
+    (factor_input_positive entry good)).2
+
+theorem terminal_append_cells_for_le (entry : Entry)
+    (good : SquareFreeSource63.Good entry) :
+    terminalAppendCellsFor entry good ≤ entry.1.length := by
+  have cells := terminal_append_cells_le_degree
+    (RabinSource63.degree (factorInput entry good))
+    (factor_input_positive entry good)
+  have degreeEq := factor_input_degree entry good
+  have positive := factor_input_positive entry good
+  unfold terminalAppendCellsFor
+  omega
+
+def terminalAppendCellsSum : (entries : List Entry) →
+    (∀ entry ∈ entries, SquareFreeSource63.Good entry) → Nat
+  | [], _ => 0
+  | entry :: rest, good =>
+      terminalAppendCellsFor entry (good entry List.mem_cons_self) +
+        terminalAppendCellsSum rest
+          (fun later member => good later (List.mem_cons_of_mem _ member))
+
+theorem terminal_append_cells_sum_le_weight (entries : List Entry) :
+    ∀ (good : ∀ entry ∈ entries, SquareFreeSource63.Good entry),
+      terminalAppendCellsSum entries good ≤
+        SquareFreeDegreeBudget63.weight entries + entries.length := by
+  induction entries with
+  | nil => intro good; simp [terminalAppendCellsSum, SquareFreeDegreeBudget63.weight]
+  | cons entry rest ih =>
+      intro good
+      let first := good entry List.mem_cons_self
+      let later : ∀ e ∈ rest, SquareFreeSource63.Good e :=
+        fun e member => good e (List.mem_cons_of_mem _ member)
+      have head := terminal_append_cells_for_le entry first
+      have tail := ih later
+      have oneLe : 1 ≤ entry.2 := by
+        have positive := first.2.2.2.2
+        omega
+      have weighted : entry.1.length - 1 ≤
+          entry.2 * (entry.1.length - 1) := by
+        calc
+          _ = 1 * (entry.1.length - 1) := by simp
+          _ ≤ entry.2 * (entry.1.length - 1) :=
+            Nat.mul_le_mul_right _ oneLe
+      have degreePositive : 0 < entry.1.length - 1 := by
+        have normalized := factor_input_positive entry first
+        rw [factor_input_degree] at normalized
+        exact normalized
+      simp only [terminalAppendCellsSum, SquareFreeDegreeBudget63.weight,
+        List.length_cons]
+      omega
+
+theorem accepted_terminal_append_cells_le_degree (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    terminalAppendCellsSum entries (acceptedGood entries remaining accepted) ≤
+      2 * remaining := by
+  let good := acceptedGood entries remaining accepted
+  have weight := (budget_check_sound entries remaining accepted).2
+  have cells := terminal_append_cells_sum_le_weight entries good
+  have count := SquareFreeDegreeBudget63.length_le_weight entries good
+  rw [weight] at cells count
+  omega
+
+theorem accepted_prime_list_and_trial_work_le (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    coveredPrimeWorkSum entries (acceptedGood entries remaining accepted) +
+      foundAppendCellsSum entries (acceptedGood entries remaining accepted) +
+        terminalAppendCellsSum entries (acceptedGood entries remaining accepted) ≤
+          remaining * remaining + 6 * remaining := by
+  have covered := accepted_covered_prime_work_le_degree entries remaining accepted
+  have found := accepted_found_append_cells_le_degree_square entries remaining accepted
+  have terminal := accepted_terminal_append_cells_le_degree entries remaining accepted
+  omega
+
+theorem accepted_prime_and_membership_work_le (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    coveredPrimeWorkSum entries (acceptedGood entries remaining accepted) +
+      foundAppendCellsSum entries (acceptedGood entries remaining accepted) +
+        terminalAppendCellsSum entries (acceptedGood entries remaining accepted) +
+          membershipCellsSum entries (acceptedGood entries remaining accepted) ≤
+            3 * remaining * remaining + 6 * remaining := by
+  have prep := accepted_prime_list_and_trial_work_le entries remaining accepted
+  have membership := accepted_membership_cells_le_degree_square entries remaining accepted
+  nlinarith
+
 end Cryptopals.PolynomialCertificatePrimeWork63

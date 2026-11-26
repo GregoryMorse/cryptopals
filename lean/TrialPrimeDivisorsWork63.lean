@@ -161,4 +161,114 @@ theorem primes_length_le_degree (degree : Nat) (positive : 0 < degree) :
   · simpa [h] using
       (show (loop (initial degree positive)).found.length ≤ degree + 1 by omega)
 
+def appendSingletonWithCells {α : Type} : List α → α → List α × Nat
+  | [], item => ([item], 1)
+  | head :: tail, item =>
+      let result := appendSingletonWithCells tail item
+      (head :: result.1, result.2 + 1)
+
+theorem append_singleton_result {α : Type} (xs : List α) (item : α) :
+    (appendSingletonWithCells xs item).1 = xs ++ [item] := by
+  induction xs with
+  | nil => rfl
+  | cons head tail ih => simp [appendSingletonWithCells, ih]
+
+theorem append_singleton_cells {α : Type} (xs : List α) (item : α) :
+    (appendSingletonWithCells xs item).2 = xs.length + 1 := by
+  induction xs with
+  | nil => rfl
+  | cons head tail ih => simp [appendSingletonWithCells, ih]
+
+def appendWithCells {α : Type} : List α → List α → List α × Nat
+  | [], suffix => (suffix, 1)
+  | head :: tail, suffix =>
+      let result := appendWithCells tail suffix
+      (head :: result.1, result.2 + 1)
+
+theorem append_with_cells_result {α : Type} (xs suffix : List α) :
+    (appendWithCells xs suffix).1 = xs ++ suffix := by
+  induction xs with
+  | nil => rfl
+  | cons head tail ih => simp [appendWithCells, ih]
+
+theorem append_with_cells_count {α : Type} (xs suffix : List α) :
+    (appendWithCells xs suffix).2 = xs.length + 1 := by
+  induction xs with
+  | nil => rfl
+  | cons head tail ih => simp [appendWithCells, ih]
+
+def countedNextFound {original : Nat} (state : State original) : List Nat × Nat :=
+  if state.divisor ∣ state.remaining then
+    appendSingletonWithCells state.found state.divisor
+  else (state.found, 0)
+
+theorem counted_next_found_result {original : Nat} (state : State original) :
+    (countedNextFound state).1 = (next state).found := by
+  by_cases divides : state.divisor ∣ state.remaining
+  · simp [countedNextFound, next, divides, append_singleton_result]
+  · simp [countedNextFound, next, divides]
+
+theorem counted_next_found_cells_le {original : Nat} (state : State original) :
+    (countedNextFound state).2 ≤ state.found.length + 1 := by
+  by_cases divides : state.divisor ∣ state.remaining
+  · simp [countedNextFound, divides, append_singleton_cells]
+  · simp [countedNextFound, divides]
+
+def foundAppendWork {original : Nat} (state : State original) : Nat :=
+  if _active : state.divisor * state.divisor ≤ state.remaining then
+    (countedNextFound state).2 + foundAppendWork (next state)
+  else 0
+  termination_by measure state
+  decreasing_by exact next_strict state _active
+
+theorem found_append_work_le {original : Nat} (state : State original) :
+    foundAppendWork state ≤
+      (state.found.length + rounds state) * rounds state := by
+  rw [foundAppendWork, rounds]
+  split
+  · have ih := found_append_work_le (next state)
+    have step := counted_next_found_cells_le state
+    have foundGrowth := next_found_length_le state
+    have mulGrowth := Nat.mul_le_mul_right (rounds (next state))
+      (show (next state).found.length + rounds (next state) ≤
+        state.found.length + 1 + rounds (next state) by omega)
+    nlinarith
+  · simp
+  termination_by measure state
+  decreasing_by apply next_strict; assumption
+
+theorem trial_found_append_cells_le_square (degree : Nat)
+    (positive : 0 < degree) :
+    foundAppendWork (initial degree positive) ≤ degree * degree := by
+  have work := found_append_work_le (initial degree positive)
+  have foundZero : (initial degree positive).found.length = 0 := rfl
+  rw [foundZero, Nat.zero_add] at work
+  have roundsBound := trial_rounds_le_degree degree positive
+  calc
+    foundAppendWork (initial degree positive) ≤
+        rounds (initial degree positive) * rounds (initial degree positive) := work
+    _ ≤ rounds (initial degree positive) * degree :=
+      Nat.mul_le_mul_left _ roundsBound
+    _ ≤ degree * degree := Nat.mul_le_mul_right _ roundsBound
+
+def terminalAppend (degree : Nat) (positive : 0 < degree) : List Nat × Nat :=
+  let terminal := loop (initial degree positive)
+  appendWithCells terminal.found
+    (if 1 < terminal.remaining then [terminal.remaining] else [])
+
+theorem terminal_append_result (degree : Nat) (positive : 0 < degree) :
+    (terminalAppend degree positive).1 = primes degree positive := by
+  unfold terminalAppend primes
+  exact append_with_cells_result _ _
+
+theorem terminal_append_cells_le_degree (degree : Nat) (positive : 0 < degree) :
+    (terminalAppend degree positive).2 ≤ degree + 1 := by
+  have growth := loop_found_growth_le_rounds (initial degree positive)
+  have roundBound := trial_rounds_le_degree degree positive
+  have foundZero : (initial degree positive).found.length = 0 := rfl
+  rw [foundZero, Nat.zero_add] at growth
+  unfold terminalAppend
+  rw [append_with_cells_count]
+  omega
+
 end Cryptopals.TrialPrimeDivisorsWork63
