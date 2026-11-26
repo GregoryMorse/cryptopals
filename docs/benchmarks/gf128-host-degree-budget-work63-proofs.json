@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 accepted finite-degree certificate precheck: factor-entry visits, coefficient-list length traversals, and reconstruction multiplication count.",
+  "claim": "For an accepted degree budget D, factor-entry visits are at most D+1, coefficient-list length visits at most 2D, and reconstruction multiplication calls at most D. The joined named charge is at most 4D+1.",
+  "limits": [
+    "The claim applies to accepted certificates; rejected inputs have no degree-based size bound.",
+    "The bound counts multiplication calls but not coefficient work inside each multiplication, factor search, or host-language runtime."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128HostDegreeBudgetWork63.degree_budget_with_visits_result",
+    "Cryptopals.GF128HostDegreeBudgetWork63.degree_budget_with_visits_le_length",
+    "Cryptopals.GF128HostDegreeBudgetWork63.length_le_reconstruction_multiplications",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_length_le_degree",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_visits_le_degree",
+    "Cryptopals.GF128HostDegreeBudgetWork63.coefficient_length_sum_le_weight_add_length",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_coefficient_length_sum_le_degree",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_precheck_cell_charge_le_degree",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_visits_and_reconstruction_le_degree",
+    "Cryptopals.GF128HostDegreeBudgetWork63.accepted_precheck_and_reconstruction_le_degree"
+  ],
+  "freshCheckedModules": {
+    "GF128HostDegreeBudgetWork63": {
+      "objectSha256": "240a4f0f37390095c7f64a841e6c39ae169b3f3f8af2772f58e261eb82e15b9c",
+      "sourceSha256Lf": "22cd2224c9b20a8293f9bff4485e0874e7ff83856e0062f7e67b4d5cca71d653"
+    },
+    "AuditGF128HostDegreeBudgetWork63": {
+      "objectSha256": "6fe49730b7a7af74dd387e9be2cc83b578d4fc46733a1415cf9720df0a9b5d49",
+      "sourceSha256Lf": "66e4db423d153ccece8e3a593d024f7cb5240dd92f47b85e9e4959dcdd59dfee"
+    }
+  },
+  "buildNote": "Compiled with Lean -j 1 -M 2048 -DwarningAsError=true against local Lean 4.35.0-rc3 prerequisite objects. Exact-name axiom audit passed."
+}
