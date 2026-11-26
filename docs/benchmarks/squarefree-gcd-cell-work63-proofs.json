@@ -1,0 +1,46 @@
+{
+  "scope": "F18-T4 source-shaped square-free Euclidean GCD division-cell work across Yun rounds and recursive root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.SquareFreeYunGcdCellWork63.gcd_cells_le_cap",
+    "Cryptopals.SquareFreeYunGcdCellWork63.remaining_length_le_measure",
+    "Cryptopals.SquareFreeYunGcdCellWork63.repeated_length_le_measure",
+    "Cryptopals.SquareFreeYunGcdCellWork63.loop_with_gcd_cells_result",
+    "Cryptopals.SquareFreeYunGcdCellWork63.loop_with_gcd_cells_le",
+    "Cryptopals.SquareFreeGcdCellRunWork63.derivative_length_le_input",
+    "Cryptopals.SquareFreeGcdCellRunWork63.input_width_eq_degree",
+    "Cryptopals.SquareFreeGcdCellRunWork63.run_gcd_cells_le_calls",
+    "Cryptopals.SquareFreeGcdCellRunWork63.run_gcd_cells_le_degree",
+    "Cryptopals.GF128WordGCDCellWork63.gcd_words_with_cells_result",
+    "Cryptopals.YunSource63.initial_measure"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeYunGcdCellWork63": {
+      "sourceSha256Lf": "15fcf6230acc158e121388199385be7d04c71b1b287e0bc5286ee239163844ae",
+      "objectSha256": "659eba8f10c2a52b1b34aca4ff6a4ff52c6155b8f775eb8b17128fe835e35bc3"
+    },
+    "SquareFreeGcdCellRunWork63": {
+      "sourceSha256Lf": "08bbbff393671d86ba639658e9c7500c552e0a96b46246f14b42dbadfed454cc",
+      "objectSha256": "5cc2930393c62ba5c94005357fd67f7a34ae635242369ec47f461d0a21865d77"
+    },
+    "AuditSquareFreeGcdCellWork63": {
+      "sourceSha256Lf": "54172eb7b9adadfe166045d6c321c50f7e02c580d3f5250b40b901fe0f217100",
+      "objectSha256": "91eef73fe44e99cbfdffb128241a2538e1723aedd64e33d7ad8978fc84bcc0ab"
+    }
+  },
+  "claim": "The counted Yun cell recurrence returns the executable loop result. Every Yun GCD operand length is bounded by the initial degree plus two via the decreasing measure. Across all recursive square-free layers, the Euclidean GCD division-cell charge is at most gcdCellCap(D+2)*(5*D+1), where gcdCellCap(M)=M*(M*(M*M+2*M+1)).",
+  "buildNote": "Three new modules and the exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Fourteen locally stale or absent prerequisite modules were compiled first in a temporary object directory.",
+  "limits": [
+    "The charge covers source-shaped coefficient-list visits in Euclidean divisions inside the monic GCD calls. It excludes final monic normalization, fixed-width field bit operations, and CPU timing.",
+    "Other Yun divisions, layer-list construction, square-free certificate work, non-EDF stages and Python/C# correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}
