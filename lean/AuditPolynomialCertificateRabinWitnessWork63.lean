@@ -1,0 +1,10 @@
+import PolynomialCertificateRabinWitnessWork63
+
+#print axioms Cryptopals.RabinWitnessGCDWork63.initial_cached_length_le
+#print axioms Cryptopals.RabinWitnessGCDWork63.step_cached_length_le
+#print axioms Cryptopals.RabinWitnessGCDWork63.witness_work_result
+#print axioms Cryptopals.RabinWitnessGCDWork63.witness_work_cells_le
+#print axioms Cryptopals.RabinWitnessGCDWork63.gcd_cells_run_le_counted_gcds
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessWork63.factor_witness_cells_le_counted
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessWork63.witness_cells_sum_le_counted
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessWork63.accepted_witness_cells_le_degree

@@ -1,0 +1,43 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 8,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomFreeNames": [],
+  "scope": "Challenge 63 accepted-certificate Rabin witness manual Euclidean and monic-normalization list cells.",
+  "claim": "The source-shaped witness counter returns the source result and charges only target-selected GCD calls, including early rejection. For accepted degree budget D, total witness cells are <= D * witnessCellCap(D+1).",
+  "limits": [
+    "Input-list XOR construction, field-operation bit costs, initial remainder, final comparison, rejected certificates, other certificate checks, and total factor-search work remain open.",
+    "The count is a source-shaped list-cell charge, not a machine-runtime claim."
+  ],
+  "theoremNames": [
+    "Cryptopals.RabinWitnessGCDWork63.initial_cached_length_le",
+    "Cryptopals.RabinWitnessGCDWork63.step_cached_length_le",
+    "Cryptopals.RabinWitnessGCDWork63.witness_work_result",
+    "Cryptopals.RabinWitnessGCDWork63.witness_work_cells_le",
+    "Cryptopals.RabinWitnessGCDWork63.gcd_cells_run_le_counted_gcds",
+    "Cryptopals.PolynomialCertificateRabinWitnessWork63.factor_witness_cells_le_counted",
+    "Cryptopals.PolynomialCertificateRabinWitnessWork63.witness_cells_sum_le_counted",
+    "Cryptopals.PolynomialCertificateRabinWitnessWork63.accepted_witness_cells_le_degree"
+  ],
+  "freshCheckedModules": {
+    "RabinWitnessGCDWork63": {
+      "objectSha256": "7d6a1b63c9867f58693d671f4e3529b0646dcd1d0a1cda6550ac4e4e2baebb9d",
+      "sourceSha256Lf": "d5b250afeb814b6e81ba996bfe7d35a15c0b4e208c50154e05a8816953bef099"
+    },
+    "PolynomialCertificateRabinWitnessWork63": {
+      "objectSha256": "c51e1b9084b80f4e6d704b863afe37f0d0a2ca7618ed40bac85541d967fb1592",
+      "sourceSha256Lf": "bee932a7d773e7b055adabb08a87efb9462c3522005fe0e9bfcbdfc4693d35f2"
+    },
+    "AuditPolynomialCertificateRabinWitnessWork63": {
+      "objectSha256": "ea31d422a00c86eeaf4127e9eccd3712c1fdd61315f8ca70826c2e2fc4da15b0",
+      "sourceSha256Lf": "1ec6f3610f256f70b997d354fb7e03cdf772a76245d7a936a38583356135c6e7"
+    }
+  },
+  "buildNote": "Compiled sequentially with Lean -j 1 -M 2048 -DwarningAsError=true using local prerequisites. Exact-name axiom audit passed."
+}
