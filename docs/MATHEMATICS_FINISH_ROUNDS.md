@@ -1100,6 +1100,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Checked fixed-width multiply dependency:** `docs/benchmarks/gf128-bit-work63-proofs.json` (6 exact names; the instrumented early-exit `multiplyWhile` returns the executable `multiply`, and uses at most 128 active rounds). Each active round charges two 128-bit shifts, two 128-bit XORs, two 128-bit selections and two bit reads, giving at most `770*128 = 98,560` bit-position units per field multiplication. This is a source-shaped operation-charge model, not a claim about a particular `BitVec` library implementation or CPU timing. Inversion exponentiation, aggregation of multiplication calls and other F18-T4 obligations remain open.
 
+**Checked fixed-width inversion dependency:** `docs/benchmarks/gf128-power-work63-proofs.json` (7 exact names; the instrumented square-and-multiply recurrence returns the executable `inverseWord`). The exponent `2^128 - 2` has exactly 128 halving steps, so the recurrence uses at most 256 field multiplications and charges at most `256*770*128 = 25,231,360` bit-position units. This is a mathematical charge for the source-shaped fixed-width recurrence; aggregate field-operation costs in EDF and the rest of F18-T4 remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

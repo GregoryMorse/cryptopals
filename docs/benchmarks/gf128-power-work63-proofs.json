@@ -1,0 +1,37 @@
+{
+  "scope": "F18-T4 GF(2^128) square-and-multiply inversion bit-position work",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.GF128PowerWork63.power_loop_work_result",
+    "Cryptopals.GF128PowerWork63.power_loop_work_calls_le",
+    "Cryptopals.GF128PowerWork63.power_loop_bit_charge_le_calls",
+    "Cryptopals.GF128PowerWork63.inverse_work_result",
+    "Cryptopals.GF128PowerWork63.halving_steps_inverse",
+    "Cryptopals.GF128PowerWork63.inverse_work_calls_le",
+    "Cryptopals.GF128PowerWork63.inverse_work_bit_charge_le"
+  ],
+  "allowedAxiomDependencies": [
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCheckedModules": {
+    "GF128PowerWork63": {
+      "sourceSha256Lf": "bfd9340a5235d9c8131d6b6eef5f59b7efc5f271df7924d4fb0fd97eb61e4317",
+      "objectSha256": "b7aa5d5354172a384ee529d650fd59e469d0761fa781197d97913495a2bbb7df"
+    },
+    "AuditGF128PowerWork63": {
+      "sourceSha256Lf": "28309090fcba90aed069beb839d7fddfd918e69dbba7f041c56fe8a3e8286b43",
+      "objectSha256": "faa05f3715db9c1164336fe4a5f8e6005c1cb141aeb72affb8e158be9082dd7d"
+    }
+  },
+  "claim": "The instrumented inverseWord exponentiation has the executable result, 128 halving steps, at most 256 field-multiplication calls, and at most 25,231,360 bit-position charge units under the GF128BitWork63 per-call model.",
+  "buildNote": "Both modules compiled with Lean -j 1 -M 2048 -DwarningAsError=true. The exact-name audit found only propext and Quot.sound.",
+  "limits": [
+    "Bit-position charges count source-shaped fixed-width operations; they do not verify CPU timing or the BitVec library implementation.",
+    "This does not yet aggregate inversion, division, normalization, and schoolbook field-operation charges over the full EDF tree.",
+    "Other EDF list bookkeeping, non-EDF factorization stages, and Python/C# correspondence remain open. F18-T4 and the challenge-63 work gate remain partial."
+  ]
+}

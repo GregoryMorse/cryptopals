@@ -1,0 +1,9 @@
+import GF128PowerWork63
+
+#print axioms Cryptopals.GF128PowerWork63.power_loop_work_result
+#print axioms Cryptopals.GF128PowerWork63.power_loop_work_calls_le
+#print axioms Cryptopals.GF128PowerWork63.power_loop_bit_charge_le_calls
+#print axioms Cryptopals.GF128PowerWork63.inverse_work_result
+#print axioms Cryptopals.GF128PowerWork63.halving_steps_inverse
+#print axioms Cryptopals.GF128PowerWork63.inverse_work_calls_le
+#print axioms Cryptopals.GF128PowerWork63.inverse_work_bit_charge_le
