@@ -8,11 +8,11 @@
     "Quot.sound",
     "propext"
   ],
-  "scope": "Challenge 63 cached DDF Euclidean GCD manual-division coefficient XOR calls over all square-free layers.",
-  "claim": "For input degree D, the DDF bucket GCD divisions charge at most D * ((D+3) * ((D+3) * ((D+3)+1))) coefficient XOR calls; the combined theorem prices this and previously checked named word XORs at 128 bits each.",
+  "scope": "One bucket GCD division component per active cached-DDF round across all square-free layers.",
+  "claim": "For input degree D, this once-per-round component costs at most D * ((D+3) * ((D+3) * ((D+3)+1))) coefficient XOR calls. The source evaluates the bucket three or seven times per round; the source-shaped total is in polynomial-ddf-source-xor-budget63-proofs.json.",
   "limits": [
-    "A source-shaped counted-call upper bound, not an exact execution trace or machine runtime.",
-    "Branch/list overhead, EDF, certificates, normalization, and host conversion remain open."
+    "This component does not cover the repeated source evaluations of the bucket GCD.",
+    "The counted-call charge is not an exact execution trace or machine runtime."
   ],
   "theoremNames": [
     "Cryptopals.GF128WordGCDXorWork63.division_xor_calls_le_cap",

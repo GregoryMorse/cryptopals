@@ -8,11 +8,11 @@
     "Quot.sound",
     "propext"
   ],
-  "scope": "Challenge 63 cached DDF direct quotient/cache and initial square-free-layer division coefficient-XOR-call upper charge.",
-  "claim": "For input degree D, the two nonunit-round divisions and one initial division per layer cost at most D * 3 * ((D+3) * ((D+3)+1)) coefficient XOR calls. The combined theorem prices these and prior named word XOR charges at 128 bits each.",
+  "scope": "Distinct current/cache division sites counted once per nonunit round, plus one initial division per square-free layer.",
+  "claim": "For input degree D, this once-per-site component costs at most D * 3 * ((D+3) * ((D+3)+1)) coefficient XOR calls. The source evaluates the current division twice per nonunit round; the source-shaped total is in polynomial-ddf-source-xor-budget63-proofs.json.",
   "limits": [
-    "A source-shaped counted-call upper bound, not an exact execution trace or machine runtime.",
-    "GCD division XORs, branch/list overhead, EDF, certificates, normalization, and host conversion remain open."
+    "This component does not cover the repeated source evaluation of the current division.",
+    "The counted-call charge is not an exact execution trace or machine runtime."
   ],
   "theoremNames": [
     "Cryptopals.PolynomialDdfDirectDivisionXorBudget63.division_xor_calls_le_cap",
