@@ -1,0 +1,43 @@
+{
+  "scope": "F18-T4 square-free coefficient-root GF(2^128) bit work across recursive root layers",
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "checkedExactNames": 12,
+  "theoremNames": [
+    "Cryptopals.SquareFreeRootBitWork63.square_iter_bit_result",
+    "Cryptopals.SquareFreeRootBitWork63.square_iter_bit_charge_le",
+    "Cryptopals.SquareFreeRootBitWork63.square_root_bit_result",
+    "Cryptopals.SquareFreeRootBitWork63.square_root_bit_charge_le",
+    "Cryptopals.SquareFreeRootBitWork63.square_root_trim_bit_result",
+    "Cryptopals.SquareFreeRootBitWork63.root_input_bit_result",
+    "Cryptopals.SquareFreeRootBitWork63.local_root_bit_charge_le",
+    "Cryptopals.SquareFreeRootBitWork63.root_run_bit_charge_le",
+    "Cryptopals.GF128BitWork63.multiply_work_result",
+    "Cryptopals.GF128BitWork63.multiply_work_bit_units_le",
+    "Cryptopals.SquareFreeSource63.root_degree_bound",
+    "Cryptopals.SquareFreePrimitiveRunWork63.remaining_length_le_input"
+  ],
+  "allowedAxiomDependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "freshCheckedModules": {
+    "SquareFreeRootBitWork63": {
+      "sourceSha256Lf": "adc7289e9d74780a3afb0d33f65af2676da5e15b2e9b4be89f7b232306734db7",
+      "objectSha256": "87c287d98eb1471615cff37f8818db0db57bce0aadb4276de5623a3f8127d126"
+    },
+    "AuditSquareFreeRootBitWork63": {
+      "sourceSha256Lf": "8afd4db1da3f546b0aca6e3e112b3a5fb528c93042e9fb388e6d1178cea59fd5",
+      "objectSha256": "d785cf9f3f590d3105ef8cf4e134f2cb44195413a30fae918164b0a4e4307694"
+    }
+  },
+  "claim": "The bit-counted 127-squaring iterator and parity-indexed coefficient-root recursion return the exact executable field values and rootInput coefficient list. With input degree D and per-multiplication bit cap B=770*128, all nonterminal recursive square-root layers charge at most 4*(127*B)*(D+1) field bit units.",
+  "buildNote": "Two new modules including exact-name audit compiled with Lean -j 1 -M 2048 -DwarningAsError=true. Three direct prerequisites compiled sequentially in a temporary object directory.",
+  "limits": [
+    "Counts the source-shaped GF(2^128) multiplication bit work inside coefficient-wise square roots. List-cell derivative/root work is bounded separately.",
+    "GCD/Yun division bit work is bounded in a separate receipt; sorting, certificates, distinct-degree and equal-degree stages, and host correspondence remain outside this theorem.",
+    "F18-T4 and challenge 63 remain partial."
+  ]
+}

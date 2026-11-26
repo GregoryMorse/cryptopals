@@ -1,0 +1,14 @@
+import SquareFreeRootBitWork63
+
+#print axioms Cryptopals.SquareFreeRootBitWork63.square_iter_bit_result
+#print axioms Cryptopals.SquareFreeRootBitWork63.square_iter_bit_charge_le
+#print axioms Cryptopals.SquareFreeRootBitWork63.square_root_bit_result
+#print axioms Cryptopals.SquareFreeRootBitWork63.square_root_bit_charge_le
+#print axioms Cryptopals.SquareFreeRootBitWork63.square_root_trim_bit_result
+#print axioms Cryptopals.SquareFreeRootBitWork63.root_input_bit_result
+#print axioms Cryptopals.SquareFreeRootBitWork63.local_root_bit_charge_le
+#print axioms Cryptopals.SquareFreeRootBitWork63.root_run_bit_charge_le
+#print axioms Cryptopals.GF128BitWork63.multiply_work_result
+#print axioms Cryptopals.GF128BitWork63.multiply_work_bit_units_le
+#print axioms Cryptopals.SquareFreeSource63.root_degree_bound
+#print axioms Cryptopals.SquareFreePrimitiveRunWork63.remaining_length_le_input
