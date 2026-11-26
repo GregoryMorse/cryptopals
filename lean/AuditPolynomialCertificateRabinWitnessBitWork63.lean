@@ -1,0 +1,5 @@
+import PolynomialCertificateRabinWitnessBitWork63
+
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessBitWork63.factor_witness_bits_le_counted
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessBitWork63.witness_bits_sum_le_counted
+#print axioms Cryptopals.PolynomialCertificateRabinWitnessBitWork63.accepted_witness_bits_le_degree

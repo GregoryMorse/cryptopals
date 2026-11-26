@@ -1227,6 +1227,19 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **F18-T4 accepted Rabin modular-square field bit charge (checked):** `docs/benchmarks/polynomial-certificate-rabin-square-bit-work63-proofs.json` audits 14 exact names. A source-shaped counter composes verified schoolbook multiplication and manual polynomial division, returns each executable modular square and the cached Rabin step, and follows the source early-stop controller. With accepted degree budget `D`, the charged field-operation bit positions are at most `D * 128 * squareBitCap(D + 1)`, where `squareBitCap(w) = w*w*(770*128) + (2*w)*((w+514)*(770*128))`. This bound covers these modular-square primitives only. Witness-GCD field bits, initial remainder, final comparison and other certificate work remain open; F18-T4 remains partial.
 
+**F18-T4 accepted Rabin field bit-charge dependency (checked):**
+`docs/benchmarks/gf128-word-monic-gcd-bit-work63-proofs.json` (4 exact names),
+`docs/benchmarks/rabin-witness-bit-work63-proofs.json` (3),
+`docs/benchmarks/polynomial-certificate-rabin-witness-bit-work63-proofs.json` (3), and
+`docs/benchmarks/polynomial-certificate-rabin-total-bit-work63-proofs.json` (1).
+The instrumented monic GCD returns the executable result and charges manual
+Euclidean divisions plus final monic normalization. The cached witness charge
+follows the source early-stop recurrence; accepted factor lists have witness
+charge at most `D * witnessBitCap (D + 1)`. Adding the checked modular-square
+and selected-XOR bounds gives a conservative accepted Rabin field bit charge of
+`D * (128 * squareBitCap (D + 1) + witnessBitCap (D + 1) +
+128 * witnessXorCap (D + 1))` when `budgetCheck entries D = true`. This covers the Rabin certificate component; total factor-search work,
+other stages, and host conversion remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

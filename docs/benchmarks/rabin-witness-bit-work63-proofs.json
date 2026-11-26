@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Cached Rabin witness GCD bit work.",
+  "claim": "The bit-costed witness returns the executable cached witness. The source-shaped early-stop recurrence charges only selected GCDs and is bounded by counted GCD calls times the width-dependent witness bit cap.",
+  "limits": [
+    "The theorem assumes a supplied modulus width bound; it is one witness stage.",
+    "The full F18 factor-search bit-work bound remains open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.RabinWitnessBitWork63.witness_bit_result",
+    "Cryptopals.RabinWitnessBitWork63.witness_bit_charge_le",
+    "Cryptopals.RabinWitnessBitWork63.gcd_bits_run_le_counted_gcds"
+  ],
+  "freshCheckedModules": {
+    "RabinWitnessBitWork63": {
+      "sourceSha256Lf": "42685ad2a49d5dc846a2ff97d1667554e6bfa7bc4bdd1a19e4f2fb9355c0fabc",
+      "objectSha256": "8af1c5834171922cd4878930944dfedf911b395045b177677ea9bee33a1ca263"
+    },
+    "AuditRabinWitnessBitWork63": {
+      "sourceSha256Lf": "cdb885b70bb4a823b5c69253360897c030a7dd72404c51367e586a7c90356b86",
+      "objectSha256": "3225c3f22bda7ac48419558d8c793cc42e7a2bccb635ede8cbdeca6eefc1cad8"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true against locally rebuilt prerequisites."
+}

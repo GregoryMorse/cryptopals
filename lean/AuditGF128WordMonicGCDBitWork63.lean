@@ -1,0 +1,6 @@
+import GF128WordMonicGCDBitWork63
+
+#print axioms Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_result
+#print axioms Cryptopals.GF128WordMonicGCDBitWork63.gcd_bit_result_length_le
+#print axioms Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_charge_le
+#print axioms Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_charge_le_width

@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Generic manual polynomial GCD and monic normalization bit work.",
+  "claim": "The instrumented Euclidean GCD and final monic normalization return the executable monicGcdWords result. Its bit charge has explicit input-length and uniform-width bounds.",
+  "limits": [
+    "This is a per-GCD field-operation charge, not total factorization cost.",
+    "The full F18 factor-search bit-work bound remains open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_result",
+    "Cryptopals.GF128WordMonicGCDBitWork63.gcd_bit_result_length_le",
+    "Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_charge_le",
+    "Cryptopals.GF128WordMonicGCDBitWork63.monic_gcd_bit_charge_le_width"
+  ],
+  "freshCheckedModules": {
+    "GF128WordMonicGCDBitWork63": {
+      "sourceSha256Lf": "49983af34349cafc8cc39ed2fd3bed1efd2d0c8a76bffb4de8be2ba12a2b246e",
+      "objectSha256": "1be5937d61b239c48085780676be4c6bf6631e2ef0ec77c2462ae0edb607f51b"
+    },
+    "AuditGF128WordMonicGCDBitWork63": {
+      "sourceSha256Lf": "b7b0eeb9bb9fbd22306155123777cddee59515d9a64845da6965bc7ae53d1774",
+      "objectSha256": "8ea1d4903bcc70f1a2a53a4d5e3bd7a1f7ebf64fcc9e999713759441885edc19"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true against locally rebuilt prerequisites."
+}

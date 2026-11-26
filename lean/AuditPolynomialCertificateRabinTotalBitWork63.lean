@@ -1,0 +1,3 @@
+import PolynomialCertificateRabinTotalBitWork63
+
+#print axioms Cryptopals.PolynomialCertificateRabinTotalBitWork63.accepted_rabin_bit_charge_le_degree

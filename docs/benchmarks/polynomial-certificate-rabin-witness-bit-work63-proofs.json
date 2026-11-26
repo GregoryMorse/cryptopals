@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Accepted Rabin certificate witness-GCD bit work.",
+  "claim": "For an factor list with budgetCheck entries D = true, the source-shaped witness GCD bit charge is at most D times witnessBitCap (D + 1).",
+  "limits": [
+    "The accepted budgetCheck premise is explicit; other certificate and factorization stages are separate.",
+    "The full F18 factor-search bit-work bound remains open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateRabinWitnessBitWork63.factor_witness_bits_le_counted",
+    "Cryptopals.PolynomialCertificateRabinWitnessBitWork63.witness_bits_sum_le_counted",
+    "Cryptopals.PolynomialCertificateRabinWitnessBitWork63.accepted_witness_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateRabinWitnessBitWork63": {
+      "sourceSha256Lf": "307af9e1deb4e87fddf75c84d577b3dcb06fbf2745bf999d88f6fb9a3f558092",
+      "objectSha256": "1be73fff92cda8faf24b57ae6f0e37502b1053e54b458cf912df946a9b399a81"
+    },
+    "AuditPolynomialCertificateRabinWitnessBitWork63": {
+      "sourceSha256Lf": "89888a2b8b326238b05d5e1777b4eb2b0fbbce8a2628f40761e38e9f853d8806",
+      "objectSha256": "4179133474e7c7d3244938f5f610b8c1f7a0d12d20dcce2a25de23b79dcc9f1c"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true against locally rebuilt prerequisites."
+}

@@ -1,0 +1,32 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 1,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Conservative accepted Rabin field bit-charge aggregate.",
+  "claim": "For an factor certificate with budgetCheck entries D = true, the sum of checked modular-square, witness-GCD and selected-XOR bit charges is at most D times (128 * squareBitCap (D + 1) + witnessBitCap (D + 1) + 128 * witnessXorCap (D + 1)).",
+  "limits": [
+    "This aggregate may double-count some primitive charges and does not include all control/list-cell, other factorization, reconstruction, or host-conversion costs.",
+    "The full F18 factor-search bit-work bound remains open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateRabinTotalBitWork63.accepted_rabin_bit_charge_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateRabinTotalBitWork63": {
+      "sourceSha256Lf": "989e9c548710df53cb5778bb79ed0c516353f1c14ef75ff8bb4585e918794c01",
+      "objectSha256": "bae7d9d8724275522f3453e87438638194fbcdf9400fc1503afc83d9518bb3b4"
+    },
+    "AuditPolynomialCertificateRabinTotalBitWork63": {
+      "sourceSha256Lf": "6b05ad5672e6b829cec0ee7133414ad9e2daddfd4ebe6cadb1125a1318e795c1",
+      "objectSha256": "a3c59475cd63d922625b4daf2545941618966a4f0a53b47e92c15c7a411b1c3b"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true against locally rebuilt prerequisites."
+}

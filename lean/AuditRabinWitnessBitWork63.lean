@@ -1,0 +1,5 @@
+import RabinWitnessBitWork63
+
+#print axioms Cryptopals.RabinWitnessBitWork63.witness_bit_result
+#print axioms Cryptopals.RabinWitnessBitWork63.witness_bit_charge_le
+#print axioms Cryptopals.RabinWitnessBitWork63.gcd_bits_run_le_counted_gcds
