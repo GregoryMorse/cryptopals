@@ -1,0 +1,11 @@
+import FiniteRsaCompleteSearch61
+
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.admissionFlag
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.pairScan
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.firstBoundedPair
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.admission_flag_spec
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.pair_scan_population
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.pair_scan_contains
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_isSome
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_sound
+#print axioms Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_total

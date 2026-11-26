@@ -1,0 +1,41 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 9,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 61 exhaustive finite selection over ordered 128-bit factor pairs.",
+  "claim": "The computable pairScan list contains every ordered 128-bit pair and has exactly 2^256 entries. The firstBoundedPair definition searches it using the bounded admission test. A result exists because the prior literal certified pair is admitted; every returned pair satisfies the original admission predicate.",
+  "limits": [
+    "The result relies on the prior literal certified witness for nonemptiness.",
+    "The list is astronomically large and no practical execution or running-time claim follows.",
+    "Only one cheap rejected-pair admissionFlag evaluation was executed; the full scan was not run.",
+    "General prime-pair generation, host-code equivalence, and the whole challenge failure bound remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.FiniteRsaCompleteSearch61.admissionFlag",
+    "Cryptopals.FiniteRsaCompleteSearch61.pairScan",
+    "Cryptopals.FiniteRsaCompleteSearch61.firstBoundedPair",
+    "Cryptopals.FiniteRsaCompleteSearch61.admission_flag_spec",
+    "Cryptopals.FiniteRsaCompleteSearch61.pair_scan_population",
+    "Cryptopals.FiniteRsaCompleteSearch61.pair_scan_contains",
+    "Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_isSome",
+    "Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_sound",
+    "Cryptopals.FiniteRsaCompleteSearch61.first_bounded_pair_total"
+  ],
+  "freshCheckedModules": {
+    "FiniteRsaCompleteSearch61": {
+      "sourceSha256Lf": "3e8feebf4390534d04d7a3c1bc3e234985602f7621e59573b27c2b6045bd3f4a",
+      "objectSha256": "a9a0bac65d5475ba7981d58cc370adf4361a87caa40b11782b660bd52c4a4d1f"
+    },
+    "AuditFiniteRsaCompleteSearch61": {
+      "sourceSha256Lf": "6b026d3f3bc9e45596bcab95a0a37997cd3f09632a22044f5baa946d6b701a1a",
+      "objectSha256": "998766f11fef01c544ce46e8e778d1287bb5055a8e5668f54afb1045c2e8d4f5"
+    }
+  },
+  "memoryNote": "Sequential fresh module and exact-name audit builds passed with -j 1 -M 2048 -DwarningAsError=true against six rebuilt local prerequisites."
+}
