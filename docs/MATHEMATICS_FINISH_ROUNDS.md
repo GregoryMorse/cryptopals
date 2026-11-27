@@ -1304,8 +1304,19 @@ work.
 certificate all return the unsorted output of the source-shaped recursion
 used by the square-free work analysis. The source variant sorts only after
 the recursive decomposition; the bridge deliberately compares the unsorted
-result. This establishes output equality, while the GCD/division trace-to-
-execution relation and total decomposition bit charge remain open.
+result. This establishes output equality; the paired trace and its bounded
+GCD/division bit charge are established immediately below.
+**F18-T4 paired square-free output and work traces (checked):**
+`docs/benchmarks/polynomial-square-free-trace-bridge63-proofs.json`
+(4 exact names). One source-shaped recursive execution emits the accepted
+unsorted layers together with its GCD-pair and Yun division-state traces.
+Lean proves that these projections equal the established `runPairs` and
+`runStates` traces. The resulting Euclidean GCD plus Yun division bit charge
+is bounded by `monicGcdBitCap (degree + 2) * (5 * degree + 1) +
+yunDivisionBitCap (degree + 2) * (2 * degree)` for canonical monic input.
+This is a partial decomposition charge: derivative/root construction,
+control/list operations, validation, DDF, EDF and total factor-search work
+remain outside it.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 source-shaped square-free output paired with Euclidean GCD and Yun division traces.",
+  "claim": "One recursive execution returns exactly the accepted checked layers and traces equal to runPairs and runStates; its GCD plus division bit charge is at most monicGcdBitCap (degree + 2) * (5 * degree + 1) + yunDivisionBitCap (degree + 2) * (2 * degree) for canonical monic input.",
+  "limits": [
+    "This partial charge excludes derivative and root construction, control/list operations, validation, DDF, EDF and total factor-search work.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialSquareFreeTraceBridge63.traced_run_projections",
+    "Cryptopals.PolynomialSquareFreeTraceBridge63.checked_eq_traced_entries",
+    "Cryptopals.PolynomialSquareFreeTraceBridge63.traced_bit_charge_eq_source",
+    "Cryptopals.PolynomialSquareFreeTraceBridge63.traced_bit_charge_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialSquareFreeTraceBridge63": {
+      "sourceSha256Lf": "1d8a7cb4bc529952ea4db2150e6605b09207ae7f81349b4f996cca60afb6ace0",
+      "objectSha256": "72d316cdbb6b111d2e516a61dd34dc1eadcd67aac428a70f337b63b66fb1a918"
+    },
+    "AuditPolynomialSquareFreeTraceBridge63": {
+      "sourceSha256Lf": "a37611e2961c781514d4cad9b44e6830df73bc286b902a3bde7717cf36baa5f7",
+      "objectSha256": "a462205b1cd86274df1087c9db508f1e543f1037eef906a484d978f61b51e41e"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}

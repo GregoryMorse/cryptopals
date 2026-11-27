@@ -1,0 +1,6 @@
+import PolynomialSquareFreeTraceBridge63
+
+#print axioms Cryptopals.PolynomialSquareFreeTraceBridge63.traced_run_projections
+#print axioms Cryptopals.PolynomialSquareFreeTraceBridge63.checked_eq_traced_entries
+#print axioms Cryptopals.PolynomialSquareFreeTraceBridge63.traced_bit_charge_eq_source
+#print axioms Cryptopals.PolynomialSquareFreeTraceBridge63.traced_bit_charge_le_degree
