@@ -244,6 +244,7 @@
     "docs/benchmarks/finite-affine-fiber-counts-proofs.json": "02d7d917954247d162f0d13e89cf13117cc826fbe8606a0afbd636d32e83c2cb",
     "docs/benchmarks/gcm65-affine-join65-proofs.json": "fbd1876fa09edb794e24204f4bb17ae7c1cb9a2cdc4e4d796ada4d3be317e11c",
     "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json": "3edb8dd0534b6cf514396115ee6fb59e83fc73c9726cddaf8250d9c11f4b68b8",
+    "docs/benchmarks/gcm65-byte-observation-join65-proofs.json": "f5a6b93b9be75784ce9d613e82447356ae5f0c5eef75f4a12c293548faee4f84",
     "docs/benchmarks/key-selection61-f16-t1-mathematics.json": "83cb2d626c23f8559a2adad0221691619a59be374ac0d481d72318c63c2e37bc",
     "docs/benchmarks/gcm63-framed-polynomial-proofs.json": "2307a933e1bd74c809da408df369689d25cbae0916591b6051b0e7c2874320a8",
     "docs/benchmarks/biased-source-lattice62-proofs.json": "a901e293751705aa1489d83081ff3e1497015bcf68a338ed520f207b2c38ceeb",
@@ -3519,7 +3520,8 @@
         "docs/benchmarks/finite-alternative-budget-proofs.json",
         "docs/benchmarks/finite-affine-fiber-counts-proofs.json",
         "docs/benchmarks/gcm65-affine-join65-proofs.json",
-        "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json"
+        "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json",
+        "docs/benchmarks/gcm65-byte-observation-join65-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f20.json"
@@ -3642,10 +3644,19 @@
         "principalFalseClosure": "A successful example, empirical result or narrower theorem cannot establish a broader mathematical conclusion whose additional premises are unproved.",
         "acceptance": "Every listed obligation must map to the exact accepted theorem signature or release check, its full premise list and retained evidence; the complete round receipt and ordered frontier must pass before successor acceptance."
       },
+      "checkedPartialEvidence": [
+        {
+          "receipt": "docs/benchmarks/gcm65-byte-observation-join65-proofs.json",
+          "receiptSha256": "f5a6b93b9be75784ce9d613e82447356ae5f0c5eef75f4a12c293548faee4f84",
+          "acceptanceField": "completeF20ByteObservationModel",
+          "checkedExactNames": 9,
+          "completeParent": false
+        }
+      ],
       "executionOrdinal": 7,
       "executionSummary": "65: affine offsets, exact solver completeness and finite work composition.",
       "estimateClass": "conditional reuse/composition",
-      "resultScope": "Checked generic affine consistency, complete solution coset and packed matrix rank. F20-T3 is checked for two supplied finite attempts. The second may depend on the first report, every terminal event has an exact disjoint count by its reporting attempt, and the work is the first charge plus the second only when reached. For a uniform finite population, explicit first-error, alternative-reach and conditional alternative-failure bounds compose to 2^-128. Seven further F20 declarations count finite affine fibers and inverse images. For an attained value the count is the size of the kernel, and an arbitrary event is weighted by the number of attainable values it contains. Conditioning on the first output restricts the second linear map to the first kernel. Its rank gives the conditional count and the singleton power-of-two bound. The all-word row, length and cancellation identities and the concrete event premises remain open."
+      "resultScope": "Checked generic affine consistency, complete solution coset and packed matrix rank. F20-T3 is checked for two supplied finite attempts. The second may depend on the first report, every terminal event has an exact disjoint count by its reporting attempt, and the work is the first charge plus the second only when reached. For a uniform finite population, explicit first-error, alternative-reach and conditional alternative-failure bounds compose to 2^-128. Seven further F20 declarations count finite affine fibers and inverse images. For an attained value the count is the size of the kernel, and an arbitrary event is weighted by the number of attainable values it contains. Conditioning on the first output restricts the second linear map to the first kernel. Its rank gives the conditional count and the singleton power-of-two bound. The all-word row and length identities and 17-coordinate cancellation theorem are checked. The full-word source-shaped byte observation and finite two-branch event law are also checked; actual host correspondence and practical total work remain open."
     },
     {
       "id": "F21",

@@ -47665,3 +47665,15 @@ name = "GCM64OptimizedSelection"
 
 [[lean_lib]]
 name = "GCM64OptimizedController"
+
+[[lean_lib]]
+name = "GCM64RetainedEdit"
+
+[[lean_lib]]
+name = "GCM65CompleteComposition"
+
+[[lean_lib]]
+name = "GCM65ByteObservationJoin65"
+
+[[lean_lib]]
+name = "AuditGCM65ByteObservationJoin65"

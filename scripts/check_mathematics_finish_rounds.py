@@ -184,9 +184,14 @@ def check():
                 assert not component['fullFailureProbabilityClaimed']
                 assert not component['nativeCodeChanged'] and not component['nativeCodeExecuted']
                 continue
-            if partial['acceptanceField'] == 'completeF19OptimizedPackedModel':
-                assert row['id'] == 'F19' and component['pureMathematicsOnly']
-                assert not component['completeF19T4'] and not component['completeF19']
+            if partial['acceptanceField'] in {
+                'completeF19OptimizedPackedModel', 'completeF20ByteObservationModel',
+            }:
+                expected_round = ('F19' if partial['acceptanceField'] ==
+                                  'completeF19OptimizedPackedModel' else 'F20')
+                assert row['id'] == expected_round and component['pureMathematicsOnly']
+                assert not component['complete' + expected_round + 'T4']
+                assert not component['complete' + expected_round]
                 assert not component['completeGoal'] and component['leanMemoryLimitMiB'] <= 2048
                 assert len(component['sourceSha256Lf']) == component['localDependencyClosureCount']
                 assert len(component['freshObjectSha256']) == component['directCompiledModuleCount']
