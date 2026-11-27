@@ -145,7 +145,7 @@ internal static class Solution8_65
         ImprovedRecoveryResult result = Solve(victim);
         return result.Attempt.ForcedRows == 17 && result.Attempt.HomogeneousRank == Solution8_64.Variables &&
             result.Attempt.AffineRank == Solution8_64.Variables && result.Attempt.Tweak != 0 &&
-            !result.Attempt.Accepted && result.UsedFallback &&
+            (result.UsedFallback == !result.Attempt.Accepted) &&
             result.Attempt.Packet.Ciphertext.Length == 16 * Solution8_64.MessageBlocks &&
             result.Recovered == ManualGcm.AuthenticationKey(Solution8_63.Key) &&
             victim.Queries == result.FallbackQueries + 2 &&

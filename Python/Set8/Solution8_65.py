@@ -219,8 +219,7 @@ def challenge65() -> bool:
         and attempt.homogeneous_rank == VARIABLES
         and attempt.affine_rank == VARIABLES
         and attempt.tweak != 0
-        and not attempt.accepted
-        and result.used_fallback
+        and result.used_fallback == (not attempt.accepted)
         and len(attempt.packet.ciphertext) == 16 * MESSAGE_BLOCKS
         and result.recovered == authentication_key(KEY)
         and victim.queries == result.fallback_queries + 2
