@@ -1541,6 +1541,16 @@ covered cached-route cap. Internal EDF split appends, other terminal
 construction, and the slower public DDF implementation are not covered.
 The full operational cost remains open.
 
+**F18-T4 recursive EDF output append work (checked):**
+`docs/benchmarks/polynomial-edf-split-append63-proofs.json`
+(5 exact names). The model counts the left-list cells copied by each
+`edfRun` recursive `++`. Structural induction on the executable splitter
+and the checked bucket-degree sum bound cap this work by `D*(2D-1)`
+across all cached-DDF buckets. This charge is added to the earlier
+covered cached-route cap. Other terminal/list construction and the
+complete operational runtime remain open; this theorem does not charge
+the slower public DDF implementation.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

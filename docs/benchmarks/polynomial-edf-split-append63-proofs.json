@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact EDF recursive left-list append charge and degree cap across the output-equivalent cached-DDF route.",
+  "claim": "Each recursive edfRun split copies its left output list. The total for certified DDF buckets is at most D*(2*D-1), and this charge can be added to the prior covered cached-route cap.",
+  "limits": [
+    "Only named list-copying charges are covered. Remaining terminal/list construction and full operational runtime are open.",
+    "This is the output-equivalent cached-DDF route, not a cost theorem for the slower public DDF implementation."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfSplitAppend63.split_append_cells_le_degree",
+    "Cryptopals.PolynomialEdfSplitAppend63.edf_split_append_cells_le_scaled",
+    "Cryptopals.PolynomialEdfSplitAppend63.checked_edf_split_append_cells_le",
+    "Cryptopals.PolynomialEdfSplitAppend63.factor_words_split_append_cells_le",
+    "Cryptopals.PolynomialEdfSplitAppend63.covered_cached_factor_with_appends_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfSplitAppend63": {
+      "sourceSha256Lf": "74e22df5637140f5dc279aadf35879fc133c2d4fc5e4f1a63dab5a8222d40000",
+      "objectSha256": "8926b54dbcc8da2ca7eb7086b7c100fcfe6bc1062464bdb4b27ac3a7e0e75616"
+    },
+    "AuditPolynomialEdfSplitAppend63": {
+      "sourceSha256Lf": "b15e111dbf96ba15fe075d264d7d1ba3e0256f936b75144bc07a6cf243bb6906",
+      "objectSha256": "c5b79ccb32918ddff5a5ce7a7d7ba6585608a117853b5913363c997b72fe94b8"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

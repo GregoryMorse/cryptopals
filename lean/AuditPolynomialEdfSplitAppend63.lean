@@ -1,0 +1,7 @@
+import PolynomialEdfSplitAppend63
+
+#print axioms Cryptopals.PolynomialEdfSplitAppend63.split_append_cells_le_degree
+#print axioms Cryptopals.PolynomialEdfSplitAppend63.edf_split_append_cells_le_scaled
+#print axioms Cryptopals.PolynomialEdfSplitAppend63.checked_edf_split_append_cells_le
+#print axioms Cryptopals.PolynomialEdfSplitAppend63.factor_words_split_append_cells_le
+#print axioms Cryptopals.PolynomialEdfSplitAppend63.covered_cached_factor_with_appends_le
