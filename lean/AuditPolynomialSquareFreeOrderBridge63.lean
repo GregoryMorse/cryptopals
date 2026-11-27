@@ -1,0 +1,4 @@
+import PolynomialSquareFreeOrderBridge63
+
+#print axioms Cryptopals.PolynomialSquareFreeOrderBridge63.unsorted_perm_run
+#print axioms Cryptopals.PolynomialSquareFreeOrderBridge63.checked_layers_perm_source

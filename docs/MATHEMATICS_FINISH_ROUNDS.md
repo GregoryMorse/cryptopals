@@ -1344,6 +1344,17 @@ yunDivisionBitCap (degree + 2) * (2 * degree) +
 `degree = natDegree(input)`. Root-list trimming, derivative construction,
 control/list operations, the optional final certificate check, DDF, EDF and
 total factor-search work remain outside this alternate's charge.
+**F18-T4 checked-layer cached-DDF degree budget (checked):**
+`docs/benchmarks/polynomial-ddf-checked-layer-budget63-proofs.json`
+(8 exact names across the order and degree-budget modules). The checked
+square-free trace's unsorted layers are a permutation of the source routine's
+stably sorted layers. Every checked layer therefore satisfies the existing
+`Good` precondition. Applying the cached-DDF controller directly to the
+checked trace yields at most `D` total rounds, `2D` buckets, total bucket
+degree at most `D`, and total squared bucket degree at most `D^2`, where
+`D = natDegree(input)`. This transfers the global degree potential to the
+layers used by the source-shaped factorization alternate. The per-round
+field/control cost and the fixed-round `ddfEdfRun` connection remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

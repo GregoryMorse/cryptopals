@@ -1,0 +1,8 @@
+import PolynomialDdfCheckedLayerBudget63
+
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_good
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_weight_eq_degree
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_rounds_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_buckets_le_twice_degree
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_bucket_degree_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_bucket_degree_squares_le_square

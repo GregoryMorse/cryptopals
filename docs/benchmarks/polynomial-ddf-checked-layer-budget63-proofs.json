@@ -1,0 +1,47 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 8,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 checked square-free layers and cached-DDF global degree potential.",
+  "claim": "The checked trace layers are a permutation of the sorted source layers and satisfy Good. Applying the cached-DDF controller directly to those checked layers gives at most D total rounds, 2D buckets, total bucket degree at most D, and total squared bucket degree at most D^2, D = natDegree(input).",
+  "limits": [
+    "This is a degree budget, not a cost bound for per-round cached DDF operations or EDF.",
+    "A result and work link to the fixed-round ddfEdfRun invoked by factorMonicWords remains open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialSquareFreeOrderBridge63.unsorted_perm_run",
+    "Cryptopals.PolynomialSquareFreeOrderBridge63.checked_layers_perm_source",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_good",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_weight_eq_degree",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_rounds_le_degree",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_buckets_le_twice_degree",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_bucket_degree_le_degree",
+    "Cryptopals.PolynomialDdfCheckedLayerBudget63.traced_bucket_degree_squares_le_square"
+  ],
+  "freshCheckedModules": {
+    "PolynomialSquareFreeOrderBridge63": {
+      "sourceSha256Lf": "f4aade238f13843d7d38c2328433f3dfafcee076a1a1968b04ddedea2cb40311",
+      "objectSha256": "c9fbebd72da39b76edc1d80a34e53c35ee9ca3e4de1848e561e43df8902377b1"
+    },
+    "AuditPolynomialSquareFreeOrderBridge63": {
+      "sourceSha256Lf": "b148409fe6eb53cf52ce1823bab9c55bf4f9b42e24f2aa3e96d1813220c64a88",
+      "objectSha256": "b22f372258f5dab46f67288a7712afdcf20de27f5f3ce026c1f7466cbbf19318"
+    },
+    "PolynomialDdfCheckedLayerBudget63": {
+      "sourceSha256Lf": "a3279ba0f09ebb1b61b7b0eb130010cea41861d2f822c24658f21af51188ba7c",
+      "objectSha256": "4775843ce192888a3afbe171600306e055516a0ee017294266c426be7d77c07c"
+    },
+    "AuditPolynomialDdfCheckedLayerBudget63": {
+      "sourceSha256Lf": "2209e49ef9512eb9f2bf9a4c12b2a731883195167825c3384cb9025760a7505a",
+      "objectSha256": "0666cdc9977012fcffaae80d8e9f9475f09207ab953b2771e4a1dc593cca05e0"
+    }
+  },
+  "memoryNote": "Four fresh modules and exact-name audits compiled sequentially with -j 1 -M 2048 -DwarningAsError=true after a local PolynomialDdfDegreeBudget63 prerequisite build."
+}
