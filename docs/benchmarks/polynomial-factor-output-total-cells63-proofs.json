@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Unified output-list cell charge for the checked output-equivalent cached-DDF/EDF factorization route.",
+  "claim": "Terminal singleton cells, recursive EDF split appends, outer DDF bucket appends, and square-free layer map/append charges sum to at most 2*D*D+3*D. The unified charge exactly decomposes from the already covered cached-route charge.",
+  "limits": [
+    "The cost theorem covers these named output-list operations, not all runtime operations.",
+    "The slower public DDF implementation and host conversion remain outside the bound."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorOutputTotalCells63.checked_output_list_cells_le",
+    "Cryptopals.PolynomialFactorOutputTotalCells63.output_list_cap_closed",
+    "Cryptopals.PolynomialFactorOutputTotalCells63.factor_words_output_list_cells_le",
+    "Cryptopals.PolynomialFactorOutputTotalCells63.covered_cached_factor_decomposes",
+    "Cryptopals.PolynomialFactorOutputTotalCells63.covered_cached_factor_closed_cap"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorOutputTotalCells63": {
+      "sourceSha256Lf": "357ab524d18f48dc310d9205f1e459946f049ce20b3e2c73cd5477d4cd88d1f0",
+      "objectSha256": "085203c4e92ae4c14eb1bd03599998a1cf0dce3045e943281e312cb0236490c4"
+    },
+    "AuditPolynomialFactorOutputTotalCells63": {
+      "sourceSha256Lf": "b0c2aa7bbf2a6224848180365d3d64dc2c90008a45846d0f274fdb49bef5868a",
+      "objectSha256": "0350292e9df0ae62da987799186d30e9e941bc242364dc646c56a0f9e54f1664"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

@@ -1,0 +1,7 @@
+import PolynomialFactorOutputTotalCells63
+
+#print axioms Cryptopals.PolynomialFactorOutputTotalCells63.checked_output_list_cells_le
+#print axioms Cryptopals.PolynomialFactorOutputTotalCells63.output_list_cap_closed
+#print axioms Cryptopals.PolynomialFactorOutputTotalCells63.factor_words_output_list_cells_le
+#print axioms Cryptopals.PolynomialFactorOutputTotalCells63.covered_cached_factor_decomposes
+#print axioms Cryptopals.PolynomialFactorOutputTotalCells63.covered_cached_factor_closed_cap

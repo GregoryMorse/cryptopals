@@ -1561,6 +1561,16 @@ the count by `D` across cached-DDF buckets, and the combined charge adds this
 `D` term. Other list construction and complete operational runtime
 remain open.
 
+**F18-T4 combined factor output-list cap (checked):**
+`docs/benchmarks/polynomial-factor-output-total-cells63-proofs.json`
+(5 exact names). The four explicit output-list charges?terminal leaf
+singletons, recursive EDF split appends, DDF bucket appends, and
+square-free layer map/append work?sum to at most `2D?+3D` for input
+degree `D`. Lean proves that this aggregate exactly decomposes from the
+previous covered cached-route charge, yielding one closed cap for all
+named output-list operations. This does not cover the slower public
+DDF implementation, host conversion, or other uncharged runtime work.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
