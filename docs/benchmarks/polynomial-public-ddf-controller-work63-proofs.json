@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Public Challenge 63 DDF outer branch and leaf-list append cells, added to the square/gcd/quotient/Frobenius-addition subtotal.",
+  "claim": "Each EDF recursion leaf list has length at most its bucket degree. Each public DDF bucket leaf list therefore has length at most the canonical current word-list length. Charging one branch cell plus one cell per outer append element per DDF round gives at most D*(D+3) over all checked degree-D layers. Together with the existing DDF core charge, publicDdfChargedCap(D)=publicDdfCoreBitCellCap(D)+D*(D+3), and the counted leaves equal executable factorWords output.",
+  "limits": [
+    "This counts the outer DDF branch and list append, not every list/library allocation or runtime operation in factorWords. Square-free, EDF, entry/certificate, conversion, final-sort and other charges have separate receipts, but a complete combined operational theorem remains open.",
+    "The source-shaped charge conservatively counts branch and append cells. It is not a measured machine-runtime claim."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicDdfControllerWork63.edf_run_length_le_degree",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.edf_bucket_run_length_le",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.round_controller_cells_le",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.run_controller_cells_le",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.layer_controller_cells_le",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.checked_controller_cells_le_degree",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.factor_words_controller_cells_le_degree",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.public_ddf_charged_work_le",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.factor_words_with_public_ddf_charged_work_result",
+    "Cryptopals.PolynomialPublicDdfControllerWork63.factor_words_with_public_ddf_charged_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicDdfControllerWork63": {
+      "sourceSha256Lf": "5ed8bcc98f054229ddba54f9ddc01d1a411ebbdcaf0732027403c0d0604fed59",
+      "objectSha256": "3409496addd8644c376571ccd9a3aa679fde0dc9d1fd4462f0c4ac3e541b373e"
+    },
+    "AuditPolynomialPublicDdfControllerWork63": {
+      "sourceSha256Lf": "31b6c32c1613efc81e5d41d9b49dda4227863447d772e90680a5cae35f8cbc79",
+      "objectSha256": "8d720364ae3b2c4222fdbce76b5876a50bda22ea7af345f3b3bd55aa83db524e"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

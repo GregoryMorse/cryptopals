@@ -1695,9 +1695,21 @@ bounds one call by two 128-bit XORs and four list cells, a charge of 260.
 Conservatively counting three evaluations per DDF round adds at most
 `780D` for degree `D`. Thus the checked public DDF core subtotal is
 `publicDdfBitCellCap(D) + 780D`; its counted leaves equal the public
-`factorWords` result. Branch/controller work, EDF and square-free work,
-output construction, certificates and the complete combined operational
-bound remain open.
+`factorWords` result. The outer DDF branch/append charge is covered in F18-T6 below; EDF and
+square-free work, output construction, certificates and the complete
+combined operational bound still require aggregation.
+
+**F18-T6 public DDF outer controller cells (checked):**
+`docs/benchmarks/polynomial-public-ddf-controller-work63-proofs.json`
+(10 exact names). An EDF leaf list has length at most its parent bucket
+degree, so the bucket leaves in a DDF round fit within the current
+canonical word-list length. Charging one branch cell and the leaf-list
+append cells per round adds at most `D*(D+3)` across checked degree-`D`
+layers. The source-shaped subtotal is
+`publicDdfChargedCap(D) = publicDdfCoreBitCellCap(D) + D*(D+3)`;
+its counted leaves still equal the public `factorWords` result. This is
+the outer DDF controller charge, not a measured runtime bound or a
+complete combined factor-search charge.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
