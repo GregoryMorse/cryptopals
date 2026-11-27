@@ -1821,6 +1821,19 @@ is now the next mathematical obligation. The eight affected receipts carry
 this route caveat explicitly. No equality or cost transfer between the
 factorization paths is claimed.
 
+**F18-T16 checked cached-DDF and output-list charges (checked):**
+`docs/benchmarks/polynomial-checked-cached-ddf-account63-proofs.json`
+(7 exact names). The actual `monicRun` input is
+`PolynomialNormalization63.normalized`. Existing source-call-tree theorems
+specialize to this input and bound cached-DDF cells by `sourceCellCap(D)`
+and listed XOR bits by `sourceListedXorBitCap(D)`. The checked layer
+aggregator maps/appends each leaf once and `asEntries` maps once, adding
+at most `3D` output cells. Thus
+`checkedSourceAndOutputCap(D) = sourceCellCap(D) + sourceListedXorBitCap(D) + 3D`
+is a checked subtotal for the *actual* pipeline. It excludes source
+`EdfSource63.run`, unlisted primitive bit costs and the complete
+end-to-end bound. The reference-route caveat in F18-T15 remains in force.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

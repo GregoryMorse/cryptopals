@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 7,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Actual Challenge 63 checked monicRun pipeline: cached-DDF source call-tree cells, listed XOR-bit charge, square-free layer map/append and final asEntries map cells.",
+  "claim": "For a nonzero degree-D input, the source cached-DDF call-tree cells are at most sourceCellCap(D), and the source-listed XOR bits are at most sourceListedXorBitCap(D), both by specializing existing theorems to PolynomialNormalization63.normalized input. The actual checked layer aggregator maps/appends each leaf once and asEntries maps it once, so checkedPipelineOutputCells=3*monicRun.length<=3D. Their sum is at most checkedSourceAndOutputCap(D)=sourceCellCap(D)+sourceListedXorBitCap(D)+3D. The counted entries equal PolynomialNormalization63.factors.",
+  "limits": [
+    "This receipt applies to the checked cached-DDF route, not the distinct GF128WordFullFactorization.factorWords reference route.",
+    "Source EDF EdfSource63.run and unlisted field/bit primitives are not included in this subtotal. The source call-tree cells and listed XOR bits are separate conservative units, not a measured machine-runtime count.",
+    "A complete checked-route factor-search cost and end-to-end operational composition remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedPipelineOutputWork63.layer_map_append_cells_eq",
+    "Cryptopals.PolynomialCheckedPipelineOutputWork63.checked_pipeline_output_cells_eq",
+    "Cryptopals.PolynomialCheckedPipelineOutputWork63.factor_entries_with_output_cells_result",
+    "Cryptopals.PolynomialCheckedPipelineOutputWork63.factor_entries_with_output_cells_le_degree",
+    "Cryptopals.PolynomialCheckedCachedDdfAccount63.checked_source_cells_le",
+    "Cryptopals.PolynomialCheckedCachedDdfAccount63.checked_source_listed_xor_bits_le",
+    "Cryptopals.PolynomialCheckedCachedDdfAccount63.checked_source_and_output_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCheckedPipelineOutputWork63": {
+      "sourceSha256Lf": "6f00a44945dc829d22f16ee4579eb9608b2fdcf16fc65af8fd0c9f288b9550db",
+      "objectSha256": "c3e116d5a85e7c97688be79fc1062ee82454ef9adf050f26f5d0a290ec4d0a52"
+    },
+    "PolynomialCheckedCachedDdfAccount63": {
+      "sourceSha256Lf": "f9fce403d6c25d088bca466f9c9b55deece186d8ab56f49083e0d74dc8e80903",
+      "objectSha256": "520437786939e4ffe4e47099f9e574b328f0f3aa171de9c9c27443450d7f405a"
+    },
+    "AuditPolynomialCheckedCachedDdfAccount63": {
+      "sourceSha256Lf": "953c016c2b6c9c5d18bdb619020901947d270ffe6bc488961b228468300b0294",
+      "objectSha256": "235e05012654d8d3b651e2e22ef4b561622e110275fa061417c67b639f968da9"
+    }
+  },
+  "memoryNote": "Two new source modules and their exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
