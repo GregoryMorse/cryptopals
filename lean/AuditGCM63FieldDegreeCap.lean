@@ -1,0 +1,8 @@
+import GCM63FieldDegreeCap
+
+#check Cryptopals.GCM63FieldDegreeCap.denote_append_zero
+#check Cryptopals.GCM63FieldDegreeCap.denote_natDegree_le_length
+#check Cryptopals.GCM63FieldDegreeCap.equal_frame_three_block_degree_le_four
+#print axioms Cryptopals.GCM63FieldDegreeCap.denote_append_zero
+#print axioms Cryptopals.GCM63FieldDegreeCap.denote_natDegree_le_length
+#print axioms Cryptopals.GCM63FieldDegreeCap.equal_frame_three_block_degree_le_four
