@@ -47707,3 +47707,15 @@ name = "GCM64MemoizedRecovery64"
 
 [[lean_lib]]
 name = "AuditGCM64MemoizedRecovery64"
+
+[[lean_lib]]
+name = "GCM64SparsePacketPolynomial64"
+
+[[lean_lib]]
+name = "AuditGCM64SparsePacketPolynomial64"
+
+[[lean_lib]]
+name = "GCM64PacketProjection64"
+
+[[lean_lib]]
+name = "AuditGCM64PacketProjection64"

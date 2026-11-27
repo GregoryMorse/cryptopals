@@ -1,0 +1,31 @@
+{
+  "scope": "F19-T4 partial: sparse packet positions, source word polynomial, and projected-tag preservation",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19SparsePacketPolynomial": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 6,
+  "theoremNames": [
+    "Cryptopals.GCM64SparsePacketPolynomial64.sparse_delta_length_zero",
+    "Cryptopals.GCM64SparsePacketPolynomial64.packet_polynomial_eq_positions",
+    "Cryptopals.GCM64SparsePacketPolynomial64.packet_polynomial_eq_tweak_effect",
+    "Cryptopals.GCM64SparsePacketPolynomial64.source_word_map_eq_packet_polynomial",
+    "Cryptopals.GCM64PacketProjection64.retained_packet_polynomial_invisible",
+    "Cryptopals.GCM64PacketProjection64.retained_polynomial_preserves_projected_tag"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64SparsePacketPolynomial64": "e82da0ab4f453d52a5c4ed1bae240ddfcaa9e761353a2c7b9d565a24c1ae0671",
+    "AuditGCM64SparsePacketPolynomial64": "3cc0823ce46beefd7fbfbfc113603a225a50b445471209d94d139816866d489f",
+    "GCM64PacketProjection64": "58c71a430859134d1d0b53167c8025bc31c72fde1f7cc2b7f7f1f77e4bb71e10",
+    "AuditGCM64PacketProjection64": "c7ce1c3e58a3badd166f59ff315aa29851a8b4829bfabf461ae8cc93c9ddf387",
+    "GCM64MemoizedRecovery64": "444637278f32ee6871ae0d5b6d1776866b24b27ac4f7566cbe861834eb93a283",
+    "Solution8_63": "c87fac86f8c034d1693134443ef02a3feae7a1107d0e07a9c8b55ecd17ae653f",
+    "Solution8_64": "942ca48ae86b8a13c3529ea2163f90a9fe0fc560590865695e5a63b508433230"
+  },
+  "verification": "Fresh direct Lean compilation of four new proof/audit modules with -M 2048; imported local modules were cached. #print axioms listed only the standard Lean axioms above.",
+  "remaining": "Show the concrete GHASH block-list difference equals the sparse polynomial, prove the host byte edit/encoding equality, and join the literal Python/C# controller loops."
+}

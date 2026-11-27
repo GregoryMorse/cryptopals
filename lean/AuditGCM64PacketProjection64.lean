@@ -1,0 +1,7 @@
+import GCM64PacketProjection64
+
+#check Cryptopals.GCM64PacketProjection64.retained_packet_polynomial_invisible
+#check Cryptopals.GCM64PacketProjection64.retained_polynomial_preserves_projected_tag
+
+#print axioms Cryptopals.GCM64PacketProjection64.retained_packet_polynomial_invisible
+#print axioms Cryptopals.GCM64PacketProjection64.retained_polynomial_preserves_projected_tag
