@@ -1,0 +1,45 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 14,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Source-shaped modular-squaring iteration count for the public Challenge 63 DDF route.",
+  "claim": "An instrumented public ddfEdfRun and its checked-layer wrapper return exactly the executable factorWords leaves. Charging up to three Frobenius recomputations per public DDF round, each with 128*currentDegree modular squarings, gives at most 384*(D^2+D) modular-squaring iterations across all checked square-free layers for input degree D.",
+  "limits": [
+    "The counter charges modular-squaring iterations, not the word/bit/cell work inside each square and modular reduction.",
+    "Public-route gcd, quotient, EDF structural overhead, certificate and complete factor-search runtime remain separate obligations.",
+    "The three-recomputation count is a conservative source-level charge; compiler sharing could reduce it."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.ddf_edf_run_with_square_steps_result",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.ddf_edf_run_square_steps_le",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.layer_square_steps_le",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.degree_sum_le_weight",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.degree_square_sum_le_sum_square",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.layer_square_steps_le_sums",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.layer_square_steps_le_weight",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.checked_layers_square_steps_le_degree",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.certified_layers_run_with_square_steps_result",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.certified_layers_square_steps_eq",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.checked_layer_work_result",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.checked_layer_work_square_steps_le_degree",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.factor_words_with_square_steps_result",
+    "Cryptopals.PolynomialPublicDdfSquareSteps63.factor_words_square_steps_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicDdfSquareSteps63": {
+      "sourceSha256Lf": "c008873254d81d9afe6163f3e7d6130be82198358cc7cb46f403a28a30319ea9",
+      "objectSha256": "a346150d39aa160ad2f12034a7ac51c30594cce2a6ae91f538fa2f9b2b4cd48f"
+    },
+    "AuditPolynomialPublicDdfSquareSteps63": {
+      "sourceSha256Lf": "b195e30c3754e7d165235470d44cf5381b9499566cd1cc3234f2152f484346cf",
+      "objectSha256": "4f2a8f7f9d4bd7af4d19b4e64ba46b805317a6b91aec5c86351e17c7383fd546"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

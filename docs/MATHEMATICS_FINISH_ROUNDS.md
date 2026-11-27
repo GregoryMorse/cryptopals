@@ -1653,6 +1653,17 @@ lists. The host-order conversion retains the `144D` counted-step bound. This
 bypasses the noncomputable abstract-field-to-word inverse and closes the
 executable candidate-output obligation; total factor-search cost remains open.
 
+**F18-T4 public DDF Frobenius iteration count (checked):**
+`docs/benchmarks/polynomial-public-ddf-square-steps63-proofs.json`
+(14 exact names). A counted mirror of the public `ddfEdfRun`, lifted across
+its actual checked square-free layers and arbitrary-input normalization,
+returns exactly the executable `factorWords` leaves. Charging at most three
+recomputed Frobenius values per round bounds total modular-squaring iterations
+by `384*(D^2+D)` for input degree `D`. This is a public-route count, whereas
+the prior cached-DDF charge applies to an output-equivalent alternate. The
+work inside each modular square, public gcd/quotient work, and the complete
+operational factor-search bound remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
