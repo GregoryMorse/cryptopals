@@ -1777,8 +1777,21 @@ the source-level arithmetic charge is at most `3D(D+1)`. Thus the
 manual-route subtotal is
 `publicNoDivCap(L,D) = publicAccountedCap(L,D) + 3D(D+1)`.
 The efficient division-based route remains available; its library division
-bit cost is not bounded here. Outer trim, leading comparison, final list
-equality and complete operational coverage remain open.
+bit cost is not bounded here. Final list equality is charged in F18-T13
+below; outer trim, leading comparison and complete operational coverage
+remain open.
+
+**F18-T13 manual final coefficient-list equality (checked):**
+`docs/benchmarks/polynomial-certificate-equality-work63-proofs.json`
+(6 exact names). A counted list comparison returns precisely the Boolean
+coefficient-list equality used by the public postcondition. Replacing that
+comparison in the division-free certificate and factor functions preserves
+the public result for every input. The accepted reconstructed list has at
+most `D+1` words, so the list and 128-bit word-comparison charge is at most
+`130(D+1)+1`. The manual-route subtotal is
+`publicManualEqCap(L,D) = publicNoDivCap(L,D) + 130(D+1)+1`.
+The outer input trim, leading-word check, efficient division-library bit
+cost and complete operational coverage remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

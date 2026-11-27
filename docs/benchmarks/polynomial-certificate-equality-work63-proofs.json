@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 6,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 manual coefficient-list equality mirror and source-shaped accepted-result comparison charge for the division-free postcondition route.",
+  "claim": "equalWordsWithWork returns exactly decide(left=right) and charges at most 130*left.length+1 units: up to 128 bit positions for a word comparison plus two list/control units per matched pair. Replacing the final equality in the manual certificate and factor routes preserves the public result. The accepted reconstructed coefficient list has length at most D+1, so acceptedEqualityWork <=130(D+1)+1 and publicManualEqCap(L,D)=publicNoDivCap(L,D)+130(D+1)+1.",
+  "limits": [
+    "A 128-bit word equality is charged as 128 bit positions; the proof does not verify a particular compiler implementation of BitVec equality.",
+    "The outer trim and leading-word comparison, plus remaining list/library operations, are not included in this subtotal.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateEqualityWork63.equal_words_with_work_result",
+    "Cryptopals.PolynomialCertificateEqualityWork63.equal_words_with_work_le",
+    "Cryptopals.PolynomialCertificateEqualityWork63.certificate_manual_eq_eq",
+    "Cryptopals.PolynomialCertificateEqualityWork63.factor_manual_eq_eq_public",
+    "Cryptopals.PolynomialCertificateEqualityWork63.accepted_equality_work_le",
+    "Cryptopals.PolynomialCertificateEqualityWork63.public_manual_eq_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateEqualityWork63": {
+      "sourceSha256Lf": "7f365914021ad3496ea55b65804d3a77e14f3b517d25aed8c655336c9d5423cc",
+      "objectSha256": "0da864be74e2d4938ffaf0bd47140f2d98e200399a57c208f0df7564ed60ce79"
+    },
+    "AuditPolynomialCertificateEqualityWork63": {
+      "sourceSha256Lf": "3f5419b8e5f6c416e405e9d6b9bca6a72a104ff4aa636eea786cc3ddee2c0acb",
+      "objectSha256": "326258687ac1e9948a6389155e9bc80c32da8acc21e0272d92dbabf7bf3e4951"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
