@@ -1,0 +1,5 @@
+import PolynomialDdfPublicSuffixBridge63
+
+#print axioms Cryptopals.PolynomialDdfPublicSuffixBridge63.public_bucket_classified
+#print axioms Cryptopals.PolynomialDdfPublicSuffixBridge63.public_suffix_eq_terminal_entry
+#print axioms Cryptopals.PolynomialDdfPublicSuffixBridge63.factor_degrees_eq_public_full_run

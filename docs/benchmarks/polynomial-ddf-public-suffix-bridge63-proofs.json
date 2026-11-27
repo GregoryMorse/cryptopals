@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact public DDF suffix and full ordered nonunit bucket equality with the cached source.",
+  "claim": "The public DDF suffix after cached stop equals the cached terminal entry, so factorDegrees equals the complete public degree-budget nonunit bucket list.",
+  "limits": [
+    "EDF execution-path equivalence and covered-work transfer remain open.",
+    "Uncovered list/control charges and the total public factor-search bound remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfPublicSuffixBridge63.public_bucket_classified",
+    "Cryptopals.PolynomialDdfPublicSuffixBridge63.public_suffix_eq_terminal_entry",
+    "Cryptopals.PolynomialDdfPublicSuffixBridge63.factor_degrees_eq_public_full_run"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfPublicSuffixBridge63": {
+      "sourceSha256Lf": "2d694bd99fb0b8002a1830bf57660e23f7e6d696fe3f4ba2724e39dd7a6239b6",
+      "objectSha256": "f8bc97084cc929c43f3f4863e3298b6564f53203131c6edc1eb93138b140c08e"
+    },
+    "AuditPolynomialDdfPublicSuffixBridge63": {
+      "sourceSha256Lf": "bf690367de9ff0d5c7688ee85dff61170ff1618762cfb1d25fa38859574432dc",
+      "objectSha256": "43ed543ba6ec9d2717f7121ceb1d037b5afa7e7cd5267946f24191ee45a28fa7"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

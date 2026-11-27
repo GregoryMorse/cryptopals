@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "General DDF exhaustion and exact suffix product after the cached stop.",
+  "claim": "If the final degree index exceeds the initial polynomial degree, public DDF leaves unit remainder. The public suffix after cached stop has product equal to its terminal polynomial.",
+  "limits": [
+    "The product identity alone does not give the exact suffix list; the following suffix bridge closes that gap.",
+    "EDF execution and total public factorization work remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfPublicExhaustion63.ddf_run_final_eq_iter",
+    "Cryptopals.PolynomialDdfPublicExhaustion63.ddf_run_remainder_one_of_budget",
+    "Cryptopals.PolynomialDdfPublicExhaustion63.cached_stop_suffix_remainder_one",
+    "Cryptopals.PolynomialDdfPublicExhaustion63.public_bucket_product_eq_run",
+    "Cryptopals.PolynomialDdfPublicExhaustion63.cached_stop_suffix_product"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfPublicExhaustion63": {
+      "sourceSha256Lf": "e26d5b4426b8b7ba9679935fe4481a62be9dea2982636739aba7de5ef9f03c99",
+      "objectSha256": "41adad971e4d3dea4d6d4156b17870e633e6304ac3f5fa5bfbb39b00084867ec"
+    },
+    "AuditPolynomialDdfPublicExhaustion63": {
+      "sourceSha256Lf": "7dcb11c55890dff818a18f2821fe537e2f9dbbebf0adc555fa20c138060bfe31",
+      "objectSha256": "5f8ea53bb73a320cd4e8a9090c9ec312a44456ea04f674623e27712841e22ad8"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

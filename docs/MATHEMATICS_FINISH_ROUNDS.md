@@ -1402,9 +1402,29 @@ emitted entries equal the ordered nonunit bucket prefix of those public
 rounds. A public run for the original polynomial degree splits into this
 prefix and a suffix starting at the cached stopping state; the source
 `factorDegrees` list is the same prefix followed by its irreducible
-terminal entry. The equality between that public suffix and the terminal
-entry, equivalence of the EDF execution paths, and total public
-factorization work remain open.
+terminal entry. The exact public-suffix equality is discharged by the
+exhaustion and uniqueness proofs immediately below. Equivalence of the EDF
+execution paths and total public factorization work remain open.
+
+**F18-T4 public DDF exhaustion and product (checked):**
+`docs/benchmarks/polynomial-ddf-public-exhaustion63-proofs.json`
+(5 exact names). A DDF round budget exhausts the monic remainder whenever
+the final degree index exceeds the initial polynomial degree. Applying this
+to the public suffix after the cached stop proves that its final remainder
+is one and that its ordered nonunit bucket product equals the cached
+terminal polynomial.
+
+**F18-T4 exact public DDF suffix and full bucket equality (checked):**
+`docs/benchmarks/polynomial-ddf-public-suffix-bridge63-proofs.json`
+(3 exact names). Every public nonunit bucket is classified; an irreducible
+product of such buckets can have only one entry. Canonical polynomial-word
+injectivity then proves that the public suffix is exactly the cached
+irreducible terminal entry, or empty for a unit tail. Therefore the cached
+source `factorDegrees` list equals the full public DDF run's ordered
+nonunit buckets for the original polynomial-degree round budget. This
+closes the DDF bucket-output correspondence, but the EDF execution-path
+and covered-work correspondence, list/control charges and total public
+factor-search bound remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
