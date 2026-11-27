@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Covered EDF component transported through the executable factorWords monic normalization.",
+  "claim": "For any nonzero input polynomial of degree D, factorWords uses a normalized monic input of the same degree and its covered EDF tree component is at most 2 * coveredEDFNodeWorkCap(D) * D.",
+  "limits": [
+    "This is a component bound; the total factorWords cost and remaining work charges are open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicFactorWords63.normalized_degree_eq",
+    "Cryptopals.PolynomialEdfPublicFactorWords63.factor_words_uses_normalized_input",
+    "Cryptopals.PolynomialEdfPublicFactorWords63.factor_words_covered_edf_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicFactorWords63": {
+      "sourceSha256Lf": "2c8aaa2eba5e61f0a3ed717a82f07784a4abdd05c9f915bdb3ab3758c45639a5",
+      "objectSha256": "06b6f1e20f209ae984788a6bb872ed2b75bef52b35d30b3d39dba3f2d4488b9a"
+    },
+    "AuditPolynomialEdfPublicFactorWords63": {
+      "sourceSha256Lf": "20d8e93d4e56beda974690ebdf1b37869408f3c87cdd695b0a351bd86a1b7968",
+      "objectSha256": "6c068c8b6ee748d3c10468dc48a9e571e711ddace3533729ef3ccfd89d995ffd"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

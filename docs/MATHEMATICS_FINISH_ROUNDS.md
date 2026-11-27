@@ -1449,9 +1449,27 @@ the same certified bucket and polynomial-degree fuel at each EDF branch.
 Its sum over all checked layers equals the covered tree charge of their
 public EDF inputs, hence satisfies the same `2 * coveredEDFNodeWorkCap(D)
 * D` cap. This covers only the named EDF node-work model. DDF controller
-and list costs, remaining EDF structural charges, the top-level
-`factorWords` execution/cost connection, and a complete total-work
-bound remain open.
+and list costs and remaining EDF structural charges stay open. The
+top-level covered EDF component is connected below; a complete total-work
+bound remains open.
+
+**F18-T4 covered EDF component at monic factorization entry (checked):**
+`docs/benchmarks/polynomial-edf-public-factor-entry63-proofs.json`
+(4 exact names). The public `certifiedSquareFreeLayers` result equals the
+checked root-trace layers. A costed companion to the same
+`certifiedLayersRun` states and round budgets equals the bounded public
+EDF recurrence work. Thus `factorMonicWords`' covered EDF tree component
+is at most `2 * coveredEDFNodeWorkCap(D) * D` for monic degree `D`.
+
+**F18-T4 covered EDF component at arbitrary-input entry (checked):**
+`docs/benchmarks/polynomial-edf-public-factor-words63-proofs.json`
+(3 exact names). `factorWords` invokes the monic factorization on the
+proved normalized input. Monic normalization preserves polynomial degree,
+so the same covered EDF tree cap holds in terms of the original nonzero
+input's degree. This proves the named EDF component on the executable
+path, not a complete cost for `factorWords`: input normalization,
+square-free and DDF controllers, remaining EDF structural/list work,
+certificate work and output construction still require a combined bound.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

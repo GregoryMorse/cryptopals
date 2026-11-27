@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Covered EDF component aligned with the public factorMonicWords certified-layer loop.",
+  "claim": "The public certified square-free layers equal the checked root-trace layers, and the costed companion to factorMonicWords has covered EDF tree work at most 2 * coveredEDFNodeWorkCap(D) * D.",
+  "limits": [
+    "This is the named covered EDF component, not the complete factorMonicWords operation cost.",
+    "Normalization, square-free/DDF controllers, remaining EDF/list work, certificates and output construction remain to be combined."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicFactorEntry63.certified_layers_eq_checked",
+    "Cryptopals.PolynomialEdfPublicFactorEntry63.certified_work_eq_public_layers",
+    "Cryptopals.PolynomialEdfPublicFactorEntry63.factor_monic_work_eq_checked",
+    "Cryptopals.PolynomialEdfPublicFactorEntry63.factor_monic_covered_edf_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicFactorEntry63": {
+      "sourceSha256Lf": "5d374cdd5946559d04fe1689f61f608c516a7e0475cbacaf69925b4a22baab67",
+      "objectSha256": "c19ab7c1961b11753840502c1592021e2f5ccd701fa30dc2ee3e5ef8ecc5c5a1"
+    },
+    "AuditPolynomialEdfPublicFactorEntry63": {
+      "sourceSha256Lf": "a29f8f7acc59f6290dafc83671b5fb25fde7bfe9f0a7c3bbc5b5be3ace5a189e",
+      "objectSha256": "49124b1909cbbe7e3c331002abc3f94cce571b659a2dda2345608c30dfdfae33"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

@@ -1,0 +1,5 @@
+import PolynomialEdfPublicFactorWords63
+
+#print axioms Cryptopals.PolynomialEdfPublicFactorWords63.normalized_degree_eq
+#print axioms Cryptopals.PolynomialEdfPublicFactorWords63.factor_words_uses_normalized_input
+#print axioms Cryptopals.PolynomialEdfPublicFactorWords63.factor_words_covered_edf_work_le
