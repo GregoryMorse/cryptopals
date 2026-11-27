@@ -47701,3 +47701,9 @@ name = "GCM64MemoizedEffect64"
 
 [[lean_lib]]
 name = "AuditGCM64MemoizedEffect64"
+
+[[lean_lib]]
+name = "GCM64MemoizedRecovery64"
+
+[[lean_lib]]
+name = "AuditGCM64MemoizedRecovery64"

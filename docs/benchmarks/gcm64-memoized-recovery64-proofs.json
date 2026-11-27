@@ -1,0 +1,26 @@
+{
+  "scope": "F19-T4 partial: retained final edit under both memoized observation models",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19MemoizedRecoveryModel": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 4,
+  "theoremNames": [
+    "Cryptopals.GCM64MemoizedRecovery64.result_exact_and_bounded",
+    "Cryptopals.GCM64MemoizedRecovery64.python_final_edit_accepted",
+    "Cryptopals.GCM64MemoizedRecovery64.csharp_final_edit_accepted",
+    "Cryptopals.GCM64MemoizedRecovery64.both_host_bad_events_empty"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64MemoizedRecovery64": "444637278f32ee6871ae0d5b6d1776866b24b27ac4f7566cbe861834eb93a283",
+    "AuditGCM64MemoizedRecovery64": "3ef9c6db254fa1693256a28e3def278fa6cae26b0fe3853d75990db79dabff90",
+    "GCM64MemoizedEffect64": "a287327c026c9805bd3cd0a64dde648d6da2c024866b678988c4858c53ab54bf",
+    "GCM64RetainedEdit": "970998dcd759f051df415d20fb17bb8fdf122f7d97a45e367fce505e51c56d4f"
+  },
+  "verification": "Fresh direct Lean compilation of proof and audit modules with -M 2048; imported local modules were cached. #print axioms listed only the standard Lean axioms above.",
+  "remaining": "Literal Python/C# controller-loop and packet-byte authentication correspondence remain open."
+}

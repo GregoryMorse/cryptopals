@@ -1,0 +1,11 @@
+import GCM64MemoizedRecovery64
+
+#check Cryptopals.GCM64MemoizedRecovery64.result_exact_and_bounded
+#check Cryptopals.GCM64MemoizedRecovery64.python_final_edit_accepted
+#check Cryptopals.GCM64MemoizedRecovery64.csharp_final_edit_accepted
+#check Cryptopals.GCM64MemoizedRecovery64.both_host_bad_events_empty
+
+#print axioms Cryptopals.GCM64MemoizedRecovery64.result_exact_and_bounded
+#print axioms Cryptopals.GCM64MemoizedRecovery64.python_final_edit_accepted
+#print axioms Cryptopals.GCM64MemoizedRecovery64.csharp_final_edit_accepted
+#print axioms Cryptopals.GCM64MemoizedRecovery64.both_host_bad_events_empty
