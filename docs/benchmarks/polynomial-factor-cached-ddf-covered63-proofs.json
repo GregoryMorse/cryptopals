@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Output-equivalent cached-DDF alternate with a conservative combined covered-work charge.",
+  "claim": "The checked cached-DDF field-bit, source-call cell and control-cell charges have an explicit degree cap; after normalization, the alternate returns exactly factorWords output, and its named charge can be added to square-free, entry/certificate and EDF covered components.",
+  "limits": [
+    "This is a covered source-cost model for the optimized alternate, not a complete runtime theorem for public factorWords.",
+    "Uncharged terminal/list/output work, remaining EDF structural work and the full operational bound remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorCachedDdfCovered63.checked_cached_ddf_charge_le",
+    "Cryptopals.PolynomialFactorCachedDdfCovered63.factor_words_cached_ddf_charge_le",
+    "Cryptopals.PolynomialFactorCachedDdfCovered63.factor_words_cached_route_result",
+    "Cryptopals.PolynomialFactorCachedDdfCovered63.covered_cached_factor_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorCachedDdfCovered63": {
+      "sourceSha256Lf": "f9740222ad7d93f24d497e082eb2e19cc4f9fb19023c96fb6b96d557aa511cfd",
+      "objectSha256": "9420cb31f6755964ac0b547317104f8540aa20bbb82b6478477a8a35c5668083"
+    },
+    "AuditPolynomialFactorCachedDdfCovered63": {
+      "sourceSha256Lf": "13075a3fe3e776df3ad240df2ab123ab30252eb49dff5a52d7585efa058e91ea",
+      "objectSha256": "f3f7758c4da89cba8f047efc61a7310963c3334b62d3f0554f3ed8281a9c500a"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

@@ -1,0 +1,32 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 2,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Cached-DDF source-call and controller list-cell budgets on checked square-free layers.",
+  "claim": "For input degree D, checked cached-DDF source cells are at most D*(8*128*squareCellCap(D+1)+7*gcdCellCap(D+3)+5*divisionCellCap(D+3)); control cells are at most D*(D+11)+D*(D+2).",
+  "limits": [
+    "These are source-shaped cell counts for the cached controller, not machine-runtime measurements.",
+    "Proof-field construction, terminal/list/output costs and other uncovered work remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfCheckedCellBudget63.checked_source_cells_le",
+    "Cryptopals.PolynomialDdfCheckedCellBudget63.checked_control_cells_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfCheckedCellBudget63": {
+      "sourceSha256Lf": "6deb62e8b6efe8f80243167f249902626bc871f8a1b5ba50bc54ebb00bca902e",
+      "objectSha256": "fb29a527bf879b72f8682d3f983b67b1c88f8aa687014f67792909dcda9f4963"
+    },
+    "AuditPolynomialDdfCheckedCellBudget63": {
+      "sourceSha256Lf": "6b3d6092c73071a88ff754bc4761e164e8e29137588ceda8b96fca064bc64549",
+      "objectSha256": "710dbdc36bda37ee1ebdb64e67ffe99308e21c5fbe99ed880eda664542f7391d"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

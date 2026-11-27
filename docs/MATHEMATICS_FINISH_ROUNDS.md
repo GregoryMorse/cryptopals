@@ -1497,8 +1497,31 @@ equal products or degrees.
 `certifiedLayersRun`, checked square-free layer selection and monic
 normalization. For every nonzero input, the executable `factorWords`
 result equals the formal cached-DDF/EDF alternate with the same
-irreducible leaves and multiplicities. A complete cost bound still
-requires a source-aligned DDF charge and all remaining structural work.
+irreducible leaves and multiplicities. A source-aligned cached-DDF charge is proved below; the remaining
+structural work and a complete cost bound stay open.
+
+**F18-T4 checked cached-DDF source cells (checked):**
+`docs/benchmarks/polynomial-ddf-checked-cell-budget63-proofs.json`
+(2 exact names). The cached-DDF initial divisions and source-shaped
+call-tree cell charges on the checked layers are bounded by
+`D*(8*128*squareCellCap(D+1)+7*gcdCellCap(D+3)+
+5*divisionCellCap(D+3))`. The controller's linked-list comparison
+and branch charges are bounded by `D*(D+11)+D*(D+2)`.
+These theorems use the actual checked-layer degree and round budgets,
+rather than the separately sorted source-layer list.
+
+**F18-T4 output-equivalent cached-DDF covered charge (checked):**
+`docs/benchmarks/polynomial-factor-cached-ddf-covered63-proofs.json`
+(4 exact names). The checked cached-DDF field-bit, source-call cell and
+controller-cell charges are summed under an explicit degree cap. Monic
+normalization preserves degree, so this covered DDF source charge applies
+to a formal cached-DDF/EDF alternate whose complete factor output is
+proved equal to public `factorWords`. Adding the previously checked
+square-free, entry/certificate and EDF covered charges yields a larger
+named cap. This is an optimized alternate route's covered source model,
+not a cost theorem for the slower public DDF implementation. Uncharged
+terminal/list/output construction, any remaining EDF structural work,
+and the complete operational cost still remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

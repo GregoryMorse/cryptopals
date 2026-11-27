@@ -1,0 +1,6 @@
+import PolynomialFactorCachedDdfCovered63
+
+#print axioms Cryptopals.PolynomialFactorCachedDdfCovered63.checked_cached_ddf_charge_le
+#print axioms Cryptopals.PolynomialFactorCachedDdfCovered63.factor_words_cached_ddf_charge_le
+#print axioms Cryptopals.PolynomialFactorCachedDdfCovered63.factor_words_cached_route_result
+#print axioms Cryptopals.PolynomialFactorCachedDdfCovered63.covered_cached_factor_charge_le
