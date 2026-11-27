@@ -3,7 +3,7 @@
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
   "baseSha256": "20ccf2b2eb2af3b998a4ab5c2c25529fd582f7672ae4178a39fe97606ce143d2",
-  "resultSha256": "a7a7ed54a5e1d94b9eacd900dd00176f43eef64c1c6c9e803df8c18d6c05ec73",
+  "resultSha256": "2a415e350020aa5d2a7a62ab56d16ff276a3b53c6ea2fa9816ff06c84a21e25f",
   "addedObligations": [],
   "edits": [
     {
@@ -1112,7 +1112,9 @@
         "",
         "The same receipt now checks `source_word_observation_iff` and `source_word_observation_eq_packed`: the source-shaped, noncomputable word-effect model and the computable packed predicate agree for every 128-bit word and tweak. The remaining equality is between that mathematical model and the concrete Python/C# observation loops.",
         "",
-        "**Checked cache-observation dependency:** `docs/benchmarks/gcm64-oracle-observation-join64-proofs.json` checks three exact Lean declarations. For every word, previous tweak and next tweak, a cache holding the specified prior and delta effects makes the low-32-bit XOR acceptance test equal the packed predicate and source-word observation. This closes the cache-test arithmetic. The source's 128-row map construction, initial cache values, cache-hit/eviction invariant, full controller-loop correspondence and packet-level authentication still need a complete join. F19-T4 and F19 remain open.",
+        "**Checked cache-observation dependency:** `docs/benchmarks/gcm64-oracle-observation-join64-proofs.json` checks three exact Lean declarations. For every word, previous tweak and next tweak, a cache holding the specified prior and delta effects makes the low-32-bit XOR acceptance test equal the packed predicate and source-word observation. This closes the cache-test arithmetic. Joining the source's 128-row map evaluation to initial cache values, cache-hit/eviction invariant, full controller-loop correspondence and packet-level authentication remains open. F19-T4 and F19 remain open.",
+        "",
+        "**Checked source-map dot dependency:** `docs/benchmarks/gcm64-source-map-dot-join64-proofs.json` checks that each visible output bit of either host's 128-row source map, when manually applied to any 128-bit word, equals the matching bit of the packed dependency equation at every one of the 2,176 editable positions. The result uses the already checked power-major map construction and row assembly. The aggregate cached effect, mutable cache and controller/packet joins remain open; F19-T4 and F19 are not accepted.",
         "- **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open."
       ]
     },

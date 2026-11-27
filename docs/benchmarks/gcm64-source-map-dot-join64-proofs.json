@@ -1,0 +1,21 @@
+{
+  "scope": "F19-T4 partial: source 128-row map application equals each packed dependency bit",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19SourceMapDot": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 1,
+  "theoremNames": ["Cryptopals.GCM64SourceMapDotJoin64.source_map_dot_bit"],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64SourceMapDotJoin64": "fe47e575f15351745a034e945a2f4aea23fb241787233671caf1ba6b3ff56bf6",
+    "AuditGCM64SourceMapDotJoin64": "61a8d017a2a7a18a83e607dadd3a5ad4e20804ae8578f3ead86f101ef1f22a40",
+    "GCM64FullMapRows": "830f21fe0498a9e02d77c2d70f5f6d6e5783c1d3d40868563ec03a02ea1c7ce5",
+    "GCM64OracleObservationJoin64": "06f11943b6b3e327939da2194ad392b1f819ccaa00990325c8cb4be9839d2657"
+  },
+  "verification": "Fresh direct Lean compilation of proof and audit modules with -M 2048; imported local modules were cached. #print axioms listed only the standard Lean axioms above.",
+  "remaining": "Aggregate host effects, cache population/hit/eviction, controller loops and packet authentication still need a joined source correspondence theorem."
+}

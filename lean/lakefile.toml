@@ -47683,3 +47683,9 @@ name = "GCM64OracleObservationJoin64"
 
 [[lean_lib]]
 name = "AuditGCM64OracleObservationJoin64"
+
+[[lean_lib]]
+name = "GCM64SourceMapDotJoin64"
+
+[[lean_lib]]
+name = "AuditGCM64SourceMapDotJoin64"
