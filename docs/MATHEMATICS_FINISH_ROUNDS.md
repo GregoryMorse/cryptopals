@@ -1571,6 +1571,18 @@ previous covered cached-route charge, yielding one closed cap for all
 named output-list operations. This does not cover the slower public
 DDF implementation, host conversion, or other uncharged runtime work.
 
+**F18-T4 cached-DDF bucket-list construction (checked):**
+`docs/benchmarks/polynomial-factor-bucket-build-cells63-proofs.json`
+(11 exact names). A source-shaped count includes loop entry cons cells,
+the optional terminal entry, `factorDegrees` append copies, EDF bucket
+lifting, and appends across square-free layers. Entry and lifted-list
+lengths agree, and every certified bucket has positive degree. Thus
+construction costs at most `4D`, and all named bucket plus output-list
+work costs at most `2D?+7D`. The covered cached-route charge decomposes
+exactly into earlier components plus this combined list charge. This
+is not a complete runtime trace; host conversion, other uncharged work,
+and slower public DDF runtime remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

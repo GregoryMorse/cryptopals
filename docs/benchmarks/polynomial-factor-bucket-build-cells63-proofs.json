@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 11,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Source-shaped cached-DDF bucket-list construction and its composition with the factor output-list cap.",
+  "claim": "The count charges loop entry cons cells, optional terminal entry, factorDegrees append copies, liftEntries nodes and liftLayers append copies. It is at most 4D across checked layers; combined with factor-output list work it is at most 2D?+7D. The larger named covered charge decomposes into prior covered components plus this list charge.",
+  "limits": [
+    "This is a source-shaped list allocation/copy model, not an instrumented total runtime trace.",
+    "Field-operation costs are accounted in separate receipts; remaining host conversion and other uncharged runtime work are open.",
+    "The slower public DDF implementation runtime is not bounded by this cached-route theorem."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorBucketBuildCells63.factor_degrees_entry_length",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.factor_degrees_loop_length_le",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.terminal_entry_length_le_one",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.lift_entries_length",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.bucket_length_le_degree_sum",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.layer_bucket_build_cells_le",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.checked_bucket_build_cells_le",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.factor_words_bucket_build_cells_le",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.factor_words_all_list_cells_le",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.covered_cached_factor_bucket_build_decomposes",
+    "Cryptopals.PolynomialFactorBucketBuildCells63.covered_cached_factor_with_bucket_build_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorBucketBuildCells63": {
+      "sourceSha256Lf": "e88b472bd123b2249deee443f250881332ee9248876941d61cc36d89a417891f",
+      "objectSha256": "c637948dd93ad75432e6e07628b227301f58aae3296328855754737c1f863439"
+    },
+    "AuditPolynomialFactorBucketBuildCells63": {
+      "sourceSha256Lf": "bd17e1ad02a8a99bf86048764609f065fba8a7879ea55e3008d8feaa13c433c6",
+      "objectSha256": "3f39db6a16bd01f599393c7ad255b888971be27b1c98c787f7fd9d5af5d45947"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
