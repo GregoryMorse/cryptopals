@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Source-shaped singleton allocation count at terminal nodes of checked EDF recursion.",
+  "claim": "The terminal singleton-list counter is at most the bucket polynomial degree; summed over checked cached-DDF buckets it is at most input degree D, and the named charge adds D to the covered route.",
+  "limits": [
+    "The counter mirrors the executable edfRun branching, but no separate equality theorem to the returned list length is claimed.",
+    "This is not a complete runtime theorem; other terminal/list work and the slower public DDF route remain uncharged."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_le_degree",
+    "Cryptopals.PolynomialEdfTerminalCells63.edf_terminal_leaf_cells_le_degree_sum",
+    "Cryptopals.PolynomialEdfTerminalCells63.checked_edf_terminal_leaf_cells_le",
+    "Cryptopals.PolynomialEdfTerminalCells63.factor_words_terminal_leaf_cells_le",
+    "Cryptopals.PolynomialEdfTerminalCells63.covered_cached_factor_with_terminals_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfTerminalCells63": {
+      "sourceSha256Lf": "7891f8027adb4fb1e69074405e4178169fd72d1c6281d8246a87ca30b948a041",
+      "objectSha256": "7468df835106e717d3ca0ebe772bb06eb092c4e0fbd725f7fe985fa4ee1d6179"
+    },
+    "AuditPolynomialEdfTerminalCells63": {
+      "sourceSha256Lf": "a361a2dd3bac76f517ed760bf662bd591d56899c4d0cbc6ff0e66a7d41ef4cc5",
+      "objectSha256": "d4ce464e82ae58aed1462837889f8d76b5be86eee09759701014b0b0236e93a8"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

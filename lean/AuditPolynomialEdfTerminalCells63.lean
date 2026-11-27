@@ -1,0 +1,7 @@
+import PolynomialEdfTerminalCells63
+
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_le_degree
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.edf_terminal_leaf_cells_le_degree_sum
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.checked_edf_terminal_leaf_cells_le
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.factor_words_terminal_leaf_cells_le
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.covered_cached_factor_with_terminals_le
