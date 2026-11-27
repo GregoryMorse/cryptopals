@@ -184,6 +184,19 @@ def check():
                 assert not component['fullFailureProbabilityClaimed']
                 assert not component['nativeCodeChanged'] and not component['nativeCodeExecuted']
                 continue
+            if partial['acceptanceField'] == 'completeF19OptimizedPackedModel':
+                assert row['id'] == 'F19' and component['pureMathematicsOnly']
+                assert not component['completeF19T4'] and not component['completeF19']
+                assert not component['completeGoal'] and component['leanMemoryLimitMiB'] <= 2048
+                assert len(component['sourceSha256Lf']) == component['localDependencyClosureCount']
+                assert len(component['freshObjectSha256']) == component['directCompiledModuleCount']
+                assert set(component['theoremNames']) == set(component['axiomDependencies'])
+                standard = {'propext', 'Classical.choice', 'Quot.sound'}
+                assert all(set(names) <= standard for names in component['axiomDependencies'].values())
+                for module, expected in component['sourceSha256Lf'].items():
+                    source = (ROOT / 'lean' / (module + '.lean')).read_text(encoding='utf8')
+                    assert sha256(source.replace('\r\n', '\n').encode('utf8')).hexdigest() == expected
+                continue
             if partial['acceptanceField'] in {'sourceWorkLowerBound', 'explicitMilestoneWindow'}:
                 assert row['id'] == 'F07' and component['pureMathematicsOnly']
                 assert not partial['completeParent']

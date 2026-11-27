@@ -47626,3 +47626,42 @@ name = "PaddingMilestoneWindow47"
 
 [[lean_lib]]
 name = "AuditPaddingMilestoneWindow47"
+
+[[lean_lib]]
+name = "GCM64OptimizedPacked64"
+
+[[lean_lib]]
+name = "AuditGCM64OptimizedPacked64"
+
+[[lean_lib]]
+name = "GCM64ComputedWindow"
+
+[[lean_lib]]
+name = "FiniteFirstAccepted"
+
+[[lean_lib]]
+name = "GCM64ComputedScan"
+
+[[lean_lib]]
+name = "GCM64RankRefinement"
+
+[[lean_lib]]
+name = "GCM64CandidateBasis"
+
+[[lean_lib]]
+name = "GCM64ControllerRows"
+
+[[lean_lib]]
+name = "GCM64TerminalReadout"
+
+[[lean_lib]]
+name = "GCM64FiniteController"
+
+[[lean_lib]]
+name = "GCM64VariableWindow"
+
+[[lean_lib]]
+name = "GCM64OptimizedSelection"
+
+[[lean_lib]]
+name = "GCM64OptimizedController"

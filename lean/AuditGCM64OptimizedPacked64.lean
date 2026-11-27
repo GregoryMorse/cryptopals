@@ -1,0 +1,9 @@
+import GCM64OptimizedPacked64
+
+#check Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact
+#check Cryptopals.GCM64OptimizedPacked64.optimized_packed_resources
+#check Cryptopals.GCM64OptimizedPacked64.optimized_packed_bad_event_empty
+
+#print axioms Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact
+#print axioms Cryptopals.GCM64OptimizedPacked64.optimized_packed_resources
+#print axioms Cryptopals.GCM64OptimizedPacked64.optimized_packed_bad_event_empty
