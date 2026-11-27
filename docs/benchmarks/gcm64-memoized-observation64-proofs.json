@@ -1,0 +1,43 @@
+{
+  "scope": "F19-T4 partial: source-shaped aggregate map effects and memoized observation over arbitrary finite histories",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19MemoizedObservation": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 19,
+  "theoremNames": [
+    "Cryptopals.GCM64HostEffectBasis64.host_visible_basis_eq_packed",
+    "Cryptopals.GCM64HostEffectBasis64.python_delta_effect",
+    "Cryptopals.GCM64HostEffectBasis64.csharp_delta_effect",
+    "Cryptopals.GCM64HostEffectBasis64.python_cache_step",
+    "Cryptopals.GCM64HostEffectBasis64.csharp_cache_step",
+    "Cryptopals.GCM64HostEffectBasis64.python_accepts_eq_packed",
+    "Cryptopals.GCM64HostEffectBasis64.csharp_accepts_eq_packed",
+    "Cryptopals.GCM64HostEffectBasis64.python_trace_invariant",
+    "Cryptopals.GCM64HostEffectBasis64.csharp_trace_invariant",
+    "Cryptopals.GCM64MemoizedEffect64.chosen_delta_correct",
+    "Cryptopals.GCM64MemoizedEffect64.insert_or_clear_correct",
+    "Cryptopals.GCM64MemoizedEffect64.initial_correct",
+    "Cryptopals.GCM64MemoizedEffect64.step_correct",
+    "Cryptopals.GCM64MemoizedEffect64.trace_correct",
+    "Cryptopals.GCM64MemoizedEffect64.python_trace_correct",
+    "Cryptopals.GCM64MemoizedEffect64.csharp_trace_correct",
+    "Cryptopals.GCM64MemoizedEffect64.observed_eq_packed",
+    "Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed",
+    "Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64HostEffectBasis64": "b7bf8b82c85c88a54e3ced76ad3c42828510c1cbe6cb608cc72cca16d54cc05f",
+    "AuditGCM64HostEffectBasis64": "304429a222e32507e4b07d204463329f1fbf357ffbace7e1d3b8fca3b1c4ee55",
+    "GCM64MemoizedEffect64": "a287327c026c9805bd3cd0a64dde648d6da2c024866b678988c4858c53ab54bf",
+    "AuditGCM64MemoizedEffect64": "08713aac37568655e4f78e8a034f5253e0e1330e6751c74f6f3711e6bcec0f66",
+    "GCM64SourceMapDotJoin64": "fe47e575f15351745a034e945a2f4aea23fb241787233671caf1ba6b3ff56bf6",
+    "GCM64OracleObservationJoin64": "06f11943b6b3e327939da2194ad392b1f819ccaa00990325c8cb4be9839d2657"
+  },
+  "verification": "Fresh direct Lean compilation of four new proof/audit modules with -M 2048; imported local modules were cached. All printed axioms are standard Lean axioms.",
+  "remaining": "Literal Python/C# controller-loop and packet-check correspondence remains open. The finite observation theorem does not by itself establish full F19-T4 or F19."
+}

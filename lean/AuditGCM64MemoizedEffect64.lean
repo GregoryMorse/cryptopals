@@ -1,0 +1,23 @@
+import GCM64MemoizedEffect64
+
+#check Cryptopals.GCM64MemoizedEffect64.chosen_delta_correct
+#check Cryptopals.GCM64MemoizedEffect64.insert_or_clear_correct
+#check Cryptopals.GCM64MemoizedEffect64.initial_correct
+#check Cryptopals.GCM64MemoizedEffect64.step_correct
+#check Cryptopals.GCM64MemoizedEffect64.trace_correct
+#check Cryptopals.GCM64MemoizedEffect64.python_trace_correct
+#check Cryptopals.GCM64MemoizedEffect64.csharp_trace_correct
+#check Cryptopals.GCM64MemoizedEffect64.observed_eq_packed
+#check Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed
+#check Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed
+
+#print axioms Cryptopals.GCM64MemoizedEffect64.chosen_delta_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.insert_or_clear_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.initial_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.step_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.trace_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.python_trace_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.csharp_trace_correct
+#print axioms Cryptopals.GCM64MemoizedEffect64.observed_eq_packed
+#print axioms Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed
+#print axioms Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed

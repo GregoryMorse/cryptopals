@@ -1,0 +1,20 @@
+import GCM64HostEffectBasis64
+
+#check Cryptopals.GCM64HostEffectBasis64.host_visible_basis_eq_packed
+#check Cryptopals.GCM64HostEffectBasis64.python_delta_effect
+#check Cryptopals.GCM64HostEffectBasis64.csharp_delta_effect
+#check Cryptopals.GCM64HostEffectBasis64.python_cache_step
+#check Cryptopals.GCM64HostEffectBasis64.csharp_cache_step
+#check Cryptopals.GCM64HostEffectBasis64.python_accepts_eq_packed
+#check Cryptopals.GCM64HostEffectBasis64.csharp_accepts_eq_packed
+#check Cryptopals.GCM64HostEffectBasis64.python_trace_invariant
+#check Cryptopals.GCM64HostEffectBasis64.csharp_trace_invariant
+#print axioms Cryptopals.GCM64HostEffectBasis64.host_visible_basis_eq_packed
+#print axioms Cryptopals.GCM64HostEffectBasis64.python_delta_effect
+#print axioms Cryptopals.GCM64HostEffectBasis64.csharp_delta_effect
+#print axioms Cryptopals.GCM64HostEffectBasis64.python_cache_step
+#print axioms Cryptopals.GCM64HostEffectBasis64.csharp_cache_step
+#print axioms Cryptopals.GCM64HostEffectBasis64.python_accepts_eq_packed
+#print axioms Cryptopals.GCM64HostEffectBasis64.csharp_accepts_eq_packed
+#print axioms Cryptopals.GCM64HostEffectBasis64.python_trace_invariant
+#print axioms Cryptopals.GCM64HostEffectBasis64.csharp_trace_invariant
