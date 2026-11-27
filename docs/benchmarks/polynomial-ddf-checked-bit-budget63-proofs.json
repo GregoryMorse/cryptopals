@@ -1,0 +1,36 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 cached-DDF source field-bit budget applied directly to checked square-free trace layers.",
+  "claim": "For degree D, the checked-layer source cached-DDF schoolbook, direct and square-related division, and monic-GCD bit charges sum to at most D * (8*(128*schoolbookBitCap(D+1)) + 4*divisionBitCap(D+3) + 8*(128*squareDivisionBitCap(D+1)) + 7*gcdBitCap(D+3)).",
+  "limits": [
+    "The bound applies to the source cached-DDF work definitions on checked layers; an execution link to fixed-round ddfEdfRun remains open.",
+    "Controller/list costs, EDF and total factor-search work remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfCheckedBitBudget63.traced_schoolbook_bits_le_degree",
+    "Cryptopals.PolynomialDdfCheckedBitBudget63.traced_direct_division_bits_le_degree",
+    "Cryptopals.PolynomialDdfCheckedBitBudget63.traced_square_division_bits_le_degree",
+    "Cryptopals.PolynomialDdfCheckedBitBudget63.traced_gcd_bits_le_degree",
+    "Cryptopals.PolynomialDdfCheckedBitBudget63.traced_ddf_bits_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfCheckedBitBudget63": {
+      "sourceSha256Lf": "4272c320b4916217b96b76d28d45f44c79bfa715f519304d38d74b64b1d6cb4b",
+      "objectSha256": "495c91e08822cd3916f09ca3e2c8314c9756cbff9a475ec53636cf0c83b65af8"
+    },
+    "AuditPolynomialDdfCheckedBitBudget63": {
+      "sourceSha256Lf": "bec7e7bdcc4648172293dbb19fc38c94bb58d924c3b6779b95b386a1cc5ec9cd",
+      "objectSha256": "81d725bc57a4a0a0d947fa80a402ac526bbb60d925bd74a37343bbb88b12e38b"
+    }
+  },
+  "memoryNote": "Nine local prerequisite modules, then fresh module and exact-name audit, compiled sequentially with -j 1 -M 2048 -DwarningAsError=true."
+}

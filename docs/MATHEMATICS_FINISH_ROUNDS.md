@@ -1353,8 +1353,19 @@ stably sorted layers. Every checked layer therefore satisfies the existing
 checked trace yields at most `D` total rounds, `2D` buckets, total bucket
 degree at most `D`, and total squared bucket degree at most `D^2`, where
 `D = natDegree(input)`. This transfers the global degree potential to the
-layers used by the source-shaped factorization alternate. The per-round
-field/control cost and the fixed-round `ddfEdfRun` connection remain open.
+layers used by the source-shaped factorization alternate. The field bit
+charges are bounded immediately below; controller cost and the fixed-round
+`ddfEdfRun` connection remain open.
+**F18-T4 cached-DDF bits on checked layers (checked):**
+`docs/benchmarks/polynomial-ddf-checked-bit-budget63-proofs.json`
+(5 exact names). Applying the source cached-DDF schoolbook, initial and round
+division, square-related division, and monic-GCD bit-work definitions to the
+checked trace's layers gives the aggregate bound
+`D * (8*(128*schoolbookBitCap(D+1)) + 4*divisionBitCap(D+3) +
+8*(128*squareDivisionBitCap(D+1)) + 7*gcdBitCap(D+3))`, with
+`D = natDegree(input)`. This is the checked-layer source cached-DDF field-bit
+model. Its control/list work, the link to fixed-round `ddfEdfRun`, EDF and
+total factor-search work remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

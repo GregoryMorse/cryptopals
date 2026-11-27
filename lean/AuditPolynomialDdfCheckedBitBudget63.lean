@@ -1,0 +1,7 @@
+import PolynomialDdfCheckedBitBudget63
+
+#print axioms Cryptopals.PolynomialDdfCheckedBitBudget63.traced_schoolbook_bits_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedBitBudget63.traced_direct_division_bits_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedBitBudget63.traced_square_division_bits_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedBitBudget63.traced_gcd_bits_le_degree
+#print axioms Cryptopals.PolynomialDdfCheckedBitBudget63.traced_ddf_bits_le_degree
