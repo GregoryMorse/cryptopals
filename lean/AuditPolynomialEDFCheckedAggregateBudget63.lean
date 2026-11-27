@@ -1,0 +1,5 @@
+import PolynomialEDFCheckedAggregateBudget63
+
+#print axioms Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_degree_budget
+#print axioms Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_closed_budget
+#print axioms Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_checked_trace

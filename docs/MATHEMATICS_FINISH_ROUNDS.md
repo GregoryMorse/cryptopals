@@ -1366,6 +1366,34 @@ checked trace's layers gives the aggregate bound
 `D = natDegree(input)`. This is the checked-layer source cached-DDF field-bit
 model. Its control/list work, the link to fixed-round `ddfEdfRun`, EDF and
 total factor-search work remain open.
+**F18-T4 covered EDF tree aggregate (checked):**
+`docs/benchmarks/polynomial-edf-checked-aggregate-budget63-proofs.json`
+(3 exact names). For a certified EDF bucket list with total polynomial
+degree at most `D`, the sum of the complete degree-fuel recursion-tree
+charges covered by `coveredEDFNodeWork` is at most
+`2 * coveredEDFNodeWorkCap(D) * D`. This combines the existing
+per-bucket node-work and tree-size theorems. The same cap applies to the
+checked cached-DDF trace **provided** the certified EDF bucket list's total
+degree equals the checked trace's cached-DDF bucket-degree sum. The
+degree-agreement premise is discharged for the cached-DDF source trace by
+the bucket-lift theorem immediately below. The connection to the public
+fixed-round `ddfEdfRun`, uncovered list/control work and total factor search
+remain open.
+
+**F18-T4 checked cached-DDF to EDF bucket lift (checked):**
+`docs/benchmarks/polynomial-edf-checked-bucket-lift63-proofs.json`
+(5 exact names). Every classified output entry of the cached-DDF controller
+on the checked square-free layers is converted into an EDF bucket satisfying
+the monic, square-free, positive-degree and irreducible-factor-degree
+invariants. The constructed list has exactly the cached-DDF trace's total
+bucket degree. Thus its complete degree-fuel covered EDF tree work is
+bounded unconditionally by
+`2 * coveredEDFNodeWorkCap(D) * D`, with `D = natDegree(input)`.
+This is a mathematical bucket/work construction over the cached-DDF source
+trace. It does not yet prove that the public fixed-round `ddfEdfRun` uses
+these buckets or pays this cost; list/control overhead and the total
+factor-search bound remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

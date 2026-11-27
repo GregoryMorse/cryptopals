@@ -1,0 +1,36 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Lift the checked cached-DDF source trace into EDF-certified buckets and transfer the global covered EDF tree-work cap.",
+  "claim": "For the EDF bucket list constructed from all classified cached-DDF outputs of the checked square-free layers, the total covered degree-fuel EDF tree work is at most 2 * coveredEDFNodeWorkCap(D) * D, where D is input polynomial degree.",
+  "limits": [
+    "This constructs mathematical EDF buckets from the cached-DDF source route; equivalence with public fixed-round ddfEdfRun remains open.",
+    "Uncovered list/control costs and total public factor-search work remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCheckedBucketLift63.classified_bucket_degree",
+    "Cryptopals.PolynomialEDFCheckedBucketLift63.lift_entries_degree",
+    "Cryptopals.PolynomialEDFCheckedBucketLift63.lift_layers_degree",
+    "Cryptopals.PolynomialEDFCheckedBucketLift63.checked_buckets_degree_eq",
+    "Cryptopals.PolynomialEDFCheckedBucketLift63.checked_buckets_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFCheckedBucketLift63": {
+      "sourceSha256Lf": "3e16bd79e35ef46ff28551dfab589c24020d97ca066ac32646961d392600ab0f",
+      "objectSha256": "9f662f9317c6a2f89f647478025aea4d97ba8dd8698080157e965b9f348c1758"
+    },
+    "AuditPolynomialEDFCheckedBucketLift63": {
+      "sourceSha256Lf": "dc9089ef4e15b246507668861479ef2459228a4e126ebe5e3f4b1b3d0cec3e36",
+      "objectSha256": "ba1f4a9a9c4b2fe2db7e27a80d28f8f9e87f1ed2b3505b80fe14206254d71323"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true, reusing the preceding cached prerequisite build."
+}

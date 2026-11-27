@@ -1,0 +1,7 @@
+import PolynomialEDFCheckedBucketLift63
+
+#print axioms Cryptopals.PolynomialEDFCheckedBucketLift63.classified_bucket_degree
+#print axioms Cryptopals.PolynomialEDFCheckedBucketLift63.lift_entries_degree
+#print axioms Cryptopals.PolynomialEDFCheckedBucketLift63.lift_layers_degree
+#print axioms Cryptopals.PolynomialEDFCheckedBucketLift63.checked_buckets_degree_eq
+#print axioms Cryptopals.PolynomialEDFCheckedBucketLift63.checked_buckets_work_le

@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Aggregate covered EDF recursion-tree work for certified buckets and conditional transfer to the checked cached-DDF degree trace.",
+  "claim": "For certified EDF buckets of total polynomial degree at most D, total covered EDF degree-fuel tree work is at most 2 * coveredEDFNodeWorkCap(D) * D. The checked-trace instance requires explicit equality of bucket-degree sums.",
+  "limits": [
+    "The source-to-EDF bucket conversion and degree-agreement premise remain unproved.",
+    "This covered-work model does not yet include all list/control costs or prove the public fixed-round ddfEdfRun total factor-search work bound.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_degree_budget",
+    "Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_closed_budget",
+    "Cryptopals.PolynomialEDFCheckedAggregateBudget63.covered_tree_work_le_checked_trace"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEDFCheckedAggregateBudget63": {
+      "sourceSha256Lf": "fc22ffcf6929bba82eaf4141490e5e83c14e95916bdeae50c17ef35d25c985aa",
+      "objectSha256": "ed131febf188b10294b83c6f685ea71a532402ec4bc0bb137c8634ceed588e0a"
+    },
+    "AuditPolynomialEDFCheckedAggregateBudget63": {
+      "sourceSha256Lf": "e3a76f78eec1ef3e8e36bbed71419a7fb1b8febecec28351284aadea34a0e2d4",
+      "objectSha256": "5312a056a9a39cebfa3d9ac95ecb280211a2d64a4711058d336d19df75b0f5f0"
+    }
+  },
+  "memoryNote": "Twenty-seven local prerequisites, then fresh module and exact-name audit, compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}
