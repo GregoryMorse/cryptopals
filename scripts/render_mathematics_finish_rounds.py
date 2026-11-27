@@ -1,13 +1,17 @@
 """Render the substantive finish rounds from their checked planning contract."""
 import json
+from difflib import SequenceMatcher
+from hashlib import sha256
 from pathlib import Path
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / 'docs/MATHEMATICS_FINISH_ROUNDS.md'
+AMENDMENTS = ROOT / 'docs/benchmarks/mathematics-finish-rounds-amendments.json'
 
 
-def render():
+def _render_base():
     data = json.loads((ROOT / 'docs/benchmarks/mathematics-finish-rounds.json').read_text(encoding='utf8'))
     pending = [r for r in data['rounds'] if r['status'] == 'pending']
     lines = ['# Finish all remaining mathematics: substantive execution rounds', '',
@@ -111,8 +115,73 @@ def render():
     return '\n'.join(lines)
 
 
+def render():
+    """Apply pinned mathematical ledger notes without weakening round statuses."""
+    base = _render_base()
+    amendments = json.loads(AMENDMENTS.read_text(encoding='utf8'))
+    assert amendments['schemaVersion'] == 1
+    assert amendments['scopeKind'] == 'pure-mathematics'
+    assert sha256(base.encode('utf8')).hexdigest() == amendments['baseSha256']
+    lines = base.split('\n')
+    edits = amendments['edits']
+    assert all(0 <= e['start'] <= e['stop'] <= len(lines) for e in edits)
+    assert all(left['stop'] <= right['start'] for left, right in zip(edits, edits[1:]))
+    for edit in reversed(edits):
+        old = '\n'.join(lines[edit['start']:edit['stop']])
+        assert sha256(old.encode('utf8')).hexdigest() == edit['beforeSha256']
+        lines[edit['start']:edit['stop']] = edit['replacement']
+    result = '\n'.join(lines)
+    assert sha256(result.encode('utf8')).hexdigest() == amendments['resultSha256']
+    protected = r'^- \*\*(F\d+-T\d+) \((pending|checked)\):\*\*'
+    base_obligations = re.findall(protected, base, re.M)
+    result_obligations = re.findall(protected, result, re.M)
+    base_by_id = dict(base_obligations)
+    result_by_id = dict(result_obligations)
+    assert len(base_by_id) == len(base_obligations)
+    assert len(result_by_id) == len(result_obligations)
+    assert all(result_by_id.get(name) == status for name, status in base_obligations)
+    assert [name for name, _ in result_obligations if name in base_by_id] == [
+        name for name, _ in base_obligations]
+    assert [{'id': name, 'status': status} for name, status in result_obligations
+            if name not in base_by_id] == amendments['addedObligations']
+    assert re.findall(r'^## F\d+$', base, re.M) == re.findall(r'^## F\d+$', result, re.M)
+    return result
+
+
+def capture_amendments():
+    """Pin reviewed Markdown notes after structured statuses are synchronized."""
+    base = _render_base()
+    target = TARGET.read_text(encoding='utf8')
+    protected = r'^- \*\*(F\d+-T\d+) \((pending|checked)\):\*\*'
+    assert re.findall(protected, base, re.M) == re.findall(protected, target, re.M)
+    assert re.findall(r'^## F\d+$', base, re.M) == re.findall(r'^## F\d+$', target, re.M)
+    before, after = base.split('\n'), target.split('\n')
+    edits = [
+        {
+            'start': start, 'stop': stop,
+            'beforeSha256': sha256('\n'.join(before[start:stop]).encode('utf8')).hexdigest(),
+            'replacement': after[new_start:new_stop],
+        }
+        for tag, start, stop, new_start, new_stop in
+        SequenceMatcher(None, before, after, autojunk=False).get_opcodes()
+        if tag != 'equal'
+    ]
+    amendments = {
+        'schemaVersion': 1,
+        'scopeKind': 'pure-mathematics',
+        'note': 'Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.',
+        'baseSha256': sha256(base.encode('utf8')).hexdigest(),
+        'resultSha256': sha256(target.encode('utf8')).hexdigest(),
+        'addedObligations': [],
+        'edits': edits,
+    }
+    AMENDMENTS.write_text(json.dumps(amendments, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
+
+
 if __name__ == '__main__':
-    assert sys.argv[1] in ['write', 'verify']
+    assert len(sys.argv) == 2 and sys.argv[1] in ['write', 'verify', 'capture']
+    if sys.argv[1] == 'capture':
+        capture_amendments()
     content = render()
     if sys.argv[1] == 'write':
         TARGET.write_text(content, encoding='utf8')
