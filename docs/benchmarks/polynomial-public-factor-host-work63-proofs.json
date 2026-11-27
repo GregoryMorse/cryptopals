@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 accepted-result host candidate-block conversion charge composed with the checked factorization-and-sort subtotal.",
+  "claim": "For nonzero input length L and degree D, factorSortHostCharge is at most factorSortHostCap(L,D)=factorAndSortCap(L,D)+144D. The host block conversion steps are the existing executable word-reversal counter for the accepted public result, and computedHostBlocks returns those blocks.",
+  "limits": [
+    "The new term covers accepted-result host block word reversal, not the work of extracting roots from factor entries.",
+    "The sum retains the component primitive-operation models and is not a proof that every full-search machine operation is charged.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicFactorHostWork63.accepted_host_steps_le",
+    "Cryptopals.PolynomialPublicFactorHostWork63.factor_sort_host_charge_le",
+    "Cryptopals.PolynomialPublicFactorHostWork63.computed_host_blocks_eq_accepted"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicFactorHostWork63": {
+      "sourceSha256Lf": "3459373d814cc3814353bb2d60ed73986ab2e32741b1cb10cf45ca79e933cbfb",
+      "objectSha256": "c350f9ca385735e5741ef506c11ae4794cb182543aa5f64cb555e8634caf43af"
+    },
+    "AuditPolynomialPublicFactorHostWork63": {
+      "sourceSha256Lf": "56f781d963a68123faf893dc880e6af15c174ca2328260805f4b4a6ff933ec71",
+      "objectSha256": "941bc15d30d94fc48c1186331f5fe1072c2ea1cb7b9e7fd75aca97505f1d8434"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

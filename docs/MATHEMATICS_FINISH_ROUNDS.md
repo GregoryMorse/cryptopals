@@ -1734,6 +1734,15 @@ sort routes equal the public `factorNonzero` entries. Host candidate-block
 readout and a proof that every full-search runtime operation is charged
 remain outside this subtotal.
 
+**F18-T9 accepted host-block conversion charge (checked):**
+`docs/benchmarks/polynomial-public-factor-host-work63-proofs.json`
+(3 exact names). For a nonzero input of length `L` and degree `D`, the
+accepted result's word-reversal conversion adds at most `144D`, giving
+`factorSortHostCap(L,D) = factorAndSortCap(L,D) + 144D`. The counted
+blocks equal the public `computedHostBlocks` output. The cost of root
+extraction from the factor entries and a proof of complete operational
+coverage remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
