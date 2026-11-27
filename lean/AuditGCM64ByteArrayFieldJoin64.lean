@@ -10,4 +10,5 @@ import GCM64ByteArrayFieldJoin64
 #print axioms Cryptopals.GCM64ByteArrayFieldJoin64.decoded_source_byte_mutation
 #print axioms Cryptopals.GCM64ByteArrayFieldJoin64.python_byte_mutation_field
 #print axioms Cryptopals.GCM64ByteArrayFieldJoin64.csharp_byte_mutation_field
+#print axioms Cryptopals.GCM64ByteArrayFieldJoin64.byte_packet_tag_of_invisible
 #print axioms Cryptopals.GCM64ByteArrayFieldJoin64.source_byte_packet_tag

@@ -47749,3 +47749,12 @@ name = "GCM64ByteArrayFieldJoin64"
 
 [[lean_lib]]
 name = "AuditGCM64ByteArrayFieldJoin64"
+
+[[lean_lib]]
+name = "GCM64CertifiedWindowController64"
+
+[[lean_lib]]
+name = "GCM64CertifiedByteResult64"
+
+[[lean_lib]]
+name = "AuditGCM64CertifiedByteResult64"

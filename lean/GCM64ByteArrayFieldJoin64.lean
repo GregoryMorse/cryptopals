@@ -136,8 +136,70 @@ private theorem ofFn_add {n : Nat} (left right : Fin n → GCMField) :
       congr 1
       exact ih (fun index => left index.succ) (fun index => right index.succ)
 
-/-- The packet-level consequence of the literal 16-byte XOR update model:
-    both language encoders keep the visible tag on every aligned baseline. -/
+theorem byte_packet_tag_of_invisible (actual : GF128Bit.Word)
+    (edits : Fin 17 → GF128Bit.Word) (mask : GCMField)
+    (baseline : Fin (messageBlocks + 1) → Fin 16 → Byte)
+    (invisible : firstThirtyTwoCoordinates
+      (ghash (wordToField actual)
+        (List.ofFn (GCM64SparsePacketPolynomial64.sparseDelta
+          (fun group => wordToField (edits group))))) = 0) :
+    firstThirtyTwoCoordinates
+      (mask + ghash (wordToField actual)
+        (List.ofFn (fun block => decodedField
+          (sourceByteMutation pythonEncodedEdit edits
+            block (baseline block))))) =
+        firstThirtyTwoCoordinates
+          (mask + ghash (wordToField actual)
+            (List.ofFn (fun block => decodedField (baseline block)))) ∧
+    firstThirtyTwoCoordinates
+      (mask + ghash (wordToField actual)
+        (List.ofFn (fun block => decodedField
+          (sourceByteMutation csharpEncodedEdit edits
+            block (baseline block))))) =
+        firstThirtyTwoCoordinates
+          (mask + ghash (wordToField actual)
+            (List.ofFn (fun block => decodedField (baseline block)))) := by
+  let baseField : Fin (messageBlocks + 1) → GCMField :=
+    fun block => decodedField (baseline block)
+  have python :
+      (fun block => decodedField
+        (sourceByteMutation pythonEncodedEdit edits
+          block (baseline block))) =
+        (fun block => baseField block +
+          pythonSourceDelta edits block) := by
+    funext block
+    exact python_byte_mutation_field edits block (baseline block)
+  have csharp :
+      (fun block => decodedField
+        (sourceByteMutation csharpEncodedEdit edits
+          block (baseline block))) =
+        (fun block => baseField block +
+          csharpSourceDelta edits block) := by
+    funext block
+    exact csharp_byte_mutation_field edits block (baseline block)
+  have pythonDelta : pythonSourceDelta edits =
+      GCM64SparsePacketPolynomial64.sparseDelta
+        (fun group => wordToField (edits group)) := by
+    funext block
+    exact (source_deltas_eq_sparse edits block).1
+  have csharpDelta : csharpSourceDelta edits =
+      GCM64SparsePacketPolynomial64.sparseDelta
+        (fun group => wordToField (edits group)) := by
+    funext block
+    exact (source_deltas_eq_sparse edits block).2
+  rw [python, csharp, ofFn_add, ofFn_add]
+  rw [pythonDelta, csharpDelta]
+  have aligned : (List.ofFn baseField).length =
+      (List.ofFn (GCM64SparsePacketPolynomial64.sparseDelta
+        (fun group => wordToField (edits group)))).length := by
+    simp only [List.length_ofFn]
+  constructor
+  · rw [ghash_add _ _ _ aligned, ← add_assoc,
+      firstThirtyTwoCoordinates_add, invisible, add_zero]
+  · rw [ghash_add _ _ _ aligned, ← add_assoc,
+      firstThirtyTwoCoordinates_add, invisible, add_zero]
+
+/-- The retained edit keeps the visible tag for every aligned baseline. -/
 theorem source_byte_packet_tag (actual : GF128Bit.Word) (mask : GCMField)
     (baseline : Fin (messageBlocks + 1) → Fin 16 → Byte) :
     firstThirtyTwoCoordinates
@@ -156,26 +218,8 @@ theorem source_byte_packet_tag (actual : GF128Bit.Word) (mask : GCMField)
         firstThirtyTwoCoordinates
           (mask + ghash (wordToField actual)
             (List.ofFn (fun block => decodedField (baseline block)))) := by
-  let baseField : Fin (messageBlocks + 1) → GCMField :=
-    fun block => decodedField (baseline block)
-  have python :
-      (fun block => decodedField
-        (sourceByteMutation pythonEncodedEdit (retainedEdits actual)
-          block (baseline block))) =
-        (fun block => baseField block +
-          pythonSourceDelta (retainedEdits actual) block) := by
-    funext block
-    exact python_byte_mutation_field (retainedEdits actual) block (baseline block)
-  have csharp :
-      (fun block => decodedField
-        (sourceByteMutation csharpEncodedEdit (retainedEdits actual)
-          block (baseline block))) =
-        (fun block => baseField block +
-          csharpSourceDelta (retainedEdits actual) block) := by
-    funext block
-    exact csharp_byte_mutation_field (retainedEdits actual) block (baseline block)
-  rw [python, csharp, ofFn_add, ofFn_add]
-  exact source_forged_packet_tag actual mask (List.ofFn baseField)
-    (by simp only [List.length_ofFn])
+  apply byte_packet_tag_of_invisible actual (retainedEdits actual) mask baseline
+  simpa only [GCM64SparseGHASHJoin64.retainedDeltaBlocks] using
+    GCM64SparseGHASHJoin64.retained_sparse_ghash_invisible actual
 
 end Cryptopals.GCM64ByteArrayFieldJoin64

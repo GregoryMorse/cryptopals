@@ -1,0 +1,39 @@
+{
+  "scope": "F19-T4 partial: any certified controller, complete byte-packet tag and nonreplay",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeCertifiedSelectorModel": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 15,
+  "theoremNames": [
+    "Cryptopals.GCM64CertifiedWindowController64.run_bounds",
+    "Cryptopals.GCM64CertifiedWindowController64.run_correct",
+    "Cryptopals.GCM64CertifiedWindowController64.run_preserves_edit",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_correct",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_resources",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_valid_edit",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_bad_event_empty",
+    "Cryptopals.GCM64CertifiedByteResult64.edit_words_nonzero",
+    "Cryptopals.GCM64CertifiedByteResult64.source_delta_at_group",
+    "Cryptopals.GCM64CertifiedByteResult64.source_byte_packet_nonreplay",
+    "Cryptopals.GCM64CertifiedByteResult64.invisible_sparse_edit",
+    "Cryptopals.GCM64CertifiedByteResult64.certified_byte_result",
+    "Cryptopals.GCM64CertifiedByteResult64.certified_bad_event_empty",
+    "Cryptopals.GCM64CertifiedByteResult64.checked_selector_byte_result",
+    "Cryptopals.GCM64CertifiedByteResult64.checked_selector_bad_event_empty"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64CertifiedWindowController64": "014f6a91307ef137fb7e1012d469476e2f98d80dea86700f2ab1c0c7c280d95c",
+    "GCM64CertifiedByteResult64": "3474e19b0ebedbe72dce57d81a7eaba6498d5eba57a1a29e3a9c045bd0316fc2",
+    "AuditGCM64CertifiedByteResult64": "53f7077791333812519ccedfa10cedb9c0a22a40eb8f65b00b218d9b9d077fc3",
+    "GCM64ByteArrayFieldJoin64": "5336e42a604007aeb6133e16be8df4892b02da83a863e942352640488f680b3d",
+    "GCM64MemoizedRecovery64": "444637278f32ee6871ae0d5b6d1776866b24b27ac4f7566cbe861834eb93a283",
+    "PackedAffineUnique65": "4332b7f67514963a4e84239cdeb9791cf5b7cc3f1a2bfdb5b4c6a8e59719ae64"
+  },
+  "verification": "Fresh direct Lean compilation of the certified-controller and composed byte-result modules with -M 2048, plus an exact-name axiom audit; imported local modules were cached. All fifteen declarations list only standard Lean axioms.",
+  "remaining": "Prove that the literal Python/C# preferred/fallback selector and recovery loops instantiate the certified-selector interface and preserve the corresponding packet checks."
+}
