@@ -1865,6 +1865,17 @@ This covers those quotient divisions only. Seed-test GCDs, trace and power
 work, other primitive operations, and the full checked-route composition
 remain open.
 
+**F18-T19 chosen-transcript degree cap (checked; full bit work open):**
+`docs/benchmarks/gcm63-chosen-transcript-degree-cap-proofs.json` records three
+rc3 Lean declarations with standard axioms. For an equal-format pair with
+matching AAD and length blocks, source-shaped trailing-zero normalization
+bounds the polynomial degree by the ciphertext-block count plus one. The
+three-block challenge pair therefore has degree at most four; a direct
+execution of the pinned Python source produced degree four. This list-level
+fact motivates a degree-four whole-route bound, but the field-polynomial
+source bridge and the checked cached-DDF/source-EDF bit-work composition are
+still open. F18-T4 and F18 remain pending.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

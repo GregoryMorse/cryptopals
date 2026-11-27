@@ -1,0 +1,20 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerMemoryMiB": 2048,
+  "status": "checked-local-degree-bound-not-full-F18",
+  "declarations": [
+    "Cryptopals.GCM63ChosenTranscriptDegreeCap.normalize_append_zero",
+    "Cryptopals.GCM63ChosenTranscriptDegreeCap.equal_frame_degree_cap",
+    "Cryptopals.GCM63ChosenTranscriptDegreeCap.three_ciphertext_blocks_degree_le_four"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256LfNormalized": {
+    "lean/GCM63ChosenTranscriptDegreeCap.lean": "63fd7cf89fa4752034f44312e851404584aa6e05d2e5c5e38065d75f17cc3583",
+    "lean/AuditGCM63ChosenTranscriptDegreeCap.lean": "ee33ed0abe33d98c8de690582a1eeed331b43c7526dba3bda864ec5e88b0e281",
+    "Python/Set8/Solution8_63.py": "956eaf3a9563c381e2bad15a1319e2078ccd4ae9127f5e53f4a0f95fa1356226",
+    "CSharp/Set8/Solution8_63.cs": "d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb"
+  },
+  "scope": "For equal AAD and equal lengths, source-shaped coefficient normalization gives polynomial degree at most ciphertext block count plus one; the three-block chosen transcripts therefore have degree at most four. This is a list-level theorem and a reviewed algorithmic mapping, not a Lean proof of Python/C# ASTs or a whole-factorization bit-work bound.",
+  "fixture": "The Python challenge-63 chosen pair had 9 AAD bytes, 48 ciphertext bytes, five normalized coefficients, and degree four.",
+  "remaining": "Join the generic list-level coefficient construction to the field-polynomial source route and prove a complete practical bit-work cap for the degree-four checked cached-DDF/source-EDF factorization, certificate, host conversion, and root readout."
+}

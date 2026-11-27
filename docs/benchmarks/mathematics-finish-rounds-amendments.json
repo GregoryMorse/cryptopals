@@ -3,7 +3,7 @@
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
   "baseSha256": "20ccf2b2eb2af3b998a4ab5c2c25529fd582f7672ae4178a39fe97606ce143d2",
-  "resultSha256": "f12935d1cb404e27bc7e52f0f00c35d003814d71be741b37e39fb1de76f8b415",
+  "resultSha256": "05d6652f1cb8bb4d353162bdf2b737091b5c9259ed76d7d4579d38844021850f",
   "addedObligations": [],
   "edits": [
     {
@@ -1084,7 +1084,18 @@
         "`(D-1) * (D+1) * ((D+1+514) * BitCap)`.",
         "This covers those quotient divisions only. Seed-test GCDs, trace and power",
         "work, other primitive operations, and the full checked-route composition",
-        "remain open."
+        "remain open.",
+        "",
+        "**F18-T19 chosen-transcript degree cap (checked; full bit work open):**",
+        "`docs/benchmarks/gcm63-chosen-transcript-degree-cap-proofs.json` records three",
+        "rc3 Lean declarations with standard axioms. For an equal-format pair with",
+        "matching AAD and length blocks, source-shaped trailing-zero normalization",
+        "bounds the polynomial degree by the ciphertext-block count plus one. The",
+        "three-block challenge pair therefore has degree at most four; a direct",
+        "execution of the pinned Python source produced degree four. This list-level",
+        "fact motivates a degree-four whole-route bound, but the field-polynomial",
+        "source bridge and the checked cached-DDF/source-EDF bit-work composition are",
+        "still open. F18-T4 and F18 remain pending."
       ]
     },
     {

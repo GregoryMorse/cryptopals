@@ -47758,3 +47758,9 @@ name = "GCM64CertifiedByteResult64"
 
 [[lean_lib]]
 name = "AuditGCM64CertifiedByteResult64"
+
+[[lean_lib]]
+name = "GCM63ChosenTranscriptDegreeCap"
+
+[[lean_lib]]
+name = "AuditGCM63ChosenTranscriptDegreeCap"
