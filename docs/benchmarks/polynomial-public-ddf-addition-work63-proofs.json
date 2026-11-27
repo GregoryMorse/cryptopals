@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 9,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Public Challenge 63 DDF Frobenius-difference coefficient-XOR and list-cell work, added to the square/gcd/quotient subtotal.",
+  "claim": "The manual addition result equals the executable Frobenius difference. Since its right operand is [0,1], one difference costs at most two 128-bit coefficient XORs and four list cells, or 260 charged units. Three conservative evaluations per DDF round and at most D checked rounds add at most 780D units. The public DDF core charge is publicDdfBitCellCap(D)+780D, and its leaves equal executable factorWords output.",
+  "limits": [
+    "The new term covers only the addWords step of the Frobenius difference; the prior subtotal covers square/gcd/quotient bit-cell work. Branch/controller work, EDF and square-free work, output construction, certificates, and a complete combined factor-search operational bound remain open.",
+    "The three-addition count is conservative source-level charging; compiler sharing may reduce actual execution.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.difference_addition_result",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.difference_bit_cell_work_le",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.run_addition_work_le",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.layer_addition_work_le",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.checked_addition_work_le_degree",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.factor_words_addition_work_le_degree",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.public_ddf_core_bit_cell_work_le",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.factor_words_with_public_ddf_core_work_result",
+    "Cryptopals.PolynomialPublicDdfAdditionWork63.factor_words_with_public_ddf_core_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicDdfAdditionWork63": {
+      "sourceSha256Lf": "7e1bc3dd537e71c6ec68919dbb7b6b86b4a2db782f6f23d044b6440963bfb375",
+      "objectSha256": "01ef076022455589294bd326be2222cec7b55e166d1038dfcbf0c6ef63b1f17a"
+    },
+    "AuditPolynomialPublicDdfAdditionWork63": {
+      "sourceSha256Lf": "8be84df100f3929072d77bf443d696db3837e06772ca009992d1f9b211fcaec8",
+      "objectSha256": "bdf36819db7ac51d5ac0f5b4bcf2214396bec0ca92e45e46b5c9765ff8f77e4b"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

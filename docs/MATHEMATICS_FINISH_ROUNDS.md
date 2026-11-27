@@ -1683,9 +1683,21 @@ monic gcd calls and one successor quotient division. With `G(W)` the explicit
 `gcdBitCellCap`, `Q(W)` the explicit `quotientBitCellCap`, and `C(W)` the
 previous square cap, the public DDF subtotal is
 `384*(D^2+D)*C(D+2) + D*(3*G(D+2)+Q(D+2))`. Its counted leaves equal the
-public `factorWords` result. Frobenius-difference list addition, controllers,
-EDF and square-free work, output construction and certificates still require
-a complete combined operational bound.
+public `factorWords` result. Frobenius-difference list addition is covered in F18-T5 below;
+controllers, EDF and square-free work, output construction and certificates
+still require a complete combined operational bound.
+
+**F18-T5 public DDF Frobenius-difference addition work (checked):**
+`docs/benchmarks/polynomial-public-ddf-addition-work63-proofs.json`
+(9 exact names). The manual coefficient addition used by each Frobenius
+difference has the exact executable result. Its `[0,1]` right operand
+bounds one call by two 128-bit XORs and four list cells, a charge of 260.
+Conservatively counting three evaluations per DDF round adds at most
+`780D` for degree `D`. Thus the checked public DDF core subtotal is
+`publicDdfBitCellCap(D) + 780D`; its counted leaves equal the public
+`factorWords` result. Branch/controller work, EDF and square-free work,
+output construction, certificates and the complete combined operational
+bound remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
