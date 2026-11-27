@@ -1,0 +1,12 @@
+import PolynomialRootHostEncoding63
+
+#print axioms Cryptopals.PolynomialRootHostEncoding63.field_to_word_roundtrip
+#print axioms Cryptopals.PolynomialRootHostEncoding63.word_to_field_roundtrip
+#print axioms Cryptopals.PolynomialRootHostEncoding63.host_block_decodes
+#print axioms Cryptopals.PolynomialRootHostEncoding63.host_block_injective
+#print axioms Cryptopals.PolynomialRootHostEncoding63.host_block_unique
+#print axioms Cryptopals.PolynomialRootHostEncoding63.candidate_words_length
+#print axioms Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_blocks_eq_map
+#print axioms Cryptopals.PolynomialRootHostEncoding63.every_computed_root_has_host_block
+#print axioms Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_blocks_nodup
+#print axioms Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_steps_le_degree

@@ -1594,6 +1594,16 @@ two inputs with equal ciphertext block counts cost exactly
 primitive costs, GHASH and factor-search runtime, and executable
 Field-to-Word encoding of root candidates.
 
+**F18-T4 mathematical root host encoding (checked):**
+`docs/benchmarks/polynomial-root-host-encoding63-proofs.json`
+(10 exact names). The existing finite-field/word bijection yields a
+unique mathematical word for every computed root. Each host-order
+block decodes to that root; an accepted result produces distinct encoded
+blocks, and fixed bit-order conversion costs at most `144D` counted
+loop updates for factorization degree `D`. The inverse is defined by
+`Classical.choice`, so executable Field-to-Word encoding and its runtime
+remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

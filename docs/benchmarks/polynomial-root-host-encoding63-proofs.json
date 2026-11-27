@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Mathematical inverse for finite-field root encoding, unique host blocks and counted bit-order conversion of accepted candidate lists.",
+  "claim": "The proved wordToField bijection supplies a unique mathematical word for every field root. Its host block decodes exactly, every computed root appears in the encoded list, encoded blocks are distinct for an accepted result, and the counted block conversion costs at most 144*D loop updates for polynomial degree D.",
+  "limits": [
+    "fieldToWord uses Classical.choice and is noncomputable; this does not verify an executable field-to-word conversion or its runtime.",
+    "The counted conversion covers fixed bit-order reversal loops only, not factor search, GHASH or primitive BitVec gate costs."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialRootHostEncoding63.field_to_word_roundtrip",
+    "Cryptopals.PolynomialRootHostEncoding63.word_to_field_roundtrip",
+    "Cryptopals.PolynomialRootHostEncoding63.host_block_decodes",
+    "Cryptopals.PolynomialRootHostEncoding63.host_block_injective",
+    "Cryptopals.PolynomialRootHostEncoding63.host_block_unique",
+    "Cryptopals.PolynomialRootHostEncoding63.candidate_words_length",
+    "Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_blocks_eq_map",
+    "Cryptopals.PolynomialRootHostEncoding63.every_computed_root_has_host_block",
+    "Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_blocks_nodup",
+    "Cryptopals.PolynomialRootHostEncoding63.encoded_candidate_steps_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialRootHostEncoding63": {
+      "sourceSha256Lf": "c9a0d456b32f3a31e9a4f28afc4adbf637343b9b5fb925166c48f56bb24bb1f9",
+      "objectSha256": "bed2cc42a1fec22067ec60aa4d8ddc50a06f1c658b61703118309cad96da178d"
+    },
+    "AuditPolynomialRootHostEncoding63": {
+      "sourceSha256Lf": "42acf0af523dd13a0869f1b5df98b1e213f9ab1e62642386063b30db278c876f",
+      "objectSha256": "f9ec787a38fbfb48086e67523a29b3a910c03de78c655446a643ba308568c317"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
