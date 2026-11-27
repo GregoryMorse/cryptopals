@@ -2,19 +2,22 @@
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "pureMathematicsOnly": true,
   "passed": true,
-  "checkedExactNames": 5,
+  "checkedExactNames": 9,
   "allowedAxiomDependencies": [
     "Classical.choice",
     "Quot.sound",
     "propext"
   ],
-  "scope": "Source-shaped singleton allocation count at terminal nodes of checked EDF recursion.",
-  "claim": "The terminal singleton-list counter is at most the bucket polynomial degree; summed over checked cached-DDF buckets it is at most input degree D, and the named charge adds D to the covered route.",
+  "scope": "Executable EDF returned-leaf length as the exact terminal singleton allocation count, and its degree cap across checked cached-DDF buckets.",
+  "claim": "The terminal count is definitionally the length of edfRun output. Exact zero-fuel, no-split and split equations connect that count to one singleton at each terminal branch and the sum of both recursive children. Its bucket sum is at most input degree D, and the named charge adds D to the covered route.",
   "limits": [
-    "The counter mirrors the executable edfRun branching, but no separate equality theorem to the returned list length is claimed.",
-    "This is not a complete runtime theorem; other terminal/list work and the slower public DDF route remain uncharged."
+    "This is not a complete runtime theorem; other list construction and the slower public DDF route remain uncharged."
   ],
   "theoremNames": [
+    "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_eq_leaves",
+    "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_zero",
+    "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_no_split",
+    "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_split",
     "Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_le_degree",
     "Cryptopals.PolynomialEdfTerminalCells63.edf_terminal_leaf_cells_le_degree_sum",
     "Cryptopals.PolynomialEdfTerminalCells63.checked_edf_terminal_leaf_cells_le",
@@ -23,11 +26,11 @@
   ],
   "freshCheckedModules": {
     "PolynomialEdfTerminalCells63": {
-      "sourceSha256Lf": "7891f8027adb4fb1e69074405e4178169fd72d1c6281d8246a87ca30b948a041",
-      "objectSha256": "7468df835106e717d3ca0ebe772bb06eb092c4e0fbd725f7fe985fa4ee1d6179"
+      "sourceSha256Lf": "87e4c6eab3b20c0d3ecc3dd42a33e5d55b1a12a9698d99af0248edf7bebc6798",
+      "objectSha256": "4601953ed0b004a2db884790a28f13b4ac7b79b23d793cf4456766406409ae4a"
     },
     "AuditPolynomialEdfTerminalCells63": {
-      "sourceSha256Lf": "a361a2dd3bac76f517ed760bf662bd591d56899c4d0cbc6ff0e66a7d41ef4cc5",
+      "sourceSha256Lf": "ea7aa289a8282f261bba53c21cc5df72d43ad6825e85518160930a36191bc734",
       "objectSha256": "d4ce464e82ae58aed1462837889f8d76b5be86eee09759701014b0b0236e93a8"
     }
   },

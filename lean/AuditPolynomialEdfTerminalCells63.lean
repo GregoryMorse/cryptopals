@@ -1,5 +1,9 @@
 import PolynomialEdfTerminalCells63
 
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_eq_leaves
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_zero
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_no_split
+#print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_split
 #print axioms Cryptopals.PolynomialEdfTerminalCells63.terminal_leaf_cells_le_degree
 #print axioms Cryptopals.PolynomialEdfTerminalCells63.edf_terminal_leaf_cells_le_degree_sum
 #print axioms Cryptopals.PolynomialEdfTerminalCells63.checked_edf_terminal_leaf_cells_le

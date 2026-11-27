@@ -1553,12 +1553,13 @@ the slower public DDF implementation.
 
 **F18-T4 EDF terminal singleton work (checked):**
 `docs/benchmarks/polynomial-edf-terminal-cells63-proofs.json`
-(5 exact names). A source-shaped counter charges one singleton list node
-at each terminal branch of `edfRun`; structural induction and the checked
-bucket-degree sum bound it by `D` across the cached-DDF buckets. The
-combined named covered charge adds this `D` term. No separate equality
-theorem between this counter and returned list length is claimed. Other
-list construction and complete operational runtime remain open.
+(9 exact names). The terminal singleton count is defined as the length
+of the executable `edfRun` leaf list. Exact zero-fuel, no-split and
+split equations prove one singleton at each terminal branch and addition
+of both recursive child counts. The checked bucket-degree sum bounds
+the count by `D` across cached-DDF buckets, and the combined charge adds this
+`D` term. Other list construction and complete operational runtime
+remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
