@@ -1607,11 +1607,20 @@ remain open.
 **F18-T4 manual final factor sort (checked):**
 `docs/benchmarks/polynomial-final-sort-work63-proofs.json`
 (10 exact names). A counted mirror returns exactly the executable
-`PolynomialFinalSort63.sort` result. It charges at most `D?` key
-comparison calls and `D?+D` cons cells when sorting factors of a
+`PolynomialFinalSort63.sort` result. It charges at most `D^2` key
+comparison calls and `D^2+D` cons cells when sorting factors of a
 degree-`D` input. Numeric-key construction and each lexicographic
 comparison's internal scan remain outside this charge; total runtime
 is still open.
+
+**F18-T4 manual lexicographic final sort scan (checked):**
+`docs/benchmarks/polynomial-manual-lex-work63-proofs.json`
+(12 exact names). The numeric-key comparator has the same Boolean result as the
+source lexicographic order, and the manual insertion sort produces exactly
+the source result. A degree-`D` input gives factor keys of length at most
+`D+2`, so the entire final sort inspects at most `(D+2)*D^2` key-component
+pairs. Key-list construction and allocation, factor search, and total host
+runtime remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 12,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Manual lexicographic numeric-key comparator and final insertion-sort scan bound for Challenge 63.",
+  "claim": "The manual comparator computes exactly List Nat lexicographic <=, and the manual insertion sort returns exactly the source sorted list. For a degree-D input, each factor key has length at most D+2 and the complete final sort inspects at most (D+2)*D^2 key-component pairs.",
+  "limits": [
+    "Numeric-key list construction and allocation are not charged by the scan bound.",
+    "Factor search, executable root-candidate Field-to-Word encoding, and total host runtime remain separate obligations."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialManualLexWork63.compare_result",
+    "Cryptopals.PolynomialManualLexWork63.compare_steps_le_left_length",
+    "Cryptopals.PolynomialManualLexWork63.numeric_key_length",
+    "Cryptopals.PolynomialManualLexWork63.entry_key_length",
+    "Cryptopals.PolynomialManualLexWork63.factor_key_length_le_degree_add_two",
+    "Cryptopals.PolynomialManualLexWork63.factor_compare_steps_le_degree_add_two",
+    "Cryptopals.PolynomialManualLexWork63.manual_insert_eq_source",
+    "Cryptopals.PolynomialManualLexWork63.manual_sort_eq_source",
+    "Cryptopals.PolynomialManualLexWork63.manual_factor_sort_eq_source",
+    "Cryptopals.PolynomialManualLexWork63.insert_scan_le_key_length_mul_comparisons",
+    "Cryptopals.PolynomialManualLexWork63.sort_scan_le_key_length_mul_comparisons",
+    "Cryptopals.PolynomialManualLexWork63.factor_sort_scan_le_degree_bound"
+  ],
+  "freshCheckedModules": {
+    "PolynomialManualLexWork63": {
+      "sourceSha256Lf": "50945b42cc38f65d7bef73c70de73dbbd39a56031c749b37263b498262b01151",
+      "objectSha256": "2529f3308494283c068e3d62b77db63fe0adf9cd90b28c641032185e0ee97594"
+    },
+    "AuditPolynomialManualLexWork63": {
+      "sourceSha256Lf": "10cb86b7aef81789fc36f68cb7f194537f7420757148775e7b7d059522e88530",
+      "objectSha256": "8220ecca2a9d754b1cdd712d9fdc6f889c4be28a8b0970aca52cec7691e09df1"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
