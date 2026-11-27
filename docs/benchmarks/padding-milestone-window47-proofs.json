@@ -3,31 +3,33 @@
     "pureMathematicsOnly":  true,
     "passed":  true,
     "explicitMilestoneWindow":  true,
-    "checkedExactNames":  2,
+    "checkedExactNames":  4,
     "allowedAxiomDependencies":  [
                                      "Classical.choice",
                                      "Quot.sound",
                                      "propext"
                                  ],
     "scope":  "Explicit arithmetic witness for a nonempty PaddingSourceSeek.window on every valid interval and nonnegative starting quotient.",
-    "claim":  "The quotient lower*(first/lower+1) lies between first and first+lower. The multiplier modulus*(first/lower+1)+1 lies between the exact source window endpoints, so that window is nonempty without enumerating preceding quotient windows.",
+    "claim":  "The quotient lower*(first/lower+1) lies between first and first+lower. The multiplier modulus*(first/lower+1)+1 lies inside the exact source window, making it nonempty; it is congruent to 1 modulo modulus and preserves every message residue.",
     "limits":  [
-                   "A nonempty window does not imply an accepted observation for the unknown true value.",
-                   "This is an arithmetic building block for an accelerated selector, not a proof of full-controller convergence or practical whole-work bound.",
-                   "An accelerated selector is not yet connected to the source controller."
+                   "The explicit witness is an identity-residue query and cannot distinguish candidates by itself.",
+                   "A nonempty window does not imply useful refinement or whole-controller convergence.",
+                   "This is a route limitation and arithmetic witness, not an accelerated practical selector."
                ],
     "theoremNames":  [
                          "Cryptopals.PaddingMilestoneWindow47.milestone_window_contains",
-                         "Cryptopals.PaddingMilestoneWindow47.milestone_window_nonempty"
+                         "Cryptopals.PaddingMilestoneWindow47.milestone_window_nonempty",
+                         "Cryptopals.PaddingMilestoneWindow47.milestone_multiplier_mod_one",
+                         "Cryptopals.PaddingMilestoneWindow47.milestone_message_residue"
                      ],
     "freshCheckedModules":  {
                                 "AuditPaddingMilestoneWindow47":  {
                                                                       "objectSha256":  "a8f0a80f30b517ff17e0efb0c73b188a54b87c085d1965acd03717ff44024d88",
-                                                                      "sourceSha256Lf":  "4ab15771f1d430e949c3f62fef89912a30834ac3505b237694772731423126c4"
+                                                                      "sourceSha256Lf":  "5ba85b4933c6e77f898e62914757deceae0777c6021c1c63590af42a3f14432b"
                                                                   },
                                 "PaddingMilestoneWindow47":  {
-                                                                 "objectSha256":  "dff182da41c2f522783ab1434626b436a9c4410be7437acb29e9b71eaa8bb069",
-                                                                 "sourceSha256Lf":  "cacca20afc69fedfd2a9e9dd0fc0c32f939dba9b7929f58f5f844610910dea01"
+                                                                 "objectSha256":  "053745fb9cb77371a19b952593dec6ca1e3c2aa2c2236cfeebd09e677f1702d1",
+                                                                 "sourceSha256Lf":  "fd2f767cddaf677a038fb509e39f292e5b39e841c3101e0bff3d52ca9eeb0325"
                                                              }
                             },
     "memoryNote":  "Source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."

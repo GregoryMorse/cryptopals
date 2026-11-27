@@ -33,4 +33,21 @@ theorem milestone_window_nonempty (lower upper first modulus b : Int)
     positiveB firstNonnegative positiveModulus inside
   exact ⟨range.1, range.2, by omega⟩
 
+/-- The explicit witness has the identity residue and supplies no separating
+    query by itself. -/
+theorem milestone_multiplier_mod_one (lower first modulus : Int) :
+    milestoneMultiplier lower first modulus % modulus = 1 % modulus := by
+  simp [milestoneMultiplier, Int.add_emod]
+
+theorem milestone_message_residue (message lower first modulus : Int) :
+    (message * milestoneMultiplier lower first modulus) % modulus =
+      message % modulus := by
+  unfold milestoneMultiplier
+  rw [Int.mul_add, Int.mul_one]
+  have reorder : message * (modulus * (first / lower + 1)) =
+      modulus * (message * (first / lower + 1)) := by
+    rw [← Int.mul_assoc, Int.mul_comm message modulus, Int.mul_assoc]
+  rw [reorder]
+  simp
+
 end Cryptopals.PaddingMilestoneWindow47
