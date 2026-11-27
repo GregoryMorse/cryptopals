@@ -1,0 +1,39 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 9,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Bit and list-cell work inside every public Challenge 63 DDF modular square.",
+  "claim": "A source-shaped charge sums schoolbook square bits/cells and Euclidean remainder bits/cells for each modular square. The public DDF successor preserves canonical current polynomials and never increases their coefficient-list length. Across arbitrary nonzero degree-D inputs, the square operations in the public DDF are bounded by 384*(D^2+D)*squareBitCellCap(D+2), where squareBitCellCap is the explicit sum of the four previously checked width caps.",
+  "limits": [
+    "The charge covers modular-square internals only, not the public DDF gcd, quotient, condition checks, output-list operations, or all factor-search work.",
+    "The result is a source-level bit/cell model; measured wall time and allocator behavior are not claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicDdfSquareWork63.square_bit_cell_work_le_cap",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.square_iter_bit_cell_work_le",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.ddf_step_current_canonical",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.ddf_step_current_length_le",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.run_square_bit_cell_work_le_steps",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.layer_square_bit_cell_work_le_steps",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.member_length_le_weight_add_one",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.checked_square_bit_cell_work_le_degree",
+    "Cryptopals.PolynomialPublicDdfSquareWork63.factor_words_square_bit_cell_work_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicDdfSquareWork63": {
+      "sourceSha256Lf": "51f8e4d7a472ad80ec61abd1a571df784e2668864d9d5f35686927efe42855f5",
+      "objectSha256": "68d68b8a2fd812943b52618389db41bdf55cad08552af0163abd1caa3b2a7584"
+    },
+    "AuditPolynomialPublicDdfSquareWork63": {
+      "sourceSha256Lf": "61434555ac9f075167ebe3abb9c90bb05e1189c93eec3dd2584b277c5e165106",
+      "objectSha256": "4ecb4325d3df6985e3589e568c4c2ac2ae0f8cfebe85118a0410d9ade3f365c7"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

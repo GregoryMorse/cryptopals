@@ -1664,6 +1664,16 @@ the prior cached-DDF charge applies to an output-equivalent alternate. The
 work inside each modular square, public gcd/quotient work, and the complete
 operational factor-search bound remain open.
 
+**F18-T4 public DDF modular-square bit/cell work (checked):**
+`docs/benchmarks/polynomial-public-ddf-square-work63-proofs.json`
+(9 exact names). The public DDF successor preserves canonical word lists and
+never grows the current modulus. A source-shaped charge adds the schoolbook
+square and Euclidean remainder bit/cell work for every modular square. With
+`C(W) = squareBitCellCap(W)`, the arbitrary-input degree-`D` cap is
+`384*(D^2+D)*C(D+2)`. This extends the public-route square-iteration proof
+to the actual manual square internals. Public gcd, quotient, controller and
+complete factor-search costs remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
