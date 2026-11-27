@@ -47,14 +47,10 @@ theorem denote_natDegree_le_length (coefficients : List GF128Bit.Word) :
             tail.length + 1
           exact add.trans (by omega)
 
-theorem equal_frame_three_block_degree_le_four
+theorem equal_frame_three_block_coefficients
     (aad left₁ left₂ left₃ right₁ right₂ right₃ tag : GF128Bit.Word)
     (aadBytes ciphertextBytes : Nat) :
-    (denote (authenticationPolynomialWords
-      (pythonFramed [aad] [left₁, left₂, left₃] aadBytes ciphertextBytes)
-      (csharpFramed [aad] [right₁, right₂, right₃] aadBytes ciphertextBytes)
-      tag)).natDegree ≤ 4 := by
-  have shape : authenticationPolynomialWords
+    authenticationPolynomialWords
       (pythonFramed [aad] [left₁, left₂, left₃] aadBytes ciphertextBytes)
       (csharpFramed [aad] [right₁, right₂, right₃] aadBytes ciphertextBytes)
       tag =
@@ -63,10 +59,18 @@ theorem equal_frame_three_block_degree_le_four
         GF128Bytes.reverseByBytes left₂ ^^^ GF128Bytes.reverseByCSharpByteLoop right₂,
         GF128Bytes.reverseByBytes left₁ ^^^ GF128Bytes.reverseByCSharpByteLoop right₁,
         0] := by
-    simp [authenticationPolynomialWords, pythonFramed, csharpFramed,
-      rawFramed, GF128Bytes.reverseByBytes_eq_blockToField,
-      GF128Bytes.reverseByCSharpByteLoop_eq_blockToField]
-  rw [shape, show [tag, 0,
+  simp [authenticationPolynomialWords, pythonFramed, csharpFramed,
+    rawFramed, GF128Bytes.reverseByBytes_eq_blockToField,
+    GF128Bytes.reverseByCSharpByteLoop_eq_blockToField]
+
+theorem equal_frame_three_block_degree_le_four
+    (aad left₁ left₂ left₃ right₁ right₂ right₃ tag : GF128Bit.Word)
+    (aadBytes ciphertextBytes : Nat) :
+    (denote (authenticationPolynomialWords
+      (pythonFramed [aad] [left₁, left₂, left₃] aadBytes ciphertextBytes)
+      (csharpFramed [aad] [right₁, right₂, right₃] aadBytes ciphertextBytes)
+      tag)).natDegree ≤ 4 := by
+  rw [equal_frame_three_block_coefficients, show [tag, 0,
       GF128Bytes.reverseByBytes left₃ ^^^ GF128Bytes.reverseByCSharpByteLoop right₃,
       GF128Bytes.reverseByBytes left₂ ^^^ GF128Bytes.reverseByCSharpByteLoop right₂,
       GF128Bytes.reverseByBytes left₁ ^^^ GF128Bytes.reverseByCSharpByteLoop right₁,
@@ -79,5 +83,41 @@ theorem equal_frame_three_block_degree_le_four
     GF128Bytes.reverseByBytes left₃ ^^^ GF128Bytes.reverseByCSharpByteLoop right₃,
     GF128Bytes.reverseByBytes left₂ ^^^ GF128Bytes.reverseByCSharpByteLoop right₂,
     GF128Bytes.reverseByBytes left₁ ^^^ GF128Bytes.reverseByCSharpByteLoop right₁]
+
+theorem first_ciphertext_difference_nonzero (left right : GF128Bit.Word)
+    (different : left ≠ right) :
+    GF128Bytes.reverseByBytes left ^^^
+      GF128Bytes.reverseByCSharpByteLoop right ≠ 0 := by
+  rw [GF128Bytes.reverseByBytes_eq_blockToField,
+    GF128Bytes.reverseByCSharpByteLoop_eq_blockToField]
+  intro zero
+  have encodedEqual := (BitVec.xor_eq_zero_iff).mp zero
+  have rawEqual := congrArg GF128Bit.fieldToBlock encodedEqual
+  simp only [GF128Bit.fieldToBlock_blockToField] at rawEqual
+  exact different rawEqual
+
+theorem common_keystream_preserves_difference
+    (left right keystream : GF128Bit.Word) (different : left ≠ right) :
+    left ^^^ keystream ≠ right ^^^ keystream := by
+  intro equal
+  have recovered := congrArg (· ^^^ keystream) equal
+  have raw : left = right := by
+    simpa only [BitVec.xor_assoc, BitVec.xor_self, BitVec.xor_zero] using recovered
+  exact different raw
+
+theorem equal_frame_three_block_nonempty
+    (aad left₁ left₂ left₃ right₁ right₂ right₃ tag : GF128Bit.Word)
+    (aadBytes ciphertextBytes : Nat) (different : left₁ ≠ right₁) :
+    trimWords (authenticationPolynomialWords
+      (pythonFramed [aad] [left₁, left₂, left₃] aadBytes ciphertextBytes)
+      (csharpFramed [aad] [right₁, right₂, right₃] aadBytes ciphertextBytes)
+      tag) ≠ [] := by
+  rw [equal_frame_three_block_coefficients]
+  have leading := first_ciphertext_difference_nonzero left₁ right₁ different
+  have unequal : GF128Bytes.reverseByBytes left₁ ≠
+      GF128Bytes.reverseByCSharpByteLoop right₁ := by
+    intro same
+    exact leading ((BitVec.xor_eq_zero_iff).mpr same)
+  simp [trimWords, unequal]
 
 end Cryptopals.GCM63FieldDegreeCap

@@ -101,4 +101,23 @@ theorem chosen_checked_edf_subtotal_numeric
       exact Nat.mul_le_mul (by omega : 2 * (denote coefficients).natDegree ≤ 8) cap
     _ = 6138332472 := by rw [checked_edf_local_cap_four_value]
 
+theorem chosen_checked_cost_from_first_difference
+    (aad left₁ left₂ left₃ right₁ right₂ right₃ tag : GF128Bit.Word)
+    (aadBytes ciphertextBytes : Nat) (different : left₁ ≠ right₁) :
+    let coefficients := authenticationPolynomialWords
+      (pythonFramed [aad] [left₁, left₂, left₃] aadBytes ciphertextBytes)
+      (csharpFramed [aad] [right₁, right₂, right₃] aadBytes ciphertextBytes)
+      tag
+    ∃ (nonempty : trimWords coefficients ≠ []),
+      checkedSourceAndOutputCharge coefficients nonempty ≤ 49096988 ∧
+      checkedSourceEdfCharge (normalized coefficients nonempty) ≤ 6138332472 := by
+  dsimp only
+  have nonempty := equal_frame_three_block_nonempty aad left₁ left₂ left₃
+    right₁ right₂ right₃ tag aadBytes ciphertextBytes different
+  exact ⟨nonempty,
+    chosen_checked_source_and_output_numeric aad left₁ left₂ left₃
+      right₁ right₂ right₃ tag aadBytes ciphertextBytes nonempty,
+    chosen_checked_edf_subtotal_numeric aad left₁ left₂ left₃
+      right₁ right₂ right₃ tag aadBytes ciphertextBytes nonempty⟩
+
 end Cryptopals.GCM63ChosenCheckedCostCap

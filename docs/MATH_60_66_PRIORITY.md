@@ -6,12 +6,15 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **1 of these 7 mathematical challenge results discharged** (64);
-**0 of 7 ordered round receipts accepted**. Nine numbered mathematical
-obligations remain: one each in F15, F16, F18 and F20; two in F17; and three
-in F21. The "15 rounds" in the finish ledger means these seven, the separate
-47–48 round, and seven final audit/release rounds; it is not a count of
-completed results.
+Progress: **1 of 7 late mathematical challenge results closed** (64),
+**6 open** (65, 63, 61, 60, 66, 62 in increasing expected difficulty).
+Nine numbered mathematical obligations remain: one each in F15, F16, F18
+and F20; two in F17; three in F21. The finish ledger's "15 rounds" also
+counts the separate 47–48 round and seven final audit/release gates. That
+count is not a measure of how many late challenge results are unfinished.
+The ordered receipts are bookkeeping for completed results; progress here
+means closing an entire stated mathematical gap, including its work and
+failure bound where applicable.
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
@@ -23,15 +26,17 @@ visit caps. A new checked theorem joins the complete byte-mutated packet
 GHASH to the affine residual under explicit baseline alignment. The host
 alignment witness and practical bit-work remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
-the actual equal-format transcript shape. New checked-route source DDF/output
-and aggregate source EDF subtotals are proved at that degree. The complete
+the actual equal-format transcript shape. Differing first ciphertext blocks
+also prove that this polynomial is nonzero; a common XOR keystream preserves
+a differing first plaintext block. New checked-route source DDF/output and
+aggregate source EDF subtotals are proved at that degree. The complete
 bit-work join remains the next independent gate.
 
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
 | 2 | F20 | 65 | F20-T1 through T3 are checked. The source-shaped Python/C# byte residuals equal the full affine residual; the finite two-branch model has an empty bad event and a 16,646,020-observation cap. Both full host checks pass. New rc3 theorems prove the affine tweak is nonzero, the two matrix solves have at most 28,431,616 mathematical visits, and the low-bit provenance and cache-delta loops have exact visit caps. The full packet GHASH equals the affine residual for both byte encoders under explicit baseline alignment. `GCM65_SOURCE_CORRESPONDENCE.md` records the source bridge and limits. | F20-T4: construct the actual host baseline witness and complete the practical bit-work bound, including accepted-query rank checks. Ordered acceptance waits for F19. |
-| 3 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap.equal_frame_three_block_degree_le_four` proves field degree at most 4 for the host transcript shape. For a nonzero input, `GCM63ChosenCheckedCostCap` bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. All new names pass `-M 2048` with only standard Lean axioms; the fixture has the stated shape. | F18-T4: finish costs for source-EDF candidate tests and field primitives, the accepting certificate, host conversion and root readout, then join them into one complete checked-route bit-work bound. Do not use the reference factorizer's cap. |
+| 3 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The proved subtotal is not a full bit-work bound. | F18-T4: finish costs for source-EDF candidate tests and field primitives, the accepting certificate, host conversion and root readout, then join them into one complete checked-route bit-work bound. Do not use the reference factorizer's cap. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
 | 6 | F21 | 66 | Several finite signed-set and exceptional-case results are checked. | Finish both general arithmetic models and the adaptive joint failure/work law. |
