@@ -138,11 +138,13 @@
   "leanMemoryLimitMiB": 2048,
   "localDependencyClosureCount": 86,
   "directCompiledModuleCount": 15,
+  "cachedLocalModuleCount": 71,
   "buildMethod": "Serial direct compilation with the installed rc3 lean.exe and cached rc3 imports; Lake's no-build probe rejected stale Mathlib cache hashes. The direct compiler checked the audit and printed only propext, Classical.choice and Quot.sound.",
   "claim": "For every 128-bit word, the optimized variable-window finite controller driven by the computable packed-parity predicate returns exactly that word within 16,646,018 observations and 127 rounds; its bad event is empty.",
   "limits": [
     "The theorem's observation is the Lean packed-parity predicate. Equality to the Python/C# source observation and actual host route is not proved here.",
     "This is a partial F19-T4 mathematical join and does not accept full F19.",
+    "The direct check imported 71 cached local objects. It does not replace a clean Lake rebuild of the complete dependency closure after the Mathlib cache is repaired.",
     "Object hashes record the proof-check artifacts; future validation may use pinned source and a clean rebuild without retaining those artifacts."
   ]
 }

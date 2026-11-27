@@ -190,6 +190,7 @@ def check():
                 assert not component['completeGoal'] and component['leanMemoryLimitMiB'] <= 2048
                 assert len(component['sourceSha256Lf']) == component['localDependencyClosureCount']
                 assert len(component['freshObjectSha256']) == component['directCompiledModuleCount']
+                assert component['cachedLocalModuleCount'] + component['directCompiledModuleCount'] == component['localDependencyClosureCount']
                 assert set(component['theoremNames']) == set(component['axiomDependencies'])
                 standard = {'propext', 'Classical.choice', 'Quot.sound'}
                 assert all(set(names) <= standard for names in component['axiomDependencies'].values())

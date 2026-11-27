@@ -240,7 +240,7 @@
     "docs/benchmarks/gcm64-kernel-join64-proofs.json": "1696c6e499515050f44911113755ac86ad312fedbfc3ad0525cf34e4fdc130e2",
     "docs/benchmarks/gcm64-packed-boolean64-proofs.json": "2b8dd5883feeea45c2b348f5bb069e176ab37606d7ae56650509bf97d6ce9cbb",
     "docs/benchmarks/gcm64-f19-t1-mathematics.json": "88c0d087c1ab9b2adb514e02ac94b96aa613a27dd892a7815b403f0c7e6efc84",
-    "docs/benchmarks/gcm64-optimized-packed-model-proofs.json": "bffffc6e0a9a4dd5ac272341f9b6cd7507a3d916a67226344ccb1ded146eef5f",
+    "docs/benchmarks/gcm64-optimized-packed-model-proofs.json": "6f0d837c8b34e9f16c249486541461b09887ccfc4cacc7634272bb94a296aaff",
     "docs/benchmarks/finite-affine-fiber-counts-proofs.json": "02d7d917954247d162f0d13e89cf13117cc826fbe8606a0afbd636d32e83c2cb",
     "docs/benchmarks/gcm65-affine-join65-proofs.json": "fbd1876fa09edb794e24204f4bb17ae7c1cb9a2cdc4e4d796ada4d3be317e11c",
     "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json": "3edb8dd0534b6cf514396115ee6fb59e83fc73c9726cddaf8250d9c11f4b68b8",
@@ -3482,7 +3482,7 @@
       "checkedPartialEvidence": [
         {
           "receipt": "docs/benchmarks/gcm64-optimized-packed-model-proofs.json",
-          "receiptSha256": "bffffc6e0a9a4dd5ac272341f9b6cd7507a3d916a67226344ccb1ded146eef5f",
+          "receiptSha256": "6f0d837c8b34e9f16c249486541461b09887ccfc4cacc7634272bb94a296aaff",
           "acceptanceField": "completeF19OptimizedPackedModel",
           "checkedExactNames": 3,
           "completeParent": false

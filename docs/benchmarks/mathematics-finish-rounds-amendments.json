@@ -3,7 +3,7 @@
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
   "baseSha256": "c04b82738396f013d63d4dffd55ee145f3e5826593b8ad38a720a5dd830924e2",
-  "resultSha256": "66c08639c3c54a3b4a35004e9663b571e540085d9c8f906804bee8d735a2d7e6",
+  "resultSha256": "eb65b2dbd8e2d202a320a8d1bb2a7670857b0dd1c1286f601146bc7f0dff1c0d",
   "addedObligations": [],
   "edits": [
     {
@@ -1108,7 +1108,7 @@
       "stop": 973,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
-        "- **F19-T4 (partial; optimized finite model checked):** `Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact`, `.optimized_packed_resources` and `.optimized_packed_bad_event_empty` join the computable 32-bit packed predicate to the adaptive variable-window controller for every 128-bit word. It returns the exact word within 16,646,018 observations and 127 rounds, with an empty bad event. The direct rc3 build checked a local 86-module closure and compiled 15 missing modules under a 2 GiB compiler limit; the axiom audit listed only `propext`, `Classical.choice` and `Quot.sound`. The source and object hashes are pinned in `docs/benchmarks/gcm64-optimized-packed-model-proofs.json`. Equality to the Python/C# source observation remains open, so F19-T4 and F19 remain pending.",
+        "- **F19-T4 (partial; optimized finite model checked):** `Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact`, `.optimized_packed_resources` and `.optimized_packed_bad_event_empty` join the computable 32-bit packed predicate to the adaptive variable-window controller for every 128-bit word. It returns the exact word within 16,646,018 observations and 127 rounds, with an empty bad event. The direct rc3 check pinned 86 local source hashes, compiled 15 missing modules under a 2 GiB compiler limit and imported 71 cached local objects; the axiom audit listed only `propext`, `Classical.choice` and `Quot.sound`. A clean Lake rebuild still awaits repair of stale Mathlib cache hashes. The source and object hashes are pinned in `docs/benchmarks/gcm64-optimized-packed-model-proofs.json`. Equality to the Python/C# source observation remains open, so F19-T4 and F19 remain pending.",
         "- **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open."
       ]
     },
