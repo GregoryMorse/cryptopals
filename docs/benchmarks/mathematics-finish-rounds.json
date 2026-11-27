@@ -3275,6 +3275,11 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "F18-T4",
+            "status": "pending",
+            "statement": "For the actual finite polynomial and root-readout route, prove a source-shaped total bit-work bound covering every primitive and terminal branch; do not substitute the reference factorizer's bound."
           }
         ],
         "reusePaperIds": [
@@ -3436,6 +3441,11 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "F19-T4",
+            "status": "pending",
+            "statement": "Identify the concrete source observation with the proved packed parity predicate for every admitted word and tweak, and join the computed adaptive route to its finite query, round and failure laws."
           }
         ],
         "reusePaperIds": [
@@ -3585,6 +3595,11 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "F20-T4",
+            "status": "pending",
+            "statement": "Join the source-shaped byte and block operations for all field coordinates to the checked two-branch finite observation model, then prove the total practical work and failure bounds without requiring the unproved remaining-coordinate cancellation."
           }
         ],
         "reusePaperIds": [

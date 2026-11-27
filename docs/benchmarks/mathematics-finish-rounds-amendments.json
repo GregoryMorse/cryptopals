@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
-  "baseSha256": "6977b3127173ed369f8831332ab9d09e06162c250ca5e07182215f0b9d94c9ee",
-  "resultSha256": "491d2b5e50259cab8b9d4bc910ddd6dcea81d3584b04aa130e6f8d86c874dd06",
+  "baseSha256": "1c2b53fc7a8459eb20f60fd9321aa9d25718c6906a0c7209eb044f60ecd8f8c8",
+  "resultSha256": "c1c4a7f0c98315f04fa90287dbe24b0029902e193014231a6b4cdc8ac979e5c6",
   "addedObligations": [],
   "edits": [
     {
@@ -317,8 +317,8 @@
       ]
     },
     {
-      "start": 907,
-      "stop": 907,
+      "start": 908,
+      "stop": 908,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "- **F18-T1 (proved under explicit framing and authentication identities):** `Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root` uses the network-order length word, equal byte lengths and block counts, and the common field representation of both host word conversions to show that the designated field element satisfies the exact coefficient polynomial.",
@@ -1088,25 +1088,32 @@
       ]
     },
     {
-      "start": 945,
-      "stop": 946,
+      "start": 946,
+      "stop": 947,
       "beforeSha256": "9b43a414c656da5b6580517394b23c1bd3fb5b305061eb6d296222d1e2c5ab26",
       "replacement": [
         "**Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/affine-row-refinement-proofs.json`, `docs/benchmarks/affine-row-scan-proofs.json`, `docs/benchmarks/binary-basis-rows-proofs.json`, `docs/benchmarks/finite-field-matrix-rank-proofs.json`."
       ]
     },
     {
-      "start": 970,
-      "stop": 971,
+      "start": 971,
+      "stop": 972,
       "beforeSha256": "28ce0b5cf84430632366f93be2175da3036e57a8db03952bf46b528c7db153fb",
       "replacement": [
-        "- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows now satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. The Python/C# observation interface is not yet identified with this loop.",
-        "- **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open."
+        "- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows now satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. The Python/C# observation interface is not yet identified with this loop."
       ]
     },
     {
       "start": 973,
       "stop": 973,
+      "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement": [
+        "- **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open."
+      ]
+    },
+    {
+      "start": 975,
+      "stop": 975,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "",
@@ -1120,24 +1127,24 @@
       ]
     },
     {
-      "start": 985,
-      "stop": 986,
+      "start": 987,
+      "stop": 988,
       "beforeSha256": "edc1a4900dcc1726db254aabdd7e4d2e65b11cab6554aecd9fd051fa06363713",
       "replacement": [
         "**Principal review risk:** The finite parity-loop model has checked adaptive progress and an empty bad event. Transferring that result to any other observation function requires a proved functional equality; a fixture or independent-rank assumption is insufficient."
       ]
     },
     {
-      "start": 1007,
-      "stop": 1008,
+      "start": 1009,
+      "stop": 1010,
       "beforeSha256": "a66a30d423a9b7ccf7847e4ebc639ab3e9d6166e34c6f1c464685a14bfdc1b63",
       "replacement": [
         "**Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/finite-alternative-budget-proofs.json`, `docs/benchmarks/finite-affine-fiber-counts-proofs.json`."
       ]
     },
     {
-      "start": 1033,
-      "stop": 1033,
+      "start": 1036,
+      "stop": 1036,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "- **F20-T1 (checked; exact affine mathematics):** For every 128-bit input word and valid block lengths, the Python and C# byte functions give the stated length delta. The generic packed solver rejects exactly inconsistent systems and characterizes the complete affine solution set when it accepts; the admitted 17-by-128 edit system has exactly one solution.",
@@ -1146,8 +1153,8 @@
       ]
     },
     {
-      "start": 1035,
-      "stop": 1035,
+      "start": 1038,
+      "stop": 1038,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "",
@@ -1157,16 +1164,16 @@
       ]
     },
     {
-      "start": 1047,
-      "stop": 1048,
+      "start": 1050,
+      "stop": 1051,
       "beforeSha256": "28f4b7d5014b7415bff79d0e84da0a2c57e121f77aa561006f2e52d5a65bc7c7",
       "replacement": [
         "**Principal review risk:** An inconsistent affine system has the empty solution set. The checked local nonzero residual shows that 17-coordinate cancellation cannot be promoted to full acceptance. The finite model counts the fallback plus two checks; transfer to a host route and practical time/space remain open."
       ]
     },
     {
-      "start": 1096,
-      "stop": 1096,
+      "start": 1099,
+      "stop": 1099,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "- **F21-T1 (pending; exceptional integer, word, and API branches checked):** The zero scalar and projective-infinity inputs satisfy the finite checker automatically; their source-shaped integer, word, and public-API scalar outputs denote the group identity on the stated valid domains. Prove the arithmetic transition equations and finite prefix identities for the general first-model path over every admitted word or group input.",
@@ -1175,8 +1182,8 @@
       ]
     },
     {
-      "start": 1098,
-      "stop": 1098,
+      "start": 1101,
+      "stop": 1101,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
         "",
