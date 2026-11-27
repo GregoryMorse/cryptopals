@@ -1,0 +1,41 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 6,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 accepted public postcondition: bridge budgetCheck to reconstruction degreeBudget, then combine Rabin/budget-control and manual reconstruction/trim charges with the factorization/sort/host/root subtotal.",
+  "claim": "For nonzero input length L and degree D, the computed result passes budgetCheck, which implies the host reconstruction degreeBudget guard. The postcondition charge is at most postconditionCap(D)=certificateMixedCap(D)+reconstructionTrimCap(D). The combined subtotal is publicAccountedCap(L,D)=factorSortHostRootCap(L,D)+postconditionCap(D). The public factor function returns the accepted result.",
+  "limits": [
+    "PolynomialCertificateCombinedWork63 excludes bit costs of natural-number division in budget control.",
+    "Outer input trim, leading-word comparison, final coefficient-list equality scan, and remaining list/library operations are not included; this is not a complete machine-runtime bound.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateBudgetBridge63.budget_check_implies_degree_budget",
+    "Cryptopals.PolynomialCertificateBudgetBridge63.accepted_result_budget_check",
+    "Cryptopals.PolynomialCertificateBudgetBridge63.accepted_result_degree_budget",
+    "Cryptopals.PolynomialPublicCertificateAccount63.accepted_postcondition_charge_le",
+    "Cryptopals.PolynomialPublicCertificateAccount63.public_accounted_charge_le",
+    "Cryptopals.PolynomialPublicCertificateAccount63.accepted_postcondition_result"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateBudgetBridge63": {
+      "sourceSha256Lf": "4a6a0fba6f12485c3bb28b60ec0b3734e89077baa6e0098a27a4faedd3674d2f",
+      "objectSha256": "87229165168fc28ecbeba9953439ce2087993f74fa5c8a902eb61f4eb42ff1c1"
+    },
+    "PolynomialPublicCertificateAccount63": {
+      "sourceSha256Lf": "95631d60dd620303dd0958b384d9da1308aa16dbf6cacc5c88e5d7ca4e1ca09b",
+      "objectSha256": "e45fffa18a83c021023dbaff295e20772f44aca88e647e4074217e363500524e"
+    },
+    "AuditPolynomialPublicCertificateAccount63": {
+      "sourceSha256Lf": "f07e067426c32f6d3eb99db6c6027b59e1b449a062a0017694345cefc430e425",
+      "objectSha256": "e487b02a6ca2f330e484d42493f36d2a2b66fef4a38b3b2b6ffc08d9a42afa7f"
+    }
+  },
+  "memoryNote": "New source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; five existing reconstruction dependencies were freshly compiled into the temporary proof directory. OS peak RAM was not measured."
+}

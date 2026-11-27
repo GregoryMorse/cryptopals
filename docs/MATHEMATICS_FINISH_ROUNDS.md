@@ -1753,6 +1753,19 @@ the stated source-level model. The combined charge becomes
 This does not yet establish complete operational coverage of every
 full-search operation or machine runtime.
 
+**F18-T11 accepted postcondition account (checked):**
+`docs/benchmarks/polynomial-public-certificate-account63-proofs.json`
+(6 exact names). The public postcondition's accepted `budgetCheck` implies
+the host reconstruction loop's `degreeBudget` guard. Thus its separately
+proved Rabin/budget-control and manual reconstruction/trim charges compose
+with the factorization, sort, host conversion and root-readout subtotal:
+`publicAccountedCap(L,D) = factorSortHostRootCap(L,D) + postconditionCap(D)`.
+The public `factor` returns the accepted result for every nonzero input.
+Natural-number division bit cost inside budget control, outer trim and
+leading comparison, final list equality and remaining list/library work
+are not included in this subtotal. The complete operational bound remains
+open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
