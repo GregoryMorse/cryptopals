@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
-  "baseSha256": "20ccf2b2eb2af3b998a4ab5c2c25529fd582f7672ae4178a39fe97606ce143d2",
-  "resultSha256": "05d6652f1cb8bb4d353162bdf2b737091b5c9259ed76d7d4579d38844021850f",
+  "baseSha256": "96b8c632252003aaa1269e1c1d9e6d9589bc8fe218059259aac45c9a67b18549",
+  "resultSha256": "237bc27534a6de72dffb442783b8b3b280bd6b940b029213c4def5b56fa13201",
   "addedObligations": [],
   "edits": [
     {
@@ -1108,17 +1108,14 @@
     },
     {
       "start": 971,
-      "stop": 972,
-      "beforeSha256": "28ce0b5cf84430632366f93be2175da3036e57a8db03952bf46b528c7db153fb",
-      "replacement": [
-        "- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows now satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. The source-shaped Python/C# observation arithmetic is joined below; literal controller and packet-byte correspondence remain open."
-      ]
-    },
-    {
-      "start": 973,
       "stop": 973,
-      "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "beforeSha256": "498011c98ca599004d795df46d13931d0229f8fd064e0d70a148f8107fd2aabd",
       "replacement": [
+        "- **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. Later receipts below join the byte and source routes.",
+        "- **F19-T4 (checked):** At the algorithmic source boundary, the exact source-map, memoized-observation and byte-array GHASH Lean joins establish the packed predicate for every admitted word and tweak. `docs/GCM64_SOURCE_CORRESPONDENCE.md` reviews the pinned Python/C# RREF, preferred/fallback selector, Gray-code scan, rank loop, terminal readout and packet check against those algorithms. The forced-16 fallback is total on every active state by `base_input_rank`, `fast_full_of_rank` and `fast_valid_of_length`; both full host runs passed. This is an algorithmic source proof, not Python/C# AST verification.",
+        "",
+        "The receipt paragraphs below retain their historical partial-state wording.",
+        "The final F19 disposition after them supersedes their earlier open notes.",
         "- **F19-T4 (partial; optimized finite model checked):** `Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact`, `.optimized_packed_resources` and `.optimized_packed_bad_event_empty` join the computable 32-bit packed predicate to the adaptive variable-window controller for every 128-bit word. It returns the exact word within 16,646,018 observations and 127 rounds, with an empty bad event. The direct rc3 check pinned 86 local source hashes, compiled 15 missing modules under a 2 GiB compiler limit and imported 71 cached local objects; the axiom audit listed only `propext`, `Classical.choice` and `Quot.sound`. A clean Lake rebuild still awaits repair of stale Mathlib cache hashes. The source and object hashes are pinned in `docs/benchmarks/gcm64-optimized-packed-model-proofs.json`. Equality to the Python/C# source observation remains open, so F19-T4 and F19 remain pending.",
         "",
         "The same receipt now checks `source_word_observation_iff` and `source_word_observation_eq_packed`: the source-shaped, noncomputable word-effect model and the computable packed predicate agree for every 128-bit word and tweak. The remaining equality is between that mathematical model and the concrete Python/C# observation loops.",
@@ -1140,6 +1137,19 @@
         "**Checked byte-array mutation join:** `docs/benchmarks/gcm64-byte-array-field-join64-proofs.json` checks twelve exact Lean declarations. Network-order packing of sixteen arbitrary bytes commutes with bytewise XOR and any finite edit fold. The host-shaped 17-group, sixteen-byte update model decodes to exactly the source field-word delta at every block; composed with the full manual GHASH recurrence, both language-shaped edits preserve the projected tag for every aligned baseline packet. The generic tag theorem accepts any edit with zero projected sparse GHASH. This closes the mathematical byte-array update route. The literal Python/C# controller loops still need the full-source correspondence; F19-T4 and F19 remain pending.",
         "",
         "**Checked certified-selector full mathematical result:** `docs/benchmarks/gcm64-certified-byte-result64-proofs.json` checks fifteen exact Lean declarations. For any selector returning a validated public window at each active rank, the full finite controller recovers every 128-bit word, keeps an accepted nonzero edit, uses at most 16,646,018 observations and 127 rounds, and has an empty wrong-or-missing event. The composed byte-array theorem proves that both language-shaped 17-group edits change at least one actual byte block and preserve the projected tag for every aligned baseline. The concrete Lean preferred/fallback selector discharges the selector premise. This is a full mathematical result for the normalized algorithm, with failure probability zero. The remaining F19-T4 source correspondence is to show the literal Python/C# selector and controller loops realize that certified interface and final packet checks; F19 remains pending.",
+        "",
+        "**Final F19 mathematical disposition (checked, ordered receipt pending):**",
+        "The source correspondence report now gives the all-state forced-16 fallback",
+        "argument, maps every host controller and terminal branch to the checked",
+        "theorems, and pins both host source hashes. Full Python and C# runs each",
+        "recovered the same 128-bit key in 74 rounds and 49,108 oracle observations;",
+        "both edited full-size packets authenticated. The normalized Lean result has",
+        "an empty bad event and proves the maximum 127 rounds and 16,646,018 oracle",
+        "observations for every admitted word. F19-T1 through T4 are mathematically",
+        "discharged at the accepted algorithmic source boundary. This is not an AST",
+        "proof of Python or C#. Ordered F19 acceptance and its final round receipt",
+        "still wait for the F18 predecessor and release/build verification; no",
+        "challenge-64 mathematical subgoal remains in this round.",
         "- **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open."
       ]
     },

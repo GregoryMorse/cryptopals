@@ -55,7 +55,53 @@ The source completion predicates now accept rank 127 **or** 128. Both are
 valid terminal dimensions; requiring exactly 127 rejected a successful
 full-rank recovery.
 
-## Validation and remaining gate
+## All-state source selector argument
+
+This is an algorithmic review of the pinned host source, using the checked
+Lean primitives above. It does not formalize Python or C# syntax.
+
+1. At a loop head, the source condition gives row rank below 127. The manual
+   highest-pivot `independent_rows`/`Independent` routines preserve row span;
+   the manual RREF `nullspace`/`Nullspace128` routines produce its complete
+   kernel, so the candidate count is at least two. The checked
+   `HighestPivotOutput` and `ComputedBinaryKernel` results cover those
+   algorithms. `preference_matches_source` places the first forced count
+   between 16 and 31, inclusive.
+2. At forced count 16, `base_input_rank` proves that the residual signatures
+   of the computed homogeneous basis span at least 17 dimensions. The
+   `len(basis) < width` guard is therefore false. The Python and C# fast
+   loops both reduce each signature against a highest-bit pivot table,
+   retain the original basis tweak on a new pivot, and stop at width 17.
+   This is `HighestPivotPairedSelector.select`; `selected_count_eq_limit`
+   and `fast_full_of_rank` prove that this loop returns 17 entries before
+   exhaustion. Its explicit-span fallback is unreachable at forced count
+   16. No independence assumption is supplied by the caller.
+3. `fast_valid_of_length` proves the 17 returned tweaks are nonzero and
+   bounded, satisfy every forced equation, and have independent residual
+   signatures. `GCM64SourceMapDotJoin64` identifies the source's two ways
+   of computing each signature, so the additional equality check passes.
+   Thus every Python `_certify_progress_window` / C#
+   `CertifyProgressWindow` guard passes on this fallback. Homogeneous RREF
+   cannot report inconsistency; its pivot provenance and free-column minor
+   satisfy the source certificate. A failed preferred window is caught and
+   followed by this forced-16 branch. The two source routines therefore
+   return a `Window` on every admitted active state.
+4. Because the returned window has exactly `remaining + 1` entries, the
+   source Gray-code scan uses one starting offset and visits each nonzero
+   combination once. `scan_correct` proves one of them is accepted and
+   strictly increases row rank. Source rank checks cannot fail on that edit;
+   canonicalizing the new rows preserves the solution set. Every active
+   iteration decreases the remaining key dimension. The zero- or one-
+   dimensional terminal basis is handled by `terminal_correct` and the
+   first-128-column probe theorem. `recover_correct`, `recover_resources`
+   and `recover_valid_edit` give the exact key, at most 127 rounds and
+   16,646,018 oracle observations, with a retained accepted nonzero edit.
+5. The host byte mutations and final full-packet check instantiate the
+   checked byte-array/field/GHASH join. The final authentication call is an
+   additional execution check; the zero mathematical bad event is a
+   consequence of the deterministic theorem on the admitted domain.
+
+## Validation and disposition
 
 - Lean 4.35.0-rc3 compiled the exact result and audit at `-M 2048`; the
   fifteen audited declarations use only standard Lean axioms. Receipt:
@@ -63,11 +109,16 @@ full-rank recovery.
 - Eight targeted Python selector, scan and terminal-probe cases passed.
 - The C# boundary-window command passed; the C# project built with zero
   warnings and errors. Python source syntax parsing passed.
+- Full Python and C# `8.64` runs each recovered
+  `9e1b13854681f2f641daf1e1ecdc8563` in 74 rounds and 49,108 oracle
+  queries, with a changed 2^17-block packet accepted by the independent
+  full-packet authentication check.
 
-**Still open:** Show that the host preferred/fallback selection routines
-always return a validated window on every admitted state, or give an
-equivalent source-level totality certificate. Their runtime validators prove
-soundness of any returned window, while the current Lean existence proof
-constructs the corresponding selector in the normalized model. A full
-Python/C# end-to-end run was not repeated in this review. F19-T4 stays open
-until that totality and controller correspondence is discharged.
+The all-state argument above discharges the F19-T4 mathematical/source
+correspondence at the algorithmic level requested for the host languages.
+It relies on the pinned source implementing the named manual RREF, highest-
+pivot, Gray-code and GHASH algorithms; it is not a byte-for-byte compiler or
+AST verification of Python/C#. The full F19 mathematical result is ready for
+its round receipt. Ordered acceptance still waits for its F18 predecessor
+and the final source/name/build gate; those are distinct from a missing
+challenge-64 mathematical theorem.

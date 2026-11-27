@@ -107,6 +107,38 @@ def check():
                         assert component['passed'] and component[evidence['acceptanceField']]
                         assert not component.get('completeGoal', False)
                         assert evidence['theoremNames'] and set(evidence['theoremNames']) <= set(component['theoremNames'])
+                        if evidence['acceptanceField'] == 'completeF19T4':
+                            assert row['id'] == 'F19' and component['pureMathematicsOnly']
+                            assert not component['completeF19']
+                            assert set(component['theoremNames']) == set(evidence['theoremNames'])
+                            checked_names = set()
+                            components = component['componentReceiptsSha256']
+                            assert len(components) == 4
+                            for source_path, source_hash in components.items():
+                                source_bytes = (ROOT / source_path).read_bytes()
+                                assert sha256(source_bytes).hexdigest() == source_hash
+                                source_receipt = json.loads(source_bytes)
+                                assert source_receipt['passed'] and source_receipt['pureMathematicsOnly']
+                                checked_names.update(source_receipt['theoremNames'])
+                                axioms = source_receipt['axiomDependencies']
+                                if isinstance(axioms, dict):
+                                    axioms = [item for values in axioms.values() for item in values]
+                                assert set(axioms) <= {'propext', 'Classical.choice', 'Quot.sound'}
+                            assert set(component['theoremNames']) <= checked_names
+                            assert set(component['axiomDependencies']) <= {
+                                'propext', 'Classical.choice', 'Quot.sound'}
+                            report = (ROOT / 'docs/GCM64_SOURCE_CORRESPONDENCE.md').read_text(encoding='utf8')
+                            assert sha256(report.replace('\r\n', '\n').encode('utf8')).hexdigest() == \
+                                component['sourceCorrespondenceSha256Lf']
+                            for source_path, source_hash in component['hostSourceSha256Lf'].items():
+                                source = (ROOT / source_path).read_text(encoding='utf8')
+                                assert sha256(source.replace('\r\n', '\n').encode('utf8')).hexdigest() == source_hash
+                            execution = component['hostExecution']
+                            assert execution['python']['exitCode'] == 0
+                            assert execution['csharp']['exitCode'] == 0
+                            assert execution['rounds'] <= 127
+                            assert execution['oracleQueries'] <= 16646018
+                            assert execution['changedPacketAccepted']
                         if evidence['acceptanceField'] in {'completeF17T1', 'completeF17T2', 'completeF18T1'}:
                             expected_round = 'F17' if evidence['acceptanceField'].startswith('completeF17') else 'F18'
                             assert row['id'] == expected_round and not component['complete' + expected_round]

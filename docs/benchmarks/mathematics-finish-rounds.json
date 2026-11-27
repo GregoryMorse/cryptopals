@@ -3447,8 +3447,29 @@
           },
           {
             "id": "F19-T4",
-            "status": "pending",
-            "statement": "Identify the concrete source observation with the proved packed parity predicate for every admitted word and tweak, and join the computed adaptive route to its finite query, round and failure laws."
+            "status": "checked",
+            "statement": "Identify the concrete source observation with the proved packed parity predicate for every admitted word and tweak, and join the computed adaptive route to its finite query, round and failure laws.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/gcm64-source-result-join64.json",
+                "receiptSha256": "542f4fdcd7499d1f8fb4f1a191ac2f05fc178cfa274a47395cad64a7c9365881",
+                "acceptanceField": "completeF19T4",
+                "theoremNames": [
+                  "Cryptopals.GCM64OptimizedSelection.base_input_rank",
+                  "Cryptopals.GCM64OptimizedSelection.fast_full_of_rank",
+                  "Cryptopals.GCM64OptimizedSelection.fast_valid_of_length",
+                  "Cryptopals.GCM64OptimizedSelection.select_valid",
+                  "Cryptopals.GCM64SourceMapDotJoin64.source_map_dot_bit",
+                  "Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed",
+                  "Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed",
+                  "Cryptopals.GCM64CertifiedWindowController64.recover_correct",
+                  "Cryptopals.GCM64CertifiedWindowController64.recover_resources",
+                  "Cryptopals.GCM64CertifiedWindowController64.recover_valid_edit",
+                  "Cryptopals.GCM64CertifiedByteResult64.checked_selector_byte_result",
+                  "Cryptopals.GCM64CertifiedByteResult64.checked_selector_bad_event_empty"
+                ]
+              }
+            ]
           }
         ],
         "reusePaperIds": [

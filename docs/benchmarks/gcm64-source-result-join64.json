@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "completeF19T4": true,
+  "completeF19": false,
+  "completeGoal": false,
+  "scope": "Algorithmic Python/C# source correspondence for the all-state certified GCM64 selector, finite controller, terminal readout and changed-packet GHASH result. This does not claim AST or compiler verification of the host languages.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "componentReceiptsSha256": {
+    "docs/benchmarks/gcm-finite-controller-proofs.json": "df7b48643c4efc669a5aa7c59490569464659b793bd4529d6478ce564e836016",
+    "docs/benchmarks/gcm64-source-map-dot-join64-proofs.json": "aba410e9e4cdf8e49a102caab8f88db4c2880f20aed7ccd8f301c6f131aef874",
+    "docs/benchmarks/gcm64-memoized-observation64-proofs.json": "608792254d34e9e563038aea938044b6838d23e1fb79ddcaf69111fa6cb95051",
+    "docs/benchmarks/gcm64-certified-byte-result64-proofs.json": "0c34b6b5ba6bbffb1133b155367c8adcc9bd2198e9ee348ee4f3fcd31b7287e8"
+  },
+  "sourceCorrespondenceSha256Lf": "9dd58cbb2513a4a6333ebf83db5ebe8123960fa93320d22f454eb3047bb57c3b",
+  "hostSourceSha256Lf": {
+    "Python/Set8/Solution8_64.py": "df2f98369f984f3472fa500a536b4ed1377629e416743d8aefdccaf775d6a1d1",
+    "CSharp/Set8/Solution8_64.cs": "4999f122e0c11ebe352cef60a1e12c54d2074fffef9a4b3ae7597c28df4238d2",
+    "Python/Set8/binary_matrix.py": "31ddc922334b3311286d939a53275074a20bdd83a5d1e4e44f651456e885d70d",
+    "CSharp/Set8/BinaryMatrix.cs": "7bb0f423617ad96ee9df0f4babf8838ee9d0158f5c64727412ee24d7d2b66f14"
+  },
+  "theoremNames": [
+    "Cryptopals.GCM64OptimizedSelection.base_input_rank",
+    "Cryptopals.GCM64OptimizedSelection.fast_full_of_rank",
+    "Cryptopals.GCM64OptimizedSelection.fast_valid_of_length",
+    "Cryptopals.GCM64OptimizedSelection.select_valid",
+    "Cryptopals.GCM64SourceMapDotJoin64.source_map_dot_bit",
+    "Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed",
+    "Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_correct",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_resources",
+    "Cryptopals.GCM64CertifiedWindowController64.recover_valid_edit",
+    "Cryptopals.GCM64CertifiedByteResult64.checked_selector_byte_result",
+    "Cryptopals.GCM64CertifiedByteResult64.checked_selector_bad_event_empty"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "hostExecution": {
+    "python": {"command": "python -X utf8 -m Python.Set8.Solution8_64", "exitCode": 0},
+    "csharp": {"command": "dotnet run --no-restore --project CSharp/Cryptopals.Education.csproj -- 8.64", "exitCode": 0},
+    "recovered": "9e1b13854681f2f641daf1e1ecdc8563",
+    "rounds": 74,
+    "oracleQueries": 49108,
+    "changedPacketAccepted": true
+  },
+  "remaining": "Ordered F19 round acceptance requires its F18 predecessor and a final clean source/name/build receipt. No challenge-64 mathematical subgoal remains under the reviewed algorithmic source boundary."
+}
