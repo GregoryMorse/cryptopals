@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 12,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Manual 128-bit GCM block bit-order conversion and two-input framing-loop step count.",
+  "claim": "The counted byte loop returns the C# manual bit reversal in exactly eight updates. The counted 16-byte block loop returns reverseByCSharpByteLoop in 144 counted inner-plus-outer loop updates. List mapping and network-order framing have exact linear counts; C# framed words equal the Python representation, and two equal-block-count inputs cost 288*(AAD blocks+ciphertext blocks+1).",
+  "limits": [
+    "This counts loop updates, not hardware time, BitVec primitive gate costs, GHASH work or full factor-search runtime.",
+    "The generic encoded-candidate bound assumes a list of Word candidates; no executable Field-to-Word encoding or root-readout bridge is established here."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128HostConversionWork63.byte_state_step_count",
+    "Cryptopals.GF128HostConversionWork63.reverse_byte_with_steps_count",
+    "Cryptopals.GF128HostConversionWork63.reverse_byte_with_steps_result",
+    "Cryptopals.GF128HostConversionWork63.reverse_block_with_steps_result",
+    "Cryptopals.GF128HostConversionWork63.reverse_block_with_steps_cost",
+    "Cryptopals.GF128HostConversionWork63.reverse_words_with_steps_result",
+    "Cryptopals.GF128HostConversionWork63.reverse_words_with_steps_cost",
+    "Cryptopals.GF128HostConversionWork63.csharp_framed_with_steps_result",
+    "Cryptopals.GF128HostConversionWork63.csharp_framed_with_steps_cost",
+    "Cryptopals.GF128HostConversionWork63.framed_with_steps_python_result",
+    "Cryptopals.GF128HostConversionWork63.two_framed_steps_cost",
+    "Cryptopals.GF128HostConversionWork63.encoded_candidates_conversion_le"
+  ],
+  "freshCheckedModules": {
+    "GF128HostConversionWork63": {
+      "sourceSha256Lf": "f40501f57ce2c47c2b2ce1c72cb66f18acba0ba4f3a6e11e2aad78341dc9952d",
+      "objectSha256": "5171ef25a08aab946e4cd6c2db2ea095f05ebd478fe69ccdb24ef0b00c04fa36"
+    },
+    "AuditGF128HostConversionWork63": {
+      "sourceSha256Lf": "4a42be6eeeb26fd385c6ae53410467f0e58b3d3de23a56517a185200792e19b6",
+      "objectSha256": "86b54df2dd8e6eb91347ad7eb73682b28c6fa019d18be05c07538831f22733c0"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured. The 8-bit byte-result equality was checked by finite kernel decision."
+}

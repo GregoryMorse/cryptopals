@@ -1583,6 +1583,17 @@ exactly into earlier components plus this combined list charge. This
 is not a complete runtime trace; host conversion, other uncharged work,
 and slower public DDF runtime remain open.
 
+**F18-T4 manual GCM framing conversion (checked):**
+`docs/benchmarks/gf128-host-conversion-work63-proofs.json`
+(12 exact names). A counted 8-bit reversal matches the manual C# byte
+loop, and a counted 16-byte fold matches the 128-bit block conversion.
+The model charges exactly 144 inner-plus-outer loop updates per block.
+It returns the same framed field words as the Python conversion, and
+two inputs with equal ciphertext block counts cost exactly
+`288*(AAD blocks+ciphertext blocks+1)` updates. This excludes BitVec
+primitive costs, GHASH and factor-search runtime, and executable
+Field-to-Word encoding of root candidates.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
