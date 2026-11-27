@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 6,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact ordered nonunit DDF bucket-prefix and final-state correspondence between the cached source controller and public fixed-round DDF recurrence.",
+  "claim": "For any cached-DDF state, its emitted entries equal the public DDF nonunit bucket prefix of its rounds, and its final algebraic state equals public iteration. A full degree-round public run splits into that prefix and the remaining suffix.",
+  "limits": [
+    "The public suffix after the cached stopping point has not been proved equal to the source terminal irreducible entry.",
+    "EDF execution-path equivalence and total public factorization work remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.loop_final_eq_public_iter",
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.loop_entries_eq_public_prefix",
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.public_buckets_add",
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.loop_rounds_le_current_degree",
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.public_buckets_split_at_cached_stop",
+    "Cryptopals.PolynomialDdfPublicPrefixBridge63.factor_degrees_eq_public_prefix_tail"
+  ],
+  "freshCheckedModules": {
+    "PolynomialDdfPublicPrefixBridge63": {
+      "sourceSha256Lf": "b5c128bdb796d7e317a9e0173b12d20011fd2ab7ebed9773b064ccf6f07ea614",
+      "objectSha256": "ef7879ac420eb2933820c0f904ad65bf577b50c38f1fa711d5dad6c90021c340"
+    },
+    "AuditPolynomialDdfPublicPrefixBridge63": {
+      "sourceSha256Lf": "e9b22d2afa31228122857e76569f422d8300c5349a5b4d9c6e8bcfdda527bdbd",
+      "objectSha256": "4431051c6711af2c1d1c7c780951241fdc6c5fd899f89401065903b9b838514b"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

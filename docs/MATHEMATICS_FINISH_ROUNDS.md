@@ -1394,6 +1394,18 @@ trace. It does not yet prove that the public fixed-round `ddfEdfRun` uses
 these buckets or pays this cost; list/control overhead and the total
 factor-search bound remain open.
 
+**F18-T4 cached/public DDF prefix bridge (checked):**
+`docs/benchmarks/polynomial-ddf-public-prefix-bridge63-proofs.json`
+(6 exact names). For any cached-DDF controller state, its `rounds`
+public DDF iterations reach exactly its final algebraic state, and its
+emitted entries equal the ordered nonunit bucket prefix of those public
+rounds. A public run for the original polynomial degree splits into this
+prefix and a suffix starting at the cached stopping state; the source
+`factorDegrees` list is the same prefix followed by its irreducible
+terminal entry. The equality between that public suffix and the terminal
+entry, equivalence of the EDF execution paths, and total public
+factorization work remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
