@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "scopeKind": "pure-mathematics",
   "note": "Pinned mathematical ledger annotations accumulated after the structured round contract. Base/result hashes and numbered obligation statuses are checked.",
-  "baseSha256": "f0b7f49901955b18f56befad5a5b17d78b5a538ecf297220f9ae05882d4df304",
-  "resultSha256": "e1a15578059dda55663514329894f18d4c099d5b09175a66e4d8a7d64857785a",
+  "baseSha256": "6977b3127173ed369f8831332ab9d09e06162c250ca5e07182215f0b9d94c9ee",
+  "resultSha256": "491d2b5e50259cab8b9d4bc910ddd6dcea81d3584b04aa130e6f8d86c874dd06",
   "addedObligations": [],
   "edits": [
     {
@@ -256,11 +256,19 @@
       ]
     },
     {
+      "start": 748,
+      "stop": 749,
+      "beforeSha256": "f0129e61ca7cfe13c597147fd49e20a55f41f6af2981be8b7d6c018670458f6d",
+      "replacement": [
+        "**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/KEY_SELECTION61_MATH_WORK.md`, `docs/benchmarks/key-selection61-geometry-checkpoint.json`, `docs/benchmarks/key-selection61-rsa-roundtrip.json`, `docs/benchmarks/fixed-width-power-roundtrip-proofs.json`, `docs/benchmarks/fixed-width-residue-arithmetic-proofs.json`, `docs/benchmarks/fixed-width-power-periods-proofs.json`, `docs/benchmarks/cyclic-affine-fibers-proofs.json`, `docs/benchmarks/cyclic-exact-order-indices-proofs.json`, `docs/benchmarks/cyclic-order-draw-budget-proofs.json`, `docs/benchmarks/pratt-tree-proofs.json`, `docs/benchmarks/pratt-construct-proofs.json`, `docs/benchmarks/pratt-residue-order-proofs.json`, `docs/benchmarks/signed-cyclic-point-fibers-proofs.json`."
+      ]
+    },
+    {
       "start": 774,
       "stop": 774,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "replacement": [
-        "- **F16-T1 (partial; host/manual and whole-result joins open):** `Cryptopals.KeySelectionCases61.choose_complete_both_cases` proves the four-entry selector's exact group equation in both coefficient cases. `ConcreteCurveX61.xCoordinate_neg`, `ConcreteCyclicCoordinate61`, and `ConcreteCyclicAction61` transport residue arithmetic into the certified prime-order base-point subgroup, preserve the actual curve x-coordinate under negation, and prove the transport injective. `ConcreteKeySelectionBridge61.chosen_curve_x_matches` joins the selector to actual curve-point x equality and distinct new curve points under explicit nonzero input conditions. The manual host scalar/point implementation, admission of every concrete input, and total failure/work claim remain open.",
+        "- **F16-T1 (checked; host and whole-result joins open):** `Cryptopals.KeySelectionCases61.choose_complete_both_cases` proves the four-entry selector's exact group equation in both coefficient cases. `ConcreteCurveX61.xCoordinate_neg`, `ConcreteCyclicCoordinate61`, and `ConcreteCyclicAction61` transport residue arithmetic into the certified prime-order base-point subgroup, preserve the actual curve x-coordinate under negation, and prove the transport injective. `ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid` joins the complete selector, exact curve-point orders and manual coefficient inverse to the variable-input coordinate criterion. Its original criterion and nonzero public scalar remain explicit premises. The host scalar/point implementation, universal input admission and total failure/work claim remain open. The exact proof names and current source hashes are pinned in `docs/benchmarks/key-selection61-f16-t1-mathematics.json`.",
         "",
         "**Checked partial dependency:** `docs/benchmarks/key-selection61-case-math-proofs.json` (15 exact names; abstract two-case finite selector and group equation). F16 remains open.",
         "**Checked concrete subgroup dependency:** `docs/benchmarks/key-selection61-concrete-coordinate-proofs.json` (12 exact names; actual base-point residue transport, x-coordinate equality and distinct points under stated nonzero premises). F16 remains open.",
@@ -282,6 +290,14 @@
       ]
     },
     {
+      "start": 810,
+      "stop": 811,
+      "beforeSha256": "c734db5b681ce60c24a21ba61837a444aadb2c7da29452b40cfe34bb466bb0e1",
+      "replacement": [
+        "**Reuse:** `docs/benchmarks/paper-scope-p25-p36.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/integer-lattice-minor-gap-proofs.json`, `docs/benchmarks/integer-lattice-line-proofs.json`, `docs/benchmarks/integer-lattice-minor-content-proofs.json`."
+      ]
+    },
+    {
       "start": 837,
       "stop": 837,
       "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -290,6 +306,14 @@
         "- **F17-T2 (proved for nonzero modulus and scale):** `Cryptopals.BiasedLllIndependence62.reduced_member_and_polynomial_bit_work` composes row independence, a binary entry-height bound, the initialized LLL reducer, reducedness, lattice preservation, and the existing counted work bound. This does not assert that the signed vector appears as an output basis row.",
         "- **F17-T3 (partial; row-exposure premise open):** `Cryptopals.ConcreteLll62DirectionObstruction.direction_gap_false` refutes the direction-gap route for the published target. `Cryptopals.ConcreteLll62PublicCheck.official_extractor_recovers` proves the literal finite row-scan result. `Cryptopals.LllFiniteRowScan62.first_verified_eq_some_of_row` and `Cryptopals.BiasedLllRowScan62.computed_row_scan_recovers` now prove executable all-row scan completeness for variable source data if some computed row equals the signed vector up to sign and the acceptance predicate is sound and complete. A quantified theorem that the actual source law yields such a row with the required probability remains open.",
         "- **F17-T4 (partial; source law and bad-count premise open):** `Cryptopals.BiasedLllFiniteFailure62.two_run_failure_probability` now identifies the finite bad event as absence of the signed vector from every row of the initialized LLL output, proves the executable scan is sound and complete outside that event, and proves a two-run selector's failure probability is at most (2^{-128}) under an independent uniform finite product law and `bad.card * q.toNat ≤ Fintype.card Ω` for the concrete modulus. No theorem yet proves that the actual source sampler has this law or establishes the one-trial bad count. A literal sample certificate cannot substitute for either universal claim."
+      ]
+    },
+    {
+      "start": 881,
+      "stop": 882,
+      "beforeSha256": "d0fc438dfedce6f93a9936bc21f87216b79de49b2cf6e1c82b4f219a6cc1a586",
+      "replacement": [
+        "**Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/finite-polynomial-common-roots-proofs.json`, `docs/benchmarks/ghash-framing-proofs.json`, `docs/benchmarks/ghash-byte-input-proofs.json`."
       ]
     },
     {
@@ -1064,6 +1088,14 @@
       ]
     },
     {
+      "start": 945,
+      "stop": 946,
+      "beforeSha256": "9b43a414c656da5b6580517394b23c1bd3fb5b305061eb6d296222d1e2c5ab26",
+      "replacement": [
+        "**Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/affine-row-refinement-proofs.json`, `docs/benchmarks/affine-row-scan-proofs.json`, `docs/benchmarks/binary-basis-rows-proofs.json`, `docs/benchmarks/finite-field-matrix-rank-proofs.json`."
+      ]
+    },
+    {
       "start": 970,
       "stop": 971,
       "beforeSha256": "28ce0b5cf84430632366f93be2175da3036e57a8db03952bf46b528c7db153fb",
@@ -1093,6 +1125,14 @@
       "beforeSha256": "edc1a4900dcc1726db254aabdd7e4d2e65b11cab6554aecd9fd051fa06363713",
       "replacement": [
         "**Principal review risk:** The finite parity-loop model has checked adaptive progress and an empty bad event. Transferring that result to any other observation function requires a proved functional equality; a fixture or independent-rank assumption is insufficient."
+      ]
+    },
+    {
+      "start": 1007,
+      "stop": 1008,
+      "beforeSha256": "a66a30d423a9b7ccf7847e4ebc639ab3e9d6166e34c6f1c464685a14bfdc1b63",
+      "replacement": [
+        "**Reuse:** `docs/benchmarks/paper-scope-p37-p41.json`, `docs/benchmarks/paper-scope-all-43.json`, `docs/benchmarks/finite-alternative-budget-proofs.json`, `docs/benchmarks/finite-affine-fiber-counts-proofs.json`."
       ]
     },
     {

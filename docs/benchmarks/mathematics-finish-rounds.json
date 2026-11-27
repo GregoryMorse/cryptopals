@@ -237,7 +237,16 @@
     "docs/benchmarks/integer-lattice-line-proofs.json": "fedede9093f5788530dcb36c9ee25db4cd2a42117bb838677f48e17e91072b69",
     "docs/benchmarks/integer-lattice-minor-content-proofs.json": "ec4eda23fc90ed36d3c6f68e099cb34703cb7422743cb25ddb1371d232e2c0eb",
     "docs/benchmarks/finite-field-matrix-rank-proofs.json": "66b1f6ea47b679f943b960051fbe2d18034b20b6f3de7f230ba3ea80a317d5ba",
+    "docs/benchmarks/gcm64-kernel-join64-proofs.json": "1696c6e499515050f44911113755ac86ad312fedbfc3ad0525cf34e4fdc130e2",
+    "docs/benchmarks/gcm64-packed-boolean64-proofs.json": "2b8dd5883feeea45c2b348f5bb069e176ab37606d7ae56650509bf97d6ce9cbb",
+    "docs/benchmarks/gcm64-f19-t1-mathematics.json": "88c0d087c1ab9b2adb514e02ac94b96aa613a27dd892a7815b403f0c7e6efc84",
     "docs/benchmarks/finite-affine-fiber-counts-proofs.json": "02d7d917954247d162f0d13e89cf13117cc826fbe8606a0afbd636d32e83c2cb",
+    "docs/benchmarks/gcm65-affine-join65-proofs.json": "fbd1876fa09edb794e24204f4bb17ae7c1cb9a2cdc4e4d796ada4d3be317e11c",
+    "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json": "3edb8dd0534b6cf514396115ee6fb59e83fc73c9726cddaf8250d9c11f4b68b8",
+    "docs/benchmarks/key-selection61-f16-t1-mathematics.json": "83cb2d626c23f8559a2adad0221691619a59be374ac0d481d72318c63c2e37bc",
+    "docs/benchmarks/gcm63-framed-polynomial-proofs.json": "2307a933e1bd74c809da408df369689d25cbae0916591b6051b0e7c2874320a8",
+    "docs/benchmarks/biased-source-lattice62-proofs.json": "a901e293751705aa1489d83081ff3e1497015bcf68a338ed520f207b2c38ceeb",
+    "docs/benchmarks/biased-lll-independence62-proofs.json": "f6776a539f91057a8e4387f339cee300794984eacf44d75387d76a708a4020a6",
     "docs/benchmarks/finite-involution-orbit-counts-proofs.json": "ee165b65c5f905f1c99bdbe2e24905b44b070fd28e4742c6050fc88d2c76961d"
   },
   "rounds": [
@@ -2873,7 +2882,8 @@
         "docs/benchmarks/pratt-tree-proofs.json",
         "docs/benchmarks/pratt-construct-proofs.json",
         "docs/benchmarks/pratt-residue-order-proofs.json",
-        "docs/benchmarks/signed-cyclic-point-fibers-proofs.json"
+        "docs/benchmarks/signed-cyclic-point-fibers-proofs.json",
+        "docs/benchmarks/key-selection61-f16-t1-mathematics.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f16.json"
@@ -2902,8 +2912,20 @@
         "obligations": [
           {
             "id": "F16-T1",
-            "status": "pending",
-            "statement": "In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case."
+            "status": "checked",
+            "statement": "In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/key-selection61-f16-t1-mathematics.json",
+                "receiptSha256": "83cb2d626c23f8559a2adad0221691619a59be374ac0d481d72318c63c2e37bc",
+                "acceptanceField": "completeF16T1Mathematics",
+                "theoremNames": [
+                  "Cryptopals.KeySelectionCases61.choose_complete_both_cases",
+                  "Cryptopals.ConcreteKeySelectionCriterion61.chosen_curve_preserves_criterion",
+                  "Cryptopals.ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid"
+                ]
+              }
+            ]
           },
           {
             "id": "F16-T2",
@@ -3007,7 +3029,9 @@
         "docs/benchmarks/paper-scope-all-43.json",
         "docs/benchmarks/integer-lattice-minor-gap-proofs.json",
         "docs/benchmarks/integer-lattice-line-proofs.json",
-        "docs/benchmarks/integer-lattice-minor-content-proofs.json"
+        "docs/benchmarks/integer-lattice-minor-content-proofs.json",
+        "docs/benchmarks/biased-source-lattice62-proofs.json",
+        "docs/benchmarks/biased-lll-independence62-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f17.json"
@@ -3036,13 +3060,36 @@
         "obligations": [
           {
             "id": "F17-T1",
-            "status": "pending",
-            "statement": "For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities."
+            "status": "checked",
+            "statement": "For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/biased-source-lattice62-proofs.json",
+                "receiptSha256": "a901e293751705aa1489d83081ff3e1497015bcf68a338ed520f207b2c38ceeb",
+                "acceptanceField": "completeF17T1",
+                "theoremNames": [
+                  "Cryptopals.BiasedSourceLattice62.exact_combination",
+                  "Cryptopals.BiasedSourceLattice62.source_combination_mem",
+                  "Cryptopals.BiasedSourceLattice62.signed_bias_vector_mem"
+                ]
+              }
+            ]
           },
           {
             "id": "F17-T2",
-            "status": "pending",
-            "statement": "For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates."
+            "status": "checked",
+            "statement": "For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/biased-lll-independence62-proofs.json",
+                "receiptSha256": "f6776a539f91057a8e4387f339cee300794984eacf44d75387d76a708a4020a6",
+                "acceptanceField": "completeF17T2",
+                "theoremNames": [
+                  "Cryptopals.BiasedLllIndependence62.row_basis_independent",
+                  "Cryptopals.BiasedLllIndependence62.reduced_member_and_polynomial_bit_work"
+                ]
+              }
+            ]
           },
           {
             "id": "F17-T3",
@@ -3147,7 +3194,8 @@
         "docs/benchmarks/paper-scope-all-43.json",
         "docs/benchmarks/finite-polynomial-common-roots-proofs.json",
         "docs/benchmarks/ghash-framing-proofs.json",
-        "docs/benchmarks/ghash-byte-input-proofs.json"
+        "docs/benchmarks/ghash-byte-input-proofs.json",
+        "docs/benchmarks/gcm63-framed-polynomial-proofs.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f18.json"
@@ -3176,8 +3224,21 @@
         "obligations": [
           {
             "id": "F18-T1",
-            "status": "pending",
-            "statement": "Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality."
+            "status": "checked",
+            "statement": "Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/gcm63-framed-polynomial-proofs.json",
+                "receiptSha256": "2307a933e1bd74c809da408df369689d25cbae0916591b6051b0e7c2874320a8",
+                "acceptanceField": "completeF18T1",
+                "theoremNames": [
+                  "Cryptopals.GCM63FramedPolynomial.host_field_words_agree",
+                  "Cryptopals.GCM63FramedPolynomial.framed_lengths_agree",
+                  "Cryptopals.GCM63FramedPolynomial.length_field_word_agrees",
+                  "Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root"
+                ]
+              }
+            ]
           },
           {
             "id": "F18-T2",
@@ -3285,7 +3346,10 @@
         "docs/benchmarks/affine-row-refinement-proofs.json",
         "docs/benchmarks/affine-row-scan-proofs.json",
         "docs/benchmarks/binary-basis-rows-proofs.json",
-        "docs/benchmarks/finite-field-matrix-rank-proofs.json"
+        "docs/benchmarks/finite-field-matrix-rank-proofs.json",
+        "docs/benchmarks/gcm64-kernel-join64-proofs.json",
+        "docs/benchmarks/gcm64-packed-boolean64-proofs.json",
+        "docs/benchmarks/gcm64-f19-t1-mathematics.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f19.json"
@@ -3314,8 +3378,24 @@
         "obligations": [
           {
             "id": "F19-T1",
-            "status": "pending",
-            "statement": "Relate each computed row, packed elimination and free-column basis to the binary-linear transformation. State the full kernel equality."
+            "status": "checked",
+            "statement": "Relate each computed row, packed elimination and free-column basis to the binary-linear transformation. State the full kernel equality.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/gcm64-f19-t1-mathematics.json",
+                "receiptSha256": "88c0d087c1ab9b2adb514e02ac94b96aa613a27dd892a7815b403f0c7e6efc84",
+                "acceptanceField": "completeF19T1Mathematics",
+                "theoremNames": [
+                  "Cryptopals.GCM64ControllerRows.assembled_row_effect",
+                  "Cryptopals.GCM64CandidateBasis.computed_independent",
+                  "Cryptopals.GCM64CandidateBasis.computed_spans",
+                  "Cryptopals.GCM64KernelJoin64.appended_computed_basis_exact",
+                  "Cryptopals.GCM64PackedBoolean64.packed_observation_iff",
+                  "Cryptopals.GCM64PackedBoolean64.packed_recover_exact",
+                  "Cryptopals.GCM64PackedBoolean64.packed_bad_event_empty"
+                ]
+              }
+            ]
           },
           {
             "id": "F19-T2",
@@ -3416,7 +3496,9 @@
         "docs/benchmarks/paper-scope-p37-p41.json",
         "docs/benchmarks/paper-scope-all-43.json",
         "docs/benchmarks/finite-alternative-budget-proofs.json",
-        "docs/benchmarks/finite-affine-fiber-counts-proofs.json"
+        "docs/benchmarks/finite-affine-fiber-counts-proofs.json",
+        "docs/benchmarks/gcm65-affine-join65-proofs.json",
+        "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json"
       ],
       "outputs": [
         "docs/benchmarks/challenge-finish-f20.json"
@@ -3445,13 +3527,41 @@
         "obligations": [
           {
             "id": "F20-T1",
-            "status": "pending",
-            "statement": "Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency."
+            "status": "checked",
+            "statement": "Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json",
+                "receiptSha256": "3edb8dd0534b6cf514396115ee6fb59e83fc73c9726cddaf8250d9c11f4b68b8",
+                "acceptanceField": "completeF20T1Mathematics",
+                "theoremNames": [
+                  "Cryptopals.GCM65AffineJoin65.python_all_word_length_delta",
+                  "Cryptopals.GCM65AffineJoin65.csharp_all_word_length_delta",
+                  "Cryptopals.PackedAffineSolver.rejected_iff_no_solution",
+                  "Cryptopals.PackedAffineSolver.accepted_solution_set",
+                  "Cryptopals.GCM65AffineJoin65.exact_edit_solution_set"
+                ]
+              }
+            ]
           },
           {
             "id": "F20-T2",
-            "status": "pending",
-            "statement": "Prove the stated cancellation equality for any solution of the square affine system. Join the byte and block encodings with their exact bounds."
+            "status": "checked",
+            "statement": "Prove cancellation of the 17 low coordinates for every solution of the square affine subsystem, and join the byte and block encodings under their exact length bounds. Remaining coordinates are handled by the separately checked fallback.",
+            "acceptedEvidence": [
+              {
+                "receipt": "docs/benchmarks/gcm65-f20-t1-t2-mathematics.json",
+                "receiptSha256": "3edb8dd0534b6cf514396115ee6fb59e83fc73c9726cddaf8250d9c11f4b68b8",
+                "acceptanceField": "completeF20T2Mathematics",
+                "theoremNames": [
+                  "Cryptopals.GCM65AffineJoin65.every_solution_cancels",
+                  "Cryptopals.GCM65AffineJoin65.every_solution_byte_cancels",
+                  "Cryptopals.GCM65AffineJoin65.every_solution_edit_blocks",
+                  "Cryptopals.GCMLengthExtension.official_affine_residual",
+                  "Cryptopals.GCMLengthExtension.official_affine_rejected"
+                ]
+              }
+            ]
           },
           {
             "id": "F20-T3",

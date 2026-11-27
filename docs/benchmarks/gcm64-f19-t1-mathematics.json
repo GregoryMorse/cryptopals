@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19T1Mathematics": true,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 14,
+  "componentReceipts": {
+    "docs/benchmarks/gcm64-kernel-join64-proofs.json": "1696c6e499515050f44911113755ac86ad312fedbfc3ad0525cf34e4fdc130e2",
+    "docs/benchmarks/gcm64-packed-boolean64-proofs.json": "2b8dd5883feeea45c2b348f5bb069e176ab37606d7ae56650509bf97d6ce9cbb"
+  },
+  "theoremNames": [
+    "Cryptopals.GCM64ControllerRows.row_functional_apply",
+    "Cryptopals.GCM64ControllerRows.single_row_effect",
+    "Cryptopals.GCM64ControllerRows.assembled_row_effect",
+    "Cryptopals.GCM64ControllerRows.appended_kernel",
+    "Cryptopals.GCM64CandidateBasis.computed_independent",
+    "Cryptopals.GCM64CandidateBasis.computed_spans",
+    "Cryptopals.GCM64CandidateBasis.count_eq_nullity",
+    "Cryptopals.GCM64KernelJoin64.appended_computed_basis_exact",
+    "Cryptopals.GCM64KernelJoin64.appended_computed_nullity",
+    "Cryptopals.GCM64PackedBoolean64.packed_observation_iff",
+    "Cryptopals.GCM64PackedBoolean64.packed_correct",
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_exact",
+    "Cryptopals.GCM64PackedBoolean64.packed_recover_resources",
+    "Cryptopals.GCM64PackedBoolean64.packed_bad_event_empty"
+  ],
+  "claim": "For every computed packed row and tweak, the row functional equals its binary-linear effect; the computed free-column vectors are independent and span the exact kernel, including zero and rank-deficient rows. The computable 32-row Boolean observation model recovers every word with its checked finite resource caps and an empty mathematical bad event.",
+  "limits": [
+    "The concrete Python/C# observation and host behavior are not shown equal to the Lean packed Boolean model.",
+    "This accepts F19-T1 mathematics only; the full Challenge 64 round remains open."
+  ]
+}

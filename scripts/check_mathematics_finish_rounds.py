@@ -105,8 +105,42 @@ def check():
                         assert sha256(path.read_bytes()).hexdigest() == evidence['receiptSha256']
                         component = json.loads(path.read_text(encoding='utf8'))
                         assert component['passed'] and component[evidence['acceptanceField']]
-                        assert not component['completeGoal']
+                        assert not component.get('completeGoal', False)
                         assert evidence['theoremNames'] and set(evidence['theoremNames']) <= set(component['theoremNames'])
+                        if evidence['acceptanceField'] in {'completeF17T1', 'completeF17T2', 'completeF18T1'}:
+                            expected_round = 'F17' if evidence['acceptanceField'].startswith('completeF17') else 'F18'
+                            assert row['id'] == expected_round and not component['complete' + expected_round]
+                            assert component['pureMathematicsOnly']
+                            assert set(component['theoremNames']) == set(evidence['theoremNames'])
+                            for source_path, source_hash in component['sourceSha256Lf'].items():
+                                source = (ROOT / source_path).read_text(encoding='utf8')
+                                assert sha256(source.replace('\r\n', '\n').encode('utf8')).hexdigest() == source_hash
+                        if evidence['acceptanceField'] in {
+                            'completeF16T1Mathematics',
+                            'completeF19T1Mathematics',
+                            'completeF20T1Mathematics',
+                            'completeF20T2Mathematics',
+                        }:
+                            expected_round = evidence['acceptanceField'][8:11]
+                            assert row['id'] == expected_round and not component['complete' + expected_round]
+                            assert len(component['componentReceipts']) == {'F16': 3, 'F19': 2, 'F20': 1}[expected_round]
+                            for source_path, source_hash in component['componentReceipts'].items():
+                                source_bytes = (ROOT / source_path).read_bytes()
+                                assert sha256(source_bytes).hexdigest() == source_hash
+                                source_receipt = json.loads(source_bytes)
+                                assert source_receipt['passed'] and source_receipt['pureMathematicsOnly']
+                                legacy_hashes = source_receipt.get('sourceSha256Lf', {})
+                                for legacy_path, legacy_hash in legacy_hashes.items():
+                                    source = (ROOT / legacy_path).read_text(encoding='utf8')
+                                    assert sha256(source.replace('\r\n', '\n').encode('utf8')).hexdigest() == legacy_hash
+                                modules = (source_receipt.get('freshCheckedModules') or
+                                           source_receipt.get('checkedModules') or
+                                           source_receipt.get('modules'))
+                                assert modules or legacy_hashes
+                                if modules:
+                                    for name, hashes in modules.items():
+                                        source = (ROOT / 'lean' / (name + '.lean')).read_text(encoding='utf8')
+                                        assert sha256(source.replace('\r\n', '\n').encode('utf8')).hexdigest() == hashes['sourceSha256Lf']
             assert set(packet['reusePaperIds']) <= set(papers['paperIds'])
             selected = [b for b in papers['resultBundles'] if b['paperId'] in packet['reusePaperIds']]
             assert packet['reuseResultBundleIds'] == [b['id'] for b in selected]

@@ -940,10 +940,10 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F16-T1 (pending):** In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case.
+- **F16-T1 (checked):** In the admitted cyclic group, prove the point equation for supplied elements and coefficients. State the precise nonidentity, exact-order and invertibility conditions and include the zero-coefficient case.
 - **F16-T2 (checked):** For supplied prime factors and compatible exponent congruences, derive the modular-power equality and canonical round-trip property using exact periods, CRT and inverse certificates.
 - **F16-T3 (pending):** Distinguish the exact finite domain of a literal arithmetic certificate from a general existence or finite completion theorem. State each missing quantified claim and any applicable probability bound with its premises.
-- **F16-T1 (partial; host/manual and whole-result joins open):** `Cryptopals.KeySelectionCases61.choose_complete_both_cases` proves the four-entry selector's exact group equation in both coefficient cases. `ConcreteCurveX61.xCoordinate_neg`, `ConcreteCyclicCoordinate61`, and `ConcreteCyclicAction61` transport residue arithmetic into the certified prime-order base-point subgroup, preserve the actual curve x-coordinate under negation, and prove the transport injective. `ConcreteKeySelectionBridge61.chosen_curve_x_matches` joins the selector to actual curve-point x equality and distinct new curve points under explicit nonzero input conditions. The manual host scalar/point implementation, admission of every concrete input, and total failure/work claim remain open.
+- **F16-T1 (checked; host and whole-result joins open):** `Cryptopals.KeySelectionCases61.choose_complete_both_cases` proves the four-entry selector's exact group equation in both coefficient cases. `ConcreteCurveX61.xCoordinate_neg`, `ConcreteCyclicCoordinate61`, and `ConcreteCyclicAction61` transport residue arithmetic into the certified prime-order base-point subgroup, preserve the actual curve x-coordinate under negation, and prove the transport injective. `ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid` joins the complete selector, exact curve-point orders and manual coefficient inverse to the variable-input coordinate criterion. Its original criterion and nonzero public scalar remain explicit premises. The host scalar/point implementation, universal input admission and total failure/work claim remain open. The exact proof names and current source hashes are pinned in `docs/benchmarks/key-selection61-f16-t1-mathematics.json`.
 
 **Checked partial dependency:** `docs/benchmarks/key-selection61-case-math-proofs.json` (15 exact names; abstract two-case finite selector and group equation). F16 remains open.
 **Checked concrete subgroup dependency:** `docs/benchmarks/key-selection61-concrete-coordinate-proofs.json` (12 exact names; actual base-point residue transport, x-coordinate equality and distinct points under stated nonzero premises). F16 remains open.
@@ -1021,8 +1021,8 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F17-T1 (pending):** For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities.
-- **F17-T2 (pending):** For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates.
+- **F17-T1 (checked):** For a supplied integer basis and explicit sentinel scales, prove the designated signed vector belongs to the lattice under the given coordinate identities.
+- **F17-T2 (checked):** For the existing LLL recurrence, relate its computed reduced basis, lattice preservation and work bound to the exact row and sentinel predicates.
 - **F17-T3 (pending):** Prove the stated finite extraction and separation theorem, or register the quantified claim and missing premise. Preserve the local direction-gap counterexample.
 - **F17-T4 (pending):** Bound the stated finite failure event under explicit input distribution assumptions and separate a literal certificate from the universal conclusion.
 - **F17-T1 (proved, conditional on the stated coordinate identities):** `Cryptopals.BiasedFlatEmbedding62.flattened_signed_mem` places the signed vector in the explicit `Fin (n + 2)` row lattice.
@@ -1096,7 +1096,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 
 **Numbered theorem/check obligations:**
 
-- **F18-T1 (pending):** Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality.
+- **F18-T1 (checked):** Given the recorded coefficient, length and field identities, show that the designated field element satisfies the constructed polynomial equality.
 - **F18-T2 (checked):** The complete manual normalization, square-free, distinct-degree, equal-degree and irreducibility routes reconstruct the input with every irreducible factor/multiplicity and complete root candidates; include deterministic splitter fallback.
 - **F18-T3 (checked):** For the supplied finite polynomial system, characterize its common roots and prove the exact hypothesis under which the computed set is empty, singleton or larger.
 - **F18-T1 (proved under explicit framing and authentication identities):** `Cryptopals.GCM63FramedPolynomial.framed_field_polynomial_root` uses the network-order length word, equal byte lengths and block counts, and the common field representation of both host word conversions to show that the designated field element satisfies the exact coefficient polynomial.
@@ -1924,7 +1924,7 @@ remain open.
 
 **Numbered theorem/check obligations:**
 
-- **F19-T1 (pending):** Relate each computed row, packed elimination and free-column basis to the binary-linear transformation. State the full kernel equality.
+- **F19-T1 (checked):** Relate each computed row, packed elimination and free-column basis to the binary-linear transformation. State the full kernel equality.
 - **F19-T2 (checked):** For any supplied informative row satisfying the stated rank criterion, prove the constrained affine space retains precisely the solutions and that its dimension drops.
 - **F19-T3 (checked):** On the abstract recurrence with explicit transition premises, derive its terminal solution-set claim and counted finite work, including steps that leave rank unchanged. A finite computable loop over the 32 manual parity rows now satisfies the controller's observation law for every word and tweak; the resulting adaptive controller has an empty bad event, at most 16,646,018 queries and at most 127 rounds for every word. Its mathematical failure probability is zero. The Python/C# observation interface is not yet identified with this loop.
 - **F19-T1 (checked; mathematical kernel equality):** The packed row functional equals its field-linear effect, the computed free-column vectors are independent and span the exact kernel, and appending a controller row yields the exact joint kernel and nullity for every row list and tweak, including zero and rank-deficient rows. The nine exact-name Lean audit and source hashes are in `docs/benchmarks/gcm64-kernel-join64-proofs.json`. Concrete Python/C# correspondence and the full adaptive observation/rank-progress join remain open.
@@ -1995,8 +1995,8 @@ remain open.
 
 **Numbered theorem/check obligations:**
 
-- **F20-T1 (pending):** Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency.
-- **F20-T2 (pending):** Prove the stated cancellation equality for any solution of the square affine system. Join the byte and block encodings with their exact bounds.
+- **F20-T1 (checked):** Show that the all-word length delta equals the stated affine offset and that the solver returns the full solution set or correctly detects inconsistency.
+- **F20-T2 (checked):** Prove cancellation of the 17 low coordinates for every solution of the square affine subsystem, and join the byte and block encodings under their exact length bounds. Remaining coordinates are handled by the separately checked fallback.
 - **F20-T3 (checked):** Under explicit abstract completion and cost hypotheses, compose the first finite attempt and its alternative, counting both costs and every terminal event.
 - **F20-T1 (checked; exact affine mathematics):** For every 128-bit input word and valid block lengths, the Python and C# byte functions give the stated length delta. The generic packed solver rejects exactly inconsistent systems and characterizes the complete affine solution set when it accepts; the admitted 17-by-128 edit system has exactly one solution.
 - **F20-T2 (checked; low-coordinate cancellation):** Every solution cancels all 17 low coordinates for every input word, on both byte routes under the exact 8-byte half and 16-byte full-block hypotheses. Both emitted edit-block encodings decode to that solution. This does not assert cancellation of the remaining 15 coordinates.

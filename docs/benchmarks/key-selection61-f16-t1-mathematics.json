@@ -1,0 +1,26 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF16T1Mathematics": true,
+  "completeF16": false,
+  "completeGoal": false,
+  "componentReceipts": {
+    "docs/benchmarks/key-selection61-case-math-proofs.json": "c156f49885334f3a879f874125a0d2ebd7d54bc84101fb785cb1be2e8698a98a",
+    "docs/benchmarks/concrete-key-selection-criterion61-proofs.json": "09e3dd911140f055090fea85e53e308284ed7460532fd3b3cf98aa5a8cbdbed2",
+    "docs/benchmarks/concrete-key-selection-euclid-join61-proofs.json": "5d4a13fc7440f929ce0a1c081547a5c711e0bea69624f0a68862b58881a2a33c"
+  },
+  "theoremNames": [
+    "Cryptopals.KeySelectionCases61.choose_complete_both_cases",
+    "Cryptopals.ConcreteKeySelectionCriterion61.CoordinateCriterion",
+    "Cryptopals.ConcreteKeySelectionCriterion61.original_point_nonzero_of_criterion",
+    "Cryptopals.ConcreteKeySelectionCriterion61.chosen_curve_preserves_criterion",
+    "Cryptopals.ConcreteKeySelectionEuclidJoin61.selected_curve_manual_euclid"
+  ],
+  "claim": "For supplied admissible elements in the prime-order cyclic group, the four-choice selector satisfies the point equation in both the zero and nonzero message-coefficient cases. On the certified curve subgroup, a nonzero public scalar and the stated coordinate criterion imply a chosen distinct pair of full-order points preserving that criterion and the exact group equation; the selected coefficient inversion equals the checked manual Euclid result.",
+  "limits": [
+    "The original coordinate criterion and nonzero public scalar are explicit premises, not a universal input-admission theorem.",
+    "Host scalar and curve operations, a practical search law and the full challenge result remain open.",
+    "This accepts only the scoped F16-T1 mathematical identity, not F16-T3 or F16."
+  ]
+}

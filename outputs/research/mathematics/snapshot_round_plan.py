@@ -32,6 +32,7 @@ PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
     'docs/PURE_MATH_EXECUTION.md', 'scripts/render_pure_math_execution_plan.py',
     'docs/MATHEMATICS_FINISH_ROUNDS.md', 'docs/benchmarks/mathematics-finish-rounds.json',
+    'docs/MATH_60_66_PRIORITY.md',
     'docs/benchmarks/mathematics-finish-rounds-amendments.json',
     'scripts/render_mathematics_finish_rounds.py', 'scripts/check_mathematics_finish_rounds.py',
     'scripts/check_pinned_math_evidence.py', 'docs/PADDING47_EVIDENCE_REPLAY.md',

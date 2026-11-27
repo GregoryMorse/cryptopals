@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T1Mathematics": true,
+  "completeF20T2Mathematics": true,
+  "completeF20": false,
+  "completeGoal": false,
+  "checkedExactNames": 12,
+  "componentReceipts": {
+    "docs/benchmarks/gcm65-affine-join65-proofs.json": "fbd1876fa09edb794e24204f4bb17ae7c1cb9a2cdc4e4d796ada4d3be317e11c"
+  },
+  "theoremNames": [
+    "Cryptopals.GCMLengthExtension.official_python_byte_length_difference",
+    "Cryptopals.GCMLengthExtension.official_csharp_byte_length_difference",
+    "Cryptopals.PackedAffineSolver.rejected_iff_no_solution",
+    "Cryptopals.PackedAffineSolver.accepted_solution_set",
+    "Cryptopals.GCM65AffineJoin65.python_all_word_length_delta",
+    "Cryptopals.GCM65AffineJoin65.csharp_all_word_length_delta",
+    "Cryptopals.GCM65AffineJoin65.exact_edit_solution_set",
+    "Cryptopals.GCM65AffineJoin65.every_solution_cancels",
+    "Cryptopals.GCM65AffineJoin65.every_solution_byte_cancels",
+    "Cryptopals.GCM65AffineJoin65.every_solution_edit_blocks",
+    "Cryptopals.GCMLengthExtension.official_affine_residual",
+    "Cryptopals.GCMLengthExtension.official_affine_rejected"
+  ],
+  "claim": "For every admitted 128-bit word and valid byte lengths, the Python and C# byte routes yield the exact affine length offset. The packed solver rejects exactly inconsistent systems and returns the full affine solution set when it accepts. Every solution of the 17-row square subsystem cancels all 17 low coordinates for every input word; both emitted edit-block encodings decode to that solution.",
+  "limits": [
+    "The 17-row cancellation theorem does not cancel the remaining 15 coordinates; the separately checked two-branch mathematical controller accounts for residuals.",
+    "Concrete Python/C# runtime correspondence and practical whole-route work remain outside this receipt.",
+    "This accepts F20-T1 and the precisely scoped F20-T2 mathematics only, not the full F20 round."
+  ]
+}
