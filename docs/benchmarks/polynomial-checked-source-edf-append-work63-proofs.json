@@ -1,0 +1,34 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  3,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Actual checked Challenge 63 EdfSource63.run recursion: source seed/GCD tests, split count, and left-leaf list append cells.",
+    "claim":  "appendWork follows the source recursion and counts copied left-leaf cells at each split; appendWork(state) \u003c= (D-1)*D for degree D. Combining the existing source seed/GCD-test theorem and split bound gives sourceListedWork(state) \u003c= sourceListedCap(D) = (D-1)*(136+128*D) + (D-1)*D + (D-1).",
+    "limits":  [
+                   "This is a source-EDF subtotal, not a whole checked factorization cost.",
+                   "The seed/GCD-test count does not price field arithmetic inside each test; other bit/field primitives and pipeline composition remain open.",
+                   "The bounded categories are conservative source-operation counts, not measured machine runtime."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialCheckedSourceEdfAppendWork63.append_work_tree_bound",
+                         "Cryptopals.PolynomialCheckedSourceEdfAppendWork63.append_work_degree_bound",
+                         "Cryptopals.PolynomialCheckedSourceEdfAppendWork63.source_listed_work_le"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPolynomialCheckedSourceEdfAppendWork63":  {
+                                                                                    "objectSha256":  "e6564f6a4edf0062645b5ab1f1c270a46e373a7c7a6a62e9b45523bcc0d96cbc",
+                                                                                    "sourceSha256Lf":  "d1233f3347051410075df8f92b8e96e0679353798a8045b146f2dbc5d0562918"
+                                                                                },
+                                "PolynomialCheckedSourceEdfAppendWork63":  {
+                                                                               "objectSha256":  "e15bc9344cb4da35b374f5870039e4b3a426843e4e68214ce1a7c752adbc57c0",
+                                                                               "sourceSha256Lf":  "e9be7a35786ea74b9cfda306a232783e952810ebf21e2869a319d3f134a93cff"
+                                                                           }
+                            },
+    "memoryNote":  "Source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

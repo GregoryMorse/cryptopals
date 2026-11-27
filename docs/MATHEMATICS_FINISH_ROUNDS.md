@@ -1834,6 +1834,16 @@ is a checked subtotal for the *actual* pipeline. It excludes source
 `EdfSource63.run`, unlisted primitive bit costs and the complete
 end-to-end bound. The reference-route caveat in F18-T15 remains in force.
 
+**F18-T17 checked source-EDF list-work charge (checked):**
+`docs/benchmarks/polynomial-checked-source-edf-append-work63-proofs.json`
+(3 exact names). The recursive `appendWork` follows the same seed selection
+and children as the actual `EdfSource63.run`, and counts the left-leaf cells
+copied by its list append at each split. The proof bounds this by
+`(D-1)D`; together with the existing source seed/GCD test bound and split
+count it gives `sourceListedCap(D) = (D-1)(136+128D)+(D-1)D+(D-1)`.
+This counts those named source operations only. Field arithmetic inside
+tests, other primitive work, and a whole-pipeline cost are still open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
