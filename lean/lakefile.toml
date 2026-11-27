@@ -47677,3 +47677,9 @@ name = "GCM65ByteObservationJoin65"
 
 [[lean_lib]]
 name = "AuditGCM65ByteObservationJoin65"
+
+[[lean_lib]]
+name = "GCM64OracleObservationJoin64"
+
+[[lean_lib]]
+name = "AuditGCM64OracleObservationJoin64"

@@ -1,0 +1,9 @@
+import GCM64OracleObservationJoin64
+
+#check Cryptopals.GCM64OracleObservationJoin64.visible_zero_iff_packed
+#check Cryptopals.GCM64OracleObservationJoin64.cache_accepts_eq_packed
+#check Cryptopals.GCM64OracleObservationJoin64.cache_accepts_exact
+
+#print axioms Cryptopals.GCM64OracleObservationJoin64.visible_zero_iff_packed
+#print axioms Cryptopals.GCM64OracleObservationJoin64.cache_accepts_eq_packed
+#print axioms Cryptopals.GCM64OracleObservationJoin64.cache_accepts_exact

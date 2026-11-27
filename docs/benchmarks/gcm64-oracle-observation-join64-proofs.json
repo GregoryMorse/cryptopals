@@ -1,0 +1,27 @@
+{
+  "scope": "F19-T4 partial: 32-bit cached oracle acceptance equals the packed observation",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19CacheObservation": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 3,
+  "theoremNames": [
+    "Cryptopals.GCM64OracleObservationJoin64.visible_zero_iff_packed",
+    "Cryptopals.GCM64OracleObservationJoin64.cache_accepts_eq_packed",
+    "Cryptopals.GCM64OracleObservationJoin64.cache_accepts_exact"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64OracleObservationJoin64": "06f11943b6b3e327939da2194ad392b1f819ccaa00990325c8cb4be9839d2657",
+    "AuditGCM64OracleObservationJoin64": "bc588537eadb259ed314c73253bb84ce75829cc56b749a92afe7c89e4f2947a8",
+    "GCM64OracleDeltaCache": "18a78fd5d936d48198058d82b111bd5d4e30f4920574e78c1346f6d951bff199",
+    "GCM64OptimizedPacked64": "59860fd918c8ca605a25072f33cd4bb630a5b63999afbe8754a0f34e9c93597e",
+    "GCM64PackedBoolean64": "141310818f9c1ff9a12fa3e645010b89f4bbb4c653e4c7c22a49fef0d1e246af",
+    "GCM64PackedGrayWindow": "af41b6392d3377ad01fd6c211c22ef87d539e1ac8f867c9c9ba195d08aa69a0d"
+  },
+  "verification": "Fresh direct Lean compilation of proof and audit modules with -M 2048; imported local modules were cached. #print axioms listed only the three standard Lean axioms above.",
+  "remaining": "Prove correspondence of Python/C# 128-row map construction, cache population/hit/eviction, controller loops and packet authentication; this receipt alone does not close F19-T4."
+}
