@@ -1,0 +1,31 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 2,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Conservative sum of normalized square-free, entry/certificate and covered EDF charges on the public factorWords input.",
+  "claim": "For input length L and degree D, the named covered charge sum is bounded by coveredSquareFreeCap(D) + (L+256)*(770*128) + D*monicGcdBitCap(D+1) + 2*coveredEDFNodeWorkCap(D)*D; the costed entry branch returns factorWords output.",
+  "limits": [
+    "This is not the complete factorWords runtime cost; DDF, remaining EDF/list and other structural work are open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorCoveredComponents63.covered_factor_components_le",
+    "Cryptopals.PolynomialFactorCoveredComponents63.covered_components_result"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorCoveredComponents63": {
+      "sourceSha256Lf": "54f7cb59e131b77502715574a076d242fafe94ed61b099dbddf79d9c0e11e591",
+      "objectSha256": "81f0a0a8306e87c12e4411ab27cb79676cc5f49cee4e3efdf37ef80f3deb4fb3"
+    },
+    "AuditPolynomialFactorCoveredComponents63": {
+      "sourceSha256Lf": "78c45adda2b0f27d7c9348457bf4486a338d2281c7813c5eff5d77d49b98d3b3",
+      "objectSha256": "da4c3a95334c52bde870618c35a3d55b8733da8a1946c521906ce2111c8208fc"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

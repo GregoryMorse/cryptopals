@@ -1,0 +1,4 @@
+import PolynomialFactorCoveredComponents63
+
+#print axioms Cryptopals.PolynomialFactorCoveredComponents63.covered_factor_components_le
+#print axioms Cryptopals.PolynomialFactorCoveredComponents63.covered_components_result

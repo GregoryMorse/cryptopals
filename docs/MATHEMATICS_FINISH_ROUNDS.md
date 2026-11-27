@@ -1471,6 +1471,35 @@ path, not a complete cost for `factorWords`: input normalization,
 square-free and DDF controllers, remaining EDF structural/list work,
 certificate work and output construction still require a combined bound.
 
+**F18-T4 combined covered components (checked):**
+`docs/benchmarks/polynomial-factor-covered-components63-proofs.json`
+(2 exact names). The normalized square-free covered charge, the public
+entry/certificate bit charge, and the covered EDF tree charge are summed
+conservatively for the same nonzero `factorWords` input. Their cap is
+`coveredSquareFreeCap(D) + (length+256)*(770*128) +
+D*monicGcdBitCap(D+1) + 2*coveredEDFNodeWorkCap(D)*D`.
+The separately costed entry/certificate branch returns exactly the
+public `factorWords` result. This named sum is not a complete runtime
+charge: public DDF work, remaining EDF structural/list work and other
+uncovered operations are still open.
+
+**F18-T4 actual public EDF leaves on cached buckets (checked):**
+`docs/benchmarks/polynomial-edf-public-leaves-bridge63-proofs.json`
+(3 exact names). The actual `ddfEdfRun` leaf list equals the EDF leaf
+runs over the exact certified public DDF bucket inputs. The complete
+degree-budget public run therefore equals EDF runs over the cached-DDF
+source bucket list; this is exact ordered output equality, not merely
+equal products or degrees.
+
+**F18-T4 full factor output via cached-DDF route (checked):**
+`docs/benchmarks/polynomial-edf-public-factor-leaves63-proofs.json`
+(3 exact names). The preceding identity is composed through
+`certifiedLayersRun`, checked square-free layer selection and monic
+normalization. For every nonzero input, the executable `factorWords`
+result equals the formal cached-DDF/EDF alternate with the same
+irreducible leaves and multiplicities. A complete cost bound still
+requires a source-aligned DDF charge and all remaining structural work.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

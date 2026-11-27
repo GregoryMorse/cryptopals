@@ -1,0 +1,32 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact ordered EDF leaves of the actual public DDF/EDF recurrence and certified cached-DDF buckets.",
+  "claim": "For every DDF state and round budget, actual ddfEdfRun output equals EDF leaf runs over the certified public bucket inputs; the complete degree-budget run equals the cached-DDF source bucket route.",
+  "limits": [
+    "This is output equality, not a complete execution-cost bound."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicLeavesBridge63.ddf_edf_run_eq_leaves",
+    "Cryptopals.PolynomialEdfPublicLeavesBridge63.ddf_edf_run_eq_cached_leaves",
+    "Cryptopals.PolynomialEdfPublicLeavesBridge63.edf_leaves_append"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicLeavesBridge63": {
+      "sourceSha256Lf": "53f2d85f558b318abc778c213497740e3951e5d796f81d56344c8239426db38e",
+      "objectSha256": "3ffad5ab238039517c9111ac6c0d16ed78434d657ec7f5c16a58c41dea9c408a"
+    },
+    "AuditPolynomialEdfPublicLeavesBridge63": {
+      "sourceSha256Lf": "2349b0098f0e85180bf22c29e6791bf5446f6079388f39564720de54e440338d",
+      "objectSha256": "b7e142a186584235132b0394a831ded666b403f90602d75feed417200f128d53"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

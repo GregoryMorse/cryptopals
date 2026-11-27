@@ -1,0 +1,32 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact full factorization output equality between public factorWords and formal cached-DDF/EDF alternate.",
+  "claim": "For every nonzero input, the factorWords result equals the cached-DDF/EDF route through the same checked square-free layers, irreducible leaves and multiplicities.",
+  "limits": [
+    "The formal alternate is a Lean mathematical construction; host-language route consistency and complete work cost remain separate obligations."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicFactorLeaves63.certified_layers_run_eq_cached",
+    "Cryptopals.PolynomialEdfPublicFactorLeaves63.factor_monic_eq_cached_leaves",
+    "Cryptopals.PolynomialEdfPublicFactorLeaves63.factor_words_eq_cached_leaves"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicFactorLeaves63": {
+      "sourceSha256Lf": "2c042b56dcc3f176faf9965f031b7927f29827c2f6116d9e3bd0faf9cbe9012c",
+      "objectSha256": "a55f424dadbc6cf3f9ef04c1b432e9922d03f46eb596a7b2fa535e171f538d50"
+    },
+    "AuditPolynomialEdfPublicFactorLeaves63": {
+      "sourceSha256Lf": "a95356fb26b1711d916940c47b0355becea82ccfb018d8b92bd19f4c53ea4834",
+      "objectSha256": "a716e8793dbd613b5d4c05f433ef20204197975e9b862d7da977e062832e8bfc"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}
