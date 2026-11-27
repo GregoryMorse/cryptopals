@@ -1523,6 +1523,24 @@ not a cost theorem for the slower public DDF implementation. Uncharged
 terminal/list/output construction, any remaining EDF structural work,
 and the complete operational cost still remain open.
 
+**F18-T4 factor output size (checked):**
+`docs/benchmarks/polynomial-factor-output-length63-proofs.json`
+(4 exact names). For input polynomial degree `D`, the public
+`factorWords` result has at most `D` factor entries, by exact equality
+with the checked cached-DDF/EDF output route. This is an output
+cardinality theorem, not a runtime theorem.
+
+**F18-T4 outer factor output list work (checked):**
+`docs/benchmarks/polynomial-factor-output-cells63-proofs.json`
+(5 exact names). EDF leaves appended across DDF buckets cost exactly
+their total output length in the named list-cell model. Mapping and
+appending leaves across square-free layers cost twice their total
+length. Consequently these outer output-list visits cost at most `3D`;
+the exact-name combined theorem adds `3D` to the previously checked
+covered cached-route cap. Internal EDF split appends, other terminal
+construction, and the slower public DDF implementation are not covered.
+The full operational cost remains open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

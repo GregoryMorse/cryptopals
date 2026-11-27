@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Outer EDF bucket and square-free layer output-list visits and their covered cached-route sum.",
+  "claim": "The outer bucket leaf append charge equals the output length; layer map plus append is twice that length; the aggregate is at most 3D and can be added to the prior covered cached-route charge.",
+  "limits": [
+    "Internal EDF split appends, remaining terminal/list construction, and the slower public DDF implementation are outside this charge.",
+    "The combined charge is not a complete operational runtime bound."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorOutputCells63.edf_leaves_append_cells_eq_length",
+    "Cryptopals.PolynomialFactorOutputCells63.cached_layer_output_cells_eq_twice_length",
+    "Cryptopals.PolynomialFactorOutputCells63.checked_output_cells_le",
+    "Cryptopals.PolynomialFactorOutputCells63.factor_words_output_cells_le",
+    "Cryptopals.PolynomialFactorOutputCells63.covered_cached_factor_with_output_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorOutputCells63": {
+      "sourceSha256Lf": "65654b0c3d7ed4edc3bfe91668dbc1742d2c717473464ab95c6073cf4a18f2e6",
+      "objectSha256": "8f5c271dafc8a115e98f468a1331454a466eea60ed67294895bdb00a74b78643"
+    },
+    "AuditPolynomialFactorOutputCells63": {
+      "sourceSha256Lf": "cc13269e9a4921c82db7b604fb88b0d3868edfdc0f9b03c406fe7948a86f8adc",
+      "objectSha256": "cbc8787720a1282c75b9969f8ff1651b5a30e599c8860d9284187c10fe25920b"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

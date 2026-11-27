@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact public factor output length via the output-equivalent cached-DDF route.",
+  "claim": "The public factorWords result contains at most D factor entries for input polynomial degree D.",
+  "limits": [
+    "This bounds output cardinality, not all list-building or factorization runtime work."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorOutputLength63.edf_leaves_length_le_degree_sum",
+    "Cryptopals.PolynomialFactorOutputLength63.cached_layer_leaves_length_eq",
+    "Cryptopals.PolynomialFactorOutputLength63.checked_cached_leaves_length_le",
+    "Cryptopals.PolynomialFactorOutputLength63.factor_words_output_length_le_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorOutputLength63": {
+      "sourceSha256Lf": "18f70e54b3f1314e3b4bb2aad8bbbf7fabb660a7f14403f62342c1fc825b0434",
+      "objectSha256": "566c39644b64d1f72fe31ccee620cf358679b4e730cb4f5c5815d9d8a3262c46"
+    },
+    "AuditPolynomialFactorOutputLength63": {
+      "sourceSha256Lf": "bb58c8025a5f78fd0b5bae4896ce5b6c1255591b672e2229569aaf2f170b3b1d",
+      "objectSha256": "ee85c08ba032c4467bae6188b664d0c90b83bd7b3376376dce68f8d3c3fdbdf0"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

@@ -1,0 +1,7 @@
+import PolynomialFactorOutputCells63
+
+#print axioms Cryptopals.PolynomialFactorOutputCells63.edf_leaves_append_cells_eq_length
+#print axioms Cryptopals.PolynomialFactorOutputCells63.cached_layer_output_cells_eq_twice_length
+#print axioms Cryptopals.PolynomialFactorOutputCells63.checked_output_cells_le
+#print axioms Cryptopals.PolynomialFactorOutputCells63.factor_words_output_cells_le
+#print axioms Cryptopals.PolynomialFactorOutputCells63.covered_cached_factor_with_output_le

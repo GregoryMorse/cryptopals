@@ -1,0 +1,6 @@
+import PolynomialFactorOutputLength63
+
+#print axioms Cryptopals.PolynomialFactorOutputLength63.edf_leaves_length_le_degree_sum
+#print axioms Cryptopals.PolynomialFactorOutputLength63.cached_layer_leaves_length_eq
+#print axioms Cryptopals.PolynomialFactorOutputLength63.checked_cached_leaves_length_le
+#print axioms Cryptopals.PolynomialFactorOutputLength63.factor_words_output_length_le_degree
