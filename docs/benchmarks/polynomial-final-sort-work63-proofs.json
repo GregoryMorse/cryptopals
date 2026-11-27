@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Counted manual final insertion sort on the accepted polynomial factorization route.",
+  "claim": "The counted insert and sort return exactly the executable PolynomialFinalSort63 results. Every insertion uses at most the current list length key comparisons and exactly comparisons+1 new cons cells. Sorting at most D factor entries therefore uses at most D? key comparisons and D?+D cons cells.",
+  "limits": [
+    "The count treats each key comparison as one call; construction and lexicographic scanning of numericKey lists are not charged.",
+    "Certificate, factor search, and complete host runtime remain separate obligations."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFinalSortWork63.insert_with_work_result",
+    "Cryptopals.PolynomialFinalSortWork63.insert_comparisons_le_length",
+    "Cryptopals.PolynomialFinalSortWork63.insert_cons_eq_comparisons_add_one",
+    "Cryptopals.PolynomialFinalSortWork63.sort_with_work_result",
+    "Cryptopals.PolynomialFinalSortWork63.sort_comparisons_le_square",
+    "Cryptopals.PolynomialFinalSortWork63.sort_cons_eq_comparisons_add_length",
+    "Cryptopals.PolynomialFinalSortWork63.sort_cons_le_square_add_length",
+    "Cryptopals.PolynomialFinalSortWork63.factor_sort_work_result",
+    "Cryptopals.PolynomialFinalSortWork63.factor_sort_comparisons_le_degree_square",
+    "Cryptopals.PolynomialFinalSortWork63.factor_sort_cons_le_degree_square_add_degree"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFinalSortWork63": {
+      "sourceSha256Lf": "d9698e59e649125f3205a1467d6089e8e4bc65ee77272afa782aa6272ae6ba3b",
+      "objectSha256": "3ad4e67699259a4e74b77beae82e2c803cf2da38511c550ce28a88f9adbfd96e"
+    },
+    "AuditPolynomialFinalSortWork63": {
+      "sourceSha256Lf": "46baab0a8f6ef4762cac61602a16eaef01ed36d36e4f7edf820ec93cee660625",
+      "objectSha256": "6da2019cd1caf5129e0c472ac3b76a4f425a961cca62668e413381b390114905"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
