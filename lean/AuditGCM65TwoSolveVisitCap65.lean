@@ -1,0 +1,8 @@
+import GCM65TwoSolveVisitCap65
+
+#check Cryptopals.GCM65TwoSolveVisitCap65.homogeneous_visit_cap
+#print axioms Cryptopals.GCM65TwoSolveVisitCap65.homogeneous_visit_cap
+#check Cryptopals.GCM65TwoSolveVisitCap65.affine_visit_cap
+#print axioms Cryptopals.GCM65TwoSolveVisitCap65.affine_visit_cap
+#check Cryptopals.GCM65TwoSolveVisitCap65.two_solves_visit_cap
+#print axioms Cryptopals.GCM65TwoSolveVisitCap65.two_solves_visit_cap

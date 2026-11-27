@@ -1,0 +1,26 @@
+{
+  "scope": "F20 exact two-solve packed mathematical visit cap",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeTwoSolveVisitCap": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65TwoSolveVisitCap65.homogeneous_visit_cap",
+    "Cryptopals.GCM65TwoSolveVisitCap65.affine_visit_cap",
+    "Cryptopals.GCM65TwoSolveVisitCap65.two_solves_visit_cap"
+  ],
+  "axiomDependenciesForEach": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65TwoSolveVisitCap65.lean": "a1dd308399a2498b618255b509e66629fb94c0062dbe03516e7dfb93836a6302",
+    "lean/AuditGCM65TwoSolveVisitCap65.lean": "0be07c54ba6c4d4537cc48d0e33c9639e9431dbd9731cf4269f60bf03aeff179",
+    "lean/.lake/packages/mathlib/Mathlib/Algebra/Order/Hom/TypeTags.lean": "6661fda60e85c3d21f28eb34e628443efd3009b7513341ef7c8250894416c423"
+  },
+  "mathlibPatchScript": "scripts/repair_mathlib_typetags_rc3.py",
+  "compilerLimitMiB": 2048,
+  "auditExitCode": 0,
+  "perSolveVisits": 14215808,
+  "twoSolveVisits": 28431616,
+  "remaining": "Join host row construction, certificate, arbitrary-precision and packet processing work to the two-solve model."
+}

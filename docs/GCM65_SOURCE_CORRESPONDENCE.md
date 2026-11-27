@@ -57,9 +57,10 @@ because its byte length changes.
 
 ## Work and evidence
 
-`PackedAffineWork.complete_visit_bound` gives, for either 2,176-row and
-2,176-column solve, at most 14,215,808 counted mathematical loop visits.
-The two solves therefore have at most 28,431,616 such visits. This bound
+`GCM65TwoSolveVisitCap65.two_solves_visit_cap` specializes the checked
+`PackedAffineWork.complete_visit_bound` to the actual homogeneous and affine
+2,176-row by 2,176-column systems. Each has at most 14,215,808 counted
+mathematical loop visits; together they have at most 28,431,616. This bound
 does not count the hosts' row construction, provenance certificate, manual
 dot checks, field multiplication, packet authentication or the bit cost of
 arbitrary-precision integers. A complete practical bit-work bound covering
@@ -76,6 +77,9 @@ those operations and both host loop shapes is still required for F20-T4.
   unused deprecated alias that names a nonexistent generated instance.
   The correction is hash-checked and included in this proof's provenance;
   a future fresh build must apply it before compiling this closure.
+- The three exact two-solve visit-cap declarations compiled and audited at
+  `-M 2048` with only standard Lean axioms. Receipt:
+  `benchmarks/gcm65-two-solve-visit-cap65-proofs.json`.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.

@@ -16,14 +16,15 @@ completed results.
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
 the F18 predecessor and final round/build receipt. F20 (challenge 65) is
-next: both full host checks pass, and its affine nonzero-tweak theorem is
-newly checked, but its complete host packet and practical bit-work remain open.
+next: both full host checks pass, its affine nonzero-tweak theorem is
+checked, and the two exact matrix solves have a checked 28,431,616-visit cap.
+The complete host packet and practical bit-work remain open.
 F18 (challenge 63) remains the next independent cost proof.
 
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
-| 2 | F20 | 65 | F20-T1 through T3 are checked. The source-shaped Python/C# byte residuals equal the full affine residual; the finite two-branch model has an empty bad event and a 16,646,020-observation cap. Both full host checks pass. A new rc3 theorem proves the unique affine tweak is nonzero. `GCM65_SOURCE_CORRESPONDENCE.md` records the exact source bridge and limits. | F20-T4: prove the complete host loop/packet join and practical bit-work bound. Ordered acceptance waits for F19. |
+| 2 | F20 | 65 | F20-T1 through T3 are checked. The source-shaped Python/C# byte residuals equal the full affine residual; the finite two-branch model has an empty bad event and a 16,646,020-observation cap. Both full host checks pass. New rc3 theorems prove the affine tweak is nonzero and both matrix solves have at most 28,431,616 mathematical visits. `GCM65_SOURCE_CORRESPONDENCE.md` records the exact source bridge and limits. | F20-T4: prove the complete host loop/packet join and practical bit-work bound. Ordered acceptance waits for F19. |
 | 3 | F18 | 63 | F18-T1 through T3 are checked. A new rc3 Lean theorem bounds the equal-format three-ciphertext-block transcript polynomial's normalized degree by 4; the actual fixture attains 4. The list-level theorem does not yet prove the field-polynomial or host-source bridge. | F18-T4: specialize the complete checked cached-DDF/source-EDF bit-work bound to degree at most 4, including every seed-selection branch, certificate, host conversion and root readout. Do not use the reference factorizer's cap. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
