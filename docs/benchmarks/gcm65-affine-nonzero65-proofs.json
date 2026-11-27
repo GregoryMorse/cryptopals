@@ -1,0 +1,28 @@
+{
+  "scope": "F20 affine length-target nonzero-tweak join",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeAffineNonzeroPredicate": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65AffineNonzero65.length_target_has_one",
+    "Cryptopals.GCM65AffineNonzero65.zero_tweak_has_zero_rows",
+    "Cryptopals.GCM65AffineNonzero65.affine_tweak_nonzero"
+  ],
+  "axiomDependenciesForEach": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65AffineNonzero65.lean": "55d68bc255c7ab3b4c8756ded67808a6681fd7d75d4276aabf748bab8f016521",
+    "lean/AuditGCM65AffineNonzero65.lean": "107a7472ab2478dbc71dc7cf7429266c62e6f3bf65d135d72edc737fd1be7081",
+    "lean/GCM65LengthDeltaBitWitness.lean": "fb0c5f031abecf9fab33938ea8d11ed047a838939cf3bbcac79d4957ee7e8147",
+    "lean/.lake/packages/mathlib/Mathlib/Algebra/Order/Hom/TypeTags.lean": "6661fda60e85c3d21f28eb34e628443efd3009b7513341ef7c8250894416c423",
+    "scripts/repair_mathlib_typetags_rc3.py": "7448042651f10451653ed3770c85586fa6f212ac772709cbac75fa73be468870"
+  },
+  "mathlibOriginalSha256": "b572cae14aa530b93c1aef3c50aad81848f71d229c278144b7e79ea25ac87222",
+  "mathlibPatchedSha256": "6661fda60e85c3d21f28eb34e628443efd3009b7513341ef7c8250894416c423",
+  "mathlibPatch": "Remove only the unused deprecated alias naming an absent rc3-generated instance.",
+  "compilerLimitMiB": 2048,
+  "auditExitCode": 0,
+  "remaining": "Complete source packet and practical bit-work correspondence for F20-T4."
+}

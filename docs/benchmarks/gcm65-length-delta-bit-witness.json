@@ -13,5 +13,5 @@
   },
   "compilerLimitMiB": 2048,
   "auditExitCode": 0,
-  "remaining": "Join the finite witness to lengthTarget and affineTweak; bound all host bit work."
+  "remaining": "The target-to-affine-tweak join is in gcm65-affine-nonzero65-proofs.json; bound all host bit work."
 }

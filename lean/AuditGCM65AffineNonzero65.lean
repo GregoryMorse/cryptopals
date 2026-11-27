@@ -1,0 +1,8 @@
+import GCM65AffineNonzero65
+
+#check Cryptopals.GCM65AffineNonzero65.length_target_has_one
+#print axioms Cryptopals.GCM65AffineNonzero65.length_target_has_one
+#check Cryptopals.GCM65AffineNonzero65.zero_tweak_has_zero_rows
+#print axioms Cryptopals.GCM65AffineNonzero65.zero_tweak_has_zero_rows
+#check Cryptopals.GCM65AffineNonzero65.affine_tweak_nonzero
+#print axioms Cryptopals.GCM65AffineNonzero65.affine_tweak_nonzero

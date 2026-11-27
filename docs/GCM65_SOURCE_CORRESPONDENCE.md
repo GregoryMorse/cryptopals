@@ -46,15 +46,14 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    supply the fallback result. Each host counts one affine and one final
    packet query in addition to the fallback controller's observations.
 
-The affine tweak must also be nonzero in each challenge predicate. A new
-small Lean certificate, `GCM65LengthDeltaBitWitness.length_delta_basis_bit`,
-shows that input basis bit 7 gives output bit 0 equal to one for the stated
-length coefficient. This proves a concrete nonzero target coordinate in the
-core bit model. Joining it to `lengthTarget`, then using the checked
-bijective packed map to infer `affineTweak != 0`, remains to be compiled in
-the larger import closure. The fresh packet is different even without this
-lemma because its byte length changes; the predicate's extra tweak check is
-still an explicit proof obligation.
+The affine tweak must also be nonzero in each challenge predicate. The core
+certificate `GCM65LengthDeltaBitWitness.length_delta_basis_bit` shows that
+input basis bit 7 gives output bit 0 equal to one for the stated length
+coefficient. `GCM65AffineNonzero65` joins that bit to `lengthTarget`, proves
+the packed map of tweak zero is zero, and concludes `affineTweak != 0` from
+the solver's checked equation. Its three exact names compiled under rc3 with
+only standard Lean axioms. The fresh packet is independently different
+because its byte length changes.
 
 ## Work and evidence
 
@@ -69,6 +68,14 @@ those operations and both host loop shapes is still required for F20-T4.
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
+- The larger nonzero join and exact-name audit also compiled at `-M 2048`;
+  all three declarations reported only `propext`, `Classical.choice` and
+  `Quot.sound`. Receipt: `benchmarks/gcm65-affine-nonzero65-proofs.json`.
+  The pinned Mathlib source required the deterministic rc3 compatibility
+  correction in `scripts/repair_mathlib_typetags_rc3.py`: removal of an
+  unused deprecated alias that names a nonexistent generated instance.
+  The correction is hash-checked and included in this proof's provenance;
+  a future fresh build must apply it before compiling this closure.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -76,7 +83,7 @@ those operations and both host loop shapes is still required for F20-T4.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-the host-loop work bound and the finite target-to-tweak nonzero join, followed
-by a fresh exact-source Lean audit once the small missing Mathlib cache chain
-is restored. The cache rebuild is a validation task, not a mathematical
-assumption.
+the complete host-loop and packet-source work bound, followed by the final
+fresh exact-source Lean audit. The local cache now has the needed dependency
+objects; the compatibility correction is explicit source provenance, not a
+mathematical assumption.
