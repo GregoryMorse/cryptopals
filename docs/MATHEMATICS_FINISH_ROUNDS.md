@@ -1330,6 +1330,20 @@ normalization plus source Euclidean GCD/Yun division bit charge is at most
 instead of executing the final certificate check; that check has a separate
 bound above. Derivative/root construction, control/list work, DDF, EDF and
 total factor-search work remain open.
+**F18-T4 root-costed public factorization trace (checked):**
+`docs/benchmarks/polynomial-square-free-root-trace63-proofs.json`
+(10 exact names). The recursive square-free trace now builds its next input
+from the coefficient-wise bit-costed square root, and Lean proves that input
+equals the original `rootInput`. The trace still returns the checked layers
+and the public alternate returns exactly `factorWords`, with reconstruction
+and irreducibility. Its normalization, source Euclidean GCD/Yun division and
+coefficient-wise root bit charge is at most `(input length + 256) *
+(770 * 128) + monicGcdBitCap (degree + 2) * (5 * degree + 1) +
+yunDivisionBitCap (degree + 2) * (2 * degree) +
+4 * (127 * SquareFreeRootBitWork63.BitCap) * (degree + 1)`, where
+`degree = natDegree(input)`. Root-list trimming, derivative construction,
+control/list operations, the optional final certificate check, DDF, EDF and
+total factor-search work remain outside this alternate's charge.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

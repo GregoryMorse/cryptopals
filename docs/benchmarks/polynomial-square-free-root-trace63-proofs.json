@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 10,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 public alternate with bit-costed normalization, paired square-free GCD/division trace, and costed recursive square roots.",
+  "claim": "The costed root result is the recursive input; the public alternate returns exactly factorWords and retains reconstruction/irreducibility. Its normalization, Euclidean GCD, Yun division, and coefficient-wise root bit charge is at most (input length + 256) * (770 * 128) + monicGcdBitCap (degree + 2) * (5 * degree + 1) + yunDivisionBitCap (degree + 2) * (2 * degree) + 4 * (127 * SquareFreeRootBitWork63.BitCap) * (degree + 1), degree = natDegree(input).",
+  "limits": [
+    "Root-list trimming, derivative construction, control/list operations, optional final certificate check, DDF, EDF, and total factor-search work remain outside this alternate charge.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialSquareFreeRootTrace63.root_input_with_bit_result",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.root_input_with_bit_charge",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.root_trace_projections",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.checked_eq_root_trace_entries",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.root_trace_bit_charge_le_degree",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.factor_monic_from_root_trace_result",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.factor_monic_from_root_trace_charge_le",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.factor_words_from_root_trace_result",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.factor_words_from_root_trace_charge_le",
+    "Cryptopals.PolynomialSquareFreeRootTrace63.factor_words_from_root_trace_correct"
+  ],
+  "freshCheckedModules": {
+    "PolynomialSquareFreeRootTrace63": {
+      "sourceSha256Lf": "6ab8b78a715bd7d26f183b866e1879fd99d1894552958f99470e2880096ad8fd",
+      "objectSha256": "86cde03baf1ea47334fa7c2d82757f8c16e6c3f0d4904c5961463cc185bf09e4"
+    },
+    "AuditPolynomialSquareFreeRootTrace63": {
+      "sourceSha256Lf": "5dc22eebd0aba06a73e0114e0a2b465b18fcf72cb6826d91f5cf349c27f45ff4",
+      "objectSha256": "efa4cf3f9767d4b6ad4a8354ca55fd479dcc98f21c2173172c10e0f019ee0331"
+    }
+  },
+  "memoryNote": "Root prerequisites plus fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true; the audit took several minutes."
+}
