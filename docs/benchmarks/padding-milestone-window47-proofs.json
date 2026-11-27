@@ -1,0 +1,34 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "explicitMilestoneWindow":  true,
+    "checkedExactNames":  2,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Explicit arithmetic witness for a nonempty PaddingSourceSeek.window on every valid interval and nonnegative starting quotient.",
+    "claim":  "The quotient lower*(first/lower+1) lies between first and first+lower. The multiplier modulus*(first/lower+1)+1 lies between the exact source window endpoints, so that window is nonempty without enumerating preceding quotient windows.",
+    "limits":  [
+                   "A nonempty window does not imply an accepted observation for the unknown true value.",
+                   "This is an arithmetic building block for an accelerated selector, not a proof of full-controller convergence or practical whole-work bound.",
+                   "An accelerated selector is not yet connected to the source controller."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PaddingMilestoneWindow47.milestone_window_contains",
+                         "Cryptopals.PaddingMilestoneWindow47.milestone_window_nonempty"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPaddingMilestoneWindow47":  {
+                                                                      "objectSha256":  "a8f0a80f30b517ff17e0efb0c73b188a54b87c085d1965acd03717ff44024d88",
+                                                                      "sourceSha256Lf":  "4ab15771f1d430e949c3f62fef89912a30834ac3505b237694772731423126c4"
+                                                                  },
+                                "PaddingMilestoneWindow47":  {
+                                                                 "objectSha256":  "dff182da41c2f522783ab1434626b436a9c4410be7437acb29e9b71eaa8bb069",
+                                                                 "sourceSha256Lf":  "cacca20afc69fedfd2a9e9dd0fc0c32f939dba9b7929f58f5f844610910dea01"
+                                                             }
+                            },
+    "memoryNote":  "Source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

@@ -135,6 +135,7 @@
     "docs/benchmarks/padding-bounded-sampler-math-proofs.json": "04a97f3919e1db96b1b894bf0b22f5a084df9bc2d5945b423796765bea5c942f",
     "docs/benchmarks/padding-sampler-joint-math-proofs.json": "eba2e8f4e3993fccfb9786ad6578d94cb02f26c91e7bd8c00677f562846f1a18",
     "docs/benchmarks/padding-source-single-window-lower47-proofs.json": "1066d2b5a652a5109e13405d56ef5c7b54017c9152fb4703a241060b18ee569b",
+    "docs/benchmarks/padding-milestone-window47-proofs.json": "440f5b48b12f70140e1dbe4d60d9391e41db45778714fade76c00b3c2c0c0e41",
     "docs/benchmarks/challenge-finish-f08.json": "912cf76fd0020193263a30848714162e8f393f0f0fae758b22b833dcaf9c795b",
     "docs/benchmarks/challenge-set7-mac-compression-entry-math-proofs.json": "fa175c58531bdd40947a814a586f8ab70c60c2bc5476a7f8b1e01c451e4f7010",
     "docs/benchmarks/challenge-prefix-49-54.json": "9add7f5876ac28eb07528b1d7a11a6c5cdd5e3707b3b7d5d0a60c68116e29db4",
@@ -801,6 +802,13 @@
           "receipt": "docs/benchmarks/padding-source-single-window-lower47-proofs.json",
           "receiptSha256": "1066d2b5a652a5109e13405d56ef5c7b54017c9152fb4703a241060b18ee569b",
           "acceptanceField": "sourceWorkLowerBound",
+          "completeParent": false,
+          "checkedExactNames": 2
+        },
+        {
+          "receipt": "docs/benchmarks/padding-milestone-window47-proofs.json",
+          "receiptSha256": "440f5b48b12f70140e1dbe4d60d9391e41db45778714fade76c00b3c2c0c0e41",
+          "acceptanceField": "explicitMilestoneWindow",
           "completeParent": false,
           "checkedExactNames": 2
         }

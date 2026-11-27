@@ -1,0 +1,4 @@
+import PaddingMilestoneWindow47
+
+#print axioms Cryptopals.PaddingMilestoneWindow47.milestone_window_contains
+#print axioms Cryptopals.PaddingMilestoneWindow47.milestone_window_nonempty

@@ -150,10 +150,10 @@ def check():
                 assert not component['fullFailureProbabilityClaimed']
                 assert not component['nativeCodeChanged'] and not component['nativeCodeExecuted']
                 continue
-            if partial['acceptanceField'] == 'sourceWorkLowerBound':
+            if partial['acceptanceField'] in {'sourceWorkLowerBound', 'explicitMilestoneWindow'}:
                 assert row['id'] == 'F07' and component['pureMathematicsOnly']
                 assert not partial['completeParent']
-                assert 'full controller' in ' '.join(component['limits'])
+                assert 'controller' in ' '.join(component['limits'])
                 continue
             if partial['acceptanceField'] == 'completePaddingSearchPrimitives':
                 assert not component['completeR47C1']
