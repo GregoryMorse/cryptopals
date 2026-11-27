@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 public factorization component charge combined with final insertion-sort comparisons, cons cells, manual lexicographic scans and key construction.",
+  "claim": "For nonzero input length L and degree D, factorAndSortCharge is at most factorAndSortCap(L,D)=combinedCap(L,D)+finalSortCap(D), where finalSortCap(D)=D^2+(D^2+D)+5(D+2)D^2. The counted final insertion sort and the manual lexicographic sort both return the public factorNonzero entries.",
+  "limits": [
+    "The theorem sums previously checked primitive-operation charges; it does not prove that every runtime operation in the full Challenge 63 search is charged.",
+    "Host candidate-block encoding/readout and other post-factorization operations are not included.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicFactorSortedWork63.final_sort_charge_le",
+    "Cryptopals.PolynomialPublicFactorSortedWork63.factor_and_sort_charge_le",
+    "Cryptopals.PolynomialPublicFactorSortedWork63.sorted_result_eq_public",
+    "Cryptopals.PolynomialPublicFactorSortedWork63.manual_sorted_result_eq_public"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicFactorSortedWork63": {
+      "sourceSha256Lf": "f04bc647aaf3ba8cf4184148494e516ad944a9523e1ff1d5ca6c11f6ff78bfdb",
+      "objectSha256": "23d459e07f15c602ac54a63fbf8d2765a22b0b729242c02d64b74e913ff17809"
+    },
+    "AuditPolynomialPublicFactorSortedWork63": {
+      "sourceSha256Lf": "67d14b56eb7acc6fdae9a07bd13fbc02a595052c39cb31b6025bb349fa0b91f3",
+      "objectSha256": "8691907032e4e3b4dcf23b13188410197d2c96452614da04b84c7fe047f9ee91"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

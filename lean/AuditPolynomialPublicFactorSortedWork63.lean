@@ -1,0 +1,6 @@
+import PolynomialPublicFactorSortedWork63
+
+#print axioms Cryptopals.PolynomialPublicFactorSortedWork63.final_sort_charge_le
+#print axioms Cryptopals.PolynomialPublicFactorSortedWork63.factor_and_sort_charge_le
+#print axioms Cryptopals.PolynomialPublicFactorSortedWork63.sorted_result_eq_public
+#print axioms Cryptopals.PolynomialPublicFactorSortedWork63.manual_sorted_result_eq_public

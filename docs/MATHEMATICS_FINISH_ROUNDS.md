@@ -1723,6 +1723,17 @@ primitive-operation models; it is not a proof that every runtime operation
 in the full Challenge 63 search is charged. Host conversion, final sorting,
 and the end-to-end operational claim still need an explicit composition.
 
+**F18-T8 public factorization and final sort charges (checked):**
+`docs/benchmarks/polynomial-public-factor-sorted-work63-proofs.json`
+(4 exact names). The combined factorization charge now composes with the
+public insertion sort and its manual lexicographic comparator. For input
+length `L` and degree `D`, the additional sort charge is at most
+`finalSortCap(D) = D^2 + (D^2+D) + 5(D+2)D^2`, so the checked subtotal is
+`factorAndSortCap(L,D) = combinedCap(L,D) + finalSortCap(D)`. Both counted
+sort routes equal the public `factorNonzero` entries. Host candidate-block
+readout and a proof that every full-search runtime operation is charged
+remain outside this subtotal.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
