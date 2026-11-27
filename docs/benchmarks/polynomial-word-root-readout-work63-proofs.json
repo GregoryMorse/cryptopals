@@ -11,6 +11,7 @@
   "scope": "Challenge 63 source-shaped word-root extraction work for accepted sorted factor entries, composed with the factorization/sort/host-conversion subtotal.",
   "claim": "The counted root-readout mirror returns exactly rootsOfResultWord. It charges each factor-coefficient list length scan plus three units for branch, first-coefficient read and possible output cell. For a degree-D accepted input, every sorted factor has at most D+1 coefficients and there are at most D factors, so acceptedRootWork <= D(D+4). Thus factorSortHostRootCap(L,D)=factorSortHostCap(L,D)+D(D+4).",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "The source-shaped charge assumes one unit per inspected list cell and per stated branch/read/output cell; it is not a measured machine-runtime bound.",
     "This does not prove that every operation in the full Challenge 63 search is charged, including all list/library internals and final integration.",
     "The factorization subtotal remains noncomputable as a proof-side counter; the root output mirror is executable."

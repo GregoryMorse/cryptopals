@@ -11,6 +11,7 @@
   "scope": "Challenge 63 public postcondition outer input trim, manual last-word read and leading-word comparison on the alternate manual route.",
   "claim": "A shared trim result equals trimWords and the recursive last-word reader equals List.getLast on nonempty inputs. The manual outer certificate and factor functions equal the public result on every input. Charging trim traversal/allocation, 128 bits per zero-word test, the last-word walk, and one 128-bit leading comparison gives outerCertificateCharge(value) <= 131*value.length+130. Thus publicManualOuterCap(L,D)=publicManualEqCap(L,D)+131L+130.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "The trim charge is a source-shaped annotation of the existing manual trimWords recursion, not a compiler-runtime measurement.",
     "The efficient division-based source still lacks a library division-bit bound. Other list/library operations in the complete factor-search path have not all been accounted for.",
     "No measured machine runtime or peak OS RAM is claimed."

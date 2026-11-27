@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 audit of the two executable Lean factorization call paths.",
+  "claim": "The accepted PolynomialPostcondition63.factor result sorts asEntries of PolynomialFactorPipeline63.monicRun on PolynomialNormalization63.normalized input. Separately, GF128WordFullFactorization.factorWords calls factorMonicWords on PolynomialEdfPublicFactorWords63.normalizedInput. The former uses cached DDF and source EDF; the latter is the full-reference DDF/EDF path costed by the recent publicDdf and combinedCharge modules.",
+  "limits": [
+    "These exact unfolding theorems do not establish equality, permutation, or a cost transfer between the two paths.",
+    "The combinedCharge and downstream sum receipts are not checked-route factorization runtime certificates. A source-shaped bound for PolynomialFactorPipeline63.monicRun and its cached DDF/source EDF path remains required.",
+    "No machine-runtime or peak OS RAM claim is made."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedRouteAudit63.normalization_entries_are_pipeline",
+    "Cryptopals.PolynomialCheckedRouteAudit63.accepted_checked_route",
+    "Cryptopals.PolynomialCheckedRouteAudit63.reference_factor_words_route"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCheckedRouteAudit63": {
+      "sourceSha256Lf": "1f34248bf7a0818341acb90274b27ceb38c20fd79e96c5bbf8b36d96ede3613d",
+      "objectSha256": "a2cf28b960e028f78c42a502fce26fb3ee532b71e2c7583956e7d79128822dca"
+    },
+    "AuditPolynomialCheckedRouteAudit63": {
+      "sourceSha256Lf": "d4d4dd6ecdeece0d0f6ea0bcf0c0f2f64c9b20a14106948e75b573f4a498a825",
+      "objectSha256": "495435a4b6932fe5bafaf137a0720a6f2569a9f54721e94fe793a39ec27f09ca"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

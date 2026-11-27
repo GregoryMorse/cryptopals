@@ -1806,6 +1806,21 @@ zero-word tests, last-word read and leading comparison add at most
 The efficient division-library bit cost and a proof of complete coverage
 of remaining list/library operations are still open.
 
+**F18-T15 checked-route audit correction (checked):**
+`docs/benchmarks/polynomial-checked-route-audit63-proofs.json`
+(3 exact names). The accepted `PolynomialPostcondition63.factor` result
+uses `PolynomialFactorPipeline63.monicRun`, with cached DDF and source EDF.
+The `GF128WordFullFactorization.factorWords` result costed by the recent
+public-DDF and combined-factorization receipts uses a different full
+reference DDF/EDF path. The earlier sums remain valid arithmetic bounds on
+their named counters, and the postcondition/readout alternatives preserve
+their named results. They do **not** establish a cost bound for the checked
+pipeline factorization. A source-shaped cost for `monicRun` and its cached
+DDF/source EDF branches, followed by an explicit end-to-end composition,
+is now the next mathematical obligation. The eight affected receipts carry
+this route caveat explicitly. No equality or cost transfer between the
+factorization paths is claimed.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

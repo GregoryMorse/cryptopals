@@ -11,6 +11,7 @@
   "scope": "Challenge 63 manual coefficient-list equality mirror and source-shaped accepted-result comparison charge for the division-free postcondition route.",
   "claim": "equalWordsWithWork returns exactly decide(left=right) and charges at most 130*left.length+1 units: up to 128 bit positions for a word comparison plus two list/control units per matched pair. Replacing the final equality in the manual certificate and factor routes preserves the public result. The accepted reconstructed coefficient list has length at most D+1, so acceptedEqualityWork <=130(D+1)+1 and publicManualEqCap(L,D)=publicNoDivCap(L,D)+130(D+1)+1.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "A 128-bit word equality is charged as 128 bit positions; the proof does not verify a particular compiler implementation of BitVec equality.",
     "The outer trim and leading-word comparison, plus remaining list/library operations, are not included in this subtotal.",
     "No measured machine runtime or peak OS RAM is claimed."

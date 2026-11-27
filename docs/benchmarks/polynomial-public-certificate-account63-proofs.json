@@ -11,6 +11,7 @@
   "scope": "Challenge 63 accepted public postcondition: bridge budgetCheck to reconstruction degreeBudget, then combine Rabin/budget-control and manual reconstruction/trim charges with the factorization/sort/host/root subtotal.",
   "claim": "For nonzero input length L and degree D, the computed result passes budgetCheck, which implies the host reconstruction degreeBudget guard. The postcondition charge is at most postconditionCap(D)=certificateMixedCap(D)+reconstructionTrimCap(D). The combined subtotal is publicAccountedCap(L,D)=factorSortHostRootCap(L,D)+postconditionCap(D). The public factor function returns the accepted result.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "PolynomialCertificateCombinedWork63 excludes bit costs of natural-number division in budget control.",
     "Outer input trim, leading-word comparison, final coefficient-list equality scan, and remaining list/library operations are not included; this is not a complete machine-runtime bound.",
     "No measured machine runtime or peak OS RAM is claimed."

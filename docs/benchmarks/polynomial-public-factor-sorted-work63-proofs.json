@@ -11,6 +11,7 @@
   "scope": "Challenge 63 public factorization component charge combined with final insertion-sort comparisons, cons cells, manual lexicographic scans and key construction.",
   "claim": "For nonzero input length L and degree D, factorAndSortCharge is at most factorAndSortCap(L,D)=combinedCap(L,D)+finalSortCap(D), where finalSortCap(D)=D^2+(D^2+D)+5(D+2)D^2. The counted final insertion sort and the manual lexicographic sort both return the public factorNonzero entries.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "The theorem sums previously checked primitive-operation charges; it does not prove that every runtime operation in the full Challenge 63 search is charged.",
     "Host candidate-block encoding/readout and other post-factorization operations are not included.",
     "No measured machine runtime or peak OS RAM is claimed."

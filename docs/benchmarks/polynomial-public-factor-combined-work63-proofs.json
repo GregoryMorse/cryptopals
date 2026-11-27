@@ -11,6 +11,7 @@
   "scope": "Combination of previously checked Challenge 63 public factorization path charges: square-free, entry/certificate, EDF, and public DDF.",
   "claim": "For nonzero input word list of length L and degree D, combinedCharge = coveredFactorComponents + publicDdfChargedWork is at most combinedCap(L,D) = coveredFactorComponentsCap(L,D) + publicDdfChargedCap(D). The paired output equals executable factorWords and agrees with the separately costed entry/certificate route.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "This theorem combines source-shaped charges, not a proof that every machine instruction or list/library operation in factorWords is counted. It does not close the end-to-end operational bound.",
     "Host conversion, final sort, and other separately proved post-factorization charges are outside this combined factorization subtotal.",
     "The charge is noncomputable because some existing proof-side component counters are noncomputable; the paired leaves still equal the executable public result. No machine-time or peak OS RAM claim is made."

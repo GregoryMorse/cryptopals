@@ -11,6 +11,7 @@
   "scope": "Challenge 63 accepted-result host candidate-block conversion charge composed with the checked factorization-and-sort subtotal.",
   "claim": "For nonzero input length L and degree D, factorSortHostCharge is at most factorSortHostCap(L,D)=factorAndSortCap(L,D)+144D. The host block conversion steps are the existing executable word-reversal counter for the accepted public result, and computedHostBlocks returns those blocks.",
   "limits": [
+    "Route audit: the factorization subtotal includes charges for GF128WordFullFactorization.factorWords, while PolynomialPostcondition63.factor uses PolynomialFactorPipeline63.monicRun. No checked-route factorization cost transfer is proved here; this summed cap must not be cited as the checked-route runtime bound.",
     "The new term covers accepted-result host block word reversal, not the work of extracting roots from factor entries.",
     "The sum retains the component primitive-operation models and is not a proof that every full-search machine operation is charged.",
     "No measured machine runtime or peak OS RAM is claimed."

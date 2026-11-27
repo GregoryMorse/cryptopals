@@ -1,0 +1,5 @@
+import PolynomialCheckedRouteAudit63
+
+#print axioms Cryptopals.PolynomialCheckedRouteAudit63.normalization_entries_are_pipeline
+#print axioms Cryptopals.PolynomialCheckedRouteAudit63.accepted_checked_route
+#print axioms Cryptopals.PolynomialCheckedRouteAudit63.reference_factor_words_route
