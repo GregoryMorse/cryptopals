@@ -1,0 +1,10 @@
+import GF128CanonicalCoordinates63
+
+#print axioms Cryptopals.GF128CanonicalCoordinates63.canonical_polynomial_word
+#print axioms Cryptopals.GF128CanonicalCoordinates63.canonical_polynomial_injective
+#print axioms Cryptopals.GF128CanonicalCoordinates63.canonical_coefficient_word
+#print axioms Cryptopals.GF128CanonicalCoordinates63.coefficient_bit_word
+#print axioms Cryptopals.GF128CanonicalCoordinates63.coefficient_word_bit
+#print axioms Cryptopals.GF128CanonicalCoordinates63.coefficient_word_roundtrip
+#print axioms Cryptopals.GF128CanonicalCoordinates63.coefficient_word_eq_field_to_word
+#print axioms Cryptopals.GF128CanonicalCoordinates63.coefficient_word_decodes

@@ -1624,6 +1624,14 @@ construction, and leading cons cell; together with the scan this is at most
 `5*(D+2)*D^2` counted operations. Fixed-width conversion, allocation
 overhead, factor search, and total host runtime remain open.
 
+**F18-T4 canonical field coordinates (checked, noncomputable):**
+`docs/benchmarks/gf128-canonical-coordinates63-proofs.json`
+(8 exact names). The canonical polynomial of a field image recovers the original
+128 coefficients. Packing those bits yields exactly the original word, and
+this explicit coefficient formula equals the prior choice-based inverse for
+every field element. Lean marks `AdjoinRoot.modByMonicHom` noncomputable, so
+this does not discharge executable field-to-word conversion or its cost.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

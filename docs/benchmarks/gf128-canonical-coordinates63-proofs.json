@@ -1,0 +1,38 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 8,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Canonical degree-below-128 polynomial coordinates and explicit coefficient-word formula for Challenge 63 root encoding.",
+  "claim": "For every 128-bit word, canonical polynomial reduction of its field image equals the original bit polynomial. Reading coefficients 0..127 and packing them in little-endian bit order recovers that exact word. The coefficient-word formula equals the prior choice-based inverse and round-trips every field element.",
+  "limits": [
+    "AdjoinRoot.modByMonicHom is noncomputable in the current Lean representation; therefore this is an explicit mathematical coordinate formula, not an executable Lean field-to-word encoder.",
+    "An executable Word-represented root pipeline or an implemented quotient-coordinate evaluator, its runtime, and total factor-search cost remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128CanonicalCoordinates63.canonical_polynomial_word",
+    "Cryptopals.GF128CanonicalCoordinates63.canonical_polynomial_injective",
+    "Cryptopals.GF128CanonicalCoordinates63.canonical_coefficient_word",
+    "Cryptopals.GF128CanonicalCoordinates63.coefficient_bit_word",
+    "Cryptopals.GF128CanonicalCoordinates63.coefficient_word_bit",
+    "Cryptopals.GF128CanonicalCoordinates63.coefficient_word_roundtrip",
+    "Cryptopals.GF128CanonicalCoordinates63.coefficient_word_eq_field_to_word",
+    "Cryptopals.GF128CanonicalCoordinates63.coefficient_word_decodes"
+  ],
+  "freshCheckedModules": {
+    "GF128CanonicalCoordinates63": {
+      "sourceSha256Lf": "d414aef1594b12d6e8f9209f9c6e81b80ff09f2f16152baa5f2f840da9604e40",
+      "objectSha256": "a63544704cd381920cd8198a7b4ed1e18d309a13dcdcab59e549ec78f540741b"
+    },
+    "AuditGF128CanonicalCoordinates63": {
+      "sourceSha256Lf": "864f64567a1094e9d3dd53b319a16845938df464950f81f88aa7bcd401f1f34c",
+      "objectSha256": "b3ee197f2adaddb7147d7dacffa22eb06ee252102d165e3d4cb5eac98e8a0f12"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
