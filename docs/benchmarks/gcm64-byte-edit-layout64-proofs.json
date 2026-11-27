@@ -1,0 +1,31 @@
+{
+  "scope": "F19-T4 partial: source-shaped block positions, byte encoders, and full field-word packet tag",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19ByteEditWordModel": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 9,
+  "theoremNames": [
+    "Cryptopals.GCM64ByteEditLayout64.source_block_index_eq",
+    "Cryptopals.GCM64ByteEditLayout64.source_block_index_valid",
+    "Cryptopals.GCM64ByteEditLayout64.source_block_index_injective",
+    "Cryptopals.GCM64ByteEditLayout64.source_edit_encoding",
+    "Cryptopals.GCM64ByteEditLayout64.source_deltas_eq_sparse",
+    "Cryptopals.GCM64ByteEditLayout64.source_sparse_ghash_invisible",
+    "Cryptopals.GCM64ByteEditLayout64.source_edit_blocks_disjoint",
+    "Cryptopals.GCM64ByteEditLayout64.source_edits_leave_length_block_zero",
+    "Cryptopals.GCM64ByteEditLayout64.source_forged_packet_tag"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64ByteEditLayout64": "43074b6741b8780bbd3ecb82112d1af20e4dbf36c46b73711ce19ea363138720",
+    "AuditGCM64ByteEditLayout64": "cef87e9d4056bdfd252d01673989b29be88434f3e00bfc9ccdae704e95f88ba8",
+    "GF128Bytes": "08d2a65966cce669f6f144b3e9b5671b596db0a30e29b9335884a0fae3f59e74",
+    "GCM64SparseGHASHJoin64": "864551f6ffbf09b1c8cdb9e0560ba70c3311cf73e766cea0c7fc09b7bfef274a"
+  },
+  "verification": "Fresh direct Lean compilation of the source-layout proof and exact-name axiom audit under -M 2048; imported local modules were cached. The proof uses only standard Lean axioms.",
+  "remaining": "Relate the literal Python/C# bytearray/list mutation to the source-shaped word edits and their literal controller loops to the finite controller."
+}

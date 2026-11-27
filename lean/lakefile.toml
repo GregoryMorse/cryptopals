@@ -47731,3 +47731,9 @@ name = "GCM64SparseGHASHJoin64"
 
 [[lean_lib]]
 name = "AuditGCM64SparseGHASHJoin64"
+
+[[lean_lib]]
+name = "GCM64ByteEditLayout64"
+
+[[lean_lib]]
+name = "AuditGCM64ByteEditLayout64"

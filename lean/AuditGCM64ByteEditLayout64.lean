@@ -1,0 +1,11 @@
+import GCM64ByteEditLayout64
+
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_block_index_eq
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_block_index_valid
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_block_index_injective
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_edit_encoding
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_deltas_eq_sparse
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_sparse_ghash_invisible
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_edit_blocks_disjoint
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_edits_leave_length_block_zero
+#print axioms Cryptopals.GCM64ByteEditLayout64.source_forged_packet_tag
