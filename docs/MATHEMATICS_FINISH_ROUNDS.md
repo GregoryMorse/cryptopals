@@ -1766,6 +1766,20 @@ leading comparison, final list equality and remaining list/library work
 are not included in this subtotal. The complete operational bound remains
 open.
 
+**F18-T12 division-free postcondition budget alternative (checked):**
+`docs/benchmarks/polynomial-certificate-no-division63-proofs.json`
+(14 exact names). A manual repeated-addition product replaces the natural
+number division predicate in the entry check and is reused for the budget
+decrement. The alternate entry check, recursive budget check, certificate
+and factor function equal the public versions on every input. For an
+accepted degree-`D` result, the partial products fit in `D+1` bits and
+the source-level arithmetic charge is at most `3D(D+1)`. Thus the
+manual-route subtotal is
+`publicNoDivCap(L,D) = publicAccountedCap(L,D) + 3D(D+1)`.
+The efficient division-based route remains available; its library division
+bit cost is not bounded here. Outer trim, leading comparison, final list
+equality and complete operational coverage remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

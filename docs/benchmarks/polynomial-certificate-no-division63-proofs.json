@@ -1,0 +1,45 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 14,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 executable manual no-division alternative for the public postcondition budget predicate, with accepted-result arithmetic work bound.",
+  "claim": "Repeated addition equals the natural-number product. The division-free entry and recursive budget checks, certificate, and factor function equal the public division-based versions on every input. On accepted degree-D inputs, each partial product is at most D and fits D+1 bits; a decremented remaining budget also fits D+1 bits whenever its prior value is at most D. Charging one repeated-addition product, one comparison, and one budget decrement per factor gives acceptedManualBudgetArithmeticWork <= (D+2D)(D+1)=3D(D+1). The manual-route subtotal publicNoDivCap(L,D)=publicAccountedCap(L,D)+3D(D+1).",
+  "limits": [
+    "This is an alternate executable arithmetic route. The efficient public source still uses Nat.div; its own library division bit cost is not bounded by this theorem.",
+    "The bit-position work counter is a conservative source-level model for accepted entries, not a measured machine-runtime bound or a theorem about a particular compiler implementation.",
+    "Other outer trim, leading-word comparison, final list equality, and list/library costs remain outside the subtotal."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateNoDivision63.mul_by_addition_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.partial_mul_by_addition_le",
+    "Cryptopals.PolynomialCertificateNoDivision63.degree_fits_degree_add_one_bits",
+    "Cryptopals.PolynomialCertificateNoDivision63.entry_check_no_div_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.budget_check_no_div_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.member_term_le_weight",
+    "Cryptopals.PolynomialCertificateNoDivision63.accepted_partial_product_le_degree",
+    "Cryptopals.PolynomialCertificateNoDivision63.accepted_partial_product_fits_bits",
+    "Cryptopals.PolynomialCertificateNoDivision63.next_remaining_fits_bits",
+    "Cryptopals.PolynomialCertificateNoDivision63.manual_budget_arithmetic_work_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.accepted_manual_budget_arithmetic_work_le",
+    "Cryptopals.PolynomialCertificateNoDivision63.certificate_no_div_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.factor_no_div_eq",
+    "Cryptopals.PolynomialCertificateNoDivision63.public_no_div_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateNoDivision63": {
+      "sourceSha256Lf": "b383c96a5efbbefbf1747256015c82909f36f90713f37371e7ef8c6a905e8976",
+      "objectSha256": "a6abcbb01786f7ee438bffc8c541598acda47dd8275e7cc0a12d19834aa4ad1b"
+    },
+    "AuditPolynomialCertificateNoDivision63": {
+      "sourceSha256Lf": "dc37832d5d7bb4b4e41f169ff8f130a4559411d3cf225e62b63a98c0a0e631ae",
+      "objectSha256": "7852fa7f13ab18cabff856a3fb759d0e9ef267095d1b473b751229045734c952"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
