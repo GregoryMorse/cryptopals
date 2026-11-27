@@ -1,0 +1,7 @@
+import GF128PolynomialWordEncoder63
+
+#print axioms Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_bit
+#print axioms Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_denote
+#print axioms Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_canonical_eq_coefficient_word
+#print axioms Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_reduced_representation
+#print axioms Cryptopals.GF128PolynomialWordEncoder63.encoded_candidate_blocks_eq_polynomial_word_map

@@ -1632,6 +1632,16 @@ this explicit coefficient formula equals the prior choice-based inverse for
 every field element. Lean marks `AdjoinRoot.modByMonicHom` noncomputable, so
 this does not discharge executable field-to-word conversion or its cost.
 
+**F18-T4 polynomial-to-word encoder (checked, computable on polynomial input):**
+`docs/benchmarks/gf128-polynomial-word-encoder63-proofs.json`
+(5 exact names). The ordinary Lean `polynomialWord` definition packs the first
+128 polynomial coefficients in little-endian bit order. It reverses the
+bit-polynomial encoding on every word. Every degree-below-modulus polynomial
+and its encoded word have the same field image. Mapping over canonical root
+polynomials gives the existing candidate-block list. Obtaining each canonical
+polynomial from an abstract `AdjoinRoot` value remains noncomputable in this
+representation, so the full executable root-output path remains open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

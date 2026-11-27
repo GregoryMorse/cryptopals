@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Computable polynomial-to-word encoder for Challenge 63 finite-field root readout.",
+  "claim": "polynomialWord is an ordinary Lean def that reads 128 polynomial coefficients and packs them in little-endian bit order. It recovers every original word from its bit polynomial. For every polynomial below the modulus degree, its field image equals the field image of the encoded word. Mapping this encoder over canonical polynomials gives exactly the existing encoded candidate blocks.",
+  "limits": [
+    "Canonical reduction from an abstract AdjoinRoot field value to a polynomial still uses noncomputable modByMonicHom; the complete field-root-to-word pipeline is not yet executable.",
+    "Runtime for the full factor search and the quotient-coordinate evaluator remains open."
+  ],
+  "theoremNames": [
+    "Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_bit",
+    "Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_denote",
+    "Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_canonical_eq_coefficient_word",
+    "Cryptopals.GF128PolynomialWordEncoder63.polynomial_word_reduced_representation",
+    "Cryptopals.GF128PolynomialWordEncoder63.encoded_candidate_blocks_eq_polynomial_word_map"
+  ],
+  "freshCheckedModules": {
+    "GF128PolynomialWordEncoder63": {
+      "sourceSha256Lf": "27cc48d993201e43f9b316ff95201b66ae273e3b728b5f7ab0624da63c34fccd",
+      "objectSha256": "edd64dfd285bcd93a7287c96280ec8d323f68f03e489bfc12ede11fa9ea6c9cd"
+    },
+    "AuditGF128PolynomialWordEncoder63": {
+      "sourceSha256Lf": "0de4ce16dbf3d9c46354213366e4b38c08faaef766e0c165831ae1960d69746c",
+      "objectSha256": "3a3bf82824ae59b4a16049331d30e700c0374d9ee5ade5e6f3457c1f5381813a"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
