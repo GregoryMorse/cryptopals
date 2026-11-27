@@ -38,6 +38,14 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    premises. Its finite two-branch controller checks the remaining visible
    coordinates and proves a zero bad-event set and at most 16,646,020
    observations. Affine rejection is a permitted, proved branch.
+   `GCM65PacketAffineJoin65.packet_affine_field_join` additionally proves,
+   for every authentication word and edit, that the GHASH of the full
+   byte-mutated extended packet differs from the original packet by exactly
+   this 128-bit affine residual. It covers both literal byte encoders. Its
+   explicit alignment premises equate the supplied baseline byte blocks to
+   the encoded extended packet. `packet_fields_realizable` shows that such
+   baselines have concrete witnesses for every vector of packet words; a
+   source-specific construction of this witness remains part of F20-T4.
 4. On the same victim, both hosts call the Challenge 64 recovery routine,
    form a changed full-length packet with its retained edit, require an
    independent successful packet check, and return the accepted affine
@@ -93,6 +101,12 @@ operation costs and complete packet work still need a joined bound.
 - Five exact low-bit count and aggregate visit-cap declarations compiled and
   audited at `-M 2048` with only standard Lean axioms. Receipt:
   `benchmarks/gcm65-lowbit-work65-proofs.json`.
+- The exact packet/affine join and baseline-witness declarations compiled
+  under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
+  `Classical.choice`, and `Quot.sound`. This import-heavy module needed
+  `-M 4096`; `-M 2048` terminated during elaboration. It is a partial
+  F20-T4 result, with the host baseline construction and complete practical
+  bit-work bound still outstanding.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
