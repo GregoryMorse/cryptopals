@@ -1297,6 +1297,15 @@ most `(input length + 256) * (770 * 128) + natDegree(input) *
 monicGcdBitCap (natDegree(input) + 1)`. This is a source-linked partial charge,
 not a bound for square-free decomposition, DDF, EDF or total factor-search
 work.
+**F18-T4 checked/source square-free output bridge (checked):**
+`docs/benchmarks/polynomial-square-free-source-bridge63-proofs.json`
+(3 exact names). On canonical monic input, the actual
+`squareFreeChecked` recursion, its accepted certificate, and the bit-costed
+certificate all return the unsorted output of the source-shaped recursion
+used by the square-free work analysis. The source variant sorts only after
+the recursive decomposition; the bridge deliberately compares the unsorted
+result. This establishes output equality, while the GCD/division trace-to-
+execution relation and total decomposition bit charge remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

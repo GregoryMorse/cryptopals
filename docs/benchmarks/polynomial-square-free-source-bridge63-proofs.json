@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 square-free checked/source output bridge for canonical monic input.",
+  "claim": "The actual squareFreeChecked recursion, its accepted certificate, and the bit-costed certificate all return exactly the unsorted output of a source-shaped recursive square-free execution.",
+  "limits": [
+    "The bridge proves output equality, not yet equality of recorded GCD/division traces to a paired execution.",
+    "Total square-free decomposition bit work and full factor-search work remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialSquareFreeSourceBridge63.checked_eq_unsorted",
+    "Cryptopals.PolynomialSquareFreeSourceBridge63.checked_certified_eq_unsorted",
+    "Cryptopals.PolynomialSquareFreeSourceBridge63.bit_checked_eq_unsorted"
+  ],
+  "freshCheckedModules": {
+    "PolynomialSquareFreeSourceBridge63": {
+      "sourceSha256Lf": "b18e20d7e5203074ad6c853418702c36deecf2016df67d507fe953ff6dca57fa",
+      "objectSha256": "0b4411571e67b9647ba2181f7627ef80432c23effc5c63ac88fb7fb129fd3c03"
+    },
+    "AuditPolynomialSquareFreeSourceBridge63": {
+      "sourceSha256Lf": "fe94c8bf030c27a20d2e9e3f0c71b899fe75dbe247b9086c2fd6128b700842e7",
+      "objectSha256": "425e9e7b3240178cf1dd3e53da75bfac1c14d484c88333ad17593976b060f0b3"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}
