@@ -1,0 +1,31 @@
+{
+  "scope": "F20 exact low-bit loop and host provenance/cache-delta visit caps",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeLowbitLoopCount": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65LowbitWork65.clear_lowbit_count",
+    "Cryptopals.GCM65LowbitWork65.lowbit_steps_eq_selected_count",
+    "Cryptopals.GCM65LowbitWork65.source_delta_steps_cap",
+    "Cryptopals.GCM65LowbitWork65.provenance_visits_cap",
+    "Cryptopals.GCM65LowbitWork65.fallback_delta_visits_cap"
+  ],
+  "axiomDependenciesForEach": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65LowbitWork65.lean": "efb820d4ccc341b234512165b38d64b6d25b15454e33d1c75d351eeb401315df",
+    "lean/AuditGCM65LowbitWork65.lean": "1e64950b5267a890a72d0d8a98a756fa53396d21bc346b79cebbb98627ac8afd",
+    "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
+    "lean/.lake/packages/mathlib/Mathlib/Algebra/Order/Hom/TypeTags.lean": "6661fda60e85c3d21f28eb34e628443efd3009b7513341ef7c8250894416c423"
+  },
+  "mathlibPatchScript": "scripts/repair_mathlib_typetags_rc3.py",
+  "compilerLimitMiB": 2048,
+  "auditExitCode": 0,
+  "perMaskVisits": 2176,
+  "allProvenanceVisits": 4734976,
+  "fallbackQueryCap": 16646018,
+  "allCacheDeltaVisits": 36221735168,
+  "remaining": "Bound the bit cost of these visits, the source dependency/certificate/packet loops and accepted-query rank checks."
+}

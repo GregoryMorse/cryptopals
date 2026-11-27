@@ -1,0 +1,12 @@
+import GCM65LowbitWork65
+
+#check Cryptopals.GCM65LowbitWork65.clear_lowbit_count
+#print axioms Cryptopals.GCM65LowbitWork65.clear_lowbit_count
+#check Cryptopals.GCM65LowbitWork65.lowbit_steps_eq_selected_count
+#print axioms Cryptopals.GCM65LowbitWork65.lowbit_steps_eq_selected_count
+#check Cryptopals.GCM65LowbitWork65.source_delta_steps_cap
+#print axioms Cryptopals.GCM65LowbitWork65.source_delta_steps_cap
+#check Cryptopals.GCM65LowbitWork65.provenance_visits_cap
+#print axioms Cryptopals.GCM65LowbitWork65.provenance_visits_cap
+#check Cryptopals.GCM65LowbitWork65.fallback_delta_visits_cap
+#print axioms Cryptopals.GCM65LowbitWork65.fallback_delta_visits_cap

@@ -66,6 +66,16 @@ dot checks, field multiplication, packet authentication or the bit cost of
 arbitrary-precision integers. A complete practical bit-work bound covering
 those operations and both host loop shapes is still required for F20-T4.
 
+`GCM65LowbitWork65` proves a source-shaped low-bit clearing loop has exactly
+one iteration per selected bit and at most the selector width. Thus all
+2,176 full-rank provenance masks require at most 4,734,976 row replays.
+The fallback oracle computes at most one uncached delta per observation;
+even counting every one of its 16,646,018 observations as a cache miss gives
+at most 36,221,735,168 selected-bit iterations. This uses the existing
+`GCM64SelectedEffect` low-bit/host-index identity and remains a visit count.
+The possible repeated rank checks after accepted observations, large-int
+operation costs and complete packet work still need a joined bound.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -80,6 +90,9 @@ those operations and both host loop shapes is still required for F20-T4.
 - The three exact two-solve visit-cap declarations compiled and audited at
   `-M 2048` with only standard Lean axioms. Receipt:
   `benchmarks/gcm65-two-solve-visit-cap65-proofs.json`.
+- Five exact low-bit count and aggregate visit-cap declarations compiled and
+  audited at `-M 2048` with only standard Lean axioms. Receipt:
+  `benchmarks/gcm65-lowbit-work65-proofs.json`.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
