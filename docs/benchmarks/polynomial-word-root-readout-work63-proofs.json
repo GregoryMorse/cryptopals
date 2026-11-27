@@ -1,0 +1,36 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 5,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 source-shaped word-root extraction work for accepted sorted factor entries, composed with the factorization/sort/host-conversion subtotal.",
+  "claim": "The counted root-readout mirror returns exactly rootsOfResultWord. It charges each factor-coefficient list length scan plus three units for branch, first-coefficient read and possible output cell. For a degree-D accepted input, every sorted factor has at most D+1 coefficients and there are at most D factors, so acceptedRootWork <= D(D+4). Thus factorSortHostRootCap(L,D)=factorSortHostCap(L,D)+D(D+4).",
+  "limits": [
+    "The source-shaped charge assumes one unit per inspected list cell and per stated branch/read/output cell; it is not a measured machine-runtime bound.",
+    "This does not prove that every operation in the full Challenge 63 search is charged, including all list/library internals and final integration.",
+    "The factorization subtotal remains noncomputable as a proof-side counter; the root output mirror is executable."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialWordRootReadoutWork63.roots_with_work_result",
+    "Cryptopals.PolynomialWordRootReadoutWork63.roots_with_work_le",
+    "Cryptopals.PolynomialWordRootReadoutWork63.accepted_root_work_le_degree",
+    "Cryptopals.PolynomialWordRootReadoutWork63.accepted_roots_with_work_result",
+    "Cryptopals.PolynomialWordRootReadoutWork63.factor_sort_host_root_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialWordRootReadoutWork63": {
+      "sourceSha256Lf": "84c32ec524fe5bc0f19634fdd36fdf4352563d92ee39f627291d01599d2acc7e",
+      "objectSha256": "abb988dc62bd00496438d6e9dcf8632694cd22f933e5091f6bdeba8dd118a8ab"
+    },
+    "AuditPolynomialWordRootReadoutWork63": {
+      "sourceSha256Lf": "449c3d5e976cf27cb15f37d245aec855a3d318df3b4d7c70ed1424348222481f",
+      "objectSha256": "19a089a10e138e46af858862c9b18eb203abd47ff121807dad0ef861edc002ce"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

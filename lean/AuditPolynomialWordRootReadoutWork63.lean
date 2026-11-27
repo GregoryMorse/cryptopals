@@ -1,0 +1,7 @@
+import PolynomialWordRootReadoutWork63
+
+#print axioms Cryptopals.PolynomialWordRootReadoutWork63.roots_with_work_result
+#print axioms Cryptopals.PolynomialWordRootReadoutWork63.roots_with_work_le
+#print axioms Cryptopals.PolynomialWordRootReadoutWork63.accepted_root_work_le_degree
+#print axioms Cryptopals.PolynomialWordRootReadoutWork63.accepted_roots_with_work_result
+#print axioms Cryptopals.PolynomialWordRootReadoutWork63.factor_sort_host_root_charge_le

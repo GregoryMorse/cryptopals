@@ -1739,9 +1739,19 @@ remain outside this subtotal.
 (3 exact names). For a nonzero input of length `L` and degree `D`, the
 accepted result's word-reversal conversion adds at most `144D`, giving
 `factorSortHostCap(L,D) = factorAndSortCap(L,D) + 144D`. The counted
-blocks equal the public `computedHostBlocks` output. The cost of root
-extraction from the factor entries and a proof of complete operational
-coverage remain open.
+blocks equal the public `computedHostBlocks` output. The root-extraction charge is covered in F18-T10 below; complete
+operational coverage remains open.
+
+**F18-T10 executable word-root readout work (checked):**
+`docs/benchmarks/polynomial-word-root-readout-work63-proofs.json`
+(5 exact names). A counted mirror of `rootsOfResultWord` returns exactly
+the public word-root list. A degree-`D` accepted result has at most `D`
+sorted factors, each with at most `D+1` coefficients; list scans and the
+per-entry branch/read/output cells therefore cost at most `D(D+4)` under
+the stated source-level model. The combined charge becomes
+`factorSortHostRootCap(L,D) = factorSortHostCap(L,D) + D(D+4)`.
+This does not yet establish complete operational coverage of every
+full-search operation or machine runtime.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
