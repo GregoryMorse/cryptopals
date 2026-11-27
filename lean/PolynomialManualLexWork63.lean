@@ -279,4 +279,128 @@ theorem factor_sort_scan_le_degree_bound (value : List GF128Bit.Word)
         (PolynomialFinalSortWork63.factor_sort_comparisons_le_degree_square
           value nonempty)
 
+/-! `numericKey` traverses the input once for `length`, once for `map`,
+and builds the leading length cell. This work counts those visits/cells. -/
+def keyBuildWork (entry : PolynomialNormalization63.Entry) : Nat :=
+  2 * entry.1.length + 1
+
+theorem key_build_work_le_twice_key_length
+    (entry : PolynomialNormalization63.Entry) :
+    keyBuildWork entry ≤ 2 * (PolynomialFinalSort63.key entry).length := by
+  rw [entry_key_length]
+  simp only [keyBuildWork]
+  omega
+
+def insertBuildWork (entry : PolynomialNormalization63.Entry) :
+    List PolynomialNormalization63.Entry → Nat
+  | [] => 0
+  | head :: rest =>
+      let current := keyBuildWork entry + keyBuildWork head
+      if PolynomialFinalSort63.key entry ≤ PolynomialFinalSort63.key head then
+        current
+      else current + insertBuildWork entry rest
+
+theorem insert_build_work_le_four_mul_key_limit_mul_comparisons
+    (entry : PolynomialNormalization63.Entry)
+    (entries : List PolynomialNormalization63.Entry) (keyLimit : Nat)
+    (entryBound : (PolynomialFinalSort63.key entry).length ≤ keyLimit)
+    (allKeys : ∀ head ∈ entries,
+      (PolynomialFinalSort63.key head).length ≤ keyLimit) :
+    insertBuildWork entry entries ≤
+      (4 * keyLimit) *
+        (PolynomialFinalSortWork63.insertWithWork entry entries).comparisons := by
+  induction entries with
+  | nil => simp [insertBuildWork, PolynomialFinalSortWork63.insertWithWork]
+  | cons head rest ih =>
+      have headBound := allKeys head (List.mem_cons_self ..)
+      have tailKeys : ∀ e ∈ rest,
+          (PolynomialFinalSort63.key e).length ≤ keyLimit := by
+        intro e member
+        exact allKeys e (List.mem_cons_of_mem head member)
+      have currentBound : keyBuildWork entry + keyBuildWork head ≤
+          4 * keyLimit := by
+        have a := key_build_work_le_twice_key_length entry
+        have b := key_build_work_le_twice_key_length head
+        omega
+      by_cases ordered : PolynomialFinalSort63.key entry ≤
+          PolynomialFinalSort63.key head
+      · simp only [insertBuildWork, PolynomialFinalSortWork63.insertWithWork]
+        simp [ordered]
+        exact currentBound
+      · have tailBound := ih tailKeys
+        simp only [insertBuildWork, PolynomialFinalSortWork63.insertWithWork]
+        simp [ordered, Nat.mul_add]
+        omega
+
+def sortBuildWork : List PolynomialNormalization63.Entry → Nat
+  | [] => 0
+  | head :: rest =>
+      sortBuildWork rest +
+        insertBuildWork head
+          (PolynomialFinalSortWork63.sortWithWork rest).entries
+
+theorem sort_build_work_le_four_mul_key_limit_mul_comparisons
+    (entries : List PolynomialNormalization63.Entry) (keyLimit : Nat)
+    (allKeys : ∀ entry ∈ entries,
+      (PolynomialFinalSort63.key entry).length ≤ keyLimit) :
+    sortBuildWork entries ≤
+      (4 * keyLimit) *
+        (PolynomialFinalSortWork63.sortWithWork entries).comparisons := by
+  induction entries with
+  | nil => simp [sortBuildWork, PolynomialFinalSortWork63.sortWithWork]
+  | cons head rest ih =>
+      have tailKeys : ∀ entry ∈ rest,
+          (PolynomialFinalSort63.key entry).length ≤ keyLimit := by
+        intro entry member
+        exact allKeys entry (List.mem_cons_of_mem head member)
+      have headBound : (PolynomialFinalSort63.key head).length ≤ keyLimit :=
+        allKeys head (List.mem_cons_self ..)
+      have sortedKeys : ∀ entry ∈
+          (PolynomialFinalSortWork63.sortWithWork rest).entries,
+          (PolynomialFinalSort63.key entry).length ≤ keyLimit := by
+        intro entry member
+        rw [PolynomialFinalSortWork63.sort_with_work_result] at member
+        exact tailKeys entry
+          ((PolynomialFinalSort63.sort_perm rest).mem_iff.mp member)
+      have tailBound := ih tailKeys
+      have insertBound :=
+        insert_build_work_le_four_mul_key_limit_mul_comparisons head
+          (PolynomialFinalSortWork63.sortWithWork rest).entries keyLimit
+          headBound sortedKeys
+      change sortBuildWork rest + insertBuildWork head
+          (PolynomialFinalSortWork63.sortWithWork rest).entries ≤
+        (4 * keyLimit) *
+          ((PolynomialFinalSortWork63.sortWithWork rest).comparisons +
+            (PolynomialFinalSortWork63.insertWithWork head
+              (PolynomialFinalSortWork63.sortWithWork rest).entries).comparisons)
+      rw [Nat.mul_add]
+      exact Nat.add_le_add tailBound insertBound
+
+theorem factor_sort_scan_and_build_le_degree_bound
+    (value : List GF128Bit.Word)
+    (nonempty : GF128WordPolynomial.trimWords value ≠ []) :
+    sortScan (PolynomialNormalization63.factors value nonempty) +
+      sortBuildWork (PolynomialNormalization63.factors value nonempty) ≤
+      (5 * ((GF128WordPolynomial.denote value).natDegree + 2)) *
+        ((GF128WordPolynomial.denote value).natDegree *
+          (GF128WordPolynomial.denote value).natDegree) := by
+  let entries := PolynomialNormalization63.factors value nonempty
+  let degree := (GF128WordPolynomial.denote value).natDegree
+  have keys : ∀ entry ∈ entries,
+      (PolynomialFinalSort63.key entry).length ≤ degree + 2 := by
+    intro entry member
+    exact factor_key_length_le_degree_add_two value nonempty entry member
+  have scan := sort_scan_le_key_length_mul_comparisons entries (degree + 2) keys
+  have build := sort_build_work_le_four_mul_key_limit_mul_comparisons
+    entries (degree + 2) keys
+  have count := PolynomialFinalSortWork63.factor_sort_comparisons_le_degree_square
+    value nonempty
+  calc
+    sortScan entries + sortBuildWork entries ≤
+        (5 * (degree + 2)) *
+          (PolynomialFinalSortWork63.sortWithWork entries).comparisons := by
+      nlinarith
+    _ ≤ (5 * (degree + 2)) * (degree * degree) :=
+      Nat.mul_le_mul_left _ count
+
 end Cryptopals.PolynomialManualLexWork63

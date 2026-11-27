@@ -1615,12 +1615,14 @@ is still open.
 
 **F18-T4 manual lexicographic final sort scan (checked):**
 `docs/benchmarks/polynomial-manual-lex-work63-proofs.json`
-(12 exact names). The numeric-key comparator has the same Boolean result as the
+(16 exact names). The numeric-key comparator has the same Boolean result as the
 source lexicographic order, and the manual insertion sort produces exactly
 the source result. A degree-`D` input gives factor keys of length at most
 `D+2`, so the entire final sort inspects at most `(D+2)*D^2` key-component
-pairs. Key-list construction and allocation, factor search, and total host
-runtime remain open.
+pairs. A source-shaped model also charges each key's length traversal, map
+construction, and leading cons cell; together with the scan this is at most
+`5*(D+2)*D^2` counted operations. Fixed-width conversion, allocation
+overhead, factor search, and total host runtime remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
