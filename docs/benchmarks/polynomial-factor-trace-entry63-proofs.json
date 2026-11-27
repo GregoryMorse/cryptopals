@@ -1,0 +1,37 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 6,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 public factorization alternate using bit-costed monic normalization and paired square-free work trace.",
+  "claim": "The alternate public entry returns exactly factorWords and retains reconstruction and irreducibility. Its normalization plus source Euclidean GCD and Yun division bit charge is at most (input length + 256) * (770 * 128) + monicGcdBitCap (degree + 2) * (5 * degree + 1) + yunDivisionBitCap (degree + 2) * (2 * degree), degree = natDegree(input).",
+  "limits": [
+    "The alternate relies on the Lean acceptance proof and does not execute the final certificate GCD pass; that pass has a separate bound.",
+    "Derivative/root construction, control/list work, DDF, EDF and total factor-search work remain open.",
+    "Lean used -M 2048; operating-system peak memory was not measured."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialFactorTraceEntry63.traced_certified_layers_eq",
+    "Cryptopals.PolynomialFactorTraceEntry63.factor_monic_from_trace_result",
+    "Cryptopals.PolynomialFactorTraceEntry63.factor_monic_from_trace_charge_le",
+    "Cryptopals.PolynomialFactorTraceEntry63.factor_words_from_trace_result",
+    "Cryptopals.PolynomialFactorTraceEntry63.factor_words_from_trace_charge_le",
+    "Cryptopals.PolynomialFactorTraceEntry63.factor_words_from_trace_correct"
+  ],
+  "freshCheckedModules": {
+    "PolynomialFactorTraceEntry63": {
+      "sourceSha256Lf": "a2f4a87b0a979919ad13115812b13c9559a046a6afb8159bef2a1a46e2ab2637",
+      "objectSha256": "699f934b5277bfdc758b38e04d1df97edcf777806ff4dbfbda04b87cdeb48322"
+    },
+    "AuditPolynomialFactorTraceEntry63": {
+      "sourceSha256Lf": "31915e3937332b90bb036e109f71ec09a0da874f645288d7f2f6a979b881b9f4",
+      "objectSha256": "a4367429d3f5916119528ba308cc251d6d6c6aee7ebbfa42d64997964bfeff2f"
+    }
+  },
+  "memoryNote": "Fresh module and exact-name audit compiled sequentially with -j 1 -M 2048 -DwarningAsError=true using reusable local proof objects."
+}

@@ -1317,6 +1317,19 @@ yunDivisionBitCap (degree + 2) * (2 * degree)` for canonical monic input.
 This is a partial decomposition charge: derivative/root construction,
 control/list operations, validation, DDF, EDF and total factor-search work
 remain outside it.
+**F18-T4 public trace-route factorization entry (checked):**
+`docs/benchmarks/polynomial-factor-trace-entry63-proofs.json`
+(6 exact names). An alternate source-shaped public entry runs bit-costed monic
+normalization once, feeds that result into the paired square-free trace, and
+passes the traced accepted layers to the same DDF/EDF factorization. Its factor
+list equals `factorWords` and inherits reconstruction and irreducibility. Its
+normalization plus source Euclidean GCD/Yun division bit charge is at most
+`(input length + 256) * (770 * 128) + monicGcdBitCap (degree + 2) *
+(5 * degree + 1) + yunDivisionBitCap (degree + 2) * (2 * degree)`, where
+`degree = natDegree(input)`. This alternate uses the Lean acceptance proof
+instead of executing the final certificate check; that check has a separate
+bound above. Derivative/root construction, control/list work, DDF, EDF and
+total factor-search work remain open.
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**
