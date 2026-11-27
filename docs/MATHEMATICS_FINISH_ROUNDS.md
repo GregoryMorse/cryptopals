@@ -1844,6 +1844,17 @@ count it gives `sourceListedCap(D) = (D-1)(136+128D)+(D-1)D+(D-1)`.
 This counts those named source operations only. Field arithmetic inside
 tests, other primitive work, and a whole-pipeline cost are still open.
 
+**F18-T18 checked source-EDF quotient division (checked):**
+`docs/benchmarks/polynomial-checked-source-edf-quotient-bit-work63-proofs.json`
+(4 exact names). The bit-counted `divideWordsWithBitWork` quotient equals
+the `EdfProperGcd63.quotient` that constructs the source tree's right child.
+The recursive charge follows the same `EdfSource63.run` seed selection and
+children. For input degree `D`, its quotient-division bit cap is
+`(D-1) * (D+1) * ((D+1+514) * BitCap)`.
+This covers those quotient divisions only. Seed-test GCDs, trace and power
+work, other primitive operations, and the full checked-route composition
+remain open.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

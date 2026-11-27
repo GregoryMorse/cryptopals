@@ -1,0 +1,35 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  4,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Actual checked Challenge 63 EdfSource63.run recursion: source quotient division on each successful split.",
+    "claim":  "The bit-counted divideWordsWithBitWork quotient equals the source EdfProperGcd63.quotient used to build the right child. For degree D, quotientTreeWork(state) \u003c= (D-1)*nodeCap(D), with nodeCap(D)=(D+1)*((D+1+514)*BitCap). The tree follows the exact source seed selection and children.",
+    "limits":  [
+                   "This prices source quotient divisions only, not all source EDF work or the full factorization pipeline.",
+                   "The test GCD, trace, cubic-power, field/bit primitives and other route costs need separate source-level composition.",
+                   "The cap is a conservative bit-operation model, not measured machine runtime."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialCheckedSourceEdfQuotientBitWork63.source_quotient_result",
+                         "Cryptopals.PolynomialCheckedSourceEdfQuotientBitWork63.source_quotient_bit_charge_le",
+                         "Cryptopals.PolynomialCheckedSourceEdfQuotientBitWork63.quotient_tree_split_bound",
+                         "Cryptopals.PolynomialCheckedSourceEdfQuotientBitWork63.quotient_tree_degree_bound"
+                     ],
+    "freshCheckedModules":  {
+                                "AuditPolynomialCheckedSourceEdfQuotientBitWork63":  {
+                                                                                         "objectSha256":  "07ba82501c0b246ea51d852a8785eba8529e6b7612aa3f59f7d1c124f157e8c1",
+                                                                                         "sourceSha256Lf":  "497141a0719136963c8a16b5774894c8646efedaacf6090e39a7efee7eb91596"
+                                                                                     },
+                                "PolynomialCheckedSourceEdfQuotientBitWork63":  {
+                                                                                    "objectSha256":  "2fded65f27403951b88b9fe61b5b7166fc66837d42ee7bdebc2c1ff36a0e3ddf",
+                                                                                    "sourceSha256Lf":  "d15286bf3b6e9a6aefdc5f55350d5e2aa232b36834b854a7335db295d0883bef"
+                                                                                }
+                            },
+    "memoryNote":  "Source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
