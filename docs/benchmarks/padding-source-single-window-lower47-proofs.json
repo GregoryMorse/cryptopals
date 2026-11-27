@@ -1,0 +1,38 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "sourceWorkLowerBound":  true,
+    "checkedExactNames":  2,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Mathematical source-work lower bound for the actual PaddingSourceSingle.search one-query call, on the existing byte-width family of isolated valid intervals.",
+    "claim":  "For any oracle and one unit of query fuel, the search window count is at least the seek window count. The existing byte-width family yields arbitrarily many visited windows while preserving the stated modulus range.",
+    "limits":  [
+                   "This does not prove the full controller reaches those isolated interval states.",
+                   "This lower bound does not close the practical upper bound or the joint failure law in F07-T3.",
+                   "The proof concerns window visits, not measured machine runtime."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PaddingSourceSingleWindowLower47.one_query_windows_ge_seek",
+                         "Cryptopals.PaddingSourceSingleWindowLower47.byte_source_search_windows_unbounded"
+                     ],
+    "freshCheckedModules":  {
+                                "PaddingSeekGap48":  {
+                                                         "objectSha256":  "18bb7e8a15cd2bfe894a634401802d5858a9d5c87e4cee9094ada87191837b77",
+                                                         "sourceSha256Lf":  "4bc6568d0ba3111abdb9228d0867f956ed3f3a9c89730d92d5f6819d0998d386"
+                                                     },
+                                "AuditPaddingSourceSingleWindowLower47":  {
+                                                                              "objectSha256":  "ab48bedbaea6d0387b2fbb47db68d5810300074868e2a5fa7ac72c1d746ec4d6",
+                                                                              "sourceSha256Lf":  "28ace7a56c1819ee51f7714257e5139ef5a4617a18171af18a291e5ba306cf0e"
+                                                                          },
+                                "PaddingSourceSingleWindowLower47":  {
+                                                                         "objectSha256":  "4691c6420c13fb4b3a1560115745d52827018a7765fe31cba3da13f17850df4f",
+                                                                         "sourceSha256Lf":  "0310c897a98eee73dca42c4f265ebbcd543f00f8fd090298956c507d0936a921"
+                                                                     }
+                            },
+    "memoryNote":  "Dependency, source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}

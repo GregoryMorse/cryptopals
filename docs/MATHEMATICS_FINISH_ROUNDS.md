@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-11-24. **15 execution rounds remain; active next F07.**
+Updated 2026-11-27. **15 execution rounds remain; active next F07.**
 
 **Active next mathematical round: F07.** The contiguous accepted prefix has 46 challenges.
 
@@ -431,6 +431,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 - `docs/benchmarks/padding-search-completion-math-proofs.json` (55 exact names; `acceptedPartialC2MathematicsOnly`).
 - `docs/benchmarks/padding-bounded-sampler-math-proofs.json` (23 exact names; `acceptedPartialSamplerMathematicsOnly`).
 - `docs/benchmarks/padding-sampler-joint-math-proofs.json` (41 exact names; `acceptedJointSamplerMathematicsOnly`).
+- `docs/benchmarks/padding-source-single-window-lower47-proofs.json` (2 exact names; `sourceWorkLowerBound`). The lower bound concerns an isolated source search state; F07-T3 remains open.
 - `docs/benchmarks/padding-milestone-seek-budget47-proofs.json` (1 exact name; a valid interval's executable quotient-window scan returns a nonempty window in at most `3b` visits). This is a per-scan work bound; F07-T3's whole recurrence and joint failure law remain pending.
 - `docs/benchmarks/padding-single-exact-budget47-proofs.json` (1 exact name; on the valid single-interval domain, an absent answer means all `fuel` queries were spent and at most `3b * fuel` quotient windows were visited). This still does not bound whole-controller convergence or its joint failure event.
 - `docs/benchmarks/padding-refinement-work47-proofs.json` (4 exact names; for the executable interval refinement, let `Q` be the exact number of enumerated quotient positions. The resulting list stores at most `Q` intervals, and the matching insertion sort uses at most `Q²` comparisons). A bound on `Q` over the controller's recurrence, coefficient bit cost, and the joint failure law remain open.
