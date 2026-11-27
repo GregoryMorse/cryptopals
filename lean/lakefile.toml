@@ -47737,3 +47737,15 @@ name = "GCM64ByteEditLayout64"
 
 [[lean_lib]]
 name = "AuditGCM64ByteEditLayout64"
+
+[[lean_lib]]
+name = "ByteBlock128"
+
+[[lean_lib]]
+name = "GCM64ByteArrayXor64"
+
+[[lean_lib]]
+name = "GCM64ByteArrayFieldJoin64"
+
+[[lean_lib]]
+name = "AuditGCM64ByteArrayFieldJoin64"

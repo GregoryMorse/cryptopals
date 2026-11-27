@@ -1,0 +1,34 @@
+{
+  "scope": "F19-T4 partial: sixteen-byte XOR mutation, full packet GHASH and visible tag",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19ByteArrayMath": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 11,
+  "theoremNames": [
+    "Cryptopals.GCM64ByteArrayXor64.pack16_bit",
+    "Cryptopals.GCM64ByteArrayXor64.pack16_xor",
+    "Cryptopals.GCM64ByteArrayXor64.pack16_bytesOfWord",
+    "Cryptopals.GCM64ByteArrayXor64.pack16_foldl_xor",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.block_to_field_xor",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.decoded_field_xor",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.decoded_field_foldl_xor",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.decoded_source_byte_mutation",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.python_byte_mutation_field",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.csharp_byte_mutation_field",
+    "Cryptopals.GCM64ByteArrayFieldJoin64.source_byte_packet_tag"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "ByteBlock128": "3f21ddbedd0ba3b6e7e7576cc7cc8b573d992b1a5997af81b2ada27c31fa3c11",
+    "GCM64ByteArrayXor64": "dab343775ff376c02d70c2b54d9f210eb6dc6a2ea34d7ec00092bdf08d059271",
+    "GCM64ByteArrayFieldJoin64": "f5aff14e85635cc729dece89ebcc2c9e8eaa79e97b72d05095bcfaf92d3d8174",
+    "AuditGCM64ByteArrayFieldJoin64": "3a112b5448f2d661cf278a86a6380cc494631c1bdc081e544a3d7e5ebb9d2a86",
+    "GCM64ByteEditLayout64": "43074b6741b8780bbd3ecb82112d1af20e4dbf36c46b73711ce19ea363138720"
+  },
+  "verification": "Fresh direct Lean compilation of ByteBlock128 and three new proof/audit modules under -M 2048; other imported local modules were cached. The exact-name audit lists only standard Lean axioms.",
+  "remaining": "Join the literal Python/C# controller loops and final packet/nonreplay checks to the checked finite recovery and byte-mutation models."
+}
