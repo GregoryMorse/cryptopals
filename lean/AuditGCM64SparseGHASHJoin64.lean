@@ -1,0 +1,9 @@
+import GCM64SparseGHASHJoin64
+
+#check Cryptopals.GCM64SparseGHASHJoin64.retained_delta_blocks_length
+#check Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_invisible
+#check Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_preserves_tag
+
+#print axioms Cryptopals.GCM64SparseGHASHJoin64.retained_delta_blocks_length
+#print axioms Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_invisible
+#print axioms Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_preserves_tag

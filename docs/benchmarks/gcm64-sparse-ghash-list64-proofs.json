@@ -1,0 +1,31 @@
+{
+  "scope": "F19-T4 partial: full manual GHASH recurrence on the retained sparse packet list",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF19SparseGHASHList": true,
+  "completeF19T4": false,
+  "completeF19": false,
+  "completeGoal": false,
+  "checkedExactNames": 7,
+  "theoremNames": [
+    "Cryptopals.GCM64GHASHListPolynomial64.ghash_acc_state",
+    "Cryptopals.GCM64GHASHListPolynomial64.ghash_cons",
+    "Cryptopals.GCM64GHASHListPolynomial64.ghash_ofFn",
+    "Cryptopals.GCM64GHASHListPolynomial64.sparse_ghash_eq_packet_polynomial",
+    "Cryptopals.GCM64SparseGHASHJoin64.retained_delta_blocks_length",
+    "Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_invisible",
+    "Cryptopals.GCM64SparseGHASHJoin64.retained_sparse_ghash_preserves_tag"
+  ],
+  "axiomDependencies": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "GCM64GHASHListPolynomial64": "36111826f73093f4a2b6bf8bd489e10bec334f6d74eb3543321cb13a75e82602",
+    "AuditGCM64GHASHListPolynomial64": "cb79725bb4aa16adde59a491b5d43b120a3be66df9b63439841e29ba48b6d911",
+    "GCM64SparseGHASHJoin64": "864551f6ffbf09b1c8cdb9e0560ba70c3311cf73e766cea0c7fc09b7bfef274a",
+    "AuditGCM64SparseGHASHJoin64": "2719953aa086030c19dcdb0e9a7c3e6ac8d1826b5e0065ef3824e2e87f4eb0ea",
+    "GCM64SparsePacketPolynomial64": "e82da0ab4f453d52a5c4ed1bae240ddfcaa9e761353a2c7b9d565a24c1ae0671",
+    "GCM64PacketProjection64": "58c71a430859134d1d0b53167c8025bc31c72fde1f7cc2b7f7f1f77e4bb71e10"
+  },
+  "verification": "Fresh direct Lean compilation of four new proof/audit modules with -M 2048; imported local modules were cached. The first two generic proofs use only propext; the remaining declarations list only standard Lean axioms.",
+  "remaining": "Show that concrete Python/C# byte edits and word conversion produce the sparse GHASH block list, and join their literal controller loops."
+}

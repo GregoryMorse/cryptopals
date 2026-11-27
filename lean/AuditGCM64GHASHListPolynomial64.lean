@@ -1,0 +1,11 @@
+import GCM64GHASHListPolynomial64
+
+#check Cryptopals.GCM64GHASHListPolynomial64.ghash_acc_state
+#check Cryptopals.GCM64GHASHListPolynomial64.ghash_cons
+#check Cryptopals.GCM64GHASHListPolynomial64.ghash_ofFn
+#check Cryptopals.GCM64GHASHListPolynomial64.sparse_ghash_eq_packet_polynomial
+
+#print axioms Cryptopals.GCM64GHASHListPolynomial64.ghash_acc_state
+#print axioms Cryptopals.GCM64GHASHListPolynomial64.ghash_cons
+#print axioms Cryptopals.GCM64GHASHListPolynomial64.ghash_ofFn
+#print axioms Cryptopals.GCM64GHASHListPolynomial64.sparse_ghash_eq_packet_polynomial

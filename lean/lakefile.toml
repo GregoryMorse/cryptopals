@@ -47719,3 +47719,15 @@ name = "GCM64PacketProjection64"
 
 [[lean_lib]]
 name = "AuditGCM64PacketProjection64"
+
+[[lean_lib]]
+name = "GCM64GHASHListPolynomial64"
+
+[[lean_lib]]
+name = "AuditGCM64GHASHListPolynomial64"
+
+[[lean_lib]]
+name = "GCM64SparseGHASHJoin64"
+
+[[lean_lib]]
+name = "AuditGCM64SparseGHASHJoin64"
