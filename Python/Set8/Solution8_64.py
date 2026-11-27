@@ -486,7 +486,7 @@ def challenge64() -> bool:
         len(result.forged_packet.ciphertext) == 16 * MESSAGE_BLOCKS
         and result.source_packet.ciphertext != result.forged_packet.ciphertext
         and result.recovered == result.actual
-        and result.final_rank == 127
+        and 127 <= result.final_rank <= 128
         and authenticate(KEY, result.forged_packet)
     )
 

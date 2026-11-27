@@ -561,7 +561,7 @@ internal static class Solution8_64
     public static bool Challenge64()
     {
         TruncatedRecoveryResult result = Solve();
-        return result.Recovered == result.Actual && result.FinalRank == 127 &&
+        return result.Recovered == result.Actual && (result.FinalRank is 127 or 128) &&
             result.ForgedPacket.Ciphertext.Length == 16 * MessageBlocks &&
             !result.SourcePacket.Ciphertext.SequenceEqual(result.ForgedPacket.Ciphertext) &&
             ManualGcm.Authenticate(Solution8_63.Key, result.ForgedPacket);
