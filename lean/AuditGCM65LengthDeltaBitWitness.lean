@@ -1,0 +1,4 @@
+import GCM65LengthDeltaBitWitness
+
+#check Cryptopals.GCM65LengthDeltaBitWitness.length_delta_basis_bit
+#print axioms Cryptopals.GCM65LengthDeltaBitWitness.length_delta_basis_bit

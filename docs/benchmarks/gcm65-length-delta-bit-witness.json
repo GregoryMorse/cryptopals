@@ -1,0 +1,17 @@
+{
+  "scope": "F20 finite nonzero length-target coordinate witness",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremName": "Cryptopals.GCM65LengthDeltaBitWitness.length_delta_basis_bit",
+  "axiomDependencies": ["propext", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65LengthDeltaBitWitness.lean": "fb0c5f031abecf9fab33938ea8d11ed047a838939cf3bbcac79d4957ee7e8147",
+    "lean/AuditGCM65LengthDeltaBitWitness.lean": "69dcb9e32eb6163688baf725b7a18af327e3140e12b50f0e7a0a0a3df2a99a6a"
+  },
+  "compilerLimitMiB": 2048,
+  "auditExitCode": 0,
+  "remaining": "Join the finite witness to lengthTarget and affineTweak; bound all host bit work."
+}

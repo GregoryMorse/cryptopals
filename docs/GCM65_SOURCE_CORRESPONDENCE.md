@@ -1,0 +1,82 @@
+# Challenge 65 source correspondence and remaining gate
+
+Updated 2026-11-27. This is an algorithmic review of the Python and C#
+implementations against the checked Lean mathematics. It is not a proof of
+either language's syntax or standard library. F20-T4 and F20 remain open.
+
+## Pinned host source
+
+The hashes are SHA-256 after CRLF-to-LF normalization.
+
+| Source | Hash |
+| --- | --- |
+| `Python/Set8/Solution8_65.py` | `bea2262b9053f0eaa9205b3e541ce7136099a75dc4ab9d6769d1e6251bfc76e7` |
+| `CSharp/Set8/Solution8_65.cs` | `3f21a884c12cceabb0a12e987221f7328e1639621dec1910f0e3cedb2614e7fe` |
+| `Python/Set8/binary_matrix.py` | `31ddc922334b3311286d939a53275074a20bdd83a5d1e4e44f651456e885d70d` |
+| `CSharp/Set8/BinaryMatrix.cs` | `7bb0f423617ad96ee9df0f4babf8838ee9d0158f5c64727412ee24d7d2b66f14` |
+
+## Exact mathematical route
+
+1. Both hosts issue a baseline ciphertext of `16 * 2^17 - 8` bytes, append
+   eight bytes, and keep its nonce, associated data and truncated tag. The
+   old/new length-block difference is the bit-model coefficient
+   `blockToField 0x1FFFFC0`. `GCM65AffineJoin65` proves the complete
+   Python/C# byte-length difference for every authentication word under the
+   explicit eight-byte half-block and sixteen-byte full-block premises.
+2. Python `nullspace([], 128)` and C#'s 128 one-hot candidates span all
+   input words. Their 17-by-128 dependency rows give a 2,176 by 2,176
+   system. `GCM65PackedFullRank` proves that its homogeneous kernel is
+   trivial. `PackedAffineUnique65` proves that the manual packed solver has
+   one bounded answer for the length target; every other solution equals it.
+   The host solver checks full rank, zero nullity and every returned equation.
+3. The hosts' `difference` arrays XOR the variable edit map with the fixed
+   length map. The first 17 rows must vanish by `affine_forced_rows`; the
+   remaining 15 projected-tag coordinates need not vanish. The hosts submit
+   the complete changed packet and use its actual authentication response.
+   `GCM65ByteObservationJoin65` identifies both byte residuals with the
+   full 128-bit affine residual for every key and edit under the block-length
+   premises. Its finite two-branch controller checks the remaining visible
+   coordinates and proves a zero bad-event set and at most 16,646,020
+   observations. Affine rejection is a permitted, proved branch.
+4. On the same victim, both hosts call the Challenge 64 recovery routine,
+   form a changed full-length packet with its retained edit, require an
+   independent successful packet check, and return the accepted affine
+   packet if it passed or the accepted fallback packet otherwise. The
+   Challenge 64 source correspondence and checked retained-edit theorem
+   supply the fallback result. Each host counts one affine and one final
+   packet query in addition to the fallback controller's observations.
+
+The affine tweak must also be nonzero in each challenge predicate. A new
+small Lean certificate, `GCM65LengthDeltaBitWitness.length_delta_basis_bit`,
+shows that input basis bit 7 gives output bit 0 equal to one for the stated
+length coefficient. This proves a concrete nonzero target coordinate in the
+core bit model. Joining it to `lengthTarget`, then using the checked
+bijective packed map to infer `affineTweak != 0`, remains to be compiled in
+the larger import closure. The fresh packet is different even without this
+lemma because its byte length changes; the predicate's extra tweak check is
+still an explicit proof obligation.
+
+## Work and evidence
+
+`PackedAffineWork.complete_visit_bound` gives, for either 2,176-row and
+2,176-column solve, at most 14,215,808 counted mathematical loop visits.
+The two solves therefore have at most 28,431,616 such visits. This bound
+does not count the hosts' row construction, provenance certificate, manual
+dot checks, field multiplication, packet authentication or the bit cost of
+arbitrary-precision integers. A complete practical bit-work bound covering
+those operations and both host loop shapes is still required for F20-T4.
+
+- Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
+  exact-name audit reported only `propext` and `Quot.sound`. Receipt:
+  `benchmarks/gcm65-length-delta-bit-witness.json`.
+- Full Python `challenge65()` returned `True`. A separate Python main run
+  reported 17 forced rows, rejected affine packet, successful fallback and
+  recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
+- Full C# `8.65` exited successfully; its runner first verified the
+  challenge predicate, then printed the same rows, branch and recovered key.
+
+No full F20 or ordered round receipt is claimed. The next closure action is
+the host-loop work bound and the finite target-to-tweak nonzero join, followed
+by a fresh exact-source Lean audit once the small missing Mathlib cache chain
+is restored. The cache rebuild is a validation task, not a mathematical
+assumption.
