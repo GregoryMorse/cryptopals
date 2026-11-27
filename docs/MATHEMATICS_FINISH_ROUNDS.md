@@ -1790,8 +1790,21 @@ the public result for every input. The accepted reconstructed list has at
 most `D+1` words, so the list and 128-bit word-comparison charge is at most
 `130(D+1)+1`. The manual-route subtotal is
 `publicManualEqCap(L,D) = publicNoDivCap(L,D) + 130(D+1)+1`.
-The outer input trim, leading-word check, efficient division-library bit
-cost and complete operational coverage remain open.
+The outer input trim and leading-word check are charged in F18-T14 below;
+the efficient division-library bit cost and complete operational coverage
+remain open.
+
+**F18-T14 manual outer certificate input work (checked):**
+`docs/benchmarks/polynomial-certificate-outer-work63-proofs.json`
+(7 exact names). The alternate postcondition shares one `trimWords` result,
+reads its last word by an explicit recursive list walk, and compares that
+word to the claimed leading coefficient. It equals the public certificate
+and factor result for every input. For raw input length `L`, the trim,
+zero-word tests, last-word read and leading comparison add at most
+`131L+130` under the stated source-level model. Hence
+`publicManualOuterCap(L,D) = publicManualEqCap(L,D) + 131L+130`.
+The efficient division-library bit cost and a proof of complete coverage
+of remaining list/library operations are still open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

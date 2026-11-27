@@ -1,0 +1,38 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 7,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Challenge 63 public postcondition outer input trim, manual last-word read and leading-word comparison on the alternate manual route.",
+  "claim": "A shared trim result equals trimWords and the recursive last-word reader equals List.getLast on nonempty inputs. The manual outer certificate and factor functions equal the public result on every input. Charging trim traversal/allocation, 128 bits per zero-word test, the last-word walk, and one 128-bit leading comparison gives outerCertificateCharge(value) <= 131*value.length+130. Thus publicManualOuterCap(L,D)=publicManualEqCap(L,D)+131L+130.",
+  "limits": [
+    "The trim charge is a source-shaped annotation of the existing manual trimWords recursion, not a compiler-runtime measurement.",
+    "The efficient division-based source still lacks a library division-bit bound. Other list/library operations in the complete factor-search path have not all been accounted for.",
+    "No measured machine runtime or peak OS RAM is claimed."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateOuterWork63.last_with_work_result",
+    "Cryptopals.PolynomialCertificateOuterWork63.last_with_work_le_length",
+    "Cryptopals.PolynomialCertificateOuterWork63.outer_trim_with_work_result",
+    "Cryptopals.PolynomialCertificateOuterWork63.outer_certificate_charge_le",
+    "Cryptopals.PolynomialCertificateOuterWork63.certificate_manual_outer_eq",
+    "Cryptopals.PolynomialCertificateOuterWork63.factor_manual_outer_eq_public",
+    "Cryptopals.PolynomialCertificateOuterWork63.public_manual_outer_charge_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialCertificateOuterWork63": {
+      "sourceSha256Lf": "0d83e9a0d9bfa073a2cccdb6c88c98ff4fd216a7c67003808a30554a04b6dbcc",
+      "objectSha256": "0511c269e506ac97c4365e62ca80ac1b9f5baa01a65b8bae988d2e8fcc0b4200"
+    },
+    "AuditPolynomialCertificateOuterWork63": {
+      "sourceSha256Lf": "4a5a3d14462bf065add4419ea84f6514733cc8c8ea79946d2653e3d3cb1a0f52",
+      "objectSha256": "cc4bb8109917c07e66c5ac70e61cfde5875fc3743f98326b54b7bba46eef1b03"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
