@@ -1709,7 +1709,19 @@ layers. The source-shaped subtotal is
 `publicDdfChargedCap(D) = publicDdfCoreBitCellCap(D) + D*(D+3)`;
 its counted leaves still equal the public `factorWords` result. This is
 the outer DDF controller charge, not a measured runtime bound or a
-complete combined factor-search charge.
+complete end-to-end operational claim.
+
+**F18-T7 combined public factorization charges (checked):**
+`docs/benchmarks/polynomial-public-factor-combined-work63-proofs.json`
+(4 exact names). For nonzero input length `L` and degree `D`, the sum of
+the independently proved square-free, entry/certificate, EDF and public
+DDF charges is bounded by
+`combinedCap(L,D) = coveredFactorComponentsCap(L,D) + publicDdfChargedCap(D)`.
+The paired leaves equal the executable `factorWords` result and the
+separately costed entry/certificate route. This combines the stated
+primitive-operation models; it is not a proof that every runtime operation
+in the full Challenge 63 search is charged. Host conversion, final sorting,
+and the end-to-end operational claim still need an explicit composition.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

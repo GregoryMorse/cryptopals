@@ -1,0 +1,6 @@
+import PolynomialPublicFactorCombinedWork63
+
+#print axioms Cryptopals.PolynomialPublicFactorCombinedWork63.combined_charge_le
+#print axioms Cryptopals.PolynomialPublicFactorCombinedWork63.factor_words_with_combined_charge_result
+#print axioms Cryptopals.PolynomialPublicFactorCombinedWork63.factor_words_with_combined_charge_le
+#print axioms Cryptopals.PolynomialPublicFactorCombinedWork63.combined_entry_route_same_result

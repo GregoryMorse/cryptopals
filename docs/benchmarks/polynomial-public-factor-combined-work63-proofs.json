@@ -1,0 +1,35 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 4,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Combination of previously checked Challenge 63 public factorization path charges: square-free, entry/certificate, EDF, and public DDF.",
+  "claim": "For nonzero input word list of length L and degree D, combinedCharge = coveredFactorComponents + publicDdfChargedWork is at most combinedCap(L,D) = coveredFactorComponentsCap(L,D) + publicDdfChargedCap(D). The paired output equals executable factorWords and agrees with the separately costed entry/certificate route.",
+  "limits": [
+    "This theorem combines source-shaped charges, not a proof that every machine instruction or list/library operation in factorWords is counted. It does not close the end-to-end operational bound.",
+    "Host conversion, final sort, and other separately proved post-factorization charges are outside this combined factorization subtotal.",
+    "The charge is noncomputable because some existing proof-side component counters are noncomputable; the paired leaves still equal the executable public result. No machine-time or peak OS RAM claim is made."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicFactorCombinedWork63.combined_charge_le",
+    "Cryptopals.PolynomialPublicFactorCombinedWork63.factor_words_with_combined_charge_result",
+    "Cryptopals.PolynomialPublicFactorCombinedWork63.factor_words_with_combined_charge_le",
+    "Cryptopals.PolynomialPublicFactorCombinedWork63.combined_entry_route_same_result"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicFactorCombinedWork63": {
+      "sourceSha256Lf": "6ec6bdba12b89095e6c373f16e5235b6c495672ae32cdb4872c7c3a80c513043",
+      "objectSha256": "41f08d0297a48621020974fbd9132b0c34bc1d8d8b8495acdede610d80e6e2a2"
+    },
+    "AuditPolynomialPublicFactorCombinedWork63": {
+      "sourceSha256Lf": "c737f61098666bd4b7ae3dd3e0eb6ca8151e267b0cdcd9c2b66bad24cf72bbdc",
+      "objectSha256": "7847f7ab59aad9b492cb66e003c24202111f1e7e56f94504e50487a75ef70fcf"
+    }
+  },
+  "memoryNote": "Fresh source and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
