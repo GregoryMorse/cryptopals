@@ -1,0 +1,57 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 19,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Executable root and host-block readout directly from word-coefficient factors for Challenge 63.",
+  "claim": "The ordinary Lean definitions read a monic degree-one factor root from its constant word coefficient, map the accepted factorization to exact roots with multiplicities, and produce host-order candidate blocks. The field images of the word roots equal the abstract root list; the encoded blocks equal the prior abstract encoding. Accepted outputs have distinct roots/blocks, reject zero, return empty lists for nonzero constants, and the host conversion uses at most 144*D counted steps for degree D.",
+  "limits": [
+    "The total factor-search runtime and the slower public DDF implementation runtime remain open.",
+    "The abstract AdjoinRoot quotient-coordinate route remains noncomputable, but the direct word-factor readout does not use it."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialWordRootReadout63.denote_coeff_zero",
+    "Cryptopals.PolynomialWordRootReadout63.neg_word_to_field_eq",
+    "Cryptopals.PolynomialWordRootReadout63.linear_root_word_refines",
+    "Cryptopals.PolynomialWordRootReadout63.roots_of_result_word_refines",
+    "Cryptopals.PolynomialWordRootReadout63.encoded_candidate_blocks_word_eq_abstract",
+    "Cryptopals.PolynomialWordRootReadout63.word_roots_length_eq_abstract",
+    "Cryptopals.PolynomialWordRootReadout63.encoded_candidate_steps_word_le_degree",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_factor_good",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_word_roots_exact",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_word_roots_nodup",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_candidate_blocks_word_eq_abstract",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_candidate_blocks_word_nodup",
+    "Cryptopals.PolynomialWordRootReadout63.accepted_candidate_steps_word_le_degree",
+    "Cryptopals.PolynomialWordRootReadout63.computed_word_roots_zero",
+    "Cryptopals.PolynomialWordRootReadout63.computed_host_blocks_zero",
+    "Cryptopals.PolynomialWordRootReadout63.computed_word_roots_nonzero",
+    "Cryptopals.PolynomialWordRootReadout63.computed_host_blocks_nonzero",
+    "Cryptopals.PolynomialWordRootReadout63.computed_word_roots_constant",
+    "Cryptopals.PolynomialWordRootReadout63.computed_host_blocks_constant"
+  ],
+  "freshCheckedModules": {
+    "PolynomialWordRootReadout63": {
+      "sourceSha256Lf": "8028b108f3f3242da4827e50d6f2cee865373efc7123f2075395cc46c4cf7c10",
+      "objectSha256": "dda33ffe3bc58760c523d1498aa0d2913097e12933dda88d89d228d9e38347d7"
+    },
+    "AuditPolynomialWordRootReadout63": {
+      "sourceSha256Lf": "c07ef52979ab2f99e5312517c10c1c6285a07a38af5fdc577dd27271b2ba8fb9",
+      "objectSha256": "d0aa0a320543d2ffcfedd6017aa9824804ca088a32bf763ef910f4f74a0571c9"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured.",
+  "runtimeSmoke": {
+    "zeroWordRoots": "none",
+    "nonzeroConstantHostBlocks": "some []",
+    "linearWordRootsMatch": "true for coefficients [5,1] and expected [(5,1)]",
+    "linearHostBlockMatch": "true for coefficients [5,1] and the byte-reversed word 5",
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "temporaryProbeFilesRemoved": true
+  }
+}

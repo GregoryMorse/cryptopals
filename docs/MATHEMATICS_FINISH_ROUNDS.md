@@ -1640,7 +1640,18 @@ bit-polynomial encoding on every word. Every degree-below-modulus polynomial
 and its encoded word have the same field image. Mapping over canonical root
 polynomials gives the existing candidate-block list. Obtaining each canonical
 polynomial from an abstract `AdjoinRoot` value remains noncomputable in this
-representation, so the full executable root-output path remains open.
+representation; the direct word-factor route below closes executable root output.
+
+**F18-T4 direct executable word-root readout (checked):**
+`docs/benchmarks/polynomial-word-root-readout63-proofs.json`
+(19 exact names). The ordinary Lean `computedWordRoots` and
+`computedHostBlocks` definitions read linear roots directly from the constant
+word coefficient of each accepted factor. Their field images give exactly the
+abstract root list with multiplicities. Accepted root words and host blocks
+are distinct, zero input is rejected, and nonzero constants produce empty
+lists. The host-order conversion retains the `144D` counted-step bound. This
+bypasses the noncomputable abstract-field-to-word inverse and closes the
+executable candidate-output obligation; total factor-search cost remains open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
