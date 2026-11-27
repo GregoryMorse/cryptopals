@@ -11,7 +11,7 @@ two in F17; and three in F21. A checked local theorem is not a whole-round resul
 
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
-| 1 | F19 | 64 | F19-T1 through T3 and the optimized variable-window packed model are checked, with exact recovery, an empty bad event, and a 16,646,018-observation cap. | F19-T4: prove equality between the concrete source observation and the checked packed predicate for every word and tweak. |
+| 1 | F19 | 64 | F19-T1 through T3 and the optimized variable-window packed model are checked. The source-shaped word-effect model equals packed parity for every word and tweak; recovery is exact with an empty bad event and a 16,646,018-observation cap. | F19-T4: prove equality between the concrete Python/C# observation loops and the checked word-effect model. |
 | 2 | F20 | 65 | F20-T1 through T3 are checked; the 17-coordinate result and the finite two-branch model retain separate premises. | F20-T4: join the source byte/block operations for all coordinates and the practical work law. |
 | 3 | F18 | 63 | F18-T1 through T3 are checked, including the framed polynomial equality, complete factorization and root-set characterization. | F18-T4: price the remaining actual-source primitives and compose the whole route without using the reference factorizer's cap. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |

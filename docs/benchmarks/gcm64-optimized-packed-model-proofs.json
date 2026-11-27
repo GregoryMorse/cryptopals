@@ -7,14 +7,26 @@
   "completeF19T4": false,
   "completeF19": false,
   "completeGoal": false,
-  "checkedExactNames": 3,
+  "checkedExactNames": 5,
   "theoremNames": [
     "Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact",
+    "Cryptopals.GCM64OptimizedPacked64.source_word_observation_iff",
+    "Cryptopals.GCM64OptimizedPacked64.source_word_observation_eq_packed",
     "Cryptopals.GCM64OptimizedPacked64.optimized_packed_resources",
     "Cryptopals.GCM64OptimizedPacked64.optimized_packed_bad_event_empty"
   ],
   "axiomDependencies": {
     "Cryptopals.GCM64OptimizedPacked64.optimized_packed_recover_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64OptimizedPacked64.source_word_observation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.GCM64OptimizedPacked64.source_word_observation_eq_packed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -115,8 +127,8 @@
     "GCM64OptimizedController": "df2a528fdd66c614669e14b31979f4318b327044e0f4439dfeff0085437dd24e",
     "GCM64PackedObservation64": "51ebf43f739ac71dbfcdd537ce900b950c77c6c00886cc771578e6b4e0e596bf",
     "GCM64PackedBoolean64": "141310818f9c1ff9a12fa3e645010b89f4bbb4c653e4c7c22a49fef0d1e246af",
-    "GCM64OptimizedPacked64": "18bbcf2494b004f6d916156edcf557ddfcc07b11b03cf681dbf7a454c02829a6",
-    "AuditGCM64OptimizedPacked64": "3569e348ae0d6faa7807bfca2cb14d9a5199b09e1b59b8d4ae1369058525ce97"
+    "GCM64OptimizedPacked64": "59860fd918c8ca605a25072f33cd4bb630a5b63999afbe8754a0f34e9c93597e",
+    "AuditGCM64OptimizedPacked64": "10fd1145c97d4537b7b87fd2f0cd3e118f280fba0349449a9c2721e80d53115a"
   },
   "freshObjectSha256": {
     "GCM64ComputedWindow": "516d8dad9dd9b3aef733cc2c1491ea01f4b8dd4642a85b50f1b71e159676bd98",
@@ -132,7 +144,7 @@
     "GCM64OptimizedController": "e9bd149241797028569127a4d684a9545218975a132628d8849f6fdbf045cee4",
     "GCM64PackedObservation64": "01d5cd3fe19b0c8a0b8cfd2655edad450e3a6a9637df1ac17ad6fceb78086342",
     "GCM64PackedBoolean64": "9bad8eaf16abf3127c834951a1c3b6a580cf8f548662cc8dfae6817bcb8cb8b0",
-    "GCM64OptimizedPacked64": "2d91fe683416cdd4c6bff8a07856a63cf3e3f3e8abe21435dc8c3c8d3627311a",
+    "GCM64OptimizedPacked64": "875c8a23159de730d755f63527e49fbf4cf4f8d826a398305e1108199899b82e",
     "AuditGCM64OptimizedPacked64": "520b7da29c4dbbe214ba002d1af538553e8593ddd51fb68f6076934ffac1710e"
   },
   "leanMemoryLimitMiB": 2048,
@@ -140,9 +152,9 @@
   "directCompiledModuleCount": 15,
   "cachedLocalModuleCount": 71,
   "buildMethod": "Serial direct compilation with the installed rc3 lean.exe and cached rc3 imports; Lake's no-build probe rejected stale Mathlib cache hashes. The direct compiler checked the audit and printed only propext, Classical.choice and Quot.sound.",
-  "claim": "For every 128-bit word, the optimized variable-window finite controller driven by the computable packed-parity predicate returns exactly that word within 16,646,018 observations and 127 rounds; its bad event is empty.",
+  "claim": "For every 128-bit word and tweak, the source-shaped word-effect observation equals the computable packed-parity predicate. The optimized variable-window finite controller driven by that predicate returns exactly the word within 16,646,018 observations and 127 rounds; its bad event is empty.",
   "limits": [
-    "The theorem's observation is the Lean packed-parity predicate. Equality to the Python/C# source observation and actual host route is not proved here.",
+    "The source-shaped word-effect observation is a noncomputable field model. Equality to the Python/C# source observation and actual host route is not proved here.",
     "This is a partial F19-T4 mathematical join and does not accept full F19.",
     "The direct check imported 71 cached local objects. It does not replace a clean Lake rebuild of the complete dependency closure after the Mathlib cache is repaired.",
     "Object hashes record the proof-check artifacts; future validation may use pinned source and a clean rebuild without retaining those artifacts."
