@@ -1,0 +1,38 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 8,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Exact public EDF branch guard, input record and degree fuel, with equality to the cached DDF bucket lift.",
+  "claim": "The positive-length edfBucketRun branch matches nonunit DDF buckets, uses the same certified EDF input record and degree fuel, and public EDF inputs equal cached-source bucket records.",
+  "limits": [
+    "Only input/branch/fuel equality is proved here; total EDF cost needs the checked-layer and costed-recurrence composition.",
+    "Remaining structural/list/control charges and top-level factorization work are open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_bucket_length_gt_one_iff_nonunit",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_head_eq_classified",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_head_fuel_eq_degree",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.edf_bucket_run_unit",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.edf_bucket_run_nonunit",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_inputs_unit",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_inputs_nonunit",
+    "Cryptopals.PolynomialEdfPublicInputBridge63.public_inputs_eq_cached"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicInputBridge63": {
+      "sourceSha256Lf": "b01b869273400dfb064a4b804713457acf5b9e99ac7026fc7ac1ebe71d58c7fe",
+      "objectSha256": "84640f01e6c5cc2c5fa9bbb6d2ea4c48177eaa066bbd722d56ae9d29188dc592"
+    },
+    "AuditPolynomialEdfPublicInputBridge63": {
+      "sourceSha256Lf": "13571e9641280570ddb061b7a206c385c49fed4417a02b53be070cde56049022",
+      "objectSha256": "7e75e01f4245610403d241dfcac92727cc0ac74e2c658ba49ed3a60d09c0bade"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

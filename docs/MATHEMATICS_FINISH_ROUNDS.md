@@ -1422,9 +1422,36 @@ injectivity then proves that the public suffix is exactly the cached
 irreducible terminal entry, or empty for a unit tail. Therefore the cached
 source `factorDegrees` list equals the full public DDF run's ordered
 nonunit buckets for the original polynomial-degree round budget. This
-closes the DDF bucket-output correspondence, but the EDF execution-path
-and covered-work correspondence, list/control charges and total public
-factor-search bound remain open.
+closes the DDF bucket-output correspondence. The public EDF input and
+covered-tree correspondences are discharged in the next three checkpoints;
+list/control charges and the total public factor-search bound remain open.
+
+**F18-T4 exact public EDF inputs (checked):**
+`docs/benchmarks/polynomial-edf-public-input-bridge63-proofs.json`
+(8 exact names). The public `edfBucketRun` positive-length branch is
+equivalent to the nonunit DDF bucket test. Its `fromDDFBucket` record is
+the same certified record used by the cached-source lift, and its
+recursion fuel equals that bucket's polynomial degree. The ordered EDF
+input records of a public degree-budget DDF run therefore equal the
+certified cached-source records.
+
+**F18-T4 public EDF inputs on checked layers (checked):**
+`docs/benchmarks/polynomial-edf-public-checked-work63-proofs.json`
+(3 exact names). Composing the preceding identity across every checked
+square-free layer proves equality with the already bounded cached-source
+EDF bucket list. The covered EDF tree charge on those public inputs is
+at most `2 * coveredEDFNodeWorkCap(D) * D`.
+
+**F18-T4 costed public EDF recurrence (checked):**
+`docs/benchmarks/polynomial-edf-public-execution-work63-proofs.json`
+(3 exact names). A costed mirror of the public DDF/EDF recurrence charges
+the same certified bucket and polynomial-degree fuel at each EDF branch.
+Its sum over all checked layers equals the covered tree charge of their
+public EDF inputs, hence satisfies the same `2 * coveredEDFNodeWorkCap(D)
+* D` cap. This covers only the named EDF node-work model. DDF controller
+and list costs, remaining EDF structural charges, the top-level
+`factorWords` execution/cost connection, and a complete total-work
+bound remain open.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 

@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Costed public DDF/EDF recurrence and global covered EDF tree-work cap on checked layers.",
+  "claim": "The per-branch covered EDF charge of the public recurrence sums to the covered work of its exact EDF inputs and is at most 2 * coveredEDFNodeWorkCap(D) * D across checked layers.",
+  "limits": [
+    "DDF controller/list work and remaining EDF structural charges are outside this work model.",
+    "Top-level factorWords execution/cost alignment and complete total work remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicExecutionWork63.public_run_work_eq_inputs",
+    "Cryptopals.PolynomialEdfPublicExecutionWork63.public_layer_run_work_eq_inputs",
+    "Cryptopals.PolynomialEdfPublicExecutionWork63.public_checked_run_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicExecutionWork63": {
+      "sourceSha256Lf": "620359ceb1bade790a3e9f585ceeb563965b15b1003f8212f728f1478437e97b",
+      "objectSha256": "a3868d8857587a35d17cfbbde36c2b018a11c8c5c0273eedb8ce2e0d5d89f80f"
+    },
+    "AuditPolynomialEdfPublicExecutionWork63": {
+      "sourceSha256Lf": "f5c2e28e2be5b3143f76592905db7fb6ccc9485d9f5c4e872b320f0bf2345904",
+      "objectSha256": "043659ee49bf340e2f5de83fdee6712bb52c3ed04d7b050cbde425e34a779ff1"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}

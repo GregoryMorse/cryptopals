@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 3,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Covered EDF tree bound on exact public DDF-generated EDF inputs across checked square-free layers.",
+  "claim": "For degree D, public DDF-generated EDF inputs on all checked layers have covered tree charge at most 2 * coveredEDFNodeWorkCap(D) * D.",
+  "limits": [
+    "This theorem covers the named EDF tree-work model, not all factorization costs.",
+    "The top-level factorWords execution/cost connection remains open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialEdfPublicCheckedWork63.public_layer_inputs_eq_checked",
+    "Cryptopals.PolynomialEdfPublicCheckedWork63.public_checked_inputs_eq_cached",
+    "Cryptopals.PolynomialEdfPublicCheckedWork63.public_checked_tree_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialEdfPublicCheckedWork63": {
+      "sourceSha256Lf": "903f6da0efa163a679e49760e1e8ad2522ff56ac2af7027ceda6b7f7c7ffbc13",
+      "objectSha256": "824eef846a92e10277f89ef30432c2b29fb90cb023db7213089e1e1bb76eafc6"
+    },
+    "AuditPolynomialEdfPublicCheckedWork63": {
+      "sourceSha256Lf": "5793bfdf4f5959016b5de39e1a161108e9803ba31117caf4563578e254662f01",
+      "objectSha256": "2bc7be6b366e19e165e6653d78eb6c73630534569bc6ee2ca2c3816963d88dc2"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true."
+}
