@@ -1674,6 +1674,19 @@ square and Euclidean remainder bit/cell work for every modular square. With
 to the actual manual square internals. Public gcd, quotient, controller and
 complete factor-search costs remain open.
 
+**F18-T4 public DDF bucket gcd and quotient work (checked):**
+`docs/benchmarks/polynomial-public-ddf-bucket-work63-proofs.json`
+(13 exact names). The public Frobenius difference has coefficient length at
+most `max(currentLength,2)`, and a monic bucket never exceeds its canonical
+current polynomial. The source-shaped round charge covers up to three manual
+monic gcd calls and one successor quotient division. With `G(W)` the explicit
+`gcdBitCellCap`, `Q(W)` the explicit `quotientBitCellCap`, and `C(W)` the
+previous square cap, the public DDF subtotal is
+`384*(D^2+D)*C(D+2) + D*(3*G(D+2)+Q(D+2))`. Its counted leaves equal the
+public `factorWords` result. Frobenius-difference list addition, controllers,
+EDF and square-free work, output construction and certificates still require
+a complete combined operational bound.
+
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
 **Exact existing anchor declarations (inspect signatures first):**

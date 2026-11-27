@@ -1,0 +1,44 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "checkedExactNames": 13,
+  "allowedAxiomDependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Public Challenge 63 DDF bucket gcd and successor quotient bit/cell work, combined with modular-square work.",
+  "claim": "The public DDF Frobenius-difference word-list length is bounded by max(currentLength,2), and every monic gcd bucket is no longer than the canonical current polynomial. An explicit source-shaped charge conservatively counts three manual monic gcd calls and one quotient division per public round. Across arbitrary nonzero degree-D inputs, bucket work is at most D*roundBitCellCap(D+2); adding the previously checked modular-square work yields publicDdfBitCellCap(D) = 384*(D^2+D)*squareBitCellCap(D+2) + D*roundBitCellCap(D+2). The counted leaves equal executable factorWords output.",
+  "limits": [
+    "The charge covers modular-square, monic-gcd, and quotient bit/cell work; Frobenius-difference list addition, branch/control work, EDF and square-free work, output construction, and certificate work are not included in this DDF subtotal.",
+    "The three-gcd count is a conservative source-level charge; actual compiler sharing could reduce it.",
+    "A complete combined factor-search operational bound and measured machine runtime remain open."
+  ],
+  "theoremNames": [
+    "Cryptopals.PolynomialPublicDdfBucketWork63.add_words_length_le_max",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.square_iter_length_le_max",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.frobenius_difference_length_le",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.ddf_bucket_length_le_current",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.gcd_bit_cell_work_le_cap",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.quotient_bit_cell_work_le_cap",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.run_bucket_bit_cell_work_le",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.layer_bucket_bit_cell_work_le_rounds",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.checked_bucket_bit_cell_work_le_degree",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.factor_words_bucket_bit_cell_work_le_degree",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.public_ddf_bit_cell_work_le",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.factor_words_with_public_ddf_work_result",
+    "Cryptopals.PolynomialPublicDdfBucketWork63.factor_words_with_public_ddf_work_le"
+  ],
+  "freshCheckedModules": {
+    "PolynomialPublicDdfBucketWork63": {
+      "sourceSha256Lf": "2e26c3ab8cc651d80bf8f6ba3dbdee61c4a5017498fc67806e70a584ae321899",
+      "objectSha256": "59420d272f12b9b24d85189973ca2f75a41af498e5cf0e835c99722b7c67032d"
+    },
+    "AuditPolynomialPublicDdfBucketWork63": {
+      "sourceSha256Lf": "b8ebac1ffcde93ccad4ad29839d38a79e33108558e7b2fcf918aa7f2a978f8d2",
+      "objectSha256": "4fd2e103880373be3f29d5f8867fabae93e9d0c6bbfca96f28a459c3a9ef430d"
+    }
+  },
+  "memoryNote": "Fresh source module and exact-name audit compiled serially with -j 1 -M 2048 -DwarningAsError=true; OS peak RAM was not measured."
+}
