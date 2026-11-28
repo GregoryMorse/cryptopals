@@ -1,0 +1,15 @@
+import GCM65RankDescent65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65RankDescent65.xor_same_log2_decreases
+#check Cryptopals.GCM65RankDescent65.reduce_row_128_visit_cap
+#check Cryptopals.GCM65RankDescent65.reduce_row_terminal
+#check Cryptopals.GCM65RankDescent65.rank_check_128_visit_cap
+#check Cryptopals.GCM65RankDescent65.batch_visits_query_cap
+
+#print axioms Cryptopals.GCM65RankDescent65.xor_same_log2_decreases
+#print axioms Cryptopals.GCM65RankDescent65.reduce_row_128_visit_cap
+#print axioms Cryptopals.GCM65RankDescent65.reduce_row_terminal
+#print axioms Cryptopals.GCM65RankDescent65.rank_check_128_visit_cap
+#print axioms Cryptopals.GCM65RankDescent65.batch_visits_query_cap

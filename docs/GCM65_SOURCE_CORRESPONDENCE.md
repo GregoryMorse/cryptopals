@@ -104,6 +104,19 @@ at most 36,221,735,168 selected-bit iterations. This uses the existing
 The possible repeated rank checks after accepted observations, large-int
 operation costs and complete packet work still need a joined bound.
 
+`GCM65RankDescent65` now models the Python/C# `independent_rows`/
+`Independent` loop with a mutable pivot basis. It proves a same-leading-bit
+XOR strictly lowers the row, a surviving row enters an unoccupied pivot,
+and a full rank pass over 128-bit rows uses at most 128 pivot visits per
+input row. For a list of callback inputs, its aggregate theorem gives
+at most 545,456,783,360 pivot visits under explicit premises of at most
+16,646,020 callbacks and at most 256 rows per callback. The host's
+`improves_rank` callback runs only after an accepted observation; its input
+combines at most 128 known rows with at most 128 difference rows. The Lean
+aggregate theorem does not itself prove the host-to-controller callback
+count, count the rank passes outside that callback, or charge big-integer
+XOR/bit-length work. Those joins remain in F20-T4.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -121,6 +134,9 @@ operation costs and complete packet work still need a joined bound.
 - Five exact low-bit count and aggregate visit-cap declarations compiled and
   audited at `-M 2048` with only standard Lean axioms. Receipt:
   `benchmarks/gcm65-lowbit-work65-proofs.json`.
+- `GCM65RankDescent65.lean` and its exact-name audit compiled under rc3 at
+  `-M 2048`. The rank-pass and batch visit-cap theorems depend only on
+  `propext`, `Classical.choice`, and `Quot.sound`.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed
