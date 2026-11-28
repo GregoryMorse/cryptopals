@@ -28,6 +28,11 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    the old and extended byte loops feed identical data blocks to GHASH.
    `source_byte_length_difference` gives the length delta directly for both
    literal encoders without a caller-supplied split.
+   `GCM65ByteCodec65` proves that the 16-byte network-order packer and its
+   byte extractor are two-sided inverses. `GCM65ByteSourceCodec65` proves
+   that both literal host byte encoders equal field encoding of the packed
+   block for every 16-byte array. This removes the per-block codec premise;
+   the packet-wide index alignment remains to be joined.
    `GCM65SourceObservation65` then proves that the two source-length byte
    observations equal the affine model, both finite controllers recover a
    valid selection, both bad-event sets are empty and each uses at most
@@ -126,6 +131,9 @@ operation costs and complete packet work still need a joined bound.
 - `AuditGCM65SourceObservation65.lean` checks the source-length residual,
   controller and empty-bad-event theorems under rc3 at `-M 2048`. The host
   packet-array alignment and complete practical work bound are still open.
+- `AuditGCM65ByteCodec65.lean` and `AuditGCM65ByteSourceCodec65.lean` check
+  the two-sided byte/word conversion and both literal host encoder identities
+  under rc3. The packet-wide index join is still open.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.

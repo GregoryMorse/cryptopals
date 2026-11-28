@@ -1,0 +1,9 @@
+import GCM65ByteCodec65
+
+#check Cryptopals.GCM65ByteCodec65.bytes_of_pack16
+#check Cryptopals.GCM65ByteCodec65.reverse_encoder_of_packed_bytes
+#check Cryptopals.GCM65ByteCodec65.reverse_encoder_eq_packed_field
+
+#print axioms Cryptopals.GCM65ByteCodec65.bytes_of_pack16
+#print axioms Cryptopals.GCM65ByteCodec65.reverse_encoder_of_packed_bytes
+#print axioms Cryptopals.GCM65ByteCodec65.reverse_encoder_eq_packed_field

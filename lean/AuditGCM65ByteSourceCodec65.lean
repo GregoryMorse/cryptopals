@@ -1,0 +1,7 @@
+import GCM65ByteSourceCodec65
+
+#check Cryptopals.GCM65ByteSourceCodec65.python_source_block_field
+#check Cryptopals.GCM65ByteSourceCodec65.csharp_source_block_field
+
+#print axioms Cryptopals.GCM65ByteSourceCodec65.python_source_block_field
+#print axioms Cryptopals.GCM65ByteSourceCodec65.csharp_source_block_field

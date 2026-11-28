@@ -28,7 +28,9 @@ alignment witness and practical bit-work remain open. A separate source-length
 theorem derives the full/half-block split from arbitrary host ciphertext
 bytes and joins both literal encoders to the finite controller: its
 mathematical bad-event sets are empty and each route has the existing
-16,646,020-observation cap.
+16,646,020-observation cap. Both literal 16-byte host encoders are now proved
+equal to the packed field-word encoding for every block. Packet-wide byte
+index alignment and complete bit-work are still open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
