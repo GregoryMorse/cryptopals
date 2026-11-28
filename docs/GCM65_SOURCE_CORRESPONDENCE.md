@@ -31,13 +31,16 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    `GCM65ByteCodec65` proves that the 16-byte network-order packer and its
    byte extractor are two-sided inverses. `GCM65ByteSourceCodec65` proves
    that both literal host byte encoders equal field encoding of the packed
-   block for every 16-byte array. This removes the per-block codec premise;
-   the packet-wide index alignment remains to be joined.
+   block for every 16-byte array. `GCM65BlockListVector65` preserves the
+   order and contents of the complete packet block list when converting it
+   to the finite byte array. `GCM65SourcePacketConstruct65` constructs that
+   array from every source-length ciphertext and proves its literal block
+   list equals the padded ciphertext plus the new length block.
    `GCM65SourceObservation65` then proves that the two source-length byte
    observations equal the affine model, both finite controllers recover a
    valid selection, both bad-event sets are empty and each uses at most
    16,646,020 observations. This is a theorem about the encoded byte loop;
-   literal packet-array alignment and total bit-work are separate.
+   the packet-array join below supplies its literal baseline witness.
 2. Python `nullspace([], 128)` and C#'s 128 one-hot candidates span all
    input words. Their 17-by-128 dependency rows give a 2,176 by 2,176
    system. `GCM65PackedFullRank` proves that its homogeneous kernel is
@@ -58,11 +61,11 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    byte-mutated extended packet differs from the original packet by exactly
    this 128-bit affine residual. It covers both literal byte encoders. Its
    explicit alignment premises equate the supplied baseline byte blocks to
-   the encoded extended packet. `packet_fields_realizable` shows that such
-   baselines have concrete witnesses for every vector of packet words. The
-   source-length decomposition and its encoded GHASH difference are checked;
-   connecting the literal byte-indexed packet to `packetFields` remains part
-   of F20-T4.
+   the encoded extended packet. `GCM65SourcePacketJoin65` now supplies those
+   premises from the exact source ciphertext and literal packet block list.
+   Its affine GHASH result holds for both byte encoders without a caller
+   alignment premise. The practical cost of every source loop and packet
+   authentication remains part of F20-T4.
 4. On the same victim, both hosts call the Challenge 64 recovery routine,
    form a changed full-length packet with its retained edit, require an
    independent successful packet check, and return the accepted affine
@@ -122,18 +125,22 @@ operation costs and complete packet work still need a joined bound.
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed
   `-M 4096`; `-M 2048` terminated during elaboration. It is a partial
-  F20-T4 result, with the host baseline construction and complete practical
-  bit-work bound still outstanding.
+  F20-T4 result. The later source packet construction below removes its
+  alignment premise; the complete practical bit-work bound is outstanding.
 - The source-length ciphertext split, old/new chunk equality and direct
   Python/C# byte-loop length identities compiled at `-M 2048` under rc3.
   `AuditGCM65BaselineDecomposition65.lean` checks their exact names and axiom
-  sets. Literal packet-array alignment and practical work remain open.
+  sets. The later packet-array theorem completes alignment; practical work
+  remains open.
 - `AuditGCM65SourceObservation65.lean` checks the source-length residual,
-  controller and empty-bad-event theorems under rc3 at `-M 2048`. The host
-  packet-array alignment and complete practical work bound are still open.
+  controller and empty-bad-event theorems under rc3 at `-M 2048`.
 - `AuditGCM65ByteCodec65.lean` and `AuditGCM65ByteSourceCodec65.lean` check
   the two-sided byte/word conversion and both literal host encoder identities
-  under rc3. The packet-wide index join is still open.
+  under rc3.
+- `AuditGCM65SourcePacketJoin65.lean` checks the exact list/vector bridge,
+  source packet construction and complete source-byte affine GHASH join.
+  This removes the packet-alignment assumption from the mathematical route.
+  The host's complete practical bit-work bound remains open.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.

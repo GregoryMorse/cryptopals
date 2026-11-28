@@ -23,14 +23,16 @@ next: both full host checks pass, its affine nonzero-tweak theorem is
 checked, and the two exact matrix solves have a checked 28,431,616-visit cap.
 The low-bit provenance and cached-delta loops now also have exact checked
 visit caps. A new checked theorem joins the complete byte-mutated packet
-GHASH to the affine residual under explicit baseline alignment. The host
-alignment witness and practical bit-work remain open. A separate source-length
+GHASH to the affine residual under explicit baseline alignment. A source-length
 theorem derives the full/half-block split from arbitrary host ciphertext
 bytes and joins both literal encoders to the finite controller: its
 mathematical bad-event sets are empty and each route has the existing
 16,646,020-observation cap. Both literal 16-byte host encoders are now proved
-equal to the packed field-word encoding for every block. Packet-wide byte
-index alignment and complete bit-work are still open.
+equal to the packed field-word encoding for every block. The packet-wide
+list/vector construction now gives an exact literal byte-block witness, and
+the affine GHASH theorem no longer requires an alignment premise. Complete
+practical bit-work, including repeated rank checks and packet authentication,
+remains open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
@@ -41,7 +43,7 @@ bit-work join remains the next independent gate.
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
-| 2 | F20 | 65 | F20-T1 through T3 are checked. The source-shaped Python/C# byte residuals equal the full affine residual; the finite two-branch model has an empty bad event and a 16,646,020-observation cap. Both full host checks pass. New rc3 theorems prove the affine tweak is nonzero, the two matrix solves have at most 28,431,616 mathematical visits, and the low-bit provenance and cache-delta loops have exact visit caps. The full packet GHASH equals the affine residual for both byte encoders under explicit baseline alignment. `GCM65_SOURCE_CORRESPONDENCE.md` records the source bridge and limits. | F20-T4: construct the actual host baseline witness and complete the practical bit-work bound, including accepted-query rank checks. Ordered acceptance waits for F19. |
+| 2 | F20 | 65 | F20-T1 through T3 are checked. The source-shaped Python/C# byte residuals equal the full affine residual; the finite two-branch model has an empty bad event and a 16,646,020-observation cap. Both full host checks pass. New rc3 theorems prove the affine tweak is nonzero, the two matrix solves have at most 28,431,616 mathematical visits, and the low-bit provenance and cache-delta loops have exact visit caps. The literal packet block list is constructed from any source-length ciphertext, both host byte encoders agree with its packed field words, and the full affine GHASH identity now follows without an alignment premise. `GCM65_SOURCE_CORRESPONDENCE.md` records the source bridge and limits. | F20-T4: complete the practical bit-work bound, including accepted-query rank checks and packet authentication. Ordered acceptance waits for F19. |
 | 3 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The proved subtotal is not a full bit-work bound. | F18-T4: finish costs for source-EDF candidate tests and field primitives, the accepting certificate, host conversion and root readout, then join them into one complete checked-route bit-work bound. Do not use the reference factorizer's cap. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
