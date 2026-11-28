@@ -35,7 +35,11 @@ practical bit-work remains open. A mutable-basis rank theorem bounds each
 128-bit row by 128 pivot visits and the accepted-query rank callbacks by
 545,456,783,360 visits under explicit callback and row-count premises.
 The host-to-controller count, other rank passes, bit costs, and packet
-authentication still need the full join.
+authentication still need the full join. A second checked theorem now
+charges the exact Python/C# extended-packet GHASH block lists at most
+12,935,332,224 bit-position units each and gives a seven-call conditional
+subtotal of 90,547,325,568. AES/CTR, other packet layouts and the full
+source-count/work composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

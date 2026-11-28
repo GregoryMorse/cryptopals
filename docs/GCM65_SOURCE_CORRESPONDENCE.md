@@ -117,6 +117,21 @@ aggregate theorem does not itself prove the host-to-controller callback
 count, count the rank passes outside that callback, or charge big-integer
 XOR/bit-length work. Those joins remain in F20-T4.
 
+`GCM65PacketWork65` charges the manual 128-bit GHASH recurrence 128 bit
+positions for its state XOR plus the existing 98,560-bit-position bound
+for each field multiplication. `GCM65SourcePacketWorkJoin65` identifies
+the counted result with the already verified source GHASH model and proves
+that both literal Python/C# byte-block encodings of the extended packet
+contain exactly 131,073 GHASH blocks, including the length block. Thus
+either route costs at most 12,935,332,224 charged bit positions per full
+GHASH. Seven full GHASH calls cost at most 90,547,325,568 under explicit
+call-count and block-count premises. The seven-call count comes from the
+two packet creations, baseline admission, affine check, fallback check,
+and two final challenge audits. Cached fallback queries do not perform
+full packet GHASH. AES/CTR, source call-count refinement, the other packet
+layouts, byte conversion, matrix construction and solver bit operations
+remain outside this GHASH subtotal.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -137,6 +152,11 @@ XOR/bit-length work. Those joins remain in F20-T4.
 - `GCM65RankDescent65.lean` and its exact-name audit compiled under rc3 at
   `-M 2048`. The rank-pass and batch visit-cap theorems depend only on
   `propext`, `Classical.choice`, and `Quot.sound`.
+- `GCM65PacketWork65.lean`, `GCM65SourcePacketWorkJoin65.lean`, and their
+  exact-name audit compiled under rc3 at `-M 2048`. The source-packet join
+  uses the existing baseline decomposition, avoiding a larger import that
+  exhausted the 2 GiB limit. All five audited declarations depend only on
+  standard Lean axioms.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

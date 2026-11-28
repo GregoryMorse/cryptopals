@@ -1,0 +1,15 @@
+import GCM65SourcePacketWorkJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65PacketWork65.ghash_with_work_result
+#check Cryptopals.GCM65PacketWork65.ghash_with_work_bit_units
+#check Cryptopals.GCM65PacketWork65.challenge_ghash_bit_units
+#check Cryptopals.GCM65SourcePacketWorkJoin65.counted_packet_ghash_eq_source
+#check Cryptopals.GCM65SourcePacketWorkJoin65.source_packet_ghash_cost
+
+#print axioms Cryptopals.GCM65PacketWork65.ghash_with_work_result
+#print axioms Cryptopals.GCM65PacketWork65.ghash_with_work_bit_units
+#print axioms Cryptopals.GCM65PacketWork65.challenge_ghash_bit_units
+#print axioms Cryptopals.GCM65SourcePacketWorkJoin65.counted_packet_ghash_eq_source
+#print axioms Cryptopals.GCM65SourcePacketWorkJoin65.source_packet_ghash_cost
