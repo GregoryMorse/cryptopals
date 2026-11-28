@@ -148,7 +148,8 @@ operation costs and complete packet work still need a joined bound.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-the complete host-loop and packet-source work bound, followed by the final
-fresh exact-source Lean audit. The local cache now has the needed dependency
+one practical bit-work bound covering matrix construction, both packed solves,
+accepted-query rank checks, byte edits and packet authentication, followed by
+the final fresh exact-source Lean audit. The local cache has the dependency
 objects; the compatibility correction is explicit source provenance, not a
 mathematical assumption.
