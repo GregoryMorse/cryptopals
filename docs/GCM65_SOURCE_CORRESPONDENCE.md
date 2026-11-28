@@ -23,6 +23,16 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    `blockToField 0x1FFFFC0`. `GCM65AffineJoin65` proves the complete
    Python/C# byte-length difference for every authentication word under the
    explicit eight-byte half-block and sixteen-byte full-block premises.
+   `GCM65BaselineDecomposition65.source_baseline_chunks` now derives those
+   premises from any ciphertext of the exact source length. It proves that
+   the old and extended byte loops feed identical data blocks to GHASH.
+   `source_byte_length_difference` gives the length delta directly for both
+   literal encoders without a caller-supplied split.
+   `GCM65SourceObservation65` then proves that the two source-length byte
+   observations equal the affine model, both finite controllers recover a
+   valid selection, both bad-event sets are empty and each uses at most
+   16,646,020 observations. This is a theorem about the encoded byte loop;
+   literal packet-array alignment and total bit-work are separate.
 2. Python `nullspace([], 128)` and C#'s 128 one-hot candidates span all
    input words. Their 17-by-128 dependency rows give a 2,176 by 2,176
    system. `GCM65PackedFullRank` proves that its homogeneous kernel is
@@ -44,8 +54,10 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
    this 128-bit affine residual. It covers both literal byte encoders. Its
    explicit alignment premises equate the supplied baseline byte blocks to
    the encoded extended packet. `packet_fields_realizable` shows that such
-   baselines have concrete witnesses for every vector of packet words; a
-   source-specific construction of this witness remains part of F20-T4.
+   baselines have concrete witnesses for every vector of packet words. The
+   source-length decomposition and its encoded GHASH difference are checked;
+   connecting the literal byte-indexed packet to `packetFields` remains part
+   of F20-T4.
 4. On the same victim, both hosts call the Challenge 64 recovery routine,
    form a changed full-length packet with its retained edit, require an
    independent successful packet check, and return the accepted affine
@@ -107,6 +119,13 @@ operation costs and complete packet work still need a joined bound.
   `-M 4096`; `-M 2048` terminated during elaboration. It is a partial
   F20-T4 result, with the host baseline construction and complete practical
   bit-work bound still outstanding.
+- The source-length ciphertext split, old/new chunk equality and direct
+  Python/C# byte-loop length identities compiled at `-M 2048` under rc3.
+  `AuditGCM65BaselineDecomposition65.lean` checks their exact names and axiom
+  sets. Literal packet-array alignment and practical work remain open.
+- `AuditGCM65SourceObservation65.lean` checks the source-length residual,
+  controller and empty-bad-event theorems under rc3 at `-M 2048`. The host
+  packet-array alignment and complete practical work bound are still open.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.

@@ -1,0 +1,15 @@
+import GCM65BaselineDecomposition65
+
+#check Cryptopals.GCM65BaselineDecomposition65.full_blocks_count
+#check Cryptopals.GCM65BaselineDecomposition65.full_blocks_size
+#check Cryptopals.GCM65BaselineDecomposition65.full_blocks_recombine
+#check Cryptopals.GCM65BaselineDecomposition65.source_baseline_decomposition
+#check Cryptopals.GCM65BaselineDecomposition65.source_baseline_chunks
+#check Cryptopals.GCM65BaselineDecomposition65.source_byte_length_difference
+
+#print axioms Cryptopals.GCM65BaselineDecomposition65.full_blocks_count
+#print axioms Cryptopals.GCM65BaselineDecomposition65.full_blocks_size
+#print axioms Cryptopals.GCM65BaselineDecomposition65.full_blocks_recombine
+#print axioms Cryptopals.GCM65BaselineDecomposition65.source_baseline_decomposition
+#print axioms Cryptopals.GCM65BaselineDecomposition65.source_baseline_chunks
+#print axioms Cryptopals.GCM65BaselineDecomposition65.source_byte_length_difference

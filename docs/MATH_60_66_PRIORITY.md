@@ -24,7 +24,11 @@ checked, and the two exact matrix solves have a checked 28,431,616-visit cap.
 The low-bit provenance and cached-delta loops now also have exact checked
 visit caps. A new checked theorem joins the complete byte-mutated packet
 GHASH to the affine residual under explicit baseline alignment. The host
-alignment witness and practical bit-work remain open.
+alignment witness and practical bit-work remain open. A separate source-length
+theorem derives the full/half-block split from arbitrary host ciphertext
+bytes and joins both literal encoders to the finite controller: its
+mathematical bad-event sets are empty and each route has the existing
+16,646,020-observation cap.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

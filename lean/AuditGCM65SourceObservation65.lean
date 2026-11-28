@@ -1,0 +1,13 @@
+import GCM65SourceObservation65
+
+#check Cryptopals.GCM65SourceObservation65.source_residuals_eq_affine
+#check Cryptopals.GCM65SourceObservation65.source_observations_correct
+#check Cryptopals.GCM65SourceObservation65.source_recovers_both
+#check Cryptopals.GCM65SourceObservation65.source_bad_events_empty
+#check Cryptopals.GCM65SourceObservation65.source_query_caps
+
+#print axioms Cryptopals.GCM65SourceObservation65.source_residuals_eq_affine
+#print axioms Cryptopals.GCM65SourceObservation65.source_observations_correct
+#print axioms Cryptopals.GCM65SourceObservation65.source_recovers_both
+#print axioms Cryptopals.GCM65SourceObservation65.source_bad_events_empty
+#print axioms Cryptopals.GCM65SourceObservation65.source_query_caps
