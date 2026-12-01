@@ -12,8 +12,10 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
 | --- | --- |
 | `Python/Set8/Solution8_65.py` | `bea2262b9053f0eaa9205b3e541ce7136099a75dc4ab9d6769d1e6251bfc76e7` |
 | `CSharp/Set8/Solution8_65.cs` | `3f21a884c12cceabb0a12e987221f7328e1639621dec1910f0e3cedb2614e7fe` |
-| `Python/Set8/binary_matrix.py` | `31ddc922334b3311286d939a53275074a20bdd83a5d1e4e44f651456e885d70d` |
-| `CSharp/Set8/BinaryMatrix.cs` | `7bb0f423617ad96ee9df0f4babf8838ee9d0158f5c64727412ee24d7d2b66f14` |
+| `Python/Set8/Solution8_64.py` | `df2f98369f984f3472fa500a536b4ed1377629e416743d8aefdccaf775d6a1d1` |
+| `CSharp/Set8/Solution8_64.cs` | `4999f122e0c11ebe352cef60a1e12c54d2074fffef9a4b3ae7597c28df4238d2` |
+| `Python/Set8/binary_matrix.py` | `4796f0bf1500e0380de74aadde55e3f64ba4c6fe339f65f087a3982cfe5184f0` |
+| `CSharp/Set8/BinaryMatrix.cs` | `312bd9d6b8113b754881752b89979b2429dbd49dff1c1e3005d3fa3977db0b0e` |
 
 ## Exact mathematical route
 
@@ -82,6 +84,46 @@ the packed map of tweak zero is zero, and concludes `affineTweak != 0` from
 the solver's checked equation. Its three exact names compiled under rc3 with
 only standard Lean axioms. The fresh packet is independently different
 because its byte length changes.
+
+## Homogeneous solver and checker source correspondence
+
+The pinned Python `solve_affine` and C# `BinaryMatrix.Solve` use the same
+finite algorithm modeled by `PackedAffineController` and
+`PackedAffineKernel`: mask the coefficient row and append the RHS bit; discard
+zero rows while keeping one-hot source-row provenance; inspect columns in
+ascending order; choose the first row with that bit at or below the current
+pivot; swap; XOR the pivot into every other row with that bit; then construct
+one kernel vector per free column from the resulting pivot rows. The source
+returns the pivot columns, rows, provenance, free columns and vectors that
+its checker immediately consumes. In homogeneous calls the RHS is zero;
+`PackedAffineHomogeneousCertificate.zero_source_eq` proves the packed source
+row equals its bounded coefficient row exactly.
+
+| Source checker condition | Lean finite check |
+| --- | --- |
+| Rank plus vector count equals width; rows, vectors, pivot rows and masks fit their widths | `BinaryKernelCertificate.check` dimension and range guards |
+| Pivot and free columns are in range and distinct | Typed `Fin` fields and the two `Nodup` guards |
+| Low-bit loop XORs each provenance-selected source row and matches the reported pivot row | `BinaryProvenanceReplay.recompute_lowbit` and the provenance equality in `check` |
+| Pivot-row bits and basis-vector free bits form identity minors | The two one-hot minor guards in `check` |
+| Every vector is orthogonal to every original equation | Manual fixed-width dot guard in `check` |
+
+Python's `low.bit_length() - 1` is the selected trailing-zero index by
+`GCM64SelectedEffect.lowbit_size_sub_one`; C# uses `BigInteger.TrailingZeroCount`
+for the same bounded nonzero mask. The fast checker uses `int.bit_count` or
+`BitOperations.PopCount`, whose library implementation is outside the proof.
+Both hosts now expose a `manual_dot`/`manualDot` checker route using fixed-width
+shift-and-mask arithmetic, the operation formalized by `manualPackedDot`.
+The normal challenge retains the fast route. Python's exhaustive small-system
+solver checks and its new fast/manual checker comparison passed (four targeted
+tests, including a non-kernel rejection). C# compiled with zero warnings and its `--gcm64-boundaries-check`
+fixture, which runs both checker routes on all small systems, passed. These
+finite tests support the pinned algorithmic source review; they are not a
+proof of Python or C# language semantics. The Lean all-prefix theorem proves
+the modeled generated certificate is accepted on every bounded input, while
+the pinned source review maps the host loops to that model.
+Later chronological proof notes retain their original wording about pending
+source correspondence. This section records its current pinned review status;
+the total work and complete host-result joins remain open.
 
 ## Work and evidence
 
@@ -494,9 +536,8 @@ allocation and the non-packet recovery work remain outside the subtotal.
   Lean 4.35.0-rc3 with only `propext`, `Classical.choice`, and `Quot.sound`.
   Thus neither modeled prefix can fail at the mathematical certificate
   check, even though the Python checker lies outside the selector's retry
-  handler. The remaining host correspondence is to match the concrete
-  Python/C# solver and checker loops to these computed Lean operations;
-  this theorem does not parse either source language.
+  handler. The pinned source review above maps the concrete Python/C# loops
+  to these operations; the theorem does not parse either source language.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -504,9 +545,8 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to match the concrete Python/C# certificate checks and generated outputs to the accepted Lean model, then
-finish one practical bit-work bound covering matrix construction, both packed
-solves, accepted-query rank checks, byte edits and packet authentication,
-followed by the final fresh exact-source Lean audit. The local cache has the dependency
-objects; the compatibility correction is explicit source provenance, not a
-mathematical assumption.
+one practical bit-work bound covering matrix construction, both packed solves,
+accepted-query rank checks, byte edits and packet authentication, followed by
+the final host-result and exact-source Lean audits. The local cache has the
+dependency objects; the compatibility correction is explicit source
+provenance, not a mathematical assumption.

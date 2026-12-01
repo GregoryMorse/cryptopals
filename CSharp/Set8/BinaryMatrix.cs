@@ -29,6 +29,9 @@ internal static class BinaryMatrix
             CertifyHomogeneousBasis(rows, solution.Nullspace, columns,
                 solution.Rank, solution.FreeColumns, solution.PivotColumns,
                 solution.PivotRows, solution.RowProvenance);
+            CertifyHomogeneousBasis(rows, solution.Nullspace, columns,
+                solution.Rank, solution.FreeColumns, solution.PivotColumns,
+                solution.PivotRows, solution.RowProvenance, manualDot: true);
             if (expected.Count == 0 || solution.Rank + solution.Nullspace.Length != columns)
                 return false;
             HashSet<int> actual = [];
@@ -61,6 +64,16 @@ internal static class BinaryMatrix
         catch (InvalidOperationException)
         {
             // The claimed free column is not the vector's onehot coordinate.
+        }
+        try
+        {
+            CertifyHomogeneousBasis([BigInteger.One], [new BigInteger(3)], 2, 1,
+                [1], [0], [BigInteger.One], [BigInteger.One], manualDot: true);
+            return false;
+        }
+        catch (InvalidOperationException)
+        {
+            // The onehot minor passes, but the vector violates the source row.
         }
         try
         {
@@ -193,7 +206,8 @@ internal static class BinaryMatrix
     public static void CertifyHomogeneousBasis(IReadOnlyList<BigInteger> rows,
         IReadOnlyList<BigInteger> vectors, int columns, int claimedRank,
         IReadOnlyList<int> freeColumns, IReadOnlyList<int> pivotColumns,
-        IReadOnlyList<BigInteger> pivotRows, IReadOnlyList<BigInteger> rowProvenance)
+        IReadOnlyList<BigInteger> pivotRows, IReadOnlyList<BigInteger> rowProvenance,
+        bool manualDot = false)
     {
         if (columns < 0) throw new ArgumentOutOfRangeException(nameof(columns));
         BigInteger upper = BigInteger.One << columns;
@@ -236,7 +250,7 @@ internal static class BinaryMatrix
                     throw new InvalidOperationException("Binary certificate lacks a onehot free-column minor.");
         foreach (BigInteger vector in vectors)
             foreach (BigInteger row in rows)
-                if (Dot(row, vector) != 0)
+                if ((manualDot ? DotManual(row, vector, columns) : Dot(row, vector)) != 0)
                     throw new InvalidOperationException("Binary certificate vector violates an equation.");
     }
 

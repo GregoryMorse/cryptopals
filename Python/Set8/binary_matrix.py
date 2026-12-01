@@ -133,6 +133,8 @@ def certify_homogeneous_basis(
     pivot_columns: tuple[int, ...],
     pivot_rows: tuple[int, ...],
     row_provenance: tuple[int, ...],
+    *,
+    manual_dot: bool = False,
 ) -> None:
     """Check source-row provenance and dual onehot minors for a kernel basis."""
     if columns < 0 or any(value < 0 or value >> columns for value in [*rows, *vectors]):
@@ -173,7 +175,11 @@ def certify_homogeneous_basis(
         )
     ):
         raise ArithmeticError("binary certificate lacks a onehot free-column minor")
-    if any(dot(row, vector) for vector in vectors for row in rows):
+    if any(
+        (dot_manual(row, vector, columns) if manual_dot else dot(row, vector))
+        for vector in vectors
+        for row in rows
+    ):
         raise ArithmeticError("binary certificate vector violates an equation")
 
 
