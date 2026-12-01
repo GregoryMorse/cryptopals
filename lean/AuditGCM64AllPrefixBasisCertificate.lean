@@ -1,0 +1,19 @@
+import GCM64AllPrefixBasisCertificate
+
+set_option autoImplicit false
+
+#check Cryptopals.PackedAffineProvenance.replay_result
+#check Cryptopals.PackedAffineHomogeneousCertificate.zero_source_eq
+#check Cryptopals.PackedAffineHomogeneousCertificate.pivot_replay
+#check Cryptopals.PackedAffineHomogeneousCertificate.vectors_annihilate
+#check Cryptopals.PackedAffineHomogeneousCertificate.check_generated
+#check Cryptopals.GCM64AllPrefixBasisCertificate.prefix_matrix_bounded
+#check Cryptopals.GCM64AllPrefixBasisCertificate.every_prefix_certificate_accepts
+
+#print axioms Cryptopals.PackedAffineProvenance.replay_result
+#print axioms Cryptopals.PackedAffineHomogeneousCertificate.zero_source_eq
+#print axioms Cryptopals.PackedAffineHomogeneousCertificate.pivot_replay
+#print axioms Cryptopals.PackedAffineHomogeneousCertificate.vectors_annihilate
+#print axioms Cryptopals.PackedAffineHomogeneousCertificate.check_generated
+#print axioms Cryptopals.GCM64AllPrefixBasisCertificate.prefix_matrix_bounded
+#print axioms Cryptopals.GCM64AllPrefixBasisCertificate.every_prefix_certificate_accepts

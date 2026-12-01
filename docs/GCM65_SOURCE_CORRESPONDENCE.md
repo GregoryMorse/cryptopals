@@ -483,6 +483,20 @@ allocation and the non-packet recovery work remain outside the subtotal.
   `Classical.choice`, and `Quot.sound`. The literal Python/C# checker loops
   and solver-output bytes still need source correspondence, and the complete
   host bit-work bound remains open.
+- `PackedAffineProvenance.lean` replays the partial-column affine solver's
+  actual row operations against its generated source-row masks. The generic
+  `PackedAffineHomogeneousCertificate.check_generated` theorem proves the
+  **same solver's own** pivot rows, pivot columns, provenance, free columns,
+  and kernel vectors pass `BinaryKernelCertificate.check` on every bounded
+  homogeneous matrix. `GCM64AllPrefixBasisCertificate` proves the source's
+  preferred and fixed forced-prefix matrices meet that bound for every
+  candidate list. Its seven-name exact audit compiles at `-M 2048` under
+  Lean 4.35.0-rc3 with only `propext`, `Classical.choice`, and `Quot.sound`.
+  Thus neither modeled prefix can fail at the mathematical certificate
+  check, even though the Python checker lies outside the selector's retry
+  handler. The remaining host correspondence is to match the concrete
+  Python/C# solver and checker loops to these computed Lean operations;
+  this theorem does not parse either source language.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
