@@ -43,7 +43,10 @@ source-count/work composition remain open.
 The cached map build and both affine length-map builds now have a checked
 27,691,417,600-bit-position field-multiplication subtotal; Python/C#
 transpose loops have a checked 35,684,352-test/visit bound. Row-operation
-bit charges and the total work composition are still open.
+bit charges and the total work composition are still open. A joint
+accepted-query theorem caps edit-map and rank-reduction XOR work at
+663,275,448,565,760 bit positions under explicit source-trace and row
+premises; other primitive costs remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

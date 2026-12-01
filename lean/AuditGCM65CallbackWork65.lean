@@ -1,0 +1,13 @@
+import GCM65CallbackWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65CallbackWork65.accepted_tweaks_le_queries
+#check Cryptopals.GCM65CallbackWork65.map_row_xor_visits_le_count
+#check Cryptopals.GCM65CallbackWork65.accepted_map_row_xor_visit_cap
+#check Cryptopals.GCM65CallbackWork65.accepted_callback_xor_bit_cap
+
+#print axioms Cryptopals.GCM65CallbackWork65.accepted_tweaks_le_queries
+#print axioms Cryptopals.GCM65CallbackWork65.map_row_xor_visits_le_count
+#print axioms Cryptopals.GCM65CallbackWork65.accepted_map_row_xor_visit_cap
+#print axioms Cryptopals.GCM65CallbackWork65.accepted_callback_xor_bit_cap

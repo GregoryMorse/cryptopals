@@ -117,6 +117,17 @@ aggregate theorem does not itself prove the host-to-controller callback
 count, count the rank passes outside that callback, or charge big-integer
 XOR/bit-length work. Those joins remain in F20-T4.
 
+`GCM65CallbackWork65` now models the source's Boolean query trace: a rank
+callback is eligible only after an accepted response. Every accepted tweak
+can assemble at most 2,176 selected map bits across 128 rows, or 278,528
+row XORs. Under the checked 16,646,020-observation cap and explicit
+128-bit-row/256-row rank-check premises, the complete accepted-callback
+subtotal is at most 4,636,382,658,560 map-row XORs and
+663,275,448,565,760 charged XOR bit positions including rank reduction.
+The theorem counts at most one rank check per accepted response. The host
+condition is visible in `_accepted_tweak`/`AcceptedTweak`; a direct
+host-to-trace refinement and non-XOR operation charges remain open.
+
 `GCM65PacketWork65` charges the manual 128-bit GHASH recurrence 128 bit
 positions for its state XOR plus the existing 98,560-bit-position bound
 for each field multiplication. `GCM65SourcePacketWorkJoin65` identifies
@@ -164,6 +175,9 @@ operations; those costs and the final total-work join remain open.
 - `GCM65RankDescent65.lean` and its exact-name audit compiled under rc3 at
   `-M 2048`. The rank-pass and batch visit-cap theorems depend only on
   `propext`, `Classical.choice`, and `Quot.sound`.
+- `GCM65CallbackWork65.lean` and its four-name audit compiled under rc3 at
+  `-M 2048`. The accepted-only callback trace, map-row XOR count and joint
+  XOR bit-position cap depend only on standard Lean axioms.
 - `GCM65PacketWork65.lean`, `GCM65SourcePacketWorkJoin65.lean`, and their
   exact-name audit compiled under rc3 at `-M 2048`. The source-packet join
   uses the existing baseline decomposition, avoiding a larger import that
