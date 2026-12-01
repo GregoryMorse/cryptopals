@@ -132,6 +132,18 @@ full packet GHASH. AES/CTR, source call-count refinement, the other packet
 layouts, byte conversion, matrix construction and solver bit operations
 remain outside this GHASH subtotal.
 
+`GCM65MapBuildCost65` and `GCM65MapBuildSourceJoin65` now count the actual
+cached Frobenius and editable-bit map construction. They prove that each
+counted field multiplication returns the existing source column, including
+the exact `inputBitWord` shift. Across one cached 2,176-map construction
+and both affine length-map builds, the 280,960 field multiplications cost
+at most 27,691,417,600 charged bit positions. The C# column-to-row loops
+perform exactly 35,684,352 output-bit tests; the Python low-bit loops visit
+at most that many set bits. The extra affine map is counted because the
+independent challenge audit constructs it again. The visit bound does not
+yet charge Python/C# row ORs, shifts, allocations or arbitrary-precision
+operations; those costs and the final total-work join remain open.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -157,6 +169,10 @@ remain outside this GHASH subtotal.
   uses the existing baseline decomposition, avoiding a larger import that
   exhausted the 2 GiB limit. All five audited declarations depend only on
   standard Lean axioms.
+- `GCM65MapBuildCost65.lean`, `GCM65MapBuildSourceJoin65.lean`, and their
+  exact-name audit compiled under rc3 at `-M 2048`. Thirteen exact
+  declarations include both full-challenge map-cost and transpose-count
+  theorems; only standard Lean axioms appear.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

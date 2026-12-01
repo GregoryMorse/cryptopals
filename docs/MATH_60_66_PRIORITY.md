@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-Updated 2026-11-28. This orders the seven mathematical challenge results from
+Updated 2026-12-01. This orders the seven mathematical challenge results from
 the completed result through the smallest remaining join to the largest.
 It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
@@ -40,6 +40,10 @@ charges the exact Python/C# extended-packet GHASH block lists at most
 12,935,332,224 bit-position units each and gives a seven-call conditional
 subtotal of 90,547,325,568. AES/CTR, other packet layouts and the full
 source-count/work composition remain open.
+The cached map build and both affine length-map builds now have a checked
+27,691,417,600-bit-position field-multiplication subtotal; Python/C#
+transpose loops have a checked 35,684,352-test/visit bound. Row-operation
+bit charges and the total work composition are still open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
