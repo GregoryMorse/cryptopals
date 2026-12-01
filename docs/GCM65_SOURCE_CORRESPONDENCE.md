@@ -196,9 +196,10 @@ rounds remain to be composed.
 `GCM65SolverBitWork65` charges the source-shaped solver loop categories
 separately: input preparation, pivot-column visits, pivot search, row sweep,
 inconsistency rejection, particular extraction, free-column scan and
-nullspace inner steps. Each word primitive is charged at the maximum
-2,177-bit augmented-row width, including the optional 2,176-bit provenance
-XOR in the sweep. The checked inequality gives at most 309,478,140,160
+nullspace inner steps. Each word primitive is charged at the larger of the
+augmented-row width and the number of source equations, so provenance masks
+are fully covered. For the two affine solves this width is 2,177 bits;
+the checked inequality gives at most 309,478,140,160
 charged bit positions across both solves from the existing 28,431,616-visit
 cap. This is a fixed-width bit-position model, not an arbitrary-precision
 runtime bound. The category-to-host-loop correspondence is documented by
@@ -210,9 +211,10 @@ array management and the complete host-to-cost join remain in F20-T4.
 `GCM65FallbackSolveWork65` applies the generic complete packed-solver
 visit theorem and the source-loop charge to every homogeneous solve in
 the fallback. Each round can attempt the preferred forced prefix and then
-the 16-row route; the first has at most `31*128 = 3968` equations. Two
-possible solves across at most 127 rounds have a checked
-60,875,632,823,040-bit-position source-shaped cap. The controller join
+the 16-row route; the first has at most `31*128 = 3968` equations. Provenance
+masks may therefore have 3,968 bits, wider than the 2,177-bit augmented
+rows. Two possible solves across at most 127 rounds have a checked
+110,957,515,407,360-bit-position source-shaped cap. The controller join
 derives the preferred-prefix bound from the host formula and removes the
 round and candidate-count premises using the existing controller and
 rank-nullity theorems. This covers the two source solve calls per round,

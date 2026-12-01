@@ -59,7 +59,7 @@ theorem fallback_solve_from_recovery (observe : Nat → Bool)
       rowCounts matrix values
     fallbackSolveBudget (recover observe).rounds candidates
       (fun round => preferredForced (candidates round)) ≤
-        60875632823040 := by
+        110957515407360 := by
   dsimp only
   exact fallback_solve_budget_cap (recover observe).rounds
     (solverCandidateCounts (recover observe).rounds rowCounts matrix values)

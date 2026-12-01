@@ -11,7 +11,8 @@ open Cryptopals.PackedAffineWork
 `rows` equations, from the generic controller visit bound and the separately
 checked source-loop primitive accounting. -/
 def solveRowBitBudget (rows : Nat) : Nat :=
-  2177 * 5 * ((2 * 2176 + 2) * rows + 2176 ^ 2 + 3 * 2176)
+  max 2177 rows *
+    (5 * ((2 * 2176 + 2) * rows + 2176 ^ 2 + 3 * 2176))
 
 theorem packed_solve_bit_units_le {rows : Nat}
     (matrix values : Fin rows → Nat) :
@@ -19,21 +20,28 @@ theorem packed_solve_bit_units_le {rows : Nat}
   have source := source_shape_bit_units_le 2176 matrix values
   have visits := complete_visit_bound 2176 matrix values
   unfold solveRowBitBudget
-  omega
+  exact le_trans source (Nat.mul_le_mul_left _
+    (Nat.mul_le_mul_left 5 visits))
+
+theorem solve_row_bit_budget_cap (rows : Nat) (rowBound : rows ≤ 3968) :
+    solveRowBitBudget rows ≤ 436840611840 := by
+  have widthBound : max 2177 rows ≤ 3968 := by omega
+  have visitBound :
+      (2 * 2176 + 2) * rows + 2176 ^ 2 + 3 * 2176 ≤ 22018176 := by
+    omega
+  unfold solveRowBitBudget
+  calc
+    max 2177 rows *
+        (5 * ((2 * 2176 + 2) * rows + 2176 ^ 2 + 3 * 2176)) ≤
+      3968 * (5 * 22018176) :=
+        Nat.mul_le_mul widthBound (Nat.mul_le_mul_left 5 visitBound)
+    _ = 436840611840 := by decide
 
 theorem bounded_solve_bit_units_le {rows : Nat}
     (matrix values : Fin rows → Nat) (rowBound : rows ≤ 3968) :
-    sourceShapeBitUnits 2176 matrix values ≤ 239667845760 := by
+    sourceShapeBitUnits 2176 matrix values ≤ 436840611840 := by
   have cost := packed_solve_bit_units_le matrix values
-  calc
-    sourceShapeBitUnits 2176 matrix values ≤ solveRowBitBudget rows := cost
-    _ ≤ solveRowBitBudget 3968 := by
-      unfold solveRowBitBudget
-      apply Nat.mul_le_mul_left
-      apply Nat.add_le_add_right
-      apply Nat.add_le_add_right
-      exact Nat.mul_le_mul_left _ rowBound
-    _ = 239667845760 := by decide
+  exact le_trans cost (solve_row_bit_budget_cap rows rowBound)
 
 /-- The first recovery attempt uses at most 31 forced tag rows. The second
 uses 16; the candidate basis has at most 128 vectors. Both attempts solve
@@ -45,14 +53,16 @@ def roundSolveBudget (candidateCount preferredForced : Nat) : Nat :=
 theorem round_solve_budget_cap (candidateCount preferredForced : Nat)
     (candidateBound : candidateCount ≤ 128)
     (forcedBound : preferredForced ≤ 31) :
-    roundSolveBudget candidateCount preferredForced ≤ 479335691520 := by
-  unfold roundSolveBudget solveRowBitBudget
+    roundSolveBudget candidateCount preferredForced ≤ 873681223680 := by
   have firstRows : preferredForced * candidateCount ≤ 3968 := by
     calc
       preferredForced * candidateCount ≤ 31 * 128 :=
         Nat.mul_le_mul forcedBound candidateBound
       _ = 3968 := by decide
   have secondRows : 16 * candidateCount ≤ 3968 := by omega
+  have first := solve_row_bit_budget_cap _ firstRows
+  have second := solve_row_bit_budget_cap _ secondRows
+  unfold roundSolveBudget
   omega
 
 def fallbackSolveBudget (rounds : Nat)
@@ -66,17 +76,17 @@ theorem fallback_solve_budget_cap (rounds : Nat)
     (candidateBound : ∀ round, candidateCounts round ≤ 128)
     (forcedBound : ∀ round, preferredForced round ≤ 31) :
     fallbackSolveBudget rounds candidateCounts preferredForced ≤
-      60875632823040 := by
+      110957515407360 := by
   have each :
       fallbackSolveBudget rounds candidateCounts preferredForced ≤
-        ∑ _round : Fin rounds, 479335691520 := by
+        ∑ _round : Fin rounds, 873681223680 := by
     unfold fallbackSolveBudget
     apply Finset.sum_le_sum
     intro round _
     exact round_solve_budget_cap _ _
       (candidateBound round) (forcedBound round)
-  have sumEq : (∑ _round : Fin rounds, 479335691520) =
-      rounds * 479335691520 := by simp
+  have sumEq : (∑ _round : Fin rounds, 873681223680) =
+      rounds * 873681223680 := by simp
   rw [sumEq] at each
   omega
 

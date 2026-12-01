@@ -68,10 +68,12 @@ checked join obtains the 127-round and 128-candidate bounds directly from
 the finite controller and packed-solver rank-nullity theorem, uniformly
 over the round matrices.
 The two possible homogeneous solves in each of those rounds now have a
-checked 60,875,632,823,040-bit-position source-shaped cap. This joins
+checked 110,957,515,407,360-bit-position source-shaped cap. This joins
 the generic solver visit theorem to the source loop charge and derives
-the preferred forced-prefix bound from the host formula. Ordinary
-knowledge-rank passes outside the accepted-query callback now have a
+the preferred forced-prefix bound from the host formula. The charge uses
+the larger of augmented-row and provenance-mask widths; an earlier
+2,177-bit-only fallback estimate was undercharged and has been replaced.
+Ordinary knowledge-rank passes outside the accepted-query callback now have a
 checked 102,473,662,464-bit-position bound under explicit source pass-count,
 row-count and width premises. Basis certificates, signature-rank checks,
 non-XOR callback costs and full host-trace composition remain open.
