@@ -92,6 +92,11 @@ controller cap. A separate checked nested-loop theorem counts at most
 coordinate-product visits, across both attempts in every round. This is a
 mathematical visit count; host integer-operation costs and the final source
 composition remain open.
+The certificate's forced and recomputed residual rows now have a checked
+17,686,528 large-dot cap, its effect signatures an 8,843,264 field-dot cap,
+and its `MapForTweak` calls a 153,943,539,712 XOR-bit-position cap across the
+same controller. Signature rank solving, packing, membership/hash costs,
+integer shifts, and the complete source composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

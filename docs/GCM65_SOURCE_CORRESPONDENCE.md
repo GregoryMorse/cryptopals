@@ -256,6 +256,18 @@ cost of Python big-integer shifts, C# `BigInteger` conversion, or library
 `bit_count`/`PopCount`, and does not charge signature packing or certification.
 The theorem's active-rank premise and the host-to-model trace remain explicit.
 
+`GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
+loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced
+equations and recomputed residual rows together cover exactly 32 output rows
+per candidate, yielding at most 69,632 dot calls per attempt and 17,686,528
+across two attempts and 127 rounds. The field-word signature loop contributes
+at most 8,843,264 further 128-coordinate dots. The `MapForTweak` source loop
+visits at most 2,176 selected variables and XORs 128 field rows for each of
+at most 17 window tweaks; the checked aggregate is 153,943,539,712 XOR bit
+positions. These bounds derive widths and candidate counts from the active
+round controller premise. They exclude the signature rank solve, packing,
+big-integer shift costs, and the complete host trace.
+
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most
 five full `authenticate`/`Authenticate` checks, and read the authentication
