@@ -114,8 +114,19 @@ at most 545,456,783,360 pivot visits under explicit premises of at most
 `improves_rank` callback runs only after an accepted observation; its input
 combines at most 128 known rows with at most 128 difference rows. The Lean
 aggregate theorem does not itself prove the host-to-controller callback
-count, count the rank passes outside that callback, or charge big-integer
-XOR/bit-length work. Those joins remain in F20-T4.
+count or charge big-integer XOR/bit-length work. Those joins remain in F20-T4.
+
+`GCM65FallbackKnowledgeRankWork65` separately counts the ordinary
+`independent_rows`/`Independent` calls outside the accepted-query callback.
+Both hosts make one loop-condition pass per round plus a terminal pass, one
+normalization and one post-update pass per round, and one pass each during
+final-key resolution and returned-rank extraction: `3*rounds + 3` passes.
+At most 32 new 128-bit rows enter `knowledge` per round. Under these
+source-count and row-width premises, the checked mutable-basis model
+charges all ordinary passes at most 102,473,662,464 bit positions for
+at most 127 rounds. This includes a four-primitive 128-bit allowance per
+pivot visit and one 128-bit preparation allowance per input row. A direct
+host trace and dictionary/list allocation costs remain outside the theorem.
 
 `GCM65CallbackWork65` now models the source's Boolean query trace: a rank
 callback is eligible only after an accepted response. Every accepted tweak
@@ -246,6 +257,9 @@ allocation and the non-packet recovery work remain outside the subtotal.
 - `GCM65RankDescent65.lean` and its exact-name audit compiled under rc3 at
   `-M 2048`. The rank-pass and batch visit-cap theorems depend only on
   `propext`, `Classical.choice`, and `Quot.sound`.
+- `GCM65FallbackKnowledgeRankWork65.lean` and its five-name audit compiled
+  under rc3 at `-M 2048`; only standard Lean axioms appear. The theorem
+  keeps the source pass-count and row-length conditions explicit.
 - `GCM65CallbackWork65.lean` and its four-name audit compiled under rc3 at
   `-M 2048`. The accepted-only callback trace, map-row XOR count and joint
   XOR bit-position cap depend only on standard Lean axioms.
