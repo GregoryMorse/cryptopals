@@ -158,8 +158,12 @@ operations; those costs and the final total-work join remain open.
 `GCM65DependencyWork65` counts all 17 × 128 source-shaped dependency
 equations. Its counted equation has the same coefficients as the existing
 manual shifted-dot proof route and performs exactly 606,076,928 iterations
-of the 128-bit parity loop over its 2,176-variable matrix. Row packing,
-shift and allocation charges are separate.
+of the 128-bit parity loop over its 2,176-variable matrix. The source-shaped
+charge uses seven 128-bit primitives per parity iteration and two
+2,176-bit primitives per coefficient pack. It gives exactly
+563,651,543,040 charged bit positions for the manual route. The fast
+popcount route, array allocation and index management are outside this
+fixed-width model.
 
 `GCM65SolverBitWork65` charges the source-shaped solver loop categories
 separately: input preparation, pivot-column visits, pivot search, row sweep,

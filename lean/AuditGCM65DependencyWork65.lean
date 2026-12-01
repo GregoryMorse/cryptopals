@@ -6,8 +6,12 @@ set_option autoImplicit false
 #check Cryptopals.GCM65DependencyWork65.counted_candidate_shifted_coefficient
 #check Cryptopals.GCM65DependencyWork65.counted_candidate_bit_visits
 #check Cryptopals.GCM65DependencyWork65.dependency_bit_visits_exact
+#check Cryptopals.GCM65DependencyWork65.dependency_cells_exact
+#check Cryptopals.GCM65DependencyWork65.dependency_source_shape_bit_units_exact
 
 #print axioms Cryptopals.GCM65DependencyWork65.counted_candidate_result
 #print axioms Cryptopals.GCM65DependencyWork65.counted_candidate_shifted_coefficient
 #print axioms Cryptopals.GCM65DependencyWork65.counted_candidate_bit_visits
 #print axioms Cryptopals.GCM65DependencyWork65.dependency_bit_visits_exact
+#print axioms Cryptopals.GCM65DependencyWork65.dependency_cells_exact
+#print axioms Cryptopals.GCM65DependencyWork65.dependency_source_shape_bit_units_exact

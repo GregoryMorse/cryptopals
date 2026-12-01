@@ -48,7 +48,8 @@ accepted-query theorem caps edit-map and rank-reduction XOR work at
 663,275,448,565,760 bit positions under explicit source-trace and row
 premises; other primitive costs remain open.
 The dependency-equation route now has a checked 606,076,928-iteration
-manual parity count. Separate checked source-shaped solver category charges
+manual parity count and a 563,651,543,040-bit-position source-shaped
+charge including coefficient packing. Separate checked solver category charges
 bound both packed solves by 309,478,140,160 bit positions, and the
 homogeneous certificate replay by 10,303,307,776 XOR bit positions.
 These are component bounds; the complete host-to-cost join is still open.

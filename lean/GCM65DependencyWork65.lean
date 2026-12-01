@@ -51,4 +51,24 @@ theorem dependency_bit_visits_exact :
     dependencyBitVisits = 606076928 := by
   norm_num [dependencyBitVisits, counted_candidate_bit_visits]
 
+/-- Each of the 2,176 equations packs 2,176 Boolean coefficients. -/
+def dependencyCells : Nat :=
+  ∑ _output : Fin 17, ∑ _candidate : Fin 128,
+    ∑ _position : Fin 2176, 1
+
+theorem dependency_cells_exact : dependencyCells = 4734976 := by
+  norm_num [dependencyCells]
+
+/-- Manual 128-bit dot: two shifts, two masks, one one-bit product, one
+parity addition and one reduction per input bit. Packing a coefficient
+charges one at-most-2,176-bit shift and one OR. The fast popcount route
+may be used by the hosts; this is its independent manual proof route. -/
+def dependencySourceShapeBitUnits : Nat :=
+  (7 * 128) * dependencyBitVisits + (2 * 2176) * dependencyCells
+
+theorem dependency_source_shape_bit_units_exact :
+    dependencySourceShapeBitUnits = 563651543040 := by
+  norm_num [dependencySourceShapeBitUnits,
+    dependency_bit_visits_exact, dependency_cells_exact]
+
 end Cryptopals.GCM65DependencyWork65
