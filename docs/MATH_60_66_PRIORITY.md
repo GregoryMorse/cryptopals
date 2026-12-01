@@ -75,6 +75,12 @@ knowledge-rank passes outside the accepted-query callback now have a
 checked 102,473,662,464-bit-position bound under explicit source pass-count,
 row-count and width premises. Basis certificates, signature-rank checks,
 non-XOR callback costs and full host-trace composition remain open.
+The source preferred-prefix formula is now checked to stay at least 16
+for every nonempty 128-column nullspace basis; the search window is at
+most 17-dimensional. Rank-nullity now supplies at least two candidates
+for any active solver state below rank 127. This enables a finite bound
+on the explicit-span
+and signature fallback, which is the next component.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

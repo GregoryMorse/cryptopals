@@ -19,6 +19,38 @@ theorem preferred_forced_le_31 (candidateCount : Nat) :
   unfold preferredForced
   exact Nat.min_le_left _ _
 
+/-- A nonempty nullspace of a 128-column system has at most 128 basis
+vectors. Hence 2,176 divided by its size is at least 17, and the source
+preferred prefix remains between 16 and 31. The second attempt uses 16. -/
+theorem preferred_forced_ge_16 (candidateCount : Nat)
+    (positive : 0 < candidateCount) (atMost : candidateCount ≤ 128) :
+    16 ≤ preferredForced candidateCount := by
+  have product : 17 * candidateCount ≤ 2176 := by omega
+  have quotient : 17 ≤ 2176 / candidateCount :=
+    (Nat.le_div_iff_mul_le positive).2 product
+  unfold preferredForced
+  omega
+
+theorem preferred_window_width_le_17 (candidateCount : Nat)
+    (positive : 0 < candidateCount) (atMost : candidateCount ≤ 128) :
+    33 - preferredForced candidateCount ≤ 17 := by
+  have lower := preferred_forced_ge_16 candidateCount positive atMost
+  omega
+
+theorem active_solver_window_width_le_17 (rounds : Nat)
+    (rowCounts : Fin rounds → Nat)
+    (matrix values : (round : Fin rounds) → Fin (rowCounts round) → Nat)
+    (round : Fin rounds)
+    (activeRank :
+      (Cryptopals.PackedAffineController.result 128
+        (matrix round) (values round)).rank < 127) :
+    33 - preferredForced
+      (solverCandidateCounts rounds rowCounts matrix values round) ≤ 17 := by
+  have atLeastTwo := active_solver_candidate_count_ge_two
+    rounds rowCounts matrix values round activeRank
+  exact preferred_window_width_le_17 _ (by omega)
+    (solver_candidate_count_le_128 rounds rowCounts matrix values round)
+
 theorem fallback_solve_from_recovery (observe : Nat → Bool)
     (rowCounts : Fin (recover observe).rounds → Nat)
     (matrix values : (round : Fin (recover observe).rounds) →

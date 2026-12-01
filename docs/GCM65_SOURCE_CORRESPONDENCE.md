@@ -218,6 +218,14 @@ round and candidate-count premises using the existing controller and
 rank-nullity theorems. This covers the two source solve calls per round,
 not the separate basis certificate, signature construction, rank passes
 or host-to-controller trace.
+For a nonempty basis of at most 128 vectors, the checked source preferred
+prefix `min(31, 2176 // basis_size - 1)` lies between 16 and 31. Its
+search-window dimension `33 - forced` is therefore at most 17; the second
+source attempt also uses 16 forced bits. A further rank-nullity theorem
+derives at least two candidates from any active 128-column solver state
+with rank below 127, so the active-round window theorem needs only that
+rank condition. This bound is required before charging the explicit-span
+fallback and signature loops.
 
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most
@@ -286,11 +294,14 @@ allocation and the non-packet recovery work remain outside the subtotal.
 - `GCM65FallbackDependencyRankJoin65.lean` and
   `GCM65FallbackDependencyControllerJoin65.lean` compiled and passed their
   exact-name audits at `-M 2048`. The combined theorem takes no round-count
-  or candidate-count premise and uses only standard Lean axioms.
+  or candidate-count premise. The rank-join audit also checks the active
+  solver's at-least-two-candidates lemma. Only standard Lean axioms appear.
 - `GCM65FallbackSolveWork65.lean` and
   `GCM65FallbackSolveControllerJoin65.lean` compiled and passed their
   exact-name audits at `-M 2048`; all dependencies are standard Lean
-  axioms. The generic theorem covers arbitrary packed input rows.
+  axioms. The generic theorem covers arbitrary packed input rows. The
+  controller-join audit also checks the preferred-prefix lower bound and
+  17-dimensional window cap.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed
