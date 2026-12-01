@@ -1,4 +1,5 @@
 import GCM64RecoveryTrace
+import GCM64PackedCandidateCountBridge
 import GCM65ExplicitSpanWork65
 import GCM65FallbackSignatureVisits65
 
@@ -14,6 +15,7 @@ open Cryptopals.GCM64CandidateBasis
 open Cryptopals.GCM65ExplicitSpanWork65
 open Cryptopals.GCM65FallbackSolveControllerJoin65
 open Cryptopals.GCM65FallbackSignatureVisits65
+open Cryptopals.GCM64PackedCandidateCountBridge
 
 def tracedCandidateCount (observe : Nat → Bool)
     (round : Fin (recoveryInputs observe).length) : Nat :=
@@ -26,6 +28,14 @@ theorem traced_candidate_count_bounds (observe : Nat → Bool)
   have bounds := recoveryInput_count_bounds observe round
   unfold tracedCandidateCount
   omega
+
+theorem traced_candidate_count_eq_packed_basis_length (observe : Nat → Bool)
+    (round : Fin (recoveryInputs observe).length) :
+    tracedCandidateCount observe round =
+      (Cryptopals.PackedAffineComplete.basisList 128
+        ((recoveryInputs observe).get round).get (fun _ => 0)).length := by
+  unfold tracedCandidateCount
+  exact candidate_count_eq_packed_basis_length _
 
 theorem traced_span_xor_bit_work_le (observe : Nat → Bool)
     (signatures : Fin (recoveryInputs observe).length → Fin 2 → List Nat) :

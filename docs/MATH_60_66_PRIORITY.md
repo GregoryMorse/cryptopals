@@ -103,6 +103,9 @@ lie in 2 through 128. Substituting these recorded counts removes the
 arbitrary active-rank premise from the controller-level span and signature
 visit bounds. The abstract-trace to Python/C# `knowledge` correspondence is
 still a separate full-result obligation.
+The controller's candidate count is now proved equal to the independent
+packed affine solver's nullspace basis length on the same row input; this
+removes a mathematical mismatch between the trace and solver models.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

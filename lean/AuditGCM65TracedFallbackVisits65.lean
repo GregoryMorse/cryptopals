@@ -3,5 +3,6 @@ import GCM65TracedFallbackVisits65
 #print axioms Cryptopals.GCM64OptimizedController.runInputs_active
 #print axioms Cryptopals.GCM64OptimizedController.runInputs_length
 #print axioms Cryptopals.GCM64OptimizedController.recoveryInputs_counts
+#print axioms Cryptopals.GCM65TracedFallbackVisits65.traced_candidate_count_eq_packed_basis_length
 #print axioms Cryptopals.GCM65TracedFallbackVisits65.traced_span_xor_bit_work_le
 #print axioms Cryptopals.GCM65TracedFallbackVisits65.traced_signature_bit_tests_le

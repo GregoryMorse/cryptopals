@@ -265,6 +265,12 @@ Those two controller-level bounds therefore no longer require arbitrary
 per-round matrices or an externally supplied active-rank premise. The
 correspondence between each recorded abstract input and the Python/C#
 `knowledge`/nullspace state remains part of the full host refinement.
+`GCM64PackedCandidateCountBridge` proves that the finite controller count
+equals the packed affine solver's nullspace basis length on the same
+128-column row system, by equality of their exact row-map ranks. The traced
+fallback theorem now records this equality at every active round. The
+remaining correspondence is the identification of those mathematical rows
+with the mutable Python/C# `knowledge` arrays after each accepted packet.
 
 `GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
 loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced
