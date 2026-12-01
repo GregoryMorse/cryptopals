@@ -422,6 +422,16 @@ allocation and the non-packet recovery work remain outside the subtotal.
   mathematical exhaustion event under its stated certificate premises.
   The concrete host solver outputs and runtime validation still need to be
   connected to those premises.
+- `GCM64PairedRankCertificate.lean` and `GCM64SourceWindowCertificate.lean`
+  compile at `-M 2048`; their joint fifteen-name audit reports only
+  `propext`, `Classical.choice`, and `Quot.sound`. The source's selected
+  tweak/signature pairs have full indexed rank. Under the checked packed
+  nullspace-basis premises, the fixed-16 early-return proposal satisfies
+  every field of `GCM64OptimizedSelection.Valid`, including nonzero bounded
+  tweaks, forced equations, and residual rank. This closes the fallback's
+  mathematical validator and exhaustion conditions. Matching the concrete
+  Python/C# solver's returned basis and certificate checks to those premises
+  remains a source correspondence obligation.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -429,7 +439,7 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to join the concrete solver certificate and selector validation to `Valid`, then
+to join the concrete solver certificate to the proved fallback `Valid`, then
 finish one practical bit-work bound covering matrix construction, both packed
 solves, accepted-query rank checks, byte edits and packet authentication,
 followed by the final fresh exact-source Lean audit. The local cache has the dependency
