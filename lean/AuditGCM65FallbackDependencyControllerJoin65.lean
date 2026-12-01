@@ -1,0 +1,6 @@
+import GCM65FallbackDependencyControllerJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65FallbackDependencyControllerJoin65.fallback_dependency_from_recovery
+#print axioms Cryptopals.GCM65FallbackDependencyControllerJoin65.fallback_dependency_from_recovery

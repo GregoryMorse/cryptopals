@@ -165,6 +165,23 @@ charge uses seven 128-bit primitives per parity iteration and two
 popcount route, array allocation and index management are outside this
 fixed-width model.
 
+`GCM65FallbackDependencyWork65` extends that same manual construction charge
+to the entire Challenge 64 recovery called by Challenge 65. In each round,
+the preferred forced-prefix system has at most 31 tag rows and the second
+attempt has 16. Each attempt can build a full 32-row residual system once
+for progress-window fallback and once for certification. Thus at most
+`31 + 16 + 4*32 = 175` output-row/candidate combinations occur per round.
+For at most 127 rank-increasing rounds and at most 128 candidate directions
+in each round, the checked source-shaped charge is at most
+736,891,502,592,000 bit positions. The theorem links its generic charge
+back to the exact 17-by-128 affine matrix charge. Two further checked joins
+discharge its count premises: the packed 128-column solver gives at most
+128 nullspace candidates for any admitted round matrix, and the finite
+controller gives at most 127 rounds. The final theorem is uniform in the
+round matrices and Boolean observation function. A host-to-controller
+trace and the solver, certificate, signature and rank costs of these
+rounds remain to be composed.
+
 `GCM65SolverBitWork65` charges the source-shaped solver loop categories
 separately: input preparation, pivot-column visits, pivot search, row sweep,
 inconsistency rejection, particular extraction, free-column scan and
@@ -237,6 +254,13 @@ allocation and the non-packet recovery work remain outside the subtotal.
 - `GCM65AESPacketWork65.lean` and its seven-name audit compiled under rc3 at
   `-M 2048`; the exact call-count and auxiliary-cost arithmetic use no
   axioms, and the composed packet theorem uses only standard Lean axioms.
+- `GCM65FallbackDependencyWork65.lean` and its three-name audit compiled at
+  `-M 2048`; all dependencies are standard Lean axioms. The generic charge
+  specializes exactly to the already checked affine dependency charge.
+- `GCM65FallbackDependencyRankJoin65.lean` and
+  `GCM65FallbackDependencyControllerJoin65.lean` compiled and passed their
+  exact-name audits at `-M 2048`. The combined theorem takes no round-count
+  or candidate-count premise and uses only standard Lean axioms.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

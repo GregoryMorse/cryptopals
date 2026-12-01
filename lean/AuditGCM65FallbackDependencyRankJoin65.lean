@@ -1,0 +1,9 @@
+import GCM65FallbackDependencyRankJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65FallbackDependencyRankJoin65.solver_candidate_count_le_128
+#check Cryptopals.GCM65FallbackDependencyRankJoin65.fallback_dependency_from_packed_solver
+
+#print axioms Cryptopals.GCM65FallbackDependencyRankJoin65.solver_candidate_count_le_128
+#print axioms Cryptopals.GCM65FallbackDependencyRankJoin65.fallback_dependency_from_packed_solver

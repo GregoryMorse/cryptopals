@@ -1,0 +1,11 @@
+import GCM65FallbackDependencyWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65FallbackDependencyWork65.affine_dependency_charge_matches
+#check Cryptopals.GCM65FallbackDependencyWork65.round_dependency_bit_units_cap
+#check Cryptopals.GCM65FallbackDependencyWork65.fallback_dependency_bit_units_cap
+
+#print axioms Cryptopals.GCM65FallbackDependencyWork65.affine_dependency_charge_matches
+#print axioms Cryptopals.GCM65FallbackDependencyWork65.round_dependency_bit_units_cap
+#print axioms Cryptopals.GCM65FallbackDependencyWork65.fallback_dependency_bit_units_cap

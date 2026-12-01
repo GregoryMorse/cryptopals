@@ -59,6 +59,14 @@ the seven GHASH source lists and block limits. The default library AES
 route remains the efficient host variant; it is outside this manual
 arithmetic certificate. Non-packet recovery work and the full source
 composition remain open.
+The fallback recovery's source-shaped dependency-matrix construction now
+has a checked 736,891,502,592,000-bit-position cap across at most 127
+rounds, including both forced-prefix attempts and all possible full-row
+window/certificate rebuilds. The per-round solves, signatures, remaining
+rank passes and source-to-cost composition are still open. A further
+checked join obtains the 127-round and 128-candidate bounds directly from
+the finite controller and packed-solver rank-nullity theorem, uniformly
+over the round matrices.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
