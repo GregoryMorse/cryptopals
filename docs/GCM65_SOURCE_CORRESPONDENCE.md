@@ -256,6 +256,16 @@ cost of Python big-integer shifts, C# `BigInteger` conversion, or library
 `bit_count`/`PopCount`, and does not charge signature packing or certification.
 The theorem's active-rank premise and the host-to-model trace remain explicit.
 
+`GCM64RecoveryTrace.runInputs` now records the active input rows of the
+finite controller. Lean proves its length equals the controller's round count,
+including a failed scan as one round, and proves every recorded input has
+between 2 and 128 candidates. `GCM65TracedFallbackVisits65` substitutes those
+actual controller counts into the span and residual-signature visit theorems.
+Those two controller-level bounds therefore no longer require arbitrary
+per-round matrices or an externally supplied active-rank premise. The
+correspondence between each recorded abstract input and the Python/C#
+`knowledge`/nullspace state remains part of the full host refinement.
+
 `GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
 loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced
 equations and recomputed residual rows together cover exactly 32 output rows

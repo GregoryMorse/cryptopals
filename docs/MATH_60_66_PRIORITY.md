@@ -97,6 +97,12 @@ The certificate's forced and recomputed residual rows now have a checked
 and its `MapForTweak` calls a 153,943,539,712 XOR-bit-position cap across the
 same controller. Signature rank solving, packing, membership/hash costs,
 integer shifts, and the complete source composition remain open.
+The finite controller now has a checked active-input trace whose length is
+exactly its round count, including a failed scan, and whose candidate counts
+lie in 2 through 128. Substituting these recorded counts removes the
+arbitrary active-rank premise from the controller-level span and signature
+visit bounds. The abstract-trace to Python/C# `knowledge` correspondence is
+still a separate full-result obligation.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
