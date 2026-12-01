@@ -432,6 +432,15 @@ allocation and the non-packet recovery work remain outside the subtotal.
   mathematical validator and exhaustion conditions. Matching the concrete
   Python/C# solver's returned basis and certificate checks to those premises
   remains a source correspondence obligation.
+- `PackedAffineBasisFreeMinor.lean` and `GCM64PackedSolverFallback.lean`
+  compile at `-M 2048`; their six-name audit reports only `propext`,
+  `Classical.choice`, and `Quot.sound`. The computed packed affine solver
+  output has the one-hot free-column minor, bounded basis vectors, forced-row
+  annihilation, and exact rank-nullity. These discharge the prior basis
+  premises and prove a `Valid` fixed-16 fallback for every active candidate
+  state. The remaining source correspondence is to show that Python/C#
+  `solve_affine`/`BinaryMatrix.Solve` and their certificate checks produce the
+  modeled packed result; the complete practical work composition remains open.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -439,7 +448,7 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to join the concrete solver certificate to the proved fallback `Valid`, then
+to join the concrete Python/C# solver to the checked packed result, then
 finish one practical bit-work bound covering matrix construction, both packed
 solves, accepted-query rank checks, byte edits and packet authentication,
 followed by the final fresh exact-source Lean audit. The local cache has the dependency
