@@ -405,9 +405,15 @@ allocation and the non-packet recovery work remain outside the subtotal.
   affine rank are proved equal to the complete-controller rank for the same
   signature list. The corresponding source checks therefore supply the rank
   component of `Valid` when the stated length, nonzero/bounded-tweak, and
-  forced-zero premises hold. This does not yet identify every host-generated
-  signature list with the Lean signature function or prove that both source
-  selector branches always return a certified window.
+  forced-zero premises hold. The next theorem identifies the checked
+  signature inputs; selector return remains a separate obligation.
+- `GCM64SourceSignatureGeneral.lean` and its four-name audit compile under
+  Lean 4.35.0-rc3 at `-M 2048`, using only standard Lean axioms. The literal
+  row-by-row residual signature and its list are equal to the packed Lean
+  signature for every allowed forced prefix. Each host's explicit comparison
+  of its optimized effect signature against that row-by-row signature now
+  supplies the input identity needed by the rank bridge. Selector branch
+  admission and guaranteed return remain to be joined.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -415,7 +421,7 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to join every host-generated signature and selector branch to `Valid`, then
+to join selector admission and guaranteed return to `Valid`, then
 finish one practical bit-work bound covering matrix construction, both packed
 solves, accepted-query rank checks, byte edits and packet authentication,
 followed by the final fresh exact-source Lean audit. The local cache has the dependency
