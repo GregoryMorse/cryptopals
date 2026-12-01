@@ -275,9 +275,12 @@ That identification is by kernel, not list equality: the hosts retain raw
 appended rows while the controller canonicalizes. The checked
 `GCM64KnowledgeKernelBridge.shared_actions_preserve_knowledge` and
 `shared_actions_preserve_candidate_count` cover arbitrary shared accepted
-suffix sequences. The outstanding source join must show that the host's
-chosen levels/edits satisfy the controller action premises and that its
-computed suffix rows denote the Lean `assembledRow` values.
+suffix sequences. `GCM64HostSuffixRowEquality` now proves that the visible
+host `MapForTweak` rows equal the controller's `assembledRow` values, that
+the complete appended suffix lists agree, and that the raw/canonical kernel
+invariant holds after every shared literal host update. The outstanding
+source join must show that the host's chosen levels and edits satisfy the
+controller action premises.
 
 `GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
 loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced

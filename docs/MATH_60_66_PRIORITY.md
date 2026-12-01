@@ -109,7 +109,11 @@ removes a mathematical mismatch between the trace and solver models.
 The host/controller state comparison now has a checked all-round kernel
 invariant for any shared accepted edit sequence. The hosts retain raw rows;
 the controller canonicalizes. Their candidate counts agree under that
-invariant. Chosen-action and literal suffix-row correspondence remain open.
+invariant.
+The literal visible map rows and complete appended suffix list are now
+proved equal to the controller assembly for every bounded edit selector.
+The raw/canonical kernel invariant therefore covers the source-shaped row
+update; chosen-action correspondence remains open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

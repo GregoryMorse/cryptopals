@@ -62,7 +62,10 @@ accepted suffix. These lists need not be equal. The checked
 canonical append on the controller side preserve equal solution kernels and
 candidate counts for any shared sequence of accepted edits. Establishing
 that the two source routes select corresponding edits is a separate host
-refinement step; list equality is not used as a premise.
+refinement step; list equality is not used as a premise. The checked
+`GCM64HostSuffixRowEquality` now identifies every visible 128-bit source map
+row with the controller's `assembledRow`, proves the entire appended suffix
+list equal, and lifts the kernel/count invariant to that literal row update.
 
 ## All-state source selector argument
 
