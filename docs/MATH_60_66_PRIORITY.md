@@ -67,6 +67,12 @@ rank passes and source-to-cost composition are still open. A further
 checked join obtains the 127-round and 128-candidate bounds directly from
 the finite controller and packed-solver rank-nullity theorem, uniformly
 over the round matrices.
+The two possible homogeneous solves in each of those rounds now have a
+checked 60,875,632,823,040-bit-position source-shaped cap. This joins
+the generic solver visit theorem to the source loop charge and derives
+the preferred forced-prefix bound from the host formula. Basis
+certificates, signatures, other rank passes and full host-trace
+composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

@@ -1,0 +1,13 @@
+import GCM65FallbackSolveWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65FallbackSolveWork65.packed_solve_bit_units_le
+#check Cryptopals.GCM65FallbackSolveWork65.bounded_solve_bit_units_le
+#check Cryptopals.GCM65FallbackSolveWork65.round_solve_budget_cap
+#check Cryptopals.GCM65FallbackSolveWork65.fallback_solve_budget_cap
+
+#print axioms Cryptopals.GCM65FallbackSolveWork65.packed_solve_bit_units_le
+#print axioms Cryptopals.GCM65FallbackSolveWork65.bounded_solve_bit_units_le
+#print axioms Cryptopals.GCM65FallbackSolveWork65.round_solve_budget_cap
+#print axioms Cryptopals.GCM65FallbackSolveWork65.fallback_solve_budget_cap

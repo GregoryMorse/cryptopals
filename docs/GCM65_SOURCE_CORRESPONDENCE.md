@@ -196,6 +196,18 @@ the source comments, but no Lean theorem parses either host language.
 replay by 10,303,307,776 XOR bit positions. Other certificate checks,
 array management and the complete host-to-cost join remain in F20-T4.
 
+`GCM65FallbackSolveWork65` applies the generic complete packed-solver
+visit theorem and the source-loop charge to every homogeneous solve in
+the fallback. Each round can attempt the preferred forced prefix and then
+the 16-row route; the first has at most `31*128 = 3968` equations. Two
+possible solves across at most 127 rounds have a checked
+60,875,632,823,040-bit-position source-shaped cap. The controller join
+derives the preferred-prefix bound from the host formula and removes the
+round and candidate-count premises using the existing controller and
+rank-nullity theorems. This covers the two source solve calls per round,
+not the separate basis certificate, signature construction, rank passes
+or host-to-controller trace.
+
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most
 five full `authenticate`/`Authenticate` checks, and read the authentication
@@ -261,6 +273,10 @@ allocation and the non-packet recovery work remain outside the subtotal.
   `GCM65FallbackDependencyControllerJoin65.lean` compiled and passed their
   exact-name audits at `-M 2048`. The combined theorem takes no round-count
   or candidate-count premise and uses only standard Lean axioms.
+- `GCM65FallbackSolveWork65.lean` and
+  `GCM65FallbackSolveControllerJoin65.lean` compiled and passed their
+  exact-name audits at `-M 2048`; all dependencies are standard Lean
+  axioms. The generic theorem covers arbitrary packed input rows.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

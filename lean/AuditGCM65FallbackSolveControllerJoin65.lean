@@ -1,0 +1,9 @@
+import GCM65FallbackSolveControllerJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65FallbackSolveControllerJoin65.preferred_forced_le_31
+#check Cryptopals.GCM65FallbackSolveControllerJoin65.fallback_solve_from_recovery
+
+#print axioms Cryptopals.GCM65FallbackSolveControllerJoin65.preferred_forced_le_31
+#print axioms Cryptopals.GCM65FallbackSolveControllerJoin65.fallback_solve_from_recovery
