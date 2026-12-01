@@ -1,0 +1,15 @@
+import GCM64ComputedBasisCertificate
+
+set_option autoImplicit false
+
+#check Cryptopals.BinaryComputedPivotCertificate.computed_check
+#check Cryptopals.GCM64ComputedBasisCertificate.forced_matrix_bounded
+#check Cryptopals.GCM64ComputedBasisCertificate.two_computed_ranks_agree
+#check Cryptopals.GCM64ComputedBasisCertificate.solver_free_columns_nodup
+#check Cryptopals.GCM64ComputedBasisCertificate.solver_certificate_accepts
+
+#print axioms Cryptopals.BinaryComputedPivotCertificate.computed_check
+#print axioms Cryptopals.GCM64ComputedBasisCertificate.forced_matrix_bounded
+#print axioms Cryptopals.GCM64ComputedBasisCertificate.two_computed_ranks_agree
+#print axioms Cryptopals.GCM64ComputedBasisCertificate.solver_free_columns_nodup
+#print axioms Cryptopals.GCM64ComputedBasisCertificate.solver_certificate_accepts

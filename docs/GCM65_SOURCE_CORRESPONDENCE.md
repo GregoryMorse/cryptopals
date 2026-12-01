@@ -468,9 +468,21 @@ allocation and the non-packet recovery work remain outside the subtotal.
   proposal is `Valid`. The checker derives actual row rank from checked
   provenance and both one-hot minors, so this route need not trust a solver's
   claimed rank or exact pivot choices. The concrete Python/C# checker loops
-  still need a source correspondence proof, and their generated certificates
-  must be shown to pass on every active input before this proves no host
-  rejection event.
+  still need a source correspondence proof, and their generated outputs must
+  be matched to the accepted mathematical certificate before this proves no
+  host rejection event.
+- `BinaryComputedPivotCertificate.lean` proves that the computed full-row
+  reducer's pivot rows, source-row provenance masks, and pivot minor satisfy
+  the finite certificate's pivot checks. `GCM64ComputedBasisCertificate.lean`
+  combines those computed pivots with the homogeneous affine solver's
+  generated free-column basis. The two reducers' ranks agree by their existing
+  exact-rank theorems, so no pivot-choice equality is assumed. The resulting
+  finite `BinaryKernelCertificate.check` returns true for every candidate
+  list, without an acceptance hypothesis. Both modules compile under Lean
+  4.35.0-rc3 at `-M 2048`; the five-name audit reports only `propext`,
+  `Classical.choice`, and `Quot.sound`. The literal Python/C# checker loops
+  and solver-output bytes still need source correspondence, and the complete
+  host bit-work bound remains open.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -478,7 +490,7 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to join the concrete Python/C# certificate checks and guaranteed acceptance to the Lean model, then
+to match the concrete Python/C# certificate checks and generated outputs to the accepted Lean model, then
 finish one practical bit-work bound covering matrix construction, both packed
 solves, accepted-query rank checks, byte edits and packet authentication,
 followed by the final fresh exact-source Lean audit. The local cache has the dependency
