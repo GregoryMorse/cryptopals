@@ -53,6 +53,12 @@ charge including coefficient packing. Separate checked solver category charges
 bound both packed solves by 309,478,140,160 bit positions, and the
 homogeneous certificate replay by 10,303,307,776 XOR bit positions.
 These are component bounds; the complete host-to-cost join is still open.
+The unchanged packet call tree now has a checked manual AES/GHASH/CTR/
+conversion subtotal of 1,748,000,000,000 bit positions, conditional on
+the seven GHASH source lists and block limits. The default library AES
+route remains the efficient host variant; it is outside this manual
+arithmetic certificate. Non-packet recovery work and the full source
+composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

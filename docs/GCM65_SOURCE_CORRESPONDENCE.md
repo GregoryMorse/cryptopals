@@ -1,6 +1,6 @@
 # Challenge 65 source correspondence and remaining gate
 
-Updated 2026-11-27. This is an algorithmic review of the Python and C#
+Updated 2026-12-01. This is an algorithmic review of the Python and C#
 implementations against the checked Lean mathematics. It is not a proof of
 either language's syntax or standard library. F20-T4 and F20 remain open.
 
@@ -179,6 +179,24 @@ the source comments, but no Lean theorem parses either host language.
 replay by 10,303,307,776 XOR bit positions. Other certificate checks,
 array management and the complete host-to-cost join remain in F20-T4.
 
+`GCM65AESPacketWork65` records the unchanged packet call tree for a complete
+`challenge65`/`Challenge65` check. Both hosts create two packets, run at most
+five full `authenticate`/`Authenticate` checks, and read the authentication
+key separately three times. Their current authentication helper decrypts
+with CTR and encrypts again, so each check costs **two CTR passes**. Every
+short/full ciphertext has 131,072 CTR blocks; the source-shaped call list
+therefore has at most 1,572,881 AES block encryptions and twelve CTR passes.
+The manual AES round/key-schedule loop charge is at most 1,048,576 bit
+positions per block, even with Python's per-block key expansion and an
+overcharged full scan for every S-box read. Combined with the checked
+seven-GHASH bound and explicit counter, byte conversion, tag and length
+charges, the packet arithmetic subtotal is at most 1,748,000,000,000 bit
+positions. The theorem takes the seven GHASH lists and their block limits
+as premises; the source call tree above is reviewed, not parsed by Lean.
+The default platform AES implementation is an efficient alternative; its
+library runtime is not part of this manual bit-work certificate. Host
+allocation and the non-packet recovery work remain outside the subtotal.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -216,6 +234,9 @@ array management and the complete host-to-cost join remain in F20-T4.
   audits at `-M 2048`, with only standard Lean axioms. An initial combined
   import exceeded 2 GiB; the source-shaped solver charge avoids unfolding
   the concrete matrix and keeps its theorem within the preferred cap.
+- `GCM65AESPacketWork65.lean` and its seven-name audit compiled under rc3 at
+  `-M 2048`; the exact call-count and auxiliary-cost arithmetic use no
+  axioms, and the composed packet theorem uses only standard Lean axioms.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

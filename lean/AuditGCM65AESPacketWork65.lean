@@ -1,0 +1,19 @@
+import GCM65AESPacketWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65AESPacketWork65.source_ciphertext_block_counts
+#check Cryptopals.GCM65AESPacketWork65.challenge_aes_blocks_exact
+#check Cryptopals.GCM65AESPacketWork65.manual_aes_block_bit_units_le
+#check Cryptopals.GCM65AESPacketWork65.challenge_manual_aes_bit_units_cap
+#check Cryptopals.GCM65AESPacketWork65.aes_ghash_packet_subtotal
+#check Cryptopals.GCM65AESPacketWork65.challenge_packet_aux_bit_units_exact
+#check Cryptopals.GCM65AESPacketWork65.source_shape_packet_bit_units_cap
+
+#print axioms Cryptopals.GCM65AESPacketWork65.source_ciphertext_block_counts
+#print axioms Cryptopals.GCM65AESPacketWork65.challenge_aes_blocks_exact
+#print axioms Cryptopals.GCM65AESPacketWork65.manual_aes_block_bit_units_le
+#print axioms Cryptopals.GCM65AESPacketWork65.challenge_manual_aes_bit_units_cap
+#print axioms Cryptopals.GCM65AESPacketWork65.aes_ghash_packet_subtotal
+#print axioms Cryptopals.GCM65AESPacketWork65.challenge_packet_aux_bit_units_exact
+#print axioms Cryptopals.GCM65AESPacketWork65.source_shape_packet_bit_units_cap
