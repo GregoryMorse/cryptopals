@@ -302,7 +302,23 @@ visits at most 2,176 selected variables and XORs 128 field rows for each of
 at most 17 window tweaks; the checked aggregate is 153,943,539,712 XOR bit
 positions. These bounds derive widths and candidate counts from the active
 round controller premise. They exclude the signature rank solve, packing,
-big-integer shift costs, and the complete host trace.
+  big-integer shift costs, and the complete host trace.
+
+`GCM65SignatureRankWork65` now charges the final residual-signature rank
+check separately for the two host implementations. C# calls the packed
+`BinaryMatrix.Solve` on at most 17 rows of at most 2,048 bits; the checked
+source-shaped charge is at most 43,747,317,930 bit positions per attempt,
+or 11,111,818,754,220 over two attempts in 127 rounds. The
+`GCM65SignatureRankSourceJoin65` theorem derives those dimensions from the
+actual preferred/fixed source prefixes and candidate-count bounds. Python
+uses the highest-pivot `independent_rows` loop: strict pivot descent gives
+at most 2,048 visits per row, yielding at most 285,247,488 bit positions per
+attempt and 72,452,861,952 overall under explicit signature-list length and
+packed-width premises. These are conservative manual bit-position charges;
+managed big-integer allocation, signature packing, set membership/hash work,
+and the complete host-to-cost join remain open. Both modules and their
+exact-name audits compiled under Lean 4.35.0-rc3 at `-M 2048`; only
+`propext`, `Classical.choice`, and `Quot.sound` appear.
 
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most

@@ -1,0 +1,9 @@
+import GCM65SignatureRankSourceJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65SignatureRankSourceJoin65.source_rank_shape
+#check Cryptopals.GCM65SignatureRankSourceJoin65.csharp_source_signature_rank_cap
+
+#print axioms Cryptopals.GCM65SignatureRankSourceJoin65.source_rank_shape
+#print axioms Cryptopals.GCM65SignatureRankSourceJoin65.csharp_source_signature_rank_cap

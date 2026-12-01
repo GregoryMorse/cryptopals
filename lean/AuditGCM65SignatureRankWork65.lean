@@ -1,0 +1,17 @@
+import GCM65SignatureRankWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65SignatureRankWork65.csharp_signature_solve_cap
+#check Cryptopals.GCM65SignatureRankWork65.python_signature_row_visits
+#check Cryptopals.GCM65SignatureRankWork65.python_signature_pass_visits
+#check Cryptopals.GCM65SignatureRankWork65.python_signature_rank_cap
+#check Cryptopals.GCM65SignatureRankWork65.csharp_total_cap
+#check Cryptopals.GCM65SignatureRankWork65.python_total_cap
+
+#print axioms Cryptopals.GCM65SignatureRankWork65.csharp_signature_solve_cap
+#print axioms Cryptopals.GCM65SignatureRankWork65.python_signature_row_visits
+#print axioms Cryptopals.GCM65SignatureRankWork65.python_signature_pass_visits
+#print axioms Cryptopals.GCM65SignatureRankWork65.python_signature_rank_cap
+#print axioms Cryptopals.GCM65SignatureRankWork65.csharp_total_cap
+#print axioms Cryptopals.GCM65SignatureRankWork65.python_total_cap
