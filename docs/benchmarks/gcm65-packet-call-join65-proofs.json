@@ -1,0 +1,31 @@
+{
+  "scope": "F20 Challenge 65 source-shaped packet call and block-count cost join",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65PacketCallJoin65.full_chunks_count",
+    "Cryptopals.GCM65PacketCallJoin65.short_packet_length",
+    "Cryptopals.GCM65PacketCallJoin65.full_packet_length",
+    "Cryptopals.GCM65PacketCallJoin65.packet_calls_length",
+    "Cryptopals.GCM65PacketCallJoin65.packet_calls_block_bound",
+    "Cryptopals.GCM65PacketCallJoin65.source_packet_bit_units_cap",
+    "Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_length",
+    "Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_size",
+    "Cryptopals.GCM65PacketCallJoin65.challenge_packet_bit_units_cap"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65PacketCallJoin65.lean": "92ca03b4834c1199bfa7ef9a34d19501ccb553fa9ddcf2bf45b6196228f61847",
+    "lean/AuditGCM65PacketCallJoin65.lean": "141f47d359230f651f7240c72cd71818e51041ce7eeba8738b3a14b99540f9f8"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "packetCountCap": 7,
+  "blocksPerPacket": 131073,
+  "manualPacketBitPositionCap": 1748000000000,
+  "remaining": "Host call-tree and byte-edit length correspondence, non-packet recovery charges, and whole-result cost/failure join remain open."
+}

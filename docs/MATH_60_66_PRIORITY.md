@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-Updated 2026-12-01. This orders the seven mathematical challenge results from
+Updated 2026-12-02. This orders the seven mathematical challenge results from
 the completed result through the smallest remaining join to the largest.
 It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
@@ -30,7 +30,10 @@ mathematical bad-event sets are empty and each route has the existing
 16,646,020-observation cap. Both literal 16-byte host encoders are now proved
 equal to the packed field-word encoding for every block. The packet-wide
 list/vector construction now gives an exact literal byte-block witness, and
-the affine GHASH theorem no longer requires an alignment premise. Complete
+the affine GHASH theorem no longer requires an alignment premise. The
+source-shaped packet-cost proof derives its seven-call and 131,073-block
+bounds from admitted ciphertext lengths under an explicit host call-tree
+premise. Complete
 practical bit-work remains open. A mutable-basis rank theorem bounds each
 128-bit row by 128 pivot visits and the accepted-query rank callbacks by
 545,456,783,360 visits under explicit callback and row-count premises.

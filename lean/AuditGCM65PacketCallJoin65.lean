@@ -1,0 +1,23 @@
+import GCM65PacketCallJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65PacketCallJoin65.full_chunks_count
+#check Cryptopals.GCM65PacketCallJoin65.short_packet_length
+#check Cryptopals.GCM65PacketCallJoin65.full_packet_length
+#check Cryptopals.GCM65PacketCallJoin65.packet_calls_length
+#check Cryptopals.GCM65PacketCallJoin65.packet_calls_block_bound
+#check Cryptopals.GCM65PacketCallJoin65.source_packet_bit_units_cap
+#check Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_length
+#check Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_size
+#check Cryptopals.GCM65PacketCallJoin65.challenge_packet_bit_units_cap
+
+#print axioms Cryptopals.GCM65PacketCallJoin65.full_chunks_count
+#print axioms Cryptopals.GCM65PacketCallJoin65.short_packet_length
+#print axioms Cryptopals.GCM65PacketCallJoin65.full_packet_length
+#print axioms Cryptopals.GCM65PacketCallJoin65.packet_calls_length
+#print axioms Cryptopals.GCM65PacketCallJoin65.packet_calls_block_bound
+#print axioms Cryptopals.GCM65PacketCallJoin65.source_packet_bit_units_cap
+#print axioms Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_length
+#print axioms Cryptopals.GCM65PacketCallJoin65.challenge_full_calls_size
+#print axioms Cryptopals.GCM65PacketCallJoin65.challenge_packet_bit_units_cap

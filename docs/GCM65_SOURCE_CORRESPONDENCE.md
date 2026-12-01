@@ -381,6 +381,22 @@ seven-GHASH bound and explicit counter, byte conversion, tag and length
 charges, the packet arithmetic subtotal is at most 1,748,000,000,000 bit
 positions. The theorem takes the seven GHASH lists and their block limits
 as premises; the source call tree above is reviewed, not parsed by Lean.
+`GCM65PacketCallJoin65` now discharges those two packet-list premises for a
+source-shaped list with one short ciphertext and at most six full ciphertexts.
+Its chunk-loop theorem proves every admitted full ciphertext emits exactly
+131,072 data blocks; the short packet uses the checked eight-byte baseline
+split. Both append one length block, giving at most seven GHASH lists of
+exactly 131,073 field words. The resulting 1,748,000,000,000 bit-position
+cap applies to either Python or C# byte encoder. The specialized theorem
+constructs the six full-call positions from the public full baseline, affine
+packet, fallback packet, and selected final packet on either acceptance
+branch. The nine-name audit compiled
+under Lean 4.35.0-rc3 at `-M 2048` and reported only `propext`,
+`Classical.choice`, and `Quot.sound`. Exact ciphertext lengths and the
+host call-tree correspondence remain explicit source correspondence
+premises; this does not charge allocation or the separate recovery work.
+Exact names and source hashes are in
+`benchmarks/gcm65-packet-call-join65-proofs.json`.
 The default platform AES implementation is an efficient alternative; its
 library runtime is not part of this manual bit-work certificate. Host
 allocation and the non-packet recovery work remain outside the subtotal.
