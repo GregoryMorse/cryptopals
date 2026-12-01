@@ -1,0 +1,7 @@
+import GCM64ParametricRecovery
+
+#print axioms Cryptopals.GCM64ParametricRecovery.runWith_bounds
+#print axioms Cryptopals.GCM64ParametricRecovery.runWith_correct
+#print axioms Cryptopals.GCM64ParametricRecovery.recoverWith_query_cap
+#print axioms Cryptopals.GCM64ParametricRecovery.recoverWith_round_cap
+#print axioms Cryptopals.GCM64ParametricRecovery.recoverWith_bad_event_empty

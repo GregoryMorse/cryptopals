@@ -66,6 +66,12 @@ refinement step; list equality is not used as a premise. The checked
 `GCM64HostSuffixRowEquality` now identifies every visible 128-bit source map
 row with the controller's `assembledRow`, proves the entire appended suffix
 list equal, and lifts the kernel/count invariant to that literal row update.
+`GCM64ParametricRecovery` removes any need for the source to choose the same
+window as Lean's deterministic `select`: every policy returning a `Window`
+with the checked `Valid` certificate has exact recovery, at most 127 rounds,
+at most 16,646,018 observations, and an empty bad event under the exact
+oracle law. The source review above must still establish that the Python/C#
+selector's returned proposal satisfies that certificate at each active state.
 
 ## All-state source selector argument
 

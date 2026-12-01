@@ -281,6 +281,16 @@ the complete appended suffix lists agree, and that the raw/canonical kernel
 invariant holds after every shared literal host update. The outstanding
 source join must show that the host's chosen levels and edits satisfy the
 controller action premises.
+`GCM64ParametricRecovery` now proves correctness, the 127-round and
+16,646,018-query caps, and an empty mathematical bad event for any certified
+window-selection policy. `GCM64ParametricRecoveryTrace` records that policy's
+own active inputs, including a failed scan as one round. The checked
+`GCM65ParametricFallbackVisits65` substitutes those inputs into the existing
+span, residual-signature, and certificate visit caps. These components no
+longer assume the host chooses Lean's deterministic window or that arbitrary
+per-round matrices have active rank. The source selector's certificate
+correspondence and the remaining work categories still prevent F20-T4
+acceptance.
 
 `GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
 loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced

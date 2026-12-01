@@ -113,7 +113,12 @@ invariant.
 The literal visible map rows and complete appended suffix list are now
 proved equal to the controller assembly for every bounded edit selector.
 The raw/canonical kernel invariant therefore covers the source-shaped row
-update; chosen-action correspondence remains open.
+update; source selector certificate correspondence remains open.
+An arbitrary certified-window policy now has a checked all-state recovery
+theorem with the same round/query caps and empty bad event. Its own active
+input trace gives the span, signature, and certificate visit caps. The source
+selector must still be shown to supply the `Valid` certificate, and the
+other work categories and whole host composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
@@ -124,7 +129,7 @@ bit-work join remains the next independent gate.
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
-| 2 | F20 | 65 | F20-T1 through T3 are checked. The Python/C# byte residuals equal the full affine residual, the finite two-branch model has an empty bad event and a 16,646,020-observation cap, and both full host checks pass. Exact packet GHASH and byte encodings are checked. The controller's active trace, packed-solver candidate count, literal source suffix rows, and raw/canonical kernel invariant now agree mathematically. Component work caps are detailed above and in `GCM65_SOURCE_CORRESPONDENCE.md`. | F20-T4: complete the chosen-action/host work composition, including signature rank, integer membership and packing, accepted-query rank checks, and packet authentication. Ordered acceptance waits for F19. |
+| 2 | F20 | 65 | F20-T1 through T3 are checked. The Python/C# byte residuals equal the full affine residual, the finite two-branch model has an empty bad event and a 16,646,020-observation cap, and both full host checks pass. Exact packet GHASH and byte encodings are checked. Controller candidate counts, literal source suffix rows, and raw/canonical kernels agree mathematically. Any certified window policy has the same recovery and resource caps; its own active trace supplies the checked fallback component counts. Details are in `GCM65_SOURCE_CORRESPONDENCE.md`. | F20-T4: join the source selector certificate and remaining host work, including signature rank, integer membership and packing, accepted-query rank checks, and packet authentication. Ordered acceptance waits for F19. |
 | 3 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The proved subtotal is not a full bit-work bound. | F18-T4: finish costs for source-EDF candidate tests and field primitives, the accepting certificate, host conversion and root readout, then join them into one complete checked-route bit-work bound. Do not use the reference factorizer's cap. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
