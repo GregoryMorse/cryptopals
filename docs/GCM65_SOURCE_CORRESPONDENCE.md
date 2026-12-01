@@ -229,6 +229,17 @@ with rank below 127, so the active-round window theorem needs only that
 rank condition. This bound is required before charging the explicit-span
 fallback and signature loops.
 
+`GCM64PackedSignatureSpan.packedVisitWork_le_65535` bounds the total number
+of old-span elements visited by at most 16 XOR-image expansions. The
+source-shaped `GCM65ExplicitSpanWork65.expandedValues` models the early return
+before expansion at the target width, including exhausted input. Its checked
+length theorem, combined with the at-most-17 window, removes the expansion
+count as an assumption. Across at most 127 rounds and two attempts per round,
+`source_span_xor_bit_work_le` gives 34,090,782,720 bit-position units for
+XOR-image visits at a maximum 2,048-bit residual signature width. The theorem
+does not charge construction of those signatures, set membership/hash work,
+or the certification loops; the full F20-T4 join remains open.
+
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most
 five full `authenticate`/`Authenticate` checks, and read the authentication

@@ -44,6 +44,87 @@ def packedStep (sums : Finset Nat) (value : Nat) : Finset Nat :=
 def packedSpan (values : List Nat) : Finset Nat :=
   values.foldl packedStep {0}
 
+/-- Each accepted signature visits the old span once and adds at most one
+XOR image per old element. This is the size bound for the host fallback's
+`span.update(previous ^ signature for previous in tuple(span))` step. -/
+theorem packedStep_card_le_double (sums : Finset Nat) (value : Nat) :
+    (packedStep sums value).card ≤ 2 * sums.card := by
+  unfold packedStep
+  have unionBound := Finset.card_union_le sums
+    (sums.image (fun previous => previous ^^^ value))
+  have imageBound :
+      (sums.image (fun previous => previous ^^^ value)).card ≤ sums.card :=
+    Finset.card_image_le
+  omega
+
+theorem packedFold_card_le (values : List Nat) (sums : Finset Nat) :
+    (values.foldl packedStep sums).card ≤ 2 ^ values.length * sums.card := by
+  induction values generalizing sums with
+  | nil => simp
+  | cons value rest ih =>
+      simp only [List.foldl_cons, List.length_cons]
+      have stepBound := packedStep_card_le_double sums value
+      have tailBound := ih (packedStep sums value)
+      calc
+        (rest.foldl packedStep (packedStep sums value)).card
+            ≤ 2 ^ rest.length * (packedStep sums value).card := tailBound
+        _ ≤ 2 ^ rest.length * (2 * sums.card) :=
+          Nat.mul_le_mul_left _ stepBound
+        _ = 2 ^ (rest.length + 1) * sums.card := by ring
+
+theorem packedSpan_card_le_pow (values : List Nat) :
+    (packedSpan values).card ≤ 2 ^ values.length := by
+  simpa [packedSpan] using packedFold_card_le values ({0} : Finset Nat)
+
+/-- Number of old span elements visited by the successive XOR-image loops. -/
+def packedVisitWork : List Nat → Finset Nat → Nat
+  | [], _ => 0
+  | value :: rest, sums =>
+      sums.card + packedVisitWork rest (packedStep sums value)
+
+theorem packedVisitWork_le (values : List Nat) (sums : Finset Nat) :
+    packedVisitWork values sums ≤
+      (2 ^ values.length - 1) * sums.card := by
+  induction values generalizing sums with
+  | nil => simp [packedVisitWork]
+  | cons value rest ih =>
+      have stepBound := packedStep_card_le_double sums value
+      have tailBound := ih (packedStep sums value)
+      have positive : 1 ≤ 2 ^ rest.length := by
+        have h : 0 < 2 ^ rest.length := by positivity
+        omega
+      have geometric :
+          1 + (2 ^ rest.length - 1) * 2 =
+            2 ^ (rest.length + 1) - 1 := by
+        simp only [pow_succ]
+        omega
+      simp only [packedVisitWork, List.length_cons]
+      calc
+        sums.card + packedVisitWork rest (packedStep sums value)
+            ≤ sums.card +
+                (2 ^ rest.length - 1) * (packedStep sums value).card :=
+          Nat.add_le_add_left tailBound _
+        _ ≤ sums.card + (2 ^ rest.length - 1) * (2 * sums.card) :=
+          Nat.add_le_add_left
+            (Nat.mul_le_mul_left _ stepBound) _
+        _ = (2 ^ (rest.length + 1) - 1) * sums.card := by
+          calc
+            sums.card + (2 ^ rest.length - 1) * (2 * sums.card)
+                = (1 + (2 ^ rest.length - 1) * 2) * sums.card := by ring
+            _ = (2 ^ (rest.length + 1) - 1) * sums.card := by rw [geometric]
+
+/-- A successful 17-tweak source selection returns before the seventeenth
+expansion. Its at most 16 XOR-image loops visit at most 65,535 old elements. -/
+theorem packedVisitWork_le_65535 (values : List Nat)
+    (atMostSixteen : values.length ≤ 16) :
+    packedVisitWork values ({0} : Finset Nat) ≤ 65535 := by
+  have generic := packedVisitWork_le values ({0} : Finset Nat)
+  have powerBound : 2 ^ values.length ≤ 2 ^ 16 :=
+    Nat.pow_le_pow_right (by decide) atMostSixteen
+  simp only [Finset.card_singleton, mul_one] at generic
+  norm_num at powerBound ⊢
+  omega
+
 theorem unpackBits_image_step (width : Nat) (sums : Finset Nat)
     (value : Nat) :
     (packedStep sums value).image (unpackBits width) =
