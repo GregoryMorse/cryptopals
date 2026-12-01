@@ -441,6 +441,15 @@ allocation and the non-packet recovery work remain outside the subtotal.
   state. The remaining source correspondence is to show that Python/C#
   `solve_affine`/`BinaryMatrix.Solve` and their certificate checks produce the
   modeled packed result; the complete practical work composition remains open.
+- `GCM64CheckedFallback.lean` compiles at `-M 2048`; its exact-name audit
+  reports only `propext`, `Classical.choice`, and `Quot.sound`. For any basis
+  accepted by `BinaryKernelCertificate.check`, the fixed-16 source-shaped
+  proposal is `Valid`. The checker derives actual row rank from checked
+  provenance and both one-hot minors, so this route need not trust a solver's
+  claimed rank or exact pivot choices. The concrete Python/C# checker loops
+  still need a source correspondence proof, and their generated certificates
+  must be shown to pass on every active input before this proves no host
+  rejection event.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -448,7 +457,7 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-to join the concrete Python/C# solver to the checked packed result, then
+to join the concrete Python/C# certificate checks and guaranteed acceptance to the Lean model, then
 finish one practical bit-work bound covering matrix construction, both packed
 solves, accepted-query rank checks, byte edits and packet authentication,
 followed by the final fresh exact-source Lean audit. The local cache has the dependency
