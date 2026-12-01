@@ -155,6 +155,26 @@ independent challenge audit constructs it again. The visit bound does not
 yet charge Python/C# row ORs, shifts, allocations or arbitrary-precision
 operations; those costs and the final total-work join remain open.
 
+`GCM65DependencyWork65` counts all 17 × 128 source-shaped dependency
+equations. Its counted equation has the same coefficients as the existing
+manual shifted-dot proof route and performs exactly 606,076,928 iterations
+of the 128-bit parity loop over its 2,176-variable matrix. Row packing,
+shift and allocation charges are separate.
+
+`GCM65SolverBitWork65` charges the source-shaped solver loop categories
+separately: input preparation, pivot-column visits, pivot search, row sweep,
+inconsistency rejection, particular extraction, free-column scan and
+nullspace inner steps. Each word primitive is charged at the maximum
+2,177-bit augmented-row width, including the optional 2,176-bit provenance
+XOR in the sweep. The checked inequality gives at most 309,478,140,160
+charged bit positions across both solves from the existing 28,431,616-visit
+cap. This is a fixed-width bit-position model, not an arbitrary-precision
+runtime bound. The category-to-host-loop correspondence is documented by
+the source comments, but no Lean theorem parses either host language.
+`GCM65ProvenanceBitWork65` separately bounds the 2,176-row certificate
+replay by 10,303,307,776 XOR bit positions. Other certificate checks,
+array management and the complete host-to-cost join remain in F20-T4.
+
 - Lean 4.35.0-rc3 compiled the new finite bit witness at `-M 2048`; its
   exact-name audit reported only `propext` and `Quot.sound`. Receipt:
   `benchmarks/gcm65-length-delta-bit-witness.json`.
@@ -187,6 +207,11 @@ operations; those costs and the final total-work join remain open.
   exact-name audit compiled under rc3 at `-M 2048`. Thirteen exact
   declarations include both full-challenge map-cost and transpose-count
   theorems; only standard Lean axioms appear.
+- `GCM65DependencyWork65.lean`, `GCM65SolverBitWork65.lean`, and
+  `GCM65ProvenanceBitWork65.lean` compiled and passed separate exact-name
+  audits at `-M 2048`, with only standard Lean axioms. An initial combined
+  import exceeded 2 GiB; the source-shaped solver charge avoids unfolding
+  the concrete matrix and keeps its theorem within the preferred cap.
 - The exact packet/affine join and baseline-witness declarations compiled
   under rc3 and `AuditGCM65PacketAffineJoin65.lean` reported only `propext`,
   `Classical.choice`, and `Quot.sound`. This import-heavy module needed

@@ -47,6 +47,11 @@ bit charges and the total work composition are still open. A joint
 accepted-query theorem caps edit-map and rank-reduction XOR work at
 663,275,448,565,760 bit positions under explicit source-trace and row
 premises; other primitive costs remain open.
+The dependency-equation route now has a checked 606,076,928-iteration
+manual parity count. Separate checked source-shaped solver category charges
+bound both packed solves by 309,478,140,160 bit positions, and the
+homogeneous certificate replay by 10,303,307,776 XOR bit positions.
+These are component bounds; the complete host-to-cost join is still open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

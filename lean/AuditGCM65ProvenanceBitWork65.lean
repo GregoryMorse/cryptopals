@@ -1,0 +1,7 @@
+import GCM65ProvenanceBitWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65ProvenanceBitWork65.provenance_xor_bit_units_cap
+
+#print axioms Cryptopals.GCM65ProvenanceBitWork65.provenance_xor_bit_units_cap

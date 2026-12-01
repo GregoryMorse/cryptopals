@@ -1,0 +1,11 @@
+import GCM65SolverBitWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65SolverBitWork65.source_shape_word_units_le
+#check Cryptopals.GCM65SolverBitWork65.source_shape_bit_units_le
+#check Cryptopals.GCM65SolverBitWork65.two_solve_source_shape_bit_cap
+
+#print axioms Cryptopals.GCM65SolverBitWork65.source_shape_word_units_le
+#print axioms Cryptopals.GCM65SolverBitWork65.source_shape_bit_units_le
+#print axioms Cryptopals.GCM65SolverBitWork65.two_solve_source_shape_bit_cap
