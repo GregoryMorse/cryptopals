@@ -271,6 +271,13 @@ equals the packed affine solver's nullspace basis length on the same
 fallback theorem now records this equality at every active round. The
 remaining correspondence is the identification of those mathematical rows
 with the mutable Python/C# `knowledge` arrays after each accepted packet.
+That identification is by kernel, not list equality: the hosts retain raw
+appended rows while the controller canonicalizes. The checked
+`GCM64KnowledgeKernelBridge.shared_actions_preserve_knowledge` and
+`shared_actions_preserve_candidate_count` cover arbitrary shared accepted
+suffix sequences. The outstanding source join must show that the host's
+chosen levels/edits satisfy the controller action premises and that its
+computed suffix rows denote the Lean `assembledRow` values.
 
 `GCM65FallbackCertificateVisits65` accounts for the two large-integer dot
 loops in `_certify_progress_window`/`CertifyProgressWindow`. The forced

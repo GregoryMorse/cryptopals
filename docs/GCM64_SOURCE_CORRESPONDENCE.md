@@ -55,6 +55,15 @@ The source completion predicates now accept rank 127 **or** 128. Both are
 valid terminal dimensions; requiring exactly 127 rejected a successful
 full-rank recovery.
 
+The hosts keep the appended `knowledge` list and recompute an independent
+basis when needed; the Lean controller stores a canonical basis after each
+accepted suffix. These lists need not be equal. The checked
+`GCM64KnowledgeKernelBridge` proves that raw append on the host side and
+canonical append on the controller side preserve equal solution kernels and
+candidate counts for any shared sequence of accepted edits. Establishing
+that the two source routes select corresponding edits is a separate host
+refinement step; list equality is not used as a premise.
+
 ## All-state source selector argument
 
 This is an algorithmic review of the pinned host source, using the checked

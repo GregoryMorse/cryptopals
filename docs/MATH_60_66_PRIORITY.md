@@ -106,6 +106,10 @@ still a separate full-result obligation.
 The controller's candidate count is now proved equal to the independent
 packed affine solver's nullspace basis length on the same row input; this
 removes a mathematical mismatch between the trace and solver models.
+The host/controller state comparison now has a checked all-round kernel
+invariant for any shared accepted edit sequence. The hosts retain raw rows;
+the controller canonicalizes. Their candidate counts agree under that
+invariant. Chosen-action and literal suffix-row correspondence remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves
