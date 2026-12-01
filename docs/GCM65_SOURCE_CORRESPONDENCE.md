@@ -399,6 +399,15 @@ allocation and the non-packet recovery work remain outside the subtotal.
   source packet construction and complete source-byte affine GHASH join.
   This removes the packet-alignment assumption from the mathematical route.
   The host's complete practical bit-work bound remains open.
+- `GCM64SourceRankCertificate.lean` and its seven-name audit compile under
+  Lean 4.35.0-rc3 at `-M 2048`, using only `propext`, `Classical.choice`, and
+  `Quot.sound`. The Python highest-pivot independent-row count and C# packed
+  affine rank are proved equal to the complete-controller rank for the same
+  signature list. The corresponding source checks therefore supply the rank
+  component of `Valid` when the stated length, nonzero/bounded-tweak, and
+  forced-zero premises hold. This does not yet identify every host-generated
+  signature list with the Lean signature function or prove that both source
+  selector branches always return a certified window.
 - Full Python `challenge65()` returned `True`. A separate Python main run
   reported 17 forced rows, rejected affine packet, successful fallback and
   recovered key `9e1b13854681f2f641daf1e1ecdc8563`.
@@ -406,8 +415,9 @@ allocation and the non-packet recovery work remain outside the subtotal.
   challenge predicate, then printed the same rows, branch and recovered key.
 
 No full F20 or ordered round receipt is claimed. The next closure action is
-one practical bit-work bound covering matrix construction, both packed solves,
-accepted-query rank checks, byte edits and packet authentication, followed by
-the final fresh exact-source Lean audit. The local cache has the dependency
+to join every host-generated signature and selector branch to `Valid`, then
+finish one practical bit-work bound covering matrix construction, both packed
+solves, accepted-query rank checks, byte edits and packet authentication,
+followed by the final fresh exact-source Lean audit. The local cache has the dependency
 objects; the compatibility correction is explicit source provenance, not a
 mathematical assumption.
