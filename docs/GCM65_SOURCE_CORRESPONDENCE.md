@@ -301,8 +301,9 @@ at most 8,843,264 further 128-coordinate dots. The `MapForTweak` source loop
 visits at most 2,176 selected variables and XORs 128 field rows for each of
 at most 17 window tweaks; the checked aggregate is 153,943,539,712 XOR bit
 positions. These bounds derive widths and candidate counts from the active
-round controller premise. They exclude the signature rank solve, packing,
-  big-integer shift costs, and the complete host trace.
+round controller premise. These certificate-loop bounds exclude the rank
+solve charged below, packing, big-integer shift costs, and the complete host
+trace.
 
 `GCM65SignatureRankWork65` now charges the final residual-signature rank
 check separately for the two host implementations. C# calls the packed
@@ -313,12 +314,16 @@ or 11,111,818,754,220 over two attempts in 127 rounds. The
 actual preferred/fixed source prefixes and candidate-count bounds. Python
 uses the highest-pivot `independent_rows` loop: strict pivot descent gives
 at most 2,048 visits per row, yielding at most 285,247,488 bit positions per
-attempt and 72,452,861,952 overall under explicit signature-list length and
-packed-width premises. These are conservative manual bit-position charges;
+attempt and 72,452,861,952 overall. The checked
+`GCM65PythonSignatureSourceJoin65` proves that every literal source-generated
+signature fits its residual coordinate count and applies the per-attempt
+rank-work cap given the source proposal's length and residual-dimension
+bounds. These are conservative manual bit-position charges;
 managed big-integer allocation, signature packing, set membership/hash work,
-and the complete host-to-cost join remain open. Both modules and their
+and the complete host-to-cost join remain open. The rank-work modules and their
 exact-name audits compiled under Lean 4.35.0-rc3 at `-M 2048`; only
-`propext`, `Classical.choice`, and `Quot.sound` appear.
+`propext`, `Classical.choice`, and `Quot.sound` appear. The Python source join
+and its exact-name audit pass under the same Lean version and memory cap.
 
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most

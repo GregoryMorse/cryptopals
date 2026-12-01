@@ -98,8 +98,10 @@ and its `MapForTweak` calls a 153,943,539,712 XOR-bit-position cap across the
 same controller. The residual-signature rank check now has separate checked
 Python and C# bit-position caps of 72,452,861,952 and 11,111,818,754,220
 across at most two attempts in 127 rounds. The C# theorem instantiates the
-actual source prefix and residual-row widths; the Python theorem still takes
-the corresponding signature-list length and packed-width premises. Packing,
+actual source prefix and residual-row widths. The Python source-signature
+theorem now proves the generated integers fit the declared residual width;
+its rank-work theorem takes only the source proposal's length and residual
+dimension bounds. Packing,
 membership/hash costs, integer shifts, and the complete source composition
 remain open.
 The finite controller now has a checked active-input trace whose length is

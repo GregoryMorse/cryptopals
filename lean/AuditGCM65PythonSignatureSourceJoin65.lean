@@ -1,0 +1,9 @@
+import GCM65PythonSignatureSourceJoin65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65PythonSignatureSourceJoin65.source_signature_list_bounded
+#check Cryptopals.GCM65PythonSignatureSourceJoin65.python_source_signature_rank_cap
+
+#print axioms Cryptopals.GCM65PythonSignatureSourceJoin65.source_signature_list_bounded
+#print axioms Cryptopals.GCM65PythonSignatureSourceJoin65.python_source_signature_rank_cap
