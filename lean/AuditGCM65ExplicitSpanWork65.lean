@@ -3,3 +3,4 @@ import GCM65ExplicitSpanWork65
 #print axioms Cryptopals.GCM64PackedSignatureSpan.packedVisitWork_le_65535
 #print axioms Cryptopals.GCM65ExplicitSpanWork65.expandedValues_length_le
 #print axioms Cryptopals.GCM65ExplicitSpanWork65.source_span_xor_bit_work_le
+#print axioms Cryptopals.GCM65ExplicitSpanWork65.source_span_xor_bit_work_from_recovery

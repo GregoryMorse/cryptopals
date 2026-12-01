@@ -84,8 +84,14 @@ for any active solver state below rank 127. A source-shaped early-return
 model now proves that each explicit-span attempt performs at most 16
 expansions. Its XOR-image loops visit at most 65,535 old signatures per
 attempt, or 34,090,782,720 bit positions across two attempts and 127 rounds
-at the 2,048-bit maximum signature width. Signature construction, membership
-lookups, certificates, and the complete work join remain open.
+at the 2,048-bit maximum signature width. Signature construction bit costs, membership
+lookups, certificates, and the complete work join remain open. The span theorem
+now derives its source attempt widths from the active-round rank-nullity and
+controller cap. A separate checked nested-loop theorem counts at most
+1,131,937,792 residual-signature dots, or 2,463,096,635,392 GF(2)
+coordinate-product visits, across both attempts in every round. This is a
+mathematical visit count; host integer-operation costs and the final source
+composition remain open.
 F18 (challenge 63) now has a checked field-polynomial degree-four theorem for
 the actual equal-format transcript shape. Differing first ciphertext blocks
 also prove that this polynomial is nonzero; a common XOR keystream preserves

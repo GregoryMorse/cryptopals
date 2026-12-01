@@ -239,6 +239,22 @@ count as an assumption. Across at most 127 rounds and two attempts per round,
 XOR-image visits at a maximum 2,048-bit residual signature width. The theorem
 does not charge construction of those signatures, set membership/hash work,
 or the certification loops; the full F20-T4 join remains open.
+`source_span_xor_bit_work_from_recovery` now substitutes the actual preferred
+and fixed source widths. Given the active-rank premise for each recovery round,
+the existing packed-solver rank-nullity and controller round cap discharge
+the width and round premises of that XOR-image bound.
+
+`GCM65FallbackSignatureVisits65` separately models the two nested source
+signature loops. At most 2,176 nullspace basis vectors and at most
+`(32 - forced) * candidateCount <= 2,048` residual rows give at most
+4,456,448 dot calls per attempt. Its recovery theorem derives the candidate
+bound from packed-solver rank-nullity and the 127-round cap from the finite
+controller. Across two attempts per round it bounds 1,131,937,792 dot calls,
+or 2,463,096,635,392 GF(2) coordinate-product visits for a 2,176-coordinate
+manual dot. This is a mathematical visit count. It does not bound the runtime
+cost of Python big-integer shifts, C# `BigInteger` conversion, or library
+`bit_count`/`PopCount`, and does not charge signature packing or certification.
+The theorem's active-rank premise and the host-to-model trace remain explicit.
 
 `GCM65AESPacketWork65` records the unchanged packet call tree for a complete
 `challenge65`/`Challenge65` check. Both hosts create two packets, run at most

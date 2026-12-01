@@ -1,4 +1,5 @@
 import GCM64PackedSignatureSpan
+import GCM65FallbackSolveControllerJoin65
 
 set_option autoImplicit false
 
@@ -9,6 +10,9 @@ lookups are separate obligations in the complete Challenge 65 work join. -/
 namespace Cryptopals.GCM65ExplicitSpanWork65
 
 open Cryptopals.GCM64PackedSignatureSpan
+open Cryptopals.GCM65FallbackSolveControllerJoin65
+open Cryptopals.GCM65FallbackDependencyRankJoin65
+open Cryptopals.GCM64OptimizedController
 
 /-- Source-shaped accepted signatures that actually trigger a span expansion.
 The signature which reaches `width` returns the selected window first. -/
@@ -88,5 +92,57 @@ theorem source_span_xor_bit_work_le (rounds : Nat)
   intro round attempt
   exact source_expanded_values_le_16 _ _
     (widthPositive round attempt) (widthBound round attempt)
+
+/-- Attempt zero uses the preferred source prefix; attempt one uses the
+fixed sixteen-row prefix. Short-circuiting the second attempt saves work. -/
+def sourceAttemptWidth (candidateCount : Nat) (attempt : Fin 2) : Nat :=
+  if attempt.val = 0 then 33 - preferredForced candidateCount else 17
+
+theorem source_attempt_width_bounds (candidateCount : Nat)
+    (positive : 0 < candidateCount) (candidateBound : candidateCount ≤ 128)
+    (attempt : Fin 2) :
+    0 < sourceAttemptWidth candidateCount attempt ∧
+      sourceAttemptWidth candidateCount attempt ≤ 17 := by
+  have lower := preferred_forced_ge_16 candidateCount positive candidateBound
+  have upper := preferred_forced_le_31 candidateCount
+  by_cases first : attempt.val = 0
+  · simp only [sourceAttemptWidth, first, ite_true]
+    omega
+  · simp [sourceAttemptWidth, first]
+
+theorem source_span_xor_bit_work_from_recovery (observe : Nat → Bool)
+    (rowCounts : Fin (recover observe).rounds → Nat)
+    (matrix values : (round : Fin (recover observe).rounds) →
+      Fin (rowCounts round) → Nat)
+    (signatures : Fin (recover observe).rounds → Fin 2 → List Nat)
+    (activeRank : ∀ round,
+      (Cryptopals.PackedAffineController.result 128
+        (matrix round) (values round)).rank < 127) :
+    spanXorBitWork (recover observe).rounds
+      (fun round attempt =>
+        expandedValues
+          (sourceAttemptWidth
+            (solverCandidateCounts (recover observe).rounds
+              rowCounts matrix values round) attempt)
+          (signatures round attempt) ({0} : Finset Nat) 0) ≤
+      34090782720 := by
+  have activeCount (round : Fin (recover observe).rounds) :
+      0 < solverCandidateCounts (recover observe).rounds
+        rowCounts matrix values round := by
+    have two := active_solver_candidate_count_ge_two
+      ((recover observe).rounds) rowCounts matrix values round
+      (activeRank round)
+    omega
+  apply source_span_xor_bit_work_le _ _ _ (recover_round_cap observe)
+  · intro round attempt
+    exact (source_attempt_width_bounds _
+      (activeCount round)
+      (solver_candidate_count_le_128 _ rowCounts matrix values round)
+      attempt).1
+  · intro round attempt
+    exact (source_attempt_width_bounds _
+      (activeCount round)
+      (solver_candidate_count_le_128 _ rowCounts matrix values round)
+      attempt).2
 
 end Cryptopals.GCM65ExplicitSpanWork65
