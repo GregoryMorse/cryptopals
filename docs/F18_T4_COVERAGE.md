@@ -26,6 +26,13 @@ same transcript. The module and exact-name axiom audit passed with Lean
 4.35.0-rc3 at `-M 2048`; only the three standard axioms appear. Receipt:
 `benchmarks/polynomial-checked-route-extended-work63-proofs.json`.
 
+The checked pipeline's layer map/append and final entry map now have a
+recursive execution trace. Its result matches the checked source, its cost
+equals the named output-cell charge, and that charge is included in the
+extended route sum. It costs at most three output cells per input polynomial
+degree. Square-free, DDF and EDF internals remain outside this trace.
+Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
+
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -60,10 +67,10 @@ unit cap**, not a final bit-work or machine-time bound.
 
 ## Remaining mathematical proof obligations
 
-1. Establish an exhaustive source-operation coverage theorem for the
-   checked route and its accepted manual certificate. A result equality
-   and a post-hoc sum of charges do not prove that every executed operation
-   is charged.
+1. Establish exhaustive source-operation coverage for the checked route.
+   The accepted certificate and the pipeline output map/append now have
+   execution traces, but their surrounding arithmetic and controller
+   stages still require an operational join.
 2. Connect the DDF controller and remaining factorization charges to an
    exhaustive source-operation trace. The accepted certificate branch now
    has an execution trace and a bound; the pipeline categories still sit in

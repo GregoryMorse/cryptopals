@@ -95,6 +95,12 @@ units. This does not trace the factorization pipeline or close F18-T4; the
 seven-result checkpoint remains 1 of 7. Receipt:
 benchmarks/polynomial-checked-route-certificate-trace63-proofs.json.
 
+The checked pipeline's layer map/append and final entry map now have a
+result-preserving execution trace, bounded by three output cells per input
+polynomial degree and included in the extended charge. Internal square-free,
+DDF and EDF stages and one total bit-work convention still prevent F18-T4
+closure. Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
+
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for

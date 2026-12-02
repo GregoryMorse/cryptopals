@@ -1,0 +1,33 @@
+{
+  "scope": "F18-T4 Challenge 63 checked pipeline output execution trace",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.layers_run_with_output_cells_result",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.layers_run_with_output_cells_charge",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.monic_run_with_output_cells_result",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.monic_run_with_output_cells_charge",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.factor_entries_executed_result",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.factor_entries_executed_charge",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.factor_entries_executed_le_degree",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.executed_output_charge_within_checked_route",
+    "Cryptopals.PolynomialCheckedPipelineOutputTrace63.executed_output_charge_within_extended"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedPipelineOutputTrace63.lean": "9273f081327020cabf0306cf33818328195714f2db1a6562f910437ade8db257",
+    "lean/AuditPolynomialCheckedPipelineOutputTrace63.lean": "64733af4b6a55be81baab3feabacb23062e4da293d52d1213b9ac8d50307a199"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "outputCellCap": "3 * input polynomial degree",
+  "boundary": "Layer map/append and final entry map only; the full checked-route bit-work proof remains open."
+}
