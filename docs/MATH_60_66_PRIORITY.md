@@ -8,13 +8,15 @@ cross-challenge audit gates.
 
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
+Challenge 63 now has a complete admitted-input factorization trace and a
+concrete mixed-unit cap; its host and uniform-cost gates are next.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Prove complete checked-source operation coverage and one total finite work cap. |
+| 2 | 63 | Open; active | Join host byte framing/root readout and prove one uniform bit-work cap. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
