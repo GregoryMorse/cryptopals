@@ -307,3 +307,11 @@ subtotal and included beside the composed stage trace under the terminal
 ledger. Branch-local refinement and one uniform unit remain open; the count
 stays 1 of 7. Receipt:
 benchmarks/polynomial-checked-factor-bit-trace63-proofs.json.
+
+The DDF source bit and cell costs now share one branch-sensitive recursion,
+including terminal output, and that recursion is joined through EDF over
+every square-free layer. Its result is monicRun and its charge fits the
+terminal extended ledger. The remaining 63 gate includes the separately listed XOR subtotal,
+output/sort/certificate/public-entry join, and a uniform bit-work convention. The
+checkpoint remains 1 of 7. Receipt:
+benchmarks/polynomial-checked-branch-bit-trace63-proofs.json.

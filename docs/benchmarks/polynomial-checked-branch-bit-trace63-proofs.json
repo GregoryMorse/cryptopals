@@ -1,0 +1,34 @@
+{
+  "scope": "F18-T4 Challenge 63 branch-sensitive DDF field-bit and cell costs joined through square-free and EDF",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.DdfCachedLoopBitTrace63.loop_result",
+    "Cryptopals.DdfCachedLoopBitTrace63.loop_charge",
+    "Cryptopals.DdfCachedLoopBitTrace63.factor_degrees_result",
+    "Cryptopals.DdfCachedLoopBitTrace63.factor_degrees_charge",
+    "Cryptopals.PolynomialCheckedBranchBitTrace63.full_branch_result",
+    "Cryptopals.PolynomialCheckedBranchBitTrace63.full_branch_charge",
+    "Cryptopals.PolynomialCheckedBranchBitTrace63.full_branch_le_terminal_extended"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/DdfCachedLoopBitTrace63.lean": "dd6b454008ba4687534045119def516ca8d5e6f97c143637e11eace311236b2a",
+    "lean/PolynomialCheckedBranchBitTrace63.lean": "9174ade3ad34d0ab1eba707e3940401e03840cfde727fa5ffd81c862336bf710",
+    "lean/AuditPolynomialCheckedBranchBitTrace63.lean": "a72ced2b56d34279aeaa4dfc8baf17dd76cce31472ebde5a91963cc6c438e7ce"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "DdfCachedLoopBitTrace63": 0,
+    "PolynomialCheckedBranchBitTrace63": 0
+  },
+  "auditExitCode": 0,
+  "boundary": "The same DDF recursion records source cells, controller cells, schoolbook bits, direct and square division bits, GCD bits and terminal cells on active branches. It is composed through every square-free layer and EDF bucket, preserves monicRun, and is included in terminalExtendedCharge. Separately listed XOR bits, output map, final sort, certificate, public entry, byte framing and a uniform bit-work convention still need a full operational join."
+}

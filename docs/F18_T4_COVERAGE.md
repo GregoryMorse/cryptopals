@@ -89,10 +89,21 @@ divisions, square divisions and GCD bit charges equals `tracedDdfBits`.
 Adding this source sum to the composed stage trace preserves `monicRun`
 and remains below `terminalExtendedCharge`. This proves that the
 already-accounted DDF bit subtotal is the source-layer subtotal, though
-the field bits are aggregated beside the branch trace rather than emitted
-by each traced branch. The branch-local operational refinement and uniform
-unit convention remain open. Receipt:
+the field bits are aggregated beside the branch trace in this intermediate
+receipt. The following branch trace integrates them. Receipt:
 `benchmarks/polynomial-checked-factor-bit-trace63-proofs.json`.
+The DDF loop now has a stronger branch-sensitive execution trace. On each
+active round it emits the same source result and charges source cells,
+controller cells, schoolbook field bits, direct-division bits,
+square-division bits and GCD bits together. Its terminal output is charged
+on the same result. Feeding this trace through every DDF bucket and
+square-free layer into EDF yields `monicRun`; its charge equals the
+previous full-stage charge plus the exact source DDF bit subtotal and is
+included in `terminalExtendedCharge`. This joins the source DDF field-bit and cell/controller categories branch by
+branch. The separately listed XOR charge remains to attach. This trace
+does not yet include output map, final sort,
+certificate, public entry, or one uniform bit-work convention. Receipt:
+`benchmarks/polynomial-checked-branch-bit-trace63-proofs.json`.
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -129,11 +140,12 @@ unit cap**, not a final bit-work or machine-time bound.
 
 1. Establish exhaustive source-operation coverage for the checked route.
    The square-free, DDF cell/controller and EDF traces now form one
-   result-preserving stage trace. Connect its DDF field-bit/XOR operations,
-   final sort, output map, certificate and host entry in one full route.
-2. Refine the summed source DDF bit charges to the same branch-local
-   operation trace. The source and checked layer sums now agree, while
-   the field-bit subtotal is still aggregated beside the branch trace.
+   result-preserving stage trace, including branch-local DDF field bits.
+   Attach the separately listed XOR charge, final sort, output map,
+   certificate and host entry in one full route.
+2. Join the branch-local factorization trace to the output map, final
+   sort and accepted certificate execution, then state one bounded
+   public entry path. DDF source bits and cells now share each branch.
 3. Account for repeated input normalization and outer list reads on the
    checked entry path, and for byte/word framing conversions if the work
    claim starts at transcript bytes rather than six coefficient words.
