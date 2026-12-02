@@ -113,6 +113,12 @@ derivative/root, candidate-list and stable-sort charges on the same
 executed recursion. Yun extraction and field internals remain separate.
 Receipt: benchmarks/squarefree-source-structural-trace63-proofs.json.
 
+The Yun extraction and structural traces now combine into one
+result-preserving square-free stage charge equal to the named covered
+charge and bounded by its degree cap. Costed field results are proved
+source-equivalent but the checked-pipeline operational join is open.
+Receipt: benchmarks/squarefree-yun-execution-work63-proofs.json.
+
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
 the F18 predecessor and final round/build receipt. F20 (challenge 65) has

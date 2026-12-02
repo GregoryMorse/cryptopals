@@ -1,0 +1,29 @@
+{
+  "scope": "F18-T4 Challenge 63 square-free Yun and structural source-shaped charge join",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.SquareFreeYunExecutionWork63.layer_result",
+    "Cryptopals.SquareFreeYunExecutionWork63.run_result",
+    "Cryptopals.SquareFreeYunExecutionWork63.run_charge_eq_named",
+    "Cryptopals.SquareFreeYunExecutionWork63.full_result",
+    "Cryptopals.SquareFreeYunExecutionWork63.full_charge_eq_covered",
+    "Cryptopals.SquareFreeYunExecutionWork63.full_charge_le_degree"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/SquareFreeYunExecutionWork63.lean": "9417399c97f5388cb4120bc1e058bd88beab0aea1ece934ad76806e58a75c635",
+    "lean/AuditSquareFreeYunExecutionWork63.lean": "f5f3d9803e91b50df8592fa03397f8f98c0889a3fb5f41ab010e55838388db4f"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "boundary": "The paired result-preserving trace joins Yun emission, exact source GCD/division call lists, the structural trace, root bit charge, and controls to coveredSquareFreeCharge. Costed GCD/division results are proved source-equivalent in dependencies but remain separate evaluations. Checked-pipeline operation coverage, EDF, final sort, byte framing, and uniform bit-work are still open."
+}

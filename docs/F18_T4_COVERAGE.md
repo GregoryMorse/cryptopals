@@ -50,6 +50,17 @@ components and is covered by the square-free aggregate cap. Yun extraction
 and field-operation internals remain separate. Receipt:
 benchmarks/squarefree-source-structural-trace63-proofs.json.
 
+A second result-preserving Yun trace follows the same root recursion,
+executes the source-equivalent emission path, and enumerates its initial
+and per-round GCD and quotient calls. Its charge equals the seven named
+Yun categories. Joined with the structural trace, root bit charge and
+control calls, the whole square-free stage charge equals
+coveredSquareFreeCharge and obeys coveredSquareFreeCap. The costed
+GCD/division results are proved source-equivalent in dependencies but
+are evaluated separately in this trace. The checked-pipeline operational
+refinement remains open. Receipt:
+benchmarks/squarefree-yun-execution-work63-proofs.json.
+
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual

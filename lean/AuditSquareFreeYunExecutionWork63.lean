@@ -1,0 +1,12 @@
+import SquareFreeYunExecutionWork63
+
+#check Cryptopals.SquareFreeYunExecutionWork63.layer_result
+#check Cryptopals.SquareFreeYunExecutionWork63.run_result
+#check Cryptopals.SquareFreeYunExecutionWork63.run_charge_eq_named
+#check Cryptopals.SquareFreeYunExecutionWork63.full_result
+#check Cryptopals.SquareFreeYunExecutionWork63.full_charge_eq_covered
+#check Cryptopals.SquareFreeYunExecutionWork63.full_charge_le_degree
+
+#print axioms Cryptopals.SquareFreeYunExecutionWork63.run_result
+#print axioms Cryptopals.SquareFreeYunExecutionWork63.run_charge_eq_named
+#print axioms Cryptopals.SquareFreeYunExecutionWork63.full_charge_le_degree
