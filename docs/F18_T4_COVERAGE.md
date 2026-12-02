@@ -15,6 +15,17 @@ proves that the named charge is at most
 and audit pass with `-M 2048`; the declared axioms are the standard Lean
 `propext`, `Classical.choice`, and `Quot.sound` only.
 
+`PolynomialCheckedRouteExtendedWork63.chosen_checked_route_extended`
+adds the cached-DDF controller cells and a conservative charge for every
+accepted certificate entry's two monic normalizations, six trims, two list
+equality tests and two last-word walks. The added per-entry arithmetic uses
+the source-shaped field inversion/multiplication bit charge. The accepted
+degree budget bounds the number and length of entries. The extended charge
+is at most `extendedCap 6 4 = 2,544,555,801,307,744` mixed units for the
+same transcript. The module and exact-name axiom audit passed with Lean
+4.35.0-rc3 at `-M 2048`; only the three standard axioms appear. Receipt:
+`benchmarks/polynomial-checked-route-extended-work63-proofs.json`.
+
 The named charge composes these separately proved source-shaped quantities:
 
 | Stage | Charged quantity |
@@ -22,12 +33,14 @@ The named charge composes these separately proved source-shaped quantities:
 | Initial word normalization | `monicWordsWithBitWork` |
 | Computed square-free layers | `coveredSquareFreeCharge` |
 | Computed cached DDF field arithmetic | `tracedDdfBits` |
+| Cached DDF branch and controller cells | `checkedControlCells` (extended charge) |
 | Cached DDF cells, listed XORs, output cells | `checkedSourceAndOutputCharge` |
 | Computed EDF selector trees across every layer and bucket | `checkedSourceSelectorBitCharge` |
 | EDF selector counts, append cells, quotient divisions | `checkedSourceEdfCharge` |
 | Checked final sort | `finalSortCharge` |
 | Candidate encoding and root readout | `acceptedHostSteps`, `acceptedRootWork` |
 | Accepted certificate and reconstruction | `acceptedPostconditionCharge` |
+| Certificate per-entry normalization and list tests | `normalizationCharge` (extended charge) |
 | Division-free budget arithmetic | `acceptedManualBudgetArithmeticWork` |
 | Coefficient equality and outer trim/read | `acceptedEqualityWork`, `outerCertificateCharge` |
 
@@ -42,17 +55,13 @@ unit cap**, not a final bit-work or machine-time bound.
    checked route and its accepted manual certificate. A result equality
    and a post-hoc sum of charges do not prove that every executed operation
    is charged.
-2. Add the cached-DDF control cells. `checkedSourceAndOutputCharge` includes
-   source cells and listed XORs but not
-   `PolynomialDdfCheckedCellBudget63.checkedControlCells`.
-3. Charge the certificate's per-entry `trimWords` and `monicWords` tests,
-   including normalization performed for each irreducibility check. The
-   existing Rabin field charge and manual budget arithmetic do not by
-   themselves account for these calls.
-4. Account for repeated normalization and outer list reads on the checked
+2. Connect the new DDF controller and certificate normalization charges to
+   an exhaustive source-operation trace. Their numeric bounds are checked,
+   but their inclusion in a post-hoc sum is not a coverage proof.
+3. Account for repeated normalization and outer list reads on the checked
    entry path, and for byte/word framing conversions if the work claim
    starts at transcript bytes rather than at its six coefficient words.
-5. Convert list-cell and control-operation counts to an explicit bit-work
+4. Convert list-cell and control-operation counts to an explicit bit-work
    convention, join all charged branches to one numeric cap, and audit the
    concrete Python/C# source route against that operational model.
 

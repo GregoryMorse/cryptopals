@@ -1,0 +1,26 @@
+{
+  "scope": "F18-T4 Challenge 63 checked-route DDF control and certificate normalization charge",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateEntryNormalizeWork63.entry_normalization_charge_le",
+    "Cryptopals.PolynomialCertificateEntryNormalizeWork63.accepted_normalization_charge_le",
+    "Cryptopals.PolynomialCheckedRouteExtendedWork63.extended_charge_le",
+    "Cryptopals.PolynomialCheckedRouteExtendedWork63.extended_cap_six_four_value",
+    "Cryptopals.PolynomialCheckedRouteExtendedWork63.chosen_checked_route_extended"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCertificateEntryNormalizeWork63.lean": "8c12325370032c242052f36251fd124df7791019a9734c16df195fcbf7ceeabd",
+    "lean/PolynomialCheckedRouteExtendedWork63.lean": "740eb44dd9af20761e1d6b1c3ad59ddd33bb962b85310b7265e7cf2a130393b7",
+    "lean/AuditPolynomialCheckedRouteExtendedWork63.lean": "7dbab64cbbc288e56d286ba9e711c1d5b85539ebcbac0fb882eb51ebf89efd58"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "sixCoefficientDegreeFourAccountedMixedUnitCap": 2544555801307744,
+  "boundary": "Two omitted categories now have checked charges, but exhaustive source-operation coverage, outer/byte conversions and a uniform bit-work convention remain open. See docs/F18_T4_COVERAGE.md."
+}
