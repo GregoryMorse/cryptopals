@@ -1,0 +1,23 @@
+{
+  "scope": "F18 Challenge 63 checked-source EDF linear first-match candidate bit work for a degree-four bucket",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_seed_length_le_three",
+    "Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_result",
+    "Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_bit_cap"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedLinearCandidateBitWork63.lean": "808f5e72f39263177b9c28607e20146eda2a4ddf795689e4fd74888419e7eb22",
+    "lean/AuditPolynomialCheckedLinearCandidateBitWork63.lean": "05b7f1a0568514a8ccb60aa91c700077845ebd09f88682f541008ed87c876d79"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "perBucketLinearScanBitPositionCap": 36002603612160,
+  "boundary": "Charges the source linear first-match seed tests through seed reduction, 128 trace steps, field multiplication/division, coefficient XORs and monic GCD. It does not charge list/selection guards, the eight-seed prefix, recursion across buckets, or the complete checked-route cost."
+}

@@ -1,0 +1,11 @@
+import PolynomialCheckedLinearCandidateBitWork63
+
+set_option autoImplicit false
+
+#check Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_seed_length_le_three
+#check Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_result
+#check Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_bit_cap
+
+#print axioms Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_seed_length_le_three
+#print axioms Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_result
+#print axioms Cryptopals.PolynomialCheckedLinearCandidateBitWork63.linear_charged_bit_cap
