@@ -8,8 +8,14 @@ import GCM63AesCounterModel63
 #check Cryptopals.GCM63AesCounterModel63.third_counter
 #check Cryptopals.GCM63AesCounterModel63.capture_authentic
 #check Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges
+#check Cryptopals.GCM63AesCounterModel63.ctr_roundtrip
+#check Cryptopals.GCM63AesCounterModel63.receiver_accepts_iff_authentic
+#check Cryptopals.GCM63AesCounterModel63.checked_attack_some_blocks
+#check Cryptopals.GCM63AesCounterModel63.aes_chosen_forgery_accepted_by_receiver
 
 #print axioms Cryptopals.GCM63AesCounterModel63.state_to_field_uses_full_block
 #print axioms Cryptopals.GCM63AesCounterModel63.counter_tail
 #print axioms Cryptopals.GCM63AesCounterModel63.capture_authentic
 #print axioms Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges
+#print axioms Cryptopals.GCM63AesCounterModel63.receiver_accepts_iff_authentic
+#print axioms Cryptopals.GCM63AesCounterModel63.aes_chosen_forgery_accepted_by_receiver

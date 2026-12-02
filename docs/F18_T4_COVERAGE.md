@@ -271,3 +271,14 @@ Quot.sound. This closes the arbitrary-stream premise for the mathematical
 AES model. Full Python/C# execution correspondence and a uniform
 host-factorization bit-work cap remain open. Receipt:
 benchmarks/gcm63-aes-counter-model-proofs.json.
+
+## AES receiver boundary (2026-12-03)
+
+`GCM63AesCounterModel63.receiver_accepts_iff_authentic` proves that the
+modeled AES-CTR decrypt/reencrypt and full-tag check is exactly GHASH
+packet authenticity. `aes_chosen_forgery_accepted_by_receiver` passes the
+actual first-byte-mutated raw ciphertext and checked forged tag through that
+receiver. The forward AES S-box has 256/256 parity across pinned Python,
+C# and Lean implementations. This closes the mathematical receiver predicate,
+while source operational equivalence and one uniform full-route bit-work
+bound remain F18-T4 obligations. Whole-result progress remains 1/7.

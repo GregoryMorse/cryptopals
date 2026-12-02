@@ -86,3 +86,33 @@ formula for this three-block input. A complete operational proof of the
 Python/C# loops and manual AES code against the Lean definitions remains
 open, as does a uniform bit-work bound on host factorization. The seven
 late-challenge result count remains 1 of 7.
+
+## Full-tag receiver and manual AES parity
+
+The Lean theorem `receiver_accepts_iff_authentic` models the manual
+receiver's exact full-tag predicate: decrypt the submitted ciphertext with
+CTR, reencrypt the resulting plaintext, compare the reconstructed ciphertext,
+and compare the recomputed 16-byte tag. `ctr_roundtrip` removes the redundant
+ciphertext comparison mathematically. `aes_chosen_forgery_accepted_by_receiver`
+then applies that predicate to the actual checked attack's changed raw bytes
+and full forged tag, while retaining true-key recovery and freshness. These
+proofs depend only on standard Lean axioms under the 2 GiB compilation cap.
+
+The pinned Python `authenticate(..., manual=True)` and C#
+`Authenticate(..., manual: true)` both execute the same sequence and compare
+all tag bytes. Their equality loops are reviewed as byte equality; no
+constant-time execution claim is needed for this result. The Python/C#/Lean
+forward AES S-box tables were independently compared at all 256 entries;
+all match (SHA-256 `c2d8e5eed6cbebd8625fc18f81486a7733c04f9b0129ffbe974c68b90308b4f2`).
+The source loops use 11 round keys, nine full rounds and a final round without
+MixColumns, as in the Lean AES model. The same pinned GCM sources start CTR at
+J0 = nonce || 00000001 and use counters 2, 3 and 4 for the 48-byte transcript.
+
+The receiver theorem is a mathematical equality for the modeled manual route,
+not a machine-checked operational equivalence theorem for Python or C#.
+Focused host checks passed: Python 72 tests (86 deselected) covering manual
+AES/GCM, nonce reuse, one-block recovery and GF128 polynomial behavior; the
+C# `--gcm63-factor-check` runner passed. The full host factorization work
+charge still mixes bit positions and list/control cells. It needs a justified
+uniform cost convention before the 63 result can close; the checkpoint is
+still 1 of 7.

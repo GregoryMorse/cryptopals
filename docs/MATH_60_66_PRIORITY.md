@@ -370,3 +370,9 @@ input to the checked accepted-packet theorem. Both isolated host runs
 agree on the key and two candidates. The full host bit-work and GCM source
 correspondence remain open; the checkpoint stays 1 of 7. See
 GCM63_SOURCE_CORRESPONDENCE.md.
+
+2026-12-03 checkpoint: Challenge 63's AES-instantiated checked forgery now
+passes the source-shaped full-tag receiver predicate in Lean; the pinned
+manual AES S-boxes also agree at all 256 entries. The host factorization
+work ledger still mixes bit-position and control-cell units, so this is not
+yet a whole-result closure. The easiest-first order and 1/7 count remain.

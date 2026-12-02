@@ -1,35 +1,46 @@
 {
-    "scope":  "Challenge 63 manual AES-128 and 96-bit GCM nonce counter instantiation of the full chosen-capture mathematical result",
-    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
-    "leanLimitMiB":  2048,
-    "completeChallenge63":  false,
-    "sevenResultCount":  1,
-    "theoremNames":  [
-                         "Cryptopals.GCM63AesCounterModel63.counter_prefix",
-                         "Cryptopals.GCM63AesCounterModel63.counter_tail",
-                         "Cryptopals.GCM63AesCounterModel63.state_to_field_uses_full_block",
-                         "Cryptopals.GCM63AesCounterModel63.first_counter",
-                         "Cryptopals.GCM63AesCounterModel63.second_counter",
-                         "Cryptopals.GCM63AesCounterModel63.third_counter",
-                         "Cryptopals.GCM63AesCounterModel63.capture_authentic",
-                         "Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges"
-                     ],
-    "axiomDependencyUnion":  [
-                                 "propext",
-                                 "Classical.choice",
-                                 "Quot.sound"
-                             ],
-    "moduleExitCode":  0,
-    "auditExitCode":  0,
-    "sourceSha256Lf":  {
-                           "lean/GCM63AesCounterModel63.lean":  "97d5a511826fba398d6abeb2d7df66119f063dcd79dd513d9ed47419c12c21fb",
-                           "lean/AuditGCM63AesCounterModel63.lean":  "590cbb1dbe7ddba896dbbe50c911dc3d3f5af0bddeb320eb4f565f7d4bf3cc8f",
-                           "lean/GCM63CaptureModel63.lean":  "fddb8e00e380507e3f7b98149321d8448ec0da2743aef7a24a34b2e7cb715c90",
-                           "lean/AES.lean":  "15bb3aaedc2b940cd1dbe39379218be5222178bef4418d439182d040ee9ad073",
-                           "Python/Set8/gcm.py":  "73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1",
-                           "CSharp/Set8/Gcm.cs":  "233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64",
-                           "Python/Set1/aes128_manual.py":  "21368e3c274dde76933a373b24e9620ce3a8f1d5d65d177d3d333cf8c4df316b",
-                           "CSharp/Set1/Aes128Manual.cs":  "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483"
-                       },
-    "boundary":  "The pure Lean AES-128/96-bit GCM counter model recovers the true authentication key and a fresh authentic packet with zero model failure for admitted message shapes. Literal Python/C# loop and AES implementation equivalence, complete host-route uniform bit work, and full challenge-63 source acceptance remain open."
+  "scope": "Challenge 63 manual AES-128, 96-bit GCM nonce counter, chosen capture, and full-tag receiver predicate",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "theoremNames": [
+    "Cryptopals.GCM63AesCounterModel63.counter_prefix",
+    "Cryptopals.GCM63AesCounterModel63.counter_tail",
+    "Cryptopals.GCM63AesCounterModel63.state_to_field_uses_full_block",
+    "Cryptopals.GCM63AesCounterModel63.first_counter",
+    "Cryptopals.GCM63AesCounterModel63.second_counter",
+    "Cryptopals.GCM63AesCounterModel63.third_counter",
+    "Cryptopals.GCM63AesCounterModel63.capture_authentic",
+    "Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges",
+    "Cryptopals.GCM63AesCounterModel63.ctr_roundtrip",
+    "Cryptopals.GCM63AesCounterModel63.receiver_accepts_iff_authentic",
+    "Cryptopals.GCM63AesCounterModel63.receiver_accepts_authentic_packet",
+    "Cryptopals.GCM63AesCounterModel63.checked_attack_some_blocks",
+    "Cryptopals.GCM63AesCounterModel63.aes_chosen_forgery_accepted_by_receiver"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "sourceSha256Lf": {
+    "lean/GCM63AesCounterModel63.lean": "e2aba052fbe2f0bfad0153b3696e69906e80eb839c65a392c8356838d848f70c",
+    "lean/AuditGCM63AesCounterModel63.lean": "22c0568ef3db72fe822b3fc91617191e90ae6bea1497ba5c0157fe745c4a91bc",
+    "lean/GCM63CaptureModel63.lean": "fddb8e00e380507e3f7b98149321d8448ec0da2743aef7a24a34b2e7cb715c90",
+    "lean/AES.lean": "15bb3aaedc2b940cd1dbe39379218be5222178bef4418d439182d040ee9ad073",
+    "Python/Set8/gcm.py": "73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1",
+    "CSharp/Set8/Gcm.cs": "233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64",
+    "Python/Set1/aes128_manual.py": "21368e3c274dde76933a373b24e9620ce3a8f1d5d65d177d3d333cf8c4df316b",
+    "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483"
+  },
+  "boundary": "Lean proves the AES-instantiated chosen capture's recovered true key and accepted fresh raw-byte forgery under the modeled full-tag receiver, with zero model failure. The exact Python/C# operational refinement and a uniform full-host bit-work cap remain open.",
+  "sboxParitySha256": "c2d8e5eed6cbebd8625fc18f81486a7733c04f9b0129ffbe974c68b90308b4f2",
+  "sboxParityEntries": 256,
+  "focusedValidation": {
+    "python": "72 passed, 86 deselected",
+    "csharp": "--gcm63-factor-check passed"
+  }
 }
