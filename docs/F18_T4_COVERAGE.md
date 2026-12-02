@@ -160,22 +160,36 @@ different units: bit positions for arithmetic, one unit for several cell
 and control operations. The number above is therefore an **accounted mixed
 unit cap**, not a final bit-work or machine-time bound.
 
+## Raw-byte host result
+
+`GCM63ByteHostRoute63.host_from_bytes_public_result` composes the manual
+byte packer, two framed packets, tag conversion, the source-shaped
+coefficient builder, the accepted checked factorization, linear-root
+readout, and host block conversion. For 9-byte AAD and 48-byte
+ciphertexts, `chosen_byte_coefficients_charge` is exactly 2,645 charged
+units. Under explicit packed-block shapes and differing first ciphertext
+words, `chosen_byte_host_cap` proves nonzero input and a concrete
+2,544,555,801,310,450 mixed-unit cap. Lean 4.35.0-rc3 passes at
+`-M 2048`; the exact-name audit depends only on `propext`,
+`Classical.choice`, and `Quot.sound`. Receipt:
+`benchmarks/gcm63-byte-host-route-proofs.json`.
+
+This result follows the mathematical host-block computation. It does not
+establish a uniform bit-work cost, byte-level admission directly from
+chosen plaintexts, candidate selection/forgery work, or complete
+Python/C# source-route correspondence.
 ## Remaining mathematical proof obligations
 
-1. Extend the admitted-input factorization trace through host byte
-   framing, candidate encoding and root readout. The factorization
-   output map, final sort and certificate now share one result-preserving
-   route with a concrete named-charge cap.
-2. State one explicit cost convention for bit arithmetic, list cells,
-   comparisons and control steps, then prove a single finite bit-work
-   cap for the admitted public entry path.
-3. Account for repeated input normalization and outer list reads on the
-   checked entry path, and for byte/word framing conversions if the work
-   claim starts at transcript bytes rather than six coefficient words.
-4. Convert list-cell and control-operation counts to an explicit bit-work
-   convention, join all charged branches to one numeric cap, and audit the
-   concrete Python/C# source route against that operational model.
-
+1. Define one explicit bit-work convention for bit arithmetic, list
+   cells, comparisons, byte conversion, and control steps. Prove a finite
+   cap on the admitted public entry under that convention; the current
+   2,544,555,801,310,450 bound uses mixed charged units.
+2. Derive byte-level admission directly from the chosen transcript, so
+   the packed-block shapes and first-block difference in the current
+   host theorem follow from the concrete input construction.
+3. Connect the full candidate selection and one-block certificate to
+   the byte-level host result and charge their work. Audit the Python
+   and C# source routes against the complete operational model.
 The nonzero witness excludes the zero-polynomial rejection branch for the
 chosen transcript. A general-input runtime theorem would need a separate
 bound for that branch.

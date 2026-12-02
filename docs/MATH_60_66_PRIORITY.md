@@ -9,14 +9,15 @@ cross-challenge audit gates.
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
 Challenge 63 now has a complete admitted-input factorization trace and a
-concrete mixed-unit cap; its host and uniform-cost gates are next.
+raw-byte-to-host-result proof with a concrete mixed-unit cap. Its uniform
+bit-work, source correspondence, and full candidate/forgery work gates remain.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Join host byte framing/root readout and prove one uniform bit-work cap. |
+| 2 | 63 | Open; active | Prove a uniform bit-work cap and finish source candidate/forgery correspondence. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
@@ -283,7 +284,7 @@ bit-work join remains the next independent gate.
 | Priority | Round | Challenge | Current mathematical evidence | Next acceptance gate |
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
-| 2 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The checked source fallback's one-bucket monomial scan now has a 101,654,410,199,040-bit-position field/XOR cap. Its linear first-match scan has a 36,002,603,612,160-bit-position field/XOR cap. The checked selector-tree field/XOR charge is now bounded by 2,542,052,761,313,280 bit positions across all computed buckets and layers and joined to the concrete three-block input. These remain separate charge categories, not a full checked-route bit-work bound. | F18-T4: prove exhaustive checked-route source-operation coverage, charge repeated input and byte conversions, and join all categories under one bit-work convention. The reference factorizer's cost cannot be transferred to this route. |
+| 2 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The checked source fallback's one-bucket monomial scan now has a 101,654,410,199,040-bit-position field/XOR cap. Its linear first-match scan has a 36,002,603,612,160-bit-position field/XOR cap. The checked selector-tree field/XOR charge is now bounded by 2,542,052,761,313,280 bit positions across all computed buckets and layers and joined to the concrete three-block input. These remain separate charge categories, not a full checked-route bit-work bound. | F18-T4: derive raw-byte admission, prove one uniform bit-work convention for the admitted route, and join candidate/certificate/forgery work with Python/C# source correspondence. The reference factorizer's cost cannot be transferred to this route. |
 | 3 | F20 | 65 | F20-T1 through T3 are checked. The Python/C# byte residuals equal the full affine residual, the finite two-branch model has an empty bad event and a 16,646,020-observation cap, and both full host checks pass. Exact packet GHASH and byte encodings are checked. Controller candidate counts, literal source suffix rows, and raw/canonical kernels agree mathematically. Any certified window policy has the same recovery and resource caps; its own active trace supplies the checked fallback component counts. The Python/C# signature-rank checks imply the Lean rank certificate, the source residual signature equals the Lean signature for every forced prefix, and the fixed-16 early-return scan yields a full `Valid` window from the Lean packed solver's computed basis for every active state. The modeled homogeneous solver's **own** generated certificate now passes the finite checker for every bounded matrix, including both source prefix attempts; any other accepted certificate also supplies `Valid`. Pinned Python/C# solver and checker loops now have an algorithmic source review and both manual dot-product routes pass finite fixtures. The finite controller's generated query-tweak list is now proved to match its reported count, and its consecutive cache deltas satisfy the checked Python/C# oracle cost caps without an external length premise. Details are in `GCM65_SOURCE_CORRESPONDENCE.md`. | F20-T4: prove host-loop trace correspondence, complete integer membership, packing, accepted-query rank, packet authentication, and total work joins, then audit the full host result. Ordered acceptance waits for F19. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
@@ -332,3 +333,13 @@ for the three-block admitted transcript. Challenge 63 still needs host byte
 framing/root readout, a uniform cost convention and source-route audit; the
 whole-result checkpoint remains 1 of 7. Receipt:
 benchmarks/polynomial-checked-accepted-route-trace63-proofs.json.
+
+The raw-byte challenge 63 route now composes manual packing of the 9-byte AAD
+with two 48-byte ciphertexts, field conversion, polynomial construction,
+checked factorization, root readout, and host encoding. Lean proves the
+public computed-host-block result and a 2,544,555,801,310,450 mixed-unit
+cap under the stated packed-block shapes and first-block difference. The
+byte coefficient stage contributes 2,645 charged units. This is a result
+and named-charge composition, not yet a uniform bit-work or complete
+challenge result. The checkpoint remains 1 of 7. Receipt:
+benchmarks/gcm63-byte-host-route-proofs.json.

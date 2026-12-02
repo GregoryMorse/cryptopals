@@ -1,0 +1,44 @@
+{
+    "scope":  "F18-T4 challenge 63 raw-byte framing through accepted checked factorization, root readout, and host encoding",
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "completeF18T4":  false,
+    "completeF18":  false,
+    "theoremNames":  [
+                         "Cryptopals.ByteBlock128.blocks_with_steps_result",
+                         "Cryptopals.GCM63ByteFramingWork63.framed_result",
+                         "Cryptopals.GCM63ByteFramingWork63.chosen_two_framed_charge",
+                         "Cryptopals.GCM63PolynomialConstructionWork63.authentication_polynomial_result",
+                         "Cryptopals.PolynomialCheckedHostReadoutTrace63.host_blocks_result",
+                         "Cryptopals.GCM63ByteHostRoute63.host_from_bytes_public_result",
+                         "Cryptopals.GCM63ByteHostRoute63.chosen_byte_host_cap"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "propext",
+                                 "Classical.choice",
+                                 "Quot.sound"
+                             ],
+    "sourceSha256Lf":  {
+                           "lean/ByteBlock128.lean":  "64e6502b3b63b437191d29d1d112362daca6c89ce14338913ac2d1834d1aeda3",
+                           "lean/PolynomialCheckedHostReadoutTrace63.lean":  "cd7464532a0d5b8a68e75f672c220432dba3d357e3e61a7cd469ce87ff406ab4",
+                           "lean/GCM63ByteFramingWork63.lean":  "4684bcf60ff88af58c23a23220716b95ccc95afb8e7d3e4e59fd391148b77e97",
+                           "lean/GCM63PolynomialConstructionWork63.lean":  "bce30027ba9d0820896e34847eb2417716aae786c9f0133cee9e949834bda6a9",
+                           "lean/GCM63ByteHostRoute63.lean":  "368dc4a238244fdf320a63cda07dcc51375a3bea734f7cf535849c64dfd8e90a",
+                           "lean/AuditGCM63ByteHostRoute63.lean":  "33e974bedbaf384f651915ca4711a8bb228219157966add90743140bfdf6685b"
+                       },
+    "compilerLimitMiB":  2048,
+    "moduleExitCodes":  {
+                            "ByteBlock128":  0,
+                            "PolynomialCheckedHostReadoutTrace63":  0,
+                            "GCM63ByteFramingWork63":  0,
+                            "GCM63PolynomialConstructionWork63":  0,
+                            "GCM63ByteHostRoute63":  0
+                        },
+    "auditExitCode":  0,
+    "chosenAadBytes":  9,
+    "chosenCiphertextBytesPerPacket":  48,
+    "chosenByteCoefficientCharge":  2645,
+    "concreteMixedUnitCap":  2544555801310450,
+    "boundary":  "The source-shaped byte coefficient path returns the public host root result and is charged for the admitted nonzero three-block transcript, conditional on the explicit packed-block shapes and first-block difference. The cap mixes bit-position arithmetic with cell/control steps. A uniform bit-work convention, unconditional raw-byte admission, full candidate selection/forgery work, and Python/C# source-route audit remain open."
+}

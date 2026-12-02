@@ -130,4 +130,70 @@ theorem padding_bit_zero (input : List Byte) (blockIndex byteIndex bit : Nat)
     List.getElem?_eq_none_iff.mpr pastPayload]
   simp
 
+/-! The exact recursive byte packer with one charged visit for each
+packed byte position and one for each emitted block. -/
+private def packPrefixWithSteps : Nat → List Byte → (Word × List Byte) × Nat
+  | 0, input => ((0, input), 0)
+  | width + 1, input =>
+      let packed := packPrefixWithSteps width input.tail
+      let first : Word := (input[0]?.getD 0).zeroExtend 128
+      (((first <<< (8 * width)) ||| packed.1.1, packed.1.2),
+        packed.2 + 1)
+
+private theorem pack_prefix_with_steps_result (width : Nat)
+    (input : List Byte) :
+    (packPrefixWithSteps width input).1 = packPrefix width input := by
+  induction width generalizing input with
+  | zero => rfl
+  | succ width ih =>
+      simp only [packPrefixWithSteps, packPrefix]
+      rw [ih]
+
+private theorem pack_prefix_with_steps_count (width : Nat)
+    (input : List Byte) :
+    (packPrefixWithSteps width input).2 = width := by
+  induction width generalizing input with
+  | zero => rfl
+  | succ width ih =>
+      simp only [packPrefixWithSteps]
+      rw [ih]
+
+private def scanWithSteps : Nat → List Byte → List Word × Nat
+  | 0, _ => ([], 0)
+  | remaining + 1, input =>
+      let packed := packPrefixWithSteps 16 input
+      let tail := scanWithSteps remaining packed.1.2
+      (packed.1.1 :: tail.1, packed.2 + 1 + tail.2)
+
+private theorem scan_with_steps_result (count : Nat)
+    (input : List Byte) :
+    (scanWithSteps count input).1 = scan count input := by
+  induction count generalizing input with
+  | zero => rfl
+  | succ count ih =>
+      simp only [scanWithSteps, scan]
+      rw [pack_prefix_with_steps_result]
+      rw [ih]
+
+private theorem scan_with_steps_count (count : Nat)
+    (input : List Byte) :
+    (scanWithSteps count input).2 = 17 * count := by
+  induction count generalizing input with
+  | zero => rfl
+  | succ count ih =>
+      simp only [scanWithSteps]
+      rw [pack_prefix_with_steps_count, ih]
+      omega
+
+def blocksWithSteps (input : List Byte) : List Word × Nat :=
+  scanWithSteps ((input.length + 15) / 16) input
+
+theorem blocks_with_steps_result (input : List Byte) :
+    (blocksWithSteps input).1 = blocks input := by
+  exact scan_with_steps_result _ _
+
+theorem blocks_with_steps_count (input : List Byte) :
+    (blocksWithSteps input).2 =
+      17 * ((input.length + 15) / 16) := by
+  exact scan_with_steps_count _ _
 end Cryptopals.ByteBlock128
