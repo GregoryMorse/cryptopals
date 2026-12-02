@@ -28,6 +28,15 @@ same transcript. The module and exact-name axiom audit passed with Lean
 
 The named charge composes these separately proved source-shaped quantities:
 
+`PolynomialCertificateTraceWork63` now executes a result-preserving manual
+certificate trace, recording the visited entry checks, early exit, outer
+trim/last-word read and final coefficient comparison. The accepted trace
+is bounded by the extended charge plus one terminal zero test. The concrete
+six-coefficient result has a checked trace bound of
+`2,544,555,801,307,745` mixed units. This is coverage of the certificate
+branch only; it is not a trace for the factorization pipeline. Receipt:
+`benchmarks/polynomial-checked-route-certificate-trace63-proofs.json`.
+
 | Stage | Charged quantity |
 | --- | --- |
 | Initial word normalization | `monicWordsWithBitWork` |
@@ -55,9 +64,10 @@ unit cap**, not a final bit-work or machine-time bound.
    checked route and its accepted manual certificate. A result equality
    and a post-hoc sum of charges do not prove that every executed operation
    is charged.
-2. Connect the new DDF controller and certificate normalization charges to
-   an exhaustive source-operation trace. Their numeric bounds are checked,
-   but their inclusion in a post-hoc sum is not a coverage proof.
+2. Connect the DDF controller and remaining factorization charges to an
+   exhaustive source-operation trace. The accepted certificate branch now
+   has an execution trace and a bound; the pipeline categories still sit in
+   a post-hoc sum.
 3. Account for repeated normalization and outer list reads on the checked
    entry path, and for byte/word framing conversions if the work claim
    starts at transcript bytes rather than at its six coefficient words.

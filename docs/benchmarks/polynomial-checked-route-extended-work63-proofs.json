@@ -12,9 +12,13 @@
     "Cryptopals.PolynomialCheckedRouteExtendedWork63.extended_cap_six_four_value",
     "Cryptopals.PolynomialCheckedRouteExtendedWork63.chosen_checked_route_extended"
   ],
-  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
   "sourceSha256Lf": {
-    "lean/PolynomialCertificateEntryNormalizeWork63.lean": "8c12325370032c242052f36251fd124df7791019a9734c16df195fcbf7ceeabd",
+    "lean/PolynomialCertificateEntryNormalizeWork63.lean": "3887948755db97a200b265feae1953ad6025bb96f2e187958a841afa22898c16",
     "lean/PolynomialCheckedRouteExtendedWork63.lean": "740eb44dd9af20761e1d6b1c3ad59ddd33bb962b85310b7265e7cf2a130393b7",
     "lean/AuditPolynomialCheckedRouteExtendedWork63.lean": "7dbab64cbbc288e56d286ba9e711c1d5b85539ebcbac0fb882eb51ebf89efd58"
   },

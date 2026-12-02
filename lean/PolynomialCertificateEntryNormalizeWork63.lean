@@ -101,4 +101,53 @@ theorem accepted_normalization_charge_le (entries : List Entry)
   exact (normalization_charge_le_count entries remaining length).trans
     (Nat.mul_le_mul_right _ count)
 
+/-- Execute the same entry checks, remaining-budget updates and early-exit
+branches as `budgetCheck`, recording the normalization charge only for
+entries actually visited. The terminal zero test costs one cell. -/
+def budgetCheckWithNormalization : List Entry → Nat → Bool × Nat
+  | [], remaining => (decide (remaining = 0), 1)
+  | entry :: rest, remaining =>
+      if entryCheck entry remaining then
+        let later := budgetCheckWithNormalization rest
+          (remaining - entry.2 * (entry.1.length - 1))
+        (later.1, entryNormalizationCharge entry + later.2)
+      else (false, entryNormalizationCharge entry)
+
+theorem budget_check_with_normalization_result (entries : List Entry)
+    (remaining : Nat) :
+    (budgetCheckWithNormalization entries remaining).1 =
+      budgetCheck entries remaining := by
+  induction entries generalizing remaining with
+  | nil => rfl
+  | cons entry rest ih =>
+    simp only [budgetCheckWithNormalization, budgetCheck]
+    split
+    · simpa only using ih (remaining - entry.2 * (entry.1.length - 1))
+    · rfl
+
+theorem accepted_budget_check_trace (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    budgetCheckWithNormalization entries remaining =
+      (true, normalizationCharge entries + 1) := by
+  induction entries generalizing remaining with
+  | nil =>
+    simp only [budgetCheck] at accepted
+    simp [budgetCheckWithNormalization, normalizationCharge, accepted]
+  | cons entry rest ih =>
+    simp only [budgetCheck] at accepted
+    split at accepted
+    · rename_i head
+      have tail := ih _ accepted
+      simp [budgetCheckWithNormalization, head, normalizationCharge, tail,
+        Nat.add_assoc]
+    · cases accepted
+
+theorem accepted_budget_check_trace_cap (entries : List Entry)
+    (remaining : Nat) (accepted : budgetCheck entries remaining = true) :
+    (budgetCheckWithNormalization entries remaining).2 ≤
+      remaining * entryNormalizationCap remaining + 1 := by
+  rw [accepted_budget_check_trace entries remaining accepted]
+  exact Nat.add_le_add_right
+    (accepted_normalization_charge_le entries remaining accepted) 1
+
 end Cryptopals.PolynomialCertificateEntryNormalizeWork63

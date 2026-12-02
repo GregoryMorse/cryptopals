@@ -88,6 +88,14 @@ source-operation coverage and a uniform bit-work convention remain open;
 the 1-of-7 closure count is unchanged. Receipt:
 `benchmarks/polynomial-checked-route-extended-work63-proofs.json`.
 
+An accepted certificate execution trace now follows the visited entries and
+early-exit branches, and its charge is covered by the extended sum plus one
+terminal zero test. The concrete bound is 2,544,555,801,307,745 mixed
+units. This does not trace the factorization pipeline or close F18-T4; the
+seven-result checkpoint remains 1 of 7. Receipt:
+benchmarks/polynomial-checked-route-certificate-trace63-proofs.json.
+
+
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
 the F18 predecessor and final round/build receipt. F20 (challenge 65) has

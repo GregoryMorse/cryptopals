@@ -1,0 +1,35 @@
+{
+  "scope": "F18-T4 Challenge 63 branch-sensitive accepted manual certificate execution trace",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCertificateEntryNormalizeWork63.budget_check_with_normalization_result",
+    "Cryptopals.PolynomialCertificateEntryNormalizeWork63.accepted_budget_check_trace",
+    "Cryptopals.PolynomialCertificateEntryNormalizeWork63.accepted_budget_check_trace_cap",
+    "Cryptopals.PolynomialCertificateTraceWork63.certificate_trace_result",
+    "Cryptopals.PolynomialCertificateTraceWork63.factor_with_certificate_trace_result",
+    "Cryptopals.PolynomialCertificateTraceWork63.accepted_certificate_trace_cap",
+    "Cryptopals.PolynomialCertificateTraceWork63.accepted_factor_trace_result",
+    "Cryptopals.PolynomialCheckedRouteCertificateTraceJoin63.certificate_trace_within_extended",
+    "Cryptopals.PolynomialCheckedRouteCertificateTraceJoin63.chosen_certificate_trace_join"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCertificateEntryNormalizeWork63.lean": "3887948755db97a200b265feae1953ad6025bb96f2e187958a841afa22898c16",
+    "lean/PolynomialCertificateTraceWork63.lean": "26ddec0f50b218dfcc4a6b1ac8e3002e783aaddb675127f622a90b1c1dc1fb72",
+    "lean/PolynomialCheckedRouteCertificateTraceJoin63.lean": "647d898f7cf89798f4343e3ea215b7f4a32fe8569dde6b814eb7bb4896842319",
+    "lean/AuditPolynomialCheckedRouteCertificateTraceJoin63.lean": "504a8cc4039f45b08faad2bdb5a9a628d861687a4ebca319eb5b04343295ff21"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "sixCoefficientDegreeFourAcceptedCertificateMixedUnitCap": 2544555801307745,
+  "boundary": "Accepted certificate execution trace only. Full checked factorization pipeline trace, byte framing, uniform bit-work convention, and host source correspondence remain open. See docs/F18_T4_COVERAGE.md."
+}
