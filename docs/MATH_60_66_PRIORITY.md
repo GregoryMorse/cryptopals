@@ -315,3 +315,10 @@ terminal extended ledger. The remaining 63 gate includes the separately listed X
 output/sort/certificate/public-entry join, and a uniform bit-work convention. The
 checkpoint remains 1 of 7. Receipt:
 benchmarks/polynomial-checked-branch-bit-trace63-proofs.json.
+
+The separately listed DDF XOR subtotal now follows those same active
+rounds and initial layer divisions. The complete square-free/DDF/EDF trace
+returns monicRun with all named DDF bit/cell costs included in the terminal
+ledger. The remaining 63 gate is output/sort/certificate/public-entry
+composition, byte framing and a uniform work convention; still 1 of 7.
+Receipt: benchmarks/polynomial-checked-full-bit-trace63-proofs.json.

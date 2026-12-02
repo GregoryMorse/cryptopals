@@ -1,0 +1,35 @@
+{
+  "scope": "F18-T4 Challenge 63 branch-sensitive DDF cells, field bits and listed XOR bits through square-free and EDF",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.DdfCachedLoopFullBitTrace63.listed_loop_xor_bits_eq",
+    "Cryptopals.DdfCachedLoopFullBitTrace63.loop_result",
+    "Cryptopals.DdfCachedLoopFullBitTrace63.loop_charge",
+    "Cryptopals.DdfCachedLoopFullBitTrace63.factor_degrees_result",
+    "Cryptopals.DdfCachedLoopFullBitTrace63.factor_degrees_charge",
+    "Cryptopals.PolynomialCheckedFullBitTrace63.full_result",
+    "Cryptopals.PolynomialCheckedFullBitTrace63.full_charge",
+    "Cryptopals.PolynomialCheckedFullBitTrace63.full_charge_le_terminal_extended"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/DdfCachedLoopFullBitTrace63.lean": "35df99053c2ac5d1926a2a0b92a3467d4f6cc318971e1cfc2f6a062b1af9407b",
+    "lean/PolynomialCheckedFullBitTrace63.lean": "fc085adae029e6eefdcae27c9eb4877837ed4aaf699d7e9dd5ef3a0370e3a4f2",
+    "lean/AuditPolynomialCheckedFullBitTrace63.lean": "13939e0b5436134cc510828381e287900a7cdda62f2a1b1e841ce9013eea5a53"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "DdfCachedLoopFullBitTrace63": 0,
+    "PolynomialCheckedFullBitTrace63": 0
+  },
+  "auditExitCode": 0,
+  "boundary": "Same active DDF branches charge source cells, controller cells, field bits, bucket/schoolbook/square/non-square XOR bits, terminal output and initial per-layer XOR bits. Composed square-free/DDF/EDF trace preserves monicRun and fits terminalExtendedCharge. Output map, final sort, certificate, public entry, byte framing and a uniform work convention remain open."
+}

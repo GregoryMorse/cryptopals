@@ -1,0 +1,20 @@
+import PolynomialCheckedFullBitTrace63
+
+#check Cryptopals.DdfCachedLoopFullBitTrace63.listed_loop_xor_bits_eq
+#check Cryptopals.DdfCachedLoopFullBitTrace63.loop_result
+#check Cryptopals.DdfCachedLoopFullBitTrace63.loop_charge
+#check Cryptopals.DdfCachedLoopFullBitTrace63.factor_degrees_result
+#check Cryptopals.DdfCachedLoopFullBitTrace63.factor_degrees_charge
+#check Cryptopals.PolynomialCheckedFullBitTrace63.bucket_result
+#check Cryptopals.PolynomialCheckedFullBitTrace63.bucket_charge
+#check Cryptopals.PolynomialCheckedFullBitTrace63.layers_result
+#check Cryptopals.PolynomialCheckedFullBitTrace63.layers_charge
+#check Cryptopals.PolynomialCheckedFullBitTrace63.full_result
+#check Cryptopals.PolynomialCheckedFullBitTrace63.full_charge
+#check Cryptopals.PolynomialCheckedFullBitTrace63.full_charge_le_terminal_extended
+
+#print axioms Cryptopals.DdfCachedLoopFullBitTrace63.loop_result
+#print axioms Cryptopals.DdfCachedLoopFullBitTrace63.loop_charge
+#print axioms Cryptopals.PolynomialCheckedFullBitTrace63.full_result
+#print axioms Cryptopals.PolynomialCheckedFullBitTrace63.full_charge
+#print axioms Cryptopals.PolynomialCheckedFullBitTrace63.full_charge_le_terminal_extended

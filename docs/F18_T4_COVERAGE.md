@@ -83,6 +83,7 @@ factorization traversal; DDF field-bit/XOR operation coverage, final sort,
 certificate and byte framing still need a full operational join. The
 mixed-unit cap is unchanged. Receipt:
 `benchmarks/polynomial-checked-ddf-edf-execution-trace63-proofs.json`.
+
 The DDF field-bit folds are now also proved invariant under that same
 layer permutation: the sum of source schoolbook, initial and loop
 divisions, square divisions and GCD bit charges equals `tracedDdfBits`.
@@ -92,6 +93,7 @@ already-accounted DDF bit subtotal is the source-layer subtotal, though
 the field bits are aggregated beside the branch trace in this intermediate
 receipt. The following branch trace integrates them. Receipt:
 `benchmarks/polynomial-checked-factor-bit-trace63-proofs.json`.
+
 The DDF loop now has a stronger branch-sensitive execution trace. On each
 active round it emits the same source result and charges source cells,
 controller cells, schoolbook field bits, direct-division bits,
@@ -100,10 +102,21 @@ on the same result. Feeding this trace through every DDF bucket and
 square-free layer into EDF yields `monicRun`; its charge equals the
 previous full-stage charge plus the exact source DDF bit subtotal and is
 included in `terminalExtendedCharge`. This joins the source DDF field-bit and cell/controller categories branch by
-branch. The separately listed XOR charge remains to attach. This trace
-does not yet include output map, final sort,
-certificate, public entry, or one uniform bit-work convention. Receipt:
+branch. The following trace attaches the separately listed XOR charge.
+Output map, final sort, certificate, public entry and a uniform bit-work
+convention remain open. Receipt:
 `benchmarks/polynomial-checked-branch-bit-trace63-proofs.json`.
+The complete cached-DDF source trace now also charges the separately
+listed XOR bits on those same active rounds: bucket addition, schoolbook
+coefficient XORs, square-division XORs and non-square division/GCD XORs.
+Initial division XORs are charged at each layer entry. The combined trace
+returns `monicRun`; its cost equals the earlier branch trace plus exactly
+`totalSourceListedXorBits`, and Lean proves that cost is included in
+`terminalExtendedCharge`. All named DDF source bit and cell categories now
+follow one branch-sensitive factorization trace. Output mapping, final
+sorting, certificate, public entry, byte framing and one uniform work unit
+remain to join. Receipt:
+`benchmarks/polynomial-checked-full-bit-trace63-proofs.json`.
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -141,8 +154,8 @@ unit cap**, not a final bit-work or machine-time bound.
 1. Establish exhaustive source-operation coverage for the checked route.
    The square-free, DDF cell/controller and EDF traces now form one
    result-preserving stage trace, including branch-local DDF field bits.
-   Attach the separately listed XOR charge, final sort, output map,
-   certificate and host entry in one full route.
+   Join its output map, final sort, certificate and host entry in one
+   complete checked route.
 2. Join the branch-local factorization trace to the output map, final
    sort and accepted certificate execution, then state one bounded
    public entry path. DDF source bits and cells now share each branch.
