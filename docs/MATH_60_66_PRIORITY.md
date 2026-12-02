@@ -32,8 +32,15 @@ is at most 36,002,603,612,160 bit-position units. Receipts:
 The source modular polynomial multiplication and binary power loop now have
 checked degree-four charges of at most 513,993,600 per multiplication and
 526,534,056,960 per cubic exponentiation with a three-word seed. The
-eight-seed branch and full source tree are still open. Receipt:
+eight-seed branch and full source tree were still open at that receipt. Receipt:
 `benchmarks/polynomial-word-mod-multiply-bit-work63-proofs.json`.
+The eight-seed prefix now has an audited charged first-match result equal
+to the checked source prefix, with a degree-four cap of 4,264,454,855,680
+bit positions. This covers seed generation, branch GCDs, cubic modular
+powering and coefficient XORs at Lean 4.35.0-rc3 with a 2 GiB compiler
+limit. Its source selector, fallback, recursive tree and full pipeline join
+remain open. Receipt:
+`benchmarks/polynomial-checked-prefix-bit-work63-proofs.json`.
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for

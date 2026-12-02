@@ -1,0 +1,31 @@
+{
+  "scope": "F18 Challenge 63 checked source eight-seed EDF prefix arithmetic and first-match result",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.mixed_seed_length_le_three",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.power_words_length_le",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.cubic_seed_length_le",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.degree_four_gcd_cap_value",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.degree_four_attempt_cap_value",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.attempt_bit_charge_le_degree_four",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.charged_scan_result",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.charged_scan_bound",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.prefix_result",
+    "Cryptopals.PolynomialCheckedPrefixBitWork63.prefix_bit_charge_numeric"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedPrefixBitWork63.lean": "cfd05c42e789f09afe5f6a073ad2f557235987cea1e440c37cca14300bbc9c65",
+    "lean/AuditPolynomialCheckedPrefixBitWork63.lean": "179f6f951f1dff14edc026b6a980c06663d189830ac3dba7a5f3971a93bf06ff"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "degreeFourPerAttemptBitPositionCap": 533056856960,
+  "degreeFourEightSeedPrefixBitPositionCap": 4264454855680,
+  "boundary": "Charges source seed generation, all branch GCD tests, cubic modular powering and coefficient XORs. The charged first-match scan returns the exact source prefix result. The source selector, fallback, recursive tree, certificate and host composition remain separate."
+}
