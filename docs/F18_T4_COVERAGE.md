@@ -61,6 +61,16 @@ are evaluated separately in this trace. The checked-pipeline operational
 refinement remains open. Receipt:
 benchmarks/squarefree-yun-execution-work63-proofs.json.
 
+The checked EDF tree now has a result-preserving trace across selector
+decisions, source quotient divisions, candidate counts, leaf append cells
+and split controls. Lifting it across every cached-DDF bucket and
+square-free layer returns monicRun, with charge exactly the named
+selector-bit and source-EDF subtotals. The square-free trace feeds this
+layer traversal, giving one joined stage result and degree-four charge
+bound. DDF work, final sorting, certificate and byte framing remain
+separate. Receipt:
+benchmarks/polynomial-checked-factor-stages-trace63-proofs.json.
+
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -97,8 +107,9 @@ unit cap**, not a final bit-work or machine-time bound.
 
 1. Establish exhaustive source-operation coverage for the checked route.
    The certificate, layer output map/append and cached DDF loop have
-   execution traces. Square-free extraction and field internals, EDF internals, final sort,
-   and their composition into one full route still need an operational join.
+   execution traces. The square-free-to-EDF stage now has one joint
+   result-preserving trace. DDF work, final sort and certificate still
+   need an operational join across the complete route.
 2. Connect the joint DDF loop trace to the checked layer sequence and all
    primitive bit-work charges in a full operational proof. The terminal
    output charge is now included in the mixed-unit cap, while other

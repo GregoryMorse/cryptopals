@@ -119,6 +119,13 @@ charge and bounded by its degree cap. Costed field results are proved
 source-equivalent but the checked-pipeline operational join is open.
 Receipt: benchmarks/squarefree-yun-execution-work63-proofs.json.
 
+A single checked EDF trace now spans every source selector, quotient,
+append and split across every cached-DDF bucket and square-free layer.
+The square-free trace feeds it, returning monicRun with an exact summed
+stage charge and degree-four cap. DDF work, final sort and whole-route
+bit-work still require the final join. Receipt:
+benchmarks/polynomial-checked-factor-stages-trace63-proofs.json.
+
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
 the F18 predecessor and final round/build receipt. F20 (challenge 65) has

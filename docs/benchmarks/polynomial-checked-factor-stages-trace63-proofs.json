@@ -1,0 +1,37 @@
+{
+  "scope": "F18-T4 Challenge 63 checked EDF bucket/layer execution and square-free-to-EDF stage join",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedEdfExecutionTrace63.run_result",
+    "Cryptopals.PolynomialCheckedEdfExecutionTrace63.run_charge",
+    "Cryptopals.PolynomialCheckedEdfPipelineTrace63.checked_result",
+    "Cryptopals.PolynomialCheckedEdfPipelineTrace63.checked_charge",
+    "Cryptopals.PolynomialCheckedEdfPipelineTrace63.checked_charge_le_degree_four",
+    "Cryptopals.PolynomialCheckedFactorStagesTrace63.run_result",
+    "Cryptopals.PolynomialCheckedFactorStagesTrace63.run_charge",
+    "Cryptopals.PolynomialCheckedFactorStagesTrace63.run_charge_le_degree_four"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedEdfExecutionTrace63.lean": "eb8a64d74a90155eab5975ea5b52098f3853539a383fee4348721b6e3748b1d4",
+    "lean/PolynomialCheckedEdfPipelineTrace63.lean": "e6f427d2428580106da06cc91bedf6aa46dbd0b58d3e45561b5212c1bebcedfb",
+    "lean/PolynomialCheckedFactorStagesTrace63.lean": "4d8d20a42ff9f22cf93596c49cc6c3bfdc06c9c0d22b93c1ac8b3a1dfaa186c0",
+    "lean/AuditPolynomialCheckedFactorStagesTrace63.lean": "facb4b1437dc44429fd9ea905f079801d281c7d0e89dd7dc21b0f2ffb1a1c1b5"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "PolynomialCheckedEdfExecutionTrace63": 0,
+    "PolynomialCheckedEdfPipelineTrace63": 0,
+    "PolynomialCheckedFactorStagesTrace63": 0
+  },
+  "auditExitCode": 0,
+  "boundary": "The checked EDF trace follows every bucket and square-free layer, returns monicRun, and its charge equals the selector bit charge plus listed EDF and quotient work. It consumes the result-preserving square-free trace and adds that stage charge. DDF source work is accounted separately; its complete operational join, output map, final sort, certificate, byte framing, and a uniform bit-work convention remain open."
+}
