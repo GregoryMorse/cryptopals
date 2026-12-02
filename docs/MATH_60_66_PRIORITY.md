@@ -293,3 +293,11 @@ for theorem statuses and exact receipts. A row above advances only when its
 full mathematical claim, finite work and applicable failure event are proved
 on the stated domain. Python/C# correspondence is recorded separately and
 cannot be inferred from a Lean model alone.
+
+The challenge 63 source-operation join now executes the costed square-free stage,
+actual cached-DDF branches and checked EDF tree in one result-preserving
+trace. A layer-permutation theorem attaches source controller work to the
+checked route ledger; the full stage charge is bounded by the terminal
+extended charge. Field-bit/XOR coverage and a uniform bit-work convention
+still keep F18-T4 open and the seven-result checkpoint at 1 of 7. Receipt:
+benchmarks/polynomial-checked-ddf-edf-execution-trace63-proofs.json.

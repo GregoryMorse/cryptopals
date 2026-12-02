@@ -1,0 +1,31 @@
+{
+  "scope": "F18-T4 Challenge 63 composed square-free DDF EDF execution trace and checked ledger inclusion",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialDdfLayerOrderWork63.control_source_checked",
+    "Cryptopals.PolynomialCheckedDdfEdfExecutionTrace63.full_stages_result",
+    "Cryptopals.PolynomialCheckedDdfEdfExecutionTrace63.full_stages_charge_source",
+    "Cryptopals.PolynomialCheckedDdfEdfExecutionTrace63.full_stages_charge_le_terminal_extended"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialDdfLayerOrderWork63.lean": "67282bbf4d2d94b93810a72e120178d1a9c8a59a2d767b94d46b2901267303e0",
+    "lean/PolynomialCheckedDdfEdfExecutionTrace63.lean": "856bab4b75207b5da39e5dbda62bc06efc90450c605c13fa140559bc64f5880d",
+    "lean/AuditPolynomialCheckedDdfEdfExecutionTrace63.lean": "969781b38b82c0ac483841e17be4451e8fbbaf994986226117ffe76ac103cb3a"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "PolynomialDdfLayerOrderWork63": 0,
+    "PolynomialCheckedDdfEdfExecutionTrace63": 0
+  },
+  "auditExitCode": 0,
+  "boundary": "The costed square-free stage feeds actual cached DDF branches and checked EDF trees. Source cell/controller sums are reconciled with checked-layer order and the full stage charge is bounded by the terminal extended ledger. DDF field-bit/XOR operation coverage, output/final sort/certificate/host join, byte framing and a uniform bit-work convention remain open."
+}

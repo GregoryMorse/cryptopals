@@ -71,6 +71,18 @@ bound. DDF work, final sorting, certificate and byte framing remain
 separate. Receipt:
 benchmarks/polynomial-checked-factor-stages-trace63-proofs.json.
 
+The composed source trace now feeds the costed square-free result into every
+cached-DDF loop and then into the checked EDF trace. It returns `monicRun` and
+its exact charge is the square-free charge, source DDF cells, checked DDF
+controller cells and terminal cells, selector bits, and EDF work. A separate
+permutation theorem reconciles the source's sorted square-free layers with
+the checked ledger's unsorted layers. For the normalized checked entry, this
+whole stage charge is proved no greater than `terminalExtendedCharge`.
+This covers the named source cell/controller categories on the same
+factorization traversal; DDF field-bit/XOR operation coverage, final sort,
+certificate and byte framing still need a full operational join. The
+mixed-unit cap is unchanged. Receipt:
+`benchmarks/polynomial-checked-ddf-edf-execution-trace63-proofs.json`.
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -106,14 +118,12 @@ unit cap**, not a final bit-work or machine-time bound.
 ## Remaining mathematical proof obligations
 
 1. Establish exhaustive source-operation coverage for the checked route.
-   The certificate, layer output map/append and cached DDF loop have
-   execution traces. The square-free-to-EDF stage now has one joint
-   result-preserving trace. DDF work, final sort and certificate still
-   need an operational join across the complete route.
-2. Connect the joint DDF loop trace to the checked layer sequence and all
-   primitive bit-work charges in a full operational proof. The terminal
-   output charge is now included in the mixed-unit cap, while other
-   factorization internals still need source-operation coverage.
+   The square-free, DDF cell/controller and EDF traces now form one
+   result-preserving stage trace. Connect its DDF field-bit/XOR operations,
+   final sort, output map, certificate and host entry in one full route.
+2. Attach every primitive DDF field-bit/XOR charge to the same source
+   branches. The DDF cell/controller and terminal charges are already
+   joined to the checked layers and included in the mixed-unit cap.
 3. Account for repeated input normalization and outer list reads on the
    checked entry path, and for byte/word framing conversions if the work
    claim starts at transcript bytes rather than six coefficient words.
