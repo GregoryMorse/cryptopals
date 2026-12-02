@@ -17,9 +17,10 @@ means closing an entire stated mathematical gap, including its work and
 failure bound where applicable.
 
 F18 (challenge 63) is next because its checked-route cost join also unlocks
-F19's ordered acceptance. The source-EDF candidate/field cost is the open
-mathematical core; the public reference factorizer's bound cannot stand in
-for it. F20 follows after that checked-route gate.
+F19's ordered acceptance. The checked source-EDF selector tree now has a
+field/XOR bound, while its complete pipeline aggregation remains open; the
+public reference factorizer's bound cannot stand in for it. F20 follows
+after that checked-route gate.
 The checked source fallback now has an audited field/XOR charge of at most
 264,725,026,560 bit-position units per degree-four monomial test and
 101,654,410,199,040 across its first-match scan of one bucket. The pending
@@ -41,6 +42,13 @@ powering and coefficient XORs at Lean 4.35.0-rc3 with a 2 GiB compiler
 limit. Its source selector, fallback, recursive tree and full pipeline join
 remain open. Receipt:
 `benchmarks/polynomial-checked-prefix-bit-work63-proofs.json`.
+The checked selector's charged result now equals `selectSeed`, and the
+degree-four source EDF selector tree has an audited 317,756,595,164,160
+bit-position cap. This joins the linear, prefix and fallback arithmetic
+through the actual recursive split tree. Quotient/list costs, aggregation
+across cached DDF buckets and square-free layers, and the complete host
+pipeline still require composition. Receipt:
+`benchmarks/polynomial-checked-source-selector-bit-work63-proofs.json`.
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for

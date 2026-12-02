@@ -1,0 +1,30 @@
+{
+  "scope": "F18 Challenge 63 checked source EDF selector and recursive tree arithmetic",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.fallback_charged_result",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_charged_result",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_cap_value",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_bit_charge_le_degree_four",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_bit_charge_zero_at_none",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_tree_at_none",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_tree_at_some",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_tree_split_bound",
+    "Cryptopals.PolynomialCheckedSourceSelectorBitWork63.selector_tree_degree_four_numeric"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedSourceSelectorBitWork63.lean": "0ef0f686f5e62990f4550a3173d995e26b48fe9675d4712dc8f6d2dcb6448a79",
+    "lean/AuditPolynomialCheckedSourceSelectorBitWork63.lean": "75024591ebe8a46a3c58251bcb6e4708a02928c1f96b0101911694181e09813a"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "degreeFourPerSelectorBitPositionCap": 105918865054720,
+  "degreeFourSelectorTreeBitPositionCap": 317756595164160,
+  "boundary": "The charged selector returns the exact checked source seed, and its recursive tree follows the source split tree. Charges linear scan, prefix and fallback field/XOR arithmetic; quotient, list work, DDF/square-free layer aggregation, certificate and host pipeline composition remain separate."
+}
