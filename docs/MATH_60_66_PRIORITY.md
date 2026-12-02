@@ -301,3 +301,9 @@ checked route ledger; the full stage charge is bounded by the terminal
 extended charge. Field-bit/XOR coverage and a uniform bit-work convention
 still keep F18-T4 open and the seven-result checkpoint at 1 of 7. Receipt:
 benchmarks/polynomial-checked-ddf-edf-execution-trace63-proofs.json.
+
+The source DDF field-bit subtotal is now proved equal to the checked-layer
+subtotal and included beside the composed stage trace under the terminal
+ledger. Branch-local refinement and one uniform unit remain open; the count
+stays 1 of 7. Receipt:
+benchmarks/polynomial-checked-factor-bit-trace63-proofs.json.

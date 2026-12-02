@@ -83,6 +83,16 @@ factorization traversal; DDF field-bit/XOR operation coverage, final sort,
 certificate and byte framing still need a full operational join. The
 mixed-unit cap is unchanged. Receipt:
 `benchmarks/polynomial-checked-ddf-edf-execution-trace63-proofs.json`.
+The DDF field-bit folds are now also proved invariant under that same
+layer permutation: the sum of source schoolbook, initial and loop
+divisions, square divisions and GCD bit charges equals `tracedDdfBits`.
+Adding this source sum to the composed stage trace preserves `monicRun`
+and remains below `terminalExtendedCharge`. This proves that the
+already-accounted DDF bit subtotal is the source-layer subtotal, though
+the field bits are aggregated beside the branch trace rather than emitted
+by each traced branch. The branch-local operational refinement and uniform
+unit convention remain open. Receipt:
+`benchmarks/polynomial-checked-factor-bit-trace63-proofs.json`.
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -121,9 +131,9 @@ unit cap**, not a final bit-work or machine-time bound.
    The square-free, DDF cell/controller and EDF traces now form one
    result-preserving stage trace. Connect its DDF field-bit/XOR operations,
    final sort, output map, certificate and host entry in one full route.
-2. Attach every primitive DDF field-bit/XOR charge to the same source
-   branches. The DDF cell/controller and terminal charges are already
-   joined to the checked layers and included in the mixed-unit cap.
+2. Refine the summed source DDF bit charges to the same branch-local
+   operation trace. The source and checked layer sums now agree, while
+   the field-bit subtotal is still aggregated beside the branch trace.
 3. Account for repeated input normalization and outer list reads on the
    checked entry path, and for byte/word framing conversions if the work
    claim starts at transcript bytes rather than six coefficient words.

@@ -1,0 +1,31 @@
+{
+  "scope": "F18-T4 Challenge 63 source/checked DDF field-bit layer sums and stage-trace inclusion",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedDdfBitLayerBridge63.ddf_bits_source_checked",
+    "Cryptopals.PolynomialCheckedFactorBitTrace63.full_stages_with_ddf_bits_result",
+    "Cryptopals.PolynomialCheckedFactorBitTrace63.full_stages_with_ddf_bits_charge",
+    "Cryptopals.PolynomialCheckedFactorBitTrace63.full_stages_with_ddf_bits_le_terminal_extended"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedDdfBitLayerBridge63.lean": "3d413d0668d2c3d125f580583efefcb4c5f373d9538529167a0b1141a59b00fd",
+    "lean/PolynomialCheckedFactorBitTrace63.lean": "b802a3c91a645faabc337802614d5c155cd495e45edadcde6a01d573961c5ce9",
+    "lean/AuditPolynomialCheckedFactorBitTrace63.lean": "2460c100779e29ce92724ab75d17acdef47afe96d9291b291e8e83ff78c9d2a8"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "PolynomialCheckedDdfBitLayerBridge63": 0,
+    "PolynomialCheckedFactorBitTrace63": 0
+  },
+  "auditExitCode": 0,
+  "boundary": "The source DDF bit sums equal the checked sums across sorted and unsorted layers. The result-preserving stage trace plus this source subtotal is included in terminalExtendedCharge. Field-bit work remains aggregated beside rather than emitted within each traced branch; final route and uniform bit-work convention remain open."
+}
