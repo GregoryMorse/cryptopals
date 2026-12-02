@@ -1,0 +1,29 @@
+{
+  "scope": "F18-T4 Challenge 63 checked-route terminal DDF output charge aggregate",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedRouteTerminalWork63.terminal_sum_le",
+    "Cryptopals.PolynomialCheckedRouteTerminalWork63.checked_terminal_charge_le_degree",
+    "Cryptopals.PolynomialCheckedRouteTerminalWork63.terminal_extended_charge_le",
+    "Cryptopals.PolynomialCheckedRouteTerminalWork63.terminal_extended_cap_six_four_value",
+    "Cryptopals.PolynomialCheckedRouteTerminalWork63.chosen_checked_route_terminal"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedRouteTerminalWork63.lean": "834b59d6cabd305fb4a82eca10be1a594a77eff6d612d0d876663c110e13c6a3",
+    "lean/AuditPolynomialCheckedRouteTerminalWork63.lean": "054bb49ba9f805f9d9006ce574ed613ee11973a2f0e52dc9ade91098c2465717"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "sixCoefficientDegreeFourAccountedMixedUnitCap": 2544555801307804,
+  "boundary": "Terminal DDF output is now charged on the exact checked layers and included in a concrete accounted mixed-unit cap. Full source-operation coverage, byte framing, uniform bit-work convention and host correspondence remain open."
+}

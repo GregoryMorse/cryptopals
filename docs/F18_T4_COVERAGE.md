@@ -33,13 +33,15 @@ extended route sum. It costs at most three output cells per input polynomial
 degree. Square-free, DDF and EDF internals remain outside this trace.
 Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
 
-The cached DDF loop now has a result-preserving branch-sensitive trace
-that jointly counts source repeated-call cells and controller/guard cells.
-Summing it over every computed square-free layer equals the existing source
-and control cell sums, with the initial remainder division separate. The terminal factorDegrees append and branch now also have a result-preserving
-trace and a width/round bound. Their charge is not yet joined to the
-six-coefficient route cap or a whole-route bit-work convention.
-Receipt: benchmarks/ddf-cached-loop-trace63-proofs.json.
+The cached DDF loop has a result-preserving branch-sensitive trace that
+jointly counts repeated source calls and controller/guard cells. Its terminal
+factorDegrees append and branch are traced and bounded as well. The terminal
+charge is summed over the exact checked square-free layers and added to the
+route charge. For the six-coefficient degree-four transcript, the new
+accounted mixed-unit cap is 2,544,555,801,307,804. This is still not a
+whole-route bit-work bound. Receipts:
+benchmarks/ddf-cached-loop-trace63-proofs.json and
+benchmarks/polynomial-checked-route-terminal-work63-proofs.json.
 
 The named charge composes these separately proved source-shaped quantities:
 
@@ -79,10 +81,10 @@ unit cap**, not a final bit-work or machine-time bound.
    The certificate, layer output map/append and cached DDF loop have
    execution traces. Square-free and EDF internals, final sort, and their
    composition into one full route still need an operational join.
-2. Connect the joint DDF loop trace to the checked route's layer input and
-   join the traced `factorDegrees` terminal charge to the route cap. The current trace
-   counts repeated calls and controller cells on the same loop branches;
-   the initial remainder division is a separate charged operation.
+2. Connect the joint DDF loop trace to the checked layer sequence and all
+   primitive bit-work charges in a full operational proof. The terminal
+   output charge is now included in the mixed-unit cap, while other
+   factorization internals still need source-operation coverage.
 3. Account for repeated input normalization and outer list reads on the
    checked entry path, and for byte/word framing conversions if the work
    claim starts at transcript bytes rather than six coefficient words.

@@ -102,12 +102,11 @@ DDF and EDF stages and one total bit-work convention still prevent F18-T4
 closure. Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
 
 The cached DDF loop has one result-preserving trace for repeated source
-calls and controller cells on the same branches, summed over every computed
-square-free layer. Initial remainder work is separate. Terminal output now also has a
-result-preserving trace and a width/round bound; its aggregate join, other
-factorization internals and whole-route bit-work remain open. Receipt:
-benchmarks/ddf-cached-loop-trace63-proofs.json.
-
+calls and controller cells on the same branches. Its terminal output charge
+is now bounded over the exact checked layers and included in a new concrete
+2,544,555,801,307,804 mixed-unit cap for the six-coefficient transcript.
+Full source-operation coverage and a uniform bit-work bound remain open.
+Receipt: benchmarks/polynomial-checked-route-terminal-work63-proofs.json.
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
