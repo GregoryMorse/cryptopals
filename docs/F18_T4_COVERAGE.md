@@ -75,16 +75,16 @@ unit cap**, not a final bit-work or machine-time bound.
 ## Remaining mathematical proof obligations
 
 1. Establish exhaustive source-operation coverage for the checked route.
-   The accepted certificate and the pipeline output map/append now have
-   execution traces, but their surrounding arithmetic and controller
-   stages still require an operational join.
-2. Connect the DDF controller and remaining factorization charges to an
-   exhaustive source-operation trace. The accepted certificate branch now
-   has an execution trace and a bound; the pipeline categories still sit in
-   a post-hoc sum.
-3. Account for repeated normalization and outer list reads on the checked
-   entry path, and for byte/word framing conversions if the work claim
-   starts at transcript bytes rather than at its six coefficient words.
+   The certificate, layer output map/append and cached DDF loop have
+   execution traces. Square-free and EDF internals, final sort, and their
+   composition into one full route still need an operational join.
+2. Connect the joint DDF loop trace to the checked route's layer input and
+   charge the terminal `factorDegrees` append and branch. The current trace
+   counts repeated calls and controller cells on the same loop branches;
+   the initial remainder division is a separate charged operation.
+3. Account for repeated input normalization and outer list reads on the
+   checked entry path, and for byte/word framing conversions if the work
+   claim starts at transcript bytes rather than six coefficient words.
 4. Convert list-cell and control-operation counts to an explicit bit-work
    convention, join all charged branches to one numeric cap, and audit the
    concrete Python/C# source route against that operational model.
