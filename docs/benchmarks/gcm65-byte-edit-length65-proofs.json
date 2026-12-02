@@ -1,0 +1,29 @@
+{
+  "scope": "F20 Challenge 65 source-shaped byte-edit bounds and packet-cost length premise",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65ByteEditLength65.source_byte_index_valid",
+    "Cryptopals.GCM65ByteEditLength65.xor_at_length",
+    "Cryptopals.GCM65ByteEditLength65.edit_positions_length",
+    "Cryptopals.GCM65ByteEditLength65.edit_positions_complete",
+    "Cryptopals.GCM65ByteEditLength65.prefix_edit_length",
+    "Cryptopals.GCM65ByteEditLength65.source_edit_length",
+    "Cryptopals.GCM65ByteEditLength65.source_edit_prefix_indices_valid",
+    "Cryptopals.GCM65ByteEditLength65.extended_short_length",
+    "Cryptopals.GCM65ByteEditLength65.edited_challenge_packet_bit_units_cap"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65ByteEditLength65.lean": "d6f201303795d0181ef04007d3c0eaff25a137ad4fcaad92d0dd623413436126",
+    "lean/AuditGCM65ByteEditLength65.lean": "8bbdc43127855c5b07bb80486f74d2c7f2b4c7793a0cedfc22e260ed3a7f7dcf"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "manualPacketBitPositionCap": 1748000000000,
+  "remaining": "Match the functional byte edit to both host loops and their two public baseline lengths; join non-packet recovery charges and the whole challenge result."
+}

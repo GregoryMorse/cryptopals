@@ -397,6 +397,20 @@ host call-tree correspondence remain explicit source correspondence
 premises; this does not charge allocation or the separate recovery work.
 Exact names and source hashes are in
 `benchmarks/gcm65-packet-call-join65-proofs.json`.
+`GCM65ByteEditLength65` then removes the separate affine and fallback
+ciphertext-length premises from this packet-cost route. For each of the 17
+source edit groups and 16 bytes, it proves the calculated byte index is
+inside a full packet. A source-shaped list update preserves byte count at
+every intermediate write. Appending eight zero bytes to the short public
+packet produces the full length, and editing either that extension or the
+public full baseline preserves it. The resulting packet-cost theorem needs
+only the two public baseline lengths and applies on either affine-acceptance
+branch. Its position-list proof counts all 272 byte writes and includes every
+group/byte pair. The nine-name audit compiled under rc3 at `-M 2048` with only the
+three standard axioms. The functional write loop is an algorithmic model of
+the Python/C# in-place byte loops; source-level correspondence and memory
+allocation are outside this theorem. Receipt:
+`benchmarks/gcm65-byte-edit-length65-proofs.json`.
 The default platform AES implementation is an efficient alternative; its
 library runtime is not part of this manual bit-work certificate. Host
 allocation and the non-packet recovery work remain outside the subtotal.

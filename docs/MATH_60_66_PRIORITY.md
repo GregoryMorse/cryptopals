@@ -32,8 +32,10 @@ equal to the packed field-word encoding for every block. The packet-wide
 list/vector construction now gives an exact literal byte-block witness, and
 the affine GHASH theorem no longer requires an alignment premise. The
 source-shaped packet-cost proof derives its seven-call and 131,073-block
-bounds from admitted ciphertext lengths under an explicit host call-tree
-premise. Complete
+bounds from admitted ciphertext lengths. A checked byte-edit theorem now
+derives the affine and fallback lengths from the two public baselines,
+including every intermediate write index. Host call-tree correspondence and
+the full source-cost join remain explicit. Complete
 practical bit-work remains open. A mutable-basis rank theorem bounds each
 128-bit row by 128 pivot visits and the accepted-query rank callbacks by
 545,456,783,360 visits under explicit callback and row-count premises.

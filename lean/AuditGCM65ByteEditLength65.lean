@@ -1,0 +1,23 @@
+import GCM65ByteEditLength65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65ByteEditLength65.source_byte_index_valid
+#check Cryptopals.GCM65ByteEditLength65.xor_at_length
+#check Cryptopals.GCM65ByteEditLength65.edit_positions_length
+#check Cryptopals.GCM65ByteEditLength65.edit_positions_complete
+#check Cryptopals.GCM65ByteEditLength65.prefix_edit_length
+#check Cryptopals.GCM65ByteEditLength65.source_edit_length
+#check Cryptopals.GCM65ByteEditLength65.source_edit_prefix_indices_valid
+#check Cryptopals.GCM65ByteEditLength65.extended_short_length
+#check Cryptopals.GCM65ByteEditLength65.edited_challenge_packet_bit_units_cap
+
+#print axioms Cryptopals.GCM65ByteEditLength65.source_byte_index_valid
+#print axioms Cryptopals.GCM65ByteEditLength65.xor_at_length
+#print axioms Cryptopals.GCM65ByteEditLength65.edit_positions_length
+#print axioms Cryptopals.GCM65ByteEditLength65.edit_positions_complete
+#print axioms Cryptopals.GCM65ByteEditLength65.prefix_edit_length
+#print axioms Cryptopals.GCM65ByteEditLength65.source_edit_length
+#print axioms Cryptopals.GCM65ByteEditLength65.source_edit_prefix_indices_valid
+#print axioms Cryptopals.GCM65ByteEditLength65.extended_short_length
+#print axioms Cryptopals.GCM65ByteEditLength65.edited_challenge_packet_bit_units_cap
