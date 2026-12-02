@@ -1,0 +1,14 @@
+import GCM63ByteCheckedAttack63
+
+#check Cryptopals.GCM63CheckedCertificate63.true_key_in_checked_roots
+#check Cryptopals.GCM63CheckedCertificate63.recover_checked_correct
+#check Cryptopals.GCM63CheckedCertificate63.attack_checked_accepts_fresh
+#check Cryptopals.GCM63ByteCheckedAttack63.checked_coefficients_eq_byte_route
+#check Cryptopals.GCM63ByteCheckedAttack63.chosen_framed_lengths
+#check Cryptopals.GCM63ByteCheckedAttack63.byte_checked_attack_accepts_fresh
+
+#print axioms Cryptopals.GCM63CheckedCertificate63.true_key_in_checked_roots
+#print axioms Cryptopals.GCM63CheckedCertificate63.recover_checked_correct
+#print axioms Cryptopals.GCM63CheckedCertificate63.attack_checked_accepts_fresh
+#print axioms Cryptopals.GCM63ByteCheckedAttack63.checked_coefficients_eq_byte_route
+#print axioms Cryptopals.GCM63ByteCheckedAttack63.byte_checked_attack_accepts_fresh

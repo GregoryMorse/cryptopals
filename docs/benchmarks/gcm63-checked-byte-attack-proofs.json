@@ -1,0 +1,35 @@
+{
+    "scope":  "F18 challenge 63 checked factorizer true-key root membership, source-shaped candidate scan, one-block certificate, byte-packet composition, and fresh authentic forgery",
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "completeF18T4":  false,
+    "completeF18":  false,
+    "theoremNames":  [
+                         "Cryptopals.GCM63CheckedCertificate63.true_key_in_checked_roots",
+                         "Cryptopals.GCM63CheckedCertificate63.recover_checked_correct",
+                         "Cryptopals.GCM63CheckedCertificate63.attack_checked_accepts_fresh",
+                         "Cryptopals.GCM63ByteCheckedAttack63.checked_coefficients_eq_byte_route",
+                         "Cryptopals.GCM63ByteCheckedAttack63.chosen_framed_lengths",
+                         "Cryptopals.GCM63ByteCheckedAttack63.byte_checked_attack_accepts_fresh"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "propext",
+                                 "Classical.choice",
+                                 "Quot.sound"
+                             ],
+    "sourceSha256Lf":  {
+                           "lean/GCM63CheckedCertificate63.lean":  "478fce2e012754c339a22582511476243ffad775077f2ca063f2f9608a8f4e22",
+                           "lean/GCM63ByteCheckedAttack63.lean":  "20343bdf82406d29b164ab28024e9c946f92074dca8ccdcaa69e6b73a7307be7",
+                           "lean/AuditGCM63CheckedCertificate63.lean":  "42f394abf71036ddb3b616ba3ba8e59ee4955c89afa807fc3fa9c589738bd529",
+                           "lean/AuditGCM63ByteCheckedAttack63.lean":  "6fbe7aaf8686de4e00032e91204dc45e36be8dfc0328c0d2742ce9d25e1fad0a"
+                       },
+    "compilerLimitMiB":  2048,
+    "moduleExitCodes":  {
+                            "GCM63CheckedCertificate63":  0,
+                            "GCM63ByteCheckedAttack63":  0
+                        },
+    "auditExitCode":  0,
+    "concreteByteHostMixedUnitCap":  2544555801310450,
+    "boundary":  "The checked factorizer retains the true key, the source-shaped candidate filter keeps it, and the one-block certificate yields a fresh authentic packet. The byte composition assumes authentic captured tags, common stream first bytes, a correct one-block inverse, and a distinct new block list. The numeric cap covers byte construction through checked host roots, not candidate scanning, inverse/certificate, GHASH checks, or forgery. Uniform bit-work and full host-source correspondence remain open."
+}

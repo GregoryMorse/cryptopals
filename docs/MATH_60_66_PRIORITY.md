@@ -17,7 +17,7 @@ bit-work, source correspondence, and full candidate/forgery work gates remain.
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Prove a uniform bit-work cap and finish source candidate/forgery correspondence. |
+| 2 | 63 | Open; active | Prove one uniform bit-work cap covering the source-shaped candidate scan, certificate, and forgery; finish byte-source correspondence. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
@@ -350,3 +350,11 @@ bytes remain distinct under a common stream byte. It inherits the same
 2,544,555,801,310,450 mixed-unit cap. Full source correspondence,
 uniform bit-work and candidate/forgery work remain, so the count is still
 1 of 7. Receipt: benchmarks/gcm63-byte-admission-proofs.json.
+
+Challenge 63 now also has a checked-factorizer true-key root theorem, a
+full candidate consistency scan, the one-block certificate selection,
+and a fresh authentic forgery composed with the raw-byte polynomial.
+The 2,544,555,801,310,450 mixed-unit cap stops at host root readout;
+source-tag correspondence and all downstream work remain open. The
+checkpoint is still 1 of 7. Receipt:
+benchmarks/gcm63-checked-byte-attack-proofs.json.

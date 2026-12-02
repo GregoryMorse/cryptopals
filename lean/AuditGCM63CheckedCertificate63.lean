@@ -1,0 +1,9 @@
+import GCM63CheckedCertificate63
+
+#check Cryptopals.GCM63CheckedCertificate63.true_key_in_checked_roots
+#check Cryptopals.GCM63CheckedCertificate63.recover_checked_correct
+#check Cryptopals.GCM63CheckedCertificate63.attack_checked_accepts_fresh
+
+#print axioms Cryptopals.GCM63CheckedCertificate63.true_key_in_checked_roots
+#print axioms Cryptopals.GCM63CheckedCertificate63.recover_checked_correct
+#print axioms Cryptopals.GCM63CheckedCertificate63.attack_checked_accepts_fresh

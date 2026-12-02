@@ -189,9 +189,10 @@ correspondence.
    encryption source route. Byte lengths now derive the packed-block
    shapes and the chosen `T`/`A` plaintext bytes differ after one
    shared stream byte; the source correspondence is still open.
-3. Connect the full candidate selection and one-block certificate to
-   the byte-level host result and charge their work. Audit the Python
-   and C# source routes against the complete operational model.
+3. Charge the checked candidate scan, one-block inverse/certificate,
+   packet GHASH checks, and forgery construction under the same work
+   convention. Prove the captured-tag and common-stream correspondence
+   for Python and C# against the complete operational model.
 
 The nonzero witness excludes the zero-polynomial rejection branch for the
 chosen transcript. A general-input runtime theorem would need a separate
@@ -204,3 +205,19 @@ under one common stream byte. It inherits the same host result and mixed
 cap. The link to the host encryption source is an explicit remaining
 correspondence obligation. Receipt:
 `benchmarks/gcm63-byte-admission-proofs.json`.
+
+## Checked candidate and forgery result
+
+`GCM63CheckedCertificate63.true_key_in_checked_roots` transfers the true
+key root theorem to the checked source factorizer used by the host routes. `recoverChecked` filters every computed candidate
+against all three packet masks before checking the one-block certificate.
+`attack_checked_accepts_fresh` proves that certificate produces a changed,
+authentic packet. `GCM63ByteCheckedAttack63.byte_checked_attack_accepts_fresh`
+joins the same result to the raw-byte framing and coefficient path and
+retains the 2,544,555,801,310,450 mixed-unit cap for construction through
+host roots. This cap excludes candidate scanning, inverse/certificate,
+GHASH checks, and forgery construction. The theorem explicitly assumes
+valid captured tags, common-stream first bytes, a correct one-block
+inverse, and a distinct new block list. Lean 4.35.0-rc3 passes at
+`-M 2048`; exact-name axiom audits have only standard Lean axioms.
+Receipt: `benchmarks/gcm63-checked-byte-attack-proofs.json`.
