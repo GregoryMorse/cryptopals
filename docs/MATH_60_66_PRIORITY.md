@@ -8,6 +8,25 @@ cross-challenge audit gates.
 
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
+
+## Seven-result checkpoint
+
+| Closure order | Challenge | Result | One remaining acceptance gate |
+| ---: | ---: | --- | --- |
+| 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
+| 2 | 63 | Open; active | Prove complete checked-source operation coverage and one total finite work cap. |
+| 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
+| 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
+| 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
+| 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
+| 7 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
+
+This checkpoint counts **whole challenge results**, not component theorem receipts.
+The 65 feasibility review on 2026-12-02 confirmed that its finite observation
+model, packet GHASH join, and solver certificates are substantial but do not
+yet establish host-trace correspondence or a complete practical work bound.
+That makes 63 the nearer full-result gate; 65 remains next after it. No status
+was advanced by this review.
 Nine numbered mathematical obligations remain: one each in F15, F16, F18
 and F20; two in F17; three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That
