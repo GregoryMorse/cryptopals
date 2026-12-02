@@ -1,0 +1,15 @@
+import GCM63CaptureModel63
+
+#check Cryptopals.GCM63CaptureModel63.ciphertext_length
+#check Cryptopals.GCM63CaptureModel63.ciphertext_first
+#check Cryptopals.GCM63CaptureModel63.capture_authentic
+#check Cryptopals.GCM63CaptureModel63.chosen_capture_first_bytes
+#check Cryptopals.GCM63CaptureModel63.chosen_captured_attack_with_actual_flip
+#check Cryptopals.GCM63CaptureModel63.chosen_one_block_words_distinct
+#check Cryptopals.GCM63CaptureModel63.captured_one_block_frames
+#check Cryptopals.GCM63CaptureModel63.chosen_pair_recovers_key_with_work
+#check Cryptopals.GCM63CaptureModel63.captured_chosen_attack_recovers_and_forges
+
+#print axioms Cryptopals.GCM63CaptureModel63.capture_authentic
+#print axioms Cryptopals.GCM63CaptureModel63.chosen_pair_recovers_key_with_work
+#print axioms Cryptopals.GCM63CaptureModel63.captured_chosen_attack_recovers_and_forges

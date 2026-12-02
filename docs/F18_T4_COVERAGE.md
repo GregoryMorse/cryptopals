@@ -245,3 +245,16 @@ entry/control work convention, and Python/C# validation. The seven-result
 checkpoint remains 1 of 7. Lean 4.35.0-rc3 passes at `-M 2048`; its
 exact-name audit shows only standard Lean axioms. Receipt:
 `benchmarks/gcm63-byte-downstream-work-proofs.json`.
+## Deterministic capture model
+
+GCM63CaptureModel63.captured_chosen_attack_recovers_and_forges now
+constructs the full-tag victim transcript from one deterministic CTR
+stream. Lean proves captured authenticity, common first ciphertext stream
+byte, and distinct chosen one-block field words. The actual captured
+one-block tags recover the true key within 44,220,672 bit-position units;
+the checked route returns an authentic fresh packet after the actual
+first-byte mutation. The exact-name audit uses only propext,
+Classical.choice, and Quot.sound. Source-language AES/CTR equivalence and
+a uniform host-factorization bit-work cap remain open, so F18-T4 and the
+seven-result checkpoint remain open and 1 of 7 respectively. Receipt:
+benchmarks/gcm63-capture-model-proofs.json.

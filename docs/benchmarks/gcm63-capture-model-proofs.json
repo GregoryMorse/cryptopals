@@ -1,0 +1,29 @@
+{
+    "scope":  "Challenge 63 deterministic-CTR full-tag capture model, actual chosen one-block pair, checked recovered key and fresh packet",
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "leanLimitMiB":  2048,
+    "completeChallenge63":  false,
+    "sevenResultCount":  1,
+    "theoremNames":  [
+                         "Cryptopals.GCM63CaptureModel63.capture_authentic",
+                         "Cryptopals.GCM63CaptureModel63.chosen_captured_attack_with_actual_flip",
+                         "Cryptopals.GCM63CaptureModel63.chosen_one_block_words_distinct",
+                         "Cryptopals.GCM63CaptureModel63.captured_one_block_frames",
+                         "Cryptopals.GCM63CaptureModel63.chosen_pair_recovers_key_with_work",
+                         "Cryptopals.GCM63CaptureModel63.captured_chosen_attack_recovers_and_forges"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "propext",
+                                 "Classical.choice",
+                                 "Quot.sound"
+                             ],
+    "moduleExitCode":  0,
+    "auditExitCode":  0,
+    "sourceSha256Lf":  {
+                           "lean/GCM63ChosenByteMutation63.lean":  "b27d4d6638125cd176d358fa8906f105387f7e1e82621c2b3df3d08954aedb65",
+                           "lean/AuditGCM63ChosenByteMutation63.lean":  "205801b5b4c831cee61a9c2b9c8a46769b56a516f29d86852c75842fe3b5ae0f",
+                           "lean/GCM63CaptureModel63.lean":  "fddb8e00e380507e3f7b98149321d8448ec0da2743aef7a24a34b2e7cb715c90",
+                           "lean/AuditGCM63CaptureModel63.lean":  "3eb565e2fd8d636928230b5f076bd390e6563d12b0d14e69260f8103eaa5b815"
+                       },
+    "boundary":  "The pure deterministic-stream full-tag model discharges captured authenticity, common first stream and chosen one-block distinctness, recovering the true key and forging an authentic fresh packet for admitted 9/48-byte message shapes. It does not prove literal Python/C# AES counter control-flow equivalence or a uniform host factorization bit-work cap."
+}

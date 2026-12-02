@@ -23,7 +23,7 @@
     "observedCandidates":  2,
     "observedRecoveredKey":  "9e1b13854681f2f641daf1e1ecdc8563",
     "sourceSha256Lf":  {
-                           "lean/GCM63ChosenByteMutation63.lean":  "cb72a03a03ce2dc6911cf708a068aa78d8b56582f2ee846e4d867f1c9c4b0bce",
+                           "lean/GCM63ChosenByteMutation63.lean":  "b27d4d6638125cd176d358fa8906f105387f7e1e82621c2b3df3d08954aedb65",
                            "lean/AuditGCM63ChosenByteMutation63.lean":  "205801b5b4c831cee61a9c2b9c8a46769b56a516f29d86852c75842fe3b5ae0f",
                            "Python/Set8/Solution8_63.py":  "956eaf3a9563c381e2bad15a1319e2078ccd4ae9127f5e53f4a0f95fa1356226",
                            "CSharp/Set8/Solution8_63.cs":  "d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb",
@@ -32,5 +32,6 @@
                            "Python/Set8/gf128.py":  "f626f6f4618bf92adcb8bb63d74ec40923f8f5a6720b85cce4a0e25f5bb550a9",
                            "CSharp/Set8/Gf128.cs":  "055a030b890d4193ae463c05a5f731e818229ec8b920d1264ac890bd6f79a1bb"
                        },
-    "boundary":  "The actual first-byte mutation replaces the arbitrary distinct-five-block premise and the isolated hosts agree on the fixture. Complete GCM capture/source correspondence and one uniform host bit-work bound remain open."
+    "boundary":  "The actual first-byte mutation replaces the arbitrary distinct-five-block premise and the isolated hosts agree on the fixture. Complete GCM capture/source correspondence and one uniform host bit-work bound remain open.",
+    "auditCorrection":  "A second exact-name axiom audit revealed the original bv_decide step introduced a generated native axiom. It was replaced by XOR cancellation; both dependent exact-name audits now list standard Lean axioms only."
 }

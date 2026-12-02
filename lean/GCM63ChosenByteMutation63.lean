@@ -26,7 +26,12 @@ theorem flip_first_ne (ciphertext : List Byte)
   | nil => simp at nonempty
   | cons first rest =>
       simp only [flipFirst, List.getElem_cons_zero]
-      bv_decide
+      intro equal
+      have reversed := congrArg (fun x : Byte => first ^^^ x) equal
+      have contradiction : (128 : Byte) = (0#8 : Byte) := by
+        simpa only [← BitVec.xor_assoc, BitVec.xor_self,
+          BitVec.zero_xor] using reversed
+      exact (by decide : (128 : Byte) ≠ (0#8 : Byte)) contradiction
 
 theorem shared_stream_first_ne (stream : Byte) :
     ((84 : Byte) ^^^ stream) ≠ ((65 : Byte) ^^^ stream) :=

@@ -55,7 +55,11 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 These executions corroborate this fixture. They do not prove the host
 factorization runtime bound, establish complete operational equivalence of
 Python/C# to Lean, or extend the claim to arbitrary oracle implementations.
-The Lean success theorem assumes authentic captured tags; the source GCM
-tag/AES/CTR law still needs a complete source-correspondence join. The host
+The new GCM63CaptureModel63 theorem now proves authentic captured tags,
+a common deterministic CTR byte, distinct chosen one-block ciphertexts,
+and recovery of the true key from their actual full tags. It composes
+these facts with the checked fresh-packet theorem. The abstract stream may
+be the manual AES counter stream, but literal Python/C# AES counter
+control-flow equivalence remains a source-correspondence obligation. The host
 factorization cap remains in mixed charged units. The seven-result checkpoint
 remains 1 of 7.
