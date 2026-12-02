@@ -322,3 +322,11 @@ returns monicRun with all named DDF bit/cell costs included in the terminal
 ledger. The remaining 63 gate is output/sort/certificate/public-entry
 composition, byte framing and a uniform work convention; still 1 of 7.
 Receipt: benchmarks/polynomial-checked-full-bit-trace63-proofs.json.
+
+The accepted nonzero factorization route now feeds the complete stage trace
+into output mapping, stable sort and the manual certificate. Lean proves the
+public factor result and a concrete 2,544,555,801,307,805 mixed-unit cap
+for the three-block admitted transcript. Challenge 63 still needs host byte
+framing/root readout, a uniform cost convention and source-route audit; the
+whole-result checkpoint remains 1 of 7. Receipt:
+benchmarks/polynomial-checked-accepted-route-trace63-proofs.json.

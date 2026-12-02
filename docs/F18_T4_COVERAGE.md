@@ -117,6 +117,17 @@ follow one branch-sensitive factorization trace. Output mapping, final
 sorting, certificate, public entry, byte framing and one uniform work unit
 remain to join. Receipt:
 `benchmarks/polynomial-checked-full-bit-trace63-proofs.json`.
+The checked nonzero factorization entry now feeds the composed
+square-free/DDF/EDF trace into output entries, the source-shaped stable
+final sort, and the accepted manual certificate trace. Its option result
+is exactly `PolynomialPostcondition63.factor`, and its whole traced charge
+is at most `terminalExtendedCharge + 1`. For the three-block, degree-four
+transcript, the Lean theorem gives a concrete cap of
+`2,544,555,801,307,805` mixed units. This closes the factorization
+result and named-cost join for this admitted input. Host byte framing and
+root readout, an explicit uniform work convention, and Python/C# source
+route correspondence are still outside this theorem. Receipt:
+`benchmarks/polynomial-checked-accepted-route-trace63-proofs.json`.
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -151,14 +162,13 @@ unit cap**, not a final bit-work or machine-time bound.
 
 ## Remaining mathematical proof obligations
 
-1. Establish exhaustive source-operation coverage for the checked route.
-   The square-free, DDF cell/controller and EDF traces now form one
-   result-preserving stage trace, including branch-local DDF field bits.
-   Join its output map, final sort, certificate and host entry in one
-   complete checked route.
-2. Join the branch-local factorization trace to the output map, final
-   sort and accepted certificate execution, then state one bounded
-   public entry path. DDF source bits and cells now share each branch.
+1. Extend the admitted-input factorization trace through host byte
+   framing, candidate encoding and root readout. The factorization
+   output map, final sort and certificate now share one result-preserving
+   route with a concrete named-charge cap.
+2. State one explicit cost convention for bit arithmetic, list cells,
+   comparisons and control steps, then prove a single finite bit-work
+   cap for the admitted public entry path.
 3. Account for repeated input normalization and outer list reads on the
    checked entry path, and for byte/word framing conversions if the work
    claim starts at transcript bytes rather than six coefficient words.

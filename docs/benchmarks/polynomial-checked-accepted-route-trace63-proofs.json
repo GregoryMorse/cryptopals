@@ -1,0 +1,32 @@
+{
+  "scope": "F18-T4 Challenge 63 accepted nonzero checked factorization route through source stages, output mapping, sort and certificate",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.sorted_result",
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.sorted_charge",
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.accepted_route_result",
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.accepted_route_charge",
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.accepted_route_charge_le_terminal",
+    "Cryptopals.PolynomialCheckedAcceptedRouteTrace63.chosen_accepted_route_trace"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedAcceptedRouteTrace63.lean": "324d39e0058b3f4e3203b11b57a60104ce8e22941fa13a70f4b78128e9bd8abd",
+    "lean/AuditPolynomialCheckedAcceptedRouteTrace63.lean": "2ca4342a78c62e19d86e687c9279b23dc6a4048c2d538f09d4f9e83ad539e108"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCodes": {
+    "PolynomialCheckedAcceptedRouteTrace63": 0
+  },
+  "auditExitCode": 0,
+  "concreteMixedUnitCap": 2544555801307805,
+  "boundary": "For the admitted nonzero three-block transcript, the source-fed factorization route returns the public checked factor result and has the displayed mixed-unit charge cap. Host byte framing and root readout, uniform bit-work semantics, and Python/C# source-route correspondence remain open."
+}
