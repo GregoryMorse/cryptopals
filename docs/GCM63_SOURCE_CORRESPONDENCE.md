@@ -1,0 +1,61 @@
+# Challenge 63 source correspondence
+
+Status: partial. This is an algorithmic review of pinned Python/C# source,
+not AST-level verification or a whole-challenge work certificate. The checked
+Lean route is in GCM63ByteFullCostJoin63 and GCM63ChosenByteMutation63.
+
+## Pinned source
+
+All hashes are SHA-256 after CRLF-to-LF normalization.
+
+| Source | Hash |
+| --- | --- |
+| Python/Set8/Solution8_63.py | 956eaf3a9563c381e2bad15a1319e2078ccd4ae9127f5e53f4a0f95fa1356226 |
+| CSharp/Set8/Solution8_63.cs | d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb |
+| Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
+| CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
+| Python/Set8/gf128.py | f626f6f4618bf92adcb8bb63d74ec40923f8f5a6720b85cce4a0e25f5bb550a9 |
+| CSharp/Set8/Gf128.cs | 055a030b890d4193ae463c05a5f731e818229ec8b920d1264ac890bd6f79a1bb |
+
+## Mathematical mapping
+
+1. Both attack functions submit three 48-byte chosen messages with the same
+   9-byte AAD. Their first plaintext bytes are 0x54 and 0x41. Each victim
+   stores one key and one nonce and calls manual GCM for every capture. Both
+   CTR implementations start from the nonce-derived counter and increment
+   before the first block; hence their first ciphertext bytes are 0x54 XOR
+   stream[0] and 0x41 XOR stream[0]. The Lean common-stream distinction and
+   byte-to-word admission are in GCM63ByteAdmission63. This is a source review
+   of counter setup, not a Lean theorem about Python/C# execution.
+2. Both polynomial builders pad AAD/ciphertext to 16-byte blocks, append
+   their byte-length-derived length block, take tag XOR as constant
+   coefficient, and align each block at the GHASH power of its reverse
+   position. GCM63ByteCheckedAttack63 connects the admitted bytes to the
+   checked Lean polynomial. Both linear-roots routes call their checked
+   polynomial factorizer and read linear factors; the proof uses those roots.
+3. Both host routes scan every root against the three tag/GHASH-derived
+   masks, then select the independently recovered one-block key only if it
+   is in that matching set. GCM63CheckedCertificate63 and
+   GCM63CandidateScanBitWork63 prove that selection, with at most four
+   candidates for this input.
+4. Python's enumerated first-byte XOR and C#'s in-place first-byte XOR with
+   0x80 implement the same mutation. GCM63ChosenByteMutation63 proves that
+   the five-block framing is retained and its block list changes for any
+   48-byte ciphertext. Its actual-flip theorem applies the mutation to the
+   accepted fresh-packet result. Both hosts keep the source packet's nonce
+   and AAD and derive the new tag as recovered mask XOR GHASH.
+
+## Focused executions
+
+- Python module Python.Set8.Solution8_63: exit 0; two polynomial candidates;
+  recovered key 9e1b13854681f2f641daf1e1ecdc8563; fresh forgery accepted.
+- C# runner episode 8.63: exit 0; the same candidate count, recovered key
+  and accepted-forgery output.
+
+These executions corroborate this fixture. They do not prove the host
+factorization runtime bound, establish complete operational equivalence of
+Python/C# to Lean, or extend the claim to arbitrary oracle implementations.
+The Lean success theorem assumes authentic captured tags; the source GCM
+tag/AES/CTR law still needs a complete source-correspondence join. The host
+factorization cap remains in mixed charged units. The seven-result checkpoint
+remains 1 of 7.

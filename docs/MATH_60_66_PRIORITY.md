@@ -10,7 +10,7 @@ Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
 Challenge 63 now has a complete admitted-input factorization trace and a
 raw-byte-to-host-result proof with a concrete mixed-unit cap. Its uniform
-bit-work, source correspondence, and full candidate/forgery work gates remain.
+bit-work and complete source correspondence remain; candidate/forgery work is bounded separately.
 
 ## Seven-result checkpoint
 
@@ -365,3 +365,8 @@ host-root cap remains 2,544,555,801,310,450 mixed units. These figures
 do not yet establish one whole-route bit-work bound or complete source
 correspondence. The closure checkpoint remains 1 of 7. Receipt:
 benchmarks/gcm63-byte-downstream-work-proofs.json.
+The actual first-byte forge mutation now supplies the distinct five-block
+input to the checked accepted-packet theorem. Both isolated host runs
+agree on the key and two candidates. The full host bit-work and GCM source
+correspondence remain open; the checkpoint stays 1 of 7. See
+GCM63_SOURCE_CORRESPONDENCE.md.

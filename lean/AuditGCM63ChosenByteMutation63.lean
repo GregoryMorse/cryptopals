@@ -1,0 +1,10 @@
+import GCM63ChosenByteMutation63
+
+#check Cryptopals.GCM63ChosenByteMutation63.flip_first_length
+#check Cryptopals.GCM63ChosenByteMutation63.flip_first_ne
+#check Cryptopals.GCM63ChosenByteMutation63.flip_first_framed_ne
+#check Cryptopals.GCM63ChosenByteMutation63.flip_first_packet_length_and_change
+#check Cryptopals.GCM63ChosenByteMutation63.chosen_byte_attack_with_actual_flip
+
+#print axioms Cryptopals.GCM63ChosenByteMutation63.flip_first_framed_ne
+#print axioms Cryptopals.GCM63ChosenByteMutation63.chosen_byte_attack_with_actual_flip
