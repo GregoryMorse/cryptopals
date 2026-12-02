@@ -33,6 +33,13 @@ extended route sum. It costs at most three output cells per input polynomial
 degree. Square-free, DDF and EDF internals remain outside this trace.
 Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
 
+The cached DDF loop now has a result-preserving branch-sensitive trace
+that jointly counts source repeated-call cells and controller/guard cells.
+Summing it over every computed square-free layer equals the existing source
+and control cell sums, with the initial remainder division separate. This
+does not cover terminal factorDegrees output or the whole-route bit-work.
+Receipt: benchmarks/ddf-cached-loop-trace63-proofs.json.
+
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual

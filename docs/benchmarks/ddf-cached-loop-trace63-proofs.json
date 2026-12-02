@@ -1,0 +1,31 @@
+{
+  "scope": "F18-T4 Challenge 63 branch-sensitive DDF loop source and controller cell trace",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_result",
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_charge",
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_le",
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_result",
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_charge",
+    "Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_le",
+    "Cryptopals.DdfCachedLoopTrace63.joint_cell_sum_eq",
+    "Cryptopals.DdfCachedLoopTrace63.total_joint_cells_eq"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/DdfCachedLoopTrace63.lean": "860a3772650088fb8726777d0e41844bea0f0c7c99fc7e0f5ddf62697918a4f6",
+    "lean/AuditDdfCachedLoopTrace63.lean": "7c9187e44c8e3d62cd14ef32188cee298abad74ceb23d2e5e35e1b16dc24a20e"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "boundary": "Executed DDF loop and repeated-call/controller cells; initial remainder is separately included in the total equality. Terminal factorDegrees append, primitive bit-work coverage, complete factorization path, byte framing, and uniform bit-work join remain open."
+}

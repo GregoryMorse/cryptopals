@@ -1,0 +1,15 @@
+import DdfCachedLoopTrace63
+
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_result
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_charge
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_le
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_result
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_charge
+#check Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_le
+#check Cryptopals.DdfCachedLoopTrace63.joint_cell_sum_eq
+#check Cryptopals.DdfCachedLoopTrace63.total_joint_cells_eq
+
+#print axioms Cryptopals.DdfCachedLoopTrace63.loop_with_source_cells_result
+#print axioms Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_charge
+#print axioms Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_le
+#print axioms Cryptopals.DdfCachedLoopTrace63.total_joint_cells_eq
