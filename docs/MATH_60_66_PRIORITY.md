@@ -56,6 +56,12 @@ witness carries the existing source/output and EDF subtotals. These are
 distinct charge categories, not yet one total bit-work bound. Terminal
 certificate, conversion and root-readout charges remain to join. Receipt:
 `benchmarks/polynomial-checked-source-selector-aggregate-bit-work63-proofs.json`.
+The checked route's accepted manual result and thirteen named charge
+categories now have a single audited six-coefficient, degree-four cap of
+2,544,555,595,493,540 **mixed units**. This is not yet a complete bit-work
+bound: the exact source-operation coverage and omitted control/certificate
+costs are listed in [F18_T4_COVERAGE.md](F18_T4_COVERAGE.md). Receipt:
+`benchmarks/polynomial-checked-route-composed-work63-proofs.json`.
 
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for

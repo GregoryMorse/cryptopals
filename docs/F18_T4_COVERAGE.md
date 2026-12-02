@@ -1,0 +1,61 @@
+# Challenge 63 checked-route work coverage
+
+Status: **F18-T4 open**. This document tracks the mathematical work bound
+for the checked `PolynomialPostcondition63.factor` route on the nonzero,
+six-coefficient challenge transcript. It does not transfer a bound from the
+separate `GF128WordFullFactorization.factorWords` route.
+
+## Checked result and accounted charge
+
+`PolynomialCheckedRouteComposedWork63.checked_route_manual_result` proves
+the division-free manual certificate returns the accepted checked pipeline
+result. `chosen_checked_route_accounted` supplies its nonzero witness and
+proves that the named charge is at most
+`checkedRouteCap 6 4 = 2,544,555,595,493,540`. The Lean 4.35.0-rc3 module
+and audit pass with `-M 2048`; the declared axioms are the standard Lean
+`propext`, `Classical.choice`, and `Quot.sound` only.
+
+The named charge composes these separately proved source-shaped quantities:
+
+| Stage | Charged quantity |
+| --- | --- |
+| Initial word normalization | `monicWordsWithBitWork` |
+| Computed square-free layers | `coveredSquareFreeCharge` |
+| Computed cached DDF field arithmetic | `tracedDdfBits` |
+| Cached DDF cells, listed XORs, output cells | `checkedSourceAndOutputCharge` |
+| Computed EDF selector trees across every layer and bucket | `checkedSourceSelectorBitCharge` |
+| EDF selector counts, append cells, quotient divisions | `checkedSourceEdfCharge` |
+| Checked final sort | `finalSortCharge` |
+| Candidate encoding and root readout | `acceptedHostSteps`, `acceptedRootWork` |
+| Accepted certificate and reconstruction | `acceptedPostconditionCharge` |
+| Division-free budget arithmetic | `acceptedManualBudgetArithmeticWork` |
+| Coefficient equality and outer trim/read | `acceptedEqualityWork`, `outerCertificateCharge` |
+
+The sum deliberately overcharges some operations. Its components also use
+different units: bit positions for arithmetic, one unit for several cell
+and control operations. The number above is therefore an **accounted mixed
+unit cap**, not a final bit-work or machine-time bound.
+
+## Remaining mathematical proof obligations
+
+1. Establish an exhaustive source-operation coverage theorem for the
+   checked route and its accepted manual certificate. A result equality
+   and a post-hoc sum of charges do not prove that every executed operation
+   is charged.
+2. Add the cached-DDF control cells. `checkedSourceAndOutputCharge` includes
+   source cells and listed XORs but not
+   `PolynomialDdfCheckedCellBudget63.checkedControlCells`.
+3. Charge the certificate's per-entry `trimWords` and `monicWords` tests,
+   including normalization performed for each irreducibility check. The
+   existing Rabin field charge and manual budget arithmetic do not by
+   themselves account for these calls.
+4. Account for repeated normalization and outer list reads on the checked
+   entry path, and for byte/word framing conversions if the work claim
+   starts at transcript bytes rather than at its six coefficient words.
+5. Convert list-cell and control-operation counts to an explicit bit-work
+   convention, join all charged branches to one numeric cap, and audit the
+   concrete Python/C# source route against that operational model.
+
+The nonzero witness excludes the zero-polynomial rejection branch for the
+chosen transcript. A general-input runtime theorem would need a separate
+bound for that branch.
