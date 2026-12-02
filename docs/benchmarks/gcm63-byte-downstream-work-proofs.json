@@ -1,0 +1,51 @@
+{
+    "scope":  "F18 challenge 63 source-shaped GHASH, checked candidate scan, deterministic one-block certificate, forge-tag construction, and joined admitted byte transcript",
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "completeF18T4":  false,
+    "completeF18":  false,
+    "theoremNames":  [
+                         "Cryptopals.GCM63GHashBitWork63.ghash_charge_le",
+                         "Cryptopals.GCM63CandidateScanBitWork63.recover_checked_with_work_result",
+                         "Cryptopals.GCM63CandidateScanBitWork63.recover_checked_scan_cap",
+                         "Cryptopals.GCM63ByteCandidateScanCap63.byte_coefficients_degree_le_four",
+                         "Cryptopals.GCM63ByteCandidateScanCap63.byte_checked_candidate_scan_cap",
+                         "Cryptopals.GCM63OneBlockBitWork63.recovered_one_block_key",
+                         "Cryptopals.GCM63OneBlockBitWork63.recover_one_block_charge_le",
+                         "Cryptopals.GCM63ForgeBitWork63.forge_result",
+                         "Cryptopals.GCM63ForgeBitWork63.forge_charge_le",
+                         "Cryptopals.GCM63ByteFullCostJoin63.attack_checked_returns_costed_forge",
+                         "Cryptopals.GCM63ByteFullCostJoin63.chosen_byte_attack_with_charged_scan_and_certificate"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "propext",
+                                 "Classical.choice",
+                                 "Quot.sound"
+                             ],
+    "sourceSha256Lf":  {
+                           "lean/GCM63GHashBitWork63.lean":  "6bd9f498528f396c9fc2298cdd997f89cdc6bd193614a238ab4e431b68806bc9",
+                           "lean/GCM63CandidateScanBitWork63.lean":  "c415a3e9eb523b0088b2148b4b30fe1c82e224d8610f7e30f2ef9ae3d5a34d82",
+                           "lean/GCM63ByteCandidateScanCap63.lean":  "5ffeb0f5901fa6cb519eafc2bb8069b310c7b68db2474b76f921b3f95e8a73da",
+                           "lean/GCM63OneBlockBitWork63.lean":  "0e2255fdf368423188932e8f40dbdefb0d644162b3ad3c14e3a6a1000591489e",
+                           "lean/GCM63ForgeBitWork63.lean":  "5ddf6a6f3f1770997b77697541d513fc8c785a4944d692640fa6ba32dd30226d",
+                           "lean/GCM63ByteFullCostJoin63.lean":  "9deab33f56a692c45056139ad4296b12626c5c5d679aecb1ac304cd4847b28de",
+                           "lean/AuditGCM63ByteFullCostJoin63.lean":  "e3ced62776ebb6f1be7ce45f3dd98915883ec382a065706b25d3f32d9d25a048"
+                       },
+    "compilerLimitMiB":  2048,
+    "moduleExitCodes":  {
+                            "GCM63GHashBitWork63":  0,
+                            "GCM63CandidateScanBitWork63":  0,
+                            "GCM63ByteCandidateScanCap63":  0,
+                            "GCM63OneBlockBitWork63":  0,
+                            "GCM63ForgeBitWork63":  0,
+                            "GCM63ByteFullCostJoin63":  0
+                        },
+    "auditExitCode":  0,
+    "concreteHostMixedUnitCap":  2544555801310450,
+    "candidateScanBitPositionCap":  6925440,
+    "oneBlockCertificateBitPositionCap":  44220672,
+    "forgeBitPositionCap":  1153792,
+    "arithmeticSumOfDownstreamCaps":  52299904,
+    "boundary":  "The joined admitted-input theorem proves a fresh authentic packet with zero mathematical recovery failure under authentic captured tags, common stream first bytes, a distinct one-block chosen pair, and a distinct five-block forge input. The packet returned by the checked attack equals the result of the charged forge routine. It joins three downstream bit-position caps to the existing host-root mixed-unit cap. The host cap still needs one uniform bit-work convention; victim capture and byte mutation source correspondence, host entry control work, and full Python/C# route audit remain open. No unconditional whole-challenge 2^-128 claim is made."
+}

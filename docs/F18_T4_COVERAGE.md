@@ -189,10 +189,11 @@ correspondence.
    encryption source route. Byte lengths now derive the packed-block
    shapes and the chosen `T`/`A` plaintext bytes differ after one
    shared stream byte; the source correspondence is still open.
-3. Charge the checked candidate scan, one-block inverse/certificate,
-   packet GHASH checks, and forgery construction under the same work
-   convention. Prove the captured-tag and common-stream correspondence
-   for Python and C# against the complete operational model.
+3. Join the full source-level entry, byte mutation, tag conversion and
+   packet construction work to the checked mathematical route. The
+   candidate scan, one-block inverse/certificate and two-GHASH forgery
+   have result-preserving bit-position caps; confirm complete Python/C#
+   source correspondence and combine every category in one unit.
 
 The nonzero witness excludes the zero-polynomial rejection branch for the
 chosen transcript. A general-input runtime theorem would need a separate
@@ -221,3 +222,26 @@ valid captured tags, common-stream first bytes, a correct one-block
 inverse, and a distinct new block list. Lean 4.35.0-rc3 passes at
 `-M 2048`; exact-name axiom audits have only standard Lean axioms.
 Receipt: `benchmarks/gcm63-checked-byte-attack-proofs.json`.
+## Downstream work joined to the admitted result
+
+`GCM63ByteFullCostJoin63.chosen_byte_attack_with_charged_scan_and_certificate`
+now proves a fresh authentic packet with zero recovery failure under its
+stated valid-capture, common-stream, distinct one-block and five-block
+forge premises. Lean derives the byte polynomial's degree-four bound and
+at most four checked roots, then charges all three five-block candidate
+mask checks. The result-preserving downstream caps are:
+
+| Stage | Bit-position upper bound |
+| --- | ---: |
+| Full checked candidate scan | 6,925,440 |
+| Inverse, multiply, 127 squarings for one-block certificate | 44,220,672 |
+| Two GHASH passes and fresh tag/packet construction | 1,153,792 |
+
+Their arithmetic sum is 52,299,904 bit-position units. The earlier
+2,544,555,801,310,450 host-root cap remains in mixed units and cannot
+be added as a certified bit-work total. The model still needs the actual
+victim capture and byte mutation source correspondence, the full host
+entry/control work convention, and Python/C# validation. The seven-result
+checkpoint remains 1 of 7. Lean 4.35.0-rc3 passes at `-M 2048`; its
+exact-name audit shows only standard Lean axioms. Receipt:
+`benchmarks/gcm63-byte-downstream-work-proofs.json`.
