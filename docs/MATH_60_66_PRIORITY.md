@@ -343,3 +343,10 @@ byte coefficient stage contributes 2,645 charged units. This is a result
 and named-charge composition, not yet a uniform bit-work or complete
 challenge result. The checkpoint remains 1 of 7. Receipt:
 benchmarks/gcm63-byte-host-route-proofs.json.
+
+The challenge 63 raw-byte admission proof now derives packed-block shapes
+from byte lengths and shows that the chosen T and A first plaintext
+bytes remain distinct under a common stream byte. It inherits the same
+2,544,555,801,310,450 mixed-unit cap. Full source correspondence,
+uniform bit-work and candidate/forgery work remain, so the count is still
+1 of 7. Receipt: benchmarks/gcm63-byte-admission-proofs.json.

@@ -1,0 +1,11 @@
+import GCM63ByteAdmission63
+
+#check Cryptopals.GCM63ByteAdmission63.first_packed_word_ne
+#check Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_first_byte
+#check Cryptopals.GCM63ByteAdmission63.chosen_first_cipher_byte_ne
+#check Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_common_stream
+
+#print axioms Cryptopals.GCM63ByteAdmission63.first_packed_word_ne
+#print axioms Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_first_byte
+#print axioms Cryptopals.GCM63ByteAdmission63.chosen_first_cipher_byte_ne
+#print axioms Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_common_stream

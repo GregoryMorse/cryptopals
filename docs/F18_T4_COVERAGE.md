@@ -175,21 +175,32 @@ words, `chosen_byte_host_cap` proves nonzero input and a concrete
 `benchmarks/gcm63-byte-host-route-proofs.json`.
 
 This result follows the mathematical host-block computation. It does not
-establish a uniform bit-work cost, byte-level admission directly from
-chosen plaintexts, candidate selection/forgery work, or complete
-Python/C# source-route correspondence.
+establish a uniform bit-work cost, victim encryption correspondence,
+candidate selection/forgery work, or complete Python/C# source-route
+correspondence.
+
 ## Remaining mathematical proof obligations
 
 1. Define one explicit bit-work convention for bit arithmetic, list
    cells, comparisons, byte conversion, and control steps. Prove a finite
    cap on the admitted public entry under that convention; the current
    2,544,555,801,310,450 bound uses mixed charged units.
-2. Derive byte-level admission directly from the chosen transcript, so
-   the packed-block shapes and first-block difference in the current
-   host theorem follow from the concrete input construction.
+2. Join the proven common-stream first-byte admission to the victim
+   encryption source route. Byte lengths now derive the packed-block
+   shapes and the chosen `T`/`A` plaintext bytes differ after one
+   shared stream byte; the source correspondence is still open.
 3. Connect the full candidate selection and one-block certificate to
    the byte-level host result and charge their work. Audit the Python
    and C# source routes against the complete operational model.
+
 The nonzero witness excludes the zero-polynomial rejection branch for the
 chosen transcript. A general-input runtime theorem would need a separate
 bound for that branch.
+
+`GCM63ByteAdmission63.chosen_byte_host_cap_from_common_stream` now
+derives the packed-block shapes from 9/48 byte lengths and the nonzero
+first-word condition from the concrete first plaintext bytes `T` and `A`
+under one common stream byte. It inherits the same host result and mixed
+cap. The link to the host encryption source is an explicit remaining
+correspondence obligation. Receipt:
+`benchmarks/gcm63-byte-admission-proofs.json`.

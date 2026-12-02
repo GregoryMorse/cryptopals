@@ -1,0 +1,30 @@
+{
+    "scope":  "F18-T4 challenge 63 raw-byte length and first-byte admission for the checked host result",
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "completeF18T4":  false,
+    "completeF18":  false,
+    "theoremNames":  [
+                         "Cryptopals.GCM63ByteAdmission63.first_packed_word_ne",
+                         "Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_first_byte",
+                         "Cryptopals.GCM63ByteAdmission63.chosen_first_cipher_byte_ne",
+                         "Cryptopals.GCM63ByteAdmission63.chosen_byte_host_cap_from_common_stream"
+                     ],
+    "axiomDependencyUnion":  [
+                                 "propext",
+                                 "Classical.choice",
+                                 "Quot.sound"
+                             ],
+    "sourceSha256Lf":  {
+                           "lean/GCM63ByteAdmission63.lean":  "93ce3dd8505d5de48f7c07bd0758b507658fb7bbb8101d32ed9ac4908a3c42b0",
+                           "lean/AuditGCM63ByteAdmission63.lean":  "499440789805e9308f48a06373ad7289d1c4d6854efcbb259271d4dc637fc6c0"
+                       },
+    "compilerLimitMiB":  2048,
+    "moduleExitCodes":  {
+                            "GCM63ByteAdmission63":  0
+                        },
+    "auditExitCode":  0,
+    "concreteMixedUnitCap":  2544555801310450,
+    "boundary":  "Length 9/48 derives the one/three packed-block shapes, and different first ciphertext bytes imply different first words. The chosen T/A first plaintext bytes remain different after XOR with one common stream byte. The full host cap still requires source-level correspondence showing the victim encryption supplies that common byte, a uniform bit-work convention, and complete candidate/forgery work."
+}
