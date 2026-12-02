@@ -10,7 +10,7 @@ Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
 Challenge 63 now has a complete admitted-input factorization trace and a
 raw-byte-to-host-result proof with a concrete mixed-unit cap. Its uniform
-bit-work and complete source correspondence remain; candidate/forgery work is bounded separately. A deterministic-stream full-tag capture model now discharges authentic-tag and chosen-pair premises.
+bit-work and complete source correspondence remain; candidate/forgery work is bounded separately. A Lean AES-128 and 96-bit GCM counter instance now also discharges the arbitrary-stream premise in the mathematical capture model; literal host correspondence remains open.
 
 ## Seven-result checkpoint
 

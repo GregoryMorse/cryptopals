@@ -63,3 +63,26 @@ be the manual AES counter stream, but literal Python/C# AES counter
 control-flow equivalence remains a source-correspondence obligation. The host
 factorization cap remains in mixed charged units. The seven-result checkpoint
 remains 1 of 7.
+
+## Manual AES counter model
+
+GCM63AesCounterModel63 now instantiates the deterministic stream with the
+Lean AES-128 implementation. Its counter state contains the 12-byte nonce
+followed by a big-endian four-byte counter. Counter 1 is the tag-mask block
+J0; counters 2, 3 and 4 supply the three 16-byte ciphertext blocks. The
+first-, second- and third-counter theorems confirm those exact offsets.
+The authentication key is the field encoding of AES on the zero block,
+and the tag mask is the encoding of AES on J0. The composed theorem
+aes_chosen_capture_recovers_and_forges proves recovery and an accepted fresh
+packet for this AES-instantiated capture model on the admitted message
+shapes, with no probabilistic failure event.
+
+Python gcm.py constructs nonce || 00000001, increments its big-endian low
+32 bits before each manual AES call, and XORs the resulting stream with
+plaintext. C# Gcm.cs constructs the same initial block, increments bytes
+15 through 12 before encrypting the counter array, and XORs bytewise.
+The pinned source review maps those loops to the Lean block-counter
+formula for this three-block input. A complete operational proof of the
+Python/C# loops and manual AES code against the Lean definitions remains
+open, as does a uniform bit-work bound on host factorization. The seven
+late-challenge result count remains 1 of 7.

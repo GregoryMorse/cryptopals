@@ -258,3 +258,16 @@ Classical.choice, and Quot.sound. Source-language AES/CTR equivalence and
 a uniform host-factorization bit-work cap remain open, so F18-T4 and the
 seven-result checkpoint remain open and 1 of 7 respectively. Receipt:
 benchmarks/gcm63-capture-model-proofs.json.
+
+## Manual AES counter instance
+
+GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges
+instantiates the deterministic capture theorem with Lean AES-128, the
+96-bit nonce prefix, big-endian 32-bit J0 counter and first data counters
+2, 3, 4. The captured GHASH key and tag mask are derived from AES on the
+zero and J0 blocks respectively. Lean 4.35.0-rc3 passes at -M 2048;
+the exact-name audit depends only on propext, Classical.choice and
+Quot.sound. This closes the arbitrary-stream premise for the mathematical
+AES model. Full Python/C# execution correspondence and a uniform
+host-factorization bit-work cap remain open. Receipt:
+benchmarks/gcm63-aes-counter-model-proofs.json.

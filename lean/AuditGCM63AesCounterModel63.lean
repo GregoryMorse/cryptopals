@@ -1,0 +1,15 @@
+import GCM63AesCounterModel63
+
+#check Cryptopals.GCM63AesCounterModel63.counter_prefix
+#check Cryptopals.GCM63AesCounterModel63.counter_tail
+#check Cryptopals.GCM63AesCounterModel63.state_to_field_uses_full_block
+#check Cryptopals.GCM63AesCounterModel63.first_counter
+#check Cryptopals.GCM63AesCounterModel63.second_counter
+#check Cryptopals.GCM63AesCounterModel63.third_counter
+#check Cryptopals.GCM63AesCounterModel63.capture_authentic
+#check Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges
+
+#print axioms Cryptopals.GCM63AesCounterModel63.state_to_field_uses_full_block
+#print axioms Cryptopals.GCM63AesCounterModel63.counter_tail
+#print axioms Cryptopals.GCM63AesCounterModel63.capture_authentic
+#print axioms Cryptopals.GCM63AesCounterModel63.aes_chosen_capture_recovers_and_forges
