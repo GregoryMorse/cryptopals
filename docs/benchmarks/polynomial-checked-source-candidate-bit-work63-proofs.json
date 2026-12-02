@@ -1,0 +1,30 @@
+{
+  "scope": "F18 Challenge 63 checked-source EDF trace/GCD candidate bit work for a degree-four bucket",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.candidate_instruments_agree",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.degree_four_candidate_cap_value",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.candidate_bit_charge_le_degree_four",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.fallback_candidate_bit_charge_le_degree_four",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.fallback_candidate_bit_charge_numeric",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.charged_first_refines",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.charged_first_charge_le",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.scan_order_power_lt",
+    "Cryptopals.PolynomialCheckedSourceCandidateBitWork63.fallback_candidate_charge_numeric"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedSourceCandidateBitWork63.lean": "97aac09defa8cf4b5812b58099fb996f81c0621febe087c1296c88a3618ca59d",
+    "lean/AuditPolynomialCheckedSourceCandidateBitWork63.lean": "a1675f7aee2f7f5ebdb1ad93a80d3ea6b8a7f47440fa4337ebf29a897b7998e4"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "perCandidateBitPositionCap": 264725026560,
+  "perBucketFallbackScanBitPositionCap": 101654410199040,
+  "boundary": "Charges the checked source fallback's tested monomial trace candidates through seed reduction, trace square divisions, schoolbook field multiplications, coefficient XORs and monic GCD. It does not charge seed generation, list/selection guards, the linear scan, the eight-seed prefix, recursion across buckets, or the complete checked-route cost."
+}
