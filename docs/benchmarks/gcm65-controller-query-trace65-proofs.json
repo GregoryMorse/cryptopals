@@ -1,0 +1,31 @@
+{
+  "scope": "F20 Challenge 65 finite controller query-tweak trace and computed cache-delta oracle cap",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65ControllerQueryTrace65.search_indices_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.scan_queries_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.terminal_queries_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.run_queries_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.recovery_queries_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.deltas_from_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.recovery_deltas_length",
+    "Cryptopals.GCM65ControllerQueryTrace65.python_computed_oracle_bit_cap",
+    "Cryptopals.GCM65ControllerQueryTrace65.csharp_computed_oracle_bit_cap"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65ControllerQueryTrace65.lean": "8cc8e3a0de4b45e589500c0fe1b5ed5a063ed436212df1d3a2c5b0cb3da78134",
+    "lean/AuditGCM65ControllerQueryTrace65.lean": "b3f0773a050d4e9a7c395ae2bc8e6f10beb294b74774ad36d4dd6cde1282893d"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "queryCountCap": 16646018,
+  "manualPythonOracleWithInitializationBitPositionCap": 338605362869504,
+  "manualCsharpOracleWithInitializationBitPositionCap": 102149875692800,
+  "boundary": "The theorems generate the finite controller's scan and terminal query-tweak list and consecutive cache deltas. They do not prove exact Python/C# host-loop trace correspondence, dictionary internals or the full Challenge 65 total-work join."
+}

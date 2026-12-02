@@ -158,6 +158,15 @@ host/controller trace equality and platform dictionary internals are outside
 this reference-cache model; F20-T4 remains open. Receipt:
 `benchmarks/gcm65-oracle-cache-work65-proofs.json`.
 
+`GCM65ControllerQueryTrace65` now constructs the finite controller's scan,
+terminal and recursive query-tweak list and takes consecutive XORs to obtain
+the cache delta list. Its nine checked theorems prove that this computed list
+has exactly `recover observe`'s query count. The two oracle bit-position caps
+above therefore apply to the model's own generated delta list without a
+separately supplied trace-length premise. This remains a mathematical trace;
+exact Python/C# host-loop correspondence and the full F20-T4 cost join remain
+open. Receipt: `benchmarks/gcm65-controller-query-trace65-proofs.json`.
+
 `GCM65RankDescent65` now models the Python/C# `independent_rows`/
 `Independent` loop with a mutable pivot basis. It proves a same-leading-bit
 XOR strictly lowers the row, a surviving row enters an unoccupied pivot,
