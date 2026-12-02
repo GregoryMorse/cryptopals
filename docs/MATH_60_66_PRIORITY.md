@@ -108,6 +108,11 @@ is now bounded over the exact checked layers and included in a new concrete
 Full source-operation coverage and a uniform bit-work bound remain open.
 Receipt: benchmarks/polynomial-checked-route-terminal-work63-proofs.json.
 
+The square-free recursion now has a result-preserving trace that joins
+derivative/root, candidate-list and stable-sort charges on the same
+executed recursion. Yun extraction and field internals remain separate.
+Receipt: benchmarks/squarefree-source-structural-trace63-proofs.json.
+
 F19's all-state source selector and complete Python/C# result are reviewed
 in `GCM64_SOURCE_CORRESPONDENCE.md`. Its ordered acceptance still waits for
 the F18 predecessor and final round/build receipt. F20 (challenge 65) has

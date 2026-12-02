@@ -1,0 +1,27 @@
+{
+  "scope": "F18-T4 Challenge 63 branch-sensitive square-free structural execution trace",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.SquareFreeSourceStructuralTrace63.run_with_structural_work_result",
+    "Cryptopals.SquareFreeSourceStructuralTrace63.run_with_structural_work_charge",
+    "Cryptopals.SquareFreeSourceStructuralTrace63.structural_charge_le_covered",
+    "Cryptopals.SquareFreeSourceStructuralTrace63.structural_charge_le_degree"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256Lf": {
+    "lean/SquareFreeSourceStructuralTrace63.lean": "796ad1419983e4ea4806cf8eb508651eb46b4884b0effa1afa96b320f5141128",
+    "lean/AuditSquareFreeSourceStructuralTrace63.lean": "05a7ff73a6e21751478c1f6f083f192feb03a5aba6872fa7866faa5c45ccacce"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "boundary": "The result-preserving trace counts derivative/root primitives and candidate-list/sort cells on the same square-free recursion. Yun extraction arithmetic, initial divisions, field bit charges, full pipeline join, byte framing, and uniform bit-work remain open."
+}

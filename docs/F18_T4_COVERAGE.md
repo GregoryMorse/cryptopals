@@ -43,6 +43,13 @@ whole-route bit-work bound. Receipts:
 benchmarks/ddf-cached-loop-trace63-proofs.json and
 benchmarks/polynomial-checked-route-terminal-work63-proofs.json.
 
+The square-free source recursion now has one result-preserving trace
+for its derivative/root primitives, candidate doubling/append cells, and
+stable-sort cells. Its charge equals the sum of those three existing
+components and is covered by the square-free aggregate cap. Yun extraction
+and field-operation internals remain separate. Receipt:
+benchmarks/squarefree-source-structural-trace63-proofs.json.
+
 The named charge composes these separately proved source-shaped quantities:
 
 `PolynomialCertificateTraceWork63` now executes a result-preserving manual
@@ -79,8 +86,8 @@ unit cap**, not a final bit-work or machine-time bound.
 
 1. Establish exhaustive source-operation coverage for the checked route.
    The certificate, layer output map/append and cached DDF loop have
-   execution traces. Square-free and EDF internals, final sort, and their
-   composition into one full route still need an operational join.
+   execution traces. Square-free extraction and field internals, EDF internals, final sort,
+   and their composition into one full route still need an operational join.
 2. Connect the joint DDF loop trace to the checked layer sequence and all
    primitive bit-work charges in a full operational proof. The terminal
    output charge is now included in the mixed-unit cap, while other
