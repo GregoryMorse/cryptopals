@@ -1,0 +1,30 @@
+{
+  "scope": "F18 Challenge 63 source EDF selector field-work sum across the checked three-block pipeline",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialCheckedSourceSelectorAggregateBitWork63.bucket_selector_charge_le",
+    "Cryptopals.PolynomialCheckedSourceSelectorAggregateBitWork63.ddf_selector_charges_le",
+    "Cryptopals.PolynomialCheckedSourceSelectorAggregateBitWork63.layer_selector_charges_le",
+    "Cryptopals.PolynomialCheckedSourceSelectorAggregateBitWork63.checked_source_selector_bit_charge_le_degree_four",
+    "Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_selector_numeric",
+    "Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_cost_with_selector_from_first_difference"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedSourceSelectorAggregateBitWork63.lean": "22c14577c542c59908b6ebcb343cf89ad2228bca94de07eb914d531cad528ede",
+    "lean/AuditPolynomialCheckedSourceSelectorAggregateBitWork63.lean": "c7d6e3ead9cde5dd6cba2dbf8041b6f17a9babb80ecbef2ef4b465b5c7f833a7",
+    "lean/GCM63ChosenSourceSelectorBitWork.lean": "6de3761dca816756ed51c4ae63a62a19854f53361a507192ccf1b1864810ec31",
+    "lean/AuditGCM63ChosenSourceSelectorBitWork.lean": "46572cc2ad5a48b32b6dc963c1f9d71eba742eb151c07d90e0976c17182d8db1"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "checkedThreeBlockSelectorFieldBitPositionCap": 2542052761313280,
+  "existingSourceOutputChargeCap": 49096988,
+  "existingSourceEdfChargeCap": 6138332472,
+  "boundary": "Sums exact checked selector-tree arithmetic over all computed cached-DDF buckets and square-free layers, then joins it to the concrete three-block transcript's nonzero witness and existing source-route subtotals. The subtotals have distinct charge categories and are not yet a unified bit-work bound. Terminal certificate, conversion, root readout and any uncharged list/host operations remain open."
+}

@@ -1,0 +1,9 @@
+import GCM63ChosenSourceSelectorBitWork
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_selector_numeric
+#check Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_cost_with_selector_from_first_difference
+
+#print axioms Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_selector_numeric
+#print axioms Cryptopals.GCM63ChosenSourceSelectorBitWork.chosen_checked_cost_with_selector_from_first_difference
