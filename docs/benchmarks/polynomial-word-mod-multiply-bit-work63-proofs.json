@@ -1,0 +1,28 @@
+{
+  "scope": "F18 Challenge 63 degree-four source modular polynomial multiplication and cubic power bit work",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF18T4": false,
+  "completeF18": false,
+  "theoremNames": [
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.mod_multiply_bit_result",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.degree_four_mod_multiply_cap_value",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.mod_multiply_bit_charge_le_degree_four",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.mod_multiply_result_length_le_degree_four",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.power_loop_bit_charge_le_calls",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.degree_four_power_cap_value",
+    "Cryptopals.PolynomialWordModMultiplyBitWork63.cubic_power_bit_charge_le_degree_four"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/PolynomialWordModMultiplyBitWork63.lean": "c87a1dec1d5fe4052a0ad2f964d362e535ab67d8cfc13742d3639ed18ce2e1d3",
+    "lean/AuditPolynomialWordModMultiplyBitWork63.lean": "7b5114f345c1f3db45c6d731b6e497349a37c25ec8bd4b9bf756e1a6896688e5"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "degreeFourPerModMultiplyBitPositionCap": 513993600,
+  "degreeFourPerCubicPowerBitPositionCap": 526534056960,
+  "boundary": "Charges source modular polynomial multiply through schoolbook field multiplications, coefficient XORs and long division; charges the exact binary powering recursion and two initial remainder reductions. List-cell overhead, cubic-seed addition, monic GCD tests, prefix branch aggregation and complete checked-route cost remain separate."
+}
