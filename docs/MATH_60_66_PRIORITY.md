@@ -103,8 +103,9 @@ closure. Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.j
 
 The cached DDF loop has one result-preserving trace for repeated source
 calls and controller cells on the same branches, summed over every computed
-square-free layer. Initial remainder work is separate. Terminal output,
-other factorization internals and whole-route bit-work remain open. Receipt:
+square-free layer. Initial remainder work is separate. Terminal output now also has a
+result-preserving trace and a width/round bound; its aggregate join, other
+factorization internals and whole-route bit-work remain open. Receipt:
 benchmarks/ddf-cached-loop-trace63-proofs.json.
 
 

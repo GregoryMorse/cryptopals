@@ -13,7 +13,12 @@
     "Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_charge",
     "Cryptopals.DdfCachedLoopTrace63.loop_with_joint_cells_le",
     "Cryptopals.DdfCachedLoopTrace63.joint_cell_sum_eq",
-    "Cryptopals.DdfCachedLoopTrace63.total_joint_cells_eq"
+    "Cryptopals.DdfCachedLoopTrace63.total_joint_cells_eq",
+    "Cryptopals.DdfCachedLoopTrace63.loop_final_length_le",
+    "Cryptopals.DdfCachedLoopTrace63.factor_degrees_with_joint_cells_result",
+    "Cryptopals.DdfCachedLoopTrace63.factor_degrees_with_joint_cells_charge",
+    "Cryptopals.DdfCachedLoopTrace63.terminal_output_cells_le",
+    "Cryptopals.DdfCachedLoopTrace63.factor_degrees_with_joint_cells_le"
   ],
   "axiomDependencyUnion": [
     "propext",
@@ -21,11 +26,11 @@
     "Quot.sound"
   ],
   "sourceSha256Lf": {
-    "lean/DdfCachedLoopTrace63.lean": "860a3772650088fb8726777d0e41844bea0f0c7c99fc7e0f5ddf62697918a4f6",
-    "lean/AuditDdfCachedLoopTrace63.lean": "7c9187e44c8e3d62cd14ef32188cee298abad74ceb23d2e5e35e1b16dc24a20e"
+    "lean/DdfCachedLoopTrace63.lean": "fa6043a9c67862cf716dafd19095ca79858511f38911c07b2241555d6f89dbf4",
+    "lean/AuditDdfCachedLoopTrace63.lean": "35c6fab7d60ff68a98818d14be0245eac61203a41a8ded03ce07bc66c2601cb2"
   },
   "compilerLimitMiB": 2048,
   "moduleExitCode": 0,
   "auditExitCode": 0,
-  "boundary": "Executed DDF loop and repeated-call/controller cells; initial remainder is separately included in the total equality. Terminal factorDegrees append, primitive bit-work coverage, complete factorization path, byte framing, and uniform bit-work join remain open."
+  "boundary": "Executed DDF loop and terminal factorDegrees append/branch are traced and bounded. The terminal charge is not yet joined to the six-coefficient route cap; primitive bit-work coverage, other factorization stages, byte framing and one uniform bit-work bound remain open."
 }

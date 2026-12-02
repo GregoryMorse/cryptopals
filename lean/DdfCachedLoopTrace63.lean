@@ -150,4 +150,64 @@ theorem total_joint_cells_eq (input : SquareFreeSource63.Input) :
   rw [joint_cell_sum_eq]
   omega
 
+theorem loop_final_length_le (state : State) :
+    (loop state).finalState.algebra.current.length ≤
+      state.algebra.current.length := by
+  rw [loop]
+  split
+  · have later := loop_final_length_le (step state)
+    exact later.trans (step_current_length_le state)
+  · exact le_rfl
+  termination_by measure state
+  decreasing_by
+    all_goals
+      apply measure_decreases
+      assumption
+
+def terminalOutputCells (state : State) : Nat :=
+  (loop state).entries.length +
+    2 * (loop state).finalState.algebra.current.length + 4
+
+def factorDegreesWithJointCells (state : State) :
+    List DdfCachedLoop63.Entry × Nat :=
+  let traced := loopWithJointCells state
+  let final := traced.1.finalState.algebra.current
+  (traced.1.entries ++
+      (if final = [1] then [] else [(final, final.length - 1)]),
+    traced.2 + traced.1.entries.length + 2 * final.length + 4)
+
+theorem factor_degrees_with_joint_cells_result (state : State) :
+    (factorDegreesWithJointCells state).1 = factorDegrees state := by
+  unfold factorDegreesWithJointCells factorDegrees
+  dsimp only
+  rw [loop_with_joint_cells_result]
+
+theorem factor_degrees_with_joint_cells_charge (state : State) :
+    (factorDegreesWithJointCells state).2 =
+      sourceLoopCells state + sourceLoopControlCells state +
+        terminalOutputCells state := by
+  unfold factorDegreesWithJointCells terminalOutputCells
+  dsimp only
+  rw [loop_with_joint_cells_result, loop_with_joint_cells_charge]
+  omega
+
+theorem terminal_output_cells_le (state : State) (width : Nat)
+    (currentBound : state.algebra.current.length ≤ width) :
+    terminalOutputCells state ≤ (loop state).rounds + 2 * width + 4 := by
+  have entries := loop_entries_le_rounds state
+  have final := (loop_final_length_le state).trans currentBound
+  unfold terminalOutputCells
+  omega
+
+theorem factor_degrees_with_joint_cells_le (state : State) (width : Nat)
+    (currentBound : state.algebra.current.length ≤ width) :
+    (factorDegreesWithJointCells state).2 ≤
+      (8 * loopSquareCells state + 7 * loopGcdCells state +
+        2 * loopDivisionCells state) +
+      ((loop state).rounds * (width + 10) + (width + 1)) +
+      ((loop state).rounds + 2 * width + 4) := by
+  rw [factor_degrees_with_joint_cells_charge,
+    ← loop_with_joint_cells_charge]
+  exact Nat.add_le_add (loop_with_joint_cells_le state width currentBound)
+    (terminal_output_cells_le state width currentBound)
 end Cryptopals.DdfCachedLoopTrace63

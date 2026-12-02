@@ -36,8 +36,9 @@ Receipt: benchmarks/polynomial-checked-pipeline-output-trace63-proofs.json.
 The cached DDF loop now has a result-preserving branch-sensitive trace
 that jointly counts source repeated-call cells and controller/guard cells.
 Summing it over every computed square-free layer equals the existing source
-and control cell sums, with the initial remainder division separate. This
-does not cover terminal factorDegrees output or the whole-route bit-work.
+and control cell sums, with the initial remainder division separate. The terminal factorDegrees append and branch now also have a result-preserving
+trace and a width/round bound. Their charge is not yet joined to the
+six-coefficient route cap or a whole-route bit-work convention.
 Receipt: benchmarks/ddf-cached-loop-trace63-proofs.json.
 
 The named charge composes these separately proved source-shaped quantities:
@@ -79,7 +80,7 @@ unit cap**, not a final bit-work or machine-time bound.
    execution traces. Square-free and EDF internals, final sort, and their
    composition into one full route still need an operational join.
 2. Connect the joint DDF loop trace to the checked route's layer input and
-   charge the terminal `factorDegrees` append and branch. The current trace
+   join the traced `factorDegrees` terminal charge to the route cap. The current trace
    counts repeated calls and controller cells on the same loop branches;
    the initial remainder division is a separate charged operation.
 3. Account for repeated input normalization and outer list reads on the
