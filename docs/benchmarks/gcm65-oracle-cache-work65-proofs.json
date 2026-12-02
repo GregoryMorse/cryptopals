@@ -1,0 +1,34 @@
+{
+  "scope": "F20 Challenge 65 manual cached Boolean-oracle bit-position allowance",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "pureMathematicsOnly": true,
+  "passed": true,
+  "completeF20T4": false,
+  "completeF20": false,
+  "theoremNames": [
+    "Cryptopals.GCM65OracleCacheWork65.cache_insert_bounded",
+    "Cryptopals.GCM65OracleCacheWork65.cache_fold_bounded",
+    "Cryptopals.GCM65OracleCacheWork65.csharp_shift_exhausted",
+    "Cryptopals.GCM65OracleCacheWork65.source_step_charges",
+    "Cryptopals.GCM65OracleCacheWork65.initial_effect_bit_units_exact",
+    "Cryptopals.GCM65OracleCacheWork65.python_oracle_bit_cap",
+    "Cryptopals.GCM65OracleCacheWork65.csharp_oracle_bit_cap",
+    "Cryptopals.GCM65OracleCacheWork65.python_oracle_with_initialization_cap",
+    "Cryptopals.GCM65OracleCacheWork65.csharp_oracle_with_initialization_cap",
+    "Cryptopals.GCM65OracleCacheWork65.python_oracle_from_recovery",
+    "Cryptopals.GCM65OracleCacheWork65.csharp_oracle_from_recovery"
+  ],
+  "axiomDependencyUnion": ["propext", "Classical.choice", "Quot.sound"],
+  "sourceSha256Lf": {
+    "lean/GCM65OracleCacheWork65.lean": "1e38ed6986b97853206bc20a3f17478ff8cc21d401e5b47588351b55b4763eeb",
+    "lean/AuditGCM65OracleCacheWork65.lean": "6844598e5b5b96b5e35e508f07c9581a205afe909b8df025af5da746f5fcbcb1"
+  },
+  "compilerLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "queryCountCap": 16646018,
+  "manualPythonOracleWithInitializationBitPositionCap": 338605362869504,
+  "manualCsharpOracleWithInitializationBitPositionCap": 102149875692800,
+  "premises": "The supplied delta-list length equals the finite recovery controller's query count; all 2176 input selectors are bounded BitVec values.",
+  "boundary": "The 256-entry linear reference-cache allowance does not prove Python dict or .NET Dictionary internal cost or a host/controller trace equality."
+}

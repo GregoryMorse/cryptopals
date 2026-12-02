@@ -1,0 +1,27 @@
+import GCM65OracleCacheWork65
+
+set_option autoImplicit false
+
+#check Cryptopals.GCM65OracleCacheWork65.cache_insert_bounded
+#check Cryptopals.GCM65OracleCacheWork65.cache_fold_bounded
+#check Cryptopals.GCM65OracleCacheWork65.csharp_shift_exhausted
+#check Cryptopals.GCM65OracleCacheWork65.source_step_charges
+#check Cryptopals.GCM65OracleCacheWork65.initial_effect_bit_units_exact
+#check Cryptopals.GCM65OracleCacheWork65.python_oracle_bit_cap
+#check Cryptopals.GCM65OracleCacheWork65.csharp_oracle_bit_cap
+#check Cryptopals.GCM65OracleCacheWork65.python_oracle_with_initialization_cap
+#check Cryptopals.GCM65OracleCacheWork65.csharp_oracle_with_initialization_cap
+#check Cryptopals.GCM65OracleCacheWork65.python_oracle_from_recovery
+#check Cryptopals.GCM65OracleCacheWork65.csharp_oracle_from_recovery
+
+#print axioms Cryptopals.GCM65OracleCacheWork65.cache_insert_bounded
+#print axioms Cryptopals.GCM65OracleCacheWork65.cache_fold_bounded
+#print axioms Cryptopals.GCM65OracleCacheWork65.csharp_shift_exhausted
+#print axioms Cryptopals.GCM65OracleCacheWork65.source_step_charges
+#print axioms Cryptopals.GCM65OracleCacheWork65.initial_effect_bit_units_exact
+#print axioms Cryptopals.GCM65OracleCacheWork65.python_oracle_bit_cap
+#print axioms Cryptopals.GCM65OracleCacheWork65.csharp_oracle_bit_cap
+#print axioms Cryptopals.GCM65OracleCacheWork65.python_oracle_with_initialization_cap
+#print axioms Cryptopals.GCM65OracleCacheWork65.csharp_oracle_with_initialization_cap
+#print axioms Cryptopals.GCM65OracleCacheWork65.python_oracle_from_recovery
+#print axioms Cryptopals.GCM65OracleCacheWork65.csharp_oracle_from_recovery

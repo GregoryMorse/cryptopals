@@ -39,7 +39,10 @@ the full source-cost join remain explicit. Complete
 practical bit-work remains open. A mutable-basis rank theorem bounds each
 128-bit row by 128 pivot visits and the accepted-query rank callbacks by
 545,456,783,360 visits under explicit callback and row-count premises.
-The host-to-controller count, other rank passes, bit costs, and packet
+The cached Boolean oracle now has checked manual Python/C# reference-cache
+bit-position caps of 338,605,362,869,504 and 102,149,875,692,800,
+including effect initialization, under an explicit host/controller delta-trace
+equality. Other rank passes, bit costs, and packet
 authentication still need the full join. A second checked theorem now
 charges the exact Python/C# extended-packet GHASH block lists at most
 12,935,332,224 bit-position units each and gives a seven-call conditional

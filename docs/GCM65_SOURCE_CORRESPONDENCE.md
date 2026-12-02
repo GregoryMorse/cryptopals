@@ -145,6 +145,18 @@ at most 36,221,735,168 selected-bit iterations. This uses the existing
 `GCM64SelectedEffect` low-bit/host-index identity and remains a visit count.
 The possible repeated rank checks after accepted observations, large-int
 operation costs and complete packet work still need a joined bound.
+`GCM65OracleCacheWork65` charges the victim's initial 2,176-by-128 linear
+effect evaluation and a conservative manual 256-entry reference cache. It
+overcharges every Boolean query as a cache miss. The Python route uses the
+checked low-bit iteration count; the C# route uses the checked 2,176-step
+shift exhaustion theorem. Including initialization, their respective caps
+are 338,605,362,869,504 and 102,149,875,692,800 charged bit positions.
+The finite recovery theorem supplies the 16,646,018-query bound when the
+supplied delta list is the actual controller query trace. Its eleven-name
+rc3 audit passed at `-M 2048` with only standard Lean axioms. The
+host/controller trace equality and platform dictionary internals are outside
+this reference-cache model; F20-T4 remains open. Receipt:
+`benchmarks/gcm65-oracle-cache-work65-proofs.json`.
 
 `GCM65RankDescent65` now models the Python/C# `independent_rows`/
 `Independent` loop with a mutable pivot basis. It proves a same-leading-bit
