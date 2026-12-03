@@ -1,0 +1,11 @@
+import GeneratedRSA61SearchAdmission
+
+#print axioms Cryptopals.GeneratedRSA61Search.baseP_value
+#print axioms Cryptopals.GeneratedRSA61Search.baseQ_value
+#print axioms Cryptopals.GeneratedRSA61Search.witnessP_in_scan
+#print axioms Cryptopals.GeneratedRSA61Search.witnessQ_in_scan
+#print axioms Cryptopals.GeneratedRSA61Search.both_scan_length_le
+#print axioms Cryptopals.GeneratedRSA61SearchAdmission.witnessP_admitted
+#print axioms Cryptopals.GeneratedRSA61SearchAdmission.witnessQ_admitted
+#print axioms Cryptopals.GeneratedRSA61SearchAdmission.both_searches_total
+#print axioms Cryptopals.GeneratedRSA61SearchAdmission.admitted_prime

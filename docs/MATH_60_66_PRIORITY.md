@@ -41,15 +41,15 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | New smooth-predecessor primes and all-residue key arithmetic are Lean certified. Prove the bounded source selector, local-log/CRT route and whole-result work/failure. |
+| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Prove generic selected-pair local-log/CRT, full bit work and the ECDSA join. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
-Challenge 61 has an executable sound admission checker for supplied Lucas
-factor tables, but no practical source-derived generator or input-wide
-exhaustion law. Challenge 62 has an exact 9,966-iteration deterministic
+Challenge 61 now has a Lean-checked deterministic two-band candidate
+selector, but selected-pair local-log/CRT construction, full source work
+and Python/C# adoption remain open. Challenge 62 has an exact 9,966-iteration deterministic
 source certificate and verified row-one readout; it does not establish
 fresh-sample LLL exposure. A redundant combined Lean proof was stopped
 when loading the numerical certificate caused substantial memory pressure;
@@ -80,8 +80,9 @@ release evidence remain separate.
 failure account, and matching source domain. When a focused proof pass finds a
 missing premise or false claim, record that exact blocker once and advance to
 the next open result. More conditional helper theorems do not advance the count.
-For 61, a verified supplied Lucas certificate can admit a candidate, but it
-does not supply a practical candidate generator or an input-wide success law.
+For 61, the bounded two-band Lean selector now supplies a candidate without
+a sampled-prime law; it does not yet prove the selected-pair local-log/CRT
+constructor, full bit work or host adoption.
 Challenge 60 has since passed its whole mathematical model audit; the next
 investigation is 61. Challenge 62's deterministic fixture is certified, but
 fresh-sample LLL row exposure and its bad-event count remain open.

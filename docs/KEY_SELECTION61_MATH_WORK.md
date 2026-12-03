@@ -7,18 +7,18 @@ mathematical components; the full F16 result is pending.
 ## Smooth-predecessor search checkpoint (2026-12-03)
 
 A deterministic mathematical candidate search now has a concrete, practical
-witness route. Generate small primes in 57000..63000, split them by alternating index,
-take the first seven from each disjoint pool as a base, and scan the
-remaining primes in each pool as the final factor.
-This is a constant-free search description; the values below are proof
-witnesses, not inputs to the generator. A local arithmetic exploration found
-usable witnesses after 297 and 48 parity-pool candidates, respectively.
-The finite first-match search and those position bounds are **not yet Lean
-theorems**.
+witness route. Generate small primes in the disjoint bands 57500..58500 and
+59000..60000. Take the first six in each band as a base and scan
+ordered pairs of the remaining band primes.
+`GeneratedRSA61Search` implements this constant-free finite search in
+Lean; the large values are proof witnesses, not generator inputs. The
+exploratory scan that omitted the six base factors found usable witnesses
+after 1,179 and 329 tested pairs. These exact first-match positions are not
+Lean claims for the implemented pair order.
 
 `PrattGenerated61P.prime` and `PrattGenerated61Q.prime` give independent
 Lucas certificates for two reached 128-bit primes using fully factored
-predecessors and small witnesses 2 and 5. `GeneratedRSA61Inputs` checks
+predecessors and small witnesses 5 and 2. `GeneratedRSA61Inputs` checks
 both widths, their distinctness, and predecessor gcd exactly 2.
 `GeneratedRSA61Key.fixed_key_sound` proves that a new public exponent
 satisfies the existing signature equation and that its private inverse
@@ -28,13 +28,25 @@ All four source modules compile with Lean 4.35.0-rc3, `-M 2048` and
 `-DwarningAsError=true`; `AuditGeneratedRSA61Key` reports only
 `propext`, `Classical.choice` and `Quot.sound`.
 
-The next quantified obligation is an executable finite selector over the
-small-prime interval. Prove its first seven factors, source candidate
-membership, Lucas admission and a bound on inspected candidates; then
-connect generic local-log/CRT computation and the ECDSA selection branch.
-The fixed arithmetic witness alone is not a proof of bounded generator
-output, total work, or the whole Challenge 61 result. The accepted
-seven-result count remains 4/7.
+`GeneratedRSA61SearchAdmission.both_searches_total` now proves that
+both executable first-match scans return an accepted pair. The predicate
+checks 128-bit width, fresh distinct small factors, a full Lucas primality
+certificate, and both full-period and lower-factor primitive-residue tests.
+`admitted_prime` proves that every accepted candidate is prime.
+`GeneratedRSA61Search.both_scan_length_le` bounds all outcomes by
+2,004,002 candidate admission tests across the two scans. The exact pool
+sizes 95 and 94 were independently computed, but their monolithic Lean
+count hit the 2 GiB memory limit; the unverified draft was removed.
+The selector and its nine-name standard-axiom audit compile with Lean
+4.35.0-rc3 at `-M 2048`.
+
+The next quantified obligations are to connect every selected pair to the
+manual local-log/CRT constructor, prove the full source bit-work charge
+(including sieve and modular arithmetic), and join the ECDSA branch.
+The fixed key arithmetic certificate does not claim that the first-match
+selector returns that same key; soundness must hold for every admitted
+output. Python/C# have not adopted this search yet. Challenge 61 and the
+seven-result count remain open at 4/7.
 
 
 This work inspects mathematical sources only. Existing P32 verification
@@ -42,7 +54,7 @@ identities, exact-order certificates, RSA prime/local-log certificates and
 all-residue private-key proofs remain reusable. A checked successful literal
 is not a general parameter-search completion theorem.
 
-## Supplied-certificate checkpoint (2026-12-03)
+## Supplied-certificate checkpoint (historical, 2026-12-03)
 
 `PracticalLucasAdmission61.valid_lucas_prime` checks a complete supplied
 factor table for `p - 1`, including the full Lucas power equation and every

@@ -2,7 +2,7 @@
 
 Updated 2026-12-03. **The 15 pending round headers are tracking categories, not 15 unfinished whole-challenge results.** The live late-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): challenges 64, 63, 65, and 60 are mathematically closed; 61, 62, and 66 remain open in the current investigation order.
 
-**Active whole-result gate: challenge 61 practical admitted-input generation and whole-result bound.** Challenge 66 remains open on the maximal 125-bit official reached-history hazard law and full output/work join; its accepted signed route and published 32-bit official fallback are recorded below. Challenge 60 has a checked whole mathematical result under explicit finite KDF/MAC laws, including a uniform-function instantiation; the fixed deterministic source law and host mapping are release assumptions. Challenge 61 remains open: the supplied-certificate route proves admission for particular inputs but does not establish a practical generator or its success law. Challenge 63 has a checked accepted-forgery and whole-run source-call theorem. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the result count.
+**Active whole-result gate: challenge 61 selected-pair local-log/CRT, full bit work and the ECDSA join.** Challenge 66 remains open on the maximal 125-bit official reached-history hazard law and full output/work join; its accepted signed route and published 32-bit official fallback are recorded below. Challenge 60 has a checked whole mathematical result under explicit finite KDF/MAC laws, including a uniform-function instantiation; the fixed deterministic source law and host mapping are release assumptions. Challenge 61 remains open: a bounded deterministic Lean selector now proves prime admission and no selector exhaustion, while its selected-pair local-log/CRT, full bit work and host adoption remain unjoined. Challenge 63 has a checked accepted-forgery and whole-run source-call theorem. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the result count.
 
 Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
@@ -83,7 +83,7 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 ### MR61: Arithmetic certificates and quantified existence
 
-**Owner:** F16. **State:** audit required.
+**Owner:** F16. **State:** bounded deterministic prime selector checked; whole result open.
 
 **Exact remaining requirement:** Separate local primality and exact-order certificates from universal integer and group existence claims. State the finite counting or probability premise for any wider claim.
 

@@ -9,16 +9,16 @@ values are witnesses for a bounded search, not hardcoded search outputs. -/
 namespace Cryptopals.GeneratedRSA61Inputs
 
 def pFactors : List Nat :=
-  [2, 57037, 57047, 57073, 57089, 57107, 57131, 57163, 57917]
+  [2, 57503, 57527, 57529, 57557, 57559, 57571, 57727, 58129]
 
 def qFactors : List Nat :=
-  [2, 57041, 57059, 57077, 57097, 57119, 57139, 57149, 58189]
+  [2, 59009, 59011, 59021, 59023, 59029, 59051, 59077, 59791]
 
 def p : Nat := pFactors.prod + 1
 def q : Nat := qFactors.prod + 1
 
-theorem p_value : p = 229026038579354758924179800019498449963 := by decide
-theorem q_value : q = 230238777630231844900352157657579745223 := by decide
+theorem p_value : p = 243593700436314810410174544267958976783 := by decide
+theorem q_value : q = 298714291371095581201817230934883732203 := by decide
 
 theorem p_prime : p.Prime := by
   rw [p_value]

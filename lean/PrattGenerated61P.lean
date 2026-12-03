@@ -9,10 +9,10 @@ smooth-predecessor search. The integer is a proof witness, not a generator
 input. -/
 namespace Cryptopals.PrattGenerated61P
 
-theorem prime : (229026038579354758924179800019498449963 : Nat).Prime := by
+theorem prime : (243593700436314810410174544267958976783 : Nat).Prime := by
   apply PrattField.prime_of_lucas_factorization
-    229026038579354758924179800019498449963 2
-    [2, 57037, 57047, 57073, 57089, 57107, 57131, 57163, 57917]
+    243593700436314810410174544267958976783 5
+    [2, 57503, 57527, 57529, 57557, 57559, 57571, 57727, 58129]
   · decide
   · intro factor member
     simp only [List.mem_cons, List.not_mem_nil, or_false] at member
