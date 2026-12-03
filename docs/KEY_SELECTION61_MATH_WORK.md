@@ -4,6 +4,27 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+## Selected signature readout checkpoint (2026-12-03)
+
+`RSAUnitPowerReadout61.local_power_readout` lifts each local exponent
+congruence to the modular power of the actual signature. The selected
+prime-separation theorem proves the two generated candidates are distinct.
+`GeneratedRSA61SelectedReadout.selected_signature_mod_product` then uses
+the two prime readouts and coprimality to prove the public modular power
+matches the message modulo their product.
+`GeneratedRSA61ExactReadout.selected_message_inside` bounds the fixed
+message below every generated 128-bit prime product, so
+`selected_signature_exact` proves the exact public signature equation.
+The four-name axiom audit reports only standard axioms.
+
+The composed product-readout module exceeded Lean's `-M 2048` kernel cap
+and passed at `-M 3072`; the prime-separation and unit-readout components
+and the exact-readout consumer pass at `-M 2048`. This is a documented
+memory exception, not a change to the mathematical statement. Challenge
+61 remains open on proving the selected exponent has a distinct valid
+private inverse, accounting for full generator/search work, joining the
+ECDSA target, and adopting the selected route in Python and C#.
+
 ## Selected cross-prime CRT checkpoint (2026-12-03)
 
 `OddCrtCompatibility61` combines the checked odd local exponents with

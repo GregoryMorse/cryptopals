@@ -24,6 +24,8 @@ theorem admitted_reconstruction_odd (baseFactors : List Nat) (pair : Nat × Nat)
       (exponent : Fin (candidate baseFactors pair - 1)),
       (base : ZMod (candidate baseFactors pair)) = signature ∧
       (target : ZMod (candidate baseFactors pair)) = message ∧
+      orderOf base = candidate baseFactors pair - 1 ∧
+      target = base ^ exponent.val ∧
       FactoredPowerReconstruction.solve base target
         (candidate baseFactors pair - 1) (factorList baseFactors pair) =
           some exponent.val ∧
@@ -44,7 +46,7 @@ theorem admitted_reconstruction_odd (baseFactors : List Nat) (pair : Nat × Nat)
     (admitted_factor_valid baseFactors pair lucasWitness accepted)
     covered exponent.isLt targetPower
   exact ⟨base, target, exponent, baseValue, targetValue,
-    result.1, odd, result.2⟩
+    baseOrder, targetPower, result.1, odd, result.2⟩
 
 theorem selected_local_solvers_crt_ready :
     ∃ (pairP pairQ : Nat × Nat)
@@ -57,6 +59,10 @@ theorem selected_local_solvers_crt_ready :
       (leftTarget : ZMod (candidate baseP pairP)) = message ∧
       (rightBase : ZMod (candidate baseQ pairQ)) = signature ∧
       (rightTarget : ZMod (candidate baseQ pairQ)) = message ∧
+      orderOf leftBase = candidate baseP pairP - 1 ∧
+      orderOf rightBase = candidate baseQ pairQ - 1 ∧
+      leftTarget = leftBase ^ leftExponent.val ∧
+      rightTarget = rightBase ^ rightExponent.val ∧
       FactoredPowerReconstruction.solve leftBase leftTarget
         (candidate baseP pairP - 1) (factorList baseP pairP) =
           some leftExponent.val ∧
@@ -74,10 +80,10 @@ theorem selected_local_solvers_crt_ready :
         FactoredPowerReconstruction.workBound (factorList baseQ pairQ) := by
   obtain ⟨pairP, foundP⟩ := Option.isSome_iff_exists.mp firstP_isSome
   obtain ⟨pairQ, foundQ⟩ := Option.isSome_iff_exists.mp firstQ_isSome
-  obtain ⟨leftBase, leftTarget, leftExponent, leftBaseValue, leftTargetValue, leftSolved, leftOdd, leftWork⟩ :=
+  obtain ⟨leftBase, leftTarget, leftExponent, leftBaseValue, leftTargetValue, leftOrder, leftPower, leftSolved, leftOdd, leftWork⟩ :=
     admitted_reconstruction_odd baseP pairP 5
       (firstP_sound pairP foundP) (selectedP_nodup pairP foundP)
-  obtain ⟨rightBase, rightTarget, rightExponent, rightBaseValue, rightTargetValue, rightSolved, rightOdd, rightWork⟩ :=
+  obtain ⟨rightBase, rightTarget, rightExponent, rightBaseValue, rightTargetValue, rightOrder, rightPower, rightSolved, rightOdd, rightWork⟩ :=
     admitted_reconstruction_odd baseQ pairQ 2
       (firstQ_sound pairQ foundQ) (selectedQ_nodup pairQ foundQ)
   have compatible := OddCrtCompatibility61.selected_logs_compatible
@@ -85,6 +91,7 @@ theorem selected_local_solvers_crt_ready :
   exact ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, foundP, foundQ,
     leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftOrder, rightOrder, leftPower, rightPower,
     leftSolved, rightSolved, compatible, leftWork, rightWork⟩
 
 end Cryptopals.GeneratedRSA61CrtReady

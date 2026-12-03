@@ -26,6 +26,10 @@ theorem selected_cross_crt_returns :
       (leftTarget : ZMod (candidate baseP pairP)) = message ∧
       (rightBase : ZMod (candidate baseQ pairQ)) = signature ∧
       (rightTarget : ZMod (candidate baseQ pairQ)) = message ∧
+      orderOf leftBase = candidate baseP pairP - 1 ∧
+      orderOf rightBase = candidate baseQ pairQ - 1 ∧
+      leftTarget = leftBase ^ leftExponent.val ∧
+      rightTarget = rightBase ^ rightExponent.val ∧
       FactoredPowerReconstruction.solve leftBase leftTarget
         (candidate baseP pairP - 1) (factorList baseP pairP) =
           some leftExponent.val ∧
@@ -51,6 +55,7 @@ theorem selected_cross_crt_returns :
   obtain ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, foundP, foundQ,
     leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftOrder, rightOrder, leftPower, rightPower,
     leftSolved, rightSolved, compatible, leftWork, rightWork⟩ :=
       selected_local_solvers_crt_ready
   have pPrime := admitted_prime baseP pairP 5 (firstP_sound pairP foundP)
@@ -65,6 +70,7 @@ theorem selected_cross_crt_returns :
   exact ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, output, foundP, foundQ,
     leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftOrder, rightOrder, leftPower, rightPower,
     leftSolved, rightSolved, returned, canonical,
     leftCongruence, rightCongruence, leftWork, rightWork⟩
 
