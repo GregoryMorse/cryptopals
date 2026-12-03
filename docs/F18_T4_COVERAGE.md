@@ -295,3 +295,10 @@ these units. Its exact-name Lean audit has only `propext`,
 uniform host bit-cost convention and complete source-loop correspondence.
 The whole-result count remains 1/7. Receipt:
 `benchmarks/gcm63-aes-full-cost-join-proofs.json`.
+
+The pinned Python/C# factorizer source-loop review found a specific
+remaining work mismatch: the hosts use library sorting for factor entries
+and roots, whereas the Lean counted route uses insertion sort. The sort
+keys agree on the admitted factors, but the counted insertion-sort work
+does not certify library runtime. A manual host route or a separate
+finite-size cost proof must bridge this before F18-T4 closes.

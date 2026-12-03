@@ -135,3 +135,27 @@ Python/C# factorizer-loop correspondence and a justified conversion for
 list/control cells still prevent whole-result closure. This module and its
 exact-name audit were compiled directly with Lean 4.35.0-rc3 at `-M 2048`;
 they are not yet Lake default targets. Progress remains 1 of 7.
+
+## Checked factorizer source-loop audit
+
+The pinned Python and C# implementations use the same normalized dense
+polynomial arithmetic: 128-bit polynomial-basis field multiplication,
+Euclidean division and monic GCD, Yun square-free layers, cached 128-step
+Frobenius DDF, eight cubic-residue EDF seeds, and the complete descending
+bit-basis trace fallback. Both then apply Rabin irreducibility checks and
+reconstruct the factor product before returning linear roots. The loop
+bounds and accepted branches in the Lean checked trace correspond to
+these stages on the admitted degree-four input. This is an algorithmic
+source review, not a proof over either language's syntax or runtime.
+
+One cost correspondence is still concrete: Python `factor_polynomial` uses
+`sorted`, and C# `FactorPolynomial` uses `OrderBy`/`ThenBy`, while
+`PolynomialFinalSortWork63` charges a manual insertion sort. Their keys
+order by degree followed by the coefficient sequence; C#'s fixed-width
+canonical hex string has the same order as Python's numeric tuple and the
+Lean numeric key. Result ordering therefore matches, but the source
+library sort's work is not bounded by the insertion-sort trace. Python
+`linear_roots` and C# `LinearRoots` also use library ordering. A manual
+source route checked alongside the library route, or a separately justified
+finite library-sort bound for at most four factors, is needed before the
+uniform host bit-work claim. The seven-result count stays 1/7.
