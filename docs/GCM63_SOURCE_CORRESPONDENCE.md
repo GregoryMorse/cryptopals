@@ -1,17 +1,17 @@
 # Challenge 63 source correspondence
 
-Status: partial. This is an algorithmic review of pinned Python/C# source,
-not AST-level verification or a whole-challenge work certificate. The exact
-remaining whole-work blocker is described at the end of this file. The checked
-Lean route is in GCM63ByteFullCostJoin63 and GCM63ChosenByteMutation63.
+Status: admitted mathematical result closed on 2026-12-03. The Python/C#
+manual-route source correspondence is an algorithmic review, not AST-level
+verification. The complete stated attack-plus-receiver bit-position account
+is in `GCM63WholeRunWork63`; older open-gate sections below are historical.
 
-Current state: the AES capture, full-tag receiver, accepted fresh packet
-and four-stage accounted bit charge are joined in Lean. The default Python
-and C# attack routes now use explicit candidate scans, but byte framing,
-shared GCM controls and the remaining factorizer source loops still need a
-complete correspondence audit. Several sections below retain historical
-mixed-unit bounds and earlier open-gate wording; the whole accounted byte
-route and AES sections give the newer mathematical result.
+Current state: the checked theorem joins authentic AES captures, key
+recovery, a fresh accepted full-tag packet, the four-stage attack charge,
+and a source-call-tree charge for the captures, receiver and independent
+key check. The final bound is 2,544,560,049,883,407 bit positions; the
+failure event is empty on its admitted domain. The pinned manual Python/C#
+route and focused/full host checks support the source mapping. Release
+packaging and literal compiler verification remain separate.
 
 ## Pinned source
 
@@ -483,3 +483,31 @@ The focused 93-test Python selection and the 8.63 episode passed after this
 routing correction. A prior 8.65 run was intentionally stopped after an
 observed CPU-heavy regression; one corrected 8.65 run is in progress and
 its result is not yet asserted here.
+
+## Accepted admitted result and full source-call charge (2026-12-03)
+
+`GCM63WholeRunWork63.source_call_counts` proves the source-shaped tree has
+30 AES blocks, 26 GHASH blocks, 17 CTR blocks, 13 AES-output conversions and
+six packet GHASH calls. The tree consists of three 48-byte captures, two
+chosen one-block captures, the independent authentication-key check in
+`solve`, and one full-tag receiver check. The manual AES block price includes
+per-block key expansion; the GHASH price uses the checked 128-bit field
+multiply. Fixed byte copying, guards and loop controls receive a separate
+one-million-bit-position allowance. The extra charge is exactly 31,330,304
+bit positions.
+
+`aes_chosen_forgery_accepted_with_whole_run_charge` joins that charge to the
+existing four-stage accepted-forgery theorem for **every** admitted AES key,
+nonce and chosen messages. It proves the fresh full-tag packet is accepted
+and the specified combined charge is at most 2,544,560,049,883,407 bit
+positions. Its deterministic failure event is empty on the admission domain.
+Lean 4.35.0-rc3 compiled the theorem and literal-name audit with `-M 2048`
+and warnings as errors; the only axioms are `propext`, `Classical.choice`
+and `Quot.sound`. Exact source hashes, call counts and focused Python/C#
+checks are in `benchmarks/gcm63-whole-run-work63-proofs.json`.
+
+This closes the challenge-63 admitted mathematical result and its
+algorithmically audited manual Python/C# route. The bit-position charge is a
+conservative operation account, not a wall-clock bound or an AST proof. The
+separate challenge regression predicate and release/package audit remain
+outside the theorem's stated attack-plus-receiver scope.

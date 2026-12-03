@@ -1,6 +1,6 @@
 ## Active mathematical work
 
-The ledger has 57 accepted mathematical rows and nine open rows. All are active. F07 for challenges 47 and 48 is first, followed by F15 for 60, F16 for 61 and F17 for 62. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
+The ledger has 58 accepted mathematical rows and eight open rows. All are active. Challenge 63 is closed on its admitted whole-result theorem and source audit; its ordered release receipt remains. The active late-result gate is 65, while F07 for challenges 47 and 48 remains the first numeric-order gap. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
 
 F22-T3 reconciles the paper, challenge and probability ledgers. The research guide now shows the active figures and separates the proved curve-counter results from the full curve-family probability law. The current Wang and Naito record retains all 14 dispositions and four unresolved observations. The RC4 whole-cookie bound retains its explicit population and sampling premises. F22-T2 remains open. [Ledger reconciliation](benchmarks/research-ledger-reconciliation.json)
 

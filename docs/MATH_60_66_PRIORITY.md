@@ -6,10 +6,10 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **1 of 7 late mathematical challenge results closed** (64),
-**6 open** (63, 65, 61, 60, 66, 62 in current closure order).
-Challenge 63 is parked on its now precise whole-run AES/receiver work-charge
-blocker; challenge 65 has a source-cost join blocker; challenge 61 is active.
+Progress: **2 of 7 late mathematical challenge results closed** (64, 63),
+**5 open** (65, 61, 60, 66, 62 in current closure order).
+Challenge 65 is active. Its whole-source work join remains open; challenge 61
+needs a practical admitted-input generator and whole-result bound.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -22,38 +22,41 @@ with `-M 2048` and standard axioms only. This is a conservative specified
 operation account, dominated by the worst-case selector; it is not a measured
 runtime or proof that this upper bound is practically tight.
 
-The checked AES-derived capture and full-tag acceptance result joins the
-four accounted attack stages on one transcript, with a bound of
-2,544,560,018,553,103 bit positions for those four stages. Python/C# manual
-byte framing, GF arithmetic, counter capture, candidate scan and forged-byte
-mutation have focused parity checks. The four-stage charge excludes AES
-capture/key-expansion and receiver recomputation; that exact whole-run work
-join remains open. See `GCM63_SOURCE_CORRESPONDENCE.md`.
+The accepted `GCM63WholeRunWork63` theorem adds a checked source call
+tree for the five manual captures, independent key check and one full-tag
+receiver verification. It proves an accepted fresh packet for every admitted
+AES key/nonce/messages, an empty deterministic failure event, and a combined
+bound of 2,544,560,049,883,407 specified bit positions. Python/C# manual
+routes and reference variants agree in focused host checks. The source
+mapping is algorithmic, not literal AST verification; release audits remain.
+See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; exact blocker recorded | The four-stage cap omits AES capture, key expansion, tag-mask derivation, and receiver work. Add these to one whole-run work theorem; keep the existing acceptance theorem. |
-| 3 | 65 | Open; exact blocker recorded | The source query/callback trace and omitted signature, certificate, cache-membership, rank and allocation charges still need one whole-run work join. |
-| 4 | 61 | Open; active | Prove practical admitted-input selection and whole-result work/failure. |
+| 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
+| 3 | 65 | Open; active | The source query/callback trace and omitted signature, certificate, cache-membership, rank and allocation charges still need one whole-run work join. |
+| 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
 | 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
 | 7 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 
-For 63, the bounded source pass replaced the manual-route LINQ and byte-codec helpers and passed focused host parity checks. The exact blocker is the uncharged AES capture/receiver work in the four-stage theorem; see `GCM63_SOURCE_CORRESPONDENCE.md`. Do not add more standalone component receipts. Work on 65, then return to this one whole-run join.
+For 63, the bounded source pass aligned the manual Python/C# loops,
+rechecked reference parity, and discharged the AES/receiver work gap in one
+whole-run Lean theorem. The 2-of-7 checkpoint now counts that completed
+mathematical result; the specified operation charge is not a CPU-time bound.
 
 The 65 feasibility review on 2026-12-02 confirmed that its finite observation
 model, packet GHASH join, and solver certificates are substantial but do not
 yet establish host-trace correspondence or a complete practical work bound.
-The current sprint advances to 61 after recording the distinct whole-run
-work gaps for 63 and 65. Their mathematics and host test evidence remain
-retained for the final joins.
-Nine numbered mathematical obligations remain: one each in F15, F16, F18
-and F20; two in F17; three in F21. The finish ledger's "15 rounds" also
+The current sprint advances to 65, whose remaining host work join is
+smaller in scope than 61's practical general parameter-generation gap.
+Eight numbered mathematical obligations remain: one each in F15, F16 and
+F20; two in F17; three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That
 count is not a measure of how many late challenge results are unfinished.
 The ordered receipts are bookkeeping for completed results; progress here

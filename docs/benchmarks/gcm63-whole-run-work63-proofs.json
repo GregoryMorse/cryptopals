@@ -1,0 +1,51 @@
+{
+  "challenge": 63,
+  "scope": "admitted 9-byte AAD, three 48-byte chosen messages with first bytes 0x54 and 0x41, one nonce, full 128-bit tags, five captures, solve key check, and one receiver authentication",
+  "result": "closed mathematical result with algorithmic Python/C# manual-route source correspondence; no compiler/AST theorem",
+  "theorem": "Cryptopals.GCM63WholeRunWork63.aes_chosen_forgery_accepted_with_whole_run_charge",
+  "callCountTheorem": "Cryptopals.GCM63WholeRunWork63.source_call_counts",
+  "callTree": {
+    "aesBlocks": 30,
+    "ghashBlocks": 26,
+    "ctrBlocks": 17,
+    "aesOutputConversions": 13,
+    "packetCalls": 6
+  },
+  "bitPositions": {
+    "fourStageCap": 2544560018553103,
+    "captureReceiverExact": 31330304,
+    "wholeRunCap": 2544560049883407
+  },
+  "failure": "deterministically empty on the theorem admission; therefore at most 2^-128 under any distribution supported on that domain",
+  "lean": {
+    "version": "4.35.0-rc3",
+    "memoryFlagMiB": 2048,
+    "warningsAsErrors": true,
+    "moduleAndAuditExit": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "hostChecks": [
+    "Python focused selection: 93 passed, 92 deselected; full 8.63 episode recovered 9e1b13854681f2f641daf1e1ecdc8563 and accepted a fresh packet",
+    "C# --gcm63-factor-check passed; full 8.63 episode recovered the same key with two candidates and accepted a fresh packet"
+  ],
+  "sourceSha256Lf": {
+    "lean/GCM63WholeRunWork63.lean": "595b9b7b497ca5daaa4ad6d878e99dbd1a1e64b856d656bcd6a0850ee77fecdd",
+    "lean/AuditGCM63WholeRunWork63.lean": "d02344d456f42f129b72824b99fbb359742da56d9609cb26ac95c1c337ed735d",
+    "lean/GCM63AesUniformCostJoin63.lean": "7f23fde12ceee1ddb6e4f4beb39d9f2229d213d6087b9ac85c89c640e63ae2c4",
+    "Python/Set8/Solution8_63.py": "51a80aed43a314b1d01c1f7cc5ae31d203faca9a141a222381d513d3e23f4349",
+    "CSharp/Set8/Solution8_63.cs": "75936f0ed9a921ea84bb1065337209993622c06fbc64849a8dbfb5ce87dd9b5c",
+    "Python/Set8/gcm.py": "1842d72040bbbfe59f2070751d5f1060880fbe052e3c96e10d795de49f132629",
+    "CSharp/Set8/Gcm.cs": "df5c5dd900f978b4713c0a8ee6d7c51fb0b1d18d8d98f572ef3646fcb7544891",
+    "Python/Set8/gf128.py": "f6f89417d81779a8359c28911219906b46a9b9dc48e50e2200967b965a668c2f",
+    "CSharp/Set8/Gf128.cs": "03c475209ef36c31cdf5bb28e6cf166c1ecfe82d027aae4688f96aeb3dba75ca"
+  },
+  "limits": [
+    "The charge is a conservative specified bit-position operation account, not measured CPU time.",
+    "Source correspondence is an algorithmic review of pinned Python/C# manual loops, not literal AST or compiler verification.",
+    "The separate challenge predicate and release/package audits are outside this attack-plus-receiver theorem."
+  ]
+}

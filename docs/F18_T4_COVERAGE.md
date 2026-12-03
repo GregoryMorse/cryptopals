@@ -1,6 +1,6 @@
 # Challenge 63 checked-route work coverage
 
-Status: **F18-T4 open**. This document tracks the mathematical work bound
+Status: **F18-T4 closed for the admitted challenge-63 result** by `GCM63WholeRunWork63`; the component chronology below is historical. This document tracks the mathematical work bound
 for the checked `PolynomialPostcondition63.factor` route on the nonzero,
 six-coefficient challenge transcript. It does not transfer a bound from the
 separate `GF128WordFullFactorization.factorWords` route.
