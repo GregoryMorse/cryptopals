@@ -1,0 +1,4 @@
+import GeneratedRSA61SelectedOrders
+
+#print axioms Cryptopals.LucasPrimitiveOrder61.valid_lucas_exact_order
+#print axioms Cryptopals.GeneratedRSA61SelectedOrders.admitted_orders

@@ -40,9 +40,17 @@ count hit the 2 GiB memory limit; the unverified draft was removed.
 The selector and its nine-name standard-axiom audit compile with Lean
 4.35.0-rc3 at `-M 2048`.
 
-The next quantified obligations are to connect every selected pair to the
-manual local-log/CRT constructor, prove the full source bit-work charge
-(including sieve and modular arithmetic), and join the ECDSA branch.
+`LucasPrimitiveOrder61.valid_lucas_exact_order` proves that any accepted
+Lucas table has exact multiplicative order `n-1`.
+`GeneratedRSA61SelectedOrders.admitted_orders` applies that theorem to
+both the existing signature and message for **every** accepted candidate,
+not just the fixed witnesses. Both exact-name audits use only standard Lean
+axioms at `-M 2048`.
+
+The next quantified obligations are to construct a canonical local
+logarithm for every selected pair, connect it to the manual projected
+search/CRT code, prove the full source bit-work charge (including sieve and
+modular arithmetic), and join the ECDSA branch.
 The fixed key arithmetic certificate does not claim that the first-match
 selector returns that same key; soundness must hold for every admitted
 output. Python/C# have not adopted this search yet. Challenge 61 and the
