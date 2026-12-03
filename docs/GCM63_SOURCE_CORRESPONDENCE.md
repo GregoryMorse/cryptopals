@@ -278,6 +278,26 @@ whole checked factorizer. The source-shaped host ledger still contains other
 mixed categories and its complete source correspondence remains unproved.
 Challenge 63 remains open; the seven-result checkpoint remains 1 of 7.
 
+## Five-stage uniform bit subledger
+
+`PolynomialCheckedUniformSubledger63` joins five of the thirteen terms in
+the checked-route account under one bit-position convention: input monic
+normalization, the covered square-free operations, distinct-degree field
+work, distinct-degree source/output work, and the accepted public
+postcondition. It charges source-shaped square-free and distinct-degree
+list/control cells at 1,024 bit positions each while retaining their
+separately proved field and listed-XOR bit charges. On the admitted degree-four
+input, `partial_bit_charge_le` bounds their combined charge by
+`partialBitCap(inputLength, degree)`. The exact-name audit compiles with
+Lean 4.35.0-rc3, `-M 2048`, and standard axioms only.
+
+This subledger covers the enumerated operations of those five terms; it does
+not turn the other eight checked-route terms into bit charges, prove complete
+Python/C# source-loop correspondence, or establish a practical whole-host
+bound. In particular, selector/EDF aggregation, final sorting, host readout,
+root validation, and outer certificate work still need a uniform join.
+Challenge 63 remains open and the seven-result checkpoint remains 1 of 7.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in

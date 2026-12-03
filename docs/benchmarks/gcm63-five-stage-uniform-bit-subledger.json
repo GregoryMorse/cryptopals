@@ -1,0 +1,39 @@
+{
+  "scope": "Challenge 63 five-stage checked-route uniform bit-position subledger",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.PolynomialCheckedUniformSubledger63.square_free_bit_charge_le",
+    "Cryptopals.PolynomialCheckedUniformSubledger63.ddf_source_bit_charge_le",
+    "Cryptopals.PolynomialCheckedUniformSubledger63.partial_bit_charge_le"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "accountedRouteTerms": [
+    "monic normalization",
+    "covered square-free",
+    "distinct-degree field bit work",
+    "distinct-degree source/output cells and XORs",
+    "accepted public postcondition"
+  ],
+  "accountedTermCount": 5,
+  "totalTermsInExistingCheckedRouteLedger": 13,
+  "maxAcceptedDegree": 4,
+  "listControlBitPositionsPerUnit": 1024,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedUniformSubledger63.lean": "0929ed77641114f61cdc791d0d72c27395b3b74b516dfee1841fb1bb6f345311",
+    "lean/AuditPolynomialCheckedUniformSubledger63.lean": "8d33ab60b787fc9cab9ea21cbd6b9af8a2a717f7e64b4d4711d1fbd6b2fe511b",
+    "lean/PolynomialPublicCertificateUniformBitWork63.lean": "86547d5d2a77caea4a7b38dd6568b980cabc2cfe3d75d06581a79cb3b4baf398",
+    "lean/PolynomialCheckedRouteComposedWork63.lean": "09a7aa07b9073b0a52d428c8a32bea9610b289f7a744daeb375baaad4af342e5",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e"
+  },
+  "boundary": "This prices only the enumerated operations of five terms. Eight other checked-route terms, additional root validation, full source-loop correspondence and a practical whole-host work bound remain open."
+}

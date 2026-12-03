@@ -1,0 +1,6 @@
+import PolynomialCheckedUniformSubledger63
+
+#check Cryptopals.PolynomialCheckedUniformSubledger63.partial_bit_charge_le
+#print axioms Cryptopals.PolynomialCheckedUniformSubledger63.square_free_bit_charge_le
+#print axioms Cryptopals.PolynomialCheckedUniformSubledger63.ddf_source_bit_charge_le
+#print axioms Cryptopals.PolynomialCheckedUniformSubledger63.partial_bit_charge_le

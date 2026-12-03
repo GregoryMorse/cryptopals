@@ -55,6 +55,13 @@ with the previously checked reconstruction/trim bit work. The resulting Lean
 `postconditionBitCap(d)` applies to admitted degree `d <= 4`. The other
 factorizer and host categories are still the challenge-63 closure gate.
 
+A five-stage challenge-63 subledger now charges normalization,
+square-free work, distinct-degree field work, its source/output cells, and
+the accepted public postcondition in one bit-position convention. The other
+eight terms of the checked-route ledger, additional root validation, and
+complete host source correspondence are not yet discharged. This changes
+component coverage but not the 1-of-7 whole-result count.
+
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
