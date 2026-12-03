@@ -20,7 +20,7 @@ manual sorts at 139,264 bit positions for the admitted degree-four input.
 Other host categories and source correspondence remain open.
 The host root-validation loop now has a checked source-shaped remainder
 trace. On the admitted raw-byte input, it preserves the candidate blocks
-and adds 1,220,644,356 bit positions for four repeated divisions and
+and adds at most 1,220,644,356 bit positions for up to four divisions and
 the projection copy. The combined host cap is 2,544,557,021,954,806
 mixed units. Other host categories still mix bit positions and
 list/control units, and full source-loop correspondence remains open.
