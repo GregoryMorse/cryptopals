@@ -53,6 +53,10 @@ theorem selected_local_solvers_crt_ready :
       (leftExponent : Fin (candidate baseP pairP - 1))
       (rightExponent : Fin (candidate baseQ pairQ - 1)),
       firstP = some pairP ∧ firstQ = some pairQ ∧
+      (leftBase : ZMod (candidate baseP pairP)) = signature ∧
+      (leftTarget : ZMod (candidate baseP pairP)) = message ∧
+      (rightBase : ZMod (candidate baseQ pairQ)) = signature ∧
+      (rightTarget : ZMod (candidate baseQ pairQ)) = message ∧
       FactoredPowerReconstruction.solve leftBase leftTarget
         (candidate baseP pairP - 1) (factorList baseP pairP) =
           some leftExponent.val ∧
@@ -70,16 +74,17 @@ theorem selected_local_solvers_crt_ready :
         FactoredPowerReconstruction.workBound (factorList baseQ pairQ) := by
   obtain ⟨pairP, foundP⟩ := Option.isSome_iff_exists.mp firstP_isSome
   obtain ⟨pairQ, foundQ⟩ := Option.isSome_iff_exists.mp firstQ_isSome
-  obtain ⟨leftBase, leftTarget, leftExponent, _, _, leftSolved, leftOdd, leftWork⟩ :=
+  obtain ⟨leftBase, leftTarget, leftExponent, leftBaseValue, leftTargetValue, leftSolved, leftOdd, leftWork⟩ :=
     admitted_reconstruction_odd baseP pairP 5
       (firstP_sound pairP foundP) (selectedP_nodup pairP foundP)
-  obtain ⟨rightBase, rightTarget, rightExponent, _, _, rightSolved, rightOdd, rightWork⟩ :=
+  obtain ⟨rightBase, rightTarget, rightExponent, rightBaseValue, rightTargetValue, rightSolved, rightOdd, rightWork⟩ :=
     admitted_reconstruction_odd baseQ pairQ 2
       (firstQ_sound pairQ foundQ) (selectedQ_nodup pairQ foundQ)
   have compatible := OddCrtCompatibility61.selected_logs_compatible
     pairP pairQ foundP foundQ leftExponent.val rightExponent.val leftOdd rightOdd
   exact ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
-    leftExponent, rightExponent, foundP, foundQ, leftSolved,
-    rightSolved, compatible, leftWork, rightWork⟩
+    leftExponent, rightExponent, foundP, foundQ,
+    leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftSolved, rightSolved, compatible, leftWork, rightWork⟩
 
 end Cryptopals.GeneratedRSA61CrtReady

@@ -12,6 +12,7 @@ open GeneratedRSA61Search
 open GeneratedRSA61SearchAdmission
 open GeneratedRSA61CrtReady
 open SubgroupCrt57
+open ConcreteDuplicateRSA61Inputs (signature message)
 
 theorem selected_cross_crt_returns :
     ∃ (pairP pairQ : Nat × Nat)
@@ -21,6 +22,10 @@ theorem selected_cross_crt_returns :
       (rightExponent : Fin (candidate baseQ pairQ - 1))
       (output : Int),
       firstP = some pairP ∧ firstQ = some pairQ ∧
+      (leftBase : ZMod (candidate baseP pairP)) = signature ∧
+      (leftTarget : ZMod (candidate baseP pairP)) = message ∧
+      (rightBase : ZMod (candidate baseQ pairQ)) = signature ∧
+      (rightTarget : ZMod (candidate baseQ pairQ)) = message ∧
       FactoredPowerReconstruction.solve leftBase leftTarget
         (candidate baseP pairP - 1) (factorList baseP pairP) =
           some leftExponent.val ∧
@@ -31,6 +36,8 @@ theorem selected_cross_crt_returns :
         ((rightExponent.val : Int), candidate baseQ pairQ - 1)] =
           some (output, Nat.lcm (candidate baseP pairP - 1)
             (candidate baseQ pairQ - 1)) ∧
+      Canonical (output, Nat.lcm (candidate baseP pairP - 1)
+        (candidate baseQ pairQ - 1)) ∧
       output ≡ (leftExponent.val : Int)
         [ZMOD ((candidate baseP pairP - 1 : Nat) : Int)] ∧
       output ≡ (rightExponent.val : Int)
@@ -42,12 +49,13 @@ theorem selected_cross_crt_returns :
         (candidate baseQ pairQ - 1) (factorList baseQ pairQ)).2 ≤
         FactoredPowerReconstruction.workBound (factorList baseQ pairQ) := by
   obtain ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
-    leftExponent, rightExponent, foundP, foundQ, leftSolved,
-    rightSolved, compatible, leftWork, rightWork⟩ :=
+    leftExponent, rightExponent, foundP, foundQ,
+    leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftSolved, rightSolved, compatible, leftWork, rightWork⟩ :=
       selected_local_solvers_crt_ready
   have pPrime := admitted_prime baseP pairP 5 (firstP_sound pairP foundP)
   have qPrime := admitted_prime baseQ pairQ 2 (firstQ_sound pairQ foundQ)
-  obtain ⟨output, returned, _, leftCongruence, rightCongruence⟩ :=
+  obtain ⟨output, returned, canonical, leftCongruence, rightCongruence⟩ :=
     TwoRecordCrt61.run_succeeds
       leftExponent.val rightExponent.val
       (candidate baseP pairP - 1) (candidate baseQ pairQ - 1)
@@ -56,7 +64,8 @@ theorem selected_cross_crt_returns :
       leftExponent.isLt compatible
   exact ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, output, foundP, foundQ,
-    leftSolved, rightSolved, returned,
+    leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
+    leftSolved, rightSolved, returned, canonical,
     leftCongruence, rightCongruence, leftWork, rightWork⟩
 
 end Cryptopals.GeneratedRSA61CrossCrt
