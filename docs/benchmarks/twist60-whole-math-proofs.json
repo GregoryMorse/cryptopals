@@ -1,0 +1,48 @@
+{
+  "recordedAtUtc": "2026-12-03T07:14:15+00:00",
+  "scope": "Challenge 60 whole mathematical result; finite source law explicit",
+  "toolchain": "Lean 4.35.0-rc3",
+  "passed": true,
+  "compilerLimitMiB": 3072,
+  "preferred2048Result": "TwistWholeMath60 hit Lean internal memory exception at -M 2048; -M 3072 passed",
+  "peakWorkingSet": "not sampled",
+  "command": "lean -M 3072 -DwarningAsError=true TwistWholeMath60.lean -o .lake/build/lib/lean/TwistWholeMath60.olean; lean -M 3072 -DwarningAsError=true AuditTwistWholeMath60.lean",
+  "wholeTheorems": [
+    "Cryptopals.TwistWholeMath60.whole_math_result",
+    "Cryptopals.TwistWholeMath60.uniform_whole_math_result"
+  ],
+  "axiomsForEach": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "failureStatement": "The complete wrong-or-missing report event has cardinality times 2^128 at most the finite sample cardinality, for every secret below the base order. The uniform two-stage finite-function model discharges both pair-law premises.",
+  "workStatement": {
+    "tagComparisons": 1417913,
+    "crtSteps": 896,
+    "filterComparisons": 128,
+    "dedupBudget": 16384,
+    "pairAttempts": 256,
+    "walkUpdatesAndTableProbes": "256*(tameFuel+wildFuel+8*886434^2)",
+    "sourcePreparation": 1034,
+    "curveCounter": "TwistOrder60.budget under the displayed sampler-width premise"
+  },
+  "premises": [
+    "secret < baseOrder",
+    "complete finite 2^-256 pair laws for the supplied derive/mac functions, or use the proved uniform-function model",
+    "sampler table widths for the curve-counter work bound"
+  ],
+  "limitations": [
+    "The finite uniform-function model is not a theorem that a fixed SHA/HMAC implementation has the same output law.",
+    "Python/C# algorithmic source mapping and final release audit remain separate.",
+    "Work is an all-outcomes operation vector, not wall-clock seconds or a fully normalized bit-operation count."
+  ],
+  "sourceSha256": {
+    "lean/TwistWholeMath60.lean": "08382a9a959208a8add5816ce7d6b36ca629831e5b59e60b115a2360406cfccf",
+    "lean/AuditTwistWholeMath60.lean": "2ed7694397b0847c572dfc6bdf3d6d443e3ec75eaa4350e584f10e3a068cc73a",
+    "lean/TwistService60.lean": "fb2fc3ba1c1f10ae9707dd169fa65e58eb7ac29d13e470cd0f231a2159a2cc2c",
+    "lean/TwistAllWork60.lean": "bdcb7e0bec214d4908afd084d8b235c5e51ff755b71ea49c0ce35accae37c5d7",
+    "lean/TwistManualClient60.lean": "3cd128e25e5d2a6e59b8829a38438906c4b25d9bcec06fb18481535bb5c7a2d0",
+    "lean/TwistUniformFunctionModel60.lean": "4c65f5f3a604a6e2d93ef266fc04a8357da33cd9c553530e36954f0fcd8e233e"
+  }
+}

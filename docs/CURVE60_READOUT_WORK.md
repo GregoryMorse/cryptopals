@@ -68,10 +68,28 @@ source exhaustion, CRT rejection, branch caps and fallback. Derive <=2^-128
 with all comparison and discarded-work terms. Bound every branch, even if
 false tag matches prevent the usual two-candidate narrowing.
 
-Only after literal-name/standard-axiom checks and the full result receipt
-passes may F15/challenge 60 be accepted and work proceed to 61. Keep the
-published combined baseline unchanged until the fresh combined release.
+The whole mathematical result and its exact-name/standard-axiom audit now pass
+under explicit finite KDF/MAC collision laws. The uniform-function model
+discharges those laws; a fixed deterministic hash implementation does not
+inherently satisfy them. Keep the published combined baseline unchanged until
+the fresh combined release.
 
-## Checked checkpoint and next action
+## Whole mathematical checkpoint and next action
 
-Seventeen fresh source/query checks passed, covering 2,504 new mathematical theorems and 93 literal standard-axiom endpoints. The immutable record is `docs/benchmarks/twist60-foundations-math-proofs.json`. F15-R1/R2 are checked; F15-R3/R4 remain pending. The four precise remaining joins are listed in [TWIST60_FOUNDATIONS.md](TWIST60_FOUNDATIONS.md#remaining-joins-in-execution-order). Keep count-dependent program functions dynamic: the reference-count readout lemmas are proof normal forms, not permission to hardcode the count in the final client.
+`TwistWholeMath60.whole_math_result` now equates the all-outcomes work report
+with the computed manual experiment. Its exact bad event includes every wrong
+or absent scalar, and has count at most `2^-128` under the displayed finite
+KDF/MAC pair laws. The finite uniform-function theorem discharges those laws
+and retains the counted curve setup, 1,417,913 tag comparisons, 896 CRT steps,
+128 branch filters, 16,384 dedup budget, 256 pair attempts, and bounded walk
+and table probes for every sample. The exact-name audit passed Lean
+4.35.0-rc3 at `-M 3072` with standard axioms only. See the
+[whole-result receipt](benchmarks/twist60-whole-math-proofs.json).
+
+The earlier [foundations receipt](benchmarks/twist60-foundations-math-proofs.json)
+and [remaining-joins note](TWIST60_FOUNDATIONS.md#remaining-joins-in-execution-order)
+record historical partial checkpoints. The deterministic Python/C# KDF/MAC
+law, algorithmic host correspondence and release build remain to audit.
+The next late mathematical result is 66; challenge 61 remains open on
+practical input generation. Keep count-dependent program functions dynamic:
+reference-count readout lemmas are proof normal forms, not runtime inputs.

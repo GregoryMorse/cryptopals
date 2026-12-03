@@ -6,12 +6,12 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **3 of 7 late mathematical challenge results closed** (64, 63, 65),
-**4 open** (60, 66, 62, 61 in current investigation order).
+Progress: **4 of 7 late mathematical challenge results closed** (64, 63, 65, 60),
+**3 open** (66, 62, 61 in current investigation order).
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
 algorithmic. Challenge 61 needs a practical admitted-input
-generator and whole-result bound; the active investigation moves to 60.
+generator and whole-result bound; the active investigation moves to 66.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -40,12 +40,18 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
-| 4 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
+| 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
 | 5 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
+Challenge 60's [whole-result receipt](benchmarks/twist60-whole-math-proofs.json)
+checks the exact computed experiment, every wrong-or-missing output, and a
+finite work vector under an explicit two-stage collision law. It proves the
+law in a finite uniform-function model; it does not prove that a fixed
+SHA/HMAC implementation is distributed that way. Host source mapping and
+release evidence remain separate.
 
 **Progress rule:** Close a row only with its quantified result, complete work and
 failure account, and matching source domain. When a focused proof pass finds a
@@ -53,7 +59,8 @@ missing premise or false claim, record that exact blocker once and advance to
 the next open result. More conditional helper theorems do not advance the count.
 For 61, a verified supplied Lucas certificate can admit a candidate, but it
 does not supply a practical candidate generator or an input-wide success law.
-The next whole-result investigation after that blocker is 60; 61 remains open.
+Challenge 60 has since passed its whole mathematical model audit; the next
+investigation is 66. Challenge 61 remains open.
 
 For 63, the bounded source pass aligned the manual Python/C# loops,
 rechecked reference parity, and discharged the AES/receiver work gap in one
@@ -62,10 +69,11 @@ operation charge is not a CPU-time bound.
 
 The 65 feasibility review on 2026-12-02 identified the host trace and work
 join as open. Those are now checked by the source-review, fallback and
-whole-bit-work receipts. The next investigation is 60's derivation-law and whole-result gap.
-Challenge 61 remains open on practical parameter generation. Seven numbered
-mathematical obligations remain: one each in F15 and F16; two in F17;
-three in F21. The finish ledger's "15 rounds" also
+whole-bit-work receipts. Challenge 60's whole mathematical result is now checked under the explicit
+finite KDF/MAC laws; its uniform-function model discharges those laws. The
+next investigation is 66. Challenge 61 remains open on practical parameter
+generation. Six numbered mathematical obligations remain: one in F16, two in
+F17, and three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That
 count is not a measure of how many late challenge results are unfinished.
 The ordered receipts are bookkeeping for completed results; progress here

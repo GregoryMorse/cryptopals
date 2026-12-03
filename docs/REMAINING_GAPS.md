@@ -1,6 +1,13 @@
 ## Active mathematical work
 
-The ledger has 59 accepted mathematical rows and seven open rows. All are active. Challenge 63 is closed on its admitted whole-result theorem and source audit; its ordered release receipt remains. The next late-result gate is 61; challenge 65 mathematical work and zero-failure result are checked, while F07 for challenges 47 and 48 remains the first numeric-order gap. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
+The ledger has 60 accepted mathematical rows and six open rows. All are active. Challenges 63, 64, 65 and 60 have checked late whole mathematical results; ordered release receipts remain. Challenge 60 is conditional on explicit finite KDF/MAC collision laws, proved in the uniform-function model but not for a fixed deterministic hash implementation. The next late-result gate is 66, while F07 for challenges 47 and 48 remains the first numeric-order gap. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
+
+The challenge 60 whole mathematical theorem now joins the computed manual
+client, its complete wrong-or-missing result event, a 2^-128 finite count and
+all-outcomes source/fallback work. The exact-name Lean 4.35.0-rc3 audit passes
+at `-M 3072` with standard axioms only. [Whole-result receipt](benchmarks/twist60-whole-math-proofs.json)
+The deterministic Python/C# KDF/MAC source law and implementation mapping
+remain final-audit obligations; the finite model does not certify SHA/HMAC.
 
 F22-T3 reconciles the paper, challenge and probability ledgers. The research guide now shows the active figures and separates the proved curve-counter results from the full curve-family probability law. The current Wang and Naito record retains all 14 dispositions and four unresolved observations. The RC4 whole-cookie bound retains its explicit population and sampling premises. F22-T2 remains open. [Ledger reconciliation](benchmarks/research-ledger-reconciliation.json)
 

@@ -1,0 +1,4 @@
+import TwistWholeMath60
+
+#print axioms Cryptopals.TwistWholeMath60.whole_math_result
+#print axioms Cryptopals.TwistWholeMath60.uniform_whole_math_result
