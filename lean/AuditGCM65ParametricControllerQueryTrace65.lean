@@ -1,0 +1,6 @@
+import GCM65ParametricControllerQueryTrace65
+
+#print axioms Cryptopals.GCM65ParametricControllerQueryTrace65.run_queries_with_length
+#print axioms Cryptopals.GCM65ParametricControllerQueryTrace65.recovery_deltas_with_length
+#print axioms Cryptopals.GCM65ParametricControllerQueryTrace65.python_parametric_oracle_bit_cap
+#print axioms Cryptopals.GCM65ParametricControllerQueryTrace65.csharp_parametric_oracle_bit_cap

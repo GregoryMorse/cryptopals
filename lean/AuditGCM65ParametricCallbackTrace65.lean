@@ -1,0 +1,5 @@
+import GCM65ParametricCallbackTrace65
+
+#print axioms Cryptopals.GCM65ParametricCallbackTrace65.query_answers_with_length
+#print axioms Cryptopals.GCM65ParametricCallbackTrace65.accepted_callback_count_cap
+#print axioms Cryptopals.GCM65ParametricCallbackTrace65.parametric_callback_xor_bit_cap

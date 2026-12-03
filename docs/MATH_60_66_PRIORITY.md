@@ -8,8 +8,10 @@ cross-challenge audit gates.
 
 Progress: **2 of 7 late mathematical challenge results closed** (64, 63),
 **5 open** (65, 61, 60, 66, 62 in current closure order).
-Challenge 65 is active. Its whole-source work join remains open; challenge 61
-needs a practical admitted-input generator and whole-result bound.
+Challenge 65 is active. Its selector-independent oracle/cache and rank-callback
+subtotal is now checked on one exact mathematical query trace; the whole-source
+work join remains open. Challenge 61 needs a practical admitted-input generator
+and whole-result bound.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved

@@ -622,3 +622,29 @@ membership, rank callbacks, both packed solves, matrix builds, packet
 creation/verification and host allocation/control. The component caps above
 cannot be called a complete host work cap merely by adding them; several
 categories and the actual source query/callback trace relation remain open.
+
+## Certified-policy query/callback trace (2026-12-03)
+
+`GCM65ParametricControllerQueryTrace65` proves that the exact query list
+for **any** certified-window recovery policy has the controller's query
+count. Its consecutive XOR list is the cache-delta trace, removing the
+previous fixed-selector restriction from the oracle cost theorem.
+`GCM65ParametricCallbackTrace65` filters accepted answers on that same
+trace and indexes rank-callback inputs by occurrence; repeated tweaks may
+therefore have different accumulated knowledge. Both hosts invoke the
+rank callback only after acceptance. At an active round their canonical
+knowledge has fewer than 127 rows and they append at most 16 residual
+rows, so the existing 256-row, 128-bit per-row cap is conservative.
+
+`GCM65ParametricQueryCallbackJoin65` combines the two charges on this one
+trace. The checked caps are **1,001,880,811,435,264 bit positions** for
+Python and **765,425,324,258,560** for C#. All three modules and their
+exact-name audits pass with Lean 4.35.0-rc3, `-M 2048`, and only standard
+Lean axioms. The hashes and theorem names are in
+`benchmarks/gcm65-parametric-query-callback-join65-proofs.json`.
+
+This closes the selector-independent mathematical query/callback subtotal.
+It does **not** close F20-T4: the source selector still needs a complete
+host-to-policy trace refinement, and the remaining packet, matrix, solver,
+certificate, signature, allocation and control charges need one whole-run
+join. The seven-result mathematical count stays 2/7.

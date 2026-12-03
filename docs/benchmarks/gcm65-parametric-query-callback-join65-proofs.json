@@ -1,0 +1,36 @@
+{
+  "status": "checked component of open challenge 65",
+  "lean_version": "4.35.0-rc3",
+  "memory_option": "-M 2048",
+  "warning_option": "-DwarningAsError=true",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorems": [
+    "Cryptopals.GCM65ParametricControllerQueryTrace65.recovery_deltas_with_length",
+    "Cryptopals.GCM65ParametricControllerQueryTrace65.python_parametric_oracle_bit_cap",
+    "Cryptopals.GCM65ParametricControllerQueryTrace65.csharp_parametric_oracle_bit_cap",
+    "Cryptopals.GCM65ParametricCallbackTrace65.accepted_callback_count_cap",
+    "Cryptopals.GCM65ParametricCallbackTrace65.parametric_callback_xor_bit_cap",
+    "Cryptopals.GCM65ParametricQueryCallbackJoin65.python_shared_trace_bit_cap",
+    "Cryptopals.GCM65ParametricQueryCallbackJoin65.csharp_shared_trace_bit_cap"
+  ],
+  "bit_position_caps": {
+    "python_oracle_plus_callback": 1001880811435264,
+    "csharp_oracle_plus_callback": 765425324258560
+  },
+  "scope": "Any certified-window mathematical recovery policy; occurrence-indexed accepted-response callbacks with at most 256 bounded 128-bit rows each. The oracle charge uses the bounded 256-entry reference cache and overcharges every query as a miss.",
+  "open_gate": "Prove the source window/host trace refinement and join all remaining source operation categories, including packet, matrix, solver, certificate, signature, allocation and control costs. This receipt is not a complete challenge 65 work bound.",
+  "normalized_source_sha256": {
+    "lean/GCM65ParametricControllerQueryTrace65.lean": "27242dd057dad44282de93485dfe755e36b8f6ef3ffd3b1ad19fbf7fcc588676",
+    "lean/AuditGCM65ParametricControllerQueryTrace65.lean": "0d28e242fa95c1a5c09fb840b6c563f849636877494f7d3c3e01b720b22cb259",
+    "lean/GCM65ParametricCallbackTrace65.lean": "3a54f961092cdda83c45f9a1af4de5640cfb4074796310e42dfd176a76798480",
+    "lean/AuditGCM65ParametricCallbackTrace65.lean": "bc7006d63b88e70fb3027acebb12c260f2ba7815fd86898ed366b54add25e912",
+    "lean/GCM65ParametricQueryCallbackJoin65.lean": "eecb0394f59bf089dd48863a317e299cc2b74aeebc365c08922b7c5a36aa5ad8",
+    "lean/AuditGCM65ParametricQueryCallbackJoin65.lean": "213c5f189643ff002aa55eac11fc9b3b265246f97ea4e0fa5e420abe0ba42132",
+    "Python/Set8/Solution8_64.py": "df2f98369f984f3472fa500a536b4ed1377629e416743d8aefdccaf775d6a1d1",
+    "CSharp/Set8/Solution8_64.cs": "4999f122e0c11ebe352cef60a1e12c54d2074fffef9a4b3ae7597c28df4238d2"
+  }
+}

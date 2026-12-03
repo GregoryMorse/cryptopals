@@ -1,0 +1,4 @@
+import GCM65ParametricQueryCallbackJoin65
+
+#print axioms Cryptopals.GCM65ParametricQueryCallbackJoin65.python_shared_trace_bit_cap
+#print axioms Cryptopals.GCM65ParametricQueryCallbackJoin65.csharp_shared_trace_bit_cap
