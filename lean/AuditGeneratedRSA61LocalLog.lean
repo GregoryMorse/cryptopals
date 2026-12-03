@@ -1,0 +1,6 @@
+import GeneratedRSA61LocalLog
+
+#print axioms Cryptopals.LucasPowerUnique61.modular_powers_equal_iff
+#print axioms Cryptopals.LucasPowerUnique61.canonical_power_unique
+#print axioms Cryptopals.GeneratedRSA61LocalLog.admitted_local_log
+#print axioms Cryptopals.GeneratedRSA61LocalLog.both_selected_logs_exist

@@ -41,7 +41,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact signature/message orders now hold for every admitted pair. Prove canonical local-log existence and computed CRT, full bit work and the ECDSA join. |
+| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders and unique canonical local logs now hold for every admitted pair. Prove the counted projected-search/CRT join, full bit work and the ECDSA join. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 

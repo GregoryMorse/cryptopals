@@ -47,10 +47,19 @@ both the existing signature and message for **every** accepted candidate,
 not just the fixed witnesses. Both exact-name audits use only standard Lean
 axioms at `-M 2048`.
 
-The next quantified obligations are to construct a canonical local
-logarithm for every selected pair, connect it to the manual projected
-search/CRT code, prove the full source bit-work charge (including sieve and
-modular arithmetic), and join the ECDSA branch.
+`LucasPowerUnique61.canonical_power_unique` proves that powers of any
+exact-order generator enumerate each nonzero residue exactly once.
+`GeneratedRSA61LocalLog.both_selected_logs_exist` uses that bijection
+to obtain a unique canonical logarithm of the message for each actual
+first-match candidate. It assumes no literal prime choice. Both source
+checks and their four-name axiom audit pass with Lean 4.35.0-rc3 at
+`-M 2048`, using only standard axioms.
+
+The next quantified obligations are to connect those local exponents to
+the already checked manual projected search, prove their compatibility
+and computed generalized CRT result for every selected pair, account for
+full source bit work (including sieve and modular arithmetic), and join
+the ECDSA branch.
 The fixed key arithmetic certificate does not claim that the first-match
 selector returns that same key; soundness must hold for every admitted
 output. Python/C# have not adopted this search yet. Challenge 61 and the
