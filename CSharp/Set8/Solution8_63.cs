@@ -129,7 +129,7 @@ internal static class Solution8_63
                         break;
                     }
                 }
-                if (consistent && initialized && !compatible.Contains(candidate))
+                if (consistent && initialized)
                     compatible.Add(candidate);
             }
             matching = compatible.ToArray();

@@ -18,8 +18,8 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| Python/Set8/Solution8_63.py | 9be70578b9cc028fbedbbf14aebb45cf8f188a844f72065fc2000a906e5136c8 |
-| CSharp/Set8/Solution8_63.cs | 3cc4b0424d044ab6cedbfcf75b7242ce37248c5d6681d9da26e7ffef87a53c3b |
+| Python/Set8/Solution8_63.py | 2f3d7132ee385226eb1e036a0c25294109b95fa223f56034721216f39bcc0a8e |
+| CSharp/Set8/Solution8_63.cs | f6b705277bbed24a279b5bc2172218937025981cb24f094881f1f1e6f8e23779 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
 | Python/Set8/gf128.py | 88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80 |
@@ -81,7 +81,11 @@ The default Python `attack` and C# `Attack` now capture the three packets in
 ordered loops, use the manual polynomial factorization route, and compare
 candidate masks against the first packet with explicit short-circuit loops.
 The candidate matching list preserves first-seen order and avoids the prior
-set/LINQ filtering on the proof route. Python's default forged ciphertext
+set/LINQ filtering on the proof route. It appends each accepted root without a
+second duplicate scan: `PolynomialWordRootReadout63.accepted_word_roots_nodup`
+proves the checked factorizer's root list has no duplicate values. Python's
+public `identify_key` keeps its set-based reference behavior by default;
+`attack` explicitly selects the manual path. Python's default forged ciphertext
 now copies the source bytes and flips only byte zero with `^= 0x80`, matching
 C# and `GCM63ChosenByteMutation63.flipFirst`. Both languages retain their
 original set/LINQ filtering and generator-style byte mutation as a separately

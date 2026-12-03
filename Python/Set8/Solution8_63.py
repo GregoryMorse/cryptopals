@@ -73,9 +73,9 @@ def identify_key(
     packets: tuple[GcmPacket, ...],
     *,
     certified_key: int | None = None,
-    manual_controls: bool = True,
+    manual_controls: bool = False,
 ) -> int:
-    """Select transcript-consistent roots, using ordered loops on the proof route."""
+    """Select consistent roots; the manual route receives distinct factor roots."""
     if manual_controls:
         matching_list: list[int] = []
         for candidate in candidates:
@@ -90,7 +90,7 @@ def identify_key(
                 elif current_mask != first_mask:
                     consistent = False
                     break
-            if consistent and first_mask is not None and candidate not in matching_list:
+            if consistent and first_mask is not None:
                 matching_list.append(candidate)
         matching = tuple(matching_list)
     else:

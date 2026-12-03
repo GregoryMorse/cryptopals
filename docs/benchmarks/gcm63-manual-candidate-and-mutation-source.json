@@ -1,6 +1,6 @@
 {
   "scope": "Challenge 63 manual attack candidate scan and source byte mutation alignment",
-  "pythonFocused": "24 passed in 11.82s",
+  "pythonFocused": "24 passed in 13.28s",
   "pythonFullExitCode": 0,
   "csharpEpisodeExitCode": 0,
   "csharpEpisodeIncludesChallenge63ParityGuard": true,
@@ -11,9 +11,10 @@
   "completeChallenge63": false,
   "sevenResultCount": 1,
   "sourceSha256Lf": {
-    "Python/Set8/Solution8_63.py": "9be70578b9cc028fbedbbf14aebb45cf8f188a844f72065fc2000a906e5136c8",
-    "CSharp/Set8/Solution8_63.cs": "3cc4b0424d044ab6cedbfcf75b7242ce37248c5d6681d9da26e7ffef87a53c3b",
+    "Python/Set8/Solution8_63.py": "2f3d7132ee385226eb1e036a0c25294109b95fa223f56034721216f39bcc0a8e",
+    "CSharp/Set8/Solution8_63.cs": "f6b705277bbed24a279b5bc2172218937025981cb24f094881f1f1e6f8e23779",
     "tests/test_gcm63_manual_sort.py": "4f9e8946e13da62019acb5283da28a96658acdd9ad4800cdf8ff2c110e7ac19c"
   },
-  "boundary": "Candidate selection and first-byte mutation now use explicit proof-route loops. Byte framing, shared GCM control flow and remaining factorizer source-loop correspondence are still open."
+  "boundary": "Candidate selection and first-byte mutation now use explicit proof-route loops. Byte framing, shared GCM control flow and remaining factorizer source-loop correspondence are still open.",
+  "manualRouteRootDistinctnessTheorem": "Cryptopals.PolynomialWordRootReadout63.accepted_word_roots_nodup"
 }
