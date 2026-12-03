@@ -241,6 +241,26 @@ Native small-integer remainder/division in trial-prime discovery and other
 remaining control/list operations still need a uniform whole-host account.
 Challenge 63 remains open; the seven-result checkpoint remains 1 of 7.
 
+## Uniform Rabin certificate-stage charge
+
+`PolynomialCertificateUniformBitWork63` combines the checked Rabin field
+charges with the trial-prime rounds/divisions, divisor and target-list appends,
+exit guards, and the explicit short-circuit target scans. For an accepted
+factorization of degree `d <= 4`, the first group has at most 92 charged
+control/list operations and the target scans visit at most 32 entries. Charging
+up to 1,024 bit positions per 32-bit control/list operation and 32 per target
+comparison gives at most **95,232 bit positions of overhead** in addition to
+the established Rabin field-operation cap. The theorem
+`accepted_certificate_bit_charge_le_four` proves this composition; its
+exact-name audit reports only standard Lean axioms under Lean 4.35.0-rc3 with
+`-M 2048`.
+
+This is a cost contract for those enumerated source operations on the admitted
+degree-four route. It does not charge the outer factor-certificate checks,
+other host factorizer work, or all Python/C# runtime machinery. The joined
+challenge-63 host account still contains mixed units, and its source-loop
+correspondence remains open. The seven-result checkpoint remains 1 of 7.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in

@@ -1,0 +1,34 @@
+{
+  "scope": "Challenge 63 accepted Rabin factor-certificate stage uniform bit-position bound",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.PolynomialCertificateUniformBitWork63.prime_control_work_le",
+    "Cryptopals.PolynomialCertificateUniformBitWork63.accepted_certificate_bit_charge_le",
+    "Cryptopals.PolynomialCertificateUniformBitWork63.accepted_certificate_bit_charge_le_four"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "maxAcceptedDegree": 4,
+  "primeControlOperationCap": 92,
+  "manualTargetComparisonCap": 32,
+  "controlBitPositionsPerOperation": 1024,
+  "targetBitPositionsPerComparison": 32,
+  "nonFieldOverheadBitPositionCap": 95232,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/PolynomialCertificateUniformBitWork63.lean": "99a91eceab836a27dde802d2da46472bb1444334c67ca1a94e7506ac74708c31",
+    "lean/AuditPolynomialCertificateUniformBitWork63.lean": "0bb092e37f93934eff6d20ccfdcda37808a541cf942f0632f0311e97f876c42e",
+    "lean/PolynomialCertificateManualRabinScan63.lean": "45fd24e5d8b5cc37184acd57a39199296d85b812cf2df87ef843218afe401e12",
+    "lean/PolynomialCertificateGuardWork63.lean": "e52d8dcf1ddc2b4b28853635ce96edb363ac4368a2c0bf3c44f407ca638e2f22",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e"
+  },
+  "boundary": "Only enumerated Rabin certificate-stage controls and comparisons are joined with previously proved Rabin field charges. The outer certificate, other factorizer categories, whole-host source correspondence, and full uniform host work bound remain open."
+}

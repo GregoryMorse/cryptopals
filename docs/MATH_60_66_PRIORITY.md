@@ -41,6 +41,14 @@ The manual factor-gathering and root-remainder checks are now explicit
 early-exit loops in both hosts; the existing Lean root-validation trace
 preserves their result and charges at most 1,220,644,356 bit positions.
 
+The accepted Rabin factor-certificate stage now also has a uniform
+bit-position account: its trial-prime control/list work is at most 92
+operations and its manual target scans at most 32 comparisons on the admitted
+degree-four input. With conservative 32-bit source charges, the combined
+non-field overhead is at most 95,232 bit positions beyond the previously
+proved Rabin field cap. This is a component proof; outer certificate checks,
+other factorizer categories, and the full host join remain open.
+
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
