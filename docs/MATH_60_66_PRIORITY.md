@@ -28,6 +28,10 @@ The certificate multiplicity guard is now a source-level product comparison
 in Python and C#, matching the audited Lean division-free predicate; focused
 and full host runs pass. This removes one source-to-cost discrepancy without
 changing the 1/7 closure count.
+The cubic EDF exponent is now constructed by an alternating-bit loop in
+both hosts. Lean proves exact equality to the quotient formula and a
+6,500,352 bit-position cap across all admitted selector splits and buckets.
+The complete host account still needs a uniform join and source review.
 
 ## Seven-result checkpoint
 

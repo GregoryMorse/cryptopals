@@ -1,0 +1,8 @@
+import EdfCubicExponentBuildAggregate63
+
+#check Cryptopals.EdfCubicExponentBuildAggregate63.checked_build_charge_degree_four
+#print axioms Cryptopals.EdfCubicExponentBuildAggregate63.selector_build_charge_le
+#print axioms Cryptopals.EdfCubicExponentBuildAggregate63.tree_build_charge_le_splits
+#print axioms Cryptopals.EdfCubicExponentBuildAggregate63.bucket_build_charge_le
+#print axioms Cryptopals.EdfCubicExponentBuildAggregate63.layer_build_charges_le
+#print axioms Cryptopals.EdfCubicExponentBuildAggregate63.checked_build_charge_degree_four

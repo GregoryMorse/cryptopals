@@ -368,6 +368,16 @@ def _try_factor_split(
     )
 
 
+def cubic_exponent(degree: int) -> int:
+    """Build (2^(128*degree) - 1)/3 from its alternating binary digits."""
+    if degree < 0:
+        raise ValueError("factor degree must be nonnegative")
+    exponent = 0
+    for bit in range(0, FIELD_BITS * degree, 2):
+        exponent += 1 << bit
+    return exponent
+
+
 def equal_degree_factorization(
     value: Polynomial, degree: int
 ) -> tuple[Polynomial, ...]:
@@ -382,7 +392,7 @@ def equal_degree_factorization(
         factors: list[Polynomial] = []
         _split_linear(value, factors)
         return tuple(factors)
-    exponent = ((1 << (FIELD_BITS * degree)) - 1) // 3
+    exponent = cubic_exponent(degree)
     # The cubic-residue split described in Cryptopals: gcd first also catches
     # seed values that are zero in only some of the component fields.
     for counter in range(1, 9):

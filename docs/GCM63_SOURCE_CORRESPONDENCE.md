@@ -14,11 +14,11 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 | CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
-| Python/Set8/gf128.py | 8300f7e2d70b59e06f9a370f93a468ea4d5508502979c3e34704a91ae8fa0e6f |
-| CSharp/Set8/Gf128.cs | 7f67d31e81023507820cf3ba84489a449f36519e33ea40d2e1dc1e111b1267ab |
+| Python/Set8/gf128.py | f3b93e084f0f77cf84e53b75b4833ddfc36f36be448155def0d11d8de8f3dd93 |
+| CSharp/Set8/Gf128.cs | 9769f7d1d8dfffacb38b831c43a9937c8a02a73214aeddff7e0042d588beb280 |
 | tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
-| CSharp/Set8/Checks.cs | ecdb29b1a5f8fe4df4200712d1abc8bf016a5f1e0684538b3bdc906f62ff42c6 |
-| tests/test_gf128_factorization.py | 3a3e104d8c8f9a4e3595968727f7d895db4ab9fd3a3078f9555e408c44962e2c |
+| CSharp/Set8/Checks.cs | 83ba0743d9a4bc94246f6008ffe3143e281a4759719277867faeb4eeb38be31f |
+| tests/test_gf128_factorization.py | ef1f0d77df03a42545b29fc774c69677529fd4cdea903b42b219b6e53ec78b54 |
 
 ## Mathematical mapping
 
@@ -191,3 +191,25 @@ the pinned table above identifies the current reviewed source. This fixes
 one source-to-cost discrepancy, but it does not supply the missing uniform
 bit-work conversion or a complete operational refinement. Challenge 63
 remains open; the seven-result checkpoint remains 1 of 7.
+
+## Cubic exponent construction
+
+The EDF code now builds `(2^(128*d) - 1)/3` by adding the alternating
+bit values at positions `0, 2, ..., 128*d-2`. Python and C# both use this
+division-free route. The Lean `build_pairs_eq_component` theorem proves the
+constructed integer equals the original cubic exponent for every natural
+`d`; `build_pairs_width` proves the partial values fit their accumulated
+bit width. The source loops do at most 64*d iterations. Charging a bounded
+shift, addition, and 32-bit loop control costs at most 270,848 bit positions
+per construction when d <= 4.
+
+`EdfCubicExponentBuildAggregate63.checked_build_charge_degree_four` sums
+this charge over the actual selector split tree, at most three splits per
+bucket and eight buckets across the checked degree-four pipeline. Its
+whole-pipeline cap is 6,500,352 bit positions. The two modules and their
+exact-name audits compile under Lean 4.35.0-rc3 with `-M 2048`; all
+reported dependencies are standard Lean axioms only. Python's focused
+factorization suite passed 22 tests; C#'s factor check passed; both full
+8.63 runs still found two candidates and accepted the same fresh packet.
+The cap is a separate bit-work component pending a uniform host-work join.
+Challenge 63 remains open and the seven-result checkpoint remains 1 of 7.

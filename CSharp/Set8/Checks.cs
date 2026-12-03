@@ -800,6 +800,12 @@ internal static class Set8Checks
 
     internal static void CheckPolynomialFactorization()
     {
+        for (int degree = 0; degree <= 4; degree++)
+        {
+            int width = checked(Gf128.FieldBits * degree);
+            Check(Gf128.CubicExponent(degree) == ((BigInteger.One << width) - 1) / 3,
+                "division-free cubic exponent");
+        }
         UInt128[] linear = [0x1234, 1];
         foreach (int multiplicity in new[] { 2, 3, 4, 6, 7 })
         {

@@ -309,6 +309,17 @@ internal static class Gf128
             .. EqualDegreeFactorization(ExactQuotient(value, divisor), degree)];
     }
 
+    internal static BigInteger CubicExponent(int degree)
+    {
+        if (degree < 0)
+            throw new ArgumentOutOfRangeException(nameof(degree));
+        int width = checked(FieldBits * degree);
+        BigInteger exponent = BigInteger.Zero;
+        for (int bit = 0; bit < width; bit += 2)
+            exponent += BigInteger.One << bit;
+        return exponent;
+    }
+
     public static UInt128[][] EqualDegreeFactorization(UInt128[] value, int degree)
     {
         value = Monic(Trim(value));
@@ -323,7 +334,7 @@ internal static class Gf128
             SplitLinear(value, factors);
             return factors.ToArray();
         }
-        BigInteger exponent = ((BigInteger.One << checked(FieldBits * degree)) - 1) / 3;
+        BigInteger exponent = CubicExponent(degree);
         for (UInt128 counter = 1; counter <= 8; counter++)
         {
             UInt128[] seed = [counter, 1, Multiply(counter, counter) ^ 1];

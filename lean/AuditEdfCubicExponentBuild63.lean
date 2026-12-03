@@ -1,0 +1,11 @@
+import EdfCubicExponentBuild63
+
+#check Cryptopals.EdfCubicExponentBuild63.build_pairs_exact
+#check Cryptopals.EdfCubicExponentBuild63.build_pairs_width
+#check Cryptopals.EdfCubicExponentBuild63.build_pairs_eq_component
+#check Cryptopals.EdfCubicExponentBuild63.build_bit_charge_degree_four
+
+#print axioms Cryptopals.EdfCubicExponentBuild63.build_pairs_exact
+#print axioms Cryptopals.EdfCubicExponentBuild63.build_pairs_width
+#print axioms Cryptopals.EdfCubicExponentBuild63.build_pairs_eq_component
+#print axioms Cryptopals.EdfCubicExponentBuild63.build_bit_charge_degree_four

@@ -1,0 +1,41 @@
+{
+  "scope": "Challenge 63 division-free cubic EDF exponent builder and full checked-pipeline construction charge",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.EdfCubicExponentBuild63.build_pairs_eq_component",
+    "Cryptopals.EdfCubicExponentBuild63.build_bit_charge_degree_four",
+    "Cryptopals.EdfCubicExponentBuildAggregate63.checked_build_charge_degree_four"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "perConstructionBitPositionCap": 270848,
+  "maxSplitsPerBucket": 3,
+  "maxBuckets": 8,
+  "fullPipelineBitPositionCap": 6500352,
+  "pythonFocused": "22 passed in 13.26s",
+  "csharpFocused": "--gcm63-factor-check passed",
+  "pythonFullExitCode": 0,
+  "csharpFullExitCode": 0,
+  "observedCandidates": 2,
+  "observedRecoveredKey": "9e1b13854681f2f641daf1e1ecdc8563",
+  "freshPacketAccepted": true,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "Python/Set8/gf128.py": "f3b93e084f0f77cf84e53b75b4833ddfc36f36be448155def0d11d8de8f3dd93",
+    "CSharp/Set8/Gf128.cs": "9769f7d1d8dfffacb38b831c43a9937c8a02a73214aeddff7e0042d588beb280",
+    "tests/test_gf128_factorization.py": "ef1f0d77df03a42545b29fc774c69677529fd4cdea903b42b219b6e53ec78b54",
+    "CSharp/Set8/Checks.cs": "83ba0743d9a4bc94246f6008ffe3143e281a4759719277867faeb4eeb38be31f",
+    "lean/EdfCubicExponentBuild63.lean": "f0f8e4f275c702b22f8258e54bc303a14ec2450ae633a195ef669259a9b921c0",
+    "lean/AuditEdfCubicExponentBuild63.lean": "e7d2b0aa52ae2d644cf81ad775e3764e08cefb2f74de3a82548d1747e45543fa",
+    "lean/EdfCubicExponentBuildAggregate63.lean": "090a7f38d0142ebd211fa048bee7f402ed23c7e76dbf72d7ce4c5d10d81f645d",
+    "lean/AuditEdfCubicExponentBuildAggregate63.lean": "3c0e5a5914fb9aed720f89d847a87ba6e30dc0440862dfd2db5dd08a4f771a0d"
+  },
+  "boundary": "This prices cubic exponent construction through the checked EDF split tree. It is not yet incorporated into a uniform whole-host bit-work account or a complete operational source refinement."
+}

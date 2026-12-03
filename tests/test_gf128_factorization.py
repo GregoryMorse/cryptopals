@@ -8,6 +8,7 @@ from Python.Set8.gf128 import (
     PolynomialFactor,
     PolynomialFactorization,
     certifies_factorization,
+    cubic_exponent,
     distinct_degree_factorization,
     factor_polynomial,
     inverse,
@@ -23,6 +24,16 @@ from Python.Set8.gf128 import (
     square_free_decomposition,
     square_free_part,
 )
+
+
+@pytest.mark.parametrize("degree", range(5))
+def test_cubic_exponent_alternating_bits(degree: int) -> None:
+    assert cubic_exponent(degree) == ((1 << (128 * degree)) - 1) // 3
+
+
+def test_cubic_exponent_rejects_negative_degree() -> None:
+    with pytest.raises(ValueError, match="nonnegative"):
+        cubic_exponent(-1)
 
 
 def product(*factors):
