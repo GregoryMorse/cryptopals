@@ -4,6 +4,29 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+## Concrete ECDSA selector join (2026-12-03)
+
+`Concrete61ScalarCoefficients.fixed_coefficients` proves the original
+signature's two verifier coefficients in the prime-order scalar field.
+`Concrete61OriginalCriterion.original_criterion` joins those coefficients
+with the actual curve verification point and x-coordinate to establish
+the variable-input coordinate criterion for the fixed challenge data.
+`Concrete61SelectedECDSA.fixed_four_choice_manual` then instantiates
+the already-checked four-choice selector: it returns a choice below four,
+uses the checked manual Euclid inverse, changes both curve keys, keeps
+both at the certified prime order, and preserves the verifier's exact
+coordinate criterion. Separately,
+`GeneratedKeySelection61ECDSAResult.concrete_ecdsa_result` collects the
+published signing equation, accepted original domain, changed key points,
+and duplicate verification coordinate for the existing fixed variant.
+All four exact names pass `AuditConcrete61SelectedECDSA` with Lean
+4.35.0-rc3, `-M 2048`, warnings as errors, and standard axioms only.
+
+This completes the **fixed-input ECDSA mathematical join** and the
+conditional four-choice theorem on its admitted domain. It does not
+establish Python/C# source equivalence, complete rejected-input work,
+or a whole-challenge result.
+
 ## Selected private inverse checkpoint (2026-12-03)
 
 The executable candidate admission now checks that the original public
@@ -27,8 +50,8 @@ The composed readout retains the documented `-M 3072` exception; its
 other rebuilt modules passed at `-M 2048`.
 
 This closes selected RSA key arithmetic. Challenge 61 still needs a
-complete bit-work account, the ECDSA target join, and Python/C# source
-adoption. The whole-result count remains unchanged.
+complete bit-work account and Python/C# source adoption. The fixed-input
+ECDSA mathematical join is checked below. The whole-result count remains unchanged.
 
 ## Selected signature readout checkpoint (2026-12-03)
 
