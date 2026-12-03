@@ -63,8 +63,8 @@ internal static class Solution8_65
     {
         ILengthExtensionOracle oracle = victim ?? new LengthExtensionVictim(Solution8_63.Key);
         int originalBytes = 16 * Solution8_64.MessageBlocks - 8, extendedBytes = 16 * Solution8_64.MessageBlocks;
-        byte[] oldLength = ManualGcm.LengthBlock(0, originalBytes);
-        byte[] newLength = ManualGcm.LengthBlock(0, extendedBytes);
+        byte[] oldLength = ManualGcm.LengthBlockManual(0, originalBytes);
+        byte[] newLength = ManualGcm.LengthBlockManual(0, extendedBytes);
         UInt128[] fixedMap = MultiplicationMap(Gf128.FromBlock(oldLength) ^ Gf128.FromBlock(newLength));
         UInt128[][] maps = Solution8_64.VariableMaps();
         UInt128[] candidates = Enumerable.Range(0, 128).Select(bit => (UInt128)1 << bit).ToArray();
@@ -108,8 +108,8 @@ internal static class Solution8_65
     private static bool AuditAttempt(LengthExtensionAttempt attempt, byte[] key)
     {
         int originalBytes = 16 * Solution8_64.MessageBlocks - 8;
-        byte[] oldLength = ManualGcm.LengthBlock(0, originalBytes);
-        byte[] newLength = ManualGcm.LengthBlock(0, originalBytes + 8);
+        byte[] oldLength = ManualGcm.LengthBlockManual(0, originalBytes);
+        byte[] newLength = ManualGcm.LengthBlockManual(0, originalBytes + 8);
         UInt128[] fixedMap = MultiplicationMap(Gf128.FromBlock(oldLength) ^ Gf128.FromBlock(newLength));
         UInt128 h = ManualGcm.AuthenticationKey(key);
         if (fixedMap.Take(attempt.ForcedRows).Any(row =>

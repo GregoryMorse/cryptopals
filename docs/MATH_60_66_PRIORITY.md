@@ -9,7 +9,7 @@ cross-challenge audit gates.
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
 Challenge 63 is parked on its now precise whole-run AES/receiver work-charge
-blocker; challenge 65 is the active result.
+blocker; challenge 65 has a source-cost join blocker; challenge 61 is active.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -36,8 +36,8 @@ join remains open. See `GCM63_SOURCE_CORRESPONDENCE.md`.
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
 | 2 | 63 | Open; exact blocker recorded | The four-stage cap omits AES capture, key expansion, tag-mask derivation, and receiver work. Add these to one whole-run work theorem; keep the existing acceptance theorem. |
-| 3 | 65 | Open; active | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
-| 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
+| 3 | 65 | Open; exact blocker recorded | The source query/callback trace and omitted signature, certificate, cache-membership, rank and allocation charges still need one whole-run work join. |
+| 4 | 61 | Open; active | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
 | 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
 | 7 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
@@ -49,8 +49,9 @@ For 63, the bounded source pass replaced the manual-route LINQ and byte-codec he
 The 65 feasibility review on 2026-12-02 confirmed that its finite observation
 model, packet GHASH join, and solver certificates are substantial but do not
 yet establish host-trace correspondence or a complete practical work bound.
-The current sprint advances to 65 while 63's newly identified whole-run
-charge gap remains recorded above.
+The current sprint advances to 61 after recording the distinct whole-run
+work gaps for 63 and 65. Their mathematics and host test evidence remain
+retained for the final joins.
 Nine numbered mathematical obligations remain: one each in F15, F16, F18
 and F20; two in F17; three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That

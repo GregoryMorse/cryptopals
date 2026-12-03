@@ -86,8 +86,8 @@ def attempt_length_extension(
     oracle = victim if victim is not None else LengthExtensionVictim()
     original_bytes = 16 * MESSAGE_BLOCKS - 8
     extended_bytes = 16 * MESSAGE_BLOCKS
-    old_length = length_block(0, original_bytes)
-    new_length = length_block(0, extended_bytes)
+    old_length = length_block(0, original_bytes, manual=True)
+    new_length = length_block(0, extended_bytes, manual=True)
     length_delta = block_to_field(old_length) ^ block_to_field(new_length)
     fixed_map = multiplication_map(length_delta)  # Δlength * H
 
@@ -155,8 +155,8 @@ def attempt_length_extension(
 
 def audit_length_extension(attempt: LengthExtensionAttempt, key: bytes) -> bool:
     """Independently compare the oracle answer with the GHASH model."""
-    old_length = length_block(0, 16 * MESSAGE_BLOCKS - 8)
-    new_length = length_block(0, 16 * MESSAGE_BLOCKS)
+    old_length = length_block(0, 16 * MESSAGE_BLOCKS - 8, manual=True)
+    new_length = length_block(0, 16 * MESSAGE_BLOCKS, manual=True)
     fixed_map = multiplication_map(
         block_to_field(old_length) ^ block_to_field(new_length)
     )

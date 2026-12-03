@@ -10,8 +10,8 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| `Python/Set8/Solution8_65.py` | `bea2262b9053f0eaa9205b3e541ce7136099a75dc4ab9d6769d1e6251bfc76e7` |
-| `CSharp/Set8/Solution8_65.cs` | `3f21a884c12cceabb0a12e987221f7328e1639621dec1910f0e3cedb2614e7fe` |
+| `Python/Set8/Solution8_65.py` | `70d7fbeb8d8b584d0551fc93d42d939f48e17c882b9e6efb416cb8eb7f036699` |
+| `CSharp/Set8/Solution8_65.cs` | `a81206041f426b6acd6c355db72a00f8aa05d815609398141be919396067329e` |
 | `Python/Set8/Solution8_64.py` | `df2f98369f984f3472fa500a536b4ed1377629e416743d8aefdccaf775d6a1d1` |
 | `CSharp/Set8/Solution8_64.cs` | `4999f122e0c11ebe352cef60a1e12c54d2074fffef9a4b3ae7597c28df4238d2` |
 | `Python/Set8/binary_matrix.py` | `4796f0bf1500e0380de74aadde55e3f64ba4c6fe339f65f087a3982cfe5184f0` |
@@ -601,3 +601,24 @@ accepted-query rank checks, byte edits and packet authentication, followed by
 the final host-result and exact-source Lean audits. The local cache has the
 dependency objects; the compatibility correction is explicit source
 provenance, not a mathematical assumption.
+
+## Current 65 checkpoint (2026-12-03)
+
+The Python 8.65 main episode completed after the shared GCM reference-path
+performance correction: 17 forced rows, affine query rejected, accepted
+fallback packet and recovered key
+`9e1b13854681f2f641daf1e1ecdc8563`. Its output predates only the
+subsequent manual length-encoder selection in this file. The actual old and
+new length blocks and their field difference match the reference encoder;
+C# compiles with zero warnings after making the same selection. The
+separate C# 8.65 rerun was stopped as optional after the unchanged 65 route
+had already consumed several minutes; no new C# 8.65 pass is claimed.
+
+The mathematical two-branch observation and accepted-packet residual are
+already checked, including the affine-rejection branch. The still-open
+whole-result work gate is one source-correspondent sum that includes the
+fallback's signature construction, certificate replay, dictionary/cache
+membership, rank callbacks, both packed solves, matrix builds, packet
+creation/verification and host allocation/control. The component caps above
+cannot be called a complete host work cap merely by adding them; several
+categories and the actual source query/callback trace relation remain open.
