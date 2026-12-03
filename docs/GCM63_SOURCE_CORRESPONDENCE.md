@@ -19,9 +19,9 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| Python/Set8/Solution8_63.py | 9141ef99d61986392a8037ba685194bfb5a340ddad690a692f8876d4d423e265 |
+| Python/Set8/Solution8_63.py | 51a80aed43a314b1d01c1f7cc5ae31d203faca9a141a222381d513d3e23f4349 |
 | CSharp/Set8/Solution8_63.cs | 75936f0ed9a921ea84bb1065337209993622c06fbc64849a8dbfb5ce87dd9b5c |
-| Python/Set8/gcm.py | 8f977e0b6b5d2c0fd470ad5a947daa0a05084ea98055a68e0ed3c17772388ff2 |
+| Python/Set8/gcm.py | 1842d72040bbbfe59f2070751d5f1060880fbe052e3c96e10d795de49f132629 |
 | CSharp/Set8/Gcm.cs | df5c5dd900f978b4713c0a8ee6d7c51fb0b1d18d8d98f572ef3646fcb7544891 |
 | Python/Set8/gf128.py | f6f89417d81779a8359c28911219906b46a9b9dc48e50e2200967b965a668c2f |
 | CSharp/Set8/Gf128.cs | 03c475209ef36c31cdf5bb28e6cf166c1ecfe82d027aae4688f96aeb3dba75ca |
@@ -472,3 +472,14 @@ Therefore the mathematical acceptance result stands, while a **whole-run
 bit-work certificate remains open**. Closing 63 requires adding and proving
 those AES/receiver/source-control charges or stating and accepting a narrower
 post-capture cost claim explicitly. The seven-result checkpoint stays 1/7.
+
+The shared Python `ghash` defaults to its efficient reference framing and
+byte-conversion route for the large-packet episodes. Manual AES encryption
+selects the manual GHASH route, and the Challenge 63 attacker passes its
+`manual_controls` setting explicitly for candidate checks and both tag
+computations. This keeps the proof route explicit without forcing the
+bit-by-bit byte reversal across Challenge 65's multi-megabyte packets.
+The focused 93-test Python selection and the 8.63 episode passed after this
+routing correction. A prior 8.65 run was intentionally stopped after an
+observed CPU-heavy regression; one corrected 8.65 run is in progress and
+its result is not yet asserted here.

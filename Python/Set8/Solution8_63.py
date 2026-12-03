@@ -213,7 +213,8 @@ def attack(
         manual_controls=manual_controls,
     )
     mask = block_to_field(packets[0].tag) ^ ghash(
-        recovered, packets[0].aad, packets[0].ciphertext
+        recovered, packets[0].aad, packets[0].ciphertext,
+        manual_controls=manual_controls,
     )
     if manual_controls:
         changed = bytearray(packets[0].ciphertext)
@@ -225,7 +226,11 @@ def attack(
             for index, value in enumerate(packets[0].ciphertext)
         )
     forged_tag = field_to_block(
-        mask ^ ghash(recovered, packets[0].aad, forged_ciphertext)
+        mask ^ ghash(
+            recovered, packets[0].aad, forged_ciphertext,
+            manual_controls=manual_controls,
+        ),
+        manual_controls=manual_controls,
     )
     forged = GcmPacket(packets[0].nonce, forged_ciphertext, packets[0].aad, forged_tag)
     return NonceReuseAttackResult(recovered, candidates, packets[0], forged)

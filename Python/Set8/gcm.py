@@ -70,18 +70,26 @@ def length_block(
 
 def ghash(
     authentication_key: int, aad: bytes, ciphertext: bytes, *,
-    manual_controls: bool = True,
+    manual_controls: bool = False,
 ) -> int:
     state = 0
     length = length_block(len(aad), len(ciphertext), manual=manual_controls)
     if manual_controls:
         for block in _blocks(aad):
-            state = multiply(state ^ block_to_field(block), authentication_key)
+            state = multiply(
+                state ^ block_to_field(block, manual_controls=True), authentication_key
+            )
         for block in _blocks(ciphertext):
-            state = multiply(state ^ block_to_field(block), authentication_key)
-        return multiply(state ^ block_to_field(length), authentication_key)
+            state = multiply(
+                state ^ block_to_field(block, manual_controls=True), authentication_key
+            )
+        return multiply(
+            state ^ block_to_field(length, manual_controls=True), authentication_key
+        )
     for block in (*_blocks_reference(aad), *_blocks_reference(ciphertext), length):
-        state = multiply(state ^ block_to_field(block), authentication_key)
+        state = multiply(
+            state ^ block_to_field(block, manual_controls=False), authentication_key
+        )
     return state
 
 
@@ -156,9 +164,16 @@ def encrypt(
     if tag_bits not in (32, 64, 96, 104, 112, 120, 128):
         raise ValueError("use a NIST-defined GCM tag length")
     ciphertext = ctr_crypt(key, nonce, plaintext, manual=manual)
-    authentication_key = block_to_field(_aes_block(key, bytes(BLOCK), manual=manual))
-    mask = block_to_field(_aes_block(key, _counter_block(nonce), manual=manual))
-    full_tag = field_to_block(mask ^ ghash(authentication_key, aad, ciphertext))
+    authentication_key = block_to_field(
+        _aes_block(key, bytes(BLOCK), manual=manual), manual_controls=manual
+    )
+    mask = block_to_field(
+        _aes_block(key, _counter_block(nonce), manual=manual), manual_controls=manual
+    )
+    full_tag = field_to_block(
+        mask ^ ghash(authentication_key, aad, ciphertext, manual_controls=manual),
+        manual_controls=manual,
+    )
     return GcmPacket(nonce, ciphertext, aad, full_tag[: tag_bits // 8])
 
 
@@ -180,4 +195,6 @@ def authenticate(key: bytes, packet: GcmPacket, *, manual: bool = False) -> bool
 
 
 def authentication_key(key: bytes, *, manual: bool = False) -> int:
-    return block_to_field(_aes_block(key, bytes(BLOCK), manual=manual))
+    return block_to_field(
+        _aes_block(key, bytes(BLOCK), manual=manual), manual_controls=manual
+    )
