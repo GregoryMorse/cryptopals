@@ -1,0 +1,11 @@
+import RSA61ScanProductBitWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61CandidateProductBitWork.product_price_le
+#print axioms Cryptopals.RSA61CandidateProductBitWork.p_candidate_product_price
+#print axioms Cryptopals.RSA61CandidateProductBitWork.q_candidate_product_price
+#print axioms Cryptopals.RSA61ScanProductBitWork.p_product_scan_work_le
+#print axioms Cryptopals.RSA61ScanProductBitWork.q_product_scan_work_le
+#print axioms Cryptopals.RSA61ScanProductBitWork.scans_plus_candidate_products_le

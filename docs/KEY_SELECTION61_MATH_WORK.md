@@ -6,6 +6,24 @@ mathematical components; the full F16 result is pending.
 
 
 
+
+## Candidate-product scan charge (2026-12-03)
+
+`RSA61CandidateProductBitWork` prices all nine multiplications in the
+source-shaped factor product for every pair in either scan. Positivity of
+all factors and the already-checked candidate width bound keep every
+intermediate product under `2^128`; the price is at most 147,465 bit
+positions per pair. `RSA61ScanProductBitWork` charges both the candidate
+construction product and the Lucas factor-product comparison for every
+pair in both full scans, including pairs after an earlier success. Joined
+with the previous bit-priced power/trial result, this gives
+7,963,564,504,276,260 bit positions. The six-name
+`AuditRSA61ScanProductBitWork` passes Lean 4.35.0-rc3 with `-M 2048`,
+warnings as errors and only standard axioms.
+
+This remains a partial scan bound. It excludes pair-list construction,
+Boolean administration and post-selection work. Challenge 61 remains open.
+
 ## Source-equivalent scan bit-price checkpoint (2026-12-03)
 
 `RSA61PowerBitWork.bit_counted_matches_source` proves that the
