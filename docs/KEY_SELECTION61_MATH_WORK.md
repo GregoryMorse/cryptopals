@@ -3,6 +3,40 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+
+## Smooth-predecessor search checkpoint (2026-12-03)
+
+A deterministic mathematical candidate search now has a concrete, practical
+witness route. Generate small primes in 57000..63000, split them by alternating index,
+take the first seven from each disjoint pool as a base, and scan the
+remaining primes in each pool as the final factor.
+This is a constant-free search description; the values below are proof
+witnesses, not inputs to the generator. A local arithmetic exploration found
+usable witnesses after 297 and 48 parity-pool candidates, respectively.
+The finite first-match search and those position bounds are **not yet Lean
+theorems**.
+
+`PrattGenerated61P.prime` and `PrattGenerated61Q.prime` give independent
+Lucas certificates for two reached 128-bit primes using fully factored
+predecessors and small witnesses 2 and 5. `GeneratedRSA61Inputs` checks
+both widths, their distinctness, and predecessor gcd exactly 2.
+`GeneratedRSA61Key.fixed_key_sound` proves that a new public exponent
+satisfies the existing signature equation and that its private inverse
+roundtrips **every** residue, including zero divisors. The arithmetic
+witnesses were first checked with the manual Python number-theory route.
+All four source modules compile with Lean 4.35.0-rc3, `-M 2048` and
+`-DwarningAsError=true`; `AuditGeneratedRSA61Key` reports only
+`propext`, `Classical.choice` and `Quot.sound`.
+
+The next quantified obligation is an executable finite selector over the
+small-prime interval. Prove its first seven factors, source candidate
+membership, Lucas admission and a bound on inspected candidates; then
+connect generic local-log/CRT computation and the ECDSA selection branch.
+The fixed arithmetic witness alone is not a proof of bounded generator
+output, total work, or the whole Challenge 61 result. The accepted
+seven-result count remains 4/7.
+
+
 This work inspects mathematical sources only. Existing P32 verification
 identities, exact-order certificates, RSA prime/local-log certificates and
 all-residue private-key proofs remain reusable. A checked successful literal

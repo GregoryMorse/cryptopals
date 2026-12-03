@@ -41,7 +41,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
+| 5 | 61 | Open | New smooth-predecessor primes and all-residue key arithmetic are Lean certified. Prove the bounded source selector, local-log/CRT route and whole-result work/failure. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
