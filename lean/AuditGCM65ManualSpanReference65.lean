@@ -1,0 +1,5 @@
+import GCM65ManualSpanReference65
+
+#print axioms Cryptopals.GCM65ManualSpanReference65.list_span_set
+#print axioms Cryptopals.GCM65ManualSpanReference65.list_span_length_le_65536
+#print axioms Cryptopals.GCM65ManualSpanReference65.lookup_iff_packed

@@ -1,0 +1,4 @@
+import GCM65FastWindowWork65
+
+#print axioms Cryptopals.GCM65FastWindowWork65.fast_window_bit_units_cap
+#print axioms Cryptopals.GCM65FastWindowWork65.all_fast_window_bit_units_cap

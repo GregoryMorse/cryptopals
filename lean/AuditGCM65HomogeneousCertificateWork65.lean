@@ -1,0 +1,4 @@
+import GCM65HomogeneousCertificateWork65
+
+#print axioms Cryptopals.GCM65HomogeneousCertificateWork65.certificate_call_bit_units_cap
+#print axioms Cryptopals.GCM65HomogeneousCertificateWork65.all_certificate_call_bit_units_cap

@@ -1,0 +1,4 @@
+import GCM65SourceControlWork65
+
+#print axioms Cryptopals.GCM65SourceControlWork65.source_policy_control_cap
+#print axioms Cryptopals.GCM65SourceControlWork65.manual_span_lookup_bit_units_cap

@@ -238,6 +238,25 @@ internal static class Solution8_64
         throw new InvalidOperationException("Remaining tag bits exceed independent rank effects.");
     }
 
+    internal static BigInteger[] ExplicitSpanWindowManual(BigInteger[] basis,
+        BigInteger[] signatures, int width)
+    {
+        if (basis.Length != signatures.Length)
+            throw new ArgumentException("Every basis tweak needs one residual-row signature.");
+        List<BigInteger> span = [BigInteger.Zero];
+        List<BigInteger> selected = [];
+        for (int index = 0; index < basis.Length; index++)
+        {
+            BigInteger signature = signatures[index];
+            if (span.Contains(signature)) continue;
+            selected.Add(basis[index]);
+            if (selected.Count == width) return [.. selected];
+            BigInteger[] previous = [.. span];
+            foreach (BigInteger value in previous) span.Add(value ^ signature);
+        }
+        throw new InvalidOperationException("Remaining tag bits exceed independent rank effects.");
+    }
+
     internal static void CertifyProgressWindow(BigInteger[] window, BigInteger[] equations,
         UInt128[][] maps, UInt128[] candidates, int forced)
     {
@@ -306,7 +325,10 @@ internal static class Solution8_64
     {
         BigInteger[] independent = Enumerable.Range(0, 17)
             .Select(bit => BigInteger.One << bit).ToArray();
-        if (!ExplicitSpanWindow(independent, independent, 17).SequenceEqual(independent))
+        if (!ExplicitSpanWindow(independent, independent, 17).SequenceEqual(independent) ||
+            !ExplicitSpanWindowManual(independent, independent, 17).SequenceEqual(independent) ||
+            !ExplicitSpanWindowManual([1, 2, 4], [1, 1, 2], 2)
+                .SequenceEqual(ExplicitSpanWindow([1, 2, 4], [1, 1, 2], 2)))
             return false;
         UInt128[][] maps = Enumerable.Range(0, Variables)
             .Select(_ => new UInt128[128]).ToArray();

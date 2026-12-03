@@ -188,6 +188,25 @@ def _explicit_span_window(
     raise ArithmeticError("remaining tag bits exceed independent rank effects")
 
 
+def _explicit_span_window_manual(
+    homogeneous_basis: tuple[int, ...], signatures: tuple[int, ...], width: int
+) -> tuple[int, ...]:
+    """List-only reference selector with the same XOR span as the fast set route."""
+    if len(homogeneous_basis) != len(signatures):
+        raise ValueError("every basis tweak needs one residual-row signature")
+    span = [0]
+    selected: list[int] = []
+    for tweak, signature in zip(homogeneous_basis, signatures, strict=True):
+        if signature in span:
+            continue
+        selected.append(tweak)
+        if len(selected) == width:
+            return tuple(selected)
+        previous = tuple(span)
+        span.extend(value ^ signature for value in previous)
+    raise ArithmeticError("remaining tag bits exceed independent rank effects")
+
+
 def _certify_progress_window(
     window: tuple[int, ...],
     equations: list[int],
