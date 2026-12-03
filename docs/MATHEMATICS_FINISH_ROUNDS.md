@@ -1,8 +1,8 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-12-03. **The 15 numbered headers are tracking categories, not 15 unfinished whole-challenge results.** The live late-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): challenges 64 and 63 are closed; 65, 61, 60, 66, and 62 are open in the current easiest-to-hardest order.
+Updated 2026-12-03. **The 15 pending round headers are tracking categories, not 15 unfinished whole-challenge results.** The live late-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): challenges 64, 63, and 65 are closed; 60, 66, 62, and 61 remain open in the current investigation order.
 
-**Active whole-result gate: challenge 65 host/work join.** Challenge 63 now has a checked accepted-forgery and whole-run source-call theorem. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the result count.
+**Active whole-result gate: challenge 60 derivation law and complete work/failure.** Challenge 61 remains open: the supplied-certificate route proves admission for particular inputs but does not establish a practical generator or its success law. Challenge 63 has a checked accepted-forgery and whole-run source-call theorem. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the result count.
 
 Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 

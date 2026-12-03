@@ -7,11 +7,11 @@ F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
 Progress: **3 of 7 late mathematical challenge results closed** (64, 63, 65),
-**4 open** (61, 60, 66, 62 in current closure order).
+**4 open** (60, 66, 62, 61 in current investigation order).
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
-algorithmic. Challenge 61 is next and needs a practical admitted-input
-generator and whole-result bound.
+algorithmic. Challenge 61 needs a practical admitted-input
+generator and whole-result bound; the active investigation moves to 60.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -40,12 +40,20 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
-| 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
-| 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
-| 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
-| 7 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
+| 4 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
+| 5 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
+| 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
+| 7 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
+
+**Progress rule:** Close a row only with its quantified result, complete work and
+failure account, and matching source domain. When a focused proof pass finds a
+missing premise or false claim, record that exact blocker once and advance to
+the next open result. More conditional helper theorems do not advance the count.
+For 61, a verified supplied Lucas certificate can admit a candidate, but it
+does not supply a practical candidate generator or an input-wide success law.
+The next whole-result investigation after that blocker is 60; 61 remains open.
 
 For 63, the bounded source pass aligned the manual Python/C# loops,
 rechecked reference parity, and discharged the AES/receiver work gap in one
@@ -54,8 +62,8 @@ operation charge is not a CPU-time bound.
 
 The 65 feasibility review on 2026-12-02 identified the host trace and work
 join as open. Those are now checked by the source-review, fallback and
-whole-bit-work receipts. The next mathematical result is 61's practical
-general parameter-generation and whole-result gap. Seven numbered
+whole-bit-work receipts. The next investigation is 60's derivation-law and whole-result gap.
+Challenge 61 remains open on practical parameter generation. Seven numbered
 mathematical obligations remain: one each in F15 and F16; two in F17;
 three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That

@@ -1,0 +1,4 @@
+import PracticalLucasAdmission61
+
+#print axioms Cryptopals.PracticalLucasAdmission61.valid_lucas_prime
+#print axioms Cryptopals.PracticalLucasAdmission61.valid_pair_primes

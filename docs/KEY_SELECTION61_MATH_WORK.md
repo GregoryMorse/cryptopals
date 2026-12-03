@@ -8,6 +8,25 @@ identities, exact-order certificates, RSA prime/local-log certificates and
 all-residue private-key proofs remain reusable. A checked successful literal
 is not a general parameter-search completion theorem.
 
+## Supplied-certificate checkpoint (2026-12-03)
+
+`PracticalLucasAdmission61.valid_lucas_prime` checks a complete supplied
+factor table for `p - 1`, including the full Lucas power equation and every
+lower-factor exclusion, and proves primality. `CertifiedRsaInput61.check` is
+an executable Boolean admission test for two supplied 128-bit factors,
+signature/message, public/private exponents and factor tables.
+`checked_key_sound` proves both factors prime, their distinctness and
+coprimality, the signature equation and the private roundtrip for every
+canonical residue. Lean 4.35.0-rc3 accepts both modules with
+`-M 2048 -DwarningAsError=true`; the exact-name audit of `checked_key_sound`
+reports only `propext`, `Classical.choice` and `Quot.sound`.
+
+This is a sound checker for **supplied** candidates. It gives no practical
+candidate generator, accepted-candidate density or whole-input exhaustion
+bound. The finite exhaustive selector already has an astronomical bound.
+F16-T3 and challenge 61 therefore remain open; the next whole-result
+investigation is challenge 60.
+
 ## Execution order
 
 1. **Generator-selection geometry.** `KeySelectionGeometry61.lean` has a
