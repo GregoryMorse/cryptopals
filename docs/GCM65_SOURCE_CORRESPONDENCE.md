@@ -696,3 +696,21 @@ state, and that its mutable `knowledge` rank callback equals the modeled
 `improves` predicate. Then compose the remaining source costs into one
 whole-run bound. This receipt does not raise the seven-result count above
 2/7.
+
+## Total preferred-or-fixed policy (2026-12-03)
+
+`GCM65SourceChooser65` models the source's preferred proposal followed by
+the 16-row computed fallback. An arbitrary preferred proposal is selected
+only when the finite mathematical validator accepts it; otherwise the
+previously checked `solver_fallback_valid` supplies a valid window for
+every active state. The instantiated recovery theorem returns the actual
+authentication word under a correct observation law, uses at most
+16,646,018 fallback queries and records an equal-length query trace. Six
+exact-name Lean 4.35.0-rc3 audits passed at `-M 2048` with standard axioms.
+The receipt is `benchmarks/gcm65-source-chooser65-proofs.json`.
+
+This removes an abstract **mathematical** selector-totality premise. The
+literal Python/C# preferred/fixed selector and its rank callback still
+need a host-to-policy refinement, using the existing source-check-to-`Valid`
+and host-suffix-row theorems. The remaining work categories still require
+a whole-run composition. Thus challenge 65 remains open at 2/7.

@@ -1,0 +1,29 @@
+{
+  "status": "checked total source-shaped window policy within open challenge 65",
+  "lean_version": "4.35.0-rc3",
+  "memory_option": "-M 2048",
+  "warning_option": "-DwarningAsError=true",
+  "theorems": [
+    "Cryptopals.GCM65SourceChooser65.choose_none_is_fixed",
+    "Cryptopals.GCM65SourceChooser65.choose_rejected_is_fixed",
+    "Cryptopals.GCM65SourceChooser65.choose_accepted",
+    "Cryptopals.GCM65SourceChooser65.source_policy_query_cap",
+    "Cryptopals.GCM65SourceChooser65.source_policy_recovery",
+    "Cryptopals.GCM65SourceChooser65.source_policy_trace_count"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "For every optional preferred proposal, the mathematical validator uses it only when Valid and otherwise returns the previously certified computed fixed-prefix fallback. Every active state has a WindowChoice; under a correct oracle its recovery is exact with at most 16,646,018 fallback queries.",
+  "remaining": "Prove that the literal Python/C# source selector and mutable rank callback refine this mathematical policy and join all remaining source operation charges into one whole-result work theorem.",
+  "normalized_source_sha256": {
+    "lean/GCM65SourceChooser65.lean": "2e3566d6af8725241bc86ad31bf4ccca35e937e56ff839b5ed2151ddc378e009",
+    "lean/AuditGCM65SourceChooser65.lean": "a04667d2734b1c82dbd39106387e3d971af88d32c375689bdfbc379a417e088e",
+    "lean/GCM64PackedSolverFallback.lean": "3da7c69ddeb562e1f790fe9a6e47e9c68ab57fd64f131643fc24252c22260429",
+    "lean/GCM64ParametricRecovery.lean": "819a9397d783bbe431ee98561540903c880a2ad83967f7e9547f73aa0450cedc",
+    "Python/Set8/Solution8_64.py": "8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3",
+    "CSharp/Set8/Solution8_64.cs": "9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65"
+  }
+}

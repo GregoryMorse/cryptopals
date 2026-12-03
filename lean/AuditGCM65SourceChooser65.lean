@@ -1,0 +1,8 @@
+import GCM65SourceChooser65
+
+#print axioms Cryptopals.GCM65SourceChooser65.choose_none_is_fixed
+#print axioms Cryptopals.GCM65SourceChooser65.choose_rejected_is_fixed
+#print axioms Cryptopals.GCM65SourceChooser65.choose_accepted
+#print axioms Cryptopals.GCM65SourceChooser65.source_policy_query_cap
+#print axioms Cryptopals.GCM65SourceChooser65.source_policy_recovery
+#print axioms Cryptopals.GCM65SourceChooser65.source_policy_trace_count
