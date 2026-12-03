@@ -4,6 +4,24 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+## Selected cross-prime CRT checkpoint (2026-12-03)
+
+`OddCrtCompatibility61` combines the checked odd local exponents with
+the exactly-two predecessor gcd. `TwoRecordCrt61.run_succeeds` proves that
+the source generalized-CRT constructor returns a canonical residue for
+any two compatible records. `GeneratedRSA61CrtReady` then ties those
+records to the **actual counted local solver outputs** for the selected
+prime pair. `GeneratedRSA61CrossCrt.selected_cross_crt_returns` proves
+that the manual source CRT returns a common exponent with both required
+congruences; both local solver work bounds remain in its conclusion.
+The four-name audit `AuditGeneratedRSA61CrossCrt` passes with Lean
+4.35.0-rc3, `-M 2048`, warnings as errors, and only the standard axioms.
+
+This completes the selected local-log and cross-prime CRT mathematical
+join. Challenge 61 remains open on the resulting public-key/signature
+readout, complete bit-work accounting, ECDSA join and source adoption.
+The whole-result count remains unchanged.
+
 ## Selected-factor reconstruction checkpoint (2026-12-03)
 
 `SquarefreeFactorCover61` proves that a duplicate-free list of prime

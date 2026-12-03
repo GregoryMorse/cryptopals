@@ -1,0 +1,9 @@
+import OddCrtCompatibility61
+import TwoRecordCrt61
+import GeneratedRSA61CrtReady
+import GeneratedRSA61CrossCrt
+
+#print axioms Cryptopals.OddCrtCompatibility61.selected_logs_compatible
+#print axioms Cryptopals.TwoRecordCrt61.run_succeeds
+#print axioms Cryptopals.GeneratedRSA61CrtReady.selected_local_solvers_crt_ready
+#print axioms Cryptopals.GeneratedRSA61CrossCrt.selected_cross_crt_returns
