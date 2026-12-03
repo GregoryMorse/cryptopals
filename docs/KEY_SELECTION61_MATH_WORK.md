@@ -9,6 +9,29 @@ mathematical components; the full F16 result is pending.
 
 
 
+## Manual modular-power local-log cost (2026-12-03)
+
+`RSA61UnitPowerVal` proves that the handwritten `powMod` result is the
+residue of unit-group exponentiation. `RSA61DirectResidueLog` therefore
+returns the same first matching local exponent as the abstract group scan.
+`RSA61DirectResidueBitWork` caches the projected base and target once per
+factor, prices each trial power and equality check, and bounds one scan by
+7,686,264,000,000 specified bit-position units for a positive modulus and
+period below `2^128` and a factor below 60,001. `RSA61DirectResidueCollect`
+proves that the factor-list records and generalized-CRT input match the
+faster table route on the admitted exact-order domain. The selected lists
+have nine factors per prime, so `RSA61SelectedResidueWork` bounds both
+manual local scans by 138,352,752,000,000 units. Joined with the existing
+search-phase theorem, the two stages cost at most 8,103,408,434,378,260
+units on every selected pair. The thirteen-name
+`AuditRSA61DirectResidueWork` passes Lean 4.35.0-rc3 with `-M 2048`,
+warnings as errors and only `propext`, `Classical.choice`, `Quot.sound`.
+
+This is a bound for the declared counted companion, including a fixed
+10,000-unit allowance per factor for local administration. It does not
+price the generalized CRT, private inverse or curve operations, establish
+Python/C# source adoption, or close challenge 61.
+
 ## Independent manual projected-log route (2026-12-03)
 
 `RSA61DirectLocalLog` uses a finite first-match power scan for each
@@ -23,9 +46,10 @@ The eight-name `AuditRSA61DirectLocalLog` passes Lean 4.35.0-rc3 with
 `-M 2048`, warnings as errors and only standard axioms.
 
 This is an independent manual alternative, not a replacement for the
-faster table variant. The check count does not yet include the bit cost
-of group exponentiation, comparison or CRT. Python/C# source adoption
-and the whole challenge result remain open.
+faster table variant. The earlier check count alone did not include group
+exponentiation, comparison or CRT. The manual modular-power theorem above
+prices the first two under its stated cost model. CRT, Python/C# source
+adoption and the whole challenge result remain open.
 
 ## Joined deterministic search-phase cost (2026-12-03)
 
@@ -44,10 +68,10 @@ Lean 4.35.0-rc3 with `-M 2048`, warnings as errors and only standard axioms.
 
 The fixed pair and Boolean/list charges are **declared cost conventions**;
 the theorem bounds the corresponding counted companion, not elapsed time
-or a literal Python/C# operation trace. The complete challenge still needs
-bit work for the local logarithm group operations, generalized CRT,
-private inverse and curve arithmetic, plus source adoption. The late
-whole-result count remains 4/7.
+or a literal Python/C# operation trace. The local logarithm bit work is
+accounted for in the theorem above. The complete challenge still needs
+generalized CRT, private inverse and curve work, plus source adoption.
+The late whole-result count remains 4/7.
 
 ## Candidate-product scan charge (2026-12-03)
 

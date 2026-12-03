@@ -1,0 +1,18 @@
+import RSA61SelectedResidueWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61UnitPowerVal.unit_pow_val
+#print axioms Cryptopals.RSA61UnitPowerVal.projected_power_eq_iff
+#print axioms Cryptopals.RSA61DirectResidueLog.direct_residue_eq_group
+#print axioms Cryptopals.RSA61DirectResidueBitWork.direct_residue_bits_value
+#print axioms Cryptopals.RSA61DirectResidueBitWork.quotient_price_128_16
+#print axioms Cryptopals.RSA61DirectResidueBitWork.direct_residue_bits_work_le
+#print axioms Cryptopals.RSA61DirectResidueCollect.collect_bits_value
+#print axioms Cryptopals.RSA61DirectResidueCollect.collect_bits_work_le
+#print axioms Cryptopals.RSA61DirectResidueCollect.assemble_bits_matches_table
+#print axioms Cryptopals.RSA61SelectedResidueWork.selected_left_work_le
+#print axioms Cryptopals.RSA61SelectedResidueWork.selected_right_work_le
+#print axioms Cryptopals.RSA61SelectedResidueWork.selected_pair_work_le
+#print axioms Cryptopals.RSA61SelectedResidueWork.search_and_local_work_le
