@@ -345,6 +345,25 @@ uniform charge on one transcript, and complete Python/C# source-loop
 correspondence remains to be audited. Challenge 63 therefore remains open;
 the seven-result checkpoint remains 1 of 7.
 
+## One AES capture, receiver, and four-stage bit account
+
+`GCM63ByteUniformAccountedWork63` derives its admission from the common CTR
+first byte without assuming the packed block lists. `GCM63FourStageUniformCost63`
+then joins that byte-route charge to the candidate-mask scan, one-block key
+certificate and forge on the same fresh packet, with the actual first-byte
+ciphertext mutation. The sum is at most `2,544,560,012,052,751` charged bit
+positions. `GCM63AesUniformCostJoin63` instantiates the result with AES-128
+counter capture and proves that the full-tag receiver accepts this same fresh
+forged packet. The exact-name Lean 4.35.0-rc3 audits pass under `-M 2048`
+and report only standard axioms.
+
+This completes the stated mathematical composition for the admitted model.
+The charge is an intentionally loose worst-case account of specified
+source-shaped operations; the selector bound dominates it. A complete audit
+of Python/C# manual control flow against those charged operations remains
+before challenge 63 can be called a closed host result. The seven-result
+checkpoint remains 1 of 7 until that audit is complete.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in

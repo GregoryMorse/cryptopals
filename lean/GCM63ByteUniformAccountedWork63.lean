@@ -1,4 +1,5 @@
 import GCM63ByteRootValidationJoin63
+import GCM63ByteAdmission63
 import PolynomialCheckedRouteUniformBitWork63
 
 set_option autoImplicit false
@@ -119,5 +120,84 @@ theorem chosen_byte_uniform_result_and_cap
     rw [bytes]
     simp only [List.length_map]
     omega
+
+private theorem one_shape {α : Type} (xs : List α)
+    (length : xs.length = 1) : ∃ a, xs = [a] := by
+  cases xs with
+  | nil => simp at length
+  | cons a rest =>
+      cases rest with
+      | nil => exact ⟨a, rfl⟩
+      | cons b tail => simp at length
+
+private theorem three_shape {α : Type} (xs : List α)
+    (length : xs.length = 3) : ∃ a b c, xs = [a, b, c] := by
+  cases xs with
+  | nil => simp at length
+  | cons a rest =>
+      cases rest with
+      | nil => simp at length
+      | cons b rest =>
+          cases rest with
+          | nil => simp at length
+          | cons c rest =>
+              cases rest with
+              | nil => exact ⟨a, b, c, rfl⟩
+              | cons d tail => simp at length
+
+theorem chosen_byte_uniform_cap_from_first_byte
+    (aad left right : List Byte) (leftTag rightTag : Word)
+    (aadLength : aad.length = 9)
+    (leftLength : left.length = 48)
+    (rightLength : right.length = 48)
+    (different : left[0]'(by omega) ≠ right[0]'(by omega)) :
+    ∃ (nonempty : trimWords
+        (byteCoefficientsWithWork aad left right leftTag rightTag).1 ≠ []),
+      (hostFromBytesWithValidationWork
+        aad left right leftTag rightTag nonempty).1 =
+          computedHostBlocks
+            (byteCoefficientsWithWork aad left right leftTag rightTag).1 ∧
+      byteUniformCharge aad left right leftTag rightTag nonempty <=
+        2544559959752847 := by
+  have aadCount : (ByteBlock128.blocks aad).length = 1 := by
+    rw [ByteBlock128.block_count, aadLength]
+  have leftCount : (ByteBlock128.blocks left).length = 3 := by
+    rw [ByteBlock128.block_count, leftLength]
+  have rightCount : (ByteBlock128.blocks right).length = 3 := by
+    rw [ByteBlock128.block_count, rightLength]
+  obtain ⟨aadWord, aadBlocks⟩ := one_shape _ aadCount
+  obtain ⟨left1, left2, left3, leftBlocks⟩ :=
+    three_shape _ leftCount
+  obtain ⟨right1, right2, right3, rightBlocks⟩ :=
+    three_shape _ rightCount
+  have firstDifferent : left1 ≠ right1 :=
+    GCM63ByteAdmission63.first_packed_word_ne
+      left right left1 right1 [left2, left3] [right2, right3]
+      (by omega) (by omega) leftBlocks rightBlocks different
+  exact chosen_byte_uniform_result_and_cap aad left right leftTag rightTag
+    aadWord left1 left2 left3 right1 right2 right3
+    aadLength leftLength rightLength aadBlocks leftBlocks rightBlocks
+    firstDifferent
+
+theorem chosen_byte_uniform_cap_from_common_stream
+    (aad left right : List Byte) (leftTag rightTag : Word)
+    (stream : Byte)
+    (aadLength : aad.length = 9)
+    (leftLength : left.length = 48)
+    (rightLength : right.length = 48)
+    (leftFirst : left[0]'(by omega) = (84 : Byte) ^^^ stream)
+    (rightFirst : right[0]'(by omega) = (65 : Byte) ^^^ stream) :
+    ∃ (nonempty : trimWords
+        (byteCoefficientsWithWork aad left right leftTag rightTag).1 ≠ []),
+      (hostFromBytesWithValidationWork
+        aad left right leftTag rightTag nonempty).1 =
+          computedHostBlocks
+            (byteCoefficientsWithWork aad left right leftTag rightTag).1 ∧
+      byteUniformCharge aad left right leftTag rightTag nonempty <=
+        2544559959752847 := by
+  apply chosen_byte_uniform_cap_from_first_byte aad left right
+    leftTag rightTag aadLength leftLength rightLength
+  rw [leftFirst, rightFirst]
+  exact GCM63ByteAdmission63.chosen_first_cipher_byte_ne stream
 
 end Cryptopals.GCM63ByteUniformAccountedWork63

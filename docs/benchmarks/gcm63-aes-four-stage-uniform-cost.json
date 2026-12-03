@@ -1,0 +1,35 @@
+{
+  "scope": "Challenge 63 one AES-128 capture, accepted fresh packet, full-tag receiver and four-stage uniform accounted bit cost",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.GCM63ByteUniformAccountedWork63.chosen_byte_uniform_cap_from_common_stream",
+    "Cryptopals.GCM63FourStageUniformCost63.chosen_attack_with_four_stage_uniform_cap",
+    "Cryptopals.GCM63FourStageUniformCost63.chosen_attack_with_actual_flip_and_uniform_cap",
+    "Cryptopals.GCM63AesUniformCostJoin63.aes_chosen_forgery_accepted_with_uniform_cost"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "failureEvent": "empty in the admitted deterministic AES/receiver model",
+  "fourStageAccountedBitPositionCap": 2544560012052751,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/GCM63ByteUniformAccountedWork63.lean": "760fdc659098b5628d4df0f9b19f44ca5f19c4c9078b8d3944995e49cb5fe5c9",
+    "lean/AuditGCM63ByteUniformAccountedWork63.lean": "6250522a9e16152cbab6260131f8740dbb80e9316089830c23957ce99b8164d1",
+    "lean/GCM63FourStageUniformCost63.lean": "cb0740e23913ce4d5f00d04cd255c0c307115f21d3ab27aa118f06ab4d982ffd",
+    "lean/AuditGCM63FourStageUniformCost63.lean": "2504e563449537ee3ac6a05b577858d9bee06bff58c9607edab4c716bb0bf821",
+    "lean/GCM63AesUniformCostJoin63.lean": "85b2c6784dc9842facca211ee80d12abcded7b77562b6f1076ef5d77d3cc436f",
+    "lean/AuditGCM63AesUniformCostJoin63.lean": "b1c2d0eae3f44bee2154b45e59eba11e293684d7399c3349ebb30f419ddc43b2",
+    "Python/Set8/Solution8_63.py": "f968845bc104ba9638fff7d178b191c9ffe65308fdbbc65cd53e2a757da75f0e",
+    "CSharp/Set8/Solution8_63.cs": "84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e"
+  },
+  "boundary": "Formal AES capture/receiver and four-stage accounted cost are joined. Complete Python/C# source-loop correspondence and review of the very loose worst-case work bound remain before whole challenge closure."
+}

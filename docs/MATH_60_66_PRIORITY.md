@@ -19,11 +19,12 @@ with `-M 2048` and standard axioms only. This is a conservative specified
 operation account, dominated by the worst-case selector; it is not a measured
 runtime or proof that this upper bound is practically tight.
 
-The full challenge-63 result is still open. The new uniform byte-route charge
-must be joined to the AES capture, candidate recovery, accepted fresh packet
-and forge charges on one transcript. The Python/C# manual route still needs a
-complete source-loop correspondence audit, including any uncharged host
-control. The seven-result count advances only when those gates are met.
+The AES capture, candidate recovery, accepted fresh packet, full-tag receiver
+and all four accounted work stages are now joined on one transcript. The
+Lean-checked charge is at most 2,544,560,012,052,751 bit positions. The
+Python/C# manual route still needs a complete source-loop correspondence
+audit, including any uncharged host control. The seven-result count advances
+only after that gate is met.
 F07 (challenges 47-48) remains open separately. F22-F28 are release and
 cross-challenge audit gates.
 
@@ -32,7 +33,7 @@ cross-challenge audit gates.
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Join the new uniform byte-route charge with AES capture, recovery and forge on one accepted packet; complete source-loop correspondence and review practical tightness. |
+| 2 | 63 | Open; active | Complete Python/C# manual source-loop correspondence for the now joined AES/receiver/four-stage theorem; review the very loose worst-case work cap. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |

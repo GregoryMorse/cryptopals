@@ -1,0 +1,5 @@
+import GCM63FourStageUniformCost63
+
+#check Cryptopals.GCM63FourStageUniformCost63.chosen_attack_with_four_stage_uniform_cap
+#print axioms Cryptopals.GCM63FourStageUniformCost63.chosen_attack_with_four_stage_uniform_cap
+#print axioms Cryptopals.GCM63FourStageUniformCost63.chosen_attack_with_actual_flip_and_uniform_cap
