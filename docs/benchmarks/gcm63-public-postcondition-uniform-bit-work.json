@@ -1,0 +1,27 @@
+{
+  "scope": "Challenge 63 public factorization postcondition uniform bit-position join",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorem": "Cryptopals.PolynomialPublicCertificateUniformBitWork63.accepted_postcondition_bit_charge_le_degree_four",
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "maxAcceptedDegree": 4,
+  "reconstructionCellBitPositions": 1024,
+  "certificateNonFieldOverheadBitPositionCap": 95232,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/PolynomialPublicCertificateUniformBitWork63.lean": "86547d5d2a77caea4a7b38dd6568b980cabc2cfe3d75d06581a79cb3b4baf398",
+    "lean/AuditPolynomialPublicCertificateUniformBitWork63.lean": "2f8cf534f3f89b55d8537f520dfebad35e50faa252337acab3486f183a2cb9c2",
+    "lean/PolynomialCertificateUniformBitWork63.lean": "99a91eceab836a27dde802d2da46472bb1444334c67ca1a94e7506ac74708c31",
+    "lean/PolynomialPublicCertificateAccount63.lean": "95631d60dd620303dd0958b384d9da1308aa16dbf6cacc5c88e5d7ca4e1ca09b",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e"
+  },
+  "boundary": "Postcondition stage only. Other checked factorizer/host categories remain mixed and the whole-host source correspondence and uniform bit-work theorem remain open."
+}

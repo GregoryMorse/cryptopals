@@ -49,6 +49,12 @@ non-field overhead is at most 95,232 bit positions beyond the previously
 proved Rabin field cap. This is a component proof; outer certificate checks,
 other factorizer categories, and the full host join remain open.
 
+That bit account now extends through the accepted public postcondition:
+reconstruction list cells are charged at 1,024 bit positions each and joined
+with the previously checked reconstruction/trim bit work. The resulting Lean
+`postconditionBitCap(d)` applies to admitted degree `d <= 4`. The other
+factorizer and host categories are still the challenge-63 closure gate.
+
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |

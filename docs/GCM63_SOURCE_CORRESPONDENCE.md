@@ -261,6 +261,23 @@ other host factorizer work, or all Python/C# runtime machinery. The joined
 challenge-63 host account still contains mixed units, and its source-loop
 correspondence remains open. The seven-result checkpoint remains 1 of 7.
 
+## Public postcondition bit-work join
+
+`PolynomialPublicCertificateUniformBitWork63` now lifts the accepted Rabin
+certificate bound through repeated schoolbook reconstruction and the final
+canonical trim. It charges each reconstruction list-cell visit at a
+conservative 1,024 bit positions, combines those visits with the already
+checked field and zero-comparison bit charges, and proves a single
+`postconditionBitCap(d)` for every accepted polynomial of degree `d <= 4`.
+The checked result is the same public factorization postcondition used by the
+host route. Lean 4.35.0-rc3 compiles the theorem and exact-name axiom audit
+under `-M 2048`; only standard axioms occur.
+
+This completes a uniform account for this *postcondition stage*, not for the
+whole checked factorizer. The source-shaped host ledger still contains other
+mixed categories and its complete source correspondence remains unproved.
+Challenge 63 remains open; the seven-result checkpoint remains 1 of 7.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in
