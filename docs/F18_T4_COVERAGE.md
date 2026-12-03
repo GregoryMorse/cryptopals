@@ -300,6 +300,13 @@ The former library-sort mismatch now has a manual host route in both
 Python and C#. The Challenge 63 attacks use it, while the library route is
 retained and compared in differential checks. The manual route follows the
 Lean insertion-sort decision order for square-free layers and factor
-entries; root extraction reads the already sorted factors. Native
-array-list insertion shifts and the remaining list/control operations
-still need a uniform bit-cost account before F18-T4 closes.
+entries; root extraction reads the already sorted factors. Final factor
+insertion shifts now have an explicit charge below; square-free insertion
+and the remaining list/control operations still need a uniform bit-cost
+account before F18-T4 closes.
+
+## Manual array insertion charge (2026-12-03)
+
+`PolynomialManualArraySortBitWork63` follows the checked final factor insertion decisions and counts each key comparison and array entry shifted by insertion. Its sorted output equals `PolynomialFinalSort63.sort`. Assigning 1,024 bit positions per bounded comparison or shifted factor entry gives at most 32,768 charged bit positions for the admitted degree-four factor list. Lean 4.35.0-rc3 passes with `-M 2048`; nine exact-name axiom checks show only `propext`, `Classical.choice`, and `Quot.sound`. Receipt: `benchmarks/polynomial-manual-array-sort-bit-work63-proofs.json`.
+
+This is an explicit abstract bit-position charge for the final factor insertion route, not a measured runtime bound or a proof of Python/C# machine-level allocation cost. Square-free layer insertion, other list/control categories, source operational correspondence, and the complete uniform host bound remain open. Whole-result progress remains 1/7.

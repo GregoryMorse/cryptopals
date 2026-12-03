@@ -163,8 +163,10 @@ outputs. Both full host runs recover the same two candidates and accepted
 forgery with the manual route.
 
 The manual insertion algorithms align the sort decision order with Lean.
-Their Python/C# array-list insertion shifts still require a conservative
-bit-cost account; the Lean cons-cell trace alone does not price native
-array movement. Other source-loop and list/control costs also need one
-uniform bit-work convention. This is algorithmic source correspondence,
+The final factor insertion route now has a conservative comparison/array-shift
+bit-position charge under an explicit bounded-payload convention.
+Square-free insertion and other source-loop/list-control costs still need
+one uniform bit-work convention. This is algorithmic source correspondence,
 not a verified AST-level refinement. The seven-result count stays 1/7.
+
+The final factor manual insertion route now has a Lean comparison/shift trace and a 32,768 bit-position charge for at most four factors under a declared 1,024-position per-operation model (`PolynomialManualArraySortBitWork63`). This models bounded key inspection and entry movement, not runtime allocation or the entire factorizer. Square-free insertion and other source list/control costs still prevent a uniform whole-route cap.

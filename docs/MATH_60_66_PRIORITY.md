@@ -12,6 +12,9 @@ Challenge 63 now has one AES-generated, admitted transcript theorem that
 joins the checked factorizer, candidate scan, true-key recovery, charged
 forge, and full-tag receiver acceptance. Python and C# use the corresponding
 manual factor-sort route; their library route remains checked separately.
+A Lean trace now counts final factor-sort comparisons and array shifts, with a
+degree-four cap of 32,768 charged bit positions. This is one host-cost
+component, not a whole-result closure.
 The host cap still mixes bit-position and list/control units, and full
 source-loop operational correspondence remains open.
 

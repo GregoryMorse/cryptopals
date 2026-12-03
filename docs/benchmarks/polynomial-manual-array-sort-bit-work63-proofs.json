@@ -1,0 +1,39 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  9,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Challenge 63 manual final factor insertion sort comparison and array-shift trace",
+    "claim":  "Output equals the checked final factor sort. Under an explicit 1024-bit-position charge per key comparison or shifted entry, a degree-four factor list costs at most 32768 bit positions.",
+    "limits":  [
+                   "The per-operation cost is an abstract bounded-payload convention, not a measured or machine-verified Python/C# runtime.",
+                   "Square-free layer sorting, remaining list/control work, and full host-source correspondence are separate obligations."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialManualArraySortBitWork63.insert_result",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.insert_comparisons_le",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.insert_shifted_le",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.sort_result",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.sort_length",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.sort_comparisons_le_square",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.sort_shifted_le_square",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.array_sort_bit_charge_le_square",
+                         "Cryptopals.PolynomialManualArraySortBitWork63.chosen_factor_array_sort_bit_cap"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialManualArraySortBitWork63":  {
+                                                                           "sourceSha256Lf":  "49a39008634f74e59826b5f863df3a8aef85da93299e6e4c4fa95c373b7becef",
+                                                                           "objectSha256":  "0a75b901d5eb3935c82f982d94866342e7e12db2af99cc0bc5d5772f23789dd6"
+                                                                       },
+                                "AuditPolynomialManualArraySortBitWork63":  {
+                                                                                "sourceSha256Lf":  "0c9a3cd3b0267d553f80b4257ec52bbf153699a4c789cb6da8eaf4338e6a91cd",
+                                                                                "objectSha256":  "0e47428a86e95a7f5bff2861a4acf2be934572bd506978b6acfe2960c116e0c4"
+                                                                            }
+                            },
+    "memoryNote":  "Both modules compiled serially with -M 2048 and warningAsError; OS peak RAM was not measured."
+}
