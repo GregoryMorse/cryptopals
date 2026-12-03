@@ -14,7 +14,15 @@ algorithmic. Challenge 61 now has a Lean-checked deterministic
 admitted-input generator, selected local-log reconstruction, and
 cross-prime CRT result. The selected public signature equation is also
 Lean-checked, as are the private inverse, all-residue roundtrip and
-fixed-input ECDSA four-choice coordinate join. A counted first-match companion now proves both scan outputs equal the source selector and charges every candidate admission plus the four sieves at most 20,341,143,296 mixed units, including rejected candidates. This is not a full bit-work bound: pair-list construction, later arithmetic, and bit-level primitive charges are outside that count. The selected local-search collections now add a checked 8,856 abstract table/search steps, yielding a 20,341,152,152 mixed-unit stage cap. Complete bit-work accounting and source adoption remain.
+fixed-input ECDSA four-choice coordinate join. The source-equivalent
+first-match scan and admission/sieve checks have a 20,341,143,296 mixed-unit
+cap; the selected local collections add 8,856 abstract steps. A separate
+bit-priced scan returns the same source selector outputs and bounds modular
+power and trial-division work by 7,962,973,463,966,400 bit positions,
+including rejected pairs. Pair-list and candidate construction, Boolean
+administration, local-search arithmetic, CRT, private inverse, curve work,
+and Python/C# source adoption remain outside that bit-price theorem.
+Challenge 61 is still open.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved

@@ -5,6 +5,30 @@ mathematical components; the full F16 result is pending.
 
 
 
+
+## Source-equivalent scan bit-price checkpoint (2026-12-03)
+
+`RSA61PowerBitWork.bit_counted_matches_source` proves that the
+bit-priced binary power returns the same residue as the source routine.
+Its explicit recurrence charges schoolbook multiplication, quadratic
+remainder work, each base reduction and loop administration. The base may
+have 256 bits (the fixed signature exceeds 128 bits), while the candidate
+modulus and exponent have at most 128 bits. `RSA61TrialBitWork` prices every
+possible small-prime divisor position, including short-circuited tests.
+`RSA61AdmissionBitWork` reproduces the complete admission Boolean and
+bounds its modular powers and factor trial divisions by 3,973,535,400
+bit positions per candidate. `RSA61FindBitWork` proves that both bit-priced
+first-match scans return `firstP` and `firstQ` and that those operations,
+plus the four small-prime sieve passes, cost at most
+7,962,973,463,966,400 bit positions across all generated pairs. The
+12-name `AuditRSA61FindBitWork` passes Lean 4.35.0-rc3 with `-M 2048`,
+warnings as errors and only standard axioms.
+
+This is deliberately a **partial bit-work theorem**. It does not charge
+pair-list construction, candidate products, Boolean administration,
+local-search group arithmetic, CRT, private inverse or curve operations.
+It does not establish Python/C# adoption or close challenge 61.
+
 ## Selected scan and local-search stage cap (2026-12-03)
 
 `RSA61FindWork` proves that its counted first-match scans return exactly the

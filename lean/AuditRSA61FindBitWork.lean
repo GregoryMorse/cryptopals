@@ -1,0 +1,17 @@
+import RSA61FindBitWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61ModMultiplyBitWork.mod_multiply_price_le_128
+#print axioms Cryptopals.RSA61PowerBitWork.bit_counted_matches_source
+#print axioms Cryptopals.RSA61PowerBitWork.bit_counted_cost_le_128
+#print axioms Cryptopals.RSA61LowerPowerBitWork.lower_pass_bits_value
+#print axioms Cryptopals.RSA61LowerPowerBitWork.lower_pass_bits_work_le
+#print axioms Cryptopals.RSA61TrialBitWork.divisor_step_price
+#print axioms Cryptopals.RSA61TrialBitWork.trial_factor_bit_work_le
+#print axioms Cryptopals.RSA61AdmissionBitWork.admitted_bits_value
+#print axioms Cryptopals.RSA61AdmissionBitWork.admitted_bits_work_le
+#print axioms Cryptopals.RSA61FindBitWork.p_search_bits_value
+#print axioms Cryptopals.RSA61FindBitWork.q_search_bits_value
+#print axioms Cryptopals.RSA61FindBitWork.both_scan_bit_work_le
