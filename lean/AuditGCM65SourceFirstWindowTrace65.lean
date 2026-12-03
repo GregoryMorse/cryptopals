@@ -1,0 +1,6 @@
+import GCM65SourceFirstWindowTrace65
+
+#print axioms Cryptopals.GCM65SourceFirstWindowTrace65.source_tweak_eq_emitted
+#print axioms Cryptopals.GCM65SourceFirstWindowTrace65.source_test_eq_model
+#print axioms Cryptopals.GCM65SourceFirstWindowTrace65.source_scan_queries_eq
+#print axioms Cryptopals.GCM65SourceFirstWindowTrace65.source_scan_queries_count

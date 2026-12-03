@@ -675,3 +675,24 @@ summary are pinned in
 This removes the missing source route for the reference-cache semantics.
 The source-to-certified-policy trace and whole-run work join remain open;
 challenge 65 remains the third item in the seven-result queue.
+
+## First-window Gray query trace (2026-12-03)
+
+`GCM65SourceFirstWindowTrace65.source_scan_queries_eq` proves that, for every
+validated window of width at most 17, the source-shaped running Gray XOR and
+the finite controller emit the same ordered first-window tweak list and stop
+on the same modeled accept/rank test. `source_scan_queries_count` gives the
+exact controller query count. The existing `scan_correct` theorem ensures
+that, under its correct-observation and retained-key premises, this first
+window finds an accepted rank-advancing tweak; the host's later strided
+starts are then unreachable on that mathematical route. The four-name
+Lean 4.35.0-rc3 audit passed at `-M 2048` with standard axioms only. Hashes
+and theorem names are in
+`benchmarks/gcm65-source-first-window-trace65-proofs.json`.
+
+The remaining host refinement is specific: prove that the Python/C#
+preferred-or-fixed selector produces the validated window on every active
+state, and that its mutable `knowledge` rank callback equals the modeled
+`improves` predicate. Then compose the remaining source costs into one
+whole-run bound. This receipt does not raise the seven-result count above
+2/7.

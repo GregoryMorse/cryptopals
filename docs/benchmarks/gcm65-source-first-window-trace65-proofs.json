@@ -1,0 +1,27 @@
+{
+  "status": "checked first-window source-shaped query trace within open challenge 65",
+  "lean_version": "4.35.0-rc3",
+  "memory_option": "-M 2048",
+  "warning_option": "-DwarningAsError=true",
+  "theorems": [
+    "Cryptopals.GCM65SourceFirstWindowTrace65.source_tweak_eq_emitted",
+    "Cryptopals.GCM65SourceFirstWindowTrace65.source_test_eq_model",
+    "Cryptopals.GCM65SourceFirstWindowTrace65.source_scan_queries_eq",
+    "Cryptopals.GCM65SourceFirstWindowTrace65.source_scan_queries_count"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "For every certified Window, the source-shaped running Gray XOR and modeled accept/rank test yield the exact finite-controller first-window query list and count. The imported scan_correct theorem gives first-window success under a correct oracle and retained candidate invariant.",
+  "remaining": "The actual Python/C# source selector and mutable rank-callback knowledge must be refined to a certified WindowChoice and its modeled improves predicate. The whole source work sum remains open.",
+  "normalized_source_sha256": {
+    "lean/GCM65SourceFirstWindowTrace65.lean": "8d50cd5251926ebab66f735b3abd6e3ec252db887bf2ab0a8e368fae8b1da926",
+    "lean/AuditGCM65SourceFirstWindowTrace65.lean": "3d487cea4a2bc140694a00c47487cc48582bbefe449028057188fe595e2bfc6c",
+    "lean/GCM65ParametricControllerQueryTrace65.lean": "27242dd057dad44282de93485dfe755e36b8f6ef3ffd3b1ad19fbf7fcc588676",
+    "lean/GCM64VariableWindow.lean": "c34fe4e9397a5a19c357587c354fb23355bfaee06621be0b8a7a36b0bcfafa27",
+    "Python/Set8/Solution8_64.py": "8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3",
+    "CSharp/Set8/Solution8_64.cs": "9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65"
+  }
+}
