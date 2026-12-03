@@ -43,6 +43,17 @@ def product(*factors):
     return result
 
 
+def test_manual_rabin_targets_match_set_reference() -> None:
+    candidates = (
+        (7, 1),
+        (7, 1, 1),
+        product((7, 1), (9, 1)),
+        (1, 1, 0, 1),
+    )
+    for value in candidates:
+        assert is_irreducible(value, manual_controls=True) == is_irreducible(value)
+
+
 @pytest.mark.parametrize("multiplicity", (2, 3, 4, 6, 7))
 def test_square_free_radical_retains_each_factor_once(multiplicity):
     linear = (0x1234, 1)

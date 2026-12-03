@@ -366,13 +366,13 @@ internal static class Gf128
         throw new ArithmeticException("Complete trace basis failed to split equal-degree factors.");
     }
 
-    public static bool IsIrreducible(UInt128[] value)
+    public static bool IsIrreducible(UInt128[] value, bool manualControls = false)
     {
         value = Monic(Trim(value));
         int degree = value.Length - 1;
         if (degree < 1)
             return false;
-        HashSet<int> primes = [];
+        List<int> primes = [];
         int remaining = degree;
         for (int divisor = 2; divisor <= remaining / divisor; divisor++)
             if (remaining % divisor == 0)
@@ -383,20 +383,35 @@ internal static class Gf128
             }
         if (remaining > 1)
             primes.Add(remaining);
-        HashSet<int> checkSteps = primes.Select(prime => degree / prime).ToHashSet();
+        List<int> checkSteps = [];
+        foreach (int prime in primes)
+            checkSteps.Add(degree / prime);
+        HashSet<int>? fastSteps = manualControls ? null : checkSteps.ToHashSet();
         UInt128[] x = Mod([0, 1], value);
         UInt128[] frobenius = x;
         for (int step = 1; step <= degree; step++)
         {
             frobenius = Frobenius(frobenius, value);
-            if (checkSteps.Contains(step) && !IsOne(Gcd(value, Add(frobenius, x))))
+            bool targeted = false;
+            if (manualControls)
+            {
+                foreach (int target in checkSteps)
+                    if (target == step)
+                    {
+                        targeted = true;
+                        break;
+                    }
+            }
+            else
+                targeted = fastSteps!.Contains(step);
+            if (targeted && !IsOne(Gcd(value, Add(frobenius, x))))
                 return false;
         }
         return frobenius.SequenceEqual(x);
     }
 
     internal static bool CertifiesFactorization(UInt128[] value,
-        PolynomialFactorization result)
+        PolynomialFactorization result, bool manualControls = false)
     {
         if (value.Length == 0 || !Trim(value).SequenceEqual(value) ||
             result.LeadingCoefficient != value[^1])
@@ -409,7 +424,7 @@ internal static class Gf128
                 (long)factor.Multiplicity * degree > remainingDegree ||
                 !Trim(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
                 !Monic(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
-                !IsIrreducible(factor.Coefficients))
+                !IsIrreducible(factor.Coefficients, manualControls))
                 return false;
             remainingDegree -= factor.Multiplicity * degree;
         }
@@ -433,7 +448,7 @@ internal static class Gf128
                     StringComparer.Ordinal)
                 .ToArray();
         PolynomialFactorization result = new(value[^1], ordered);
-        if (!CertifiesFactorization(value, result))
+        if (!CertifiesFactorization(value, result, manualSort))
             throw new ArithmeticException("Factorization postcondition failed.");
         return result;
     }

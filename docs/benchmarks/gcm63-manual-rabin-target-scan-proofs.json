@@ -1,0 +1,42 @@
+{
+  "scope": "Challenge 63 manual Rabin target scans in the factor certificate",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.RabinManualTargetScan63.manual_with_work_result",
+    "Cryptopals.RabinManualTargetScan63.manual_scan_le_counted_rounds",
+    "Cryptopals.PolynomialCertificateManualRabinScan63.accepted_manual_scan_le_degree_square",
+    "Cryptopals.PolynomialCertificateManualRabinScan63.accepted_manual_scan_bit_le_four"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "maxAcceptedDegree": 4,
+  "targetVisitCap": 32,
+  "bitPositionsPerVisit": 32,
+  "targetComparisonBitPositionCap": 1024,
+  "pythonFocused": "23 passed in 10.89s",
+  "csharpFocused": "--gcm63-factor-check passed",
+  "pythonFullExitCode": 0,
+  "csharpFullExitCode": 0,
+  "observedCandidates": 2,
+  "observedRecoveredKey": "9e1b13854681f2f641daf1e1ecdc8563",
+  "freshPacketAccepted": true,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "Python/Set8/gf128.py": "22946554af468ce7fcc3dee0f686a71a6a48d5f0da7746d33829895483507072",
+    "CSharp/Set8/Gf128.cs": "b070315bdc407fc6397397be814e375aab5aacb980dad67e8f80b307ea554ca8",
+    "tests/test_gf128_factorization.py": "ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86",
+    "CSharp/Set8/Checks.cs": "6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e",
+    "lean/RabinManualTargetScan63.lean": "6c0d01a7684ae89a2ffed2bc104f55f05be6f407faae9d6ed44591d525245bb8",
+    "lean/AuditRabinManualTargetScan63.lean": "270f37937775ed7b1848dc52c94dcfb84bd1bc2f75e2b76c06e77ab58ca69f7f",
+    "lean/PolynomialCertificateManualRabinScan63.lean": "45fd24e5d8b5cc37184acd57a39199296d85b812cf2df87ef843218afe401e12",
+    "lean/AuditPolynomialCertificateManualRabinScan63.lean": "7b38cde4f1c52653e9ae2451be3323c3c93085a1d1f5c83d0e6dcfb4ab4f01bc"
+  },
+  "boundary": "This proves manual target membership, early-exit scan work, and accepted-factor aggregation. Prime-discovery integer arithmetic and other mixed control/list charges remain outside a uniform whole-host bit-work certificate."
+}

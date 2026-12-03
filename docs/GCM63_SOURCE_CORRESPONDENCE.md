@@ -14,11 +14,11 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 | CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
-| Python/Set8/gf128.py | f3b93e084f0f77cf84e53b75b4833ddfc36f36be448155def0d11d8de8f3dd93 |
-| CSharp/Set8/Gf128.cs | 9769f7d1d8dfffacb38b831c43a9937c8a02a73214aeddff7e0042d588beb280 |
+| Python/Set8/gf128.py | 22946554af468ce7fcc3dee0f686a71a6a48d5f0da7746d33829895483507072 |
+| CSharp/Set8/Gf128.cs | b070315bdc407fc6397397be814e375aab5aacb980dad67e8f80b307ea554ca8 |
 | tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
-| CSharp/Set8/Checks.cs | 83ba0743d9a4bc94246f6008ffe3143e281a4759719277867faeb4eeb38be31f |
-| tests/test_gf128_factorization.py | ef1f0d77df03a42545b29fc774c69677529fd4cdea903b42b219b6e53ec78b54 |
+| CSharp/Set8/Checks.cs | 6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e |
+| tests/test_gf128_factorization.py | ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86 |
 
 ## Mathematical mapping
 
@@ -213,3 +213,30 @@ factorization suite passed 22 tests; C#'s factor check passed; both full
 8.63 runs still found two candidates and accepted the same fresh packet.
 The cap is a separate bit-work component pending a uniform host-work join.
 Challenge 63 remains open and the seven-result checkpoint remains 1 of 7.
+
+## Manual Rabin certificate target scans
+
+The factor certificate now passes its manual-route setting to Rabin's
+irreducibility test. Python and C# build prime divisors and target steps in
+increasing list order. On the manual route they scan that list with an
+explicit comparison and early exit at every Frobenius step. The default
+reference route retains set/HashSet target membership. The same source
+certificate and full challenge result were checked in both modes.
+
+`RabinManualTargetScan63.manual_with_work_result` proves that this explicit
+scan returns the existing checked Rabin result for every modulus and target
+list. Its work trace counts visits on both successful and unsuccessful
+scans and is at most the checked short-circuit round count times the target
+list length. `PolynomialCertificateManualRabinScan63` lifts this result to
+every accepted factor: total visits are at most `2*d^2`, so at most 32 for
+the admitted degree-four input. At 32 bit positions per source integer
+comparison, the accepted certificate's target scans cost at most 1,024 bit
+positions. The two modules and their exact-name audits compile under Lean
+4.35.0-rc3 with `-M 2048`, using standard Lean axioms only.
+
+Python's 23 focused factorization/manual-sort tests passed; the C# factor
+check passed. Both full 8.63 runs still found two candidates, recovered
+`9e1b13854681f2f641daf1e1ecdc8563`, and accepted the fresh packet.
+Native small-integer remainder/division in trial-prime discovery and other
+remaining control/list operations still need a uniform whole-host account.
+Challenge 63 remains open; the seven-result checkpoint remains 1 of 7.

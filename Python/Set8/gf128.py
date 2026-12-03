@@ -197,7 +197,9 @@ class PolynomialFactorization:
         return result
 
 
-def certifies_factorization(value: Polynomial, result: PolynomialFactorization) -> bool:
+def certifies_factorization(
+    value: Polynomial, result: PolynomialFactorization, *, manual_controls: bool = False
+) -> bool:
     """Check a factor list independently of the algorithm that produced it."""
     value = poly(value)
     if not value or result.leading_coefficient != value[-1]:
@@ -211,7 +213,7 @@ def certifies_factorization(value: Polynomial, result: PolynomialFactorization) 
             or factor.multiplicity * degree > remaining_degree
             or poly(factor.coefficients) != factor.coefficients
             or poly_monic(factor.coefficients) != factor.coefficients
-            or not is_irreducible(factor.coefficients)
+            or not is_irreducible(factor.coefficients, manual_controls=manual_controls)
         ):
             return False
         remaining_degree -= factor.multiplicity * degree
@@ -420,29 +422,43 @@ def equal_degree_factorization(
     raise ArithmeticError("complete trace basis failed to split equal-degree factors")
 
 
-def is_irreducible(value: Polynomial) -> bool:
+def is_irreducible(
+    value: Polynomial, *, manual_controls: bool = False
+) -> bool:
     """Rabin's criterion over GF(2^128), with no probabilistic primality test."""
     value = poly_monic(poly(value))
     degree = poly_degree(value)
     if degree < 1:
         return False
-    prime_divisors: set[int] = set()
+    prime_divisors: list[int] = []
     remaining = degree
     divisor = 2
     while divisor * divisor <= remaining:
         if remaining % divisor == 0:
-            prime_divisors.add(divisor)
+            prime_divisors.append(divisor)
             while remaining % divisor == 0:
                 remaining //= divisor
         divisor += 1
     if remaining > 1:
-        prime_divisors.add(remaining)
-    check_steps = {degree // prime for prime in prime_divisors}
+        prime_divisors.append(remaining)
+    check_steps: list[int] = []
+    for prime in prime_divisors:
+        check_steps.append(degree // prime)
+    fast_steps = None if manual_controls else set(check_steps)
     x = poly_mod((0, 1), value)
     frobenius = x
     for step in range(1, degree + 1):
         frobenius = _frobenius_mod(frobenius, value)
-        if step in check_steps and poly_gcd(value, poly_add(frobenius, x)) != (1,):
+        if manual_controls:
+            targeted = False
+            for target in check_steps:
+                if target == step:
+                    targeted = True
+                    break
+        else:
+            assert fast_steps is not None
+            targeted = step in fast_steps
+        if targeted and poly_gcd(value, poly_add(frobenius, x)) != (1,):
             return False
     return frobenius == x
 
@@ -484,7 +500,7 @@ def factor_polynomial(
             )
         )
     result = PolynomialFactorization(value[-1], sorted_factors)
-    if not certifies_factorization(value, result):
+    if not certifies_factorization(value, result, manual_controls=manual_sort):
         raise ArithmeticError("factorization postcondition failed")
     return result
 

@@ -32,6 +32,11 @@ The cubic EDF exponent is now constructed by an alternating-bit loop in
 both hosts. Lean proves exact equality to the quotient formula and a
 6,500,352 bit-position cap across all admitted selector splits and buckets.
 The complete host account still needs a uniform join and source review.
+The challenge 63 proof route now uses an explicit ordered-list Rabin target
+scan in Python and C#, while retaining set lookup as the reference route.
+Lean proves equivalent results and at most 32 accepted-factor target visits,
+charged at most 1,024 bit positions on the degree-four input. Prime trial
+integer arithmetic and other host categories remain for the full cost join.
 
 ## Seven-result checkpoint
 

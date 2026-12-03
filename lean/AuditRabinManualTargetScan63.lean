@@ -1,0 +1,12 @@
+import RabinManualTargetScan63
+
+#check Cryptopals.RabinManualTargetScan63.scan_targets_result
+#check Cryptopals.RabinManualTargetScan63.scan_targets_work_le
+#check Cryptopals.RabinManualTargetScan63.manual_run_eq
+#print axioms Cryptopals.RabinManualTargetScan63.scan_targets_result
+#print axioms Cryptopals.RabinManualTargetScan63.scan_targets_work_le
+#print axioms Cryptopals.RabinManualTargetScan63.manual_run_eq
+#check Cryptopals.RabinManualTargetScan63.manual_with_work_result
+#print axioms Cryptopals.RabinManualTargetScan63.manual_with_work_result
+#print axioms Cryptopals.RabinManualTargetScan63.manual_with_work_le
+#print axioms Cryptopals.RabinManualTargetScan63.manual_scan_le_counted_rounds

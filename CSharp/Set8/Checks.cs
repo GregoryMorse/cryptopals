@@ -825,6 +825,10 @@ internal static class Set8Checks
         Check(trace == 1, "quadratic trace-one coefficient");
         UInt128[] first = [top, 1, 1], second = [top ^ 1, 1, 1], root = [7, 1];
         Check(Gf128.IsIrreducible(first) && Gf128.IsIrreducible(second), "irreducible quadratics");
+        foreach (UInt128[] value in new UInt128[][]
+            { root, first, second, Product([7, 1], [9, 1]), [1, 1, 0, 1] })
+            Check(Gf128.IsIrreducible(value, manualControls: true) ==
+                Gf128.IsIrreducible(value), "manual and set Rabin targets agree");
         UInt128[] input = Product([5], root, root, root, first, first, second);
         PolynomialFactorization result = Gf128.FactorPolynomial(input);
         PolynomialFactorization manual = Gf128.FactorPolynomial(input, manualSort: true);
@@ -837,7 +841,9 @@ internal static class Set8Checks
             "manual and library factor ordering agree");
         Check(result.LeadingCoefficient == 5 && result.Factors.Length == 3 &&
             result.Reconstruct().SequenceEqual(input) &&
-            Gf128.CertifiesFactorization(input, result), "full polynomial reconstruction");
+            Gf128.CertifiesFactorization(input, result) &&
+            Gf128.CertifiesFactorization(input, manual, manualControls: true),
+            "full polynomial reconstruction");
         UInt128[] smallLinear = [7, 1];
         PolynomialFactorization extraZero = new(1,
             [new(smallLinear, 1), new([9, 1], 0)]);
