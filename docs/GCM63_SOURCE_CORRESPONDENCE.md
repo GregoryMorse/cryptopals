@@ -321,6 +321,30 @@ A complete Python/C# source-loop correspondence audit and a defensible
 practical whole-route bound are still missing. Challenge 63 remains open;
 the seven-result checkpoint remains 1 of 7.
 
+## Whole accounted byte-route bit join
+
+`PolynomialCheckedSourceEdfUniformBitWork63` now prices the cached-bucket EDF
+tree without conflating list cells with quotient division bit work. The charge
+is lifted through every DDF bucket and square-free layer. Its exact-name Lean
+audit reports only standard axioms at `-M 2048`.
+
+`PolynomialCheckedRouteUniformBitWork63` joins that EDF charge to the other
+twelve checked-route terms. On the chosen six-coefficient polynomial it proves
+both the accepted manual factorization result and an accounted upper bound of
+`2,544,558,736,400,011` bit positions. `GCM63ByteUniformAccountedWork63`
+then adds raw-byte framing and the accepted root-remainder checks, preserves
+the computed host candidates, and proves an accounted byte-route bound of
+`2,544,559,959,752,847` bit positions for the admitted 9-byte AAD and two
+48-byte transcripts. Both joins compile with Lean 4.35.0-rc3, `-M 2048`, and
+standard axioms only.
+
+These are conservative costs of specified source-shaped operations, not a
+measurement of execution time. The worst-case selector bound dominates them.
+The final AES capture/forge theorem has not yet been joined to this new
+uniform charge on one transcript, and complete Python/C# source-loop
+correspondence remains to be audited. Challenge 63 therefore remains open;
+the seven-result checkpoint remains 1 of 7.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in

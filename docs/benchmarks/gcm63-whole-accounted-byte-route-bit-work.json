@@ -1,0 +1,38 @@
+{
+  "scope": "Challenge 63 whole accounted checked polynomial route plus raw-byte framing and root validation",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.PolynomialCheckedSourceEdfUniformBitWork63.checked_source_edf_bit_charge_le_degree",
+    "Cryptopals.PolynomialCheckedRouteUniformBitWork63.chosen_full_accounted_result_and_numeric_bits",
+    "Cryptopals.GCM63ByteUniformAccountedWork63.chosen_byte_uniform_result_and_cap"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "accountedCheckedRouteTerms": 13,
+  "totalCheckedRouteTerms": 13,
+  "maxAcceptedDegree": 4,
+  "rawCoefficientLength": 6,
+  "chosenPolynomialBitPositionCap": 2544558736400011,
+  "rawByteAndRootValidatedBitPositionCap": 2544559959752847,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedSourceEdfUniformBitWork63.lean": "eec1c5e8478175d1056a3da7e0ef0990a93442844e60ee4b2959696182d840f2",
+    "lean/AuditPolynomialCheckedSourceEdfUniformBitWork63.lean": "365e1151f894e440c4d286ef351db3dba4f660a7e88c29687dbda02f031595bd",
+    "lean/PolynomialCheckedRouteUniformBitWork63.lean": "2a2c7f85c5bc4b15f824d9014ff4444918803b6a36ad82586fa805959f15b3cb",
+    "lean/AuditPolynomialCheckedRouteUniformBitWork63.lean": "dbcc7639df616eb0612236516e25164906cfba426a4084383e1f59638c2d62f0",
+    "lean/GCM63ByteUniformAccountedWork63.lean": "a891211404821309a03300a665577cd202a4fefa7ebaa2a0507cf9d0e5973853",
+    "lean/AuditGCM63ByteUniformAccountedWork63.lean": "5fb565efca51fb2013e87b77c3eff730ddc28e82f373c9de389338ba1ae64b98",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e",
+    "Python/Set8/Solution8_63.py": "f968845bc104ba9638fff7d178b191c9ffe65308fdbbc65cd53e2a757da75f0e",
+    "CSharp/Set8/Solution8_63.cs": "84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8"
+  },
+  "boundary": "This is a conservative mathematical account for specified source-shaped operations. AES capture/recovery/forgery costs have not been joined to this charge on one transcript. Full Python/C# source-loop coverage and practical tightness remain open."
+}

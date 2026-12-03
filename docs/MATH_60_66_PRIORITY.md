@@ -8,66 +8,31 @@ cross-challenge audit gates.
 
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
-Challenge 63 now has one AES-generated, admitted transcript theorem that
-joins the checked factorizer, candidate scan, true-key recovery, charged
-forge, and full-tag receiver acceptance. Python and C# use the corresponding
-manual factor-sort route; their library route remains checked separately.
-A Lean trace now joins key scanning, key construction, comparisons, and
-array shifts for the manual final factor sort, with a degree-four cap of
-94,208 charged bit positions. The recursive square-free layer sort adds at
-most 45,056 under the same bounded-operation convention. Lean joins both
-manual sorts at 139,264 bit positions for the admitted degree-four input.
-Other host categories and source correspondence remain open.
-The host root-validation loop now has a checked source-shaped remainder
-trace. On the admitted raw-byte input, it preserves the candidate blocks
-and adds at most 1,220,644,356 bit positions for up to four divisions and
-the projection copy. The combined host cap is 2,544,557,021,954,806
-mixed units. Other host categories still mix bit positions and
-list/control units, and full source-loop correspondence remains open.
-The certificate multiplicity guard is now a source-level product comparison
-in Python and C#, matching the audited Lean division-free predicate; focused
-and full host runs pass. This removes one source-to-cost discrepancy without
-changing the 1/7 closure count.
-The cubic EDF exponent is now constructed by an alternating-bit loop in
-both hosts. Lean proves exact equality to the quotient formula and a
-6,500,352 bit-position cap across all admitted selector splits and buckets.
-The complete host account still needs a uniform join and source review.
-The challenge 63 proof route now uses an explicit ordered-list Rabin target
-scan in Python and C#, while retaining set lookup as the reference route.
-Lean proves equivalent results and at most 32 accepted-factor target visits,
-charged at most 1,024 bit positions on the degree-four input. Prime trial
-integer arithmetic and other host categories remain for the full cost join.
-The manual factor-gathering and root-remainder checks are now explicit
-early-exit loops in both hosts; the existing Lean root-validation trace
-preserves their result and charges at most 1,220,644,356 bit positions.
 
-The accepted Rabin factor-certificate stage now also has a uniform
-bit-position account: its trial-prime control/list work is at most 92
-operations and its manual target scans at most 32 comparisons on the admitted
-degree-four input. With conservative 32-bit source charges, the combined
-non-field overhead is at most 95,232 bit positions beyond the previously
-proved Rabin field cap. This is a component proof; outer certificate checks,
-other factorizer categories, and the full host join remain open.
+Challenge 63 now has a Lean-checked uniform bit-position account for all
+thirteen terms of the checked polynomial route. The chosen six-coefficient
+polynomial has an accepted manual factorization result and an accounted cap
+of 2,544,558,736,400,011 bit positions. The admitted raw-byte framing and
+root-remainder checks preserve the host candidate result and lift the bound
+to 2,544,559,959,752,847. Both exact-name audits pass on Lean 4.35.0-rc3
+with `-M 2048` and standard axioms only. This is a conservative specified
+operation account, dominated by the worst-case selector; it is not a measured
+runtime or proof that this upper bound is practically tight.
 
-That bit account now extends through the accepted public postcondition:
-reconstruction list cells are charged at 1,024 bit positions each and joined
-with the previously checked reconstruction/trim bit work. The resulting Lean
-`postconditionBitCap(d)` applies to admitted degree `d <= 4`. The other
-factorizer and host categories are still the challenge-63 closure gate.
-
-A five-stage challenge-63 subledger now charges normalization,
-square-free work, distinct-degree field work, its source/output cells, and
-the accepted public postcondition in one bit-position convention. The other
-eight terms of the checked-route ledger, additional root validation, and
-complete host source correspondence are not yet discharged. This changes
-component coverage but not the 1-of-7 whole-result count.
+The full challenge-63 result is still open. The new uniform byte-route charge
+must be joined to the AES capture, candidate recovery, accepted fresh packet
+and forge charges on one transcript. The Python/C# manual route still needs a
+complete source-loop correspondence audit, including any uncharged host
+control. The seven-result count advances only when those gates are met.
+F07 (challenges 47-48) remains open separately. F22-F28 are release and
+cross-challenge audit gates.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Prove one uniform bit-work cap for the joined AES/host route and finish source-loop correspondence; all four named stage bounds share one accepted forged packet. |
+| 2 | 63 | Open; active | Join the new uniform byte-route charge with AES capture, recovery and forge on one accepted packet; complete source-loop correspondence and review practical tightness. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
