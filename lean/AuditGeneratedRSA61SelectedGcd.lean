@@ -1,0 +1,6 @@
+import SeparatedPrimeProducts61
+import GeneratedRSA61SelectedGcd
+
+#print axioms Cryptopals.SeparatedPrimeProducts61.coprime_products
+#print axioms Cryptopals.SeparatedPrimeProducts61.doubled_products_gcd_two
+#print axioms Cryptopals.GeneratedRSA61SelectedGcd.selected_predecessor_gcd_two

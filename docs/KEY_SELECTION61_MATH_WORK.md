@@ -27,9 +27,13 @@ the local exponent to be coprime to the period. Its odd-exponent corollary
 is instantiated for every admitted generated prime by
 `GeneratedRSA61OddLogs.admitted_unit_power_odd`. Its three-name audit also
 passes under the pinned Lean toolchain and `-M 2048`, with standard axioms
-only. The remaining cross-prime CRT gate must prove the two generated
-predecessors have gcd exactly 2, then apply their now-proved odd local
-exponents.
+only. `GeneratedRSA61SelectedGcd.selected_predecessor_gcd_two` now proves the
+two actual first-match predecessors have gcd exactly 2, using the
+disjoint bands, prime-factor admission and a general coprime-product
+lemma. Its three-name standard-axiom audit passes with the pinned Lean
+version and `-M 2048`. The remaining cross-prime CRT gate must compose
+this gcd result with the now-proved odd local exponents and the counted
+local reconstruction outputs.
 
 This is the CRT **within each prime's factor list**. The cross-prime CRT
 of the two local exponents, selected-pair signature/public-key equation,
