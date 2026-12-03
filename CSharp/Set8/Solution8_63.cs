@@ -34,24 +34,42 @@ internal static class Solution8_63
         for (int offset = 0; offset < data.Length; offset += 16)
         {
             byte[] block = new byte[16];
+            int count = Math.Min(16, data.Length - offset);
+            for (int index = 0; index < count; index++)
+                block[index] = data[offset + index];
+            yield return block;
+        }
+    }
+
+    private static IEnumerable<byte[]> BlocksReference(byte[] data)
+    {
+        for (int offset = 0; offset < data.Length; offset += 16)
+        {
+            byte[] block = new byte[16];
             Array.Copy(data, offset, block, 0, Math.Min(16, data.Length - offset));
             yield return block;
         }
     }
 
-    private static byte[][] Input(GcmPacket packet) =>
-    [
-        .. Blocks(packet.Aad),
-        .. Blocks(packet.Ciphertext),
-        ManualGcm.LengthBlock(packet.Aad.LongLength, packet.Ciphertext.LongLength)
-    ];
+    private static byte[][] Input(GcmPacket packet, bool manualControls)
+    {
+        IEnumerable<byte[]> aadBlocks = manualControls
+            ? Blocks(packet.Aad) : BlocksReference(packet.Aad);
+        IEnumerable<byte[]> ciphertextBlocks = manualControls
+            ? Blocks(packet.Ciphertext) : BlocksReference(packet.Ciphertext);
+        byte[] length = manualControls
+            ? ManualGcm.LengthBlockManual(packet.Aad.LongLength, packet.Ciphertext.LongLength)
+            : ManualGcm.LengthBlock(packet.Aad.LongLength, packet.Ciphertext.LongLength);
+        return [.. aadBlocks, .. ciphertextBlocks, length];
+    }
 
-    private static UInt128[] Equation(GcmPacket left, GcmPacket right)
+    private static UInt128[] Equation(GcmPacket left, GcmPacket right,
+        bool manualControls = true)
     {
         if (!left.Nonce.SequenceEqual(right.Nonce) || left.Tag.Length != 16 || right.Tag.Length != 16)
             throw new ArgumentException("Need two full-tag packets under the same nonce.");
-        byte[][] leftBlocks = Input(left);
-        byte[][] rightBlocks = Input(right);
+        byte[][] leftBlocks = Input(left, manualControls);
+        byte[][] rightBlocks = Input(right, manualControls);
         if (leftBlocks.Length != rightBlocks.Length)
             throw new ArgumentException("This direct polynomial aligns equal block counts.");
         UInt128[] coefficients = new UInt128[leftBlocks.Length + 1];
@@ -105,7 +123,8 @@ internal static class Solution8_63
         else
             packets = messages.Select(message => victim.Capture(message, aad)).ToArray();
         UInt128[] candidates = Gf128.LinearRoots(
-            Equation(packets[0], packets[1]), manualSort: manualControls);
+            Equation(packets[0], packets[1], manualControls),
+            manualSort: manualControls);
         UInt128[] matching;
         if (manualControls)
         {
@@ -117,7 +136,8 @@ internal static class Solution8_63
                 foreach (GcmPacket packet in packets)
                 {
                     UInt128 currentMask = Gf128.FromBlock(packet.Tag) ^
-                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext);
+                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext,
+                            manualControls: true);
                     if (!initialized)
                     {
                         firstMask = currentMask;
@@ -138,7 +158,8 @@ internal static class Solution8_63
             matching = candidates
                 .Where(candidate => packets
                     .Select(packet => Gf128.FromBlock(packet.Tag) ^
-                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext))
+                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext,
+                            manualControls: false))
                     .Distinct().Count() == 1)
                 .Distinct()
                 .ToArray();
@@ -172,8 +193,14 @@ internal static class Solution8_63
             GcmPacket reference = ManualGcm.Encrypt(Key, Nonce, plaintext, aad, tagBits);
             GcmPacket handwritten = ManualGcm.Encrypt(Key, Nonce, plaintext, aad,
                 tagBits, manual: true);
+            UInt128 h = ManualGcm.AuthenticationKey(Key, manual: true);
             if (!reference.Ciphertext.SequenceEqual(handwritten.Ciphertext) ||
                 !reference.Tag.SequenceEqual(handwritten.Tag) ||
+                !ManualGcm.LengthBlockManual(aad.LongLength, plaintext.LongLength)
+                    .SequenceEqual(ManualGcm.LengthBlock(aad.LongLength, plaintext.LongLength)) ||
+                ManualGcm.GHash(h, aad, handwritten.Ciphertext) !=
+                    ManualGcm.GHash(h, aad, handwritten.Ciphertext,
+                        manualControls: false) ||
                 !ManualGcm.Authenticate(Key, handwritten) ||
                 !ManualGcm.Authenticate(Key, handwritten, manual: true))
                 return false;

@@ -1,0 +1,23 @@
+{
+  "scope": "Challenge 63 manual GCM framing and GHASH source alignment",
+  "pythonFocused": "7 passed in 11.14s",
+  "pythonFullExitCode": 0,
+  "csharpEpisodeExitCode": 0,
+  "csharpEpisodeIncludesManualReferenceParity": true,
+  "manualReferenceFramingParity": true,
+  "manualReferenceGhashParity": true,
+  "broadSelectedPythonRun": "interrupted during a slow later selected test; no overall pass claimed",
+  "observedCandidates": 2,
+  "observedRecoveredKey": "9e1b13854681f2f641daf1e1ecdc8563",
+  "freshPacketAccepted": true,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "Python/Set8/Solution8_63.py": "9141ef99d61986392a8037ba685194bfb5a340ddad690a692f8876d4d423e265",
+    "CSharp/Set8/Solution8_63.cs": "ea2aec8095c384029ef6852ce99041a881a01a2eff6179d2e36464c583dc21d9",
+    "Python/Set8/gcm.py": "976c4d4669370817d378acab9b435c87cd7db315f1da57336333d876d5c1203a",
+    "CSharp/Set8/Gcm.cs": "0adf819a968f4f0f320261117dc1d78dd8bcc8f5d63c9786edcfb766295ae0b9",
+    "tests/test_gcm63_manual_sort.py": "a53009525043297507bc2daaa4c7ba3ea56233f29d52d22e3f5884fe8311c67b"
+  },
+  "boundary": "Manual padding, length encoding and GHASH ordering are source-aligned. AES counter control and remaining factorizer source-loop correspondence are still under review."
+}

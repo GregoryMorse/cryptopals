@@ -36,8 +36,37 @@ internal static class ManualGcm
     {
         for (int offset = 0; offset < data.Length; offset += 16)
         {
-            byte[] block = new byte[16]; Array.Copy(data, offset, block, 0, Math.Min(16, data.Length - offset)); yield return block;
+            byte[] block = new byte[16];
+            int count = Math.Min(16, data.Length - offset);
+            for (int index = 0; index < count; index++)
+                block[index] = data[offset + index];
+            yield return block;
         }
+    }
+    private static IEnumerable<byte[]> BlocksReference(byte[] data)
+    {
+        for (int offset = 0; offset < data.Length; offset += 16)
+        {
+            byte[] block = new byte[16];
+            Array.Copy(data, offset, block, 0, Math.Min(16, data.Length - offset));
+            yield return block;
+        }
+    }
+    internal static byte[] LengthBlockManual(long aadBytes, long ciphertextBytes)
+    {
+        if (aadBytes < 0 || ciphertextBytes < 0 ||
+            aadBytes >= (1L << 61) || ciphertextBytes >= (1L << 61))
+            throw new ArgumentOutOfRangeException(nameof(aadBytes),
+                "GCM bit lengths must fit in 64 bits.");
+        ulong aadBits = (ulong)aadBytes * 8;
+        ulong ciphertextBits = (ulong)ciphertextBytes * 8;
+        byte[] length = new byte[16];
+        for (int index = 0; index < 8; index++)
+        {
+            length[7 - index] = (byte)(aadBits >> (8 * index));
+            length[15 - index] = (byte)(ciphertextBits >> (8 * index));
+        }
+        return length;
     }
     internal static byte[] LengthBlock(long aadBytes, long ciphertextBytes)
     {
@@ -46,11 +75,22 @@ internal static class ManualGcm
         BinaryPrimitives.WriteUInt64BigEndian(length.AsSpan(8, 8), checked((ulong)ciphertextBytes * 8));
         return length;
     }
-    public static UInt128 GHash(UInt128 h, byte[] aad, byte[] ciphertext)
+    public static UInt128 GHash(UInt128 h, byte[] aad, byte[] ciphertext,
+        bool manualControls = true)
     {
         UInt128 state = 0;
-        byte[] length = LengthBlock(aad.LongLength, ciphertext.LongLength);
-        foreach (byte[] block in Blocks(aad).Concat(Blocks(ciphertext)).Append(length))
+        if (manualControls)
+        {
+            foreach (byte[] block in Blocks(aad))
+                state = Gf128.Multiply(state ^ Gf128.FromBlock(block), h);
+            foreach (byte[] block in Blocks(ciphertext))
+                state = Gf128.Multiply(state ^ Gf128.FromBlock(block), h);
+            byte[] length = LengthBlockManual(aad.LongLength, ciphertext.LongLength);
+            return Gf128.Multiply(state ^ Gf128.FromBlock(length), h);
+        }
+        byte[] referenceLength = LengthBlock(aad.LongLength, ciphertext.LongLength);
+        foreach (byte[] block in BlocksReference(aad)
+            .Concat(BlocksReference(ciphertext)).Append(referenceLength))
             state = Gf128.Multiply(state ^ Gf128.FromBlock(block), h);
         return state;
     }

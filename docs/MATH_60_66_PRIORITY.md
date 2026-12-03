@@ -30,6 +30,12 @@ Python and C# now use explicit ordered candidate-mask scans and a single
 first-byte mutation on the default manual proof route. Their selectable
 reference routes agree in focused/full host checks. Byte framing, shared GCM
 control flow, and the remaining factorizer source loops are still under audit.
+The default challenge-63 GCM and equation paths now use explicit padding,
+indexed length encoding and ordered GHASH loops in both languages; the former
+library formatting routes remain selectable references. Focused Python and
+C# parity checks pass. The AES counter and remaining factorizer source-loop
+review is still open.
+
 F07 (challenges 47-48) remains open separately.
 F07 (challenges 47-48) remains open separately. F22-F28 are release and
 cross-challenge audit gates.

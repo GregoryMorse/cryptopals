@@ -18,13 +18,13 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| Python/Set8/Solution8_63.py | 2f3d7132ee385226eb1e036a0c25294109b95fa223f56034721216f39bcc0a8e |
-| CSharp/Set8/Solution8_63.cs | f6b705277bbed24a279b5bc2172218937025981cb24f094881f1f1e6f8e23779 |
-| Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
-| CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
+| Python/Set8/Solution8_63.py | 9141ef99d61986392a8037ba685194bfb5a340ddad690a692f8876d4d423e265 |
+| CSharp/Set8/Solution8_63.cs | ea2aec8095c384029ef6852ce99041a881a01a2eff6179d2e36464c583dc21d9 |
+| Python/Set8/gcm.py | 976c4d4669370817d378acab9b435c87cd7db315f1da57336333d876d5c1203a |
+| CSharp/Set8/Gcm.cs | 0adf819a968f4f0f320261117dc1d78dd8bcc8f5d63c9786edcfb766295ae0b9 |
 | Python/Set8/gf128.py | 88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80 |
 | CSharp/Set8/Gf128.cs | 496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e |
-| tests/test_gcm63_manual_sort.py | 4f9e8946e13da62019acb5283da28a96658acdd9ad4800cdf8ff2c110e7ac19c |
+| tests/test_gcm63_manual_sort.py | a53009525043297507bc2daaa4c7ba3ea56233f29d52d22e3f5884fe8311c67b |
 | CSharp/Set8/Checks.cs | 6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e |
 | tests/test_gf128_factorization.py | ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86 |
 
@@ -99,6 +99,26 @@ manual/reference parity comparison, and returns the same result. This closes
 the candidate-filter and single-byte-mutation source discrepancy. Byte
 framing, shared GCM control flow, and remaining factorizer source loops still
 need a complete correspondence audit.
+
+## Manual padding, length encoding, and GHASH order
+
+The default Python and C# GCM proof routes now copy each partial block into
+an explicit 16-byte zero-padded buffer, write both 64-bit bit lengths by
+indexed shifts, and fold AAD blocks, ciphertext blocks, then the length block
+in that order. The challenge-63 equation builder uses the same manual
+padding/length route and indexes the aligned block lists directly. Each
+language retains the earlier `ljust`/`to_bytes` or
+`Array.Copy`/`BinaryPrimitives`/LINQ path as an explicit reference option.
+The 2^61-byte length guard is applied before manual encoding.
+
+Python route-parity tests cover 0, 1, 15, 16, 17 and 48 ciphertext bytes,
+the admitted polynomial, and the maximum valid 64-bit bit length. Seven
+directly relevant attack/NIST/boundary tests pass; the Python 8.63 entry
+returns two candidates and an accepted fresh packet. The C# 8.63 episode
+passes its manual/reference GCM and attack parity guard with the same key.
+A broader selected Python run was interrupted during a slow later test, so
+it is not counted as a pass. Manual AES counter control and the remaining
+factorizer source loops still require the final correspondence review.
 
 ## Manual AES counter model
 

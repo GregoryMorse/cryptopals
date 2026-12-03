@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Protocol
 
-from Python.Set8.gcm import GcmPacket, authenticate, authentication_key, encrypt, ghash
+from Python.Set8.gcm import GcmPacket, authenticate, authentication_key, encrypt, ghash, length_block
 from Python.Set8.gf128 import (
     block_to_field,
     field_to_block,
@@ -37,34 +37,58 @@ class NonceReuseVictim:
 
 
 def _padded_blocks(data: bytes) -> tuple[bytes, ...]:
+    blocks: list[bytes] = []
+    for offset in range(0, len(data), 16):
+        padded = bytearray(16)
+        chunk = data[offset : offset + 16]
+        for index in range(len(chunk)):
+            padded[index] = chunk[index]
+        blocks.append(bytes(padded))
+    return tuple(blocks)
+
+
+def _padded_blocks_reference(data: bytes) -> tuple[bytes, ...]:
     return tuple(
         data[offset : offset + 16].ljust(16, b"\0")
         for offset in range(0, len(data), 16)
     )
 
 
-def _ghash_input(packet: GcmPacket) -> tuple[bytes, ...]:
-    length = (len(packet.aad) * 8).to_bytes(8, "big") + (
-        len(packet.ciphertext) * 8
-    ).to_bytes(8, "big")
-    return (*_padded_blocks(packet.aad), *_padded_blocks(packet.ciphertext), length)
+def _ghash_input(
+    packet: GcmPacket, *, manual_controls: bool = True
+) -> tuple[bytes, ...]:
+    blocks = _padded_blocks if manual_controls else _padded_blocks_reference
+    length = length_block(
+        len(packet.aad), len(packet.ciphertext), manual=manual_controls
+    )
+    return (*blocks(packet.aad), *blocks(packet.ciphertext), length)
 
 
-def authentication_polynomial(left: GcmPacket, right: GcmPacket) -> tuple[int, ...]:
+def authentication_polynomial(
+    left: GcmPacket, right: GcmPacket, *, manual_controls: bool = True
+) -> tuple[int, ...]:
     """Build ΔGHASH(H)+Δtag, whose roots include the secret H."""
     if left.nonce != right.nonce or len(left.tag) != 16 or len(right.tag) != 16:
         raise ValueError("need two full-tag packets under the same nonce")
-    left_blocks, right_blocks = _ghash_input(left), _ghash_input(right)
+    left_blocks = _ghash_input(left, manual_controls=manual_controls)
+    right_blocks = _ghash_input(right, manual_controls=manual_controls)
     if len(left_blocks) != len(right_blocks):
         raise ValueError("this direct polynomial aligns equal block counts")
     coefficients = [block_to_field(left.tag) ^ block_to_field(right.tag)] + [0] * len(
         left_blocks
     )
-    for index, (first, second) in enumerate(
-        zip(left_blocks, right_blocks, strict=True)
-    ):
-        exponent = len(left_blocks) - index
-        coefficients[exponent] ^= block_to_field(first) ^ block_to_field(second)
+    if manual_controls:
+        for index in range(len(left_blocks)):
+            exponent = len(left_blocks) - index
+            coefficients[exponent] ^= (
+                block_to_field(left_blocks[index]) ^ block_to_field(right_blocks[index])
+            )
+    else:
+        for index, (first, second) in enumerate(
+            zip(left_blocks, right_blocks, strict=True)
+        ):
+            exponent = len(left_blocks) - index
+            coefficients[exponent] ^= block_to_field(first) ^ block_to_field(second)
     return poly(coefficients)
 
 
@@ -83,7 +107,7 @@ def identify_key(
             consistent = True
             for packet in packets:
                 current_mask = block_to_field(packet.tag) ^ ghash(
-                    candidate, packet.aad, packet.ciphertext
+                    candidate, packet.aad, packet.ciphertext, manual_controls=True
                 )
                 if first_mask is None:
                     first_mask = current_mask
@@ -98,7 +122,7 @@ def identify_key(
         for candidate in candidates:
             masks = {
                 block_to_field(packet.tag)
-                ^ ghash(candidate, packet.aad, packet.ciphertext)
+                ^ ghash(candidate, packet.aad, packet.ciphertext, manual_controls=False)
                 for packet in packets
             }
             if len(masks) == 1:
@@ -179,7 +203,9 @@ def attack(
         packets = tuple(captured)
     else:
         packets = tuple(victim.capture(message, b"lesson=63") for message in messages)
-    equation = authentication_polynomial(packets[0], packets[1])
+    equation = authentication_polynomial(
+        packets[0], packets[1], manual_controls=manual_controls
+    )
     candidates = linear_roots(equation, manual_sort=manual_controls)
     certified_key = recover_one_block_key(*chosen_one_block_packets(victim))
     recovered = identify_key(

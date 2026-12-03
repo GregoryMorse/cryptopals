@@ -23,6 +23,17 @@ def _aes_block(key: bytes, block: bytes, *, manual: bool = False) -> bytes:
 
 
 def _blocks(data: bytes) -> tuple[bytes, ...]:
+    blocks: list[bytes] = []
+    for offset in range(0, len(data), BLOCK):
+        padded = bytearray(BLOCK)
+        chunk = data[offset : offset + BLOCK]
+        for index in range(len(chunk)):
+            padded[index] = chunk[index]
+        blocks.append(bytes(padded))
+    return tuple(blocks)
+
+
+def _blocks_reference(data: bytes) -> tuple[bytes, ...]:
     return tuple(
         data[offset : offset + BLOCK].ljust(BLOCK, b"\0")
         for offset in range(0, len(data), BLOCK)
@@ -39,21 +50,37 @@ def tag_equal_manual(left: bytes, right: bytes) -> bool:
     return difference == 0
 
 
-def length_block(aad_bytes: int, ciphertext_bytes: int) -> bytes:
+def length_block(
+    aad_bytes: int, ciphertext_bytes: int, *, manual: bool = False
+) -> bytes:
     """Encode the two 64-bit bit lengths in the exact GHASH byte order."""
     if aad_bytes < 0 or ciphertext_bytes < 0:
         raise ValueError("GCM lengths must be nonnegative")
     if aad_bytes >= 1 << 61 or ciphertext_bytes >= 1 << 61:
         raise ValueError("GCM bit lengths must fit in 64 bits")
-    return (aad_bytes * 8).to_bytes(8, "big") + (ciphertext_bytes * 8).to_bytes(
-        8, "big"
-    )
+    aad_bits, ciphertext_bits = aad_bytes * 8, ciphertext_bytes * 8
+    if manual:
+        encoded = bytearray(16)
+        for index in range(8):
+            encoded[7 - index] = (aad_bits >> (8 * index)) & 0xFF
+            encoded[15 - index] = (ciphertext_bits >> (8 * index)) & 0xFF
+        return bytes(encoded)
+    return aad_bits.to_bytes(8, "big") + ciphertext_bits.to_bytes(8, "big")
 
 
-def ghash(authentication_key: int, aad: bytes, ciphertext: bytes) -> int:
+def ghash(
+    authentication_key: int, aad: bytes, ciphertext: bytes, *,
+    manual_controls: bool = True,
+) -> int:
     state = 0
-    length = length_block(len(aad), len(ciphertext))
-    for block in (*_blocks(aad), *_blocks(ciphertext), length):
+    length = length_block(len(aad), len(ciphertext), manual=manual_controls)
+    if manual_controls:
+        for block in _blocks(aad):
+            state = multiply(state ^ block_to_field(block), authentication_key)
+        for block in _blocks(ciphertext):
+            state = multiply(state ^ block_to_field(block), authentication_key)
+        return multiply(state ^ block_to_field(length), authentication_key)
+    for block in (*_blocks_reference(aad), *_blocks_reference(ciphertext), length):
         state = multiply(state ^ block_to_field(block), authentication_key)
     return state
 
