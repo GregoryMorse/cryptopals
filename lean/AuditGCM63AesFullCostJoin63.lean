@@ -1,0 +1,8 @@
+import GCM63AesFullCostJoin63
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.GCM63AesFullCostJoin63.captured_full_accounted_route
+
+#print axioms Cryptopals.GCM63AesFullCostJoin63.captured_full_accounted_route

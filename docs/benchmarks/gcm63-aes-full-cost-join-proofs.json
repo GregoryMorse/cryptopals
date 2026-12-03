@@ -1,0 +1,33 @@
+{
+  "scope": "Challenge 63 one actual AES-generated transcript through checked factorization, candidate scan, one-block recovery, charged fresh forge, and full-tag receiver",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorem": "Cryptopals.GCM63AesFullCostJoin63.captured_full_accounted_route",
+  "axiomDependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "hostMixedChargeCap": 2544555801310450,
+  "candidateBitPositionCap": 6925440,
+  "oneBlockBitPositionCap": 44220672,
+  "forgeBitPositionCap": 1153792,
+  "downstreamBitPositionCap": 52299904,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "lakeDefaultTarget": false,
+  "sourceSha256Lf": {
+    "lean/GCM63AesFullCostJoin63.lean": "26e4072f13351a9557899e7b5f8aa2544e43fbb87b5dde4dd54ed47544ca96ee",
+    "lean/AuditGCM63AesFullCostJoin63.lean": "78b47ae1d8314b4e4aa5b71eb361b72763b887791d9501a8abb5c7c210ff1438",
+    "lean/GCM63AesCounterModel63.lean": "e2aba052fbe2f0bfad0153b3696e69906e80eb839c65a392c8356838d848f70c",
+    "lean/GCM63CaptureModel63.lean": "fddb8e00e380507e3f7b98149321d8448ec0da2743aef7a24a34b2e7cb715c90",
+    "lean/GCM63ByteFullCostJoin63.lean": "9deab33f56a692c45056139ad4296b12626c5c5d679aecb1ac304cd4847b28de",
+    "Python/Set8/Solution8_63.py": "956eaf3a9563c381e2bad15a1319e2078ccd4ae9127f5e53f4a0f95fa1356226",
+    "CSharp/Set8/Solution8_63.cs": "d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb",
+    "Python/Set8/gcm.py": "73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1",
+    "CSharp/Set8/Gcm.cs": "233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64"
+  },
+  "boundary": "The result uses one witness for all named cost categories, true-key selection, the charged forge and modeled receiver acceptance. Host charge remains mixed bit-position/cell units. Complete Python/C# source-loop correspondence and a uniform host bit-cost convention remain open."
+}

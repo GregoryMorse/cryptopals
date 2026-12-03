@@ -116,3 +116,22 @@ C# `--gcm63-factor-check` runner passed. The full host factorization work
 charge still mixes bit positions and list/control cells. It needs a justified
 uniform cost convention before the 63 result can close; the checkpoint is
 still 1 of 7.
+
+## One AES transcript, all named route charges
+
+`GCM63AesFullCostJoin63.captured_full_accounted_route` now uses one
+AES-128 key, one 96-bit nonce and the actual chosen 9/48-byte captures.
+It constructs the checked polynomial's nonzero witness, selects the true
+GHASH key using the chosen one-block pair, and proves that the same charged
+forge result is the packet accepted by the modeled full-tag receiver.
+Freshness is part of the same theorem. Its result-preserving bounds are
+2,544,555,801,310,450 mixed host units, 6,925,440 candidate-scan bit
+positions, 44,220,672 one-block bit positions, and 1,153,792 forge bit
+positions. The three downstream bit subtotals sum to 52,299,904.
+
+This is the strongest current mathematical join. The mixed host figure
+cannot be added to the downstream bit count as one bit-work total. Full
+Python/C# factorizer-loop correspondence and a justified conversion for
+list/control cells still prevent whole-result closure. This module and its
+exact-name audit were compiled directly with Lean 4.35.0-rc3 at `-M 2048`;
+they are not yet Lake default targets. Progress remains 1 of 7.

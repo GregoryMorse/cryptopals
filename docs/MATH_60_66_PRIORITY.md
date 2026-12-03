@@ -376,3 +376,9 @@ passes the source-shaped full-tag receiver predicate in Lean; the pinned
 manual AES S-boxes also agree at all 256 entries. The host factorization
 work ledger still mixes bit-position and control-cell units, so this is not
 yet a whole-result closure. The easiest-first order and 1/7 count remain.
+
+2026-12-03 single-witness checkpoint: the active 63 proof now joins actual
+AES captures, all four named route charges, true-key selection, the charged
+forge, and full-tag receiver acceptance in one theorem. The host charge is
+still mixed-unit, so 63 remains open and the seven-result count stays 1/7.
+See `benchmarks/gcm63-aes-full-cost-join-proofs.json`.

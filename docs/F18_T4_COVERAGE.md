@@ -282,3 +282,16 @@ receiver. The forward AES S-box has 256/256 parity across pinned Python,
 C# and Lean implementations. This closes the mathematical receiver predicate,
 while source operational equivalence and one uniform full-route bit-work
 bound remain F18-T4 obligations. Whole-result progress remains 1/7.
+
+## Single-witness AES route (2026-12-03)
+
+`GCM63AesFullCostJoin63.captured_full_accounted_route` carries all four
+named work bounds on the same captured transcript, checked factor result,
+true-key selection and fresh packet accepted by the modeled full-tag
+receiver. The host bound is 2,544,555,801,310,450 mixed units; the other
+three stages total 52,299,904 bit positions. The theorem does not equate
+these units. Its exact-name Lean audit has only `propext`,
+`Classical.choice` and `Quot.sound`. Remaining F18-T4 work is the
+uniform host bit-cost convention and complete source-loop correspondence.
+The whole-result count remains 1/7. Receipt:
+`benchmarks/gcm63-aes-full-cost-join-proofs.json`.
