@@ -1,0 +1,3 @@
+import PolynomialManualSortsBitWork63
+
+#print axioms Cryptopals.PolynomialManualSortsBitWork63.admitted_both_sorts_bit_cap

@@ -1,0 +1,11 @@
+import SquareFreeArraySortBitWork63
+
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.insert_result
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.insert_shifted_le
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.sort_result
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.sort_length
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.sort_shifted_le_square
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.node_shifted_le
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.whole_shift_work_le
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.full_sort_bit_charge_le
+#print axioms Cryptopals.SquareFreeArraySortBitWork63.degree_four_full_sort_bit_cap

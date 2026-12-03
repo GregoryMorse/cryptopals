@@ -301,12 +301,18 @@ Python and C#. The Challenge 63 attacks use it, while the library route is
 retained and compared in differential checks. The manual route follows the
 Lean insertion-sort decision order for square-free layers and factor
 entries; root extraction reads the already sorted factors. Final factor
-insertion shifts now have an explicit charge below; square-free insertion
-and the remaining list/control operations still need a uniform bit-cost
-account before F18-T4 closes.
+insertion shifts now have an explicit charge below. The remaining
+factorizer/host list and control operations still need a uniform
+bit-cost account before F18-T4 closes.
 
 ## Manual array insertion charge (2026-12-03)
 
 `PolynomialManualArraySortBitWork63` follows the checked final factor insertion decisions and counts each key comparison and array entry shifted by insertion. Its sorted output equals `PolynomialFinalSort63.sort`. The comparison and shift charge is at most 32,768 bit positions. Adding the existing key scanning and construction trace at 128 bit positions per visited component or built cell gives one final-sort cap of 94,208 for the admitted degree-four factor list. Lean 4.35.0-rc3 passes with `-M 2048`; ten exact-name axiom checks show only `propext`, `Classical.choice`, and `Quot.sound`. Receipt: `benchmarks/polynomial-manual-array-sort-bit-work63-proofs.json`.
 
-This is an explicit abstract bit-position charge for the final factor insertion route, not a measured runtime bound or a proof of Python/C# machine-level allocation cost. Square-free layer insertion, other list/control categories, source operational correspondence, and the complete uniform host bound remain open. Whole-result progress remains 1/7.
+This is an explicit abstract bit-position charge for the final factor insertion route, not a measured runtime bound or a proof of Python/C# machine-level allocation cost. The other list/control categories, source operational correspondence, and the complete uniform host bound remain open. Whole-result progress remains 1/7.
+
+## Both manual insertion sorts (2026-12-03)
+
+`SquareFreeArraySortBitWork63` follows the source's tail-first stable insertion order at every recursive square-root layer. It proves the exact sorted result and bounds shifted entries across all layers by twice the input degree squared. Its declared 128-bit-position charge for a bounded list cell or multiplicity comparison, plus 1,024 positions for a shifted factor reference, is at most 45,056 for degree four. `PolynomialManualSortsBitWork63.admitted_both_sorts_bit_cap` joins that result with the 94,208 final factor-sort cap on the same normalized admitted input: both manual sorts together cost at most 139,264 charged bit positions. All ten new exact-name Lean axiom checks show only standard axioms at `-M 2048`. Receipt: `benchmarks/polynomial-manual-sorts-bit-work63-proofs.json`.
+
+This completes the abstract bit-position charge for the two manual sorting routes. It does not measure runtime or account for all other factorizer and host list/control operations. F18-T4 and the whole challenge result remain open at 1/7.

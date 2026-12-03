@@ -14,8 +14,10 @@ forge, and full-tag receiver acceptance. Python and C# use the corresponding
 manual factor-sort route; their library route remains checked separately.
 A Lean trace now joins key scanning, key construction, comparisons, and
 array shifts for the manual final factor sort, with a degree-four cap of
-94,208 charged bit positions. This is one host-cost component, not a
-whole-result closure.
+94,208 charged bit positions. The recursive square-free layer sort adds at
+most 45,056 under the same bounded-operation convention. Lean joins both
+manual sorts at 139,264 bit positions for the admitted degree-four input.
+Other host categories and source correspondence remain open.
 The host cap still mixes bit-position and list/control units, and full
 source-loop operational correspondence remains open.
 
@@ -394,5 +396,5 @@ See `benchmarks/gcm63-aes-full-cost-join-proofs.json`.
 manual insertion-sort factor route corresponding to the Lean sort model.
 The efficient library route remains and the two routes agree on the
 checked polynomial fixtures and live challenge transcript. This removes
-the library-sort cost mismatch; native list shifts and the full uniform
-bit-cost convention remain. The whole-result count remains 1/7.
+the library-sort cost mismatch; both manual sort shift costs are now
+priced, while the full host bit-cost convention remains. The whole-result count remains 1/7.

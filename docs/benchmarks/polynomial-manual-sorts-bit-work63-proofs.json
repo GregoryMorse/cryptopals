@@ -1,0 +1,48 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  10,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Both manual insertion sorts on the admitted degree-four challenge-63 factorizer route",
+    "claim":  "Square-free sort across all recursive root layers has at most 45056 abstract charged bit positions; final factor sort has at most 94208; their joined admitted-input charge is at most 139264.",
+    "limits":  [
+                   "Declared per-operation charges are a bounded-width model, not machine-verified Python/C# runtime.",
+                   "Other factorizer and host list/control categories and complete source operational correspondence remain open."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.SquareFreeArraySortBitWork63.insert_result",
+                         "Cryptopals.SquareFreeArraySortBitWork63.insert_shifted_le",
+                         "Cryptopals.SquareFreeArraySortBitWork63.sort_result",
+                         "Cryptopals.SquareFreeArraySortBitWork63.sort_length",
+                         "Cryptopals.SquareFreeArraySortBitWork63.sort_shifted_le_square",
+                         "Cryptopals.SquareFreeArraySortBitWork63.node_shifted_le",
+                         "Cryptopals.SquareFreeArraySortBitWork63.whole_shift_work_le",
+                         "Cryptopals.SquareFreeArraySortBitWork63.full_sort_bit_charge_le",
+                         "Cryptopals.SquareFreeArraySortBitWork63.degree_four_full_sort_bit_cap",
+                         "Cryptopals.PolynomialManualSortsBitWork63.admitted_both_sorts_bit_cap"
+                     ],
+    "freshCheckedModules":  {
+                                "SquareFreeArraySortBitWork63":  {
+                                                                     "sourceSha256Lf":  "0c10e91152d23c50987e991a9534a98c93a487d3a16149cd6f11410d5023810f",
+                                                                     "objectSha256":  "cecb112c7b483c4d9777617f12041373d44ed95321c6937481bdfa029a58af51"
+                                                                 },
+                                "AuditSquareFreeArraySortBitWork63":  {
+                                                                          "sourceSha256Lf":  "8be2d2e4c3021e8c52328f5c8275349d9891308d92c5d9a9731054c2da8e6d1f",
+                                                                          "objectSha256":  "d0bb645882746bcb6d00da7d004bc53b1e0272ae0abed7856d3cf52a40e76d87"
+                                                                      },
+                                "PolynomialManualSortsBitWork63":  {
+                                                                       "sourceSha256Lf":  "5549ff4db0a23a127a16d7f21b1f442ea55099b697919d9f79947beaee19f52a",
+                                                                       "objectSha256":  "44b0b80748080cc2d5c82ea99dde35086c45d1674c9df104e5b3ff45e838a684"
+                                                                   },
+                                "AuditPolynomialManualSortsBitWork63":  {
+                                                                            "sourceSha256Lf":  "e1b582baa2a981e79373294f1f04eb0d8069e5c42b857872136cd836e24c2ae5",
+                                                                            "objectSha256":  "b5b696e08b7e0d3aae94dbe3591101fbc346b045b21d88c196398c077bce1c7e"
+                                                                        }
+                            },
+    "memoryNote":  "Modules and exact-name audits compiled serially with -M 2048 and warningAsError; OS peak RAM was not measured."
+}
