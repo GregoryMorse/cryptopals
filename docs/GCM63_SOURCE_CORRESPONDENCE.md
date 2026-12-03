@@ -1,7 +1,8 @@
 # Challenge 63 source correspondence
 
 Status: partial. This is an algorithmic review of pinned Python/C# source,
-not AST-level verification or a whole-challenge work certificate. The checked
+not AST-level verification or a whole-challenge work certificate. The exact
+remaining whole-work blocker is described at the end of this file. The checked
 Lean route is in GCM63ByteFullCostJoin63 and GCM63ChosenByteMutation63.
 
 Current state: the AES capture, full-tag receiver, accepted fresh packet
@@ -19,12 +20,12 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 | Source | Hash |
 | --- | --- |
 | Python/Set8/Solution8_63.py | 9141ef99d61986392a8037ba685194bfb5a340ddad690a692f8876d4d423e265 |
-| CSharp/Set8/Solution8_63.cs | ea2aec8095c384029ef6852ce99041a881a01a2eff6179d2e36464c583dc21d9 |
-| Python/Set8/gcm.py | 976c4d4669370817d378acab9b435c87cd7db315f1da57336333d876d5c1203a |
-| CSharp/Set8/Gcm.cs | 0adf819a968f4f0f320261117dc1d78dd8bcc8f5d63c9786edcfb766295ae0b9 |
-| Python/Set8/gf128.py | 88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80 |
-| CSharp/Set8/Gf128.cs | 496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e |
-| tests/test_gcm63_manual_sort.py | a53009525043297507bc2daaa4c7ba3ea56233f29d52d22e3f5884fe8311c67b |
+| CSharp/Set8/Solution8_63.cs | 75936f0ed9a921ea84bb1065337209993622c06fbc64849a8dbfb5ce87dd9b5c |
+| Python/Set8/gcm.py | 8f977e0b6b5d2c0fd470ad5a947daa0a05084ea98055a68e0ed3c17772388ff2 |
+| CSharp/Set8/Gcm.cs | df5c5dd900f978b4713c0a8ee6d7c51fb0b1d18d8d98f572ef3646fcb7544891 |
+| Python/Set8/gf128.py | f6f89417d81779a8359c28911219906b46a9b9dc48e50e2200967b965a668c2f |
+| CSharp/Set8/Gf128.cs | 03c475209ef36c31cdf5bb28e6cf166c1ecfe82d027aae4688f96aeb3dba75ca |
+| tests/test_gcm63_manual_sort.py | 7d1e4d56c1a4ca1c0463ab3ba06446804422e95f97d56bedfe6180b6c9a61917 |
 | CSharp/Set8/Checks.cs | 6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e |
 | tests/test_gf128_factorization.py | ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86 |
 
@@ -436,3 +437,38 @@ pass. Both full 8.63 runs still produce two candidates, recover
 `9e1b13854681f2f641daf1e1ecdc8563`, and accept the fresh packet.
 The trace's whole-host mixed ledger and unconverted control costs remain
 open. The seven-result checkpoint remains 1 of 7.
+
+## Current manual source route and remaining whole-work blocker (2026-12-03)
+
+The Python proof route now uses an indexed byte-reversal loop for field/block
+conversion, explicit square-free inseparable-layer scans, a bytewise 32-bit
+counter increment, and an indexed CTR XOR loop. The original integer codecs
+and formatting branches remain selectable references. The C# proof route now
+uses explicit polynomial add/trim/monic/derivative/equality loops, manual
+square-free recursion and list copies, packet block framing, candidate
+membership, ciphertext copying, and per-block handwritten AES CTR. Its LINQ
+sorts, set-like checks, and platform AES route remain as references. Both
+languages still use the same normalized schoolbook/division/GCD, Yun,
+Frobenius DDF, eight-seed/cubic EDF, trace fallback, Rabin certificate, and
+linear-root validation structure described above.
+
+Focused evidence: 93 Python tests passed (92 unrelated cases deselected),
+including reference/manual field encoding, counter carry and wraparound,
+AES-GCM parity, factorization, and the full 63 result. The C# factor
+certificate check and 8.63 episode passed; the episode compares manual and
+reference capture, tags, candidate lists, and the accepted fresh packet.
+This supports algorithmic source correspondence on the tested route. It is
+not a compiler or AST verification of either host language.
+
+The checked `GCM63FourStageUniformCost63.fourStageBitCharge` is exactly the
+sum of `byteUniformCharge`, `recoverCheckedWithBitWork`,
+`recoverOneBlockWithFullWork`, and `forgeWithBitWork`. It does **not** charge
+the manual AES key expansion, the three 48-byte captures, the two 16-byte
+one-block captures, tag-mask derivation, or receiver recomputation. The
+`GCM63AesUniformCostJoin63` theorem proves the AES-derived forged packet is
+accepted, but its 2,544,560,018,553,103 cap still names only that four-stage
+charge. The new C# per-block AES path also expands its key for each block.
+Therefore the mathematical acceptance result stands, while a **whole-run
+bit-work certificate remains open**. Closing 63 requires adding and proving
+those AES/receiver/source-control charges or stating and accepting a narrower
+post-capture cost claim explicitly. The seven-result checkpoint stays 1/7.

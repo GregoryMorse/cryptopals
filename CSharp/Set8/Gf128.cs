@@ -19,8 +19,15 @@ internal static class Gf128
 {
     public const int FieldBits = 128;
     private static readonly UInt128 Reduction = 0x87;
-    private static readonly byte[] Reverse = Enumerable.Range(0, 256)
-        .Select(value => ReverseByte((byte)value)).ToArray();
+    private static readonly byte[] Reverse = BuildReverseTable();
+
+    private static byte[] BuildReverseTable()
+    {
+        byte[] result = new byte[256];
+        for (int value = 0; value < result.Length; value++)
+            result[value] = ReverseByte((byte)value);
+        return result;
+    }
 
     private static byte ReverseByte(byte value)
     {
@@ -85,16 +92,43 @@ internal static class Gf128
     public static string Hex(UInt128 value) => Convert.ToHexStringLower(ToBlock(value));
     public static string CanonicalHex(UInt128 value) => value.ToString("x32");
 
-    private static UInt128[] Trim(IEnumerable<UInt128> values)
+    private static T[] CopyList<T>(IReadOnlyList<T> values)
     {
-        UInt128[] result = values.ToArray();
-        int length = result.Length;
-        while (length > 0 && result[length - 1] == 0) length--;
-        return result[..length];
+        T[] result = new T[values.Count];
+        for (int index = 0; index < result.Length; index++)
+            result[index] = values[index];
+        return result;
     }
-    internal static UInt128[] Add(UInt128[] left, UInt128[] right) => Trim(
-        Enumerable.Range(0, Math.Max(left.Length, right.Length)).Select(index =>
-            (index < left.Length ? left[index] : 0) ^ (index < right.Length ? right[index] : 0)));
+
+    private static UInt128[] Trim(UInt128[] values)
+    {
+        int length = values.Length;
+        while (length > 0 && values[length - 1] == 0)
+            length--;
+        UInt128[] result = new UInt128[length];
+        for (int index = 0; index < length; index++)
+            result[index] = values[index];
+        return result;
+    }
+
+    private static bool EqualPoly(UInt128[] left, UInt128[] right)
+    {
+        if (left.Length != right.Length)
+            return false;
+        for (int index = 0; index < left.Length; index++)
+            if (left[index] != right[index])
+                return false;
+        return true;
+    }
+
+    internal static UInt128[] Add(UInt128[] left, UInt128[] right)
+    {
+        UInt128[] result = new UInt128[Math.Max(left.Length, right.Length)];
+        for (int index = 0; index < result.Length; index++)
+            result[index] = (index < left.Length ? left[index] : 0) ^
+                (index < right.Length ? right[index] : 0);
+        return Trim(result);
+    }
     public static UInt128[] MultiplyPoly(UInt128[] left, UInt128[] right)
     {
         if (left.Length == 0 || right.Length == 0) return [];
@@ -108,7 +142,9 @@ internal static class Gf128
         dividend = Trim(dividend);
         divisor = Trim(divisor);
         if (divisor.Length == 0) throw new DivideByZeroException();
-        List<UInt128> remainder = [.. dividend];
+        List<UInt128> remainder = [];
+        for (int index = 0; index < dividend.Length; index++)
+            remainder.Add(dividend[index]);
         UInt128[] quotient = new UInt128[Math.Max(0, dividend.Length - divisor.Length + 1)];
         UInt128 leadingInverse = Inverse(divisor[^1]);
         while (remainder.Count >= divisor.Length)
@@ -121,14 +157,17 @@ internal static class Gf128
             while (remainder.Count > 0 && remainder[^1] == 0)
                 remainder.RemoveAt(remainder.Count - 1);
         }
-        return (Trim(quotient), [.. remainder]);
+        return (Trim(quotient), CopyList(remainder));
     }
     private static UInt128[] Mod(UInt128[] value, UInt128[] modulus) => DivRem(value, modulus).Remainder;
     private static UInt128[] Monic(UInt128[] value)
     {
         if (value.Length == 0) return [];
         UInt128 factor = Inverse(value[^1]);
-        return Trim(value.Select(coefficient => Multiply(coefficient, factor)));
+        UInt128[] result = new UInt128[value.Length];
+        for (int index = 0; index < value.Length; index++)
+            result[index] = Multiply(value[index], factor);
+        return Trim(result);
     }
     internal static UInt128[] Gcd(UInt128[] left, UInt128[] right)
     {
@@ -137,8 +176,14 @@ internal static class Gf128
         while (right.Length > 0) (left, right) = (right, Mod(left, right));
         return Monic(left);
     }
-    private static UInt128[] Derivative(UInt128[] value) => Trim(
-        Enumerable.Range(1, Math.Max(0, value.Length - 1)).Select(index => (index & 1) != 0 ? value[index] : 0));
+    private static UInt128[] Derivative(UInt128[] value)
+    {
+        UInt128[] result = new UInt128[Math.Max(0, value.Length - 1)];
+        for (int index = 1; index < value.Length; index++)
+            if ((index & 1) != 0)
+                result[index - 1] = value[index];
+        return Trim(result);
+    }
 
     private static bool IsOne(UInt128[] value) => value.Length == 1 && value[0] == 1;
 
@@ -152,7 +197,10 @@ internal static class Gf128
                 index++;
             ordered.Insert(index, values[source]);
         }
-        return ordered.ToArray();
+        T[] result = new T[ordered.Count];
+        for (int index = 0; index < result.Length; index++)
+            result[index] = ordered[index];
+        return result;
     }
 
     private static int CompareFactorKeys(PolynomialFactor left, PolynomialFactor right)
@@ -198,12 +246,14 @@ internal static class Gf128
         }
         if (!IsOne(repeated))
         {
-            if (Enumerable.Range(0, repeated.Length / 2).Any(index => repeated[index * 2 + 1] != 0))
-                throw new ArithmeticException("Inseparable remainder is not a square.");
-            UInt128[] root = Trim(Enumerable.Range(0, (repeated.Length + 1) / 2)
-                .Select(index => SquareRoot(repeated[index * 2])));
-            factors.AddRange(SquareFreeDecomposition(root, manualSort)
-                .Select(factor => new PolynomialFactor(factor.Coefficients, 2 * factor.Multiplicity)));
+            for (int index = 1; index < repeated.Length; index += 2)
+                if (repeated[index] != 0)
+                    throw new ArithmeticException("Inseparable remainder is not a square.");
+            UInt128[] root = new UInt128[(repeated.Length + 1) / 2];
+            for (int index = 0; index < root.Length; index++)
+                root[index] = SquareRoot(repeated[index * 2]);
+            foreach (PolynomialFactor factor in SquareFreeDecomposition(Trim(root), manualSort))
+                factors.Add(new(factor.Coefficients, 2 * factor.Multiplicity));
         }
         return manualSort
             ? ManualInsertionSort(factors,
@@ -251,7 +301,7 @@ internal static class Gf128
         }
         if (!IsOne(value))
             factors.Add((value, value.Length - 1));
-        return factors.ToArray();
+        return CopyList(factors);
     }
 
     public static UInt128[] PowMod(UInt128[] value, BigInteger exponent, UInt128[] modulus)
@@ -305,8 +355,14 @@ internal static class Gf128
     {
         if (divisor.Length <= 1 || divisor.Length >= value.Length)
             return null;
-        return [.. EqualDegreeFactorization(divisor, degree),
-            .. EqualDegreeFactorization(ExactQuotient(value, divisor), degree)];
+        UInt128[][] left = EqualDegreeFactorization(divisor, degree);
+        UInt128[][] right = EqualDegreeFactorization(ExactQuotient(value, divisor), degree);
+        UInt128[][] result = new UInt128[left.Length + right.Length][];
+        for (int index = 0; index < left.Length; index++)
+            result[index] = left[index];
+        for (int index = 0; index < right.Length; index++)
+            result[left.Length + index] = right[index];
+        return result;
     }
 
     internal static BigInteger CubicExponent(int degree)
@@ -332,7 +388,7 @@ internal static class Gf128
         {
             List<UInt128[]> factors = [];
             SplitLinear(value, factors);
-            return factors.ToArray();
+            return CopyList(factors);
         }
         BigInteger exponent = CubicExponent(degree);
         for (UInt128 counter = 1; counter <= 8; counter++)
@@ -407,13 +463,14 @@ internal static class Gf128
             if (targeted && !IsOne(Gcd(value, Add(frobenius, x))))
                 return false;
         }
-        return frobenius.SequenceEqual(x);
+        return manualControls ? EqualPoly(frobenius, x) : frobenius.SequenceEqual(x);
     }
 
     internal static bool CertifiesFactorization(UInt128[] value,
         PolynomialFactorization result, bool manualControls = false)
     {
-        if (value.Length == 0 || !Trim(value).SequenceEqual(value) ||
+        if (value.Length == 0 ||
+            !(manualControls ? EqualPoly(Trim(value), value) : Trim(value).SequenceEqual(value)) ||
             result.LeadingCoefficient != value[^1])
             return false;
         int remainingDegree = value.Length - 1;
@@ -422,13 +479,19 @@ internal static class Gf128
             int degree = factor.Coefficients.Length - 1;
             if (factor.Multiplicity <= 0 || degree <= 0 ||
                 (long)factor.Multiplicity * degree > remainingDegree ||
-                !Trim(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
-                !Monic(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
+                !(manualControls
+                    ? EqualPoly(Trim(factor.Coefficients), factor.Coefficients)
+                    : Trim(factor.Coefficients).SequenceEqual(factor.Coefficients)) ||
+                !(manualControls
+                    ? EqualPoly(Monic(factor.Coefficients), factor.Coefficients)
+                    : Monic(factor.Coefficients).SequenceEqual(factor.Coefficients)) ||
                 !IsIrreducible(factor.Coefficients, manualControls))
                 return false;
             remainingDegree -= factor.Multiplicity * degree;
         }
-        return remainingDegree == 0 && result.Reconstruct().SequenceEqual(value);
+        return remainingDegree == 0 && (manualControls
+            ? EqualPoly(result.Reconstruct(), value)
+            : result.Reconstruct().SequenceEqual(value));
     }
 
     public static PolynomialFactorization FactorPolynomial(UInt128[] value, bool manualSort = false)

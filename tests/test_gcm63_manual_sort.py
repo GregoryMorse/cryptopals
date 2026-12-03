@@ -1,8 +1,10 @@
 """Differential checks for Challenge 63's manual proof sorting route."""
 
-from Python.Set8.gcm import authentication_key, ghash, length_block
+from Python.Set8.gcm import _increment32, authentication_key, ghash, length_block
 from Python.Set8.gf128 import (
+    block_to_field,
     factor_polynomial,
+    field_to_block,
     linear_roots,
     poly,
     poly_multiply,
@@ -70,3 +72,20 @@ def test_manual_and_reference_ghash_formatting_agree() -> None:
     assert length_block((1 << 61) - 1, 0, manual=True) == length_block(
         (1 << 61) - 1, 0
     )
+
+
+def test_manual_and_reference_field_byte_encoding_agree() -> None:
+    for value in (0, 1, (1 << 128) - 1, 0x9E1B13854681F2F641DAF1E1ECDC8563):
+        manual = field_to_block(value)
+        reference = field_to_block(value, manual_controls=False)
+        assert manual == reference
+        assert block_to_field(manual) == value
+        assert block_to_field(manual, manual_controls=False) == value
+
+
+def test_manual_and_reference_counter_increment_agree_at_carry_boundaries() -> None:
+    prefix = bytes(range(12))
+    for suffix in (b"\0\0\0\1", b"\0\0\0\xff", b"\xff\xff\xff\xff"):
+        counter = prefix + suffix
+        assert _increment32(counter) == _increment32(counter, manual_controls=False)
+        assert _increment32(counter)[:12] == prefix

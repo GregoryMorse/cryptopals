@@ -53,20 +53,38 @@ internal static class Solution8_63
 
     private static byte[][] Input(GcmPacket packet, bool manualControls)
     {
-        IEnumerable<byte[]> aadBlocks = manualControls
-            ? Blocks(packet.Aad) : BlocksReference(packet.Aad);
-        IEnumerable<byte[]> ciphertextBlocks = manualControls
-            ? Blocks(packet.Ciphertext) : BlocksReference(packet.Ciphertext);
-        byte[] length = manualControls
-            ? ManualGcm.LengthBlockManual(packet.Aad.LongLength, packet.Ciphertext.LongLength)
-            : ManualGcm.LengthBlock(packet.Aad.LongLength, packet.Ciphertext.LongLength);
-        return [.. aadBlocks, .. ciphertextBlocks, length];
+        if (manualControls)
+        {
+            int count = (packet.Aad.Length + 15) / 16 +
+                (packet.Ciphertext.Length + 15) / 16 + 1;
+            byte[][] result = new byte[count][];
+            int index = 0;
+            foreach (byte[] block in Blocks(packet.Aad))
+                result[index++] = block;
+            foreach (byte[] block in Blocks(packet.Ciphertext))
+                result[index++] = block;
+            result[index] = ManualGcm.LengthBlockManual(
+                packet.Aad.LongLength, packet.Ciphertext.LongLength);
+            return result;
+        }
+        return [.. BlocksReference(packet.Aad), .. BlocksReference(packet.Ciphertext),
+            ManualGcm.LengthBlock(packet.Aad.LongLength, packet.Ciphertext.LongLength)];
+    }
+
+    private static bool EqualBytes(byte[] left, byte[] right)
+    {
+        if (left.Length != right.Length)
+            return false;
+        for (int index = 0; index < left.Length; index++)
+            if (left[index] != right[index])
+                return false;
+        return true;
     }
 
     private static UInt128[] Equation(GcmPacket left, GcmPacket right,
         bool manualControls = true)
     {
-        if (!left.Nonce.SequenceEqual(right.Nonce) || left.Tag.Length != 16 || right.Tag.Length != 16)
+        if (!EqualBytes(left.Nonce, right.Nonce) || left.Tag.Length != 16 || right.Tag.Length != 16)
             throw new ArgumentException("Need two full-tag packets under the same nonce.");
         byte[][] leftBlocks = Input(left, manualControls);
         byte[][] rightBlocks = Input(right, manualControls);
@@ -82,7 +100,7 @@ internal static class Solution8_63
 
     public static UInt128 RecoverOneBlockKey(GcmPacket left, GcmPacket right)
     {
-        if (!left.Nonce.SequenceEqual(right.Nonce) || !left.Aad.SequenceEqual(right.Aad) ||
+        if (!EqualBytes(left.Nonce, right.Nonce) || !EqualBytes(left.Aad, right.Aad) ||
             left.Ciphertext.Length != 16 || right.Ciphertext.Length != 16 ||
             left.Tag.Length != 16 || right.Tag.Length != 16)
             throw new ArgumentException("Need equal-AAD, one-block, full-tag packets under one nonce.");
@@ -152,7 +170,9 @@ internal static class Solution8_63
                 if (consistent && initialized)
                     compatible.Add(candidate);
             }
-            matching = compatible.ToArray();
+            matching = new UInt128[compatible.Count];
+            for (int index = 0; index < matching.Length; index++)
+                matching[index] = compatible[index];
         }
         else
             matching = candidates
@@ -165,11 +185,31 @@ internal static class Solution8_63
                 .ToArray();
         (GcmPacket first, GcmPacket second) = ChosenOneBlockPackets(victim);
         UInt128 recovered = RecoverOneBlockKey(first, second);
-        if (!matching.Contains(recovered))
+        bool found = false;
+        if (manualControls)
+        {
+            foreach (UInt128 candidate in matching)
+                if (candidate == recovered)
+                {
+                    found = true;
+                    break;
+                }
+        }
+        else
+            found = matching.Contains(recovered);
+        if (!found)
             throw new InvalidOperationException("The chosen one-block key is not transcript-consistent.");
         UInt128 mask = Gf128.FromBlock(packets[0].Tag) ^
             ManualGcm.GHash(recovered, packets[0].Aad, packets[0].Ciphertext);
-        byte[] ciphertext = packets[0].Ciphertext.ToArray();
+        byte[] ciphertext;
+        if (manualControls)
+        {
+            ciphertext = new byte[packets[0].Ciphertext.Length];
+            for (int index = 0; index < ciphertext.Length; index++)
+                ciphertext[index] = packets[0].Ciphertext[index];
+        }
+        else
+            ciphertext = packets[0].Ciphertext.ToArray();
         ciphertext[0] ^= 0x80;
         byte[] tag = Gf128.ToBlock(mask ^ ManualGcm.GHash(recovered, packets[0].Aad, ciphertext));
         return new(recovered, candidates, packets[0],

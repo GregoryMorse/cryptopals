@@ -17,19 +17,45 @@ internal static class ManualGcm
     }
     private static byte[] AesBlock(byte[] key, byte[] block, bool manual = false) =>
         AesBlocks(key, block, manual);
-    private static byte[] CounterBlock(byte[] nonce) => nonce.Length == 12
-        ? [.. nonce, 0, 0, 0, 1] : throw new ArgumentException("Nonce must be 96 bits.");
+    private static byte[] CounterBlock(byte[] nonce)
+    {
+        if (nonce.Length != 12)
+            throw new ArgumentException("Nonce must be 96 bits.");
+        byte[] counter = new byte[16];
+        for (int index = 0; index < nonce.Length; index++)
+            counter[index] = nonce[index];
+        counter[15] = 1;
+        return counter;
+    }
     private static void Increment32(byte[] value)
     {
         for (int index = 15; index >= 12; index--) if (++value[index] != 0) break;
     }
     public static byte[] Ctr(byte[] key, byte[] nonce, byte[] data, bool manual = false)
     {
-        byte[] counter = CounterBlock(nonce), counters = new byte[((data.Length + 15) / 16) * 16];
+        byte[] counter = CounterBlock(nonce);
+        byte[] output = new byte[data.Length];
+        if (manual)
+        {
+            for (int offset = 0; offset < data.Length; offset += 16)
+            {
+                Increment32(counter);
+                byte[] streamBlock = Aes128Manual.EncryptBlock(counter, key);
+                int count = Math.Min(16, data.Length - offset);
+                for (int index = 0; index < count; index++)
+                    output[offset + index] = (byte)(data[offset + index] ^ streamBlock[index]);
+            }
+            return output;
+        }
+        byte[] counters = new byte[((data.Length + 15) / 16) * 16];
         for (int offset = 0; offset < counters.Length; offset += 16)
-        { Increment32(counter); counter.CopyTo(counters, offset); }
-        byte[] stream = AesBlocks(key, counters, manual), output = new byte[data.Length];
-        for (int index = 0; index < data.Length; index++) output[index] = (byte)(data[index] ^ stream[index]);
+        {
+            Increment32(counter);
+            counter.CopyTo(counters, offset);
+        }
+        byte[] stream = AesBlocks(key, counters);
+        for (int index = 0; index < data.Length; index++)
+            output[index] = (byte)(data[index] ^ stream[index]);
         return output;
     }
     private static IEnumerable<byte[]> Blocks(byte[] data)
@@ -119,7 +145,9 @@ internal static class ManualGcm
         GcmPacket expected = Encrypt(key, packet.Nonce,
             Ctr(key, packet.Nonce, packet.Ciphertext, manual),
             packet.Aad, packet.Tag.Length * 8, manual);
-        return expected.Ciphertext.SequenceEqual(packet.Ciphertext) &&
+        return (manual
+                ? EqualTagManual(expected.Ciphertext, packet.Ciphertext)
+                : expected.Ciphertext.SequenceEqual(packet.Ciphertext)) &&
             (manual ? EqualTagManual(expected.Tag, packet.Tag) :
                 CryptographicOperations.FixedTimeEquals(expected.Tag, packet.Tag));
     }

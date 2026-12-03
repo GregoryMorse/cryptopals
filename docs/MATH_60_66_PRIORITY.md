@@ -8,6 +8,8 @@ cross-challenge audit gates.
 
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
+Challenge 63 is parked on its now precise whole-run AES/receiver work-charge
+blocker; challenge 65 is the active result.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -20,32 +22,21 @@ with `-M 2048` and standard axioms only. This is a conservative specified
 operation account, dominated by the worst-case selector; it is not a measured
 runtime or proof that this upper bound is practically tight.
 
-The AES capture, candidate recovery, accepted fresh packet, full-tag receiver
-and all four accounted work stages are now joined on one transcript. The
-Lean-checked charge is at most 2,544,560,018,553,103 bit positions. The
-Python/C# manual route still needs a complete source-loop correspondence
-audit, including any uncharged host control. The seven-result count advances
-only after that gate is met.
-Python and C# now use explicit ordered candidate-mask scans and a single
-first-byte mutation on the default manual proof route. Their selectable
-reference routes agree in focused/full host checks. Byte framing, shared GCM
-control flow, and the remaining factorizer source loops are still under audit.
-The default challenge-63 GCM and equation paths now use explicit padding,
-indexed length encoding and ordered GHASH loops in both languages; the former
-library formatting routes remain selectable references. Focused Python and
-C# parity checks pass. The AES counter and remaining factorizer source-loop
-review is still open.
-
-F07 (challenges 47-48) remains open separately. F22-F28 are release and
-cross-challenge audit gates.
+The checked AES-derived capture and full-tag acceptance result joins the
+four accounted attack stages on one transcript, with a bound of
+2,544,560,018,553,103 bit positions for those four stages. Python/C# manual
+byte framing, GF arithmetic, counter capture, candidate scan and forged-byte
+mutation have focused parity checks. The four-stage charge excludes AES
+capture/key-expansion and receiver recomputation; that exact whole-run work
+join remains open. See `GCM63_SOURCE_CORRESPONDENCE.md`.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Complete Python/C# manual source-loop correspondence for the now joined AES/receiver/four-stage theorem; review the very loose worst-case work cap. |
-| 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
+| 2 | 63 | Open; exact blocker recorded | The four-stage cap omits AES capture, key expansion, tag-mask derivation, and receiver work. Add these to one whole-run work theorem; keep the existing acceptance theorem. |
+| 3 | 65 | Open; active | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
 | 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
@@ -53,13 +44,13 @@ cross-challenge audit gates.
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 
-For 63, stop adding standalone component receipts. Complete one bounded source audit of the Python/C# manual routes against the joined Lean model, run focused host parity checks, and either accept the whole result or record one exact blocking mismatch before moving to 65. The current audit found LINQ helpers inside the C# manual polynomial primitives and square-free path, plus Python library formatting helpers. Their behavior and cost are still part of the stated source-correspondence gate.
+For 63, the bounded source pass replaced the manual-route LINQ and byte-codec helpers and passed focused host parity checks. The exact blocker is the uncharged AES capture/receiver work in the four-stage theorem; see `GCM63_SOURCE_CORRESPONDENCE.md`. Do not add more standalone component receipts. Work on 65, then return to this one whole-run join.
 
 The 65 feasibility review on 2026-12-02 confirmed that its finite observation
 model, packet GHASH join, and solver certificates are substantial but do not
 yet establish host-trace correspondence or a complete practical work bound.
-That makes 63 the nearer full-result gate; 65 remains next after it. No status
-was advanced by this review.
+The current sprint advances to 65 while 63's newly identified whole-run
+charge gap remains recorded above.
 Nine numbered mathematical obligations remain: one each in F15, F16, F18
 and F20; two in F17; three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That
@@ -68,11 +59,10 @@ The ordered receipts are bookkeeping for completed results; progress here
 means closing an entire stated mathematical gap, including its work and
 failure bound where applicable.
 
-F18 (challenge 63) is next because its checked-route cost join also unlocks
-F19's ordered acceptance. The checked source-EDF selector tree now has a
-field/XOR bound, while its complete pipeline aggregation remains open; the
-public reference factorizer's bound cannot stand in for it. F20 follows
-after that checked-route gate.
+## Historical component receipts
+
+The following entries preserve the sequence of local proof checkpoints. Their
+then-open statements are historical; the seven-result table above is current.
 The checked source fallback now has an audited field/XOR charge of at most
 264,725,026,560 bit-position units per degree-four monomial test and
 101,654,410,199,040 across its first-match scan of one bucket. The pending

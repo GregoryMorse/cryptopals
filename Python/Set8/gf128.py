@@ -72,15 +72,26 @@ def square_root(value: int) -> int:
     return result
 
 
-def block_to_field(block: bytes) -> int:
+def block_to_field(block: bytes, *, manual_controls: bool = True) -> int:
     if len(block) != 16:
         raise ValueError("field blocks are exactly 16 bytes")
+    if manual_controls:
+        result = 0
+        for index in range(15, -1, -1):
+            result = (result << 8) | reverse_byte(block[index])
+        return result
     return int.from_bytes(bytes(BIT_REVERSE[value] for value in reversed(block)), "big")
 
 
-def field_to_block(value: int) -> bytes:
+def field_to_block(value: int, *, manual_controls: bool = True) -> bytes:
     if not 0 <= value <= MASK:
         raise ValueError("value is outside GF(2^128)")
+    if manual_controls:
+        encoded = bytearray(16)
+        for index in range(16):
+            encoded[index] = reverse_byte(value & 0xFF)
+            value >>= 8
+        return bytes(encoded)
     encoded = value.to_bytes(16, "big")
     return bytes(BIT_REVERSE[byte] for byte in reversed(encoded))
 
@@ -242,15 +253,28 @@ def square_free_decomposition(
         repeated = _exact_quotient(repeated, shared)
         multiplicity += 1
     if repeated != (1,):
-        if any(repeated[index] for index in range(1, len(repeated), 2)):
-            raise ArithmeticError("inseparable remainder is not a square")
-        root = poly(
-            square_root(repeated[index]) for index in range(0, len(repeated), 2)
-        )
-        factors.extend(
-            PolynomialFactor(factor.coefficients, 2 * factor.multiplicity)
-            for factor in square_free_decomposition(root, manual_sort=manual_sort)
-        )
+        if manual_sort:
+            for index in range(1, len(repeated), 2):
+                if repeated[index]:
+                    raise ArithmeticError("inseparable remainder is not a square")
+            root_values: list[int] = []
+            for index in range(0, len(repeated), 2):
+                root_values.append(square_root(repeated[index]))
+            root = poly(root_values)
+            for factor in square_free_decomposition(root, manual_sort=True):
+                factors.append(
+                    PolynomialFactor(factor.coefficients, 2 * factor.multiplicity)
+                )
+        else:
+            if any(repeated[index] for index in range(1, len(repeated), 2)):
+                raise ArithmeticError("inseparable remainder is not a square")
+            root = poly(
+                square_root(repeated[index]) for index in range(0, len(repeated), 2)
+            )
+            factors.extend(
+                PolynomialFactor(factor.coefficients, 2 * factor.multiplicity)
+                for factor in square_free_decomposition(root)
+            )
     if manual_sort:
         ordered: list[PolynomialFactor] = []
         # Process the tail first, then insert the head, matching Lean's sort.

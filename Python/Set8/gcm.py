@@ -91,7 +91,16 @@ def _counter_block(nonce: bytes) -> bytes:
     return nonce + b"\0\0\0\1"
 
 
-def _increment32(block: bytes) -> bytes:
+def _increment32(block: bytes, *, manual_controls: bool = True) -> bytes:
+    if len(block) != BLOCK:
+        raise ValueError("GCM counters are exactly 16 bytes")
+    if manual_controls:
+        updated = bytearray(block)
+        for index in range(15, 11, -1):
+            updated[index] = (updated[index] + 1) & 0xFF
+            if updated[index]:
+                break
+        return bytes(updated)
     return block[:12] + ((int.from_bytes(block[12:], "big") + 1) & 0xFFFFFFFF).to_bytes(
         4, "big"
     )
@@ -110,16 +119,13 @@ def ctr_crypt(key: bytes, nonce: bytes, data: bytes, *, manual: bool = False) ->
         for offset in range(0, len(data), BLOCK):
             counter = _increment32(counter)
             stream = aes128_encrypt_block(counter, key)
-            result.extend(
-                value ^ mask
-                for value, mask in zip(
-                    data[offset : offset + BLOCK], stream, strict=False
-                )
-            )
+            chunk = data[offset : offset + BLOCK]
+            for index in range(len(chunk)):
+                result.append(chunk[index] ^ stream[index])
         return bytes(result)
     counters = bytearray()
     for _offset in range(0, len(data), BLOCK):
-        counter = _increment32(counter)
+        counter = _increment32(counter, manual_controls=False)
         counters.extend(counter)
     from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
