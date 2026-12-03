@@ -40,7 +40,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
-| 3 | 65 | Open; active | The host rank callback and all shared-prefix Gray queries now match the controller; prove literal selector action correspondence and one complete source work bound. |
+| 3 | 65 | Open; active | Selector/action source correspondence is reviewed against checked Lean certificates; one complete source-correspondent work theorem remains. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
 | 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |

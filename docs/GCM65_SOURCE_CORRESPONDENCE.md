@@ -734,3 +734,35 @@ The remaining host trace step is the literal preferred/fixed selector's
 check and action correspondence to the checked `GCM65SourceChooser65`
 policy. The full source operation account, including allocation/control,
 still needs one joined bound; challenge 65 remains open at 2/7.
+
+## Selector and action source review (2026-12-03)
+
+The literal Python and C# selectors were reviewed against the total
+preferred-or-fixed `WindowChoice` policy. Both try the preferred prefix,
+then the distinct fixed 16-row prefix. The homogeneous solver and its
+generated certificate run before the retry block; the checked generated
+certificate theorem discharges that exceptional path. The source's fast
+pivot selector either returns independent residual signatures or invokes
+the explicit-span selector. Its length, nonzero/bounded tweak, forced-row,
+recomputed-signature and rank checks imply mathematical `Valid` by the
+existing Python/C# source-check theorems. The fixed route has a checked
+17-element first-independent window on every active candidate state.
+
+The new host-rank theorem identifies the callback result for raw knowledge
+with `improves` for canonical knowledge after any shared accepted-action
+prefix. The first-window Gray theorem identifies the exact query sequence.
+`scan_correct` gives an accepted rank-increasing result in that first window
+under the correct-observation law. Thus the literal loops refine the
+certified policy at the algorithmic source-review level; no compiler or
+source-language AST equivalence is claimed. Eleven focused Python selector
+tests passed, and the C# boundary-window fixture passed. The line-level
+review steps, evidence and pinned hashes are in
+`benchmarks/gcm65-selector-source-review.json`.
+
+**Remaining F20-T4 gate:** one complete source-correspondent bit-work
+account for the entire 65 route. The accepted-packet and empty-failure
+mathematics, selector, cache, first-window trace and rank callback are
+checked. The separate cost components still need a genuine whole-run
+composition including signature/certificate bit operations, solver and
+packet calls, array/set operations and bounded host control. The count
+stays 2/7 until that theorem and audit pass.

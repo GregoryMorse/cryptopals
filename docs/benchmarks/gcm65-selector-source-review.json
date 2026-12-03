@@ -1,0 +1,42 @@
+{
+  "status": "algorithmic host selector/action source review accepted for challenge 65; whole work bound still open",
+  "review_scope": "Literal Python and C# preferred/fixed window loops, homogeneous basis checks, progress-window construction, validation, first-window Gray scan, rank callback and raw knowledge update. This is source correspondence, not a parsed AST or compiler proof.",
+  "steps": [
+    {
+      "source": "solve_affine / BinaryMatrix.Solve and CertifyHomogeneousBasis before retry",
+      "mathematics": "PackedAffineHomogeneousCertificate.check_generated and GCM64ComputedBasisCertificate.solver_certificate_accepts; checked generated certificate cannot reject on bounded homogeneous input."
+    },
+    {
+      "source": "preferred then distinct fixed-16 iteration",
+      "mathematics": "GCM65SourceChooser65.choose; the computed 16-row fallback is Valid at every active state by GCM64PackedSolverFallback.solver_fallback_valid."
+    },
+    {
+      "source": "fast pivot progress window or explicit-span fallback",
+      "mathematics": "Both select independent residual signatures; GCM64SourceEarlyReturn and GCM64SourceWindowCertificate cover the fixed explicit-span route. Source certification checks the resulting proposal before returning it."
+    },
+    {
+      "source": "length, nonzero/bound, forced equations, signature replay and rank certificate",
+      "mathematics": "GCM64SourceSignatureGeneral.valid_of_python_checked_source_signatures and valid_of_csharp_checked_source_signatures imply Valid. The source dot and packed rank routines are covered by prior source correspondence."
+    },
+    {
+      "source": "first-window running Gray XOR, Boolean response, rank callback and appended raw suffix",
+      "mathematics": "GCM65SourceFirstWindowTrace65, GCM65HostRankCallbackJoin65, GCM64HostSuffixRowEquality and GCM64OptimizedController.scan_correct prove the source-shaped first-window query and progress trace under the correct-observation law."
+    }
+  ],
+  "focused_checks": {
+    "python": "11 selected tests in tests/test_set8.py passed in 50.64s",
+    "csharp": "dotnet run --project CSharp/Cryptopals.Education.csproj -- --gcm64-boundaries-check passed"
+  },
+  "remaining": "One complete source-correspondent bit-work sum including signature and certificate bit operations, packed solves, packet calls, array/set/control costs. No whole-result 65 closure claimed.",
+  "normalized_source_sha256": {
+    "Python/Set8/Solution8_64.py": "8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3",
+    "CSharp/Set8/Solution8_64.cs": "9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65",
+    "Python/Set8/binary_matrix.py": "4796f0bf1500e0380de74aadde55e3f64ba4c6fe339f65f087a3982cfe5184f0",
+    "CSharp/Set8/BinaryMatrix.cs": "312bd9d6b8113b754881752b89979b2429dbd49dff1c1e3005d3fa3977db0b0e",
+    "lean/GCM65SourceChooser65.lean": "2e3566d6af8725241bc86ad31bf4ccca35e937e56ff839b5ed2151ddc378e009",
+    "lean/GCM65SourceFirstWindowTrace65.lean": "8d50cd5251926ebab66f735b3abd6e3ec252db887bf2ab0a8e368fae8b1da926",
+    "lean/GCM65HostRankCallbackJoin65.lean": "4137c6a301d96f11ecddb302db41d9fcca0f56bbf068d006d42bcc316b9fb5fe",
+    "lean/GCM64SourceSignatureGeneral.lean": "264f358f670821f0b0a14e12641a637e9f50fa39635f4ce3c68378982ebb9b04",
+    "lean/GCM64ComputedBasisCertificate.lean": "77f4fab2138d04531a7cf1b09df735d8083ed4a03f4b9dc233fbb5040853ecf4"
+  }
+}
