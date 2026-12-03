@@ -4,6 +4,14 @@ Status: partial. This is an algorithmic review of pinned Python/C# source,
 not AST-level verification or a whole-challenge work certificate. The checked
 Lean route is in GCM63ByteFullCostJoin63 and GCM63ChosenByteMutation63.
 
+Current state: the AES capture, full-tag receiver, accepted fresh packet
+and four-stage accounted bit charge are joined in Lean. The default Python
+and C# attack routes now use explicit candidate scans, but byte framing,
+shared GCM controls and the remaining factorizer source loops still need a
+complete correspondence audit. Several sections below retain historical
+mixed-unit bounds and earlier open-gate wording; the whole accounted byte
+route and AES sections give the newer mathematical result.
+
 ## Pinned source
 
 All hashes are SHA-256 after CRLF-to-LF normalization.
