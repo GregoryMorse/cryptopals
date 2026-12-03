@@ -1,0 +1,13 @@
+import RSA61DirectSelectedWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61DirectLocalLog.direct_local_recovers
+#print axioms Cryptopals.RSA61DirectLocalLog.direct_counted_value
+#print axioms Cryptopals.RSA61DirectLocalLog.direct_counted_work_le
+#print axioms Cryptopals.RSA61DirectCollect.collect_records
+#print axioms Cryptopals.RSA61DirectCollect.collect_work_le
+#print axioms Cryptopals.RSA61DirectCollect.collect_matches_table
+#print axioms Cryptopals.RSA61DirectCollect.assemble_matches_table
+#print axioms Cryptopals.RSA61DirectSelectedWork.selected_direct_checks_le

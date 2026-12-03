@@ -8,6 +8,25 @@ mathematical components; the full F16 result is pending.
 
 
 
+
+## Independent manual projected-log route (2026-12-03)
+
+`RSA61DirectLocalLog` uses a finite first-match power scan for each
+small factor. The projected-order proof shows that it returns exactly
+the canonical local residue, including factor-divisibility and order
+premises. `RSA61DirectCollect` assembles every factor's residue record
+and proves those records and the subsequent generalized-CRT input state
+are identical to the existing faster baby/giant table route on its
+admitted domain. `RSA61DirectSelectedWork` bounds the entire two-prime
+direct route by 1,080,000 power-equality checks on every selected pair.
+The eight-name `AuditRSA61DirectLocalLog` passes Lean 4.35.0-rc3 with
+`-M 2048`, warnings as errors and only standard axioms.
+
+This is an independent manual alternative, not a replacement for the
+faster table variant. The check count does not yet include the bit cost
+of group exponentiation, comparison or CRT. Python/C# source adoption
+and the whole challenge result remain open.
+
 ## Joined deterministic search-phase cost (2026-12-03)
 
 `RSA61AdmissionAdminBitWork` adds explicit charges for all three families
