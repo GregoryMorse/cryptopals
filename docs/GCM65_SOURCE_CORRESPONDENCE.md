@@ -714,3 +714,23 @@ literal Python/C# preferred/fixed selector and its rank callback still
 need a host-to-policy refinement, using the existing source-check-to-`Valid`
 and host-suffix-row theorems. The remaining work categories still require
 a whole-run composition. Thus challenge 65 remains open at 2/7.
+
+## Raw-host rank callback and query trace (2026-12-03)
+
+`GCM65HostRankCallbackJoin65` proves that a raw host knowledge list and a
+canonical controller list with the same equation kernel have the same
+128-column rank. Appending the literal source map suffix for a tweak
+preserves that relation, so both before and after ranks agree. The
+source-shaped `Independent` callback therefore equals the mathematical
+`improves` predicate. Combined with the running Gray accumulator, its
+first-window Boolean tests and ordered query list equal the controller's.
+`host_scan_after_actions_eq_controller` removes the kernel premise after
+**any shared accepted-action prefix** starting at empty knowledge. Six
+exact-name Lean 4.35.0-rc3 axiom audits pass under `-M 2048`, with only
+standard axioms. The receipt is
+`benchmarks/gcm65-host-rank-callback-join65-proofs.json`.
+
+The remaining host trace step is the literal preferred/fixed selector's
+check and action correspondence to the checked `GCM65SourceChooser65`
+policy. The full source operation account, including allocation/control,
+still needs one joined bound; challenge 65 remains open at 2/7.

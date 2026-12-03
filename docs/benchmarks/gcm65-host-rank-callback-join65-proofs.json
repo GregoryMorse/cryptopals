@@ -1,0 +1,29 @@
+{
+  "status": "checked host rank-callback and first-window trace component of open challenge 65",
+  "lean_version": "4.35.0-rc3",
+  "memory_option": "-M 2048",
+  "warning_option": "-DwarningAsError=true",
+  "theorems": [
+    "Cryptopals.GCM65HostRankCallbackJoin65.host_rank_eq_controller",
+    "Cryptopals.GCM65HostRankCallbackJoin65.host_improves_eq_model",
+    "Cryptopals.GCM65HostRankCallbackJoin65.source_host_test_eq_source_test",
+    "Cryptopals.GCM65HostRankCallbackJoin65.host_scan_queries_eq_controller",
+    "Cryptopals.GCM65HostRankCallbackJoin65.host_scan_query_count",
+    "Cryptopals.GCM65HostRankCallbackJoin65.host_scan_after_actions_eq_controller"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "For raw host rows with the same equation kernel as canonical controller rows, the source-shaped highest-pivot rank callback equals the controller rank predicate and the first-window query list. The kernel premise is discharged after every shared accepted level/tweak action from empty host knowledge.",
+  "remaining": "Prove literal Python/C# preferred/fixed selector checks and chosen actions refine the certified mathematical policy, and join all source work categories including allocation/control into one whole-result bound.",
+  "normalized_source_sha256": {
+    "lean/GCM65HostRankCallbackJoin65.lean": "4137c6a301d96f11ecddb302db41d9fcca0f56bbf068d006d42bcc316b9fb5fe",
+    "lean/AuditGCM65HostRankCallbackJoin65.lean": "656bc0e1a36a0426e1268c193094839808465d02f72d814ed85c4e5d783dd408",
+    "lean/GCM64HostSuffixRowEquality.lean": "81758e0d9e50063829681182adf05786e00c0144339cfe7a93b3154b423ba470",
+    "lean/GCM64SourceRankCertificate.lean": "3e588bfb5709e12d3158985f46ee689e2c96f7498c309de375ecfa99c5026f3d",
+    "Python/Set8/Solution8_64.py": "8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3",
+    "CSharp/Set8/Solution8_64.cs": "9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65"
+  }
+}
