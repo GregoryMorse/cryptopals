@@ -150,4 +150,38 @@ theorem chosen_factor_array_sort_bit_cap (value : List Word)
   unfold factorArraySortBitCharge
   exact work.trans (Nat.mul_le_mul_left 2048 square)
 
+
+/-- The full final-sort charge also pays for every visited 128-bit key
+component and every source-shaped key-building step. The array term pays
+for comparisons and entry shifts, so overlap is intentionally charged twice. -/
+def factorFullSortBitCharge (value : List Word)
+    (nonempty : trimWords value ≠ []) : Nat :=
+  factorArraySortBitCharge value nonempty +
+    128 * (PolynomialManualLexWork63.sortScan
+      (PolynomialNormalization63.factors value nonempty) +
+      PolynomialManualLexWork63.sortBuildWork
+        (PolynomialNormalization63.factors value nonempty))
+
+theorem chosen_factor_full_sort_bit_cap (value : List Word)
+    (nonempty : trimWords value ≠ [])
+    (degreeBound : (denote value).natDegree ≤ 4) :
+    factorFullSortBitCharge value nonempty ≤ 94208 := by
+  let degree := (denote value).natDegree
+  have keySteps := PolynomialManualLexWork63.factor_sort_scan_and_build_le_degree_bound
+    value nonempty
+  have degreeSmall : degree ≤ 4 := degreeBound
+  have keyWidth : 5 * (degree + 2) ≤ 30 := by omega
+  have factorCount : degree * degree ≤ 16 := by nlinarith
+  have combined : (5 * (degree + 2)) * (degree * degree) ≤ 480 := by
+    calc
+      _ ≤ 30 * 16 := Nat.mul_le_mul keyWidth factorCount
+      _ = 480 := by decide
+  have keyCap : PolynomialManualLexWork63.sortScan
+        (PolynomialNormalization63.factors value nonempty) +
+      PolynomialManualLexWork63.sortBuildWork
+        (PolynomialNormalization63.factors value nonempty) ≤ 480 :=
+    keySteps.trans combined
+  have arrayCap := chosen_factor_array_sort_bit_cap value nonempty degreeBound
+  unfold factorFullSortBitCharge
+  omega
 end Cryptopals.PolynomialManualArraySortBitWork63

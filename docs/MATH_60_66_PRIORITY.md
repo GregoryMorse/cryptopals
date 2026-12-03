@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-Updated 2026-12-02. This orders the seven mathematical challenge results from
+Updated 2026-12-03. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
@@ -12,9 +12,10 @@ Challenge 63 now has one AES-generated, admitted transcript theorem that
 joins the checked factorizer, candidate scan, true-key recovery, charged
 forge, and full-tag receiver acceptance. Python and C# use the corresponding
 manual factor-sort route; their library route remains checked separately.
-A Lean trace now counts final factor-sort comparisons and array shifts, with a
-degree-four cap of 32,768 charged bit positions. This is one host-cost
-component, not a whole-result closure.
+A Lean trace now joins key scanning, key construction, comparisons, and
+array shifts for the manual final factor sort, with a degree-four cap of
+94,208 charged bit positions. This is one host-cost component, not a
+whole-result closure.
 The host cap still mixes bit-position and list/control units, and full
 source-loop operational correspondence remains open.
 

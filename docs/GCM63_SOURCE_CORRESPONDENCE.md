@@ -169,4 +169,4 @@ Square-free insertion and other source-loop/list-control costs still need
 one uniform bit-work convention. This is algorithmic source correspondence,
 not a verified AST-level refinement. The seven-result count stays 1/7.
 
-The final factor manual insertion route now has a Lean comparison/shift trace and a 32,768 bit-position charge for at most four factors under a declared 1,024-position per-operation model (`PolynomialManualArraySortBitWork63`). This models bounded key inspection and entry movement, not runtime allocation or the entire factorizer. Square-free insertion and other source list/control costs still prevent a uniform whole-route cap.
+The final factor manual insertion route now has a Lean comparison/shift trace and a 94,208 bit-position charge for at most four factors, including key scanning and construction under the declared 128/1,024-position cost model (`PolynomialManualArraySortBitWork63`). This models bounded key inspection and entry movement, not runtime allocation or the entire factorizer. Square-free insertion and other source list/control costs still prevent a uniform whole-route cap.
