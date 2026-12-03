@@ -37,6 +37,9 @@ scan in Python and C#, while retaining set lookup as the reference route.
 Lean proves equivalent results and at most 32 accepted-factor target visits,
 charged at most 1,024 bit positions on the degree-four input. Prime trial
 integer arithmetic and other host categories remain for the full cost join.
+The manual factor-gathering and root-remainder checks are now explicit
+early-exit loops in both hosts; the existing Lean root-validation trace
+preserves their result and charges at most 1,220,644,356 bit positions.
 
 ## Seven-result checkpoint
 

@@ -14,8 +14,8 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 | CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
-| Python/Set8/gf128.py | 22946554af468ce7fcc3dee0f686a71a6a48d5f0da7746d33829895483507072 |
-| CSharp/Set8/Gf128.cs | b070315bdc407fc6397397be814e375aab5aacb980dad67e8f80b307ea554ca8 |
+| Python/Set8/gf128.py | 88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80 |
+| CSharp/Set8/Gf128.cs | 496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e |
 | tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
 | CSharp/Set8/Checks.cs | 6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e |
 | tests/test_gf128_factorization.py | ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86 |
@@ -240,3 +240,21 @@ check passed. Both full 8.63 runs still found two candidates, recovered
 Native small-integer remainder/division in trial-prime discovery and other
 remaining control/list operations still need a uniform whole-host account.
 Challenge 63 remains open; the seven-result checkpoint remains 1 of 7.
+
+## Explicit factor gathering and root validation
+
+The manual factor route now appends each EDF leaf with an explicit loop in
+both hosts. Its final linear-root extraction copies the already ordered
+roots in source order and checks each by polynomial remainder with an
+explicit early-exit loop. The reference route keeps its sequence helpers.
+These operations correspond to the existing checked factor-output and
+`PolynomialCheckedRootValidationTrace63` /
+`GCM63ByteRootValidationJoin63` result-preserving traces. The separate
+root-validation cap remains 1,220,644,356 bit positions for up to four
+returned roots on the admitted six-coefficient transcript.
+
+Python's 23 focused factorization/manual-sort tests and the C# factor check
+pass. Both full 8.63 runs still produce two candidates, recover
+`9e1b13854681f2f641daf1e1ecdc8563`, and accept the fresh packet.
+The trace's whole-host mixed ledger and unconverted control costs remain
+open. The seven-result checkpoint remains 1 of 7.

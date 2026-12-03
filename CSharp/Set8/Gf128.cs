@@ -439,8 +439,17 @@ internal static class Gf128
         List<PolynomialFactor> factors = [];
         foreach (PolynomialFactor layer in SquareFreeDecomposition(value, manualSort))
             foreach (var (group, degree) in DistinctDegreeFactorization(layer.Coefficients))
-                factors.AddRange(EqualDegreeFactorization(group, degree)
-                    .Select(factor => new PolynomialFactor(factor, layer.Multiplicity)));
+            {
+                UInt128[][] leaves = EqualDegreeFactorization(group, degree);
+                if (manualSort)
+                {
+                    foreach (UInt128[] factor in leaves)
+                        factors.Add(new PolynomialFactor(factor, layer.Multiplicity));
+                }
+                else
+                    factors.AddRange(leaves.Select(factor =>
+                        new PolynomialFactor(factor, layer.Multiplicity)));
+            }
         PolynomialFactor[] ordered = manualSort
             ? ManualInsertionSort(factors, CompareFactorKeys)
             : factors.OrderBy(factor => factor.Coefficients.Length)
@@ -460,10 +469,23 @@ internal static class Gf128
         foreach (PolynomialFactor factor in factorization.Factors)
             if (factor.Coefficients.Length == 2)
                 extracted.Add(factor.Coefficients[0]);
-        // The manual factor key already orders all monic linear roots.
-        UInt128[] roots = manualSort ? extracted.ToArray() : extracted.Order().ToArray();
-        if (!roots.All(root => Mod(polynomial, [root, 1]).Length == 0))
-            throw new ArithmeticException("Factorization returned a non-root.");
+        UInt128[] roots;
+        if (manualSort)
+        {
+            // The manual factor key has already ordered all monic linear roots.
+            roots = new UInt128[extracted.Count];
+            for (int index = 0; index < extracted.Count; index++)
+                roots[index] = extracted[index];
+            foreach (UInt128 root in roots)
+                if (Mod(polynomial, [root, 1]).Length != 0)
+                    throw new ArithmeticException("Factorization returned a non-root.");
+        }
+        else
+        {
+            roots = extracted.Order().ToArray();
+            if (!roots.All(root => Mod(polynomial, [root, 1]).Length == 0))
+                throw new ArithmeticException("Factorization returned a non-root.");
+        }
         return roots;
     }
 
