@@ -10,13 +10,13 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| Python/Set8/Solution8_63.py | f968845bc104ba9638fff7d178b191c9ffe65308fdbbc65cd53e2a757da75f0e |
-| CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
+| Python/Set8/Solution8_63.py | 9be70578b9cc028fbedbbf14aebb45cf8f188a844f72065fc2000a906e5136c8 |
+| CSharp/Set8/Solution8_63.cs | 3cc4b0424d044ab6cedbfcf75b7242ce37248c5d6681d9da26e7ffef87a53c3b |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
 | Python/Set8/gf128.py | 88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80 |
 | CSharp/Set8/Gf128.cs | 496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e |
-| tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
+| tests/test_gcm63_manual_sort.py | 4f9e8946e13da62019acb5283da28a96658acdd9ad4800cdf8ff2c110e7ac19c |
 | CSharp/Set8/Checks.cs | 6db951521c268544ec43af44acce3937fba5101a75c3e9491591987e5358391e |
 | tests/test_gf128_factorization.py | ac4f7fdba7d6239833357563f7a0f9c96f0409fe79cb743efb6b2de6f583cd86 |
 
@@ -66,6 +66,27 @@ be the manual AES counter stream, but literal Python/C# AES counter
 control-flow equivalence remains a source-correspondence obligation. The host
 factorization cap remains in mixed charged units. The seven-result checkpoint
 remains 1 of 7.
+
+## Explicit candidate scan and forged-byte mutation
+
+The default Python `attack` and C# `Attack` now capture the three packets in
+ordered loops, use the manual polynomial factorization route, and compare
+candidate masks against the first packet with explicit short-circuit loops.
+The candidate matching list preserves first-seen order and avoids the prior
+set/LINQ filtering on the proof route. Python's default forged ciphertext
+now copies the source bytes and flips only byte zero with `^= 0x80`, matching
+C# and `GCM63ChosenByteMutation63.flipFirst`. Both languages retain their
+original set/LINQ filtering and generator-style byte mutation as a separately
+selectable reference route.
+
+The focused Python suite now checks full attack parity in both routes: 24
+factorization/manual-route tests pass, and the Python episode returns two
+candidates, key `9e1b13854681f2f641daf1e1ecdc8563`, and an accepted fresh
+packet. The C# episode runs its `Challenge63` guard, including the new
+manual/reference parity comparison, and returns the same result. This closes
+the candidate-filter and single-byte-mutation source discrepancy. Byte
+framing, shared GCM control flow, and remaining factorizer source loops still
+need a complete correspondence audit.
 
 ## Manual AES counter model
 

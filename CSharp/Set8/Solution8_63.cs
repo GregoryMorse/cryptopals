@@ -86,7 +86,7 @@ internal static class Solution8_63
             victim.Capture(changed, aad));
     }
 
-    public static NonceReuseAttackResult Attack(NonceReuseVictim victim)
+    public static NonceReuseAttackResult Attack(NonceReuseVictim victim, bool manualControls = true)
     {
         byte[][] messages =
         [
@@ -95,17 +95,53 @@ internal static class Solution8_63
             System.Text.Encoding.ASCII.GetBytes("Third transcript independently checks every candidate root.")[..48]
         ];
         byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
-        GcmPacket[] packets = messages
-            .Select(message => victim.Capture(message, aad))
-            .ToArray();
-        UInt128[] candidates = Gf128.LinearRoots(Equation(packets[0], packets[1]), manualSort: true);
-        UInt128[] matching = candidates
-            .Where(candidate => packets
-                .Select(packet => Gf128.FromBlock(packet.Tag) ^
-                    ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext))
-                .Distinct().Count() == 1)
-            .Distinct()
-            .ToArray();
+        GcmPacket[] packets;
+        if (manualControls)
+        {
+            packets = new GcmPacket[messages.Length];
+            for (int index = 0; index < messages.Length; index++)
+                packets[index] = victim.Capture(messages[index], aad);
+        }
+        else
+            packets = messages.Select(message => victim.Capture(message, aad)).ToArray();
+        UInt128[] candidates = Gf128.LinearRoots(
+            Equation(packets[0], packets[1]), manualSort: manualControls);
+        UInt128[] matching;
+        if (manualControls)
+        {
+            List<UInt128> compatible = [];
+            foreach (UInt128 candidate in candidates)
+            {
+                bool initialized = false, consistent = true;
+                UInt128 firstMask = 0;
+                foreach (GcmPacket packet in packets)
+                {
+                    UInt128 currentMask = Gf128.FromBlock(packet.Tag) ^
+                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext);
+                    if (!initialized)
+                    {
+                        firstMask = currentMask;
+                        initialized = true;
+                    }
+                    else if (currentMask != firstMask)
+                    {
+                        consistent = false;
+                        break;
+                    }
+                }
+                if (consistent && initialized && !compatible.Contains(candidate))
+                    compatible.Add(candidate);
+            }
+            matching = compatible.ToArray();
+        }
+        else
+            matching = candidates
+                .Where(candidate => packets
+                    .Select(packet => Gf128.FromBlock(packet.Tag) ^
+                        ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext))
+                    .Distinct().Count() == 1)
+                .Distinct()
+                .ToArray();
         (GcmPacket first, GcmPacket second) = ChosenOneBlockPackets(victim);
         UInt128 recovered = RecoverOneBlockKey(first, second);
         if (!matching.Contains(recovered))
@@ -152,10 +188,18 @@ internal static class Solution8_63
     public static bool Challenge63()
     {
         NonceReuseResult result = Solve();
+        NonceReuseAttackResult reference = Attack(
+            new NonceReuseVictim(Key, Nonce), manualControls: false);
         NonceReuseVictim victim = new(Key, Nonce);
         (GcmPacket first, GcmPacket second) = ChosenOneBlockPackets(victim);
         byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
-        return result.RecoveredKey == result.ActualKey && result.Candidates.Contains(result.RecoveredKey) &&
+        return result.RecoveredKey == result.ActualKey &&
+            result.RecoveredKey == reference.RecoveredKey &&
+            result.Candidates.SequenceEqual(reference.Candidates) &&
+            result.Source.Ciphertext.SequenceEqual(reference.Source.Ciphertext) &&
+            result.Forged.Ciphertext.SequenceEqual(reference.Forged.Ciphertext) &&
+            result.Forged.Tag.SequenceEqual(reference.Forged.Tag) &&
+            result.Candidates.Contains(result.RecoveredKey) &&
             !result.Source.Ciphertext.SequenceEqual(result.Forged.Ciphertext) &&
             victim.Accepts(result.Source) &&
             victim.Accepts(result.Forged) &&

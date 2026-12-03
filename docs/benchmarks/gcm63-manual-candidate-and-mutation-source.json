@@ -1,0 +1,19 @@
+{
+  "scope": "Challenge 63 manual attack candidate scan and source byte mutation alignment",
+  "pythonFocused": "24 passed in 11.82s",
+  "pythonFullExitCode": 0,
+  "csharpEpisodeExitCode": 0,
+  "csharpEpisodeIncludesChallenge63ParityGuard": true,
+  "manualReferenceAttackParity": true,
+  "observedCandidates": 2,
+  "observedRecoveredKey": "9e1b13854681f2f641daf1e1ecdc8563",
+  "freshPacketAccepted": true,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "Python/Set8/Solution8_63.py": "9be70578b9cc028fbedbbf14aebb45cf8f188a844f72065fc2000a906e5136c8",
+    "CSharp/Set8/Solution8_63.cs": "3cc4b0424d044ab6cedbfcf75b7242ce37248c5d6681d9da26e7ffef87a53c3b",
+    "tests/test_gcm63_manual_sort.py": "4f9e8946e13da62019acb5283da28a96658acdd9ad4800cdf8ff2c110e7ac19c"
+  },
+  "boundary": "Candidate selection and first-byte mutation now use explicit proof-route loops. Byte framing, shared GCM control flow and remaining factorizer source-loop correspondence are still open."
+}

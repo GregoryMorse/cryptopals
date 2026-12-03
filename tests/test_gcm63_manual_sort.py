@@ -11,6 +11,7 @@ from Python.Set8.Solution8_63 import (
     NONCE,
     NonceReuseVictim,
     authentication_polynomial,
+    attack,
 )
 
 
@@ -42,3 +43,11 @@ def test_manual_and_library_roots_agree_on_challenge_transcript() -> None:
         victim.capture(left, aad), victim.capture(right, aad)
     )
     assert linear_roots(equation, manual_sort=True) == linear_roots(equation)
+
+def test_manual_and_reference_attack_routes_agree() -> None:
+    manual = attack(NonceReuseVictim(KEY, NONCE))
+    reference = attack(NonceReuseVictim(KEY, NONCE), manual_controls=False)
+    assert manual.recovered_key == reference.recovered_key
+    assert manual.candidates == reference.candidates
+    assert manual.source == reference.source
+    assert manual.forged == reference.forged

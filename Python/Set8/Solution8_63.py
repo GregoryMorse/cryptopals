@@ -73,16 +73,37 @@ def identify_key(
     packets: tuple[GcmPacket, ...],
     *,
     certified_key: int | None = None,
+    manual_controls: bool = True,
 ) -> int:
-    """Use the unique one-block certificate when general transcripts are ambiguous."""
-    matching: set[int] = set()
-    for candidate in candidates:
-        masks = {
-            block_to_field(packet.tag) ^ ghash(candidate, packet.aad, packet.ciphertext)
-            for packet in packets
-        }
-        if len(masks) == 1:
-            matching.add(candidate)
+    """Select transcript-consistent roots, using ordered loops on the proof route."""
+    if manual_controls:
+        matching_list: list[int] = []
+        for candidate in candidates:
+            first_mask: int | None = None
+            consistent = True
+            for packet in packets:
+                current_mask = block_to_field(packet.tag) ^ ghash(
+                    candidate, packet.aad, packet.ciphertext
+                )
+                if first_mask is None:
+                    first_mask = current_mask
+                elif current_mask != first_mask:
+                    consistent = False
+                    break
+            if consistent and first_mask is not None and candidate not in matching_list:
+                matching_list.append(candidate)
+        matching = tuple(matching_list)
+    else:
+        matching_set: set[int] = set()
+        for candidate in candidates:
+            masks = {
+                block_to_field(packet.tag)
+                ^ ghash(candidate, packet.aad, packet.ciphertext)
+                for packet in packets
+            }
+            if len(masks) == 1:
+                matching_set.add(candidate)
+        matching = tuple(matching_set)
     if certified_key is not None:
         if certified_key not in matching:
             raise RuntimeError("the chosen one-block key is not transcript-consistent")
@@ -91,7 +112,7 @@ def identify_key(
         raise RuntimeError(
             f"expected one transcript-consistent root, found {len(matching)}"
         )
-    return next(iter(matching))
+    return matching[0]
 
 
 def recover_one_block_key(left: GcmPacket, right: GcmPacket) -> int:
@@ -142,25 +163,41 @@ class NonceReuseResult:
     forged: GcmPacket
 
 
-def attack(victim: PacketOracle) -> NonceReuseAttackResult:
+def attack(
+    victim: PacketOracle, *, manual_controls: bool = True
+) -> NonceReuseAttackResult:
     """Recover H and forge a packet using only the victim's public oracle."""
     messages = (
         b"The first chosen plaintext spans exactly forty-eight bytes!!"[:48],
         b"A different chosen plaintext also spans forty-eight bytes!"[:48],
         b"Third transcript independently checks every candidate root."[:48],
     )
-    packets = tuple(victim.capture(message, b"lesson=63") for message in messages)
+    if manual_controls:
+        captured: list[GcmPacket] = []
+        for message in messages:
+            captured.append(victim.capture(message, b"lesson=63"))
+        packets = tuple(captured)
+    else:
+        packets = tuple(victim.capture(message, b"lesson=63") for message in messages)
     equation = authentication_polynomial(packets[0], packets[1])
-    candidates = linear_roots(equation, manual_sort=True)
+    candidates = linear_roots(equation, manual_sort=manual_controls)
     certified_key = recover_one_block_key(*chosen_one_block_packets(victim))
-    recovered = identify_key(candidates, packets, certified_key=certified_key)
+    recovered = identify_key(
+        candidates, packets, certified_key=certified_key,
+        manual_controls=manual_controls,
+    )
     mask = block_to_field(packets[0].tag) ^ ghash(
         recovered, packets[0].aad, packets[0].ciphertext
     )
-    forged_ciphertext = bytes(
-        value ^ (0x80 if index == 0 else 0)
-        for index, value in enumerate(packets[0].ciphertext)
-    )
+    if manual_controls:
+        changed = bytearray(packets[0].ciphertext)
+        changed[0] ^= 0x80
+        forged_ciphertext = bytes(changed)
+    else:
+        forged_ciphertext = bytes(
+            value ^ (0x80 if index == 0 else 0)
+            for index, value in enumerate(packets[0].ciphertext)
+        )
     forged_tag = field_to_block(
         mask ^ ghash(recovered, packets[0].aad, forged_ciphertext)
     )
