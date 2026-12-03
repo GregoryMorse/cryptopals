@@ -1,6 +1,6 @@
 ## Active mathematical work
 
-The ledger has 60 accepted mathematical rows and six open rows. All are active. Challenges 63, 64, 65 and 60 have checked late whole mathematical results; ordered release receipts remain. Challenge 60 is conditional on explicit finite KDF/MAC collision laws, proved in the uniform-function model but not for a fixed deterministic hash implementation. The next late-result gate is 62, while F07 for challenges 47 and 48 remains the first numeric-order gap. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
+The ledger has 60 accepted mathematical rows and six open rows. All are active. Challenges 63, 64, 65 and 60 have checked late whole mathematical results; ordered release receipts remain. Challenge 60 is conditional on explicit finite KDF/MAC collision laws, proved in the uniform-function model but not for a fixed deterministic hash implementation. The next late-result gate is 61, while F07 for challenges 47 and 48 remains the first numeric-order gap. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims that require an outside source unverified.
 
 Challenge 66 triage: the accepted P41 source receipt already proves the
 historical signed producer's conditional whole wrong-or-none bound and
@@ -9,7 +9,7 @@ offline fallback and the 125-bit numerical adaptive budget under standard
 axioms at `-M 2048`. The larger official result remains open: the finite
 hazard law must hold at each actually reached history, and the 123-stage
 result/work join must be source-derived. A marginal fault-pair density is
-insufficient. The active late-result investigation moves to 62.
+insufficient. The active late-result investigation moves to 61.
 
 The challenge 60 whole mathematical theorem now joins the computed manual
 client, its complete wrong-or-missing result event, a 2^-128 finite count and

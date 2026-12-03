@@ -7,11 +7,11 @@ F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
 Progress: **4 of 7 late mathematical challenge results closed** (64, 63, 65, 60),
-**3 open** (62, 66, 61 in current investigation order).
+**3 open** (61, 62, 66 in current easiest-to-hardest investigation order).
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
 algorithmic. Challenge 61 needs a practical admitted-input
-generator and whole-result bound; the active investigation moves to 62.
+generator and whole-result bound; this is the next focused gate.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -41,11 +41,22 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
-| 6 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
-| 7 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
+| 5 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
+| 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
+| 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
+The remaining order is an investigation priority, not a forecast of proof time.
+Challenge 61 has an executable sound admission checker for supplied Lucas
+factor tables, but no practical source-derived generator or input-wide
+exhaustion law. Challenge 62 has an exact 9,966-iteration deterministic
+source certificate and verified row-one readout; it does not establish
+fresh-sample LLL exposure. A redundant combined Lean proof was stopped
+when loading the numerical certificate caused substantial memory pressure;
+no new theorem or result closure is claimed. Challenge 66's maximal
+official conditional hazard is the most substantial remaining source-law
+question. The completed-result count remains 4/7.
+
 Challenge 66 was re-triaged against the accepted P41 receipt and current
 Lean audits. `P256ProducerRecoveryWork.streaming_whole_failure_bound` and
 `complete_work_bound` already give the historical signed producer its
@@ -72,7 +83,8 @@ the next open result. More conditional helper theorems do not advance the count.
 For 61, a verified supplied Lucas certificate can admit a candidate, but it
 does not supply a practical candidate generator or an input-wide success law.
 Challenge 60 has since passed its whole mathematical model audit; the next
-investigation is 62. Challenge 61 remains open.
+investigation is 61. Challenge 62's deterministic fixture is certified, but
+fresh-sample LLL row exposure and its bad-event count remain open.
 
 For 63, the bounded source pass aligned the manual Python/C# loops,
 rechecked reference parity, and discharged the AES/receiver work gap in one
