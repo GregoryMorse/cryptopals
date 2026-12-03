@@ -4,6 +4,27 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+
+## Selected scan and local-search stage cap (2026-12-03)
+
+`RSA61FindWork` proves that its counted first-match scans return exactly the
+source `firstP` and `firstQ` results. Every generated pair, including rejected
+ones, has a candidate below `2^128`; its seven power-test families and factor trial positions cost at
+most 10,150 counted modular multiplications and divisor positions per pair.
+Together with all four trial-division sieves, both scans cost at most
+20,341,143,296 of these mixed units. `RSA61LocalSearchCap` additionally
+bounds each selected nine-factor projected-log collection by 4,428 abstract
+table/search steps and proves the *actual* counted collections plus the
+scan/sieve charges fit 20,341,152,152 mixed units. The five-name
+`AuditRSA61LocalSearchCap` passes Lean 4.35.0-rc3 with `-M 2048`, warnings
+as errors and only standard axioms.
+
+This is a stage bound, not a complete bit-work or whole-challenge result.
+Pair-list construction, candidate products, modular primitive bit costs,
+group exponentiation inside the local searches, CRT, private inverse, curve
+scalar operations, and Python/C# source adoption remain outside this bound.
+The seven-result checkpoint remains 4/7.
+
 ## Concrete ECDSA selector join (2026-12-03)
 
 `Concrete61ScalarCoefficients.fixed_coefficients` proves the original

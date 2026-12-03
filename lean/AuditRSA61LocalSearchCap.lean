@@ -1,0 +1,10 @@
+import RSA61LocalSearchCap
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61LocalSearchCap.factor_search_work_le
+#print axioms Cryptopals.RSA61LocalSearchCap.p_local_work_le
+#print axioms Cryptopals.RSA61LocalSearchCap.q_local_work_le
+#print axioms Cryptopals.RSA61LocalSearchCap.selected_stage_work_le
+#print axioms Cryptopals.RSA61LocalSearchCap.selected_stage_actual_work_le
