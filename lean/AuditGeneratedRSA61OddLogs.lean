@@ -1,0 +1,6 @@
+import PrimitiveExponentCompatibility61
+import GeneratedRSA61OddLogs
+
+#print axioms Cryptopals.PrimitiveExponentCompatibility61.exponent_coprime
+#print axioms Cryptopals.PrimitiveExponentCompatibility61.exponent_odd
+#print axioms Cryptopals.GeneratedRSA61OddLogs.admitted_unit_power_odd

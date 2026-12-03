@@ -21,6 +21,16 @@ The six-name audit `AuditGeneratedRSA61SelectedReconstruction` compiles
 with Lean 4.35.0-rc3, `-M 2048`, warnings as errors, and only the standard
 `propext`, `Classical.choice`, and `Quot.sound` axioms.
 
+The follow-up `PrimitiveExponentCompatibility61.exponent_coprime` is a
+general finite-group result: full order of both base and target forces
+the local exponent to be coprime to the period. Its odd-exponent corollary
+is instantiated for every admitted generated prime by
+`GeneratedRSA61OddLogs.admitted_unit_power_odd`. Its three-name audit also
+passes under the pinned Lean toolchain and `-M 2048`, with standard axioms
+only. The remaining cross-prime CRT gate must prove the two generated
+predecessors have gcd exactly 2, then apply their now-proved odd local
+exponents.
+
 This is the CRT **within each prime's factor list**. The cross-prime CRT
 of the two local exponents, selected-pair signature/public-key equation,
 complete bit-work accounting, and ECDSA result join remain open. The
