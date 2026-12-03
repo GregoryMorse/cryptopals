@@ -98,7 +98,7 @@ internal static class Solution8_63
         GcmPacket[] packets = messages
             .Select(message => victim.Capture(message, aad))
             .ToArray();
-        UInt128[] candidates = Gf128.LinearRoots(Equation(packets[0], packets[1]));
+        UInt128[] candidates = Gf128.LinearRoots(Equation(packets[0], packets[1]), manualSort: true);
         UInt128[] matching = candidates
             .Where(candidate => packets
                 .Select(packet => Gf128.FromBlock(packet.Tag) ^

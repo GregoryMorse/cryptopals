@@ -142,6 +142,31 @@ internal static class Gf128
 
     private static bool IsOne(UInt128[] value) => value.Length == 1 && value[0] == 1;
 
+    private static T[] ManualInsertionSort<T>(IReadOnlyList<T> values, Comparison<T> compare)
+    {
+        List<T> ordered = [];
+        for (int source = values.Count - 1; source >= 0; source--)
+        {
+            int index = 0;
+            while (index < ordered.Count && compare(values[source], ordered[index]) > 0)
+                index++;
+            ordered.Insert(index, values[source]);
+        }
+        return ordered.ToArray();
+    }
+
+    private static int CompareFactorKeys(PolynomialFactor left, PolynomialFactor right)
+    {
+        int compared = left.Coefficients.Length.CompareTo(right.Coefficients.Length);
+        if (compared != 0) return compared;
+        for (int index = 0; index < left.Coefficients.Length; index++)
+        {
+            if (left.Coefficients[index] < right.Coefficients[index]) return -1;
+            if (left.Coefficients[index] > right.Coefficients[index]) return 1;
+        }
+        return 0;
+    }
+
     private static UInt128[] ExactQuotient(UInt128[] dividend, UInt128[] divisor)
     {
         var (quotient, remainder) = DivRem(dividend, divisor);
@@ -150,7 +175,7 @@ internal static class Gf128
         return quotient;
     }
 
-    public static PolynomialFactor[] SquareFreeDecomposition(UInt128[] value)
+    public static PolynomialFactor[] SquareFreeDecomposition(UInt128[] value, bool manualSort = false)
     {
         value = Monic(Trim(value));
         if (value.Length == 0)
@@ -177,10 +202,13 @@ internal static class Gf128
                 throw new ArithmeticException("Inseparable remainder is not a square.");
             UInt128[] root = Trim(Enumerable.Range(0, (repeated.Length + 1) / 2)
                 .Select(index => SquareRoot(repeated[index * 2])));
-            factors.AddRange(SquareFreeDecomposition(root)
+            factors.AddRange(SquareFreeDecomposition(root, manualSort)
                 .Select(factor => new PolynomialFactor(factor.Coefficients, 2 * factor.Multiplicity)));
         }
-        return factors.OrderBy(factor => factor.Multiplicity).ToArray();
+        return manualSort
+            ? ManualInsertionSort(factors,
+                (left, right) => left.Multiplicity.CompareTo(right.Multiplicity))
+            : factors.OrderBy(factor => factor.Multiplicity).ToArray();
     }
 
     public static UInt128[] SquareFreePart(UInt128[] value)
@@ -377,31 +405,37 @@ internal static class Gf128
         return remainingDegree == 0 && result.Reconstruct().SequenceEqual(value);
     }
 
-    public static PolynomialFactorization FactorPolynomial(UInt128[] value)
+    public static PolynomialFactorization FactorPolynomial(UInt128[] value, bool manualSort = false)
     {
         value = Trim(value);
         if (value.Length == 0)
             throw new ArgumentException("Zero polynomial has every field element as a root.");
         List<PolynomialFactor> factors = [];
-        foreach (PolynomialFactor layer in SquareFreeDecomposition(value))
+        foreach (PolynomialFactor layer in SquareFreeDecomposition(value, manualSort))
             foreach (var (group, degree) in DistinctDegreeFactorization(layer.Coefficients))
                 factors.AddRange(EqualDegreeFactorization(group, degree)
                     .Select(factor => new PolynomialFactor(factor, layer.Multiplicity)));
-        PolynomialFactorization result = new(value[^1], factors
-            .OrderBy(factor => factor.Coefficients.Length)
-            .ThenBy(factor => string.Concat(factor.Coefficients.Select(CanonicalHex)), StringComparer.Ordinal)
-            .ToArray());
+        PolynomialFactor[] ordered = manualSort
+            ? ManualInsertionSort(factors, CompareFactorKeys)
+            : factors.OrderBy(factor => factor.Coefficients.Length)
+                .ThenBy(factor => string.Concat(factor.Coefficients.Select(CanonicalHex)),
+                    StringComparer.Ordinal)
+                .ToArray();
+        PolynomialFactorization result = new(value[^1], ordered);
         if (!CertifiesFactorization(value, result))
             throw new ArithmeticException("Factorization postcondition failed.");
         return result;
     }
 
-    public static UInt128[] LinearRoots(UInt128[] polynomial)
+    public static UInt128[] LinearRoots(UInt128[] polynomial, bool manualSort = false)
     {
-        PolynomialFactorization factorization = FactorPolynomial(polynomial);
-        UInt128[] roots = factorization.Factors
-            .Where(factor => factor.Coefficients.Length == 2)
-            .Select(factor => factor.Coefficients[0]).Order().ToArray();
+        PolynomialFactorization factorization = FactorPolynomial(polynomial, manualSort);
+        List<UInt128> extracted = [];
+        foreach (PolynomialFactor factor in factorization.Factors)
+            if (factor.Coefficients.Length == 2)
+                extracted.Add(factor.Coefficients[0]);
+        // The manual factor key already orders all monic linear roots.
+        UInt128[] roots = manualSort ? extracted.ToArray() : extracted.Order().ToArray();
         if (!roots.All(root => Mod(polynomial, [root, 1]).Length == 0))
             throw new ArithmeticException("Factorization returned a non-root.");
         return roots;

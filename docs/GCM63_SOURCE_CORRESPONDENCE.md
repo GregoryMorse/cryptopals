@@ -10,12 +10,14 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| Python/Set8/Solution8_63.py | 956eaf3a9563c381e2bad15a1319e2078ccd4ae9127f5e53f4a0f95fa1356226 |
-| CSharp/Set8/Solution8_63.cs | d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb |
+| Python/Set8/Solution8_63.py | f968845bc104ba9638fff7d178b191c9ffe65308fdbbc65cd53e2a757da75f0e |
+| CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
-| Python/Set8/gf128.py | f626f6f4618bf92adcb8bb63d74ec40923f8f5a6720b85cce4a0e25f5bb550a9 |
-| CSharp/Set8/Gf128.cs | 055a030b890d4193ae463c05a5f731e818229ec8b920d1264ac890bd6f79a1bb |
+| Python/Set8/gf128.py | 712eb2a89a66b00b0f632a3984003567e65ffd563467535617641e401b1b287a |
+| CSharp/Set8/Gf128.cs | 9f831ccda1334dcc4793d7df52001b144616ac45c0915c8187ee9191f4312ef3 |
+| tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
+| CSharp/Set8/Checks.cs | d6bb8697119c608a8ebef3d450082cf9f7df422c55c88c960b100c9bc11a279b |
 
 ## Mathematical mapping
 
@@ -148,14 +150,21 @@ bounds and accepted branches in the Lean checked trace correspond to
 these stages on the admitted degree-four input. This is an algorithmic
 source review, not a proof over either language's syntax or runtime.
 
-One cost correspondence is still concrete: Python `factor_polynomial` uses
-`sorted`, and C# `FactorPolynomial` uses `OrderBy`/`ThenBy`, while
-`PolynomialFinalSortWork63` charges a manual insertion sort. Their keys
-order by degree followed by the coefficient sequence; C#'s fixed-width
-canonical hex string has the same order as Python's numeric tuple and the
-Lean numeric key. Result ordering therefore matches, but the source
-library sort's work is not bounded by the insertion-sort trace. Python
-`linear_roots` and C# `LinearRoots` also use library ordering. A manual
-source route checked alongside the library route, or a separately justified
-finite library-sort bound for at most four factors, is needed before the
-uniform host bit-work claim. The seven-result count stays 1/7.
+Both hosts now expose a manual insertion-sort route for the square-free
+multiplicity layers and final factor entries, while preserving the original
+library sorting route by default. The manual route processes the source list
+from tail to head and inserts before the first key that is not smaller,
+matching PolynomialFinalSort63.sort and the checked square-free sort
+order. It extracts linear roots from already sorted factors without a
+second library sort. The Challenge 63 attacks select the manual route.
+Python's differential tests cover structured factors and the actual
+transcript; C#'s factor certificate check compares manual and library
+outputs. Both full host runs recover the same two candidates and accepted
+forgery with the manual route.
+
+The manual insertion algorithms align the sort decision order with Lean.
+Their Python/C# array-list insertion shifts still require a conservative
+bit-cost account; the Lean cons-cell trace alone does not price native
+array movement. Other source-loop and list/control costs also need one
+uniform bit-work convention. This is algorithmic source correspondence,
+not a verified AST-level refinement. The seven-result count stays 1/7.

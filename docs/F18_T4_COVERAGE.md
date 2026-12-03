@@ -296,9 +296,10 @@ uniform host bit-cost convention and complete source-loop correspondence.
 The whole-result count remains 1/7. Receipt:
 `benchmarks/gcm63-aes-full-cost-join-proofs.json`.
 
-The pinned Python/C# factorizer source-loop review found a specific
-remaining work mismatch: the hosts use library sorting for factor entries
-and roots, whereas the Lean counted route uses insertion sort. The sort
-keys agree on the admitted factors, but the counted insertion-sort work
-does not certify library runtime. A manual host route or a separate
-finite-size cost proof must bridge this before F18-T4 closes.
+The former library-sort mismatch now has a manual host route in both
+Python and C#. The Challenge 63 attacks use it, while the library route is
+retained and compared in differential checks. The manual route follows the
+Lean insertion-sort decision order for square-free layers and factor
+entries; root extraction reads the already sorted factors. Native
+array-list insertion shifts and the remaining list/control operations
+still need a uniform bit-cost account before F18-T4 closes.

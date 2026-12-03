@@ -8,16 +8,19 @@ cross-challenge audit gates.
 
 Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
-Challenge 63 now has a complete admitted-input factorization trace and a
-raw-byte-to-host-result proof with a concrete mixed-unit cap. Its uniform
-bit-work and complete source correspondence remain; candidate/forgery work is bounded separately. A Lean AES-128 and 96-bit GCM counter instance now also discharges the arbitrary-stream premise in the mathematical capture model; literal host correspondence remains open.
+Challenge 63 now has one AES-generated, admitted transcript theorem that
+joins the checked factorizer, candidate scan, true-key recovery, charged
+forge, and full-tag receiver acceptance. Python and C# use the corresponding
+manual factor-sort route; their library route remains checked separately.
+The host cap still mixes bit-position and list/control units, and full
+source-loop operational correspondence remains open.
 
 ## Seven-result checkpoint
 
 | Closure order | Challenge | Result | One remaining acceptance gate |
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
-| 2 | 63 | Open; active | Prove one uniform bit-work cap for the full host route and finish victim-capture/byte-mutation source correspondence. Candidate, certificate and forge caps are checked separately. |
+| 2 | 63 | Open; active | Prove one uniform bit-work cap for the joined AES/host route and finish source-loop correspondence; all four named stage bounds share one accepted forged packet. |
 | 3 | 65 | Open | Join the host execution trace, accepted packet, and every work category to the proved two-branch model. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
@@ -382,3 +385,10 @@ AES captures, all four named route charges, true-key selection, the charged
 forge, and full-tag receiver acceptance in one theorem. The host charge is
 still mixed-unit, so 63 remains open and the seven-result count stays 1/7.
 See `benchmarks/gcm63-aes-full-cost-join-proofs.json`.
+
+2026-12-03 manual-route checkpoint: Python/C# Challenge 63 now use the
+manual insertion-sort factor route corresponding to the Lean sort model.
+The efficient library route remains and the two routes agree on the
+checked polynomial fixtures and live challenge transcript. This removes
+the library-sort cost mismatch; native list shifts and the full uniform
+bit-cost convention remain. The whole-result count remains 1/7.

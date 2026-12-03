@@ -821,6 +821,14 @@ internal static class Set8Checks
         Check(Gf128.IsIrreducible(first) && Gf128.IsIrreducible(second), "irreducible quadratics");
         UInt128[] input = Product([5], root, root, root, first, first, second);
         PolynomialFactorization result = Gf128.FactorPolynomial(input);
+        PolynomialFactorization manual = Gf128.FactorPolynomial(input, manualSort: true);
+        Check(manual.LeadingCoefficient == result.LeadingCoefficient &&
+            manual.Factors.Length == result.Factors.Length &&
+            manual.Factors.Zip(result.Factors).All(pair =>
+                pair.First.Multiplicity == pair.Second.Multiplicity &&
+                pair.First.Coefficients.SequenceEqual(pair.Second.Coefficients)) &&
+            Gf128.LinearRoots(input, manualSort: true).SequenceEqual(Gf128.LinearRoots(input)),
+            "manual and library factor ordering agree");
         Check(result.LeadingCoefficient == 5 && result.Factors.Length == 3 &&
             result.Reconstruct().SequenceEqual(input) &&
             Gf128.CertifiesFactorization(input, result), "full polynomial reconstruction");

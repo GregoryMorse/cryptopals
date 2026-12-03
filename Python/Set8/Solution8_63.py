@@ -151,7 +151,7 @@ def attack(victim: PacketOracle) -> NonceReuseAttackResult:
     )
     packets = tuple(victim.capture(message, b"lesson=63") for message in messages)
     equation = authentication_polynomial(packets[0], packets[1])
-    candidates = linear_roots(equation)
+    candidates = linear_roots(equation, manual_sort=True)
     certified_key = recover_one_block_key(*chosen_one_block_packets(victim))
     recovered = identify_key(candidates, packets, certified_key=certified_key)
     mask = block_to_field(packets[0].tag) ^ ghash(

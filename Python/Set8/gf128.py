@@ -218,7 +218,9 @@ def certifies_factorization(value: Polynomial, result: PolynomialFactorization) 
     return remaining_degree == 0 and result.reconstruct() == value
 
 
-def square_free_decomposition(value: Polynomial) -> tuple[PolynomialFactor, ...]:
+def square_free_decomposition(
+    value: Polynomial, *, manual_sort: bool = False
+) -> tuple[PolynomialFactor, ...]:
     """Separate a monic polynomial into coprime square-free multiplicity layers."""
     value = poly_monic(poly(value))
     if not value:
@@ -245,8 +247,20 @@ def square_free_decomposition(value: Polynomial) -> tuple[PolynomialFactor, ...]
         )
         factors.extend(
             PolynomialFactor(factor.coefficients, 2 * factor.multiplicity)
-            for factor in square_free_decomposition(root)
+            for factor in square_free_decomposition(root, manual_sort=manual_sort)
         )
+    if manual_sort:
+        ordered: list[PolynomialFactor] = []
+        # Process the tail first, then insert the head, matching Lean's sort.
+        for factor in reversed(factors):
+            index = 0
+            while (
+                index < len(ordered)
+                and factor.multiplicity > ordered[index].multiplicity
+            ):
+                index += 1
+            ordered.insert(index, factor)
+        return tuple(ordered)
     return tuple(sorted(factors, key=lambda factor: factor.multiplicity))
 
 
@@ -423,21 +437,34 @@ def is_irreducible(value: Polynomial) -> bool:
     return frobenius == x
 
 
-def factor_polynomial(value: Polynomial) -> PolynomialFactorization:
+def factor_polynomial(
+    value: Polynomial, *, manual_sort: bool = False
+) -> PolynomialFactorization:
     """Factor a nonzero polynomial, keeping its scalar and multiplicities."""
     value = poly(value)
     if not value:
         raise ValueError("zero polynomial has every field element as a root")
     factors: list[PolynomialFactor] = []
-    for layer in square_free_decomposition(value):
+    for layer in square_free_decomposition(value, manual_sort=manual_sort):
         for group, degree in distinct_degree_factorization(layer.coefficients):
             factors.extend(
                 PolynomialFactor(factor, layer.multiplicity)
                 for factor in equal_degree_factorization(group, degree)
             )
-    result = PolynomialFactorization(
-        value[-1],
-        tuple(
+    if manual_sort:
+        ordered: list[PolynomialFactor] = []
+        for factor in reversed(factors):
+            key = (len(factor.coefficients), factor.coefficients)
+            index = 0
+            while index < len(ordered) and key > (
+                len(ordered[index].coefficients),
+                ordered[index].coefficients,
+            ):
+                index += 1
+            ordered.insert(index, factor)
+        sorted_factors = tuple(ordered)
+    else:
+        sorted_factors = tuple(
             sorted(
                 factors,
                 key=lambda factor: (
@@ -445,22 +472,24 @@ def factor_polynomial(value: Polynomial) -> PolynomialFactorization:
                     factor.coefficients,
                 ),
             )
-        ),
-    )
+        )
+    result = PolynomialFactorization(value[-1], sorted_factors)
     if not certifies_factorization(value, result):
         raise ArithmeticError("factorization postcondition failed")
     return result
 
 
-def linear_roots(value: Polynomial) -> tuple[int, ...]:
-    factorization = factor_polynomial(value)
-    roots = tuple(
-        sorted(
-            factor.coefficients[0]
-            for factor in factorization.factors
-            if poly_degree(factor.coefficients) == 1
-        )
+def linear_roots(
+    value: Polynomial, *, manual_sort: bool = False
+) -> tuple[int, ...]:
+    factorization = factor_polynomial(value, manual_sort=manual_sort)
+    roots_unsorted = (
+        factor.coefficients[0]
+        for factor in factorization.factors
+        if poly_degree(factor.coefficients) == 1
     )
+    # The manual factor key already orders all monic linear roots.
+    roots = tuple(roots_unsorted) if manual_sort else tuple(sorted(roots_unsorted))
     if not all(poly_mod(value, (root, 1)) == () for root in roots):
         raise ArithmeticError("factorization returned a non-root")
     return roots
