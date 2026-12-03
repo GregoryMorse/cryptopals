@@ -18,8 +18,12 @@ array shifts for the manual final factor sort, with a degree-four cap of
 most 45,056 under the same bounded-operation convention. Lean joins both
 manual sorts at 139,264 bit positions for the admitted degree-four input.
 Other host categories and source correspondence remain open.
-The host cap still mixes bit-position and list/control units, and full
-source-loop operational correspondence remains open.
+The host root-validation loop now has a checked source-shaped remainder
+trace. On the admitted raw-byte input, it preserves the candidate blocks
+and adds 1,220,644,356 bit positions for four repeated divisions and
+the projection copy. The combined host cap is 2,544,557,021,954,806
+mixed units. Other host categories still mix bit positions and
+list/control units, and full source-loop correspondence remains open.
 
 ## Seven-result checkpoint
 

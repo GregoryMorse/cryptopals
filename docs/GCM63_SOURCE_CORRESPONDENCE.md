@@ -163,3 +163,5 @@ outputs. Both full host runs recover the same two candidates and accepted
 forgery with the manual route.
 
 Both manual sort loops now have matched Lean insertion traces. The recursive square-free layer sort costs at most 45,056 charged bit positions, and the final factor sort at most 94,208, for one admitted-input sort subtotal of 139,264. This is an abstract bounded-operation account; the other factorizer and host costs still require a uniform source-to-bit-work join.
+
+The Python `linear_roots` and C# `LinearRoots` routines also run `poly_mod`/`Mod` on every returned root. The checked factorization certificate already implies those remainders vanish; `PolynomialRootValidationBitWork63` proves this for the actual word-division route. `PolynomialCheckedRootValidationTrace63` models the source's early-exit branch and charges the repeated divisions, list visits and root projection. `GCM63ByteRootValidationJoin63` joins the accepted check to the raw-byte input without changing the returned blocks. Its extra charge is at most 1,220,644,356 bit positions on the three-block transcript. Other list/control operations and a uniform full-host bit-work cap remain open.

@@ -1,0 +1,5 @@
+import GCM63ByteRootValidationJoin63
+
+#print axioms Cryptopals.GCM63ByteRootValidationJoin63.byte_host_result
+#print axioms Cryptopals.GCM63ByteRootValidationJoin63.byte_host_charge
+#print axioms Cryptopals.GCM63ByteRootValidationJoin63.chosen_byte_host_with_validation_cap

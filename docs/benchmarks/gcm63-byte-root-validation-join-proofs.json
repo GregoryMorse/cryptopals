@@ -1,0 +1,65 @@
+{
+    "toolchain":  "leanprover/lean4:v4.35.0-rc3",
+    "pureMathematicsOnly":  true,
+    "passed":  true,
+    "checkedExactNames":  19,
+    "allowedAxiomDependencies":  [
+                                     "Classical.choice",
+                                     "Quot.sound",
+                                     "propext"
+                                 ],
+    "scope":  "Challenge 63 source-shaped repeated root validation and raw-byte host join",
+    "claim":  "Every certified extracted root passes the repeated word-polynomial remainder check. On the admitted six-coefficient input, the field-division charge is at most 1220567044 bit positions, division list visits at most 76800, and root projection at most 512. The actual raw-byte host result is preserved, with a combined accounted cap of 2544557021954806 mixed units.",
+    "limits":  [
+                   "Earlier host categories retain mixed bit-position and list/control units; the combined cap is not a uniform bit-work bound.",
+                   "Python/C# correspondence is algorithmic source review, not a machine-checked operational refinement."
+               ],
+    "theoremNames":  [
+                         "Cryptopals.PolynomialRootValidationBitWork63.linear_divisor_nonempty",
+                         "Cryptopals.PolynomialRootValidationBitWork63.linear_divisor_denote",
+                         "Cryptopals.PolynomialRootValidationBitWork63.accepted_root_divides",
+                         "Cryptopals.PolynomialRootValidationBitWork63.accepted_root_remainder_zero",
+                         "Cryptopals.PolynomialRootValidationBitWork63.accepted_root_checked_remainder_zero",
+                         "Cryptopals.PolynomialRootValidationBitWork63.validation_bit_charge_le",
+                         "Cryptopals.PolynomialRootValidationBitWork63.accepted_roots_count_le_degree",
+                         "Cryptopals.PolynomialRootValidationBitWork63.admitted_validation_bit_cap",
+                         "Cryptopals.PolynomialRootValidationBitWork63.division_cell_bit_charge_le",
+                         "Cryptopals.PolynomialRootValidationBitWork63.validation_cell_bit_charge_le",
+                         "Cryptopals.PolynomialRootValidationBitWork63.admitted_validation_cell_bit_cap",
+                         "Cryptopals.PolynomialCheckedRootValidationTrace63.checked_root_work_of_all_pass",
+                         "Cryptopals.PolynomialCheckedRootValidationTrace63.accepted_root_check_pass",
+                         "Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_result",
+                         "Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_charge",
+                         "Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_charge_cap",
+                         "Cryptopals.GCM63ByteRootValidationJoin63.byte_host_result",
+                         "Cryptopals.GCM63ByteRootValidationJoin63.byte_host_charge",
+                         "Cryptopals.GCM63ByteRootValidationJoin63.chosen_byte_host_with_validation_cap"
+                     ],
+    "freshCheckedModules":  {
+                                "PolynomialRootValidationBitWork63":  {
+                                                                          "sourceSha256Lf":  "41546e05d472faee2e083b2ba4739b75d6e92fee5955aacd8c36475999ccf1bb",
+                                                                          "objectSha256":  "c366a8d9a8d60ff1dc5b81567d15fb1b0f642b34fcc136622f1849df0c01feaf"
+                                                                      },
+                                "AuditPolynomialRootValidationBitWork63":  {
+                                                                               "sourceSha256Lf":  "97342c4deb35c727588c70ac1dfe3576fdff0f75d623ac5cbd6265c4dd405c97",
+                                                                               "objectSha256":  "c1be95f6b4d1aa68ebc56739ee3912c32e14d7258819bc47c379fde367eaac13"
+                                                                           },
+                                "PolynomialCheckedRootValidationTrace63":  {
+                                                                               "sourceSha256Lf":  "c66f92f96b42d9f21495408f5770d358d0d8cbf0f25bd2f63528ae604428cdbe",
+                                                                               "objectSha256":  "cc0bdf2ee2b67cf0e675eebd340d93d13718966a24c0468d63bb094dd32fe3ad"
+                                                                           },
+                                "AuditPolynomialCheckedRootValidationTrace63":  {
+                                                                                    "sourceSha256Lf":  "f248d2e0c01304551bb536fc746bd26057499d77999a9dd08eda2d6fdc890e4f",
+                                                                                    "objectSha256":  "2cf16b306d7c49a0fa706ba850192dae8ad2a4ef94c492ecb4b51bc2aacd11c8"
+                                                                                },
+                                "GCM63ByteRootValidationJoin63":  {
+                                                                      "sourceSha256Lf":  "e31553771850f888aba44f8a666db54703866456040ca0da00f44226a7b93e0d",
+                                                                      "objectSha256":  "cc338cb63d6aa976f4dfe804427b2fc699bd1261864351332225da37549f0211"
+                                                                  },
+                                "AuditGCM63ByteRootValidationJoin63":  {
+                                                                           "sourceSha256Lf":  "120a871e855775fb30fde52e343a79db9975fdacadd02d5825e7d21c49d26ac2",
+                                                                           "objectSha256":  "2b62a3dad0af0316bc344f756548c75bf52e10e58bf17c4324e61dd7ede0219e"
+                                                                       }
+                            },
+    "memoryNote":  "All modules and exact-name audits compiled with -M 2048 and warningAsError; OS peak RAM was not measured."
+}

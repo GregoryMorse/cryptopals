@@ -1,0 +1,7 @@
+import PolynomialCheckedRootValidationTrace63
+
+#print axioms Cryptopals.PolynomialCheckedRootValidationTrace63.checked_root_work_of_all_pass
+#print axioms Cryptopals.PolynomialCheckedRootValidationTrace63.accepted_root_check_pass
+#print axioms Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_result
+#print axioms Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_charge
+#print axioms Cryptopals.PolynomialCheckedRootValidationTrace63.admitted_host_charge_cap
