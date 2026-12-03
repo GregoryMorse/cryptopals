@@ -1,0 +1,3 @@
+import GCM65WholeBitWork65
+
+#print axioms Cryptopals.GCM65WholeBitWork65.whole_bit_work_cap

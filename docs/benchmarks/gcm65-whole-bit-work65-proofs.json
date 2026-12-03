@@ -1,0 +1,51 @@
+{
+  "challenge": 65,
+  "date": "2026-12-03",
+  "status": "mathematical whole-result and specified-work audit passed",
+  "lean_version": "4.35.0-rc3",
+  "compiler_options": [
+    "-M 2048",
+    "-DwarningAsError=true"
+  ],
+  "whole_result_audit": "lean/AuditGCM65WholeResult65.lean",
+  "theorems": [
+    "Cryptopals.GCM65WholeBitWork65.whole_bit_work_cap",
+    "Cryptopals.GCM65SourceObservation65.source_recovers_both",
+    "Cryptopals.GCM65SourceObservation65.source_bad_events_empty"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "specified_bit_position_cap": 2300000000000000,
+  "mathematical_failure_event": "empty for both source byte observation laws; hence probability 0, at most 2^-128",
+  "cost_coverage": [
+    "manual 256-entry oracle cache and rank callbacks on one query trace",
+    "both fallback prefix solves and dependency matrices",
+    "residual signature construction and certificate replay",
+    "fast-window variable effects, selected-XOR scan and pivot reduction",
+    "manual linear-list explicit-span lookup and XOR expansion",
+    "initial homogeneous and affine solves and generated-basis certificate",
+    "manual packet AES, GHASH, byte edits and full-call tree",
+    "field map construction and transpose",
+    "ordinary knowledge rank passes, provenance and bounded host bookkeeping"
+  ],
+  "source_correspondence": "Algorithmic source review of Python/C# loops and checked dimensions; no language AST or runtime-library implementation proof. Optimized set/dictionary routes remain efficient alternatives to the list/cache reference models.",
+  "host_checks": [
+    "Python manual versus optimized span: three focused cases passed",
+    "C# --gcm64-fallback-check: passed; includes manual versus optimized span fixtures"
+  ],
+  "files_sha256": {
+    "lean/GCM65ResidualLoopWork65.lean": "98acefa8e5d90e9b2b52f4718c3d63c8e3c0780a49f8b484c3c80490cd75ec91",
+    "lean/GCM65HomogeneousCertificateWork65.lean": "f1ffb3855912f2c004926a5d66f86da6b49e25bf7111f81cdccb3f5c1e3e2a58",
+    "lean/GCM65SourceControlWork65.lean": "ae459ccf2e9100d6011831baeb0a887e60fac1b58048fab74feb73906759b5be",
+    "lean/GCM65ManualSpanReference65.lean": "212c15a73a2a0030a70523dd2cbabe0dc2f03b78073292d7b30147a897de8df6",
+    "lean/GCM65FastWindowWork65.lean": "79b52a28f0fdc034c4f8916434380fa0a171b43048a941f2443e1f400f02234e",
+    "lean/GCM65FallbackWholeWork65.lean": "acfc0baae6fc5b05e4bfd3174d5af3fd775b68f6e4b5fcbdae76c63a24d51e5c",
+    "lean/GCM65WholeBitWork65.lean": "aad68a6eed5bb619805c88062e7d00ba137171463be64afd3cced2dad2812254",
+    "lean/AuditGCM65WholeResult65.lean": "f9f0512f8ecc1318131f73e9ffe50bf8f521a89bbcb94aae8dada5b66d9dd825",
+    "Python/Set8/Solution8_64.py": "91ca0ddb1344e334bc6d3591412ccff3fe14e3144f364d5e32edd23530c14e0a",
+    "CSharp/Set8/Solution8_64.cs": "bdf6cc4b306537ba238e60201f6560a7bfcc58d1fd2be9387ab39f017f848004"
+  }
+}

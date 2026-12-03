@@ -6,13 +6,12 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **2 of 7 late mathematical challenge results closed** (64, 63),
-**5 open** (65, 61, 60, 66, 62 in current closure order).
-Challenge 65 is active. Its selector-independent oracle/cache and rank-callback
-subtotal is now checked on one exact mathematical query trace. Optional Python
-and C# manual caches match the Lean-verified 256-entry reference route; the
-whole-source work join remains open. Challenge 61 needs a practical admitted-input generator
-and whole-result bound.
+Progress: **3 of 7 late mathematical challenge results closed** (64, 63, 65),
+**4 open** (61, 60, 66, 62 in current closure order).
+Challenge 65's complete specified work bound and zero-failure source result
+pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
+algorithmic. Challenge 61 is next and needs a practical admitted-input
+generator and whole-result bound.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -40,7 +39,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | ---: | ---: | --- | --- |
 | 1 | 64 | Closed | Ordered release receipt only; no mathematical gap. |
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
-| 3 | 65 | Open; active | Selector/action source correspondence is reviewed against checked Lean certificates; one complete source-correspondent work theorem remains. |
+| 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 61 | Open | Prove practical admitted-input selection and whole-result work/failure. |
 | 5 | 60 | Open | Discharge the derivation law and full fallback work/failure. |
 | 6 | 66 | Open | Join both arithmetic models to the host and prove the adaptive joint event/work law. |
@@ -50,16 +49,15 @@ This checkpoint counts **whole challenge results**, not component theorem receip
 
 For 63, the bounded source pass aligned the manual Python/C# loops,
 rechecked reference parity, and discharged the AES/receiver work gap in one
-whole-run Lean theorem. The 2-of-7 checkpoint now counts that completed
-mathematical result; the specified operation charge is not a CPU-time bound.
+whole-run Lean theorem. That checkpoint moved to 2/7 at 63; the specified
+operation charge is not a CPU-time bound.
 
-The 65 feasibility review on 2026-12-02 confirmed that its finite observation
-model, packet GHASH join, and solver certificates are substantial but do not
-yet establish host-trace correspondence or a complete practical work bound.
-The current sprint advances to 65, whose remaining host work join is
-smaller in scope than 61's practical general parameter-generation gap.
-Eight numbered mathematical obligations remain: one each in F15, F16 and
-F20; two in F17; three in F21. The finish ledger's "15 rounds" also
+The 65 feasibility review on 2026-12-02 identified the host trace and work
+join as open. Those are now checked by the source-review, fallback and
+whole-bit-work receipts. The next mathematical result is 61's practical
+general parameter-generation and whole-result gap. Seven numbered
+mathematical obligations remain: one each in F15 and F16; two in F17;
+three in F21. The finish ledger's "15 rounds" also
 counts the separate 47–48 round and seven final audit/release gates. That
 count is not a measure of how many late challenge results are unfinished.
 The ordered receipts are bookkeeping for completed results; progress here
@@ -312,7 +310,7 @@ bit-work join remains the next independent gate.
 | ---: | --- | ---: | --- | --- |
 | 1 (done) | F19 | 64 | F19-T1 through T4 are mathematically discharged. The checked Lean controller has zero bad event, a 16,646,018-query/127-round cap, and byte-level packet validity. Pinned Python/C# source review proves the forced-16 fallback total and maps all controller branches; both full host runs agree. | No remaining mathematical subgoal. Prepare the ordered round receipt after F18 and the final build gate. |
 | 2 | F18 | 63 | F18-T1 through T3 are checked. `GCM63FieldDegreeCap` proves field degree at most 4 for the host transcript shape, and nonzero when the first ciphertext blocks differ. A common XOR keystream preserves differing first plaintext blocks. `GCM63ChosenCheckedCostCap.chosen_checked_cost_from_first_difference` supplies the nonzero witness and bounds the actual checked cached-DDF/output subtotal by 49,096,988 mixed charged units and the aggregate source-EDF selector/list/quotient subtotal by 6,138,332,472 charged units. `PolynomialCheckedSourceEdfAggregate63` sums EDF work across every computed bucket and square-free layer. The checked source fallback's one-bucket monomial scan now has a 101,654,410,199,040-bit-position field/XOR cap. Its linear first-match scan has a 36,002,603,612,160-bit-position field/XOR cap. The checked selector-tree field/XOR charge is now bounded by 2,542,052,761,313,280 bit positions across all computed buckets and layers and joined to the concrete three-block input. These remain separate charge categories, not a full checked-route bit-work bound. | F18-T4: derive raw-byte admission, prove one uniform bit-work convention for the admitted route, and join candidate/certificate/forgery work with Python/C# source correspondence. The reference factorizer's cost cannot be transferred to this route. |
-| 3 | F20 | 65 | F20-T1 through T3 are checked. The Python/C# byte residuals equal the full affine residual, the finite two-branch model has an empty bad event and a 16,646,020-observation cap, and both full host checks pass. Exact packet GHASH and byte encodings are checked. Controller candidate counts, literal source suffix rows, and raw/canonical kernels agree mathematically. Any certified window policy has the same recovery and resource caps; its own active trace supplies the checked fallback component counts. The Python/C# signature-rank checks imply the Lean rank certificate, the source residual signature equals the Lean signature for every forced prefix, and the fixed-16 early-return scan yields a full `Valid` window from the Lean packed solver's computed basis for every active state. The modeled homogeneous solver's **own** generated certificate now passes the finite checker for every bounded matrix, including both source prefix attempts; any other accepted certificate also supplies `Valid`. Pinned Python/C# solver and checker loops now have an algorithmic source review and both manual dot-product routes pass finite fixtures. The finite controller's generated query-tweak list is now proved to match its reported count, and its consecutive cache deltas satisfy the checked Python/C# oracle cost caps without an external length premise. Details are in `GCM65_SOURCE_CORRESPONDENCE.md`. | F20-T4: prove host-loop trace correspondence, complete integer membership, packing, accepted-query rank, packet authentication, and total work joins, then audit the full host result. Ordered acceptance waits for F19. |
+| 3 | F20 | 65 | F20-T1 through T3 are checked. The Python/C# byte residuals equal the full affine residual, the finite two-branch model has an empty bad event and a 16,646,020-observation cap, and both full host checks pass. Exact packet GHASH and byte encodings are checked. Controller candidate counts, literal source suffix rows, and raw/canonical kernels agree mathematically. Any certified window policy has the same recovery and resource caps; its own active trace supplies the checked fallback component counts. The Python/C# signature-rank checks imply the Lean rank certificate, the source residual signature equals the Lean signature for every forced prefix, and the fixed-16 early-return scan yields a full `Valid` window from the Lean packed solver's computed basis for every active state. The modeled homogeneous solver's **own** generated certificate now passes the finite checker for every bounded matrix, including both source prefix attempts; any other accepted certificate also supplies `Valid`. Pinned Python/C# solver and checker loops now have an algorithmic source review and both manual dot-product routes pass finite fixtures. The finite controller's generated query-tweak list is now proved to match its reported count, and its consecutive cache deltas satisfy the checked Python/C# oracle cost caps without an external length premise. Details are in `GCM65_SOURCE_CORRESPONDENCE.md`. | F20-T4 mathematical result checked: host rank/selector review, complete manual span route, packet calls and total specified bit-work join pass a joint exact-name audit. Ordered release still waits for F19. |
 | 4 | F16 | 61 | F16-T1 and T2 are checked under explicit group, coordinate and invertibility premises, including the zero-coefficient selector case. | F16-T3: complete input admission and existence, then total work/failure. |
 | 5 | F15 | 60 | The concrete curve bases instantiate a conditional finite uniform-function model with a 2^-128 scan-event bound. | F15-T3: state the deterministic derivation/tag premise or prove the needed law, then join every fallback and full work count. |
 | 6 | F21 | 66 | Several finite signed-set and exceptional-case results are checked. | Finish both general arithmetic models and the adaptive joint failure/work law. |

@@ -766,3 +766,48 @@ checked. The separate cost components still need a genuine whole-run
 composition including signature/certificate bit operations, solver and
 packet calls, array/set operations and bounded host control. The count
 stays 2/7 until that theorem and audit pass.
+
+## Whole mathematical result and specified source work (2026-12-03)
+
+The F20-T4 mathematical work gate is now checked. `GCM65ResidualLoopWork65`
+charges manual residual dots, certificate dots, map XORs and explicit-span
+expansion on one certified-policy trace. `GCM65FastWindowWork65` adds the
+previously omitted variable-effect construction, selected-basis XORs and
+highest-pivot reductions. `GCM65HomogeneousCertificateWork65` charges the
+source's generated-basis certificate after **each** packed solve, including
+provenance replay, both one-hot minors and vector/equation dots. The original
+affine attempt has one further certificate call. `GCM65ManualSpanReference65`
+proves a list-only XOR-span route has exactly the finite-set membership law;
+its list has at most 65,536 entries before early return. Python and C# now
+provide matching manual-list variants alongside their fast set variants.
+Three focused Python parity cases and the C# fallback fixture passed.
+
+`GCM65FallbackWholeWork65.fallback_bit_units_cap` joins the fallback's
+matrix builds, two solves, residual and fast-window work, basis certificates,
+manual span lookup, C# signature-rank upper bound and source control on a
+**single** chosen-policy trace. Its cap is 1,285,000,000,000,000 specified
+bit-position operations. The C# rank upper bound also covers the cheaper
+Python highest-pivot route. `GCM65WholeBitWork65.whole_bit_work_cap` adds the
+same-trace oracle/cache and rank callbacks, initial affine work, complete
+manual packet/AES/GHASH calls, map build/transpose, ordinary rank passes,
+initial certificate and provenance. The total is at most
+**2,300,000,000,000,000 specified bit-position operations** for either host
+under the checked source dimensions. The fixed-width manual charge is a
+conservative operation account, not measured CPU time or a bound on managed
+runtime internals. The source mapping is algorithmic and line-reviewed; it
+is not an AST/compiler equivalence proof.
+
+The final exact-name audit imports the whole-work theorem together with
+`GCM65SourceObservation65.source_recovers_both` and
+`source_bad_events_empty`. For every admitted 128-bit authentication word,
+both byte observation laws return a valid selection and have an **empty**
+wrong-or-missing mathematical event. Its failure probability is therefore
+zero, within the 2^-128 engineering target. All three declarations compile
+under Lean 4.35.0-rc3 with `-M 2048` and warning-as-error, using only the
+standard `propext`, `Classical.choice` and `Quot.sound` axioms. The exact
+source hashes, theorem names, premises and focused host checks are in
+`benchmarks/gcm65-whole-bit-work65-proofs.json`.
+
+This closes the Challenge 65 **mathematical whole result**. Ordered release
+still depends on the earlier F19 entry and the cross-challenge packaging
+checks; neither changes the completed F20 mathematics.
