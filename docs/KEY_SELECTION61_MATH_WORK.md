@@ -7,6 +7,29 @@ mathematical components; the full F16 result is pending.
 
 
 
+
+## Joined deterministic search-phase cost (2026-12-03)
+
+`RSA61AdmissionAdminBitWork` adds explicit charges for all three families
+of lower-factor quotients and the final message reduction. Its
+744,000-bit-position envelope also reserves fixed capacity for comparisons,
+Boolean guards, pair membership and short list work on a nine-factor base.
+`RSA61PairBuildBitWork` builds the same `pairScan` result while charging
+all unfiltered pairs, including rejected orderings. `RSA61FullSearchBitWork`
+joins these with both factor products, all modular powers, divisor trials,
+four sieve passes and bounded list administration. The resulting
+`fullSearch` returns exactly `firstP` and `firstQ` and, on all outcomes,
+its two scans plus sieve work cost at most 7,965,055,682,378,260
+specified bit positions. The 11-name `AuditRSA61FullSearchBitWork` passes
+Lean 4.35.0-rc3 with `-M 2048`, warnings as errors and only standard axioms.
+
+The fixed pair and Boolean/list charges are **declared cost conventions**;
+the theorem bounds the corresponding counted companion, not elapsed time
+or a literal Python/C# operation trace. The complete challenge still needs
+bit work for the local logarithm group operations, generalized CRT,
+private inverse and curve arithmetic, plus source adoption. The late
+whole-result count remains 4/7.
+
 ## Candidate-product scan charge (2026-12-03)
 
 `RSA61CandidateProductBitWork` prices all nine multiplications in the

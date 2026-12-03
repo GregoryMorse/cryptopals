@@ -1,0 +1,16 @@
+import RSA61FullSearchBitWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61AdmissionAdminBitWork.lower_quotient_price
+#print axioms Cryptopals.RSA61AdmissionAdminBitWork.p_admin_price_le
+#print axioms Cryptopals.RSA61AdmissionAdminBitWork.q_admin_price_le
+#print axioms Cryptopals.RSA61PairBuildBitWork.pair_build_value
+#print axioms Cryptopals.RSA61PairBuildBitWork.p_pair_build_work_le
+#print axioms Cryptopals.RSA61PairBuildBitWork.q_pair_build_work_le
+#print axioms Cryptopals.RSA61FullSearchBitWork.full_admission_value
+#print axioms Cryptopals.RSA61FullSearchBitWork.full_search_value
+#print axioms Cryptopals.RSA61FullSearchBitWork.p_full_value
+#print axioms Cryptopals.RSA61FullSearchBitWork.q_full_value
+#print axioms Cryptopals.RSA61FullSearchBitWork.search_phase_bit_work_le

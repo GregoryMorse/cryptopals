@@ -20,10 +20,13 @@ cap; the selected local collections add 8,856 abstract steps. A separate
 bit-priced scan returns the same source selector outputs and bounds modular
 power and trial-division work by 7,962,973,463,966,400 bit positions.
 Adding both candidate-product evaluations for every generated pair gives
-7,963,564,504,276,260 bit positions, including rejected pairs. Pair-list
-construction, Boolean administration, local-search arithmetic, CRT, private
-inverse, curve work, and Python/C# source adoption remain outside that bound.
-Challenge 61 is still open.
+7,963,564,504,276,260 bit positions, including rejected pairs. A new
+source-equivalent counted selector adds pair-list construction, all lower
+quotients, final reduction and a declared Boolean/list administration
+price. Its complete *search-phase* specified bound is
+7,965,055,682,378,260 bit positions. Local-search arithmetic, CRT,
+private inverse, curve work and Python/C# source adoption remain outside
+that theorem. Challenge 61 is still open.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -53,7 +56,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders, unique canonical local logs, squarefree factor coverage, counted local projected-search/CRT reconstruction, and odd recovered exponents now hold for every selected pair. Their predecessor gcd is Lean-proved exactly two, and the actual counted local solver outputs are joined by the source cross-prime CRT. The public-key/signature readout, distinct public exponent and canonical all-residue private inverse are checked. The fixed-input ECDSA four-choice selector, manual inverse, exact orders and coordinate criterion are checked. The source-equivalent first-match scans, admission/sieve bit charge and both candidate-product charges pass standard-axiom audits. Prove the remaining pair-list/Boolean and post-selection bit work and source adoption. |
+| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders, unique canonical local logs, squarefree factor coverage, counted local projected-search/CRT reconstruction, and odd recovered exponents now hold for every selected pair. Their predecessor gcd is Lean-proved exactly two, and the actual counted local solver outputs are joined by the source cross-prime CRT. The public-key/signature readout, distinct public exponent and canonical all-residue private inverse are checked. The fixed-input ECDSA four-choice selector, manual inverse, exact orders and coordinate criterion are checked. The entire deterministic search phase now has a source-equivalent Lean result and a specified bit-work cap, including pair-list/Boolean administration under a declared price convention. Prove post-selection bit work and Python/C# source adoption. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
