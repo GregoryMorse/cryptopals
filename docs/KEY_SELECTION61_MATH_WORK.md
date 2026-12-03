@@ -4,6 +4,28 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+## Selected-factor reconstruction checkpoint (2026-12-03)
+
+`SquarefreeFactorCover61` proves that a duplicate-free list of prime
+factors has LCM equal to its product. `GeneratedRSA61FactorCover` proves
+that every pair returned by either generated first-match scan yields such
+a list, with LCM equal to its candidate predecessor. These proofs do not
+assume that first-match returns the numerical existence witnesses.
+`GeneratedRSA61UnitPower` lifts the earlier unique local logarithm into
+the unit group, with exact base order. Applying the existing counted
+projected-search and generalized-CRT theorem,
+`GeneratedRSA61SelectedReconstruction.selectedP_reconstructs` and
+`selectedQ_reconstructs` prove that the local solver returns the canonical
+exponent for both selected primes and meets its factor-list work bound.
+The six-name audit `AuditGeneratedRSA61SelectedReconstruction` compiles
+with Lean 4.35.0-rc3, `-M 2048`, warnings as errors, and only the standard
+`propext`, `Classical.choice`, and `Quot.sound` axioms.
+
+This is the CRT **within each prime's factor list**. The cross-prime CRT
+of the two local exponents, selected-pair signature/public-key equation,
+complete bit-work accounting, and ECDSA result join remain open. The
+whole challenge 61 result count does not advance.
+
 ## Smooth-predecessor search checkpoint (2026-12-03)
 
 A deterministic mathematical candidate search now has a concrete, practical

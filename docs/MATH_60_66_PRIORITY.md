@@ -10,8 +10,9 @@ Progress: **4 of 7 late mathematical challenge results closed** (64, 63, 65, 60)
 **3 open** (61, 62, 66 in current easiest-to-hardest investigation order).
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
-algorithmic. Challenge 61 needs a practical admitted-input
-generator and whole-result bound; this is the next focused gate.
+algorithmic. Challenge 61 now has a Lean-checked deterministic admitted-input generator and
+selected local-log reconstruction; the complete result and work bound are
+the next focused gate.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -41,14 +42,14 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders and unique canonical local logs now hold for every admitted pair. Prove the counted projected-search/CRT join, full bit work and the ECDSA join. |
+| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders, unique canonical local logs, squarefree factor coverage, and the counted local projected-search/CRT reconstruction now hold for every selected pair. Prove cross-prime CRT compatibility, full bit work and the ECDSA join. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
 Challenge 61 now has a Lean-checked deterministic two-band candidate
-selector, but selected-pair local-log/CRT construction, full source work
+selector, and selected-pair local-log reconstruction, but cross-prime CRT, full source work
 and Python/C# adoption remain open. Challenge 62 has an exact 9,966-iteration deterministic
 source certificate and verified row-one readout; it does not establish
 fresh-sample LLL exposure. A redundant combined Lean proof was stopped
