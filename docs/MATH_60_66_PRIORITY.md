@@ -10,18 +10,19 @@ Progress: **1 of 7 late mathematical challenge results closed** (64),
 **6 open** (63, 65, 61, 60, 66, 62 in current closure order).
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
-thirteen terms of the checked polynomial route. The chosen six-coefficient
+thirteen terms of the checked polynomial route, plus the separately proved
+cubic EDF exponent construction. The chosen six-coefficient
 polynomial has an accepted manual factorization result and an accounted cap
-of 2,544,558,736,400,011 bit positions. The admitted raw-byte framing and
+of 2,544,558,742,900,363 bit positions. The admitted raw-byte framing and
 root-remainder checks preserve the host candidate result and lift the bound
-to 2,544,559,959,752,847. Both exact-name audits pass on Lean 4.35.0-rc3
+to 2,544,559,966,253,199. Both exact-name audits pass on Lean 4.35.0-rc3
 with `-M 2048` and standard axioms only. This is a conservative specified
 operation account, dominated by the worst-case selector; it is not a measured
 runtime or proof that this upper bound is practically tight.
 
 The AES capture, candidate recovery, accepted fresh packet, full-tag receiver
 and all four accounted work stages are now joined on one transcript. The
-Lean-checked charge is at most 2,544,560,012,052,751 bit positions. The
+Lean-checked charge is at most 2,544,560,018,553,103 bit positions. The
 Python/C# manual route still needs a complete source-loop correspondence
 audit, including any uncharged host control. The seven-result count advances
 only after that gate is met.

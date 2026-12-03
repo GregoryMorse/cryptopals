@@ -88,7 +88,7 @@ theorem chosen_attack_with_four_stage_uniform_cap
       fourStageBitCharge aad left right third
         leftTag rightTag thirdTag key mask newBlocks
         chosenAad chosenLeft chosenRight chosenLength nonempty <=
-          2544560012052751 := by
+          2544560018553103 := by
   obtain ⟨nonempty, forged, result, authentic, fresh, _hostCap,
     candidateCap, certificateCap, _certificateResult,
     forgeResult, forgeCap⟩ :=
@@ -103,7 +103,7 @@ theorem chosen_attack_with_four_stage_uniform_cap
       aad left right leftTag rightTag stream
       aadLength leftLength rightLength leftFirst rightFirst
   have sameCap : byteUniformCharge aad left right leftTag rightTag nonempty <=
-      2544559959752847 := by
+      2544559966253199 := by
     simpa using uniformCap
   refine ⟨nonempty, forged, result, authentic, fresh, forgeResult, ?_⟩
   unfold fourStageBitCharge
@@ -150,7 +150,7 @@ theorem chosen_attack_with_actual_flip_and_uniform_cap
         (GCM63ByteCheckedAttack63.packetFromBytes aad
           (GCM63ChosenByteMutation63.flipFirst left) leftTag).blocks
         chosenAad chosenLeft chosenRight chosenLength nonempty <=
-          2544560012052751 := by
+          2544560018553103 := by
   obtain ⟨newLength, different⟩ :=
     GCM63ChosenByteMutation63.flip_first_packet_length_and_change
       aad left leftTag aadLength leftLength

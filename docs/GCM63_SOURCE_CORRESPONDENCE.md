@@ -232,8 +232,9 @@ exact-name audits compile under Lean 4.35.0-rc3 with `-M 2048`; all
 reported dependencies are standard Lean axioms only. Python's focused
 factorization suite passed 22 tests; C#'s factor check passed; both full
 8.63 runs still found two candidates and accepted the same fresh packet.
-The cap is a separate bit-work component pending a uniform host-work join.
-Challenge 63 remains open and the seven-result checkpoint remains 1 of 7.
+The cap was first checked separately and is now included in the unified
+accounted host charge. Challenge 63 remains open pending source-loop review;
+the seven-result checkpoint remains 1 of 7.
 
 ## Manual Rabin certificate target scans
 
@@ -350,12 +351,13 @@ is lifted through every DDF bucket and square-free layer. Its exact-name Lean
 audit reports only standard axioms at `-M 2048`.
 
 `PolynomialCheckedRouteUniformBitWork63` joins that EDF charge to the other
-twelve checked-route terms. On the chosen six-coefficient polynomial it proves
+twelve checked-route terms and adds the separately proved cubic-exponent
+builder charge at every admitted EDF split. On the chosen six-coefficient polynomial it proves
 both the accepted manual factorization result and an accounted upper bound of
-`2,544,558,736,400,011` bit positions. `GCM63ByteUniformAccountedWork63`
+`2,544,558,742,900,363` bit positions. `GCM63ByteUniformAccountedWork63`
 then adds raw-byte framing and the accepted root-remainder checks, preserves
 the computed host candidates, and proves an accounted byte-route bound of
-`2,544,559,959,752,847` bit positions for the admitted 9-byte AAD and two
+`2,544,559,966,253,199` bit positions for the admitted 9-byte AAD and two
 48-byte transcripts. Both joins compile with Lean 4.35.0-rc3, `-M 2048`, and
 standard axioms only.
 
@@ -372,7 +374,7 @@ the seven-result checkpoint remains 1 of 7.
 first byte without assuming the packed block lists. `GCM63FourStageUniformCost63`
 then joins that byte-route charge to the candidate-mask scan, one-block key
 certificate and forge on the same fresh packet, with the actual first-byte
-ciphertext mutation. The sum is at most `2,544,560,012,052,751` charged bit
+ciphertext mutation. The sum is at most `2,544,560,018,553,103` charged bit
 positions. `GCM63AesUniformCostJoin63` instantiates the result with AES-128
 counter capture and proves that the full-tag receiver accepts this same fresh
 forged packet. The exact-name Lean 4.35.0-rc3 audits pass under `-M 2048`

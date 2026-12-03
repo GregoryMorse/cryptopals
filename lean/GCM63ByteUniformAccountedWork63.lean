@@ -50,7 +50,7 @@ theorem chosen_byte_uniform_result_and_cap
           computedHostBlocks
             (byteCoefficientsWithWork aad left right leftTag rightTag).1 ∧
       byteUniformCharge aad left right leftTag rightTag nonempty <=
-        2544559959752847 := by
+        2544559966253199 := by
   let tag := GF128Bit.blockToField leftTag ^^^
     GF128Bit.blockToField rightTag
   let coefficients := GCMNonceReuse.authenticationPolynomialWords
@@ -91,7 +91,7 @@ theorem chosen_byte_uniform_result_and_cap
   have fullCap := full_bit_cap_le_four _ degree
   have fullNumeric : fullAccountedBitCharge
       (byteCoefficientsWithWork aad left right leftTag rightTag).1
-      nonempty <= 2544558736400011 := by
+      nonempty <= 2544558742900363 := by
     have lengthSix : (byteCoefficientsWithWork
         aad left right leftTag rightTag).1.length = 6 := by
       rw [coefficientsEq]
@@ -158,7 +158,7 @@ theorem chosen_byte_uniform_cap_from_first_byte
           computedHostBlocks
             (byteCoefficientsWithWork aad left right leftTag rightTag).1 ∧
       byteUniformCharge aad left right leftTag rightTag nonempty <=
-        2544559959752847 := by
+        2544559966253199 := by
   have aadCount : (ByteBlock128.blocks aad).length = 1 := by
     rw [ByteBlock128.block_count, aadLength]
   have leftCount : (ByteBlock128.blocks left).length = 3 := by
@@ -194,7 +194,7 @@ theorem chosen_byte_uniform_cap_from_common_stream
           computedHostBlocks
             (byteCoefficientsWithWork aad left right leftTag rightTag).1 ∧
       byteUniformCharge aad left right leftTag rightTag nonempty <=
-        2544559959752847 := by
+        2544559966253199 := by
   apply chosen_byte_uniform_cap_from_first_byte aad left right
     leftTag rightTag aadLength leftLength rightLength
   rw [leftFirst, rightFirst]

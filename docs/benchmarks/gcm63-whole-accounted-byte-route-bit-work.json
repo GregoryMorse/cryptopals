@@ -18,21 +18,22 @@
   "totalCheckedRouteTerms": 13,
   "maxAcceptedDegree": 4,
   "rawCoefficientLength": 6,
-  "chosenPolynomialBitPositionCap": 2544558736400011,
-  "rawByteAndRootValidatedBitPositionCap": 2544559959752847,
+  "chosenPolynomialBitPositionCap": 2544558742900363,
+  "rawByteAndRootValidatedBitPositionCap": 2544559966253199,
   "completeChallenge63": false,
   "sevenResultCount": 1,
   "sourceSha256Lf": {
     "lean/PolynomialCheckedSourceEdfUniformBitWork63.lean": "eec1c5e8478175d1056a3da7e0ef0990a93442844e60ee4b2959696182d840f2",
     "lean/AuditPolynomialCheckedSourceEdfUniformBitWork63.lean": "365e1151f894e440c4d286ef351db3dba4f660a7e88c29687dbda02f031595bd",
-    "lean/PolynomialCheckedRouteUniformBitWork63.lean": "2a2c7f85c5bc4b15f824d9014ff4444918803b6a36ad82586fa805959f15b3cb",
+    "lean/PolynomialCheckedRouteUniformBitWork63.lean": "c925628ace2e291f293808e2477453e90f43e8ec6bc085e6c85906a7c019ba18",
     "lean/AuditPolynomialCheckedRouteUniformBitWork63.lean": "dbcc7639df616eb0612236516e25164906cfba426a4084383e1f59638c2d62f0",
-    "lean/GCM63ByteUniformAccountedWork63.lean": "a891211404821309a03300a665577cd202a4fefa7ebaa2a0507cf9d0e5973853",
-    "lean/AuditGCM63ByteUniformAccountedWork63.lean": "5fb565efca51fb2013e87b77c3eff730ddc28e82f373c9de389338ba1ae64b98",
+    "lean/GCM63ByteUniformAccountedWork63.lean": "d3ee717b375a8341b8e2ad0b29529ac25a10ec8398f9707d9b436f98444b64ff",
+    "lean/AuditGCM63ByteUniformAccountedWork63.lean": "6250522a9e16152cbab6260131f8740dbb80e9316089830c23957ce99b8164d1",
     "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
     "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e",
-    "Python/Set8/Solution8_63.py": "f968845bc104ba9638fff7d178b191c9ffe65308fdbbc65cd53e2a757da75f0e",
-    "CSharp/Set8/Solution8_63.cs": "84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8"
+    "Python/Set8/Solution8_63.py": "9be70578b9cc028fbedbbf14aebb45cf8f188a844f72065fc2000a906e5136c8",
+    "CSharp/Set8/Solution8_63.cs": "3cc4b0424d044ab6cedbfcf75b7242ce37248c5d6681d9da26e7ffef87a53c3b"
   },
-  "boundary": "This is a conservative mathematical account for specified source-shaped operations. AES capture/recovery/forgery costs have not been joined to this charge on one transcript. Full Python/C# source-loop coverage and practical tightness remain open."
+  "boundary": "This is a conservative mathematical account for specified source-shaped operations. AES capture/recovery/forgery costs have not been joined to this charge on one transcript. Full Python/C# source-loop coverage and practical tightness remain open.",
+  "includedCubicExponentBuildCap": 6500352
 }

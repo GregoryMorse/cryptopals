@@ -57,7 +57,7 @@ theorem aes_chosen_forgery_accepted_with_uniform_cost
       fourStageBitCharge aad left right third
         leftTag rightTag thirdTag auth mask newBlocks
         chosenAad chosenLeft chosenRight chosenLength nonempty <=
-          2544560012052751 := by
+          2544560018553103 := by
   dsimp only
   let stream := aesStream key nonce
   let auth := authenticationKey key

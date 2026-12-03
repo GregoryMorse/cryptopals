@@ -1,5 +1,6 @@
 import PolynomialCheckedRouteHostBitWork63
 import PolynomialCheckedSourceEdfUniformBitWork63
+import EdfCubicExponentBuildAggregate63
 
 set_option autoImplicit false
 set_option Elab.async false
@@ -19,10 +20,12 @@ abbrev Word := GF128Bit.Word
 noncomputable def fullAccountedBitCharge (value : List Word)
     (nonempty : trimWords value ≠ []) : Nat :=
   expandedBitCharge value nonempty +
-    checkedSourceEdfBitCharge (normalized value nonempty)
+    checkedSourceEdfBitCharge (normalized value nonempty) +
+    EdfCubicExponentBuildAggregate63.checkedBuildCharge
+      (normalized value nonempty)
 
 def fullAccountedBitCap (length degree : Nat) : Nat :=
-  expandedBitCap length degree + 2 * degree * localBitCap degree
+  expandedBitCap length degree + 2 * degree * localBitCap degree + 6500352
 
 theorem full_accounted_bit_charge_le (value : List Word)
     (nonempty : trimWords value ≠ [])
@@ -32,8 +35,11 @@ theorem full_accounted_bit_charge_le (value : List Word)
   have host := expanded_bit_charge_le value nonempty degreeBound
   have edf := checked_source_edf_bit_charge_le_degree (normalized value nonempty)
   rw [normalized_degree value nonempty] at edf
+  have build := EdfCubicExponentBuildAggregate63.checked_build_charge_degree_four
+    (normalized value nonempty)
+    (by rw [normalized_degree value nonempty]; exact degreeBound)
   unfold fullAccountedBitCharge fullAccountedBitCap
-  exact Nat.add_le_add host edf
+  exact Nat.add_le_add (Nat.add_le_add host edf) build
 
 theorem full_bit_cap_le_four (degree : Nat) (small : degree <= 4) :
     fullAccountedBitCap 6 degree <= fullAccountedBitCap 6 4 := by
@@ -75,7 +81,7 @@ theorem chosen_full_accounted_result_and_bits
     exact charged.trans cap
 
 theorem full_accounted_bit_cap_six_four_value :
-    fullAccountedBitCap 6 4 = 2544558736400011 := by
+    fullAccountedBitCap 6 4 = 2544558742900363 := by
   decide +kernel
 
 theorem chosen_full_accounted_result_and_numeric_bits
@@ -89,7 +95,7 @@ theorem chosen_full_accounted_result_and_numeric_bits
     ∃ (nonempty : trimWords coefficients ≠ []),
       factorManualOuter coefficients =
         some (PolynomialFinalSort63.factorNonzero coefficients nonempty) ∧
-      fullAccountedBitCharge coefficients nonempty <= 2544558736400011 := by
+      fullAccountedBitCharge coefficients nonempty <= 2544558742900363 := by
   obtain ⟨nonempty, result, charge⟩ := chosen_full_accounted_result_and_bits
     aad left1 left2 left3 right1 right2 right3 tag
     aadBytes ciphertextBytes different
