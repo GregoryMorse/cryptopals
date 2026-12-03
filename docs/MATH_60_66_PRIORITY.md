@@ -36,7 +36,6 @@ library formatting routes remain selectable references. Focused Python and
 C# parity checks pass. The AES counter and remaining factorizer source-loop
 review is still open.
 
-F07 (challenges 47-48) remains open separately.
 F07 (challenges 47-48) remains open separately. F22-F28 are release and
 cross-challenge audit gates.
 
@@ -53,6 +52,9 @@ cross-challenge audit gates.
 | 7 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
+
+For 63, stop adding standalone component receipts. Complete one bounded source audit of the Python/C# manual routes against the joined Lean model, run focused host parity checks, and either accept the whole result or record one exact blocking mismatch before moving to 65. The current audit found LINQ helpers inside the C# manual polynomial primitives and square-free path, plus Python library formatting helpers. Their behavior and cost are still part of the stated source-correspondence gate.
+
 The 65 feasibility review on 2026-12-02 confirmed that its finite observation
 model, packet GHASH join, and solver certificates are substantial but do not
 yet establish host-trace correspondence or a complete practical work bound.
