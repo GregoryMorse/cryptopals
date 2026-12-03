@@ -298,6 +298,29 @@ bound. In particular, selector/EDF aggregation, final sorting, host readout,
 root validation, and outer certificate work still need a uniform join.
 Challenge 63 remains open and the seven-result checkpoint remains 1 of 7.
 
+## Admitted non-EDF uniform bit account
+
+`PolynomialCheckedRouteHostBitWork63` extends the five-stage subledger with
+the checked EDF selector, both manual insertion sorts, candidate-word readout,
+linear-root list extraction, bounded certificate arithmetic, word-list
+equality, and the outer trim/leading-word controls. It prices 128-bit list and
+word operations at up to 1,024 bit positions and bounded 64-bit integer
+arithmetic at up to 4,096 positions per abstract arithmetic unit. The
+admitted chosen polynomial is nonempty, has six raw coefficients and degree
+at most four. Lean proves its **accounted non-EDF** charge at most
+`2,544,552,582,035,083` bit positions. The large value is a conservative
+worst-case model dominated by the selector; it is not a measured runtime or
+a claim of practical execution at that bound. The exact-name audit compiles
+with Lean 4.35.0-rc3, `-M 2048`, and standard axioms only.
+
+This covers twelve of the thirteen terms of the older checked-route ledger
+under explicit bit-position conventions, sometimes with deliberate duplicate
+charges. The cached-bucket EDF aggregation is the remaining ledger term.
+The separately checked root-remainder validation charge must also be joined.
+A complete Python/C# source-loop correspondence audit and a defensible
+practical whole-route bound are still missing. Challenge 63 remains open;
+the seven-result checkpoint remains 1 of 7.
+
 ## Explicit factor gathering and root validation
 
 The manual factor route now appends each EDF leaf with an explicit loop in

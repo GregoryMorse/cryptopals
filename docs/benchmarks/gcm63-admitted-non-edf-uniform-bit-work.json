@@ -1,0 +1,39 @@
+{
+  "scope": "Challenge 63 admitted chosen-polynomial non-EDF uniform bit-position account",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "leanLimitMiB": 2048,
+  "moduleExitCode": 0,
+  "auditExitCode": 0,
+  "theorems": [
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.outer_bit_charge_le",
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.host_control_bit_charge_le",
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.expanded_bit_charge_le",
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.expanded_bit_cap_six_four_value",
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.admitted_expanded_bit_charge_le",
+    "Cryptopals.PolynomialCheckedRouteHostBitWork63.chosen_expanded_bit_charge_le"
+  ],
+  "axiomDependencyUnion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "accountedTerms": 12,
+  "ledgerTerms": 13,
+  "maxAcceptedDegree": 4,
+  "rawCoefficientLength": 6,
+  "listWordBitPositionsPerUnit": 1024,
+  "boundedIntegerBitPositionsPerUnit": 4096,
+  "nonEdfAccountedBitPositionCap": 2544552582035083,
+  "completeChallenge63": false,
+  "sevenResultCount": 1,
+  "sourceSha256Lf": {
+    "lean/PolynomialCheckedRouteHostBitWork63.lean": "6c0d071acfb64c5bb5c624987b599128cea437f5d14828b06559dec21ada0a21",
+    "lean/AuditPolynomialCheckedRouteHostBitWork63.lean": "2466d320c0a9467865f604cca211689ba150e9cfafe739a3c6a7bd537995afde",
+    "lean/PolynomialCheckedUniformSubledger63.lean": "0929ed77641114f61cdc791d0d72c27395b3b74b516dfee1841fb1bb6f345311",
+    "lean/PolynomialManualSortsBitWork63.lean": "5549ff4db0a23a127a16d7f21b1f442ea55099b697919d9f79947beaee19f52a",
+    "lean/PolynomialCheckedRouteComposedWork63.lean": "09a7aa07b9073b0a52d428c8a32bea9610b289f7a744daeb375baaad4af342e5",
+    "Python/Set8/gf128.py": "88ac167f71cc437685776538eecef6eb27541622d9e710cbcfb68069b676df80",
+    "CSharp/Set8/Gf128.cs": "496f15b5e27f87382623e43064988c2cf33a875420dd4cf93d96aeaf5290471e"
+  },
+  "boundary": "This is an accounted non-EDF upper bound, not a runtime measurement. Cached-bucket EDF aggregation, separate root-remainder validation, complete Python/C# source-loop correspondence and a practical whole-route bound remain open."
+}
