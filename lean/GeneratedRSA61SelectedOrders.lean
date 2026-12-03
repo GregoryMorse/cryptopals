@@ -20,7 +20,7 @@ theorem admitted_orders (base : List Nat) (pair : Nat × Nat)
     orderOf (message : ZMod (candidate base pair)) = candidate base pair - 1 := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq,
     List.all_eq_true] at accepted
-  rcases accepted with
+  rcases accepted.1 with
     ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, sigFull⟩, msgFull⟩, sigLower⟩, msgLower⟩
   obtain ⟨large, product, factorsPrime, _, _⟩ :=
     (valid_lucas_iff (candidate base pair) lucasWitness

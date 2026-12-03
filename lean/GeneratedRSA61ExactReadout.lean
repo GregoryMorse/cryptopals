@@ -27,10 +27,12 @@ theorem selected_signature_exact :
     ∃ (pairP pairQ : Nat × Nat) (exponent : Nat),
       firstP = some pairP ∧ firstQ = some pairQ ∧
       powMod signature exponent
-        (candidate baseP pairP * candidate baseQ pairQ) = message := by
-  obtain ⟨pairP, pairQ, exponent, foundP, foundQ, readout⟩ :=
+        (candidate baseP pairP * candidate baseQ pairQ) = message ∧
+      exponent.Coprime ((candidate baseP pairP - 1).lcm
+        (candidate baseQ pairQ - 1)) ∧ exponent ≠ 3 := by
+  obtain ⟨pairP, pairQ, exponent, foundP, foundQ, readout, coprime, notThree⟩ :=
     selected_signature_mod_product
-  refine ⟨pairP, pairQ, exponent, foundP, foundQ, ?_⟩
+  refine ⟨pairP, pairQ, exponent, foundP, foundQ, ?_, coprime, notThree⟩
   simpa only [Nat.mod_eq_of_lt (selected_message_inside pairP pairQ foundP foundQ)]
     using readout
 

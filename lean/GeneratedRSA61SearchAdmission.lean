@@ -26,7 +26,8 @@ def admitted (base : List Nat) (pair : Nat × Nat)
   decide (powMod signature (n - 1) n = 1) &&
   decide (powMod message (n - 1) n = 1) &&
   factors.all (fun factor => decide (powMod signature ((n - 1) / factor) n ≠ 1)) &&
-  factors.all (fun factor => decide (powMod message ((n - 1) / factor) n ≠ 1))
+  factors.all (fun factor => decide (powMod message ((n - 1) / factor) n ≠ 1)) &&
+  decide (powMod signature 3 n ≠ message % n)
 
 theorem witnessP_admitted : admitted baseP witnessP 5 = true := by
   decide +kernel
@@ -71,8 +72,15 @@ theorem admitted_prime (base : List Nat) (pair : Nat × Nat)
     (lucasWitness : Nat) (accepted : admitted base pair lucasWitness = true) :
     (candidate base pair).Prime := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨_, _⟩, valid⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨_, _⟩, valid⟩, _⟩, _⟩, _⟩, _⟩
   exact PracticalLucasAdmission61.valid_lucas_prime
     (candidate base pair) lucasWitness (factorList base pair) valid
+
+theorem admitted_excludes_old_exponent (base : List Nat) (pair : Nat × Nat)
+    (lucasWitness : Nat) (accepted : admitted base pair lucasWitness = true) :
+    powMod signature 3 (candidate base pair) ≠
+      message % candidate base pair := by
+  simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
+  exact accepted.2
 
 end Cryptopals.GeneratedRSA61SearchAdmission

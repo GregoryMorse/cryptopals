@@ -12,7 +12,7 @@ theorem admitted_width (base : List Nat) (pair : Nat × Nat)
     (witness : Nat) (accepted : admitted base pair witness = true) :
     2 ^ 127 ≤ candidate base pair := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨width, _⟩, _⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨width, _⟩, _⟩, _⟩, _⟩, _⟩, _⟩
   exact width.1
 
 theorem selected_primes_distinct (pairP pairQ : Nat × Nat)

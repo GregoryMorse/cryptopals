@@ -1,6 +1,7 @@
 import GeneratedRSA61CrossCrt
 import GeneratedRSA61PrimeSeparation
 import RSAUnitPowerReadout61
+import CRTPrimitiveInverse61
 import Mathlib.Data.Nat.ModEq
 
 set_option autoImplicit false
@@ -22,11 +23,14 @@ theorem selected_signature_mod_product :
       firstP = some pairP ∧ firstQ = some pairQ ∧
       powMod signature exponent
         (candidate baseP pairP * candidate baseQ pairQ) =
-        message % (candidate baseP pairP * candidate baseQ pairQ) := by
+        message % (candidate baseP pairP * candidate baseQ pairQ) ∧
+      exponent.Coprime ((candidate baseP pairP - 1).lcm
+        (candidate baseQ pairQ - 1)) ∧ exponent ≠ 3 := by
   obtain ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, output, foundP, foundQ,
     leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
-    leftOrder, rightOrder, leftPower, rightPower,
+    leftOrder, rightOrder, leftTargetOrder, rightTargetOrder,
+    leftPower, rightPower,
     _, _, _, canonical, leftCongruence, rightCongruence, _, _⟩ :=
       selected_cross_crt_returns
   let p := candidate baseP pairP
@@ -46,6 +50,12 @@ theorem selected_signature_mod_product :
   have pCongruence : signature ^ output.toNat ≡ message [MOD p] := by
     change signature ^ output.toNat % p = message % p
     simpa only [powMod_eq] using pReadout
+  have notThree : output.toNat ≠ 3 := by
+    intro equal
+    have old : powMod signature 3 p = message % p := by
+      simpa only [equal] using pReadout
+    exact (admitted_excludes_old_exponent baseP pairP 5
+      (firstP_sound pairP foundP)) old
   have qCongruence : signature ^ output.toNat ≡ message [MOD q] := by
     change signature ^ output.toNat % q = message % q
     simpa only [powMod_eq] using qReadout
@@ -55,7 +65,17 @@ theorem selected_signature_mod_product :
       different ((Nat.prime_dvd_prime_iff_eq pPrime qPrime).mp divides))
   have combined := (Nat.modEq_and_modEq_iff_modEq_mul coprime).mp
     ⟨pCongruence, qCongruence⟩
-  refine ⟨pairP, pairQ, output.toNat, foundP, foundQ, ?_⟩
+  have localCoprimeP := PrimitiveExponentCompatibility61.exponent_coprime
+    leftBase leftTarget (p - 1) leftExponent.val
+    (Nat.sub_pos_of_lt pPrime.one_lt) leftOrder leftTargetOrder leftPower
+  have localCoprimeQ := PrimitiveExponentCompatibility61.exponent_coprime
+    rightBase rightTarget (q - 1) rightExponent.val
+    (Nat.sub_pos_of_lt qPrime.one_lt) rightOrder rightTargetOrder rightPower
+  have combinedCoprime := CRTPrimitiveInverse61.combined_coprime
+    (p - 1) (q - 1) leftExponent.val rightExponent.val output
+    canonical.2.1 localCoprimeP localCoprimeQ
+    leftCongruence rightCongruence
+  refine ⟨pairP, pairQ, output.toNat, foundP, foundQ, ?_, combinedCoprime, notThree⟩
   simpa only [powMod_eq, Nat.ModEq] using combined
 
 end Cryptopals.GeneratedRSA61SelectedReadout

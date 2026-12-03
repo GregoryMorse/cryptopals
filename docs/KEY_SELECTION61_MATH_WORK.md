@@ -4,6 +4,32 @@ Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
 
+## Selected private inverse checkpoint (2026-12-03)
+
+The executable candidate admission now checks that the original public
+exponent 3 does not reproduce the target message modulo either selected
+prime. Both certified existence witnesses pass the stronger check, and
+the entire selected search, order, local-log, factor-cover, CRT and readout
+chain was rebuilt sequentially under Lean 4.35.0-rc3. The new
+`admitted_excludes_old_exponent` theorem lets the selected readout prove
+its computed public exponent differs from 3.
+
+`CRTPrimitiveInverse61.combined_coprime` transports the primitive local
+exponent coprimality through the actual CRT congruences to the common
+LCM period. The exact signature theorem carries this coprimality for
+the **same** selected public exponent. Applying the existing
+`TwoPrimePowerRoundtrip.canonical_inverse_iff`,
+`GeneratedRSA61PrivateInverse.selected_private_inverse` proves that a
+canonical private exponent exists and round-trips every residue of the
+selected product modulus, including nonunits. The five-name
+`AuditGeneratedRSA61PrivateInverse` reports only standard axioms.
+The composed readout retains the documented `-M 3072` exception; its
+other rebuilt modules passed at `-M 2048`.
+
+This closes selected RSA key arithmetic. Challenge 61 still needs a
+complete bit-work account, the ECDSA target join, and Python/C# source
+adoption. The whole-result count remains unchanged.
+
 ## Selected signature readout checkpoint (2026-12-03)
 
 `RSAUnitPowerReadout61.local_power_readout` lifts each local exponent
@@ -20,10 +46,8 @@ The four-name axiom audit reports only standard axioms.
 The composed product-readout module exceeded Lean's `-M 2048` kernel cap
 and passed at `-M 3072`; the prime-separation and unit-readout components
 and the exact-readout consumer pass at `-M 2048`. This is a documented
-memory exception, not a change to the mathematical statement. Challenge
-61 remains open on proving the selected exponent has a distinct valid
-private inverse, accounting for full generator/search work, joining the
-ECDSA target, and adopting the selected route in Python and C#.
+memory exception, not a change to the mathematical statement. Challenge 61 remains open on full generator/search work, the ECDSA
+target join, and adopting the selected route in Python and C#.
 
 ## Selected cross-prime CRT checkpoint (2026-12-03)
 

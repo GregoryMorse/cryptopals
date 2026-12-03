@@ -20,7 +20,7 @@ theorem admitted_factor_valid (base : List Nat) (pair : Nat × Nat)
     ∀ factor ∈ factorList base pair,
       0 < factor ∧ factor ∣ candidate base pair - 1 := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
   obtain ⟨_, product, primeTests, _, _⟩ :=
     (PracticalLucasAdmission61.valid_lucas_iff
       (candidate base pair) lucasWitness (factorList base pair)).mp certificate

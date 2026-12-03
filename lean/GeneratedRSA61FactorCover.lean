@@ -16,7 +16,7 @@ theorem admitted_factor_cover (base : List Nat) (pair : Nat × Nat)
     (nodup : (factorList base pair).Nodup) :
     (factorList base pair).foldl Nat.lcm 1 = candidate base pair - 1 := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
   obtain ⟨_, product, primeTests, _, _⟩ :=
     (valid_lucas_iff (candidate base pair) lucasWitness
       (factorList base pair)).mp certificate
@@ -65,7 +65,7 @@ theorem admitted_pair_not_base (base : List Nat) (pair : Nat × Nat)
     (lucasWitness : Nat) (accepted : admitted base pair lucasWitness = true) :
     pair.1 ∉ base ∧ pair.2 ∉ base := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨_, excluded⟩, _⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨_, excluded⟩, _⟩, _⟩, _⟩, _⟩, _⟩
   exact excluded
 
 theorem primesIn_bounds (start count value : Nat)

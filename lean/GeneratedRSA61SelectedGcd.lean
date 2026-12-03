@@ -19,7 +19,7 @@ theorem admitted_odd_factors_prime (base : List Nat) (pair : Nat × Nat)
     (lucasWitness : Nat) (accepted : admitted base pair lucasWitness = true) :
     ∀ factor ∈ oddFactors base pair, factor.Prime := by
   simp only [admitted, Bool.and_eq_true, decide_eq_true_eq] at accepted
-  rcases accepted with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
+  rcases accepted.1 with ⟨⟨⟨⟨⟨⟨_, _⟩, certificate⟩, _⟩, _⟩, _⟩, _⟩
   obtain ⟨_, _, primeTests, _, _⟩ :=
     (PracticalLucasAdmission61.valid_lucas_iff
       (candidate base pair) lucasWitness (factorList base pair)).mp certificate
