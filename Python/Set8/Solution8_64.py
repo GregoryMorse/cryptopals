@@ -360,7 +360,7 @@ class TruncatedTagOracle:
     ``authenticate`` below independently checks the final actual ciphertext.
     """
 
-    def __init__(self, key: bytes, packet: GcmPacket):
+    def __init__(self, key: bytes, packet: GcmPacket, *, manual_cache: bool = False):
         if (
             len(packet.ciphertext) != 16 * MESSAGE_BLOCKS
             or len(packet.tag) * 8 != TAG_BITS
@@ -375,6 +375,8 @@ class TruncatedTagOracle:
         self.__previous_tweak = 0
         self.__previous_effect = 0
         self.__delta_effects: dict[int, int] = {}
+        self.__linear_delta_effects: list[tuple[int, int]] = []
+        self.__manual_cache = manual_cache
         self.queries = 0
 
     def accepts_tweak(self, tweak: int) -> bool:
@@ -384,12 +386,24 @@ class TruncatedTagOracle:
         # The secret effect is linear: E(t) = E(previous) ^ E(t ^ previous).
         # Gray-code queries repeat few deltas, so cache only those effects.
         delta = tweak ^ self.__previous_tweak
-        delta_effect = self.__delta_effects.get(delta)
+        delta_effect = None
+        if self.__manual_cache:
+            for cached_delta, cached_effect in self.__linear_delta_effects:
+                if cached_delta == delta:
+                    delta_effect = cached_effect
+                    break
+        else:
+            delta_effect = self.__delta_effects.get(delta)
         if delta_effect is None:
             delta_effect = _xor_selected(self.__effects, delta)
-            if len(self.__delta_effects) >= 256:
-                self.__delta_effects.clear()
-            self.__delta_effects[delta] = delta_effect
+            if self.__manual_cache:
+                if len(self.__linear_delta_effects) >= 256:
+                    self.__linear_delta_effects.clear()
+                self.__linear_delta_effects.append((delta, delta_effect))
+            else:
+                if len(self.__delta_effects) >= 256:
+                    self.__delta_effects.clear()
+                self.__delta_effects[delta] = delta_effect
         effect = self.__previous_effect ^ delta_effect
         self.__previous_tweak = tweak
         self.__previous_effect = effect

@@ -435,6 +435,7 @@ internal static class Set8Checks
         catch (ArgumentException) { rejectedShort = true; }
         Check(rejectedShort, "truncated oracle rejects a baseline shorter than 2^17 blocks");
         TruncatedTagOracle oracle = new(key, baseline);
+        TruncatedTagOracle manualOracle = new(key, baseline, manualCache: true);
         UInt128 h = ManualGcm.AuthenticationKey(key);
         UInt128[] effects = Solution8_64.VariableMaps()
             .Select(mapping => BinaryMatrix.Apply(mapping, h)).ToArray();
@@ -451,23 +452,38 @@ internal static class Set8Checks
             for (int index = 0; remaining > 0; index++, remaining >>= 1)
                 if (!remaining.IsEven)
                     expected ^= effects[index];
-            Check(oracle.Accepts(tweak) == ((uint)expected == 0),
-                "cached truncated-tag oracle matches stateless field effect");
+            bool expectedAccepted = (uint)expected == 0;
+            Check(oracle.Accepts(tweak) == expectedAccepted &&
+                manualOracle.Accepts(tweak) == expectedAccepted,
+                "both cached oracle routes match stateless field effect");
         }
-        bool invalid = false;
+        bool fastRejected = false, manualRejected = false;
         try { oracle.Accepts(BigInteger.Zero); }
-        catch (ArgumentException) { invalid = true; }
-        Check(invalid && oracle.Queries == 31,
-            "invalid tweak leaves truncated-tag oracle state unchanged");
+        catch (ArgumentException) { fastRejected = true; }
+        try { manualOracle.Accepts(BigInteger.Zero); }
+        catch (ArgumentException) { manualRejected = true; }
+        Check(fastRejected && manualRejected && oracle.Queries == 31 && manualOracle.Queries == 31,
+            "invalid tweak leaves both truncated-tag oracle states unchanged");
         BigInteger jump = (BigInteger.One << 2175) | (BigInteger.One << 128) | 17;
         UInt128 jumpEffect = effects[0] ^ effects[4] ^ effects[128] ^ effects[2175];
-        Check(oracle.Accepts(jump) == ((uint)jumpEffect == 0) && oracle.Queries == 32,
+        Check(oracle.Accepts(jump) == ((uint)jumpEffect == 0) &&
+            manualOracle.Accepts(jump) == ((uint)jumpEffect == 0) &&
+            oracle.Queries == 32 && manualOracle.Queries == 32,
             "non-Gray tweak recomputes its cached effect correctly");
         GcmPacket candidate = new(baseline.Nonce,
             Solution8_64.ApplyTweak(baseline.Ciphertext, jump),
             baseline.Aad, baseline.Tag);
         Check(oracle.Authenticate(candidate) == ((uint)jumpEffect == 0),
             "cached effect agrees with full GCM authentication and associated data");
+        BigInteger rolling = jump;
+        for (int bit = 0; bit < 257; bit++)
+        {
+            rolling ^= BigInteger.One << bit;
+            Check(oracle.Accepts(rolling) == manualOracle.Accepts(rolling),
+                "manual cache agrees after 256-entry eviction");
+        }
+        Check(oracle.Queries == 289 && manualOracle.Queries == 289,
+            "both cache routes count the same queries");
     }
 
     internal static void CheckP256CarryFault()

@@ -58,7 +58,7 @@ class LengthExtensionAttempt:
 class LengthExtensionVictim:
     """Issue one public packet and answer only authentication queries."""
 
-    def __init__(self, key: bytes = KEY) -> None:
+    def __init__(self, key: bytes = KEY, *, manual_cache: bool = False) -> None:
         self.__key = bytes(key)
         self.queries = 0
         self.baseline = encrypt(
@@ -67,7 +67,9 @@ class LengthExtensionVictim:
         self.full_baseline = encrypt(
             self.__key, NONCE, bytes(16 * MESSAGE_BLOCKS), tag_bits=TAG_BITS
         )
-        self.__full_oracle = TruncatedTagOracle(self.__key, self.full_baseline)
+        self.__full_oracle = TruncatedTagOracle(
+            self.__key, self.full_baseline, manual_cache=manual_cache
+        )
 
     def accepts(self, packet: GcmPacket) -> bool:
         self.queries += 1

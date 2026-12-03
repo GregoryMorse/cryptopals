@@ -77,6 +77,12 @@ internal static class ReviewedRunner
             Console.WriteLine("GCM 63 factor certificates passed.");
             return 0;
         }
+        if (args is ["--gcm64-cache-check"])
+        {
+            Set8Checks.CheckTruncatedOracleDeltaCache();
+            Console.WriteLine("GCM 64 manual and dictionary cache routes passed.");
+            return 0;
+        }
         if (args is ["--gcm64-boundaries-check"])
         {
             if (!Solution8_64.BoundaryWindowFixture())
@@ -289,7 +295,7 @@ internal static class ReviewedRunner
             "--schoof-residue field a b ell | --schoof-polynomial field a b ell | " +
             "--schoof-residues-full | --schoof-count-base | --schoof-prefix field | " +
             "--twist-mac-check | --lll62-trace | --gcm64-fallback-check | " +
-            "--gcm63-factor-check | --gcm64-boundaries-check | --gcm65-custom-check | " +
+            "--gcm63-factor-check | --gcm64-boundaries-check | --gcm64-cache-check | --gcm65-custom-check | " +
             "--fault66-offline-check | --p256-carry-check | --p256-booth-check | " +
             "--sea-count field a b [--integer] [--fast] | " +
             "--schoof-count field a b | --schoof-odd field a b | --schoof-exact-checks]");

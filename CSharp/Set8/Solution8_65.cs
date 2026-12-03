@@ -23,14 +23,14 @@ internal sealed class LengthExtensionVictim : ILengthExtensionOracle
     public GcmPacket FullBaseline { get; }
     internal int Queries { get; private set; }
 
-    internal LengthExtensionVictim(byte[] key)
+    internal LengthExtensionVictim(byte[] key, bool manualCache = false)
     {
         this.key = (byte[])key.Clone();
         Baseline = ManualGcm.Encrypt(this.key, Solution8_63.Nonce,
             new byte[16 * Solution8_64.MessageBlocks - 8], tagBits: Solution8_64.TagBits);
         FullBaseline = ManualGcm.Encrypt(this.key, Solution8_63.Nonce,
             new byte[16 * Solution8_64.MessageBlocks], tagBits: Solution8_64.TagBits);
-        fullOracle = new TruncatedTagOracle(this.key, FullBaseline);
+        fullOracle = new TruncatedTagOracle(this.key, FullBaseline, manualCache);
     }
 
     public bool Accepts(GcmPacket packet)

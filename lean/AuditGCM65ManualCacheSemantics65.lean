@@ -1,0 +1,7 @@
+import GCM65ManualCacheSemantics65
+
+#print axioms Cryptopals.GCM65ManualCacheSemantics65.lookup_sound
+#print axioms Cryptopals.GCM65ManualCacheSemantics65.insert_length
+#print axioms Cryptopals.GCM65ManualCacheSemantics65.query_result
+#print axioms Cryptopals.GCM65ManualCacheSemantics65.run_correct
+#print axioms Cryptopals.GCM65ManualCacheSemantics65.empty_run_correct

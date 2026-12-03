@@ -11,11 +11,13 @@ internal sealed class TruncatedTagOracle
     private readonly byte[] key;
     private readonly UInt128[] effects;
     private readonly Dictionary<BigInteger, UInt128> deltaEffects = new();
+    private readonly List<(BigInteger Delta, UInt128 Effect)> linearDeltaEffects = [];
+    private readonly bool manualCache;
     private BigInteger previousTweak;
     private UInt128 previousDifference;
     public long Queries { get; private set; }
 
-    internal TruncatedTagOracle(byte[] key, GcmPacket baseline)
+    internal TruncatedTagOracle(byte[] key, GcmPacket baseline, bool manualCache = false)
     {
         if (baseline.Ciphertext.Length != 16 * Solution8_64.MessageBlocks ||
             baseline.Tag.Length * 8 != Solution8_64.TagBits)
@@ -23,6 +25,7 @@ internal sealed class TruncatedTagOracle
         if (!ManualGcm.Authenticate(key, baseline))
             throw new ArgumentException("Baseline packet must authenticate.");
         this.key = key.ToArray();
+        this.manualCache = manualCache;
         UInt128 h = ManualGcm.AuthenticationKey(key);
         effects = Solution8_64.VariableMaps().Select(map => BinaryMatrix.Apply(map, h)).ToArray();
     }
@@ -35,15 +38,40 @@ internal sealed class TruncatedTagOracle
         // The secret effect is linear: E(t) = E(previous) ^ E(t ^ previous).
         // Gray-code queries reuse a small set of deltas.
         BigInteger delta = tweak ^ previousTweak;
-        if (!deltaEffects.TryGetValue(delta, out UInt128 deltaEffect))
+        UInt128 deltaEffect = 0;
+        bool hit = false;
+        if (manualCache)
+        {
+            foreach ((BigInteger cachedDelta, UInt128 cachedEffect) in linearDeltaEffects)
+                if (cachedDelta == delta)
+                {
+                    deltaEffect = cachedEffect;
+                    hit = true;
+                    break;
+                }
+        }
+        else
+        {
+            hit = deltaEffects.TryGetValue(delta, out deltaEffect);
+        }
+        if (!hit)
         {
             BigInteger remaining = delta;
             for (int index = 0; remaining > 0; index++, remaining >>= 1)
                 if (!remaining.IsEven)
                     deltaEffect ^= effects[index];
-            if (deltaEffects.Count >= 256)
-                deltaEffects.Clear();
-            deltaEffects.Add(delta, deltaEffect);
+            if (manualCache)
+            {
+                if (linearDeltaEffects.Count >= 256)
+                    linearDeltaEffects.Clear();
+                linearDeltaEffects.Add((delta, deltaEffect));
+            }
+            else
+            {
+                if (deltaEffects.Count >= 256)
+                    deltaEffects.Clear();
+                deltaEffects.Add(delta, deltaEffect);
+            }
         }
         UInt128 difference = previousDifference ^ deltaEffect;
         previousTweak = tweak;

@@ -1,0 +1,36 @@
+{
+  "status": "checked manual source route within open challenge 65",
+  "lean_version": "4.35.0-rc3",
+  "memory_option": "-M 2048",
+  "warning_option": "-DwarningAsError=true",
+  "theorems": [
+    "Cryptopals.GCM65ManualCacheSemantics65.lookup_sound",
+    "Cryptopals.GCM65ManualCacheSemantics65.insert_length",
+    "Cryptopals.GCM65ManualCacheSemantics65.query_result",
+    "Cryptopals.GCM65ManualCacheSemantics65.run_correct",
+    "Cryptopals.GCM65ManualCacheSemantics65.empty_run_correct"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "tests": {
+    "python": "python -m pytest -q tests/test_gcm64_manual_cache.py: 1 passed",
+    "csharp": "dotnet run --project CSharp/Cryptopals.Education.csproj -- --gcm64-cache-check: passed",
+    "python_syntax": "python -m py_compile Python/Set8/Solution8_64.py Python/Set8/Solution8_65.py: passed"
+  },
+  "scope": "Optional Python/C# linear cache routes for the challenge 64 oracle and challenge 65 victim; Lean proves semantic answers and 256-entry bound for arbitrary query lists. Dictionary implementations remain efficient defaults.",
+  "not_claimed": "A complete challenge 65 work bound or a full 16-million-query manual-cache episode.",
+  "normalized_source_sha256": {
+    "Python/Set8/Solution8_64.py": "8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3",
+    "CSharp/Set8/Solution8_64.cs": "9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65",
+    "Python/Set8/Solution8_65.py": "65713f4a7f1f1402f48753cbdb87e9adcf78b69b748204b8eb98183cffc8aea5",
+    "CSharp/Set8/Solution8_65.cs": "c31d1b83461b829e6d4186dfcbfe1a099ebb8b1cecbc3aa4dbe89a4821d0a97e",
+    "CSharp/Set8/Checks.cs": "7644c0e23fb61bbbd6f86101ddeaaa07e06f2ce6c973452e568f02ac38ffc52c",
+    "CSharp/Runner.cs": "32d51a39dd967a0bd471fdae3f1e6e09349beb9c404246b6644b2d9b42923fc2",
+    "tests/test_gcm64_manual_cache.py": "84498784711c354518c48145948b919c21727c5b369ec9cc85ef501813e72fb8",
+    "lean/GCM65ManualCacheSemantics65.lean": "090c36fa52e90a3502478b6ae1986507402556e23623e600150a1b37c124b0f3",
+    "lean/AuditGCM65ManualCacheSemantics65.lean": "3e6cc41026f6e8818fd7db772d356e91f2acf5fff8b04585353f6e5159bf74dd"
+  }
+}

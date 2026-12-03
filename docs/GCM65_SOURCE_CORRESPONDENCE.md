@@ -10,10 +10,10 @@ The hashes are SHA-256 after CRLF-to-LF normalization.
 
 | Source | Hash |
 | --- | --- |
-| `Python/Set8/Solution8_65.py` | `70d7fbeb8d8b584d0551fc93d42d939f48e17c882b9e6efb416cb8eb7f036699` |
-| `CSharp/Set8/Solution8_65.cs` | `a81206041f426b6acd6c355db72a00f8aa05d815609398141be919396067329e` |
-| `Python/Set8/Solution8_64.py` | `df2f98369f984f3472fa500a536b4ed1377629e416743d8aefdccaf775d6a1d1` |
-| `CSharp/Set8/Solution8_64.cs` | `4999f122e0c11ebe352cef60a1e12c54d2074fffef9a4b3ae7597c28df4238d2` |
+| `Python/Set8/Solution8_65.py` | `65713f4a7f1f1402f48753cbdb87e9adcf78b69b748204b8eb98183cffc8aea5` |
+| `CSharp/Set8/Solution8_65.cs` | `c31d1b83461b829e6d4186dfcbfe1a099ebb8b1cecbc3aa4dbe89a4821d0a97e` |
+| `Python/Set8/Solution8_64.py` | `8a61970a314f40eb8368ea9baf1756d26402b68268b5241dc16ba425143b31d3` |
+| `CSharp/Set8/Solution8_64.cs` | `9ec5eb9f6f4965afe155a0f669a09fc1debd5f04707e11cfcd5e474e3fe6cc65` |
 | `Python/Set8/binary_matrix.py` | `4796f0bf1500e0380de74aadde55e3f64ba4c6fe339f65f087a3982cfe5184f0` |
 | `CSharp/Set8/BinaryMatrix.cs` | `312bd9d6b8113b754881752b89979b2429dbd49dff1c1e3005d3fa3977db0b0e` |
 
@@ -648,3 +648,30 @@ It does **not** close F20-T4: the source selector still needs a complete
 host-to-policy trace refinement, and the remaining packet, matrix, solver,
 certificate, signature, allocation and control charges need one whole-run
 join. The seven-result mathematical count stays 2/7.
+
+## Manual 256-entry cache proof route (2026-12-03)
+
+Both `TruncatedTagOracle` implementations now accept an optional manual-cache
+setting; the dictionary remains the default. Challenge 65's victim forwards
+that setting so the full route can be selected in either language. The manual
+route scans up to 256 `(delta, effect)` pairs, reuses a hit including zero
+effects, and clears before inserting a miss when already full.
+
+`GCM65ManualCacheSemantics65.empty_run_correct` proves, for **every** finite
+query sequence and effect function, that linear lookup and eviction return
+exactly the uncached effects and keep the cache at most 256 entries. The
+Lean 4.35.0-rc3 compile and five-name axiom audit passed with `-M 2048`;
+only standard Lean axioms occur. The prior selected-effect linearity proof
+justifies the host's consecutive-XOR recurrence.
+
+The focused Python test passed across 257 distinct deltas, eviction, hits,
+and invalid-input rejection. The C# `--gcm64-cache-check` fixture built
+and passed against a full 2^17-block packet, including the same eviction
+boundary. This verifies manual/fast parity locally; no full manual-cache
+16-million-query recovery run is claimed. The exact source hashes and test
+summary are pinned in
+`benchmarks/gcm65-manual-cache-semantics65-proofs.json`.
+
+This removes the missing source route for the reference-cache semantics.
+The source-to-certified-policy trace and whole-run work join remain open;
+challenge 65 remains the third item in the seven-result queue.
