@@ -395,7 +395,7 @@ internal static class Gf128
         {
             int degree = factor.Coefficients.Length - 1;
             if (factor.Multiplicity <= 0 || degree <= 0 ||
-                factor.Multiplicity > remainingDegree / degree ||
+                (long)factor.Multiplicity * degree > remainingDegree ||
                 !Trim(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
                 !Monic(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
                 !IsIrreducible(factor.Coefficients))

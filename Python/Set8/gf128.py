@@ -208,7 +208,7 @@ def certifies_factorization(value: Polynomial, result: PolynomialFactorization) 
         if (
             factor.multiplicity <= 0
             or degree <= 0
-            or factor.multiplicity > remaining_degree // degree
+            or factor.multiplicity * degree > remaining_degree
             or poly(factor.coefficients) != factor.coefficients
             or poly_monic(factor.coefficients) != factor.coefficients
             or not is_irreducible(factor.coefficients)

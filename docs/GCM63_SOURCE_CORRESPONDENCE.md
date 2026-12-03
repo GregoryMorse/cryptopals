@@ -14,10 +14,11 @@ All hashes are SHA-256 after CRLF-to-LF normalization.
 | CSharp/Set8/Solution8_63.cs | 84ce832df1acf8a8c6eccb746228be6cd8b93e79bc4b21907b9d3fc58f73cce8 |
 | Python/Set8/gcm.py | 73e33b139a632c8c19a9bc2766d00605e07646417e3714a49f3cbf45cf0e0dd1 |
 | CSharp/Set8/Gcm.cs | 233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64 |
-| Python/Set8/gf128.py | 712eb2a89a66b00b0f632a3984003567e65ffd563467535617641e401b1b287a |
-| CSharp/Set8/Gf128.cs | 9f831ccda1334dcc4793d7df52001b144616ac45c0915c8187ee9191f4312ef3 |
+| Python/Set8/gf128.py | 8300f7e2d70b59e06f9a370f93a468ea4d5508502979c3e34704a91ae8fa0e6f |
+| CSharp/Set8/Gf128.cs | 7f67d31e81023507820cf3ba84489a449f36519e33ea40d2e1dc1e111b1267ab |
 | tests/test_gcm63_manual_sort.py | 480773e0de1d574ab646b942a4af4af904b888b5b7a161084b9e35c4fbdd436d |
-| CSharp/Set8/Checks.cs | d6bb8697119c608a8ebef3d450082cf9f7df422c55c88c960b100c9bc11a279b |
+| CSharp/Set8/Checks.cs | ecdb29b1a5f8fe4df4200712d1abc8bf016a5f1e0684538b3bdc906f62ff42c6 |
+| tests/test_gf128_factorization.py | 3a3e104d8c8f9a4e3595968727f7d895db4ab9fd3a3078f9555e408c44962e2c |
 
 ## Mathematical mapping
 
@@ -165,3 +166,28 @@ forgery with the manual route.
 Both manual sort loops now have matched Lean insertion traces. The recursive square-free layer sort costs at most 45,056 charged bit positions, and the final factor sort at most 94,208, for one admitted-input sort subtotal of 139,264. This is an abstract bounded-operation account; the other factorizer and host costs still require a uniform source-to-bit-work join.
 
 The Python `linear_roots` and C# `LinearRoots` routines also run `poly_mod`/`Mod` on every returned root. The checked factorization certificate already implies those remainders vanish; `PolynomialRootValidationBitWork63` proves this for the actual word-division route. `PolynomialCheckedRootValidationTrace63` models the source's early-exit branch and charges the repeated divisions, list visits and root projection. `GCM63ByteRootValidationJoin63` joins the accepted check to the raw-byte input without changing the returned blocks. Its extra charge is at most 1,220,644,356 bit positions on the three-block transcript. Other list/control operations and a uniform full-host bit-work cap remain open.
+
+## Certificate budget guard alignment
+
+The Python and C# factor certificates now reject a factor when
+`multiplicity * degree > remaining_degree` after checking positive degree.
+C# widens the multiplicity to `long` before multiplication; two positive
+`int` factors fit in `long`, and an accepted product is at most the remaining
+`int` degree before the later subtraction. Python integers are unbounded.
+This implements the product predicate in
+`PolynomialCertificateNoDivision63.entryCheckNoDiv`. Its theorem
+`entry_check_no_div_eq` proves equivalence to the original quotient-form
+formal predicate for every positive degree. The rebuilt Lean module and
+exact-name audit pass at `-M 2048`; its dependencies are standard Lean axioms
+only (`propext`, `Classical.choice`, `Quot.sound`). The earlier division
+operation is therefore absent from the source route being priced.
+
+Python factorization and manual-sort checks passed (16 tests), and the C#
+`--gcm63-factor-check` passed with a large multiplicity/degree overflow
+case. Both full 8.63 runs still found two candidates, recovered key
+`9e1b13854681f2f641daf1e1ecdc8563`, and accepted the fresh packet.
+Earlier proof receipts retain their source hashes as historical snapshots;
+the pinned table above identifies the current reviewed source. This fixes
+one source-to-cost discrepancy, but it does not supply the missing uniform
+bit-work conversion or a complete operational refinement. Challenge 63
+remains open; the seven-result checkpoint remains 1 of 7.

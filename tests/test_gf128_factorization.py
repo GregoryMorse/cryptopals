@@ -116,6 +116,9 @@ def test_factor_certificate_rejects_oversized_multiplicity_before_reconstruction
     )
     assert not certifies_factorization(linear, oversized)
     assert not certifies_factorization(
+        linear, PolynomialFactorization(1, (PolynomialFactor((7, 0, 1), 10**30),))
+    )
+    assert not certifies_factorization(
         linear, PolynomialFactorization(1, (PolynomialFactor((1,), 10**30),))
     )
 

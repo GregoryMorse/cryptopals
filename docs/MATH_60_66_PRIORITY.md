@@ -24,6 +24,10 @@ and adds at most 1,220,644,356 bit positions for up to four divisions and
 the projection copy. The combined host cap is 2,544,557,021,954,806
 mixed units. Other host categories still mix bit positions and
 list/control units, and full source-loop correspondence remains open.
+The certificate multiplicity guard is now a source-level product comparison
+in Python and C#, matching the audited Lean division-free predicate; focused
+and full host runs pass. This removes one source-to-cost discrepancy without
+changing the 1/7 closure count.
 
 ## Seven-result checkpoint
 

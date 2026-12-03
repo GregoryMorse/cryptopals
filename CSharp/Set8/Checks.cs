@@ -855,7 +855,9 @@ internal static class Set8Checks
         Check(!Gf128.CertifiesFactorization(smallLinear,
                 new(1, [new(smallLinear, int.MaxValue)])) &&
             !Gf128.CertifiesFactorization(smallLinear,
-                new(1, [new([1], int.MaxValue)])),
+                new(1, [new([1], int.MaxValue)])) &&
+            !Gf128.CertifiesFactorization(smallLinear,
+                new(1, [new([7, 0, 0, 0, 1], int.MaxValue)])),
             "factor certificate rejects impossible multiplicity before reconstruction");
         UInt128[][] expected = [root, first, second];
         int[] multiplicities = [3, 2, 1];

@@ -6,7 +6,7 @@ set_option Elab.async false
 
 /-! An executable division-free arithmetic route for the public factor
 budget predicate. The repeated-addition product is proved equal to the
-division predicate used by the public source. -/
+original quotient-form predicate of the formal certificate model. -/
 namespace Cryptopals.PolynomialCertificateNoDivision63
 
 open GF128WordPolynomial GF128WordDivision GF128WordGCD
