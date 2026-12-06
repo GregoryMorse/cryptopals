@@ -1,0 +1,12 @@
+import ConcreteRSA61PrimeGuardWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.source_factor_tables
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.all_factors_prime
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.exact_guard_counts
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.power18_price
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.trial_division_price
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.one_pair_guard_cost_le
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.python_guard_cost_le
+#print axioms Cryptopals.ConcreteRSA61PrimeGuardWork.csharp_guard_cost_le

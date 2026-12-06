@@ -1,0 +1,9 @@
+import ConcreteRSA61SqrtWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61SqrtWork.manual_root_outputs
+#print axioms Cryptopals.ConcreteRSA61SqrtWork.list_root_cost_le
+#print axioms Cryptopals.ConcreteRSA61SqrtWork.concrete_root_budget
+#print axioms Cryptopals.ConcreteRSA61SqrtWork.one_manual_solve_root_cost_le
+#print axioms Cryptopals.ConcreteRSA61SqrtWork.both_manual_solve_root_cost_le

@@ -16,8 +16,36 @@ both `solve` calls. The four-name exact axiom audit passes Lean
 4.35.0-rc3 at `-M 2048` with standard axioms only. This bit-position model
 prices dictionary comparisons without asserting that Python/C# use a
 linear dictionary implementation. Square-root initialization, factor
-guards, CRT, global inverse, final checks, and source administration are
-separate remaining terms.
+guards, CRT, global inverse, final checks, and source administration were
+separate at that checkpoint. The factor and manual-root terms are now
+checked below.
+
+## Pinned factor guards and manual BSGS roots (2026-12-06)
+
+`ConcreteRSA61PrimeGuardWork` proves that the two source factor lists are
+the previously certified prime lists. Across one pair of tables there are
+exactly 19 factors, at most 4,013 trial-divisor visits and 119 deterministic
+Miller–Rabin base rounds; every factor is below 2^18. Its source-shaped
+specified bit price includes the small-prime prefilter, manual modular
+powers and potential squarings. The checked upper bounds are
+**6,000,000,000** for the two Python factor-table passes and
+**9,001,000,000** for C#'s three passes plus its separate composite-table
+fixture. The fixture's added allowance is conservative; a full source
+call-tree correspondence for that guard remains part of the final join.
+Eight exact theorem names pass Lean 4.35.0-rc3 with `-M 2048`, warning-as-error
+and standard axioms only.
+
+`ConcreteRSA61SqrtWork` uses the shared Newton proof for the actual manual
+root in both hosts. It proves each of the 19 manual roots is the floor square
+root and charges their full Newton iterations, including the final test,
+by **2,324,916 specified bit positions per manual solve**. Five exact theorem
+names pass the same Lean and axiom checks. The ordinary host-library root
+used by the first solve is outside this manual-work price. Both root results
+agree for the certified positive factor inputs.
+
+These are component bounds, not a complete Challenge 61 work theorem.
+SHA-1, CRT, global inverses, C# point construction, final checks, ordinary
+host-library calls and source administration remain for the pinned-host join.
 
 ## Original and replacement RSA power work (2026-12-06)
 
