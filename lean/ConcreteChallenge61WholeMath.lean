@@ -58,4 +58,19 @@ theorem fixed_result : FixedResult := by
     ConcreteRSA61WholeMath.literal_manual_inverse,
     ConcreteRSA61WholeMath.literal_private_roundtrip⟩
 
+/-! The two host solutions use fixed inputs and pinned replacement primes.
+Their mathematical failure event is empty once the checked fixed result is
+used; the separately studied generated-prime route has a different domain. -/
+noncomputable def FixedBad : Finset Unit := by
+  classical
+  exact Finset.univ.filter fun _ => ¬FixedResult
+
+theorem fixed_bad_empty : FixedBad = ∅ := by
+  classical
+  simp [FixedBad, fixed_result]
+
+theorem fixed_failure_zero :
+    ((FixedBad.card : Rat) / (Fintype.card Unit : Rat)) = 0 := by
+  simp [fixed_bad_empty]
+
 end Cryptopals.ConcreteChallenge61WholeMath

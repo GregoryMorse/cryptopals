@@ -33,9 +33,16 @@ certified distinct primes, copied-signature readout, changed exponent,
 exact manual private inverse and all-residue roundtrip. Its generated
 witness also carries the private-inverse work bound. Both exact-name
 audits pass Lean 4.35.0-rc3 at `-M 2048` with standard axioms only.
-Source guards, original RSA and hash work, route adoption, source
-correspondence and all-branch work remain to be joined. Challenge 61 remains open in the
-seven-result ledger (4/7).
+`ConcreteChallenge61WholeMath.fixed_bad_empty` and `fixed_failure_zero`
+now prove zero mathematical failure for the pinned fixed inputs, with only
+standard Lean axioms at `-M 2048`. The Python/C# `solve` entry points use
+`EVE_P` and `EVE_Q`, not the separate generated two-band selector. Their
+actual work gate is the complete pinned-source call tree: SHA-1, original
+ECDSA and RSA construction, factor-table guards, both local-log searches,
+CRT, inverse and final checks. Source correspondence and that all-branch
+work bound remain open. The generated-prime route is an additional variant,
+not a premise for closing the shipped fixed route. Challenge 61 remains open
+in the seven-result ledger (5/7).
 
 ## Repeated ECDSA arithmetic-core work (2026-12-06)
 
@@ -54,8 +61,8 @@ axiom audit passes at `-M 2048` with standard axioms only.
 This is the ECDSA arithmetic core under the recorded call count. It does
 not price source dispatch, point-membership and input guards, hashing,
 original RSA work or the relation between the generated and pinned RSA
-factor pairs. Python/C# source correspondence and the whole challenge
-result remain open; the late-result count is still **4/7**.
+factor pairs. Python/C# source correspondence and whole fixed-source work
+remain open; the late-result count is **5/7** after challenge 62's closure.
 
 ## Manual ECDSA point route and cost (2026-12-06)
 

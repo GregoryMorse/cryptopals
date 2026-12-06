@@ -15,3 +15,5 @@ set_option autoImplicit false
 #print axioms Cryptopals.ConcreteECDSA61ManualInverses.verification_coefficients_exact
 #print axioms Cryptopals.ConcreteECDSA61InverseWork.six_inverse_work_le
 #print axioms Cryptopals.ConcreteChallenge61WholeMath.fixed_result
+#print axioms Cryptopals.ConcreteChallenge61WholeMath.fixed_bad_empty
+#print axioms Cryptopals.ConcreteChallenge61WholeMath.fixed_failure_zero
