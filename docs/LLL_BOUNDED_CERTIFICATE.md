@@ -161,5 +161,14 @@ This changes the required one-dataset exposure premise from the earlier
 two-run bound of at most `1/q` bad samples to at most one half, at the
 cost of up to 128 complete reductions. **Neither the half-bad count nor
 the actual fresh-sample source law is proved.** The current Python/C#
-routes have not adopted this 128-dataset selector. The fixed official
-20-row certificate remains exact, and challenge 62 remains open.
+routes have not adopted this 128-dataset selector. It is an extension beyond
+the current deterministic Python/C# source. For that fixed source,
+`ConcreteLll62NumericalCertificate` separately proves the total reducer's
+9,966 iterations, 15,417 emitted operations and row-one witness.
+`ConcreteChallenge62WholeMath.fixed_result` proves the integer equations and
+public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` prove
+zero mathematical failure. Its three-name exact axiom audit passes Lean
+4.35.0-rc3 at `-M 2048` with standard axioms only. The source-reducer and
+extraction import graphs are audited separately because a redundant combined
+import exceeded 4 GiB. Fresh-data exposure remains open, but is not a premise
+of the fixed-source result.

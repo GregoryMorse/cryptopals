@@ -1,0 +1,7 @@
+import ConcreteChallenge62WholeMath
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteChallenge62WholeMath.fixed_result
+#print axioms Cryptopals.ConcreteChallenge62WholeMath.fixed_bad_empty
+#print axioms Cryptopals.ConcreteChallenge62WholeMath.fixed_failure_zero

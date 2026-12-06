@@ -6,8 +6,13 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **4 of 7 late mathematical challenge results closed** (64, 63, 65, 60),
-**3 open** (61, 62, 66 in current easiest-to-hardest investigation order).
+Progress: **5 of 7 late mathematical challenge results closed on their stated source domains**
+(64, 63, 65, 60, 62); **2 open** (61, 66 in current easiest-to-hardest
+investigation order). Challenge 62's current Python/C# source generates the
+same fixed 20-signature fixture on every run. Its exact source-reducer
+certificate and fixed extractor have zero mathematical failure. The
+fresh-dataset 128-run theorem is a separate, conditional generalization;
+neither host implements that variant.
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
 algorithmic. Challenge 61 now has a Lean-checked deterministic
@@ -69,8 +74,8 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | The selected search, manual local logs, full CRT and private RSA inverse have a joined 8,103,411,901,684,137-unit cap. A selected key witness joins the public signature equation, the actual handwritten inverse output, canonical all-residue roundtrip and inverse price. The fixed-input manual ECDSA construction and verification return the original signature point in canonical coordinates. A fixed-input theorem joins ECDSA success with RSA prime certificates, copied-signature verification, the literal manual private inverse and all-residue roundtrip for the same message hash. It checks signing scalar arithmetic, both verification coefficients and exact manual ECDSA inverse outputs. A separate theorem prices the recorded repeated ECDSA arithmetic shape, including 18 scalars, four additions and all six inverses, at 532,525,712,924 bit-position units. The generated candidate families are proved disjoint from both pinned primes, while both RSA routes are proved against one full validity postcondition; key equality is not a remaining obligation. Source correspondence, guards, hash/original RSA work, route adoption and the final all-branch join remain before whole-result acceptance. |
-| 6 | 62 | Open | The official 20-row output is exact. A new Lean-checked 128-dataset first-success selector reaches `2^-128` under an independent uniform source and the weaker premise that at most half of one-dataset LLL outputs omit the signed target row. Prove that exposure count and the actual source law, then adopt and price the route in Python/C#. |
+| 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
+| 6 | 61 | Open | The selected search, manual local logs, full CRT and private RSA inverse have a joined 8,103,411,901,684,137-unit cap. A selected key witness joins the public signature equation, the actual handwritten inverse output, canonical all-residue roundtrip and inverse price. The fixed-input manual ECDSA construction and verification return the original signature point in canonical coordinates. A fixed-input theorem joins ECDSA success with RSA prime certificates, copied-signature verification, the literal manual private inverse and all-residue roundtrip for the same message hash. It checks signing scalar arithmetic, both verification coefficients and exact manual ECDSA inverse outputs. A separate theorem prices the recorded repeated ECDSA arithmetic shape, including 18 scalars, four additions and all six inverses, at 532,525,712,924 bit-position units. The generated candidate families are proved disjoint from both pinned primes, while both RSA routes are proved against one full validity postcondition; key equality is not a remaining obligation. Source correspondence, guards, hash/original RSA work, route adoption and the final all-branch join remain before whole-result acceptance. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
@@ -78,13 +83,13 @@ The remaining order is an investigation priority, not a forecast of proof time.
 Challenge 61 now has a Lean-checked deterministic two-band candidate
 selector, selected-pair local-log reconstruction, cross-prime CRT, exact
 RSA key arithmetic and a fixed-input ECDSA selector join. Complete work
-and Python/C# adoption remain open. Challenge 62 has an exact 9,966-iteration deterministic
-source certificate and verified row-one readout; it does not establish
-fresh-sample LLL exposure. A redundant combined Lean proof was stopped
-when loading the numerical certificate caused substantial memory pressure;
-no new theorem or result closure is claimed. Challenge 66's maximal
+and Python/C# adoption remain open. Challenge 62's fixed mathematical
+result is closed by separately audited numerical and extractor proofs;
+combining their large import graphs in one Lean file exceeded 4 GiB, so
+the separate exact-name checks remain the verification boundary. They do
+not establish fresh-sample LLL exposure. Challenge 66's maximal
 official conditional hazard is the most substantial remaining source-law
-question. The completed-result count remains 4/7.
+question. The completed-result count is 5/7 on stated source domains.
 
 Challenge 66 was re-triaged against the accepted P41 receipt and current
 Lean audits. `P256ProducerRecoveryWork.streaming_whole_failure_bound` and
@@ -112,9 +117,10 @@ the next open result. More conditional helper theorems do not advance the count.
 For 61, the bounded two-band Lean selector now supplies a candidate without
 a sampled-prime law; it does not yet prove the selected-pair local-log/CRT
 constructor, full bit work or host adoption.
-Challenge 60 has since passed its whole mathematical model audit; the next
-investigation is 61. Challenge 62's deterministic fixture is certified, but
-fresh-sample LLL row exposure and its bad-event count remain open.
+Challenge 60 has since passed its whole mathematical model audit; challenge
+62's deterministic source is now closed. The next open result is 61.
+Fresh-sample LLL row exposure and its bad-event count remain open only for
+the separate, unadopted 128-dataset extension.
 
 For 63, the bounded source pass aligned the manual Python/C# loops,
 rechecked reference parity, and discharged the AES/receiver work gap in one
