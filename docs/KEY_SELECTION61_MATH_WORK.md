@@ -3,6 +3,31 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Manual ECDSA point route and cost (2026-12-06)
+
+`ECDSA61ManualCurveRoute` composes five canonical-coordinate scalar loops
+and one affine addition to construct the changed public point, base point
+and public key. Its `verify` program uses two more scalar loops and one
+addition. Both call the already proved handwritten affine addition and
+inverse, with explicit integer coordinate normalization.
+
+`ConcreteECDSA61ManualRoute` instantiates these programs on the certified
+challenge curve. Construction returns the documented changed points; the
+composed manual verification returns the original nonzero nonce point
+with the same signature x-coordinate. This is a fixed-input mathematical
+result, not a host-language AST proof.
+
+`ECDSA61ManualCurveWork` prices that seven-scalar, two-addition operation
+shape. `ConcreteECDSA61ManualWork.concrete_route_work_le` gives a
+**206,906,476,805-unit** specified bit-position cap. The eight endpoint
+axiom audit passes Lean 4.35.0-rc3 with `-M 2048`, warnings as errors,
+and only `propext`, `Classical.choice`, `Quot.sound`. The concrete composed
+kernel check is slow; it passed at the internal 2 GiB limit.
+
+Signing, repeated verification, order-validation scalars, inverse/guard
+work, full Python/C# source mapping and a whole-result/failure join are
+outside this bound. Challenge 61 remains open; the late-result count is 4/7.
+
 ## Selected private inverse and four-phase work (2026-12-06)
 
 `RSA61PrivateInverseWork` proves that the common predecessor period of

@@ -1,0 +1,13 @@
+import ConcreteECDSA61ManualRoute
+import ConcreteECDSA61ManualWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ECDSA61ManualCurveRoute.run_exact
+#print axioms Cryptopals.ECDSA61ManualCurveRoute.verify_exact
+#print axioms Cryptopals.ConcreteECDSA61ManualRoute.manual_run_exact
+#print axioms Cryptopals.ConcreteECDSA61ManualRoute.manual_verification_exact
+#print axioms Cryptopals.ConcreteECDSA61ManualRoute.full_manual_run_exact
+#print axioms Cryptopals.ECDSA61ManualCurveWork.route_cost_le
+#print axioms Cryptopals.ConcreteECDSA61ManualWork.concrete_route_cost_le
+#print axioms Cryptopals.ConcreteECDSA61ManualWork.concrete_route_work_le
