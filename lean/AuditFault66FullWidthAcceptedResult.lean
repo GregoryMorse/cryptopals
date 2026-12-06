@@ -1,0 +1,5 @@
+import Fault66FullWidthAcceptedResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FullWidthAcceptedResult.full_123_stage_result

@@ -76,7 +76,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
 | 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
 | 6 | 61 | Closed for fixed source | `ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` joins the pinned ECDSA/RSA result, empty bad event and both numerical caps. Separate exact-name audits bound every source component; `ConcreteChallenge61WorkCapJoin` checks their sum at 2,499,501,610,322 specified bit positions for Python and 2,702,503,610,322 for C#. The call inventory and 128 point-membership/1,000 fixed-administration slots are documented in `KEY_SELECTION61_MATH_WORK.md`; source correspondence is algorithmic, not literal AST verification. The all-import theorem exceeded 4 GiB, so separate component audits are the verification boundary. Both host manual/reference routes agree. The generated-prime variant is a separate extension. |
-| 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. `Fault66FullWidthOfflineCompletion` now proves exact deterministic offline completion after any sound scan prefix for a canonical 125-bit scalar, even on exhaustion; its table can require up to 2^62 entries, so it is a mathematical fallback rather than the efficient maximal result. The reached-history hazard law for the actual efficient source and the 123-stage output/work join remain open. |
+| 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. `Fault66FullWidthOfflineCompletion` proves exact deterministic offline completion after any sound scan prefix for a canonical 125-bit scalar, even on exhaustion; its table can require up to 2^62 entries, so it is a mathematical fallback. `Fault66FullWidthAcceptedResult` joins all 123 accepted stages, final public-bit selection and the 2^23 coordinate cap under an explicit sound, monotone witness schedule. The reached-history hazard law for the actual efficient source and a practical source-work cap remain open. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
@@ -112,6 +112,15 @@ host route. The remaining focused gate is to justify the conditional
 reached-history law for the actual finite source, then join the 123-stage
 output and practical work bound. No marginal density claim is substituted
 for that conditional law.
+`Fault66FullWidthAcceptedResult.full_123_stage_result` now closes the
+conditional output half: given sound accepted witnesses in increasing
+coordinate order, the source-shaped indexed controller returns all 123
+bits, scans within 2^23 coordinates and resolves the final bit using the
+independent public point. Its exact-name audit passes at `-M 2048` with
+standard axioms. The premise is a witness schedule, not a proof that the
+deterministic source supplies one. The remaining efficient-result gate is
+therefore the reached-history source law plus a practical work price for
+the complete candidate scan.
 Challenge 60's [whole-result receipt](benchmarks/twist60-whole-math-proofs.json)
 checks the exact computed experiment, every wrong-or-missing output, and a
 finite work vector under an explicit two-stage collision law. It proves the
