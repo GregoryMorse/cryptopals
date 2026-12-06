@@ -26,7 +26,7 @@ kernel check is slow; it passed at the internal 2 GiB limit.
 
 Signing, repeated verification, order-validation scalars, inverse/guard
 work, full Python/C# source mapping and a whole-result/failure join are
-outside this bound. Challenge 61 remains open; the late-result count is 4/7.
+outside this bound. `ConcreteECDSA61WholeMath.fixed_ecdsa_math` now joins the fixed signature ranges, nonzero coefficient and verification point, exact orders of the old and changed points, coefficient inverse equation, manual verification success and unchanged x-coordinate in one theorem. Its three-name Lean axiom audit is standard-only. This is the deterministic ECDSA mathematical result for the fixed input, not a complete host execution or total work bound. Challenge 61 remains open; the late-result count is 4/7.
 
 ## Selected private inverse and four-phase work (2026-12-06)
 
