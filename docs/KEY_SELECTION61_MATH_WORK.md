@@ -15,14 +15,19 @@ are definitionally the same 160-bit hash.
 `ConcreteChallenge61WholeMath.fixed_result` joins the fixed ECDSA
 conditions with both replacement-prime certificates, the copied
 signature's RSA verification, changed public exponent, exact manual
-private inverse and all-residue roundtrip. Its six-name axiom audit
+private inverse and all-residue roundtrip. The result also includes the
+literal signing formula, both verification coefficients, exact outputs of
+the handwritten nonce, signature and coefficient inverses, and a
+612,295,182-unit bound for all six ECDSA inverse calls. Its thirteen-name
+axiom audit
 passes Lean 4.35.0-rc3 with `-M 2048` and standard axioms only. Thus
 the fixed-input algebraic result has no mathematical failure event.
 
 This endpoint does not prove that the full Python/C# source call trees
 refine the Lean programs or price every call. The generated two-band RSA
 selector is a separate route; its selected factors have not been
-identified with the pinned host factors. Signing, repeated checks and
+identified with the pinned host factors. Repeated curve/order validation,
+source guards, original RSA and hash work, source correspondence and
 all-branch work remain to be joined. Challenge 61 remains open in the
 seven-result ledger (4/7).
 
@@ -47,9 +52,17 @@ axiom audit passes Lean 4.35.0-rc3 with `-M 2048`, warnings as errors,
 and only `propext`, `Classical.choice`, `Quot.sound`. The concrete composed
 kernel check is slow; it passed at the internal 2 GiB limit.
 
-Signing, repeated verification, order-validation scalars, inverse/guard
-work, full Python/C# source mapping and a whole-result/failure join are
-outside this bound. `ConcreteECDSA61WholeMath.fixed_ecdsa_math` now joins the fixed signature ranges, nonzero coefficient and verification point, exact orders of the old and changed points, coefficient inverse equation, manual verification success and unchanged x-coordinate in one theorem. Its three-name Lean axiom audit is standard-only. This is the deterministic ECDSA mathematical result for the fixed input, not a complete host execution or total work bound. Challenge 61 remains open; the late-result count is 4/7.
+Signing scalar arithmetic and all six inverse outputs now have exact manual
+theorems. `ConcreteECDSA61InverseWork.six_inverse_work_le` prices those
+inverse calls at 612,295,182 bit-position units. Repeated verification,
+order-validation scalars, guards, full Python/C# source mapping and the
+whole-result work join remain outside the seven-scalar/two-addition cap.
+`ConcreteECDSA61WholeMath.fixed_ecdsa_math` joins the fixed signature
+ranges, nonzero coefficient and verification point, exact orders of the old
+and changed points, coefficient inverse equation, manual verification
+success and unchanged x-coordinate in one theorem. This deterministic
+fixed-input result is not a complete host execution or total work bound.
+Challenge 61 remains open; the late-result count is 4/7.
 
 ## Selected private inverse and four-phase work (2026-12-06)
 

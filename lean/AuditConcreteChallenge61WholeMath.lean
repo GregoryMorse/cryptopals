@@ -7,4 +7,11 @@ set_option autoImplicit false
 #print axioms Cryptopals.ConcreteRSA61WholeMath.literal_manual_inverse
 #print axioms Cryptopals.ConcreteECDSA61WholeMath.fixed_ecdsa_math
 #print axioms Cryptopals.ConcreteChallenge61WholeMath.same_message
+#print axioms Cryptopals.ManualInverseWitness.exact_result
+#print axioms Cryptopals.ConcreteECDSA61ManualInverses.s_inverse
+#print axioms Cryptopals.ConcreteECDSA61ManualInverses.nonce_inverse
+#print axioms Cryptopals.ConcreteECDSA61ManualInverses.coefficient_inverse
+#print axioms Cryptopals.ConcreteECDSA61ManualInverses.signing_formula
+#print axioms Cryptopals.ConcreteECDSA61ManualInverses.verification_coefficients_exact
+#print axioms Cryptopals.ConcreteECDSA61InverseWork.six_inverse_work_le
 #print axioms Cryptopals.ConcreteChallenge61WholeMath.fixed_result
