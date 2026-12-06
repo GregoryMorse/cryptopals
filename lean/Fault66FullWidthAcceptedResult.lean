@@ -4,7 +4,7 @@ import Solution8_66
 set_option autoImplicit false
 set_option Elab.async false
 
-/-! Generic 123-stage output join for a canonical 125-bit scalar. A
+/-! Generic 123-stage output join for an encoded 125-bit scalar. A
 monotone, accepted witness schedule is explicit; the separate probabilistic
 gate must still establish such a schedule for the efficient source. -/
 namespace Cryptopals.Fault66FullWidthAcceptedResult
