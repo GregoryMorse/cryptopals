@@ -1,0 +1,8 @@
+import ConcreteRSA61OrderTwoPoint
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61OrderTwoPoint.integer_rhs_zero
+#print axioms Cryptopals.ConcreteRSA61OrderTwoPoint.point_nonzero
+#print axioms Cryptopals.ConcreteRSA61OrderTwoPoint.point_neg_self
+#print axioms Cryptopals.ConcreteRSA61OrderTwoPoint.point_doubles_to_zero

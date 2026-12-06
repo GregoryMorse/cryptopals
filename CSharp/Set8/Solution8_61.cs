@@ -156,9 +156,10 @@ internal static class Solution8_61
                 BigInteger.Parse("24403362675843152154052507037390991977"),
                 BigInteger.Parse("158975631133567689259057621831224713623"));
         EcPoint? orderTwo = Curves.Weierstrass.PointFromX(178);
+        EcPoint? orderTwoManual = Curves.Weierstrass.PointFromXManual(178);
         return certifiedFixture && FactorTableFixture() &&
             result == Solve(manual: true) && hash == MessageHash(manual: true) &&
-            orderTwo is not null &&
+            orderTwo is not null && orderTwoManual == orderTwo &&
             Curves.Weierstrass.Scale(orderTwo, 2) is null &&
             Curves.Weierstrass.Scale(orderTwo, Curves.BaseOrder) is not null &&
             !Verify(hash, result.Signature, orderTwo, Curves.BasePoint) &&

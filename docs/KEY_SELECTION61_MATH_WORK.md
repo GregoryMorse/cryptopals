@@ -96,6 +96,18 @@ and one final manual-hash comparison; their platform hash calls are reference
 alternatives. A source-shaped work charge for those hash calls and the final
 whole-host join remain open.
 
+## C# order-two point check (2026-12-06)
+
+At `x = 178`, the Weierstrass cubic is exactly zero over the integers.
+Consequently, both C# point constructors reach their zero-root branch before
+any Tonelli–Shanks search. The top-level C# predicate now compares
+`PointFromXManual(178)` with `PointFromX(178)`; its focused `8.61` run passes.
+`ConcreteRSA61OrderTwoPoint` constructs the corresponding point on the
+certified curve and proves it is nonzero, self-negative and doubles to
+infinity. Its four-name exact axiom audit passes Lean 4.35.0-rc3 with
+`-M 2048` and standard axioms only. The tiny host construction charge and
+the final whole-source work join remain to be accounted.
+
 ## Original and replacement RSA power work (2026-12-06)
 
 `RSA61Power256Work` extends the source-shaped manual square-and-multiply
