@@ -1,0 +1,7 @@
+import ConcreteChallenge61ControlWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteChallenge61ControlWork.source_membership_slots
+#print axioms Cryptopals.ConcreteChallenge61ControlWork.membership_price_le
+#print axioms Cryptopals.ConcreteChallenge61ControlWork.control_cost_le

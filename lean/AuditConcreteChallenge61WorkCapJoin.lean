@@ -1,0 +1,7 @@
+import ConcreteChallenge61WorkCapJoin
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteChallenge61WorkCapJoin.common_cap_exact
+#print axioms Cryptopals.ConcreteChallenge61WorkCapJoin.python_cap_exact
+#print axioms Cryptopals.ConcreteChallenge61WorkCapJoin.csharp_cap_exact

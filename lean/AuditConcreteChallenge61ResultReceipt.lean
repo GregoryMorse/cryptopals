@@ -1,0 +1,5 @@
+import ConcreteChallenge61ResultReceipt
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps

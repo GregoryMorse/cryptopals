@@ -6,9 +6,8 @@ It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
 cross-challenge audit gates.
 
-Progress: **5 of 7 late mathematical challenge results closed on their stated source domains**
-(64, 63, 65, 60, 62); **2 open** (61, 66 in current easiest-to-hardest
-investigation order). Challenge 62's current Python/C# source generates the
+Progress: **6 of 7 late mathematical challenge results closed on their stated source domains**
+(64, 63, 65, 60, 62, 61); **1 open** (66). Challenge 62's current Python/C# source generates the
 same fixed 20-signature fixture on every run. Its exact source-reducer
 certificate and fixed extractor have zero mathematical failure. The
 fresh-dataset 128-run theorem is a separate, conditional generalization;
@@ -43,8 +42,9 @@ private RSA inverse now has a 810,830,637-unit bound, and the four-phase
 theorem totals **8,103,411,901,684,137 units**. The actual handwritten
 inverse output, all-residue private roundtrip and inverse work are joined
 in one selected key witness. Manual
-curve work, full result/failure join and Python/C# adoption remain open.
-Challenge 61 is still open.
+curve work, full result/failure join and Python/C# adoption were open at
+that generated-key checkpoint. The pinned fixed-source result is now closed;
+see `KEY_SELECTION61_MATH_WORK.md`.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
 thirteen terms of the checked polynomial route, plus the separately proved
@@ -75,21 +75,20 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
 | 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
-| 6 | 61 | Open | The pinned fixed-input result and zero-failure event pass Lean. Checked covered-component subtotals are 2,496,501,610,322 specified bit positions for Python and 2,699,503,610,322 for C#: top-level ECDSA (including C#'s five extra scalar probes), seven RSA powers, two pinned BSGS searches, factor guards, 76 primitive-root projection powers, manual Newton roots, all 21 CRT updates per solve, four global RSA inverses, the final two manual Euclid guards, two fully counted manual SHA-1 digests and C#'s manual order-two point construction. Both manual routes and focused Python/C# runs pass. Final comparisons, point-membership guards and source administration remain for the manual whole-result join. Platform-library references are checked against the manual route, not proved internally. |
+| 6 | 61 | Closed for fixed source | `ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` joins the pinned ECDSA/RSA result, empty bad event and both numerical caps. Separate exact-name audits bound every source component; `ConcreteChallenge61WorkCapJoin` checks their sum at 2,499,501,610,322 specified bit positions for Python and 2,702,503,610,322 for C#. The call inventory and 128 point-membership/1,000 fixed-administration slots are documented in `KEY_SELECTION61_MATH_WORK.md`; source correspondence is algorithmic, not literal AST verification. The all-import theorem exceeded 4 GiB, so separate component audits are the verification boundary. Both host manual/reference routes agree. The generated-prime variant is a separate extension. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
-Challenge 61 now has a Lean-checked deterministic two-band candidate
-selector, selected-pair local-log reconstruction, cross-prime CRT, exact
-RSA key arithmetic and a fixed-input ECDSA selector join. Complete work
-and Python/C# adoption remain open. Challenge 62's fixed mathematical
+Challenge 61's pinned fixed source has a complete result, empty failure
+event and separately audited work cap. Its generated-prime variant remains
+an extension. Challenge 62's fixed mathematical
 result is closed by separately audited numerical and extractor proofs;
 combining their large import graphs in one Lean file exceeded 4 GiB, so
 the separate exact-name checks remain the verification boundary. They do
 not establish fresh-sample LLL exposure. Challenge 66's maximal
 official conditional hazard is the most substantial remaining source-law
-question. The completed-result count is 5/7 on stated source domains.
+question. The completed-result count is 6/7 on stated source domains.
 
 Challenge 66 was re-triaged against the accepted P41 receipt and current
 Lean audits. `P256ProducerRecoveryWork.streaming_whole_failure_bound` and
@@ -114,11 +113,11 @@ release evidence remain separate.
 failure account, and matching source domain. When a focused proof pass finds a
 missing premise or false claim, record that exact blocker once and advance to
 the next open result. More conditional helper theorems do not advance the count.
-For 61, the bounded two-band Lean selector now supplies a candidate without
-a sampled-prime law; it does not yet prove the selected-pair local-log/CRT
-constructor, full bit work or host adoption.
+For 61, the bounded two-band selector is an additional generated-prime
+variant. The current Python/C# source uses pinned primes, whose fixed-source
+result and work are closed above.
 Challenge 60 has since passed its whole mathematical model audit; challenge
-62's deterministic source is now closed. The next open result is 61.
+62's deterministic source is now closed. The next open result is 66.
 Fresh-sample LLL row exposure and its bad-event count remain open only for
 the separate, unadopted 128-dataset extension.
 

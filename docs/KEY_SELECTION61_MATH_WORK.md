@@ -1,7 +1,8 @@
 # Challenge 61: ordered mathematical work
 
-Challenge 61 remains open. The proofs and evidence below record checked
-mathematical components; the full F16 result is pending.
+The pinned Python/C# fixed-source result is closed on its stated domain.
+The alternative generated-prime search remains a separate extension. The
+dated checkpoints below record how the fixed-source result was assembled.
 
 ## Pinned local-search bit work (2026-12-06)
 
@@ -139,8 +140,39 @@ with `-M 2048`, warning-as-error and standard axioms only. C#'s covered
 subtotal is now **2,699,503,610,322**; Python's is unchanged. The five
 extra C# scalar loops were already included in
 `ConcreteChallenge61TopECDSAWork.csharp_ecdsa_core_le` and are not charged
-again. These remain component ceilings: final comparisons, point-membership
-guards and whole-source administration still need a joined bound.
+again. These were component ceilings before the fixed-control allowance
+and numerical cap join below.
+
+## Fixed-source result and work receipt (2026-12-06)
+
+`ConcreteChallenge61ControlWork` charges fixed guards, comparisons and
+administration. The source call inventory has 51 C# scalar calls, ten
+external affine additions and ten verifications. At most one point-membership
+check occurs at each scalar entry, three at each external addition and two
+per verification: **101 checks**, within 128 priced slots. Internal scalar
+additions disable validation. Each check is charged for 512-bit intermediate
+arithmetic and reduction, even though the curve coordinates are 128-bit.
+A further 1,000 512-bit scalar-operation slots cover fixed dispatch,
+record/fixture comparisons, additions, products and branch tests outside
+the already counted loops. These are conservative source-inspection
+allowances, not literal Python/C# AST proofs or measured runtime. Three
+exact Lean names pass `-M 2048` with standard axioms only; the control
+ceiling is **3,000,000,000** specified bit positions for either host.
+
+`ConcreteChallenge61WorkCapJoin` checks the arithmetic sum of the separately
+audited component ceilings: **2,499,501,610,322** bit positions for the
+Python manual route and **2,702,503,610,322** for C#. An all-import
+component theorem exceeded 4 GiB, so the component exact-name audits and
+the small, axiom-free cap join are the verification boundary. The join
+does not itself establish source-to-component correspondence; the call
+inventory above and the component models do that algorithmically.
+
+`ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` combines
+the checked fixed ECDSA/RSA result, empty bad event and the two cap totals
+in one endpoint. Its exact-name audit passes Lean 4.35.0-rc3 at `-M 2048`
+with standard axioms only. Both host `challenge61` routes were run and the
+normal/manual values agree. Platform-library reference internals are not
+part of the mathematical proof route, per the project policy.
 
 ## C# order-two point check (2026-12-06)
 
