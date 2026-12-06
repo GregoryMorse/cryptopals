@@ -105,8 +105,14 @@ internal static class Solution8_61
             signature, message, EveQ, EveQFactors, manual);
         (BigInteger exponent, BigInteger period) = NumberTheory.Crt(
             [ep, eq], [EveP - 1, EveQ - 1], manual);
-        BigInteger expectedPeriod = (EveP - 1) / BigInteger.GreatestCommonDivisor(EveP - 1, EveQ - 1) * (EveQ - 1);
-        if (period != expectedPeriod || BigInteger.GreatestCommonDivisor(exponent, period) != 1)
+        BigInteger periodGcd = manual
+            ? NumberTheory.GcdManual(EveP - 1, EveQ - 1)
+            : BigInteger.GreatestCommonDivisor(EveP - 1, EveQ - 1);
+        BigInteger expectedPeriod = (EveP - 1) / periodGcd * (EveQ - 1);
+        BigInteger exponentGcd = manual
+            ? NumberTheory.GcdManual(exponent, period)
+            : BigInteger.GreatestCommonDivisor(exponent, period);
+        if (period != expectedPeriod || exponentGcd != 1)
             throw new InvalidOperationException("New RSA exponent is not invertible modulo lambda(N).");
         BigInteger modulus = EveP * EveQ;
         if (power(signature, exponent, modulus) != message) throw new InvalidOperationException();

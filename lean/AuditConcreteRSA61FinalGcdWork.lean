@@ -1,0 +1,8 @@
+import ConcreteRSA61FinalGcdWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61FinalGcdWork.manual_period_formula
+#print axioms Cryptopals.ConcreteRSA61FinalGcdWork.manual_exponent_coprime
+#print axioms Cryptopals.ConcreteRSA61FinalGcdWork.input_widths
+#print axioms Cryptopals.ConcreteRSA61FinalGcdWork.generic_two_gcd_cost_le

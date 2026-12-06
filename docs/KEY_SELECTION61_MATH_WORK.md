@@ -108,6 +108,26 @@ infinity. Its four-name exact axiom audit passes Lean 4.35.0-rc3 with
 `-M 2048` and standard axioms only. The tiny host construction charge and
 the final whole-source work join remain to be accounted.
 
+## Manual final gcd guards (2026-12-06)
+
+Both hosts now route the expected-period and exponent-coprimality checks
+through their handwritten Euclidean gcd when `manual=True`. The normal
+branch keeps the efficient native gcd/lcm reference. The complete Python
+Challenge 61 predicate and focused C# `8.61` runner pass after this edit.
+
+`ConcreteRSA61FinalGcdWork.manual_period_formula` proves for all natural
+inputs that the source's quotient-first period formula equals the lcm;
+`manual_exponent_coprime` checks the pinned exponent's gcd is one. The pinned
+input-width certificate gives 128-bit factor predecessors and a 256-bit
+exponent/period. `generic_two_gcd_cost_le` then bounds the two manual Euclid
+loops by **153,964,854 specified bit positions**. All four exact names pass
+Lean 4.35.0-rc3 with `-M 2048`, warning-as-error and standard axioms only.
+The generic work theorem and fixed width certificate are audited separately:
+a redundant proof that expanded both huge literal gcd cost recursions exceeded
+the 2 GiB cap. Adding the Euclid allowance to the earlier covered ceilings
+gives **2,486,744,210,322** for Python and **2,689,745,210,322** for C#.
+These are still covered-component subtotals, not a whole-source bound.
+
 ## Original and replacement RSA power work (2026-12-06)
 
 `RSA61Power256Work` extends the source-shaped manual square-and-multiply

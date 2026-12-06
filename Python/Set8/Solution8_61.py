@@ -14,6 +14,7 @@ from Python.Set8.elliptic_curve import (
 )
 from Python.Set8.number_theory import (
     crt,
+    gcd_manual,
     inverse,
     is_prime_trial,
     pohlig_hellman_squarefree,
@@ -136,8 +137,13 @@ def duplicate_rsa_key(
         signature, message, EVE_Q, EVE_Q_FACTORS, manual=manual
     )
     exponent, period = crt((ep, eq), (EVE_P - 1, EVE_Q - 1), manual=manual)
-    expected_period = lcm(EVE_P - 1, EVE_Q - 1)
-    if period != expected_period or gcd(exponent, period) != 1:
+    expected_period = (
+        (EVE_P - 1) // gcd_manual(EVE_P - 1, EVE_Q - 1) * (EVE_Q - 1)
+        if manual
+        else lcm(EVE_P - 1, EVE_Q - 1)
+    )
+    exponent_gcd = gcd_manual(exponent, period) if manual else gcd(exponent, period)
+    if period != expected_period or exponent_gcd != 1:
         raise ArithmeticError("new RSA exponent is not invertible modulo lambda(N)")
     private = inverse(exponent, period)
     modulus = EVE_P * EVE_Q
