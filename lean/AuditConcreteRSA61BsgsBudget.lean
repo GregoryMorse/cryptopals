@@ -1,0 +1,9 @@
+import ConcreteRSA61BsgsBudget
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.factor_products
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_p_widths
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_q_widths
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_loop_budget
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.loop_count_le

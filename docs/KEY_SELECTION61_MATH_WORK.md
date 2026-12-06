@@ -3,6 +3,18 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Pinned baby-step/giant-step source profile (2026-12-06)
+
+`ConcreteRSA61BsgsBudget` copies the two factor tables actually used by
+Python/C# `solve`, proves their products equal `EVE_P - 1` and `EVE_Q - 1`,
+and checks all 19 exact `ceil(sqrt factor)` widths. They sum to 4,051 baby
+entries. Each host giant loop has at most one more iteration than its baby
+loop, so `loop_count_le` bounds the combined baby and giant visits by
+**8,121**. Its five-name axiom audit passes Lean 4.35.0-rc3 at `-M 2048`
+with standard axioms only. This is a source-specific loop budget, not yet
+a bit-work bound: modular powers, inverses, dictionary operations, CRT,
+factor guards, original RSA, hashing and other source calls need prices.
+
 ## Joined fixed-input mathematical result (2026-12-06)
 
 `ConcreteRSA61WholeMath.literal_private_roundtrip` strengthens the pinned
