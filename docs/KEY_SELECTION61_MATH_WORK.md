@@ -31,6 +31,26 @@ source guards, original RSA and hash work, source correspondence and
 all-branch work remain to be joined. Challenge 61 remains open in the
 seven-result ledger (4/7).
 
+## Repeated ECDSA arithmetic-core work (2026-12-06)
+
+`ECDSA61WholeCurveWork.full_cost_le` prices the recorded complete point-call
+shape: original public and nonce points, two original validations, changed
+key construction and changed-key validation. It includes all **18 manual
+scalar loops and four affine additions**, with both point-order scalar
+checks in each validation. `ConcreteECDSA61WholeWork.concrete_full_cost_le`
+adds all six verified manual inverse calls and proves a uniform
+**532,525,712,924 bit-position** bound for the fixed 128-bit curve and
+scalar values, independent of the particular base point. The generic
+source passes Lean 4.35.0-rc3 at `-M 2048`; concrete specialization needs
+`-M 4096` after a retained 2 GiB kernel-memory failure. The exact-name
+axiom audit passes at `-M 2048` with standard axioms only.
+
+This is the ECDSA arithmetic core under the recorded call count. It does
+not price source dispatch, point-membership and input guards, hashing,
+original RSA work or the relation between the generated and pinned RSA
+factor pairs. Python/C# source correspondence and the whole challenge
+result remain open; the late-result count is still **4/7**.
+
 ## Manual ECDSA point route and cost (2026-12-06)
 
 `ECDSA61ManualCurveRoute` composes five canonical-coordinate scalar loops

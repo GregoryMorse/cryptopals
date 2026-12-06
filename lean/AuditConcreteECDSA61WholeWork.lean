@@ -1,0 +1,6 @@
+import ConcreteECDSA61WholeWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ECDSA61WholeCurveWork.full_cost_le
+#print axioms Cryptopals.ConcreteECDSA61WholeWork.concrete_full_cost_le
