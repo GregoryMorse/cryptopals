@@ -35,8 +35,9 @@ source-shaped signed-step companion now prices all CRT branches at
 2,656,475,240 units, and a three-phase Lean theorem joins selected search,
 manual local logs and CRT at 8,103,411,090,853,500 units. The selected
 private RSA inverse now has a 810,830,637-unit bound, and the four-phase
-theorem totals **8,103,411,901,684,137 units**. The all-residue private
-roundtrip and inverse work are joined in one selected key witness. Manual
+theorem totals **8,103,411,901,684,137 units**. The actual handwritten
+inverse output, all-residue private roundtrip and inverse work are joined
+in one selected key witness. Manual
 curve work, full result/failure join and Python/C# adoption remain open.
 Challenge 61 is still open.
 
@@ -68,7 +69,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | The selected search, manual local logs, full CRT and private RSA inverse have a joined 8,103,411,901,684,137-unit cap. A selected key witness also joins the public signature equation, canonical private inverse and all-residue roundtrip with the inverse price. The fixed-input ECDSA coordinate and manual inverse theorems pass. Complete the manual curve/scalar work, source adoption and whole-result/failure join. |
+| 5 | 61 | Open | The selected search, manual local logs, full CRT and private RSA inverse have a joined 8,103,411,901,684,137-unit cap. A selected key witness joins the public signature equation, the actual handwritten inverse output, canonical all-residue roundtrip and inverse price. The fixed-input ECDSA coordinate and manual inverse theorems pass. Complete the manual curve/scalar work, source adoption and whole-result/failure join. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 

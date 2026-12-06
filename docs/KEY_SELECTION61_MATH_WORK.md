@@ -16,10 +16,17 @@ therefore joins the exact public signature readout, distinct public
 exponent, all-residue RSA roundtrip and private-inverse work bound for
 one selected key witness.
 
+`RSA61ManualPrivateCorrect` then proves the stronger implementation
+bridge: the handwritten `SubgroupArithmetic57.inverse` returns a canonical
+integer, and its own output fixes every residue after the public power.
+`selected_manual_private_inverse_with_work` applies that result to the
+actual selected key and attaches the same 810,830,637-unit cost. No
+abstract private exponent is substituted for the manual output.
+
 `RSA61SearchLocalCrtPrivateWork.four_phase_work_le` joins the search,
 manual local logs, full generalized CRT and private inverse charges at
 **8,103,411,901,684,137 units** under the stated selected-pair and
-canonical-exponent conditions. Its eight-name exact axiom audit passes
+canonical-exponent conditions. Its eleven-name exact axiom audit passes
 with only `propext`, `Classical.choice` and `Quot.sound`. The stronger
 readout required a `-M 4096` Lean compile; the generic inverse bound
 alone passed `-M 2048`. This is a declared operation model, not measured

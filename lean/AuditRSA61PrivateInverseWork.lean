@@ -10,4 +10,7 @@ set_option autoImplicit false
 #print axioms Cryptopals.GeneratedRSA61SelectedReadout.selected_signature_mod_product
 #print axioms Cryptopals.GeneratedRSA61ExactReadout.selected_signature_exact
 #print axioms Cryptopals.GeneratedRSA61PrivateInverse.selected_private_inverse_with_work
+#print axioms Cryptopals.RSA61ManualPrivateCorrect.inverse_output_canonical
+#print axioms Cryptopals.RSA61ManualPrivateCorrect.manual_private_roundtrip
+#print axioms Cryptopals.GeneratedRSA61PrivateInverse.selected_manual_private_inverse_with_work
 #print axioms Cryptopals.RSA61SearchLocalCrtPrivateWork.four_phase_work_le
