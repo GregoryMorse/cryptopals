@@ -1,0 +1,11 @@
+import Fault66CurveAdditionWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66CurveAdditionWork.field_below_128_bits
+#print axioms Cryptopals.Fault66CurveAdditionWork.manual_curve_is_challenge_curve
+#print axioms Cryptopals.Fault66CurveAdditionWork.add_cost_le
+#print axioms Cryptopals.Fault66CurveAdditionWork.addition_budget_exact
+#print axioms Cryptopals.Fault66CurveAdditionWork.full_width_scan_addition_bit_work
+#print axioms Cryptopals.Fault66CurveAdditionWork.full_width_scan_addition_numeric_ceiling

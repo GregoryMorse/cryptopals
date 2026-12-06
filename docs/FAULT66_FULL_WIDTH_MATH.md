@@ -45,6 +45,14 @@ Their established fixed-source result is a different domain.
   scan's SHA-256 portion by **887,387,166,268,655,200** specified bit
   positions. This is a conservative operation-price model, not measured
   elapsed time or a proof of the host library SHA implementation.
+- `Fault66CurveAdditionWork.add_cost_le` applies the existing manual affine
+  point-operation price to the **same curve** as challenge 66, including
+  zero, vertical, tangent and secant branches. The 128-bit bound is
+  **115,332,287** specified bit positions per addition; the scan-wide
+  numerical ceiling is **3,823,470,355,019,132,636**. The theorem prices
+  a manual arithmetic route. Python and C# currently call their shared
+  reference addition methods in `Recover`, including when the `manual`
+  option is selected, so adopting and testing this route is still open.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -86,9 +94,9 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    no-fault observation. A marginal fault rate is insufficient.
 2. Derive a practical bit-work price for the complete candidate scan.
    Fault-hash and curve-addition **call counts**, encoding length, SHA-256
-   block/round counts and a source-shaped manual SHA-256 price are checked.
-   The remaining price must charge point construction, curve addition,
-   final point checks, and all exhausted paths. The current 125-bit offline
+   block/round counts, a source-shaped manual SHA-256 price and a manual
+   affine-addition price are checked. The remaining price must charge point
+   construction, final point checks, and all exhausted paths. The current 125-bit offline
    fallback is exact but has an infeasible worst-case table.
 3. Join the established 123-stage output theorem, the chosen law, the work
    price and the corresponding Python/C# source domain. The current hosts
@@ -104,6 +112,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | In progress: the manual SHA-256 component is checked; the other components remain open. |
+| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | In progress: manual SHA-256 and affine addition are checked; point lift, final check and exhaustion remain open. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | Open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
