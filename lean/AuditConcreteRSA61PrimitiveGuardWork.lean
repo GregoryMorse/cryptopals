@@ -1,0 +1,8 @@
+import ConcreteRSA61PrimitiveGuardWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61PrimitiveGuardWork.projection_division_price
+#print axioms Cryptopals.ConcreteRSA61PrimitiveGuardWork.guard_work_le
+#print axioms Cryptopals.ConcreteRSA61PrimitiveGuardWork.fixed_one_solve_guard_work_le
+#print axioms Cryptopals.ConcreteRSA61PrimitiveGuardWork.fixed_two_solve_guard_work_le

@@ -118,6 +118,19 @@ per solve and must be charged separately. The earlier 4,129-power BSGS
 profile counts local projections, stride and candidate checks, not these
 prechecks.
 
+`ConcreteRSA61PrimitiveGuardWork` now charges both preliminary screens,
+including **76 manual modular powers across the two solves**, both quotient
+divisions per factor (conservative for C#), comparisons and loop overhead.
+Its generic bound composes with the pinned 9/10-factor tables to give
+**4,868,700,000 specified bit positions per solve** and **9,737,400,000**
+across both. The four exact theorem names pass Lean 4.35.0-rc3 with
+`-M 2048`, warning-as-error and standard axioms only. The fixed screen
+values follow from `ConcreteFactoredGroups61`'s exact-order certificates.
+The covered-component subtotals are therefore **2,496,501,610,322** for
+Python and **2,699,502,610,322** for C#. These remain component ceilings;
+the small C# point-constructor charge, final comparisons and whole-source
+administration still need a joined bound.
+
 ## C# order-two point check (2026-12-06)
 
 At `x = 178`, the Weierstrass cubic is exactly zero over the integers.
