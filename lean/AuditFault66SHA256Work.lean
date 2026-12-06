@@ -1,0 +1,13 @@
+import Fault66SHA256Work
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66SHA256Work.schedule_length
+#print axioms Cryptopals.Fault66SHA256Work.counted_compress_value
+#print axioms Cryptopals.Fault66SHA256Work.counted_compress_cost
+#print axioms Cryptopals.Fault66SHA256Work.counted_digest_value
+#print axioms Cryptopals.Fault66SHA256Work.counted_digest_cost
+#print axioms Cryptopals.Fault66SHA256Work.two_block_hash_price_exact
+#print axioms Cryptopals.Fault66SHA256Work.full_width_scan_hash_bit_work
+#print axioms Cryptopals.Fault66SHA256Work.encoded_pair_price

@@ -36,6 +36,15 @@ Their established fixed-source result is a different domain.
   at most 33 bytes, and infinity encodes to one byte. This matches the
   Python/C# source-shaped framing. It does not charge the field and byte
   operations within encoding or compression.
+- `Fault66SHA256Work.counted_digest_value` and `counted_digest_cost` prove
+  that the counted SHA-256 route returns the existing Lean digest and charges
+  its actual 48 schedule extensions, 64 compression rounds and feed-forward
+  per block. The declared bit-position envelope is **26,659,475 per
+  two-block hash**, including byte framing. `encoded_pair_price` applies it
+  to the concrete curve encoder; `full_width_scan_hash_bit_work` bounds the
+  scan's SHA-256 portion by **887,387,166,268,655,200** specified bit
+  positions. This is a conservative operation-price model, not measured
+  elapsed time or a proof of the host library SHA implementation.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -76,10 +85,10 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    law must include point availability, classifier acceptance and the full
    no-fault observation. A marginal fault rate is insufficient.
 2. Derive a practical bit-work price for the complete candidate scan.
-   Fault-hash and curve-addition **call counts**, encoding length and SHA-256
-   block/round counts are checked. The remaining price must charge point
-   construction, the operations inside SHA-256 and curve addition, final
-   point checks, and all exhausted paths. The current 125-bit offline
+   Fault-hash and curve-addition **call counts**, encoding length, SHA-256
+   block/round counts and a source-shaped manual SHA-256 price are checked.
+   The remaining price must charge point construction, curve addition,
+   final point checks, and all exhausted paths. The current 125-bit offline
    fallback is exact but has an infeasible worst-case table.
 3. Join the established 123-stage output theorem, the chosen law, the work
    price and the corresponding Python/C# source domain. The current hosts
@@ -95,6 +104,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | Open. |
+| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | In progress: the manual SHA-256 component is checked; the other components remain open. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | Open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
