@@ -1,0 +1,7 @@
+import ConcreteChallenge61TopECDSAWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteChallenge61TopECDSAWork.source_call_shape
+#print axioms Cryptopals.ConcreteChallenge61TopECDSAWork.shared_top_cost_le
+#print axioms Cryptopals.ConcreteChallenge61TopECDSAWork.csharp_ecdsa_core_le

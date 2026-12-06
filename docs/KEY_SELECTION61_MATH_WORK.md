@@ -3,6 +3,22 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Top-level ECDSA arithmetic work (2026-12-06)
+
+`ConcreteChallenge61TopECDSAWork` composes both `solve` calls with the
+fixture's two point scales and the final two successful verifications.
+The common Python/C# success path has 46 scalar loops, ten affine
+additions and fourteen scalar inversions. `shared_top_cost_le` bounds
+its specified arithmetic by **1,400,000,000,000 bit positions**. C# also
+has two order-two scalar probes and two rejected verifications; their
+guards stop before signature inversion and add five scalar loops.
+`csharp_ecdsa_core_le` bounds that larger ECDSA arithmetic shape by
+**1,600,000,000,000 bit positions**. The three-name exact axiom audit
+passes Lean 4.35.0-rc3 at `-M 2048` with standard axioms only. These
+theorems do not price C# point construction, factor-table checks, SHA-1,
+RSA or dispatch and container overhead; the complete top-level work
+gate remains open.
+
 ## Pinned baby-step/giant-step source profile (2026-12-06)
 
 `ConcreteRSA61BsgsBudget` copies the two factor tables actually used by
