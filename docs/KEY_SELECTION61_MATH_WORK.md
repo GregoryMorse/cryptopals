@@ -7,7 +7,30 @@ mathematical components; the full F16 result is pending.
 
 
 
+## Generalized-CRT Euclid core cost (2026-12-06)
 
+`RSA61CrtEuclidCoreWork` reuses the established
+`EuclidInverseWork.wrapper_cost_bound` for the actual handwritten
+extended-Euclid inverse and `EuclideanWorkBound.cost_binary_bound` for
+its gcd loop. A counted companion returns exactly the source
+`SubgroupCrt57.run` result, including empty and rejected cases. For a
+positive period below `2^128`, each canonical fold update whose positive
+input modulus divides that period charges at most 119,423,176 specified
+bit-position units for these two Euclidean calls. The fold theorem keeps
+its accumulated period within the admitted period. A separate two-record
+theorem handles the final cross-prime merge without assuming its lcm fits
+in 128 bits. `RSA61SelectedCrtEuclidWork` instantiates the result for nine
+local records per selected prime and the final two records: all 20
+Euclidean call sites cost at most **2,388,463,520** units. Its record list
+is definitionally equal to the existing source CRT input list.
+
+This charge includes gcd and inverse quotient, signed coefficient updates
+and inverse normalization. It does **not** include the CRT step's own signed
+residue differences, products, divisions, reductions or list overhead.
+The checked theorem therefore is a CRT *core* bound, not a complete CRT
+bit-work bound. The selected import closure exceeded 4 GiB of process
+memory despite `-M 2048`; it passed, but the preferred memory limit needs
+further import splitting. Challenge 61 remains open.
 
 ## Manual modular-power local-log cost (2026-12-03)
 

@@ -1,0 +1,16 @@
+import RSA61SelectedCrtEuclidWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.EuclidInverseWork.wrapper_cost_bound
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.core_charge_128
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.core_charge_128_numeric
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.fold_core_value
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.run_core_value
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.fold_core_work_le
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.records_core_work_le
+#print axioms Cryptopals.RSA61CrtEuclidCoreWork.two_record_core_work_le
+#print axioms Cryptopals.RSA61SelectedCrtEuclidWork.records_for_source_eq
+#print axioms Cryptopals.RSA61SelectedCrtEuclidWork.both_local_core_work_le
+#print axioms Cryptopals.RSA61SelectedCrtEuclidWork.all_crt_core_work_le
