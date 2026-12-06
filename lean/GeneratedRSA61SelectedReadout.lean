@@ -25,7 +25,9 @@ theorem selected_signature_mod_product :
         (candidate baseP pairP * candidate baseQ pairQ) =
         message % (candidate baseP pairP * candidate baseQ pairQ) ∧
       exponent.Coprime ((candidate baseP pairP - 1).lcm
-        (candidate baseQ pairQ - 1)) ∧ exponent ≠ 3 := by
+        (candidate baseQ pairQ - 1)) ∧ exponent ≠ 3 ∧
+      exponent < (candidate baseP pairP - 1).lcm
+        (candidate baseQ pairQ - 1) := by
   obtain ⟨pairP, pairQ, leftBase, leftTarget, rightBase, rightTarget,
     leftExponent, rightExponent, output, foundP, foundQ,
     leftBaseValue, leftTargetValue, rightBaseValue, rightTargetValue,
@@ -75,7 +77,15 @@ theorem selected_signature_mod_product :
     (p - 1) (q - 1) leftExponent.val rightExponent.val output
     canonical.2.1 localCoprimeP localCoprimeQ
     leftCongruence rightCongruence
-  refine ⟨pairP, pairQ, output.toNat, foundP, foundQ, ?_, combinedCoprime, notThree⟩
+  have outputBound : output.toNat <
+      (candidate baseP pairP - 1).lcm (candidate baseQ pairQ - 1) := by
+    have nonnegative : (output.toNat : Int) = output :=
+      Int.toNat_of_nonneg canonical.2.1
+    exact_mod_cast (show (output.toNat : Int) <
+      ((candidate baseP pairP - 1).lcm (candidate baseQ pairQ - 1) : Int) by
+        simpa only [nonnegative] using canonical.2.2)
+  refine ⟨pairP, pairQ, output.toNat, foundP, foundQ, ?_,
+    combinedCoprime, notThree, outputBound⟩
   simpa only [powMod_eq, Nat.ModEq] using combined
 
 end Cryptopals.GeneratedRSA61SelectedReadout

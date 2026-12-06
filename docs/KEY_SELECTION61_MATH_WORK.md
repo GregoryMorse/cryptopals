@@ -3,8 +3,28 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Selected private inverse and four-phase work (2026-12-06)
 
+`RSA61PrivateInverseWork` proves that the common predecessor period of
+the two admitted 128-bit primes fits below `2^256`. For every canonical
+public exponent, the existing handwritten extended-Euclid inverse has
+a **810,830,637-unit** specified bit-position cap. The selected CRT
+output is canonical, and the strengthened selected readout carries that
+same exponent into the public signature equation. The new
+`GeneratedRSA61PrivateInverse.selected_private_inverse_with_work`
+therefore joins the exact public signature readout, distinct public
+exponent, all-residue RSA roundtrip and private-inverse work bound for
+one selected key witness.
 
+`RSA61SearchLocalCrtPrivateWork.four_phase_work_le` joins the search,
+manual local logs, full generalized CRT and private inverse charges at
+**8,103,411,901,684,137 units** under the stated selected-pair and
+canonical-exponent conditions. Its eight-name exact axiom audit passes
+with only `propext`, `Classical.choice` and `Quot.sound`. The stronger
+readout required a `-M 4096` Lean compile; the generic inverse bound
+alone passed `-M 2048`. This is a declared operation model, not measured
+runtime. Manual curve/scalar work, the complete result/failure join and
+Python/C# source adoption remain open. The late-result count is 4/7.
 
 
 ## Full generalized-CRT step and three-phase cost (2026-12-06)
@@ -34,9 +54,9 @@ three-phase endpoint audit pass Lean 4.35.0-rc3 with `-M 2048`, warnings
 as errors and only `propext`, `Classical.choice`, `Quot.sound`.
 
 The charge is a declared elementary bit-position model, not elapsed time
-or a literal Python/C# operation trace. The private RSA exponent inverse,
-curve operations, complete input/failure join and host source adoption
-remain open. Challenge 61 is not closed; the late-result count is 4/7.
+or a literal Python/C# operation trace. The later private-inverse section
+extends this three-phase cap. Curve operations, complete input/failure join
+and host source adoption remain open. Challenge 61 is not closed.
 
 ## Generalized-CRT Euclid core cost (2026-12-06)
 

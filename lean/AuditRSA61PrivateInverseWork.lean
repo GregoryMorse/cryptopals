@@ -1,0 +1,13 @@
+import GeneratedRSA61PrivateInverse
+import RSA61SearchLocalCrtPrivateWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.RSA61PrivateInverseWork.period_lt_256
+#print axioms Cryptopals.RSA61PrivateInverseWork.private_inverse_work_le
+#print axioms Cryptopals.RSA61PrivateInverseWork.selected_private_inverse_work_le
+#print axioms Cryptopals.RSA61PrivateInverseWork.selected_canonical_inverse_cost
+#print axioms Cryptopals.GeneratedRSA61SelectedReadout.selected_signature_mod_product
+#print axioms Cryptopals.GeneratedRSA61ExactReadout.selected_signature_exact
+#print axioms Cryptopals.GeneratedRSA61PrivateInverse.selected_private_inverse_with_work
+#print axioms Cryptopals.RSA61SearchLocalCrtPrivateWork.four_phase_work_le

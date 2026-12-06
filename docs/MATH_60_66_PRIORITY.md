@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-Updated 2026-12-03. This orders the seven mathematical challenge results from
+Updated 2026-12-06. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
@@ -29,14 +29,15 @@ table route on every admitted factor list and uses at most 1,080,000
 power-equality checks across both selected primes. A manual `powMod`
 companion now prices the two selected local-log scans at most
 138,352,752,000,000 specified bit positions, and Lean joins them with
-the search phase at 8,103,408,434,378,260. Generalized CRT, private
-inverse, curve work and Python/C# source adoption remain outside that
-two-stage theorem. The handwritten gcd and inverse calls in all 20 CRT
+the search phase at 8,103,408,434,378,260. The handwritten gcd and inverse calls in all 20 CRT
 updates have a separate Lean-checked 2,388,463,520-unit core cap. A
 source-shaped signed-step companion now prices all CRT branches at
 2,656,475,240 units, and a three-phase Lean theorem joins selected search,
-manual local logs and CRT at 8,103,411,090,853,500 units. Private RSA
-exponent inversion, curve work and Python/C# adoption remain open.
+manual local logs and CRT at 8,103,411,090,853,500 units. The selected
+private RSA inverse now has a 810,830,637-unit bound, and the four-phase
+theorem totals **8,103,411,901,684,137 units**. The all-residue private
+roundtrip and inverse work are joined in one selected key witness. Manual
+curve work, full result/failure join and Python/C# adoption remain open.
 Challenge 61 is still open.
 
 Challenge 63 now has a Lean-checked uniform bit-position account for all
@@ -67,7 +68,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 2 | 63 | Closed | The admitted whole-run AES/receiver charge and accepted fresh full-tag packet are joined; ordered release receipt only. |
 | 3 | 65 | Closed | The complete specified bit-work theorem and both zero-failure source observation results pass one exact-name audit; ordered release receipt only. |
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
-| 5 | 61 | Open | A constant-free two-band selector is Lean-proved total and prime-sound with at most 2,004,002 admission tests; generated fixed-key arithmetic is certified. Exact orders, unique canonical local logs, squarefree factor coverage, counted local projected-search/CRT reconstruction, and odd recovered exponents now hold for every selected pair. Their predecessor gcd is Lean-proved exactly two, and the actual counted local solver outputs are joined by the source cross-prime CRT. The public-key/signature readout, distinct public exponent and canonical all-residue private inverse are checked. The fixed-input ECDSA four-choice selector, manual inverse, exact orders and coordinate criterion are checked. The deterministic search phase has a source-equivalent Lean result and a specified bit-work cap, including pair-list/Boolean administration under a declared price convention. A manual direct local-log route agrees with the faster table route, has a 1,080,000-check cap and a separate 138,352,752,000,000-bit-position `powMod` companion bound across both selected primes. The CRT step is now fully priced under its declared bit-position model. Price the private RSA exponent inverse and curve work, then prove Python/C# source adoption and the complete result/failure join. |
+| 5 | 61 | Open | The selected search, manual local logs, full CRT and private RSA inverse have a joined 8,103,411,901,684,137-unit cap. A selected key witness also joins the public signature equation, canonical private inverse and all-residue roundtrip with the inverse price. The fixed-input ECDSA coordinate and manual inverse theorems pass. Complete the manual curve/scalar work, source adoption and whole-result/failure join. |
 | 6 | 62 | Open | Prove actual output-row exposure and the source bad-event count. |
 | 7 | 66 | Open | Published 32-bit official fallback and historical signed whole result are checked. The maximal 125-bit official run still needs the actual reached-history hazard law and full output/work join. |
 
