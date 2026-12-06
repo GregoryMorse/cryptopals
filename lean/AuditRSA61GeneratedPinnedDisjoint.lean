@@ -1,0 +1,9 @@
+import RSA61GeneratedPinnedDisjoint
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.RSA61GeneratedPinnedDisjoint.candidate_predecessor_multiple
+#print axioms Cryptopals.RSA61GeneratedPinnedDisjoint.generated_p_ne_pinned_p
+#print axioms Cryptopals.RSA61GeneratedPinnedDisjoint.generated_p_ne_pinned_q
+#print axioms Cryptopals.RSA61GeneratedPinnedDisjoint.generated_q_ne_pinned_p
+#print axioms Cryptopals.RSA61GeneratedPinnedDisjoint.generated_q_ne_pinned_q

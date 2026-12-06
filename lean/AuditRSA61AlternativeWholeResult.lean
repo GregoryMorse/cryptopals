@@ -1,0 +1,7 @@
+import RSA61AlternativeWholeResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.RSA61AlternativeWholeResult.pinned_valid
+#print axioms Cryptopals.RSA61AlternativeWholeResult.generated_valid
+#print axioms Cryptopals.RSA61AlternativeWholeResult.both_routes_valid

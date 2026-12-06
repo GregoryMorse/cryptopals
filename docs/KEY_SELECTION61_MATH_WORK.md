@@ -25,10 +25,16 @@ the fixed-input algebraic result has no mathematical failure event.
 
 This endpoint does not prove that the full Python/C# source call trees
 refine the Lean programs or price every call. The generated two-band RSA
-selector is a separate route; its selected factors have not been
-identified with the pinned host factors. Repeated curve/order validation,
-source guards, original RSA and hash work, source correspondence and
-all-branch work remain to be joined. Challenge 61 remains open in the
+selector is a separate valid route. `RSA61GeneratedPinnedDisjoint` proves
+neither of its candidate families can contain either pinned host prime;
+the routes cannot be joined by key equality. `RSA61AlternativeWholeResult`
+instead proves both outputs satisfy the same complete RSA postcondition:
+certified distinct primes, copied-signature readout, changed exponent,
+exact manual private inverse and all-residue roundtrip. Its generated
+witness also carries the private-inverse work bound. Both exact-name
+audits pass Lean 4.35.0-rc3 at `-M 2048` with standard axioms only.
+Source guards, original RSA and hash work, route adoption, source
+correspondence and all-branch work remain to be joined. Challenge 61 remains open in the
 seven-result ledger (4/7).
 
 ## Repeated ECDSA arithmetic-core work (2026-12-06)
