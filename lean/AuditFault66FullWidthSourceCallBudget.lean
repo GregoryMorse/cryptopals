@@ -1,0 +1,11 @@
+import Fault66FullWidthSourceCallBudget
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.candidate_hash_cap
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.candidate_add_cap
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.full_width_scan_calls
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.full_width_sha256_compression_round_ceiling
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.fault_payload_two_blocks
+#print axioms Cryptopals.Fault66FullWidthSourceCallBudget.fault_payload_sha256_block_count

@@ -21,6 +21,21 @@ Their established fixed-source result is a different domain.
   `2^-128` union bound under a **strong cardinality premise**: at every
   history, at least one of 512 uniform choices stops. It proves no such
   property for the deterministic SHA-256 predicate.
+- `Fault66FullWidthSourceCallBudget.full_width_scan_calls` proves that a
+  `2^26 - 1` coordinate scan of a 125-bit scalar performs at most
+  **33,285,995,552 fault-hash calls** and **33,151,777,828 curve additions**,
+  provided each tested known-prefix length is in the source loop's range.
+  The source uses one increasing coordinate iterator, so at most
+  `2^26 - 2` candidate coordinates can be tested. The bound includes all
+  rejected candidates and early returns. The companion theorem caps
+  SHA-256 compression rounds at **4,260,607,430,656** using at most two
+  blocks per hash.
+- `Fault66FullWidthSourceEncoding.encoded_curve_pair_sha256_blocks_at_most_two`
+  proves the block premise for the concrete Lean curve-point encoder:
+  every field coordinate is below `2^128`, every finite point encodes to
+  at most 33 bytes, and infinity encodes to one byte. This matches the
+  Python/C# source-shaped framing. It does not charge the field and byte
+  operations within encoding or compression.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -60,10 +75,12 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    or adopt an explicit source model with a justified conditional law. The
    law must include point availability, classifier acceptance and the full
    no-fault observation. A marginal fault rate is insufficient.
-2. Derive a practical bit-work price for the complete candidate scan,
-   including point construction, SHA-256 evaluation, curve operations and
-   all exhausted paths. The current 125-bit offline fallback is exact but
-   has an infeasible worst-case table.
+2. Derive a practical bit-work price for the complete candidate scan.
+   Fault-hash and curve-addition **call counts**, encoding length and SHA-256
+   block/round counts are checked. The remaining price must charge point
+   construction, the operations inside SHA-256 and curve addition, final
+   point checks, and all exhausted paths. The current 125-bit offline
+   fallback is exact but has an infeasible worst-case table.
 3. Join the established 123-stage output theorem, the chosen law, the work
    price and the corresponding Python/C# source domain. The current hosts
    have not adopted a 125-bit run or the larger conditional budget.
@@ -71,3 +88,13 @@ source meets the premise. It exceeds the current host limit of `2^23`.
 The 125-bit result remains open until these steps are proved on the same
 domain. No inference from the fixed 32-bit fixture or an unrelated signed
 producer is used as a substitute.
+
+## Visible closure checkpoints
+
+| Step | Mathematical deliverable | Status |
+| ---: | --- | --- |
+| 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
+| 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
+| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | Open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | Open. |
+| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

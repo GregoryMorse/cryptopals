@@ -1,0 +1,11 @@
+import Fault66FullWidthSourceEncoding
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.width_at_most_16
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.field_coordinate_at_most_128_bits
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.encoded_point_at_most_33
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.encoded_pair_sha256_blocks_at_most_two
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.encoded_curve_point_at_most_33
+#print axioms Cryptopals.Fault66FullWidthSourceEncoding.encoded_curve_pair_sha256_blocks_at_most_two
