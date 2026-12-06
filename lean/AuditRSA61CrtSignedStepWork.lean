@@ -1,0 +1,21 @@
+import RSA61SelectedCrtStepWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.RSA61CrtSignedBounds.difference_abs_bound
+#print axioms Cryptopals.RSA61CrtSignedBounds.compatible_quotient_abs_bound
+#print axioms Cryptopals.RSA61CrtSignedWork.source_inverse_range
+#print axioms Cryptopals.RSA61CrtSignedWork.arithmetic_source_value
+#print axioms Cryptopals.RSA61CrtSignedWork.source_step_success
+#print axioms Cryptopals.RSA61CrtSignedWork.signed_cost_le
+#print axioms Cryptopals.RSA61CrtSignedWork.source_step_signed_cost_le
+#print axioms Cryptopals.RSA61CrtStepWork.head_cost_le
+#print axioms Cryptopals.RSA61CrtStepWork.step_counted_value
+#print axioms Cryptopals.RSA61CrtStepWork.step_charge_le
+#print axioms Cryptopals.RSA61CrtStepWork.fold_step_value
+#print axioms Cryptopals.RSA61CrtStepWork.fold_step_work_le
+#print axioms Cryptopals.RSA61CrtStepWork.run_step_value
+#print axioms Cryptopals.RSA61CrtStepWork.records_step_work_le
+#print axioms Cryptopals.RSA61CrtStepWork.two_record_step_work_le
+#print axioms Cryptopals.RSA61SelectedCrtStepWork.all_crt_step_work_le

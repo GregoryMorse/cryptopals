@@ -7,6 +7,37 @@ mathematical components; the full F16 result is pending.
 
 
 
+## Full generalized-CRT step and three-phase cost (2026-12-06)
+
+`RSA61CrtSignedBounds` bounds the actual signed residue difference and
+its compatible quotient. `RSA61CrtSignedWork` identifies the successful
+source update with the priced signed arithmetic expression, proves the
+handwritten inverse returns a canonical residue, and charges the
+initial reduction of `m / gcd` modulo the reduced modulus. The latter
+charge is explicit because pricing the already reduced operand alone
+would undercount that source division. `RSA61CrtStepWork` follows every
+source branch, including zero modulus, conflict, redundant factor,
+failed inverse and successful update. Its counted fold returns exactly
+`SubgroupCrt57.run`. Every canonical 128-bit step costs at most
+132,823,762 specified bit-position units. The charge includes source
+integer differences, quotients, products, signed remainder normalization
+and a 100-unit fixed step administration allowance; branches may be
+conservatively overcharged.
+
+`RSA61SelectedCrtStepWork` applies this result to nine local factors per
+selected prime and the final two-record merge, with canonical cross-prime
+exponents. All twenty CRT steps cost at most **2,656,475,240** units.
+`RSA61SearchLocalCrtWork` joins that bound to the already checked search
+and manual local-log costs: **8,103,411,090,853,500** specified units
+through these three phases. The sixteen-name CRT axiom audit and the
+three-phase endpoint audit pass Lean 4.35.0-rc3 with `-M 2048`, warnings
+as errors and only `propext`, `Classical.choice`, `Quot.sound`.
+
+The charge is a declared elementary bit-position model, not elapsed time
+or a literal Python/C# operation trace. The private RSA exponent inverse,
+curve operations, complete input/failure join and host source adoption
+remain open. Challenge 61 is not closed; the late-result count is 4/7.
+
 ## Generalized-CRT Euclid core cost (2026-12-06)
 
 `RSA61CrtEuclidCoreWork` reuses the established
