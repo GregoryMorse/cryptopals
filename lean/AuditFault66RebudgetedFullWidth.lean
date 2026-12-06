@@ -1,0 +1,8 @@
+import Fault66RebudgetedFullWidth
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66RebudgetedFullWidth.conditional_4096_budget
+#print axioms Cryptopals.Fault66RebudgetedFullWidth.coordinate_allocation
+#print axioms Cryptopals.Fault66RebudgetedFullWidth.adaptive_failure_count_le
+#print axioms Cryptopals.Fault66RebudgetedFullWidth.full_length_adaptive_tree_budget

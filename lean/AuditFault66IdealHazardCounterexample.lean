@@ -1,0 +1,7 @@
+import Fault66IdealHazardCounterexample
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66IdealHazardCounterexample.scalar_is_canonical_125_bit
+#print axioms Cryptopals.Fault66IdealHazardCounterexample.scalar_trace_has_133_fault_tests
+#print axioms Cryptopals.Fault66IdealHazardCounterexample.ideal_success_below_one_in_512

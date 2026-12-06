@@ -5,9 +5,11 @@ set_option autoImplicit false
 
 /-! A full-width allocation for the challenge curve's 125-bit canonical
 scalars. The leading bit is given and the public point resolves the final bit,
-so at most 123 fault probes must succeed. The finite probability theorem is
-conditional on a per-coordinate, per-history success chance of at least 1/512;
-it does not assert this property for the deterministic SHA-256 predicate. -/
+so at most 123 fault probes must succeed. The finite tree theorem assumes
+that at least one of every 512 uniform choices stops at every reached
+history. This strong cardinality premise is not implied by SHA-256 output
+uniformity; Fault66IdealHazardCounterexample records a concrete full-width
+trace whose idealized per-coordinate success bound is below 1/512. -/
 namespace Cryptopals.Fault66FullBudget
 
 set_option maxRecDepth 10000
