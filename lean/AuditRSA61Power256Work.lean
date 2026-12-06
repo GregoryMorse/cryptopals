@@ -1,0 +1,9 @@
+import RSA61Power256Work
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.RSA61Power256Work.mod_multiply_price_le_256
+#print axioms Cryptopals.RSA61Power256Work.division_price_le_512_256
+#print axioms Cryptopals.RSA61Power256Work.division_price_one_le_256
+#print axioms Cryptopals.RSA61Power256Work.bit_counted_cost_le_rounds_256
+#print axioms Cryptopals.RSA61Power256Work.bit_counted_cost_le_256

@@ -3,6 +3,28 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Original and replacement RSA power work (2026-12-06)
+
+`RSA61Power256Work` extends the source-shaped manual square-and-multiply
+price to 256-bit moduli. Every admitted power with a 256-bit exponent and
+the stated input widths costs at most **538,000,000 specified bit
+positions**; its five-name exact axiom audit passes at `-M 2048`.
+`ConcreteRSA61TopPowerWork` checks Alice's fixed private exponent, the
+literal input widths and all seven RSA power-call triples across two
+`solve` runs and the final check. A generic list theorem composes those
+calls to **3,766,000,000 bit positions**; its five-name audit passes at
+`-M 2048`. Keeping the literal bounds and recursive cost theorem in
+separate declarations avoids a redundant direct expansion that exceeded
+4 GiB. `ConcreteRSA61OriginalSignature` separately kernel-checks that
+Alice's private exponent signs the fixed message to the pinned signature,
+that exponent 3 verifies it, and that the handwritten power route returns
+the same signature. Its three-name audit passes at `-M 2048`.
+
+These are complete for the seven large RSA powers in the fixed top-level
+predicate. The pinned factor guards, local-search projections and BSGS
+steps, CRT, inverses, SHA-1, C# exceptional-point checks and ordinary
+source administration remain outside this power subtotal.
+
 ## Top-level ECDSA arithmetic work (2026-12-06)
 
 `ConcreteChallenge61TopECDSAWork` composes both `solve` calls with the

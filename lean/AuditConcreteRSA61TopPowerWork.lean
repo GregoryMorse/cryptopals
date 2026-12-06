@@ -1,0 +1,9 @@
+import ConcreteRSA61TopPowerWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61TopPowerWork.original_private_inverse
+#print axioms Cryptopals.ConcreteRSA61TopPowerWork.fixed_input_bounds
+#print axioms Cryptopals.ConcreteRSA61TopPowerWork.source_calls_admitted
+#print axioms Cryptopals.ConcreteRSA61TopPowerWork.admitted_calls_cost_le
+#print axioms Cryptopals.ConcreteRSA61TopPowerWork.top_seven_power_cost_le
