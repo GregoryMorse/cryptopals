@@ -1,0 +1,9 @@
+import BiasedLllManyFailure62
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.FiniteRetryMany62.correct_of_good
+#print axioms Cryptopals.FiniteRetryMany62.failed_subset_allBad
+#print axioms Cryptopals.FiniteRetryMany62.allBad_card
+#print axioms Cryptopals.FiniteRetryMany62.failure_probability_128
+#print axioms Cryptopals.BiasedLllManyFailure62.one_hundred_twenty_eight_run_bound

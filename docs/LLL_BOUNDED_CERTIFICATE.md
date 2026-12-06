@@ -144,3 +144,22 @@ target does not meet the first-vector direction condition and is instead
 covered by its unconditional, exact **row-one** certificate above. Neither
 result asserts success for arbitrary data outside its stated domain or
 establishes a probability law for fresh cryptographic samples.
+
+## Conditional 128-dataset retry route (2026-12-06)
+
+`FiniteRetryMany62` implements a first-success selector over 128 independent
+finite datasets. Lean proves that a returned value is sound, every tape
+with one good dataset succeeds, and the set of failing tapes is contained
+in the product of the one-dataset bad set. It counts that product exactly.
+If at most half of the source datasets omit the signed target row, the
+wrong-or-missing probability is at most `2^-128` under the uniform
+independent product law. `BiasedLllManyFailure62` instantiates this theorem
+with the actual initialized LLL reducer and all-row scanner. The five-name
+exact axiom audit passes Lean 4.35.0-rc3 at `-M 2048` with standard axioms.
+
+This changes the required one-dataset exposure premise from the earlier
+two-run bound of at most `1/q` bad samples to at most one half, at the
+cost of up to 128 complete reductions. **Neither the half-bad count nor
+the actual fresh-sample source law is proved.** The current Python/C#
+routes have not adopted this 128-dataset selector. The fixed official
+20-row certificate remains exact, and challenge 62 remains open.
