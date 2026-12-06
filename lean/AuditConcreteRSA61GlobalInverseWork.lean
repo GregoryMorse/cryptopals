@@ -1,0 +1,8 @@
+import ConcreteRSA61GlobalInverseWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61GlobalInverseWork.global_inverse_inputs
+#print axioms Cryptopals.ConcreteRSA61GlobalInverseWork.original_inverse_cost_le
+#print axioms Cryptopals.ConcreteRSA61GlobalInverseWork.replacement_inverse_cost_le
+#print axioms Cryptopals.ConcreteRSA61GlobalInverseWork.both_solve_global_inverse_cost_le

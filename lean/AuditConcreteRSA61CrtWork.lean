@@ -1,0 +1,11 @@
+import ConcreteRSA61CrtWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61CrtWork.factor_periods
+#print axioms Cryptopals.ConcreteRSA61CrtWork.left_local_cost_le
+#print axioms Cryptopals.ConcreteRSA61CrtWork.right_local_cost_le
+#print axioms Cryptopals.ConcreteRSA61CrtWork.cross_cost_le
+#print axioms Cryptopals.ConcreteRSA61CrtWork.one_solve_cost_le
+#print axioms Cryptopals.ConcreteRSA61CrtWork.two_solve_cost_le
+#print axioms Cryptopals.ConcreteRSA61CrtWork.counted_cross_value

@@ -45,7 +45,42 @@ agree for the certified positive factor inputs.
 
 These are component bounds, not a complete Challenge 61 work theorem.
 SHA-1, CRT, global inverses, C# point construction, final checks, ordinary
-host-library calls and source administration remain for the pinned-host join.
+host-library calls and source administration were separate at this checkpoint.
+The CRT and global-inverse terms are now checked below.
+
+## Pinned CRT and global RSA inverse work (2026-12-06)
+
+`ConcreteRSA61CrtWork` instantiates the existing branch-sensitive counted
+generalized CRT for the actual factor tables and fixed cross-prime residues.
+There are 9 left-local, 10 right-local and 2 cross-prime updates per solve.
+Its 7 exact theorem names pass Lean 4.35.0-rc3 with `-M 2048`, warning-as-error
+and standard axioms only. The specified bound is **2,789,299,002 bit
+positions per solve**, or **5,578,598,004** across the two solves. This
+includes each step's handwritten Euclid gcd/inverse core and every reachable
+signed-arithmetic branch; the counted cross result equals the uncounted CRT
+result. The source residue correspondence uses the existing pinned local-log
+certificates rather than literal Python/C# AST verification.
+
+The Python and C# manual `solve` branches now pass `manual` through the final
+cross-prime CRT call as well. The normal branch retains its native gcd path.
+The complete Python Challenge 61 predicate returned `True` and the focused
+C# `8.61` runner produced the expected forged exponent and modulus after
+the change.
+
+`ConcreteRSA61GlobalInverseWork` charges the two original-RSA inverse calls
+and the two replacement-key inverse calls at **3,243,322,548 specified bit
+positions total**. ECDSA, BSGS and CRT inverse calls are in their own
+components. Four exact theorem names pass the same Lean and axiom checks.
+
+Adding the separate checked ceilings gives a *covered-component subtotal*
+of **2,486,590,245,468** specified bit positions for Python and
+**2,689,591,245,468** for C#. These sums include top-level ECDSA arithmetic,
+the seven top-level RSA powers, two pinned BSGS searches, factor guards, one
+manual set of 19 Newton roots, three CRT folds per solve and four global RSA
+inverses. They are not yet a whole-source bound: SHA-1, C# point construction,
+the ordinary library-root/reference paths, final comparisons and source
+administration still need a joined source account. The pinned mathematical
+output and zero-failure event are already checked separately.
 
 ## Original and replacement RSA power work (2026-12-06)
 

@@ -103,7 +103,8 @@ internal static class Solution8_61
             signature, message, EveP, EvePFactors, manual);
         BigInteger eq = NumberTheory.PohligHellmanSquareFree(
             signature, message, EveQ, EveQFactors, manual);
-        (BigInteger exponent, BigInteger period) = NumberTheory.Crt([ep, eq], [EveP - 1, EveQ - 1]);
+        (BigInteger exponent, BigInteger period) = NumberTheory.Crt(
+            [ep, eq], [EveP - 1, EveQ - 1], manual);
         BigInteger expectedPeriod = (EveP - 1) / BigInteger.GreatestCommonDivisor(EveP - 1, EveQ - 1) * (EveQ - 1);
         if (period != expectedPeriod || BigInteger.GreatestCommonDivisor(exponent, period) != 1)
             throw new InvalidOperationException("New RSA exponent is not invertible modulo lambda(N).");

@@ -135,7 +135,7 @@ def duplicate_rsa_key(
     eq = pohlig_hellman_squarefree(
         signature, message, EVE_Q, EVE_Q_FACTORS, manual=manual
     )
-    exponent, period = crt((ep, eq), (EVE_P - 1, EVE_Q - 1))
+    exponent, period = crt((ep, eq), (EVE_P - 1, EVE_Q - 1), manual=manual)
     expected_period = lcm(EVE_P - 1, EVE_Q - 1)
     if period != expected_period or gcd(exponent, period) != 1:
         raise ArithmeticError("new RSA exponent is not invertible modulo lambda(N)")
