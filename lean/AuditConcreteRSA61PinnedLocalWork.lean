@@ -1,0 +1,8 @@
+import ConcreteRSA61PinnedLocalWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61PinnedLocalWork.exact_source_shape
+#print axioms Cryptopals.ConcreteRSA61PinnedLocalWork.inverse_price_le_128
+#print axioms Cryptopals.ConcreteRSA61PinnedLocalWork.local_cost_le
+#print axioms Cryptopals.ConcreteRSA61PinnedLocalWork.two_solve_local_cost_le

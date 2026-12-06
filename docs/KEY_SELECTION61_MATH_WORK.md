@@ -3,6 +3,22 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Pinned local-search bit work (2026-12-06)
+
+`ConcreteRSA61PinnedLocalWork` composes the actual 19-factor profile with
+the existing 128-bit manual modular-power and multiply/remainder prices.
+It charges 4,129 powers, 8,121 baby/giant updates, 19 inverses, at most
+4,070 giant-step remainders, and conservative linear dictionary scans of
+at most 432 stored 128-bit keys per visit. `local_cost_le` gives
+**534,000,000,000 specified bit positions** for one pair of pinned local
+searches; `two_solve_local_cost_le` gives **1,068,000,000,000** across
+both `solve` calls. The four-name exact axiom audit passes Lean
+4.35.0-rc3 at `-M 2048` with standard axioms only. This bit-position model
+prices dictionary comparisons without asserting that Python/C# use a
+linear dictionary implementation. Square-root initialization, factor
+guards, CRT, global inverse, final checks, and source administration are
+separate remaining terms.
+
 ## Original and replacement RSA power work (2026-12-06)
 
 `RSA61Power256Work` extends the source-shaped manual square-and-multiply
