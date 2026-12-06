@@ -24,6 +24,9 @@ def width (factor : Nat) : Nat :=
 def loopBudget (factors : List Nat) : Nat :=
   (factors.map fun factor => 2 * width factor + 1).sum
 
+def powerBudget (factors : List Nat) : Nat :=
+  (factors.map fun factor => width factor + 4).sum
+
 theorem factor_products :
     factorsP.prod = p - 1 ∧ factorsQ.prod = q - 1 := by
   decide +kernel
@@ -40,6 +43,10 @@ theorem exact_loop_budget :
     factorsP.length = 9 ∧ factorsQ.length = 10 ∧
     (factorsP.map width).sum + (factorsQ.map width).sum = 4051 ∧
     loopBudget factorsP + loopBudget factorsQ = 8121 := by
+  decide +kernel
+
+theorem exact_power_budget :
+    powerBudget factorsP + powerBudget factorsQ + 2 = 4129 := by
   decide +kernel
 
 theorem loop_count_le (baby giant : Nat → Nat)
@@ -70,5 +77,30 @@ theorem loop_count_le (baby giant : Nat → Nat)
     simp [loopBudget, List.map_append]
   rw [split] at all
   exact all.trans_eq exact_loop_budget.2.2.2
+
+theorem local_power_calls_le (verificationCalls : Nat → Nat)
+    (verifyBound : ∀ factor ∈ factorsP ++ factorsQ,
+      verificationCalls factor ≤ width factor + 1) :
+    ((factorsP ++ factorsQ).map fun factor =>
+      3 + verificationCalls factor).sum + 2 ≤ 4129 := by
+  have generic (factors : List Nat)
+      (bound : ∀ factor ∈ factors,
+        verificationCalls factor ≤ width factor + 1) :
+      (factors.map fun factor => 3 + verificationCalls factor).sum ≤
+        powerBudget factors := by
+    induction factors with
+    | nil => simp [powerBudget]
+    | cons factor rest ih =>
+        have head := bound factor (by simp)
+        have tail := ih (fun value inside => bound value (by simp [inside]))
+        simp only [List.map_cons, List.sum_cons, powerBudget] at *
+        omega
+  have all := generic (factorsP ++ factorsQ) verifyBound
+  have split : powerBudget (factorsP ++ factorsQ) =
+      powerBudget factorsP + powerBudget factorsQ := by
+    simp [powerBudget, List.map_append]
+  rw [split] at all
+  have total := exact_power_budget
+  omega
 
 end Cryptopals.ConcreteRSA61BsgsBudget

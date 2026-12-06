@@ -10,7 +10,10 @@ Python/C# `solve`, proves their products equal `EVE_P - 1` and `EVE_Q - 1`,
 and checks all 19 exact `ceil(sqrt factor)` widths. They sum to 4,051 baby
 entries. Each host giant loop has at most one more iteration than its baby
 loop, so `loop_count_le` bounds the combined baby and giant visits by
-**8,121**. Its five-name axiom audit passes Lean 4.35.0-rc3 at `-M 2048`
+**8,121**. Two projection powers and one stride power per factor, at most
+one check power per giant visit, and two final per-prime powers give at most
+**4,129** modular-power calls in `local_power_calls_le`. Its seven-name
+axiom audit passes Lean 4.35.0-rc3 at `-M 2048`
 with standard axioms only. This is a source-specific loop budget, not yet
 a bit-work bound: modular powers, inverses, dictionary operations, CRT,
 factor guards, original RSA, hashing and other source calls need prices.

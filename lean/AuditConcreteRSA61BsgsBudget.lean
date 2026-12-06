@@ -7,3 +7,5 @@ set_option autoImplicit false
 #print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_q_widths
 #print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_loop_budget
 #print axioms Cryptopals.ConcreteRSA61BsgsBudget.loop_count_le
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.exact_power_budget
+#print axioms Cryptopals.ConcreteRSA61BsgsBudget.local_power_calls_le
