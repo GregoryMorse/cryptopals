@@ -1,0 +1,6 @@
+import Fault66FullWidthOfflineCompletion
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FullWidthOfflineCompletion.partial_scan_125bit_offline_total
+#print axioms Cryptopals.Fault66FullWidthOfflineCompletion.offline_baby_table_width
