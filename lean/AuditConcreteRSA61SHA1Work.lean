@@ -1,0 +1,14 @@
+import ConcreteRSA61SHA1Work
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_schedule_value
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_schedule_cost
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.schedule_length
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_compress_value
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_compress_cost
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_digest_value
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_fixed_digest_cost
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.counted_fixed_hash_integer
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.manual_digest_price_le
+#print axioms Cryptopals.ConcreteRSA61SHA1Work.two_manual_digest_price_le

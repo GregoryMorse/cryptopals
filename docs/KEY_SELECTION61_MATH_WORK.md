@@ -93,8 +93,30 @@ the fixed ECDSA/RSA theorems. All three exact theorem names pass Lean
 4.35.0-rc3 with `-M 2048`, warning-as-error and standard axioms only.
 Python and C# both run the manual SHA-1 implementation on the second solve
 and one final manual-hash comparison; their platform hash calls are reference
-alternatives. A source-shaped work charge for those hash calls and the final
-whole-host join remain open.
+alternatives. The counted manual-hash work is checked below; the final
+whole-host join remains open.
+
+`ConcreteRSA61SHA1Work` instruments the existing schedule, compression and
+block fold. It proves the counted schedule and compression return exactly the
+uncounted SHA-1 values, the counted digest returns the same digest for any
+message, and the fixed one-block output is the certified Challenge 61 hash
+integer. The source-shaped model charges 16 four-byte word reads, 64 schedule
+extensions, 80 rounds, five feed-forward additions and byte framing. A
+32-bit word operation costs `(2·32+1)^2` specified bit positions; the
+schedule and round allowances cover five and twenty such operations plus
+loop administration. The checked ceiling is **10,000,000 per manual digest**,
+or **20,000,000** for the two manual calls in the top-level predicate. Ten
+exact names pass Lean 4.35.0-rc3 with `-M 2048`, warning-as-error and standard
+axioms only. This is a specified source-operation price, not platform hash
+runtime. Adding it to the previous covered-component ceilings gives
+**2,486,764,210,322** for Python and **2,689,765,210,322** for C#.
+
+Source review found another substantive term outside those ceilings: each
+`duplicate_rsa_key`/`DuplicateRsa` call performs two primitive-root
+projection powers for each of the 19 factors before BSGS. That is 38 powers
+per solve and must be charged separately. The earlier 4,129-power BSGS
+profile counts local projections, stride and candidate checks, not these
+prechecks.
 
 ## C# order-two point check (2026-12-06)
 
