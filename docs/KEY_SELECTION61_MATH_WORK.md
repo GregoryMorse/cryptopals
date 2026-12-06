@@ -82,6 +82,20 @@ the ordinary library-root/reference paths, final comparisons and source
 administration still need a joined source account. The pinned mathematical
 output and zero-failure event are already checked separately.
 
+## Fixed SHA-1 message link (2026-12-06)
+
+`ConcreteRSA61SHA1` instantiates the existing `Solution4_28` 80-round SHA-1
+and Merkle–Damgård padding model on the exact 38-byte challenge message.
+It kernel-checks that padding makes one block, the digest is
+`607f4ada86647d33db6560ca8102bffc1d05cbe7`, and the big-endian digest
+integer is the `550901829308655243018962463833083997855370562535` used in
+the fixed ECDSA/RSA theorems. All three exact theorem names pass Lean
+4.35.0-rc3 with `-M 2048`, warning-as-error and standard axioms only.
+Python and C# both run the manual SHA-1 implementation on the second solve
+and one final manual-hash comparison; their platform hash calls are reference
+alternatives. A source-shaped work charge for those hash calls and the final
+whole-host join remain open.
+
 ## Original and replacement RSA power work (2026-12-06)
 
 `RSA61Power256Work` extends the source-shaped manual square-and-multiply
