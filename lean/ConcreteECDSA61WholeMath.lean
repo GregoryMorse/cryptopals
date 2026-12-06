@@ -39,7 +39,7 @@ theorem nonce_point_nonzero : noncePoint ≠ 0 := by
   have large : 1 < order := by decide
   omega
 
-theorem fixed_ecdsa_math :
+def Conditions : Prop :=
     0 < r ∧ r < order ∧ 0 < s ∧ s < order ∧
     coefficient ≠ 0 ∧ coefficient * inverseCoefficient % order = 1 ∧
     addOrderOf challenge60BasePoint = order ∧
@@ -48,7 +48,10 @@ theorem fixed_ecdsa_math :
     addOrderOf forgedPublic = order ∧
     noncePoint ≠ 0 ∧
     fullManualRun = .ok (pointCoordinates field noncePoint) ∧
-    106562880298193415723938295415884019181 % order = r := by
+    106562880298193415723938295415884019181 % order = r
+
+theorem fixed_ecdsa_math : Conditions := by
+  unfold Conditions
   have baseOrder : addOrderOf challenge60BasePoint = order := by
     simpa only [order, challenge60Order] using challenge60_base_exact_order
   exact ⟨by decide, by decide, by decide, by decide,

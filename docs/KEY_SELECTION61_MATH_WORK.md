@@ -3,6 +3,29 @@
 Challenge 61 remains open. The proofs and evidence below record checked
 mathematical components; the full F16 result is pending.
 
+## Joined fixed-input mathematical result (2026-12-06)
+
+`ConcreteRSA61WholeMath.literal_private_roundtrip` strengthens the pinned
+replacement RSA key from a message-only check to every residue below its
+prime-product modulus. `literal_manual_inverse` proves that the
+handwritten extended-Euclid inverse returns the exact private exponent
+recorded by the Python/C# fixtures. The fixed ECDSA and RSA messages
+are definitionally the same 160-bit hash.
+
+`ConcreteChallenge61WholeMath.fixed_result` joins the fixed ECDSA
+conditions with both replacement-prime certificates, the copied
+signature's RSA verification, changed public exponent, exact manual
+private inverse and all-residue roundtrip. Its six-name axiom audit
+passes Lean 4.35.0-rc3 with `-M 2048` and standard axioms only. Thus
+the fixed-input algebraic result has no mathematical failure event.
+
+This endpoint does not prove that the full Python/C# source call trees
+refine the Lean programs or price every call. The generated two-band RSA
+selector is a separate route; its selected factors have not been
+identified with the pinned host factors. Signing, repeated checks and
+all-branch work remain to be joined. Challenge 61 remains open in the
+seven-result ledger (4/7).
+
 ## Manual ECDSA point route and cost (2026-12-06)
 
 `ECDSA61ManualCurveRoute` composes five canonical-coordinate scalar loops

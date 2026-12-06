@@ -1,0 +1,10 @@
+import ConcreteChallenge61WholeMath
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61WholeMath.distinct_factors
+#print axioms Cryptopals.ConcreteRSA61WholeMath.literal_private_roundtrip
+#print axioms Cryptopals.ConcreteRSA61WholeMath.literal_manual_inverse
+#print axioms Cryptopals.ConcreteECDSA61WholeMath.fixed_ecdsa_math
+#print axioms Cryptopals.ConcreteChallenge61WholeMath.same_message
+#print axioms Cryptopals.ConcreteChallenge61WholeMath.fixed_result
