@@ -15,6 +15,7 @@ namespace Cryptopals.ConcreteRSA61PrimitiveGuardWork
 open ConcreteDuplicateRSA61Inputs
 open ConcreteRSA61BsgsBudget
 open ConcreteRSA61PrimeGuardWork
+open DuplicateRSA61FactorTables
 open EuclideanWorkBound
 open RSA61PowerBitWork
 
@@ -84,5 +85,35 @@ theorem fixed_two_solve_guard_work_le :
       guardWork signature message q factorsQ) ≤ 9737400000 := by
   have one := fixed_one_solve_guard_work_le
   omega
+
+theorem fixed_primitive_root_screens :
+    FactoredGroupOrder.screen (signature : ZMod p) (p - 1) factorsP = true ∧
+    FactoredGroupOrder.screen (message : ZMod p) (p - 1) factorsP = true ∧
+    FactoredGroupOrder.screen (signature : ZMod q) (q - 1) factorsQ = true ∧
+    FactoredGroupOrder.screen (message : ZMod q) (q - 1) factorsQ = true := by
+  obtain ⟨pTable, qTable⟩ := source_factor_tables
+  constructor
+  · rw [pTable]
+    exact (FactoredGroupOrder.screen_iff_exact_order
+      (signature : ZMod p) (p - 1) pFactors
+      (by decide) p_factor_table_complete p_factor_table_primes).mpr
+        ConcreteFactoredGroups61.signature_p_exact_order
+  constructor
+  · rw [pTable]
+    exact (FactoredGroupOrder.screen_iff_exact_order
+      (message : ZMod p) (p - 1) pFactors
+      (by decide) p_factor_table_complete p_factor_table_primes).mpr
+        ConcreteFactoredGroups61.message_p_exact_order
+  constructor
+  · rw [qTable]
+    exact (FactoredGroupOrder.screen_iff_exact_order
+      (signature : ZMod q) (q - 1) qFactors
+      (by decide) q_factor_table_complete q_factor_table_primes).mpr
+        ConcreteFactoredGroups61.signature_q_exact_order
+  · rw [qTable]
+    exact (FactoredGroupOrder.screen_iff_exact_order
+      (message : ZMod q) (q - 1) qFactors
+      (by decide) q_factor_table_complete q_factor_table_primes).mpr
+        ConcreteFactoredGroups61.message_q_exact_order
 
 end Cryptopals.ConcreteRSA61PrimitiveGuardWork

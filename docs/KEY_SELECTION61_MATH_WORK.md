@@ -123,13 +123,24 @@ including **76 manual modular powers across the two solves**, both quotient
 divisions per factor (conservative for C#), comparisons and loop overhead.
 Its generic bound composes with the pinned 9/10-factor tables to give
 **4,868,700,000 specified bit positions per solve** and **9,737,400,000**
-across both. The four exact theorem names pass Lean 4.35.0-rc3 with
-`-M 2048`, warning-as-error and standard axioms only. The fixed screen
-values follow from `ConcreteFactoredGroups61`'s exact-order certificates.
+across both. Five exact theorem names pass Lean 4.35.0-rc3 with
+`-M 2048`, warning-as-error and standard axioms only. The four fixed
+screen values are restated from `ConcreteFactoredGroups61`'s exact-order
+certificates.
 The covered-component subtotals are therefore **2,496,501,610,322** for
-Python and **2,699,502,610,322** for C#. These remain component ceilings;
-the small C# point-constructor charge, final comparisons and whole-source
-administration still need a joined bound.
+Python and **2,699,502,610,322** for C# before point construction.
+
+`ConcreteRSA61PointConstructionWork.fixed_zero_branch_point` proves the
+source's reduced x-coordinate and integer cubic select `(178, 0)` before
+either square-root search. `manual_zero_branch_cost_le` charges its manual
+modular reductions, cubic arithmetic and fixed branch administration by
+**1,000,000 specified bit positions**. Both exact names pass Lean 4.35.0-rc3
+with `-M 2048`, warning-as-error and standard axioms only. C#'s covered
+subtotal is now **2,699,503,610,322**; Python's is unchanged. The five
+extra C# scalar loops were already included in
+`ConcreteChallenge61TopECDSAWork.csharp_ecdsa_core_le` and are not charged
+again. These remain component ceilings: final comparisons, point-membership
+guards and whole-source administration still need a joined bound.
 
 ## C# order-two point check (2026-12-06)
 

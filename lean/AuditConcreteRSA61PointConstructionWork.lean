@@ -1,0 +1,6 @@
+import ConcreteRSA61PointConstructionWork
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.ConcreteRSA61PointConstructionWork.fixed_zero_branch_point
+#print axioms Cryptopals.ConcreteRSA61PointConstructionWork.manual_zero_branch_cost_le
