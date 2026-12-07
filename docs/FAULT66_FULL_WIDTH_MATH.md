@@ -132,6 +132,11 @@ Their established fixed-source result is a different domain.
   per-trial fraction for admitted 125-bit scalars. The list has at most 496
   proposed pairs and 264 distinct clear requirements; the wrong-branch
   target pair is absent from the required-clear set.
+- `Fault66IdealOutcomeCount.ideal_mass_is_exact_count` proves the finite
+  sample-space count behind the ideal fraction: exactly `63^safe` assignments
+  satisfy `safe` independent 6-bit clear outputs and one distinct zero fault
+  output among `64^(safe+1)` total assignments. This is a combinatorial
+  theorem, not an assertion that deterministic SHA-256 supplies those draws.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -180,9 +185,10 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    The new random-scalar collision bound avoids charging every repeated
    input as a run failure. The source-shaped proposed/clear pair sets and
    their internal consistency are now checked for an admitted scalar bit
-   list. A finite probability theorem must still identify the ideal
-   success mass with independent fresh outputs and compose the conditional
-   trial bound over adaptive histories. Uniform candidate sampling and the
+   list. The ideal finite assignment count is checked, but its bijective
+   correspondence to the source-shaped clear/fault pair set and the
+   conditional trial bound's composition over adaptive histories remain
+   open. Uniform candidate sampling and the
    independent fresh-output law are model premises, not facts about
    deterministic SHA-256 or the current hosts.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
@@ -211,5 +217,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, source-shaped pair envelope and clear/fault consistency are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The fresh-output probability interpretation, adaptive composition, adopted candidate sampling and deterministic SHA law remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal finite outcome count, source-shaped pair envelope and clear/fault consistency are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The bijection from actual pair assignments to ideal outcomes, adaptive composition, adopted candidate sampling and deterministic SHA law remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

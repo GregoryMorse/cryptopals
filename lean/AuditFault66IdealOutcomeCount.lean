@@ -1,0 +1,17 @@
+import Fault66IdealOutcomeCount
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66IdealOutcomeCount
+
+#check Cryptopals.Fault66IdealOutcomeCount.nonzero_sample_count
+#check Cryptopals.Fault66IdealOutcomeCount.good_assignment_count
+#check Cryptopals.Fault66IdealOutcomeCount.total_assignment_count
+#check Cryptopals.Fault66IdealOutcomeCount.ideal_mass_is_exact_count
+
+#print axioms Cryptopals.Fault66IdealOutcomeCount.nonzero_sample_count
+#print axioms Cryptopals.Fault66IdealOutcomeCount.good_assignment_count
+#print axioms Cryptopals.Fault66IdealOutcomeCount.total_assignment_count
+#print axioms Cryptopals.Fault66IdealOutcomeCount.ideal_mass_is_exact_count
+
+end Cryptopals.AuditFault66IdealOutcomeCount
