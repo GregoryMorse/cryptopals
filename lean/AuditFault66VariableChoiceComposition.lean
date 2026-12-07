@@ -1,0 +1,13 @@
+import Fault66VariableChoiceComposition
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66VariableChoiceComposition
+
+#check Cryptopals.Fault66VariableChoiceComposition.variable_choice_failure_bound
+#check Cryptopals.Fault66VariableChoiceComposition.full_length_variable_choice_budget
+
+#print axioms Cryptopals.Fault66VariableChoiceComposition.variable_choice_failure_bound
+#print axioms Cryptopals.Fault66VariableChoiceComposition.full_length_variable_choice_budget
+
+end Cryptopals.AuditFault66VariableChoiceComposition

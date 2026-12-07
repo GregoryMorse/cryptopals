@@ -162,8 +162,14 @@ Their established fixed-source result is a different domain.
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
   exhaustion budget. The induction permits the continuation predicate to
   depend on the complete prior history; it does not assume independent
-  trials. A source-shaped mapping into one fixed finite trial space is still
-  required before this theorem can consume the curve-pair assignment count.
+  trials.
+- `Fault66VariableChoiceComposition.full_length_variable_choice_budget`
+  removes the fixed-cardinality restriction: each reached history may have
+  a different positive finite number of uniform choices. A conditional
+  `4096/4097` continuation bound at each history still gives the same
+  123-stage `2^-128` exhaustion budget. This is the appropriate tree shape
+  for source trials whose clear-pair count changes with the known prefix.
+  It does not derive that conditional bound from the actual source sampler.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -214,10 +220,11 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    their internal consistency are now checked for an admitted scalar bit
    list. The ideal finite assignment count and its bijective correspondence
    to source-shaped curve-point pairs are checked. A generic adaptive
-   composition theorem is also checked; the source-shaped mapping into its
-   fixed finite choice space remains open. Uniform candidate sampling and the
-   independent fresh-output law are model premises, not facts about
-   deterministic SHA-256 or the current hosts.
+   composition theorems for fixed and history-dependent choice counts are
+   checked. Mapping each source trial to a uniform finite choice at its
+   reached history, with the proved conditional hazard, remains open.
+   Uniform candidate sampling and the independent fresh-output law are model
+   premises, not facts about deterministic SHA-256 or the current hosts.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
    arithmetic core now has a joined cap, including a point-guard allowance
    and both terminal paths. Remaining work includes an exact source-route
@@ -244,5 +251,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, clear/fault consistency, exact curve-point-pair assignment count and generic adaptive composition are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The source-to-fixed-choice mapping, serialized payload injectivity, adopted candidate sampling and deterministic SHA law remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, clear/fault consistency, exact curve-point-pair assignment count and adaptive composition for varying choice counts are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The source-to-choice law, serialized payload injectivity, adopted candidate sampling and deterministic SHA law remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
