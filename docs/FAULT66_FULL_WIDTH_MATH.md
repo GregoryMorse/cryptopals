@@ -307,6 +307,14 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   axioms only. The fixed bit-list decomposition, recorded source trace and
   local source laws remain premises; no distribution law is inferred from
   deterministic SHA-256.
+- `Fault66PostLeadingBits.full_width_stage_decomposition` proves that one
+  fixed 124-bit post-leading-one list splits into the known prefix, current
+  bit, next bit and suffix at every one of the 123 recovery stages.
+  `Fault66FixedBitsSourceTotal.fixed_bits_host_failure_at_most_target`
+  applies that split to the conditional `2^-128` theorem, eliminating the
+  separate stage-decomposition premise. Its Lean 4.35.0-rc3 exact-name and
+  axiom audit passes at `-M 2048`. The scalar encoding, host trace and source
+  laws remain explicit premises.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
@@ -357,8 +365,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    prefix-dependent target, sampled point, bounded abort and final comparison
    match that list and its trace, and that each recorded good indexed
    assignment gives the host's actual classifier/victim observation.
-   Classifier/victim soundness itself is now checked for the fixed bit-list
-   decomposition. The Lean model proves the resulting wrong-or-missing
+   Classifier/victim soundness and the fixed-list decomposition are checked
+   for all 123 stages. The Lean model proves the resulting wrong-or-missing
    event inclusion.
 2. State and justify the **reached-history source law** on that same route.
    The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,

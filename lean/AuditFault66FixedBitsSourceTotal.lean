@@ -1,0 +1,13 @@
+import Fault66FixedBitsSourceTotal
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66PostLeadingBits.split_at_two
+#check Cryptopals.Fault66PostLeadingBits.full_width_stage_decomposition
+#check Cryptopals.Fault66FixedBitsSourceTotal.fixed_bits_observation_is_sound
+#check Cryptopals.Fault66FixedBitsSourceTotal.fixed_bits_host_failure_at_most_target
+
+#print axioms Cryptopals.Fault66PostLeadingBits.full_width_stage_decomposition
+#print axioms Cryptopals.Fault66FixedBitsSourceTotal.fixed_bits_observation_is_sound
+#print axioms Cryptopals.Fault66FixedBitsSourceTotal.fixed_bits_host_failure_at_most_target
