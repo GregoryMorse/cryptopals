@@ -1,0 +1,13 @@
+{
+  "challenge": 66,
+  "route": "python-reference",
+  "fixture_secret_formula": "(BASE_ORDER + 2^124) // 2",
+  "secret_bits": 125,
+  "recovery_stages": 123,
+  "candidate_points": 116126,
+  "oracle_queries": 1390,
+  "offline_fallback": false,
+  "elapsed_seconds": 437.484,
+  "recovered": true,
+  "limitation": "one functional run; no source-distribution or failure-probability certificate"
+}

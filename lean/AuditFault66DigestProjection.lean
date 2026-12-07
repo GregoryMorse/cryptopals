@@ -1,0 +1,7 @@
+import Fault66DigestProjection
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66DigestProjection.sample_eq_mod
+#print axioms Cryptopals.Fault66DigestProjection.word_count
+#print axioms Cryptopals.Fault66DigestProjection.sample_fiber_count

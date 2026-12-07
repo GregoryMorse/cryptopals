@@ -156,6 +156,13 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   satisfy `safe` independent 6-bit clear outputs and one distinct zero fault
   output among `64^(safe+1)` total assignments. This is a combinatorial
   theorem, not an assertion that deterministic SHA-256 supplies those draws.
+- `Fault66DigestProjection.sample_eq_mod` matches the host's first-eight-byte
+  big-endian word modulo 64 to the six-bit sample, and
+  `sample_fiber_count` proves exactly `2^58` preimages per outcome among the
+  `2^64` possible words. Its exact-name Lean 4.35.0-rc3 audit passes at
+  `-M 2048` with standard axioms only. This yields a uniform six-bit sample
+  if the 64-bit word is uniform; it supplies no SHA-256 or adaptive
+  independence law.
 - `Fault66ActualPairOutcomeCount.actualIdealEquiv` is an explicit bijection
   between assignments on a finite clear-pair set plus a separate fault pair
   and the indexed ideal model. `Fault66CurvePairEncoding` proves that the
@@ -197,7 +204,8 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   not a literal AST proof. The default 32-bit source route and its pinned
   receipt still use the old variable-width encoding. The new 125-bit route
   selects fixed framing; only its small deterministic control-flow fixture
-  has been executed, not a full 125-bit recovery.
+  has been executed. A separate complete 125-bit Python reference-route
+  recovery is recorded below; it does not validate the SHA-output law.
 - `Fault66AdaptiveComposition.full_length_adaptive_weighted_budget` proves
   that any fixed finite trial space with conditional failure fraction at most
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
@@ -348,7 +356,17 @@ The focused cross-language fixture `tests/test_fault66_sampled.py` passed
 (`2 passed`) after checking one draw for an early success, exactly two draws
 for a failed two-trial stage, the named stage-exhaustion exception, bounded
 sampler exhaustion, and no offline fallback. This is a controlled three-bit
-fixture; it does not validate a complete 125-bit run or the SHA-output law.
+fixture; it does not validate the SHA-output law.
+
+A reproducible full-width Python run is in
+`scripts/check_fault66_full_width.py`; its JSON result is in
+`docs/benchmarks/fault66-full-width-python.json`. The fixed secret
+`(BASE_ORDER + 2^124) // 2` is a canonical 125-bit scalar. The reference
+fixed-framing route recovered it through all 123 stages without an offline
+fallback: 116,126 candidate points, 1,390 oracle queries, and 437.484 seconds
+elapsed on this machine. This is one functional test. It neither estimates
+the rare exhaustion probability nor proves the conditional distribution of
+the deterministic SHA-256 predicate.
 
 The control-flow review and lazy/eager theorem settle the early-stop and
 stage-cap shape. The remaining source-to-tape proof must identify each
@@ -420,7 +438,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    `2^-128` claim follows from the existing theorem.
 3. Join the coverage and source-law premises to the already checked
    all-terminal-path arithmetic cap below `2^63` bit-position units, and
-   run a complete 125-bit cross-language validation. Host allocation,
+   run a complete 125-bit C# validation and compare its result with the
+   completed Python reference-route fixture. Host allocation,
    exception dispatch and OS RNG internals are outside that mathematical
    arithmetic account and must be described separately.
 
@@ -436,4 +455,4 @@ producer is used as a substitute.
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | The adopted sampled route now has a Lean-checked all-terminal-path arithmetic cap of 6,803,420,073,274,370,555 bit-position units, below `2^63`, under explicit request/prefix trace bounds. OS RNG internals and host allocation/exception dispatch remain outside this mathematical model; source-to-trace correspondence is algorithmic rather than literal AST verification. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-129` bound are checked. Python/C# now sample nonzero base scalars with 256 raw 125-bit draws per candidate, generate prime-order points, and use the Lean-proved injective fixed framing. Lean checks the accepted-key law under uniform raw tables and bounds sampler exhaustion by `2^-129` over every trial. OS entropy and the reached-history independent SHA-output law remain explicit premises. |
-| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes and conditional Lean event/work theorems exist. Host failure coverage and the reached-history source laws remain premises; a complete 125-bit recovery has not been run. |
+| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes and conditional Lean event/work theorems exist. One complete 125-bit Python reference-route recovery passed. Host failure coverage and the reached-history source laws remain premises; C# full-width validation remains. |
