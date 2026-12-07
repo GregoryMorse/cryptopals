@@ -1,0 +1,6 @@
+import Fault66CurveFreshFunctionLaw
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.candidate_inputs_fresh
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_assignment_fraction

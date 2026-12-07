@@ -449,6 +449,18 @@ control-flow review alone.
   probabilistic obligation is (b) for the actual source-shaped tape and a
   prior set that records every earlier queried pair. This has not been
   established for fixed SHA-256; host-to-tape correspondence also remains.
+  `Fault66FreshFunctionFibers` proves the exact finite conditional count
+  underlying (b): prescribing any one assignment on a fresh set gives the
+  same number of total six-bit functions compatible with fixed prior
+  values, and its fraction is the reciprocal of the number of fresh
+  assignments. `Fault66CurveFreshFunctionLaw` proves that a scalar outside
+  `priorCollisions` makes the actual required clear and target curve-point
+  pairs disjoint from the prior set, then instantiates that fraction for
+  the candidate's assignment domain. Both exact-name audits pass
+  Lean 4.35.0-rc3 at `-M 2048` with standard axioms only. This does not yet
+  establish the adaptive key/output law at a reached history: it still
+  needs the prior-query invariant, the joint source distribution, and
+  host-to-tape correspondence. Fixed SHA-256 remains an explicit hypothesis.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

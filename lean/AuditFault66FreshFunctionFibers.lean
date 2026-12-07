@@ -1,0 +1,7 @@
+import Fault66FreshFunctionFibers
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FreshFunctionFibers.all_fresh_assignment_fibers_equal
+#print axioms Cryptopals.Fault66FreshFunctionFibers.past_fiber_card_mul_fresh_fiber
+#print axioms Cryptopals.Fault66FreshFunctionFibers.fresh_assignment_fraction
