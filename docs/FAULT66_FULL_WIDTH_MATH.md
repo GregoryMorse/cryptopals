@@ -286,7 +286,10 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   premise for a bounded host-shaped scanner. An empty recorded candidate
   list scan yields a full continuation path when the trace has the declared
   length and choice ranges, its points are exactly the recorded points, and
-  every counted good choice gives an accepted classifier/victim observation.
+  every *recorded* good assignment gives an accepted classifier/victim
+  observation. The trace obligations apply only to worlds without sampler
+  exhaustion; hypothetical assignments for the same key are not assumed to
+  match deterministic host outputs.
   The path is proved to belong to the existing `stageFailure` event. Its
   `modeled_host_failure_at_most_target` theorem combines this coverage with
   the 123-stage and sampler event budgets to bound wrong-or-missing results
@@ -342,8 +345,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    bounded loops. Lean now derives failure coverage from a recorded
    candidate list: the remaining bridge must show that each host run's
    prefix-dependent target, sampled point, bounded abort and final comparison
-   match that list and its trace, and that each good indexed assignment
-   gives the host's actual classifier/victim observation. The Lean model
+   match that list and its trace, and that each recorded good indexed
+   assignment gives the host's actual classifier/victim observation. The Lean model
    already proves the resulting wrong-or-missing event inclusion.
 2. State and justify the **reached-history source law** on that same route.
    The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,

@@ -51,6 +51,22 @@ def BoundedPath (choices : List Nat → Nat) :
       index < choices history ∧
         BoundedPath choices remaining (history ++ [index]) rest
 
+/-- Only assignments actually consumed by the recorded source must agree
+with the observed classifier and victim. Hypothetical assignments for the
+same key need not agree with the host's fixed hash outputs. -/
+def RecordedGood {G : Type} (keep : List Nat → Nat → Bool)
+    (pointOf : List Nat → Nat → G)
+    (target : G → Option Bool) (observe : G → Bool) :
+    Nat → List Nat → List Nat → Prop
+  | 0, _, _ => True
+  | _ + 1, _, [] => False
+  | remaining + 1, history, index :: rest =>
+      (keep history index = false →
+        ∃ aimed, target (pointOf history index) = some aimed ∧
+          observe (pointOf history index) = true) ∧
+      RecordedGood keep pointOf target observe remaining
+        (history ++ [index]) rest
+
 private theorem scan_none_tail {G : Type}
     (target : G → Option Bool) (observe : G → Bool)
     (point : G) (rest : List G)
@@ -71,12 +87,10 @@ theorem empty_recorded_scan_is_valid_path
     (keep : List Nat → Nat → Bool)
     (pointOf : List Nat → Nat → G)
     (target : G → Option Bool) (observe : G → Bool)
-    (goodAccepted : ∀ history index, index < choices history →
-      keep history index = false →
-      ∃ aimed, target (pointOf history index) = some aimed ∧
-        observe (pointOf history index) = true)
     (remaining : Nat) (history path : List Nat)
     (bounded : BoundedPath choices remaining history path)
+    (recorded : RecordedGood keep pointOf target observe
+      remaining history path)
     (empty : scan target observe
       (pathPoints pointOf history path) = none) :
     ValidPath choices keep remaining history path := by
@@ -94,7 +108,7 @@ theorem empty_recorded_scan_is_valid_path
             | true => rfl
             | false =>
                 obtain ⟨aimed, classified, clear⟩ :=
-                  goodAccepted history index inRange state
+                  recorded.1 state
                 have present : pointOf history index ∈
                     pathPoints pointOf history (index :: rest) := by
                   simp [pathPoints]
@@ -110,7 +124,7 @@ theorem empty_recorded_scan_is_valid_path
               (pathPoints pointOf (history ++ [index]) rest)
               (by simpa [pathPoints] using empty)
           exact ⟨index, rest, rfl, inRange, ongoing,
-            ih (history ++ [index]) rest restBound restEmpty⟩
+            ih (history ++ [index]) rest restBound recorded.2 restEmpty⟩
 
 theorem valid_path_reaches_failure
     {Ω : Type*} (choices : List Nat → Nat)
@@ -157,6 +171,7 @@ theorem valid_source_path_is_stage_exhaustion
 bounded candidate list and pointwise classifier/victim semantics. -/
 theorem recorded_stage_trace_at_empty
     {Ω : Type*} {G : Type}
+    (admitted : Ω → Prop)
     (frames : Fin 123 → List Nat → SourceFrame)
     (reached : Fin 123 → List Nat → Set Ω)
     (points : Ω → Nat → List G)
@@ -164,37 +179,38 @@ theorem recorded_stage_trace_at_empty
     (observe : Ω → Nat → G → Bool)
     (trace : Ω → Fin 123 → List Nat)
     (pointOf : Ω → Fin 123 → List Nat → Nat → G)
-    (bounded : ∀ ω stage,
+    (bounded : ∀ ω stage, admitted ω →
       BoundedPath (choiceCount (sourceTrials (frames stage)))
         attempts [] (trace ω stage))
-    (pointsEq : ∀ ω stage,
+    (pointsEq : ∀ ω stage, admitted ω →
       points ω stage.val =
         pathPoints (pointOf ω stage) [] (trace ω stage))
-    (goodAccepted : ∀ ω stage history index,
-      index < choiceCount (sourceTrials (frames stage)) history →
-      Cryptopals.Fault66AbstractTrialTree.continues
-        (sourceTrials (frames stage)) history index = false →
-      ∃ aimed,
-        target ω stage.val (pointOf ω stage history index) = some aimed ∧
-        observe ω stage.val (pointOf ω stage history index) = true)
-    (terminal : ∀ ω stage, ω ∈ reached stage (trace ω stage)) :
-    ∀ ω (stage : Fin 123),
+    (recordedGood : ∀ ω stage, admitted ω →
+      RecordedGood
+        (Cryptopals.Fault66AbstractTrialTree.continues
+          (sourceTrials (frames stage)))
+        (pointOf ω stage) (target ω stage.val) (observe ω stage.val)
+        attempts [] (trace ω stage))
+    (terminal : ∀ ω stage, admitted ω →
+      ω ∈ reached stage (trace ω stage)) :
+    ∀ ω (stage : Fin 123), admitted ω →
       scan (target ω stage.val) (observe ω stage.val)
         (points ω stage.val) = none →
       ValidPath (choiceCount (sourceTrials (frames stage)))
         (Cryptopals.Fault66AbstractTrialTree.continues
           (sourceTrials (frames stage))) attempts [] (trace ω stage) ∧
       ω ∈ reached stage (trace ω stage) := by
-  intro ω stage empty
+  intro ω stage allowed empty
   constructor
   · apply empty_recorded_scan_is_valid_path
       (choiceCount (sourceTrials (frames stage)))
       (Cryptopals.Fault66AbstractTrialTree.continues
         (sourceTrials (frames stage)))
       (pointOf ω stage) (target ω stage.val) (observe ω stage.val)
-      (goodAccepted ω stage) attempts [] (trace ω stage) (bounded ω stage)
-    simpa [pointsEq ω stage] using empty
-  · exact terminal ω stage
+      attempts [] (trace ω stage) (bounded ω stage allowed)
+      (recordedGood ω stage allowed)
+    simpa [pointsEq ω stage allowed] using empty
+  · exact terminal ω stage allowed
 
 /-- The finite source loop returns `none` on sampler exhaustion, otherwise
 it performs the 123 bounded scans and the public-point final-bit test. -/
