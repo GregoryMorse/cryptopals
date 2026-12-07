@@ -67,6 +67,25 @@ theorem victim_pair_left_range (bits : List Bool)
       0 < pair.1 ∧ pair.1 < order :=
   operation_trace_left_range 1 bits (by decide) canonical
 
+private theorem operation_trace_right_le_left (start : Nat)
+    (bits : List Bool) (positive : 0 < start) :
+    ∀ pair ∈ operationTrace start bits, pair.2 ≤ pair.1 := by
+  induction bits generalizing start with
+  | nil => simp [operationTrace]
+  | cons bit rest ih =>
+    let next := 2 * start + (if bit then 1 else 0)
+    have tail := ih next (by dsimp [next]; omega)
+    intro pair membership
+    simp only [operationTrace, List.mem_append] at membership
+    rcases membership with current | later
+    · cases bit <;> simp [traceStep] at current <;>
+        rcases current with rfl | rfl <;> omega
+    · exact tail pair later
+
+theorem victim_pair_right_le_left (bits : List Bool) :
+    ∀ pair ∈ operationTrace 1 bits, pair.2 ≤ pair.1 :=
+  operation_trace_right_le_left 1 bits (by decide)
+
 def classifierPairs (known : List Bool) : List (Nat × Nat) :=
   operationTrace 1 known ++
     let value := coefficient 1 known
@@ -104,6 +123,18 @@ theorem classifier_pair_left_range (known : List Bool)
   · simp only [List.mem_cons, List.not_mem_nil, or_false] at current
     rcases current with rfl | rfl | rfl | rfl <;> dsimp [value] at * <;> omega
 
+theorem classifier_pair_right_le_left (known : List Bool) :
+    ∀ pair ∈ classifierPairs known, pair.2 ≤ pair.1 := by
+  have positive : 0 < coefficient 1 known := by
+    have lower := coefficient_ge_start 1 known
+    omega
+  intro pair membership
+  simp only [classifierPairs, List.mem_append] at membership
+  rcases membership with earlier | current
+  · exact victim_pair_right_le_left known pair earlier
+  · simp only [List.mem_cons, List.not_mem_nil, or_false] at current
+    rcases current with rfl | rfl | rfl | rfl <;> omega
+
 theorem proposed_pair_left_range (known fullBits : List Bool)
     (knownLength : known.length ≤ 122)
     (canonical : coefficient 1 fullBits < order) :
@@ -114,6 +145,15 @@ theorem proposed_pair_left_range (known fullBits : List Bool)
   rcases membership with classifier | victim
   · exact classifier_pair_left_range known knownLength pair classifier
   · exact victim_pair_left_range fullBits canonical pair victim
+
+theorem proposed_pair_right_le_left (known fullBits : List Bool) :
+    ∀ pair ∈ proposedPairs known fullBits,
+      pair.2 ≤ pair.1 := by
+  intro pair membership
+  simp only [proposedPairs, List.mem_append] at membership
+  rcases membership with classifier | victim
+  · exact classifier_pair_right_le_left known pair classifier
+  · exact victim_pair_right_le_left fullBits pair victim
 
 private theorem operation_trace_length_le (start : Nat)
     (bits : List Bool) :
@@ -286,6 +326,34 @@ theorem required_clear_card_cap
     omega
   exact (requiredClearPairs known fullBits targeted).toFinset_card_le.trans
     (by omega)
+
+theorem required_clear_subset_proposed
+    (known fullBits : List Bool) (targeted : Bool) :
+    (requiredClearPairs known fullBits targeted).toFinset ⊆
+      (proposedPairs known fullBits).toFinset := by
+  intro pair membership
+  have listed : pair ∈ requiredClearPairs known fullBits targeted := by
+    simpa using membership
+  simp only [requiredClearPairs, List.mem_append] at listed
+  rcases listed with victim | extra
+  · simp [proposedPairs, victim]
+  · have inClassifier : pair ∈ classifierPairs known := by
+      simp only [List.mem_cons, List.not_mem_nil, or_false] at extra
+      rcases extra with rfl | rfl | rfl
+      · simp [classifierPairs]
+      · simp [classifierPairs]
+      · cases targeted <;> simp [classifierPairs, targetedPair]
+    simp [proposedPairs, inClassifier]
+
+theorem targeted_pair_in_proposed
+    (known fullBits : List Bool) (targeted : Bool) :
+    targetedPair (coefficient 1 known) targeted ∈
+      (proposedPairs known fullBits).toFinset := by
+  have inClassifier :
+      targetedPair (coefficient 1 known) targeted ∈
+        classifierPairs known := by
+    cases targeted <;> simp [classifierPairs, targetedPair]
+  simp [proposedPairs, inClassifier]
 
 theorem proposed_pair_card_cap (known fullBits : List Bool)
     (knownLength : known.length ≤ 122)

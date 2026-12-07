@@ -1,0 +1,20 @@
+import Fault66SourceOutcomeMass
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66SourceOutcomeMass
+
+#check Cryptopals.Fault66ActualPairOutcomeCount.goodPairEquiv
+#check Cryptopals.Fault66ActualPairOutcomeCount.actualIdealEquiv
+#check Cryptopals.Fault66ActualPairOutcomeCount.actual_pair_mass_is_ideal
+#check Cryptopals.Fault66CurvePairEncoding.scalar_point_prime_order
+#check Cryptopals.Fault66CurvePairEncoding.proposed_input_pairs_injective
+#check Cryptopals.Fault66CurvePairEncoding.source_target_actual_fresh
+#check Cryptopals.Fault66SourceOutcomeMass.source_curve_pair_assignment_count
+
+#print axioms Cryptopals.Fault66ActualPairOutcomeCount.actual_pair_mass_is_ideal
+#print axioms Cryptopals.Fault66CurvePairEncoding.proposed_input_pairs_injective
+#print axioms Cryptopals.Fault66CurvePairEncoding.source_target_actual_fresh
+#print axioms Cryptopals.Fault66SourceOutcomeMass.source_curve_pair_assignment_count
+
+end Cryptopals.AuditFault66SourceOutcomeMass

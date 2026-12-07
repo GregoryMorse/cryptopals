@@ -137,6 +137,16 @@ Their established fixed-source result is a different domain.
   satisfy `safe` independent 6-bit clear outputs and one distinct zero fault
   output among `64^(safe+1)` total assignments. This is a combinatorial
   theorem, not an assertion that deterministic SHA-256 supplies those draws.
+- `Fault66ActualPairOutcomeCount.actualIdealEquiv` is an explicit bijection
+  between assignments on a finite clear-pair set plus a separate fault pair
+  and the indexed ideal model. `Fault66CurvePairEncoding` proves that the
+  source's bounded coefficient pairs encode injectively as actual curve-point
+  pairs for each nonzero prime-order candidate. Its source theorem preserves
+  the clear-set cardinality and keeps the fault target separate after curve
+  encoding. `Fault66SourceOutcomeMass.source_curve_pair_assignment_count`
+  therefore proves the exact `63^safe` and `64^(safe+1)` counts on the
+  source-shaped **curve-point pair** domain. The serialized SHA-256 payload
+  encoding and deterministic SHA distribution remain separate obligations.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -185,10 +195,9 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    The new random-scalar collision bound avoids charging every repeated
    input as a run failure. The source-shaped proposed/clear pair sets and
    their internal consistency are now checked for an admitted scalar bit
-   list. The ideal finite assignment count is checked, but its bijective
-   correspondence to the source-shaped clear/fault pair set and the
-   conditional trial bound's composition over adaptive histories remain
-   open. Uniform candidate sampling and the
+   list. The ideal finite assignment count and its bijective correspondence
+   to source-shaped curve-point pairs are checked. The conditional trial
+   bound's composition over adaptive histories remains open. Uniform candidate sampling and the
    independent fresh-output law are model premises, not facts about
    deterministic SHA-256 or the current hosts.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
