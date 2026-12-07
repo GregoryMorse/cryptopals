@@ -297,6 +297,16 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   with only standard axioms. The theorem still assumes the local choice law,
   uniform raw tables, the recorded-trace correspondence and observation
   semantics. It is not a proof of deterministic SHA-256 independence.
+- `Fault66ConcreteObservationLaw.source_observation_is_sound` instantiates
+  the bounded scanner's soundness premise with the actual classifier and
+  full victim oracle for a fixed 124-bit post-leading-one scalar list.
+  Stages outside the 123-step recovery are inert. Its
+  `source_host_failure_at_most_target` theorem removes the abstract
+  observation-soundness premise from the conditional `2^-128` result.
+  Both exact-name checks pass Lean 4.35.0-rc3 at `-M 2048`, with standard
+  axioms only. The fixed bit-list decomposition, recorded source trace and
+  local source laws remain premises; no distribution law is inferred from
+  deterministic SHA-256.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
@@ -346,8 +356,10 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    candidate list: the remaining bridge must show that each host run's
    prefix-dependent target, sampled point, bounded abort and final comparison
    match that list and its trace, and that each recorded good indexed
-   assignment gives the host's actual classifier/victim observation. The Lean model
-   already proves the resulting wrong-or-missing event inclusion.
+   assignment gives the host's actual classifier/victim observation.
+   Classifier/victim soundness itself is now checked for the fixed bit-list
+   decomposition. The Lean model proves the resulting wrong-or-missing
+   event inclusion.
 2. State and justify the **reached-history source law** on that same route.
    The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,
    and the `2^-129` raw-sampler bound are checked. OS random-word uniformity

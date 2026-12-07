@@ -1,0 +1,9 @@
+import Fault66ConcreteObservationLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66ConcreteObservationLaw.source_observation_is_sound
+#check Cryptopals.Fault66ConcreteObservationLaw.source_host_failure_at_most_target
+#print axioms Cryptopals.Fault66ConcreteObservationLaw.source_observation_is_sound
+#print axioms Cryptopals.Fault66ConcreteObservationLaw.source_host_failure_at_most_target
