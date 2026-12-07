@@ -1,0 +1,7 @@
+import Fault66IdealPerPointNumerics
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66IdealPerPointNumerics.threshold_264
+#print axioms Cryptopals.Fault66IdealPerPointNumerics.ideal_fraction_at_least_one_in_4096

@@ -70,6 +70,22 @@ Their established fixed-source result is a different domain.
   coordinates. It intentionally excludes outer host control, point guards,
   final checks and offline completion; the final-check price is separately
   audited.
+- `Fault66NoFallbackArithmeticWork.full_width_no_fallback_arithmetic_cap`
+  joins the candidate scan, setup/final scalar costs and one point-guard
+  allowance per inspected coordinate plus the initial public-point guard.
+  It covers both success and finite exhaustion in the **specified manual
+  arithmetic-core model** when the exponential offline fallback is
+  disabled. Host iteration, allocation and exception dispatch are outside
+  this model; the Python/C# full-width routes have not adopted it.
+- `Fault66IdealTraceBound.victim_trace_length_le` proves from the actual Lean
+  double-and-add trace that a 125-bit execution performs at most 248 fault
+  tests. `Fault66IdealPerPointNumerics.ideal_fraction_at_least_one_in_4096`
+  kernel-checks that at most 264 distinct clear requirements plus one
+  independent fault requirement have ideal success fraction at least
+  `1/4096`. The conditional trace theorem assumes at most four additional
+  classifier clear requirements. These results concern a **valid candidate
+  point** under an ideal independent-output model; they do not prove the
+  deterministic source's distribution or the per-coordinate premise.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -107,12 +123,16 @@ source meets the premise. It exceeds the current host limit of `2^23`.
 
 1. Establish a reached-history success law for the actual finite source,
    or adopt an explicit source model with a justified conditional law. The
-   law must include point availability, classifier acceptance and the full
-   no-fault observation. A marginal fault rate is insufficient.
-2. Derive a practical all-outcomes bit-work price. The candidate scan's
-   manual arithmetic subtotal is joined, and setup/final scalar checks have
-   a separate price. Remaining work includes the outer coordinate/point
-   guards, the no-witness outcome and an exact source-route correspondence.
+   law must include point availability, sufficient point order, pair-input
+   distinctness or collision handling, classifier acceptance and the full
+   no-fault observation. A marginal fault rate is insufficient. The checked
+   `1/4096` ideal fraction is per **valid point**; it cannot be substituted
+   for the stronger per-coordinate hypothesis in the current 52,899,840-x
+   allocation.
+2. Derive a practical all-outcomes bit-work price. The no-fallback manual
+   arithmetic core now has a joined cap, including a point-guard allowance
+   and both terminal paths. Remaining work includes an exact source-route
+   correspondence and outer host iteration/allocation/exception charges.
    A full-width route with the offline fallback **disabled** can include
    exhaustion in the `2^-128` failure event and keep finite work; this
    depends on establishing the missing reached-history source law. The
@@ -132,6 +152,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the complete candidate-scan arithmetic subtotal and separate setup/final scalar prices are checked. Outer guards, the no-witness exit and source-route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | Open. |
+| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback manual arithmetic core is joined for both terminal paths; host control charges and route adoption remain. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point numerical threshold and victim trace count are checked. Point availability, sufficient order, cross-candidate independence and deterministic SHA remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

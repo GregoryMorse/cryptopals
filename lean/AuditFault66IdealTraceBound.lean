@@ -1,0 +1,8 @@
+import Fault66IdealTraceBound
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66IdealTraceBound.victim_trace_length_le
+#print axioms Cryptopals.Fault66IdealTraceBound.full_width_safe_envelope
+#print axioms Cryptopals.Fault66IdealTraceBound.conditional_ideal_per_point_threshold

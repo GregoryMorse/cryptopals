@@ -1,0 +1,6 @@
+import Fault66NoFallbackArithmeticWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66NoFallbackArithmeticWork.full_width_no_fallback_arithmetic_cap
