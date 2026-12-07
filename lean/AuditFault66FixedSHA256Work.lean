@@ -1,0 +1,10 @@
+import Fault66FixedSHA256Work
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66FixedSHA256Work
+
+#check Cryptopals.Fault66FixedSHA256Work.fixed_pair_price
+#print axioms Cryptopals.Fault66FixedSHA256Work.fixed_pair_price
+
+end Cryptopals.AuditFault66FixedSHA256Work

@@ -45,6 +45,11 @@ Their established fixed-source result is a different domain.
   scan's SHA-256 portion by **887,387,166,268,655,200** specified bit
   positions. This is a conservative operation-price model, not measured
   elapsed time or a proof of the host library SHA implementation.
+- `Fault66FixedSHA256Work.fixed_pair_price` transfers that same audited
+  two-block hash price to the injective 66-byte fixed-framing route. Its
+  exact-name Lean 4.35.0-rc3 audit passes at `-M 2048` with standard axioms.
+  The existing per-hash ceiling is conservative for the shorter payload;
+  this theorem does not price host loop control or prove a hash-output law.
 - `Fault66CurveAdditionWork.add_cost_le` applies the existing manual affine
   point-operation price to the **same curve** as challenge 66, including
   zero, vertical, tangent and secant branches. The 128-bit bound is
@@ -198,7 +203,8 @@ Their established fixed-source result is a different domain.
   `4097` times the count of fresh keys with a correct clear/fault assignment.
   This is an exact conditional `1/4097` **ideal-model** result on the actual
   curve-point pair inputs. The host's candidate-selection law, serialized
-  payload injectivity and deterministic SHA-256 law are still open.
+  deterministic SHA-256 law are still open. Payload injectivity is now proved
+  for the selectable fixed-framing route, not for the original fixture route.
 - `Fault66IndexedSourceHazard` embeds every fresh correct assignment into
   the joint choice space and counts its image as an explicit success set.
   `Fault66AbstractTrialTree` packages a finite per-history hazard without
