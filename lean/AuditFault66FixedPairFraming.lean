@@ -5,13 +5,19 @@ set_option autoImplicit false
 namespace Cryptopals.AuditFault66FixedPairFraming
 
 #check Cryptopals.Fault66FixedPairFraming.coordinate_digits_injective
+#check Cryptopals.Fault66FixedPairFraming.coordinate_digit_lt
 #check Cryptopals.Fault66FixedPairFraming.point_digits_injective
 #check Cryptopals.Fault66FixedPairFraming.pair_digits_length
 #check Cryptopals.Fault66FixedPairFraming.pair_digits_injective
+#check Cryptopals.Fault66FixedPairFraming.pair_digit_lt
+#check Cryptopals.Fault66FixedPairFraming.byte_map_injective_on
 
 #print axioms Cryptopals.Fault66FixedPairFraming.coordinate_digits_injective
+#print axioms Cryptopals.Fault66FixedPairFraming.coordinate_digit_lt
 #print axioms Cryptopals.Fault66FixedPairFraming.point_digits_injective
 #print axioms Cryptopals.Fault66FixedPairFraming.pair_digits_length
 #print axioms Cryptopals.Fault66FixedPairFraming.pair_digits_injective
+#print axioms Cryptopals.Fault66FixedPairFraming.pair_digit_lt
+#print axioms Cryptopals.Fault66FixedPairFraming.byte_map_injective_on
 
 end Cryptopals.AuditFault66FixedPairFraming
