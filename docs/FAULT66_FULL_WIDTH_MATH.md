@@ -282,6 +282,18 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   operational bridge maps Python/C# prefix-dependent targets, sampled
   candidate lists and sampler aborts to this stage model and the
   `Fault66SourceEventTotal` reached-history events.
+- `Fault66FiniteHostCoverage` removes the arbitrary failure-coverage set
+  premise for a bounded host-shaped scanner. An empty recorded candidate
+  list scan yields a full continuation path when the trace has the declared
+  length and choice ranges, its points are exactly the recorded points, and
+  every counted good choice gives an accepted classifier/victim observation.
+  The path is proved to belong to the existing `stageFailure` event. Its
+  `modeled_host_failure_at_most_target` theorem combines this coverage with
+  the 123-stage and sampler event budgets to bound wrong-or-missing results
+  by `2^-128`. The exact-name audit passes Lean 4.35.0-rc3 at `-M 2048`
+  with only standard axioms. The theorem still assumes the local choice law,
+  uniform raw tables, the recorded-trace correspondence and observation
+  semantics. It is not a proof of deterministic SHA-256 independence.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
@@ -326,13 +338,13 @@ source meets the premise. It exceeds the current host limit of `2^23`.
 
 ## Remaining acceptance gate
 
-1. Prove **host failure coverage**: for the adopted Python/C# bounded loops,
-   every wrong or missing result must correspond to a modeled empty stage
-   or bounded scalar-sampler exhaustion. The 123-stage scanner and final-bit
-   proof establish this for their abstract candidate lists. The remaining
-   bridge must map each prefix-dependent host target, sampled point, abort
-   and final comparison to those lists and events. This is the next
-   result-changing proof, rather than another finite-count lemma.
+1. Establish **host-to-trace correspondence** for the adopted Python/C#
+   bounded loops. Lean now derives failure coverage from a recorded
+   candidate list: the remaining bridge must show that each host run's
+   prefix-dependent target, sampled point, bounded abort and final comparison
+   match that list and its trace, and that each good indexed assignment
+   gives the host's actual classifier/victim observation. The Lean model
+   already proves the resulting wrong-or-missing event inclusion.
 2. State and justify the **reached-history source law** on that same route.
    The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,
    and the `2^-129` raw-sampler bound are checked. OS random-word uniformity
