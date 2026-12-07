@@ -1,9 +1,9 @@
 # Challenge 66: full-width mathematical gate
 
 Status: **open**. This document concerns the maximal 125-bit scalar domain.
-The current Python and C# executables use the fixed 32-bit secret
-`0xD3A5B79D`, a `2^23` coordinate limit and a 32-bit offline suffix limit.
-Their established fixed-source result is a different domain.
+Python and C# expose a bounded 125-bit route with no offline fallback, while
+their default challenge entry points still run the fixed 32-bit fixture.
+The seven-result dashboard is **6/7**; only this full-width result is open.
 
 ## Checked mathematical results
 
@@ -326,45 +326,25 @@ source meets the premise. It exceeds the current host limit of `2^23`.
 
 ## Remaining acceptance gate
 
-1. Establish a reached-history success law for the actual finite source,
-   or adopt an explicit source model with a justified conditional law. The
-   current x-scan law must include point availability and nonzero cofactor
-   projection. The mathematically certified generator route removes those
-   two premises, but still needs pair-input distinctness or collision
-   handling across adaptive candidates, classifier acceptance and the full
-   no-fault observation. A marginal fault rate is insufficient. The checked
-   `1/4096` ideal fraction is per **valid point**; it cannot be substituted
-   for the stronger per-coordinate hypothesis in the current 52,899,840-x
-   allocation.
-   The new random-scalar collision bound avoids charging every repeated
-   input as a run failure. The source-shaped proposed/clear pair sets and
-   their internal consistency are now checked for an admitted scalar bit
-   list. The ideal finite assignment count and its bijective correspondence
-   to source-shaped curve-point pairs are checked. A generic adaptive
-   composition theorems for fixed and history-dependent choice counts are
-   checked. The joint scalar/output assignment count, explicit finite
-   success set, good-assignment-to-observation bridge and event-level
-   `2^-128` theorem under explicit local choice, raw-table and coverage
-   premises are checked. Mapping the host's on-demand OS draws and SHA
-   outputs to those laws at every reached history, and proving operational
-   failure coverage, remain open. The independent fresh-output law is not a
-   fact about deterministic SHA-256.
-2. Derive a practical all-outcomes bit-work price. The no-fallback manual
-   arithmetic core now has a joined cap, including a point-guard allowance
-   and both terminal paths. Remaining work includes an exact source-route
-   correspondence and outer host iteration/allocation/exception charges.
-   A second audited core cap covers the generator stream. The adopted
-   random-scalar route has its own audited all-path arithmetic cap below
-   `2^63` bit-position units.
-   A full-width route with the offline fallback **disabled** can include
-   exhaustion in the `2^-128` failure event and keep finite work; this
-   depends on establishing the missing reached-history source law. The
-   existing 125-bit offline fallback is exact but has an infeasible
-   `2^62`-entry worst-case table.
-3. Join the established 123-stage output theorem, source-event coverage,
-   chosen distribution laws and work price to the Python/C# 125-bit source
-   domain. Both hosts expose the larger bounded route; a complete 125-bit
-   recovery has not been run or checked.
+1. Prove **host failure coverage**: for the adopted Python/C# bounded loops,
+   every wrong or missing result must correspond to a modeled empty stage
+   or bounded scalar-sampler exhaustion. The 123-stage scanner and final-bit
+   proof establish this for their abstract candidate lists. The remaining
+   bridge must map each prefix-dependent host target, sampled point, abort
+   and final comparison to those lists and events. This is the next
+   result-changing proof, rather than another finite-count lemma.
+2. State and justify the **reached-history source law** on that same route.
+   The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,
+   and the `2^-129` raw-sampler bound are checked. OS random-word uniformity
+   and independence of fresh fixed-framed SHA-256 outputs are still
+   hypotheses for the host. A deterministic SHA-256 implementation alone
+   cannot establish the independent-output law; no unconditional host
+   `2^-128` claim follows from the existing theorem.
+3. Join the coverage and source-law premises to the already checked
+   all-terminal-path arithmetic cap below `2^63` bit-position units, and
+   run a complete 125-bit cross-language validation. Host allocation,
+   exception dispatch and OS RNG internals are outside that mathematical
+   arithmetic account and must be described separately.
 
 The 125-bit result remains open until these steps are proved on the same
 domain. No inference from the fixed 32-bit fixture or an unrelated signed
@@ -378,4 +358,4 @@ producer is used as a substitute.
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | The adopted sampled route now has a Lean-checked all-terminal-path arithmetic cap of 6,803,420,073,274,370,555 bit-position units, below `2^63`, under explicit request/prefix trace bounds. OS RNG internals and host allocation/exception dispatch remain outside this mathematical model; source-to-trace correspondence is algorithmic rather than literal AST verification. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-129` bound are checked. Python/C# now sample nonzero base scalars with 256 raw 125-bit draws per candidate, generate prime-order points, and use the Lean-proved injective fixed framing. Lean checks the accepted-key law under uniform raw tables and bounds sampler exhaustion by `2^-129` over every trial. OS entropy and the reached-history independent SHA-output law remain explicit premises. |
-| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes implemented; full 125-bit recovery not run; Lean source-event and all-path work join open. |
+| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes and conditional Lean event/work theorems exist. Host failure coverage and the reached-history source laws remain premises; a complete 125-bit recovery has not been run. |
