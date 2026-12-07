@@ -1,0 +1,8 @@
+import Fault66DirectSampledTrace
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66DirectSampledTrace.sampled_scalar_matches_first_good
+#print axioms Cryptopals.Fault66DirectSampledTrace.reached_table_has_raw
+#print axioms Cryptopals.Fault66DirectSampledTrace.successful_sampled_candidate
+#print axioms Cryptopals.Fault66DirectSampledTrace.sampled_trace_realized

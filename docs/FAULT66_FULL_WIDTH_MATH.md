@@ -418,6 +418,15 @@ control-flow review alone.
   the reached-history law for their deterministic SHA-256 predicate remain
   open; this is a conditional mathematical host model, not an unconditional
   source guarantee.
+  `Fault66DirectSampledTrace.successful_sampled_candidate` now connects
+  every in-range stage/trial slot to its bounded 256-word table: outside the
+  existing sampler-exhaustion event, the first admitted raw word equals the
+  constructed trace scalar minus one. Its `sampled_trace_realized` theorem
+  supplies the consumed-choice realization with those sampled keys. The
+  separate exact-name axiom audit passes Lean 4.35.0-rc3 at `-M 2048` with
+  only `propext`, `Classical.choice`, and `Quot.sound`. This is a deterministic
+  sampler/trace bridge; it does not establish a distribution for the fixed
+  SHA-256 outputs or by itself verify the complete Python/C# host loop.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

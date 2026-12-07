@@ -35,6 +35,12 @@ explicit source laws. A separate Lean construction maps adaptive scalars and
 one fixed fault-output function into those indexed choices. Matching that
 constructed trace to the Python/C# raw-draw loops and establishing its
 reached-history law remain open. The result count stays **6/7**.
+`Fault66DirectSampledTrace` now maps each stage/trial slot to one bounded
+256-word table. Outside the globally budgeted sampler-exhaustion event, its
+first accepted raw word is exactly the constructed trace's scalar minus one.
+Its exact-name axiom audit passes Lean 4.35.0-rc3 at `-M 2048`; it introduces
+no probability assumption. The complete loop-to-trace correspondence and
+the reached-history SHA-output law still remain open, so the count is **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:
