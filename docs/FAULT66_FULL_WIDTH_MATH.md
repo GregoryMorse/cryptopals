@@ -216,6 +216,25 @@ Their established fixed-source result is a different domain.
   a uniform nonzero subgroup scalar and independent fresh six-bit outputs.
   This is a complete adaptive ideal-model theorem, not a law for the current
   deterministic SHA-256 host or its sequential x-coordinate sampler.
+- `Fault66HalfBudgetNumerics`, `Fault66HalfBudgetTree` and
+  `Fault66HalfBudgetSource` sharpen that source-shaped ideal result to
+  `2^-129` for all 123 stages and 430,080 trials per stage. The numerical
+  step checks the stronger finite inequality; the tree step permits
+  history-dependent finite choice spaces.
+- `Fault66UniformScalarSampler` specifies 256 raw 125-bit draws per scalar
+  request, accepts the first value below the challenge subgroup order minus
+  one, and proves that accepted labels are equiprobable under a uniform raw
+  table. It bounds one request's exhaustion by `2^-256`.
+  `Fault66SamplerExhaustionBudget` unions over all 52,899,840 request slots
+  without assuming independence between requests and proves a total bound
+  of `2^-129` under a uniform raw-table law at each slot.
+  `Fault66CombinedFailureBudget.ideal_plus_sampler_at_most_target` joins
+  these two charges at `2^-128`. Its exact-name Lean 4.35.0-rc3 audit passes
+  at `-M 2048` with standard axioms. This is a bound on an ideal failure
+  mass plus sampler exhaustion probability. It does not assert that the
+  present Python/C# sequential-coordinate source or deterministic SHA-256
+  outputs obey the ideal reached-history law; neither host implements this
+  bounded raw-draw scalar sampler yet.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch

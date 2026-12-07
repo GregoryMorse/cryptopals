@@ -1,0 +1,10 @@
+import Fault66HalfBudgetSource
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66HalfBudgetSource
+
+#check Cryptopals.Fault66HalfBudgetSource.full_length_source_ideal_budget_129
+#print axioms Cryptopals.Fault66HalfBudgetSource.full_length_source_ideal_budget_129
+
+end Cryptopals.AuditFault66HalfBudgetSource

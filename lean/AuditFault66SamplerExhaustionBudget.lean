@@ -1,0 +1,12 @@
+import Fault66SamplerExhaustionBudget
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66SamplerExhaustionBudget
+
+#check Cryptopals.Fault66SamplerExhaustionBudget.all_requests_exhaustion_at_most_half
+#check Cryptopals.Fault66SamplerExhaustionBudget.all_uniform_raw_requests_exhaustion_at_most_half
+#print axioms Cryptopals.Fault66SamplerExhaustionBudget.all_requests_exhaustion_at_most_half
+#print axioms Cryptopals.Fault66SamplerExhaustionBudget.all_uniform_raw_requests_exhaustion_at_most_half
+
+end Cryptopals.AuditFault66SamplerExhaustionBudget

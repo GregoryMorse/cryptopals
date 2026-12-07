@@ -1,0 +1,17 @@
+import Fault66UniformScalarSampler
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66UniformScalarSampler
+
+#check Cryptopals.Fault66UniformScalarSampler.scalar_bound_range
+#check Cryptopals.Fault66UniformScalarSampler.capped_sampler_exhaustion_fraction
+#check Cryptopals.Fault66UniformScalarSampler.accepted_scalar_labels_equiprobable
+#check Cryptopals.Fault66UniformScalarSampler.capped_sampler_source_exhaustion
+
+#print axioms Cryptopals.Fault66UniformScalarSampler.scalar_bound_range
+#print axioms Cryptopals.Fault66UniformScalarSampler.capped_sampler_exhaustion_fraction
+#print axioms Cryptopals.Fault66UniformScalarSampler.accepted_scalar_labels_equiprobable
+#print axioms Cryptopals.Fault66UniformScalarSampler.capped_sampler_source_exhaustion
+
+end Cryptopals.AuditFault66UniformScalarSampler

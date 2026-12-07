@@ -1,0 +1,10 @@
+import Fault66CombinedFailureBudget
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66CombinedFailureBudget
+
+#check Cryptopals.Fault66CombinedFailureBudget.ideal_plus_sampler_at_most_target
+#print axioms Cryptopals.Fault66CombinedFailureBudget.ideal_plus_sampler_at_most_target
+
+end Cryptopals.AuditFault66CombinedFailureBudget

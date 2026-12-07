@@ -1,0 +1,10 @@
+import Fault66HalfBudgetNumerics
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66HalfBudgetNumerics
+
+#check Cryptopals.Fault66HalfBudgetNumerics.conditional_4097_budget_129
+#print axioms Cryptopals.Fault66HalfBudgetNumerics.conditional_4097_budget_129
+
+end Cryptopals.AuditFault66HalfBudgetNumerics

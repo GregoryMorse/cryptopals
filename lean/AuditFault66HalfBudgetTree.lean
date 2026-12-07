@@ -1,0 +1,10 @@
+import Fault66HalfBudgetTree
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66HalfBudgetTree
+
+#check Cryptopals.Fault66HalfBudgetTree.full_length_variable_choice_budget_129
+#print axioms Cryptopals.Fault66HalfBudgetTree.full_length_variable_choice_budget_129
+
+end Cryptopals.AuditFault66HalfBudgetTree
