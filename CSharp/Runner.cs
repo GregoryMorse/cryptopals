@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Numerics;
+using System.Diagnostics;
 using Cryptopals.Set1;
 using Cryptopals.Set2;
 using Cryptopals.Set3;
@@ -112,6 +113,40 @@ internal static class ReviewedRunner
         if (args is ["--fault66-sampled-candidate"])
         {
             Console.WriteLine(Solution8_66.ScalarCandidateVector());
+            return 0;
+        }
+        if (args is ["--fault66-full-width"] or ["--fault66-full-width", "--manual"])
+        {
+            BigInteger secret = (Curves.BaseOrder + (BigInteger.One << 124)) / 2;
+            bool manual = args.Length == 2;
+            EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, secret)
+                ?? throw new ArithmeticException("Fixture scalar produced infinity.");
+            var stopwatch = Stopwatch.StartNew();
+            var oracle = new FaultOracle(secret, Solution8_66.FullWidthBits,
+                manual, fixedFraming: true);
+            FaultAttackResult result = Solution8_66.RecoverWithScalarCandidates(
+                oracle, publicPoint,
+                stageProgress: (stage, _) =>
+                {
+                    if (stage % 10 == 0 || stage == Solution8_66.FullWidthBits - 2)
+                        Console.Error.WriteLine($"stage {stage}/123 elapsed={stopwatch.Elapsed.TotalSeconds:F1}s");
+                });
+            if (result.Recovered != secret || result.UsedOfflineFallback)
+                throw new InvalidOperationException("Full-width scalar fixture was not recovered.");
+            Console.WriteLine(JsonSerializer.Serialize(new
+            {
+                challenge = 66,
+                route = manual ? "csharp-manual" : "csharp-reference",
+                fixture_secret_formula = "(BASE_ORDER + 2^124) // 2",
+                secret_bits = Solution8_66.FullWidthBits,
+                recovery_stages = Solution8_66.FullWidthBits - 2,
+                candidate_points = result.CandidatePoints,
+                oracle_queries = result.OracleQueries,
+                offline_fallback = result.UsedOfflineFallback,
+                elapsed_seconds = Math.Round(stopwatch.Elapsed.TotalSeconds, 3),
+                recovered = true,
+                limitation = "one functional run; no source-distribution or failure-probability certificate"
+            }));
             return 0;
         }
         if (args is ["--fault66-scalar-check"])

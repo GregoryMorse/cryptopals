@@ -220,7 +220,7 @@ internal static class Solution8_66
 
     public static FaultAttackResult RecoverWithScalarCandidates(FaultOracle oracle,
         EcPoint publicPoint, Func<BigInteger>? rawDraw = null,
-        int trialsPerStage = TrialsPerStage)
+        int trialsPerStage = TrialsPerStage, Action<int, int>? stageProgress = null)
     {
         if (!Curves.Weierstrass.Contains(publicPoint))
             throw new ArgumentException("Public point must be on the curve.");
@@ -240,6 +240,7 @@ internal static class Solution8_66
                 int? targeted = Discriminating(point, prefix, false, false, oracle.Fault);
                 if (targeted is null || !oracle.Multiply(point)) continue;
                 prefix.Add(1 - targeted.Value);
+                stageProgress?.Invoke(prefix.Count - 1, candidates);
                 advanced = true;
                 break;
             }

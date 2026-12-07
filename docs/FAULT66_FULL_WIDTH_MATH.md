@@ -360,11 +360,15 @@ fixture; it does not validate the SHA-output law.
 
 A reproducible full-width Python run is in
 `scripts/check_fault66_full_width.py`; its JSON result is in
-`docs/benchmarks/fault66-full-width-python.json`. The fixed secret
+`docs/benchmarks/fault66-full-width-python.json`. The matching C# command is
+`dotnet run --project CSharp/Cryptopals.Education.csproj --no-build -- --fault66-full-width`;
+its JSON result is in `docs/benchmarks/fault66-full-width-csharp.json`. The fixed secret
 `(BASE_ORDER + 2^124) // 2` is a canonical 125-bit scalar. The reference
 fixed-framing route recovered it through all 123 stages without an offline
 fallback: 116,126 candidate points, 1,390 oracle queries, and 437.484 seconds
-elapsed on this machine. This is one functional test. It neither estimates
+elapsed on this machine. C# independently recovered the same secret through
+all 123 stages without fallback, using 115,335 candidate points and 1,095
+oracle queries in 540.331 seconds. These are two functional runs. They neither estimate
 the rare exhaustion probability nor proves the conditional distribution of
 the deterministic SHA-256 predicate.
 
@@ -438,8 +442,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    `2^-128` claim follows from the existing theorem.
 3. Join the coverage and source-law premises to the already checked
    all-terminal-path arithmetic cap below `2^63` bit-position units, and
-   run a complete 125-bit C# validation and compare its result with the
-   completed Python reference-route fixture. Host allocation,
+   retain the completed 125-bit Python/C# reference-route fixture checks.
+   Host allocation,
    exception dispatch and OS RNG internals are outside that mathematical
    arithmetic account and must be described separately.
 
@@ -455,4 +459,4 @@ producer is used as a substitute.
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | The adopted sampled route now has a Lean-checked all-terminal-path arithmetic cap of 6,803,420,073,274,370,555 bit-position units, below `2^63`, under explicit request/prefix trace bounds. OS RNG internals and host allocation/exception dispatch remain outside this mathematical model; source-to-trace correspondence is algorithmic rather than literal AST verification. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-129` bound are checked. Python/C# now sample nonzero base scalars with 256 raw 125-bit draws per candidate, generate prime-order points, and use the Lean-proved injective fixed framing. Lean checks the accepted-key law under uniform raw tables and bounds sampler exhaustion by `2^-129` over every trial. OS entropy and the reached-history independent SHA-output law remain explicit premises. |
-| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes and conditional Lean event/work theorems exist. One complete 125-bit Python reference-route recovery passed. Host failure coverage and the reached-history source laws remain premises; C# full-width validation remains. |
+| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes and conditional Lean event/work theorems exist. Complete 125-bit Python and C# reference-route recoveries passed. Host failure coverage and the reached-history source laws remain premises. |
