@@ -1,0 +1,17 @@
+import Fault66FixedPairFraming
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66FixedPairFraming
+
+#check Cryptopals.Fault66FixedPairFraming.coordinate_digits_injective
+#check Cryptopals.Fault66FixedPairFraming.point_digits_injective
+#check Cryptopals.Fault66FixedPairFraming.pair_digits_length
+#check Cryptopals.Fault66FixedPairFraming.pair_digits_injective
+
+#print axioms Cryptopals.Fault66FixedPairFraming.coordinate_digits_injective
+#print axioms Cryptopals.Fault66FixedPairFraming.point_digits_injective
+#print axioms Cryptopals.Fault66FixedPairFraming.pair_digits_length
+#print axioms Cryptopals.Fault66FixedPairFraming.pair_digits_injective
+
+end Cryptopals.AuditFault66FixedPairFraming

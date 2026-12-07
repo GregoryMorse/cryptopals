@@ -157,6 +157,15 @@ Their established fixed-source result is a different domain.
   length framing or fixed-width coordinates, or prove injectivity on the
   restricted curve-point domain before treating distinct pairs as distinct
   SHA-256 inputs.
+- `Fault66FixedPairFraming` proves that a tagged 33-position point record
+  using two fixed 16-digit base-256 coordinates is injective, and that a
+  pair occupies exactly 66 positions. `Fault66CurvePairFixedFraming` lifts
+  this to every actual challenge-curve point, including infinity: distinct
+  point pairs have distinct 66-position encodings. Both exact-name audits
+  pass Lean 4.35.0-rc3 at `-M 2048` with standard axioms only. This is a
+  mathematically valid replacement encoding; the Python/C# fault predicate
+  and SHA byte conversion have not adopted it. The original fixed-source
+  receipt still describes the old variable-width encoding.
 - `Fault66AdaptiveComposition.full_length_adaptive_weighted_budget` proves
   that any fixed finite trial space with conditional failure fraction at most
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
@@ -282,5 +291,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. The source-to-deterministic-host law, serialized payload injectivity, adopted candidate sampling and actual SHA behavior remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. A new 66-position fixed-width pair encoding is injective on actual curve-point pairs; source adoption and its byte-conversion proof remain open. The source-to-deterministic-host law, adopted candidate sampling and actual SHA behavior remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

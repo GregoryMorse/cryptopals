@@ -1,0 +1,15 @@
+import Fault66CurvePairFixedFraming
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66CurvePairFixedFraming
+
+#check Cryptopals.Fault66CurvePairFixedFraming.point_record_injective
+#check Cryptopals.Fault66CurvePairFixedFraming.curve_pair_digits_length
+#check Cryptopals.Fault66CurvePairFixedFraming.curve_pair_digits_injective
+
+#print axioms Cryptopals.Fault66CurvePairFixedFraming.point_record_injective
+#print axioms Cryptopals.Fault66CurvePairFixedFraming.curve_pair_digits_length
+#print axioms Cryptopals.Fault66CurvePairFixedFraming.curve_pair_digits_injective
+
+end Cryptopals.AuditFault66CurvePairFixedFraming
