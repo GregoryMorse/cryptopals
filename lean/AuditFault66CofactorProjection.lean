@@ -1,0 +1,11 @@
+import Fault66CofactorProjection
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66CofactorProjection.curve_card_eight_times_prime
+#print axioms Cryptopals.Fault66CofactorProjection.wrong_branch_coefficients_fit_prime_order
+#print axioms Cryptopals.Fault66CofactorProjection.projected_period
+#print axioms Cryptopals.Fault66CofactorProjection.nonzero_projection_has_prime_order
+#print axioms Cryptopals.Fault66CofactorProjection.projected_coefficients_distinct
+#print axioms Cryptopals.Fault66CofactorProjection.projected_small_coefficients_distinct

@@ -1,0 +1,7 @@
+import Fault66GeneratorScanWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66GeneratorScanWork.full_width_generator_scan_work
+#print axioms Cryptopals.Fault66GeneratorScanWork.full_width_generator_all_path_arithmetic_cap

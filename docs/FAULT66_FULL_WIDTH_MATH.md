@@ -86,6 +86,31 @@ Their established fixed-source result is a different domain.
   classifier clear requirements. These results concern a **valid candidate
   point** under an ideal independent-output model; they do not prove the
   deterministic source's distribution or the per-coordinate premise.
+- `Fault66CofactorProjection.nonzero_projection_has_prime_order` uses the
+  already certified curve cardinality `8*r` and primality of `r` to prove
+  that any nonzero eightfold projection has exact order `r`.
+  `projected_small_coefficients_distinct` proves injectivity for all
+  coefficients below `2^124`, covering the candidate branch range. This
+  supplies a rigorous low-order screen for a prospective full-width route.
+  The current Python/C# candidate loops have not adopted it, and the chance
+  of obtaining a nonzero projected point still needs a source-law bound.
+- `Fault66ProjectedBranchRange.branch_coefficient_below_124` derives the
+  branch coefficient bound from the actual prefix recurrence for all 123
+  inferred-bit stages. `tested_branches_distinct` then proves the zero and
+  one branch points differ after a nonzero cofactor projection. This is a
+  within-candidate fact; it does not prove that the required wrong-branch
+  fault input is fresh relative to every prior candidate's SHA queries.
+- `Fault66GeneratorCandidates` proves that successive multiples of the
+  source's certified `BASE_POINT` are valid, nonzero, pairwise distinct and
+  of full prime order throughout the `2^26` range. Its successor rule needs
+  only one curve addition per new candidate. `Fault66GeneratorBudgetBridge`
+  proves the exact 52,899,840-point conditional allocation fits inside
+  that range. `Fault66GeneratorScanWork` joins a no-fallback arithmetic-core
+  cap for this alternate route without point lifting. This **solves point
+  supply and low-order rejection mathematically** for a generator-based
+  full-width route while retaining the existing x-scan as reference code.
+  Python/C# have not adopted the generator route, and the adaptive
+  fault-output law remains unproved.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -123,8 +148,10 @@ source meets the premise. It exceeds the current host limit of `2^23`.
 
 1. Establish a reached-history success law for the actual finite source,
    or adopt an explicit source model with a justified conditional law. The
-   law must include point availability, sufficient point order, pair-input
-   distinctness or collision handling, classifier acceptance and the full
+   current x-scan law must include point availability and nonzero cofactor
+   projection. The mathematically certified generator route removes those
+   two premises, but still needs pair-input distinctness or collision
+   handling across adaptive candidates, classifier acceptance and the full
    no-fault observation. A marginal fault rate is insufficient. The checked
    `1/4096` ideal fraction is per **valid point**; it cannot be substituted
    for the stronger per-coordinate hypothesis in the current 52,899,840-x
@@ -133,6 +160,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    arithmetic core now has a joined cap, including a point-guard allowance
    and both terminal paths. Remaining work includes an exact source-route
    correspondence and outer host iteration/allocation/exception charges.
+   A second audited core cap covers the generator stream and removes the
+   Tonelli lift price entirely.
    A full-width route with the offline fallback **disabled** can include
    exhaustion in the `2^-128` failure event and keep finite work; this
    depends on establishing the missing reached-history source law. The
@@ -152,6 +181,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback manual arithmetic core is joined for both terminal paths; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point numerical threshold and victim trace count are checked. Point availability, sufficient order, cross-candidate independence and deterministic SHA remain open. |
+| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, victim trace count and within-candidate branch distinction are checked; a certified generator stream supplies all 52,899,840 valid prime-order candidates. Cross-candidate independence and deterministic SHA remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

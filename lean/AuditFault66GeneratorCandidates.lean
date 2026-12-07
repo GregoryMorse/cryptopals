@@ -1,0 +1,10 @@
+import Fault66GeneratorCandidates
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66GeneratorCandidates.candidate_nonzero
+#print axioms Cryptopals.Fault66GeneratorCandidates.candidate_prime_order
+#print axioms Cryptopals.Fault66GeneratorCandidates.candidates_distinct
+#print axioms Cryptopals.Fault66GeneratorCandidates.full_width_candidate_admission
+#print axioms Cryptopals.Fault66GeneratorCandidates.candidate_successor

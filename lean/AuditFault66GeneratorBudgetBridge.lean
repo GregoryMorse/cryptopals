@@ -1,0 +1,8 @@
+import Fault66GeneratorBudgetBridge
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66GeneratorBudgetBridge.allocation_fits_generator_range
+#print axioms Cryptopals.Fault66GeneratorBudgetBridge.every_allocated_candidate_has_prime_order
+#print axioms Cryptopals.Fault66GeneratorBudgetBridge.allocated_candidates_distinct

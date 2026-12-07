@@ -1,0 +1,8 @@
+import Fault66ProjectedBranchRange
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66ProjectedBranchRange.known_coefficient_bound
+#print axioms Cryptopals.Fault66ProjectedBranchRange.branch_coefficient_below_124
+#print axioms Cryptopals.Fault66ProjectedBranchRange.tested_branches_distinct
