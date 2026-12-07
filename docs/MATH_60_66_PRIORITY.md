@@ -12,6 +12,13 @@ same fixed 20-signature fixture on every run. Its exact source-reducer
 certificate and fixed extractor have zero mathematical failure. The
 fresh-dataset 128-run theorem is a separate, conditional generalization;
 neither host implements that variant.
+
+This is the result dashboard, not a count of the historical F-round receipts.
+Those receipts are component checkpoints and must not be presented as fifteen
+independent unsolved challenges. The qualifications matter: 60 uses an explicit
+uniform-function hypothesis, while 61 and 62 close their fixed source routes.
+The next mathematical result target is 66 alone. Do not count another 66
+component receipt as a closed result.
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
 algorithmic. Challenge 61 now has a Lean-checked deterministic
@@ -77,6 +84,15 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
 | 6 | 61 | Closed for fixed source | `ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` joins the pinned ECDSA/RSA result, empty bad event and both numerical caps. Separate exact-name audits bound every source component; `ConcreteChallenge61WorkCapJoin` checks their sum at 2,499,501,610,322 specified bit positions for Python and 2,702,503,610,322 for C#. The call inventory and 128 point-membership/1,000 fixed-administration slots are documented in `KEY_SELECTION61_MATH_WORK.md`; source correspondence is algorithmic, not literal AST verification. The all-import theorem exceeded 4 GiB, so separate component audits are the verification boundary. Both host manual/reference routes agree. The generated-prime variant is a separate extension. |
 | 7 | 66 | Open; 2 of 5 closure checkpoints done, steps 3–4 in progress | Full-width output is checked under an accepted-witness schedule, and deterministic offline completion is exact but can require a `2^62`-entry table. The old `1/512` inference is invalid; a separate conditional `1/4096` allocation uses 52,899,840 candidates. Lean joins no-fallback arithmetic cores for both x-scan and generator routes. A checked ideal `1/4096` threshold applies per valid point; the generator route now supplies the full allocation as distinct nonzero prime-order points, resolving point availability in that proposed route. Adaptive fault-output independence, deterministic SHA, outer host costs and Python/C# generator-route adoption remain open. See [the full-width math gate](FAULT66_FULL_WIDTH_MATH.md). |
+
+For 66, the next accepted *mathematical* milestone is a theorem that derives
+the reached-history `1/4096` bound from an explicit fresh-output model and
+proves that the candidate-selection rule supplies fresh fault-input pairs.
+The deterministic SHA-256 statement must remain a named hypothesis unless
+proved for the actual source. A statement that merely restates the hazard
+premise, or another numerical budget without the source-law bridge, does not
+advance this dashboard. Only then join the existing output and work theorems;
+Python/C# adoption and release packaging are separate follow-on work.
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
