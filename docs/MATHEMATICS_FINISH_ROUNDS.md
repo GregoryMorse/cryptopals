@@ -109,11 +109,11 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 ### MR66: Adaptive fault-law composition
 
-**Owner:** F21. **State:** full-length official source law open; published 32-bit and historical signed variants checked.
+**Owner:** F21. **State:** full-length official host law open; the source-shaped uniform-scalar/independent-output ideal game has a checked adaptive `2^-128` bound, while the published 32-bit and historical signed variants remain checked.
 
-**Exact remaining requirement:** Relate reached operation/fault observations to the conditional law required by the complete hazard tree, with both signs, rejected proposals and every terminal failure counted. Marginal primitive-pair density does not imply an adaptive per-history hazard.
+**Exact remaining requirement:** Connect the actual host's candidate-selection and fault-output law to the checked source-shaped ideal trial frames, or adopt an explicit alternate route with that quantified law. The frame theorem counts fresh clear/fault assignments and prior-query collisions at every adaptive history, but does not infer uniform output behavior from deterministic SHA-256 or the sequential x-coordinate scan. Join the adopted route to full readout and every finite work/failure branch. Marginal primitive-pair density does not imply an adaptive per-history hazard.
 
-**Next investigation:** Derive the actual official 125-bit reached-history hazard law and join the full-budget result to every output and work branch. The historical signed-prefix/source endpoints already have a conditional whole-result and work theorem; do not rebuild them.  Keep the official operation-fault result and historical carry-fault extension distinct; record any still-conditional source-law premise by its quantified statement.
+**Next investigation:** The local Lean chain `Fault66JointSourceTrialMass` → `Fault66IndexedSourceHazard` → `Fault66SourceTrialBridge.full_length_source_ideal_budget` closes the ideal adaptive hazard through 123 stages under admitted frames. Relate the classifier's actual accepted observation to that indexed success set, then establish a candidate/output law for the adopted 125-bit source route and join the work cap. The historical signed-prefix/source endpoints already have a conditional whole-result and work theorem; keep the official operation-fault result and historical carry-fault extension distinct.
 
 **Accepted exit:** Both scoped results have source-derived full readout/work and complete <=2^-128 event coverage under the actual displayed conditional law, without replacing adaptive dependence by an IID assertion.
 
