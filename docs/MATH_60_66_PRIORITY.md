@@ -49,6 +49,16 @@ reused point-pair outputs to be nonuniform. Lean rechecks the full 123-stage
 result under this weaker premise. The remaining source-law task is to derive
 that weighted bound from a precise fresh-input model and its prior-query
 invariant; fixed SHA-256 supplies no independent-output theorem by itself.
+`Fault66FreshGoodMassLaw` proves that this weighted law follows from a
+child-event mass partition plus the expected conditional share **only for
+fresh successful choices**, using the existing finite 4097/4096 success
+count. It is restricted to histories shorter than the host's 430,080-trial
+cap. `Fault66PrefixChildPartition` proves the partition for a measurable
+recorded-choice tape and proves its terminal-prefix membership. Both axiom
+audits pass at `-M 2048`. The outstanding source probability statement is
+the fresh-successful-choice share for the actual fixed-output tape under
+its prior-query invariant; Python/C# loop-to-tape correspondence also
+remains open. The dashboard stays **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

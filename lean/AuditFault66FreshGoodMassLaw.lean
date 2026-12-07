@@ -1,0 +1,6 @@
+import Fault66FreshGoodMassLaw
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FreshGoodMassLaw.weighted_of_fresh_good_mass
+#print axioms Cryptopals.Fault66FreshGoodMassLaw.all_stages_weighted

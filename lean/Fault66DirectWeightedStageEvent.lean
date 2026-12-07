@@ -30,7 +30,7 @@ private theorem rate_nonneg : (0 : ℝ) ≤ rate := by
 def WeightedLaw {Ω : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) (frames : List Nat → SourceFrame)
     (reached : List Nat → Set Ω) : Prop :=
-  ∀ history,
+  ∀ history, history.length < attempts →
     (∑ choice : Fin (choices frames history),
       if keep frames history choice.val then
         P.real (reached (history ++ [choice.val])) else 0) ≤
@@ -41,13 +41,17 @@ theorem continued_failure_le_geometric
     (P : Measure Ω) (frames : List Nat → SourceFrame)
     (reached : List Nat → Set Ω)
     (law : WeightedLaw P frames reached)
-    (n : Nat) (history : List Nat) :
+    (n : Nat) : ∀ history, history.length + n ≤ attempts →
     P.real (continuedFailure (choices frames) (keep frames)
       reached n history) ≤
       P.real (reached history) * rate ^ n := by
-  induction n generalizing history with
-  | zero => simp [continuedFailure]
+  induction n with
+  | zero =>
+      intro history _
+      simp [continuedFailure]
   | succ previous ih =>
+      intro history budget
+      have here : history.length < attempts := by omega
       let branch : Fin (choices frames history) → Set Ω := fun choice =>
         if keep frames history choice.val then
           continuedFailure (choices frames) (keep frames) reached previous
@@ -60,7 +64,7 @@ theorem continued_failure_le_geometric
             else 0 := by
         by_cases active : keep frames history choice.val = true
         · simpa only [branch, active, ite_true] using
-            ih (history ++ [choice.val])
+            ih (history ++ [choice.val]) (by simp; omega)
         · simp [branch, active]
       calc
         P.real (continuedFailure (choices frames) (keep frames)
@@ -84,7 +88,7 @@ theorem continued_failure_le_geometric
           intro choice _
           split_ifs <;> simp
         _ ≤ (rate * P.real (reached history)) * rate ^ previous :=
-          mul_le_mul_of_nonneg_right (law history)
+          mul_le_mul_of_nonneg_right (law history here)
             (pow_nonneg rate_nonneg _)
         _ = P.real (reached history) * rate ^ (previous + 1) := by
           rw [pow_succ]
@@ -121,7 +125,7 @@ theorem all_stage_exhaustions_at_most_half
       P.real (stageFailure (frames stage) (reached stage)) ≤
         rate ^ attempts := by
     have bound := continued_failure_le_geometric
-      P (frames stage) (reached stage) (law stage) attempts []
+      P (frames stage) (reached stage) (law stage) attempts [] (by simp)
     have root : P.real (reached stage []) ≤ (1 : ℝ) := by
       calc
         P.real (reached stage []) ≤ P.real Set.univ :=

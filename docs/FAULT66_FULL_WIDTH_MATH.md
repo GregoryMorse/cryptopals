@@ -438,6 +438,17 @@ control-flow review alone.
   which new candidate inputs are fresh, and justify the conditional output
   distribution on those fresh inputs. Repeated inputs are counted as
   continuing choices; fixed SHA-256 alone does not provide this law.
+  The weighted-law premise now applies only to histories shorter than the
+  430,080-candidate stage cap. `Fault66FreshGoodMassLaw` derives it from
+  (a) a child-event mass partition and (b) the uniform conditional share of
+  **fresh successful** indexed choices; it uses the already proved
+  4097/4096 finite count and assigns no uniform share to collision choices.
+  `Fault66PrefixChildPartition` proves (a) for any measurable choice tape,
+  along with terminal-prefix membership. Both new exact-name audits pass
+  Lean 4.35.0-rc3 at `-M 2048` with standard axioms only. The remaining
+  probabilistic obligation is (b) for the actual source-shaped tape and a
+  prior set that records every earlier queried pair. This has not been
+  established for fixed SHA-256; host-to-tape correspondence also remains.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

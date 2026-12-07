@@ -1,0 +1,8 @@
+import Fault66PrefixChildPartition
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66PrefixChildPartition.child_prefix_disjoint
+#print axioms Cryptopals.Fault66PrefixChildPartition.source_prefix_partition
+#print axioms Cryptopals.Fault66PrefixChildPartition.source_prefix_weighted
+#print axioms Cryptopals.Fault66PrefixChildPartition.trace_terminal
