@@ -398,6 +398,26 @@ control-flow review alone.
   axioms only. The remaining coverage step is to identify every consumed
   Python/C# candidate with such an index at its reached history. The
   reached-history source law is still a separate premise.
+- The direct indexed route avoids Lean's expensive projection of the
+  proof-carrying `Trial` record. `Fault66DirectChoiceTree.full_length_half_budget`
+  proves the same source-shaped 123-stage exhaustion allocation at
+  `2^-129`; `Fault66DirectStageEvent` turns it into a reached-history event.
+  `Fault66DirectConsumedPath.empty_scan_is_direct_valid_path` requires
+  scalar/output realization **only for candidates actually consumed** by a
+  failed stage. `Fault66DirectHostCoverage.modeled_host_failure_covered`
+  derives the wrong-or-missing event inclusion from that trace, the actual
+  classifier/victim semantics and final public-point check.
+  `Fault66DirectHostResult.modeled_host_failure_at_most_target` joins this
+  with the separate `2^-129` sampler-exhaustion budget to give `2^-128`
+  for the modeled recovered scalar under explicit reached-history and raw
+  table laws. `Fault66DirectConstructedTrace.host_trace_realized` constructs
+  every indexed scalar/output choice from an adaptive scalar function and
+  one fixed six-bit output function, without a probability assumption.
+  The joint exact-name audit passes Lean 4.35.0-rc3 at `-M 2048` with only
+  standard axioms. The Python/C# to constructed-trace correspondence and
+  the reached-history law for their deterministic SHA-256 predicate remain
+  open; this is a conditional mathematical host model, not an unconditional
+  source guarantee.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

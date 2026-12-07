@@ -1,0 +1,11 @@
+import Fault66DirectHostResult
+import Fault66DirectConstructedTrace
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66DirectChoiceTree.full_length_half_budget
+#print axioms Cryptopals.Fault66DirectStageEvent.all_stage_exhaustions_at_most_half
+#print axioms Cryptopals.Fault66DirectConsumedPath.empty_scan_is_direct_valid_path
+#print axioms Cryptopals.Fault66DirectHostCoverage.modeled_host_failure_covered
+#print axioms Cryptopals.Fault66DirectHostResult.modeled_host_failure_at_most_target
+#print axioms Cryptopals.Fault66DirectConstructedTrace.host_trace_realized

@@ -29,6 +29,12 @@ The indexed-success-to-host-observation Lean bridge now passes too: a stopped
 choice that encodes the actual scalar and fault outputs forces the classifier
 and victim acceptance. Host-to-index trace identification and its
 reached-history law remain the challenge-66 closure gate.
+The direct-tree proof now derives modeled-host failure coverage from the
+**consumed** candidate trace and joins it to the `2^-128` event bound under
+explicit source laws. A separate Lean construction maps adaptive scalars and
+one fixed fault-output function into those indexed choices. Matching that
+constructed trace to the Python/C# raw-draw loops and establishing its
+reached-history law remain open. The result count stays **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:
