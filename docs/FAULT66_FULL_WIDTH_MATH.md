@@ -235,6 +235,11 @@ Their established fixed-source result is a different domain.
   present Python/C# sequential-coordinate source or deterministic SHA-256
   outputs obey the ideal reached-history law; neither host implements this
   bounded raw-draw scalar sampler yet.
+- `Fault66ScalarSamplerChoice` proves that accepted raw labels and the
+  ideal trial's `Fin(order−1)` key space correspond exactly, and that every
+  accepted key has the same number of first-hit raw tables. Its focused
+  `-M 2048` axiom audit passes. The host entropy and independent fault-output
+  premises remain necessary for the complete joint-choice law.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch

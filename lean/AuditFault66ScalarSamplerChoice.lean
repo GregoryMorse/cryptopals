@@ -1,0 +1,12 @@
+import Fault66ScalarSamplerChoice
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66ScalarSamplerChoice
+
+#check Cryptopals.Fault66ScalarSamplerChoice.raw_of_key_injective
+#check Cryptopals.Fault66ScalarSamplerChoice.every_accepted_raw_is_key
+#check Cryptopals.Fault66ScalarSamplerChoice.accepted_key_events_equiprobable
+#print axioms Cryptopals.Fault66ScalarSamplerChoice.accepted_key_events_equiprobable
+
+end Cryptopals.AuditFault66ScalarSamplerChoice

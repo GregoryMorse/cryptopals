@@ -27,7 +27,7 @@ only when its acceptance test passes:
 | ---: | --- | --- | --- |
 | 1 | Unambiguous pair input | Done for selectable fixed-framing route | Python/C# use the same 66-byte point-pair encoding; Lean proves it injective for all challenge-curve pairs and bounds SHA padding by two blocks. The original fixed 32-bit receipt remains tied to its old encoding. Cross-language bytes, SHA routes and small no-fallback recovery agree. |
 | 2 | Full host work | In progress | The injective fixed-framing payload inherits the audited two-block SHA price. One specified bit-work convention must still join point construction, curve arithmetic, loop control and every terminal path for the selected bounded full-width route. |
-| 3 | Source law | Open | State the exact reached-history distribution premise for candidate selection and fault outputs, or prove it for an adopted randomized source. The checked ideal-model count alone does not establish a law for sequential coordinates and fixed SHA-256. |
+| 3 | Source law | Open | The 256-draw sampler's accepted values correspond exactly to `Fin(order−1)` and its accepted keys are equiprobable under uniform raw tables. Establish the reached-history law for an adopted candidate source and fault outputs. The checked ideal-model count alone does not establish a law for sequential coordinates and fixed SHA-256. |
 | 4 | Full-width adoption and join | Open | Both Python and C# execute the same 125-bit route; Lean joins the accepted-witness result, the source law, exhaustion allocation and full work cap. The resulting per-challenge wrong-or-missing probability is at most `2^-128` under every stated premise. |
 
 The ordered result count stays **6/7** until gate 4 passes. The 15 historical
