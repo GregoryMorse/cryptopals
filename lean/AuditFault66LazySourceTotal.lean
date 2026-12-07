@@ -1,0 +1,7 @@
+import Fault66LazySourceTotal
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66LazySourceTotal.lazy_fixed_bits_failure_at_most_target
+#print axioms Cryptopals.Fault66LazySourceTotal.lazy_fixed_bits_failure_at_most_target

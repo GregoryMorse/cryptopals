@@ -315,6 +315,17 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   separate stage-decomposition premise. Its Lean 4.35.0-rc3 exact-name and
   axiom audit passes at `-M 2048`. The scalar encoding, host trace and source
   laws remain explicit premises.
+- `Fault66LazyCandidateScan.recover_scalar_lazy_eager_agree` proves that a
+  123-stage on-demand scanner returns exactly the same recovered scalar as
+  its complete bounded candidate tape: after a stage succeeds, unread
+  candidates cannot affect its result; a stage without success consumes its
+  full budget. `Fault66LazySourceTotal.lazy_fixed_bits_failure_at_most_target`
+  transfers the conditional `2^-128` wrong-or-missing bound to the lazy
+  result, requiring tape completion only in worlds where scalar sampling
+  has not exhausted. Both Lean 4.35.0-rc3 exact-name audits pass at
+  `-M 2048` with standard axioms only. This closes the lazy-versus-eager
+  mathematical mismatch, but host-to-tape correspondence and the source
+  distribution laws remain open.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
@@ -366,8 +377,9 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    match that list and its trace, and that each recorded good indexed
    assignment gives the host's actual classifier/victim observation.
    Classifier/victim soundness and the fixed-list decomposition are checked
-   for all 123 stages. The Lean model proves the resulting wrong-or-missing
-   event inclusion.
+   for all 123 stages. Lazy scans are proved equivalent to full bounded
+   tapes. The Lean model proves the resulting wrong-or-missing event
+   inclusion.
 2. State and justify the **reached-history source law** on that same route.
    The ideal joint scalar/fault-assignment model, the `2^-129` stage bound,
    and the `2^-129` raw-sampler bound are checked. OS random-word uniformity

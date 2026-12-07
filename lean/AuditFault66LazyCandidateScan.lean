@@ -1,0 +1,13 @@
+import Fault66LazyCandidateScan
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66LazyCandidateScan.scan_append
+#check Cryptopals.Fault66LazyCandidateScan.successful_scan_ignores_unread
+#check Cryptopals.Fault66LazyCandidateScan.bounded_lazy_eager_scan_agree
+#check Cryptopals.Fault66LazyCandidateScan.recover_stages_scan_ext
+#check Cryptopals.Fault66LazyCandidateScan.recover_scalar_lazy_eager_agree
+
+#print axioms Cryptopals.Fault66LazyCandidateScan.bounded_lazy_eager_scan_agree
+#print axioms Cryptopals.Fault66LazyCandidateScan.recover_scalar_lazy_eager_agree
