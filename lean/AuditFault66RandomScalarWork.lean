@@ -1,0 +1,14 @@
+import Fault66RandomScalarWork
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66RandomScalarWork
+
+#check Cryptopals.Fault66RandomScalarWork.sampled_all_terminal_paths_bounded
+#check Cryptopals.Fault66RandomScalarWork.stage_request_count_le_cap
+#check Cryptopals.Fault66RandomScalarWork.all_path_budget_exact
+#check Cryptopals.Fault66RandomScalarWork.all_path_budget_below_2pow63
+#print axioms Cryptopals.Fault66RandomScalarWork.sampled_all_terminal_paths_bounded
+#print axioms Cryptopals.Fault66RandomScalarWork.all_path_budget_exact
+
+end Cryptopals.AuditFault66RandomScalarWork

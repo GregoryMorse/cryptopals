@@ -50,6 +50,20 @@ Their established fixed-source result is a different domain.
   exact-name Lean 4.35.0-rc3 audit passes at `-M 2048` with standard axioms.
   The existing per-hash ceiling is conservative for the shorter payload;
   this theorem does not price host loop control or prove a hash-output law.
+- `Fault66RandomScalarWork.sampled_all_terminal_paths_bounded` prices the
+  newly adopted bounded scalar-candidate route. Unlike the old incremental
+  generator subtotal, it charges one full 125-bit base-point scalar
+  multiplication for each accepted candidate, up to 256 raw draws for each
+  request (including an aborted request), fixed-framing hashes, classifier
+  and victim additions with their membership checks, and final public-point
+  checks. Under the source-shaped request/prefix trace bounds, the numerical
+  cap is **6,803,420,073,274,370,555 bit-position units**, below `2^63`.
+  `stage_request_count_le_cap` derives the global 52,899,840 request cap
+  from the 123 per-stage caps, including a stage that aborts during sampling.
+  Both exact-name Lean 4.35.0-rc3 audits pass at `-M 2048` with standard
+  axioms. The OS RNG interior and host allocation/exception dispatch are
+  outside this arithmetic model. Source-to-trace correspondence is
+  algorithmic, not literal Python/C# AST verification.
 - `Fault66CurveAdditionWork.add_cost_le` applies the existing manual affine
   point-operation price to the **same curve** as challenge 66, including
   zero, vertical, tangent and secant branches. The 128-bit bound is
@@ -333,6 +347,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; the newly adopted bounded scalar sampler and host control charges still need the same all-path work convention. |
+| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | The adopted sampled route now has a Lean-checked all-terminal-path arithmetic cap of 6,803,420,073,274,370,555 bit-position units, below `2^63`, under explicit request/prefix trace bounds. OS RNG internals and host allocation/exception dispatch remain outside this mathematical model; source-to-trace correspondence is algorithmic rather than literal AST verification. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-129` bound are checked. Python/C# now sample nonzero base scalars with 256 raw 125-bit draws per candidate, generate prime-order points, and use the Lean-proved injective fixed framing. Lean checks the accepted-key law under uniform raw tables and bounds sampler exhaustion by `2^-129` over every trial. OS entropy and the reached-history independent SHA-output law remain explicit premises. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes implemented; full 125-bit recovery not run; Lean source-event and all-path work join open. |
