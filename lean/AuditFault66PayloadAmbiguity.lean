@@ -1,0 +1,15 @@
+import Fault66PayloadAmbiguity
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66PayloadAmbiguity
+
+#check Cryptopals.Fault66PayloadAmbiguity.distinct_coordinate_tuples
+#check Cryptopals.Fault66PayloadAmbiguity.variable_width_pair_collision
+#check Cryptopals.Fault66PayloadAmbiguity.collision_bytes
+
+#print axioms Cryptopals.Fault66PayloadAmbiguity.distinct_coordinate_tuples
+#print axioms Cryptopals.Fault66PayloadAmbiguity.variable_width_pair_collision
+#print axioms Cryptopals.Fault66PayloadAmbiguity.collision_bytes
+
+end Cryptopals.AuditFault66PayloadAmbiguity

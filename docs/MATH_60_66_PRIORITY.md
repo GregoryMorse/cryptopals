@@ -93,7 +93,10 @@ failure bound to the existing `2^-128` allocation. The next mathematical
 milestone is to map each source-shaped trial to one fixed finite choice
 space, or prove a varying-choice composition theorem. The
 uniform-random-scalar collision/counting theorem addresses cross-candidate
-reuse, but it does not assert a SHA-256 law or
+reuse, but it does not assert a SHA-256 law. A Lean-checked coordinate-tuple
+counterexample shows that the current variable-width, zero-separated fault
+payload is not generically injective; curve-restricted injectivity or an
+unambiguous source encoding remains necessary. The theorem does not
 describe the current x-scan source. Deterministic SHA-256 must remain a named
 hypothesis unless proved for the actual source. Python/C# route adoption and
 release packaging are separate follow-on work.

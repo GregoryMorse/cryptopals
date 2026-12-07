@@ -147,6 +147,16 @@ Their established fixed-source result is a different domain.
   therefore proves the exact `63^safe` and `64^(safe+1)` counts on the
   source-shaped **curve-point pair** domain. The serialized SHA-256 payload
   encoding and deterministic SHA distribution remain separate obligations.
+- `Fault66PayloadAmbiguity` kernel-checks a structural counterexample for the
+  current variable-width, zero-separated payload:
+  `encodePair 1 0 4 256 = encodePair 256 4 1 0`, with both sides equal to
+  `040100000400040100` in hex. The coordinate tuples differ. They are **not
+  asserted to be valid points on the challenge curve**, so this does not
+  demonstrate an actual challenge-run collision. It rules out a generic
+  injectivity proof for that serializer. A source route should use explicit
+  length framing or fixed-width coordinates, or prove injectivity on the
+  restricted curve-point domain before treating distinct pairs as distinct
+  SHA-256 inputs.
 - `Fault66AdaptiveComposition.full_length_adaptive_weighted_budget` proves
   that any fixed finite trial space with conditional failure fraction at most
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
