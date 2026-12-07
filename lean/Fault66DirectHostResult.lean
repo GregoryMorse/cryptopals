@@ -17,6 +17,7 @@ open Cryptopals.Fault66DirectRecordedPath
 open Cryptopals.Fault66DirectConsumedPath
 open Cryptopals.Fault66DirectHostCoverage
 open Cryptopals.Fault66DirectTotalEvent
+open Cryptopals.Fault66DirectWeightedStageEvent
 open Cryptopals.Fault66SourceTrialBridge
 open Cryptopals.Fault66SourceEventTotal
 open Cryptopals.Fault66FiniteHostCoverage
@@ -36,11 +37,8 @@ theorem modeled_host_failure_at_most_target
     [MeasurableSpace RawTable] [MeasurableSingletonClass RawTable]
     (frames : Fin 123 → List Nat → SourceFrame)
     (reached : Fin 123 → List Nat → Set Ω)
-    (choiceLaw : ∀ stage history
-      (choice : Fin (choices (frames stage) history)),
-      P.real (reached stage (history ++ [choice.val])) ≤
-        P.real (reached stage history) /
-          (choices (frames stage) history : ℝ))
+    (weightedLaw : ∀ stage,
+      WeightedLaw P (frames stage) (reached stage))
     (draws : Fin requests → Ω → RawTable)
     (drawLaw : ∀ index, HasLaw (draws index)
       (uniformOn (Set.univ : Set RawTable)) P)
@@ -85,7 +83,7 @@ theorem modeled_host_failure_at_most_target
       (stageObserve fault fullBits) base publicPoint ω ≠ some secret} ≤
         (1 : ℝ) / 2 ^ 128 := by
   apply Cryptopals.Fault66DirectTotalEvent.wrong_or_missing_at_most_target
-    P frames reached choiceLaw draws drawLaw
+    P frames reached weightedLaw draws drawLaw
   exact Cryptopals.Fault66DirectHostCoverage.modeled_host_failure_covered
     frames reached (samplerExhaustion draws) samplerFailed
     points trace pointOf fault fullBits length base publicPoint secret

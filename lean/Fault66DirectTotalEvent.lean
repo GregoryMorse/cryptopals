@@ -1,4 +1,4 @@
-import Fault66DirectStageEvent
+import Fault66DirectWeightedStageEvent
 import Fault66SourceEventTotal
 import Mathlib.MeasureTheory.Measure.Real
 import Mathlib.Tactic.NormNum
@@ -13,6 +13,7 @@ namespace Cryptopals.Fault66DirectTotalEvent
 open MeasureTheory ProbabilityTheory
 open Cryptopals.Fault66DirectChoiceTree
 open Cryptopals.Fault66DirectStageEvent
+open Cryptopals.Fault66DirectWeightedStageEvent
 open Cryptopals.Fault66SourceTrialBridge
 open Cryptopals.Fault66SourceEventTotal
 open Cryptopals.Fault66SamplerExhaustionBudget
@@ -32,11 +33,8 @@ theorem wrong_or_missing_at_most_target
     [MeasurableSpace RawTable] [MeasurableSingletonClass RawTable]
     (frames : Fin 123 → List Nat → SourceFrame)
     (reached : Fin 123 → List Nat → Set Ω)
-    (choiceLaw : ∀ stage history
-      (choice : Fin (choices (frames stage) history)),
-      P.real (reached stage (history ++ [choice.val])) ≤
-        P.real (reached stage history) /
-          (choices (frames stage) history : ℝ))
+    (weightedLaw : ∀ stage,
+      WeightedLaw P (frames stage) (reached stage))
     (draws : Fin requests → Ω → RawTable)
     (drawLaw : ∀ index, HasLaw (draws index)
       (uniformOn (Set.univ : Set RawTable)) P)
@@ -46,8 +44,8 @@ theorem wrong_or_missing_at_most_target
     P.real wrongOrMissing ≤ (1 : ℝ) / 2 ^ 128 := by
   have stages : P.real (stageExhaustion frames reached) ≤
       (1 : ℝ) / 2 ^ 129 := by
-    exact all_stage_exhaustions_at_most_half
-      P frames reached choiceLaw
+    exact Cryptopals.Fault66DirectWeightedStageEvent.all_stage_exhaustions_at_most_half
+      P frames reached weightedLaw
   have sampler : P.real (samplerExhaustion draws) ≤
       (1 : ℝ) / 2 ^ 129 := by
     exact all_uniform_raw_requests_exhaustion_at_most_half P draws drawLaw

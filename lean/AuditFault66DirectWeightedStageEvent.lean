@@ -1,0 +1,8 @@
+import Fault66DirectHostResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66DirectWeightedStageEvent.continued_failure_le_geometric
+#print axioms Cryptopals.Fault66DirectWeightedStageEvent.all_stage_exhaustions_at_most_half
+#print axioms Cryptopals.Fault66DirectTotalEvent.wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66DirectHostResult.modeled_host_failure_at_most_target

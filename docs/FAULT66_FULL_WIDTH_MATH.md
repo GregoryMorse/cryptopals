@@ -427,6 +427,17 @@ control-flow review alone.
   only `propext`, `Classical.choice`, and `Quot.sound`. This is a deterministic
   sampler/trace bridge; it does not establish a distribution for the fixed
   SHA-256 outputs or by itself verify the complete Python/C# host loop.
+  `Fault66DirectWeightedStageEvent` replaces the stronger equal-share law
+  for **every** indexed child with a bound on the sum of continuing child
+  masses at each reached history. It proves the same `2^-129` bound for all
+  123 stage exhaustions. `Fault66DirectTotalEvent` and
+  `Fault66DirectHostResult` now use that weighted law and retain the combined
+  `2^-128` conditional result. Their exact-name audit passes at `-M 2048`
+  with only standard axioms. The weighted law remains an explicit premise:
+  its intended derivation must track the actual prior queried pairs, show
+  which new candidate inputs are fresh, and justify the conditional output
+  distribution on those fresh inputs. Repeated inputs are counted as
+  continuing choices; fixed SHA-256 alone does not provide this law.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

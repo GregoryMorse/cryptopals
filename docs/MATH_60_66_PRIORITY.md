@@ -41,6 +41,14 @@ first accepted raw word is exactly the constructed trace's scalar minus one.
 Its exact-name axiom audit passes Lean 4.35.0-rc3 at `-M 2048`; it introduces
 no probability assumption. The complete loop-to-trace correspondence and
 the reached-history SHA-output law still remain open, so the count is **6/7**.
+The host-result chain now uses `Fault66DirectWeightedStageEvent.WeightedLaw`:
+at each reached history, the **sum of continuing child masses** must be at
+most `4096/4097` of the parent mass. This permits individual choices with
+reused point-pair outputs to be nonuniform. Lean rechecks the full 123-stage
+`2^-129` bound, the combined `2^-128` event theorem and the modeled host
+result under this weaker premise. The remaining source-law task is to derive
+that weighted bound from a precise fresh-input model and its prior-query
+invariant; fixed SHA-256 supplies no independent-output theorem by itself.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:
@@ -49,7 +57,7 @@ only when its acceptance test passes:
 | ---: | --- | --- | --- |
 | 1 | Unambiguous pair input | Done for selectable fixed-framing route | Python/C# use the same 66-byte point-pair encoding; Lean proves it injective for all challenge-curve pairs and bounds SHA padding by two blocks. The original fixed 32-bit receipt remains tied to its old encoding. Cross-language bytes, SHA routes and small no-fallback recovery agree. |
 | 2 | Full host work | Mathematical arithmetic cap done; host accounting open | Lean joins bounded scalar sampling, full base-point scalar multiplication per accepted candidate, fixed-framing hashes, curve additions, membership checks and final comparisons on every terminal path. The stated arithmetic cap is 6,803,420,073,274,370,555 bit-position units (`<2^63`) under explicit source-trace bounds. OS RNG internals and runtime allocation/exception dispatch are outside this model; exact host-to-trace correspondence remains to be established. |
-| 3 | Source law | Event theorem checked; host law open | Python/C# sample nonzero base scalars from at most 256 raw 125-bit words per candidate, with 430,080 candidates per stage. Lean proves the reached-history uniform-share law implies an event bound for each stage and all 123 stages. The OS raw-table law and independent SHA-output law remain explicit premises; deterministic SHA-256 does not establish them. |
+| 3 | Source law | Weighted event theorem checked; host law open | Python/C# sample nonzero base scalars from at most 256 raw 125-bit words per candidate, with 430,080 candidates per stage. Lean proves a per-history bound on the total continuing mass implies an event bound for each stage and all 123 stages, without requiring repeated-input children to be uniform. The OS raw-table law and fresh SHA-output law remain explicit premises; deterministic SHA-256 does not establish them. |
 | 4 | Full-width adoption and join | Conditional lazy fixed-bit event join and host loop review checked; indexed source correspondence open | Both Python and C# expose a 125-bit, no-fallback route with fixed framing. Lean proves the modeled lazy host's wrong-or-missing event is at most `2^-128` under local choice and raw-table laws plus bounded recorded-trace premises. Classifier/victim soundness and 123 stage decompositions follow from one fixed 124-bit victim list. Lazy early stopping is proved equivalent to a full candidate tape. A source review maps the Python/C# stage caps, early stop, sampler abort and final comparison to that control shape; a three-bit cross-language fixture checks the draw counts and exceptions. Complete 125-bit Python and C# reference-route fixtures recovered all 123 stages without fallback. Identifying each actual scalar/SHA outcome with an indexed source choice and justifying its reached-history law remain open. |
 
 The ordered result count stays **6/7** until gate 4 passes. The 15 historical
