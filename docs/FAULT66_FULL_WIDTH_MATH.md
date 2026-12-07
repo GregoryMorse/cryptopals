@@ -127,6 +127,11 @@ Their established fixed-source result is a different domain.
   each of 123 stages still give total exhaustion at most `2^-128`. This is a
   distinct random-scalar candidate route; the existing sequential generator
   route and Python/C# hosts do not implement it.
+- `Fault66SourcePairEnvelope.source_shaped_ideal_trial_certificate` joins the
+  source-shaped pair list, clear/fault consistency, and conditional `1/4097`
+  per-trial fraction for admitted 125-bit scalars. The list has at most 496
+  proposed pairs and 264 distinct clear requirements; the wrong-branch
+  target pair is absent from the required-clear set.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -173,10 +178,13 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    for the stronger per-coordinate hypothesis in the current 52,899,840-x
    allocation.
    The new random-scalar collision bound avoids charging every repeated
-   input as a run failure. It still needs a source-shaped theorem identifying
-   the proposed pair set and proving that the required clear and fault pairs
-   are internally consistent. Uniform candidate sampling and the independent
-   fresh-output law are model premises, not facts about deterministic SHA-256.
+   input as a run failure. The source-shaped proposed/clear pair sets and
+   their internal consistency are now checked for an admitted scalar bit
+   list. A finite probability theorem must still identify the ideal
+   success mass with independent fresh outputs and compose the conditional
+   trial bound over adaptive histories. Uniform candidate sampling and the
+   independent fresh-output law are model premises, not facts about
+   deterministic SHA-256 or the current hosts.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
    arithmetic core now has a joined cap, including a point-guard allowance
    and both terminal paths. Remaining work includes an exact source-route
@@ -203,5 +211,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, victim trace count and within-candidate branch distinction are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The actual source-shaped pair set, internal consistency, adopted candidate sampling and deterministic SHA law remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, source-shaped pair envelope and clear/fault consistency are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The fresh-output probability interpretation, adaptive composition, adopted candidate sampling and deterministic SHA law remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

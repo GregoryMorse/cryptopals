@@ -83,18 +83,18 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
 | 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
 | 6 | 61 | Closed for fixed source | `ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` joins the pinned ECDSA/RSA result, empty bad event and both numerical caps. Separate exact-name audits bound every source component; `ConcreteChallenge61WorkCapJoin` checks their sum at 2,499,501,610,322 specified bit positions for Python and 2,702,503,610,322 for C#. The call inventory and 128 point-membership/1,000 fixed-administration slots are documented in `KEY_SELECTION61_MATH_WORK.md`; source correspondence is algorithmic, not literal AST verification. The all-import theorem exceeded 4 GiB, so separate component audits are the verification boundary. Both host manual/reference routes agree. The generated-prime variant is a separate extension. |
-| 7 | 66 | Open; 2 of 5 closure checkpoints done, steps 3–4 in progress | Full-width output is checked under an accepted-witness schedule, and deterministic offline completion is exact but can require a `2^62`-entry table. The old `1/512` inference is invalid; the conditional allocation uses 52,899,840 trials. Lean joins no-fallback arithmetic cores for x-scan and sequential-generator routes. A separate uniform-random-scalar model now proves that bounded cross-candidate input reuse degrades an ideal `1/4096` valid-point success fraction only to `1/4097`; the same trial allocation still meets `2^-128`. The source-shaped requirement set, fresh-output law, deterministic SHA, outer host costs and Python/C# adoption remain open. See [the full-width math gate](FAULT66_FULL_WIDTH_MATH.md). |
+| 7 | 66 | Open; 2 of 5 closure checkpoints done, steps 3–4 in progress | Full-width output is checked under an accepted-witness schedule, and deterministic offline completion is exact but can require a `2^62`-entry table. The old `1/512` inference is invalid; the conditional allocation uses 52,899,840 trials. Lean joins no-fallback arithmetic cores for x-scan and sequential-generator routes. A separate uniform-random-scalar model proves bounded cross-candidate input reuse degrades an ideal `1/4096` valid-point success fraction only to `1/4097`; the same allocation still meets `2^-128`. The source-shaped pair list, clear/fault consistency and cardinality are now checked. The fresh-output probability interpretation, adaptive composition, deterministic SHA, outer host costs and Python/C# adoption remain open. See [the full-width math gate](FAULT66_FULL_WIDTH_MATH.md). |
 
-For 66, the next accepted *mathematical* milestone must identify the actual
-classifier/victim pair requirements, prove that the clear/fault requirements
-are internally consistent and within the certified `496`-pair envelope,
-and connect an explicit fresh-output model to the reached-history trial
-law. The new random-scalar collision/counting theorem addresses the
-cross-candidate part of that bridge; it does not assert a SHA-256 law or
-describe the current x-scan source. The deterministic SHA-256 statement must
-remain a named hypothesis unless proved for the actual source. Another
-numerical allocation alone does not advance this dashboard. Python/C# route
-adoption and release packaging are separate follow-on work.
+For 66, the source-shaped classifier/victim pair list, clear/fault
+consistency and `496`-pair envelope are now checked for an admitted scalar
+bit list. The next accepted *mathematical* milestone is a finite probability
+theorem identifying the ideal success mass with independent fresh outputs,
+then an adaptive composition theorem joining that bound to the existing
+`2^-128` allocation. The uniform-random-scalar collision/counting theorem
+addresses cross-candidate reuse, but it does not assert a SHA-256 law or
+describe the current x-scan source. Deterministic SHA-256 must remain a named
+hypothesis unless proved for the actual source. Python/C# route adoption and
+release packaging are separate follow-on work.
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.
 The remaining order is an investigation priority, not a forecast of proof time.
