@@ -170,6 +170,14 @@ Their established fixed-source result is a different domain.
   123-stage `2^-128` exhaustion budget. This is the appropriate tree shape
   for source trials whose clear-pair count changes with the known prefix.
   It does not derive that conditional bound from the actual source sampler.
+- `Fault66JointSourceTrialMass.source_joint_assignment_counts` counts one
+  source-shaped trial's joint nonzero subgroup-scalar choice and its ideal
+  output assignments. `source_joint_conditional_fraction` combines that
+  count with the collision bound: the total joint choice count is at most
+  `4097` times the count of fresh keys with a correct clear/fault assignment.
+  This is an exact conditional `1/4097` **ideal-model** result on the actual
+  curve-point pair inputs. The host's candidate-selection law, serialized
+  payload injectivity and deterministic SHA-256 law are still open.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -221,8 +229,10 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    list. The ideal finite assignment count and its bijective correspondence
    to source-shaped curve-point pairs are checked. A generic adaptive
    composition theorems for fixed and history-dependent choice counts are
-   checked. Mapping each source trial to a uniform finite choice at its
-   reached history, with the proved conditional hazard, remains open.
+   checked. The joint scalar/output assignment count and its conditional
+   `1/4097` ideal fraction are also checked. Mapping the source's actual
+   sampler and hash outputs to that joint choice at every reached history
+   remains open.
    Uniform candidate sampling and the independent fresh-output law are model
    premises, not facts about deterministic SHA-256 or the current hosts.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
@@ -251,5 +261,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, clear/fault consistency, exact curve-point-pair assignment count and adaptive composition for varying choice counts are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The source-to-choice law, serialized payload injectivity, adopted candidate sampling and deterministic SHA law remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, clear/fault consistency, exact curve-point-pair assignment count, joint scalar/output ideal fraction, and adaptive composition for varying choice counts are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. The source-to-choice law, serialized payload injectivity, adopted candidate sampling and deterministic SHA law remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

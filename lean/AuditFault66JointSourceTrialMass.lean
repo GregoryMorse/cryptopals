@@ -1,0 +1,13 @@
+import Fault66JointSourceTrialMass
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66JointSourceTrialMass
+
+#check Cryptopals.Fault66JointSourceTrialMass.source_joint_assignment_counts
+#check Cryptopals.Fault66JointSourceTrialMass.source_joint_conditional_fraction
+
+#print axioms Cryptopals.Fault66JointSourceTrialMass.source_joint_assignment_counts
+#print axioms Cryptopals.Fault66JointSourceTrialMass.source_joint_conditional_fraction
+
+end Cryptopals.AuditFault66JointSourceTrialMass
