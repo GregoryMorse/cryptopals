@@ -1,0 +1,23 @@
+import Fault66AdaptiveHazardBudget
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66AdaptiveHazardBudget
+
+#check Cryptopals.Fault66AdaptiveFreshnessMath.collision_card_le
+#check Cryptopals.Fault66AdaptiveFreshnessMath.fresh_key_exists
+#check Cryptopals.Fault66CurveInputInjective.pair_input_injective
+#check Cryptopals.Fault66AdaptiveHazardBudget.all_history_collision_room
+#check Cryptopals.Fault66AdaptiveHazardBudget.source_shape_collision_cap
+#check Cryptopals.Fault66AdaptiveHazardBudget.curve_fresh_success_fraction
+#check Cryptopals.Fault66AdaptiveHazardBudget.conditional_4097_budget
+
+#print axioms Cryptopals.Fault66AdaptiveFreshnessMath.collision_card_le
+#print axioms Cryptopals.Fault66AdaptiveFreshnessMath.fresh_key_exists
+#print axioms Cryptopals.Fault66CurveInputInjective.pair_input_injective
+#print axioms Cryptopals.Fault66AdaptiveHazardBudget.all_history_collision_room
+#print axioms Cryptopals.Fault66AdaptiveHazardBudget.source_shape_collision_cap
+#print axioms Cryptopals.Fault66AdaptiveHazardBudget.curve_fresh_success_fraction
+#print axioms Cryptopals.Fault66AdaptiveHazardBudget.conditional_4097_budget
+
+end Cryptopals.AuditFault66AdaptiveHazardBudget

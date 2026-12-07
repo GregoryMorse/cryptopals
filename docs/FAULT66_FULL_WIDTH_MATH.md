@@ -111,6 +111,22 @@ Their established fixed-source result is a different domain.
   full-width route while retaining the existing x-scan as reference code.
   Python/C# have not adopted the generator route, and the adaptive
   fault-output law remains unproved.
+- `Fault66AdaptiveFreshnessMath` proves a finite collision bound: for each
+  proposed fault-input pair that is injective in a sampled candidate scalar,
+  every previously queried pair excludes at most one scalar.
+  `Fault66CurveInputInjective.pair_input_injective` proves this injectivity
+  for actual challenge-66 curve pairs when the left coefficient is nonzero
+  and below the certified prime subgroup order. With at most 496 proposed
+  pairs and 52,899,840 prior trials of at most 496 pairs each,
+  `Fault66AdaptiveHazardBudget.curve_fresh_success_fraction` combines the
+  exact collision count with the *ideal fresh-output* success mass. A
+  uniformly sampled nonzero subgroup scalar then has conditional success
+  fraction at least `1/4097`, provided the proposed clear/fault requirements
+  are internally consistent and their fresh outputs are independent uniform
+  6-bit values. `conditional_4097_budget` proves the same 430,080 trials at
+  each of 123 stages still give total exhaustion at most `2^-128`. This is a
+  distinct random-scalar candidate route; the existing sequential generator
+  route and Python/C# hosts do not implement it.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -156,6 +172,11 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    `1/4096` ideal fraction is per **valid point**; it cannot be substituted
    for the stronger per-coordinate hypothesis in the current 52,899,840-x
    allocation.
+   The new random-scalar collision bound avoids charging every repeated
+   input as a run failure. It still needs a source-shaped theorem identifying
+   the proposed pair set and proving that the required clear and fault pairs
+   are internally consistent. Uniform candidate sampling and the independent
+   fresh-output law are model premises, not facts about deterministic SHA-256.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
    arithmetic core now has a joined cap, including a point-guard allowance
    and both terminal paths. Remaining work includes an exact source-route
@@ -182,5 +203,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, victim trace count and within-candidate branch distinction are checked; a certified generator stream supplies all 52,899,840 valid prime-order candidates. Cross-candidate independence and deterministic SHA remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the ideal valid-point threshold, victim trace count and within-candidate branch distinction are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. A separate uniform-random-scalar model bounds cross-candidate collisions and retains a conditional `1/4097` hazard within the existing allocation. The actual source-shaped pair set, internal consistency, adopted candidate sampling and deterministic SHA law remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
