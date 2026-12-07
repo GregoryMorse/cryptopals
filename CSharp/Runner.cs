@@ -109,6 +109,11 @@ internal static class ReviewedRunner
             Console.WriteLine(Solution8_66.FixedFramingVector());
             return 0;
         }
+        if (args is ["--fault66-sampled-candidate"])
+        {
+            Console.WriteLine(Solution8_66.ScalarCandidateVector());
+            return 0;
+        }
         if (args is ["--fault66-scalar-check"])
         {
             if (!Solution8_66.Challenge66())
@@ -301,7 +306,7 @@ internal static class ReviewedRunner
             "--schoof-residues-full | --schoof-count-base | --schoof-prefix field | " +
             "--twist-mac-check | --lll62-trace | --gcm64-fallback-check | " +
             "--gcm63-factor-check | --gcm64-boundaries-check | --gcm64-cache-check | --gcm65-custom-check | " +
-            "--fault66-offline-check | --fault66-fixed-framing | --p256-carry-check | --p256-booth-check | " +
+            "--fault66-offline-check | --fault66-fixed-framing | --fault66-sampled-candidate | --p256-carry-check | --p256-booth-check | " +
             "--sea-count field a b [--integer] [--fast] | " +
             "--schoof-count field a b | --schoof-odd field a b | --schoof-exact-checks]");
         return 2;

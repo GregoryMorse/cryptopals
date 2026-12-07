@@ -130,8 +130,8 @@ Their established fixed-source result is a different domain.
   are internally consistent and their fresh outputs are independent uniform
   6-bit values. `conditional_4097_budget` proves the same 430,080 trials at
   each of 123 stages still give total exhaustion at most `2^-128`. This is a
-  distinct random-scalar candidate route; the existing sequential generator
-  route and Python/C# hosts do not implement it.
+  distinct random-scalar candidate route. Python and C# now expose bounded
+  125-bit host variants; their source-to-ideal law remains an explicit premise.
 - `Fault66SourcePairEnvelope.source_shaped_ideal_trial_certificate` joins the
   source-shaped pair list, clear/fault consistency, and conditional `1/4097`
   per-trial fraction for admitted 125-bit scalars. The list has at most 496
@@ -181,8 +181,9 @@ Their established fixed-source result is a different domain.
   SHA parity and no-fallback recovery of a three-bit scalar with matching
   query/candidate counts. This is an algorithmic source correspondence,
   not a literal AST proof. The default 32-bit source route and its pinned
-  receipt still use the old variable-width encoding. A 125-bit route with
-  the required trial allocation has not been selected or exercised.
+  receipt still use the old variable-width encoding. The new 125-bit route
+  selects fixed framing; only its small deterministic control-flow fixture
+  has been executed, not a full 125-bit recovery.
 - `Fault66AdaptiveComposition.full_length_adaptive_weighted_budget` proves
   that any fixed finite trial space with conditional failure fraction at most
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
@@ -232,9 +233,9 @@ Their established fixed-source result is a different domain.
   these two charges at `2^-128`. Its exact-name Lean 4.35.0-rc3 audit passes
   at `-M 2048` with standard axioms. This is a bound on an ideal failure
   mass plus sampler exhaustion probability. It does not assert that the
-  present Python/C# sequential-coordinate source or deterministic SHA-256
-  outputs obey the ideal reached-history law; neither host implements this
-  bounded raw-draw scalar sampler yet.
+  deterministic SHA-256 outputs obey the ideal reached-history law. The
+  Python/C# full-width routes now implement this bounded raw-draw sampler;
+  OS uniformity and adaptive freshness remain explicit premises.
 - `Fault66ScalarSamplerChoice` proves that accepted raw labels and the
   ideal trial's `Fin(order−1)` key space correspond exactly, and that every
   accepted key has the same number of first-hit raw tables. Its focused
@@ -332,6 +333,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The alternate Python/C# fault predicates use the Lean-proved injective 66-byte fixed-width encoding, which takes at most two SHA-256 blocks; the default fixed-source predicate retains the old encoding. The source-to-deterministic-host law, full-width candidate selection and actual SHA behavior remain open. |
-| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
+| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; the newly adopted bounded scalar sampler and host control charges still need the same all-path work convention. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-129` bound are checked. Python/C# now sample nonzero base scalars with 256 raw 125-bit draws per candidate, generate prime-order points, and use the Lean-proved injective fixed framing. Lean checks the accepted-key law under uniform raw tables and bounds sampler exhaustion by `2^-129` over every trial. OS entropy and the reached-history independent SHA-output law remain explicit premises. |
+| 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Host routes implemented; full 125-bit recovery not run; Lean source-event and all-path work join open. |

@@ -1,0 +1,67 @@
+"""Exercise the bounded scalar route on a small, controlled source."""
+
+from pathlib import Path
+import subprocess
+
+import pytest
+
+from Python.Set8.elliptic_curve import BASE_POINT, WEIERSTRASS
+from Python.Set8.Solution8_66 import (
+    FULL_WIDTH_BITS,
+    FaultOracle,
+    recover_with_scalar_candidates,
+    sample_nonzero_scalar,
+)
+
+
+def small_route_vector() -> list[str]:
+    point = BASE_POINT
+    three = WEIERSTRASS.scale(point, 3)
+
+    def controlled_fault(left, right) -> bool:
+        return left == right and left == three
+
+    public = WEIERSTRASS.scale(point, 5)
+    result = recover_with_scalar_candidates(
+        FaultOracle(5, 3, fault=controlled_fault),
+        public,
+        raw_draw=lambda bits: 0,
+        trials_per_stage=1,
+    )
+    with pytest.raises(RuntimeError, match="sampler exhausted"):
+        sample_nonzero_scalar(lambda bits: (1 << FULL_WIDTH_BITS) - 1)
+    return [
+        str(result.recovered),
+        str(result.oracle_queries),
+        str(result.candidate_points),
+        str(result.used_offline_fallback),
+        str(sample_nonzero_scalar(lambda bits: 0)),
+        "True",
+    ]
+
+
+def test_bounded_scalar_sampler_rejects_malformed_input() -> None:
+    with pytest.raises(ValueError, match="125-bit"):
+        sample_nonzero_scalar(lambda bits: 1 << bits)
+    with pytest.raises(ValueError, match="positive draw cap"):
+        sample_nonzero_scalar(lambda bits: 0, max_draws=0)
+
+
+def test_bounded_scalar_route_matches_csharp() -> None:
+    root = Path(__file__).resolve().parents[1]
+    project = root / "CSharp" / "Cryptopals.Education.csproj"
+    subprocess.run(
+        ["dotnet", "build", str(project), "-c", "Release", "--no-restore"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
+    binary = root / "CSharp" / "bin" / "Release" / "net10.0" / "Cryptopals.Education.dll"
+    actual = subprocess.run(
+        ["dotnet", str(binary), "--fault66-sampled-candidate"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip().splitlines()
+    assert actual == small_route_vector()

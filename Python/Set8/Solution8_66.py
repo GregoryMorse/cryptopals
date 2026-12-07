@@ -3,6 +3,7 @@
 from collections.abc import Callable
 from dataclasses import dataclass
 from hashlib import sha256
+from secrets import randbits
 
 from Python.Set5.sha256_manual import digest as sha256_manual
 from Python.Set8.ec_bounded_log import add_manual, bounded_log, scale_manual
@@ -13,6 +14,9 @@ SECRET_BITS = 32
 SECRET = 0xD3A5B79D
 FAULT_DENOMINATOR = 64
 MAX_CANDIDATE_X = 1 << 23
+FULL_WIDTH_BITS = 125
+TRIALS_PER_STAGE = 430_080
+RAW_DRAWS_PER_TRIAL = 256
 
 
 def coefficient_trace(scalar: int, bits: int) -> tuple[tuple[int, int], ...]:
@@ -88,6 +92,10 @@ class FaultOracle:
         self.bits = bits
         self.queries = 0
         self.__fault = fault
+
+    @property
+    def fault_model(self) -> Callable[[Point, Point], bool]:
+        return self.__fault
 
     def multiply(self, point: Point) -> bool:
         """Return False when the vulnerable scalar multiplication faults."""
@@ -243,6 +251,78 @@ def recover(
     else:
         raise RuntimeError("public key did not resolve the final scalar bit")
     return FaultAttackResult(recovered, oracle.queries, candidates, public)
+
+
+def sample_nonzero_scalar(
+    raw_draw: Callable[[int], int] = randbits,
+    *,
+    max_draws: int = RAW_DRAWS_PER_TRIAL,
+) -> int:
+    """Use bounded rejection sampling on independent 125-bit raw words.
+
+    The probability certificate assumes each raw word is uniform, including
+    at histories reached after earlier candidate and fault observations.
+    """
+    if max_draws < 1:
+        raise ValueError("scalar sampler needs a positive draw cap")
+    for _ in range(max_draws):
+        raw = raw_draw(FULL_WIDTH_BITS)
+        if not 0 <= raw < 1 << FULL_WIDTH_BITS:
+            raise ValueError("raw scalar draw must be a 125-bit unsigned word")
+        if raw < BASE_ORDER - 1:
+            return raw + 1
+    raise RuntimeError("bounded nonzero-scalar sampler exhausted")
+
+
+def recover_with_scalar_candidates(
+    oracle: FaultOracle,
+    public: Point,
+    *,
+    raw_draw: Callable[[int], int] = randbits,
+    trials_per_stage: int = TRIALS_PER_STAGE,
+) -> FaultAttackResult:
+    """Bound every stage; report exhaustion instead of an unbounded fallback."""
+    if public is None or not WEIERSTRASS.contains(public):
+        raise ValueError("public point must be finite and on the curve")
+    if trials_per_stage < 1:
+        raise ValueError("stage trial cap must be positive")
+    prefix = [1]
+    candidates = 0
+    while len(prefix) < oracle.bits - 1:
+        for _ in range(trials_per_stage):
+            scalar = sample_nonzero_scalar(raw_draw)
+            point = WEIERSTRASS.scale(BASE_POINT, scalar)
+            if point is None:
+                raise ArithmeticError("nonzero base scalar produced infinity")
+            candidates += 1
+            targeted = _discriminating_branch(point, tuple(prefix), oracle.fault_model)
+            if targeted is not None and oracle.multiply(point):
+                prefix.append(1 - targeted)
+                break
+        else:
+            raise RuntimeError("bounded scalar-candidate stage exhausted")
+    prefix_value = 0
+    for bit in prefix:
+        prefix_value = (prefix_value << 1) | bit
+    zero = prefix_value << 1
+    one = zero | 1
+    if WEIERSTRASS.scale(BASE_POINT, zero) == public:
+        recovered = zero
+    elif WEIERSTRASS.scale(BASE_POINT, one) == public:
+        recovered = one
+    else:
+        raise RuntimeError("public key did not resolve the final scalar bit")
+    return FaultAttackResult(recovered, oracle.queries, candidates, public)
+
+
+def solve_full_width(secret: int, *, manual: bool = False) -> FaultAttackResult:
+    """Run the 125-bit, no-fallback candidate route under the stated laws."""
+    fault = deterministic_fault_fixed_manual if manual else deterministic_fault_fixed
+    oracle = FaultOracle(secret, FULL_WIDTH_BITS, fault=fault)
+    public = WEIERSTRASS.scale(BASE_POINT, secret)
+    if public is None:
+        raise ArithmeticError("nonzero base scalar produced infinity")
+    return recover_with_scalar_candidates(oracle, public)
 
 
 def solve(*, manual: bool = False) -> FaultAttackResult:
