@@ -1,0 +1,18 @@
+import Fault66BoundedStageControl
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66BoundedStageControl
+
+#check Cryptopals.Fault66BoundedStageControl.recover_stages_sound
+#check Cryptopals.Fault66BoundedStageControl.recover_stages_complete
+#check Cryptopals.Fault66BoundedStageControl.missing_stage_if_run_missing
+#check Cryptopals.Fault66BoundedStageControl.empty_scan_forces_all_choices_continue
+#check Cryptopals.Fault66BoundedStageControl.full_123_stage_result
+#check Cryptopals.Fault66BoundedStageControl.wrong_or_missing_requires_empty_stage
+#print axioms Cryptopals.Fault66BoundedStageControl.recover_stages_sound
+#print axioms Cryptopals.Fault66BoundedStageControl.missing_stage_if_run_missing
+#print axioms Cryptopals.Fault66BoundedStageControl.empty_scan_forces_all_choices_continue
+#print axioms Cryptopals.Fault66BoundedStageControl.wrong_or_missing_requires_empty_stage
+
+end Cryptopals.AuditFault66BoundedStageControl

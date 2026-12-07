@@ -270,6 +270,18 @@ Their established fixed-source result is a different domain.
   must map Python/C# wrong-or-missing outcomes to the modeled stage/sampler
   events. The joint-choice law requires independent fresh fault outputs at
   reached histories; deterministic SHA-256 alone does not establish it.
+- `Fault66BoundedStageControl` models the bounded per-stage list scan,
+  composes 123 stages, and resolves the final bit against the public point.
+  `wrong_or_missing_requires_empty_stage` proves that, for a canonical
+  125-bit secret and sound accepted observations, a wrong or missing result
+  forces a particular stage's finite scan to return no accepted candidate.
+  `empty_scan_forces_all_choices_continue` then proves every modeled good
+  choice in that candidate list was absent, provided each good choice would
+  yield the classifier/victim observation. Its exact-name Lean 4.35.0-rc3
+  audit passes at `-M 2048` with standard axioms only. The remaining
+  operational bridge maps Python/C# prefix-dependent targets, sampled
+  candidate lists and sampler aborts to this stage model and the
+  `Fault66SourceEventTotal` reached-history events.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
