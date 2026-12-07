@@ -189,6 +189,15 @@ Their established fixed-source result is a different domain.
   a uniform nonzero subgroup scalar and independent fresh six-bit outputs.
   This is a complete adaptive ideal-model theorem, not a law for the current
   deterministic SHA-256 host or its sequential x-coordinate sampler.
+- `Fault66SourceObservationSemantics` proves that clear values on the
+  source-shaped required-pair list make the full group-operation victim run
+  fault-free, and that those clear values plus the designated wrong-branch
+  fault make the classifier return that branch. `Fault66GoodAssignmentSemantics`
+  interprets each counted good six-bit assignment as a Boolean fault
+  function on its actual curve-point pairs and proves the accepted
+  classifier/victim observation recovers the actual bit. Thus the ideal
+  success set has the required deterministic meaning; the host's sampling
+  law and payload serialization remain separate obligations.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -241,7 +250,8 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    to source-shaped curve-point pairs are checked. A generic adaptive
    composition theorems for fixed and history-dependent choice counts are
    checked. The joint scalar/output assignment count, explicit finite
-   success set and full adaptive `2^-128` ideal-model result are checked.
+   success set, good-assignment-to-observation bridge and full adaptive
+   `2^-128` ideal-model result are checked.
    Mapping the current host's sampler and hash outputs to this uniform
    choice law at every reached history remains open.
    Uniform candidate sampling and the independent fresh-output law are model
@@ -272,5 +282,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, clear/fault consistency, exact curve-point-pair assignment count, explicit joint success set and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. The source-to-deterministic-host law, serialized payload injectivity, adopted candidate sampling and actual SHA behavior remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. The source-to-deterministic-host law, serialized payload injectivity, adopted candidate sampling and actual SHA behavior remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
