@@ -9,10 +9,12 @@ internal sealed class FaultOracle
 {
     private readonly BigInteger _secret;
     private readonly bool _manual;
+    public bool FixedFraming { get; }
     public int Queries { get; private set; }
     public int Bits { get; }
 
-    public FaultOracle(BigInteger secret, int bits, bool manual = false)
+    public FaultOracle(BigInteger secret, int bits, bool manual = false,
+        bool fixedFraming = false)
     {
         if (bits < 2 || secret.GetBitLength() != bits ||
             secret >> (bits - 1) != BigInteger.One || secret >= Curves.BaseOrder)
@@ -20,6 +22,7 @@ internal sealed class FaultOracle
         _secret = secret;
         Bits = bits;
         _manual = manual;
+        FixedFraming = fixedFraming;
     }
     public bool Multiply(EcPoint point)
     {
@@ -28,10 +31,10 @@ internal sealed class FaultOracle
         EcPoint? accumulator = point;
         for (int index = Bits - 2; index >= 0; index--)
         {
-            if (Solution8_66.Fault(accumulator, accumulator, _manual)) return false;
+            if (Solution8_66.FaultSelected(accumulator, accumulator, _manual, FixedFraming)) return false;
             accumulator = Curves.Weierstrass.Add(accumulator, accumulator);
             if (((_secret >> index) & 1) == 0) continue;
-            if (Solution8_66.Fault(accumulator, point, _manual)) return false;
+            if (Solution8_66.FaultSelected(accumulator, point, _manual, FixedFraming)) return false;
             accumulator = Curves.Weierstrass.Add(accumulator, point);
         }
         return true;
@@ -44,6 +47,7 @@ internal sealed record FaultAttackResult(BigInteger Recovered, int OracleQueries
 internal static class Solution8_66
 {
     private const int SecretBits = 32, FaultDenominator = 64;
+    private static readonly BigInteger FixedCoordinateLimit = BigInteger.One << 128;
     internal const int MaxCandidateX = 1 << 23;
     internal static readonly BigInteger Secret = 0xD3A5B79D;
     public static (BigInteger Left, BigInteger Right)[] Trace(BigInteger scalar, int bits)
@@ -65,29 +69,81 @@ internal static class Solution8_66
         ulong sample = BinaryPrimitives.ReadUInt64BigEndian(hash);
         return sample % FaultDenominator == 0;
     }
-    private static EcPoint? Advance(EcPoint point, IReadOnlyList<int> prefix, bool manual)
+    private static byte[] EncodeFixedPoint(EcPoint? point)
+    {
+        byte[] encoded = new byte[33];
+        if (point is null) return encoded;
+        BigInteger x = point.Value.X, y = point.Value.Y;
+        if (x < 0 || y < 0 || x >= FixedCoordinateLimit || y >= FixedCoordinateLimit)
+            throw new ArgumentOutOfRangeException(nameof(point),
+                "Fault point coordinates must fit 128 bits.");
+        byte[] xBytes = x.ToByteArray(isUnsigned: true, isBigEndian: true);
+        byte[] yBytes = y.ToByteArray(isUnsigned: true, isBigEndian: true);
+        encoded[0] = 4;
+        xBytes.CopyTo(encoded, 17 - xBytes.Length);
+        yBytes.CopyTo(encoded, 33 - yBytes.Length);
+        return encoded;
+    }
+    internal static byte[] EncodeFaultPairFixed(EcPoint? left, EcPoint? right) =>
+        [.. EncodeFixedPoint(left), .. EncodeFixedPoint(right)];
+    internal static bool FaultFixed(EcPoint? left, EcPoint? right, bool manual = false)
+    {
+        byte[] encoded = EncodeFaultPairFixed(left, right);
+        byte[] hash = manual ? Sha256Manual.Digest(encoded) : SHA256.HashData(encoded);
+        ulong sample = BinaryPrimitives.ReadUInt64BigEndian(hash);
+        return sample % FaultDenominator == 0;
+    }
+    internal static bool FaultSelected(EcPoint? left, EcPoint? right,
+        bool manual, bool fixedFraming) => fixedFraming
+            ? FaultFixed(left, right, manual)
+            : Fault(left, right, manual);
+    internal static string FixedFramingVector()
+    {
+        EcPoint point = Curves.BasePoint;
+        BigInteger smallSecret = 5;
+        EcPoint smallPublic = Curves.Weierstrass.Scale(point, smallSecret)!.Value;
+        FaultAttackResult recovered = Recover(
+            new FaultOracle(smallSecret, 3, fixedFraming: true),
+            smallPublic, maxCandidateX: 5000, offlineFallback: false);
+        if (recovered.Recovered != smallSecret || recovered.UsedOfflineFallback)
+            throw new InvalidOperationException("Fixed framing scalar recovery failed.");
+        return string.Join("\n",
+            Convert.ToHexStringLower(EncodeFaultPairFixed(null, point)),
+            Convert.ToHexStringLower(EncodeFaultPairFixed(point, point)),
+            FaultFixed(null, point).ToString().ToLowerInvariant(),
+            FaultFixed(null, point, manual: true).ToString().ToLowerInvariant(),
+            FaultFixed(point, point).ToString().ToLowerInvariant(),
+            FaultFixed(point, point, manual: true).ToString().ToLowerInvariant(),
+            recovered.Recovered.ToString(),
+            recovered.OracleQueries.ToString(),
+            recovered.CandidatePoints.ToString());
+    }
+    private static EcPoint? Advance(EcPoint point, IReadOnlyList<int> prefix,
+        bool manual, bool fixedFraming)
     {
         EcPoint? accumulator = point;
         for (int position = 1; position < prefix.Count; position++)
         {
-            if (Fault(accumulator, accumulator, manual)) throw new InvalidOperationException();
+            if (FaultSelected(accumulator, accumulator, manual, fixedFraming)) throw new InvalidOperationException();
             accumulator = Curves.Weierstrass.Add(accumulator, accumulator);
             if (prefix[position] == 0) continue;
-            if (Fault(accumulator, point, manual)) throw new InvalidOperationException();
+            if (FaultSelected(accumulator, point, manual, fixedFraming)) throw new InvalidOperationException();
             accumulator = Curves.Weierstrass.Add(accumulator, point);
         }
         return accumulator;
     }
-    private static int? Discriminating(EcPoint point, IReadOnlyList<int> prefix, bool manual)
+    private static int? Discriminating(EcPoint point, IReadOnlyList<int> prefix,
+        bool manual, bool fixedFraming)
     {
         EcPoint? accumulator;
-        try { accumulator = Advance(point, prefix, manual); }
+        try { accumulator = Advance(point, prefix, manual, fixedFraming); }
         catch (InvalidOperationException) { return null; }
-        if (Fault(accumulator, accumulator, manual)) return null;
+        if (FaultSelected(accumulator, accumulator, manual, fixedFraming)) return null;
         EcPoint? doubled = Curves.Weierstrass.Add(accumulator, accumulator);
-        if (Fault(doubled, point, manual)) return null;
+        if (FaultSelected(doubled, point, manual, fixedFraming)) return null;
         EcPoint? one = Curves.Weierstrass.Add(doubled, point);
-        bool zeroFault = Fault(doubled, doubled, manual), oneFault = Fault(one, one, manual);
+        bool zeroFault = FaultSelected(doubled, doubled, manual, fixedFraming),
+            oneFault = FaultSelected(one, one, manual, fixedFraming);
         return zeroFault == oneFault ? null : zeroFault ? 0 : 1;
     }
     public static FaultAttackResult Recover(FaultOracle oracle, EcPoint publicPoint,
@@ -106,7 +162,8 @@ internal static class Solution8_66
             EcPoint? point = Curves.Weierstrass.PointFromX(x % Curves.Field);
             if (point is null) continue;
             candidates++;
-            int? targeted = Discriminating(point.Value, prefix, manual);
+            int? targeted = Discriminating(point.Value, prefix, manual,
+                oracle.FixedFraming);
             if (targeted is null || !oracle.Multiply(point.Value)) continue;
             prefix.Add(1 - targeted.Value);
         }

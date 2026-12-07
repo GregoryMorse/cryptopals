@@ -42,6 +42,32 @@ def deterministic_fault_manual(left: Point, right: Point) -> bool:
     return sample % FAULT_DENOMINATOR == 0
 
 
+def encode_fault_pair_fixed(left: Point, right: Point) -> bytes:
+    """The Lean-verified 66-byte point-pair framing for a full-width route."""
+
+    def point_bytes(point: Point) -> bytes:
+        if point is None:
+            return bytes(33)
+        x, y = point
+        if not (0 <= x < 1 << 128 and 0 <= y < 1 << 128):
+            raise ValueError("fault point coordinates must fit 128 bits")
+        return b"\x04" + x.to_bytes(16, "big") + y.to_bytes(16, "big")
+
+    return point_bytes(left) + point_bytes(right)
+
+
+def deterministic_fault_fixed(left: Point, right: Point) -> bool:
+    encoded = encode_fault_pair_fixed(left, right)
+    sample = int.from_bytes(sha256(encoded).digest()[:8], "big")
+    return sample % FAULT_DENOMINATOR == 0
+
+
+def deterministic_fault_fixed_manual(left: Point, right: Point) -> bool:
+    encoded = encode_fault_pair_fixed(left, right)
+    sample = int.from_bytes(sha256_manual(encoded)[:8], "big")
+    return sample % FAULT_DENOMINATOR == 0
+
+
 class FaultOracle:
     """Victim-held scalar; the attacker sees only the bit width and response."""
 

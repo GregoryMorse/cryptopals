@@ -166,9 +166,18 @@ Their established fixed-source result is a different domain.
   eight-bit bytes preserves injectivity. The resulting 66-byte payload has
   at most two SHA-256 padded blocks. Both exact-name audits pass Lean
   4.35.0-rc3 at `-M 2048` with standard axioms only. This is a mathematically
-  valid replacement encoding; the Python/C# fault predicates have not
-  adopted it. The original fixed-source receipt still describes the old
-  variable-width encoding.
+  valid replacement encoding. Python and C# now expose selectable fixed-
+  framing fault predicates on the same bytes. Each emits 33 zero bytes for
+  infinity; a finite point emits tag `04` followed by two zero-padded,
+  16-byte big-endian coordinates. This is the reverse of Lean's padded
+  base-256 digit lists. Both concatenate left and right point records,
+  then take the first eight SHA-256 digest bytes as a big-endian integer
+  modulo 64. A cross-language fixture checks the bytes, manual/reference
+  SHA parity and no-fallback recovery of a three-bit scalar with matching
+  query/candidate counts. This is an algorithmic source correspondence,
+  not a literal AST proof. The default 32-bit source route and its pinned
+  receipt still use the old variable-width encoding. A 125-bit route with
+  the required trial allocation has not been selected or exercised.
 - `Fault66AdaptiveComposition.full_length_adaptive_weighted_budget` proves
   that any fixed finite trial space with conditional failure fraction at most
   `4096/4097` at **every reached history** meets the 123-stage `2^-128`
@@ -294,5 +303,5 @@ producer is used as a substitute.
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
 | 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the no-fallback x-scan and generator-stream arithmetic cores are joined; host control charges and route adoption remain. |
-| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The ideal joint fraction is at least `1/4097` after bounded cross-candidate input reuse. A new 66-byte fixed-width pair encoding is injective on actual curve-point pairs and takes at most two SHA-256 blocks; source adoption remains open. The source-to-deterministic-host law, adopted candidate sampling and actual SHA behavior remain open. |
+| 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | In progress: the source-shaped pair envelope, exact curve-point-pair assignment count, explicit joint success set, good-assignment-to-classifier/victim observation bridge and full adaptive ideal-model `2^-128` bound are checked. A certified sequential generator supplies all 52,899,840 valid prime-order candidates. The alternate Python/C# fault predicates use the Lean-proved injective 66-byte fixed-width encoding, which takes at most two SHA-256 blocks; the default fixed-source predicate retains the old encoding. The source-to-deterministic-host law, full-width candidate selection and actual SHA behavior remain open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |
