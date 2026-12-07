@@ -1,0 +1,15 @@
+import Fault66AdaptiveComposition
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66AdaptiveComposition
+
+#check Cryptopals.Fault66AdaptiveComposition.adaptive_weighted_failure_bound
+#check Cryptopals.Fault66AdaptiveComposition.adaptive_weighted_budget_at
+#check Cryptopals.Fault66AdaptiveComposition.full_length_adaptive_weighted_budget
+
+#print axioms Cryptopals.Fault66AdaptiveComposition.adaptive_weighted_failure_bound
+#print axioms Cryptopals.Fault66AdaptiveComposition.adaptive_weighted_budget_at
+#print axioms Cryptopals.Fault66AdaptiveComposition.full_length_adaptive_weighted_budget
+
+end Cryptopals.AuditFault66AdaptiveComposition
