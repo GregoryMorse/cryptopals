@@ -25,6 +25,10 @@ stages without fallback (respectively 116,126 and 115,335 candidate points;
 see `benchmarks/fault66-full-width-python.json` and
 `benchmarks/fault66-full-width-csharp.json`). These runs are functional
 evidence, not source-distribution certificates. The dashboard remains **6/7**.
+The indexed-success-to-host-observation Lean bridge now passes too: a stopped
+choice that encodes the actual scalar and fault outputs forces the classifier
+and victim acceptance. Host-to-index trace identification and its
+reached-history law remain the challenge-66 closure gate.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

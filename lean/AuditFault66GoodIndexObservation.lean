@@ -1,0 +1,7 @@
+import Fault66GoodIndexObservation
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66GoodIndexObservation.stopped_index_has_good_assignment
+#print axioms Cryptopals.Fault66GoodIndexObservation.good_assignment_forces_accepted_observation
+#print axioms Cryptopals.Fault66GoodIndexObservation.indexed_stop_forces_host_acceptance

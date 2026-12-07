@@ -388,6 +388,16 @@ control-flow review alone.
   classifier/victim observation recovers the actual bit. Thus the ideal
   success set has the required deterministic meaning; the host's sampling
   law and payload serialization remain separate obligations.
+- `Fault66GoodIndexObservation.indexed_stop_forces_host_acceptance` now opens
+  the *indexed* counted success set. If an index encodes the sampled scalar
+  and the host's actual six-bit pair outputs, a stopped index has a fresh
+  scalar and forces the classifier target plus a fault-free victim call.
+  The theorem assumes the Boolean fault predicate agrees with those six-bit
+  outputs on the queried pairs; it does not assume their distribution.
+  Its exact-name Lean 4.35.0-rc3 audit passes at `-M 2048` with standard
+  axioms only. The remaining coverage step is to identify every consumed
+  Python/C# candidate with such an index at its reached history. The
+  reached-history source law is still a separate premise.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
