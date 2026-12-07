@@ -19,6 +19,21 @@ independent unsolved challenges. The qualifications matter: 60 uses an explicit
 uniform-function hypothesis, while 61 and 62 close their fixed source routes.
 The next mathematical result target is 66 alone. Do not count another 66
 component receipt as a closed result.
+
+For challenge 66, work the remaining gates in this order and report a gate
+only when its acceptance test passes:
+
+| Order | Gate | Acceptance test |
+| ---: | --- | --- |
+| 1 | Unambiguous pair input | The selected Python/C# route uses the same framed point-pair encoding, and Lean proves that distinct admitted curve-point pairs have distinct encoded inputs. Keep the existing fixed 32-bit receipt tied to its original encoding. |
+| 2 | Full host work | One specified bit-work convention includes point construction, SHA-256, curve arithmetic, loop control and every terminal path for the selected bounded full-width route. |
+| 3 | Source law | State the exact reached-history distribution premise for candidate selection and fault outputs, or prove it for an adopted randomized source. The checked ideal-model count alone does not establish a law for sequential coordinates and fixed SHA-256. |
+| 4 | Full-width adoption and join | Both Python and C# execute the same 125-bit route; Lean joins the accepted-witness result, the source law, exhaustion allocation and full work cap. The resulting per-challenge wrong-or-missing probability is at most `2^-128` under every stated premise. |
+
+The ordered result count stays **6/7** until gate 4 passes. The 15 historical
+F-round headers are not the progress counter. The separate wider audit still
+has mathematical rows 47, 48 and 57 open.
+
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is
 algorithmic. Challenge 61 now has a Lean-checked deterministic
