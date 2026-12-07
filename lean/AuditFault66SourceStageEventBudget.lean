@@ -1,0 +1,11 @@
+import Fault66SourceStageEventBudget
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66SourceStageEventBudget
+
+#check Cryptopals.Fault66SourceStageEventBudget.one_stage_at_most_allocated_share
+#check Cryptopals.Fault66SourceStageEventBudget.all_stage_exhaustions_at_most_half
+#print axioms Cryptopals.Fault66SourceStageEventBudget.all_stage_exhaustions_at_most_half
+
+end Cryptopals.AuditFault66SourceStageEventBudget

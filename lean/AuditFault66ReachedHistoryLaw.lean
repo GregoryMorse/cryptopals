@@ -1,0 +1,11 @@
+import Fault66ReachedHistoryLaw
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66ReachedHistoryLaw
+
+#check Cryptopals.Fault66ReachedHistoryLaw.failure_mass_nonneg
+#check Cryptopals.Fault66ReachedHistoryLaw.continued_failure_le_mass
+#print axioms Cryptopals.Fault66ReachedHistoryLaw.continued_failure_le_mass
+
+end Cryptopals.AuditFault66ReachedHistoryLaw

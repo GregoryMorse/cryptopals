@@ -255,6 +255,21 @@ Their established fixed-source result is a different domain.
   accepted key has the same number of first-hit raw tables. Its focused
   `-M 2048` axiom audit passes. The host entropy and independent fault-output
   premises remain necessary for the complete joint-choice law.
+- `Fault66ReachedHistoryLaw.continued_failure_le_mass` proves a genuine
+  event bound from a local premise: each child reached-history event has at
+  most one uniform share of its parent event's probability. The recursive
+  continuation event is then bounded by the existing adaptive
+  `failureMass`; the theorem does not assume the final result bound.
+  `Fault66SourceStageEventBudget` specializes this to 123 potentially
+  different source-shaped stages and bounds their exhaustion-event union by
+  `2^-129`. `Fault66SourceEventTotal.wrong_or_missing_at_most_target`
+  combines that event with bounded scalar-sampler exhaustion at `2^-128`,
+  under explicit local joint-choice, uniform raw-table and operational
+  failure-coverage premises. All three exact-name Lean 4.35.0-rc3 audits
+  pass at `-M 2048` with standard axioms only. The remaining coverage proof
+  must map Python/C# wrong-or-missing outcomes to the modeled stage/sampler
+  events. The joint-choice law requires independent fresh fault outputs at
+  reached histories; deterministic SHA-256 alone does not establish it.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
@@ -316,26 +331,28 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    to source-shaped curve-point pairs are checked. A generic adaptive
    composition theorems for fixed and history-dependent choice counts are
    checked. The joint scalar/output assignment count, explicit finite
-   success set, good-assignment-to-observation bridge and full adaptive
-   `2^-128` ideal-model result are checked.
-   Mapping the current host's sampler and hash outputs to this uniform
-   choice law at every reached history remains open.
-   Uniform candidate sampling and the independent fresh-output law are model
-   premises, not facts about deterministic SHA-256 or the current hosts.
+   success set, good-assignment-to-observation bridge and event-level
+   `2^-128` theorem under explicit local choice, raw-table and coverage
+   premises are checked. Mapping the host's on-demand OS draws and SHA
+   outputs to those laws at every reached history, and proving operational
+   failure coverage, remain open. The independent fresh-output law is not a
+   fact about deterministic SHA-256.
 2. Derive a practical all-outcomes bit-work price. The no-fallback manual
    arithmetic core now has a joined cap, including a point-guard allowance
    and both terminal paths. Remaining work includes an exact source-route
    correspondence and outer host iteration/allocation/exception charges.
-   A second audited core cap covers the generator stream and removes the
-   Tonelli lift price entirely.
+   A second audited core cap covers the generator stream. The adopted
+   random-scalar route has its own audited all-path arithmetic cap below
+   `2^63` bit-position units.
    A full-width route with the offline fallback **disabled** can include
    exhaustion in the `2^-128` failure event and keep finite work; this
    depends on establishing the missing reached-history source law. The
    existing 125-bit offline fallback is exact but has an infeasible
    `2^62`-entry worst-case table.
-3. Join the established 123-stage output theorem, the chosen law, the work
-   price and the corresponding Python/C# source domain. The current hosts
-   have not adopted a 125-bit run or the larger conditional budget.
+3. Join the established 123-stage output theorem, source-event coverage,
+   chosen distribution laws and work price to the Python/C# 125-bit source
+   domain. Both hosts expose the larger bounded route; a complete 125-bit
+   recovery has not been run or checked.
 
 The 125-bit result remains open until these steps are proved on the same
 domain. No inference from the fixed 32-bit fixture or an unrelated signed

@@ -27,8 +27,8 @@ only when its acceptance test passes:
 | ---: | --- | --- | --- |
 | 1 | Unambiguous pair input | Done for selectable fixed-framing route | Python/C# use the same 66-byte point-pair encoding; Lean proves it injective for all challenge-curve pairs and bounds SHA padding by two blocks. The original fixed 32-bit receipt remains tied to its old encoding. Cross-language bytes, SHA routes and small no-fallback recovery agree. |
 | 2 | Full host work | Mathematical arithmetic cap done; host accounting open | Lean joins bounded scalar sampling, full base-point scalar multiplication per accepted candidate, fixed-framing hashes, curve additions, membership checks and final comparisons on every terminal path. The stated arithmetic cap is 6,803,420,073,274,370,555 bit-position units (`<2^63`) under explicit source-trace bounds. OS RNG internals and runtime allocation/exception dispatch are outside this model; exact host-to-trace correspondence remains to be established. |
-| 3 | Source law | In progress | Python/C# now sample nonzero base scalars from at most 256 raw 125-bit words per candidate, with 430,080 candidates per stage. Lean proves accepted keys equiprobable under uniform raw tables and bounds sampler exhaustion. The reached-history entropy and independent fault-output laws remain explicit premises; deterministic SHA-256 does not prove them. |
-| 4 | Full-width adoption and join | Host route adopted; proof join open | Both Python and C# expose a 125-bit, no-fallback route with fixed framing. Small cross-language control-flow and sampler-exhaustion fixtures pass. A full 125-bit run and Lean join of the source-event law, accepted-witness result, exhaustion allocation and all-path work cap remain. |
+| 3 | Source law | Event theorem checked; host law open | Python/C# sample nonzero base scalars from at most 256 raw 125-bit words per candidate, with 430,080 candidates per stage. Lean proves the reached-history uniform-share law implies an event bound for each stage and all 123 stages. The OS raw-table law and independent SHA-output law remain explicit premises; deterministic SHA-256 does not establish them. |
+| 4 | Full-width adoption and join | Conditional event join checked; host coverage open | Both Python and C# expose a 125-bit, no-fallback route with fixed framing. Lean proves the wrong-or-missing event is at most `2^-128` under the local choice law, uniform raw-table law and an operational coverage premise mapping host failures into stage or sampler exhaustion. The latter premise and a complete 125-bit run remain unverified. Small cross-language fixtures pass. |
 
 The ordered result count stays **6/7** until gate 4 passes. The 15 historical
 F-round headers are not the progress counter. The separate wider audit still
@@ -98,7 +98,7 @@ See `GCM63_SOURCE_CORRESPONDENCE.md` and the whole-run proof receipt.
 | 4 | 60 | Closed conditionally | The computed manual client, complete wrong-or-missing event and all-outcomes work vector are joined. The finite uniform-function model proves the 2^-128 bound; deterministic source KDF/MAC laws remain explicit hypotheses for host use. |
 | 5 | 62 | Closed for fixed source | Python/C# `solve` builds one deterministic 20-signature fixture. The exact numerical certificate proves 9,966 source LLL iterations, 15,417 emitted operations and row-one exposure. `ConcreteChallenge62WholeMath.fixed_result` proves the integer identities and public-checked extraction; `fixed_bad_empty` and `fixed_failure_zero` give zero failure for that fixed source. Fresh independent datasets remain an unproved, unadopted extension and are not used to close this row. |
 | 6 | 61 | Closed for fixed source | `ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps` joins the pinned ECDSA/RSA result, empty bad event and both numerical caps. Separate exact-name audits bound every source component; `ConcreteChallenge61WorkCapJoin` checks their sum at 2,499,501,610,322 specified bit positions for Python and 2,702,503,610,322 for C#. The call inventory and 128 point-membership/1,000 fixed-administration slots are documented in `KEY_SELECTION61_MATH_WORK.md`; source correspondence is algorithmic, not literal AST verification. The all-import theorem exceeded 4 GiB, so separate component audits are the verification boundary. Both host manual/reference routes agree. The generated-prime variant is a separate extension. |
-| 7 | 66 | Open; fixed-framing route and ideal failure allocation checked | Full-width output is checked under an accepted-witness schedule. The old `1/512` inference is invalid; the conditional allocation uses 52,899,840 trials. Lean proves an adaptive source-shaped ideal failure mass at most `2^-129`, a 256-draw uniform scalar-sampler exhaustion bound across every allocated request at most `2^-129`, and their sum at most `2^-128`. These are explicit ideal/uniform-law results, not a law for the current host's sequential coordinates and deterministic SHA-256. The selectable Python/C# fixed-framing route agrees on bytes and hash values; Lean proves its payload injective and at most two SHA-256 blocks. Full-width host adoption, the reached-history source/output laws and all-path host work remain open. See [the full-width math gate](FAULT66_FULL_WIDTH_MATH.md). |
+| 7 | 66 | Open; conditional source-event and work theorems checked | Python/C# expose the bounded 125-bit route with fixed framing. Lean proves that local reached-history choice laws imply a 123-stage exhaustion event of at most `2^-129`; uniform 256-draw raw tables give sampler exhaustion at most `2^-129`. `Fault66SourceEventTotal.wrong_or_missing_at_most_target` joins these into the actual wrong-or-missing event bound `2^-128` under explicit choice-law, raw-table-law and host-failure-coverage premises. A separate all-terminal-path arithmetic model is below `2^63` bit-position units. Deterministic SHA-256 does not itself prove the required independent-output law, the Python/C# failure-coverage premise has not been discharged, and a complete 125-bit run remains unverified. See [the full-width math gate](FAULT66_FULL_WIDTH_MATH.md). |
 
 For 66, the source-shaped classifier/victim pair list, clear/fault
 consistency, `496`-pair envelope and exact assignment count on the actual
@@ -109,8 +109,10 @@ allocation. The joint scalar/output ideal choice count and explicit success
 set now give a full adaptive `2^-129` theorem on source-shaped ideal frames.
 A separate uniform 256-draw scalar-sampler exhaustion theorem costs at most
 `2^-129` over every allocated trial; the Lean-checked sum is at most
-`2^-128`. The next mathematical milestone is to map an adopted host sampler
-and hash-output law to those choices. The
+`2^-128`. The new event-level theorem obtains that bound for an explicit
+wrong-or-missing event under local reached-history, raw-table and failure-
+coverage premises. The next milestone is to establish those premises for
+the adopted host route. The
 uniform-random-scalar collision/counting theorem addresses cross-candidate
 reuse, but it does not assert a SHA-256 law. A Lean-checked coordinate-tuple
 counterexample shows that the current variable-width, zero-separated fault
@@ -118,7 +120,7 @@ payload is not generically injective; curve-restricted injectivity or an
 unambiguous source encoding was necessary; the selectable fixed-framing
 Python/C# route now has a Lean-proved injective encoding. The theorem does not
 describe the current x-scan source. Deterministic SHA-256 must remain a named
-hypothesis unless proved for the actual source. Python/C# route adoption and
+hypothesis unless proved for the actual source. Full-run validation and
 release packaging are separate follow-on work.
 
 This checkpoint counts **whole challenge results**, not component theorem receipts.

@@ -1,0 +1,10 @@
+import Fault66SourceEventTotal
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66SourceEventTotal
+
+#check Cryptopals.Fault66SourceEventTotal.wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66SourceEventTotal.wrong_or_missing_at_most_target
+
+end Cryptopals.AuditFault66SourceEventTotal
