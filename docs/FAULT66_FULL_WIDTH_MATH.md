@@ -53,6 +53,23 @@ Their established fixed-source result is a different domain.
   a manual arithmetic route. Python and C# currently call their shared
   reference addition methods in `Recover`, including when the `manual`
   option is selected, so adopting and testing this route is still open.
+- `Fault66PointLiftNonresidue.two_euler_nonresidue` kernel-checks that 2 is a
+  quadratic nonresidue in this field, and `one_attempt_finds_nonresidue`
+  certifies the one-candidate Tonelli scan. `Fault66PointLiftWork.raw_rhs_size`
+  bounds the signed source cubic to 388 bits after coordinate reduction.
+  `full_width_point_lift_scan_cost` prices every attempted coordinate,
+  including ones that do not lift, using the existing Tonelli work model
+  with a one-attempt nonresidue budget. The generic correctness theorem for
+  the integer point lift still uses a much larger sufficient budget; its
+  one-attempt specialization has not yet been joined to this certificate.
+- `Fault66FinalPointWork.setup_and_final_cost_le` prices one manual public
+  scalar multiplication and both possible final candidate checks at 125
+  scalar bits. `Fault66FullWidthScanWorkJoin.full_width_candidate_scan_work`
+  joins the point-lift, SHA-256 and affine-addition arithmetic subtotals for
+  all x coordinates, with candidate points no more numerous than inspected
+  coordinates. It intentionally excludes outer host control, point guards,
+  final checks and offline completion; the final-check price is separately
+  audited.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
@@ -92,12 +109,15 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    or adopt an explicit source model with a justified conditional law. The
    law must include point availability, classifier acceptance and the full
    no-fault observation. A marginal fault rate is insufficient.
-2. Derive a practical bit-work price for the complete candidate scan.
-   Fault-hash and curve-addition **call counts**, encoding length, SHA-256
-   block/round counts, a source-shaped manual SHA-256 price and a manual
-   affine-addition price are checked. The remaining price must charge point
-   construction, final point checks, and all exhausted paths. The current 125-bit offline
-   fallback is exact but has an infeasible worst-case table.
+2. Derive a practical all-outcomes bit-work price. The candidate scan's
+   manual arithmetic subtotal is joined, and setup/final scalar checks have
+   a separate price. Remaining work includes the outer coordinate/point
+   guards, the no-witness outcome and an exact source-route correspondence.
+   A full-width route with the offline fallback **disabled** can include
+   exhaustion in the `2^-128` failure event and keep finite work; this
+   depends on establishing the missing reached-history source law. The
+   existing 125-bit offline fallback is exact but has an infeasible
+   `2^62`-entry worst-case table.
 3. Join the established 123-stage output theorem, the chosen law, the work
    price and the corresponding Python/C# source domain. The current hosts
    have not adopted a 125-bit run or the larger conditional budget.
@@ -112,6 +132,6 @@ producer is used as a substitute.
 | ---: | --- | --- |
 | 1 | Correct the old `1/512` inference and exhibit an exact conditional `2^-128` allocation | Done; the latter assumes a `1/4096` reached-history hazard. |
 | 2 | Count every candidate's fault-hash/curve-add calls and bound encoded SHA-256 blocks | Done under the source loop's prefix and coordinate limits. |
-| 3 | Price point construction, hashing, curve operations and the exhaustion fallback in one specified bit-work convention | In progress: manual SHA-256 and affine addition are checked; point lift, final check and exhaustion remain open. |
+| 3 | Price point construction, hashing, curve operations and every terminal path in one specified bit-work convention | In progress: the complete candidate-scan arithmetic subtotal and separate setup/final scalar prices are checked. Outer guards, the no-witness exit and source-route adoption remain. |
 | 4 | Establish the actual source's reached-history success law, including point availability and no-fault acceptance | Open. |
 | 5 | Join the full-width result, law and work to adopted Python/C# full-width routes | Open. |

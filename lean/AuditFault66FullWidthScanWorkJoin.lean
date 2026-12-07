@@ -1,0 +1,6 @@
+import Fault66FullWidthScanWorkJoin
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FullWidthScanWorkJoin.full_width_candidate_scan_work

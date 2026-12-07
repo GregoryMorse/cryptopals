@@ -1,0 +1,8 @@
+import Fault66PointLiftNonresidue
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66PointLiftNonresidue.field_mod_eight
+#print axioms Cryptopals.Fault66PointLiftNonresidue.two_euler_nonresidue
+#print axioms Cryptopals.Fault66PointLiftNonresidue.one_attempt_finds_nonresidue

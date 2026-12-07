@@ -1,0 +1,9 @@
+import Fault66PointLiftWork
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66PointLiftWork.raw_rhs_size
+#print axioms Cryptopals.Fault66PointLiftWork.one_attempt_root_work
+#print axioms Cryptopals.Fault66PointLiftWork.point_lift_cost_le
+#print axioms Cryptopals.Fault66PointLiftWork.full_width_point_lift_scan_cost
