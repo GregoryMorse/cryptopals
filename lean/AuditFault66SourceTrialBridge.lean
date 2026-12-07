@@ -1,0 +1,22 @@
+import Fault66SourceTrialBridge
+
+set_option autoImplicit false
+
+namespace Cryptopals.AuditFault66SourceTrialBridge
+
+#check Cryptopals.Fault66IndexedSourceHazard.include_good_injective
+#check Cryptopals.Fault66IndexedSourceHazard.good_indices_card
+#check Cryptopals.Fault66IndexedSourceHazard.indexed_source_hazard
+#check Cryptopals.Fault66AbstractTrialTree.reached_history_hazard
+#check Cryptopals.Fault66AbstractTrialTree.full_length_budget
+#check Cryptopals.Fault66SourceTrialBridge.sourceTrial
+#check Cryptopals.Fault66SourceTrialBridge.full_length_source_ideal_budget
+
+#print axioms Cryptopals.Fault66IndexedSourceHazard.include_good_injective
+#print axioms Cryptopals.Fault66IndexedSourceHazard.good_indices_card
+#print axioms Cryptopals.Fault66IndexedSourceHazard.indexed_source_hazard
+#print axioms Cryptopals.Fault66AbstractTrialTree.reached_history_hazard
+#print axioms Cryptopals.Fault66AbstractTrialTree.full_length_budget
+#print axioms Cryptopals.Fault66SourceTrialBridge.full_length_source_ideal_budget
+
+end Cryptopals.AuditFault66SourceTrialBridge
