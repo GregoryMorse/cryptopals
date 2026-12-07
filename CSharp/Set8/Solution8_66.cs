@@ -271,15 +271,32 @@ internal static class Solution8_66
         bool controlledFault(EcPoint? left, EcPoint? right) =>
             left == right && left == three;
         EcPoint publicPoint = Curves.Weierstrass.Scale(point, 5)!.Value;
+        int earlyDraws = 0;
         FaultAttackResult recovered = RecoverWithScalarCandidates(
             new FaultOracle(5, 3, fault: controlledFault), publicPoint,
-            rawDraw: () => BigInteger.Zero, trialsPerStage: 1);
+            rawDraw: () => { earlyDraws++; return BigInteger.Zero; },
+            trialsPerStage: 3);
+        int exhaustedDraws = 0;
+        bool stageExhausted = false;
+        try
+        {
+            RecoverWithScalarCandidates(
+                new FaultOracle(5, 3, fault: (_, _) => false), publicPoint,
+                rawDraw: () => { exhaustedDraws++; return BigInteger.Zero; },
+                trialsPerStage: 2);
+        }
+        catch (InvalidOperationException error) when
+            (error.Message == "Bounded scalar-candidate stage exhausted.")
+        {
+            stageExhausted = true;
+        }
         bool exhausted = false;
         try { SampleNonzeroScalar(() => (BigInteger.One << FullWidthBits) - 1); }
         catch (InvalidOperationException) { exhausted = true; }
         return string.Join("\n", recovered.Recovered, recovered.OracleQueries,
             recovered.CandidatePoints, recovered.UsedOfflineFallback,
-            SampleNonzeroScalar(() => BigInteger.Zero), exhausted);
+            SampleNonzeroScalar(() => BigInteger.Zero), exhausted,
+            earlyDraws, exhaustedDraws, stageExhausted);
     }
 
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,

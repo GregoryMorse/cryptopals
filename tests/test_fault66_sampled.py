@@ -22,20 +22,49 @@ def small_route_vector() -> list[str]:
         return left == right and left == three
 
     public = WEIERSTRASS.scale(point, 5)
+    early_draws = 0
+
+    def early_draw(bits: int) -> int:
+        nonlocal early_draws
+        early_draws += 1
+        return 0
+
     result = recover_with_scalar_candidates(
         FaultOracle(5, 3, fault=controlled_fault),
         public,
-        raw_draw=lambda bits: 0,
-        trials_per_stage=1,
+        raw_draw=early_draw,
+        trials_per_stage=3,
     )
+    exhausted_draws = 0
+
+    def exhausted_draw(bits: int) -> int:
+        nonlocal exhausted_draws
+        exhausted_draws += 1
+        return 0
+
+    with pytest.raises(RuntimeError, match="stage exhausted"):
+        recover_with_scalar_candidates(
+            FaultOracle(5, 3, fault=lambda left, right: False),
+            public,
+            raw_draw=exhausted_draw,
+            trials_per_stage=2,
+        )
     with pytest.raises(RuntimeError, match="sampler exhausted"):
         sample_nonzero_scalar(lambda bits: (1 << FULL_WIDTH_BITS) - 1)
+    assert result.recovered == 5
+    assert result.candidate_points == 1
+    assert result.used_offline_fallback is False
+    assert early_draws == 1
+    assert exhausted_draws == 2
     return [
         str(result.recovered),
         str(result.oracle_queries),
         str(result.candidate_points),
         str(result.used_offline_fallback),
         str(sample_nonzero_scalar(lambda bits: 0)),
+        "True",
+        str(early_draws),
+        str(exhausted_draws),
         "True",
     ]
 

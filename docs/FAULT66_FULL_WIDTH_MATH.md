@@ -326,6 +326,37 @@ The seven-result dashboard is **6/7**; only this full-width result is open.
   `-M 2048` with standard axioms only. This closes the lazy-versus-eager
   mathematical mismatch, but host-to-tape correspondence and the source
   distribution laws remain open.
+
+## Python/C# bounded-loop correspondence
+
+The selectable full-width entry points are
+`Python/Set8/Solution8_66.py::solve_full_width` and
+`CSharp/Set8/Solution8_66.cs::SolveFullWidth`. Both admit a canonical
+125-bit scalar below the base-point order and pass a fixed-framing fault
+predicate to a victim that keeps the scalar private. Their bounded candidate
+loops have the same control shape:
+
+| Source step | Python | C# | Mathematical interpretation |
+| --- | --- | --- | --- |
+| Raw scalar | `sample_nonzero_scalar` tries at most 256 unsigned 125-bit words and returns the first admitted word plus one. | `SampleNonzeroScalar` uses the same bound and rejection rule; its default provider masks a 16-byte word to 125 bits. | A nonzero scalar below the base-point order or a sampler-exhaustion event. Uniformity remains an OS-provider premise. |
+| Candidate | `WEIERSTRASS.scale(BASE_POINT, scalar)` | `Curves.Weierstrass.Scale(Curves.BasePoint, scalar)` | A point in the base-point subgroup. The non-infinity result uses the admitted scalar range and curve-order theorem. |
+| Stage | The `for` loop makes at most `TRIALS_PER_STAGE = 430_080` candidates. Only an identified branch with a fault-free victim call appends its complement and breaks. | The `for` loop has the same cap, acceptance test, complement, and break. | The bounded `scan` result; a successful consumed prefix ignores the unread tape by `Fault66LazyCandidateScan`. |
+| Exhaustion | Sampler or stage exhaustion raises `RuntimeError`. | The corresponding paths raise `InvalidOperationException`. | Either exception is a missing result. Invalid caller inputs and platform/library failures are outside the admitted mathematical route. |
+| Final bit | Compare the two completions of the 124-bit prefix with the public point. | The same two public-point comparisons. | `finalBitFromPublic` after 123 recovered stages. |
+
+The focused cross-language fixture `tests/test_fault66_sampled.py` passed
+(`2 passed`) after checking one draw for an early success, exactly two draws
+for a failed two-trial stage, the named stage-exhaustion exception, bounded
+sampler exhaustion, and no offline fallback. This is a controlled three-bit
+fixture; it does not validate a complete 125-bit run or the SHA-output law.
+
+The control-flow review and lazy/eager theorem settle the early-stop and
+stage-cap shape. The remaining source-to-tape proof must identify each
+consumed scalar and its fixed-framed SHA outputs with one indexed
+`FullChoice` assignment at the reached history, including reused point-pair
+inputs. Its conditional distribution law must then be justified or retained
+as an explicit hypothesis. No full-width result is accepted on this
+control-flow review alone.
 - `Fault66SourceObservationSemantics` proves that clear values on the
   source-shaped required-pair list make the full group-operation victim run
   fault-free, and that those clear values plus the designated wrong-branch
