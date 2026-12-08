@@ -1,0 +1,25 @@
+{
+  "scope": "F07 exact interval-list refinement after an accepted selector hit",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSingletonRefine47": 0,
+    "AuditPaddingSingletonRefine47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSingletonRefine47.refine_one_singleton",
+    "Cryptopals.PaddingSingletonRefine47.refine_separated_pair"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For a nonnegative singleton message, positive multiplier and width with 3b<=modulus, an accepted prefix predicate makes the actual refineOne list equal the original singleton, including the quotient search. For the separated pair 2b+1 and 2b+3 and each shared-hit multiplier 1+128j with 3+384j<b, the actual sort-and-merge refine returns exactly the same ordered two-singleton list.",
+  "limits": [
+    "The two-point state is an explicit state; reachability from the initial challenge state and the two-prime RSA modulus domain are not proved.",
+    "This exact list equality joins one-step executable choices across consecutive stages, but a theorem about the recursive controller's shared remaining budget has not yet been checked.",
+    "It is a negative example for rank-only progress reasoning, not a practical full-result convergence or wrong-or-missing probability bound. F07 remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSingletonRefine47.lean": "a65b72d7d195cfe4613090a75fffdac98bb33a54b6c21cc5ea1847a384ec0399",
+    "lean/AuditPaddingSingletonRefine47.lean": "a09abdb29cf69812a36dfc5c4cf6a736d0ac9641b6139dd62b0113d3c204d01a"
+  }
+}

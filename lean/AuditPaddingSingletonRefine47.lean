@@ -1,0 +1,4 @@
+import PaddingSingletonRefine47
+
+#print axioms Cryptopals.PaddingSingletonRefine47.refine_one_singleton
+#print axioms Cryptopals.PaddingSingletonRefine47.refine_separated_pair
