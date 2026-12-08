@@ -11,13 +11,15 @@
     "Cryptopals.PaddingFastSourceRun47.compact_next_state_eq_source",
     "Cryptopals.PaddingFastSourceRun47.compact_run_state_answer_calls",
     "Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_calls",
-    "Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_fuel"
+    "Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_fuel",
+    "Cryptopals.PaddingFastSourceRun47.compact_run_recovers",
+    "Cryptopals.PaddingFastSourceRun47.compact_run_wrong_or_none_iff"
   ],
   "axioms": {
     "compact_next_state_eq_source": ["propext"],
     "otherTheorems": ["propext", "Classical.choice", "Quot.sound"]
   },
-  "result": "For every valid StateDomain with positive b and modulus, executable compactRun uses compactChoose across the adaptive source controller. It returns exactly the original PaddingSourceController.run final state, answer and total oracle-call count, while omitting the historical Band lists. The proof uses the existing domain-preserving interval refinement on each reached next state. For actual total oracle calls C and caller budget Q, its exact Euclidean quotient-range count is at most C*((3*b.toNat).size+1) and at most Q*((3*b.toNat).size+1). Each range count invokes four fast Euclidean floor sums.",
+  "result": "For every valid StateDomain with positive b and modulus, executable compactRun uses compactChoose across the adaptive source controller. It returns exactly the original PaddingSourceController.run final state, answer and total oracle-call count, while omitting the historical Band lists. The proof uses the existing domain-preserving interval refinement on each reached next state. For actual total oracle calls C and caller budget Q, its exact Euclidean quotient-range count is at most C*((3*b.toNat).size+1) and at most Q*((3*b.toNat).size+1). Each range count invokes four fast Euclidean floor sums. Under the existing honest-oracle premise, every returned value is the message and wrong-or-missing is exactly no answer.",
   "limits": [
     "The theorem does not equate complete query transcripts, recorded Steps, pending bands or invalid/geometry flags; only final state, answer and total calls are projected.",
     "The original run and Python/C# host code still use the transcript-building selector. Host adoption and refinement remain open.",
@@ -25,7 +27,7 @@
     "The host random-byte source law, end-to-end failure allocation and complete 47-48 result remain open."
   ],
   "sourceSha256": {
-    "lean/PaddingFastSourceRun47.lean": "1fdc3c9506523afa37a9d3d0a80245760495d4d4843976f0a17d58b1b3cac957",
-    "lean/AuditPaddingFastSourceRun47.lean": "046fa48c99f381ca1290cfa2c7da54fed7c430155846a0de5918b14074891f77"
+    "lean/PaddingFastSourceRun47.lean": "fa7cd51329da6cf669989c4d22f0341cb022e35606dcd22fe3097950d027b115",
+    "lean/AuditPaddingFastSourceRun47.lean": "3aa806ec6bc103836b377674b6de9749f26602e14acf3b1ee77d4adc23506934"
   }
 }

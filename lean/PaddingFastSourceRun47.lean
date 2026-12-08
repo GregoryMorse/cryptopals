@@ -6,6 +6,7 @@ set_option Elab.async false
 namespace Cryptopals.PaddingFastSourceRun47
 
 open Cryptopals.PaddingOracleSourceTrace
+open Cryptopals.PaddingIntervals
 open Cryptopals.PaddingSourceController
 open Cryptopals.PaddingFastSourceSingle47
 open Cryptopals.PaddingFastSourceChoice47
@@ -192,5 +193,41 @@ theorem compact_run_range_counts_le_fuel (oracle : Int → Bool) (modulus b : In
   rw [same] at charged
   have scaled := Nat.mul_le_mul_right ((3 * b.toNat).size + 1) within
   omega
+
+/-- A returned value in the compact route is the original message under the
+    same source oracle relation used by the source controller. -/
+theorem compact_run_recovers (oracle : Int → Bool)
+    (message value modulus b : Int) (state : State) (fuel : Nat)
+    (messageNonnegative : 0 ≤ message) (positiveModulus : 0 < modulus)
+    (positiveB : 0 < b) (width : 3 * b ≤ modulus)
+    (domain : StateDomain b state)
+    (inside : Cryptopals.PaddingOracleHistory.ContainsAny state.intervals message)
+    (honest : ∀ multiplier, oracle multiplier = true ↔
+      PrefixAccepted (message * multiplier) modulus b)
+    (found : (compactRun oracle modulus b state fuel).answer = some value) :
+    message = value := by
+  have same := (compact_run_state_answer_calls oracle modulus b state fuel
+    positiveB positiveModulus domain).2.1
+  rw [same] at found
+  exact run_recovers oracle message value modulus b state fuel
+    messageNonnegative positiveModulus positiveB width inside honest found
+
+/-- Under an honest oracle, wrong-or-missing is exactly no answer for the
+    compact route. This transports the existing source soundness theorem. -/
+theorem compact_run_wrong_or_none_iff (oracle : Int → Bool)
+    (message modulus b : Int) (state : State) (fuel : Nat)
+    (messageNonnegative : 0 ≤ message) (positiveModulus : 0 < modulus)
+    (positiveB : 0 < b) (width : 3 * b ≤ modulus)
+    (domain : StateDomain b state)
+    (inside : Cryptopals.PaddingOracleHistory.ContainsAny state.intervals message)
+    (honest : ∀ multiplier, oracle multiplier = true ↔
+      PrefixAccepted (message * multiplier) modulus b) :
+    (compactRun oracle modulus b state fuel).answer ≠ some message ↔
+      (compactRun oracle modulus b state fuel).answer = none := by
+  have same := (compact_run_state_answer_calls oracle modulus b state fuel
+    positiveB positiveModulus domain).2.1
+  rw [same]
+  exact run_wrong_or_none_iff oracle message modulus b state fuel
+    messageNonnegative positiveModulus positiveB width inside honest
 
 end Cryptopals.PaddingFastSourceRun47

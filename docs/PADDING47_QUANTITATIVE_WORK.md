@@ -224,6 +224,11 @@ routes still construct the old transcript. Full transcript refinement,
 host adoption, big-integer bit cost and a bounded path to terminal recovery
 remain open.
 
+The compact run also inherits the source controller's honest-oracle soundness:
+every returned value is the message, and wrong-or-missing is exactly no answer.
+The work bound therefore covers an answer if one is reached; a practical
+finite cap that makes no answer sufficiently unlikely is still missing.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

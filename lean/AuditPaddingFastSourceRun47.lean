@@ -4,3 +4,5 @@ import PaddingFastSourceRun47
 #print axioms Cryptopals.PaddingFastSourceRun47.compact_run_state_answer_calls
 #print axioms Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_calls
 #print axioms Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_fuel
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_run_recovers
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_run_wrong_or_none_iff
