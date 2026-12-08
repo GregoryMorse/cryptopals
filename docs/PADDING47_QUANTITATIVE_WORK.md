@@ -198,6 +198,14 @@ the required positive-count range, and the replacement needs at most
 scan and materializes skipped windows; its efficient replacement, transcript
 refinement, and whole-run work cap remain open.
 
+The [compact single-interval receipt](benchmarks/padding-fast-source-single47-proofs.json)
+checks an executable replacement that omits those empty windows. For every
+oracle and budget `Q`, its answer and oracle-call count equal the old
+`PaddingSourceSingle.search` result on the valid positive domain, while its
+exact range-count calls are at most `Q * ((3b).size + 1)`. This is a proved
+alternative single-interval route. The wider source controller, host
+implementation, full transcript and whole-run bit-cost join remain open.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

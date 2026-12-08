@@ -1,0 +1,25 @@
+{
+  "scope": "F07 compact single-interval search and exact source answer/call refinement",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFastSourceSingle47": 0,
+    "AuditPaddingFastSourceSingle47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingFastSourceSingle47.compact_answer_calls_eq_source",
+    "Cryptopals.PaddingFastSourceSingle47.compact_range_counts_le"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every valid positive natural interval 2b<=lower<=upper<3b and positive modulus, an executable compact single-interval search uses the Euclidean quotient bisection and does not construct skipped empty windows. Lean proves that its answer and oracle-call count equal those of PaddingSourceSingle.search for every oracle and caller budget Q. Its number of exact Euclidean quotient-range count calls is at most Q*((3b).size+1).",
+  "limits": [
+    "The theorem compares answer and oracle-call count, not the full list of queried values or the old empty-window transcript.",
+    "The wider source controller and Python/C# implementations have not yet adopted the compact route; the complete 47-48 work cap remains open.",
+    "The theorem counts exact range-count calls, not big-integer bit operations. Each range count uses four Euclidean floor sums."
+  ],
+  "sourceSha256": {
+    "lean/PaddingFastSourceSingle47.lean": "42d51ec77e08dcf31b631d47a43cfd21151ac4f4b33fd86f1353fa2bc396d721",
+    "lean/AuditPaddingFastSourceSingle47.lean": "7a2bb4f3d05e647e723791b1ee1ced0bc2baad6152a8821eaf7c59ed83dc8176"
+  }
+}

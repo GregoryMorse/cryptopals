@@ -24,13 +24,15 @@ F07 has checked source-controller, consecutive empty-window, and abstract all-re
 | 4 | F15 | 60 | Checked conditional curve and order result on its stated domain. |
 | 5 | F16 | 61 | Checked fixed-source result; fresh-source generalization is separate. |
 | 6 | F17 | 62 | Checked fixed-source result; fresh datasets are separate. |
-| 7 | F07 | 47–48 | Open: source-controller practical cap, host source law and native correspondence. |
+| 7 | F07 | 47–48 | Open: wider-controller practical cap, host source law and native correspondence; compact single-interval route checked. |
 
 The [F07 terminal joint receipt](benchmarks/padding-targeted-joint47-proofs.json) advances the earlier scalar allocation to an exact finite uniform source theorem. It bounds the entire wrong-or-missing terminal event by `2^-129` for any finite invertible candidate set containing the actual value; one shared 520-target array suffices for two candidates. This does not close F07 because the existing controller has no proved practical bound for reaching such a set. The host random-byte source and Python/C# implementation joins remain open.
 
 The [F07 byte-stream receipt](benchmarks/padding-target-byte-stream47-proofs.json) transports that entire terminal wrong-or-missing bound to the manual fixed-width byte codec: uniform valid byte blocks give probability at most `2^-129`. This closes the abstract byte-block counting join. It does not prove a distribution law for the host OS random-byte generator, a practical controller cap, or Python/C# source correspondence.
 
 The [fast quotient-window receipt](benchmarks/padding-fast-quotient-window47-proofs.json) proves a new exact natural-number search: two Euclidean floor sums count all multiplier pairs in a quotient prefix, and bisection returns the first nonempty window using at most `k+1` range counts for a range of width `2^k`. The [signed source bridge](benchmarks/padding-fast-quotient-signed47-proofs.json) proves equality with the old signed `PaddingSourceSeek.seek` answer, joins the existing `3b` milestone to the positive-count precondition, and bounds the replacement by `(3b).size+1` exact range counts. The existing controller still calls and materializes the sequential scan; efficient controller integration and the whole-run work bound remain open.
+
+The [compact single-interval receipt](benchmarks/padding-fast-source-single47-proofs.json) checks an executable alternative to `PaddingSourceSingle.search`. It omits skipped empty windows while preserving the original answer and oracle-call count for every valid positive interval and oracle. With `Q` oracle-call budget, it makes at most `Q * ((3b).size + 1)` exact quotient-range count calls. This closes the single-interval arithmetic-count gap. The wider source controller and host implementations still use the old route; transcript refinement, source law, total work/bit cost and full 47–48 result remain open.
 
 ## Execution and completion rules
 
