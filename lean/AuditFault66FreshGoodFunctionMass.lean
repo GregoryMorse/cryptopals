@@ -1,0 +1,7 @@
+import Fault66FreshGoodFunctionMass
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FreshGoodFunctionMass.good_past_card_mul_total
+
+#print axioms Cryptopals.Fault66FreshGoodFunctionMass.good_past_fraction

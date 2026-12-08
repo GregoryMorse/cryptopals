@@ -456,8 +456,12 @@ control-flow review alone.
   assignments. `Fault66CurveFreshFunctionLaw` proves that a scalar outside
   `priorCollisions` makes the actual required clear and target curve-point
   pairs disjoint from the prior set, then instantiates that fraction for
-  the candidate's assignment domain. Both exact-name audits pass
-  Lean 4.35.0-rc3 at `-M 2048` with standard axioms only. This does not yet
+  the candidate's assignment domain. `Fault66FreshGoodFunctionMass` extends
+  the count to any predicate on fresh assignments. The curve specialization
+  now proves that the actual good-output event has exact conditional mass
+  `63^safe / 64^(safe+1)` and at least `1/4096` for each fresh scalar,
+  because `safe ≤ 264`. These exact-name audits pass Lean 4.35.0-rc3 at
+  `-M 2048` with standard axioms only. This does not yet
   establish the adaptive key/output law at a reached history: it still
   needs the prior-query invariant, the joint source distribution, and
   host-to-tape correspondence. Fixed SHA-256 remains an explicit hypothesis.

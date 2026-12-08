@@ -4,3 +4,7 @@ set_option autoImplicit false
 
 #print axioms Cryptopals.Fault66CurveFreshFunctionLaw.candidate_inputs_fresh
 #print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_assignment_fraction
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_good_fraction
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_good_at_least_one_in_4096

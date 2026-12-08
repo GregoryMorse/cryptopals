@@ -65,10 +65,14 @@ a disjoint fresh set has the same number of compatible total functions and
 proportion `1 / (number of fresh assignments)`. The curve specialization
 `Fault66CurveFreshFunctionLaw` proves that every key outside the existing
 collision set has fresh required clear and target point-pair inputs, so
-the fraction applies to its actual six-bit assignment domain. Both
-exact-name axiom audits pass Lean 4.35.0-rc3 at `-M 2048`. This is a finite
-uniform-function result; the adaptive reached-history/key law and the
-Python/C# loop-to-tape mapping remain open. The result count is **6/7**.
+the fraction applies to its actual six-bit assignment domain.
+`Fault66FreshGoodFunctionMass` counts *all good assignments* after fixed
+prior values; the curve specialization proves their exact conditional
+fraction and the lower bound `1/4096` for each fresh scalar, using the
+264-clear-input cap. All three files pass Lean 4.35.0-rc3 at `-M 2048`.
+This remains a finite uniform-function result. The adaptive reached-history
+and scalar-sampling law, the prior-query invariant, and the Python/C#
+loop-to-tape mapping remain open. The result count is **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:
