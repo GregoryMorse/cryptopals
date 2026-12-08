@@ -1,0 +1,7 @@
+import FiniteCandidateTargetedReadout
+
+#print axioms Cryptopals.FiniteCandidateTargetedReadout.candidate_accepts_target
+#print axioms Cryptopals.FiniteCandidateTargetedReadout.wrong_candidate_rejects_target
+#print axioms Cryptopals.FiniteCandidateTargetedReadout.targeted_rejection_quarter
+#print axioms Cryptopals.FiniteCandidateTargetedReadout.two_candidate_trials
+#print axioms Cryptopals.FiniteCandidateTargetedReadout.targeted_per_candidate_allocation

@@ -161,6 +161,18 @@ Receipt: `docs/benchmarks/padding-search-completion-math-proofs.json`.
 No native protocol code changed or ran; protected delegated files are
 unchanged. The full release and published baseline remain open.
 
+## Finite-candidate targeted terminal case
+
+The [Lean readout receipt](benchmarks/finite-candidate-targeted-readout-proofs.json)
+checks a small terminal-case alternative. For an invertible candidate, its
+manual modular inverse maps every target in the accepted prefix to a query
+that the candidate accepts. A distinct actual value rejects at least one
+quarter of these targets. The proved per-candidate allocation uses 520
+independent uniform targets for a two-candidate case and reserves at most
+`2^-129` for wrong-candidate survival after the candidate-count multiplier.
+This is conditional on the stated sampling model. A full joint event-count
+proof and a practical bound for reaching a small candidate set remain open.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

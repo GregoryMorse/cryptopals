@@ -1,0 +1,29 @@
+{
+  "scope": "F07 conditional finite-candidate targeted prefix readout mathematics",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "FiniteCandidateTargetedReadout": 0,
+    "AuditFiniteCandidateTargetedReadout": 0
+  },
+  "theorems": [
+    "Cryptopals.FiniteCandidateTargetedReadout.candidate_accepts_target",
+    "Cryptopals.FiniteCandidateTargetedReadout.wrong_candidate_rejects_target",
+    "Cryptopals.FiniteCandidateTargetedReadout.targeted_rejection_quarter",
+    "Cryptopals.FiniteCandidateTargetedReadout.two_candidate_trials",
+    "Cryptopals.FiniteCandidateTargetedReadout.targeted_per_candidate_allocation"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For a distinct invertible candidate, at least one quarter of the B prefix targets reject it. Four independent uniform targets halve its survival bound. For two candidates, 520 targets per candidate give a 2^-129 allocation after multiplication by the candidate count. The true candidate accepts every prefix target through its manual inverse.",
+  "limits": [
+    "The scalar allocation theorem is per wrong candidate; a full joint finite-source event count and union theorem remain open.",
+    "The source controller is not proved to reach a small candidate set within a practical cap.",
+    "The host uniform independent target law and Python/C# source-route correspondence are not proved.",
+    "The two-candidate count is an illustrative terminal case, not a 47–48 whole-result proof."
+  ],
+  "sourceSha256": {
+    "lean/FiniteCandidateTargetedReadout.lean": "d1aaee64b33fa29cac4db03093781821d21333e7af84adcb984ecd8acec099ce",
+    "lean/AuditFiniteCandidateTargetedReadout.lean": "8f678a8550beb27c7169434cb908460338cff76542207f8e9fa228164a0b1203"
+  }
+}
