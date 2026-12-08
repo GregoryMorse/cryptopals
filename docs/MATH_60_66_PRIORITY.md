@@ -151,6 +151,13 @@ pairs lie in the global prior set, so a fixed reached-trace event is
 determined by the `SourceFrame.prior` field of the self-consistent bounded
 frame family. Instantiating that event in the ideal measured product source
 and matching the host prefix event remain open; the count stays **6/7**.
+`Fault66CurveFreshFunctionLaw.source_reached_trace_accepted_table_good_at_least_one_in_4097`
+now performs the finite-source instantiation for every reachable bounded
+trace. Its conditioning event is the constructed adaptive trace itself,
+and the fresh candidate uses the exact 256-word accepted-table weighting.
+The remaining mathematical join is from this cardinal fraction to the
+measured prefix-child mass; the Python/C# host trace and deterministic
+SHA-256 source law are separate unproved correspondences.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source

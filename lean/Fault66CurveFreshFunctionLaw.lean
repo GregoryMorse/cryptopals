@@ -3,6 +3,7 @@ import Fault66FreshGoodFunctionMass
 import Fault66AdaptiveFreshEvent
 import Fault66FreshKeyMixture
 import Fault66AcceptedTableMixture
+import Fault66HostTraceQueryInvariance
 import Fault66SourceTrialBridge
 import Fault66JointSourceTrialMass
 import MathlibCurveOrder
@@ -331,5 +332,51 @@ theorem source_adaptive_accepted_table_good_at_least_one_in_4097
     (1 : ℚ) / 4097 ≤ (∑ key ∈ fresh, mass key) / (order - 1 : Nat) := average
     _ = _ := by
       exact tableAverage.symm
+
+/-- At any realized bounded trace, the next ideal candidate retains the
+accepted-table fresh-success rate. The trace event is determined by the
+self-consistent global prior field, rather than supplied as an abstract
+unverified conditioning event. -/
+theorem source_reached_trace_accepted_table_good_at_least_one_in_4097
+    (templates : Fin 123 → List Nat → SourceFrame)
+    (keys : Fin 123 → List Nat → Fin (order - 1))
+    (completed : Fin 123 → List Nat)
+    (completedBound : ∀ previous,
+      (completed previous).length ≤
+        Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage)
+    (stage : Fin 123) (history : List Nat)
+    (historyBound : history.length ≤
+      Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage)
+    (reachable : ∃ outputs : Point × Point → Sample,
+      Cryptopals.Fault66DirectConstructedTrace.hostTrace
+        ((Cryptopals.Fault66GlobalPriorFrames.globalFrames
+          templates keys completed completedBound) stage)
+        (keys stage) outputs history.length [] = history) :
+    let frames := Cryptopals.Fault66GlobalPriorFrames.globalFrames
+      templates keys completed completedBound
+    let frame := frames stage history
+    let Event : (Point × Point → Sample) → Prop := fun outputs =>
+      Cryptopals.Fault66DirectConstructedTrace.hostTrace
+        (frames stage) (keys stage) outputs history.length [] = history
+    (1 : ℚ) / 4097 ≤
+      (∑ key ∈ (Finset.univ : Finset (Fin (order - 1))).filter
+        (fun key => key ∉ priorCollisions frame),
+        (Cryptopals.Fault66AcceptedTableMixture.keyTables key).card *
+          ((Fintype.card
+            (GoodEventFunctions (candidateInputs frame key) Event
+              (candidateGood frame key)) : ℚ) /
+            Fintype.card (EventFunctions Event))) /
+        Cryptopals.Fault66AcceptedTableMixture.successfulTables.card := by
+  intro frames frame Event
+  have determined : ∀ first second : Point × Point → Sample,
+      (∀ input ∈ frame.prior, first input = second input) →
+      (Event first ↔ Event second) :=
+    Cryptopals.Fault66HostTraceQueryInvariance.fixed_trace_event_determined_by_frame_prior
+        templates keys completed completedBound stage history historyBound
+  have eventNonempty : Nonempty (EventFunctions Event) := by
+    obtain ⟨outputs, matched⟩ := reachable
+    exact ⟨⟨outputs, matched⟩⟩
+  exact source_adaptive_accepted_table_good_at_least_one_in_4097
+    frame Event determined eventNonempty
 
 end Cryptopals.Fault66CurveFreshFunctionLaw

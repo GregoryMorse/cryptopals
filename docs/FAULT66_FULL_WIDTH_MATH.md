@@ -531,6 +531,12 @@ control-flow review alone.
   the fixed reached-trace event is therefore determined by its actual
   `SourceFrame.prior` field. The remaining bridge is the measured product
   source and the adopted host's prefix-trace identification.
+  `Fault66CurveFreshFunctionLaw.source_reached_trace_accepted_table_good_at_least_one_in_4097`
+  then applies the accepted-table fraction to that exact reached event
+  for each reachable bounded trace. This discharges the finite ideal
+  source's per-history rate, still expressed as a cardinal fraction. It
+  does not yet prove the corresponding measured prefix-child mass or an
+  output law for deterministic SHA-256.
   `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
   aggregate good-child mass of at least `parent/4097` and the existing
   child partition to prove the weighted continuation law. This matches the
