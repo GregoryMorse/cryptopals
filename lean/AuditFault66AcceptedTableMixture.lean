@@ -1,0 +1,8 @@
+import Fault66AcceptedTableMixture
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66AcceptedTableMixture.successful_tables_positive
+#print axioms Cryptopals.Fault66AcceptedTableMixture.accepted_table_weighted_count
+#print axioms Cryptopals.Fault66AcceptedTableMixture.accepted_table_preserves_average
+#print axioms Cryptopals.Fault66AcceptedTableMixture.accepted_table_fresh_lower

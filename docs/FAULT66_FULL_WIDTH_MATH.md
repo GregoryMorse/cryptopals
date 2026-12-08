@@ -512,8 +512,12 @@ control-flow review alone.
   that, conditional on a 256-word table containing an accepted raw word,
   each of the `order-1` nonzero scalar labels has the same share. The
   previously proved sampler-exhaustion bound remains a separate event.
-  This single-table count does not establish independence across host
-  requests or between the raw tables and the oracle-output function.
+  `Fault66AcceptedTableMixture` proves accepted tables exist and exactly
+  reweights any scalar success-mass function by those table counts. Its
+  `1/4097` theorem shows that the accepted-table model preserves the
+  fresh-key average lower bound. These finite counts do not establish
+  independence across host requests or between raw tables and the
+  oracle-output function.
   `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
   aggregate good-child mass of at least `parent/4097` and the existing
   child partition to prove the weighted continuation law. This matches the
