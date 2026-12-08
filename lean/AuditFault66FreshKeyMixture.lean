@@ -1,0 +1,5 @@
+import Fault66FreshKeyMixture
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FreshKeyMixture.fresh_key_average_at_least_one_in_4097

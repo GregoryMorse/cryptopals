@@ -8,3 +8,9 @@ set_option autoImplicit false
 #print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_good_fraction
 
 #print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_fresh_good_at_least_one_in_4096
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_adaptive_fresh_good_fraction
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_adaptive_fresh_good_at_least_one_in_4096
+
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.source_adaptive_fresh_key_average_at_least_one_in_4097

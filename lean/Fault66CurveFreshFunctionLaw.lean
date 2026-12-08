@@ -1,5 +1,7 @@
 import Fault66FreshFunctionFibers
 import Fault66FreshGoodFunctionMass
+import Fault66AdaptiveFreshEvent
+import Fault66FreshKeyMixture
 import Fault66SourceTrialBridge
 import Fault66JointSourceTrialMass
 import MathlibCurveOrder
@@ -24,6 +26,8 @@ open Cryptopals.Fault66JointSourceTrialMass
 open Cryptopals.Fault66ActualPairOutcomeCount
 open Cryptopals.Fault66FreshFunctionFibers
 open Cryptopals.Fault66FreshGoodFunctionMass
+open Cryptopals.Fault66AdaptiveFreshEvent
+open Cryptopals.Fault66FreshKeyMixture
 open Cryptopals.Fault66IdealOutcomeCount
 open Cryptopals.Fault66IdealPerPointNumerics
 
@@ -173,5 +177,119 @@ theorem source_fresh_good_at_least_one_in_4096
     simpa only [mul_comm] using numericQ
   rw [source_fresh_good_fraction frame key fresh knownOutputs]
   exact idealBound
+
+theorem source_adaptive_fresh_good_fraction
+    (frame : SourceFrame) (key : Fin (order - 1))
+    (fresh : key ∉ priorCollisions frame)
+    (Event : (Point × Point → Sample) → Prop)
+    (determined : ∀ first second,
+      (∀ input ∈ frame.prior, first input = second input) →
+      (Event first ↔ Event second))
+    (eventNonempty : Nonempty (EventFunctions Event)) :
+    (Fintype.card
+      (GoodEventFunctions (candidateInputs frame key) Event
+        (candidateGood frame key)) : ℚ) /
+        Fintype.card (EventFunctions Event) =
+      (idealSuccessMass
+        (clearCoefficients frame.known (fullBits frame)
+          frame.targeted).card : ℚ) /
+        idealTotalMass
+          (clearCoefficients frame.known (fullBits frame)
+            frame.targeted).card := by
+  have separate := candidate_inputs_fresh frame key fresh
+  have invariant := prior_determined_is_fresh_invariant
+    frame.prior (candidateInputs frame key) Event separate determined
+  calc
+    _ = (Fintype.card
+        {assignment : candidateInputs frame key → Sample //
+          candidateGood frame key assignment} : ℚ) /
+          Fintype.card (candidateInputs frame key → Sample) :=
+      good_event_fraction (candidateInputs frame key) Event
+        (candidateGood frame key) (fun _ => 0) invariant eventNonempty
+    _ = (Fintype.card
+        (GoodPastFunctions frame.prior (candidateInputs frame key)
+          (fun _ : Point × Point => (0 : Sample))
+          (candidateGood frame key)) : ℚ) /
+          Fintype.card (PastFiber frame.prior
+            (fun _ : Point × Point => (0 : Sample))) := by
+      exact (good_past_fraction frame.prior (candidateInputs frame key)
+        (fun _ => 0) (candidateGood frame key) separate
+        (fun _ => 0)).symm
+    _ = _ := source_fresh_good_fraction frame key fresh (fun _ => 0)
+
+theorem source_adaptive_fresh_good_at_least_one_in_4096
+    (frame : SourceFrame) (key : Fin (order - 1))
+    (fresh : key ∉ priorCollisions frame)
+    (Event : (Point × Point → Sample) → Prop)
+    (determined : ∀ first second,
+      (∀ input ∈ frame.prior, first input = second input) →
+      (Event first ↔ Event second))
+    (eventNonempty : Nonempty (EventFunctions Event)) :
+    (1 : ℚ) / 4096 ≤
+      (Fintype.card
+        (GoodEventFunctions (candidateInputs frame key) Event
+          (candidateGood frame key)) : ℚ) /
+          Fintype.card (EventFunctions Event) := by
+  have ratio := source_adaptive_fresh_good_fraction frame key fresh
+    Event determined eventNonempty
+  have fixed := source_fresh_good_at_least_one_in_4096
+    frame key fresh (fun _ => 0)
+  rw [source_fresh_good_fraction frame key fresh (fun _ => 0)] at fixed
+  rw [ratio]
+  exact fixed
+
+theorem source_adaptive_fresh_key_average_at_least_one_in_4097
+    (frame : SourceFrame)
+    (Event : (Point × Point → Sample) → Prop)
+    (determined : ∀ first second,
+      (∀ input ∈ frame.prior, first input = second input) →
+      (Event first ↔ Event second))
+    (eventNonempty : Nonempty (EventFunctions Event)) :
+    (1 : ℚ) / 4097 ≤
+      (∑ key ∈ (Finset.univ : Finset (Fin (order - 1))).filter
+        (fun key => key ∉ priorCollisions frame),
+        (Fintype.card
+          (GoodEventFunctions (candidateInputs frame key) Event
+            (candidateGood frame key)) : ℚ) /
+          Fintype.card (EventFunctions Event)) / (order - 1 : Nat) := by
+  classical
+  let tests := (proposedPairs frame.known (fullBits frame)).toFinset
+  have pairRange : ∀ pair ∈ tests,
+      0 < pair.1 ∧ pair.1 < order := by
+    intro pair membership
+    exact proposed_pair_left_range frame.known (fullBits frame)
+      frame.knownLength frame.canonical pair (by simpa [tests] using membership)
+  have testsCap : tests.card ≤ callsPerTrial :=
+    proposed_pair_card_cap frame.known (fullBits frame)
+      frame.knownLength frame.fullLength
+  have collisionCap := source_shape_collision_cap tests frame.prior
+    pairRange testsCap frame.priorCap
+  have room : 4097 * (priorCollisions frame).card ≤ order - 1 := by
+    have same : priorCollisions frame =
+        Cryptopals.Fault66AdaptiveFreshnessMath.collisions
+          tests frame.prior inputPair := rfl
+    rw [same]
+    exact (Nat.mul_le_mul_left 4097 collisionCap).trans
+      all_history_collision_room
+  have positive : 0 < Fintype.card (Fin (order - 1)) := by
+    simp only [Fintype.card_fin]
+    decide
+  have room' : 4097 * (priorCollisions frame).card ≤
+      Fintype.card (Fin (order - 1)) := by
+    simpa only [Fintype.card_fin] using room
+  let mass : Fin (order - 1) → ℚ := fun key =>
+    (Fintype.card
+      (GoodEventFunctions (candidateInputs frame key) Event
+        (candidateGood frame key)) : ℚ) /
+      Fintype.card (EventFunctions Event)
+  have massLower : ∀ key, key ∉ priorCollisions frame →
+      (1 : ℚ) / 4096 ≤ mass key := by
+    intro key fresh
+    exact source_adaptive_fresh_good_at_least_one_in_4096
+      frame key fresh Event determined eventNonempty
+  have average := fresh_key_average_at_least_one_in_4097
+    (Key := Fin (order - 1)) (priorCollisions frame)
+    room' positive mass massLower
+  simpa only [mass, Fintype.card_fin] using average
 
 end Cryptopals.Fault66CurveFreshFunctionLaw

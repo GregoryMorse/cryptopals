@@ -81,6 +81,16 @@ meets the existing collision-budget premise. Its exact-name audit passes
 with standard axioms at `-M 2048`. The actual adaptive frame still needs
 to use this constructed prior, and the random-function/host source law
 remains open; the result count is **6/7**.
+`Fault66AdaptiveFreshEvent` proves that *any* reached-history event
+determined by previously exposed outputs leaves fresh outputs uniform in a
+finite uniform-function model. The curve specialization gives the exact
+conditional good-output fraction and its `1/4096` lower bound even after
+such conditioning. `Fault66FreshKeyMixture` then combines this with the
+certified collision budget: a uniform nonzero scalar has conditional
+fresh-success probability at least `1/4097`. These are Lean-checked
+mathematical source-model results. They still require the actual host's
+scalar/oracle joint law, the frame-to-history identification, and the
+Python/C# loop-to-tape correspondence. The dashboard stays **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

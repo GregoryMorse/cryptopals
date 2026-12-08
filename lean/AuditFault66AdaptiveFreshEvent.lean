@@ -1,0 +1,13 @@
+import Fault66AdaptiveFreshEvent
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66AdaptiveFreshEvent.good_event_card_mul_total
+
+#print axioms Cryptopals.Fault66AdaptiveFreshEvent.good_event_fraction
+
+#print axioms Cryptopals.Fault66AdaptiveFreshEvent.prior_determined_is_fresh_invariant
+
+#print axioms Cryptopals.Fault66AdaptiveFreshEvent.prior_event_determined
+
+#print axioms Cryptopals.Fault66AdaptiveFreshEvent.prior_event_good_fraction

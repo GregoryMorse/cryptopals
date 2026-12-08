@@ -472,6 +472,16 @@ control-flow review alone.
   Its Lean 4.35.0-rc3 exact-name audit passes at `-M 2048` with standard
   axioms. The adaptive frame's prior set and actual host queries still need
   to be identified with this construction.
+  `Fault66AdaptiveFreshEvent` proves a stronger adaptive conditional law:
+  any event determined solely by outputs on a prior pair set is unchanged
+  when the fresh candidate outputs are overwritten. Consequently the good
+  event retains its exact `63^safe / 64^(safe+1)` fraction at that reached
+  history. `Fault66FreshKeyMixture` averages over a uniform nonzero scalar;
+  after discarding all collision keys, the conditional trial success is at
+  least `1/4097`. This supplies the full *ideal finite random-function*
+  calculation for an output-determined history, not a distributional fact
+  about deterministic SHA-256 or the host's raw tables. Source-to-history
+  and host-to-tape correspondence remain open.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.
