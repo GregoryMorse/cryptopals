@@ -1,0 +1,35 @@
+{
+  "scope": "F07 second executable selector step on the reached anchored interval",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSecondHit47": 0,
+    "AuditPaddingSecondHit47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSecondHit47.first_width_bounds",
+    "Cryptopals.PaddingSecondHit47.next_start_quotient",
+    "Cryptopals.PaddingSecondHit47.next_window",
+    "Cryptopals.PaddingSecondHit47.oracle_384_rejected",
+    "Cryptopals.PaddingSecondHit47.oracle_385_accepted",
+    "Cryptopals.PaddingSecondHit47.next_seek",
+    "Cryptopals.PaddingSecondHit47.next_scan",
+    "Cryptopals.PaddingSecondHit47.next_search",
+    "Cryptopals.PaddingSecondHit47.next_choose",
+    "Cryptopals.PaddingSecondHit47.second_refine_exact_list",
+    "Cryptopals.PaddingSecondHit47.second_width_halves",
+    "Cryptopals.PaddingSecondHit47.first_two_selected_choices"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b, b>387 and at least 46 available probes, the first two sequential executable controller choices from the full initial interval are 129 after 44 calls and 385 after 2 additional calls. The reached first interval is [2b,2b+floor((b-1)/129)]. Its next quotient is 3, seek finds the first window [384,385], and the honest oracle rejects 384 and accepts 385. The second exact manual refinement is [2b,2b+floor((b-1)/385)], whose upper width is at most half the first.",
+  "limits": [
+    "The joined theorem composes two executable choices and the first reached state; it is not yet a full recursive run theorem or a general selector recurrence.",
+    "The modulus 256b is a mathematical witness profile, not a two-prime RSA-domain result.",
+    "It does not prove a practical whole-run query/bit-work bound, a host source law, or the full F07 2^-128 result."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSecondHit47.lean": "f4351595ffa4e52c8e04184d641fa6e894907a264b7ec9f4bf20bc6f3f54e4e5",
+    "lean/AuditPaddingSecondHit47.lean": "4e0b7c6f484add08bae4d62c6a2a60ee38add7b7ebb10b790297ae006b097326"
+  }
+}

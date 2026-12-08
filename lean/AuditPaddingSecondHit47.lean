@@ -1,0 +1,14 @@
+import PaddingSecondHit47
+
+#print axioms Cryptopals.PaddingSecondHit47.first_width_bounds
+#print axioms Cryptopals.PaddingSecondHit47.next_start_quotient
+#print axioms Cryptopals.PaddingSecondHit47.next_window
+#print axioms Cryptopals.PaddingSecondHit47.oracle_384_rejected
+#print axioms Cryptopals.PaddingSecondHit47.oracle_385_accepted
+#print axioms Cryptopals.PaddingSecondHit47.next_seek
+#print axioms Cryptopals.PaddingSecondHit47.next_scan
+#print axioms Cryptopals.PaddingSecondHit47.next_search
+#print axioms Cryptopals.PaddingSecondHit47.next_choose
+#print axioms Cryptopals.PaddingSecondHit47.second_refine_exact_list
+#print axioms Cryptopals.PaddingSecondHit47.second_width_halves
+#print axioms Cryptopals.PaddingSecondHit47.first_two_selected_choices
