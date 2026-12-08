@@ -1,0 +1,27 @@
+{
+  "scope": "F07 small-hit reachability boundary for the explicit recursive-run witness",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingLinearReachabilityBoundary47": 0,
+    "AuditPaddingLinearReachabilityBoundary47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingLinearReachabilityBoundary47.small_true_hit_progression",
+    "Cryptopals.PaddingLinearReachabilityBoundary47.small_true_hit_accepts_anchor",
+    "Cryptopals.PaddingLinearReachabilityBoundary47.small_history_retains_anchor",
+    "Cryptopals.PaddingLinearReachabilityBoundary47.lower_bound_pair_not_small_history"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b and true message 2b+1, every honest accepting multiplier 0<s<b is congruent to 1 modulo 128. Such a multiplier also accepts the distinct anchor message 2b. Any exact represented interval state conditioned only on these small honest hits therefore retains 2b. The explicitly supplied two-singleton lower-bound state, which omits 2b, cannot arise from any such history.",
+  "limits": [
+    "This rules out only histories whose accepted multipliers are all less than b; larger hits are not covered.",
+    "It does not prove that the two-singleton state is unreachable from the actual initial state for all source choices, nor establish a two-prime RSA-domain work bound.",
+    "It does not change the F07 full-result status or the conditional 2^-128 count already proved on its stated finite-source domain."
+  ],
+  "sourceSha256": {
+    "lean/PaddingLinearReachabilityBoundary47.lean": "c7841c6f30cf7ad2e43bedf39fdb6e1f23d522e7cc82ed0d9fcf6f9d66b986b7",
+    "lean/AuditPaddingLinearReachabilityBoundary47.lean": "b5cd2af3d714a92a1de3021ff106982e6211e985cf513a762b3fd771d792df29"
+  }
+}
