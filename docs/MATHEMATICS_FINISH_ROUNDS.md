@@ -24,7 +24,9 @@ F07 has checked source-controller, consecutive empty-window, and abstract all-re
 | 4 | F15 | 60 | Checked conditional curve and order result on its stated domain. |
 | 5 | F16 | 61 | Checked fixed-source result; fresh-source generalization is separate. |
 | 6 | F17 | 62 | Checked fixed-source result; fresh datasets are separate. |
-| 7 | F07 | 47–48 | Open: source-controller practical cap, joint source law and native correspondence. |
+| 7 | F07 | 47–48 | Open: source-controller practical cap, host source law and native correspondence. |
+
+The [F07 terminal joint receipt](benchmarks/padding-targeted-joint47-proofs.json) advances the earlier scalar allocation to an exact finite uniform source theorem. It bounds the entire wrong-or-missing terminal event by `2^-129` for any finite invertible candidate set containing the actual value; one shared 520-target array suffices for two candidates. This does not close F07 because the existing controller has no proved practical bound for reaching such a set. The host random-byte source and Python/C# implementation joins remain open.
 
 ## Execution and completion rules
 

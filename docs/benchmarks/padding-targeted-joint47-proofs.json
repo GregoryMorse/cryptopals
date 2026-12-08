@@ -1,0 +1,37 @@
+{
+  "scope": "F07 terminal finite-candidate targeted readout: exact prefix choice space, joint survival and wrong-or-missing result",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingTargetPrefixFinite47": 0,
+    "PaddingTargetedJoint47": 0,
+    "AuditPaddingTargetedJoint47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingTargetPrefixFinite47.target_value_bounds",
+    "Cryptopals.PaddingTargetPrefixFinite47.target_value_injective",
+    "Cryptopals.PaddingTargetPrefixFinite47.target_value_surjective",
+    "Cryptopals.PaddingTargetPrefixFinite47.rejecting_targets_card",
+    "Cryptopals.PaddingTargetPrefixFinite47.rejecting_targets_quarter",
+    "Cryptopals.PaddingTargetedJoint47.target_survivor_joint_count",
+    "Cryptopals.PaddingTargetedJoint47.wrong_survival_mem_event",
+    "Cryptopals.PaddingTargetedJoint47.true_candidate_accepts",
+    "Cryptopals.PaddingTargetedJoint47.outside_event_identifies",
+    "Cryptopals.PaddingTargetedJoint47.outside_event_unique",
+    "Cryptopals.PaddingTargetedJoint47.terminal_failure_count_129"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "The target index type Fin B has exactly B values and maps bijectively to the accepted prefix interval. For a finite candidate set containing the actual value, and with an inverse law for every candidate, the single shared uniform target array has wrong-or-missing terminal result count times 2^129 at most B^trials. The result includes a complete finite-set union bound and proves the true candidate is never rejected. With two candidates the shared array has 520 targets, each queried for each candidate.",
+  "limits": [
+    "This is a finite uniform source theorem. The concrete host random-byte-to-target law and source-route correspondence remain open.",
+    "It assumes the true candidate is present and every candidate has a modular inverse. The nonunit branch is separate.",
+    "It does not prove that the existing interval controller reaches a small candidate set within a practical cap.",
+    "It is a terminal mathematical result, not a whole-result proof for challenges 47–48."
+  ],
+  "sourceSha256": {
+    "lean/PaddingTargetPrefixFinite47.lean": "d45d2b43fde7ffa478181781f606e3dd19dd2500fbdbde491d4fd871d4259c13",
+    "lean/PaddingTargetedJoint47.lean": "0dc1d369b66c5f23de46d6a590f0dbdf9425381479eaf221a05b04d0408b5c0f",
+    "lean/AuditPaddingTargetedJoint47.lean": "d1048e20ba84d3bb740d7644fa719347feca966c8ed4c8b8cfa7b5f15be53300"
+  }
+}

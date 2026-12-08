@@ -17,7 +17,7 @@
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
   "result": "For a distinct invertible candidate, at least one quarter of the B prefix targets reject it. Four independent uniform targets halve its survival bound. For two candidates, 520 targets per candidate give a 2^-129 allocation after multiplication by the candidate count. The true candidate accepts every prefix target through its manual inverse.",
   "limits": [
-    "The scalar allocation theorem is per wrong candidate; a full joint finite-source event count and union theorem remain open.",
+    "The scalar allocation theorem is per wrong candidate; the later padding-targeted-joint47-proofs.json receipt supplies the full finite-source union and wrong-or-missing terminal theorem.",
     "The source controller is not proved to reach a small candidate set within a practical cap.",
     "The host uniform independent target law and Python/C# source-route correspondence are not proved.",
     "The two-candidate count is an illustrative terminal case, not a 47–48 whole-result proof."

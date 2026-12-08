@@ -1,0 +1,13 @@
+import PaddingTargetedJoint47
+
+#print axioms Cryptopals.PaddingTargetPrefixFinite47.target_value_bounds
+#print axioms Cryptopals.PaddingTargetPrefixFinite47.target_value_injective
+#print axioms Cryptopals.PaddingTargetPrefixFinite47.target_value_surjective
+#print axioms Cryptopals.PaddingTargetPrefixFinite47.rejecting_targets_card
+#print axioms Cryptopals.PaddingTargetPrefixFinite47.rejecting_targets_quarter
+#print axioms Cryptopals.PaddingTargetedJoint47.target_survivor_joint_count
+#print axioms Cryptopals.PaddingTargetedJoint47.wrong_survival_mem_event
+#print axioms Cryptopals.PaddingTargetedJoint47.true_candidate_accepts
+#print axioms Cryptopals.PaddingTargetedJoint47.outside_event_identifies
+#print axioms Cryptopals.PaddingTargetedJoint47.outside_event_unique
+#print axioms Cryptopals.PaddingTargetedJoint47.terminal_failure_count_129
