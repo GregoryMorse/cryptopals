@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-12-07. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The live seven-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
+Updated 2026-12-08. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The live seven-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
 
 **Active whole-result gate: challenge 66.** Its 123-stage ideal source trial tree has a checked conditional `2^-128` wrong-or-missing event bound, and every counted good assignment gives an accepted correct-bit observation. Python and C# expose a bounded 125-bit fixed-framing route with no offline fallback. Lean proves pair encoding injectivity, the conditional source-event bound, bounded-stage control, and an all-terminal-path arithmetic cap below `2^63` bit-position units. The host failure-coverage bridge, reached-history OS-random-word and SHA-output laws, and a complete 125-bit run remain open. The fixed 32-bit route is a separate result. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the seven-result count.
 
@@ -47,11 +47,34 @@ These are F07 and F15–F20, the first seven entries in the historical 15-round 
 | 2 | [F19](#f19) | 64 | Checked: zero bad event and finite observation/round caps; exact-name audit and current default-route source diff checked 2026-12-08 | Mathematical check done; final ordered receipt awaits F18. |
 | 3 | [F18](#f18) | 63 | Checked on the admitted source route: zero failure and a whole-run bit-position cap; exact-name audit rerun 2026-12-08 | Mathematical check done; final ordered receipt awaits F17. |
 | 4 | [F15](#f15) | 60 | Checked under explicit finite KDF/MAC collision laws; exact-name audit rerun 2026-12-08 | Audit host mapping and keep the ideal-function law distinct from fixed SHA/HMAC. |
-| 5 | [F16](#f16) | 61 | Checked for the fixed source route | Separate the generated-prime variant and its existence/work premises from the accepted fixed result. |
-| 6 | [F17](#f17) | 62 | Checked for the fixed source dataset | Prove or explicitly delimit the fresh-dataset extraction and failure statement. |
-| 7 | [F07](#f07) | 47–48 | Open | Prove the concrete interval-recurrence progress, work and joint failure bound; keep the two challenge results separate. |
+| 5 | [F16](#f16) | 61 | Fixed result, empty bad event and numerical cap join checked; exact-name audit rerun 2026-12-08 | Practical generated-prime selection/work remains a separate variant; ordered receipt waits on F15. |
+| 6 | [F17](#f17) | 62 | Fixed result and numerical LLL certificate checked in separate 2 GiB audits on 2026-12-08 | Fresh-dataset exposure/failure remains a separate extension; ordered receipt waits on F16. |
+| 7 | [F07](#f07) | 47–48 | Open; abstract finite-source joint `2^-128` mathematics is checked | Prove a practical bounded source route and its correspondence to the checked hybrid; preserve the optimized controller. |
 
 The later research and release rounds F22–F28 follow these result gates. F23 also contains genuine curve-counter complexity mathematics. The separate open challenge-57 row has no entry in this historical seven-round subset and remains in `REMAINING_GAPS.md`.
+
+The 2026-12-08 F16 and F17 exact-name reruns imported cached proof objects.
+F16's fixed endpoint and both separate F17 audits passed with only standard
+Lean axioms at `-M 2048`; the final fresh source build remains a release gate.
+
+**F07 frontier, 2026-12-08:** `PaddingAdaptiveResumeJoin47.hybrid_failure_count_128`
+and `PaddingAllResidues48.all_residue_failure_count_128` already account for
+the mathematical wrong-or-missing event on their explicit finite-source and
+input domains. The challenge-47 six-name audit reran at `-M 2048` with only
+standard Lean axioms. Challenge 48's source and audit hashes, including its
+three recorded parent hashes, match its prior successful five-name receipt.
+A fresh local audit could not import `PaddingAllResidues48` because trimmed
+`.lake` lacks `PaddingNonunitRecovery48.olean`. That cache miss is a build-state
+gap, not evidence against the checked theorem.
+
+The remaining F07 gap is quantitative: the existing optimized interval
+controller lacks a practical all-state time/space bound, while the proved
+full-period and candidate-replay fallbacks can be enormous. The fixture's
+`fixture_adaptive_count_at_least_pow238` theorem, rerun with a ten-name
+standard-axiom audit, gives at least `2^238` adaptive proposals for one
+explicit-interval route. F07 remains open until an efficient mathematical
+representation/selection bound and the Python/C# source mapping close
+together. A finite event count alone cannot close it.
 
 | Execution | Round | Required result | Estimate class |
 | ---: | --- | --- | --- |
