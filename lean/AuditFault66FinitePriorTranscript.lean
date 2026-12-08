@@ -1,0 +1,16 @@
+import Fault66FinitePriorPartition
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ChoiceUpperBound.choice_upper_positive
+#print axioms Cryptopals.Fault66ChoiceUpperBound.source_choices_le_choice_upper
+#print axioms Cryptopals.Fault66ChoiceUpperBound.source_choice_index_below_upper
+#print axioms Cryptopals.Fault66FinitePriorTranscript.valid_history_values_below_upper
+#print axioms Cryptopals.Fault66FinitePriorTranscript.encode_history_at
+#print axioms Cryptopals.Fault66FinitePriorTranscript.encode_history_after
+#print axioms Cryptopals.Fault66FinitePriorTranscript.prior_trace_state_finite
+#print axioms Cryptopals.Fault66FinitePriorTranscript.encode_prior_at
+#print axioms Cryptopals.Fault66FinitePriorPartition.encode_history_injective_bounded
+#print axioms Cryptopals.Fault66FinitePriorPartition.state_events_disjoint
+#print axioms Cryptopals.Fault66FinitePriorPartition.state_events_cover
+#print axioms Cryptopals.Fault66FinitePriorPartition.finite_prior_stage_failure_le

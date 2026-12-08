@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-Updated 2026-12-07. This orders the seven mathematical challenge results from
+Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.
 F07 (challenges 47–48) remains open separately. F22–F28 are release and
@@ -12,6 +12,16 @@ same fixed 20-signature fixture on every run. Its exact source-reducer
 certificate and fixed extractor have zero mathematical failure. The
 fresh-dataset 128-run theorem is a separate, conditional generalization;
 neither host implements that variant.
+
+| Easiest-to-hardest closure order | Challenge | Result status |
+| ---: | ---: | --- |
+| 1 | 64 | Closed on its stated source domain |
+| 2 | 63 | Closed on its stated source domain |
+| 3 | 65 | Closed on its stated source domain |
+| 4 | 60 | Closed under its explicit uniform-function hypothesis |
+| 5 | 62 | Closed for the fixed source route |
+| 6 | 61 | Closed for the fixed source route |
+| 7 | 66 | Open: source law and host correspondence |
 
 This is the result dashboard, not a count of the historical F-round receipts.
 Those receipts are component checkpoints and must not be presented as fifteen
@@ -98,8 +108,14 @@ probability bounds. It partitions runs by a finite earlier-transcript
 state, proves the weighted failure bound within each state, sums the root
 masses without changing the `1/4097` rate, and joins all 123 stages and
 the sampler event to the conditional `2^-128` target. Constructing the
-concrete bounded transcript-state type and proving the actual joint
-raw-table/oracle law and host coverage on this partition remain open.
+concrete bounded transcript-state type was the next gate.
+`Fault66ChoiceUpperBound` now proves that one finite choice alphabet covers
+every source-shaped candidate. `Fault66FinitePriorTranscript` embeds every
+valid bounded earlier-stage choice history into a finite tape, and
+`Fault66FinitePriorPartition` proves that this tape is lossless, its observed
+prior-state fibers partition the runs, and the weighted stage bound applies
+to those fibers. The actual joint raw-table/oracle law, measurable observed
+host-state map, and host coverage on this partition remain open.
 The seven-result dashboard stays **6/7**.
 `Fault66AdaptiveFreshEvent` proves that *any* reached-history event
 determined by previously exposed outputs leaves fresh outputs uniform in a

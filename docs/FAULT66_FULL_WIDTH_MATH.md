@@ -490,8 +490,13 @@ control-flow review alone.
   previous-transcript state. If each conditional state has the weighted
   continuation law, summing over states leaves the stage rate unchanged.
   It proves the all-stage `2^-129` bound and the joined `2^-128` bound with
-  sampler exhaustion. The concrete finite transcript-state encoding,
-  measured source law, and host-event coverage must still be instantiated.
+  sampler exhaustion. `Fault66ChoiceUpperBound` proves a uniform finite
+  alphabet for every source choice. `Fault66FinitePriorTranscript` embeds
+  valid bounded completed histories in finite tapes, while
+  `Fault66FinitePriorPartition` proves this encoding lossless, its observed
+  state fibers disjoint and covering, and the weighted stage bound on
+  those fibers. The measurable observed host-state map, measured joint
+  raw-table/oracle law, and host-event coverage remain open.
   `Fault66AdaptiveFreshEvent` proves a stronger adaptive conditional law:
   any event determined solely by outputs on a prior pair set is unchanged
   when the fresh candidate outputs are overwritten. Consequently the good
