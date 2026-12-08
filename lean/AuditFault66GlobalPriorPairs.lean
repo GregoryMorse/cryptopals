@@ -1,0 +1,13 @@
+import Fault66GlobalPriorPairs
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66GlobalPriorPairs.earlier_stages_card
+
+#print axioms Cryptopals.Fault66GlobalPriorPairs.previous_stage_pairs_in_global
+
+#print axioms Cryptopals.Fault66GlobalPriorPairs.current_stage_pairs_in_global
+
+#print axioms Cryptopals.Fault66GlobalPriorPairs.previous_stage_pairs_card_le
+
+#print axioms Cryptopals.Fault66GlobalPriorPairs.global_prior_cap

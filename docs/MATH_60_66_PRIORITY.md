@@ -81,6 +81,12 @@ meets the existing collision-budget premise. Its exact-name audit passes
 with standard axioms at `-M 2048`. The actual adaptive frame still needs
 to use this constructed prior, and the random-function/host source law
 remains open; the result count is **6/7**.
+Because all stages share one output function, `Fault66GlobalPriorPairs`
+extends that construction across completed earlier stages and the current
+stage's history. It proves inclusion of both sources and the global cap
+`(stage * 430080 + current-history length) * 496 ≤
+52,899,840 * 496`. The frame-to-global-prior and host-query mapping remain
+open; the mathematical collision budget now covers cross-stage reuse.
 `Fault66AdaptiveFreshEvent` proves that *any* reached-history event
 determined by previously exposed outputs leaves fresh outputs uniform in a
 finite uniform-function model. The curve specialization gives the exact

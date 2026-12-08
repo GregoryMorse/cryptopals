@@ -472,6 +472,13 @@ control-flow review alone.
   Its Lean 4.35.0-rc3 exact-name audit passes at `-M 2048` with standard
   axioms. The adaptive frame's prior set and actual host queries still need
   to be identified with this construction.
+  The same oracle output function is reused across stages. The new
+  `Fault66GlobalPriorPairs` construction unions all proposed inputs in
+  completed earlier stages with prior inputs in the current stage. It
+  proves both inclusions and the total cardinality cap
+  `allocatedTrials * callsPerTrial` when each stage has at most 430,080
+  candidates. The actual frame must still be identified with this global
+  prior set.
   `Fault66AdaptiveFreshEvent` proves a stronger adaptive conditional law:
   any event determined solely by outputs on a prior pair set is unchanged
   when the fresh candidate outputs are overwritten. Consequently the good
