@@ -1,0 +1,7 @@
+import PaddingTargetByteStream47
+
+#print axioms Cryptopals.PaddingTargetByteStream47.blockTargetEquiv
+#print axioms Cryptopals.PaddingTargetByteStream47.streamTargetEquiv
+#print axioms Cryptopals.PaddingTargetByteStream47.byte_stream_card
+#print axioms Cryptopals.PaddingTargetByteStream47.byte_terminal_failure_count_129
+#print axioms Cryptopals.PaddingTargetByteStream47.byte_terminal_failure_fraction_129

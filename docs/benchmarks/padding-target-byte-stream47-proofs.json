@@ -1,0 +1,28 @@
+{
+  "scope": "F07 terminal wrong-or-missing probability transported to the manual fixed-width byte-block source",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingTargetByteStream47": 0,
+    "AuditPaddingTargetByteStream47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingTargetByteStream47.blockTargetEquiv",
+    "Cryptopals.PaddingTargetByteStream47.streamTargetEquiv",
+    "Cryptopals.PaddingTargetByteStream47.byte_stream_card",
+    "Cryptopals.PaddingTargetByteStream47.byte_terminal_failure_count_129",
+    "Cryptopals.PaddingTargetByteStream47.byte_terminal_failure_fraction_129"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "The manual base-256 block codec maps every valid fixed-width byte block bijectively to one target index in [0,256^width). Pointwise lifting gives a bijection of complete streams. The number of valid byte streams is (256^width)^trials. Under the uniform law on this finite byte-stream space, the complete wrong-or-missing terminal event is at most 2^-129, subject to the candidate-set and inverse-law premises of the prior joint receipt.",
+  "limits": [
+    "The theorem is about uniform finite byte blocks; it does not assert a distribution law for the host OS random-byte generator.",
+    "The actual candidate must already be present in a finite invertible set. Reaching that set within a practical source-controller cap remains unproved.",
+    "The Python/C# byte-sampling and target-query implementation correspondence is still open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingTargetByteStream47.lean": "e9a4436073c7c0c0de6b56e4e9f2077c9ee4db567fca28578fc2f5fc705b97aa",
+    "lean/AuditPaddingTargetByteStream47.lean": "2dd16b28fbc7dfbf3cb096e1d0d556f18fc72b2ede546b28af89c385bd5c0c59"
+  }
+}

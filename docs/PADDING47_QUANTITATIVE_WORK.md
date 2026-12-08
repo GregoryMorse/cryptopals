@@ -177,6 +177,12 @@ is present and each candidate has a modular inverse. The source-controller
 practical bound, host random-byte law and native implementation join remain
 open.
 
+The [manual byte-stream receipt](benchmarks/padding-target-byte-stream47-proofs.json)
+adds an exact bijection from fixed-width valid base-256 blocks to the finite
+target space and proves the same `2^-129` fraction on uniformly selected byte
+blocks. This verifies the abstract byte-source count, while leaving the
+actual host RNG law and implementation join open.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```
