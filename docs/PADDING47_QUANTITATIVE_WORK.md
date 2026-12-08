@@ -237,6 +237,13 @@ count and the fallback schedules exactly `recoveryTrials(population)` source
 observations. The fallback's candidate/materialization cost remains too large
 for the practical release gate, and host source correspondence is open.
 
+The [post-run readout receipt](benchmarks/padding-fast-hybrid-post47-proofs.json)
+adds a no-query singleton check after the compact adaptive run. If that check
+returns a value, Lean proves it is the message. On all other states the same
+finite-source fallback runs, and the complete `2^-128` bad-stream count is
+preserved. The probability of reaching that singleton in a practical number
+of adaptive calls is still unproved.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

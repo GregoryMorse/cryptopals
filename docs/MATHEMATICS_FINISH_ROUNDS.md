@@ -40,6 +40,8 @@ The [compact adaptive-run receipt](benchmarks/padding-fast-source-run47-proofs.j
 
 The [compact hybrid join](benchmarks/padding-fast-hybrid-join47-proofs.json) proves equality with the existing finite-source hybrid on every word table and transports its complete wrong-or-missing `2^-128` count. The adaptive prefix has the checked fast quotient-range count; the fallback schedules `recoveryTrials(population)` observations. This is a whole-result mathematical probability route on the stated finite uniform source model. F07 remains open because the fallback is not practically bounded in total time/space and the host route/source law and native adaptive completion are not joined.
 
+The [compact post-run readout](benchmarks/padding-fast-hybrid-post47-proofs.json) adds a sound no-query singleton check before invoking that fallback. Every early returned value is the message, and the same complete finite-source `2^-128` bound survives. No theorem yet says the compact adaptive selector reaches a singleton with high probability under a practical call budget, so this optimization does not close F07.
+
 ## Execution and completion rules
 
 1. For the active late-result sprint, follow the easiest-to-hardest queue in `MATH_60_66_PRIORITY.md` and close one whole result at a time. F07 remains open in the numeric-order ledger. A component receipt alone does not close a result; prior accepted rows retain their evidence.

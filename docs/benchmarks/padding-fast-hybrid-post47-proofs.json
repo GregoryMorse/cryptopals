@@ -1,0 +1,26 @@
+{
+  "scope": "F07 compact hybrid with sound no-query singleton readout before finite-source fallback",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFastHybridPost47": 0,
+    "AuditPaddingFastHybridPost47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingFastHybridPost47.compact_post_readout_sound",
+    "Cryptopals.PaddingFastHybridPost47.good_stream_compact_post_recovers",
+    "Cryptopals.PaddingFastHybridPost47.compact_post_failure_count_128"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "After compact adaptive search, compactHybridPost rechecks the final interval state for a singleton before invoking the existing bounded finite-source fallback. Under the existing valid initial state and honest-oracle premises, every such no-query early readout equals the message. Every source table outside the previously counted badStreams yields the message, so the complete wrong-or-missing failure cardinality times 2^128 is at most the source-space cardinality under the existing finite uniform source model.",
+  "limits": [
+    "The early readout saves the fallback only when the compact adaptive run already has a singleton final interval; the theorem does not prove that this happens with high probability or within a practical oracle budget.",
+    "The existing fallback remains potentially too expensive in total time and space. Host Python/C# adoption, OS-random-byte law and big-integer bit cost remain open.",
+    "This is a finite uniform source theorem with explicit width, modular-inverse and honest-oracle premises; it is not an unconditional host randomness claim."
+  ],
+  "sourceSha256": {
+    "lean/PaddingFastHybridPost47.lean": "884515fa6e87a9e1d825c394dee887e534e28516754e77166eda91eba7b2964b",
+    "lean/AuditPaddingFastHybridPost47.lean": "8df88bb818c1e7952acc595c0195ff43cf3ecc8428594fd598989efd3b59643e"
+  }
+}

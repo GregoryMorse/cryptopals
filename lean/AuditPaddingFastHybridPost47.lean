@@ -1,0 +1,5 @@
+import PaddingFastHybridPost47
+
+#print axioms Cryptopals.PaddingFastHybridPost47.compact_post_readout_sound
+#print axioms Cryptopals.PaddingFastHybridPost47.good_stream_compact_post_recovers
+#print axioms Cryptopals.PaddingFastHybridPost47.compact_post_failure_count_128
