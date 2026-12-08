@@ -206,6 +206,13 @@ exact range-count calls are at most `Q * ((3b).size + 1)`. This is a proved
 alternative single-interval route. The wider source controller, host
 implementation, full transcript and whole-run bit-cost join remain open.
 
+The [source-choice receipt](benchmarks/padding-fast-source-choice47-proofs.json)
+extends that equality and range-count bound across the controller's initial,
+single-interval, and multi-interval choice branches. It proves the signed
+state-domain conversion needed by the compact single-interval branch. The
+whole-run `run` function still uses the original transcript-building choice;
+its state-refinement and end-to-end work argument remain open.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

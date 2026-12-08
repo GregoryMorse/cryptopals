@@ -1,0 +1,4 @@
+import PaddingFastSourceChoice47
+
+#print axioms Cryptopals.PaddingFastSourceChoice47.compact_choose_answer_calls
+#print axioms Cryptopals.PaddingFastSourceChoice47.compact_choose_range_counts
