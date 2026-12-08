@@ -96,6 +96,12 @@ the 256-word rejection sampler: among non-exhausted tables, every nonzero
 scalar has precisely `1/(order-1)` of the table count. This strengthens the
 single-request source model; independence of successive raw tables and the
 host SHA-output law still require explicit justification.
+`Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
+aggregate good-child mass of at least `1/4097` of each reached parent into
+the weighted continuation law needed by the 123-stage result. The source
+bridge therefore needs to identify the joint finite-model success event
+with that aggregate measured child event; no per-index uniformity premise
+is needed for colliding choices.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

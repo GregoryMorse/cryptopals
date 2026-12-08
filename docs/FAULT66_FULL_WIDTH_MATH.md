@@ -489,6 +489,12 @@ control-flow review alone.
   previously proved sampler-exhaustion bound remains a separate event.
   This single-table count does not establish independence across host
   requests or between the raw tables and the oracle-output function.
+  `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
+  aggregate good-child mass of at least `parent/4097` and the existing
+  child partition to prove the weighted continuation law. This matches the
+  finite joint-key calculation directly. The remaining bridge is an
+  equality/inclusion between that finite good event and the measured
+  reached-child events on the adopted host trace.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

@@ -14,6 +14,45 @@ open Cryptopals.Fault66DirectWeightedStageEvent
 open Cryptopals.Fault66SourceTrialBridge
 open Cryptopals.Fault66VariableChoiceComposition
 
+theorem weighted_of_good_total_mass
+    {Ω : Type*} [MeasurableSpace Ω]
+    (P : Measure Ω) (frames : List Nat → SourceFrame)
+    (reached : List Nat → Set Ω)
+    (partition : ∀ history, history.length <
+      Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage →
+      (∑ choice : Fin (choices frames history),
+        P.real (reached (history ++ [choice.val]))) ≤
+          P.real (reached history))
+    (goodTotal : ∀ history, history.length <
+      Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage →
+      P.real (reached history) / 4097 ≤
+        ∑ choice : Fin (choices frames history),
+          if keep frames history choice.val then 0 else
+            P.real (reached (history ++ [choice.val]))) :
+    WeightedLaw P frames reached := by
+  intro history withinCap
+  let parent := P.real (reached history)
+  let child : Fin (choices frames history) → ℝ :=
+    fun choice => P.real (reached (history ++ [choice.val]))
+  let badMass := ∑ choice : Fin (choices frames history),
+    if keep frames history choice.val then child choice else 0
+  let goodMass := ∑ choice : Fin (choices frames history),
+    if keep frames history choice.val then 0 else child choice
+  have split : badMass + goodMass =
+      ∑ choice : Fin (choices frames history), child choice := by
+    rw [← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro choice _
+    cases keep frames history choice.val <;> simp
+  have whole : (∑ choice : Fin (choices frames history),
+      child choice) ≤ parent := partition history withinCap
+  have floor : parent / 4097 ≤ goodMass :=
+    goodTotal history withinCap
+  have identity : parent - parent / 4097 =
+      ((4096 : ℝ) / 4097) * parent := by ring
+  change badMass ≤ ((4096 : ℝ) / 4097) * parent
+  linarith
+
 theorem weighted_of_fresh_good_mass
     {Ω : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) (frames : List Nat → SourceFrame)
