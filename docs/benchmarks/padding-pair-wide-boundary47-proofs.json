@@ -1,0 +1,26 @@
+{
+  "scope": "F07 pre-wrap arithmetic and executable initial-run exclusion for the separated-pair witness",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPairWideBoundary47": 0,
+    "AuditPaddingPairWideBoundary47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge",
+    "Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge_retains_anchor",
+    "Cryptopals.PaddingPairWideBoundary47.run_from_initial_cannot_end_pair_before_wrap"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "At modulus 256b, if 2s<=255b and both 2b+1 and 2b+3 pass the prefix oracle, then s<b and the anchor 2b also passes. Exact reached-history semantics and strict growth lift this to the executable controller: from the standard full prefix interval with b>3, a final multiplier satisfying 2*previous<=255b cannot accompany the explicit two-singleton pairState intervals.",
+  "limits": [
+    "The theorem does not exclude the pair after the first large residue-wrap window; it is a reachability boundary, not a whole-run convergence bound.",
+    "The modulus 256b is a mathematical witness profile and is not asserted to be a two-prime RSA modulus.",
+    "The 128-million-call StateDomain lower bound remains valid from its explicitly supplied state. F07 practical finite work, source correspondence and the full 2^-128 challenge result remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPairWideBoundary47.lean": "a61596d2fee3ca4c002f8e9ca42bf131e362c1f76789ce9702b16279c9dbf572",
+    "lean/AuditPaddingPairWideBoundary47.lean": "f86fd6abfb15e35819df8f5877bd7e8a728a5baef937c29d543e676d25f27d6e"
+  }
+}

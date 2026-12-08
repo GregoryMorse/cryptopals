@@ -41,12 +41,12 @@ theorem source_trace_represents (accepts : Int → Prop)
 
 /-- If a strictly increasing successful trace ends below b, all its
     successful multipliers lie below b. -/
-theorem strict_trace_hits_below_final (accepts : Int → Prop)
-    (modulus b : Int) (initial final : State) (steps : List Step)
+theorem strict_trace_hits_below_threshold (accepts : Int → Prop)
+    (modulus b threshold : Int) (initial final : State) (steps : List Step)
     (strict : StrictStepMultipliers initial.previous steps)
     (source : SourceExecution accepts modulus b final initial steps)
-    (below : ∀ value, final.previous = some value → value < b) :
-    ∀ step ∈ steps, step.multiplier < b := by
+    (below : ∀ value, final.previous = some value → value < threshold) :
+    ∀ step ∈ steps, step.multiplier < threshold := by
   induction steps generalizing initial with
   | nil =>
       intro step member
@@ -71,6 +71,15 @@ theorem strict_trace_hits_below_final (accepts : Int → Prop)
             have secondSmall := smallRest second (by simp)
             omega
       · exact smallRest step tail
+
+theorem strict_trace_hits_below_final (accepts : Int → Prop)
+    (modulus b : Int) (initial final : State) (steps : List Step)
+    (strict : StrictStepMultipliers initial.previous steps)
+    (source : SourceExecution accepts modulus b final initial steps)
+    (below : ∀ value, final.previous = some value → value < b) :
+    ∀ step ∈ steps, step.multiplier < b :=
+  strict_trace_hits_below_threshold accepts modulus b b initial final steps
+    strict source below
 
 theorem source_hits_positive_accepted (accepts : Int → Prop)
     (modulus b : Int) (initial final : State) (steps : List Step)

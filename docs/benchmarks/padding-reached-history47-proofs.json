@@ -9,6 +9,7 @@
   },
   "theorems": [
     "Cryptopals.PaddingReachedHistory47.source_trace_represents",
+    "Cryptopals.PaddingReachedHistory47.strict_trace_hits_below_threshold",
     "Cryptopals.PaddingReachedHistory47.strict_trace_hits_below_final",
     "Cryptopals.PaddingReachedHistory47.source_hits_positive_accepted",
     "Cryptopals.PaddingReachedHistory47.run_cannot_end_pair_below_edge",
@@ -22,7 +23,7 @@
     "The existing 128-million-call StateDomain witness remains valid from its explicitly supplied state. F07 full-result status remains open."
   ],
   "sourceSha256": {
-    "lean/PaddingReachedHistory47.lean": "c68a730e1d4d512b206a501d754704cb9fb22f8613279e5e167b92b80e7f75f0",
-    "lean/AuditPaddingReachedHistory47.lean": "0df98ae71f7367259f0849fbd7e2cc674d0441c892cdf77e93bc2ff857745750"
+    "lean/PaddingReachedHistory47.lean": "26773defd9c6674a1732e3be23c308ef29814cb1afd01b763431ea42ca047ef3",
+    "lean/AuditPaddingReachedHistory47.lean": "bd6ba592b0e48f3c5f187a4092be3b00967b1f63f01d41b74b7aaed032c26dad"
   }
 }

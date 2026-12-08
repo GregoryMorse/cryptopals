@@ -1,0 +1,5 @@
+import PaddingPairWideBoundary47
+
+#print axioms Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge
+#print axioms Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge_retains_anchor
+#print axioms Cryptopals.PaddingPairWideBoundary47.run_from_initial_cannot_end_pair_before_wrap
