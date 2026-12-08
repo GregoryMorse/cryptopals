@@ -1,0 +1,5 @@
+import PaddingLinearSelectorFamily47
+
+#print axioms Cryptopals.PaddingLinearSelectorFamily47.rejects_between
+#print axioms Cryptopals.PaddingLinearSelectorFamily47.scan_next_hit
+#print axioms Cryptopals.PaddingLinearSelectorFamily47.selector_next_hit

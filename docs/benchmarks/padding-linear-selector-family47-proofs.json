@@ -1,0 +1,27 @@
+{
+  "scope": "F07 executable multi-interval selector step on a separated two-candidate state",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingLinearSelectorFamily47": 0,
+    "AuditPaddingLinearSelectorFamily47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingLinearSelectorFamily47.rejects_between",
+    "Cryptopals.PaddingLinearSelectorFamily47.scan_next_hit",
+    "Cryptopals.PaddingLinearSelectorFamily47.selector_next_hit"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For any positive width b, nonnegative j and 3+384(j+1)<b, the honest oracle for message 2b+1 rejects all 127 intervening multipliers. From the explicit two-singleton state with previous multiplier 1+128j, the executable PaddingSourceController.choose linear branch selects 1+128(j+1) after exactly 128 oracle calls. The separated candidate 2b+3 also accepts that selected multiplier by the companion geometry theorem.",
+  "limits": [
+    "The selector theorem starts from an explicit state. It does not prove that the initial controller run reaches that state or that exact list refinement preserves its two-singleton representation after each hit.",
+    "The abstract witness modulus 256b is not asserted to be a two-prime RSA modulus; the full challenge input domain remains open.",
+    "The exact step result is a lower-cost obstruction to a rank-only progress argument, not a practical full-run convergence or 2^-128 wrong-or-missing guarantee. F07 remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingLinearPlateauFamily47.lean": "12329754f273e089b96d9dc1c4c5b2e14fe17e6c5fbe8e408139263a09ebfa5b",
+    "lean/PaddingLinearSelectorFamily47.lean": "bcbd3cf8f57b33d29ce31dcafd6b1f56242a0145b219ab1d0f31c6c7ce86e2fe",
+    "lean/AuditPaddingLinearSelectorFamily47.lean": "93b659440a9ecef1e5157203284792e6dca2b4d4ce534fd037676a168183ace3"
+  }
+}
