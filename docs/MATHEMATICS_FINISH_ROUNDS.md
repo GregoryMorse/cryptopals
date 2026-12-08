@@ -161,6 +161,8 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 **Checked plateau counterexample:** A three-byte modulus `67591 = 257 * 263`, width parameter `b = 256`, and invertible conforming message `565` meet the local width conditions. Under its honest Boolean oracle, the executable entry route selects multipliers `360` and `719`; both leave the same represented candidates `{565, 753}` after their respective refinements. The second selected step is a plateau despite strict multiplier growth. Any convergence proof must handle plateau steps rather than assume that every successful step shrinks the candidate set. This fixture does not establish nonconvergence with a larger budget.
 
+**Checked abstract family:** [The byte-power receipt](benchmarks/padding-linear-plateau-family47-proofs.json) proves that, for every `k`, a width `b=256^(k+1)` and modulus `256b` admit `k` distinct multipliers accepted by both neighboring candidates `2b+1` and `2b+2`. The four-name Lean 4.35.0-rc3 audit passes at `-M 2048` with standard axioms only. This rules out a bound on shared accepted observations based solely on a two-candidate cardinality. It does **not** show that the controller chooses those multipliers, that the state is reachable, or that the modulus has two prime factors. F07 still needs a practical bound on its actual route.
+
 **Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
 **Forecast:** Route establishment and any new convergence theorem remain unestimated. The former 2.25-6-hour conditional reuse/review allowance is historical, not a completion forecast.

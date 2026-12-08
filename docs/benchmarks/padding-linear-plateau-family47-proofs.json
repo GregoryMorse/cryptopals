@@ -1,0 +1,27 @@
+{
+  "scope": "F07 abstract prefix geometry: arbitrarily long shared-hit families at byte-power widths",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingLinearPlateauFamily47": 0,
+    "AuditPaddingLinearPlateauFamily47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingLinearPlateauFamily47.hit_multiplier_injective",
+    "Cryptopals.PaddingLinearPlateauFamily47.neighboring_candidates_share_hits",
+    "Cryptopals.PaddingLinearPlateauFamily47.arbitrarily_many_shared_hits",
+    "Cryptopals.PaddingLinearPlateauFamily47.byte_power_shared_hits"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every k, with b=256^(k+1), modulus=256b, and candidates 2b+1 and 2b+2, the k distinct multipliers 1+128j for j<k are accepted by both candidates. Thus the abstract prefix predicate admits unbounded sequences of positive observations that do not distinguish a fixed two-candidate pair; candidate cardinality alone cannot bound the number of such observations.",
+  "limits": [
+    "The theorem does not prove that the source controller selects all these multipliers or that the two-candidate state is reachable from its initial state.",
+    "The witness modulus is not asserted to be a two-prime RSA modulus. A unit inverse and the concrete cryptographic source domain are not part of this theorem.",
+    "No practical convergence, whole-run work or wrong-or-missing probability bound for the actual selector follows. F07 remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingLinearPlateauFamily47.lean": "a427df0642e465186e8e84fd9a97ac7b46d590a6066a932d9333ad9ae396e187",
+    "lean/AuditPaddingLinearPlateauFamily47.lean": "29f6161499bc75821b055e82d80ce2f59bcc1c71e662d7cc9b3ebfc55ee3bbdf"
+  }
+}

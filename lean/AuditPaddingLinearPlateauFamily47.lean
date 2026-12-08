@@ -1,0 +1,6 @@
+import PaddingLinearPlateauFamily47
+
+#print axioms Cryptopals.PaddingLinearPlateauFamily47.hit_multiplier_injective
+#print axioms Cryptopals.PaddingLinearPlateauFamily47.neighboring_candidates_share_hits
+#print axioms Cryptopals.PaddingLinearPlateauFamily47.arbitrarily_many_shared_hits
+#print axioms Cryptopals.PaddingLinearPlateauFamily47.byte_power_shared_hits
