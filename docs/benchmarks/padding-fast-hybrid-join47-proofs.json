@@ -1,0 +1,28 @@
+{
+  "scope": "F07 compact adaptive run joined to the existing finite-source 2^-128 hybrid",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFastHybridJoin47": 0,
+    "AuditPaddingFastHybridJoin47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingFastHybridJoin47.compact_hybrid_eq_source",
+    "Cryptopals.PaddingFastHybridJoin47.compact_hybrid_failure_eq_source",
+    "Cryptopals.PaddingFastHybridJoin47.compact_hybrid_failure_count_128",
+    "Cryptopals.PaddingFastHybridJoin47.compact_hybrid_adaptive_range_counts"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "Under the existing positive-width and honest-oracle premises, compactHybridReadout is exactly equal to PaddingAdaptiveResumeJoin47.hybridReadout on every finite source word table. Their wrong-or-missing sets are equal. On the existing uniform finite-source model, the complete failure set has cardinality times 2^128 at most the source-space cardinality. The adaptive phase performs at most fuel*((3*b.toNat).size+1) exact Euclidean quotient-range counts, and the fallback source schedules exactly recoveryTrials(population) observations.",
+  "limits": [
+    "The existing fallback may be too expensive for practical release; this joins mathematical correctness and a fast adaptive prefix, not a practical total time/space bound.",
+    "The finite-source uniformity is a mathematical source model. A host OS-random-byte law and Python/C# implementation correspondence remain open.",
+    "The theorem does not prove that the native adaptive selector reaches a terminal state under a practical finite oracle-call budget.",
+    "The range-count bound covers only the compact adaptive phase; fallback materialization and big-integer bit cost are separate."
+  ],
+  "sourceSha256": {
+    "lean/PaddingFastHybridJoin47.lean": "c8edfba53a9737961a83803de02d57b831c1280b723d70bdf726c861a9601a18",
+    "lean/AuditPaddingFastHybridJoin47.lean": "63d719cf6a671cc71f413145dbae8b9313113043b55de469f1a79ffc870f815b"
+  }
+}

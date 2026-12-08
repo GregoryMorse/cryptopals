@@ -229,6 +229,14 @@ every returned value is the message, and wrong-or-missing is exactly no answer.
 The work bound therefore covers an answer if one is reached; a practical
 finite cap that makes no answer sufficiently unlikely is still missing.
 
+The [compact hybrid join](benchmarks/padding-fast-hybrid-join47-proofs.json)
+transports the existing finite-source hybrid's entire `2^-128` wrong-or-missing
+count to the compact adaptive run. The two hybrid readouts agree on every
+finite source table; the compact adaptive phase has the fast quotient-range
+count and the fallback schedules exactly `recoveryTrials(population)` source
+observations. The fallback's candidate/materialization cost remains too large
+for the practical release gate, and host source correspondence is open.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```

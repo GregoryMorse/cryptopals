@@ -1,0 +1,6 @@
+import PaddingFastHybridJoin47
+
+#print axioms Cryptopals.PaddingFastHybridJoin47.compact_hybrid_eq_source
+#print axioms Cryptopals.PaddingFastHybridJoin47.compact_hybrid_failure_eq_source
+#print axioms Cryptopals.PaddingFastHybridJoin47.compact_hybrid_failure_count_128
+#print axioms Cryptopals.PaddingFastHybridJoin47.compact_hybrid_adaptive_range_counts
