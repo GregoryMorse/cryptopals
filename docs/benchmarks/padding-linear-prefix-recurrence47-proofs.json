@@ -1,0 +1,28 @@
+{
+  "scope": "F07 guarded anchored-interval recurrence for the executable manual refinement",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingLinearPrefixRecurrence47": 0,
+    "AuditPaddingLinearPrefixRecurrence47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingLinearPrefixRecurrence47.progression_residue",
+    "Cryptopals.PaddingLinearPrefixRecurrence47.anchored_refine_membership",
+    "Cryptopals.PaddingLinearPrefixRecurrence47.anchored_refine_exact_list",
+    "Cryptopals.PaddingLinearPrefixRecurrence47.anchored_width_strict_iff",
+    "Cryptopals.PaddingLinearPrefixRecurrence47.anchored_width_halves"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b, an anchored interval [2b,2b+u], positive s=1+128j with j>=0, b>1, u>=0 and u*s<254b, the executable quotient enumeration, sort and merge return exactly [2b,2b+min(u,floor((b-1)/s))]. Exact membership is also proved for every old candidate. The new upper width strictly decreases exactly when b<=u*s; it is at most half the old width when 2b<=u*s.",
+  "limits": [
+    "The no-wrap condition u*s<254b is an explicit premise; this receipt does not prove that the controller preserves it on all reached states.",
+    "It does not prove that the executable selector picks s satisfying either descent threshold, or bound calls between such hits.",
+    "This is a deterministic recurrence for the witness modulus, not a practical whole-run bound or a two-prime RSA-domain result; F07 remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingLinearPrefixRecurrence47.lean": "c6386b36fd9788ec25cb1d9292aa41b06f7b887baf579154b8865704a98ec1d2",
+    "lean/AuditPaddingLinearPrefixRecurrence47.lean": "aa856647df80afb3505e973f1e3f10eb26d75ec596a95893d13468e7b792bb29"
+  }
+}

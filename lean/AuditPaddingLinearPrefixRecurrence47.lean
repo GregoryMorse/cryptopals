@@ -1,0 +1,7 @@
+import PaddingLinearPrefixRecurrence47
+
+#print axioms Cryptopals.PaddingLinearPrefixRecurrence47.progression_residue
+#print axioms Cryptopals.PaddingLinearPrefixRecurrence47.anchored_refine_membership
+#print axioms Cryptopals.PaddingLinearPrefixRecurrence47.anchored_refine_exact_list
+#print axioms Cryptopals.PaddingLinearPrefixRecurrence47.anchored_width_strict_iff
+#print axioms Cryptopals.PaddingLinearPrefixRecurrence47.anchored_width_halves
