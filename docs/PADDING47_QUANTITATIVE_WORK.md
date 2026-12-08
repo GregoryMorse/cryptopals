@@ -212,7 +212,17 @@ extends that equality and actual-call range-count bound across the controller's 
 single-interval, and multi-interval choice branches. It proves the signed
 state-domain conversion needed by the compact single-interval branch. The
 whole-run `run` function still uses the original transcript-building choice;
-its state-refinement and end-to-end work argument remain open.
+the compact full-run result is documented below.
+
+The [compact adaptive-run receipt](benchmarks/padding-fast-source-run47-proofs.json)
+proves that a full compact alternative preserves the original `run` final
+state, answer and total oracle-call count under `StateDomain`. Its exact
+Euclidean quotient-range count is bounded by the *actual* total oracle calls
+times `((3b).size + 1)`; the caller-budget version follows. Each range count
+uses four Euclidean floor sums. The original controller and Python/C# host
+routes still construct the old transcript. Full transcript refinement,
+host adoption, big-integer bit cost and a bounded path to terminal recovery
+remain open.
 
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify

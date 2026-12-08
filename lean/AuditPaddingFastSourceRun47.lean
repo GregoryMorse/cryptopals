@@ -1,0 +1,6 @@
+import PaddingFastSourceRun47
+
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_next_state_eq_source
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_run_state_answer_calls
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_calls
+#print axioms Cryptopals.PaddingFastSourceRun47.compact_run_range_counts_le_fuel

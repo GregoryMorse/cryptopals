@@ -24,7 +24,7 @@ F07 has checked source-controller, consecutive empty-window, and abstract all-re
 | 4 | F15 | 60 | Checked conditional curve and order result on its stated domain. |
 | 5 | F16 | 61 | Checked fixed-source result; fresh-source generalization is separate. |
 | 6 | F17 | 62 | Checked fixed-source result; fresh datasets are separate. |
-| 7 | F07 | 47–48 | Open: whole-run state/work cap, host source law and native correspondence; compact choice route checked. |
+| 7 | F07 | 47–48 | Open: total recovery/failure and bit cost, host source law and native correspondence; compact whole-run arithmetic count checked. |
 
 The [F07 terminal joint receipt](benchmarks/padding-targeted-joint47-proofs.json) advances the earlier scalar allocation to an exact finite uniform source theorem. It bounds the entire wrong-or-missing terminal event by `2^-129` for any finite invertible candidate set containing the actual value; one shared 520-target array suffices for two candidates. This does not close F07 because the existing controller has no proved practical bound for reaching such a set. The host random-byte source and Python/C# implementation joins remain open.
 
@@ -34,7 +34,9 @@ The [fast quotient-window receipt](benchmarks/padding-fast-quotient-window47-pro
 
 The [compact single-interval receipt](benchmarks/padding-fast-source-single47-proofs.json) checks an executable alternative to `PaddingSourceSingle.search`. It omits skipped empty windows while preserving the original answer and oracle-call count for every valid positive interval and oracle. With `Q` oracle-call budget, it makes at most `Q * ((3b).size + 1)` exact quotient-range count calls. This closes the single-interval arithmetic-count gap. The wider source controller and host implementations still use the old route; transcript refinement, source law, total work/bit cost and full 47–48 result remain open.
 
-The [compact choice receipt](benchmarks/padding-fast-source-choice47-proofs.json) lifts this alternative to the existing `choose` branch structure under `StateDomain`. The selected answer and oracle-call count agree for every oracle, state and fuel; the exact quotient-range count is at most the actual oracle calls times `((3b).size + 1)`, including early success. Signed-to-natural conversion for the singleton branch is proved. `run` still uses the original band-building choice; state-refinement equivalence, whole-run work, host-source law and full 47–48 result remain open.
+The [compact choice receipt](benchmarks/padding-fast-source-choice47-proofs.json) lifts this alternative to the existing `choose` branch structure under `StateDomain`. The selected answer and oracle-call count agree for every oracle, state and fuel; the exact quotient-range count is at most the actual oracle calls times `((3b).size + 1)`, including early success. Signed-to-natural conversion for the singleton branch is proved. The original `run` still uses its band-building choice; the compact whole-run result is recorded next.
+
+The [compact adaptive-run receipt](benchmarks/padding-fast-source-run47-proofs.json) now proves a whole-run mathematical alternative. On every admitted state it preserves the original `run` final interval state, answer and total oracle calls while omitting historical Band lists. Its exact Euclidean range-count work is at most the actual total calls times `((3b).size + 1)`; the caller-budget corollary also passes. This closes the whole-run quotient-range count, not the oracle budget required for recovery, big-integer bit cost, full transcript, host route/source law or complete 47–48 result.
 
 ## Execution and completion rules
 
