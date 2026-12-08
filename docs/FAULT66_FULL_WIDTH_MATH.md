@@ -523,6 +523,14 @@ control-flow review alone.
   clear/target pair assignments and an event determined by prior outputs.
   This closes the ideal finite-source sampler/fresh-output combination;
   the measured host prefix event and fixed SHA-output law remain separate.
+  `Fault66HostTraceQueryInvariance` proves the missing pathwise fact for
+  the constructed ideal trace: each candidate index depends only on its
+  proposed pair outputs, and agreement on the union of pairs proposed
+  along one adaptive trace forces the same trace. That union is contained
+  in the global prior set. For the self-consistent bounded frame family,
+  the fixed reached-trace event is therefore determined by its actual
+  `SourceFrame.prior` field. The remaining bridge is the measured product
+  source and the adopted host's prefix-trace identification.
   `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
   aggregate good-child mass of at least `parent/4097` and the existing
   child partition to prove the weighted continuation law. This matches the

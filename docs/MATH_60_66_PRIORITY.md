@@ -144,6 +144,13 @@ input set and a prior-output-determined reached event. Thus the ideal
 finite source has the `1/4097` conditional good-event rate even after the
 256-word rejection sampler. This still does not identify the measured host
 prefix event or establish an independent SHA-output law.
+`Fault66HostTraceQueryInvariance` proves that every required output read by
+an indexed candidate lies in its proposed pair set. Agreement on the pairs
+queried along an adaptive trace forces the entire trace to agree. Those
+pairs lie in the global prior set, so a fixed reached-trace event is
+determined by the `SourceFrame.prior` field of the self-consistent bounded
+frame family. Instantiating that event in the ideal measured product source
+and matching the host prefix event remain open; the count stays **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source
