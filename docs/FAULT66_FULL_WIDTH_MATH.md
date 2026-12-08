@@ -495,6 +495,10 @@ control-flow review alone.
   finite joint-key calculation directly. The remaining bridge is an
   equality/inclusion between that finite good event and the measured
   reached-child events on the adopted host trace.
+  `Fault66PrefixChildPartition.source_prefix_weighted_of_good_total` now
+  supplies the prefix-trace version, deriving its child partition from
+  disjoint prefix events. The only probabilistic premise in that bridge is
+  the aggregate good-prefix mass at each reachable history.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

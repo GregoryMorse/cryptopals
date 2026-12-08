@@ -102,6 +102,11 @@ the weighted continuation law needed by the 123-stage result. The source
 bridge therefore needs to identify the joint finite-model success event
 with that aggregate measured child event; no per-index uniformity premise
 is needed for colliding choices.
+`Fault66PrefixChildPartition.source_prefix_weighted_of_good_total`
+specializes this conversion to the recorded prefix trace and discharges
+the child partition automatically when prefix events are measurable. The
+remaining distributional statement is the aggregate good-prefix mass on
+the actual sampled trace.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

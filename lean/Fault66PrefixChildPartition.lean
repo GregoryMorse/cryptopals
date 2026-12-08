@@ -103,6 +103,25 @@ theorem source_prefix_weighted
     exact source_prefix_partition P frames trace measurable history
   · exact freshGood
 
+theorem source_prefix_weighted_of_good_total
+    {Ω : Type*} [MeasurableSpace Ω]
+    (P : Measure Ω) [IsFiniteMeasure P]
+    (frames : List Nat → SourceFrame) (trace : Ω → List Nat)
+    (measurable : ∀ history, ∀ choice : Fin (choices frames history),
+      MeasurableSet (prefixEvent trace (history ++ [choice.val])))
+    (goodTotal : ∀ history,
+      history.length <
+        Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage →
+      P.real (prefixEvent trace history) / 4097 ≤
+        ∑ choice : Fin (choices frames history),
+          if keep frames history choice.val then 0 else
+            P.real (prefixEvent trace (history ++ [choice.val]))) :
+    WeightedLaw P frames (prefixEvent trace) := by
+  apply weighted_of_good_total_mass P frames (prefixEvent trace)
+  · intro history _
+    exact source_prefix_partition P frames trace measurable history
+  · exact goodTotal
+
 theorem trace_terminal {Ω : Type*}
     (trace : Ω → List Nat) (ω : Ω) :
     ω ∈ prefixEvent trace (trace ω) := by
