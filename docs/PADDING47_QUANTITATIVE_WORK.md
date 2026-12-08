@@ -190,8 +190,13 @@ uses the Euclidean floor-sum evaluator to count possible multipliers across
 any natural quotient range. It proves exactness, bisection to the *first*
 nonempty quotient, and at most `k+1` range-count calls for a range of width
 `2^k`. Each range-count expression calls the Euclidean evaluator four times.
-The signed source-window equivalence and controller replacement are still
-needed before this removes the old exponential scan from the actual route.
+The [signed source bridge](benchmarks/padding-fast-quotient-signed47-proofs.json)
+proves that this bisection returns exactly the old signed `seek` answer on the
+valid positive selector domain. The existing `3b` source milestone supplies
+the required positive-count range, and the replacement needs at most
+`(3b).size+1` exact range counts. The source controller still calls the old
+scan and materializes skipped windows; its efficient replacement, transcript
+refinement, and whole-run work cap remain open.
 
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify

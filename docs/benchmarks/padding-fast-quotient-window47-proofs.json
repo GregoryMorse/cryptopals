@@ -27,8 +27,8 @@
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
   "result": "For natural-number inputs with 0<b, 2b<=lower<=upper<3b, each quotient's number of possible multipliers is exactly floor((q*n+3b-1)/lower)+1-floor((q*n+2b+upper-1)/upper), which is nonnegative. Two Euclidean floor sums compute the exact prefix count. Their difference counts any half-open quotient range. A positive count is equivalent to a nonempty window in that range. The executable bisection returns the first such quotient, certifies a zero-count prefix, and uses at most k+1 range-count calls when stop-first<=2^k. Each range-count expression uses four fastFloorSum calls.",
   "limits": [
-    "The equality with the existing signed PaddingSourceSeek.window and seek result is not yet proved.",
-    "The bisection needs a caller-supplied range with positive count; the existing signed 3b milestone theorem has not yet been joined to that precondition.",
+    "The signed source-window equality and positive-count 3b range are proved separately in padding-fast-quotient-signed47-proofs.json.",
+    "The existing source controller still calls the sequential seek; replacement and whole-run work remain open.",
     "The theorem does not bound oracle calls, full controller iterations or the total 47–48 work.",
     "Big-integer bit cost and host implementation correspondence remain open."
   ],

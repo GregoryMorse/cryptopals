@@ -1,0 +1,9 @@
+import PaddingFastQuotientSourceBudget47
+
+#print axioms Cryptopals.PaddingFastQuotientSigned47.signed_ceil_nat_formula
+#print axioms Cryptopals.PaddingFastQuotientSigned47.signed_window_endpoints
+#print axioms Cryptopals.PaddingFastQuotientSigned47.signed_window_nonempty_iff
+#print axioms Cryptopals.PaddingFastQuotientSigned47.fast_first_eq_source_seek
+#print axioms Cryptopals.PaddingFastQuotientSigned47.three_b_range_has_positive_count
+#print axioms Cryptopals.PaddingFastQuotientSigned47.fast_first_eq_three_b_seek
+#print axioms Cryptopals.PaddingFastQuotientSourceBudget47.source_seek_logarithmic_count_calls

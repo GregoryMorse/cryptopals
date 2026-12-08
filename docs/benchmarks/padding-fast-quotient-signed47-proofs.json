@@ -1,0 +1,32 @@
+{
+  "scope": "F07 signed source-window and source-seek equivalence to the exact Euclidean bisection",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFastQuotientSigned47": 0,
+    "PaddingFastQuotientSourceBudget47": 0,
+    "AuditPaddingFastQuotientSigned47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingFastQuotientSigned47.signed_ceil_nat_formula",
+    "Cryptopals.PaddingFastQuotientSigned47.signed_window_endpoints",
+    "Cryptopals.PaddingFastQuotientSigned47.signed_window_nonempty_iff",
+    "Cryptopals.PaddingFastQuotientSigned47.fast_first_eq_source_seek",
+    "Cryptopals.PaddingFastQuotientSigned47.three_b_range_has_positive_count",
+    "Cryptopals.PaddingFastQuotientSigned47.fast_first_eq_three_b_seek",
+    "Cryptopals.PaddingFastQuotientSourceBudget47.source_seek_logarithmic_count_calls"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For natural-number inputs with 0<b, 0<modulus and 2b<=lower<=upper<3b, the signed source window has exactly the natural floor-count endpoints, and it is nonempty exactly when the natural pair count is positive. The existing bounded signed seek has a nonempty window within its 3b scan. The executable Euclidean bisection on that same range returns exactly the source seek answer and uses at most (3b).size+1 exact range-count calls. Each range count invokes four fast Euclidean floor sums.",
+  "limits": [
+    "The existing source controller still calls sequential seek and materializes skipped windows. An efficient controller route and its transcript/work refinement remain open.",
+    "This bound counts exact range-count calls; it does not yet bound oracle calls, total controller iterations, big-integer bit operations or host implementation cost.",
+    "The bridge covers the valid positive natural-number selector domain stated in the theorem, not arbitrary signed or invalid inputs."
+  ],
+  "sourceSha256": {
+    "lean/PaddingFastQuotientSigned47.lean": "9b4c9f421f8dc852b00f98fd7ecd0a63b4b185fb127d9bb85a10e9dacd7c462e",
+    "lean/PaddingFastQuotientSourceBudget47.lean": "92b79a227f5bfe9a44e86e96b0920e1d52f061c10adb1773096e69aa19851b80",
+    "lean/AuditPaddingFastQuotientSigned47.lean": "cd0e3723378cf69c3f090ac04422ae5bdcf2e4fe3dfb4f5b4226eeed0d5d80f8"
+  }
+}
