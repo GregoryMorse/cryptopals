@@ -55,7 +55,7 @@ The [compact post-run readout](benchmarks/padding-fast-hybrid-post47-proofs.json
 
 ## Estimate and critical path
 
-The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.
+The historical 13.75-39 focused-hour reuse/review allowance is not a remaining-work estimate. Six of the first seven result rows are checked on their stated domains. F07 route establishment and its practical convergence theorem remain unestimated; the separate 57 and 66 gaps also remain open. Reforecast only after a concrete route and its proof obligations are stated.
 
 The seven early substantive round records are now tracked below from easiest to hardest remaining closure work. The separate eighth substantive round, F21 (challenge 66), remains open and precedes the later research and release gates. Preserve every open row until its required conclusion is checked.
 
@@ -66,6 +66,10 @@ The seven early substantive round records are now tracked below from easiest to 
 The 15 headers below are the original tracking categories, including results already closed and final research, complexity and release gates. They are **not 15 pending full-result rounds**. The live mathematical count is **62/66 accepted on the recorded domains**, with 47, 48, 57 and 66 open. In the late seven-result queue, **6/7 are closed on their recorded domains**, with 66 open. Challenges 60, 61 and 62 retain the explicit source-domain qualifications in `MATH_60_66_PRIORITY.md`. Component receipts do not advance either count.
 
 ### First seven substantive rounds: easiest remaining work first
+
+**Live result count: 6/7 checked.** F20, F19, F18, F15, F16 and F17 have whole mathematical results on their stated domains. Their ordered release receipts remain administrative gates. F07 is the only open mathematical result in this seven-row group. Recheck the six during the final fresh build or after a relevant source change; repeated cached audits do not advance F07.
+
+**F07 exit:** The compact interval controller preserves the old controller's answers and oracle-call count, but an honest selected hit can leave all candidates unchanged. The checked plateau fixture rules out strict descent for the current selection rule. Either prove a practical bound on the number and cost of these plateaus for that exact rule, or specify an efficient replacement selector and prove its finite convergence, total work and correspondence to the Python/C# route. The joint theorem must cover wrong answer **and no answer** within the operational budget under an explicit finite source law. The checked full-period/random-replay fallback has an impractical cost envelope and is not an F07 exit.
 
 These are F07 and F15–F20, the first seven entries in the historical 15-round map. A checked challenge result is separate from the final ordered round receipt. The ranking estimates *remaining* work, so it can change when a premise audit exposes a new theorem. F21 (66) is an eighth substantive mathematics round; it is not packaging.
 
@@ -159,7 +163,7 @@ Each risk states a local mathematical obligation. Record the exact quantified co
 
 **Accepted exit:** A checked finite convergence and work theorem with explicit hypotheses, and an event bound under the applicable local sampling law.
 
-**Forecast:** Route establishment and any new convergence theorem remain unestimated. F07 has a 2.25-6-hour conditional reuse/review allowance, not a promised completion time.
+**Forecast:** Route establishment and any new convergence theorem remain unestimated. The former 2.25-6-hour conditional reuse/review allowance is historical, not a completion forecast.
 
 ### MR61: Arithmetic certificates and quantified existence
 
@@ -232,7 +236,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F04](#f04) | Verifier equations, degenerate values and complete dictionary mathematics (36-38) | R10.4e.2 | checked | accepted |
 | [F05](#f05) | Manual RSA arithmetic and broadcast reconstruction; accept 33-40 (39-40) | R10.4e.2 | checked | accepted |
 | [F06](#f06) | Integer and signature equations with complete finite selection (41-45) | R10.4e.2 | checked | accepted |
-| [F07](#f07) | Finite interval bounds, sampling laws and fixed-width modular arithmetic | R10.4e.2 | pending | 2.25–6 |
+| [F07](#f07) | Finite interval bounds, sampling laws and fixed-width modular arithmetic | R10.4e.2 | open result; route establishment unestimated | unestimated |
 | [F08](#f08) | Complete MAC algebra and compression-length recovery mathematics (49-51) | R10.4e.2 | checked | accepted |
 | [F09](#f09) | Complete multicollision, expandable-message and diamond composition; accept 49-54 (52-54) | R10.4e.2 | checked | accepted |
 | [F10](#f10) | Wang/Naito: complete modifier, collision and finite work | R10.4e.2 | checked | accepted |
@@ -240,12 +244,12 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 | [F12](#f12) | Subgroup orders, admission and complete CRT readout | R10.4e.2 | checked | accepted |
 | [F13](#f13) | Bounded logarithms, kangaroo intervals and complete fallback | R10.4e.2 | checked | accepted |
 | [F14](#f14) | Both original-input Schoof and SEA curve-order routes | R10.4e.2 | checked | accepted |
-| [F15](#f15) | Curve cardinalities, reduced group arithmetic and signed congruences | R10.4e.2 | pending | 1–3 |
-| [F16](#f16) | Cyclic-group equations and certified modular arithmetic | R10.4e.2 | pending | 1–3 |
-| [F17](#f17) | Integer lattices, LLL invariants and finite extraction bounds | R10.4e.2 | pending | 2–5 |
-| [F18](#f18) | Finite-field polynomial identities, factorization and root sets | R10.4e.2 | pending | 1–3 |
-| [F19](#f19) | Binary-linear maps, rank descent and finite recurrence bounds | R10.4e.2 | pending | 1–3 |
-| [F20](#f20) | Affine length identities and complete linear solution sets | R10.4e.2 | pending | 0.5–2 |
+| [F15](#f15) | Curve cardinalities, reduced group arithmetic and signed congruences | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
+| [F16](#f16) | Cyclic-group equations and certified modular arithmetic | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
+| [F17](#f17) | Integer lattices, LLL invariants and finite extraction bounds | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
+| [F18](#f18) | Finite-field polynomial identities, factorization and root sets | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
+| [F19](#f19) | Binary-linear maps, rank descent and finite recurrence bounds | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
+| [F20](#f20) | Affine length identities and complete linear solution sets | R10.4e.2 | mathematical result checked; ordered receipt pending | release check |
 | [F21](#f21) | Finite arithmetic transitions, signed representatives and conditional counts | R10.4e.2 | pending | 1–3 |
 | [F22](#f22) | Reconcile local mathematical scope, corrections and hypotheses | R10.4e.3 | pending | 0.5–1.5 |
 | [F23](#f23) | Supported Schoof/SEA complexity, A6e.2 and deduplicated build forecast | R10.5.1, R10.5.2, R10.5.3 | pending | 1–3 |
