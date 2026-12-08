@@ -107,6 +107,12 @@ specializes this conversion to the recorded prefix trace and discharges
 the child partition automatically when prefix events are measurable. The
 remaining distributional statement is the aggregate good-prefix mass on
 the actual sampled trace.
+`Fault66PrefixHostResult` now instantiates the full modeled-host
+wrong-or-missing theorem with that prefix trace. It derives terminal
+membership and the weighted stage law, then retains the `2^-128` total
+bound under an explicit aggregate good-prefix law, raw-table law, and
+the remaining deterministic host correspondence premises. The abstract
+`reached` set is no longer an independent input to this final theorem.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

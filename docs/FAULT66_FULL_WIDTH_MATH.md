@@ -499,6 +499,12 @@ control-flow review alone.
   supplies the prefix-trace version, deriving its child partition from
   disjoint prefix events. The only probabilistic premise in that bridge is
   the aggregate good-prefix mass at each reachable history.
+  `Fault66PrefixHostResult.modeled_prefix_host_failure_at_most_target`
+  fixes `reached` to that recorded prefix trace in the final conditional
+  host theorem. Prefix terminal membership and the weighted stage law are
+  derived; the `2^-128` conclusion still depends on the explicit measured
+  aggregate good-prefix law, the raw-table source law, and the listed
+  source-to-host correspondence premises.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

@@ -1,0 +1,5 @@
+import Fault66PrefixHostResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66PrefixHostResult.modeled_prefix_host_failure_at_most_target
