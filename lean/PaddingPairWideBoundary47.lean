@@ -139,4 +139,13 @@ theorem run_from_initial_cannot_end_pair_before_wrap (b previous : Int)
     ⟨(report.steps.map Step.multiplier).reverse,
       by rw [← equal]; exact finalRep, smallHistory⟩
 
+/-- The pre-wrap restriction cannot be removed by a pointwise argument:
+    this later multiplier accepts both pair values but rejects the anchor.
+    It is not asserted to be selected by the executable controller. -/
+theorem post_wrap_pair_and_missing_anchor :
+    PrefixAccepted (513 * 32833) 65536 256 ∧
+    PrefixAccepted (515 * 32833) 65536 256 ∧
+    ¬ PrefixAccepted (512 * 32833) 65536 256 := by
+  norm_num [PrefixAccepted]
+
 end Cryptopals.PaddingPairWideBoundary47

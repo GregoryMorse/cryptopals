@@ -10,17 +10,18 @@
   "theorems": [
     "Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge",
     "Cryptopals.PaddingPairWideBoundary47.pair_hit_below_wide_edge_retains_anchor",
-    "Cryptopals.PaddingPairWideBoundary47.run_from_initial_cannot_end_pair_before_wrap"
+    "Cryptopals.PaddingPairWideBoundary47.run_from_initial_cannot_end_pair_before_wrap",
+    "Cryptopals.PaddingPairWideBoundary47.post_wrap_pair_and_missing_anchor"
   ],
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "result": "At modulus 256b, if 2s<=255b and both 2b+1 and 2b+3 pass the prefix oracle, then s<b and the anchor 2b also passes. Exact reached-history semantics and strict growth lift this to the executable controller: from the standard full prefix interval with b>3, a final multiplier satisfying 2*previous<=255b cannot accompany the explicit two-singleton pairState intervals.",
+  "result": "At modulus 256b, if 2s<=255b and both 2b+1 and 2b+3 pass the prefix oracle, then s<b and the anchor 2b also passes. Exact reached-history semantics and strict growth lift this to the executable controller: from the standard full prefix interval with b>3, a final multiplier satisfying 2*previous<=255b cannot accompany the explicit two-singleton pairState intervals. A fixed checked post-wrap example at b=256 and s=32833 accepts messages 513 and 515 while rejecting anchor 512, so a pointwise all-s extension of the pre-wrap lemma is false.",
   "limits": [
-    "The theorem does not exclude the pair after the first large residue-wrap window; it is a reachability boundary, not a whole-run convergence bound.",
+    "The theorem does not exclude the pair after the first large residue-wrap window; the fixed post-wrap example is an arithmetic possibility, not a claim that the executable controller selects that multiplier. This is a reachability boundary, not a whole-run convergence bound.",
     "The modulus 256b is a mathematical witness profile and is not asserted to be a two-prime RSA modulus.",
     "The 128-million-call StateDomain lower bound remains valid from its explicitly supplied state. F07 practical finite work, source correspondence and the full 2^-128 challenge result remain open."
   ],
   "sourceSha256": {
-    "lean/PaddingPairWideBoundary47.lean": "a61596d2fee3ca4c002f8e9ca42bf131e362c1f76789ce9702b16279c9dbf572",
-    "lean/AuditPaddingPairWideBoundary47.lean": "f86fd6abfb15e35819df8f5877bd7e8a728a5baef937c29d543e676d25f27d6e"
+    "lean/PaddingPairWideBoundary47.lean": "70d28fd3377abe03ed98ae76cb053be0b179c0e87dceafd9bb65f6d5dabe9d7d",
+    "lean/AuditPaddingPairWideBoundary47.lean": "1c224a4d77eb7a43bcab82d8ec7bdbf8b69b7809c8a0f084c384ffea0736caca"
   }
 }
