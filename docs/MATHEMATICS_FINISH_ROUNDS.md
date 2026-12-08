@@ -29,13 +29,29 @@ F07 has checked source-controller, consecutive empty-window, and abstract all-re
 
 The conditional reuse/review allowance is 13.75-39 focused hours plus builds. This is not an unconditional completion forecast: MR47 convergence and MR62 extraction require route establishment, and MR61/MR66 premise audits may expose further work. Keep their explicit risk cards and reforecast any required new theorem before acceptance.
 
-The active late-result sprint continues with challenge 61. The challenge-63 and challenge-65 whole-result theorems are recorded in `MATH_60_66_PRIORITY.md`. F07 remains open for later numeric-order closure. Preserve every open row until its required conclusion is checked.
+The seven early substantive round records are now tracked below from easiest to hardest remaining closure work. The separate eighth substantive round, F21 (challenge 66), remains open and precedes the later research and release gates. Preserve every open row until its required conclusion is checked.
 
 **Measured current checkpoint:** Challenge 46 source/query checks pass at internal 2048 MiB; the two Std roots use 2048 MiB Job caps and the three Mathlib roots reuse the justified 4096 MiB envelope. Largest final peak 3147.105 MiB. The separate nine-name padding-domain boundary passes at 2048 MiB internally and in the Job, peak 866.215 MiB. The eight-name empty-band progress query also passes with both caps at 2048 MiB, peak 868.730 MiB; every 3B consecutive quotient windows contain a nonempty multiplier band, without claiming an accepted oracle bit. The separate 17-name scan/empty-window checkpoint passes both 2048 MiB caps, largest final Job peak 893.695 MiB; the subsequent full R47-C1 controller checkpoint passes at both 2048 MiB caps, largest final Job peak 929.621 MiB. The C2 geometry/count checkpoint checks 55 new names: four Std roots fit 2048 MiB Jobs, and the Mathlib budget/audit roots pass at internal 2048 MiB and OS 3072 MiB, largest final peak 2357.418 MiB, after a retained 2048 MiB contained-import failure. The 23-name sampler checkpoint has three fresh successful checks at internal 2048 MiB, largest final OS peak 2305.148 MiB under the justified 3072 MiB Mathlib envelope; the Std root fits a 2048 MiB Job. The 41-name joint checkpoint passes five fresh source/audit checks at internal 2048 MiB and justified OS 3072 MiB; largest final peak is 2358.629 MiB.
 
 ## Historical round map
 
-The 15 headers below are the original tracking categories, including results already closed and final research, complexity and release gates. They are **not 15 pending full-result rounds**. The live mathematical count is **60/66 accepted**, with 47, 48, 57, 61, 62 and 66 open. In the late seven-result queue, **4/7 are closed** and the next whole-result gates are 61, 62 and 66 in that investigation order. Component receipts do not advance either count.
+The 15 headers below are the original tracking categories, including results already closed and final research, complexity and release gates. They are **not 15 pending full-result rounds**. The live mathematical count is **62/66 accepted on the recorded domains**, with 47, 48, 57 and 66 open. In the late seven-result queue, **6/7 are closed on their recorded domains**, with 66 open. Challenges 60, 61 and 62 retain the explicit source-domain qualifications in `MATH_60_66_PRIORITY.md`. Component receipts do not advance either count.
+
+### First seven substantive rounds: easiest remaining work first
+
+These are F07 and F15–F20, the first seven entries in the historical 15-round map. A checked challenge result is separate from the final ordered round receipt. The ranking estimates *remaining* work, so it can change when a premise audit exposes a new theorem. F21 (66) is an eighth substantive mathematics round; it is not packaging.
+
+| Priority | Round | Challenge | Mathematical result | Next verifiable exit |
+| ---: | --- | ---: | --- | --- |
+| 1 | [F20](#f20) | 65 | Checked: zero wrong-or-missing event and specified whole-route bit-work cap; exact-name audit rerun 2026-12-08 | Mathematical check done; final ordered receipt awaits F19. |
+| 2 | [F19](#f19) | 64 | Checked: zero bad event and finite observation/round caps; exact-name audit and current default-route source diff checked 2026-12-08 | Mathematical check done; final ordered receipt awaits F18. |
+| 3 | [F15](#f15) | 60 | Checked under explicit finite KDF/MAC collision laws; exact-name audit rerun 2026-12-08 | Audit host mapping and keep the ideal-function law distinct from fixed SHA/HMAC. |
+| 4 | [F18](#f18) | 63 | Checked mathematical factorization/root result; complete operational bit-work accounting remains open | Price the checked cached-DDF/source-EDF pipeline itself, rather than a different reference route. |
+| 5 | [F16](#f16) | 61 | Checked for the fixed source route | Separate the generated-prime variant and its existence/work premises from the accepted fixed result. |
+| 6 | [F17](#f17) | 62 | Checked for the fixed source dataset | Prove or explicitly delimit the fresh-dataset extraction and failure statement. |
+| 7 | [F07](#f07) | 47–48 | Open | Prove the concrete interval-recurrence progress, work and joint failure bound; keep the two challenge results separate. |
+
+The later research and release rounds F22–F28 follow these result gates. F23 also contains genuine curve-counter complexity mathematics. The separate open challenge-57 row has no entry in this historical seven-round subset and remains in `REMAINING_GAPS.md`.
 
 | Execution | Round | Required result | Estimate class |
 | ---: | --- | --- | --- |
@@ -2084,7 +2100,7 @@ challenge-64 mathematical subgoal remains in this round.
 - A literal fixture or successful certificate is treated as a proof over all admitted inputs.
 - The Lean statement hides a necessary premise or omits an applicable work, exhaustion or error event.
 
-**Evidence:** `docs/benchmarks/challenge-finish-f20.json`.
+**Evidence:** `docs/benchmarks/gcm65-whole-bit-work65-proofs.json` checks the whole mathematical result and specified work. The planned final ordered receipt, `docs/benchmarks/challenge-finish-f20.json`, does not yet exist; its absence must not be read as a missing whole-result theorem. The exact-name audit was rerun on 2026-12-08 with Lean 4.35.0-rc3, `-M 2048 -DwarningAsError=true`, exit 0 and only `propext`, `Classical.choice` and `Quot.sound` for all three listed declarations. F20's ordered receipt still depends on F19.
 
 **Completion/continuation:** Keep exact theorem names, quantified premises and proof-check receipts. Mark only proved mathematical statements checked and retain the ordered frontier until the whole round passes.
 
