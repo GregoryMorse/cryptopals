@@ -1,0 +1,28 @@
+{
+  "scope": "F07 exact reached-history semantics and below-width exclusion of the recursive-run witness",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingReachedHistory47": 0,
+    "AuditPaddingReachedHistory47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingReachedHistory47.source_trace_represents",
+    "Cryptopals.PaddingReachedHistory47.strict_trace_hits_below_final",
+    "Cryptopals.PaddingReachedHistory47.source_hits_positive_accepted",
+    "Cryptopals.PaddingReachedHistory47.run_cannot_end_pair_below_edge",
+    "Cryptopals.PaddingReachedHistory47.run_from_initial_cannot_end_pair_below_edge"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "An actual controller SourceExecution transports exact interval-history representation through every successful refinement. Its successful multipliers strictly increase, so if final.previous is below b, all recorded hits are below b. With the honest oracle for message 2b+1 and modulus 256b, a controller run starting from the standard full prefix interval cannot end with the supplied pairState intervals while final.previous<b. This is a theorem about the executable run and its exact trace, not just an arbitrary abstract history.",
+  "limits": [
+    "The exclusion requires final.previous<b and applies to the specific 256b modulus and true message 2b+1. Later states with larger multipliers are not covered.",
+    "The modulus 256b is not asserted to be a two-prime RSA modulus; this theorem does not prove a practical query or bit-operation cap on the challenge's RSA domain.",
+    "The existing 128-million-call StateDomain witness remains valid from its explicitly supplied state. F07 full-result status remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingReachedHistory47.lean": "c68a730e1d4d512b206a501d754704cb9fb22f8613279e5e167b92b80e7f75f0",
+    "lean/AuditPaddingReachedHistory47.lean": "0df98ae71f7367259f0849fbd7e2cc674d0441c892cdf77e93bc2ff857745750"
+  }
+}

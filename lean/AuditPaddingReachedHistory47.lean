@@ -1,0 +1,7 @@
+import PaddingReachedHistory47
+
+#print axioms Cryptopals.PaddingReachedHistory47.source_trace_represents
+#print axioms Cryptopals.PaddingReachedHistory47.strict_trace_hits_below_final
+#print axioms Cryptopals.PaddingReachedHistory47.source_hits_positive_accepted
+#print axioms Cryptopals.PaddingReachedHistory47.run_cannot_end_pair_below_edge
+#print axioms Cryptopals.PaddingReachedHistory47.run_from_initial_cannot_end_pair_below_edge
