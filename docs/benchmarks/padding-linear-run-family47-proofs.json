@@ -1,0 +1,28 @@
+{
+  "scope": "F07 actual recursive controller lower-bound family from an explicit valid interval state",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingLinearRunFamily47": 0,
+    "AuditPaddingLinearRunFamily47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingLinearRunFamily47.scan_next_hit_with_fuel",
+    "Cryptopals.PaddingLinearRunFamily47.selector_next_hit_with_fuel",
+    "Cryptopals.PaddingLinearRunFamily47.run_pair_calls",
+    "Cryptopals.PaddingLinearRunFamily47.pair_state_domain",
+    "Cryptopals.PaddingLinearRunFamily47.million_step_fixture"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "From any explicit two-singleton state with intervals {2b+1} and {2b+3}, previous multiplier 1+128j, and 3+384(j+steps)<b, the actual PaddingSourceController.run with 128*steps remaining oracle calls performs exactly that many calls, retains the same two intervals, advances previous to 1+128(j+steps), and returns no answer. The proof uses the executable choose/scan and exact quotient enumeration, sort and merge. At b=256^4, j=0 and steps=1000000, a valid StateDomain witness consumes 128000000 calls with no answer. This is a symbolic Lean proof, not a 128-million-call evaluation.",
+  "limits": [
+    "The two-point state is supplied explicitly. Reachability from the controller's initial state is not proved.",
+    "The witness modulus is 256b and is not claimed to be a two-prime RSA modulus. A lower bound on the actual challenge domain does not follow.",
+    "The result disproves a small uniform all-StateDomain call cap for the existing selector, but it does not rule out an efficient bound under stronger reachable-state or RSA invariants, nor does it close F07's practical 2^-128 result."
+  ],
+  "sourceSha256": {
+    "lean/PaddingLinearRunFamily47.lean": "3cd2e290475e2e875cfe9810f1c72f26cbf5c38cffd168b24ecd10f7e4d3060e",
+    "lean/AuditPaddingLinearRunFamily47.lean": "5654bf5e2b37c073bfc4b849931c81791e30134d852eb0c13038320eab70d075"
+  }
+}
