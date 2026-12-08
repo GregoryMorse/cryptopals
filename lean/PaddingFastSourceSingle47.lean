@@ -157,4 +157,59 @@ theorem compact_range_counts_le (oracle : Int → Bool)
           have scaled := Nat.mul_le_mul_right ((3 * b).size + 1) positiveFuel
           omega
 
+/-- The quotient work is charged to oracle calls actually made, including
+    early success, rather than to the caller's possibly larger allowance. -/
+theorem compact_range_counts_le_calls (oracle : Int → Bool)
+    (lower upper modulus b first fuel : Nat)
+    (positiveB : 0 < b) (positiveModulus : 0 < modulus)
+    (domain : 2 * b ≤ lower ∧ lower ≤ upper ∧ upper < 3 * b) :
+    (compactSearch oracle lower upper modulus b first fuel).rangeCounts ≤
+      (compactSearch oracle lower upper modulus b first fuel).calls *
+        ((3 * b).size + 1) := by
+  induction fuel using Nat.strongRecOn generalizing first with
+  | ind fuel ih =>
+    cases fuel with
+    | zero => rw [compactSearch]; simp
+    | succ budget =>
+      let located := findFirstWithCalls lower upper modulus b first (first + 3 * b)
+      let quotient := (located.1 : Int)
+      let current := window ((lower : Int), (upper : Int)) (modulus : Int)
+        (b : Int) quotient
+      let scanned := scan oracle current.first current.last (budget + 1)
+      have source := source_seek_logarithmic_count_calls lower upper modulus b
+        first positiveB positiveModulus domain
+      have countBound : located.2 ≤ (3 * b).size + 1 := source.2
+      have sourceFound := source.1
+      change (seek ((lower : Int), (upper : Int)) (modulus : Int)
+        (b : Int) (first : Int) (3 * (b : Int)).toNat).answer =
+          some quotient at sourceFound
+      have nonempty : current.first ≤ current.last :=
+        (found_shape ((lower : Int), (upper : Int)) (modulus : Int)
+          (b : Int) (first : Int) quotient (3 * (b : Int)).toNat
+          sourceFound).2.1
+      have consumes : 0 < scanned.calls :=
+        nonempty_consumes oracle current.first current.last (budget + 1)
+          nonempty (by omega)
+      have scaled := Nat.mul_le_mul_right ((3 * b).size + 1)
+        (show 1 ≤ scanned.calls by omega)
+      cases scanResult : scanned.answer with
+      | some hit =>
+        rw [compactSearch]
+        dsimp only [located, quotient, current, scanned] at *
+        simp only [scanResult]
+        omega
+      | none =>
+        by_cases remaining : scanned.calls < budget + 1
+        · have later := ih (budget + 1 - scanned.calls) (by omega)
+            (located.1 + 1)
+          rw [compactSearch]
+          dsimp only [located, quotient, current, scanned] at *
+          simp only [scanResult, dite_eq_left remaining, dite_eq_left consumes]
+          simp only [Nat.add_mul]
+          omega
+        · rw [compactSearch]
+          dsimp only [located, quotient, current, scanned] at *
+          simp only [scanResult, dite_eq_right remaining]
+          omega
+
 end Cryptopals.PaddingFastSourceSingle47

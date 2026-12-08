@@ -9,17 +9,18 @@
   },
   "theorems": [
     "Cryptopals.PaddingFastSourceChoice47.compact_choose_answer_calls",
-    "Cryptopals.PaddingFastSourceChoice47.compact_choose_range_counts"
+    "Cryptopals.PaddingFastSourceChoice47.compact_choose_range_counts",
+    "Cryptopals.PaddingFastSourceChoice47.compact_choose_range_counts_le_calls"
   ],
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "result": "Under positive b and modulus and the existing StateDomain, executable compactChoose agrees with PaddingSourceController.choose on answer and oracle-call count for every oracle, state and fuel. In the singleton interval branch it uses the compact Euclidean search after a proved signed-to-natural domain conversion; the initial and multi-interval branches preserve their consecutive scans. For caller oracle budget Q, its exact quotient-range count is at most Q*((3*b.toNat).size+1).",
+  "result": "Under positive b and modulus and the existing StateDomain, executable compactChoose agrees with PaddingSourceController.choose on answer and oracle-call count for every oracle, state and fuel. In the singleton interval branch it uses the compact Euclidean search after a proved signed-to-natural domain conversion; the initial and multi-interval branches preserve their consecutive scans. Its exact quotient-range count is at most both caller budget Q and actual oracle calls, each multiplied by ((3*b.toNat).size+1).",
   "limits": [
     "The compact result omits the original Band list and does not prove full query-transcript or selectedStep/refine-state equivalence.",
     "PaddingSourceController.run still invokes the original choose and constructs skipped empty-window bands; a compact whole-run state route and work cap remain open.",
     "The count is for exact Euclidean range counts; big-integer bit cost, host implementation correspondence and the full 47-48 result remain open."
   ],
   "sourceSha256": {
-    "lean/PaddingFastSourceChoice47.lean": "b4e84fe08d0acf32e78c3e9859e2008c2e7a810ede0c4648862ef4c5565871e8",
-    "lean/AuditPaddingFastSourceChoice47.lean": "77d943023df74843636f85309905b3775ddea13e51c5633af0483acaff42ff8b"
+    "lean/PaddingFastSourceChoice47.lean": "499353b9756fc59c0faff19ef71195ee2be16d5f06141066230c090a55c1c31b",
+    "lean/AuditPaddingFastSourceChoice47.lean": "80b92eef94d965377dfdc6ab26229775416f25904e200aad20d714bca1fc1d78"
   }
 }

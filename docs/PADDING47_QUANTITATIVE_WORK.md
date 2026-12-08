@@ -202,12 +202,13 @@ The [compact single-interval receipt](benchmarks/padding-fast-source-single47-pr
 checks an executable replacement that omits those empty windows. For every
 oracle and budget `Q`, its answer and oracle-call count equal the old
 `PaddingSourceSingle.search` result on the valid positive domain, while its
-exact range-count calls are at most `Q * ((3b).size + 1)`. This is a proved
+exact range-count calls are at most `Q * ((3b).size + 1)` and, more sharply,
+the actual oracle-call count times `((3b).size + 1)`. This is a proved
 alternative single-interval route. The wider source controller, host
 implementation, full transcript and whole-run bit-cost join remain open.
 
 The [source-choice receipt](benchmarks/padding-fast-source-choice47-proofs.json)
-extends that equality and range-count bound across the controller's initial,
+extends that equality and actual-call range-count bound across the controller's initial,
 single-interval, and multi-interval choice branches. It proves the signed
 state-domain conversion needed by the compact single-interval branch. The
 whole-run `run` function still uses the original transcript-building choice;

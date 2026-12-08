@@ -110,4 +110,35 @@ theorem compact_choose_range_counts (oracle : Int → Bool) (modulus b : Int)
       | cons second tail =>
         simp [compactChoose, previous, intervals]
 
+/-- Every branch charges quotient arithmetic to the calls it actually makes. -/
+theorem compact_choose_range_counts_le_calls (oracle : Int → Bool)
+    (modulus b : Int) (state : State) (fuel : Nat)
+    (positiveB : 0 < b) (positiveModulus : 0 < modulus)
+    (domain : StateDomain b state) :
+    (compactChoose oracle modulus b state fuel).rangeCounts ≤
+      (compactChoose oracle modulus b state fuel).calls *
+        ((3 * b.toNat).size + 1) := by
+  cases previous : state.previous with
+  | none => simp [compactChoose, previous]
+  | some value =>
+    cases intervals : state.intervals with
+    | nil => simp [compactChoose, previous, intervals]
+    | cons interval rest =>
+      cases rest with
+      | nil =>
+        have inside := domain.1 interval (by simp [intervals])
+        have naturalB : 0 < b.toNat := by omega
+        have naturalModulus : 0 < modulus.toNat := by omega
+        have naturalDomain :
+            2 * b.toNat ≤ interval.1.toNat ∧
+              interval.1.toNat ≤ interval.2.toNat ∧
+              interval.2.toNat < 3 * b.toNat := by omega
+        simpa only [compactChoose, previous, intervals] using
+          compact_range_counts_le_calls oracle interval.1.toNat interval.2.toNat
+            modulus.toNat b.toNat
+            (ceilDiv (2 * (interval.2 * value - 2 * b)) modulus).toNat fuel
+            naturalB naturalModulus naturalDomain
+      | cons second tail =>
+        simp [compactChoose, previous, intervals]
+
 end Cryptopals.PaddingFastSourceChoice47
