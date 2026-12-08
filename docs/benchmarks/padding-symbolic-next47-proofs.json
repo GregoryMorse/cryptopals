@@ -1,0 +1,42 @@
+{
+  "scope": "F07 symbolic next executable selector step on a reached anchored interval",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSymbolicNextGeometry47": 0,
+    "PaddingSymbolicNextSelector47": 0,
+    "AuditPaddingSymbolicNextGeometry47": 0,
+    "AuditPaddingSymbolicNextSelector47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_multiplier_eq",
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_multiplier_positive",
+    "Cryptopals.PaddingSymbolicNextGeometry47.width_division_bounds",
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_width_no_wrap",
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_width_halves",
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_start_quotient",
+    "Cryptopals.PaddingSymbolicNextGeometry47.next_window_geometry",
+    "Cryptopals.PaddingSymbolicNextSelector47.before_target_rejected",
+    "Cryptopals.PaddingSymbolicNextSelector47.target_accepted",
+    "Cryptopals.PaddingSymbolicNextSelector47.next_seek",
+    "Cryptopals.PaddingSymbolicNextSelector47.next_scan",
+    "Cryptopals.PaddingSymbolicNextSelector47.next_search",
+    "Cryptopals.PaddingSymbolicNextSelector47.next_choose",
+    "Cryptopals.PaddingSymbolicNextSelector47.next_refine_exact_list",
+    "Cryptopals.PaddingSymbolicNextSelector47.symbolic_next_choice"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b, j>=1, s=1+128j, u=floor((b-1)/s), t=1+128(2j+1)<b, the actual controller choose on state.previous=s and state.intervals=[(2b,2b+u)] selects t using one or two honest-oracle calls whenever fuel>=2. The exact manual refinement is [(2b,2b+floor((b-1)/t))], and its upper width is at most half u. The source seek skips no windows, and the multiplier window starts at t-1 or t and ends at t.",
+  "limits": [
+    "The theorem is a reusable guarded step, not a full recursive run or a bound after t reaches b.",
+    "The modulus 256b is a mathematical witness profile, not a two-prime RSA-domain result.",
+    "It does not prove a practical whole-run query/bit-work bound, a host source law, or the full F07 2^-128 result."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSymbolicNextGeometry47.lean": "87951f4f5b1a86d4d401f199b34fb3ffe7e0a64f66fb0caeb6e77d0e6b709baf",
+    "lean/PaddingSymbolicNextSelector47.lean": "5c407cbeeaeaf4424ef3882b35ebcb09dfb7a4c56bf95b7c5bb9bfc0d0c8ca58",
+    "lean/AuditPaddingSymbolicNextGeometry47.lean": "7137677e3d5373cd8bb391deeda442615c20b6232d495873243a11ed15114b72",
+    "lean/AuditPaddingSymbolicNextSelector47.lean": "7011ae9ca54956e221b9cea255ed8bc917deade911758fe46f7bb6cd123dd6bb"
+  }
+}

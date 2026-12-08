@@ -1,0 +1,9 @@
+import PaddingSymbolicNextGeometry47
+
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_multiplier_eq
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_multiplier_positive
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.width_division_bounds
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_width_no_wrap
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_width_halves
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_start_quotient
+#print axioms Cryptopals.PaddingSymbolicNextGeometry47.next_window_geometry
