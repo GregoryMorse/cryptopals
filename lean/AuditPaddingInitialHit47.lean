@@ -1,0 +1,8 @@
+import PaddingInitialHit47
+
+#print axioms Cryptopals.PaddingInitialHit47.initial_quotient
+#print axioms Cryptopals.PaddingInitialHit47.initial_scan_hit
+#print axioms Cryptopals.PaddingInitialHit47.initial_choose_hit
+#print axioms Cryptopals.PaddingInitialHit47.first_hit_residue
+#print axioms Cryptopals.PaddingInitialHit47.first_refine_candidates
+#print axioms Cryptopals.PaddingInitialHit47.first_refine_exact_list

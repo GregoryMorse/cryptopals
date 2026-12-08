@@ -1,0 +1,29 @@
+{
+  "scope": "F07 executable initial-hit and exact interval base case for the long-run witness modulus",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingInitialHit47": 0,
+    "AuditPaddingInitialHit47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingInitialHit47.initial_quotient",
+    "Cryptopals.PaddingInitialHit47.initial_scan_hit",
+    "Cryptopals.PaddingInitialHit47.initial_choose_hit",
+    "Cryptopals.PaddingInitialHit47.first_hit_residue",
+    "Cryptopals.PaddingInitialHit47.first_refine_candidates",
+    "Cryptopals.PaddingInitialHit47.first_refine_exact_list"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b and b>387, the executable controller's initial branch starts at multiplier 86. With at least 44 available probes and previous=None, its first honest hit for message 2b+1 is multiplier 129, using exactly 44 oracle calls. Exact executable refinement of the standard full prefix interval at 129 produces the singleton interval list [(2b, 2b+floor((b-1)/129))]. A separate set-level theorem characterizes every surviving message in the original prefix band.",
+  "limits": [
+    "This is the first successful controller step, not a recurrence or a whole-run convergence bound.",
+    "The modulus 256b is a mathematical witness profile, not a two-prime RSA-domain claim.",
+    "The theorem does not establish a practical total query/bit-work bound or close F07's 2^-128 full-result gate."
+  ],
+  "sourceSha256": {
+    "lean/PaddingInitialHit47.lean": "522ddbed64b4872775088eaa8df7677dcdc590e86c0efd583428cda3ac2710a2",
+    "lean/AuditPaddingInitialHit47.lean": "82a75de8f1a684db517a63e0d4e9a40df7c5113fbc109aea2162b69f1dfe4b57"
+  }
+}
