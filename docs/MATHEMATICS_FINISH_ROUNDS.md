@@ -45,8 +45,8 @@ These are F07 and F15–F20, the first seven entries in the historical 15-round 
 | ---: | --- | ---: | --- | --- |
 | 1 | [F20](#f20) | 65 | Checked: zero wrong-or-missing event and specified whole-route bit-work cap; exact-name audit rerun 2026-12-08 | Mathematical check done; final ordered receipt awaits F19. |
 | 2 | [F19](#f19) | 64 | Checked: zero bad event and finite observation/round caps; exact-name audit and current default-route source diff checked 2026-12-08 | Mathematical check done; final ordered receipt awaits F18. |
-| 3 | [F15](#f15) | 60 | Checked under explicit finite KDF/MAC collision laws; exact-name audit rerun 2026-12-08 | Audit host mapping and keep the ideal-function law distinct from fixed SHA/HMAC. |
-| 4 | [F18](#f18) | 63 | Checked mathematical factorization/root result; complete operational bit-work accounting remains open | Price the checked cached-DDF/source-EDF pipeline itself, rather than a different reference route. |
+| 3 | [F18](#f18) | 63 | Checked on the admitted source route: zero failure and a whole-run bit-position cap; exact-name audit rerun 2026-12-08 | Mathematical check done; final ordered receipt awaits F17. |
+| 4 | [F15](#f15) | 60 | Checked under explicit finite KDF/MAC collision laws; exact-name audit rerun 2026-12-08 | Audit host mapping and keep the ideal-function law distinct from fixed SHA/HMAC. |
 | 5 | [F16](#f16) | 61 | Checked for the fixed source route | Separate the generated-prime variant and its existence/work premises from the accepted fixed result. |
 | 6 | [F17](#f17) | 62 | Checked for the fixed source dataset | Prove or explicitly delimit the fresh-dataset extraction and failure statement. |
 | 7 | [F07](#f07) | 47–48 | Open | Prove the concrete interval-recurrence progress, work and joint failure bound; keep the two challenge results separate. |
@@ -1895,6 +1895,21 @@ execution of the pinned Python source produced degree four. This list-level
 fact motivates a degree-four whole-route bound, but the field-polynomial
 source bridge and the checked cached-DDF/source-EDF bit-work composition are
 still open. F18-T4 and F18 remain pending.
+
+**Final F18 mathematical disposition (supersedes historical partial checkpoints):**
+`GCM63WholeRunWork63.aes_chosen_forgery_accepted_with_whole_run_charge`
+proves the admitted 9-byte-AAD, three 48-byte chosen-message, five-capture
+AES/GHASH source-model result and one receiver authentication. Its
+wrong-or-missing event is empty, and its specified whole-run charge is at
+most 2,544,560,049,883,407 bit positions. The pinned Python/C# manual-route
+source correspondence is algorithmic, not an AST/compiler proof. The
+`gcm63-whole-run-work63-proofs.json` receipt pins all nine Lean/host source
+hashes; all matched the current files on 2026-12-08. The three-name exact
+axiom audit reran with Lean 4.35.0-rc3, `-M 2048 -DwarningAsError=true`,
+exit 0 and only standard Lean axioms. The earlier F18-T15–T19 paragraphs
+describe component stages before this final join; they no longer describe
+an open whole-run work theorem. The ordered F18 receipt still depends on
+F17 and release/build validation.
 
 **Accepted local theorem bundles:** `P37-01`, `P37-02`, `P37-03`, `P37-04`, `P37-05`, `P38-01`, `P38-02`, `P38-03`, `P38-04`, `P38-05`, `P40-01`, `P40-02`, `P40-03`, `P40-04`, `P40-05`, `P40-06`, `P40-07`, `P40-08`, `P40a-01`, `P40a-02`, `P40a-03`.
 
