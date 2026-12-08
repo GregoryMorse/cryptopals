@@ -1,0 +1,31 @@
+{
+  "scope": "F07 pure arithmetic lower bound for sequential quotient-window search",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSeekGap48": 0,
+    "PaddingSourceSingleWindowLower47": 0,
+    "FiniteWindowSearchLower": 0,
+    "AuditFiniteWindowSearchLower": 0
+  },
+  "theorems": [
+    "Cryptopals.FiniteWindowSearchLower.byte_family_fuel_eq",
+    "Cryptopals.FiniteWindowSearchLower.byte_family_exponential_seek",
+    "Cryptopals.FiniteWindowSearchLower.byte_family_exponential_search",
+    "Cryptopals.FiniteWindowSearchLower.concrete_semiprime_source_search"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every index i, b=256^(i+2), lower=3b-2, upper=3b-1, and n=255*lower-1 satisfy 256b <= n < 65536b. The source's one-query sequential search examines at least 2^(8i+9)-2 quotient windows for every oracle. At i=2 the certified distinct-prime product n=645737*5088217 requires at least 33554430 windows.",
+  "limits": [
+    "The general family is not proved semiprime at every index.",
+    "The narrow interval is not proved reachable from a full controller run.",
+    "This is a lower bound for the sequential search, not a practical replacement or a whole-challenge result."
+  ],
+  "sourceSha256Lf": {
+    "lean/FiniteWindowSearchLower.lean": "6e02387f985e8632c5998efd29ab55675e0c4a90a9f23566658b94e51a52a067",
+    "lean/AuditFiniteWindowSearchLower.lean": "347304d3b8c3c12bc9b8b09fd5a1773dcb5a752bc2cb6df4a1c98d638d844b20",
+    "lean/PaddingSeekGap48.lean": "4bc6568d0ba3111abdb9228d0867f956ed3f3a9c89730d92d5f6819d0998d386",
+    "lean/PaddingSourceSingleWindowLower47.lean": "0310c897a98eee73dca42c4f265ebbcd543f00f8fd090298956c507d0936a921"
+  }
+}

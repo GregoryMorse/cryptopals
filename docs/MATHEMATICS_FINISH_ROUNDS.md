@@ -76,6 +76,17 @@ explicit-interval route. F07 remains open until an efficient mathematical
 representation/selection bound and the Python/C# source mapping close
 together. A finite event count alone cannot close it.
 
+`FiniteWindowSearchLower.byte_family_exponential_search` now makes the
+sequential-search obstruction precise: for byte-width `b = 256^(i+2)` and
+the displayed valid interval family, the source's one-query search inspects
+at least `2^(8i+9)-2` quotient windows for **every** Boolean oracle.
+`concrete_semiprime_source_search` gives a distinct-prime product within the
+same byte-width domain requiring at least 33,554,430 windows. Four new names
+and their rebuilt two-module dependency chain pass Lean 4.35.0-rc3 at
+`-M 2048` with standard axioms only. This proves an exponential lower bound
+for that sequential representation; reachability in the complete controller
+and an efficient replacement remain open. [Proof receipt](benchmarks/finite-window-search-lower-proofs.json).
+
 | Execution | Round | Required result | Estimate class |
 | ---: | --- | --- | --- |
 | 1 | [F07](#f07) | 47 and 48: integer intervals, bounded finite sampling, failure-event sums and fixed-width modular identities. | route discovery + composition |

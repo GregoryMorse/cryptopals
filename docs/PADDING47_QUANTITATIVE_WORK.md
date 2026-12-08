@@ -126,6 +126,14 @@ cost. A query-count certificate alone does not justify using the existing
 explicit interval refinement as a practical uniform fallback. No such
 fallback is accepted by this checkpoint.
 
+The sequential quotient-window search has a stronger checked obstruction.
+For `B = 256^(i+2)` in a valid byte-width family, one source query inspects
+at least `2^(8i+9)-2` windows for every oracle. A certified semiprime
+instance in that family requires at least 33,554,430 windows. These are
+source-search lower bounds on the displayed interval state; the general
+family is not certified semiprime and full-controller reachability is not
+claimed. [Lean receipt](benchmarks/finite-window-search-lower-proofs.json).
+
 ## Precise remaining C2 obligations
 
 1. Supply the actual bounded controller/readout with an explicit time and
