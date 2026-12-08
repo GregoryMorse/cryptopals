@@ -73,6 +73,14 @@ fraction and the lower bound `1/4096` for each fresh scalar, using the
 This remains a finite uniform-function result. The adaptive reached-history
 and scalar-sampling law, the prior-query invariant, and the Python/C#
 loop-to-tape mapping remain open. The result count is **6/7**.
+`Fault66ProposedHistoryPairs` constructs a conservative prior set from
+every earlier candidate's proposed curve-pair inputs. It proves inclusion
+of each earlier trial set and the cardinality bound
+`history.length * 496`; any history of at most 52,899,840 trials therefore
+meets the existing collision-budget premise. Its exact-name audit passes
+with standard axioms at `-M 2048`. The actual adaptive frame still needs
+to use this constructed prior, and the random-function/host source law
+remains open; the result count is **6/7**.
 
 For challenge 66, work the remaining gates in this order and report a gate
 only when its acceptance test passes:

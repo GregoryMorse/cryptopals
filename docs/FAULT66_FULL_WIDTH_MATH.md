@@ -465,6 +465,13 @@ control-flow review alone.
   establish the adaptive key/output law at a reached history: it still
   needs the prior-query invariant, the joint source distribution, and
   host-to-tape correspondence. Fixed SHA-256 remains an explicit hypothesis.
+  `Fault66ProposedHistoryPairs` now constructs the conservative union of all
+  earlier proposed candidate inputs and proves each trial set is included.
+  Its cardinality is at most `history.length * 496`, hence within the
+  `allocatedTrials * callsPerTrial` collision budget for bounded histories.
+  Its Lean 4.35.0-rc3 exact-name audit passes at `-M 2048` with standard
+  axioms. The adaptive frame's prior set and actual host queries still need
+  to be identified with this construction.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

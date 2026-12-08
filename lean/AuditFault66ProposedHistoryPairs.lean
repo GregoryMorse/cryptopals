@@ -1,0 +1,9 @@
+import Fault66ProposedHistoryPairs
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ProposedHistoryPairs.proposed_inputs_card_le
+
+#print axioms Cryptopals.Fault66ProposedHistoryPairs.past_trial_pairs_in_history
+
+#print axioms Cryptopals.Fault66ProposedHistoryPairs.bounded_history_prior_cap
