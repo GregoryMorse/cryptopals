@@ -13,6 +13,12 @@ certificate and fixed extractor have zero mathematical failure. The
 fresh-dataset 128-run theorem is a separate, conditional generalization;
 neither host implements that variant.
 
+For monitoring, the seven rows below are the priority queue. Six are
+already mathematically closed on their displayed domains; the remaining
+substantial result is 66. The separate 47, 48 and 57 mathematical gaps
+remain open in the wider 1–66 audit. F22–F28 are evidence, build and release
+work, rather than seven more late challenge results.
+
 | Easiest-to-hardest closure order | Challenge | Result status |
 | ---: | ---: | --- |
 | 1 | 64 | Closed on its stated source domain |
@@ -160,10 +166,17 @@ disjoint accepted-key fibers in an explicit finite table/output product.
 `Fault66CurveMeasuredJointSource.reached_measured_good_at_least_one_in_4097`
 converts the cardinal fraction into a genuine `uniformOn` measure bound
 for each reachable bounded trace in that ideal conditional product source.
-The remaining mathematical join identifies this measure with the
-`P.real` prefix-child mass in the final stage theorem. The Python/C# host
-trace and deterministic SHA-256 source law are separate unproved
-correspondences; the dashboard remains **6/7**.
+`Fault66MeasuredPrefixBridge.reached_good_total_of_joint_law` now transfers
+that measured `1/4097` bound into the final theorem's **aggregate `P.real`
+successful-prefix mass**, provided the reached host prefix has the stated
+conditional accepted-table/output law and the counted fresh-good event
+maps into the successful prefix children. The latter is an inclusion:
+colliding keys may also succeed. Both the finite disjoint-child mass identity
+and this transfer pass the rc3 exact-name axiom audit at `-M 2048`, using
+only standard Lean axioms. Deriving that conditional law and inclusion for
+the full adaptive source, and matching the Python/C# loop to the trace,
+remain open; deterministic SHA-256 supplies no independent-output theorem.
+The dashboard remains **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source

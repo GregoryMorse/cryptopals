@@ -616,6 +616,12 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    hypotheses for the host. A deterministic SHA-256 implementation alone
    cannot establish the independent-output law; no unconditional host
    `2^-128` claim follows from the existing theorem.
+   `Fault66MeasuredPrefixBridge.reached_good_total_of_joint_law` now proves
+   the exact measure-to-prefix transfer under an explicit conditional
+   accepted-table/output law and a fresh-good-event inclusion into the
+   successful recorded children. The remaining work is to derive those two
+   premises for the full adaptive source; the transfer itself is checked at
+   `-M 2048` with standard Lean axioms.
 3. Join the coverage and source-law premises to the already checked
    all-terminal-path arithmetic cap below `2^63` bit-position units, and
    retain the completed 125-bit Python/C# reference-route fixture checks.

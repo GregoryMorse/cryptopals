@@ -1,0 +1,8 @@
+import Fault66MeasuredPrefixBridge
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66MeasuredPrefixBridge.goodPrefix
+#print axioms Cryptopals.Fault66MeasuredPrefixBridge.good_prefix_mass
+#print axioms Cryptopals.Fault66MeasuredPrefixBridge.reached_good_total_of_joint_law
