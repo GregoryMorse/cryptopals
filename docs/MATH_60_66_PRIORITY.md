@@ -138,6 +138,12 @@ the uniform nonzero-scalar average. It proves accepted tables exist and
 retains the `1/4097` lower bound for a fresh-key mass function. This is a
 finite counting theorem for the ideal table model, not an independence or
 host entropy claim.
+`Fault66CurveFreshFunctionLaw.source_adaptive_accepted_table_good_at_least_one_in_4097`
+now instantiates that count with the curve's actual required clear/target
+input set and a prior-output-determined reached event. Thus the ideal
+finite source has the `1/4097` conditional good-event rate even after the
+256-word rejection sampler. This still does not identify the measured host
+prefix event or establish an independent SHA-output law.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source

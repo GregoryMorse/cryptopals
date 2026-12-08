@@ -2,6 +2,7 @@ import Fault66FreshFunctionFibers
 import Fault66FreshGoodFunctionMass
 import Fault66AdaptiveFreshEvent
 import Fault66FreshKeyMixture
+import Fault66AcceptedTableMixture
 import Fault66SourceTrialBridge
 import Fault66JointSourceTrialMass
 import MathlibCurveOrder
@@ -291,5 +292,44 @@ theorem source_adaptive_fresh_key_average_at_least_one_in_4097
     (Key := Fin (order - 1)) (priorCollisions frame)
     room' positive mass massLower
   simpa only [mass, Fintype.card_fin] using average
+
+/-- Conditioning a uniform 256-word rejection table on acceptance gives
+the same fresh-output lower bound as averaging over uniform nonzero scalars.
+The reached-history event may depend on all previously exposed outputs. -/
+theorem source_adaptive_accepted_table_good_at_least_one_in_4097
+    (frame : SourceFrame)
+    (Event : (Point × Point → Sample) → Prop)
+    (determined : ∀ first second,
+      (∀ input ∈ frame.prior, first input = second input) →
+      (Event first ↔ Event second))
+    (eventNonempty : Nonempty (EventFunctions Event)) :
+    (1 : ℚ) / 4097 ≤
+      (∑ key ∈ (Finset.univ : Finset (Fin (order - 1))).filter
+        (fun key => key ∉ priorCollisions frame),
+        (Cryptopals.Fault66AcceptedTableMixture.keyTables key).card *
+          ((Fintype.card
+            (GoodEventFunctions (candidateInputs frame key) Event
+              (candidateGood frame key)) : ℚ) /
+            Fintype.card (EventFunctions Event))) /
+        Cryptopals.Fault66AcceptedTableMixture.successfulTables.card := by
+  let mass : Fin (order - 1) → ℚ := fun key =>
+    (Fintype.card
+      (GoodEventFunctions (candidateInputs frame key) Event
+        (candidateGood frame key)) : ℚ) /
+      Fintype.card (EventFunctions Event)
+  let fresh := (Finset.univ : Finset (Fin (order - 1))).filter
+    (fun key => key ∉ priorCollisions frame)
+  have average : (1 : ℚ) / 4097 ≤
+      (∑ key ∈ fresh, mass key) / (order - 1 : Nat) := by
+    simpa only [fresh, mass] using
+      source_adaptive_fresh_key_average_at_least_one_in_4097
+        frame Event determined eventNonempty
+  have tableAverage :=
+    Cryptopals.Fault66AcceptedTableMixture.accepted_table_preserves_average
+      fresh mass
+  calc
+    (1 : ℚ) / 4097 ≤ (∑ key ∈ fresh, mass key) / (order - 1 : Nat) := average
+    _ = _ := by
+      exact tableAverage.symm
 
 end Cryptopals.Fault66CurveFreshFunctionLaw

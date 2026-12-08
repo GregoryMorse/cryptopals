@@ -17,13 +17,13 @@ private abbrev half : Nat := 2 ^ 124
 private abbrev keyBound : Nat :=
   Cryptopals.Fault66UniformScalarSampler.scalarBound
 
-private def goodRaw : Fin (2 * half) → Bool :=
+def goodRaw : Fin (2 * half) → Bool :=
   Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound
 
-private def successfulTables : Finset (Fin 256 → Fin (2 * half)) :=
+def successfulTables : Finset (Fin 256 → Fin (2 * half)) :=
   Cryptopals.Rsa39FirstPrimeLaw.successEvent goodRaw 256
 
-private def keyTables (key : Fin keyBound) :
+def keyTables (key : Fin keyBound) :
     Finset (Fin 256 → Fin (2 * half)) :=
   Cryptopals.Rsa39FirstPrimeLaw.outputEvent goodRaw 256
     (rawOfKey key)

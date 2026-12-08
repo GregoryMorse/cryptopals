@@ -518,6 +518,11 @@ control-flow review alone.
   fresh-key average lower bound. These finite counts do not establish
   independence across host requests or between raw tables and the
   oracle-output function.
+  `Fault66CurveFreshFunctionLaw.source_adaptive_accepted_table_good_at_least_one_in_4097`
+  instantiates the table-weighted count with the curve's required
+  clear/target pair assignments and an event determined by prior outputs.
+  This closes the ideal finite-source sampler/fresh-output combination;
+  the measured host prefix event and fixed SHA-output law remain separate.
   `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
   aggregate good-child mass of at least `parent/4097` and the existing
   child partition to prove the weighted continuation law. This matches the
