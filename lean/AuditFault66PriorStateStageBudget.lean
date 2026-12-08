@@ -1,0 +1,9 @@
+import Fault66PriorStateStageBudget
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66PriorStateStageBudget.partitioned_stage_failure_le
+
+#print axioms Cryptopals.Fault66PriorStateStageBudget.partitioned_all_stages_at_most_half
+
+#print axioms Cryptopals.Fault66PriorStateStageBudget.partitioned_wrong_or_missing_at_most_target

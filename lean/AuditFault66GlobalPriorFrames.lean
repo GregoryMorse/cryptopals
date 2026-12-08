@@ -1,0 +1,17 @@
+import Fault66GlobalPriorFrames
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_frames_prior_eq
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_frames_known_eq
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_frames_full_bits_eq
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_frames_preserve_host_bits
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.proposed_inputs_global_frames_eq
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_prior_global_frames_eq
+
+#print axioms Cryptopals.Fault66GlobalPriorFrames.global_frames_prior_self

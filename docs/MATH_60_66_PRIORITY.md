@@ -87,6 +87,20 @@ stage's history. It proves inclusion of both sources and the global cap
 `(stage * 430080 + current-history length) * 496 ≤
 52,899,840 * 496`. The frame-to-global-prior and host-query mapping remain
 open; the mathematical collision budget now covers cross-stage reuse.
+`Fault66GlobalPriorFrames` installs that union as `SourceFrame.prior` for
+every bounded history and proves it is self-consistent: replacing a
+frame's prior does not change its proposed input pairs. It preserves the
+known-prefix and full-bit identities needed by the modeled-host theorem.
+The completed earlier-stage transcripts are parameters to this family;
+they vary across random runs.
+`Fault66PriorStateStageBudget` resolves that variation at the level of
+probability bounds. It partitions runs by a finite earlier-transcript
+state, proves the weighted failure bound within each state, sums the root
+masses without changing the `1/4097` rate, and joins all 123 stages and
+the sampler event to the conditional `2^-128` target. Constructing the
+concrete bounded transcript-state type and proving the actual joint
+raw-table/oracle law and host coverage on this partition remain open.
+The seven-result dashboard stays **6/7**.
 `Fault66AdaptiveFreshEvent` proves that *any* reached-history event
 determined by previously exposed outputs leaves fresh outputs uniform in a
 finite uniform-function model. The curve specialization gives the exact

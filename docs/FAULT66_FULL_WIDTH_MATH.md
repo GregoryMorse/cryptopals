@@ -479,6 +479,19 @@ control-flow review alone.
   `allocatedTrials * callsPerTrial` when each stage has at most 430,080
   candidates. The actual frame must still be identified with this global
   prior set.
+  `Fault66GlobalPriorFrames` now constructs bounded-history frames with
+  that prior and proves a self-consistency equation: the prior built from
+  the resulting frames equals the prior built from their templates,
+  because proposed inputs do not depend on the prior field. It also
+  preserves the host's known-prefix and full-bit equations. A completed
+  previous-stage transcript is fixed within this construction, whereas
+  the actual transcript is random.
+  `Fault66PriorStateStageBudget` partitions a measure by any finite
+  previous-transcript state. If each conditional state has the weighted
+  continuation law, summing over states leaves the stage rate unchanged.
+  It proves the all-stage `2^-129` bound and the joined `2^-128` bound with
+  sampler exhaustion. The concrete finite transcript-state encoding,
+  measured source law, and host-event coverage must still be instantiated.
   `Fault66AdaptiveFreshEvent` proves a stronger adaptive conditional law:
   any event determined solely by outputs on a prior pair set is unchanged
   when the fresh candidate outputs are overwritten. Consequently the good
