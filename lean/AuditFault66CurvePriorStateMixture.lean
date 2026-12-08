@@ -1,0 +1,11 @@
+import Fault66CurvePriorStateMixture
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.freshGood
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.liftedFreshGood
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.lifted_fresh_good_card
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.fresh_good_subset
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.lifted_fresh_good_subset
+#print axioms Cryptopals.Fault66CurvePriorStateMixture.local_curve_fiber_bound

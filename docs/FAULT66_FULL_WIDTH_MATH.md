@@ -627,6 +627,14 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    after mixing a finite family of reached prior states. Its local premises
    still need instantiation with the concrete 123-stage trace fibers and
    the counted good event. It does not certify the host's OS/SHA law.
+   `Fault66FullWorldFiberLift` proves the subtype-to-full-function count,
+   and `Fault66CurvePriorStateMixture.local_curve_fiber_bound` proves the
+   corresponding `4097` count for every nonempty reached event determined
+   by the frame's prior outputs. Both exact-name audits pass at `-M 2048`.
+   A checked single theorem over all concrete prior states is still needed;
+   the direct all-state specialization expanded the huge finite function
+   type during elaboration, so only its generic mixture and curve-local
+   inputs are currently checked.
 3. Join the coverage and source-law premises to the already checked
    all-terminal-path arithmetic cap below `2^63` bit-position units, and
    retain the completed 125-bit Python/C# reference-route fixture checks.

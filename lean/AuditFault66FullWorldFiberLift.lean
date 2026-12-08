@@ -1,0 +1,14 @@
+import Fault66FullWorldFiberLift
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FullWorldFiberLift.eventWorlds
+#print axioms Cryptopals.Fault66FullWorldFiberLift.liftGood
+#print axioms Cryptopals.Fault66FullWorldFiberLift.event_worlds_card
+#print axioms Cryptopals.Fault66FullWorldFiberLift.lift_good_card
+#print axioms Cryptopals.Fault66FullWorldFiberLift.lift_good_subset
+#print axioms Cryptopals.Fault66FullWorldFiberLift.eventFunctionLift
+#print axioms Cryptopals.Fault66FullWorldFiberLift.event_function_lift_card
+#print axioms Cryptopals.Fault66FullWorldFiberLift.event_function_lift_subset
+#print axioms Cryptopals.Fault66FullWorldFiberLift.measured_fiber_card_bound

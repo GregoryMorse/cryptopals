@@ -188,6 +188,18 @@ standard axioms. This removes the generic independence/mixture algebra
 from the open gate. Instantiating its fibers with the actual 123-stage
 source tapes, including the subtype-to-full-function count, and proving
 the host event inclusion remain open; the count is **6/7**.
+`Fault66FullWorldFiberLift` now proves the event-subtype-to-shared-function
+cardinal transfer, including the measured `1/4097` to integer-count step.
+`Fault66CurvePriorStateMixture.local_curve_fiber_bound` applies the actual
+curve fresh-key/accepted-table count to one reached event and proves
+`acceptedTables × reachedWorlds ≤ 4097 × liftedFreshGoodWorlds`; its lifted
+event is a subset of the accepted-table/reached-world fiber. Fifteen exact
+names across the two modules pass rc3 at `-M 2048` with standard axioms.
+The single all-prior-states curve specialization is still open: direct
+elaboration of the 256-word table × full six-bit function space exceeded
+the convenient compiler limits. The per-state bound and abstract finite
+mixture are checked separately; no theorem yet identifies their sum with
+the actual 123-stage source distribution. The dashboard remains **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source
