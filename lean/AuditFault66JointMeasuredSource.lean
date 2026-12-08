@@ -1,0 +1,17 @@
+import Fault66CurveMeasuredJointSource
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FiniteProductMeasure.event_subset_base
+#print axioms Cryptopals.Fault66FiniteProductMeasure.event_card
+#print axioms Cryptopals.Fault66FiniteProductMeasure.base_card
+#print axioms Cryptopals.Fault66FiniteProductMeasure.uniform_finset_subset
+#print axioms Cryptopals.Fault66FiniteProductMeasure.weighted_fraction_eq_joint_count
+#print axioms Cryptopals.Fault66JointTableMeasure.key_tables_subset_successful
+#print axioms Cryptopals.Fault66JointTableMeasure.key_tables_disjoint
+#print axioms Cryptopals.Fault66JointTableMeasure.joint_event_subset_base
+#print axioms Cryptopals.Fault66JointTableMeasure.joint_event_card
+#print axioms Cryptopals.Fault66JointTableMeasure.joint_base_card
+#print axioms Cryptopals.Fault66CurveFreshFunctionLaw.candidate_good_worlds_card
+#print axioms Cryptopals.Fault66CurveMeasuredJointSource.adaptive_measured_good_at_least_one_in_4097
+#print axioms Cryptopals.Fault66CurveMeasuredJointSource.reached_measured_good_at_least_one_in_4097

@@ -537,6 +537,17 @@ control-flow review alone.
   source's per-history rate, still expressed as a cardinal fraction. It
   does not yet prove the corresponding measured prefix-child mass or an
   output law for deterministic SHA-256.
+  `Fault66FiniteProductMeasure` proves a generic exact count and uniform
+  measure formula for disjoint table fibers in a finite product.
+  `Fault66JointTableMeasure` specializes those fibers to the 256-word
+  accepted-scalar tables. The curve-specific theorem
+  `Fault66CurveMeasuredJointSource.reached_measured_good_at_least_one_in_4097`
+  now proves a measured `1/4097` bound for each reachable bounded trace in
+  the ideal conditional product of an accepted table and a prior-consistent
+  uniform output function. This is the count-to-measure bridge on the
+  ideal source. Identifying that measure with the actual `P.real`
+  prefix-child event, and justifying the host raw-table/SHA joint law,
+  remain open.
   `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` consumes an
   aggregate good-child mass of at least `parent/4097` and the existing
   child partition to prove the weighted continuation law. This matches the

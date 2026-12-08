@@ -155,9 +155,15 @@ and matching the host prefix event remain open; the count stays **6/7**.
 now performs the finite-source instantiation for every reachable bounded
 trace. Its conditioning event is the constructed adaptive trace itself,
 and the fresh candidate uses the exact 256-word accepted-table weighting.
-The remaining mathematical join is from this cardinal fraction to the
-measured prefix-child mass; the Python/C# host trace and deterministic
-SHA-256 source law are separate unproved correspondences.
+`Fault66FiniteProductMeasure` and `Fault66JointTableMeasure` now count the
+disjoint accepted-key fibers in an explicit finite table/output product.
+`Fault66CurveMeasuredJointSource.reached_measured_good_at_least_one_in_4097`
+converts the cardinal fraction into a genuine `uniformOn` measure bound
+for each reachable bounded trace in that ideal conditional product source.
+The remaining mathematical join identifies this measure with the
+`P.real` prefix-child mass in the final stage theorem. The Python/C# host
+trace and deterministic SHA-256 source law are separate unproved
+correspondences; the dashboard remains **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source

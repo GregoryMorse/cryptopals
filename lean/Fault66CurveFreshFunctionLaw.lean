@@ -379,4 +379,26 @@ theorem source_reached_trace_accepted_table_good_at_least_one_in_4097
   exact source_adaptive_accepted_table_good_at_least_one_in_4097
     frame Event determined eventNonempty
 
+noncomputable def candidateGoodWorlds
+    (frame : SourceFrame)
+    (Event : (Point × Point → Sample) → Prop)
+    (key : Fin (order - 1)) :
+    Finset (EventFunctions Event) := by
+  classical
+  exact Finset.univ.filter (fun world =>
+    candidateGood frame key
+      (fun input => world.val input.val))
+
+theorem candidate_good_worlds_card
+    (frame : SourceFrame)
+    (Event : (Point × Point → Sample) → Prop)
+    (key : Fin (order - 1)) :
+    (candidateGoodWorlds frame Event key).card =
+      Fintype.card
+        (GoodEventFunctions (candidateInputs frame key) Event
+          (candidateGood frame key)) := by
+  classical
+  simp only [candidateGoodWorlds, GoodEventFunctions,
+    Fintype.card_subtype]
+
 end Cryptopals.Fault66CurveFreshFunctionLaw
