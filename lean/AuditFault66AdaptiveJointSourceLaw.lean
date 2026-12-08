@@ -1,0 +1,9 @@
+import Fault66AdaptiveJointSourceLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66AdaptiveJointSourceLaw.fixed_prior_fiber_law
+#print axioms Cryptopals.Fault66AdaptiveJointSourceLaw.stateFibers
+#print axioms Cryptopals.Fault66AdaptiveJointSourceLaw.state_fibers_card
+#print axioms Cryptopals.Fault66AdaptiveJointSourceLaw.adaptive_state_mixture_lower

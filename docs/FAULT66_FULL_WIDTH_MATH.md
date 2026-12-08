@@ -622,6 +622,11 @@ source meets the premise. It exceeds the current host limit of `2^23`.
    successful recorded children. The remaining work is to derive those two
    premises for the full adaptive source; the transfer itself is checked at
    `-M 2048` with standard Lean axioms.
+   `Fault66AdaptiveJointSourceLaw` additionally proves the exact finite
+   product identity for a fixed prior state and the `1/4097` lower bound
+   after mixing a finite family of reached prior states. Its local premises
+   still need instantiation with the concrete 123-stage trace fibers and
+   the counted good event. It does not certify the host's OS/SHA law.
 3. Join the coverage and source-law premises to the already checked
    all-terminal-path arithmetic cap below `2^63` bit-position units, and
    retain the completed 125-bit Python/C# reference-route fixture checks.

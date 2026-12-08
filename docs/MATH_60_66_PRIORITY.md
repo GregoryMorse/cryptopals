@@ -177,6 +177,17 @@ only standard Lean axioms. Deriving that conditional law and inclusion for
 the full adaptive source, and matching the Python/C# loop to the trace,
 remain open; deterministic SHA-256 supplies no independent-output theorem.
 The dashboard remains **6/7**.
+`Fault66AdaptiveJointSourceLaw.fixed_prior_fiber_law` now proves the exact
+finite uniform-product identity after fixing one prior table state and one
+reached event on the shared output function: the next accepted table has
+the conditional product law. `adaptive_state_mixture_lower` proves that
+the `1/4097` good-event lower bound survives a finite partition into
+variable prior states, provided each fiber has the corresponding local
+cardinal bound. Its four-name rc3 axiom audit passes at `-M 2048` with only
+standard axioms. This removes the generic independence/mixture algebra
+from the open gate. Instantiating its fibers with the actual 123-stage
+source tapes, including the subtype-to-full-function count, and proving
+the host event inclusion remain open; the count is **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source
