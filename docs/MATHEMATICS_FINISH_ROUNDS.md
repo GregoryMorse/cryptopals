@@ -30,6 +30,8 @@ The [F07 terminal joint receipt](benchmarks/padding-targeted-joint47-proofs.json
 
 The [F07 byte-stream receipt](benchmarks/padding-target-byte-stream47-proofs.json) transports that entire terminal wrong-or-missing bound to the manual fixed-width byte codec: uniform valid byte blocks give probability at most `2^-129`. This closes the abstract byte-block counting join. It does not prove a distribution law for the host OS random-byte generator, a practical controller cap, or Python/C# source correspondence.
 
+The [fast quotient-window receipt](benchmarks/padding-fast-quotient-window47-proofs.json) proves a new exact natural-number search: two Euclidean floor sums count all multiplier pairs in a quotient prefix, and bisection returns the first nonempty window using at most `k+1` range counts for a range of width `2^k`. This addresses the old sequential seek's exponential window count. The signed `PaddingSourceSeek.window` equivalence, the 3b existence join, the source-controller replacement and the whole-run work bound remain open.
+
 ## Execution and completion rules
 
 1. For the active late-result sprint, follow the easiest-to-hardest queue in `MATH_60_66_PRIORITY.md` and close one whole result at a time. F07 remains open in the numeric-order ledger. A component receipt alone does not close a result; prior accepted rows retain their evidence.

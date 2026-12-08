@@ -1,0 +1,40 @@
+{
+  "scope": "F07 exact Euclidean count and logarithmic bisection for the first nonempty natural-number quotient window",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFloorWindowCount47": 0,
+    "PaddingFloorSumEuclid47": 0,
+    "PaddingFastQuotientWindow47": 0,
+    "PaddingFastQuotientDepth47": 0,
+    "AuditPaddingFastQuotientWindow47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingFastQuotientWindow47.low_le_high_succ",
+    "Cryptopals.PaddingFastQuotientWindow47.fast_prefix_pair_count_correct",
+    "Cryptopals.PaddingFastQuotientWindow47.fast_pair_count_between_correct",
+    "Cryptopals.PaddingFastQuotientWindow47.quotient_pairs_positive_iff",
+    "Cryptopals.PaddingFastQuotientWindow47.positive_count_iff_nonempty_window",
+    "Cryptopals.PaddingFastQuotientWindow47.fast_pair_count_split",
+    "Cryptopals.PaddingFastQuotientWindow47.midpoint_between",
+    "Cryptopals.PaddingFastQuotientWindow47.find_first_nonempty_spec",
+    "Cryptopals.PaddingFastQuotientWindow47.find_first_nonempty_minimal",
+    "Cryptopals.PaddingFastQuotientDepth47.midpoint_halves",
+    "Cryptopals.PaddingFastQuotientDepth47.find_first_with_calls_value",
+    "Cryptopals.PaddingFastQuotientDepth47.find_first_with_calls_bound"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For natural-number inputs with 0<b, 2b<=lower<=upper<3b, each quotient's number of possible multipliers is exactly floor((q*n+3b-1)/lower)+1-floor((q*n+2b+upper-1)/upper), which is nonnegative. Two Euclidean floor sums compute the exact prefix count. Their difference counts any half-open quotient range. A positive count is equivalent to a nonempty window in that range. The executable bisection returns the first such quotient, certifies a zero-count prefix, and uses at most k+1 range-count calls when stop-first<=2^k. Each range-count expression uses four fastFloorSum calls.",
+  "limits": [
+    "The equality with the existing signed PaddingSourceSeek.window and seek result is not yet proved.",
+    "The bisection needs a caller-supplied range with positive count; the existing signed 3b milestone theorem has not yet been joined to that precondition.",
+    "The theorem does not bound oracle calls, full controller iterations or the total 47–48 work.",
+    "Big-integer bit cost and host implementation correspondence remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingFastQuotientWindow47.lean": "f5a70692656366fbd0abbce1563d9f4abfb344dc438aa247625d223fd0e5d5be",
+    "lean/PaddingFastQuotientDepth47.lean": "eeea43473810854f6f1786bfaee08edadc4dd0190d8f895b83ae10465a1d31df",
+    "lean/AuditPaddingFastQuotientWindow47.lean": "2e2b0b536534c58c1abe9af6fe13319e8efa617c67c37ed28ec31456319519b6"
+  }
+}

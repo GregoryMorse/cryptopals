@@ -1,0 +1,14 @@
+import PaddingFastQuotientDepth47
+
+#print axioms Cryptopals.PaddingFastQuotientWindow47.low_le_high_succ
+#print axioms Cryptopals.PaddingFastQuotientWindow47.fast_prefix_pair_count_correct
+#print axioms Cryptopals.PaddingFastQuotientWindow47.fast_pair_count_between_correct
+#print axioms Cryptopals.PaddingFastQuotientWindow47.quotient_pairs_positive_iff
+#print axioms Cryptopals.PaddingFastQuotientWindow47.positive_count_iff_nonempty_window
+#print axioms Cryptopals.PaddingFastQuotientWindow47.fast_pair_count_split
+#print axioms Cryptopals.PaddingFastQuotientWindow47.midpoint_between
+#print axioms Cryptopals.PaddingFastQuotientWindow47.find_first_nonempty_spec
+#print axioms Cryptopals.PaddingFastQuotientWindow47.find_first_nonempty_minimal
+#print axioms Cryptopals.PaddingFastQuotientDepth47.midpoint_halves
+#print axioms Cryptopals.PaddingFastQuotientDepth47.find_first_with_calls_value
+#print axioms Cryptopals.PaddingFastQuotientDepth47.find_first_with_calls_bound

@@ -183,6 +183,16 @@ target space and proves the same `2^-129` fraction on uniformly selected byte
 blocks. This verifies the abstract byte-source count, while leaving the
 actual host RNG law and implementation join open.
 
+## First nonempty quotient without a sequential scan
+
+The [fast quotient-window receipt](benchmarks/padding-fast-quotient-window47-proofs.json)
+uses the Euclidean floor-sum evaluator to count possible multipliers across
+any natural quotient range. It proves exactness, bisection to the *first*
+nonempty quotient, and at most `k+1` range-count calls for a range of width
+`2^k`. Each range-count expression calls the Euclidean evaluator four times.
+The signed source-window equivalence and controller replacement are still
+needed before this removes the old exponential scan from the actual route.
+
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_padding_search_completion.py verify
 ```
