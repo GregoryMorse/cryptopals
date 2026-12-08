@@ -482,6 +482,13 @@ control-flow review alone.
   calculation for an output-determined history, not a distributional fact
   about deterministic SHA-256 or the host's raw tables. Source-to-history
   and host-to-tape correspondence remain open.
+  The bounded scalar sampler has an exact finite conditional law too:
+  `Fault66ScalarSamplerChoice.accepted_key_exact_conditional_count` proves
+  that, conditional on a 256-word table containing an accepted raw word,
+  each of the `order-1` nonzero scalar labels has the same share. The
+  previously proved sampler-exhaustion bound remains a separate event.
+  This single-table count does not establish independence across host
+  requests or between the raw tables and the oracle-output function.
 
 All new exact-name checks used Lean 4.35.0-rc3, `-M 2048`, warnings as
 errors and only standard axioms.

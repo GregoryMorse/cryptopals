@@ -9,4 +9,8 @@ namespace Cryptopals.AuditFault66ScalarSamplerChoice
 #check Cryptopals.Fault66ScalarSamplerChoice.accepted_key_events_equiprobable
 #print axioms Cryptopals.Fault66ScalarSamplerChoice.accepted_key_events_equiprobable
 
+#print axioms Cryptopals.Fault66ScalarSamplerChoice.good_raw_values_card
+
+#print axioms Cryptopals.Fault66ScalarSamplerChoice.accepted_key_exact_conditional_count
+
 end Cryptopals.AuditFault66ScalarSamplerChoice

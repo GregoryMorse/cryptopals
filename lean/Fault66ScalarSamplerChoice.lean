@@ -48,4 +48,52 @@ theorem accepted_key_events_equiprobable (first second : Fin keyBound) :
     256 (rawOfKey first) (rawOfKey second)
     (raw_of_key_good first) (raw_of_key_good second)
 
+theorem good_raw_values_card :
+    (Cryptopals.Rsa39FirstPrimeLaw.goodValues
+      (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound)).card =
+        keyBound := by
+  classical
+  have image :
+      (Finset.univ : Finset (Fin keyBound)).image rawOfKey =
+        Cryptopals.Rsa39FirstPrimeLaw.goodValues
+          (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound) := by
+    ext raw
+    constructor
+    · intro member
+      obtain ⟨key, _, equal⟩ := Finset.mem_image.mp member
+      subst raw
+      exact Finset.mem_filter.mpr
+        ⟨Finset.mem_univ _, raw_of_key_good key⟩
+    · intro member
+      have good := (Finset.mem_filter.mp member).2
+      have accepted : raw.val < keyBound := by
+        change decide (raw.val % rawUpper < keyBound) = true at good
+        simpa [Nat.mod_eq_of_lt raw.isLt] using good
+      obtain ⟨key, equal⟩ := every_accepted_raw_is_key raw accepted
+      exact Finset.mem_image.mpr ⟨key, Finset.mem_univ _, equal⟩
+  calc
+    (Cryptopals.Rsa39FirstPrimeLaw.goodValues
+        (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound)).card =
+        ((Finset.univ : Finset (Fin keyBound)).image rawOfKey).card := by
+      rw [image]
+    _ = (Finset.univ : Finset (Fin keyBound)).card :=
+      Finset.card_image_of_injective _ raw_of_key_injective
+    _ = keyBound := by simp
+
+/-- Conditional on at least one accepted raw word, each nonzero scalar
+label has exactly a `1/keyBound` share of the 256-word tables. -/
+theorem accepted_key_exact_conditional_count (key : Fin keyBound) :
+    keyBound *
+      (Cryptopals.Rsa39FirstPrimeLaw.outputEvent
+        (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound)
+        256 (rawOfKey key)).card =
+      (Cryptopals.Rsa39FirstPrimeLaw.successEvent
+        (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound)
+        256).card := by
+  have count := Cryptopals.Rsa39FirstPrimeLaw.successEvent_card
+    (Cryptopals.Rsa39FirstAcceptedLabel.rawGood 1 half keyBound)
+    256 (rawOfKey key) (raw_of_key_good key)
+  rw [good_raw_values_card] at count
+  exact count.symm
+
 end Cryptopals.Fault66ScalarSamplerChoice
