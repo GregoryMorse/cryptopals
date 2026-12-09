@@ -1,0 +1,8 @@
+import Fault66StateDependentSourceResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66StateRestrictedGoodMass.state_good_prefix_mass
+#print axioms Cryptopals.Fault66StateRestrictedGoodMass.state_counted_good_implies_total
+#print axioms Cryptopals.Fault66StateDependentSourceResult.counted_source_good_total
+#print axioms Cryptopals.Fault66StateDependentSourceResult.state_dependent_failure_of_counted_source

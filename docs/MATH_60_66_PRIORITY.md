@@ -119,6 +119,21 @@ The seven-result counter stays **6/7**.
 partition, weighted law and adaptive whole-result theorem at `-M 2048` on
 Lean 4.35.0-rc3; each reports only standard Lean axioms.
 
+`Fault66StateRestrictedGoodMass` now proves the exact successful-child mass
+inside one prior-state event. It derives that state's `goodTotal` inequality
+from a counted-event conditional distribution and a finite cardinal bound.
+`Fault66StateDependentSourceResult` joins these local deductions across the
+stage-dependent prior states and derives the modeled `2^-128` failure bound.
+This correct adaptive theorem no longer assumes `goodTotal` as its source
+certificate. The remaining construction must instantiate its counted-event
+source distribution, cardinal bound, good-event inclusion, measurable
+transcript and host failure coverage for the actual Python/C# run. In
+particular, fixed SHA-256 does not by itself establish the random-function
+distribution. The seven-result counter remains **6/7**.
+`AuditFault66StateDependentSourceResult.lean` checks all four exact theorem
+names under Lean 4.35.0-rc3 with `-M 2048`; each reports only standard Lean
+axioms.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
