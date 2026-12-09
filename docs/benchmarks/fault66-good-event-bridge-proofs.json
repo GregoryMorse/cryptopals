@@ -2,24 +2,27 @@
   "status": "checked_component_only",
   "toolchain": "Lean 4.35.0-rc3",
   "lean_max_memory_mib": 2048,
+  "hash_normalization": "UTF-8 with CRLF normalized to LF",
   "audit": "lean/AuditFault66GoodEventBridge.lean",
   "axioms_for_each": ["propext", "Classical.choice", "Quot.sound"],
   "theorems": [
     "Cryptopals.Fault66FiniteProductMeasure.event_member",
+    "Cryptopals.Fault66FiniteProductMeasure.event_mem_iff",
     "Cryptopals.Fault66JointTableMeasure.joint_event_member",
+    "Cryptopals.Fault66JointTableMeasure.joint_event_mem_iff",
     "Cryptopals.Fault66GoodIndexMembership.included_good_stops",
     "Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_continues_false",
     "Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_stops",
     "Cryptopals.Fault66FreshGoodIndexBridge.sampled_good_world_stops",
     "Cryptopals.Fault66AcceptedTableSampledKey.accepted_table_sampled_key"
   ],
-  "sha256": {
-    "lean/Fault66FiniteProductMeasure.lean": "EDBA329FEAAA88C5F7262D39B2C1F0F27414B131543A3784C9150BB50CA42C41",
-    "lean/Fault66JointTableMeasure.lean": "5CBB22CEDD28C611E1151945D5C86664A81FA91BB527436283739CA98E6524DE",
+  "sha256_lf": {
+    "lean/Fault66FiniteProductMeasure.lean": "8F928AD1D432567AA1DEE7AC4AE3842DB87EA2C1AD93C01C4091A1C46021BC4B",
+    "lean/Fault66JointTableMeasure.lean": "D9333EDAD8387A460372738E48C076BE0C8787B8746D3014C91AF03FE784C6AF",
     "lean/Fault66GoodIndexMembership.lean": "1ED4DF74BFF2B63B93D2F422293987E3B14DD86AD68AE16D43DE7AE7142BB900",
     "lean/Fault66FreshGoodIndexBridge.lean": "064A25CC3AE44CF9B880CBA97C27B1DCF16289F7AC61BE887B751A6A55F8C4C3",
     "lean/Fault66AcceptedTableSampledKey.lean": "2BF133827E380132605DB72A1FDECE6FAD79B622EEC90E9C5BA450FAD6FC3F68",
-    "lean/AuditFault66GoodEventBridge.lean": "A7FB9E41C1274B95552C02D09A737EDCFDD6B8BB6C40A4EAA9F70076B3B1C1F3"
+    "lean/AuditFault66GoodEventBridge.lean": "7482AACEE83464BB680FCFF7EDB5271E925525A2F628DF69FBA2C3078888C7F9"
   },
-  "remaining": "The per-key sampled table/good-function event gives a stopping index. Its aggregate joint Finset event is not yet joined to the recorded prefix child or the full adaptive source law; challenge 66 remains open."
+  "remaining": "The per-key sampled table/good-function event gives a stopping index. The aggregate joint-event and ideal constructed-prefix joins are checked separately in the joint-good-prefix receipt; the adaptive source law and host correspondence remain open."
 }

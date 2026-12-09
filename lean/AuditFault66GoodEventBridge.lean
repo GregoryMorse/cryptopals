@@ -5,7 +5,9 @@ import Fault66FreshGoodIndexBridge
 import Fault66AcceptedTableSampledKey
 
 #print axioms Cryptopals.Fault66FiniteProductMeasure.event_member
+#print axioms Cryptopals.Fault66FiniteProductMeasure.event_mem_iff
 #print axioms Cryptopals.Fault66JointTableMeasure.joint_event_member
+#print axioms Cryptopals.Fault66JointTableMeasure.joint_event_mem_iff
 #print axioms Cryptopals.Fault66GoodIndexMembership.included_good_stops
 #print axioms Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_continues_false
 #print axioms Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_stops

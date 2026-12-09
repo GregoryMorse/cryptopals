@@ -1,0 +1,9 @@
+import Fault66JointGoodEventBridge
+import Fault66JointGoodPrefix
+import Fault66ConstructedTraceNext
+import Fault66ConstructedGoodPrefix
+
+#print axioms Cryptopals.Fault66JointGoodEventBridge.joint_good_world_stops
+#print axioms Cryptopals.Fault66JointGoodPrefix.good_event_in_successful_child
+#print axioms Cryptopals.Fault66ConstructedTraceNext.host_trace_next_after_prefix
+#print axioms Cryptopals.Fault66ConstructedGoodPrefix.constructed_good_event_in_prefix

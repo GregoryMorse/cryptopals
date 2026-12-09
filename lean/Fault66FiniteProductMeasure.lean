@@ -41,6 +41,23 @@ theorem event_member {Key Table World : Type*}
   exact ⟨key, inSelected, (Finset.mem_product.mp inProduct).1,
     (Finset.mem_product.mp inProduct).2⟩
 
+theorem event_mem_iff {Key Table World : Type*}
+    (selected : Finset Key) (tableFiber : Key → Finset Table)
+    (goodWorlds : Key → Finset World)
+    (table : Table) (world : World) :
+    (table, world) ∈ event selected tableFiber goodWorlds ↔
+      ∃ key ∈ selected,
+        table ∈ tableFiber key ∧ world ∈ goodWorlds key := by
+  classical
+  constructor
+  · exact event_member selected tableFiber goodWorlds table world
+  · rintro ⟨key, selectedKey, tableMember, worldMember⟩
+    change (table, world) ∈ selected.biUnion (fun candidate =>
+      (tableFiber candidate).product (goodWorlds candidate))
+    exact Finset.mem_biUnion.mpr
+      ⟨key, selectedKey, Finset.mem_product.mpr
+        ⟨tableMember, worldMember⟩⟩
+
 theorem event_subset_base {Key Table World : Type*} [Fintype World]
     (accepted : Finset Table) (selected : Finset Key)
     (tableFiber : Key → Finset Table)

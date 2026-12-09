@@ -1,0 +1,23 @@
+{
+  "status": "checked_component_only",
+  "toolchain": "Lean 4.35.0-rc3",
+  "lean_max_memory_mib": 2048,
+  "hash_normalization": "UTF-8 with CRLF normalized to LF",
+  "audit": "lean/AuditFault66JointGoodPrefix.lean",
+  "axioms_for_each": ["propext", "Classical.choice", "Quot.sound"],
+  "theorems": [
+    "Cryptopals.Fault66JointGoodEventBridge.joint_good_world_stops",
+    "Cryptopals.Fault66JointGoodPrefix.good_event_in_successful_child",
+    "Cryptopals.Fault66ConstructedTraceNext.host_trace_next_after_prefix",
+    "Cryptopals.Fault66ConstructedGoodPrefix.constructed_good_event_in_prefix"
+  ],
+  "sha256_lf": {
+    "lean/Fault66JointGoodEventBridge.lean": "FC5E6E008A0DA16AF43CC2D2806A286DAC70EF57D068A46477D50753B272A36F",
+    "lean/Fault66JointGoodPrefix.lean": "4F9A456BB30BBD0AA448B409C7A919C7AC863588248EB3AD1A48D62A809E1580",
+    "lean/Fault66ConstructedTraceNext.lean": "F5C6D432F2A54E09B5189AF16915079DE71CC90B3F0486E3C96B4202CA57EFB7",
+    "lean/Fault66ConstructedGoodPrefix.lean": "217DA5B1B01341FF139E1C3C2A3F328AD8E379E2E35CA79020DF140AEBCEBB49",
+    "lean/AuditFault66JointGoodPrefix.lean": "72DFF77B3FABBAFB634B0263214FA00FC089B9D1E13A6A56D51FC21628827E5B"
+  },
+  "scope": "Every member of the counted joint event stops the sampled ideal choice. For the recursively constructed trace, a good outcome at any reached nonterminal prefix extends to a successful child.",
+  "remaining": "The reached-history source distribution and Python/C# host-to-constructed-trace correspondence remain open. A standalone set-inclusion wrapper exceeded even a 4096 MiB Lean kernel cap; the checked pointwise theorem supplies its elementwise content. Challenge 66 remains open."
+}

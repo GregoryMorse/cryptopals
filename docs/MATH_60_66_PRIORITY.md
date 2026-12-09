@@ -29,27 +29,30 @@ work, rather than seven more late challenge results.
 | 6 | 61 | Closed for the fixed source route |
 | 7 | 66 | Open: source law and host correspondence |
 
-**Next 66 acceptance sequence (2026-12-09):** prove in a small standalone
-Lean module that a fresh good table/function outcome maps to a stopping
-indexed choice; prove that this indexed stop belongs to the corresponding
-recorded prefix child; instantiate the shared-output source law on the
-adaptive prefix; then match the bounded Python/C# loops to that prefix and
-rerun the whole-result axiom audit. Keep the result at **6/7** until all four
-joins pass. A first attempt to elaborate the good-outcome-to-index step in
-the large `Fault66CurveFreshFunctionLaw` module exceeded the preferred
-2 GiB Lean cap; an isolated version still hit elaboration recursion depth.
-Neither attempt is a checked theorem, and both working drafts were removed.
+**Current 66 acceptance sequence (2026-12-09):** the counted good event,
+sampled stopping index, and successful child of the ideal constructed trace
+are checked below. Next derive the adaptive reached-history source law on
+the shared output function; then match the bounded Python/C# loops to that
+trace and rerun the whole-result axiom audit. Keep the result at **6/7**
+until those joins pass.
 
-**2026-12-09 mathematical checkpoint:** seven exact-name Lean proofs now split
+**2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
 They pass Lean 4.35.0-rc3 at `-M 2048` with standard axioms only.
 The per-key sampled-table/good-world implication now also passes: every
 fresh good outcome in an accepted key fiber makes the actually sampled
-indexed choice stop. The aggregate joint-event decomposition has not yet
-been applied to that theorem; the event-to-recorded-prefix inclusion,
-adaptive source law, and host correspondence remain open. The count is
-**6/7**, not 7/7. [Proof receipt](benchmarks/fault66-good-event-bridge-proofs.json).
+indexed choice stop. [Proof receipt](benchmarks/fault66-good-event-bridge-proofs.json).
+
+Four further exact-name proofs now join the **aggregate** counted joint event
+to that stopping choice, prove that a recursively constructed trace reads
+its next index from the reached prefix, and place every counted good outcome
+in a successful child of that ideal trace. They pass rc3 at `-M 2048` with
+standard axioms only. A redundant standalone set-inclusion wrapper exceeded
+even a 4096 MiB kernel cap; the checked pointwise theorem supplies its
+elementwise content. The adaptive reached-history source law and Python/C#
+host-to-constructed-trace correspondence remain open, so the count is
+**6/7**. [Joint-prefix proof receipt](benchmarks/fault66-joint-good-prefix-proofs.json).
 
 This is the result dashboard, not a count of the historical F-round receipts.
 Those receipts are component checkpoints and must not be presented as fifteen
