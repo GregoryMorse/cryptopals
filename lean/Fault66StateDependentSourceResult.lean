@@ -31,6 +31,7 @@ private abbrev RawTable := Fin 256 → Fin (1 * (2 * 2 ^ 124))
 structure CountedSourceLaw
     {Ω : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) [IsProbabilityMeasure P]
+    (live : Set Ω)
     (observed : ∀ stage : Fin 123, Ω → PriorTraceState stage)
     (frames : ∀ stage : Fin 123,
       PriorTraceState stage → List Nat → SourceFrame)
@@ -44,13 +45,13 @@ structure CountedSourceLaw
     total stage state history ≤ 4097 * goodCount stage state history
   goodToChild : ∀ stage state history,
     countedGood stage state history ⊆
-      stateEvent stage (observed stage) state ∩
+      (live ∩ stateEvent stage (observed stage) state) ∩
         goodPrefix (fun run => trace run stage) history
           (fun choice : Fin (choices (frames stage state) history) =>
             keep (frames stage state) history choice.val)
   sourceLaw : ∀ stage state history,
     P.real (countedGood stage state history) =
-      P.real (statePrefix (stateEvent stage (observed stage) state)
+      P.real (statePrefix (live ∩ stateEvent stage (observed stage) state)
         (fun run => trace run stage) history) *
         ((goodCount stage state history : ℝ) /
           total stage state history)
@@ -62,6 +63,7 @@ theorem counted_source_good_total
     [∀ stage : Fin 123, MeasurableSingletonClass (PriorTraceState stage)]
     (observed : ∀ stage : Fin 123, Ω → PriorTraceState stage)
     (observable : ∀ stage, Measurable (observed stage))
+    (live : Set Ω) (liveMeasurable : MeasurableSet live)
     (frames : ∀ stage : Fin 123,
       PriorTraceState stage → List Nat → SourceFrame)
     (trace : Ω → Fin 123 → List Nat)
@@ -69,19 +71,20 @@ theorem counted_source_good_total
       ∀ choice : Fin (choices (frames stage state) history),
       MeasurableSet (prefixEvent (fun run => trace run stage)
         (history ++ [choice.val])))
-    (source : CountedSourceLaw P observed frames trace) :
+    (source : CountedSourceLaw P live observed frames trace) :
     ∀ stage state history, history.length < attempts →
-      P.real (statePrefix (stateEvent stage (observed stage) state)
+      P.real (statePrefix (live ∩ stateEvent stage (observed stage) state)
         (fun run => trace run stage) history) / 4097 ≤
         ∑ choice : Fin (choices (frames stage state) history),
           if keep (frames stage state) history choice.val then 0 else
-            P.real (statePrefix (stateEvent stage (observed stage) state)
+            P.real (statePrefix (live ∩ stateEvent stage (observed stage) state)
               (fun run => trace run stage)
               (history ++ [choice.val])) := by
   intro stage state history _
   exact state_counted_good_implies_total P
-    (stateEvent stage (observed stage) state)
-    (observable stage (measurableSet_singleton state))
+    (live ∩ stateEvent stage (observed stage) state)
+    (liveMeasurable.inter
+      (observable stage (measurableSet_singleton state)))
     (fun run => trace run stage) history
     (fun choice : Fin (choices (frames stage state) history) =>
       keep (frames stage state) history choice.val)
@@ -102,6 +105,7 @@ theorem state_dependent_failure_of_counted_source
     [∀ stage : Fin 123, MeasurableSingletonClass (PriorTraceState stage)]
     (observed : ∀ stage : Fin 123, Ω → PriorTraceState stage)
     (observable : ∀ stage, Measurable (observed stage))
+    (live : Set Ω) (liveMeasurable : MeasurableSet live)
     (frames : ∀ stage : Fin 123,
       PriorTraceState stage → List Nat → SourceFrame)
     (trace : Ω → Fin 123 → List Nat)
@@ -109,7 +113,7 @@ theorem state_dependent_failure_of_counted_source
       ∀ choice : Fin (choices (frames stage state) history),
       MeasurableSet (prefixEvent (fun run => trace run stage)
         (history ++ [choice.val])))
-    (source : CountedSourceLaw P observed frames trace)
+    (source : CountedSourceLaw P live observed frames trace)
     (draws : Fin requests → Ω → RawTable)
     (drawLaw : ∀ index, HasLaw (draws index)
       (uniformOn (Set.univ : Set RawTable)) P)
@@ -118,13 +122,15 @@ theorem state_dependent_failure_of_counted_source
       (⋃ stage : Fin 123,
         ⋃ state : PriorTraceState stage,
           stageFailure (frames stage state)
-            (statePrefix (stateEvent stage (observed stage) state)
+            (statePrefix (live ∩ stateEvent stage (observed stage) state)
               (fun run => trace run stage))) ∪
         samplerExhaustion draws) :
     P.real wrongOrMissing ≤ (1 : ℝ) / 2 ^ 128 := by
   exact state_dependent_failure_of_prefix_source P observed observable
+    live liveMeasurable
     frames trace measurableChildren
-    (counted_source_good_total P observed observable frames trace
+    (counted_source_good_total P observed observable live liveMeasurable
+      frames trace
       measurableChildren source)
     draws drawLaw wrongOrMissing coverage
 

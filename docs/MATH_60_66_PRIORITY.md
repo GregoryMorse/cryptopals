@@ -134,6 +134,16 @@ distribution. The seven-result counter remains **6/7**.
 names under Lean 4.35.0-rc3 with `-M 2048`; each reports only standard Lean
 axioms.
 
+**Sampler-abort correction:** the accepted-table fraction is conditional on
+having an accepted raw word. The adaptive state-dependent theorems now take
+an explicit measurable `live` event and restrict every reached prefix to
+`live ∩ observed-prior-state`. The separately checked sampler-exhaustion
+event still receives its `2^-129` allocation. This prevents a false source
+law that would treat aborted raw tables as accepted. Both updated adaptive
+whole-result axiom audits pass at `-M 2048`; the actual source still must
+identify `live` with its no-abort branch and establish the conditional
+distribution on that branch. The count remains **6/7**.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
