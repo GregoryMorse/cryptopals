@@ -9,4 +9,5 @@ import Fault66AcceptedTableSampledKey
 #print axioms Cryptopals.Fault66GoodIndexMembership.included_good_stops
 #print axioms Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_continues_false
 #print axioms Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_stops
+#print axioms Cryptopals.Fault66FreshGoodIndexBridge.sampled_good_world_stops
 #print axioms Cryptopals.Fault66AcceptedTableSampledKey.accepted_table_sampled_key

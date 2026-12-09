@@ -10,15 +10,16 @@
     "Cryptopals.Fault66GoodIndexMembership.included_good_stops",
     "Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_continues_false",
     "Cryptopals.Fault66FreshGoodIndexBridge.fresh_good_world_stops",
+    "Cryptopals.Fault66FreshGoodIndexBridge.sampled_good_world_stops",
     "Cryptopals.Fault66AcceptedTableSampledKey.accepted_table_sampled_key"
   ],
   "sha256": {
     "lean/Fault66FiniteProductMeasure.lean": "EDBA329FEAAA88C5F7262D39B2C1F0F27414B131543A3784C9150BB50CA42C41",
     "lean/Fault66JointTableMeasure.lean": "5CBB22CEDD28C611E1151945D5C86664A81FA91BB527436283739CA98E6524DE",
     "lean/Fault66GoodIndexMembership.lean": "1ED4DF74BFF2B63B93D2F422293987E3B14DD86AD68AE16D43DE7AE7142BB900",
-    "lean/Fault66FreshGoodIndexBridge.lean": "D83F22C7938321B9212048C6D0729077D3FAA72101BDE75CF1B9A53B9D87A188",
+    "lean/Fault66FreshGoodIndexBridge.lean": "064A25CC3AE44CF9B880CBA97C27B1DCF16289F7AC61BE887B751A6A55F8C4C3",
     "lean/Fault66AcceptedTableSampledKey.lean": "2BF133827E380132605DB72A1FDECE6FAD79B622EEC90E9C5BA450FAD6FC3F68",
-    "lean/AuditFault66GoodEventBridge.lean": "3A46F187ABF1B805CC0449E62C0A29799402B1FBDE73E4280D3D87941A8A5A4C"
+    "lean/AuditFault66GoodEventBridge.lean": "A7FB9E41C1274B95552C02D09A737EDCFDD6B8BB6C40A4EAA9F70076B3B1C1F3"
   },
-  "remaining": "The sampled table/function event is not yet joined to the recorded prefix child or the full adaptive source law; challenge 66 remains open."
+  "remaining": "The per-key sampled table/good-function event gives a stopping index. Its aggregate joint Finset event is not yet joined to the recorded prefix child or the full adaptive source law; challenge 66 remains open."
 }

@@ -40,13 +40,14 @@ the large `Fault66CurveFreshFunctionLaw` module exceeded the preferred
 2 GiB Lean cap; an isolated version still hit elaboration recursion depth.
 Neither attempt is a checked theorem, and both working drafts were removed.
 
-**2026-12-09 mathematical checkpoint:** six exact-name Lean proofs now split
+**2026-12-09 mathematical checkpoint:** seven exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
 They pass Lean 4.35.0-rc3 at `-M 2048` with standard axioms only.
-The dependent-type application that combines the counted joint event with
-the sampled stopping index still exceeds Lean elaboration recursion depth;
-its unverified draft was removed. The event-to-recorded-prefix inclusion,
+The per-key sampled-table/good-world implication now also passes: every
+fresh good outcome in an accepted key fiber makes the actually sampled
+indexed choice stop. The aggregate joint-event decomposition has not yet
+been applied to that theorem; the event-to-recorded-prefix inclusion,
 adaptive source law, and host correspondence remain open. The count is
 **6/7**, not 7/7. [Proof receipt](benchmarks/fault66-good-event-bridge-proofs.json).
 
