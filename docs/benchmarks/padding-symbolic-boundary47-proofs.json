@@ -1,0 +1,33 @@
+{
+  "scope": "F07 terminal decision mathematics on the reached n=256b anchored interval",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSymbolicBoundary47": 0,
+    "AuditPaddingSymbolicBoundary47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSymbolicBoundary47.boundary_width_one_or_two",
+    "Cryptopals.PaddingSymbolicBoundary47.boundary_next_bounds",
+    "Cryptopals.PaddingSymbolicBoundary47.boundary_hit_rejected",
+    "Cryptopals.PaddingSymbolicBoundary47.midpoint_probe_bounds",
+    "Cryptopals.PaddingSymbolicBoundary47.candidate_probe_law",
+    "Cryptopals.PaddingSymbolicBoundary47.boundary_probe_law",
+    "Cryptopals.PaddingSymbolicBoundary47.midpoint_probe_law",
+    "Cryptopals.PaddingSymbolicBoundary47.terminal_probe_signatures",
+    "Cryptopals.PaddingSymbolicBoundary47.candidate_one_is_honest",
+    "Cryptopals.PaddingSymbolicBoundary47.terminal_two_probe_recovery"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For j>=1, current multiplier s=1+128j<b and next multiplier t=1+128(2j+1)>=b, the reached interval [2b,2b+floor((b-1)/s)] has upper width one or two. The honest message 2b+1 rejects t. A second probe q=1+128*floor((b+253)/256) lies in [b/2,b). For each candidate offset r in {0,1,2}, the response pair at (t,q) is respectively (true,true), (false,true), or (false,false). The proved readout returns 2b+r for every offset in the reached interval.",
+  "limits": [
+    "The two-probe decoder is mathematical; it is not incorporated into the current executable controller, which continues its ordinary search after a negative reply.",
+    "The modulus n=256b and the anchored interval are a witness profile, not a two-prime RSA-domain result.",
+    "The full recursive run, source correspondence, practical work cap, and end-to-end F07 failure bound remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSymbolicBoundary47.lean": "3e0292b760724045efc1cd24e9876fb5ffdaa47563fd45cf95d23a580df583fb",
+    "lean/AuditPaddingSymbolicBoundary47.lean": "e0106acf59e8d389fc9772b59ed362a5a4cea3c13ea245c003249f52121d4736"
+  }
+}
