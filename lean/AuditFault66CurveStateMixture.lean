@@ -1,0 +1,5 @@
+import Fault66CurveStateMixture
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66CurveStateMixture.curve_state_mixture_lower

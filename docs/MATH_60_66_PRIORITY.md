@@ -36,6 +36,19 @@ the shared output function; then match the bounded Python/C# loops to that
 trace and rerun the whole-result axiom audit. Keep the result at **6/7**
 until those joins pass.
 
+**2026-12-09 finite-state mixture advance:**
+`Fault66CurveStateMixture.curve_state_mixture_lower` combines the checked
+curve-specific local fresh-function count with the generic finite-state
+mixture theorem. Every finite family of reached prior states satisfies the
+same `1/4097` good-event lower bound under the stated prior-output
+determination and nonempty-event premises in the uniform table/function
+model. It compiles with Lean 4.35.0-rc3 and `-M 2048`. This discharges the
+curve specialization of the prior-state mixture; identifying the actual
+adaptive SHA/source run with that finite model is still open, so the
+result remains **6/7**. The exact-name audit
+`AuditFault66CurveStateMixture.lean` reports only `propext`,
+`Classical.choice` and `Quot.sound`.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
