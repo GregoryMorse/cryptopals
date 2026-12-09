@@ -1,5 +1,7 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current scope/status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The 43-paper/256-clause local map and accepted scoped results do not settle every primary-edition attribution or turn RC4 population hypothesis into a theorem. F22 paper/errata reconciliation and F23 curve-counter complexity/domain work remain release gates. Dated research notes below preserve their original evidence and limits.
+
 ## Current ledger reconciliation
 
 The local ledgers agree on **43 accepted paper scopes** and **57 accepted challenge rows**. There are **9 open challenge rows** and challenge 47 is next in order. The open rows are 47, 48, 60, 61, 62, 63, 64, 65, 66. All nine are active. [Paper scope index](PAPER_SCOPE_ALL_43.md) · [Challenge ledger](benchmarks/challenge-mathematics-1-66.json) · [Open work](REMAINING_GAPS.md)

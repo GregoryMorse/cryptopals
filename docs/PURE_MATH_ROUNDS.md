@@ -1,10 +1,12 @@
 ## Current mathematical queue
 
+**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The active unaccepted challenge rows are 47, 48, 57 and 66; none is deferred. The old active-challenge-62 and dated current-checkpoint headings below are history. Challenge 62 is checked on its deterministic fixed-source route; fresh datasets are a separate extension. F22-F28 remain release gates.
+
 All prior challenge deferrals have been withdrawn. The live late-result queue has 64 and 63 closed, with 65 active; F07 for challenges 47 and 48 remains the first numeric-order gap. Use existing local theorem sources and pinned receipts. Complete finite algebra, counting and probability proofs without downloading papers or initiating new external literature research. Historical checkpoints below retain their original dates and conclusions.
 
 > **Historical mathematics checkpoint (2026-11-17):** Challenge 58 is accepted and committed. F14 now has a checked original-counter completion component: fourteen new exact names, three fresh source/query checks, and an empty wrong-or-absent count event for both completed counters on the certified prime-field/nonsingular domain. All first-attempt and generated-fallback work is charged. This does **not** accept challenge 59 or F14. Continue F14-R1/R2/R3: actual observation/sign semantics, computed point/order admissions and coverage, then full candidate/CRT readout and its whole failure/work law. There remain 56 accepted rows, 10 open rows, 16 pending rounds and 49 pending parent obligations. Challenges 47-48 remain deferred. See [the checked counter component](CURVE_COUNT59_COMPLETION_WORK.md) and [the detailed F14 card](MATHEMATICS_FINISH_ROUNDS.md#f14).
 
-## Active mathematical work for challenge 62
+## Historical checkpoint: challenge 62
 
 Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
 

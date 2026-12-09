@@ -1,15 +1,10 @@
 ## Active mathematical work
 
-The ledger has 62 accepted mathematical rows and four open rows: 47, 48, 57 and 66. All four are active. Challenges 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 have checked late mathematical results; ordered release receipts remain. Challenge 60 uses explicit finite KDF/MAC collision laws, proved in a uniform-function model but not for a fixed deterministic hash implementation. Challenge 62's fresh-dataset extension and challenge 61's generated-prime variant remain separate from their checked fixed-source results. The next late-result gate is full-width challenge 66; its generic adaptive mixture and curve-local cardinal bounds are checked separately, while their concrete all-state join, host trace inclusion and OS/SHA law remain open. F07 for challenges 47 and 48 remains the first gap in numeric challenge order. Use only local mathematical sources, counterexamples and checked receipts. Keep the round work to finite algebra, counting, probability laws and Lean proofs. Paper identifiers index existing local evidence. Leave claims requiring an outside source unverified.
+**Authoritative status, 2026-12-09:** [Current closure ledger](CURRENT_STATUS.md). The 62 accepted / four open count below is scoped mathematical acceptance. Challenge 57 now has a checked whole-client mathematical theorem but still lacks native source correspondence and release evidence. Challenge 66 now has a checked state-dependent adaptive *conditional* theorem with a sampler `live` event; the actual reached-history SHA/OS source certificate and host inclusion remain open. F22–F28 remain cross-challenge and release gates. The dated progress paragraphs below are historical receipts; a later checkpoint supersedes an earlier “next” statement.
 
-Challenge 66 triage: the accepted P41 source receipt already proves the
-historical signed producer's conditional whole wrong-or-none bound and
-weighted work. Lean rechecked the official published 32-bit deterministic
-offline fallback and the 125-bit numerical adaptive budget under standard
-axioms at `-M 2048`. The larger official result remains open: the finite
-hazard law must hold at each actually reached history, and the 123-stage
-result/work join must be source-derived. A marginal fault-pair density is
-insufficient. The active late-result investigation moves to 61.
+The ledger has 62 accepted mathematical rows on stated domains and four open rows: 47, 48, 57 and 66. All four are active. Challenge 57 has a checked complete mathematical client and whole finite-source bound, but its actual Python/C# source mapping and release checks are open. Challenge 66 has a checked state-dependent adaptive conditional bound with an explicit sampler-live event; the reached-history SHA/OS source certificate, host trace inclusion and complete 125-bit run remain open. F07 is the first open row in challenge-number order. Challenges 60, 61 and 62 retain the explicit conditional or fixed-source limits in the current closure ledger.
+
+Challenge 66 triage: the accepted signed-source and 32-bit results are separate scoped routes. The 125-bit adaptive model has checked finite-event and work theorems under displayed source premises. Its actual source law and native correspondence have not been accepted. The next late-result gate is challenge 66. No marginal density or fixed-frame statement substitutes for the reached-history law.
 
 The challenge 60 whole mathematical theorem now joins the computed manual
 client, its complete wrong-or-missing result event, a 2^-128 finite count and

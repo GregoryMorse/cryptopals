@@ -1,5 +1,7 @@
 # Challenge 66: full-width mathematical gate
 
+**Current gate, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The corrected 123-stage state-dependent adaptive theorem includes an explicit sampler `live` event and gives a conditional whole-result bound. It still needs an actual reached-history counted-event source certificate, host trace inclusion and full 125-bit native run. Earlier fixed-frame or marginal-source statements below are historical components, not closure of this gate.
+
 Status: **open**. This document concerns the maximal 125-bit scalar domain.
 Python and C# expose a bounded 125-bit route with no offline fallback, while
 their default challenge entry points still run the fixed 32-bit fixture.

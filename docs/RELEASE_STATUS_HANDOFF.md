@@ -1,6 +1,8 @@
 # Cryptopals 1–66: release status and handoff
 
-## Active mathematical work for challenge 62
+**Current handoff, 2026-12-09:** See the [closure ledger](CURRENT_STATUS.md). The previous deferrals are revoked: 47, 48, 57 and 66 are active and unaccepted. The current mathematical count is 62 accepted on stated domains, four open. F22–F28 and native-source/release checks remain. All “active” and “deferred” headings below are historical checkpoints, not current instructions.
+
+## Historical checkpoint: challenge 62
 
 Challenges 47, 48, 60 and 61 are deferred by the user. Challenge 62 is active in F17. The ledger retains 57 accepted rows. The checked mathematics for 60 and 61 remains in its saved evidence. Challenge 62 requires separate proof of its lattice reduction and its full readout claim.
 

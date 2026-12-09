@@ -1,6 +1,8 @@
 # Open challenge acceptance audit
 
-This audit checks the current mathematical acceptance contracts and recorded
+**Status correction, 2026-12-09:** This is the **historical nine-open baseline**, not the current audit. The [current closure ledger](CURRENT_STATUS.md) counts 62 scoped mathematical rows accepted and four challenge rows open: 47, 48, 57 and 66. The table below records earlier component obligations for 60–65, many of which have since been discharged on fixed or conditional domains. Do not use its nine-open count or its F15–F20 “pending” cells as the current result dashboard. Native source correspondence and F22–F28 release obligations remain separate.
+
+This historical audit checked the then-current mathematical acceptance contracts and recorded
 evidence for the nine open challenges. It records the Python, C# and Lean file
 presence for each remaining Set 8 entry. Recorded receipts prove their stated
 theorems and historical runs; they do not establish an end-to-end result for

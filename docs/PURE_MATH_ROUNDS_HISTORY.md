@@ -1,5 +1,7 @@
 # Completed mathematics rounds: planning history
 
+**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). This file is historical planning evidence, not the live queue; 47, 48, 57 and 66 remain open.
+
 ## Remaining-work review after the source-derived compression checkpoint - 2026-11-14
 
 Commit `f71c4f8e` preserves the 110-name/67-module checked source-derived

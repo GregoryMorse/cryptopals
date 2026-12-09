@@ -1,5 +1,7 @@
 # Mathematical closure queue for challenges 60–66
 
+**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). This dashboard remains **6/7** on stated domains; challenge 66 is open. Its state-dependent adaptive conditional theorem and explicit sampler-live correction are checked, but the actual reached-history source certificate, host trace inclusion and complete 125-bit run are not. Older “next” paragraphs below record their original checkpoints.
+
 Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.

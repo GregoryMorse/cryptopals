@@ -1,6 +1,8 @@
 # Ordered challenge audit
 
-**Current execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
+**Current disposition, 2026-12-09:** Use the [closure ledger](CURRENT_STATUS.md) for the full remaining list. The first open numeric rows are 47–48, then 57 and 66; none is deferred. Challenge 56 is accepted only under its explicit `H_RC4` premise and event split. The old “next parent gate 57” pointer below is historical. F22–F28 still gate the combined release.
+
+**Historical execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
 the historical `Next: Challenge 55` pointer and the old sampler-probability
 claim in row 55. It lists the actual pre-55 exceptions, the deterministic
 Challenge 55 fallback, and the remaining work in numerical order. Challenges 55, 56 and 59 are now closed under their stated scopes; the next parent gate is Challenge 57. Challenge 56 retains explicit `H_RC4`; [its proof map](RC4_HOST_REFINEMENT.md) separates the clean mathematical baseline from still-open parallel-configuration validation. Historical construction notes below retain their earlier scopes.

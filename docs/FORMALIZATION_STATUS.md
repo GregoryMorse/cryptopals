@@ -1,6 +1,8 @@
 # End-to-end proof status
 
-## Current first-24 mathematical disposition acceptance - 2026-11-16
+**Current status, 2026-12-09:** The [closure ledger](CURRENT_STATUS.md) supersedes older accepted-row totals and current-checkpoint headings below. There are 62 accepted mathematical rows on stated domains and four open challenge rows (47, 48, 57, 66). Native correspondence, scoped source assumptions and F22-F28 remain explicit. The first-24 checkpoint below is historical.
+
+## Historical first-24 mathematical disposition acceptance - 2026-11-16
 
 [Challenges 17-24](CHALLENGE_SET3_MATHEMATICS.md) join the earlier sixteen:
 **24 ordered mathematical rows accepted, 42 remaining, next Challenge 25**.

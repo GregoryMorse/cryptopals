@@ -1,5 +1,7 @@
 # Complete remaining mathematics: agent execution instructions
 
+**Live execution target, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Four challenge rows remain open: joint F07 (47-48), 57 native/source acceptance and 66 adaptive source/host certificate. The late 60-66 mathematical dashboard is 6/7 on stated domains. F22-F28 remain. Old current-component or challenge-62 instructions below are historical checkpoints.
+
 This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).
 The [round plan](PURE_MATH_ROUNDS.md) defines the acceptance register; the
 [status register](benchmarks/pure-math-work-unit-status.json) preserves completed units.
