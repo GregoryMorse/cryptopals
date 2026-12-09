@@ -29,6 +29,17 @@ work, rather than seven more late challenge results.
 | 6 | 61 | Closed for the fixed source route |
 | 7 | 66 | Open: source law and host correspondence |
 
+**Next 66 acceptance sequence (2026-12-09):** prove in a small standalone
+Lean module that a fresh good table/function outcome maps to a stopping
+indexed choice; prove that this indexed stop belongs to the corresponding
+recorded prefix child; instantiate the shared-output source law on the
+adaptive prefix; then match the bounded Python/C# loops to that prefix and
+rerun the whole-result axiom audit. Keep the result at **6/7** until all four
+joins pass. A first attempt to elaborate the good-outcome-to-index step in
+the large `Fault66CurveFreshFunctionLaw` module exceeded the preferred
+2 GiB Lean cap; an isolated version still hit elaboration recursion depth.
+Neither attempt is a checked theorem, and both working drafts were removed.
+
 This is the result dashboard, not a count of the historical F-round receipts.
 Those receipts are component checkpoints and must not be presented as fifteen
 independent unsolved challenges. The qualifications matter: 60 uses an explicit
