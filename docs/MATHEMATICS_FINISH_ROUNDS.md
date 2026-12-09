@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-Updated 2026-12-08. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The live seven-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
+Updated 2026-12-09. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The live seven-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
 
 **Late-challenge whole-result gate: challenge 66.** Its 123-stage ideal source trial tree has a checked conditional `2^-128` wrong-or-missing event bound, and every counted good assignment gives an accepted correct-bit observation. Python and C# expose a bounded 125-bit fixed-framing route with no offline fallback. Lean proves pair encoding injectivity, the conditional source-event bound, bounded-stage control, and an all-terminal-path arithmetic cap below `2^63` bit-position units. The host failure-coverage bridge, reached-history OS-random-word and SHA-output laws, and a complete 125-bit run remain open. The fixed 32-bit route is a separate result. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the seven-result count.
 
@@ -24,7 +24,7 @@ F07 has checked source-controller, consecutive empty-window, and abstract all-re
 | 4 | F15 | 60 | Checked conditional curve and order result on its stated domain. |
 | 5 | F16 | 61 | Checked fixed-source result; fresh-source generalization is separate. |
 | 6 | F17 | 62 | Checked fixed-source result; fresh datasets are separate. |
-| 7 | F07 | 47–48 | Open: total recovery/failure and bit cost, host source law and native correspondence; compact whole-run arithmetic count checked. |
+| 7 | F07 | 47–48 | Open: practical controller convergence/work, host source law and native correspondence; terminal failure condition and three-power readout checked. |
 
 The [F07 terminal joint receipt](benchmarks/padding-targeted-joint47-proofs.json) advances the earlier scalar allocation to an exact finite uniform source theorem. It bounds the entire wrong-or-missing terminal event by `2^-129` for any finite invertible candidate set containing the actual value; one shared 520-target array suffices for two candidates. This does not close F07 because the existing controller has no proved practical bound for reaching such a set. The host random-byte source and Python/C# implementation joins remain open.
 
@@ -41,6 +41,8 @@ The [compact adaptive-run receipt](benchmarks/padding-fast-source-run47-proofs.j
 The [compact hybrid join](benchmarks/padding-fast-hybrid-join47-proofs.json) proves equality with the existing finite-source hybrid on every word table and transports its complete wrong-or-missing `2^-128` count. The adaptive prefix has the checked fast quotient-range count; the fallback schedules `recoveryTrials(population)` observations. This is a whole-result mathematical probability route on the stated finite uniform source model. F07 remains open because the fallback is not practically bounded in total time/space and the host route/source law and native adaptive completion are not joined.
 
 The [compact post-run readout](benchmarks/padding-fast-hybrid-post47-proofs.json) adds a sound no-query singleton check before invoking that fallback. Every early returned value is the message, and the same complete finite-source `2^-128` bound survives. No theorem yet says the compact adaptive selector reaches a singleton with high probability under a practical call budget, so this optimization does not close F07.
+
+**F07 easiest-first checkpoint, 2026-12-09:** The [actual-controller terminal receipt](benchmarks/padding-public-terminal-controller47-proofs.json) joins the recursive `run` trace, final-domain and true-value retention to the exact public re-encryption readout on every stated two-prime RSA input. The executable wrapper makes at most three manual modular exponentiations and zero additional oracle calls. Its complete wrong-or-missing event is *exactly* `run.answer = none ∧ intervalTotal run.state.intervals > 3`. The terminal algebra and event classification are checked; a practical bound on this remaining event and the native Python/C# correspondence are not. F07 stays open. Next mathematical exit: prove a practical reachable-state bound for that event under an explicit source law, or supply an alternate bounded controller with the same retained-candidate and public-readout guarantees.
 
 ## Execution and completion rules
 

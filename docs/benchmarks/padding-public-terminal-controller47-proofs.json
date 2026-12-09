@@ -1,0 +1,31 @@
+{
+  "scope": "F07 actual recursive controller joined to exact two-prime RSA public terminal readout",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicTerminalController47": 0,
+    "AuditPaddingPublicTerminalController47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicTerminalController47.source_execution_domain",
+    "Cryptopals.PaddingPublicTerminalController47.run_final_domain_and_retained",
+    "Cryptopals.PaddingPublicTerminalController47.public_terminal_cost",
+    "Cryptopals.PaddingPublicTerminalController47.run_terminal_of_small",
+    "Cryptopals.PaddingPublicTerminalController47.run_terminal_failure_iff"
+  ],
+  "theoremCount": 5,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every honest actual recursive source-controller run on the stated two-prime RSA and valid-interval domain, the final state retains the original plaintext. An executable optional public terminal check uses at most three manual modular exponentiations and zero further oracle calls. It returns the exact plaintext whenever the final interval endpoint sum is at most three, whether or not the controller itself answered. Its entire wrong-or-missing event is exactly the conjunction that the controller has no answer and its final interval endpoint sum is greater than three.",
+  "limits": [
+    "No theorem yet bounds the probability or worst-case work of reaching endpoint sum at most three for the actual controller on all two-prime RSA inputs. F07 remains open.",
+    "The terminal wrapper is Lean mathematics; native Python/C# source and service correspondence remain open.",
+    "The three-exponentiation cap is an operation count, not a full bit-operation analysis."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicCandidateReadout47.lean": "ab1ad9737a50fa165ac7b9e76d108f5b6855df03587b2b452b5c8a5e0ffb4488",
+    "lean/PaddingPublicIntervalReadout47.lean": "af65c563f47ad13851cbfd186d4c1a01bd6d1606ce08081772170f7d050883df",
+    "lean/PaddingPublicTerminalController47.lean": "700e0b4d420dca07ef4fd8eab8f1b7d44e12ad16caca7a0f02e9254e485ea653",
+    "lean/AuditPaddingPublicTerminalController47.lean": "b6a57e61a4d772ba77ac4f0b953bfee12eba49e30346fd7161865059aee483f9"
+  }
+}

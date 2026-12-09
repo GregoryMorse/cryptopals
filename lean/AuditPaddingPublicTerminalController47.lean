@@ -1,0 +1,7 @@
+import PaddingPublicTerminalController47
+
+#print axioms Cryptopals.PaddingPublicTerminalController47.source_execution_domain
+#print axioms Cryptopals.PaddingPublicTerminalController47.run_final_domain_and_retained
+#print axioms Cryptopals.PaddingPublicTerminalController47.public_terminal_cost
+#print axioms Cryptopals.PaddingPublicTerminalController47.run_terminal_of_small
+#print axioms Cryptopals.PaddingPublicTerminalController47.run_terminal_failure_iff
