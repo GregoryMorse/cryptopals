@@ -27,6 +27,20 @@ noncomputable def event {Key Table World : Type*}
   exact selected.biUnion (fun key =>
     (tableFiber key).product (goodWorlds key))
 
+theorem event_member {Key Table World : Type*}
+    (selected : Finset Key) (tableFiber : Key → Finset Table)
+    (goodWorlds : Key → Finset World)
+    (table : Table) (world : World)
+    (member : (table, world) ∈ event selected tableFiber goodWorlds) :
+    ∃ key ∈ selected,
+      table ∈ tableFiber key ∧ world ∈ goodWorlds key := by
+  classical
+  change (table, world) ∈ selected.biUnion (fun key =>
+    (tableFiber key).product (goodWorlds key)) at member
+  obtain ⟨key, inSelected, inProduct⟩ := Finset.mem_biUnion.mp member
+  exact ⟨key, inSelected, (Finset.mem_product.mp inProduct).1,
+    (Finset.mem_product.mp inProduct).2⟩
+
 theorem event_subset_base {Key Table World : Type*} [Fintype World]
     (accepted : Finset Table) (selected : Finset Key)
     (tableFiber : Key → Finset Table)

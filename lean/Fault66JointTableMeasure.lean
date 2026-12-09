@@ -52,6 +52,15 @@ noncomputable def jointEvent {World : Type*}
     Finset (Table × World) :=
   event fresh keyTables goodWorlds
 
+theorem joint_event_member {World : Type*}
+    (fresh : Finset (Fin keyBound))
+    (goodWorlds : Fin keyBound → Finset World)
+    (table : Table) (world : World)
+    (member : (table, world) ∈ jointEvent fresh goodWorlds) :
+    ∃ key ∈ fresh,
+      table ∈ keyTables key ∧ world ∈ goodWorlds key := by
+  exact event_member fresh keyTables goodWorlds table world member
+
 theorem joint_event_subset_base {World : Type*} [Fintype World]
     (fresh : Finset (Fin keyBound))
     (goodWorlds : Fin keyBound → Finset World) :
