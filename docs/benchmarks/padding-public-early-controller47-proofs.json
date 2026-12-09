@@ -1,0 +1,30 @@
+{
+  "scope": "F07 early public terminal check inside the recursive interval controller",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicEarlyController47": 0,
+    "AuditPaddingPublicEarlyController47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlyController47.small_stops_without_queries",
+    "Cryptopals.PaddingPublicEarlyController47.run_public_calls_le",
+    "Cryptopals.PaddingPublicEarlyController47.run_public_powers_le_three",
+    "Cryptopals.PaddingPublicEarlyController47.run_public_sound",
+    "Cryptopals.PaddingPublicEarlyController47.small_recovers_without_queries"
+  ],
+  "theoremCount": 5,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "An executable recursive Lean controller follows the existing selector and checks the public ciphertext immediately when the endpoint sum is at most three. It never uses more oracle calls than its supplied fuel, performs at most three public modular exponentiations, and every returned value is the original canonical plaintext on the stated honest two-prime RSA domain. On any valid retained state with endpoint sum at most three, it returns the exact plaintext with zero additional oracle calls, regardless of fuel. This stops the small-state plateau before further queries; the prior post-run wrapper did not.",
+  "limits": [
+    "The theorem does not prove that the early controller reaches endpoint sum at most three within a practical query or bit-work budget on all admitted inputs. F07 remains open.",
+    "The abstract finite-source 2^-128 fallback has not yet been joined to this modified executable controller.",
+    "The early controller is Lean mathematics; Python/C# source and service correspondence remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicTerminalController47.lean": "700e0b4d420dca07ef4fd8eab8f1b7d44e12ad16caca7a0f02e9254e485ea653",
+    "lean/PaddingPublicEarlyController47.lean": "c5812a01bbadf0647019c2615497bfbb164ca4b93848ca1da22b7cb08b61e964",
+    "lean/AuditPaddingPublicEarlyController47.lean": "0262d2fbafcc7a320565180a897b8f2c18e752bb04aa04e7f989ddb26495b549"
+  }
+}

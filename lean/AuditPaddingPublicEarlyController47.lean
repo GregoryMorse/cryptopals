@@ -1,0 +1,7 @@
+import PaddingPublicEarlyController47
+
+#print axioms Cryptopals.PaddingPublicEarlyController47.small_stops_without_queries
+#print axioms Cryptopals.PaddingPublicEarlyController47.run_public_calls_le
+#print axioms Cryptopals.PaddingPublicEarlyController47.run_public_powers_le_three
+#print axioms Cryptopals.PaddingPublicEarlyController47.run_public_sound
+#print axioms Cryptopals.PaddingPublicEarlyController47.small_recovers_without_queries
