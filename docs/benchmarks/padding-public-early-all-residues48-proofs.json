@@ -1,0 +1,34 @@
+{
+  "scope": "F07 early-controller all-residue recovery and finite-source failure count under an admitted blinding factor",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingFactorRecovery48": 0,
+    "PaddingNonunitRecovery48": 0,
+    "PaddingAllResidues48": 0,
+    "PaddingPublicEarlyAllResidues48": 0,
+    "AuditPaddingPublicEarlyAllResidues48": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlyAllResidues48.public_masked_ciphertext_eq_power",
+    "Cryptopals.PaddingPublicEarlyAllResidues48.blinded_value_to_nat",
+    "Cryptopals.PaddingPublicEarlyAllResidues48.good_stream_early_all_residue_recovers",
+    "Cryptopals.PaddingPublicEarlyAllResidues48.early_all_residue_failure_count_128"
+  ],
+  "theoremCount": 4,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "The executable mathematical route forms the masked ciphertext only from the public ciphertext, exponent and factor. On the canonical unit branch it uses the early controller, complete finite-source replay and modular unblinding; on the nonunit branch it uses exact gcd-derived recovery, including zero. For every admitted two-prime RSA key, canonical message and factor satisfying the stated inverse and blinded-prefix conditions, the whole wrong-or-missing finite raw-word failure count times 2^128 is at most the source-space size. The nonunit branch has empty failure. The new manual power identity and blinded-value cast are Lean checked.",
+  "limits": [
+    "The theorem admits a factor satisfying invertibility and prefix placement; it does not yet include factor-selection failure in the total event. The existing selected-factor route needs to be joined to this early controller.",
+    "The finite-source replay schedule remains mathematically bounded but impractically expensive. A practical whole-route query and bit-work bound is open, so F07 remains open.",
+    "Host random-source and Python/C# source correspondence are not proved."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicEarlyHybrid47.lean": "5b5f41a99b938d0db9f6091e3914174dbdd904a64734b78780bc871786124399",
+    "lean/PaddingAllResidues48.lean": "4e2fb32f16ef9a1d2ca469f185cbf6ebe9e01125a6d989b8cb0bd805e0c774f4",
+    "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a",
+    "lean/PaddingPublicEarlyAllResidues48.lean": "da7c5b787a3b5255587b477d93d1bb37dfd61ad1a43e071df534b3ea1787d67a",
+    "lean/AuditPaddingPublicEarlyAllResidues48.lean": "47b01c3c19355abfbef205f82f2fcdb89c951660cbc4e8db7bc0139d35e48a43"
+  }
+}
