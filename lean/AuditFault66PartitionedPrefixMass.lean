@@ -1,0 +1,5 @@
+import Fault66PartitionedPrefixMass
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66PartitionedPrefixMass.partitioned_prefix_success_mass

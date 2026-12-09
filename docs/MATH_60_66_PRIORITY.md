@@ -80,6 +80,18 @@ host source and good-event-to-prefix mapping still need the final join.
 The seven-result counter remains **6/7**. Its exact-name audit reports only
 standard Lean axioms under Lean 4.35.0-rc3 and `-M 2048`.
 
+`Fault66PartitionedPrefixMass.partitioned_prefix_success_mass` now joins
+the partitioned counted-event bound to the finite successful-child
+partition. It derives the exact `1/4097` continuation inequality consumed
+by the checked 123-stage budget for **unequally weighted prior states**.
+Its premises expose the still-needed state partition, per-state conditional
+source-distribution equality, and counted-good-to-successful-child inclusion.
+The previously checked constructed-trace theorem supplies that inclusion
+pointwise in the ideal trace; the complete host/source instantiation is
+still open. The result count remains **6/7**.
+`AuditFault66PartitionedPrefixMass.lean` checks the exact theorem name under
+Lean 4.35.0-rc3 with `-M 2048` and reports only standard Lean axioms.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
