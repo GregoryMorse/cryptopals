@@ -1,0 +1,37 @@
+{
+  "scope": "F07 finite executable-choice trace and logarithmic witness boundary budget",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSymbolicTrace47": 0,
+    "AuditPaddingSymbolicTrace47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSymbolicTrace47.index_at_positive",
+    "Cryptopals.PaddingSymbolicTrace47.index_at_closed",
+    "Cryptopals.PaddingSymbolicTrace47.multiplier_at_closed",
+    "Cryptopals.PaddingSymbolicTrace47.next_multiplier_at_closed",
+    "Cryptopals.PaddingSymbolicTrace47.index_at_monotone",
+    "Cryptopals.PaddingSymbolicTrace47.index_at_linear_lower",
+    "Cryptopals.PaddingSymbolicTrace47.exists_first_boundary",
+    "Cryptopals.PaddingSymbolicTrace47.guarded_of_current_small",
+    "Cryptopals.PaddingSymbolicTrace47.cursor_at_invariant",
+    "Cryptopals.PaddingSymbolicTrace47.reached_terminal_decoder",
+    "Cryptopals.PaddingSymbolicTrace47.reached_terminal_decoder_from_boundary",
+    "Cryptopals.PaddingSymbolicTrace47.terminal_trace_exists",
+    "Cryptopals.PaddingSymbolicTrace47.initial_to_terminal_trace",
+    "Cryptopals.PaddingSymbolicTrace47.initial_to_terminal_call_budget"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For the witness n=256b and b>387, the standard full initial interval's actual first choose selects 129 in 44 oracle calls. Starting from its reached state, the finite Cursor iterates the actual choose/selectedStep transition while guarded. Index j_k=2^(k+1)-1, and every guarded choice consumes at most two calls and preserves the exact anchored interval. A first boundary index k exists with k<=floor(log_2 b). At that boundary the proved separate two-probe readout returns the honest message 2b+1. If fuel>=44+2*floor(log_2 b)+2 (and fuel>=46), the combined first choice, guarded choices, and two mathematical terminal probes fit fuel and use at most 44+2*floor(log_2 b)+2 calls.",
+  "limits": [
+    "Cursor is a finite composition of the actual choose and selectedStep transitions. The unchanged recursive run does not switch to the separate two-probe terminal readout, so its returned-result guarantee is not established by this receipt.",
+    "The modulus 256b and honest message 2b+1 are a witness profile, not a two-prime RSA-domain result.",
+    "The proof bounds oracle calls for this modified witness route; general bit work, storage, concrete Python/C# source/service correspondence, and the full F07 2^-128 result remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSymbolicTrace47.lean": "b29ecf8548cdc7cd61357ed62b67e65a8939b1951046397179241ef20af7bd87",
+    "lean/AuditPaddingSymbolicTrace47.lean": "38cf8c715c98e25218b3f8a766fe51d98eb199cf0f6187d483032c126b489d9d"
+  }
+}

@@ -1,0 +1,16 @@
+import PaddingSymbolicTrace47
+
+#print axioms Cryptopals.PaddingSymbolicTrace47.index_at_positive
+#print axioms Cryptopals.PaddingSymbolicTrace47.index_at_closed
+#print axioms Cryptopals.PaddingSymbolicTrace47.multiplier_at_closed
+#print axioms Cryptopals.PaddingSymbolicTrace47.next_multiplier_at_closed
+#print axioms Cryptopals.PaddingSymbolicTrace47.index_at_monotone
+#print axioms Cryptopals.PaddingSymbolicTrace47.index_at_linear_lower
+#print axioms Cryptopals.PaddingSymbolicTrace47.exists_first_boundary
+#print axioms Cryptopals.PaddingSymbolicTrace47.guarded_of_current_small
+#print axioms Cryptopals.PaddingSymbolicTrace47.cursor_at_invariant
+#print axioms Cryptopals.PaddingSymbolicTrace47.reached_terminal_decoder
+#print axioms Cryptopals.PaddingSymbolicTrace47.reached_terminal_decoder_from_boundary
+#print axioms Cryptopals.PaddingSymbolicTrace47.terminal_trace_exists
+#print axioms Cryptopals.PaddingSymbolicTrace47.initial_to_terminal_trace
+#print axioms Cryptopals.PaddingSymbolicTrace47.initial_to_terminal_call_budget
