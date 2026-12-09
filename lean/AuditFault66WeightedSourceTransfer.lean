@@ -1,0 +1,5 @@
+import Fault66WeightedSourceTransfer
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66WeightedSourceTransfer.counted_good_union_mass

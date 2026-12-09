@@ -69,6 +69,17 @@ actual adaptive run. The seven-result counter remains **6/7**.
 `AuditFault66WeightedStateMixture.lean` checks both theorem names under
 Lean 4.35.0-rc3 with `-M 2048`; each reports only standard Lean axioms.
 
+`Fault66WeightedSourceTransfer.counted_good_union_mass` now transfers that
+weighted count to an arbitrary probability space partitioned by disjoint
+reached prior states. Given the **per-state conditional source law for the
+counted finite event**, it proves the aggregate counted-good event has at
+least reached mass divided by `4097`. Thus the aggregate success inequality
+is a theorem; the unproved source premise is a distributional equality for
+the finite table/function event, not the desired success bound. The actual
+host source and good-event-to-prefix mapping still need the final join.
+The seven-result counter remains **6/7**. Its exact-name audit reports only
+standard Lean axioms under Lean 4.35.0-rc3 and `-M 2048`.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
