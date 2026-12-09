@@ -1,0 +1,28 @@
+{
+  "scope": "F07 early recursive controller on the selected-factor 129/130 finite source profile",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicEarlyHybrid129": 0,
+    "AuditPaddingPublicEarlyHybrid129": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlyHybrid129.early_hybrid_query_caps129",
+    "Cryptopals.PaddingPublicEarlyHybrid129.good_stream_early_hybrid_recovers129",
+    "Cryptopals.PaddingPublicEarlyHybrid129.early_hybrid_failure_count_129"
+  ],
+  "theoremCount": 3,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "The early public-check controller is joined to the exact 130-allocation replay source. On the canonical unit and honest two-prime RSA domain its entire wrong-or-missing finite-source event has relative size at most 2^-129, while the adaptive prefix uses at most its query fuel and three public modular exponentiations. This reserves the other 2^-129 allocation for finite factor selection.",
+  "limits": [
+    "The selected-factor product source and returned original value are not yet composed with this early route.",
+    "The replay schedule is impractically expensive; a practical whole-route work bound remains open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicEarlyInvariant47.lean": "d62dac494fc35664c4d9643b4ab584669b0c430993a80a09e91061bd417dd938",
+    "lean/PaddingAdaptiveResumeJoin129.lean": "a4c1fbc8dee39a2666829f2d55bebf64398d827793e732770b08daabdb06b87f",
+    "lean/PaddingPublicEarlyHybrid129.lean": "e77a614b45d4e849c9ef481ee0cd1dba3ec658b5cfa87a25feeabf0863b9a4b3",
+    "lean/AuditPaddingPublicEarlyHybrid129.lean": "81ccbbdfc9ea5f1054f03e2151bf66452d378d949f3d5c750eb51663defdb5f9"
+  }
+}
