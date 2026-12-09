@@ -1,0 +1,7 @@
+import Fault66StateDependentHostResult
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66StateRestrictedPrefix.state_prefix_child_mass_at_most_parent
+#print axioms Cryptopals.Fault66StateRestrictedPrefix.state_prefix_weighted_of_good_total
+#print axioms Cryptopals.Fault66StateDependentHostResult.state_dependent_failure_of_prefix_source

@@ -92,9 +92,9 @@ still open. The result count remains **6/7**.
 `AuditFault66PartitionedPrefixMass.lean` checks the exact theorem name under
 Lean 4.35.0-rc3 with `-M 2048` and reports only standard Lean axioms.
 
-`Fault66PartitionedPrefixHostResult` now packages the finite prior-state
-conditions as a `SourceCertificate` and proves the **whole conditional
-modeled-host result**: the certificate supplies `goodTotal` at every stage
+`Fault66PartitionedPrefixHostResult` packages the finite prior-state
+conditions as a `FixedFrameSourceCertificate` and proves a **fixed-frame
+conditional modeled-host result**: the certificate supplies `goodTotal` at every stage
 and reached history, and the existing sampler/host theorem gives total
 wrong-or-missing probability at most `2^-128`. The certificate exposes
 distributional equalities for counted finite-source events, state
@@ -104,6 +104,20 @@ so this is a checked conditional theorem, **not** a seventh closed result.
 The seven-result counter remains **6/7**.
 `AuditFault66PartitionedPrefixHostResult.lean` checks both exact theorem
 names with only standard Lean axioms at `-M 2048` on Lean 4.35.0-rc3.
+
+**Adaptive-frame correction:** the actual global prior depends on earlier
+random transcripts, so the fixed-frame certificate above is not the final
+source route. `Fault66StateRestrictedPrefix` proves the child-mass partition
+and weighted continuation law inside one prior-state event. The corrected
+`Fault66StateDependentHostResult.state_dependent_failure_of_prefix_source`
+uses `PriorTraceState stage`, permits a different `SourceFrame` for each
+observed prior transcript, and joins those restricted prefix laws to the
+checked 123-stage plus sampler budget. The remaining premises are the
+per-state good-event mass law, raw-table law, and modeled-failure coverage.
+The seven-result counter stays **6/7**.
+`AuditFault66StateDependentHostResult.lean` checks the restricted-prefix
+partition, weighted law and adaptive whole-result theorem at `-M 2048` on
+Lean 4.35.0-rc3; each reports only standard Lean axioms.
 
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership

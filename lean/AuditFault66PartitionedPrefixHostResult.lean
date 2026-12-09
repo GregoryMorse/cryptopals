@@ -3,4 +3,4 @@ import Fault66PartitionedPrefixHostResult
 set_option autoImplicit false
 
 #print axioms Cryptopals.Fault66PartitionedPrefixHostResult.certificate_good_total
-#print axioms Cryptopals.Fault66PartitionedPrefixHostResult.modeled_host_failure_of_partitioned_source
+#print axioms Cryptopals.Fault66PartitionedPrefixHostResult.modeled_fixed_frame_failure_of_partitioned_source

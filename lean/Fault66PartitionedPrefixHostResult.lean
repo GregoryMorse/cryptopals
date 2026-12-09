@@ -5,8 +5,8 @@ set_option autoImplicit false
 set_option Elab.async false
 set_option maxRecDepth 30000
 
-/-! A finite prior-state source certificate supplies the entire good-prefix
-premise of the checked modeled-host result. The certificate asserts an
+/-! A finite prior-state source certificate for one fixed frame family
+supplies the entire good-prefix premise of the checked modeled-host result. The certificate asserts an
 explicit conditional distribution for counted finite-source events; it does
 not assert the target failure bound or SHA-256 independence. -/
 namespace Cryptopals.Fault66PartitionedPrefixHostResult
@@ -32,13 +32,15 @@ private abbrev requests := Cryptopals.Fault66AdaptiveHazardBudget.allocatedTrial
 private abbrev RawTable := Fin 256 → Fin (1 * (2 * 2 ^ 124))
 private abbrev attempts := Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage
 
-structure SourceCertificate
-    {Ω State : Type*} [MeasurableSpace Ω] [Fintype State]
+structure FixedFrameSourceCertificate
+    {Ω : Type*} [MeasurableSpace Ω]
+    (State : Fin 123 → List Nat → Type*)
+    [∀ stage history, Fintype (State stage history)]
     (P : Measure Ω) [IsProbabilityMeasure P]
     (frames : Fin 123 → List Nat → SourceFrame)
     (trace : Ω → Fin 123 → List Nat) where
-  reached : Fin 123 → List Nat → State → Set Ω
-  countedGood : Fin 123 → List Nat → State → Set Ω
+  reached : ∀ stage history, State stage history → Set Ω
+  countedGood : ∀ stage history, State stage history → Set Ω
   reachedDisjoint : ∀ stage history,
     Pairwise (fun first second =>
       Disjoint (reached stage history first) (reached stage history second))
@@ -56,8 +58,8 @@ structure SourceCertificate
       goodPrefix (fun run => trace run stage) history
         (fun choice : Fin (choices (frames stage) history) =>
           keep (frames stage) history choice.val)
-  total : Fin 123 → List Nat → State → Nat
-  goodCount : Fin 123 → List Nat → State → Nat
+  total : ∀ stage history, State stage history → Nat
+  goodCount : ∀ stage history, State stage history → Nat
   totalPositive : ∀ stage history state, 0 < total stage history state
   countBound : ∀ stage history state,
     total stage history state ≤ 4097 * goodCount stage history state
@@ -68,11 +70,13 @@ structure SourceCertificate
           total stage history state)
 
 theorem certificate_good_total
-    {Ω State : Type*} [MeasurableSpace Ω] [Fintype State]
+    {Ω : Type*} [MeasurableSpace Ω]
+    (State : Fin 123 → List Nat → Type*)
+    [∀ stage history, Fintype (State stage history)]
     (P : Measure Ω) [IsProbabilityMeasure P]
     (frames : Fin 123 → List Nat → SourceFrame)
     (trace : Ω → Fin 123 → List Nat)
-    (certificate : @SourceCertificate Ω State _ _ P _ frames trace)
+    (certificate : FixedFrameSourceCertificate State P frames trace)
     (measurable : ∀ stage history,
       ∀ choice : Fin (choices (frames stage) history),
       MeasurableSet (prefixEvent (fun run => trace run stage)
@@ -103,13 +107,15 @@ theorem certificate_good_total
     (certificate.sourceLaw stage history)
     (measurable stage history)
 
-theorem modeled_host_failure_of_partitioned_source
-    {Ω State : Type*} [MeasurableSpace Ω] [Fintype State]
+theorem modeled_fixed_frame_failure_of_partitioned_source
+    {Ω : Type*} [MeasurableSpace Ω]
+    (State : Fin 123 → List Nat → Type*)
+    [∀ stage history, Fintype (State stage history)]
     (P : Measure Ω) [IsProbabilityMeasure P]
     [MeasurableSpace RawTable] [MeasurableSingletonClass RawTable]
     (frames : Fin 123 → List Nat → SourceFrame)
     (trace : Ω → Fin 123 → List Nat)
-    (certificate : @SourceCertificate Ω State _ _ P _ frames trace)
+    (certificate : FixedFrameSourceCertificate State P frames trace)
     (measurable : ∀ stage history,
       ∀ choice : Fin (choices (frames stage) history),
       MeasurableSet (prefixEvent (fun run => trace run stage)
@@ -156,7 +162,7 @@ theorem modeled_host_failure_of_partitioned_source
       (stageObserve fault fullBits) base publicPoint run ≠ some secret} ≤
         (1 : ℝ) / 2 ^ 128 := by
   exact modeled_prefix_host_failure_at_most_target P frames trace measurable
-    (certificate_good_total P frames trace certificate measurable)
+    (certificate_good_total State P frames trace certificate measurable)
     draws drawLaw samplerFailed points pointOf fault fullBits length
     base publicPoint secret nonzero given encoded samplerEventEq frameKnown
     frameBits realizedAtEmpty pointsEqAtEmpty
