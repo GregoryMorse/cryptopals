@@ -100,6 +100,19 @@ theorem state_fibers_card {Past Table World : Type*}
   intro past _
   simp
 
+theorem state_fibers_mono {Past Table World : Type*}
+    [Fintype Past] (first second : Past → Finset (Table × World))
+    (included : ∀ past, first past ⊆ second past) :
+    stateFibers first ⊆ stateFibers second := by
+  classical
+  intro pair membership
+  unfold stateFibers at membership ⊢
+  obtain ⟨past, _, inside⟩ := Finset.mem_biUnion.mp membership
+  apply Finset.mem_biUnion.mpr
+  refine ⟨past, Finset.mem_univ _, ?_⟩
+  exact Finset.product_subset_product (Finset.Subset.rfl)
+    (included past) inside
+
 theorem adaptive_state_mixture_lower
     {Past Table World : Type*}
     [Fintype Past] [Fintype Table] [Fintype World]

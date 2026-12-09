@@ -49,6 +49,16 @@ result remains **6/7**. The exact-name audit
 `AuditFault66CurveStateMixture.lean` reports only `propext`,
 `Classical.choice` and `Quot.sound`.
 
+`Fault66CurveUnconditionalMass.curve_state_unconditional_good_mass` now
+removes the conditioning denominator: in the finite uniform ideal source,
+the aggregate counted-good event has mass at least the reached-state event
+mass divided by `4097`. Its proof uses the exact finite conditional-mass
+identity and a generic monotonicity theorem for state fibers. This closes
+the ideal-source weighted-mass algebra, but not the identification of the
+adaptive Python/C# SHA run with that ideal source. The result count is
+still **6/7**. `AuditFault66CurveUnconditionalMass.lean` checks the three
+exact theorem names with only standard Lean axioms at `-M 2048`.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
@@ -233,11 +243,12 @@ curve fresh-key/accepted-table count to one reached event and proves
 `acceptedTables × reachedWorlds ≤ 4097 × liftedFreshGoodWorlds`; its lifted
 event is a subset of the accepted-table/reached-world fiber. Fifteen exact
 names across the two modules pass rc3 at `-M 2048` with standard axioms.
-The single all-prior-states curve specialization is still open: direct
-elaboration of the 256-word table × full six-bit function space exceeded
-the convenient compiler limits. The per-state bound and abstract finite
-mixture are checked separately; no theorem yet identifies their sum with
-the actual 123-stage source distribution. The dashboard remains **6/7**.
+The all-prior-states curve specialization is now checked in
+`Fault66CurveStateMixture`, using opaque boundaries to keep elaboration
+within `-M 2048`. `Fault66CurveUnconditionalMass` further proves its
+unconditioned weighted bound in the finite uniform ideal source. No theorem
+yet identifies that ideal distribution with the actual adaptive 123-stage
+Python/C# SHA run. The dashboard remains **6/7**.
 `Fault66FreshGoodMassLaw.weighted_of_good_total_mass` now converts an
 aggregate good-child mass of at least `1/4097` of each reached parent into
 the weighted continuation law needed by the 123-stage result. The source

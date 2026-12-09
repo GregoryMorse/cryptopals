@@ -1,0 +1,7 @@
+import Fault66CurveUnconditionalMass
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66FiniteProductMeasure.uniform_univ_conditional_mass
+#print axioms Cryptopals.Fault66AdaptiveJointSourceLaw.state_fibers_mono
+#print axioms Cryptopals.Fault66CurveUnconditionalMass.curve_state_unconditional_good_mass

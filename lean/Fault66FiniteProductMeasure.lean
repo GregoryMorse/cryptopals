@@ -118,6 +118,27 @@ theorem uniform_finset_subset {Ω : Type*}
   rw [measureReal_def, fraction]
   simp only [ENNReal.toReal_div, ENNReal.toReal_natCast]
 
+theorem uniform_univ_conditional_mass {Ω : Type*}
+    [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]
+    (base good : Finset Ω) (included : good ⊆ base)
+    (basePositive : 0 < base.card) :
+    (uniformOn (↑(Finset.univ : Finset Ω) : Set Ω)).real (↑good : Set Ω) =
+      (uniformOn (↑(Finset.univ : Finset Ω) : Set Ω)).real
+        (↑base : Set Ω) *
+      (uniformOn (↑base : Set Ω)).real (↑good : Set Ω) := by
+  classical
+  have totalPositive : 0 < (Finset.univ : Finset Ω).card :=
+    lt_of_lt_of_le basePositive
+      (Finset.card_le_card (Finset.subset_univ base))
+  have totalNonzero : ((Finset.univ : Finset Ω).card : ℝ) ≠ 0 := by
+    exact_mod_cast (Nat.ne_of_gt totalPositive)
+  have baseNonzero : (base.card : ℝ) ≠ 0 := by
+    exact_mod_cast (Nat.ne_of_gt basePositive)
+  rw [uniform_finset_subset Finset.univ good (Finset.subset_univ good),
+    uniform_finset_subset Finset.univ base (Finset.subset_univ base),
+    uniform_finset_subset base good included]
+  field_simp
+
 theorem weighted_fraction_eq_joint_count {Key : Type*}
     (selected : Finset Key) (tableCount goodCount : Key → Nat)
     (tableTotal worldTotal : Nat) :
