@@ -1,5 +1,7 @@
 # Complete 43-paper mathematical scope ledger
 
+**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The 43-paper/256-bundle mapping is a checked local scope inventory. F22 edition attribution and F23 curve-counter reconciliation remain; this map is not a fresh all-source release build.
+
 R10.4e.1 joins exactly the four accepted scope partitions: **15+9+13+6=43**.
 Its **256 result bundles** directly map **5507 distinct names**.
 The complete accepted result/supporting corpus has **8421 checked names** over **3749 pinned sources**.

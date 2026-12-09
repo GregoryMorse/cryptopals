@@ -1,5 +1,7 @@
 # Challenge 56: bias and estimator audit
 
+**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Challenge 56 is scoped mathematical acceptance under `H_RC4`; this paper/bias audit is local evidence, not an unconditional population theorem.
+
 Current mathematical scope acceptance, 2026-11-15: the
 [four-paper map](RC4_PAPER_SCOPE_WORK.md) and
 `benchmarks/paper-scope-p21-p24.json` pass 20 bundles and a fresh

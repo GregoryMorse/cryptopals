@@ -1,5 +1,7 @@
 # Challenge 57 mathematical acceptance
 
+**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The mathematical client and finite-source whole bound below are checked; challenge 57 remains unaccepted pending actual Python/C# source correspondence and release evidence.
+
 The new mathematical client takes public bases, the complete derived-tag
 function, observed tags, a public generator/value, the scalar bound and the
 computed factor plan. The secret appears only in correctness statements.

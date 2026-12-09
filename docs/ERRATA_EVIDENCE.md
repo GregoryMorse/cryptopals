@@ -1,5 +1,7 @@
 # Local errata evidence
 
+**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). This is local evidence for the research audit, not a declaration that F22 is complete. Primary-edition attributions and exact mathematical matches identified below remain to be reconciled.
+
 The edition checks and mathematical evidence below use the local research record. The [reconciliation receipt](benchmarks/errata-evidence-reconciliation.json) pins the editions, disposition records, and exact Lean declarations used here.
 
 ## Paper editions and mathematical dispositions

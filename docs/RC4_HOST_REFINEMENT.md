@@ -1,5 +1,7 @@
 # Challenge 56: host collection, certified release and total failure
 
+**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Challenge 56 is accepted under explicit `H_RC4` and stated fresh-key laws. The independent empirical false-certification event excludes validation rejection; the unconditional RC4 population inequality is not a proved theorem. Parallel configuration still needs release validation.
+
 Status, 2026-10-24: rows 09–10 are **closed under the accepted explicit
 `H_RC4` hypothesis and agreed mathematical/algorithmic scope**. The three
 new source models [compile at 2 GiB](benchmarks/rc4-host56-local-sources.json),

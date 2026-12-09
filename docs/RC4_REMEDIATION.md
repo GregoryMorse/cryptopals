@@ -1,5 +1,7 @@
 # RC4 Challenge 56: remediation plan for the `2^-128` gate
 
+**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Challenge 56 is accepted under named `H_RC4`, with the precise conditional and passing-validation events below. The separate validation-rejection event is not in the unconditional joint bound.
+
 **Operational cache and source refinement, 2026-10-24.** The completed
 calibration and attack checkpoints/results are committed in
 [`data/rc4_qualified_56`](../data/rc4_qualified_56/README.md). The current
