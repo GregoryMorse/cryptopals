@@ -1,0 +1,25 @@
+{
+  "scope": "F07 guarded symbolic choice linked to the actual controller state and recursive run",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSymbolicNextState47": 0,
+    "AuditPaddingSymbolicNextState47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSymbolicNextState47.symbolic_advance",
+    "Cryptopals.PaddingSymbolicNextState47.symbolic_run_unroll"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every guarded j>=1 with next multiplier below b and at least two calls remaining, the actual selectedStep/nextState sets previous to the selected next multiplier and intervals to the exact next anchored interval. The actual recursive run unfolds to this step followed by run on that next state with the consumed calls subtracted; its report adds the step, calls, and windows exactly.",
+  "limits": [
+    "This is a one-step equation, not an induction over the full run or an end-to-end stopping theorem.",
+    "The guarded modulus n=256b is a mathematical witness profile, not a two-prime RSA-domain result.",
+    "The final boundary after the next multiplier reaches b, the practical full work cap, and the concrete host source law remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSymbolicNextState47.lean": "d9779122ac856e6ad4c162213dc0a74140a03978f89aa09daa1416b50e6c74fe",
+    "lean/AuditPaddingSymbolicNextState47.lean": "e1a5a9400fa77dd215a76f1a130d1a62ee51ecc90a91d00a4b720df56f27c219"
+  }
+}
