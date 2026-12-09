@@ -1,0 +1,6 @@
+import Fault66WeightedStateMixture
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66WeightedStateMixture.weighted_fraction_lower
+#print axioms Cryptopals.Fault66WeightedStateMixture.curve_weighted_state_lower

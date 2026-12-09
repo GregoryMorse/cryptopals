@@ -59,6 +59,16 @@ adaptive Python/C# SHA run with that ideal source. The result count is
 still **6/7**. `AuditFault66CurveUnconditionalMass.lean` checks the three
 exact theorem names with only standard Lean axioms at `-M 2048`.
 
+`Fault66WeightedStateMixture.curve_weighted_state_lower` proves the same
+`1/4097` share for **arbitrary nonnegative prior-state weights** from the
+curve's per-state finite count. The prior states need not be equally likely.
+This is the algebraic form needed by the already checked partitioned stage
+budget. The remaining premise is a conditional source-distribution theorem
+that gives those weights and uniform fresh table/function fibers for the
+actual adaptive run. The seven-result counter remains **6/7**.
+`AuditFault66WeightedStateMixture.lean` checks both theorem names under
+Lean 4.35.0-rc3 with `-M 2048`; each reports only standard Lean axioms.
+
 **2026-12-09 mathematical checkpoint:** nine exact-name Lean proofs now split
 the first 66 join into finite-product event decomposition, image-membership
 stopping, fresh good-world stopping, and accepted-table scalar identity.
