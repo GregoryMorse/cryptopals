@@ -1,0 +1,37 @@
+{
+  "scope": "F07 selected-factor early controller, unblinding and all-residue product-source bound",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicEarlySelectedSource48": 0,
+    "PaddingPublicEarlySelectedRecovery48": 0,
+    "PaddingPublicEarlySelectedAll48": 0,
+    "AuditPaddingPublicEarlySelectedAll48": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlySelectedSource48.early_selected_controller_bad_count_129",
+    "Cryptopals.PaddingPublicEarlySelectedSource48.early_selected_joint_bad_count_128",
+    "Cryptopals.PaddingPublicEarlySelectedRecovery48.good_pair_selected_early_recovers",
+    "Cryptopals.PaddingPublicEarlySelectedRecovery48.selected_early_result_budget_128",
+    "Cryptopals.PaddingPublicEarlySelectedAll48.early_selected_whole_source_bad_count_128",
+    "Cryptopals.PaddingPublicEarlySelectedAll48.good_early_selected_all_source_recovers",
+    "Cryptopals.PaddingPublicEarlySelectedAll48.early_selected_all_result_budget_128"
+  ],
+  "theoremCount": 7,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every admitted two-prime RSA key and canonical message, the mathematical selected-factor route has one finite product source: 129*262144 raw factor words and a 130-allocation controller-word table. The factor-exhaustion event costs at most 2^-129. Conditional on every successful first factor tuple, the early controller's complete wrong-or-missing fiber costs at most 2^-129. The joint dependent-fiber theorem bounds the union by 2^-128. Every pair outside that counted event returns the original value after public masked-ciphertext formation and manual modular unblinding. The observable nonunit branch, including zero, returns exactly with an empty source event. The bad-event count and good-pair result implication together cover every wrong and no-result outcome without re-expanding the large source function into a second Finset filter.",
+  "limits": [
+    "The first successful factor is indexed by the original message in this mathematical source model. Correspondence to a public-client encrypted oracle and the Python/C# source policy is not proved here.",
+    "The finite fallback's operation count is enormous. A practical whole-route query, time and bit-work bound is not proved, so F07 remains open.",
+    "Uniform finite raw-word sources are explicit mathematical premises. A host random generator law is not proved."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicEarlyHybrid129.lean": "e77a614b45d4e849c9ef481ee0cd1dba3ec658b5cfa87a25feeabf0863b9a4b3",
+    "lean/PaddingSelectedCanonical48.lean": "f62ed7b84974fdc416bc6fe5334f86e4f19542bd7474b0396d7b40ab03d29d40",
+    "lean/PaddingPublicEarlySelectedSource48.lean": "4449919f639f8953c140b5181ca260f4d3aec9da727aae897734f3178326621f",
+    "lean/PaddingPublicEarlySelectedRecovery48.lean": "68d31d4afa1f238a2e4c8225ccb81de89ffe2d9101ef99c714d834e377665393",
+    "lean/PaddingPublicEarlySelectedAll48.lean": "b475c9efd4de79269b786e0aa6c8151aff5395e5c75e4b72fb4a993a0ef6d8f4",
+    "lean/AuditPaddingPublicEarlySelectedAll48.lean": "bdd0aeebded46e678c8b1683ef387592963139532ad5704095728a9852c755d6"
+  }
+}
