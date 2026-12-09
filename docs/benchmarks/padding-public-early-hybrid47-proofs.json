@@ -1,0 +1,31 @@
+{
+  "scope": "F07 early public controller joined to complete finite-source recovery on the canonical unit domain",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicEarlyInvariant47": 0,
+    "PaddingPublicEarlyHybrid47": 0,
+    "AuditPaddingPublicEarlyHybrid47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlyInvariant47.run_public_domain_and_retained",
+    "Cryptopals.PaddingPublicEarlyHybrid47.early_hybrid_query_caps",
+    "Cryptopals.PaddingPublicEarlyHybrid47.good_stream_early_hybrid_recovers",
+    "Cryptopals.PaddingPublicEarlyHybrid47.early_hybrid_failure_count_128"
+  ],
+  "theoremCount": 4,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "Every final state of the early public controller remains valid and retains the true plaintext under an honest prefix predicate. On the canonical unit domain with a supplied modular inverse, the early result plus the existing finite-source replay returns the correct plaintext outside the counted bad-stream event. The complete wrong-or-missing failure count times 2^128 is at most the size of the finite uniform raw-word source space. The adaptive prefix uses at most its query fuel and three public modular exponentiations; the fallback schedule has exactly recoveryTrials(population) observations.",
+  "limits": [
+    "The existing fallback schedule is mathematically bounded but impractically large. No practical whole-route bit-work or query bound is proved, so F07 remains open.",
+    "This joined theorem covers the unit branch. The nonunit/all-residue branch for challenge 48 remains to be composed with the early controller.",
+    "The finite raw-word source law is explicit; a host random generator distribution law and Python/C# source correspondence are not proved."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicEarlyController47.lean": "c5812a01bbadf0647019c2615497bfbb164ca4b93848ca1da22b7cb08b61e964",
+    "lean/PaddingPublicEarlyInvariant47.lean": "d62dac494fc35664c4d9643b4ab584669b0c430993a80a09e91061bd417dd938",
+    "lean/PaddingPublicEarlyHybrid47.lean": "5b5f41a99b938d0db9f6091e3914174dbdd904a64734b78780bc871786124399",
+    "lean/AuditPaddingPublicEarlyHybrid47.lean": "a4cbb5d27c15e0f7abaff2dbf43bd3e67a9161aa0d4013f5819a4bc2460e7dfa"
+  }
+}
