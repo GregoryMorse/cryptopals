@@ -1,0 +1,29 @@
+{
+  "scope": "F07 equality between guarded symbolic prefix and actual recursive controller report",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingSymbolicRunPrefix47": 0,
+    "AuditPaddingSymbolicRunPrefix47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingSymbolicRunPrefix47.index_from_step",
+    "Cryptopals.PaddingSymbolicRunPrefix47.index_from_one",
+    "Cryptopals.PaddingSymbolicRunPrefix47.run_eq_report_prefix",
+    "Cryptopals.PaddingSymbolicRunPrefix47.reached_run_eq_report_prefix",
+    "Cryptopals.PaddingSymbolicRunPrefix47.first_run_unroll",
+    "Cryptopals.PaddingSymbolicRunPrefix47.initial_run_eq_report_prefix"
+  ],
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For n=256b, a reached anchored state, enough fuel, and every guarded next multiplier below b, the actual recursive run report equals a report formed by peeling off the chosen steps, then calling the unchanged run on the remaining state and fuel. The report equality includes steps, oracle calls, windows, answer, and all report fields. The guard follows from the last current multiplier being below b. From the standard full initial interval with b>387, the actual first run step selects 129 and composes with the guarded prefix when fuel>=44+2k and fuel>=46.",
+  "limits": [
+    "The equality stops at the guarded boundary. The unchanged recursive run still executes its ordinary search afterward and is not proved to use the separate two-probe terminal decoder.",
+    "The modulus 256b and honest message 2b+1 are a witness profile, not a two-prime RSA-domain result.",
+    "This does not prove a practical full two-prime controller bound, Python/C# source/service correspondence, or the F07 end-to-end 2^-128 result."
+  ],
+  "sourceSha256": {
+    "lean/PaddingSymbolicRunPrefix47.lean": "fc3bf6a5656a4ef604d328b87b715c2605ae5483009bc8c5080f282eaa9d0663",
+    "lean/AuditPaddingSymbolicRunPrefix47.lean": "394e9d7f3b3fa066dd350ddcfc42b9e3e38fe539fcfe303c37806b12ab7672ab"
+  }
+}
