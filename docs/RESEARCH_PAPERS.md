@@ -1,6 +1,6 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-**Current scope/status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) and [live machine ledger](LIVE_CLOSURE_LEDGER.json). The 43-paper/256-clause local map does not settle every primary-edition attribution or turn the RC4 population hypothesis into a theorem. F22 paper/errata reconciliation and F23 curve-counter complexity/domain work remain release gates. Dated research notes below preserve their original evidence and limits.
+**Current scope/status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) and [live machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results are accepted; 47, 48 and 66 remain open.** The 43-paper/256-clause local map does not settle every primary-edition attribution or turn the RC4 population hypothesis into a theorem. **F22** paper/errata reconciliation and **F23** curve-counter complexity/domain work are two of seven remaining cross-challenge/release gates. An unconditional RC4 theorem is optional research; accepted Challenge 56 still depends on displayed `H_RC4`. Dated research notes below preserve their original evidence and limits.
 
 ## Current ledger reconciliation
 

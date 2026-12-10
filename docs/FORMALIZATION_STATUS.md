@@ -1,6 +1,6 @@
 # End-to-end proof status
 
-**Current status, 2026-12-10:** The [closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede older accepted-row totals and current-checkpoint headings below. There are 63 accepted mathematical/algorithmic rows on stated domains and three open challenge rows (47, 48, 66). F07-A's public-input callback join is checked; F07-B/C and F21-A/B remain. Challenge 57 source correspondence is accepted under an explicit full-service pair law. Native/source assumptions and F22–F28 remain explicit. The first-24 checkpoint and all later dated “next” labels below are historical.
+**Current status, 2026-12-10:** The [closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede older accepted-row totals and current-checkpoint headings below. There are **63 scoped accepted results**, **three open challenges (47, 48, 66)**, **four open result tests (F07-B/C, F21-A/B)** and **seven open research/release gates (F22–F28)**. F07-A's public-input callback join is checked. Challenge 57 source correspondence is accepted under an explicit full-service pair law. Native/source assumptions remain explicit. The first-24 checkpoint and all later dated “next” labels below are historical.
 
 ## Historical first-24 mathematical disposition acceptance - 2026-11-16
 

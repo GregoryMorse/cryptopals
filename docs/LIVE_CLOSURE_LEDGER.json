@@ -13,6 +13,9 @@
   "deferredChallengeIds": [],
   "acceptedCount": 63,
   "openCount": 3,
+  "openChallengeAcceptanceGateCount": 4,
+  "openCrossChallengeReleaseGateCount": 7,
+  "openGateCount": 11,
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {
     "56": "H_RC4 population-moment and fresh-key sampling hypotheses; independent validation rejection excluded from separate joint theorem",
@@ -54,5 +57,6 @@
     "docs/benchmarks/pure-math-work-unit-status.json"
   ],
   "freshCombinedAll66BuildPublished": false,
+  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established.",
   "fullEndToEndGoalComplete": false
 }

@@ -1,4 +1,4 @@
-**Live status, 2026-12-10:** [Current closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). There are **63 scoped accepted results and three active open challenges: 47, 48 and 66**. F07-A/B/C and F21-A/B state the exact mathematical/source joins. F22–F28 remain cross-challenge and release gates. Everything below this line is dated historical work, including any old “current,” “next,” or “deferred” wording.
+**Live status, 2026-12-10:** [Current closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). There are **63 scoped accepted results and three active open challenges: 47, 48 and 66**. F07-A is checked; **F07-B/C and F21-A/B** are the four remaining challenge-result tests. **F22–F28** are seven cross-challenge and release gates. The unconditional RC4 population theorem is optional research; 56 is accepted under `H_RC4`, which is not proved. Everything below this line is dated historical work, including any old “current,” “next,” or “deferred” wording.
 
 ## Historical challenge-58 checkpoint — 2026-11-17
 
