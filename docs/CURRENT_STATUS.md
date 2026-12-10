@@ -32,6 +32,8 @@ The table has **four open acceptance tests for three open challenges**; F07-A is
 
 **F21-A deterministic trace advance, 2026-12-10:** The checked Lean chain opens a counted good accepted-table/full-function pair, proves that its selected scalar is the host sampler's first accepted scalar, and proves that its index is a stopping choice. For every strict prefix of the constructed bounded host trace, a counted good pair gives an actual successful next child. The [exact-name receipt](benchmarks/fault66-constructed-good-child-proofs.json) records source pins and the standard-axiom audit. This is a **per-run implication**. It does not identify an actual adaptive reached-history source fiber, establish the conditional distribution of the real source, or prove that the Python/C# 125-bit route is this constructed trace. F21-A, F21-B and challenge 66 remain open. The conditional source-law contract now requires a strict prefix, as the adaptive budget does.
 
+**F21-A observed-state child, 2026-12-10:** [Three further exact-name checks](benchmarks/fault66-observed-state-good-prefix-proofs.json) prove successful-child membership for a counted good pair at a fixed frame and transfer it to the constructed trace at any run with the stated observed prior state. This is the pointwise good-child implication needed by the adaptive argument. The exact `curveCountedEvent` set-inclusion packaging exceeded Lean's kernel limit at 2 and 4 GiB; that interface still needs refactoring. Reached-history source identification, sampler abort, measurability and actual 125-bit host inclusion remain open. No challenge or gate count changed.
+
 ## Accepted results that still have explicit assumptions or fixed scope
 
 | Challenge | Accepted claim and limit |

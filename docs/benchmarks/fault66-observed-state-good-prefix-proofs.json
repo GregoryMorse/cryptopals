@@ -1,0 +1,37 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66FixedStateGoodPrefix",
+    "AuditFault66FixedStateGoodPrefix",
+    "Fault66ObservedStateGoodPrefix",
+    "AuditFault66ObservedStateGoodPrefix"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66FixedStateGoodPrefix.fixed_state_good_prefix",
+    "Cryptopals.Fault66ObservedStateGoodPrefix.fixed_trace_eq_constructed",
+    "Cryptopals.Fault66ObservedStateGoodPrefix.observed_state_good_prefix"
+  ],
+  "auditResult": "all three exact names depend only on propext, Classical.choice and Quot.sound",
+  "checkedClaim": "At a strict reached prefix, membership of the accepted-table/full-function pair in the counted good event gives membership in the successful next-child prefix event for the fixed frame. If the run's observed prior state equals the stated state, the fixed trace at that run equals the constructed adaptive trace and the same successful-child membership transfers.",
+  "sourceSha256": {
+    "lean/Fault66FixedStateGoodPrefix.lean": "4e6e68f35d453f1a5abb74ba06826f26dbaf68c880ab6bf1368b3813daf0e456",
+    "lean/AuditFault66FixedStateGoodPrefix.lean": "bb58bfb2b935de52c873a0c812a9ef45a743e7dea39810b539426b3ba7ddcc55",
+    "lean/Fault66ObservedStateGoodPrefix.lean": "9fda26cef7305466aa3b75e773d1a034edcc541682fd4812e9f5a17aad131eb5",
+    "lean/AuditFault66ObservedStateGoodPrefix.lean": "792592a56b70104b970cf43c1ded4c271b6a674775b7b7667d4f8bddf55f45da",
+    "lean/lakefile.toml": "5819cb68558af33e5f6279d16b6df11e1f5ce65c7cb8a5efbe584e4aa1403199"
+  },
+  "remaining": [
+    "Package the checked pointwise implication into the exact curveCountedEvent set inclusion required by CountedSourceLaw; an initial direct theorem exceeded Lean's kernel limit at 2 and 4 GiB, so the proof interface must be refactored.",
+    "Identify every actual adaptive reached history with a prior-state source fiber, including shared output dependence, sampler abort and measurability, under explicit source premises.",
+    "Join the 125-bit Python/C# route and all terminal branches to the constructed trace and complete the whole-result and work audit."
+  ],
+  "limitations": [
+    "Component checks reused imported artifacts; this is not a clean combined all-66 build.",
+    "No distribution for the fixed SHA/OS source is proved.",
+    "Challenge 66 and F21-A/B remain open."
+  ]
+}

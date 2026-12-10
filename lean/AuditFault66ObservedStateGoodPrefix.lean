@@ -1,0 +1,4 @@
+import Fault66ObservedStateGoodPrefix
+
+#print axioms Cryptopals.Fault66ObservedStateGoodPrefix.fixed_trace_eq_constructed
+#print axioms Cryptopals.Fault66ObservedStateGoodPrefix.observed_state_good_prefix

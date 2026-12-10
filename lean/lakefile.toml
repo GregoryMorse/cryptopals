@@ -47794,3 +47794,15 @@ name = "Fault66ConstructedGoodChild"
 
 [[lean_lib]]
 name = "AuditFault66LiftedGoodHostIndex"
+
+[[lean_lib]]
+name = "Fault66FixedStateGoodPrefix"
+
+[[lean_lib]]
+name = "AuditFault66FixedStateGoodPrefix"
+
+[[lean_lib]]
+name = "Fault66ObservedStateGoodPrefix"
+
+[[lean_lib]]
+name = "AuditFault66ObservedStateGoodPrefix"

@@ -1,6 +1,6 @@
 **Live status, 2026-12-10:** [Current closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). There are **63 scoped accepted results and three active open challenges: 47, 48 and 66**. F07-A is checked; **F07-B/C and F21-A/B** are the four remaining challenge-result tests. **F22–F28** are seven cross-challenge and release gates. The unconditional RC4 population theorem is optional research; 56 is accepted under `H_RC4`, which is not proved. Everything below this line is dated historical work, including any old “current,” “next,” or “deferred” wording.
 
-**Latest 66 component:** [The constructed good-child receipt](benchmarks/fault66-constructed-good-child-proofs.json) checks the per-run deterministic implication. F21-A still requires actual reached-history source identification and set-level wiring; F21-B still requires 125-bit host inclusion. The accepted/open counts above are unchanged.
+**Latest 66 component:** [The observed-state good-prefix receipt](benchmarks/fault66-observed-state-good-prefix-proofs.json) checks the per-run deterministic implication at the actual observed prior state. F21-A still requires reached-history source identification and set-level wiring; F21-B still requires 125-bit host inclusion. The accepted/open counts above are unchanged.
 
 ## Historical challenge-58 checkpoint — 2026-11-17
 

@@ -1,0 +1,3 @@
+import Fault66FixedStateGoodPrefix
+
+#print axioms Cryptopals.Fault66FixedStateGoodPrefix.fixed_state_good_prefix

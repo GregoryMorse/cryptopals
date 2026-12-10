@@ -1,6 +1,6 @@
 # End-to-end proof status
 
-**Latest 66 component:** [The constructed good-child receipt](benchmarks/fault66-constructed-good-child-proofs.json) checks the exact per-run stopping child at strict prefixes of the constructed trace. It does not settle the reached-history source law or the 125-bit host join, so 66 remains open.
+**Latest 66 component:** [The observed-state good-prefix receipt](benchmarks/fault66-observed-state-good-prefix-proofs.json) checks the per-run successful child at the actual observed state of the constructed trace. It does not settle the reached-history source law, set-level event wiring or the 125-bit host join, so 66 remains open.
 
 **Current status, 2026-12-10:** The [closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede older accepted-row totals and current-checkpoint headings below. There are **63 scoped accepted results**, **three open challenges (47, 48, 66)**, **four open result tests (F07-B/C, F21-A/B)** and **seven open research/release gates (F22–F28)**. F07-A's public-input callback join is checked. Challenge 57 source correspondence is accepted under an explicit full-service pair law. Native/source assumptions remain explicit. The first-24 checkpoint and all later dated “next” labels below are historical.
 
