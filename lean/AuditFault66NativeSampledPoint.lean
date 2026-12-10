@@ -1,0 +1,19 @@
+import Fault66NativeSampledPoint
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66NativeScalarLoop.binary_scale_loop_meaning
+#print axioms Cryptopals.Fault66NativeScalarLoop.binary_scale_loop_meaning
+
+#check Cryptopals.Fault66NativeScalarLoop.binary_scale_meaning
+#print axioms Cryptopals.Fault66NativeScalarLoop.binary_scale_meaning
+
+#check Cryptopals.Fault66NativeCandidatePoint.native_candidate_eq_scalar_point
+#print axioms Cryptopals.Fault66NativeCandidatePoint.native_candidate_eq_scalar_point
+
+#check Cryptopals.Fault66NativeCandidatePoint.native_candidate_nonzero
+#print axioms Cryptopals.Fault66NativeCandidatePoint.native_candidate_nonzero
+
+#check Cryptopals.Fault66NativeSampledPoint.first_accepted_raw_point_eq_host
+#print axioms Cryptopals.Fault66NativeSampledPoint.first_accepted_raw_point_eq_host

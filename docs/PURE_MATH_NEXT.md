@@ -10,6 +10,8 @@
 
 [F21-B's observation bridge](benchmarks/fault66-native-observation-bridge-proofs.json) proves the host-shaped checked prefix, victim and discriminator equal the modeled stage functions for all group points and bit lists. Native point construction, sampler visits and source laws remain open.
 
+[F21-B's candidate-point bridge](benchmarks/fault66-native-scalar-point-proofs.json) now proves the low-bit-first scalar loop and accepted raw word produce the exact non-infinity modeled point on the certified curve. Native group-add semantics, actual sequential visited slots and the adaptive source law remain open. The 63/66 and 11-gate totals do not change.
+
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 
 Use the [current mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07) for the executable work order. Inspect local Lean definitions, theorem signatures, counterexamples and pinned receipts. Leave any claim needing a paper download or external research unverified. The older checkpoints below record evidence and decisions at their dates.

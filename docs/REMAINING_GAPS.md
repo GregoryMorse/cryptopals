@@ -14,6 +14,8 @@
 
 **F21-B observation semantics:** [Five checked names](benchmarks/fault66-native-observation-bridge-proofs.json) prove an early-return prefix walk equals the oracle, its classifier equals `classify`, and both stage functions equal those in the full 125-bit modeled theorem for arbitrary group points and bit lists. Native point construction and visited-slot/source joins remain open. No result or gate count changed.
 
+**F21-B candidate-point component, 2026-12-11:** [Five checked names](benchmarks/fault66-native-scalar-point-proofs.json) prove the host-shaped scalar loop, exact sampled point and non-infinity on the certified base-point order domain. The native add/group-law mapping, sequential visited-slot order, F21-A source law and complete 66 result remain open. Counts stay **63/66** and **11 gates**.
+
 **Modeled F21-B whole-loop receipt, 2026-12-10:** [The indexed 123-stage cost proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-missing-stage semantics, exact result agreement and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Python/C# source/counter/terminal and sampler-abort mapping and F21-A reached-history source law remain open. Live totals are **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
 
 **Conditional indexed host result:** [The checked F21-B theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now supplies the full 125-bit modeled wrong-or-missing bound with the indexed trace and point list; recorded realization and terminal prefix are discharged. The actual adaptive source law and Python/C# online-loop/observation/terminal correspondence remain open. No challenge or gate count changed.
