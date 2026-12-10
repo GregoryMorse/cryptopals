@@ -6,6 +6,8 @@
 
 **New control bridge:** [The checked tail-recursive loop theorem and two-stage paired fixture](benchmarks/fault66-native-loop-schedule-proofs.json) agree with the indexed 123-stage result and counters. Full actual point/observation/slot correspondence and the adaptive source law remain F21-B/A obligations; this dashboard stays **6/7**.
 
+**Modeled-result join:** [Two checked names](benchmarks/fault66-native-modeled-host-result-proofs.json) equate the source-shaped loop result with the finite-source host result and inherit its conditional `≤ 2^-128` bound. Actual Python/C# correspondence and adaptive source law remain open; **66 stays open**.
+
 **Modeled F21-B whole-loop check, 2026-12-10:** [Seven Lean names](benchmarks/fault66-full-loop-counts-proofs.json) prove the 123-stage counted model stops at the first missing stage, returns the same scalar or absence as `recoverScalar`, and uses ≤52,899,840 candidates with oracle queries ≤ candidates, counting only reached stages. Actual Python/C# source/counter/terminal mapping and F21-A adaptive source law remain. The dashboard stays **6/7**, with 66 open.
 
 **Conditional indexed host result, 2026-12-10:** [The F21-B receipt](benchmarks/fault66-indexed-modeled-host-result-proofs.json) checks the whole `≤ 2^-128` wrong-or-missing theorem for the complete indexed sampled trace and modeled point list, discharging recorded realization, point-list equality and terminal prefix. The weighted reached-history source law, raw-table law and actual Python/C# host mapping remain explicit premises, so **66 stays open** and this dashboard remains **6/7**. The host-premises source check exceeded 2 GiB physical private memory despite Lean `-M 2048`; build memory remains an F26 audit item.

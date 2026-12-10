@@ -1,0 +1,31 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_F21_B_model_join_not_native_correspondence_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "Fault66NativeModeledHostResult",
+    "AuditFault66NativeModeledHostResult"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66NativeModeledHostResult.native_modeled_eq_modeled",
+    "Cryptopals.Fault66NativeModeledHostResult.indexed_native_modeled_failure_at_most_target"
+  ],
+  "auditResult": "Both modules compiled with warnings as errors. Two literal theorem names and #print axioms passed. Only propext, Classical.choice, and Quot.sound appeared.",
+  "checkedClaim": "For arbitrary points, target, observation, and sampler-failure flag, the source-shaped counted loop has exactly the same optional scalar result as modeledHostResult. On the indexed first-success point source and concrete modeled classifier/victim observation, the complete wrong-or-missing event is <= 2^-128 under the existing explicit weighted reached-prefix law, uniform raw-table law, sampler-event equality, frame/bit correspondence, and public-point premises.",
+  "sourceSha256": {
+    "lean/Fault66NativeModeledHostResult.lean": "986b5307fd17022712767101cfac4aae3594ce0abcb985c5d88e44240c672fa1",
+    "lean/AuditFault66NativeModeledHostResult.lean": "ba8ce617fc53753540f4cfc0b26e00128e5c2095802555dac87f2b340e75693d",
+    "lean/lakefile.toml": "1f452bbee473f0883b7eeb5a058985b4db71f58ee6c6c274325935c7ea1e1797"
+  },
+  "remaining": [
+    "Identify the actual Python/C# sequential sampler visit order, point construction, classifier/victim observations, terminal branch, and counters with the Lean functions for the complete 125-bit route.",
+    "Discharge the F21-A adaptive reached-history source law and native source premises, then audit the combined complete result."
+  ],
+  "limitations": [
+    "This reuses the already checked indexed modeled-host probability theorem; it does not prove a new physical randomness or fixed SHA/OS law.",
+    "The source-shaped loop is a Lean model, not verified Python or C# AST. The challenge and gate counts remain 63/66 and 11 open gates.",
+    "This was a component compile using existing imports, not a fresh all-66 combined build."
+  ]
+}

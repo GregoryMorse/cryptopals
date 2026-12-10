@@ -6,6 +6,8 @@
 
 **F21-B loop-control component:** [The seven-name tail-recursive bridge](benchmarks/fault66-native-loop-schedule-proofs.json) agrees with the 123-stage indexed counted model on result, final-bit readout and counters. A paired Python/C# two-stage fixture with one rejected raw word passes. Actual point/observation mapping, visited-slot order and source law remain open; the challenge and gate counts do not change.
 
+**F21-B modeled-result join:** [Two checked Lean names](benchmarks/fault66-native-modeled-host-result-proofs.json) equate the source-shaped loop's optional scalar with the existing finite-source host result and inherit its indexed conditional `≤ 2^-128` wrong-or-missing bound. The actual Python/C# visit/point/observation mapping and F21-A source law remain open. No challenge or gate count changed.
+
 **Modeled F21-B whole-loop receipt, 2026-12-10:** [The indexed 123-stage cost proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-missing-stage semantics, exact result agreement and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Python/C# source/counter/terminal and sampler-abort mapping and F21-A reached-history source law remain open. Live totals are **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
 
 **Conditional indexed host result:** [The checked F21-B theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now supplies the full 125-bit modeled wrong-or-missing bound with the indexed trace and point list; recorded realization and terminal prefix are discharged. The actual adaptive source law and Python/C# online-loop/observation/terminal correspondence remain open. No challenge or gate count changed.

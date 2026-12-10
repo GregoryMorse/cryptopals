@@ -1,0 +1,10 @@
+import Fault66NativeModeledHostResult
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66NativeModeledHostResult.native_modeled_eq_modeled
+#print axioms Cryptopals.Fault66NativeModeledHostResult.native_modeled_eq_modeled
+
+#check Cryptopals.Fault66NativeModeledHostResult.indexed_native_modeled_failure_at_most_target
+#print axioms Cryptopals.Fault66NativeModeledHostResult.indexed_native_modeled_failure_at_most_target

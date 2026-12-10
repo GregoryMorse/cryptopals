@@ -6,6 +6,8 @@
 
 **Next easiest-first components:** The [successful-slot/reached-abort stream coupling](benchmarks/fault66-sequential-raw-coupling-proofs.json) and [123-stage tail-recursive control bridge](benchmarks/fault66-native-loop-schedule-proofs.json) are checked. F21-B still needs actual Python/C# visited-slot order and point/observation mapping; F21-A needs the reached-history source law. Then F07-B needs a practical whole-route budget and failure law, and F07-C needs final Python/C# correspondence. [F07-A](benchmarks/padding-public-selected-route48-proofs.json) is checked. F07-B remains unestimated until a practical route is established.
 
+**F21-B modeled-result join:** [Two checked names](benchmarks/fault66-native-modeled-host-result-proofs.json) transfer the indexed conditional `≤ 2^-128` whole-result theorem to the source-shaped counted loop under exactly the existing source premises. The host mapping and F21-A source law remain open; no acceptance count changes.
+
 Work on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
 The seven-result dashboard counts 6 closed rows and 1 open row. The wider 1-66 audit now lists 47, 48 and 66 as open; none is deferred. Challenge 57 is accepted on its full-service pair-law domain with fresh host correspondence. F07 remains the first gap in numeric order. The 15 ledger headers bundle mathematical groups and release gates; they are not 15 full-result tasks. Historical statements below preserve earlier checkpoints.
