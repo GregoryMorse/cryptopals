@@ -1,6 +1,26 @@
 # Cryptopals 1–66: live closure ledger
 
-**Reconciled 2026-12-10.** This is the authoritative live status; [the machine ledger](LIVE_CLOSURE_LEDGER.json) carries the same gates. **63 of 66 challenge results are accepted on their stated Lean domains. Challenges 47, 48 and 66 are open; none is deferred. The full Python/C#/Lean release is not complete.** The 63 is a result count, not a clean combined build count or a claim that physical random sources and language runtimes have been proved. Older dated checkpoints and hash-pinned JSON receipts record their original evidence and must not be used as live totals.
+## Read this first: exact remaining work
+
+**Reconciled 2026-12-10 against committed, hash-pinned evidence. The project is not fully Lean verified or ready for a final 1–66 release.** There are **63 accepted challenge results on their stated Lean domains**, **three open challenge results (47, 48, 66)**, **no deferrals**, and **11 open acceptance gates**. The gates are **four challenge gates** (F07-B, F07-C, F21-A, F21-B) plus **seven project-wide gates** (F22–F28). A gate is an acceptance test, not a missing theorem count or an equal-sized work round. Uncommitted worktree files and local compiled artifacts do not advance these counts.
+
+| Work left | Exact closure condition | Current boundary |
+| --- | --- | --- |
+| **47 and 48 — F07-B** | Adopt one practical public-input recovery route and prove its complete query, bit-work and retained-state cap and its **whole wrong-or-no-result event ≤ 2^-128**, counting exhaustion and fallback. | A computable finite-source route and conditional result are checked; its exhaustive fallback lacks a practical whole-route cap. |
+| **47 and 48 — F07-C** | Match that **same final route** to both manual Python and C# implementations, including service responses, interval/factor branches, failure and work counters; check both separately. | Existing components do not establish this final source correspondence. |
+| **66 — F21-A** | Prove counted-good-event inclusion and the conditional next-source law at **actual adaptive reached histories**, including shared prior output, accepted tables, abort and zero-mass cases, under displayed ideal-function/OS premises. | Fixed-fiber and pointwise good-child lemmas are checked; the adaptive identification and exact event packaging are not. |
+| **66 — F21-B** | Prove clean-run correspondence of both complete 125-bit hosts with the indexed Lean route: sequential sampler visits, candidate points, observations, all 123 stages, terminal branch and counters. Join F21-A and audit the full bad event. | Conditional modeled result, bounded loop, raw-mask and observation bridges are checked; actual host visit/point/result correspondence is incomplete. |
+| **F22 — papers and errata** | Resolve the outstanding primary-edition/formula matches, notably Naito English/ICISC, P18 and four Wang/Naito layout observations; reconcile the 43-paper/256-clause map with theorem domains and challenge-text errata. | This is substantive evidence and mathematical attribution work, not formatting. Unsupported corrections must remain labeled unverified. |
+| **F23 — Schoof/SEA** | Compose the checked original-input cost theorems with their exact input and paper domains and close the supported A6e.2 claim; finish edge/domain, source-entropy and native-counter reconciliation and a deduplicated build forecast. | Both counter results and finite/asymptotic bounds exist on certified domains. The full scope/complexity acceptance has not passed. |
+| **F24–F28 — release** | Freeze source/name/dependency inventory; verify checkout and assumptions; run one fresh Lean **4.35.0-rc3** combined build and standard-axiom audit; reproduce adopted Python/C# manual and reference routes; publish a consistent evidence/assumption handoff. | The candidate name inventory and individual receipts are not a fresh all-66 build. F27 also includes substantive source correspondence. |
+
+**Conditional results are part of the scope, not hidden completions.** Challenge 56's full `≤ 2^-128` bound is proved **assuming** the unproved RC4 population-moment hypothesis `H_RC4` and stated fresh-key law; its empirical certificate does not prove that population law or bound calibration rejection unconditionally. An unconditional RC4 theorem is **optional research under the adopted scope**. If the required claim changes to unconditional real-RC4 recovery, 56 reopens and the 63/66 count must change; there is no evidence that such a theorem is impossible. Challenges 61 and 62 use adopted fixed-source routes. The physical OS/SHA laws and language runtime are not proved by Lean. The ~2 GiB Lean target is a preference; actual memory peaks and justified exceptions belong in F26.
+
+**Interpretation:** “mathematical work” covers the full stated route, including the probability and work theorem and the source-shaped correspondence needed to apply it. F22 and F23 still contain mathematical/evidence obligations even though their associated challenge rows already have scoped results. The historical 15-round schedule and older 57/9 receipts are not current totals. The detailed sections below document completed components and the exact gates; [the machine ledger](LIVE_CLOSURE_LEDGER.json) is the corresponding structured index.
+
+## Evidence and gate detail
+
+The 63 is a scoped result count, not a clean combined build count or a claim that physical random sources and language runtimes have been proved. Older dated checkpoints and hash-pinned JSON receipts record their original evidence and must not be used as live totals.
 
 ## What the counts mean
 
@@ -10,7 +30,6 @@
 | Challenge results open | **3/66** | **47, 48, 66**. None is deferred. 47 and 48 share F07, but each still needs its own accepted result. |
 | Contiguous accepted prefix | **1–46** | F07 is the first open gate in numerical order. |
 | Late-results dashboard | **6/7** | 60–65 are accepted on their stated domains; 66 is open. This is a subset of the 63, not an additional seven tasks. |
-| Historical first-seven substantive rounds | **6/7** | F20, F19, F18, F15, F16 and F17 have checked scoped results; joint F07 (47–48) is open. F21 (66) is an additional substantive round. This 6/7 is **not** a count of the work still to do. |
 | Full end-to-end release | **Open** | F07, F21 and F22–F28, including native source review and a fresh combined Lean build, are not jointly accepted. |
 
 **Remaining count:** three challenge results need **four** acceptance gates (F07-B, F07-C, F21-A, F21-B). The complete project also needs **seven** cross-challenge gates (F22–F28): **11 open gates total**. F22 paper/errata attribution, F23 Schoof/SEA scope and complexity, and F27 native correspondence/reproduction contain substantive review; they are not merely packaging. F24–F26 and F28 register, verify and publish the accepted claims. F07-A is checked. These gates are acceptance conditions, not equal-sized work rounds or an estimate.

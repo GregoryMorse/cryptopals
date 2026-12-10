@@ -1,5 +1,7 @@
 # Mathematical closure queue for challenges 60–66
 
+**Reconciled live index:** [Exact remaining work](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Six of these seven challenges, **60–65**, have accepted scoped results. Only **66** remains open in this dashboard, at F21-A/B; 47–48 and F22–F28 remain elsewhere in the full 1–66 goal. Historic “open” or “next” labels below do not reopen 60–65.
+
 **Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **60–65 are accepted on their stated domains; 66 remains open at F21-A/B.** The other open challenges are 47 and 48 at F07-B/C. The seven rows here are a late-challenge dashboard, not seven open tasks. The [checked one-sided 66 transfer](benchmarks/fault66-synthetic-abort-transfer-proofs.json) assumes native clean-run agreement and an adaptive source law; neither has been established. F22–F28 also remain open for the full release. Dated component reports below do not change these counts.
 
 **New deterministic F21-B component:** [The sequential raw-stream coupling](benchmarks/fault66-sequential-raw-coupling-proofs.json) proves that any finite successful list of 256-word reserved tables can be supplied from one stream of only the consumed words, with matching scalars and exact draw count. A following reached exhausted table consumes all 256 words and aborts. This does not identify native visited-slot order or observations. Challenge 66 remains open.

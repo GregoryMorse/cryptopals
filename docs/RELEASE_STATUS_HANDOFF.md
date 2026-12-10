@@ -1,5 +1,7 @@
 # Cryptopals 1–66: release status and handoff
 
+**Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). **47, 48 and 66** still need accepted challenge results; F22–F28 remain before release. The 63 accepted results are scoped, and Challenge 56 assumes unproved `H_RC4`. This file's older deferrals and 57-row/9-open counts are historical only; there is no final all-66 handoff yet.
+
 **Live handoff, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open, with no deferrals.** F07-B/C and F21-A/B are the four challenge-result gates. F22–F28 are seven further gates, including substantive paper/errata, curve-order and native-route work. A clean all-66 build and complete Python/C# source audit have not been published. [The checked 66 one-sided transfer](benchmarks/fault66-synthetic-abort-transfer-proofs.json) still assumes clean-run agreement. All “active,” “current” and “deferred” headings below are historical checkpoints.
 
 ## Historical checkpoint: challenge 62

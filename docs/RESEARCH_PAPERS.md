@@ -1,5 +1,7 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F22 still needs primary-edition, errata and theorem-domain reconciliation, and F23 still needs the full supported Schoof/SEA A6e.2 scope/complexity join. The 43-paper/256-clause inventory and accepted scoped Challenge 59 result do not close these gates. Challenge 56 remains conditional on unproved `H_RC4`; its empirical sample does not prove that premise.
+
 **Live scope/status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open.** F22 paper/errata reconciliation and F23 curve-counter complexity/domain work are **substantive open gates**, not formatting tasks. The 43-paper/256-clause local map does not settle every primary-edition attribution or turn the RC4 population hypothesis into a theorem. An unconditional RC4 theorem is optional under the adopted scope; Challenge 56 depends on displayed, unproved `H_RC4`. Dated research notes below preserve their original limits.
 
 ## Current ledger reconciliation

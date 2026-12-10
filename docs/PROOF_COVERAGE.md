@@ -1,5 +1,7 @@
 # Lean proof coverage
 
+**Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). **47, 48 and 66** are the three open challenge results. F24–F26 must freeze and freshly verify the complete source/name/dependency inventory; F27 must reproduce adopted native routes and source correspondence. Existing component receipts and the provisional candidate inventory are not a fresh all-66 proof publication.
+
 **Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open.** F24–F27 still require inventory, preflight, a fresh combined Lean 4.35.0-rc3 build and native-source reproduction. The November construction/work checkpoint and its “next” pointer below are historical.
 
 ## Historical construction/work mathematics checkpoint - 2026-11-15

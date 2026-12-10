@@ -3,6 +3,8 @@
   "authority": "docs/CURRENT_STATUS.md",
   "status": "partial",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
+  "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires all four challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
+  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive mathematical/evidence/source work; F24-F26 and F28 retain registration, fresh validation and publication work.",
   "acceptedChallengeIds": [
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
     17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
@@ -65,13 +67,13 @@
     {"id": "F07-C", "challenges": [47, 48], "exit": "Final manual Python and C# source/observation/terminal/work correspondence and paired checks"},
     {"id": "F21-A", "challenges": [66], "exit": "Refactor the exact curveCountedEvent set inclusion from the checked pointwise observed-state child theorem within practical Lean kernel memory; identify each actual adaptive reached history with a prior-state source fiber, including shared output dependence, sampler abort and measurability; derive the conditional law under explicit source premises"},
     {"id": "F21-B", "challenges": [66], "exit": "Establish clean-run agreement of both actual 125-bit Python/C# results with the indexed on-demand Lean model: couple sequential raw draws to lazily visited indexed tables, map point construction/classifier/victim observations, 123-stage control, final-bit branch and counters. A native sampler abort need only imply exhaustion of a visited reserved table; exact equality with the synthetic all-slot abort event is unnecessary because the checked transfer overapproximates bad outcomes. Join F21-A source premises and complete exact Lean/native audits."},
-    {"id": "F22", "challenges": [], "exit": "Primary-edition, paper/errata and assumption reconciliation"},
-    {"id": "F23", "challenges": [59], "exit": "Schoof/SEA scope, complexity, host entropy and original-route reconciliation"},
-    {"id": "F24", "challenges": [], "exit": "Frozen source/exact-name inventory and build registration"},
-    {"id": "F25", "challenges": [], "exit": "Clean-checkout transport and premise/axiom audit"},
-    {"id": "F26", "challenges": [], "exit": "Fresh combined Lean 4.35.0-rc3 build and standard-axiom audit"},
-    {"id": "F27", "challenges": [], "exit": "Adopted Python/C# route and reproducibility audit"},
-    {"id": "F28", "challenges": [], "exit": "Final ledgers, evidence and assumption handoff"}
+    {"id": "F22", "challenges": [], "exit": "Verify primary editions and exact mathematical/challenge-text matches for remaining Naito English/ICISC, P18 and four Wang/Naito observations; reconcile all 43 papers/256 clauses with final theorem domains and displayed assumptions; retain unsupported corrections as unverified"},
+    {"id": "F23", "challenges": [59], "exit": "Compose checked original Schoof/SEA finite/asymptotic costs with exact certified domain and paper scope; close supported A6e.2 without strengthening literature exponents; reconcile edge inputs, host entropy/native counter and deduplicated build forecast"},
+    {"id": "F24", "challenges": [], "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins"},
+    {"id": "F25", "challenges": [], "exit": "Verify clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and standard-axiom boundary against frozen inventory"},
+    {"id": "F26", "challenges": [], "exit": "Freshly compile and exact-name/standard-axiom audit the complete adopted 1-66 Lean 4.35.0-rc3 source closure; report measured physical memory separately from -M cap"},
+    {"id": "F27", "challenges": [], "exit": "Reproduce adopted manual/reference Python and C# routes, source correspondence and pinned computational evidence against the same built state"},
+    {"id": "F28", "challenges": [], "exit": "Reconcile all current ledgers, theorem domains, 66 challenge dispositions, 43 paper scopes, evidence pins and conditional assumptions; publish exact final handoff"}
   ],
   "additionalReleaseRegistration": "F15–F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
   "optionalResearchNotReleaseGate": [
@@ -88,6 +90,6 @@
     "docs/benchmarks/pure-math-work-unit-status.json"
   ],
   "freshCombinedAll66BuildPublished": false,
-  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/native work; F24-F26 and F28 register or verify claims. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
+  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/native work; F24-F26 and F28 register or verify claims. Challenge 56 is accepted only under explicit unproved H_RC4 and fresh-key sampling; its empirical test does not prove that law or bound calibration rejection unconditionally. An unconditional RC4 claim would reopen 56 and change the count, but is optional under the adopted scope. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
   "fullEndToEndGoalComplete": false
 }

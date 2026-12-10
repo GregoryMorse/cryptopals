@@ -1,5 +1,7 @@
 ## Current mathematical queue
 
+**Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). The live challenge frontier is **47, 48, 66**, with four challenge gates and seven project-wide gates. Any later “current,” “next,” or “deferred” statement in this long file is historical unless the live ledger specifically adopts it.
+
 **Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open, with no deferrals.** F07-B/C and F21-A/B are the four challenge-result gates. F22–F28 remain open and include paper, curve-order, native-source and build work. The [checked 66 one-sided transfer](benchmarks/fault66-synthetic-abort-transfer-proofs.json) is conditional on clean-run agreement and does not accept 66. All dated “current,” “next” and “deferred” labels below are historical checkpoints.
 
 All prior challenge deferrals have been withdrawn. The live late-result queue has 60–65 accepted on their stated domains and **66 open**; F07 for challenges 47 and 48 remains the first numeric-order gap. Use existing local theorem sources and pinned receipts. Complete finite algebra, counting and probability proofs using the stated source hypotheses. The checkpoint paragraphs below retain their original dates and conclusions and do not update this queue.

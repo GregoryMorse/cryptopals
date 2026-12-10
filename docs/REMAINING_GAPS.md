@@ -1,5 +1,7 @@
 ## Active mathematical work
 
+**Reconciled live index:** [Read the 11-gate closure table first](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only challenge results **47, 48 and 66** remain open; the additional F22/F23/F27 work is substantive, and F24–F26/F28 are validation and release gates. The many dated component reports below are evidence chronology, not additional open challenge results. `H_RC4` remains an explicit unproved premise for accepted Challenge 56.
+
 **Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open, with no deferrals.** Four challenge-result gates (F07-B/C and F21-A/B) and seven wider gates (F22–F28) remain. F22, F23 and F27 contain substantive paper, curve-order and native-route work. The dated component notes immediately below are evidence chronology; the exact work queue is the live ledger.
 
 **Latest F21-B component:** [The checked sequential raw-stream theorems](benchmarks/fault66-sequential-raw-coupling-proofs.json) match every finite successful list of reserved 256-word tables to a sequential stream of consumed prefixes with exact scalar and draw-count equality. A following reached exhausted table consumes all 256 words and aborts. Actual Python/C# visit order, observations and F21-A source law remain open; challenge and gate counts do not change.

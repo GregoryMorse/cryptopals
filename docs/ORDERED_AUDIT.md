@@ -1,5 +1,7 @@
 # Ordered challenge audit
 
+**Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only **47, 48 and 66** lack accepted scoped Lean results; the full release also needs F22–F28. The older `Next: 55/57` pointers and the older rows below are dated audit history, not the current frontier. Challenge 56 is conditional on unproved `H_RC4`, as stated in the live ledger.
+
 **Live disposition, 2026-12-10:** Use the [exact closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) for the full remaining list. **63 scoped results accepted; 47, 48 and 66 open, none deferred.** F07-B/C and F21-A/B are the four result gates; F22–F28 remain cross-challenge gates. Challenge 56 retains explicit unproved `H_RC4` and its event split. The older next-parent-gate-57 pointer below is historical.
 
 **Historical execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
