@@ -1,0 +1,24 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_paired_native_control_flow_component_not_full_width_acceptance",
+  "challenge": 66,
+  "command": "python -m pytest -p no:cacheprovider tests/test_fault66_sampled.py -q with an isolated DOTNET_CLI_HOME; the test builds CSharp/Cryptopals.Education.csproj -c Release --no-restore and compares C# --fault66-sampled-candidate output to Python",
+  "result": "2 passed, 1 pytest configuration warning about the existing cache_dir option; isolated .NET CLI directory removed",
+  "checkedVectors": [
+    {"case": "first candidate succeeds", "recovered": 5, "candidates": 1, "oracleQueries": 1},
+    {"case": "unclassified candidate then success", "recovered": 5, "candidates": 2, "oracleQueries": 1},
+    {"case": "classified candidate faults then success", "recovered": 6, "candidates": 2, "oracleQueries": 2},
+    {"case": "two-trial stage exhaustion", "draws": 2, "outcome": "named stage-exhaustion exception in both languages"},
+    {"case": "bounded scalar sampler exhaustion", "outcome": "named exception in both languages"}
+  ],
+  "sourceSha256": {
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "66dfbedb726744a4b24a9203a3bb648f130049b6fab5ba30f711eed9686715ad",
+    "tests/test_fault66_sampled.py": "712de65bf2e02ecf90124c2f9987635ad308ec6a47b1fb24b832c0b2cf52fb64"
+  },
+  "relationshipToLean": "The vectors exercise the three short-circuit branches priced by Fault66FirstSuccessCost.scanWithCounts: a target-free candidate costs no victim query, a classified rejected candidate costs one, and an accepted classified candidate ends the stage. Fault66FullLoopCounts proves the modeled 123-stage result and work bound separately.",
+  "remaining": [
+    "Formal algorithmic correspondence of both complete Python/C# 125-bit loops, source draws, point construction, sampler abort, 123-stage traversal, final-bit branch and reported counters to the Lean model remains F21-B.",
+    "The controlled fixtures do not establish the adaptive source law, the fixed SHA/OS distribution, or the <=2^-128 full-width probability bound for actual native executions."
+  ]
+}

@@ -1,6 +1,8 @@
 # Challenge 66: full-width mathematical gate
 
-**Latest modeled whole-loop proof:** [The indexed 123-stage counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks that the recovery stops at first missing stage, returns the same scalar or absence as the existing Lean route, and counts only reached stages, with ≤52,899,840 candidates and oracle queries ≤ candidates. Actual Python/C# counter/terminal/sampler-abort mapping and adaptive source law remain open; challenge 66 is not accepted.
+**Latest native counter check:** [The paired Python/C# fixture](benchmarks/fault66-native-counter-fixture.json) now covers target-free skip and classified victim-fault branches with exact candidate/query counts, in addition to early success and exhaustion. This exercises the control points of the Lean counted-loop model but does not prove complete 125-bit native correspondence or the adaptive source law.
+
+**Modeled whole-loop proof:** [The indexed 123-stage counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks that the recovery stops at first missing stage, returns the same scalar or absence as the existing Lean route, and counts only reached stages, with ≤52,899,840 candidates and oracle queries ≤ candidates. Actual Python/C# counter/terminal/sampler-abort mapping and adaptive source law remain open; challenge 66 is not accepted.
 
 **Current gate, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The corrected 123-stage state-dependent adaptive theorem includes an explicit sampler `live` event and gives a conditional whole-result bound. It still needs an actual reached-history counted-event source certificate, host trace inclusion and full 125-bit native run. Earlier fixed-frame or marginal-source statements below are historical components, not closure of this gate.
 
@@ -361,9 +363,11 @@ loops have the same control shape:
 
 The focused cross-language fixture `tests/test_fault66_sampled.py` passed
 (`2 passed`) after checking one draw for an early success, exactly two draws
-for a failed two-trial stage, the named stage-exhaustion exception, bounded
-sampler exhaustion, and no offline fallback. This is a controlled three-bit
-fixture; it does not validate the SHA-output law.
+for a failed two-trial stage, an unclassified skip (two candidates, one query),
+a classified victim fault before success (two candidates, two queries), the
+named stage-exhaustion exception, bounded sampler exhaustion, and no offline
+fallback. This is a controlled three-bit fixture; it does not validate the
+SHA-output law or the complete 125-bit native route.
 
 A reproducible full-width Python run is in
 `scripts/check_fault66_full_width.py`; its JSON result is in

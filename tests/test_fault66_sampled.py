@@ -52,10 +52,40 @@ def small_route_vector() -> list[str]:
     with pytest.raises(RuntimeError, match="sampler exhausted"):
         sample_nonzero_scalar(lambda bits: (1 << FULL_WIDTH_BITS) - 1)
     assert result.recovered == 5
+    assert result.oracle_queries == 1
     assert result.candidate_points == 1
     assert result.used_offline_fallback is False
     assert early_draws == 1
     assert exhausted_draws == 2
+
+    # An unclassified candidate is counted without calling the victim.
+    skipped_words = iter((1, 0))
+    skipped = recover_with_scalar_candidates(
+        FaultOracle(5, 3, fault=controlled_fault),
+        public,
+        raw_draw=lambda bits: next(skipped_words),
+        trials_per_stage=2,
+    )
+    assert (skipped.recovered, skipped.oracle_queries, skipped.candidate_points) == (
+        5, 1, 2
+    )
+
+    # A classified candidate can cost a query and still fail before success.
+    six = WEIERSTRASS.scale(point, 6)
+
+    def fault_at_six(left, right) -> bool:
+        return left == right and left == six
+
+    faulted_words = iter((1, 2))
+    faulted = recover_with_scalar_candidates(
+        FaultOracle(6, 3, fault=fault_at_six),
+        six,
+        raw_draw=lambda bits: next(faulted_words),
+        trials_per_stage=2,
+    )
+    assert (faulted.recovered, faulted.oracle_queries, faulted.candidate_points) == (
+        6, 2, 2
+    )
     return [
         str(result.recovered),
         str(result.oracle_queries),
@@ -66,6 +96,12 @@ def small_route_vector() -> list[str]:
         str(early_draws),
         str(exhausted_draws),
         "True",
+        str(skipped.recovered),
+        str(skipped.oracle_queries),
+        str(skipped.candidate_points),
+        str(faulted.recovered),
+        str(faulted.oracle_queries),
+        str(faulted.candidate_points),
     ]
 
 

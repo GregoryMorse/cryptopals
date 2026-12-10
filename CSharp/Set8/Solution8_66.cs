@@ -294,10 +294,25 @@ internal static class Solution8_66
         bool exhausted = false;
         try { SampleNonzeroScalar(() => (BigInteger.One << FullWidthBits) - 1); }
         catch (InvalidOperationException) { exhausted = true; }
+        BigInteger[] skippedWords = [BigInteger.One, BigInteger.Zero];
+        int skippedIndex = 0;
+        FaultAttackResult skipped = RecoverWithScalarCandidates(
+            new FaultOracle(5, 3, fault: controlledFault), publicPoint,
+            rawDraw: () => skippedWords[skippedIndex++], trialsPerStage: 2);
+        EcPoint six = Curves.Weierstrass.Scale(point, 6)!.Value;
+        bool faultAtSix(EcPoint? left, EcPoint? right) =>
+            left == right && left == six;
+        BigInteger[] faultedWords = [BigInteger.One, new BigInteger(2)];
+        int faultedIndex = 0;
+        FaultAttackResult faulted = RecoverWithScalarCandidates(
+            new FaultOracle(6, 3, fault: faultAtSix), six,
+            rawDraw: () => faultedWords[faultedIndex++], trialsPerStage: 2);
         return string.Join("\n", recovered.Recovered, recovered.OracleQueries,
             recovered.CandidatePoints, recovered.UsedOfflineFallback,
             SampleNonzeroScalar(() => BigInteger.Zero), exhausted,
-            earlyDraws, exhaustedDraws, stageExhausted);
+            earlyDraws, exhaustedDraws, stageExhausted,
+            skipped.Recovered, skipped.OracleQueries, skipped.CandidatePoints,
+            faulted.Recovered, faulted.OracleQueries, faulted.CandidatePoints);
     }
 
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,

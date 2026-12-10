@@ -1,6 +1,8 @@
 # Cryptopals 1–66: release status and handoff
 
-**Latest F21-B full-loop model:** [The indexed counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks 123-stage stop-on-failure, exact modeled scalar/absence and ≤52,899,840 reached-stage candidates. Python/C# 125-bit mapping, F21-A source law and F22–F28 release gates remain open. **63 scoped challenge results accepted; 47, 48, 66 open.**
+**Latest F21-B native fixture:** [The paired Python/C# counter check](benchmarks/fault66-native-counter-fixture.json) passes skipped-unclassified and classified-victim-fault branches with exact work totals. It is controlled small-source evidence. The 125-bit native correspondence, F21-A source law and F22?F28 release gates remain open; **63 scoped results are accepted, with 47, 48, 66 open**.
+
+**Modeled F21-B full-loop result:** [The indexed counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks 123-stage stop-on-failure, exact modeled scalar/absence and ≤52,899,840 reached-stage candidates. Python/C# 125-bit mapping, F21-A source law and F22–F28 release gates remain open. **63 scoped challenge results accepted; 47, 48, 66 open.**
 
 **F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing bound, with recorded path, point list and terminal prefix discharged. The [raw-table trace join](benchmarks/fault66-indexed-raw-trace-proofs.json) and paired controlled Python/C# sampler fixture are checked. Actual source law and native observation/terminal inclusion remain open; challenge and release counts do not change.
 
