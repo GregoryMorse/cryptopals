@@ -1,6 +1,6 @@
 ## Active mathematical work
 
-**Latest F21-B native evidence, 2026-12-10:** [The paired Python/C# counter fixture](benchmarks/fault66-native-counter-fixture.json) checks target-free skip and classified victim-fault branches with exact candidate/query totals. Full 125-bit source/loop/terminal correspondence and F21-A reached-history source law remain. Live totals remain **63/66 accepted, 47/48/66 open, four challenge gates and seven release gates**.
+**Latest F21-B mathematical transfer, 2026-12-10:** [The synthetic-abort receipt](benchmarks/fault66-synthetic-abort-transfer-proofs.json) proves the conditional indexed ?2^-128 bad-event bound transfers to any actual result agreeing on clean reserved tables; exact native/synthetic abort-event equality is unnecessary. Actual Python/C# clean-run coupling and F21-A reached-history source law remain open. Live totals remain **63/66 accepted, 47/48/66 open, four challenge gates and seven release gates**.
 
 **Modeled F21-B whole-loop receipt, 2026-12-10:** [The indexed 123-stage cost proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-missing-stage semantics, exact result agreement and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Python/C# source/counter/terminal and sampler-abort mapping and F21-A reached-history source law remain open. Live totals are **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
 

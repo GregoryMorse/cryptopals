@@ -1,6 +1,6 @@
 # Challenge 66: full-width mathematical gate
 
-**Latest native counter check:** [The paired Python/C# fixture](benchmarks/fault66-native-counter-fixture.json) now covers target-free skip and classified victim-fault branches with exact candidate/query counts, in addition to early success and exhaustion. This exercises the control points of the Lean counted-loop model but does not prove complete 125-bit native correspondence or the adaptive source law.
+**Latest F21-B transfer:** [The checked synthetic-abort theorem](benchmarks/fault66-synthetic-abort-transfer-proofs.json) proves that a native result agreeing with the indexed model on clean reserved tables inherits its conditional ?2^-128 wrong-or-missing bound. The model may declare failure on unvisited exhausted tables, so exact native/synthetic abort equality is unnecessary. Full Python/C# clean-run correspondence and F21-A adaptive source law remain open.
 
 **Modeled whole-loop proof:** [The indexed 123-stage counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks that the recovery stops at first missing stage, returns the same scalar or absence as the existing Lean route, and counts only reached stages, with ≤52,899,840 candidates and oracle queries ≤ candidates. Actual Python/C# counter/terminal/sampler-abort mapping and adaptive source law remain open; challenge 66 is not accepted.
 

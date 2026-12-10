@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_conditional_actual_result_transfer_not_native_correspondence_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedActualTransfer.lean",
+  "checkedModules": [
+    "OverapproximatedAbortBound",
+    "Fault66SyntheticAbortTransfer",
+    "Fault66IndexedActualTransfer",
+    "AuditFault66IndexedActualTransfer"
+  ],
+  "auditedNames": [
+    "Cryptopals.OverapproximatedAbortBound.actual_bad_subset_model_bad",
+    "Cryptopals.OverapproximatedAbortBound.actual_bad_mass_le_model_bad",
+    "Cryptopals.OverapproximatedAbortBound.actual_bad_at_most",
+    "Cryptopals.Fault66SyntheticAbortTransfer.actual_failure_of_synthetic_abort",
+    "Cryptopals.Fault66IndexedActualTransfer.indexed_actual_failure_under_clean_correspondence"
+  ],
+  "auditResult": "Five exact names compiled with warnings as errors; #print axioms reports only subsets of propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "The complete indexed on-demand modeled host declares failure if any of its 52899840 reserved raw tables exhausts. An actual on-demand result may never visit some of those slots. Lean proves the actual wrong-or-missing event is a subset of the modeled bad event when the actual result agrees with the model on runs with no exhausted reserved table. Thus the existing conditional <=2^-128 modeled bound transfers to the actualResult under that one-sided clean-run correspondence, without requiring equality of native and synthetic abort events.",
+  "sourceSha256": {
+    "lean/OverapproximatedAbortBound.lean": "d4ed0389cd0c048070df86e02d4083f4803288fe9e50882d420eded1833b2333",
+    "lean/Fault66SyntheticAbortTransfer.lean": "ece31bfc3a4b14fadf478cf35a6eae26a130a2b0286c9238c616a984a94c37e6",
+    "lean/Fault66IndexedActualTransfer.lean": "837ffa769932ab5fc35728077b019b59261fa9e3d20339ba5cd39fc89aadee59",
+    "lean/AuditFault66IndexedActualTransfer.lean": "9510696d1ecd859295d1a93134e87731a9817cbdb48c028d99eed86fe64e6ae0",
+    "lean/lakefile.toml": "59c5d1e8ac273bcb3d142a93fc6caef64d2573f3e4001fecd1aa30fdffde4510"
+  },
+  "remaining": [
+    "F21-B: establish the clean-run agreement for the actual Python and C# 125-bit routes, including lazy coupling of sequential raw draws to indexed reserved tables, classifier/victim observations, sampler abort when reached, final-bit recovery and all reported work counters.",
+    "F21-A: derive the weighted adaptive reached-history source law and counted-event inclusion for the indexed route under explicit ideal-source premises.",
+    "F26/F27: fresh combined all-66 Lean build and native reproduction audit."
+  ],
+  "limitations": [
+    "actualResult is an abstract function and clean-run agreement is a premise; no Python or C# AST is verified by this theorem.",
+    "The theorem does not prove fixed SHA-256 or OS entropy has the ideal indexed source law.",
+    "The indexed modeled probability theorem and imported components were reused; this was not a clean combined all-66 build.",
+    "Lean -M 2048 was used, but the physical peak was not certified below 2 GiB.",
+    "Challenge 66 and F21-A/B remain open."
+  ]
+}

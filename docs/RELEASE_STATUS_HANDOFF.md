@@ -1,6 +1,6 @@
 # Cryptopals 1–66: release status and handoff
 
-**Latest F21-B native fixture:** [The paired Python/C# counter check](benchmarks/fault66-native-counter-fixture.json) passes skipped-unclassified and classified-victim-fault branches with exact work totals. It is controlled small-source evidence. The 125-bit native correspondence, F21-A source law and F22?F28 release gates remain open; **63 scoped results are accepted, with 47, 48, 66 open**.
+**Latest F21-B mathematical transfer:** [The synthetic-abort proof](benchmarks/fault66-synthetic-abort-transfer-proofs.json) allows a model that overcounts unvisited sampler failures and transfers its conditional ?2^-128 bound under native clean-run agreement. [Paired Python/C# counter fixtures](benchmarks/fault66-native-counter-fixture.json) cover selected branches. Full 125-bit native coupling, F21-A source law and F22?F28 release gates remain open; **63 scoped results are accepted, with 47, 48, 66 open**.
 
 **Modeled F21-B full-loop result:** [The indexed counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks 123-stage stop-on-failure, exact modeled scalar/absence and ≤52,899,840 reached-stage candidates. Python/C# 125-bit mapping, F21-A source law and F22–F28 release gates remain open. **63 scoped challenge results accepted; 47, 48, 66 open.**
 

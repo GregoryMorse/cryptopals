@@ -47863,3 +47863,15 @@ name = "Fault66IndexedFullLoopCounts"
 
 [[lean_lib]]
 name = "AuditFault66FullLoopCounts"
+
+[[lean_lib]]
+name = "OverapproximatedAbortBound"
+
+[[lean_lib]]
+name = "Fault66SyntheticAbortTransfer"
+
+[[lean_lib]]
+name = "Fault66IndexedActualTransfer"
+
+[[lean_lib]]
+name = "AuditFault66IndexedActualTransfer"

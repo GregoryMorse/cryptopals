@@ -1,6 +1,6 @@
 # End-to-end proof status
 
-**Latest 66 full-loop model:** [The counted-loop proof](benchmarks/fault66-full-loop-counts-proofs.json) checks 123-stage stop-on-failure control, scalar/absence equality and ≤52,899,840 candidates with queries ≤ candidates, counting only reached stages. Python/C# mapping and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
+**Latest 66 mathematical transfer:** [The synthetic-abort proof](benchmarks/fault66-synthetic-abort-transfer-proofs.json) gives a conditional ?2^-128 bound for an abstract actual result under clean-run agreement with the indexed on-demand model, despite possible synthetic failures at unvisited slots. Python/C# clean-run coupling and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
 
 **Latest 66 component:** [The conditional indexed modeled result](benchmarks/fault66-indexed-modeled-host-result-proofs.json) checks the 125-bit `≤ 2^-128` event with concrete indexed point list and trace. The [raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) and [observed-state good-prefix proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) are checked. Reached-history source law, set-level event wiring and full native host inclusion remain open, so 66 remains open.
 

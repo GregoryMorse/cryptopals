@@ -1,6 +1,6 @@
 ## Current mathematical queue
 
-**Latest F21-B complete-loop model:** [The indexed 123-stage proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-failure, scalar/absence equality and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Actual Python/C# correspondence and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
+**Latest F21-B transfer:** [The checked synthetic-abort theorem](benchmarks/fault66-synthetic-abort-transfer-proofs.json) transfers the conditional indexed ?2^-128 bad-event bound under clean-run agreement without exact native/synthetic abort equality. Actual Python/C# clean-run coupling and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
 
 **F21-B conditional host result:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) gives the modeled 125-bit `≤ 2^-128` event after discharging recorded-path and point-list premises. Full native host inclusion and F21-A source-law closure remain open.
 

@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-**Latest F21-B native check, 2026-12-10:** [The paired counter fixture](benchmarks/fault66-native-counter-fixture.json) passes both Python and C# for an unclassified skip (2 candidates/1 query) and a classified victim fault before success (2 candidates/2 queries), plus early success and exhaustion. This supports the checked Lean control-flow model but leaves full 125-bit native correspondence and F21-A source law open; the dashboard stays **6/7**.
+**Latest F21-B transfer, 2026-12-10:** [The checked one-sided theorem](benchmarks/fault66-synthetic-abort-transfer-proofs.json) transfers the conditional ?2^-128 indexed modeled bound to an actual result under clean-run agreement, allowing synthetic aborts in unvisited reserved slots. The [paired Python/C# counter fixture](benchmarks/fault66-native-counter-fixture.json) supports selected branches. Full native clean-run correspondence and F21-A adaptive source law remain open; this dashboard stays **6/7**.
 
 **Modeled F21-B whole-loop check, 2026-12-10:** [Seven Lean names](benchmarks/fault66-full-loop-counts-proofs.json) prove the 123-stage counted model stops at the first missing stage, returns the same scalar or absence as `recoverScalar`, and uses ≤52,899,840 candidates with oracle queries ≤ candidates, counting only reached stages. Actual Python/C# source/counter/terminal mapping and F21-A adaptive source law remain. The dashboard stays **6/7**, with 66 open.
 

@@ -1,0 +1,7 @@
+import Fault66IndexedActualTransfer
+
+#print axioms Cryptopals.OverapproximatedAbortBound.actual_bad_subset_model_bad
+#print axioms Cryptopals.OverapproximatedAbortBound.actual_bad_mass_le_model_bad
+#print axioms Cryptopals.OverapproximatedAbortBound.actual_bad_at_most
+#print axioms Cryptopals.Fault66SyntheticAbortTransfer.actual_failure_of_synthetic_abort
+#print axioms Cryptopals.Fault66IndexedActualTransfer.indexed_actual_failure_under_clean_correspondence

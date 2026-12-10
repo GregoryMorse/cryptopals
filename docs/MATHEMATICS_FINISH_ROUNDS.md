@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-**Latest F21-B full-loop component, 2026-12-10:** [The indexed counted-loop proof](benchmarks/fault66-full-loop-counts-proofs.json) gives stop-on-failure control, identical modeled scalar/absence and ≤52,899,840 candidates across the 123 reached stages, with queries ≤ candidates. Actual Python/C# source and terminal correspondence and F21-A adaptive source law remain open. **63/66 scoped results accepted; 47, 48, 66 open.**
+**Latest F21-B transfer, 2026-12-10:** [The checked synthetic-abort theorem](benchmarks/fault66-synthetic-abort-transfer-proofs.json) transfers the conditional indexed ?2^-128 result to any actual result agreeing on clean reserved tables; model aborts at unvisited slots only enlarge its bad event. Full native clean-run mapping and F21-A adaptive source law remain open. **63/66 scoped results accepted; 47, 48, 66 open.**
 
 **F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing event with exact indexed trace and point list. Full Python/C# observation, early-stop and terminal mapping remains open, alongside F21-A's source law.
 
