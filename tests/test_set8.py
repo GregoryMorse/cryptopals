@@ -279,7 +279,7 @@ def test_kangaroo_transcript_matches_csharp(csharp_cli):
     assert f"Recovered DH secret after confinement: {result.recovered}" in output
 
 
-@pytest.mark.parametrize("secret", [0, subgroup.Q])
+@pytest.mark.parametrize("secret", [-1, subgroup.Q])
 def test_subgroup_confinement_rejects_out_of_range_secret(secret):
     with pytest.raises(ValueError):
         subgroup.solve(secret)

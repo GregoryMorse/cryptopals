@@ -70,7 +70,7 @@ internal static class Solution8_57
     public static ConfinementResult Solve(BigInteger? secret = null, bool manual = true)
     {
         BigInteger secretValue = secret ?? Secret;
-        if (secretValue < 1 || secretValue >= Q)
+        if (secretValue < 0 || secretValue >= Q)
             throw new ArgumentOutOfRangeException(nameof(secret));
         MultiplicativeVictim victim = new(secretValue, P);
         List<BigInteger> moduli = [], residues = [];
@@ -85,7 +85,7 @@ internal static class Solution8_57
         (BigInteger recovered, BigInteger period) = NumberTheory.Crt(residues, moduli, manual);
         BigInteger publicKey = manual ? NumberTheory.PowModManual(G, recovered, P) :
             BigInteger.ModPow(G, recovered, P);
-        if (recovered < 1 || recovered >= Q || publicKey != victim.PublicKey(G, manual))
+        if (recovered < 0 || recovered >= Q || publicKey != victim.PublicKey(G, manual))
             throw new ArithmeticException("Subgroup residues failed public-key verification.");
         return new(recovered, secretValue, period, [.. moduli], [.. residues]);
     }

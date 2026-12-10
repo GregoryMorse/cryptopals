@@ -1,6 +1,6 @@
 # Mathematical closure queue for challenges 60–66
 
-**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). This dashboard remains **6/7** on stated domains; challenge 66 is open. Its state-dependent adaptive conditional theorem and explicit sampler-live correction are checked, but the actual reached-history source certificate, host trace inclusion and complete 125-bit run are not. Older “next” paragraphs below record their original checkpoints.
+**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). This dashboard remains 6/7 on stated domains; challenge 66 is open. Challenge 57 is now accepted separately under its explicit full-service pair law and fresh host route receipt. The state-dependent 66 adaptive conditional theorem and sampler-live correction are checked, but the actual reached-history source certificate, host trace inclusion and complete 125-bit run are not. Older next paragraphs below record their original checkpoints.
 
 Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
@@ -17,7 +17,7 @@ neither host implements that variant.
 
 For monitoring, the seven rows below are the priority queue. Six are
 already mathematically closed on their displayed domains; the remaining
-substantial result is 66. The separate 47, 48 and 57 mathematical gaps
+substantial result is 66. The separate 47 and 48 mathematical gaps
 remain open in the wider 1–66 audit. F22–F28 are evidence, build and release
 work, rather than seven more late challenge results.
 
@@ -366,7 +366,7 @@ only when its acceptance test passes:
 
 The ordered result count stays **6/7** until gate 4 passes. The 15 historical
 F-round headers are not the progress counter. The separate wider audit still
-has mathematical rows 47, 48 and 57 open.
+has mathematical rows 47, 48 and 66 open. Challenge 57 was accepted later under its stated full-service pair law.
 
 Challenge 65's complete specified work bound and zero-failure source result
 pass a joint Lean 4.35.0-rc3 audit at `-M 2048`; its source mapping is

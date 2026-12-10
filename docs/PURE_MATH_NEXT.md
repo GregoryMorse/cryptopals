@@ -1,6 +1,6 @@
 ## Active mathematical work for challenges 47 and 48
 
-**Current queue, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). F07 is the first open gate in numeric order. Its early selected-factor all-residue finite model has a checked `2^-128` event bound; practical whole-route convergence/work and public/host source correspondence are still open. Challenge 57 and 66 are also open. Older checkpoint counts in this file are historical.
+**Current queue, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). F07 is the first open gate in numeric order. Its early selected-factor all-residue finite model has a checked `2^-128` event bound; practical whole-route convergence/work and public/host source correspondence are still open. Challenge 66 is also open. Challenge 57 is accepted on its explicit full-service pair law. Older checkpoint counts in this file are historical.
 
 All nine open challenges are active in mathematical round order. Start with F07 for challenges 47 and 48, then continue through F15 for 60, F16 for 61 and F17 for 62. The ledger retains 57 accepted rows and the checked mathematical components for later rounds. Work from local theorem sources and pinned receipts. These rounds require finite algebra, exact counting, probability and Lean proof, without downloading papers or starting external research.
 

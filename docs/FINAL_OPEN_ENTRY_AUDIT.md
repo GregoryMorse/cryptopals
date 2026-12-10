@@ -1,6 +1,6 @@
 # Open challenge acceptance audit
 
-**Status correction, 2026-12-09:** This is the **historical nine-open baseline**, not the current audit. The [current closure ledger](CURRENT_STATUS.md) counts 62 scoped mathematical rows accepted and four challenge rows open: 47, 48, 57 and 66. The table below records earlier component obligations for 60–65, many of which have since been discharged on fixed or conditional domains. Do not use its nine-open count or its F15–F20 “pending” cells as the current result dashboard. Native source correspondence and F22–F28 release obligations remain separate.
+**Status correction, 2026-12-10:** This is the historical nine-open baseline, not the current audit. The [current closure ledger](CURRENT_STATUS.md) counts 63 scoped mathematical/algorithmic rows accepted and three challenge rows open: 47, 48 and 66. Challenge 57 has since gained a fresh paired host-route receipt and [source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). The table below records earlier component obligations for 60-65. Native and F22-F28 release obligations remain separate.
 
 This historical audit checked the then-current mathematical acceptance contracts and recorded
 evidence for the nine open challenges. It records the Python, C# and Lean file

@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Four challenge rows remain unaccepted (47, 48, 57, 66), while the six late results in the first-seven queue are checked on their displayed domains. F22–F28 remain research, build and release gates. Dated round notes below are historical; their old totals and “current” labels do not supersede this count.
+**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). Three challenge rows remain unaccepted (47, 48, 66). Challenge 57 now has an accepted algorithmic source map and paired host receipt under its explicit full-service tag-pair law. The six late results in the first-seven queue are checked on their displayed domains. F22-F28 remain research, build and release gates. Dated round notes below are historical.
 
 Updated 2026-12-09. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The live seven-result queue is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
 
@@ -8,7 +8,7 @@ Updated 2026-12-09. **The 15 round headers are tracking categories, not 15 unfin
 
 Work only on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Do not fetch, download or research papers, challenge pages or other external sources. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
-The seven-result dashboard counts 6 closed rows and 1 open row. The wider 1-66 mathematics audit still lists 47, 48, 57 and 66 as open; none is deferred. F07 remains the first gap in numeric challenge order. The 15 ledger headers bundle mathematical groups and release gates; they are not 15 full-result tasks. Historical statements below preserve what was open at each earlier checkpoint and do not override the live dashboard. The new small-hit reachability boundary below narrows the F07 lower-bound witness without changing this count.
+The seven-result dashboard counts 6 closed rows and 1 open row. The wider 1-66 audit now lists 47, 48 and 66 as open; none is deferred. Challenge 57 is accepted on its full-service pair-law domain with fresh host correspondence. F07 remains the first gap in numeric order. The 15 ledger headers bundle mathematical groups and release gates; they are not 15 full-result tasks. Historical statements below preserve earlier checkpoints.
 
 **Current F17 disposition:** Python/C# challenge 62 use a deterministic fixed 20-signature fixture. `ConcreteLll62NumericalCertificate` checks its exact total reducer, while `ConcreteChallenge62WholeMath.fixed_result`, `fixed_bad_empty` and `fixed_failure_zero` check the integer equations, public-checked extraction and zero failure. The separate exact-name audits pass Lean 4.35.0-rc3 at `-M 2048`; a redundant combined import exceeded 4 GiB. Fresh independent datasets and a half-bad row-exposure law are an unproved, unadopted extension, not a premise of this fixed-source result. Historical F17-T3/T4 notes below describe that extension and earlier checkpoints.
 
@@ -71,7 +71,7 @@ For monitoring the seventh ranked result, the remaining F07 gates are: (1) estab
 
 ## Estimate and critical path
 
-The historical 13.75-39 focused-hour reuse/review allowance is not a remaining-work estimate. Six of the first seven result rows are checked on their stated domains. F07 route establishment and its practical convergence theorem remain unestimated; the separate 57 and 66 gaps also remain open. Reforecast only after a concrete route and its proof obligations are stated.
+The historical 13.75-39 focused-hour reuse/review allowance is not a remaining-work estimate. Six of the first seven result rows are checked on their stated domains. F07 route establishment and its practical convergence theorem remain unestimated; challenge 66 is the separate late-result gap. Reforecast only after a concrete route and its proof obligations are stated.
 
 The seven early substantive round records are now tracked below from easiest to hardest remaining closure work. The separate eighth substantive round, F21 (challenge 66), remains open and precedes the later research and release gates. Preserve every open row until its required conclusion is checked.
 
@@ -79,7 +79,7 @@ The seven early substantive round records are now tracked below from easiest to 
 
 ## Historical round map
 
-The 15 headers below are the original tracking categories, including results already closed and final research, complexity and release gates. They are **not 15 pending full-result rounds**. The live mathematical count is **62/66 accepted on the recorded domains**, with 47, 48, 57 and 66 open. In the late seven-result queue, **6/7 are closed on their recorded domains**, with 66 open. Challenges 60, 61 and 62 retain the explicit source-domain qualifications in `MATH_60_66_PRIORITY.md`. Component receipts do not advance either count.
+The 15 headers below are the original tracking categories, including results already closed and final research, complexity and release gates. They are not 15 pending full-result rounds. The live mathematical/algorithmic count is 63/66 accepted on recorded domains, with 47, 48 and 66 open. In the late seven-result queue, 6/7 are closed on their recorded domains, with 66 open. Challenges 56, 57, 60, 61 and 62 retain the explicit source-domain qualifications in CURRENT_STATUS.md. Component receipts do not advance either count.
 
 ### First seven substantive rounds: easiest remaining work first
 
@@ -101,7 +101,7 @@ These are F07 and F15–F20, the first seven entries in the historical 15-round 
 | 6 | [F17](#f17) | 62 | Fixed result and numerical LLL certificate checked in separate 2 GiB audits on 2026-12-08 | Fresh-dataset exposure/failure remains a separate extension; ordered receipt waits on F16. |
 | 7 | [F07](#f07) | 47–48 | Open; abstract finite-source joint `2^-128` mathematics is checked | Prove a practical bounded source route and its correspondence to the checked hybrid; preserve the optimized controller. |
 
-The later research and release rounds F22–F28 follow these result gates. F23 also contains genuine curve-counter complexity mathematics. The separate open challenge-57 row has no entry in this historical seven-round subset and remains in `REMAINING_GAPS.md`.
+The later research and release rounds F22-F28 follow these result gates. F23 also contains genuine curve-counter complexity mathematics. Challenge 57 has no entry in the historical seven-round subset; its later conditional mathematical and host-source acceptance is in SUBGROUP57_HOST_CORRESPONDENCE.md.
 
 The 2026-12-08 F16 and F17 exact-name reruns imported cached proof objects.
 F16's fixed endpoint and both separate F17 audits passed with only standard

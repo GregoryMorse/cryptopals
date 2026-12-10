@@ -89,7 +89,7 @@ def recover_residue(
 
 
 def solve(secret: int = BOB_SECRET, *, manual: bool = True) -> ConfinementResult:
-    if not 1 <= secret < Q:
+    if not 0 <= secret < Q:
         raise ValueError("secret must lie in the base subgroup")
     victim = MultiplicativeVictim(secret, P)
     moduli: list[int] = []
@@ -103,7 +103,7 @@ def solve(secret: int = BOB_SECRET, *, manual: bool = True) -> ConfinementResult
             break
     recovered, modulus_product = crt(residues, moduli, manual=manual)
     power = pow_mod_manual if manual else pow
-    if not 1 <= recovered < Q or power(G, recovered, P) != victim.public_key(
+    if not 0 <= recovered < Q or power(G, recovered, P) != victim.public_key(
         G, power=power
     ):
         raise RuntimeError("subgroup residues failed public-key verification")

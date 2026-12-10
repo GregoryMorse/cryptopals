@@ -16,7 +16,7 @@ from Python.Set8 import Solution8_57 as solution  # noqa: E402
 
 HARNESS = r"""using System.Text.Json;
 using Cryptopals.Set8;
-foreach (var secret in new[] { System.Numerics.BigInteger.One,
+foreach (var secret in new[] { System.Numerics.BigInteger.Zero, System.Numerics.BigInteger.One,
     Solution8_57.Secret, Solution8_57.Q - 1 }) {
     var manual = Solution8_57.Solve(secret, true);
     var reference = Solution8_57.Solve(secret, false);
@@ -64,7 +64,7 @@ def main() -> None:
         check=True,
     )
     cases = [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
-    assert len(cases) == 3
+    assert len(cases) == 4
     for case in cases:
         secret = int(case["secret"])
         print(f"CHECK complete Python manual/reference recovery: {secret}", flush=True)
@@ -89,15 +89,15 @@ def main() -> None:
         "oracleQueriesPerCase": 12,
         "scope": (
             "Full handwritten arithmetic/encoding/SHA-256/HMAC/comparison route "
-            "and efficient reference recoveries, both hosts; official secret "
-            "and both permitted boundaries, with final public verification. "
+            "and efficient reference recoveries, both hosts; official secret, "
+            "zero, one and Q-1, with final public verification. "
             "No cryptographic randomness or collision-resistance claim."
         ),
     }
     (ROOT / "docs/benchmarks/subgroup57-host-routes.json").write_text(
         json.dumps(report, indent=2) + "\n", encoding="utf-8"
     )
-    print("PASS three complete paired subgroup recoveries in both languages")
+    print("PASS four complete paired subgroup recoveries in both languages")
 
 
 if __name__ == "__main__":

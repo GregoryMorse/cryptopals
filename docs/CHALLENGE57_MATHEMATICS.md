@@ -1,14 +1,14 @@
 # Challenge 57 mathematical acceptance
 
-**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The mathematical client and finite-source whole bound below are checked; challenge 57 remains unaccepted pending actual Python/C# source correspondence and release evidence.
+**Current status index, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). The mathematical client and finite-source whole bound below are checked. The [host correspondence](SUBGROUP57_HOST_CORRESPONDENCE.md) and fresh paired route receipt now accept the Python/C# algorithmic route under the displayed full-service tag-pair law. Fixed SHA/HMAC collision resistance and the final combined release remain outside that result.
 
 The new mathematical client takes public bases, the complete derived-tag
 function, observed tags, a public generator/value, the scalar bound and the
 computed factor plan. The secret appears only in correctness statements.
 It performs incremental first-match scans, the handwritten generalized CRT,
 canonical range checks and final public-power verification. It neither imports
-nor uses the protected `SubgroupHost57` draft. Python/C# source interpretation
-and execution remain a separate handoff.
+nor uses the protected `SubgroupHost57` draft. The later [host correspondence](SUBGROUP57_HOST_CORRESPONDENCE.md)
+records the Python/C# source interpretation and execution.
 
 `SubgroupReadout57.complete_client` proves the complete return for every
 admitted group, exact-order base family and honest observation, under the
@@ -70,7 +70,7 @@ SHA-256/HMAC collision resistance or a physical entropy law. No calibration,
 randomized element-generation fallback or omitted search-exhaustion event
 is present on the displayed official domain.
 
-## Evidence and separate handoff
+## Evidence and host handoff
 
 The new readout, work and probability sources and the joined exact-name query
 receive fresh Lean 4.35.0-rc3 checks, reusing unchanged exact-hash prerequisites.
@@ -79,13 +79,16 @@ contained-import failure is retained; final checks use Lean's 2 GiB internal
 cap with a measured 3 GiB Windows job envelope. Source/name/axiom evidence and
 failed development snapshots are retained in the mathematical receipt.
 
-The native owner must bind its complete KDF/tag observation, selected bases,
-residue scans, manual CRT, canonical range and public-key guard to this result,
-and check both native manual/reference routes. No protected file was read,
-imported, changed, staged or executed by this pass; each was checked by hash.
-The complete repository goal and final combined release remain open.
+The subsequent source review binds the complete KDF/tag observation, selected
+bases, residue scans, manual CRT, canonical range and public-key guard to this
+algorithmic client, and a fresh paired-route run checks both native manual and
+reference routes. This mathematical pass did not read or import the protected
+host draft. Its historical verifier pinned the then-current native hashes;
+those hashes changed for the admitted zero boundary, so that verifier is not
+a fresh native check. The current Lean source pins still match, and the fresh
+host receipt pins the current implementations. The complete repository goal
+and final combined release remain open.
 
-```text
-python -X utf8 scripts/check_subgroup_readout57.py verify
-python -X utf8 scripts/check_subgroup57_mathematics.py verify
-```
+Current native check: `python -X utf8 scripts/check_subgroup57_routes.py`.
+The 2026-11-17 mathematical receipt records its then-current proof audit;
+F26 will rebuild all source/name checks together.
