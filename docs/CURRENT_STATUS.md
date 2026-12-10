@@ -22,6 +22,8 @@
 
 The three rows above are active, not deferred. In numerical order F07 comes first; in the late-result dashboard 66 is the sole unfinished row. Challenge 57's algorithmic source bridge was accepted on 2026-12-10 under its explicit full-service pair law; the final combined release remains open.
 
+**Latest 66 component:** The [curve counted-source certificate](benchmarks/fault66-curve-counted-source-law-proofs.json) now supplies the checked denominator positivity and 4097-to-1 count bound for each state-dependent frame. It still assumes the reached-history probability equality and good-child inclusion; the actual source law, host coverage and measurability join remain open. This does not change the three-open count.
+
 ## Accepted results with explicit limits
 
 | Challenge(s) | Exact qualification | What would be a stronger, separate claim |

@@ -2,6 +2,8 @@
 
 **Current gate, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The corrected 123-stage state-dependent adaptive theorem includes an explicit sampler `live` event and gives a conditional whole-result bound. It still needs an actual reached-history counted-event source certificate, host trace inclusion and full 125-bit native run. Earlier fixed-frame or marginal-source statements below are historical components, not closure of this gate.
 
+**2026-12-10 component:** [Curve counted-source proof](benchmarks/fault66-curve-counted-source-law-proofs.json) constructs the state-dependent certificate's positive denominator and curve-specific count bound. Its reached-history probability equality and good-child inclusion are explicit premises. No actual SHA/OS source-law or host-coverage claim follows from this component.
+
 Status: **open**. This document concerns the maximal 125-bit scalar domain.
 Python and C# expose a bounded 125-bit route with no offline fallback, while
 their default challenge entry points still run the fixed 32-bit fixture.
