@@ -10,6 +10,8 @@
 
 **F21-A native mask component:** [Eight checked names](benchmarks/fault66-csharp-raw-mask-proofs.json) identify C#'s 16-byte top-bit mask with the generic 125-bit sampler and its eight-to-one finite fibers. Uniform OS bytes and adaptive reached-history conditionality remain explicit premises. No acceptance count changes.
 
+**F21-B native observation semantics:** [Five checked names](benchmarks/fault66-native-observation-bridge-proofs.json) equate the early-return prefix walk, victim acceptance and branch discriminator with the exact modeled stage functions for every group point and bit list. Concrete point construction, visited sampler order and fixed source laws remain open; no acceptance count changes.
+
 Work on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
 The seven-result dashboard counts 6 closed rows and 1 open row. The wider 1-66 audit now lists 47, 48 and 66 as open; none is deferred. Challenge 57 is accepted on its full-service pair-law domain with fresh host correspondence. F07 remains the first gap in numeric order. The 15 ledger headers bundle mathematical groups and release gates; they are not 15 full-result tasks. Historical statements below preserve earlier checkpoints.

@@ -1,0 +1,44 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_F21_B_observation_semantics_not_complete_native_correspondence_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "Fault66NativeObservationBridge",
+    "Fault66NativeConcreteObservationBridge",
+    "AuditFault66NativeConcreteObservationBridge"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66NativeObservationBridge.checked_advance_eq_oracle",
+    "Cryptopals.Fault66NativeObservationBridge.victim_observed_eq_oracle",
+    "Cryptopals.Fault66NativeObservationBridge.checked_classify_eq_classify",
+    "Cryptopals.Fault66NativeConcreteObservationBridge.checked_target_eq_stage_target",
+    "Cryptopals.Fault66NativeConcreteObservationBridge.checked_observe_eq_stage_observe"
+  ],
+  "auditResult": "Three proof modules compiled with warnings as errors. Five literal names and #print axioms passed; only propext and Quot.sound appeared.",
+  "checkedClaim": "For every additive commutative group, fault predicate, point and bit list, the source-shaped early-return prefix walk returns none exactly when the victim oracle rejects, and on success returns afterPrefix. The source-shaped branch discriminator equals classify for every known prefix. Its stage-target and victim-observation functions equal the exact stageTarget and stageObserve functions in the 125-bit modeled result, including inactive stages.",
+  "nativeEvidence": {
+    "python": "Python/Set8/Solution8_66.py:100-166 performs the same ordered doubling and optional addition checks, catches an earlier prefix fault, checks both next-branch doublings and returns the sole targeted branch. Its victim returns false at the first executed fault.",
+    "csharp": "CSharp/Set8/Solution8_66.cs:32-49 and 129-165 perform the same ordered checks, early returns, branch comparison and victim observation. The actual fixed-framing fault predicate is supplied by the oracle delegate.",
+    "pairedFixture": "The already checked tests/test_fault66_sampled.py compares Python and C# selected unclassified, victim-fault, success, stage-exhaustion and two-stage branches; it is supporting native evidence, not an exhaustive AST proof."
+  },
+  "sourceSha256": {
+    "lean/Fault66NativeObservationBridge.lean": "2df52db94ac569d6688229e34a5b6f61c1935a7d0b562141e0970c43e8eeb1b4",
+    "lean/Fault66NativeConcreteObservationBridge.lean": "fdd83e88980d9eed3b7aa8b47c8d6ae99017ad0fe484113ea4644845452802e0",
+    "lean/AuditFault66NativeConcreteObservationBridge.lean": "bca9957f8766808b35ad7a93042162585050048a5b6e3efbeb2fc7d0db191ce4",
+    "lean/lakefile.toml": "bfbfc340352f068db25aab6d292bd074546cda9fb63387608582a6be3b6c5be5",
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "89a946e9592f5ef8fb228150aeae497821675ef947a08b687ba08eb011c301cb",
+    "tests/test_fault66_sampled.py": "7a64d583d86c8933081652503fbe3583dc6e8b4affe37910a022dafbf0e2f473"
+  },
+  "remaining": [
+    "Prove or source-audit concrete Python/C# point construction, fixed fault-function and sequential visited-slot correspondence for all 123 reached stages, including sampler abort and final-bit readout.",
+    "Establish F21-A's adaptive reached-history source law under explicit ideal-function/OS premises; then join the native wrong-or-missing result and combined build."
+  ],
+  "limitations": [
+    "These are Lean semantic equalities for source-shaped functions, not literal Python/C# AST verification or a fixed SHA-256 distribution theorem.",
+    "The two large import modules used roughly 4.2 and 4.6 GiB physical private memory during observed component checks despite Lean -M 2048; these were not controlled peak measurements. This exceeds the preferred 2 GiB and requires F26 reporting.",
+    "The 63/66 result count and four challenge acceptance gates remain unchanged."
+  ]
+}

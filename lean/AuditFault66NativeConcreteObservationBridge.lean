@@ -1,0 +1,19 @@
+import Fault66NativeConcreteObservationBridge
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66NativeObservationBridge.checked_advance_eq_oracle
+#print axioms Cryptopals.Fault66NativeObservationBridge.checked_advance_eq_oracle
+
+#check Cryptopals.Fault66NativeObservationBridge.victim_observed_eq_oracle
+#print axioms Cryptopals.Fault66NativeObservationBridge.victim_observed_eq_oracle
+
+#check Cryptopals.Fault66NativeObservationBridge.checked_classify_eq_classify
+#print axioms Cryptopals.Fault66NativeObservationBridge.checked_classify_eq_classify
+
+#check Cryptopals.Fault66NativeConcreteObservationBridge.checked_target_eq_stage_target
+#print axioms Cryptopals.Fault66NativeConcreteObservationBridge.checked_target_eq_stage_target
+
+#check Cryptopals.Fault66NativeConcreteObservationBridge.checked_observe_eq_stage_observe
+#print axioms Cryptopals.Fault66NativeConcreteObservationBridge.checked_observe_eq_stage_observe
