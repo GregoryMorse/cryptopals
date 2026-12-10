@@ -6,6 +6,8 @@
 
 **Conditional-source refinement, 2026-12-10:** [Three exact-name proofs](benchmarks/fault66-curve-conditional-source-law-proofs.json) derive the counted-event equality from a uniform law for the **complete next accepted table and prior-consistent ideal output function**, conditional on each positive-mass reached prefix. A zero-mass prefix has zero counted-event mass without a uniformity premise. This composes with the adaptive theorem to give the modeled whole `≤ 2^-128` result under explicit sampler, measurability, good-child and host-coverage premises. Fixed SHA/OS source uniformity and actual 125-bit host correspondence are **not** established, so 66 remains open at F21-A/B and the dashboard stays 6/7.
 
+**Fixed-prior distribution theorem, 2026-12-10:** [Five exact-name checks](benchmarks/fault66-fixed-prior-uniform-next-proofs.json) now prove the conditional law itself for a uniform finite product restricted to one prior-state value and an admitted complete next-source fiber; the curve specialization uses successful raw tables and prior-consistent ideal output functions. This is stronger than the earlier good-event cardinal inequality. The missing step is to identify **each actual adaptive reached history** with that fiber, including sampler abort and shared prior output observations. Fixed SHA/OS remains a separate explicit premise. F21-A/B and challenge 66 stay open.
+
 Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.

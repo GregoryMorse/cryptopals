@@ -41,6 +41,28 @@ private abbrev requests :=
 
 noncomputable local instance : Fintype Point := Fintype.ofFinite _
 
+/-- In the explicit finite ideal product, fixing one prior state and requiring
+    the next table to be accepted leaves the complete next table/output pair
+    uniform on its prior-consistent fiber. This supplies the distributional
+    equality, not merely the good-event cardinal bound. Identifying an actual
+    reached host history with this fiber remains a separate obligation. -/
+theorem curve_fixed_prior_uniform_next
+    {Past : Type*} [Fintype Past]
+    [MeasurableSpace (Past × (RawTable × World))]
+    [MeasurableSingletonClass (Past × (RawTable × World))]
+    [MeasurableSpace (RawTable × World)]
+    [MeasurableSingletonClass (RawTable × World)]
+    (past : Past) (Event : World → Prop) :
+    let base : Finset (RawTable × World) :=
+      successfulTables.product (eventWorlds Event)
+    let fiber : Finset (Past × (RawTable × World)) :=
+      ({past} : Finset Past).product base
+    ((uniformOn (Set.univ : Set (Past × (RawTable × World))))[|
+      (fiber : Set (Past × (RawTable × World)))]).map Prod.snd =
+        uniformOn (base : Set (RawTable × World)) := by
+  intro base fiber
+  exact fixed_prior_uniform_next past base
+
 noncomputable def curve_source_law_of_conditional_uniform
     {Ω : Type*} [MeasurableSpace Ω]
     [MeasurableSpace (RawTable × World)]

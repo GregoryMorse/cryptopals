@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "scope": "F21-A finite ideal-source conditional distribution for a fixed prior fiber",
+  "toolchain": "Lean 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4)",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "FiniteConditionalUniformLaw": 0,
+    "Fault66CurveConditionalSourceLaw": 0,
+    "AuditFault66CurveConditionalSourceLaw": 0
+  },
+  "newTheorems": [
+    "Cryptopals.FiniteConditionalUniformLaw.fixed_prior_uniform_next",
+    "Cryptopals.Fault66CurveConditionalSourceLaw.curve_fixed_prior_uniform_next"
+  ],
+  "auditedNameCount": 5,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For a uniform finite product of prior state and complete next source, conditioning on a fixed prior state and any admitted finite next-source fiber yields the uniform law on that fiber. The curve specialization uses the accepted 256-word raw tables paired with prior-consistent full ideal output functions. Empty fibers are covered exactly: both conditional and target measures are zero. This proves a conditional distribution equality, stronger than a single good-event mass inequality.",
+  "limits": [
+    "The theorem does not show that an actual adaptive reached history is exactly a fixed-prior product fiber. The mapping must include shared prior output observations, the accepted-table condition, and sampler abort.",
+    "No deterministic SHA-256 or OS-generator uniformity claim follows. Good-event-to-child inclusion, host trace coverage and the 125-bit native run remain open. Challenge 66 and F21-A/B remain open.",
+    "These sources were checked against locally cached imports, including an independently modified imported source. A clean all-source build and source/olean reconciliation remain F25-F26 release gates."
+  ],
+  "sourceSha256": {
+    "lean/FiniteConditionalUniformLaw.lean": "83acc41adc3b26dc21081d99a11f4d996d907acf11307dd1629304feb3054748",
+    "lean/Fault66CurveConditionalSourceLaw.lean": "f414b37e6501ac32316293dec19fa13df65aa703498efe9a22da914389e3c904",
+    "lean/AuditFault66CurveConditionalSourceLaw.lean": "fc0995d98111b181712a003bc31bd898fe6f69833723a492fb98ca142dd1cb09"
+  }
+}

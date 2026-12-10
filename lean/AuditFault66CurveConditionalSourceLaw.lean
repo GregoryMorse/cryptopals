@@ -1,5 +1,7 @@
 import Fault66CurveConditionalSourceLaw
 
 #print axioms Cryptopals.FiniteConditionalUniformLaw.conditional_uniform_count
+#print axioms Cryptopals.FiniteConditionalUniformLaw.fixed_prior_uniform_next
+#print axioms Cryptopals.Fault66CurveConditionalSourceLaw.curve_fixed_prior_uniform_next
 #print axioms Cryptopals.Fault66CurveConditionalSourceLaw.curve_source_law_of_conditional_uniform
 #print axioms Cryptopals.Fault66CurveConditionalSourceLaw.curve_failure_of_conditional_uniform
