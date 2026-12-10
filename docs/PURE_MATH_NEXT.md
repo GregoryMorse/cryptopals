@@ -12,6 +12,8 @@
 
 [F21-B's candidate-point bridge](benchmarks/fault66-native-scalar-point-proofs.json) now proves the low-bit-first scalar loop and accepted raw word produce the exact non-infinity modeled point on the certified curve. Native group-add semantics, actual sequential visited slots and the adaptive source law remain open. The 63/66 and 11-gate totals do not change.
 
+[F21-B's raw affine bridge](benchmarks/fault66-native-affine-scalar-proofs.json) composes explicit all-branch affine addition and the host-shaped scalar loop into a checked encoded group-point result. The host integer inversion/modulo interpretation and actual visited-slot order remain separate obligations; this component does not accept 66.
+
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 
 Use the [current mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07) for the executable work order. Inspect local Lean definitions, theorem signatures, counterexamples and pinned receipts. Leave any claim needing a paper download or external research unverified. The older checkpoints below record evidence and decisions at their dates.

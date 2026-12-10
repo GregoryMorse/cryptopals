@@ -1,0 +1,19 @@
+import Fault66NativeConcreteAffineScalar
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.AffinePointArithmetic.encode_add
+#print axioms Cryptopals.AffinePointArithmetic.encode_add
+
+#check Cryptopals.Fault66NativeAffineScalar.raw_scale_loop_commutes
+#print axioms Cryptopals.Fault66NativeAffineScalar.raw_scale_loop_commutes
+
+#check Cryptopals.Fault66NativeAffineScalar.raw_scale_eq_group
+#print axioms Cryptopals.Fault66NativeAffineScalar.raw_scale_eq_group
+
+#check Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_eq_encoded_scalar
+#print axioms Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_eq_encoded_scalar
+
+#check Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_finite
+#print axioms Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_finite

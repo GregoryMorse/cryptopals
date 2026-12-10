@@ -17,18 +17,18 @@
     "Cryptopals.Fault66NativeCandidatePoint.native_candidate_nonzero",
     "Cryptopals.Fault66NativeSampledPoint.first_accepted_raw_point_eq_host"
   ],
-  "auditResult": "Four modules compiled with warnings as errors; all five exact names passed #check and #print axioms. Only propext, Quot.sound and Classical.choice appeared. TOML parses and all four modules occur exactly once as lean_lib entries and in defaultTargets.",
+  "auditResult": "Four modules compiled with warnings as errors; all five exact names passed #check and #print axioms after broadening the generic scalar loop to Type*. Only propext, Quot.sound and Classical.choice appeared. TOML parses and all four modules occur exactly once as lean_lib entries and in defaultTargets.",
   "checkedClaim": "For every additive commutative group, the low-bit-first conditional-add/double/shift loop equals scalar multiplication. On the certified Challenge 66 curve, every sampled key in [1, challenge60Order) produces scalarPoint and cannot be infinity. A successful reserved raw table chooses the exact point obtained by applying that loop to its first accepted raw word plus one.",
   "nativeSourceReview": {
     "python": "Python/Set8/elliptic_curve.py:109-121 uses a nonnegative low-bit-first conditional add, unconditional base double and right shift, including the final double. Python/Set8/Solution8_66.py:267-299 accepts raw < BASE_ORDER-1, selects raw+1, scales the base and rejects infinity before classifying it.",
     "csharp": "CSharp/Set8/EllipticCurve.cs:39-51 has the same positive-scalar loop. CSharp/Set8/Solution8_66.cs:218-247 accepts raw < BaseOrder-1, selects raw+1, scales the base and rejects infinity before classification."
   },
   "sourceSha256": {
-    "lean/Fault66NativeScalarLoop.lean": "9596767a69c5cbac4e9462137aa449dd67820989a0af53276f8716f5f80650b5",
+    "lean/Fault66NativeScalarLoop.lean": "6f7a5c2a0477ada0a4cc040f9a1120aebc3d182fcff55849c02b3b07d0d95981",
     "lean/Fault66NativeCandidatePoint.lean": "19b54015b4b4bd8244ad0459e26546cf7af33106dd0d5efcdab1134d8d0db2b5",
     "lean/Fault66NativeSampledPoint.lean": "3fc77804f3997f9153161ac302a7527510bef4fe3324ad7cd5bdcb9cee869379",
     "lean/AuditFault66NativeSampledPoint.lean": "40449241ca370f033d3def711cc12aefa6cefea7de8aeee45304954e2967100f",
-    "lean/lakefile.toml": "e2c87e334761ebeb6c8e3d22bc76e8445f44ecf6e0e9533ea4e22c7f02cffab5",
+    "lean/lakefile.toml": "6f3b7b3cc5efee2771e961731d6e986640b9eaa8dc2641918293ec3d4ff9edaf",
     "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
     "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
     "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",

@@ -1,0 +1,47 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_F21_B_raw_affine_scalar_component_not_complete_native_correspondence_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "Fault66NativeAffineScalar",
+    "Fault66NativeConcreteAffineScalar",
+    "AuditFault66NativeConcreteAffineScalar"
+  ],
+  "auditedNames": [
+    "Cryptopals.AffinePointArithmetic.encode_add",
+    "Cryptopals.Fault66NativeAffineScalar.raw_scale_loop_commutes",
+    "Cryptopals.Fault66NativeAffineScalar.raw_scale_eq_group",
+    "Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_eq_encoded_scalar",
+    "Cryptopals.Fault66NativeConcreteAffineScalar.raw_candidate_finite"
+  ],
+  "auditResult": "Two new proof modules and their exact-name audit compiled with warnings as errors. All five #check/#print axioms endpoints passed; only propext, Quot.sound and Classical.choice appeared. The upstream scalar/candidate/sampled modules were rebuilt after generalizing the scalar loop to Type*, and their five-name audit passed again.",
+  "checkedClaim": "The all-branch explicit affine-add program on Option coordinate pairs commutes with the curve group addition. The source-shaped low-bit-first raw-coordinate double-and-add loop therefore returns the encoding of group scalar multiplication for every field and admitted curve point. On the certified Challenge 66 base point, every sampled key in [1, challenge60Order) returns the encoded modeled scalar point and not the infinity sentinel.",
+  "nativeSourceReview": {
+    "python": "Python/Set8/elliptic_curve.py:75-121 represents infinity by None, handles identity, vertical, tangent and secant addition, reduces coordinates modulo the field prime, then performs low-bit-first conditional add, unconditional double and right shift. The Challenge 66 caller uses a sampled positive scalar and rejects infinity.",
+    "csharp": "CSharp/Set8/EllipticCurve.cs:5-51 uses nullable coordinate pairs, the same addition branch order and modular coordinates, then low-bit-first conditional add, unconditional double and right shift. The Challenge 66 caller uses a sampled positive scalar and rejects infinity."
+  },
+  "sourceSha256": {
+    "lean/Fault66NativeScalarLoop.lean": "6f7a5c2a0477ada0a4cc040f9a1120aebc3d182fcff55849c02b3b07d0d95981",
+    "lean/Fault66NativeAffineScalar.lean": "11396f298d228f5f50bdafa684cb1acfb437d0645013cdcbce4185db41edf193",
+    "lean/Fault66NativeConcreteAffineScalar.lean": "71c1bed21da422b579ea1160265936744e037a2eed78b80eb46b167767d93aef",
+    "lean/AuditFault66NativeConcreteAffineScalar.lean": "5bc150afeee16b7929988dc8fdae0ead009144ead44cba72a36e97bd75a93ee8",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/Fault66NativeCandidatePoint.lean": "19b54015b4b4bd8244ad0459e26546cf7af33106dd0d5efcdab1134d8d0db2b5",
+    "lean/Fault66NativeSampledPoint.lean": "3fc77804f3997f9153161ac302a7527510bef4fe3324ad7cd5bdcb9cee869379",
+    "lean/lakefile.toml": "6f3b7b3cc5efee2771e961731d6e986640b9eaa8dc2641918293ec3d4ff9edaf",
+    "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa"
+  },
+  "remaining": [
+    "Transport native integer/modular-inverse and canonical-coordinate behavior to the proved ZMod affine program for both host implementations; an exact source audit is still required.",
+    "Identify the actual sequential raw-word visit order with lazily visited indexed tables, including each reached sampler abort; join points, observations, final bit and counters to the complete host result.",
+    "Discharge F21-A's adaptive reached-history source law under explicit ideal-function/OS premises and complete the combined release audit."
+  ],
+  "limitations": [
+    "This is a theorem about a Lean raw-coordinate program and its encoded group value, not literal Python/C# AST or runtime verification. The host integer inversion and modular reduction map is supported by source review and existing arithmetic proofs but is not a theorem in this component.",
+    "No fixed SHA-256 or OS entropy law, native sequential visit order, fresh native fixture, or full combined build is proved here. The -M 2048 internal limit is not a measured physical 2 GiB peak.",
+    "Challenge 66 remains open; 63/66 accepted challenge results and 11 open gates remain unchanged."
+  ]
+}

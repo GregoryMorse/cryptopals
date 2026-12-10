@@ -16,6 +16,8 @@
 
 **F21-B native candidate-point semantics, 2026-12-11:** [Five checked names](benchmarks/fault66-native-scalar-point-proofs.json) equate the host-shaped low-bit-first scalar loop to group scalar multiplication, identify the accepted raw word's point, and rule out infinity for every sampled key. Actual host group-add correspondence, visited-slot order, F21-A reached-history source law and the complete 66 result remain open. This is a checked component, not a closed round.
 
+**F21-B raw affine-coordinate semantics, 2026-12-11:** [Five checked names](benchmarks/fault66-native-affine-scalar-proofs.json) compose the manual affine-add formula with the scalar loop for every field and prove the Challenge 66 sampled raw point's encoded value and finiteness. Native integer inversion/modulo and canonical-coordinate transport, the sequential visited-slot map and F21-A source law remain open. This is not a full 66 acceptance.
+
 Work on mathematical statements and Lean proofs using existing local theorem sources, local counterexamples and pinned receipts. Paper IDs and theorem names are local evidence indices. Leave missing source claims explicitly unverified. Keep protocol behavior, challenge implementations and host execution in the separate final-entry audit.
 
 The seven-result dashboard counts 6 closed rows and 1 open row. The wider 1-66 audit now lists 47, 48 and 66 as open; none is deferred. Challenge 57 is accepted on its full-service pair-law domain with fresh host correspondence. F07 remains the first gap in numeric order. The 15 ledger headers bundle mathematical groups and release gates; they are not 15 full-result tasks. Historical statements below preserve earlier checkpoints.

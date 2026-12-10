@@ -10,7 +10,7 @@ Python and C# for scalar candidate points. The final base doubling is kept,
 matching their source loops. -/
 namespace Cryptopals.Fault66NativeScalarLoop
 
-def binaryScaleLoop {G : Type} [AddCommGroup G]
+def binaryScaleLoop {G : Type*} [AddCommGroup G]
     (scalar : Nat) (result addend : G) : G :=
   if scalar = 0 then result
   else
@@ -20,7 +20,7 @@ def binaryScaleLoop {G : Type} [AddCommGroup G]
 termination_by scalar
 decreasing_by omega
 
-theorem binary_scale_loop_meaning {G : Type} [AddCommGroup G]
+theorem binary_scale_loop_meaning {G : Type*} [AddCommGroup G]
     (scalar : Nat) (result addend : G) :
     binaryScaleLoop scalar result addend = result + scalar • addend := by
   induction scalar using Nat.strong_induction_on generalizing result addend with
@@ -52,11 +52,11 @@ theorem binary_scale_loop_meaning {G : Type} [AddCommGroup G]
           simp only [odd, ↓reduceIte]
           rw [congrArg (· • addend) split]
 
-def binaryScale {G : Type} [AddCommGroup G]
+def binaryScale {G : Type*} [AddCommGroup G]
     (base : G) (scalar : Nat) : G :=
   binaryScaleLoop scalar 0 base
 
-theorem binary_scale_meaning {G : Type} [AddCommGroup G]
+theorem binary_scale_meaning {G : Type*} [AddCommGroup G]
     (base : G) (scalar : Nat) :
     binaryScale base scalar = scalar • base := by
   simpa [binaryScale] using
