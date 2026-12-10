@@ -1,5 +1,7 @@
 ## Active mathematical work
 
+**Latest modeled 66 work receipt, 2026-12-10:** [The indexed scan-cost proof](benchmarks/fault66-indexed-scan-cost-proofs.json) verifies exact modeled candidate counting, oracle queries ≤ candidates, and a 52,899,840 all-stage candidate cap. Actual Python/C# source/loop/counter correspondence and F21-A adaptive reached-history source law remain open. Live totals remain **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
+
 **Latest F21-B check, 2026-12-10:** [The on-demand indexed host receipt](benchmarks/fault66-indexed-lazy-host-result-proofs.json) proves the modeled 125-bit first-success prefix consumes ≤430,080 points per stage, agrees with the full indexed result and inherits its conditional `≤ 2^-128` wrong-or-missing bound. The actual Python/C# loop, terminal and work correspondence, plus F21-A reached-history source law and counted-event inclusion, remain open. Live totals remain **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**. Older dated paragraphs below are historical.
 
 **Conditional indexed host result:** [The checked F21-B theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now supplies the full 125-bit modeled wrong-or-missing bound with the indexed trace and point list; recorded realization and terminal prefix are discharged. The actual adaptive source law and Python/C# online-loop/observation/terminal correspondence remain open. No challenge or gate count changed.

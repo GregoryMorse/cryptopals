@@ -1,5 +1,7 @@
 ## Current mathematical queue
 
+**Latest F21-B work component:** [The indexed scan-cost proof](benchmarks/fault66-indexed-scan-cost-proofs.json) checks exact modeled first-success counters and ≤52,899,840 candidates over 123 stages. Actual Python/C# loop/counter correspondence and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
+
 **Latest F21-B component, 2026-12-10:** [The on-demand indexed result](benchmarks/fault66-indexed-lazy-host-result-proofs.json) checks first-success consumption, ≤430,080 candidates per stage and conditional `≤ 2^-128` complete modeled failure. The native Python/C# loop, terminal and work-counter join and F21-A's adaptive reached-history source law remain open. No challenge acceptance count changed: **63/66; 47, 48, 66 open**.
 
 **F21-B conditional host result:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) gives the modeled 125-bit `≤ 2^-128` event after discharging recorded-path and point-list premises. Full native host inclusion and F21-A source-law closure remain open.

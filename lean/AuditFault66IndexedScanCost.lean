@@ -1,0 +1,7 @@
+import Fault66IndexedScanCost
+
+#print axioms Cryptopals.Fault66FirstSuccessCost.scan_with_counts_result
+#print axioms Cryptopals.Fault66FirstSuccessCost.scan_with_counts_bounds
+#print axioms Cryptopals.Fault66FirstSuccessCost.scan_with_counts_consumed_length
+#print axioms Cryptopals.Fault66IndexedScanCost.indexed_stage_scan_counts
+#print axioms Cryptopals.Fault66IndexedScanCost.indexed_all_stage_scan_counts

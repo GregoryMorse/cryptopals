@@ -1,0 +1,39 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_modeled_work_component_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedScanCost.lean",
+  "checkedModules": [
+    "Fault66FirstSuccessCost",
+    "Fault66IndexedScanCost",
+    "AuditFault66IndexedScanCost"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66FirstSuccessCost.scan_with_counts_result",
+    "Cryptopals.Fault66FirstSuccessCost.scan_with_counts_bounds",
+    "Cryptopals.Fault66FirstSuccessCost.scan_with_counts_consumed_length",
+    "Cryptopals.Fault66IndexedScanCost.indexed_stage_scan_counts",
+    "Cryptopals.Fault66IndexedScanCost.indexed_all_stage_scan_counts"
+  ],
+  "auditResult": "Five exact names compiled with warnings as errors; #print axioms reports only subsets of propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "An executable short-circuit scan charges one candidate for each visited point and one oracle query exactly when the public classifier returns a target bit. Its result equals the existing scan, its candidate count equals the canonical first-success consumed-prefix length, and queries never exceed candidates. For the indexed 125-bit modeled point tapes, each stage uses at most 430080 candidates, all 123 stages together use at most 52899840 candidates, and total queries are no greater than total candidates. These are bounds even if a stage exhausts, since the total sums all modeled stage tapes.",
+  "sourceSha256": {
+    "lean/Fault66FirstSuccessCost.lean": "a5aa1fe1bae44099455f502167d2e8e4ccb38829f9c3e6caeab8326d442bcf3c",
+    "lean/Fault66IndexedScanCost.lean": "81459ef152816e77decf3c236ffd644752a3db40a7af61989ba9194d03c1f3cf",
+    "lean/AuditFault66IndexedScanCost.lean": "aaebdc344fe6032e37038071e6bd52ebff494f8dc73851b57fb1fc5fd0bba99a",
+    "lean/lakefile.toml": "12856de69fbb9dc20ab6a782db4ef318685c8be6a7d7f12c16921517f81e8c6c"
+  },
+  "remaining": [
+    "F21-B: identify the actual Python and C# source draws, classifier calls, oracle-query increments, short-circuit loops, terminal branches and counters with this modeled scan; prove any stage-abort behavior needed for exact native work accounting.",
+    "F21-A: identify actual adaptive reached histories and establish the counted-event inclusion and conditional source law under explicit ideal-source premises.",
+    "F26/F27: fresh combined all-66 Lean build and native route reproduction."
+  ],
+  "limitations": [
+    "This is a proof about an executable Lean control-flow model, not an AST-level Python or C# verification.",
+    "The source law, fixed SHA and OS randomness are not proved here.",
+    "The command reused imported build artifacts; it is not the final clean combined build.",
+    "The -M 2048 option was used, but physical peak memory was not measured and is not claimed to be below 2 GiB.",
+    "Challenge 66 and F21-A/B remain open."
+  ]
+}

@@ -47845,3 +47845,12 @@ name = "Fault66IndexedLazyHostResult"
 
 [[lean_lib]]
 name = "AuditFault66IndexedLazyHostResult"
+
+[[lean_lib]]
+name = "Fault66FirstSuccessCost"
+
+[[lean_lib]]
+name = "Fault66IndexedScanCost"
+
+[[lean_lib]]
+name = "AuditFault66IndexedScanCost"

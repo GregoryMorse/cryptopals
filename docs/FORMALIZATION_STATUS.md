@@ -1,5 +1,7 @@
 # End-to-end proof status
 
+**Latest modeled 66 work result:** [The indexed cost receipt](benchmarks/fault66-indexed-scan-cost-proofs.json) checks exact first-success candidate counting, oracle queries ≤ candidates and a 52,899,840 bound across 123 modeled stages. The actual Python/C# counter and terminal mapping and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
+
 **Latest on-demand 66 proof, 2026-12-10:** [The first-success indexed receipt](benchmarks/fault66-indexed-lazy-host-result-proofs.json) checks at most 430,080 candidate points per stage, success-or-exhaustion, exact agreement with the complete modeled result and the same conditional `≤ 2^-128` whole-result bound. F21-B now lacks actual Python/C# 125-bit loop, terminal and work-counter correspondence; F21-A lacks actual adaptive reached-history source identification and counted-event inclusion. There is no new accepted challenge: **63/66**, with **47, 48, 66** open.
 
 **Latest 66 component:** [The conditional indexed modeled result](benchmarks/fault66-indexed-modeled-host-result-proofs.json) checks the 125-bit `≤ 2^-128` event with concrete indexed point list and trace. The [raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) and [observed-state good-prefix proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) are checked. Reached-history source law, set-level event wiring and full native host inclusion remain open, so 66 remains open.
