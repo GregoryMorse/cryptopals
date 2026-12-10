@@ -13,26 +13,32 @@
     "Cryptopals.FirstAcceptedStreamCoupling.consume_rejected_prefix",
     "Cryptopals.FirstAcceptedStreamCoupling.first_good_decompose",
     "Cryptopals.FirstAcceptedStreamCoupling.first_good_table_consumed",
+    "Cryptopals.FirstAcceptedStreamCoupling.first_good_none_all_rejected",
+    "Cryptopals.FirstAcceptedStreamCoupling.consume_rejected_table",
+    "Cryptopals.FirstAcceptedStreamCoupling.first_good_none_consumed",
     "Cryptopals.FirstAcceptedStreamCoupling.successful_tables_stream",
+    "Cryptopals.FirstAcceptedStreamCoupling.successful_tables_then_exhaustion",
     "Cryptopals.Fault66SequentialRawCoupling.first_accepted_scalar_on_stream",
+    "Cryptopals.Fault66SequentialRawCoupling.exhausted_slot_on_stream",
     "Cryptopals.Fault66SequentialRawCoupling.sampled_scalars_match_outputs",
-    "Cryptopals.Fault66SequentialRawCoupling.successful_slots_on_sequential_stream"
+    "Cryptopals.Fault66SequentialRawCoupling.successful_slots_on_sequential_stream",
+    "Cryptopals.Fault66SequentialRawCoupling.successful_slots_then_reached_abort"
   ],
-  "auditResult": "All three sources compiled with warnings as errors. Seven exact-name checks and #print axioms passed; the only reported axioms are subsets of propext, Classical.choice and Quot.sound.",
-  "checkedClaim": "For every finite list of successful Challenge 66 reserved 256-word raw tables, there exist consumed prefixes whose concatenation is a single sequential raw-word stream. Running the capped first-accepted sampler across that stream selects exactly the model's raw outputs and uses the exact sum of consumed prefix lengths; each unused table suffix is omitted. Each selected raw word produces the same scalar raw+1 as sampledKey. The generic theorem handles arbitrary finite request counts.",
+  "auditResult": "All three sources compiled with warnings as errors. Thirteen exact-name checks and #print axioms passed; the only reported axioms are subsets of propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "For every finite list of successful Challenge 66 reserved 256-word raw tables, there exist consumed prefixes whose concatenation is a single sequential raw-word stream. The capped sampler selects the model's raw outputs and uses the exact sum of consumed prefix lengths; unread table suffixes are omitted and each selected scalar is raw+1. If the next reached reserved table has no accepted word, the sequential sampler consumes all 256 words of that table and stops with no result. The generic theorems handle arbitrary finite successful-prefix lengths.",
   "sourceSha256": {
-    "lean/FirstAcceptedStreamCoupling.lean": "05d91ac2320a55c4c79555d10b3e984d1a02432ad0fb643da663a72296eefb46",
-    "lean/Fault66SequentialRawCoupling.lean": "03b34c333c4fc7ea6d1d1b89843932ea2acf1d789d659b36272bc7ab8ea8c99f",
-    "lean/AuditFault66SequentialRawCoupling.lean": "ddf55fe64b6f3eb89f62f67e25e759d1a25953d14f0d9b5dd1d2d991fb2d39fc",
+    "lean/FirstAcceptedStreamCoupling.lean": "2bfba4e44830dd6b29a6c487304ccb4a6c3845ef72fc6b25d740cb31d4523c7a",
+    "lean/Fault66SequentialRawCoupling.lean": "7ef971e39f585eb77cfa39131f5a7dba9c46d013b105c58ef7e6a3ae2427e3a0",
+    "lean/AuditFault66SequentialRawCoupling.lean": "7bafe4f3119a6533fcaaf4dbe68b2aba57a67b6a4961c6b436ed6bd8505d7726",
     "lean/lakefile.toml": "9f458ac2679f6b624cdd4a46828b65b1435073074b4ebea0962f585df6d70264"
   },
   "remaining": [
-    "Extend this successful-slot coupling to reached sampler-exhaustion control and identify the exact visit order of the native 123-stage loops.",
+    "Identify the exact visit order and reached sampler-exhaustion branch of both native 123-stage loops with the now-checked sequential stream model.",
     "Map native point construction, classifier/victim observations, final-bit readout and all counters to the indexed Lean result on clean runs.",
     "F21-A still needs the weighted adaptive reached-history source law and counted-event inclusion under explicit source premises."
   ],
   "limitations": [
-    "The theorem is deterministic and assumes every listed reached table has an accepted word; it does not claim that a native sampler never aborts.",
+    "The theorem is deterministic. The successful-prefix theorem assumes each listed table has an accepted word; the separate reached-abort theorem assumes the following table is exhausted. Neither proves which table a native loop reaches.",
     "It does not prove that the Python or C# host consumes the represented stream in this order or that OS/SHA output satisfies the ideal source law.",
     "Imported proof objects were reused. This is not a fresh combined all-66 build. Lean -M 2048 is an internal setting; physical peak RAM was not measured for this component.",
     "F21-A, F21-B and Challenge 66 remain open."

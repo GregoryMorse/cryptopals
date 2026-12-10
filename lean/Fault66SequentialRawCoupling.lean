@@ -30,6 +30,14 @@ theorem first_accepted_scalar_on_stream (table : RawTable) (raw : Raw)
   exact ⟨used, unread, split, bound, run,
     sampled_scalar_matches_first_good table raw found⟩
 
+theorem exhausted_slot_on_stream (table : RawTable)
+    (noneFound : chosenRaw table = none) (suffix : List Raw) :
+    consume good 256 (List.ofFn table ++ suffix) =
+      (none, suffix, 256) :=
+  first_good_none_consumed good (List.ofFn table) suffix 256
+    (by exact List.length_ofFn)
+    (by simpa only [chosenRaw] using noneFound)
+
 theorem sampled_scalars_match_outputs
     {tables : List RawTable} {outputs : List Raw}
     (found : List.Forall₂
@@ -77,5 +85,40 @@ theorem successful_slots_on_sequential_stream
   refine ⟨used, ?_, split, ?_, sampled_scalars_match_outputs found⟩
   · simpa using usedLength
   · simpa using run
+
+theorem successful_slots_then_reached_abort
+    {tables : List RawTable} {outputs : List Raw}
+    (found : List.Forall₂
+      (fun table output => chosenRaw table = some output)
+      tables outputs)
+    (exhausted : RawTable) (noneFound : chosenRaw exhausted = none)
+    (suffix : List Raw) :
+    ∃ usedSegments : List (List Raw),
+      usedSegments.length = tables.length ∧
+      List.Forall₂
+        (fun table used =>
+          ∃ unread, table = used ++ unread ∧ used.length ≤ 256)
+        (tables.map List.ofFn) usedSegments ∧
+      consumeMany good 256 (tables.length + 1)
+        (usedSegments.flatten ++ List.ofFn exhausted ++ suffix) = none ∧
+      consume good 256 (List.ofFn exhausted ++ suffix) =
+        (none, suffix, 256) := by
+  have admitted : List.Forall₂
+      (fun table output =>
+        table.length = 256 ∧
+          Cryptopals.Rsa39FirstPrimeLaw.firstGood good table = some output)
+      (tables.map List.ofFn) outputs := by
+    induction found with
+    | nil => exact .nil
+    | @cons table output tables outputs pair rest ih =>
+        exact .cons ⟨by exact List.length_ofFn,
+          by simpa only [chosenRaw] using pair⟩ ih
+  obtain ⟨used, usedLength, split, abortRun, exhaustedRun⟩ :=
+    successful_tables_then_exhaustion good 256 admitted
+      (List.ofFn exhausted) suffix (by exact List.length_ofFn)
+      (by simpa only [chosenRaw] using noneFound)
+  refine ⟨used, ?_, split, ?_, exhaustedRun⟩
+  · simpa only [List.length_map] using usedLength
+  · simpa only [List.length_map] using abortRun
 
 end Cryptopals.Fault66SequentialRawCoupling

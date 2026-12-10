@@ -1,6 +1,6 @@
 ## Active mathematical work for challenges 47 and 48
 
-**Live queue, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-A is checked; F07-B/C remain for 47–48 and F21-A/B for 66. F22–F28 include substantive paper, curve-order and native-route work as well as release validation. [F21-B's generic sequential raw-stream coupling](benchmarks/fault66-sequential-raw-coupling-proofs.json) is now checked; actual host visit order, reached aborts and observation/terminal joins remain. Everything below this banner is a historical mathematical plan.
+**Live queue, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-A is checked; F07-B/C remain for 47–48 and F21-A/B for 66. F22–F28 include substantive paper, curve-order and native-route work as well as release validation. [F21-B's successful-slot and reached-abort sequential couplings](benchmarks/fault66-sequential-raw-coupling-proofs.json) are checked; actual host visit order and observation/terminal joins remain. Everything below this banner is a historical mathematical plan.
 
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 

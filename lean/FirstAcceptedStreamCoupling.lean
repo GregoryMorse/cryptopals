@@ -104,6 +104,58 @@ theorem first_good_table_consumed {Raw : Type*}
         allRejected (firstGood_output_good good table accepted found)
         within)
 
+theorem first_good_none_all_rejected {Raw : Type*}
+    (good : Raw → Bool) (table : List Raw)
+    (noneFound : firstGood good table = none) :
+    ∀ word ∈ table, good word = false := by
+  induction table with
+  | nil => simp
+  | cons head rest ih =>
+      have headRejected : good head = false := by
+        cases hgood : good head with
+        | false => rfl
+        | true => simp [firstGood, hgood] at noneFound
+      have restNone : firstGood good rest = none := by
+        simpa [firstGood, headRejected] using noneFound
+      intro word member
+      simp only [List.mem_cons] at member
+      rcases member with headEq | restMember
+      · simpa [headEq] using headRejected
+      · exact ih restNone word restMember
+
+theorem consume_rejected_table {Raw : Type*}
+    (good : Raw → Bool) (table suffix : List Raw) (cap : Nat)
+    (tableLength : table.length = cap)
+    (allRejected : ∀ word ∈ table, good word = false) :
+    consume good cap (table ++ suffix) = (none, suffix, cap) := by
+  induction table generalizing cap with
+  | nil =>
+      have capZero : cap = 0 := by simpa using tableLength.symm
+      subst cap
+      simp [consume]
+  | cons head rest ih =>
+      cases cap with
+      | zero => simp at tableLength
+      | succ remaining =>
+          have headRejected : good head = false :=
+            allRejected head (by simp)
+          have restRejected : ∀ word ∈ rest, good word = false := by
+            intro word member
+            exact allRejected word (by simp [member])
+          have restLength : rest.length = remaining := by
+            simp only [List.length_cons] at tableLength
+            omega
+          have restRun := ih remaining restLength restRejected
+          simp [consume, headRejected, restRun]
+
+theorem first_good_none_consumed {Raw : Type*}
+    (good : Raw → Bool) (table suffix : List Raw) (cap : Nat)
+    (tableLength : table.length = cap)
+    (noneFound : firstGood good table = none) :
+    consume good cap (table ++ suffix) = (none, suffix, cap) :=
+  consume_rejected_table good table suffix cap tableLength
+    (first_good_none_all_rejected good table noneFound)
+
 /-- Run a fixed number of successful capped requests on one sequential stream.
 The result includes the stream left for later requests and the exact raw-word
 count. A missing accepted word stops the run. -/
@@ -154,5 +206,55 @@ theorem successful_tables_stream {Raw : Type*}
       · simp only [List.length_cons, List.flatten_cons,
           List.map_cons, List.sum_cons]
         simp [consumeMany, List.append_assoc, firstRun, restRun]
+
+/-- After any finite sequence of successful requests, an exhausted reached
+table consumes all of its reserved words and stops the sequential run. -/
+theorem successful_tables_then_exhaustion {Raw : Type*}
+    (good : Raw → Bool) (cap : Nat)
+    {tables : List (List Raw)} {outputs : List Raw}
+    (admitted : List.Forall₂
+      (fun table output =>
+        table.length = cap ∧ firstGood good table = some output)
+      tables outputs)
+    (exhausted suffix : List Raw)
+    (exhaustedLength : exhausted.length = cap)
+    (exhaustedNone : firstGood good exhausted = none) :
+    ∃ usedSegments : List (List Raw),
+      usedSegments.length = tables.length ∧
+      List.Forall₂
+        (fun table used =>
+          ∃ unread, table = used ++ unread ∧ used.length ≤ cap)
+        tables usedSegments ∧
+      consumeMany good cap (tables.length + 1)
+        (usedSegments.flatten ++ exhausted ++ suffix) = none ∧
+      consume good cap (exhausted ++ suffix) = (none, suffix, cap) := by
+  induction admitted with
+  | nil =>
+      refine ⟨[], rfl, .nil, ?_,
+        first_good_none_consumed good exhausted suffix cap
+          exhaustedLength exhaustedNone⟩
+      simp [consumeMany, first_good_none_consumed good exhausted suffix cap
+        exhaustedLength exhaustedNone]
+  | @cons table output tables outputs pair rest ih =>
+      obtain ⟨tableLength, found⟩ := pair
+      obtain ⟨usedRest, restLength, restSplit, abortRun, exhaustedRun⟩ := ih
+      obtain ⟨used, unread, tableSplit, usedBound, firstRun⟩ :=
+        first_good_table_consumed good table output
+          (usedRest.flatten ++ exhausted ++ suffix) cap tableLength found
+      refine ⟨used :: usedRest, by simp [restLength],
+        .cons ⟨unread, tableSplit, usedBound⟩ restSplit, ?_, exhaustedRun⟩
+      simp only [List.length_cons, List.flatten_cons, List.append_assoc]
+      have firstRun' :
+          consume good cap
+            (used ++ (usedRest.flatten ++ (exhausted ++ suffix))) =
+            (some output, usedRest.flatten ++ (exhausted ++ suffix),
+              used.length) := by
+        simpa only [List.append_assoc] using firstRun
+      have abortRun' :
+          consumeMany good cap (tables.length + 1)
+            (usedRest.flatten ++ (exhausted ++ suffix)) = none := by
+        simpa only [List.append_assoc] using abortRun
+      rw [consumeMany]
+      simp only [firstRun', abortRun']
 
 end Cryptopals.FirstAcceptedStreamCoupling
