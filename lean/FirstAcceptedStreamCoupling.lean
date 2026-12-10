@@ -1,0 +1,158 @@
+import Rsa39FirstPrimeLaw
+import Mathlib.Tactic
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! A bounded first-accepted sequential sampler consumes exactly the rejected
+prefix and the first accepted word of a reserved table. Its unread suffix is
+irrelevant and need not be supplied by an on-demand source. -/
+namespace Cryptopals.FirstAcceptedStreamCoupling
+
+open Cryptopals.Rsa39FirstPrimeLaw
+
+def consume {Raw : Type*} (good : Raw → Bool) :
+    Nat → List Raw → Option Raw × List Raw × Nat
+  | 0, stream => (none, stream, 0)
+  | _ + 1, [] => (none, [], 0)
+  | remaining + 1, word :: rest =>
+      if good word then (some word, rest, 1)
+      else
+        let tail := consume good remaining rest
+        (tail.1, tail.2.1, tail.2.2 + 1)
+
+theorem consume_rejected_prefix {Raw : Type*}
+    (good : Raw → Bool) (rejected : List Raw)
+    (accepted : Raw) (suffix : List Raw) (cap : Nat)
+    (allRejected : ∀ word ∈ rejected, good word = false)
+    (acceptedGood : good accepted = true)
+    (within : rejected.length + 1 ≤ cap) :
+    consume good cap (rejected ++ accepted :: suffix) =
+      (some accepted, suffix, rejected.length + 1) := by
+  induction rejected generalizing cap with
+  | nil =>
+      cases cap with
+      | zero => omega
+      | succ remaining => simp [consume, acceptedGood]
+  | cons word rest ih =>
+      cases cap with
+      | zero => simp at within
+      | succ remaining =>
+          have wordRejected : good word = false :=
+            allRejected word (by simp)
+          have restRejected : ∀ item ∈ rest, good item = false := by
+            intro item member
+            exact allRejected item (by simp [member])
+          have restWithin : rest.length + 1 ≤ remaining := by
+            simp only [List.length_cons] at within
+            omega
+          have tail := ih remaining restRejected restWithin
+          simp [consume, wordRejected, tail, List.length_cons]
+
+theorem first_good_decompose {Raw : Type*}
+    (good : Raw → Bool) (table : List Raw) (accepted : Raw)
+    (found : firstGood good table = some accepted) :
+    ∃ rejected unread,
+      table = rejected ++ accepted :: unread ∧
+      ∀ word ∈ rejected, good word = false := by
+  induction table with
+  | nil => simp [firstGood] at found
+  | cons word rest ih =>
+      cases hgood : good word with
+      | true =>
+          have equal : word = accepted := by
+            simpa [firstGood, hgood] using found
+          subst word
+          exact ⟨[], rest, rfl, by simp⟩
+      | false =>
+          have foundRest : firstGood good rest = some accepted := by
+            simpa [firstGood, hgood] using found
+          obtain ⟨rejected, unread, tableEq, allRejected⟩ := ih foundRest
+          refine ⟨word :: rejected, unread, ?_, ?_⟩
+          · simp [tableEq]
+          · intro item member
+            simp only [List.mem_cons] at member
+            rcases member with head | tail
+            · simpa [head] using hgood
+            · exact allRejected item tail
+
+theorem first_good_table_consumed {Raw : Type*}
+    (good : Raw → Bool) (table : List Raw) (accepted : Raw)
+    (suffix : List Raw) (cap : Nat)
+    (tableLength : table.length = cap)
+    (found : firstGood good table = some accepted) :
+    ∃ used unread,
+      table = used ++ unread ∧
+      used.length ≤ cap ∧
+      consume good cap (used ++ suffix) =
+        (some accepted, suffix, used.length) := by
+  obtain ⟨rejected, unread, tableEq, allRejected⟩ :=
+    first_good_decompose good table accepted found
+  refine ⟨rejected ++ [accepted], unread, ?_, ?_, ?_⟩
+  · simpa [List.append_assoc] using tableEq
+  · have lengths := congrArg List.length tableEq
+    simp only [List.length_append, List.length_cons] at lengths
+    simp only [List.length_append, List.length_singleton]
+    omega
+  · simp only [List.length_append, List.length_singleton]
+    have within : rejected.length + 1 ≤ cap := by
+      have lengths := congrArg List.length tableEq
+      simp only [List.length_append, List.length_cons] at lengths
+      omega
+    simpa [List.append_assoc] using
+      (consume_rejected_prefix good rejected accepted suffix cap
+        allRejected (firstGood_output_good good table accepted found)
+        within)
+
+/-- Run a fixed number of successful capped requests on one sequential stream.
+The result includes the stream left for later requests and the exact raw-word
+count. A missing accepted word stops the run. -/
+def consumeMany {Raw : Type*} (good : Raw → Bool) (cap : Nat) :
+    Nat → List Raw → Option (List Raw × List Raw × Nat)
+  | 0, stream => some ([], stream, 0)
+  | requests + 1, stream =>
+      let first := consume good cap stream
+      match first.1 with
+      | none => none
+      | some word =>
+          match consumeMany good cap requests first.2.1 with
+          | none => none
+          | some (words, tail, cost) =>
+              some (word :: words, tail, first.2.2 + cost)
+
+/-- Every list of successful reserved tables can be coupled to one sequential
+stream containing only the words actually read at each request. The suffix of
+each reserved table is never placed on that stream. -/
+theorem successful_tables_stream {Raw : Type*}
+    (good : Raw → Bool) (cap : Nat)
+    {tables : List (List Raw)} {outputs : List Raw}
+    (admitted : List.Forall₂
+      (fun table output =>
+        table.length = cap ∧ firstGood good table = some output)
+      tables outputs)
+    (suffix : List Raw) :
+    ∃ usedSegments : List (List Raw),
+      usedSegments.length = tables.length ∧
+      List.Forall₂
+        (fun table used =>
+          ∃ unread, table = used ++ unread ∧ used.length ≤ cap)
+        tables usedSegments ∧
+      consumeMany good cap tables.length
+        (usedSegments.flatten ++ suffix) =
+          some (outputs, suffix, (usedSegments.map List.length).sum) := by
+  induction admitted with
+  | nil =>
+      exact ⟨[], rfl, .nil, by simp [consumeMany]⟩
+  | @cons table output tables outputs pair rest ih =>
+      obtain ⟨tableLength, found⟩ := pair
+      obtain ⟨usedRest, restLength, restSplit, restRun⟩ := ih
+      obtain ⟨used, unread, tableSplit, usedBound, firstRun⟩ :=
+        first_good_table_consumed good table output
+          (usedRest.flatten ++ suffix) cap tableLength found
+      refine ⟨used :: usedRest, by simp [restLength], ?_, ?_⟩
+      · exact .cons ⟨unread, tableSplit, usedBound⟩ restSplit
+      · simp only [List.length_cons, List.flatten_cons,
+          List.map_cons, List.sum_cons]
+        simp [consumeMany, List.append_assoc, firstRun, restRun]
+
+end Cryptopals.FirstAcceptedStreamCoupling

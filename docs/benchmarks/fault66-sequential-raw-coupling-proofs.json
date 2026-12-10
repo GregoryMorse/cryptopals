@@ -1,0 +1,40 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_deterministic_F21_B_component_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "FirstAcceptedStreamCoupling",
+    "Fault66SequentialRawCoupling",
+    "AuditFault66SequentialRawCoupling"
+  ],
+  "auditedNames": [
+    "Cryptopals.FirstAcceptedStreamCoupling.consume_rejected_prefix",
+    "Cryptopals.FirstAcceptedStreamCoupling.first_good_decompose",
+    "Cryptopals.FirstAcceptedStreamCoupling.first_good_table_consumed",
+    "Cryptopals.FirstAcceptedStreamCoupling.successful_tables_stream",
+    "Cryptopals.Fault66SequentialRawCoupling.first_accepted_scalar_on_stream",
+    "Cryptopals.Fault66SequentialRawCoupling.sampled_scalars_match_outputs",
+    "Cryptopals.Fault66SequentialRawCoupling.successful_slots_on_sequential_stream"
+  ],
+  "auditResult": "All three sources compiled with warnings as errors. Seven exact-name checks and #print axioms passed; the only reported axioms are subsets of propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "For every finite list of successful Challenge 66 reserved 256-word raw tables, there exist consumed prefixes whose concatenation is a single sequential raw-word stream. Running the capped first-accepted sampler across that stream selects exactly the model's raw outputs and uses the exact sum of consumed prefix lengths; each unused table suffix is omitted. Each selected raw word produces the same scalar raw+1 as sampledKey. The generic theorem handles arbitrary finite request counts.",
+  "sourceSha256": {
+    "lean/FirstAcceptedStreamCoupling.lean": "05d91ac2320a55c4c79555d10b3e984d1a02432ad0fb643da663a72296eefb46",
+    "lean/Fault66SequentialRawCoupling.lean": "03b34c333c4fc7ea6d1d1b89843932ea2acf1d789d659b36272bc7ab8ea8c99f",
+    "lean/AuditFault66SequentialRawCoupling.lean": "ddf55fe64b6f3eb89f62f67e25e759d1a25953d14f0d9b5dd1d2d991fb2d39fc",
+    "lean/lakefile.toml": "9f458ac2679f6b624cdd4a46828b65b1435073074b4ebea0962f585df6d70264"
+  },
+  "remaining": [
+    "Extend this successful-slot coupling to reached sampler-exhaustion control and identify the exact visit order of the native 123-stage loops.",
+    "Map native point construction, classifier/victim observations, final-bit readout and all counters to the indexed Lean result on clean runs.",
+    "F21-A still needs the weighted adaptive reached-history source law and counted-event inclusion under explicit source premises."
+  ],
+  "limitations": [
+    "The theorem is deterministic and assumes every listed reached table has an accepted word; it does not claim that a native sampler never aborts.",
+    "It does not prove that the Python or C# host consumes the represented stream in this order or that OS/SHA output satisfies the ideal source law.",
+    "Imported proof objects were reused. This is not a fresh combined all-66 build. Lean -M 2048 is an internal setting; physical peak RAM was not measured for this component.",
+    "F21-A, F21-B and Challenge 66 remain open."
+  ]
+}
