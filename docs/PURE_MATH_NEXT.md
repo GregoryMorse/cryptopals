@@ -1,8 +1,8 @@
 ## Active mathematical work for challenges 47 and 48
 
-**Current queue, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). F07 is the first open gate in numeric order. Its early selected-factor all-residue finite model has a checked `2^-128` event bound; practical whole-route convergence/work and public/host source correspondence are still open. Challenge 66 is also open. Challenge 57 is accepted on its explicit full-service pair law. Older checkpoint counts in this file are historical.
+**Current queue, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). F07-A/B/C are the remaining gates for 47–48; F21-A/B are the remaining gates for 66. Challenge 57 is accepted under its explicit full-service pair law. The easiest-first work order and release gates F22–F28 are in the live ledger. Everything below this banner is historical, including any “current” headings.
 
-All nine open challenges are active in mathematical round order. Start with F07 for challenges 47 and 48, then continue through F15 for 60, F16 for 61 and F17 for 62. The ledger retains 57 accepted rows and the checked mathematical components for later rounds. Work from local theorem sources and pinned receipts. These rounds require finite algebra, exact counting, probability and Lean proof, without downloading papers or starting external research.
+**Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 
 Use the [current mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07) for the executable work order. Inspect local Lean definitions, theorem signatures, counterexamples and pinned receipts. Leave any claim needing a paper download or external research unverified. The older checkpoints below record evidence and decisions at their dates.
 
@@ -61,7 +61,7 @@ python -X utf8 scripts/check_lll_compact_trace_work.py
 The user has explicitly deferred challenges 47, 48 and 60, without accepting them. The accepted ledger still has 57 rows; the active next challenge is 61. Challenge 60's eight later passing source checks are saved in `outputs/research/mathematics/twist-client60-wip.json`; its final audit/publication was deferred. Challenge 61 now has checked generator-selection geometry and a deterministic four-candidate selection theorem for the nonzero message coefficient, with 12 literal standard-axiom endpoints. The signed zero-coefficient/manual-arithmetic join and RSA search/composition remain pending. See [the current work order](KEY_SELECTION61_MATH_WORK.md). Earlier notices below are historical.
 
 
-## Current checkpoint: F14 accepted - 2026-11-17
+## Historical checkpoint: F14 accepted - 2026-11-17
 
 57 mathematical challenge rows are accepted; 9 remain. Challenges 47-48 remain deferred; next active work is F15, challenge 60. The plan has 15 pending execution rounds and 46 pending theorem/release obligations. See [the accepted result](CURVE_FAMILY59_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
@@ -70,41 +70,41 @@ The user has explicitly deferred challenges 47, 48 and 60, without accepting the
 
 # Remaining pure mathematics
 
-## Current checkpoint: F13 accepted - 2026-11-17
+## Historical checkpoint: F13 accepted - 2026-11-17
 
 56 mathematical challenge rows are accepted; 10 remain. Challenges 47-48 remain deferred; next active work is F14, challenge 59. The plan has 16 pending execution rounds and 49 pending theorem/release obligations. See [the accepted result](CHALLENGE58_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
 
-## Current checkpoint: F12 accepted - 2026-11-17
+## Historical checkpoint: F12 accepted - 2026-11-17
 
 55 mathematical challenge rows are accepted; 11 remain. Challenges 47-48 remain deferred; next active work is F13, challenge 58. The plan has 17 pending execution rounds and 52 pending theorem/release obligations. See [the accepted result](CHALLENGE57_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
 
-## Current checkpoint: F11 accepted - 2026-11-17
+## Historical checkpoint: F11 accepted - 2026-11-17
 
 54 mathematical challenge rows are accepted; 12 remain. Challenges 47-48 remain deferred; next active work is F12, challenge 57. The plan has 18 pending execution rounds and 55 pending theorem/release obligations. See [the accepted result](CHALLENGE56_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
 
-## Current checkpoint: F10 accepted - 2026-11-17
+## Historical checkpoint: F10 accepted - 2026-11-17
 
 53 mathematical challenge rows are accepted; 13 remain. Challenges 47-48 remain deferred; next active work is F11, challenge 56. The plan has 19 pending execution rounds and 58 pending theorem/release obligations. See [the accepted result](CHALLENGE55_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
 
-## Current checkpoint: F09 accepted; continue at 55 - 2026-11-17
+## Historical checkpoint: F09 accepted; continue at 55 - 2026-11-17
 
 Challenges 52-54 are mathematically accepted in the complete 49-54 component: 125 audited names and 11 new theorems, including the arbitrary supplied-target 53 solver, complete whole-failure union and full work with both target passes. There are 52 accepted rows (1-46 and 49-54), 14 open rows, 20 pending execution rounds and 61 pending theorem/release obligations. Challenges 47-48 remain deferred; next active work is F10 / challenge 55. The goal is active. See [the completed proof map](CHALLENGE_SET7_COLLISION_MATHEMATICS.md). No native source was read or executed.
 
 Remaining conditional reuse allowance: 17.75-50.5 focused hours plus builds; unresolved new theorem discovery remains unestimated. Older frontier notices below are historical and do not override this checkpoint.
 
 
-## Current checkpoint: F08 accepted; goal paused - 2026-11-17
+## Historical checkpoint: F08 accepted; goal paused - 2026-11-17
 
 Challenges 49-51 are accepted in challenge-finish-f08.json: 36 exact-name/standard-axiom results, including 24 new theorems. There are 49 accepted mathematical rows (1-46 and 49-51), 17 open rows, 21 pending execution rounds, and 64 pending theorem/release obligations. Challenges 47-48 remain deferred; the contiguous prefix is 1-46. Next active work when resumed: F09 / challenge 52. See [the completed proof map](CHALLENGE_SET7_MAC_COMPRESSION_MATHEMATICS.md). No native source was read or executed.
 
 The goal is paused. The older frontier notices below describe prior checkpoints and must not override this checkpoint. Remaining conditional reuse allowance: 18.75-53.5 focused hours plus builds; unresolved route discovery remains unestimated.
 
 
-**Current: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
+**Historical F07 checkpoint: F07 / R10.4e.2/D1, Challenge 47. Forty-six ordered mathematical
 rows are accepted; 20 remain.** The [finish schedule](MATHEMATICS_FINISH_ROUNDS.md)
 has **22 pending execution rounds** inside seven acceptance gates/twenty units.
 Challenge 46 is accepted within F07; 47-48 remain open. Every challenge 55-66

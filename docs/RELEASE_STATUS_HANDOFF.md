@@ -1,6 +1,6 @@
 # Cryptopals 1–66: release status and handoff
 
-**Current handoff, 2026-12-10:** See the [closure ledger](CURRENT_STATUS.md). The previous deferrals are revoked: 47, 48 and 66 are active and unaccepted. Challenge 57 is accepted on its explicit full-service pair-law domain with a fresh native route receipt. The current count is 63 accepted on stated domains, three open. F22-F28 and remaining native/release checks remain. All active and deferred headings below are historical checkpoints.
+**Current handoff, 2026-12-10:** See the [closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json). The previous deferrals are revoked: 47, 48 and 66 are active and unaccepted, at exact gates F07-A/B/C and F21-A/B. Challenge 57 is accepted on its explicit full-service pair-law domain with a fresh native route receipt. The current count is 63 accepted on stated domains, three open. F22–F28 and remaining native/release checks remain. All “active,” “current” and “deferred” headings below are historical checkpoints.
 
 ## Historical checkpoint: challenge 62
 

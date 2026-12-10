@@ -1,58 +1,64 @@
-# Cryptopals 1–66: current closure ledger
+# Cryptopals 1–66: live closure ledger
 
-**Reconciled 2026-12-10.** This is the current status index for the mathematical, implementation, research and release ledgers. Older dated checkpoints in those files are evidence of progress, not competing current totals. A checked Lean theorem establishes exactly its displayed premises and conclusion; it does not by itself establish the Python/C# source correspondence, a physical randomness law, or a fresh combined release build.
+**Reconciled 2026-12-10.** This is the authoritative current status. Older dated checkpoints and hash-pinned JSON receipts record what had been checked *at their dates*; their former “next” labels do not define today's queue.
 
-## The count
+## What the counts mean
 
-| Scope | Current status | Meaning |
+| Measure | Current value | Boundary |
+| --- | ---: | --- |
+| Challenge results accepted in Lean | **63/66** | Challenges **1–46 and 49–65**, on each theorem's stated domain and source law. “Accepted” is a scoped mathematical/algorithmic result, not a proof of every Python/C# execution or physical random source. |
+| Challenge results open | **3/66** | **47, 48, 66**. None is deferred. 47 and 48 share F07, but each still needs its own accepted result. |
+| Contiguous accepted prefix | **1–46** | F07 is the first open gate in numerical order. |
+| Late-results dashboard | **6/7** | 60–65 are accepted on their stated domains; 66 is open. This is a subset of the 63, not an additional seven tasks. |
+| Ranked first-seven finish dashboard | **6/7** | F20, F19, F18, F15, F16 and F17 have checked scoped results; joint F07 (47–48) is open. This is a different dashboard from challenges 60–66. |
+| Full end-to-end release | **Open** | F07, F21 and F22–F28, including native source review and a fresh combined Lean build, are not jointly accepted. |
+
+The 57-row [challenge mathematics receipt](benchmarks/challenge-mathematics-1-66.json), [probability receipt](benchmarks/mathematical-probability-ledger.json) and [research reconciliation receipt](benchmarks/research-ledger-reconciliation.json) are **frozen historical snapshots through challenge 59**. They still correctly report 57 accepted and nine then-open rows. They must not be used as live 66-row status or silently edited, because their source hashes and receipt provenance belong to that checkpoint. The older [round allocation](benchmarks/mathematics-finish-rounds.json) and [work-unit register](benchmarks/pure-math-work-unit-status.json) are also dated planning artifacts, not live counts. The later scoped receipts account for 60–65. A new clean all-66 build has not yet been published.
+
+## Exact open challenge gates
+
+| ID | Already checked | Required before marking the challenge accepted |
 | --- | --- | --- |
-| Challenge mathematics and algorithmic source routes | **63 accepted on their stated domains; 3 open: 47, 48, 66** | The accepted rows are 1-46 and 49-65. The contiguous accepted prefix ends at 46. Some accepted rows are conditional or use a fixed source, as specified below. |
-| Late 60-66 dashboard | **6/7 checked; 66 open** | 60 is conditional; 61 and 62 use the current fixed-source routes. This is a subset of the 63-row count, not seven more unfinished rounds. |
-| Ranked first-seven finish queue | **6 checked; joint 47–48 gate open** | F20, F19, F18, F15, F16 and F17 are checked on their stated domains; F07 remains. This is a different seven-row dashboard from 60–66. |
-| End-to-end repository release | **Open** | Challenge-level source correspondence and the F22–F28 research, build and release gates below have not been accepted together. No current ledger proves unconditional, fixed-implementation, physical-source closure of all 66. |
+| **F07-A: 47–48 public input** | The early selected-factor *mathematical model* has a complete wrong-or-missing finite-source count `≤ 2^-128`; fixed-width arithmetic, terminal readout, nonunit cases and a public factor-selection lemma have component proofs. [Selected-model receipt](benchmarks/padding-public-early-selected-all48-proofs.json). | Prove and audit one executable public-input route whose selection and oracle observations equal the model on the admitted two-prime RSA domain. The model currently indexes a factor by the unknown true message. `lean/PaddingPublicSelectedRoute48.lean` is untracked work in progress, **not accepted evidence**. |
+| **F07-B: 47–48 practical finish** | An adaptive prefix has a finite fuel and a three-exponentiation terminal readout. Its exhaustive finite-source fallback supplies the `2^-128` model count. Counterexamples show that simple cardinality descent does not give a short controller bound. [Terminal receipt](benchmarks/padding-public-terminal-controller47-proofs.json). | Prove a usable **whole-route** query, bit-operation and retained-state cap, including no-answer/exhaustion/fallback, on the adopted input domain. Either prove a stronger reachable-state invariant for the actual selector or adopt and verify a different bounded selector. Transport the entire `≤ 2^-128` wrong-or-missing bound to that *same* practical route. The current exhaustive fallback is not a practical closure. |
+| **F07-C: 47–48 host correspondence** | Mathematical manual codec, modular arithmetic, and several source-shaped components are checked. | Match the final route to **both** Python and C# manual implementations: public inputs, oracle/service response, interval transition, factor selection, nonunit branch, terminal result, and all failure/work counters. Re-run paired native checks and exact-name/standard-axiom Lean audits. Do this after selecting the final practical route so the source map stays valid. |
+| **F21-A: 66 reached-history source** | Pair encoding, counted good events, 123-stage ideal-tree conditional `≤ 2^-128` result/work and a state-dependent theorem with a sampler `live` event are checked. The curve-specific 4097-to-1 cardinality component is checked. [Counted-source receipt](benchmarks/fault66-curve-counted-source-law-proofs.json). | Establish the probability law **at every actually reached adaptive history**, with prior-output dependence, sampler abort, transcript measurability and good-child inclusion. State any ideal-function/OS sampling premise explicitly. A fixed-frame or marginal count alone is insufficient; the checked cardinality theorem still takes the reached-history law as a premise. |
+| **F21-B: 66 actual route** | Separate signed/offline and fixed 32-bit routes have scoped proofs. | Show the Python/C# 125-bit observations, bounded loops, stopping rule and all terminal branches are covered by the reached-history Lean model; join the source law, complete wrong-or-missing event and finite work cap; then audit exact theorem names and axioms. A complete bounded 125-bit host run/receipt is still missing. |
 
-**“Accepted” is scoped mathematical acceptance, not an unconditional end-to-end certificate.** The 63 count does not erase the named assumptions or the release tasks. Conversely, F22–F28 are seven work categories, not seven additional failed challenge results.
+The F07 and F21 rows are **five acceptance tests for three open challenges**, not five additional challenge failures. The previous “15 rounds” are organizing categories, not 15 unproved whole results. [Detailed F07 history and counterexamples](MATHEMATICS_FINISH_ROUNDS.md#f07) · [66 work queue](MATH_60_66_PRIORITY.md).
 
-## Exactly which challenge results remain open
+## Accepted results that still have explicit assumptions or fixed scope
 
-| Challenge | What is already checked | Exact remaining acceptance gate |
-| --- | --- | --- |
-| **47–48 (F07, joint)** | Finite source and controller components, the early selected-factor all-residue wrong-or-missing bound `≤ 2^-128` under its stated product-source model, public readout and arithmetic cases. | Replace or bound the impractical exhaustive fallback with a **practical whole-route query/bit-work cap**. Join the model’s factor selection to the public service without indexing it by the unknown true value; establish the applicable source law; match both Python/C# manual controllers, observations, terminal cases and unblinding to the Lean route. The checked probability model alone does not close either challenge. [Detailed queue](MATHEMATICS_FINISH_ROUNDS.md). |
-| **66 (F21)** | The signed/offline and 32-bit routes have separate scoped proofs. For the 125-bit route, pair encoding, counted good events, 123-stage ideal-tree conditional `≤ 2^-128` event/work and the **state-dependent** adaptive theorem with an explicit sampler `live` event are checked. | Construct the counted-event source certificate at **every actually reached history** on the shared SHA/OS source, including sampler abort and transcript measurability; prove that the real Python/C# observations and bounded 125-bit runs are covered by that model and complete the source/work join. A fixed-frame theorem is insufficient for adaptive transcripts. The untracked `Fault66CurveCountedSourceLaw.lean` is development work, not a checked receipt. [Late-result queue](MATH_60_66_PRIORITY.md). |
-
-The three rows above are active, not deferred. In numerical order F07 comes first; in the late-result dashboard 66 is the sole unfinished row. Challenge 57's algorithmic source bridge was accepted on 2026-12-10 under its explicit full-service pair law; the final combined release remains open.
-
-**Latest 66 component:** The [curve counted-source certificate](benchmarks/fault66-curve-counted-source-law-proofs.json) now supplies the checked denominator positivity and 4097-to-1 count bound for each state-dependent frame. It still assumes the reached-history probability equality and good-child inclusion; the actual source law, host coverage and measurability join remain open. This does not change the three-open count.
-
-## Accepted results with explicit limits
-
-| Challenge(s) | Exact qualification | What would be a stronger, separate claim |
-| --- | --- | --- |
-| **56 (RC4)** | Lean proves calibration rejection **plus** wrong or absent cookie `≤ 3·2^-130 < 2^-128` under the named uniform-key population premise `H_RC4` and stated fresh-key sampling. Independent empirical validation has a separate false-certification bound; its joint theorem conditions on validation **passing** and excludes validation rejection. The cached sample is evidence, not a deductive proof of `H_RC4`. | An unconditional theorem for the exact RC4 z16/z32 population law, or an unconditional rejection-inclusive guarantee for the separate validation gate. Neither is an adopted challenge-release requirement. Do not describe this as proved impossible or compare its difficulty with P versus NP. [Exact event split](RC4_REMEDIATION.md). |
-| **57** | Complete Lean client and whole wrong-or-none bound <= 536114*2^-256 < 2^-128 under the stated full-service pair-collision law. The manual/reference Python and C# routes passed four complete paired cases, including zero and Q-1; 148 current source hashes are pinned. The algorithmic source map is accepted. | A theorem about fixed SHA-256/HMAC collision resistance or a literal interpreter/compiler proof; neither is part of the accepted conditional result. Final combined build and release checks remain. [Source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). |
-| **60** | Complete late mathematical result under explicit finite uniform KDF/MAC collision laws. | A theorem for the fixed deterministic SHA/HMAC implementation, plus native source correspondence and release checks. [Late-result queue](MATH_60_66_PRIORITY.md). |
-| **61** | Checked fixed-source result. | Generated-prime/fresh-source variant and its source law, if adopted; native and release checks remain. [Finish rounds](MATHEMATICS_FINISH_ROUNDS.md). |
-| **62** | Checked deterministic 20-signature fixture, total reducer and extractor; zero failure on that fixed route. | Fresh-dataset theorem and native variant, if adopted; native and release checks remain. [Finish rounds](MATHEMATICS_FINISH_ROUNDS.md). |
-| **59 / Schoof and SEA bonus** | Both original-input curve-order routes and substantial cost/probability mathematics have checked receipts on stated field, selector and randomness domains. | Complete F23 paper/complexity reconciliation, small-field original-route composite cases or adoption of the certified alternative, host entropy and native-source joins, as applicable to the final release. [Remaining gaps](REMAINING_GAPS.md). |
-
-These are **scope limitations**, not a hidden change to the 63 accepted mathematical rows. A fixed cryptographic function cannot simply be substituted for an ideal random function in a Lean probability theorem. Library/runtime/OS behavior also needs either an explicit trusted premise or a source-specific bridge.
-
-## Remaining cross-challenge and release work
-
-| Round | Current exit still required |
+| Challenge | Accepted claim and limit |
 | --- | --- |
-| **F15–F20** | Register the already checked late mathematical results in the ordered acceptance/release evidence; keep each fixed or conditional domain visible. |
-| **F21** | Accept challenge 66 only after its actual adaptive source/host certificate above is checked. |
-| **F22** | Finish precise primary-edition attribution and mathematical matching for unresolved paper/errata entries, reconcile all research/assumption ledgers. The 43 scoped papers and 256-clause local map are inventory evidence, not proof that every edition attribution is settled. |
-| **F23** | Complete Schoof/SEA complexity and original-route host/domain reconciliation, A6e.2 and final measured build forecast; distinguish proved bounds from signed/native and entropy premises. |
-| **F24** | Freeze the complete source/exact-name inventory and serial build registration; the 17,687-name candidate inventory is provisional. |
-| **F25** | Transport to a clean checkout and audit every premise, axiom and frozen preflight input. |
-| **F26** | Run and publish a fresh combined source/name/standard-axiom Lean 4.35.0-rc3 build. Historical receipts do not substitute for it. |
-| **F27** | Reproduce the release and isolate arithmetic/computational evidence from theorem claims. |
-| **F28** | Reconcile all final ledgers and hand off exact evidence. This document is a current-status reconciliation, **not** a completed F28 release receipt. |
+| **56 / RC4** | Under named, **unproved** uniform-key population moment hypothesis `H_RC4` and stated fresh-key sampling, Lean bounds calibration rejection plus wrong or absent cookie by `3·2^-130 < 2^-128`. A separate independent empirical test has a false-certification bound; its joint theorem conditions on test **passing** and does **not** bound test rejection. The cached sample supports `H_RC4` empirically but does not prove it. An unconditional RC4 population theorem is **optional research, not a current release blocker**. [Exact events](RC4_REMEDIATION.md). |
+| **57** | Whole wrong-or-none bound `≤ 536114·2^-256 < 2^-128` under the explicit full-service tag-pair law. The manual/reference Python and C# routes passed four paired cases, and 148 source pins are recorded. Fixed SHA/HMAC collision resistance is not a theorem. [Source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). |
+| **59 / Schoof and SEA bonus** | Both original-input curve-order routes have checked mathematical results and substantial finite cost bounds on their certified field/selector domains. Full paper/complexity attribution, original-route edge cases, host entropy and native-source release joins remain F23/final-audit work. [Counter scope](CURVE_COUNTER_COMPLEXITY_WORK.md). |
+| **60** | Complete conditional result under its explicit finite uniform KDF/MAC collision laws. This does not certify fixed SHA/HMAC or native source correspondence. [Whole-result receipt](benchmarks/twist60-whole-math-proofs.json). |
+| **61–62** | Accepted **fixed-source** routes. Challenge 62 checks the deterministic generated 20-signature fixture, total reducer and extractor with zero failure on that route. Fresh-source variants would be separate claims, not prerequisites for accepting these fixed routes. [Late queue](MATH_60_66_PRIORITY.md). |
 
-The 2 GiB Lean target is a preference. Some recorded jobs exceeded it; a memory exception is not a failed theorem, but the final build must report its actual cap and peak. [Round definitions](MATHEMATICS_FINISH_ROUNDS.md) and [release evidence](REMAINING_GAPS.md) retain the detailed subtask and receipt history.
+Other accepted rows also retain their displayed admission, ranking, oracle, entropy, or ideal-function premises in their exact receipts. No finite empirical sample proves a fixed deterministic cryptographic function has an ideal distribution. The release audit must preserve these assumptions rather than promote a conditional result to an unconditional one.
 
-## Evidence boundary for this reconciliation
+## Remaining cross-challenge and release gates
 
-This status is based on checked-name receipts, the fresh challenge-57 paired-route receipt and current ledgers, not a new clean all-66 build. Uncommitted/untracked work unrelated to the accepted challenge-57 source route is excluded from acceptance. To call the project fully closed, accept the three open challenge rows on their explicit source domains, finish remaining native/manual/reference route checks, complete F22-F28, and publish the fresh combined build with assumptions and any optional variants stated plainly.
+| Gate | Exact remaining deliverable |
+| --- | --- |
+| **F15–F20 receipts** | Register the already checked late scoped results in the ordered final acceptance evidence, preserving their fixed-source and conditional limits. These are release records, not six new theorem gaps. |
+| **F22 — papers and errata** | Resolve the named primary-edition gaps (including Naito English/ICISC and P18 raw editions), Wang/Naito `P20-T1`–`P20-T4`, and the challenge-text/mathematical matches listed in [the errata audit](ERRATA_EVIDENCE.md); reconcile the 43-paper/256-clause local map with the final challenge/source-law inventory. Inventory counts alone do not prove every citation. |
+| **F23 — curve-order scope and cost** | Reconcile Schoof/SEA original-route domains and A6e.2 complexity, any accepted small-field/composite edge route, host entropy, native counter/source mapping, and the final measured build forecast. Keep theorem-proved bounds separate from native and source premises. |
+| **F24 — inventory** | Freeze the complete source and exact-name inventory and serial build registration. The 17,687-name candidate inventory is provisional. |
+| **F25 — transport and premises** | Check a clean checkout, all admitted source-law/algorithmic premises, standard-axiom boundaries, and frozen preflight inputs. |
+| **F26 — combined Lean build** | Publish one fresh Lean **4.35.0-rc3** source/name/standard-axiom build of the adopted 1–66 routes. Historical component receipts do not substitute for it. Report actual memory caps and peak; 2 GiB is a preference, not a theorem gate. |
+| **F27 — native/reproduction audit** | Re-run adopted Python and C# manual/reference routes and check their source correspondence where not yet accepted. Reproduce pinned arithmetic/computational evidence separately from Lean claims. |
+| **F28 — final handoff** | Reconcile every live ledger, receipt, assumption and limitation against the combined build. This 2026-12-10 status update does **not** close F28. |
+
+## Easiest-first work order
+
+1. **F07-A:** audit and finish the public-input equality, then publish its exact-name/axiom receipt. It is a component, not challenge closure.
+2. **F21-A:** finish the reached-history finite-source certificate and spell out any ideal-source premise.
+3. **F21-B:** map 66's 125-bit host route to that certificate and accept 66 if the full event/work audit passes.
+4. **F07-B:** establish a practical bounded selector/finish and its full `2^-128` event. This is the largest known theorem/algorithm gap.
+5. **F07-C:** bind the final practical route to both hosts and accept 47 and 48 separately.
+6. **F22–F28:** close research, source and release gates in dependency order. Begin independent paper/inventory preparation whenever it does not depend on the final challenge route.
+
+The order is a **progress queue**, not a claim that the listed tasks have equal size. F07-B has no defensible short estimate until a practical route is established. Challenge 66 and F07 can use explicit model hypotheses where justified; the hypotheses must appear in the final theorem and release notes. The end-to-end project is **not yet closed**.

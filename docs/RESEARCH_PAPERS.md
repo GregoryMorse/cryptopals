@@ -1,16 +1,16 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-**Current scope/status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The 43-paper/256-clause local map and accepted scoped results do not settle every primary-edition attribution or turn RC4 population hypothesis into a theorem. F22 paper/errata reconciliation and F23 curve-counter complexity/domain work remain release gates. Dated research notes below preserve their original evidence and limits.
+**Current scope/status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) and [live machine ledger](LIVE_CLOSURE_LEDGER.json). The 43-paper/256-clause local map does not settle every primary-edition attribution or turn the RC4 population hypothesis into a theorem. F22 paper/errata reconciliation and F23 curve-counter complexity/domain work remain release gates. Dated research notes below preserve their original evidence and limits.
 
 ## Current ledger reconciliation
 
-The local ledgers agree on **43 accepted paper scopes** and **57 accepted challenge rows**. There are **9 open challenge rows** and challenge 47 is next in order. The open rows are 47, 48, 60, 61, 62, 63, 64, 65, 66. All nine are active. [Paper scope index](PAPER_SCOPE_ALL_43.md) · [Challenge ledger](benchmarks/challenge-mathematics-1-66.json) · [Open work](REMAINING_GAPS.md)
+**Live challenge status:** **63 scoped results accepted; 47, 48 and 66 open.** The 57-row [challenge receipt](benchmarks/challenge-mathematics-1-66.json), [probability receipt](benchmarks/mathematical-probability-ledger.json), and [research reconciliation receipt](benchmarks/research-ledger-reconciliation.json) are hash-pinned **historical** snapshots through challenge 59; their 57/9 totals must not be used as current totals. Later checked components cover 60–65 on their stated domains. [Paper scope index](PAPER_SCOPE_ALL_43.md) · [Open work](CURRENT_STATUS.md#exact-open-challenge-gates)
 
 - **Challenge 55.** The Wang and Naito ledger records 14 edition-specific dispositions, including four unresolved observations about layout or transcription. The deterministic completion theorem gives an empty whole failure event for every finite starting-block prefix. The historical paper probabilities keep their stated model premises. [MD4 errata](MD4_ERRATA.md)
 - **Challenge 56.** `H_RC4` remains an explicit premise, together with the stated sampling law. Under those premises the whole-cookie bound is `3 * 2^-130`, including calibration rejection, wrong output and no release. The retained empirical evidence supports the population premise. [Probability ledger](benchmarks/mathematical-probability-ledger.json)
 - **Challenge 59.** Both independent bonus counters, Schoof and SEA, have checked results and work bounds on the certified prime-field domain. The counter proof accounts for all finite sampler transcripts. The full challenge bound uses its separate conditional finite pair law for the derived tags. [Counter proof receipt](benchmarks/curve-count59-completion-proofs.json) · [Family proof receipt](benchmarks/curve-family59-math-proofs.json)
 
-The [reconciliation receipt](benchmarks/research-ledger-reconciliation.json) records the exact local ledgers and theorem names. The full 66-row acceptance and release remain open.
+The [historical reconciliation receipt](benchmarks/research-ledger-reconciliation.json) records its then-current local ledgers and theorem names. F22 still needs edition and mathematical-match reconciliation, and the full 66-row acceptance and release remain open.
 
 ## Historical first-24 mathematical disposition acceptance - 2026-11-16
 
@@ -239,7 +239,7 @@ budget. The [complete remaining plan](PURE_MATH_ROUNDS.md) includes their
 low confidence. No P41 paper acceptance is claimed. Earlier notices below
 are historical where superseded by this review.
 
-## Current mathematics scope and remaining plan - 2026-11-16
+## Historical mathematics scope and remaining plan - 2026-11-16
 
 **R10.4d.1 passes:** the [P37-P39 scope](GCM_PAPER_SCOPE_WORK.md) accepts
 21 result bundles, 801 distinct checked declarations and a 127-source

@@ -1,6 +1,6 @@
 # RC4 Challenge 56: remediation plan for the `2^-128` gate
 
-**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Challenge 56 is accepted under named `H_RC4`, with the precise conditional and passing-validation events below. The separate validation-rejection event is not in the unconditional joint bound.
+**Current status index, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted under named `H_RC4`, with the precise conditional and passing-validation events below. The separate validation-rejection event is not in the unconditional joint bound. An unconditional exact-population RC4 theorem is optional research, **not one of the three open challenge gates**; no claim is made that such a theorem is impossible.
 
 **Operational cache and source refinement, 2026-10-24.** The completed
 calibration and attack checkpoints/results are committed in

@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-10",
+  "authority": "docs/CURRENT_STATUS.md",
+  "status": "partial",
+  "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
+  "acceptedChallengeIds": [
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+    17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
+    33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46,
+    49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65
+  ],
+  "openChallengeIds": [47, 48, 66],
+  "deferredChallengeIds": [],
+  "acceptedCount": 63,
+  "openCount": 3,
+  "contiguousAcceptedPrefixEndsAt": 46,
+  "acceptedWithNamedLimits": {
+    "56": "H_RC4 population-moment and fresh-key sampling hypotheses; independent validation rejection excluded from separate joint theorem",
+    "57": "Full-service derived-tag pair law; fixed SHA/HMAC not proved",
+    "59": "Certified curve/selector domains; F23 complexity and native/source release joins open",
+    "60": "Finite uniform KDF/MAC collision laws; fixed SHA/HMAC not proved",
+    "61": "Fixed-source adopted route",
+    "62": "Deterministic generated 20-signature fixture"
+  },
+  "openAcceptanceGates": [
+    {"id": "F07-A", "challenges": [47, 48], "exit": "Audited public-input factor selection and oracle correspondence with the selected-factor mathematical model"},
+    {"id": "F07-B", "challenges": [47, 48], "exit": "Practical whole-route query/bit-work/state cap and total wrong-or-missing probability at most 2^-128 on that same route"},
+    {"id": "F07-C", "challenges": [47, 48], "exit": "Final manual Python and C# source/observation/terminal/work correspondence and paired checks"},
+    {"id": "F21-A", "challenges": [66], "exit": "Reached-history adaptive source law, sampler abort, measurability and good-child inclusion with explicit source premises"},
+    {"id": "F21-B", "challenges": [66], "exit": "Bounded 125-bit Python/C# host inclusion, full result/work join and exact Lean audit"},
+    {"id": "F22", "challenges": [], "exit": "Primary-edition, paper/errata and assumption reconciliation"},
+    {"id": "F23", "challenges": [59], "exit": "Schoof/SEA scope, complexity, host entropy and original-route reconciliation"},
+    {"id": "F24", "challenges": [], "exit": "Frozen source/exact-name inventory and build registration"},
+    {"id": "F25", "challenges": [], "exit": "Clean-checkout transport and premise/axiom audit"},
+    {"id": "F26", "challenges": [], "exit": "Fresh combined Lean 4.35.0-rc3 build and standard-axiom audit"},
+    {"id": "F27", "challenges": [], "exit": "Adopted Python/C# route and reproducibility audit"},
+    {"id": "F28", "challenges": [], "exit": "Final ledgers, evidence and assumption handoff"}
+  ],
+  "additionalReleaseRegistration": "F15–F20 already have scoped mathematical results; register their ordered final acceptance receipts without reopening those challenge results",
+  "optionalResearchNotReleaseGate": [
+    "Unconditional exact RC4 z16/z32 uniform-key population theorem",
+    "Fresh-source variants of the adopted fixed-source 61 and 62 results"
+  ],
+  "frozenHistoricalReceipts": [
+    "docs/benchmarks/challenge-mathematics-1-66.json",
+    "docs/benchmarks/mathematical-probability-ledger.json",
+    "docs/benchmarks/research-ledger-reconciliation.json"
+  ],
+  "historicalPlanningArtifacts": [
+    "docs/benchmarks/mathematics-finish-rounds.json",
+    "docs/benchmarks/pure-math-work-unit-status.json"
+  ],
+  "freshCombinedAll66BuildPublished": false,
+  "fullEndToEndGoalComplete": false
+}

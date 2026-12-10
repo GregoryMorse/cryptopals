@@ -1,6 +1,6 @@
 # Complete remaining mathematics: agent execution instructions
 
-**Live execution target, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). Three challenge rows remain open: joint F07 (47-48) and 66 adaptive source/host certificate. Challenge 57 source correspondence is accepted under the explicit full-service pair law. The late 60-66 dashboard is 6/7 on stated domains. F22-F28 remain. Old current-component instructions below are historical checkpoints.
+**Live execution target, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain open: joint F07 (47–48) and 66's adaptive source/host certificate. Challenge 57 is accepted under its explicit full-service pair law. The 60–66 dashboard is 6/7 on stated domains. F22–F28 remain. The numerical plan counts below are a historical allocation, not an estimate of today's remaining work.
 
 This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).
 The [round plan](PURE_MATH_ROUNDS.md) defines the acceptance register; the
@@ -11,19 +11,18 @@ not authorize native protocol/oracle work or new population-law research.
 
 Use existing local mathematical definitions and pinned receipts. Do not download papers or start external research in the challenge rounds. Prove finite algebra, counting, probability and source-shaped arithmetic statements. Keep protocol and host runtime work in the separate audit.
 
-**7 acceptance rounds / 20 pending units / 60 ordered actions.**
-**Included proof repairs: 1 internal rounds / 3 additional detailed actions.**
-**Start at R10.4e.2/D1.** Finish each unit before its successor.
+**Historical allocation:** 7 acceptance rounds / 20 pending units / 60 ordered actions, plus one internal repair and three actions, described the former queue. **Current work:** F07-A/B/C, F21-A/B and F22–F28. Use [the exact live gates](CURRENT_STATUS.md#exact-open-challenge-gates) for acceptance; do not treat the old round count as 20 tasks still open.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
-The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) expand the
-remaining challenge work into 15 ordered execution rounds inside these
-seven acceptance gates. Every challenge 55-66 has a dedicated round.
-Next substantive round: F07. Checked components retain their own receipts.
+The [substantive finish rounds](MATHEMATICS_FINISH_ROUNDS.md) historically expanded
+the then-remaining challenge work into 15 execution categories. Their checked
+components retain their receipts. For today's exact task count and order, use
+the live ledger's F07-A/B/C, F21-A/B and F22–F28 gates.
 
-Use the numbered [remaining-work board](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance)
-for the 22 full-result exits and its four explicit mathematical route-risk cards.
+The numbered [historical remaining-work board](MATHEMATICS_FINISH_ROUNDS.md#remaining-work-at-a-glance)
+records the earlier 22-result allocation and route-risk cards; it is not the
+current 3-open count.
 The 67 pending theorem/release obligations are internal checkpoints, not extra rounds.
 A conditional reuse allowance is not a forecast for an unresolved theorem.
 
@@ -150,7 +149,7 @@ assumes reuse elsewhere. Further unregistered mathematics and build waits are ex
 Do not report it as a completion deadline. Required new mathematics gets
 a named, quantified repair at its current gate; accepted work stays accepted.
 
-## Current component and next action
+## Historical component and next action
 
 The current work unit is **R10.4e.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
