@@ -1,6 +1,6 @@
 # RC4 Challenge 56: remediation plan for the `2^-128` gate
 
-**Current status index, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted under named `H_RC4`, with the precise conditional and passing-validation events below. The separate validation-rejection event is not in the unconditional joint bound. An unconditional exact-population RC4 theorem is optional research, **not one of the three open challenge gates**; no claim is made that such a theorem is impossible.
+**Current status index, 2026-12-11:** [Exact closure standards and 11-gate table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted under named, **unproved** `H_RC4` and the stated fresh-key law. The passing-validation joint theorem does not bound validation rejection unconditionally; the cached empirical result supports but does not prove `H_RC4`. An unconditional exact-population RC4 theorem is optional under the adopted scope, **not one of the three open challenge results**. If required as a stronger standard, 56 reopens. No impossibility or P-versus-NP comparison is established.
 
 **Operational cache and source refinement, 2026-10-24.** The completed
 calibration and attack checkpoints/results are committed in

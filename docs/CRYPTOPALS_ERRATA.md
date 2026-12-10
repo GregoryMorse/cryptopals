@@ -1,5 +1,7 @@
 # Cryptopals challenge-text errata and clarifications
 
+**Live F22 status, 2026-12-11:** [Exact remaining research gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This ledger records candidate challenge-text corrections and checked local mathematics; it is **not** final primary-edition verification. The nine substantive entries and additional prose/numbering notes still need the exact public-edition and theorem-domain matching identified in [the evidence audit](ERRATA_EVIDENCE.md). F22 remains open.
+
 This ledger is separate from [`MD4_ERRATA.md`](MD4_ERRATA.md), which records
 errors in the Wang and Naito papers.  An entry here concerns the Cryptopals
 challenge text itself.  Substantive errors are separated from harmless prose

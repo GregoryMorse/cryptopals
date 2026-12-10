@@ -1,5 +1,7 @@
 # Original-entry complexity of Schoof and SEA
 
+**Live F23 status, 2026-12-11:** [Exact remaining curve-order gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The finite and asymptotic bounds below are checked on their displayed certified domains. F23 still needs the supported A6e.2 paper/domain join, edge-input disposition, host entropy and native-counter correspondence, plus the deduplicated final-build forecast. Challenge 59's scoped result is accepted; this project-wide gate is open.
+
 F23-T1 uses the checked arithmetic-cost theorems for the original signed-input computations. The two source verifiers passed for 28 Schoof and 24 SEA exact names. The quantities bounded below are the sum of each report’s work and retained-state charges. [Schoof source receipt](benchmarks/schoof-complexity-source-checkpoint.json) · [SEA source receipt](benchmarks/sea-complexity-source-checkpoint.json)
 
 ## Finite work on the original inputs

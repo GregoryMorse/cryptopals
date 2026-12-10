@@ -1,6 +1,6 @@
 # Local errata evidence
 
-**Current status, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). This is local evidence for the research audit, not a declaration that F22 is complete. Primary-edition attributions and exact mathematical matches identified below remain to be reconciled.
+**Current status, 2026-12-11:** [Exact open F22 gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This is local evidence, not F22 acceptance. Naito English/ICISC and P18 raw editions, `P20-T1`–`P20-T4`, and the challenge-text mathematical/public-edition matches identified below remain to be reconciled. The 43-paper/256-clause inventory is not a substitute for those checks.
 
 The edition checks and mathematical evidence below use the local research record. The [reconciliation receipt](benchmarks/errata-evidence-reconciliation.json) pins the editions, disposition records, and exact Lean declarations used here.
 
