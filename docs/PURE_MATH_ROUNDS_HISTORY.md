@@ -1,6 +1,6 @@
 # Completed mathematics rounds: planning history
 
-**Current status index, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This file is historical planning evidence, not the live queue. The live count is 63 scoped accepted results, with 47, 48 and 66 open; four challenge-result tests and seven release gates remain.
+**Live status index, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This file is historical planning evidence, not the live queue. **63 scoped results accepted; 47, 48 and 66 open; four challenge-result gates and seven wider gates remain.** F22, F23 and F27 contain substantive work.
 
 ## Remaining-work review after the source-derived compression checkpoint - 2026-11-14
 

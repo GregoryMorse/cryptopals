@@ -1,10 +1,6 @@
 ## Active mathematical work for challenges 47 and 48
 
-**F21-B conditional host result:** [The indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now gives the modeled 125-bit `≤ 2^-128` event with concrete indexed point list and trace. The raw-table join is checked; full Python/C# online host inclusion and F21-A source-law closure remain open.
-
-**F21-A observed-state component:** [The good-prefix proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) is checked. F21-A still needs the actual reached-history source certificate and set-level event wiring. The active count is unchanged.
-
-**Current queue, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). [F07-A's public-input callback join](benchmarks/padding-public-selected-route48-proofs.json) is checked; F07-B/C remain for 47–48 and F21-A/B for 66. Challenge 57 is accepted under its explicit full-service pair law. The easiest-first work order and release gates F22–F28 are in the live ledger. Everything below this banner is historical.
+**Live queue, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-A is checked; F07-B/C remain for 47–48 and F21-A/B for 66. F22–F28 include substantive paper, curve-order and native-route work as well as release validation. The next small deterministic component is F21-B's sequential raw-stream coupling, followed by the adaptive source and host joins. Everything below this banner is a historical mathematical plan.
 
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 

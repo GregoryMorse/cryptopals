@@ -1,6 +1,6 @@
 ## Active mathematical work
 
-**Latest F21-B mathematical transfer, 2026-12-10:** [The synthetic-abort receipt](benchmarks/fault66-synthetic-abort-transfer-proofs.json) proves the conditional indexed ?2^-128 bad-event bound transfers to any actual result agreeing on clean reserved tables; exact native/synthetic abort-event equality is unnecessary. Actual Python/C# clean-run coupling and F21-A reached-history source law remain open. Live totals remain **63/66 accepted, 47/48/66 open, four challenge gates and seven release gates**.
+**Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open, with no deferrals.** Four challenge-result gates (F07-B/C and F21-A/B) and seven wider gates (F22–F28) remain. F22, F23 and F27 contain substantive paper, curve-order and native-route work. The dated component notes immediately below are evidence chronology; the exact work queue is the live ledger.
 
 **Modeled F21-B whole-loop receipt, 2026-12-10:** [The indexed 123-stage cost proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-missing-stage semantics, exact result agreement and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Python/C# source/counter/terminal and sampler-abort mapping and F21-A reached-history source law remain open. Live totals are **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
 

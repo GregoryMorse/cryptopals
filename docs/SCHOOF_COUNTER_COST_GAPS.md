@@ -1,6 +1,8 @@
 # Remaining curve-counter cost mathematics
 
-## Current construction/work mathematics checkpoint - 2026-11-15
+**Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 59 has accepted scoped Schoof and SEA mathematical results on certified domains. **F23 remains open** for original-route domain, complexity/A6e.2, host entropy and native-source reconciliation. The unrelated November construction/work and “next” notices below are historical and do not define F23's current queue.
+
+## Historical construction/work mathematics checkpoint - 2026-11-15
 
 The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
 [checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)

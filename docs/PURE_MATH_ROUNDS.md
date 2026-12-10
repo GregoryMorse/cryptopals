@@ -1,12 +1,6 @@
 ## Current mathematical queue
 
-**Latest F21-B transfer:** [The checked synthetic-abort theorem](benchmarks/fault66-synthetic-abort-transfer-proofs.json) transfers the conditional indexed ?2^-128 bad-event bound under clean-run agreement without exact native/synthetic abort equality. Actual Python/C# clean-run coupling and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
-
-**F21-B conditional host result:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) gives the modeled 125-bit `≤ 2^-128` event after discharging recorded-path and point-list premises. Full native host inclusion and F21-A source-law closure remain open.
-
-**F21-A observed-state component:** [The checked implication](benchmarks/fault66-observed-state-good-prefix-proofs.json) supplies successful-child prefix membership when a counted good source pair occurs at a strict reached prefix of the constructed trace. Adaptive source identification and set-level event wiring remain open; no challenge was newly accepted.
-
-**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The active unaccepted challenge rows are 47, 48 and 66; none is deferred. F07-A's public-input callback join is checked; their remaining subgates are F07-B/C and F21-A/B. Challenge 57 has a fresh host correspondence receipt under its full-service pair law; challenge 62 is checked on its deterministic fixed-source route. F22–F28 remain release gates. The old active-challenge-62 and dated “current” headings below are history.
+**Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open, with no deferrals.** F07-B/C and F21-A/B are the four challenge-result gates. F22–F28 remain open and include paper, curve-order, native-source and build work. The [checked 66 one-sided transfer](benchmarks/fault66-synthetic-abort-transfer-proofs.json) is conditional on clean-run agreement and does not accept 66. All dated “current,” “next” and “deferred” labels below are historical checkpoints.
 
 All prior challenge deferrals have been withdrawn. The live late-result queue has 60–65 accepted on their stated domains and **66 open**; F07 for challenges 47 and 48 remains the first numeric-order gap. Use existing local theorem sources and pinned receipts. Complete finite algebra, counting and probability proofs using the stated source hypotheses. The checkpoint paragraphs below retain their original dates and conclusions and do not update this queue.
 

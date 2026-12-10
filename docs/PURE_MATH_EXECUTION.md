@@ -1,6 +1,6 @@
 # Complete remaining mathematics: agent execution instructions
 
-**Live execution target, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain open: joint F07 (47–48) and 66's adaptive source/host certificate. F07-A's public-input callback join is checked; F07-B/C and F21-A/B remain. Challenge 57 is accepted under its explicit full-service pair law. The 60–66 dashboard is 6/7 on stated domains. F22–F28 remain. The numerical plan counts below are a historical allocation.
+**Live execution target, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-B/C and F21-A/B are the four challenge-result gates; F22–F28 are seven further gates, including substantive paper, curve-order and native-route work. This file is the older mathematics-lane plan; its restrictions on native work and its numerical round allocations do **not** redefine the full end-to-end project scope. Use the live ledger for current acceptance.
 
 This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).
 The [round plan](PURE_MATH_ROUNDS.md) defines the acceptance register; the

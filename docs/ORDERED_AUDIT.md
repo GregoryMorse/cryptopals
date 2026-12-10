@@ -1,6 +1,6 @@
 # Ordered challenge audit
 
-**Current disposition, 2026-12-10:** Use the [closure ledger](CURRENT_STATUS.md) for the full remaining list. The open numeric rows are 47-48, then 66; none is deferred. Challenge 57 has a checked source map and paired host route under its conditional full-service pair law. Challenge 56 retains explicit `H_RC4` and its event split. The old next-parent-gate-57 pointer below is historical. F22-F28 still gate the combined release.
+**Live disposition, 2026-12-10:** Use the [exact closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) for the full remaining list. **63 scoped results accepted; 47, 48 and 66 open, none deferred.** F07-B/C and F21-A/B are the four result gates; F22–F28 remain cross-challenge gates. Challenge 56 retains explicit unproved `H_RC4` and its event split. The older next-parent-gate-57 pointer below is historical.
 
 **Historical execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
 the historical `Next: Challenge 55` pointer and the old sampler-probability

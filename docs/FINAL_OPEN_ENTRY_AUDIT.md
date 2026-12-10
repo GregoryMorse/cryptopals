@@ -1,6 +1,8 @@
 # Open challenge acceptance audit
 
-**Status correction, 2026-12-10:** This is the historical nine-open baseline, not the current audit. The [current closure ledger](CURRENT_STATUS.md) counts 63 scoped mathematical/algorithmic rows accepted and three challenge rows open: 47, 48 and 66. Challenge 57 has since gained a fresh paired host-route receipt and [source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). The table below records earlier component obligations for 60-65. Native and F22-F28 release obligations remain separate.
+**Status correction, 2026-12-10:** This is a **historical nine-open baseline**, not a current audit. The [exact closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) count 63 scoped Lean results accepted and 47, 48 and 66 open, with F07-B/C, F21-A/B and F22–F28 still required. Challenge 57 later gained a paired host-route [source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). The old obligations for 60–65 below are preserved as checkpoint evidence, not live open rows.
+
+## Historical nine-open baseline
 
 This historical audit checked the then-current mathematical acceptance contracts and recorded
 evidence for the nine open challenges. It records the Python, C# and Lean file

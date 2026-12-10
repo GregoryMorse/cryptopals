@@ -1,10 +1,6 @@
 # End-to-end proof status
 
-**Latest 66 mathematical transfer:** [The synthetic-abort proof](benchmarks/fault66-synthetic-abort-transfer-proofs.json) gives a conditional ?2^-128 bound for an abstract actual result under clean-run agreement with the indexed on-demand model, despite possible synthetic failures at unvisited slots. Python/C# clean-run coupling and F21-A source law remain open. **63/66 accepted; 47, 48, 66 open.**
-
-**Latest 66 component:** [The conditional indexed modeled result](benchmarks/fault66-indexed-modeled-host-result-proofs.json) checks the 125-bit `≤ 2^-128` event with concrete indexed point list and trace. The [raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) and [observed-state good-prefix proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) are checked. Reached-history source law, set-level event wiring and full native host inclusion remain open, so 66 remains open.
-
-**Current status, 2026-12-10:** The [closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede older accepted-row totals and current-checkpoint headings below. There are **63 scoped accepted results**, **three open challenges (47, 48, 66)**, **four open result tests (F07-B/C, F21-A/B)** and **seven open research/release gates (F22–F28)**. F07-A's public-input callback join is checked. Challenge 57 source correspondence is accepted under an explicit full-service pair law. Native/source assumptions remain explicit. The first-24 checkpoint and all later dated “next” labels below are historical.
+**Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open.** The four challenge-result gates are F07-B/C and F21-A/B; seven further gates F22–F28 cover paper, curve-order, source, build and native audits. A conditional 66 modeled theorem and one-sided actual-result transfer are [checked components](benchmarks/fault66-synthetic-abort-transfer-proofs.json), not Python/C# clean-run correspondence or 66 acceptance. The dated checkpoints below are historical.
 
 ## Historical first-24 mathematical disposition acceptance - 2026-11-16
 

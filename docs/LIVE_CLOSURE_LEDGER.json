@@ -16,6 +16,22 @@
   "openChallengeAcceptanceGateCount": 4,
   "openCrossChallengeReleaseGateCount": 7,
   "openGateCount": 11,
+  "substantiveOpenGateIds": ["F21-B", "F21-A", "F07-B", "F07-C", "F22", "F23", "F27"],
+  "registrationAndPublicationGateIds": ["F24", "F25", "F26", "F28"],
+  "historicalFirstSevenRounds": {
+    "checked": ["F20", "F19", "F18", "F15", "F16", "F17"],
+    "open": ["F07"],
+    "note": "Six scoped results checked and joint F07 open. F21 is an additional substantive round. This historical seven is not the seven F22-F28 release gates."
+  },
+  "nearTermWorkOrder": [
+    {"step": 1, "gate": "F21-B", "component": "Sequential native raw draws versus lazily visited indexed tables; deterministic clean-run mapping", "status": "open"},
+    {"step": 2, "gate": "F21-A", "component": "Counted-event set inclusion and adaptive reached-history source fibers under explicit ideal-source premises", "status": "open"},
+    {"step": 3, "gate": "F21-B", "component": "Both complete 125-bit host loops, observations, terminal branch and counters; combine with F21-A to accept 66", "status": "open"},
+    {"step": 4, "gate": "F07-B", "component": "Practical 47-48 route with whole-route work cap and the same route's <=2^-128 wrong-or-missing bound", "status": "open"},
+    {"step": 5, "gate": "F07-C", "component": "Both native host correspondences for the selected practical route; accept 47 and 48 separately", "status": "open"},
+    {"step": 6, "gates": ["F22", "F23"], "component": "Paper/errata attribution and Schoof/SEA original-route scope and complexity; independent parts can start earlier", "status": "open"},
+    {"step": 7, "gates": ["F24", "F25", "F26", "F27", "F28"], "component": "Frozen inventory, clean checkout/premise audit, fresh combined build, native reproduction and final reconciliation", "status": "open"}
+  ],
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {
     "56": "H_RC4 population-moment and fresh-key sampling hypotheses; independent validation rejection excluded from separate joint theorem",
@@ -52,7 +68,7 @@
     {"id": "F27", "challenges": [], "exit": "Adopted Python/C# route and reproducibility audit"},
     {"id": "F28", "challenges": [], "exit": "Final ledgers, evidence and assumption handoff"}
   ],
-  "additionalReleaseRegistration": "F15–F20 already have scoped mathematical results; register their ordered final acceptance receipts without reopening those challenge results",
+  "additionalReleaseRegistration": "F15–F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
   "optionalResearchNotReleaseGate": [
     "Unconditional exact RC4 z16/z32 uniform-key population theorem",
     "Fresh-source variants of the adopted fixed-source 61 and 62 results"
@@ -67,6 +83,6 @@
     "docs/benchmarks/pure-math-work-unit-status.json"
   ],
   "freshCombinedAll66BuildPublished": false,
-  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established.",
+  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/native work; F24-F26 and F28 register or verify claims. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
   "fullEndToEndGoalComplete": false
 }

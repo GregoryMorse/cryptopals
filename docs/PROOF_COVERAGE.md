@@ -1,8 +1,8 @@
 # Lean proof coverage
 
-**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). The November construction/work checkpoint and its next pointer below are historical. The current count is 63 scoped mathematical/algorithmic rows accepted and three open (47, 48, 66); F24-F27 still require the frozen inventory and fresh combined release build.
+**Live status, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open.** F24–F27 still require inventory, preflight, a fresh combined Lean 4.35.0-rc3 build and native-source reproduction. The November construction/work checkpoint and its “next” pointer below are historical.
 
-## Current construction/work mathematics checkpoint - 2026-11-15
+## Historical construction/work mathematics checkpoint - 2026-11-15
 
 The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and
 [checked receipt](benchmarks/collision-construction-work-source-checkpoint.json)

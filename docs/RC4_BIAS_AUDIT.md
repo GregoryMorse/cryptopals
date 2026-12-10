@@ -1,6 +1,6 @@
 # Challenge 56: bias and estimator audit
 
-**Current status index, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). Challenge 56 is scoped mathematical acceptance under `H_RC4`; this paper/bias audit is local evidence, not an unconditional population theorem.
+**Live status index, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted on the stated sampling model under unproved `H_RC4`. Its complete conditional recovery event includes calibration rejection, wrong recovery and no result. The separate empirical false-certification bound concerns validation **passing** and does not prove `H_RC4` or bound validation rejection. An unconditional population theorem is optional under the adopted scope. [Exact event split](RC4_REMEDIATION.md).
 
 Current mathematical scope acceptance, 2026-11-15: the
 [four-paper map](RC4_PAPER_SCOPE_WORK.md) and
