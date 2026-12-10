@@ -47818,3 +47818,12 @@ name = "Fault66IndexedConstructedJoin"
 
 [[lean_lib]]
 name = "AuditFault66IndexedConstructedJoin"
+
+[[lean_lib]]
+name = "Fault66IndexedHostPremises"
+
+[[lean_lib]]
+name = "Fault66IndexedModeledHostResult"
+
+[[lean_lib]]
+name = "AuditFault66IndexedModeledHostResult"

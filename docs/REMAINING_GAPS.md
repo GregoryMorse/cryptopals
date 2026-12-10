@@ -1,5 +1,7 @@
 ## Active mathematical work
 
+**Conditional indexed host result:** [The checked F21-B theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now supplies the full 125-bit modeled wrong-or-missing bound with the indexed trace and point list; recorded realization and terminal prefix are discharged. The actual adaptive source law and Python/C# online-loop/observation/terminal correspondence remain open. No challenge or gate count changed.
+
 **Indexed raw-trace refinement:** [The checked F21-B receipt](benchmarks/fault66-indexed-raw-trace-proofs.json) now joins stage/candidate raw tables to the constructed and sampled traces, exact accepted scalar and recorded realization. The Python/C# controlled bounded-sampler fixture passes. Full host observation/terminal inclusion and the F21-A adaptive source law remain open; the challenge and gate counts below are unchanged.
 
 **Observed-state child refinement:** [The checked pointwise Lean receipt](benchmarks/fault66-observed-state-good-prefix-proofs.json) connects a counted good pair to the actual observed-state constructed trace. F21-A still needs an efficient set-level interface for this implication and the actual reached-history source certificate; F21-B still needs the 125-bit Python/C# join. The 63/66 and 11-gate counts below are unchanged.

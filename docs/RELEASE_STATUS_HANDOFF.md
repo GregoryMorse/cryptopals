@@ -1,6 +1,6 @@
 # Cryptopals 1–66: release status and handoff
 
-**F21-B indexed trace, 2026-12-10:** [The checked raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) proves the bounded stage/candidate slot, accepted scalar, constructed/sampled trace equality and recorded realization. A paired controlled Python/C# sampler fixture passes. Full native observation/terminal inclusion and the F21-A source law remain open; the challenge and release counts do not change.
+**F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing bound, with recorded path, point list and terminal prefix discharged. The [raw-table trace join](benchmarks/fault66-indexed-raw-trace-proofs.json) and paired controlled Python/C# sampler fixture are checked. Actual source law and native observation/terminal inclusion remain open; challenge and release counts do not change.
 
 **Latest F21-A component, 2026-12-10:** [The observed-state proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) carries a counted good pair into the successful child of the constructed trace for a run with that prior state. The earlier [exact-index proof](benchmarks/fault66-constructed-good-child-proofs.json) supplies its deterministic base. Adaptive reached-history source identification, set-level event wiring, 125-bit Python/C# inclusion, and the final all-66 build remain open. No result or release gate changed status.
 

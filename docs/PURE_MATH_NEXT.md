@@ -1,6 +1,6 @@
 ## Active mathematical work for challenges 47 and 48
 
-**F21-B indexed trace:** [The checked raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) maps every bounded stage/candidate slot to its sampled scalar and proves constructed/sampled trace equality with recorded realization. Full Python/C# host inclusion and F21-A source-law closure remain open.
+**F21-B conditional host result:** [The indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now gives the modeled 125-bit `≤ 2^-128` event with concrete indexed point list and trace. The raw-table join is checked; full Python/C# online host inclusion and F21-A source-law closure remain open.
 
 **F21-A observed-state component:** [The good-prefix proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) is checked. F21-A still needs the actual reached-history source certificate and set-level event wiring. The active count is unchanged.
 

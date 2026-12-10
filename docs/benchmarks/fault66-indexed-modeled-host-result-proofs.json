@@ -1,0 +1,39 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_conditional_modeled_result_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedHostPremises",
+    "Fault66IndexedModeledHostResult",
+    "AuditFault66IndexedModeledHostResult"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedHostPremises.indexed_points_at_stage",
+    "Cryptopals.Fault66IndexedHostPremises.indexed_trace_realized",
+    "Cryptopals.Fault66IndexedHostPremises.indexed_trace_terminal",
+    "Cryptopals.Fault66IndexedModeledHostResult.indexed_modeled_host_failure_at_most_target"
+  ],
+  "auditResult": "all four names depend only on propext, Classical.choice and Quot.sound",
+  "checkedClaim": "For the complete 125-bit indexed sampled trace and its exact pathPoints list, the modeledHostResult wrong-or-missing probability is at most 2^-128 under the theorem's explicit weighted reached-prefix law, raw-table law, sampler-event equality, frame/bit and public-point premises. The recorded realization, point-list equality and terminal-prefix premises of the prior generic host theorem are proved here, not assumed.",
+  "sourceSha256": {
+    "lean/Fault66IndexedHostPremises.lean": "f6efd0cbbc59aaa3cfce492c2dc1867cc0cf6b18195c8da82dfbafe6e89b148b",
+    "lean/Fault66IndexedModeledHostResult.lean": "272d6767655058af5af45cbe1579ba696151c6a92e608eef805808fc4b11e503",
+    "lean/AuditFault66IndexedModeledHostResult.lean": "d914267dd48fc5d5467fc4e3736cde696d1b4ab91dd2cf3adcc1341885660737",
+    "lean/Fault66IndexedRawTrace.lean": "fdc1c282753eb9d1a61601288d941866437577f2329ec1b5cbbae8e100617d00",
+    "lean/Fault66IndexedConstructedJoin.lean": "cf968b9f0db39ac2afd3109d46e9b9dd89066538c2d380355810adff07f1353f",
+    "lean/lakefile.toml": "7bd644e5278103f2b7ca0292d8af292ef23d8cb2086d805e45f93c9bbde2735f"
+  },
+  "memoryNote": "The command passed with Lean -M 2048, but a process snapshot during the indexed host-premises source check showed about 4.7 GB private bytes. The -M setting is not a measured operating-system peak-memory cap; this module needs build-memory optimization before claiming a 2 GiB physical cap.",
+  "remaining": [
+    "Derive the weighted reached-prefix law for this indexed trace from the adaptive counted-source certificate, with sampler abort and complete source-law premises explicit.",
+    "Prove the Python and C# online 125-bit loops, source draws, candidate points, observations, early stopping and all terminal branches correspond to this modeledHostResult rather than just the controlled small fixture.",
+    "Join the actual route, work bound and full failure event, then perform a clean combined all-66 Lean build and native release audit."
+  ],
+  "limitations": [
+    "The statement is conditional on ideal-source and frame/public-input premises; it does not prove fixed SHA or OS randomness.",
+    "Component checks reused imported artifacts; this is not a clean combined all-66 build.",
+    "Challenge 66 and F21-A/B remain open."
+  ]
+}

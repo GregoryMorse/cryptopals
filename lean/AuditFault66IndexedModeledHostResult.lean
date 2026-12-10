@@ -1,0 +1,6 @@
+import Fault66IndexedModeledHostResult
+
+#print axioms Cryptopals.Fault66IndexedHostPremises.indexed_points_at_stage
+#print axioms Cryptopals.Fault66IndexedHostPremises.indexed_trace_realized
+#print axioms Cryptopals.Fault66IndexedHostPremises.indexed_trace_terminal
+#print axioms Cryptopals.Fault66IndexedModeledHostResult.indexed_modeled_host_failure_at_most_target

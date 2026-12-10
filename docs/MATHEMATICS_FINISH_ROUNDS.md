@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-**F21-B indexed trace, 2026-12-10:** [The checked raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) maps every bounded stage/candidate slot to its sampled scalar and proves constructed/sampled trace equality with recorded realization. The full Python/C# 125-bit observation, early-stop and terminal mapping remains open, alongside F21-A's source law.
+**F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing event with exact indexed trace and point list. Full Python/C# observation, early-stop and terminal mapping remains open, alongside F21-A's source law.
 
 **Latest F21-A component, 2026-12-10:** [The observed-state proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) checks the pointwise link from a counted good pair to successful-child prefix membership in the constructed trace. F21-A still needs actual reached-history source identification and set-level wiring; F21-B needs the 125-bit Python/C# route join. F07-B/C and F22–F28 remain unchanged.
 
