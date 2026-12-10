@@ -1,8 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-**Latest F21-B modeled work result, 2026-12-10:** [The scan-cost receipt](benchmarks/fault66-indexed-scan-cost-proofs.json) proves the executable first-success model's candidate count equals the consumed prefix, oracle queries are no greater, and 123 stages cost at most 52,899,840 candidates. The actual Python/C# counter and terminal join and F21-A source law remain open. **63/66 challenge results remain accepted; 47, 48, 66 are open.**
-
-**Latest F21-B component, 2026-12-10:** [The on-demand indexed receipt](benchmarks/fault66-indexed-lazy-host-result-proofs.json) checks the canonical first-success modeled scanner, exact complete-tape result agreement, a ≤430,080 candidate cap per stage, and the same conditional `≤ 2^-128` whole-result bound. The remaining F21-B step is actual Python/C# online-loop, terminal and work correspondence; F21-A retains adaptive reached-history source-law and counted-event inclusion. The 15 round headings are historical tracking groups. Live status is **63/66 accepted; 47, 48, 66 open; F07-B/C, F21-A/B and F22–F28 open**.
+**Latest F21-B full-loop component, 2026-12-10:** [The indexed counted-loop proof](benchmarks/fault66-full-loop-counts-proofs.json) gives stop-on-failure control, identical modeled scalar/absence and ≤52,899,840 candidates across the 123 reached stages, with queries ≤ candidates. Actual Python/C# source and terminal correspondence and F21-A adaptive source law remain open. **63/66 scoped results accepted; 47, 48, 66 open.**
 
 **F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing event with exact indexed trace and point list. Full Python/C# observation, early-stop and terminal mapping remains open, alongside F21-A's source law.
 

@@ -47854,3 +47854,12 @@ name = "Fault66IndexedScanCost"
 
 [[lean_lib]]
 name = "AuditFault66IndexedScanCost"
+
+[[lean_lib]]
+name = "Fault66FullLoopCounts"
+
+[[lean_lib]]
+name = "Fault66IndexedFullLoopCounts"
+
+[[lean_lib]]
+name = "AuditFault66FullLoopCounts"

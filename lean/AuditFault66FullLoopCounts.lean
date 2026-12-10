@@ -1,0 +1,9 @@
+import Fault66IndexedFullLoopCounts
+
+#print axioms Cryptopals.Fault66FullLoopCounts.recover_stages_with_counts_result
+#print axioms Cryptopals.Fault66FullLoopCounts.recover_stages_with_counts_bounds
+#print axioms Cryptopals.Fault66FullLoopCounts.recover_scalar_with_counts_result
+#print axioms Cryptopals.Fault66FullLoopCounts.recover_scalar_with_counts_bounds
+#print axioms Cryptopals.Fault66IndexedFullLoopCounts.indexed_point_cap
+#print axioms Cryptopals.Fault66IndexedFullLoopCounts.indexed_full_loop_result
+#print axioms Cryptopals.Fault66IndexedFullLoopCounts.indexed_full_loop_work

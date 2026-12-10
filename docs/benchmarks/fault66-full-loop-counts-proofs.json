@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_indexed_123_stage_modeled_result_and_work_not_native_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true AuditFault66FullLoopCounts.lean",
+  "checkedModules": [
+    "Fault66FullLoopCounts",
+    "Fault66IndexedFullLoopCounts",
+    "AuditFault66FullLoopCounts"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66FullLoopCounts.recover_stages_with_counts_result",
+    "Cryptopals.Fault66FullLoopCounts.recover_stages_with_counts_bounds",
+    "Cryptopals.Fault66FullLoopCounts.recover_scalar_with_counts_result",
+    "Cryptopals.Fault66FullLoopCounts.recover_scalar_with_counts_bounds",
+    "Cryptopals.Fault66IndexedFullLoopCounts.indexed_point_cap",
+    "Cryptopals.Fault66IndexedFullLoopCounts.indexed_full_loop_result",
+    "Cryptopals.Fault66IndexedFullLoopCounts.indexed_full_loop_work"
+  ],
+  "auditResult": "Seven exact names compiled with warnings as errors; #print axioms reports only subsets of propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "An executable 123-stage recovery model accumulates candidate and oracle-query counts only at reached stages, stops at the first missing stage, and returns exactly the same recovered scalar or absence as the existing recoverScalar. For every stage tape of length at most cap, queries <= candidates <= 123*cap. Instantiated with the indexed 125-bit point tape, all stages including the out-of-range empty branch satisfy cap=430080, so queries <= candidates <= 52899840 on every modeled run, including early stage exhaustion. This is the deterministic work/control counterpart to the earlier conditional modeled failure theorem.",
+  "sourceSha256": {
+    "lean/Fault66FullLoopCounts.lean": "07215b0b5ffe2ac925b400336565e3388c45f21c271c5c124f010a79856521d6",
+    "lean/Fault66IndexedFullLoopCounts.lean": "d4945c28c3e9a0aafb294c6a33466da496c01a9ed0120afdab3b792f0ea37573",
+    "lean/AuditFault66FullLoopCounts.lean": "641d797b0fbfa7794a60f89c5a00ca9432044af46619bb2da1ec33e3572c1920",
+    "lean/lakefile.toml": "6490ee545a7626993f068e97584ee09eda9d0eba6363574ffeadead9d30fbdd2"
+  },
+  "remaining": [
+    "F21-B: map both actual Python and C# source draws, point construction, classifier, oracle-query increments, stage/terminal exceptions and reported counters to this checked 123-stage model, including sampler abort and non-infinity admission.",
+    "F21-A: identify actual adaptive reached histories with the prior-state fibers and establish counted-event set inclusion and source laws under explicit assumptions.",
+    "F26/F27: fresh combined all-66 Lean build and native route reproduction."
+  ],
+  "limitations": [
+    "The 123-stage theorem is about the executable Lean model; Python/C# source correspondence is not thereby proved.",
+    "The counted loop begins with a supplied complete point tape and does not price raw scalar rejection draws, point arithmetic or a sampler-abort position. Those have separate certificates or remain native joins.",
+    "The conditional source law, fixed SHA and OS randomness are not proved here.",
+    "The component command reused imported build artifacts; no physical peak-memory limit or final clean combined build is claimed.",
+    "Challenge 66 and F21-A/B remain open."
+  ]
+}

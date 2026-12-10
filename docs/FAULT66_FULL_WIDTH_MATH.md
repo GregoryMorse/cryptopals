@@ -1,8 +1,6 @@
 # Challenge 66: full-width mathematical gate
 
-**Latest modeled cost check:** [The indexed scan-cost receipt](benchmarks/fault66-indexed-scan-cost-proofs.json) establishes exact modeled first-success candidate counting, oracle queries ≤ candidates and at most **52,899,840** candidates over all 123 stages. Actual Python/C# loop/counter/terminal correspondence and the adaptive source law remain open; the challenge is not yet accepted.
-
-**Latest modeled-host advance, 2026-12-10:** [The on-demand indexed proof](benchmarks/fault66-indexed-lazy-host-result-proofs.json) establishes that the canonical first-success prefix preserves the complete 125-bit modeled result, stops at success or stage exhaustion and consumes at most 430,080 candidates at each of 123 stages. The conditional modeled wrong-or-missing bound remains `≤ 2^-128` under its displayed source premises. Actual Python/C# loop and work-counter correspondence and the adaptive reached-history source certificate remain unproved; Challenge 66 is still open.
+**Latest modeled whole-loop proof:** [The indexed 123-stage counted-loop receipt](benchmarks/fault66-full-loop-counts-proofs.json) checks that the recovery stops at first missing stage, returns the same scalar or absence as the existing Lean route, and counts only reached stages, with ≤52,899,840 candidates and oracle queries ≤ candidates. Actual Python/C# counter/terminal/sampler-abort mapping and adaptive source law remain open; challenge 66 is not accepted.
 
 **Current gate, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The corrected 123-stage state-dependent adaptive theorem includes an explicit sampler `live` event and gives a conditional whole-result bound. It still needs an actual reached-history counted-event source certificate, host trace inclusion and full 125-bit native run. Earlier fixed-frame or marginal-source statements below are historical components, not closure of this gate.
 
