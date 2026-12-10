@@ -4,6 +4,8 @@
 
 [F21-B's modeled-result join](benchmarks/fault66-native-modeled-host-result-proofs.json) now gives the source-shaped counted loop the same conditional `≤ 2^-128` full-result theorem. It does not change the F21-A/B or 63/66 status.
 
+[F21-A's C# raw mask component](benchmarks/fault66-csharp-raw-mask-proofs.json) proves the deterministic 16-byte to 125-bit map and eight-to-one finite count. The actual OS-byte law and adaptive reached-history certificate remain open.
+
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 
 Use the [current mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07) for the executable work order. Inspect local Lean definitions, theorem signatures, counterexamples and pinned receipts. Leave any claim needing a paper download or external research unverified. The older checkpoints below record evidence and decisions at their dates.

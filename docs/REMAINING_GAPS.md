@@ -8,6 +8,8 @@
 
 **F21-B modeled-result join:** [Two checked Lean names](benchmarks/fault66-native-modeled-host-result-proofs.json) equate the source-shaped loop's optional scalar with the existing finite-source host result and inherit its indexed conditional `≤ 2^-128` wrong-or-missing bound. The actual Python/C# visit/point/observation mapping and F21-A source law remain open. No challenge or gate count changed.
 
+**F21-A C# raw mask component:** [Eight checked names and paired native vectors](benchmarks/fault66-csharp-raw-mask-proofs.json) prove the exact 16-byte top-bit mask, big-endian reduction modulo `2^125`, generic sampler equality and eight-to-one finite fibers. They do not prove OS byte uniformity or the adaptive reached-history law. Challenge 66 and all gate counts remain open.
+
 **Modeled F21-B whole-loop receipt, 2026-12-10:** [The indexed 123-stage cost proof](benchmarks/fault66-full-loop-counts-proofs.json) checks stop-on-missing-stage semantics, exact result agreement and ≤52,899,840 reached-stage candidates with queries ≤ candidates. Python/C# source/counter/terminal and sampler-abort mapping and F21-A reached-history source law remain open. Live totals are **63/66 accepted, 47/48/66 open, four challenge acceptance gates and seven release gates**.
 
 **Conditional indexed host result:** [The checked F21-B theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) now supplies the full 125-bit modeled wrong-or-missing bound with the indexed trace and point list; recorded realization and terminal prefix are discharged. The actual adaptive source law and Python/C# online-loop/observation/terminal correspondence remain open. No challenge or gate count changed.

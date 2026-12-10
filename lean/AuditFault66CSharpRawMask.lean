@@ -1,0 +1,28 @@
+import Fault66CSharpRawMask
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CSharpRawMask.decode_cons
+#print axioms Cryptopals.Fault66CSharpRawMask.decode_cons
+
+#check Cryptopals.Fault66CSharpRawMask.first_byte_mask
+#print axioms Cryptopals.Fault66CSharpRawMask.first_byte_mask
+
+#check Cryptopals.Fault66CSharpRawMask.masked_decode_eq_mod
+#print axioms Cryptopals.Fault66CSharpRawMask.masked_decode_eq_mod
+
+#check Cryptopals.Fault66CSharpRawMask.sixteen_byte_raw_space
+#print axioms Cryptopals.Fault66CSharpRawMask.sixteen_byte_raw_space
+
+#check Cryptopals.Fault66CSharpRawMask.csharp_masked_value_eq_mod
+#print axioms Cryptopals.Fault66CSharpRawMask.csharp_masked_value_eq_mod
+
+#check Cryptopals.Fault66CSharpRawMask.csharp_masked_word_eq_big_endian_mod
+#print axioms Cryptopals.Fault66CSharpRawMask.csharp_masked_word_eq_big_endian_mod
+
+#check Cryptopals.Fault66CSharpRawMask.raw_mask_eight_to_one
+#print axioms Cryptopals.Fault66CSharpRawMask.raw_mask_eight_to_one
+
+#check Cryptopals.Fault66CSharpRawMask.csharp_masked_eq_generic_mask
+#print axioms Cryptopals.Fault66CSharpRawMask.csharp_masked_eq_generic_mask

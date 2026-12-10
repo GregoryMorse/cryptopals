@@ -1,0 +1,39 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_F21_A_native_mask_component_not_adaptive_source_law_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": ["Fault66CSharpRawMask", "AuditFault66CSharpRawMask"],
+  "auditedNames": [
+    "Cryptopals.Fault66CSharpRawMask.decode_cons",
+    "Cryptopals.Fault66CSharpRawMask.first_byte_mask",
+    "Cryptopals.Fault66CSharpRawMask.masked_decode_eq_mod",
+    "Cryptopals.Fault66CSharpRawMask.sixteen_byte_raw_space",
+    "Cryptopals.Fault66CSharpRawMask.csharp_masked_value_eq_mod",
+    "Cryptopals.Fault66CSharpRawMask.csharp_masked_word_eq_big_endian_mod",
+    "Cryptopals.Fault66CSharpRawMask.raw_mask_eight_to_one",
+    "Cryptopals.Fault66CSharpRawMask.csharp_masked_eq_generic_mask"
+  ],
+  "auditResult": "Both Lean modules compiled with warnings as errors; eight literal names and #print axioms passed. Only subsets of propext, Classical.choice and Quot.sound appeared.",
+  "checkedClaim": "Masking the first of 16 big-endian bytes by 0x1f yields exactly the original unsigned integer modulo 2^125. The value equals the existing generic maskedWord sampler at H=8, M=2^124. The source space has size 256^16 = 8*2^125, and each 125-bit residue has exactly eight 128-bit source words.",
+  "nativeEvidence": "C# DrawRawScalar now calls the same pure DecodeMaskedRawScalar method used in paired test vectors. Python pytest tests/test_fault66_sampled.py passed 2 tests after a C# Release build; all-ones bytes map to 2^125-1, and e1 followed by fourteen zero bytes and 7f maps to 2^120+127. The task-local DOTNET_CLI_HOME was removed after testing.",
+  "sourceSha256": {
+    "lean/Fault66CSharpRawMask.lean": "5046e272c23b3f765efd6e0a94876ae73e52a706e5b7750e5f7c8e05ee22bbe2",
+    "lean/AuditFault66CSharpRawMask.lean": "f370f9545437431be0846c607f434a5af92e6cf8819a88d4c332359d91e2f2f2",
+    "lean/lakefile.toml": "07738896d2234dd7e1643b200a0f38dc84baec1a25cbe5b926171b9bf05c4758",
+    "CSharp/Set8/Solution8_66.cs": "89a946e9592f5ef8fb228150aeae497821675ef947a08b687ba08eb011c301cb",
+    "tests/test_fault66_sampled.py": "7a64d583d86c8933081652503fbe3583dc6e8b4affe37910a022dafbf0e2f473"
+  },
+  "remaining": [
+    "Uniformity of actual OS-generated 16-byte blocks is an external source premise, not a theorem about RandomNumberGenerator.Fill.",
+    "Identify adaptive reached histories with the source fibers and establish their conditional next-source law (F21-A).",
+    "Complete both Python/C# 125-bit native visit, point, observation and terminal correspondences (F21-B)."
+  ],
+  "limitations": [
+    "The Lean byte model is matched to C# by source review and selected paired vectors, not literal C# AST verification.",
+    "The eight-to-one finite count alone does not assert independent uniform words at adaptively reached trials.",
+    "This was a component compile using existing imports, not a fresh all-66 combined build; no physical peak memory was recorded.",
+    "Challenge 66 and all live acceptance counts remain unchanged."
+  ]
+}

@@ -132,6 +132,8 @@ def small_route_vector() -> list[str]:
         str(two_stage.oracle_queries),
         str(two_stage.candidate_points),
         str(two_stage_draws),
+        str((1 << 125) - 1),
+        str((1 << 120) | 0x7f),
     ]
 
 

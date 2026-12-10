@@ -197,6 +197,12 @@ internal static class Solution8_66
     {
         Span<byte> bytes = stackalloc byte[16];
         RandomNumberGenerator.Fill(bytes);
+        return DecodeMaskedRawScalar(bytes);
+    }
+
+    private static BigInteger DecodeMaskedRawScalar(Span<byte> bytes)
+    {
+        if (bytes.Length != 16) throw new ArgumentException("Raw scalar needs 16 bytes.");
         bytes[0] &= 0x1f;
         return new BigInteger(bytes, isUnsigned: true, isBigEndian: true);
     }
@@ -317,6 +323,11 @@ internal static class Solution8_66
         FaultAttackResult twoStage = RecoverWithScalarCandidates(
             new FaultOracle(9, 4, fault: twoStageFault), publicNine,
             rawDraw: () => twoStageWords[twoStageIndex++], trialsPerStage: 3);
+        byte[] allOnes = new byte[16];
+        Array.Fill(allOnes, (byte)0xff);
+        byte[] topAndLow = new byte[16];
+        topAndLow[0] = 0xe1;
+        topAndLow[15] = 0x7f;
         return string.Join("\n", recovered.Recovered, recovered.OracleQueries,
             recovered.CandidatePoints, recovered.UsedOfflineFallback,
             SampleNonzeroScalar(() => BigInteger.Zero), exhausted,
@@ -324,7 +335,8 @@ internal static class Solution8_66
             skipped.Recovered, skipped.OracleQueries, skipped.CandidatePoints,
             faulted.Recovered, faulted.OracleQueries, faulted.CandidatePoints,
             twoStage.Recovered, twoStage.OracleQueries,
-            twoStage.CandidatePoints, twoStageIndex);
+            twoStage.CandidatePoints, twoStageIndex,
+            DecodeMaskedRawScalar(allOnes), DecodeMaskedRawScalar(topAndLow));
     }
 
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,
