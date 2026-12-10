@@ -1,5 +1,7 @@
 ## Current mathematical queue
 
+**Latest F21-B component, 2026-12-10:** [The on-demand indexed result](benchmarks/fault66-indexed-lazy-host-result-proofs.json) checks first-success consumption, ≤430,080 candidates per stage and conditional `≤ 2^-128` complete modeled failure. The native Python/C# loop, terminal and work-counter join and F21-A's adaptive reached-history source law remain open. No challenge acceptance count changed: **63/66; 47, 48, 66 open**.
+
 **F21-B conditional host result:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) gives the modeled 125-bit `≤ 2^-128` event after discharging recorded-path and point-list premises. Full native host inclusion and F21-A source-law closure remain open.
 
 **F21-A observed-state component:** [The checked implication](benchmarks/fault66-observed-state-good-prefix-proofs.json) supplies successful-child prefix membership when a counted good source pair occurs at a strict reached prefix of the constructed trace. Adaptive source identification and set-level event wiring remain open; no challenge was newly accepted.

@@ -1,5 +1,7 @@
 # Challenge 66: full-width mathematical gate
 
+**Latest modeled-host advance, 2026-12-10:** [The on-demand indexed proof](benchmarks/fault66-indexed-lazy-host-result-proofs.json) establishes that the canonical first-success prefix preserves the complete 125-bit modeled result, stops at success or stage exhaustion and consumes at most 430,080 candidates at each of 123 stages. The conditional modeled wrong-or-missing bound remains `≤ 2^-128` under its displayed source premises. Actual Python/C# loop and work-counter correspondence and the adaptive reached-history source certificate remain unproved; Challenge 66 is still open.
+
 **Current gate, 2026-12-09:** [Closure ledger](CURRENT_STATUS.md). The corrected 123-stage state-dependent adaptive theorem includes an explicit sampler `live` event and gives a conditional whole-result bound. It still needs an actual reached-history counted-event source certificate, host trace inclusion and full 125-bit native run. Earlier fixed-frame or marginal-source statements below are historical components, not closure of this gate.
 
 **2026-12-10 component:** [Curve counted-source proof](benchmarks/fault66-curve-counted-source-law-proofs.json) constructs the state-dependent certificate's positive denominator and curve-specific count bound. Its reached-history probability equality and good-child inclusion are explicit premises. No actual SHA/OS source-law or host-coverage claim follows from this component.

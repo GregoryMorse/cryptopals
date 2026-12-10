@@ -1,0 +1,14 @@
+import Fault66IndexedLazyHostResult
+
+#print axioms Cryptopals.Fault66FirstSuccessSplit.split_reconstructs
+#print axioms Cryptopals.Fault66FirstSuccessSplit.split_completed
+#print axioms Cryptopals.Fault66FirstSuccessSplit.recover_scalar_first_success_agree
+#print axioms Cryptopals.Fault66IndexedTapeLength.indexed_points_length
+#print axioms Cryptopals.Fault66FirstSuccessHost.consumed_reconstructs
+#print axioms Cryptopals.Fault66FirstSuccessHost.consumed_length_le
+#print axioms Cryptopals.Fault66FirstSuccessHost.consumed_completed
+#print axioms Cryptopals.Fault66FirstSuccessHost.first_success_modeled_result_eq
+#print axioms Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_equals_eager_result
+#print axioms Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_stage_bound
+#print axioms Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_completed_or_exhausted
+#print axioms Cryptopals.Fault66IndexedLazyHostResult.indexed_lazy_host_failure_at_most_target

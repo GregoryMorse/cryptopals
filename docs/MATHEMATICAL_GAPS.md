@@ -2611,3 +2611,4 @@ mathematics-only execution pass:
 No new remote job is started by this workstream. Earlier partial source work
 is preserved. A mathematics task closing does not automatically close its
 mixed parent challenge row.
+**Latest checked component, 2026-12-10:** [The indexed on-demand result](benchmarks/fault66-indexed-lazy-host-result-proofs.json) proves the 125-bit modeled first-success scan stays within 430,080 candidates per stage, agrees with the full indexed result and retains its conditional `≤ 2^-128` failure bound. Actual Python/C# 125-bit source and loop correspondence and the adaptive reached-history source law remain F21-B and F21-A. Live totals remain **63/66 accepted; 47, 48, 66 open; four challenge gates and seven release gates**.

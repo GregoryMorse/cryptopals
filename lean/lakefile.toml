@@ -47827,3 +47827,21 @@ name = "Fault66IndexedModeledHostResult"
 
 [[lean_lib]]
 name = "AuditFault66IndexedModeledHostResult"
+
+[[lean_lib]]
+name = "Fault66FirstSuccessSplit"
+
+[[lean_lib]]
+name = "Fault66IndexedTapeLength"
+
+[[lean_lib]]
+name = "Fault66FirstSuccessHost"
+
+[[lean_lib]]
+name = "Fault66IndexedLazyPoints"
+
+[[lean_lib]]
+name = "Fault66IndexedLazyHostResult"
+
+[[lean_lib]]
+name = "AuditFault66IndexedLazyHostResult"

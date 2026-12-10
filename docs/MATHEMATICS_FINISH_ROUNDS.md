@@ -1,5 +1,7 @@
 # Finish all remaining mathematics: substantive execution rounds
 
+**Latest F21-B component, 2026-12-10:** [The on-demand indexed receipt](benchmarks/fault66-indexed-lazy-host-result-proofs.json) checks the canonical first-success modeled scanner, exact complete-tape result agreement, a ≤430,080 candidate cap per stage, and the same conditional `≤ 2^-128` whole-result bound. The remaining F21-B step is actual Python/C# online-loop, terminal and work correspondence; F21-A retains adaptive reached-history source-law and counted-event inclusion. The 15 round headings are historical tracking groups. Live status is **63/66 accepted; 47, 48, 66 open; F07-B/C, F21-A/B and F22–F28 open**.
+
 **F21-B conditional host result, 2026-12-10:** [The checked indexed theorem](benchmarks/fault66-indexed-modeled-host-result-proofs.json) proves the modeled 125-bit `≤ 2^-128` wrong-or-missing event with exact indexed trace and point list. Full Python/C# observation, early-stop and terminal mapping remains open, alongside F21-A's source law.
 
 **Latest F21-A component, 2026-12-10:** [The observed-state proof](benchmarks/fault66-observed-state-good-prefix-proofs.json) checks the pointwise link from a counted good pair to successful-child prefix membership in the constructed trace. F21-A still needs actual reached-history source identification and set-level wiring; F21-B needs the 125-bit Python/C# route join. F07-B/C and F22–F28 remain unchanged.

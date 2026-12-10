@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_conditional_on_demand_modeled_result_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedLazyHostResult.lean",
+  "checkedModules": [
+    "Fault66FirstSuccessSplit",
+    "Fault66IndexedTapeLength",
+    "Fault66FirstSuccessHost",
+    "Fault66IndexedLazyPoints",
+    "Fault66IndexedLazyHostResult",
+    "AuditFault66IndexedLazyHostResult"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66FirstSuccessSplit.split_reconstructs",
+    "Cryptopals.Fault66FirstSuccessSplit.split_completed",
+    "Cryptopals.Fault66FirstSuccessSplit.recover_scalar_first_success_agree",
+    "Cryptopals.Fault66IndexedTapeLength.indexed_points_length",
+    "Cryptopals.Fault66FirstSuccessHost.consumed_reconstructs",
+    "Cryptopals.Fault66FirstSuccessHost.consumed_length_le",
+    "Cryptopals.Fault66FirstSuccessHost.consumed_completed",
+    "Cryptopals.Fault66FirstSuccessHost.first_success_modeled_result_eq",
+    "Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_equals_eager_result",
+    "Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_stage_bound",
+    "Cryptopals.Fault66IndexedLazyPoints.indexed_lazy_completed_or_exhausted",
+    "Cryptopals.Fault66IndexedLazyHostResult.indexed_lazy_host_failure_at_most_target"
+  ],
+  "auditResult": "All twelve audited names report only subsets of propext, Classical.choice and Quot.sound; no sorry, admit or new axioms in these modules.",
+  "checkedClaim": "For the indexed 125-bit modeled candidate point tape, the canonical first-success prefix consumes at most 430080 candidates at each of 123 stages, stops at first successful observation or exhaustion, and yields exactly the eager modeledHostResult. Under the eager theorem's explicit weighted reached-prefix source law, uniform raw-table law, sampler-event equality, frame/bit and public-point premises, the complete on-demand modeled wrong-or-missing probability is at most 2^-128.",
+  "sourceSha256": {
+    "lean/Fault66FirstSuccessSplit.lean": "7e13f1dcd4bd8814a545239cdc9a0042249d4bfeb59f36acddf8fc41def6bcc0",
+    "lean/Fault66IndexedTapeLength.lean": "fbcaa3bce918c0ae8ad687b72332e61b3d93a5079b76cff6e9032f5953ac38b2",
+    "lean/Fault66FirstSuccessHost.lean": "fff846bf96efce8b4ae5cfeb0a30ef6c0dc79e0371da2fc015bd614d7a5ad600",
+    "lean/Fault66IndexedLazyPoints.lean": "61ba0fa59636a1c7f656f572df4859eb6e5320e1eb75e42ef88016382aa8d573",
+    "lean/Fault66IndexedLazyHostResult.lean": "15913ed7584acd01957788f84d0f887b1ab98a21605803aceb83d7c2ef20ef40",
+    "lean/AuditFault66IndexedLazyHostResult.lean": "58dcfa41bddac94321fba57131a3a44b25bb7094573accfad7ce75fc9c3112d3",
+    "lean/lakefile.toml": "a82470d3665f54469bcbb7e61e47ea1c53292ac7b828d484c2617c868d688876"
+  },
+  "remaining": [
+    "F21-A: identify every actual adaptive reached history with the correct prior-state fiber and establish the exact counted-event inclusion and conditional source law, including sampler abort and shared prior-output dependence; any SHA/OS idealization remains an explicit premise.",
+    "F21-B: prove the actual Python and C# 125-bit source draws, observation and first-success loops, terminal branches and work counters correspond to this on-demand model.",
+    "F26/F27: run the clean combined all-66 Lean build and native source/reproduction audit."
+  ],
+  "limitations": [
+    "The on-demand point list is a Lean model, not an AST-level proof of either native implementation.",
+    "The conditional probability theorem does not prove fixed SHA output or physical OS randomness has its ideal law.",
+    "The imported eager theorem and other component checks are not a fresh clean combined all-66 build.",
+    "Lean -M 2048 is an allocator option, not a measured physical 2 GiB cap; Challenge 66 and F21-A/B remain open."
+  ]
+}
