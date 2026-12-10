@@ -307,12 +307,24 @@ internal static class Solution8_66
         FaultAttackResult faulted = RecoverWithScalarCandidates(
             new FaultOracle(6, 3, fault: faultAtSix), six,
             rawDraw: () => faultedWords[faultedIndex++], trialsPerStage: 2);
+        EcPoint ten = Curves.Weierstrass.Scale(point, 10)!.Value;
+        EcPoint publicNine = Curves.Weierstrass.Scale(point, 9)!.Value;
+        bool twoStageFault(EcPoint? left, EcPoint? right) =>
+            left == right && (left == three || left == ten);
+        BigInteger[] twoStageWords = [(BigInteger.One << FullWidthBits) - 1,
+            BigInteger.Zero, BigInteger.One];
+        int twoStageIndex = 0;
+        FaultAttackResult twoStage = RecoverWithScalarCandidates(
+            new FaultOracle(9, 4, fault: twoStageFault), publicNine,
+            rawDraw: () => twoStageWords[twoStageIndex++], trialsPerStage: 3);
         return string.Join("\n", recovered.Recovered, recovered.OracleQueries,
             recovered.CandidatePoints, recovered.UsedOfflineFallback,
             SampleNonzeroScalar(() => BigInteger.Zero), exhausted,
             earlyDraws, exhaustedDraws, stageExhausted,
             skipped.Recovered, skipped.OracleQueries, skipped.CandidatePoints,
-            faulted.Recovered, faulted.OracleQueries, faulted.CandidatePoints);
+            faulted.Recovered, faulted.OracleQueries, faulted.CandidatePoints,
+            twoStage.Recovered, twoStage.OracleQueries,
+            twoStage.CandidatePoints, twoStageIndex);
     }
 
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,

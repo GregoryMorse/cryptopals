@@ -1,0 +1,19 @@
+import Fault66NativeIndexedLoop
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66NativeLoopSchedule.full_width_guard
+#print axioms Cryptopals.Fault66NativeLoopSchedule.full_width_guard
+#check Cryptopals.Fault66NativeLoopSchedule.native_loop_eq_counted
+#print axioms Cryptopals.Fault66NativeLoopSchedule.native_loop_eq_counted
+#check Cryptopals.Fault66NativeLoopSchedule.native_loop_from_start
+#print axioms Cryptopals.Fault66NativeLoopSchedule.native_loop_from_start
+#check Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_eq_counted
+#print axioms Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_eq_counted
+#check Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_work
+#print axioms Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_work
+#check Cryptopals.Fault66NativeIndexedLoop.indexed_native_result
+#print axioms Cryptopals.Fault66NativeIndexedLoop.indexed_native_result
+#check Cryptopals.Fault66NativeIndexedLoop.indexed_native_work
+#print axioms Cryptopals.Fault66NativeIndexedLoop.indexed_native_work

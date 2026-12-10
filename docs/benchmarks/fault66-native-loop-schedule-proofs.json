@@ -1,0 +1,49 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_F21_B_control_component_not_native_semantics_or_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "Fault66NativeLoopSchedule",
+    "Fault66NativeIndexedLoop",
+    "AuditFault66NativeIndexedLoop"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66NativeLoopSchedule.full_width_guard",
+    "Cryptopals.Fault66NativeLoopSchedule.native_loop_eq_counted",
+    "Cryptopals.Fault66NativeLoopSchedule.native_loop_from_start",
+    "Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_eq_counted",
+    "Cryptopals.Fault66NativeLoopSchedule.native_scalar_result_work",
+    "Cryptopals.Fault66NativeIndexedLoop.indexed_native_result",
+    "Cryptopals.Fault66NativeIndexedLoop.indexed_native_work"
+  ],
+  "auditResult": "Both proof modules compiled with warnings as errors. Seven literal theorem names and #print axioms passed; only subsets of propext, Classical.choice and Quot.sound appeared.",
+  "checkedClaim": "A tail-recursive 123-stage loop that appends each successful bit and accumulates candidate/query counts is exactly equal to the existing counted Lean recovery for arbitrary point lists and target/observation functions, including early missing-stage termination. Its final-bit scalar result is equal too. Instantiating that loop with the complete indexed point source yields the same modeled scalar/absence and queries <= candidates <= 123*430080 = 52899840. The 125-bit host loop guard holds exactly for stage indices 0 through 122.",
+  "nativeEvidence": {
+    "pythonControl": "Python/Set8/Solution8_66.py:277-316 starts with prefix [1], repeats while length < bits-1, samples before point/observation, appends one bit only on success, raises on stage exhaustion, and uses public-point checks for the last bit.",
+    "csharpControl": "CSharp/Set8/Solution8_66.cs:221-258 has the same while/for control and terminal readout, with optional stage progress callback.",
+    "pairedFixture": "python -m pytest tests/test_fault66_sampled.py -q -p no:cacheprovider passed 2 tests after a C# Release build with a task-local DOTNET_CLI_HOME. A new controlled two-stage case used raw words [2^125-1,0,1] and both hosts reported recovered 9, 2 candidate points, 2 oracle queries and 3 raw draws. The task-local CLI home was removed after testing.",
+    "firstSandboxFailure": "An initial paired test could not initialize dotnet because the sandbox denied its first-run sentinel under the user profile. The task-local DOTNET_CLI_HOME run succeeded; this was an environment failure, not a source/test failure."
+  },
+  "sourceSha256": {
+    "lean/Fault66NativeLoopSchedule.lean": "b37b44aeaba85859a5b7e4b982a2f407e163c78fc9a75a050757922d67abe50c",
+    "lean/Fault66NativeIndexedLoop.lean": "ef4c48dda62d57729b413290202f7349bfbd30d94467c877b07a15fed2c2f18e",
+    "lean/AuditFault66NativeIndexedLoop.lean": "1a6f8eb4a0ce51d649fef989768f19d4fd3e7e61574fa6418b36c9ed749598ce",
+    "lean/lakefile.toml": "311d35fc6451e18544d5bdd9b1a7009e47ab0426d1174029320dcfcb2c88be20",
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "f30672a2c837e4b50ae757af22338a5f4eeed0471ed6423896860094d6157dc4",
+    "tests/test_fault66_sampled.py": "7d106c74b80c87f573819ac358b2cf4bee28d9c6faef32bc906cdc0330467bdf"
+  },
+  "remaining": [
+    "Map actual Python/C# sequential raw draws and their reached slot order to the indexed tables, including the reached sampler-abort branch.",
+    "Map actual point construction, classifier/victim observations and fixed SHA framing to the parametric Lean target/observe functions for all 123 stages and the terminal branch.",
+    "Join the F21-A adaptive reached-history source law and complete the full native wrong-or-missing probability theorem and final combined build."
+  ],
+  "limitations": [
+    "nativeLoop is a source-shaped Lean definition, not a literal Python or C# AST verification. The paired fixture checks selected branches and two stage progression, not every possible host execution.",
+    "The target and observe functions remain parameters in the new loop theorem. The indexed specialization does not prove fixed SHA/OS source laws.",
+    "Imported proof objects were reused; this is not the fresh combined all-66 build. Lean -M 2048 does not cap physical memory, whose peak was not measured for this component.",
+    "F21-A, F21-B and Challenge 66 remain open."
+  ]
+}

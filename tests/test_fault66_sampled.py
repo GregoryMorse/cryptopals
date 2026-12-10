@@ -86,6 +86,32 @@ def small_route_vector() -> list[str]:
     assert (faulted.recovered, faulted.oracle_queries, faulted.candidate_points) == (
         6, 2, 2
     )
+
+    # Two reached stages share one sequential raw stream. The first sampler
+    # rejects a word before accepting; the second starts at the next word.
+    ten = WEIERSTRASS.scale(point, 10)
+    public_nine = WEIERSTRASS.scale(point, 9)
+
+    def two_stage_fault(left, right) -> bool:
+        return left == right and left in (three, ten)
+
+    two_stage_words = iter(((1 << FULL_WIDTH_BITS) - 1, 0, 1))
+    two_stage_draws = 0
+
+    def two_stage_draw(bits: int) -> int:
+        nonlocal two_stage_draws
+        assert bits == FULL_WIDTH_BITS
+        two_stage_draws += 1
+        return next(two_stage_words)
+
+    two_stage = recover_with_scalar_candidates(
+        FaultOracle(9, 4, fault=two_stage_fault),
+        public_nine,
+        raw_draw=two_stage_draw,
+        trials_per_stage=3,
+    )
+    assert (two_stage.recovered, two_stage.oracle_queries,
+            two_stage.candidate_points, two_stage_draws) == (9, 2, 2, 3)
     return [
         str(result.recovered),
         str(result.oracle_queries),
@@ -102,6 +128,10 @@ def small_route_vector() -> list[str]:
         str(faulted.recovered),
         str(faulted.oracle_queries),
         str(faulted.candidate_points),
+        str(two_stage.recovered),
+        str(two_stage.oracle_queries),
+        str(two_stage.candidate_points),
+        str(two_stage_draws),
     ]
 
 
