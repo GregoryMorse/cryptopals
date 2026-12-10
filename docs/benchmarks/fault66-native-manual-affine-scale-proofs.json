@@ -1,0 +1,58 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_F21_B_manual_inverse_affine_scale_component_not_complete_host_result",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "checkedModules": [
+    "Fault66NativeManualAffineAdd",
+    "Fault66NativeManualAffineScale",
+    "Fault66NativeConcreteManualAffineScale",
+    "AuditFault66NativeManualAffineScale"
+  ],
+  "auditedNames": [
+    "Cryptopals.SubgroupArithmetic57.inverse_correct",
+    "Cryptopals.AffineManualInverse.inverse_signed_source",
+    "Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_affine",
+    "Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_group",
+    "Cryptopals.Fault66NativeManualAffineScale.source_scale_loop_eq_group",
+    "Cryptopals.Fault66NativeManualAffineScale.source_scale_eq_group",
+    "Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_ok",
+    "Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_finite"
+  ],
+  "auditResult": "Three new proof modules and their eight-name #check/#print axioms audit compiled with warnings as errors; only propext, Quot.sound and Classical.choice appeared. The upstream manual Euclidean inverse and signed-normalization theorems were included in the exact-name audit.",
+  "checkedClaim": "For every pair of represented points on a short-Weierstrass curve over a prime ZMod field, a source-shaped affine addition with an explicit manual Euclidean-inverse error channel succeeds and equals the encoded group sum. The identity and vertical branches return before inversion; the tangent and secant denominators are nonzero. Its low-bit-first scalar loop never takes the error branch on admitted curve points and returns the encoding of scalar multiplication. Every admitted Challenge 66 sampled key therefore produces an explicit finite coordinate pair with no manual-inverse failure.",
+  "nativeEvidence": {
+    "sourceReview": "Python/Set8/number_theory.py:43-55 and CSharp/Set8/NumberTheory.cs:21-39 normalize the signed denominator and run the same extended-Euclid oldR/r/oldS/s update, then return a canonical residue. Python/Set8/elliptic_curve.py:75-121 and CSharp/Set8/EllipticCurve.cs:19-51 use identity, vertical, tangent and secant branches, then low-bit-first conditional add, unconditional double and right shift. The Python extra tangent y=0 guard is subsumed by the earlier vertical guard for equal points.",
+    "pairedFixture": "python -m pytest -q -p no:cacheprovider tests/test_fault66_sampled.py passed 2/2 tests after a no-restore Release build with a task-local DOTNET_CLI_HOME; the task-local CLI home was removed. An initial run failed before C# assertions because the sandbox denied the default user-profile dotnet sentinel, not because of a source/test assertion. The controlled fixture covers selected short routes and source counters, not every 125-bit execution."
+  },
+  "sourceSha256": {
+    "lean/Fault66NativeManualAffineAdd.lean": "0f3a3c6d85b737c32cc04ce64326f3b86402ca5738101f23b16e6afc506a0aaf",
+    "lean/Fault66NativeManualAffineScale.lean": "355b903b97d1043ab25c97a05c4a43fe46f4cfdd87f131d7c30004cfa43173db",
+    "lean/Fault66NativeConcreteManualAffineScale.lean": "24e92ff33b5a97d7737efd91e01506bcfdb9b965f4c8890394ef47e214749091",
+    "lean/AuditFault66NativeManualAffineScale.lean": "3c87114083d7cf3d4ae45272e549c6760779889e9a37e201ca66fc956ab57d3f",
+    "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/Fault66NativeScalarLoop.lean": "6f7a5c2a0477ada0a4cc040f9a1120aebc3d182fcff55849c02b3b07d0d95981",
+    "lean/Fault66NativeConcreteAffineScalar.lean": "71c1bed21da422b579ea1160265936744e037a2eed78b80eb46b167767d93aef",
+    "lean/lakefile.toml": "883a83dace4835f2ea87c1e2e4147c38c20f04dec51e3cc6d25ed60b10bf70cd",
+    "Python/Set8/number_theory.py": "b6a3e8d60f6ae836b370b371d2de9a0fdf289cfcdee828c95667e5821dda62ef",
+    "CSharp/Set8/NumberTheory.cs": "6655007d280c5d2ec5aee66e17b73d0d8c70d42111e98a4273234edb2089c105",
+    "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "89a946e9592f5ef8fb228150aeae497821675ef947a08b687ba08eb011c301cb",
+    "tests/test_fault66_sampled.py": "7a64d583d86c8933081652503fbe3583dc6e8b4affe37910a022dafbf0e2f473"
+  },
+  "remaining": [
+    "Identify both hosts' actual sequential raw-word visit order with lazily visited indexed tables, including each reached sampler abort; join points, observations, all 123 stages, final-bit branch and counters to the complete host result.",
+    "Transport the signed integer/canonical-residue representation of both native implementations to the proved ZMod source program as a final source correspondence. Literal Python/C# AST/runtime semantics are not proved by these Lean theorems.",
+    "Discharge F21-A's conditional law at actual adaptive reached histories under explicit ideal-function/OS premises and complete the full wrong-or-missing and combined-release audits."
+  ],
+  "limitations": [
+    "The Lean source-shaped manual program and existing Euclidean theorem establish arithmetic correctness on represented prime-field curve points, not executable-language verification. The paired fixture is finite test evidence only.",
+    "The -M 2048 Lean internal limit is not a measured physical 2 GiB peak. No fixed SHA-256 or OS entropy distribution law or fresh all-66 combined build is established.",
+    "Challenge 66 remains open; 63/66 challenge results are accepted on their stated domains and 11 gates remain open."
+  ]
+}

@@ -1,0 +1,28 @@
+import Fault66NativeConcreteManualAffineScale
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.SubgroupArithmetic57.inverse_correct
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_correct
+
+#check Cryptopals.AffineManualInverse.inverse_signed_source
+#print axioms Cryptopals.AffineManualInverse.inverse_signed_source
+
+#check Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_affine
+#print axioms Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_affine
+
+#check Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_group
+#print axioms Cryptopals.Fault66NativeManualAffineAdd.source_add_eq_group
+
+#check Cryptopals.Fault66NativeManualAffineScale.source_scale_loop_eq_group
+#print axioms Cryptopals.Fault66NativeManualAffineScale.source_scale_loop_eq_group
+
+#check Cryptopals.Fault66NativeManualAffineScale.source_scale_eq_group
+#print axioms Cryptopals.Fault66NativeManualAffineScale.source_scale_eq_group
+
+#check Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_ok
+#print axioms Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_ok
+
+#check Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_finite
+#print axioms Cryptopals.Fault66NativeConcreteManualAffineScale.source_candidate_finite

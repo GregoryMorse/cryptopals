@@ -14,6 +14,8 @@
 
 [F21-B's raw affine bridge](benchmarks/fault66-native-affine-scalar-proofs.json) composes explicit all-branch affine addition and the host-shaped scalar loop into a checked encoded group-point result. The host integer inversion/modulo interpretation and actual visited-slot order remain separate obligations; this component does not accept 66.
 
+[F21-B's manual-inverse bridge](benchmarks/fault66-native-manual-affine-scale-proofs.json) proves the source-shaped Euclidean inverse cannot fail in any reached addition or doubling of represented prime-field curve points, and the admitted Challenge 66 scalar returns finite coordinates. A paired short-route Python/C# fixture passes. Literal host integer/field interpretation and actual sequential visit order remain open.
+
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
 
 Use the [current mathematical round cards](MATHEMATICS_FINISH_ROUNDS.md#f07) for the executable work order. Inspect local Lean definitions, theorem signatures, counterexamples and pinned receipts. Leave any claim needing a paper download or external research unverified. The older checkpoints below record evidence and decisions at their dates.
