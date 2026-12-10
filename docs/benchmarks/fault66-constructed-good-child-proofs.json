@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "sourceChecks": 12,
+  "sourceCheckResult": "passed in dependency order using existing .lake package and imported module artifacts",
+  "exactNameAudit": "AuditFault66LiftedGoodHostIndex.lean",
+  "auditedNames": 13,
+  "auditResult": "all 13 names report only propext, Classical.choice and Quot.sound; prior conditional-source audit with five names also passed",
+  "checkedClaim": "For each strict reached prefix of the constructed bounded host trace, membership of the next accepted-table/full-output pair in the counted good event entails the exact first-accepted scalar, a stopping host choice, and a successful next child.",
+  "sourceSha256": {
+    "lean/Rsa39FirstPrimeLaw.lean": "7f48e38814172664b72256d550718178f6e4c3908fed4d0a53acd68ca414fa67",
+    "lean/Fault66AcceptedTableMixture.lean": "702f9e394a0fb2a9426ea8da8b4310d207f32ab97d3ffb035aacb2799b5aed5e",
+    "lean/Fault66FullWorldFiberLift.lean": "d4981a89f2f5b9bd77560767e69e6ecb2fd225a2b66a5084d4578a2ceb32cfcf",
+    "lean/Fault66CurveFreshFunctionLaw.lean": "2bdaf92068155b252b70f4d740c7538cd8665375ef0ca1a748ce423ab82758e7",
+    "lean/Fault66CurvePriorStateMixture.lean": "f56d7a24a64f5c6447014c973245eda0cd7d16c6f33fd002649e283da334f448",
+    "lean/Fault66StateDependentSourceResult.lean": "e462c638add3543a0cd73f6893ff40b67aad6d5e1afeff2e2bdb2998783f9d7f",
+    "lean/Fault66CurveCountedSourceLaw.lean": "4efff4e678c51f3df0913e2f38e38d0c196c3c59e76848be20c45d545db302f6",
+    "lean/Fault66CurveConditionalSourceLaw.lean": "d138e8e0f692408f72f7a838ad3069d423049c4396ccb4e09895a3beab7e7ac7",
+    "lean/Fault66LiftedGoodHostIndex.lean": "799265cba08c5b181d6a33e78aa71670ffeb491b5c5bdce56a8a8eebab2b56e6",
+    "lean/Fault66ConstructedGoodChild.lean": "c608fccdb87f14b2c2938890e52706f21ee8390626d2ca3f1d42055a8afa8ccb",
+    "lean/AuditFault66LiftedGoodHostIndex.lean": "fbb5c4d6aefcf289cfb21b1d32c5c8f9712b09be97630aba11c70a9990a53b5a",
+    "lean/AuditFault66CurveConditionalSourceLaw.lean": "fc0995d98111b181712a003bc31bd898fe6f69833723a492fb98ca142dd1cb09",
+    "lean/lakefile.toml": "8eca8454da982cdf9c198d38fd38f53db6d03d049f273820931eb7621ec9cf6a"
+  },
+  "remaining": [
+    "Wire the deterministic per-run child theorem into the full counted event and reached-history certificate.",
+    "Identify actual adaptive reached histories with their prior-state source fibers, including shared output dependence, sampler abort and measurability, under explicit ideal-source premises.",
+    "Prove the Python and C# 125-bit route follows the constructed bounded trace and join all terminal branches, work and the whole wrong-or-missing bound."
+  ],
+  "limitations": [
+    "Component checks reused imported artifacts; this is not a clean combined all-66 build.",
+    "The actual SHA and operating-system source distributions are not proved.",
+    "Challenge 66 remains open."
+  ]
+}

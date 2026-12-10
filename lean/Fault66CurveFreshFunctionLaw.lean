@@ -35,6 +35,7 @@ open Cryptopals.Fault66IdealPerPointNumerics
 
 private abbrev order : Nat := challenge60Order
 private abbrev Point := (curve 11279326).Point
+private abbrev World := Point × Point → Sample
 
 noncomputable local instance : Fintype Point := Fintype.ofFinite _
 
@@ -400,5 +401,26 @@ theorem candidate_good_worlds_card
   classical
   simp only [candidateGoodWorlds, GoodEventFunctions,
     Fintype.card_subtype]
+
+attribute [local irreducible] Finset.univ
+
+theorem candidate_good_world_assignment
+    (frame : SourceFrame) (Event : World → Prop)
+    (key : Fin (order - 1))
+    (world : EventFunctions Event)
+    (member : world ∈ candidateGoodWorlds frame Event key) :
+    ∃ assignment : GoodPairAssignment
+        (clearInputs frame.known (fullBits frame) frame.targeted key)
+        (targetInput frame.known frame.targeted key),
+      assignment.val = fun input => world.val input.val := by
+  classical
+  have good : candidateGood frame key
+      (fun input => world.val input.val) := by
+    change world ∈ (Finset.univ : Finset (EventFunctions Event)).filter
+      (fun candidate => candidateGood frame key
+        (fun input => candidate.val input.val)) at member
+    exact (Finset.mem_filter.mp member).2
+  refine ⟨⟨fun input => world.val input.val, ?_⟩, rfl⟩
+  exact good
 
 end Cryptopals.Fault66CurveFreshFunctionLaw

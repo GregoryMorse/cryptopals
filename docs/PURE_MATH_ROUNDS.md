@@ -1,5 +1,7 @@
 ## Current mathematical queue
 
+**Latest 66 component:** [The checked constructed trace implication](benchmarks/fault66-constructed-good-child-proofs.json) supplies a successful next child at every strict reached prefix containing a counted good source pair. The adaptive source identification, event wiring, and 125-bit host join remain open; no challenge was newly accepted.
+
 **Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The active unaccepted challenge rows are 47, 48 and 66; none is deferred. F07-A's public-input callback join is checked; their remaining subgates are F07-B/C and F21-A/B. Challenge 57 has a fresh host correspondence receipt under its full-service pair law; challenge 62 is checked on its deterministic fixed-source route. F22–F28 remain release gates. The old active-challenge-62 and dated “current” headings below are history.
 
 All prior challenge deferrals have been withdrawn. The live late-result queue has 60–65 accepted on their stated domains and **66 open**; F07 for challenges 47 and 48 remains the first numeric-order gap. Use existing local theorem sources and pinned receipts. Complete finite algebra, counting and probability proofs using the stated source hypotheses. The checkpoint paragraphs below retain their original dates and conclusions and do not update this queue.

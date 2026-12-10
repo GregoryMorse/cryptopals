@@ -73,6 +73,22 @@ noncomputable def eventFunctionLift
   classical
   exact good.image (fun pair => (pair.1, pair.2.val))
 
+theorem event_function_lift_member
+    {Input Output Table : Type*}
+    (Event : (Input → Output) → Prop)
+    (good : Finset (Table × EventFunctions Event))
+    (table : Table) (world : Input → Output)
+    (member : (table, world) ∈ eventFunctionLift Event good) :
+    ∃ witnessed : EventFunctions Event,
+      witnessed.val = world ∧ (table, witnessed) ∈ good := by
+  classical
+  unfold eventFunctionLift at member
+  obtain ⟨pair, inGood, same⟩ := Finset.mem_image.mp member
+  rcases pair with ⟨sourceTable, witnessed⟩
+  have tableEq : sourceTable = table := congrArg Prod.fst same
+  have worldEq : witnessed.val = world := congrArg Prod.snd same
+  exact ⟨witnessed, worldEq, tableEq ▸ inGood⟩
+
 theorem event_function_lift_card
     {Input Output Table : Type*}
     (Event : (Input → Output) → Prop)

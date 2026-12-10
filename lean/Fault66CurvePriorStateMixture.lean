@@ -11,6 +11,9 @@ six-bit output function, allowing a finite family of prior table states.
 The host trace and deterministic SHA source identification are separate. -/
 namespace Cryptopals.Fault66CurvePriorStateMixture
 
+
+attribute [local irreducible] Finset.univ
+
 open MeasureTheory ProbabilityTheory
 open Cryptopals.ConcreteCurve
 open Cryptopals.Fault66SourceTrialBridge
@@ -42,6 +45,26 @@ noncomputable def liftedFreshGood (frame : SourceFrame)
     (Event : World → Prop) : Finset (RawTable × World) := by
   classical
   exact eventFunctionLift Event (freshGood frame Event)
+
+theorem fresh_good_member (frame : SourceFrame)
+    (Event : World → Prop)
+    (table : RawTable)
+    (world : EventFunctions Event)
+    (member : (table, world) ∈ freshGood frame Event) :
+    ∃ key : Fin (order - 1),
+      key ∉ priorCollisions frame ∧
+        table ∈ keyTables key ∧
+          world ∈ candidateGoodWorlds frame Event key := by
+  classical
+  unfold freshGood at member
+  obtain ⟨key, selected, keyTable, keyWorld⟩ :=
+    joint_event_member _ _ table world member
+  have fresh : key ∉ priorCollisions frame :=
+    ((@Finset.mem_filter (Fin (order - 1))
+      (fun candidate => candidate ∉ priorCollisions frame)
+      (fun _ => instDecidableNot)
+      (Finset.univ) key).mp selected).2
+  exact ⟨key, fresh, keyTable, keyWorld⟩
 
 theorem lifted_fresh_good_card (frame : SourceFrame)
     (Event : World → Prop) :

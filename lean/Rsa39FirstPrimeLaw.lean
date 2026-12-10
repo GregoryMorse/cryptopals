@@ -50,6 +50,12 @@ def outputEvent (good : Candidate → Bool) (attempts : Nat)
   Finset.univ.filter (fun draws =>
     firstGood good (List.ofFn draws) = some value)
 
+theorem outputEvent_selects (good : Candidate → Bool) (attempts : Nat)
+    (value : Candidate) (table : Fin attempts → Candidate)
+    (member : table ∈ outputEvent good attempts value) :
+    firstGood good (List.ofFn table) = some value :=
+  (Finset.mem_filter.mp member).2
+
 def goodValues (good : Candidate → Bool) : Finset Candidate :=
   Finset.univ.filter (fun value => good value = true)
 

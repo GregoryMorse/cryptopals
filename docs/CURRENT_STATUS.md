@@ -30,6 +30,8 @@ The 57-row [challenge mathematics receipt](benchmarks/challenge-mathematics-1-66
 
 The table has **four open acceptance tests for three open challenges**; F07-A is a checked component. The previous “15 rounds” are organizing categories, not 15 unproved whole results. The actual SHA/OS behavior in 66 and the physical source behavior elsewhere are not consequences of the ideal-source Lean theorems; where needed they must remain displayed premises or receive separate evidence. [Detailed F07 history and counterexamples](MATHEMATICS_FINISH_ROUNDS.md#f07) · [66 work queue](MATH_60_66_PRIORITY.md).
 
+**F21-A deterministic trace advance, 2026-12-10:** The checked Lean chain opens a counted good accepted-table/full-function pair, proves that its selected scalar is the host sampler's first accepted scalar, and proves that its index is a stopping choice. For every strict prefix of the constructed bounded host trace, a counted good pair gives an actual successful next child. The [exact-name receipt](benchmarks/fault66-constructed-good-child-proofs.json) records source pins and the standard-axiom audit. This is a **per-run implication**. It does not identify an actual adaptive reached-history source fiber, establish the conditional distribution of the real source, or prove that the Python/C# 125-bit route is this constructed trace. F21-A, F21-B and challenge 66 remain open. The conditional source-law contract now requires a strict prefix, as the adaptive budget does.
+
 ## Accepted results that still have explicit assumptions or fixed scope
 
 | Challenge | Accepted claim and limit |

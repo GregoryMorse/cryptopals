@@ -81,6 +81,8 @@ noncomputable def curveCountedSourceLaw
     (eventNonempty : ∀ stage state history,
       Nonempty (EventFunctions (Event stage state history)))
     (goodToChild : ∀ stage state history,
+      history.length <
+        Cryptopals.Fault66RebudgetedFullWidth.attemptsPerStage →
       curveCountedEvent live observed frames trace tables worlds Event
         stage state history ⊆
         (live ∩ stateEvent stage (observed stage) state) ∩

@@ -1,5 +1,7 @@
 # Challenges 55–66 execution ledger
 
+**Live index, 2026-12-10:** [Current status](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede the dated checkpoints below. Results 55–65 are accepted on their stated source domains; 66 remains open. Its [constructed good-child implication](benchmarks/fault66-constructed-good-child-proofs.json) is now checked, while actual reached-history source identification, set-level event wiring and the 125-bit Python/C# join remain. The wider project also has 47 and 48 open and seven release gates F22–F28.
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74

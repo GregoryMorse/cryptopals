@@ -10,6 +10,8 @@ as an average over the nonzero scalar labels. This is an exact finite table
 count, conditional on a table containing an accepted raw word. -/
 namespace Cryptopals.Fault66AcceptedTableMixture
 
+attribute [local irreducible] Finset.univ
+
 open Cryptopals.Fault66ScalarSamplerChoice
 open Cryptopals.Fault66FreshKeyMixture
 
@@ -27,6 +29,19 @@ def keyTables (key : Fin keyBound) :
     Finset (Fin 256 → Fin (2 * half)) :=
   Cryptopals.Rsa39FirstPrimeLaw.outputEvent goodRaw 256
     (rawOfKey key)
+
+theorem key_tables_select_raw (key : Fin keyBound)
+    (table : Fin 256 → Fin (2 * half))
+    (member : table ∈ keyTables key) :
+    Cryptopals.Rsa39FirstPrimeLaw.firstGood goodRaw
+      (List.ofFn table) = some (rawOfKey key) := by
+  change table ∈ (Finset.univ : Finset (Fin 256 → Fin (2 * half))).filter
+    (fun candidate => Cryptopals.Rsa39FirstPrimeLaw.firstGood goodRaw
+      (List.ofFn candidate) = some (rawOfKey key)) at member
+  change table ∈ Cryptopals.Rsa39FirstPrimeLaw.outputEvent
+    goodRaw 256 (rawOfKey key) at member
+  exact Cryptopals.Rsa39FirstPrimeLaw.outputEvent_selects
+    goodRaw 256 (rawOfKey key) table member
 
 theorem successful_tables_positive : 0 < successfulTables.card := by
   classical

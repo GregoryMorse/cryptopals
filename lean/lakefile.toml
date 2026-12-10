@@ -47785,3 +47785,12 @@ name = "Fault66CurveConditionalSourceLaw"
 
 [[lean_lib]]
 name = "AuditFault66CurveConditionalSourceLaw"
+
+[[lean_lib]]
+name = "Fault66LiftedGoodHostIndex"
+
+[[lean_lib]]
+name = "Fault66ConstructedGoodChild"
+
+[[lean_lib]]
+name = "AuditFault66LiftedGoodHostIndex"

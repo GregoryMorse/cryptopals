@@ -44,6 +44,7 @@ structure CountedSourceLaw
   countBound : ∀ stage state history,
     total stage state history ≤ 4097 * goodCount stage state history
   goodToChild : ∀ stage state history,
+    history.length < attempts →
     countedGood stage state history ⊆
       (live ∩ stateEvent stage (observed stage) state) ∩
         goodPrefix (fun run => trace run stage) history
@@ -80,7 +81,7 @@ theorem counted_source_good_total
             P.real (statePrefix (live ∩ stateEvent stage (observed stage) state)
               (fun run => trace run stage)
               (history ++ [choice.val])) := by
-  intro stage state history _
+  intro stage state history short
   exact state_counted_good_implies_total P
     (live ∩ stateEvent stage (observed stage) state)
     (liveMeasurable.inter
@@ -90,7 +91,7 @@ theorem counted_source_good_total
       keep (frames stage state) history choice.val)
     (measurableChildren stage state history)
     (source.countedGood stage state history)
-    (source.goodToChild stage state history)
+    (source.goodToChild stage state history short)
     (source.total stage state history)
     (source.goodCount stage state history)
     (source.totalPositive stage state history)

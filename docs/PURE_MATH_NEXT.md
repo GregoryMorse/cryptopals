@@ -1,5 +1,7 @@
 ## Active mathematical work for challenges 47 and 48
 
+**Latest 66 component:** [The constructed trace child proof](benchmarks/fault66-constructed-good-child-proofs.json) is checked. F21-A still needs the actual reached-history source certificate and set-level event wiring; F21-B still needs the 125-bit host result. The active count is unchanged.
+
 **Current queue, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). [F07-A's public-input callback join](benchmarks/padding-public-selected-route48-proofs.json) is checked; F07-B/C remain for 47–48 and F21-A/B for 66. Challenge 57 is accepted under its explicit full-service pair law. The easiest-first work order and release gates F22–F28 are in the live ledger. Everything below this banner is historical.
 
 **Historical nine-row queue:** At this earlier checkpoint, 47, 48 and 60–66 were open and 57 rows were accepted. Later receipts accepted 60–65 on their stated domains. This paragraph is retained solely to explain the earlier work order; it is not an instruction to reopen those six rows.
