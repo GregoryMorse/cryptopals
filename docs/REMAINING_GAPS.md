@@ -6,6 +6,8 @@ The ledger has 63 accepted mathematical/algorithmic rows on stated domains and t
 
 Challenge 66 triage: the accepted signed-source and 32-bit results are separate scoped routes. The 125-bit adaptive model has checked finite-event and work theorems under displayed source premises. Its actual source law and native correspondence have not been accepted. The next late-result gate is challenge 66. No marginal density or fixed-frame statement substitutes for the reached-history law.
 
+The [curve counted-source certificate](benchmarks/fault66-curve-counted-source-law-proofs.json) now supplies the checked 4097-to-1 count bound and positive denominator for each state-dependent frame. It still takes the reached-history source probability and good-child inclusion as premises; the full 66 source/host join remains open.
+
 The challenge 60 whole mathematical theorem now joins the computed manual
 client, its complete wrong-or-missing result event, a 2^-128 finite count and
 all-outcomes source/fallback work. The exact-name Lean 4.35.0-rc3 audit passes

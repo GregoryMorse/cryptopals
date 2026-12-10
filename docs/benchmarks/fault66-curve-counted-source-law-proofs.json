@@ -1,0 +1,28 @@
+{
+  "recordedAtUtc": "2026-12-10T17:10:23.644119+00:00",
+  "passed": true,
+  "toolchain": "Lean 4.35.0-rc3 (commit 470d5ce1400764999581fd26d5d72b00d990b0f4)",
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": null,
+  "exactTheoremNames": [
+    "Cryptopals.Fault66CurveCountedSourceLaw.curveCountedSourceLaw"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256": {
+    "lean/Fault66CurveCountedSourceLaw.lean": "501aea1dd1e7984afdea8dc564be1cc11e05ecbc0f3dab0a37a6cb2933bb58f1",
+    "lean/AuditFault66CurveCountedSourceLaw.lean": "56c0ec1c50b5644f4ea9eabca7307f993932c2064271c25da55c6e3ad8f027f0",
+    "lean/Fault66StateDependentSourceResult.lean": "5f80b28439251c7cbb755fdd819bbb099c5b46c603fe83527be85de10c64ca76",
+    "lean/Fault66CurvePriorStateMixture.lean": "0704d7f2df10aa9f9589ab2b1913d2af5586f899015a41ad2c3a7af2a5624cdd"
+  },
+  "scope": "Curve-specific positive denominator and 4097-to-1 count bound for a state-dependent CountedSourceLaw; actual per-history source probability, good-child inclusion, measurability and host failure coverage remain explicit premises or later joins.",
+  "wholeChallenge66Accepted": false,
+  "commands": [
+    "lean -M 2048 -o .lake/build/lib/lean/Fault66CurveCountedSourceLaw.olean Fault66CurveCountedSourceLaw.lean",
+    "lean -M 2048 AuditFault66CurveCountedSourceLaw.lean"
+  ],
+  "cacheNote": "The compiler was invoked directly from the installed rc3 toolchain with cached project and Mathlib LEAN_PATH entries because the elan registry did not enumerate the installed toolchain."
+}

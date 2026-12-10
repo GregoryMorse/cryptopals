@@ -47764,3 +47764,9 @@ name = "GCM63ChosenTranscriptDegreeCap"
 
 [[lean_lib]]
 name = "AuditGCM63ChosenTranscriptDegreeCap"
+
+[[lean_lib]]
+name = "Fault66CurveCountedSourceLaw"
+
+[[lean_lib]]
+name = "AuditFault66CurveCountedSourceLaw"

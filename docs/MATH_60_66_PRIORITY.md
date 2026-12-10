@@ -2,6 +2,8 @@
 
 **Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md). This dashboard remains 6/7 on stated domains; challenge 66 is open. Challenge 57 is now accepted separately under its explicit full-service pair law and fresh host route receipt. The state-dependent 66 adaptive conditional theorem and sampler-live correction are checked, but the actual reached-history source certificate, host trace inclusion and complete 125-bit run are not. Older next paragraphs below record their original checkpoints.
 
+**Counted-source specialization, 2026-12-10:** `Fault66CurveCountedSourceLaw.curveCountedSourceLaw` now constructs the adaptive counted-source certificate with the curve's actual accepted-table denominator and fresh-good cardinal bound. The exact-name audit passed Lean 4.35.0-rc3 at `-M 2048` with only `propext`, `Classical.choice` and `Quot.sound`. Its per-history probability equality and good-child inclusion remain premises; host coverage and measurability remain required by the downstream whole-result theorem. This is a checked component, **not** challenge-66 closure. [Proof receipt](benchmarks/fault66-curve-counted-source-law-proofs.json).
+
 Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.

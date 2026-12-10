@@ -1,0 +1,7 @@
+import Fault66CurveCountedSourceLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CurveCountedSourceLaw.curveCountedSourceLaw
+#print axioms Cryptopals.Fault66CurveCountedSourceLaw.curveCountedSourceLaw
