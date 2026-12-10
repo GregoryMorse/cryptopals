@@ -35,7 +35,7 @@
     "actualResult is an abstract function and clean-run agreement is a premise; no Python or C# AST is verified by this theorem.",
     "The theorem does not prove fixed SHA-256 or OS entropy has the ideal indexed source law.",
     "The indexed modeled probability theorem and imported components were reused; this was not a clean combined all-66 build.",
-    "Lean -M 2048 was used, but the physical peak was not certified below 2 GiB.",
+    "Lean -M 2048 was used, but that is not a physical RAM cap. A point-in-time Windows process snapshot during the synthetic-abort adapter build showed 4599926784 private bytes (about 4.28 GiB); a true peak was not measured. F26 must report physical memory separately.",
     "Challenge 66 and F21-A/B remain open."
   ]
 }
