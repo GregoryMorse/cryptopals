@@ -1,6 +1,6 @@
 # Finish all remaining mathematics: substantive execution rounds
 
-**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain unaccepted (47, 48, 66). [F07-A](benchmarks/padding-public-selected-route48-proofs.json) now has a checked computable public-input callback join and transferred finite-source bound. F07-B/C and F21-A/B remain result gates; F22–F28 remain research, build and release gates. Dated round notes below are historical.
+**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain unaccepted (47, 48, 66). [F07-A](benchmarks/padding-public-selected-route48-proofs.json) has a checked computable public-input callback join; [F21-A's conditional-source component](benchmarks/fault66-curve-conditional-source-law-proofs.json) derives its modeled result from positive-mass reached-history uniformity. F07-B/C and F21-A/B remain result gates; F22–F28 remain research, build and release gates. Dated round notes below are historical.
 
 Updated 2026-12-10. **The 15 round headers are tracking categories, not 15 unfinished whole-challenge results.** The late seven-result dashboard is [MATH_60_66_PRIORITY.md](MATH_60_66_PRIORITY.md): 64, 63, 65, conditional 60, fixed-source 62 and fixed-source 61 are closed on their stated domains; only the full-width 66 result remains open.
 

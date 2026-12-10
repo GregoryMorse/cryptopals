@@ -4,6 +4,8 @@
 
 **Counted-source specialization, 2026-12-10:** `Fault66CurveCountedSourceLaw.curveCountedSourceLaw` now constructs the adaptive counted-source certificate with the curve's actual accepted-table denominator and fresh-good cardinal bound. The exact-name audit passed Lean 4.35.0-rc3 at `-M 2048` with only `propext`, `Classical.choice` and `Quot.sound`. Its per-history probability equality and good-child inclusion remain premises; host coverage and measurability remain required by the downstream whole-result theorem. This is a checked component, **not** challenge-66 closure. [Proof receipt](benchmarks/fault66-curve-counted-source-law-proofs.json).
 
+**Conditional-source refinement, 2026-12-10:** [Three exact-name proofs](benchmarks/fault66-curve-conditional-source-law-proofs.json) derive the counted-event equality from a uniform law for the **complete next accepted table and prior-consistent ideal output function**, conditional on each positive-mass reached prefix. A zero-mass prefix has zero counted-event mass without a uniformity premise. This composes with the adaptive theorem to give the modeled whole `≤ 2^-128` result under explicit sampler, measurability, good-child and host-coverage premises. Fixed SHA/OS source uniformity and actual 125-bit host correspondence are **not** established, so 66 remains open at F21-A/B and the dashboard stays 6/7.
+
 Updated 2026-12-08. This orders the seven mathematical challenge results from
 the completed result through the current easiest-to-hardest closure estimate.
 It does not mark an ordered round receipt accepted.

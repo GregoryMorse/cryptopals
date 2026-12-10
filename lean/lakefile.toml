@@ -47776,3 +47776,12 @@ name = "PaddingPublicSelectedRoute48"
 
 [[lean_lib]]
 name = "AuditPaddingPublicSelectedRoute48"
+
+[[lean_lib]]
+name = "FiniteConditionalUniformLaw"
+
+[[lean_lib]]
+name = "Fault66CurveConditionalSourceLaw"
+
+[[lean_lib]]
+name = "AuditFault66CurveConditionalSourceLaw"

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-10",
+  "scope": "F21-A: conditional-uniform reached-history source law and curve-specific whole-result composition",
+  "toolchain": "Lean 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4)",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "FiniteConditionalUniformLaw": 0,
+    "Fault66CurveConditionalSourceLaw": 0,
+    "AuditFault66CurveConditionalSourceLaw": 0
+  },
+  "theoremsAndDefinitions": [
+    "Cryptopals.FiniteConditionalUniformLaw.conditional_uniform_count",
+    "Cryptopals.Fault66CurveConditionalSourceLaw.curve_source_law_of_conditional_uniform",
+    "Cryptopals.Fault66CurveConditionalSourceLaw.curve_failure_of_conditional_uniform"
+  ],
+  "auditedNameCount": 3,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every positive-mass reached state and history, a conditional uniform law for the complete next accepted table and prior-consistent ideal output function implies the exact counted-good event mass from the existing 4097-to-1 curve count. Zero-mass histories have zero counted-event mass by event inclusion and require no conditional uniformity premise. The resulting CountedSourceLaw composes with the checked adaptive 123-stage theorem to bound the complete modeled wrong-or-missing event by 2^-128 under explicit sampler and host-coverage premises. A marginal uniform law is not substituted for the required reached-history conditional law.",
+  "limits": [
+    "The positive-mass reached-history conditional uniform-next law, measured prefix and sample functions, prior-determined event, nonempty event fiber, good-event-to-child inclusion, uniform sampler draws and host wrong-or-missing coverage remain displayed premises.",
+    "No theorem proves that fixed SHA-256 or the OS random source in Python/C# has the conditional uniform-next law. No native 125-bit observation/run correspondence or complete host receipt is supplied here. F21-A and F21-B remain open; challenge 66 is not accepted.",
+    "The two new sources were checked against locally cached imports. This is a component proof receipt, not a clean all-source build."
+  ],
+  "sourceSha256": {
+    "lean/FiniteConditionalUniformLaw.lean": "a73eb308bc561a7f52aefdce611932c7cd3a73a24fa84044dc10f40a9ff3b76b",
+    "lean/Fault66CurveConditionalSourceLaw.lean": "0d1daf26cdb9d09e17f84b526c23290ec24654fa36d604e18881b08b6dea886a",
+    "lean/AuditFault66CurveConditionalSourceLaw.lean": "bbb81cd03bda307045aa6b564fab4776c1a33044209765a2542dac6e54de2599",
+    "lean/Fault66CurveCountedSourceLaw.lean": "501aea1dd1e7984afdea8dc564be1cc11e05ecbc0f3dab0a37a6cb2933bb58f1",
+    "lean/Fault66StateDependentSourceResult.lean": "5f80b28439251c7cbb755fdd819bbb099c5b46c603fe83527be85de10c64ca76",
+    "lean/Fault66FiniteProductMeasure.lean": "3152e8bd3a13ada94dceb9893aa6fc3dff85a85378683c0a25fb9bcf19007451",
+    "lean/lakefile.toml": "15df647ef2cefd3f20d88edf552255ca626d9f20a708879e8db1aec039df0d3a"
+  }
+}
