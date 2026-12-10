@@ -1,6 +1,8 @@
 ## Current mathematical queue
 
-**Latest 66 component:** [The checked observed-state implication](benchmarks/fault66-observed-state-good-prefix-proofs.json) supplies successful-child prefix membership when a counted good source pair occurs at a strict reached prefix of the constructed trace. The adaptive source identification, set-level event wiring, and 125-bit host join remain open; no challenge was newly accepted.
+**F21-B indexed trace:** [The checked raw-table join](benchmarks/fault66-indexed-raw-trace-proofs.json) maps the bounded candidate slot to its scalar and proves constructed/sampled trace equality and recorded realization. Full native host inclusion and F21-A source-law closure remain open.
+
+**F21-A observed-state component:** [The checked implication](benchmarks/fault66-observed-state-good-prefix-proofs.json) supplies successful-child prefix membership when a counted good source pair occurs at a strict reached prefix of the constructed trace. Adaptive source identification and set-level event wiring remain open; no challenge was newly accepted.
 
 **Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The active unaccepted challenge rows are 47, 48 and 66; none is deferred. F07-A's public-input callback join is checked; their remaining subgates are F07-B/C and F21-A/B. Challenge 57 has a fresh host correspondence receipt under its full-service pair law; challenge 62 is checked on its deterministic fixed-source route. F22–F28 remain release gates. The old active-challenge-62 and dated “current” headings below are history.
 

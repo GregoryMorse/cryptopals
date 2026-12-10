@@ -47806,3 +47806,15 @@ name = "Fault66ObservedStateGoodPrefix"
 
 [[lean_lib]]
 name = "AuditFault66ObservedStateGoodPrefix"
+
+[[lean_lib]]
+name = "Fault66IndexedRawTrace"
+
+[[lean_lib]]
+name = "AuditFault66IndexedRawTrace"
+
+[[lean_lib]]
+name = "Fault66IndexedConstructedJoin"
+
+[[lean_lib]]
+name = "AuditFault66IndexedConstructedJoin"

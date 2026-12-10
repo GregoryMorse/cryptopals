@@ -1,5 +1,7 @@
 ## Active mathematical work
 
+**Indexed raw-trace refinement:** [The checked F21-B receipt](benchmarks/fault66-indexed-raw-trace-proofs.json) now joins stage/candidate raw tables to the constructed and sampled traces, exact accepted scalar and recorded realization. The Python/C# controlled bounded-sampler fixture passes. Full host observation/terminal inclusion and the F21-A adaptive source law remain open; the challenge and gate counts below are unchanged.
+
 **Observed-state child refinement:** [The checked pointwise Lean receipt](benchmarks/fault66-observed-state-good-prefix-proofs.json) connects a counted good pair to the actual observed-state constructed trace. F21-A still needs an efficient set-level interface for this implication and the actual reached-history source certificate; F21-B still needs the 125-bit Python/C# join. The 63/66 and 11-gate counts below are unchanged.
 
 **Earlier F21-A component:** [The constructed good-child proof](benchmarks/fault66-constructed-good-child-proofs.json) establishes the exact sampled index and successful next child at every strict prefix of the constructed bounded trace. The later observed-state proof above transports this pointwise implication; source identification, set-level event wiring and host inclusion remain open.

@@ -1,0 +1,42 @@
+{
+  "asOf": "2026-12-10",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "toolchain": "Lean 4.35.0-rc3, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "leanCommand": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedRawTrace",
+    "AuditFault66IndexedRawTrace",
+    "Fault66IndexedConstructedJoin",
+    "AuditFault66IndexedConstructedJoin"
+  ],
+  "auditedNames": 7,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "checkedClaim": "For every stage and bounded candidate history, the table indexed by stage and candidate count supplies the same selected scalar as sampledKeys. Across the complete configured stage tape, the slot-table host trace equals the sampled-key trace and satisfies RecordedRealization. Substituting these tables into constructedTrace gives that same trace and realization at each observed prior state. On the nonexhausted event, each reached table has the exact first accepted raw scalar.",
+  "nativeChecks": {
+    "dotnetBuild": "CSharp/Cryptopals.Education.csproj Release --no-restore: passed, zero warnings and zero errors, using a temporary workspace CLI home",
+    "pairedBoundedSamplerTest": "python -m pytest -p no:cacheprovider tests/test_fault66_sampled.py -q: 2 passed; one pytest warning about an unrelated cache_dir configuration option",
+    "temporaryCliHome": "removed after the check"
+  },
+  "sourceSha256": {
+    "lean/Fault66IndexedRawTrace.lean": "fdc1c282753eb9d1a61601288d941866437577f2329ec1b5cbbae8e100617d00",
+    "lean/AuditFault66IndexedRawTrace.lean": "2ad12345c489b1ea546f79654a07da8439a3c08a3d8c599e498e89b3b8af6fa3",
+    "lean/Fault66IndexedConstructedJoin.lean": "cf968b9f0db39ac2afd3109d46e9b9dd89066538c2d380355810adff07f1353f",
+    "lean/AuditFault66IndexedConstructedJoin.lean": "30a1debde88c1d26601fdc749bb83fd9e9d854292714a16c29c3c617938ae9c5",
+    "lean/lakefile.toml": "a8eafd6d476d9a30f46e98d9c70e93f827187d9262fd0fe8623f2281536aedd7",
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "565bca501ef6f5f72b38b889c34e653ada746bcb29be8d5cbe3bc225e83347cb",
+    "tests/test_fault66_sampled.py": "94ba31d62a4c59305e5ae7b6f9fb9b01ae2cd4c8bc523d1169d32cfda8f1ee46"
+  },
+  "remaining": [
+    "Map the Python and C# online bounded loops, candidate point calculations, observations, early stopping and all terminal branches to the indexed-table constructed trace and modeledHostResult.",
+    "Prove the reached-history source law and counted-event inclusion under explicit source premises, then join the whole wrong-or-missing and work bounds.",
+    "Run one fresh combined all-66 Lean build and native release audit."
+  ],
+  "limitations": [
+    "Component checks reused imported artifacts; this is not a clean combined all-66 build.",
+    "The paired test is a controlled small-route fixture, not a 125-bit probabilistic certificate.",
+    "The actual SHA/OS source distribution is not proved.",
+    "Challenge 66 and F21-B remain open."
+  ]
+}

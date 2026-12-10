@@ -1,0 +1,4 @@
+import Fault66IndexedConstructedJoin
+
+#print axioms Cryptopals.Fault66IndexedConstructedJoin.constructed_slot_trace_eq_sampled
+#print axioms Cryptopals.Fault66IndexedConstructedJoin.constructed_slot_trace_realized

@@ -34,6 +34,8 @@ The table has **four open acceptance tests for three open challenges**; F07-A is
 
 **F21-A observed-state child, 2026-12-10:** [Three further exact-name checks](benchmarks/fault66-observed-state-good-prefix-proofs.json) prove successful-child membership for a counted good pair at a fixed frame and transfer it to the constructed trace at any run with the stated observed prior state. This is the pointwise good-child implication needed by the adaptive argument. The exact `curveCountedEvent` set-inclusion packaging exceeded Lean's kernel limit at 2 and 4 GiB; that interface still needs refactoring. Reached-history source identification, sampler abort, measurability and actual 125-bit host inclusion remain open. No challenge or gate count changed.
 
+**F21-B indexed raw trace, 2026-12-10:** [Seven exact-name Lean checks](benchmarks/fault66-indexed-raw-trace-proofs.json) prove that a bounded stage consumes the raw table at its stage/candidate slot, obtains the same accepted scalar as the sampler, and yields the same full constructed and sampled trace with `RecordedRealization`. The Python/C# controlled bounded-sampler fixture passes in both languages. This closes the **indexed-table trace component** of F21-B. Mapping the full online host loops, observations, early stop and all terminal branches to `modeledHostResult` remains open; the source law is still F21-A. Challenge 66 and all gate counts are unchanged.
+
 ## Accepted results that still have explicit assumptions or fixed scope
 
 | Challenge | Accepted claim and limit |

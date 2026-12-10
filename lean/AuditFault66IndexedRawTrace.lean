@@ -1,0 +1,7 @@
+import Fault66IndexedRawTrace
+
+#print axioms Cryptopals.Fault66IndexedRawTrace.slot_table_key_eq_sampled
+#print axioms Cryptopals.Fault66IndexedRawTrace.bounded_slot_trace_eq_sampled
+#print axioms Cryptopals.Fault66IndexedRawTrace.full_slot_trace_eq_sampled
+#print axioms Cryptopals.Fault66IndexedRawTrace.reached_slot_scalar
+#print axioms Cryptopals.Fault66IndexedRawTrace.full_slot_trace_realized
