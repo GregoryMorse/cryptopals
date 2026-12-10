@@ -1,6 +1,6 @@
 ## Current mathematical queue
 
-**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The active unaccepted challenge rows are 47, 48 and 66; none is deferred. Their exact subgates are F07-A/B/C and F21-A/B. Challenge 57 has a fresh host correspondence receipt under its full-service pair law; challenge 62 is checked on its deterministic fixed-source route. F22–F28 remain release gates. The old active-challenge-62 and dated “current” headings below are history, not live queue instructions.
+**Current status, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The active unaccepted challenge rows are 47, 48 and 66; none is deferred. F07-A's public-input callback join is checked; their remaining subgates are F07-B/C and F21-A/B. Challenge 57 has a fresh host correspondence receipt under its full-service pair law; challenge 62 is checked on its deterministic fixed-source route. F22–F28 remain release gates. The old active-challenge-62 and dated “current” headings below are history.
 
 All prior challenge deferrals have been withdrawn. The live late-result queue has 64 and 63 closed, with 65 active; F07 for challenges 47 and 48 remains the first numeric-order gap. Use existing local theorem sources and pinned receipts. Complete finite algebra, counting and probability proofs without downloading papers or initiating new external literature research. Historical checkpoints below retain their original dates and conclusions.
 

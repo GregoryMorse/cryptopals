@@ -1,6 +1,6 @@
 # Complete remaining mathematics: agent execution instructions
 
-**Live execution target, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain open: joint F07 (47–48) and 66's adaptive source/host certificate. Challenge 57 is accepted under its explicit full-service pair law. The 60–66 dashboard is 6/7 on stated domains. F22–F28 remain. The numerical plan counts below are a historical allocation, not an estimate of today's remaining work.
+**Live execution target, 2026-12-10:** [Closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Three challenge rows remain open: joint F07 (47–48) and 66's adaptive source/host certificate. F07-A's public-input callback join is checked; F07-B/C and F21-A/B remain. Challenge 57 is accepted under its explicit full-service pair law. The 60–66 dashboard is 6/7 on stated domains. F22–F28 remain. The numerical plan counts below are a historical allocation.
 
 This readable schedule is generated from the [execution contracts](benchmarks/pure-math-execution-contracts.json).
 The [round plan](PURE_MATH_ROUNDS.md) defines the acceptance register; the
@@ -11,7 +11,7 @@ not authorize native protocol/oracle work or new population-law research.
 
 Use existing local mathematical definitions and pinned receipts. Do not download papers or start external research in the challenge rounds. Prove finite algebra, counting, probability and source-shaped arithmetic statements. Keep protocol and host runtime work in the separate audit.
 
-**Historical allocation:** 7 acceptance rounds / 20 pending units / 60 ordered actions, plus one internal repair and three actions, described the former queue. **Current work:** F07-A/B/C, F21-A/B and F22–F28. Use [the exact live gates](CURRENT_STATUS.md#exact-open-challenge-gates) for acceptance; do not treat the old round count as 20 tasks still open.
+**Historical allocation:** 7 acceptance rounds / 20 pending units / 60 ordered actions, plus one internal repair and three actions, described the former queue. **Current work:** F07-B/C, F21-A/B and F22–F28. Use [the exact live gates](CURRENT_STATUS.md#exact-open-challenge-gates) for acceptance; do not treat the old round count as 20 tasks still open.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 

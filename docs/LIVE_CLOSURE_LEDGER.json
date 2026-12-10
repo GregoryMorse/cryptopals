@@ -22,8 +22,10 @@
     "61": "Fixed-source adopted route",
     "62": "Deterministic generated 20-signature fixture"
   },
+  "checkedComponentsWithoutChallengeAcceptance": [
+    {"id": "F07-A", "challenges": [47, 48], "receipt": "docs/benchmarks/padding-public-selected-route48-proofs.json", "claim": "Computable public-input readout equals the selected-factor model under an honest decryption prefix service; model finite-source result transfers"}
+  ],
   "openAcceptanceGates": [
-    {"id": "F07-A", "challenges": [47, 48], "exit": "Audited public-input factor selection and oracle correspondence with the selected-factor mathematical model"},
     {"id": "F07-B", "challenges": [47, 48], "exit": "Practical whole-route query/bit-work/state cap and total wrong-or-missing probability at most 2^-128 on that same route"},
     {"id": "F07-C", "challenges": [47, 48], "exit": "Final manual Python and C# source/observation/terminal/work correspondence and paired checks"},
     {"id": "F21-A", "challenges": [66], "exit": "Reached-history adaptive source law, sampler abort, measurability and good-child inclusion with explicit source premises"},

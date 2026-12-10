@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "scope": "F07-A: computable public-input selected-factor readout and honest prefix-service correspondence",
+  "toolchain": "Lean 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4)",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicSelectedRoute48": 0,
+    "AuditPaddingPublicSelectedRoute48": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicSelectedRoute48.masked_honest_oracle_eq_ideal",
+    "Cryptopals.PaddingPublicSelectedRoute48.public_hybrid_eq_early",
+    "Cryptopals.PaddingPublicSelectedRoute48.public_selected_eq_mathematical",
+    "Cryptopals.PaddingPublicSelectedRoute48.public_selected_eq_early_honest",
+    "Cryptopals.PaddingPublicSelectedRoute48.public_selected_result_budget_128"
+  ],
+  "theoremCount": 5,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "publicSelectedReadout is an ordinary computable Lean definition taking ciphertext, exponent, modulus, a prefix callback and finite source words, with no plaintext or private exponent among its client inputs. On a two-prime RSA key with the displayed exponent relation, the modeled private decryption prefix service makes public factor selection and all masked callback observations equal the existing selected-factor mathematical model. Its complete finite product-source wrong-or-missing count at most 2^-128 and its good-source exact recovery theorem transfer to that public-input readout, including the nonunit branch.",
+  "limits": [
+    "The correctness theorem instantiates the public callback with a mathematical honest-service definition that uses the private exponent. The client itself receives only the callback. Physical service behavior and Python/C# correspondence remain unproved.",
+    "The transferred finite-source theorem retains the existing exhaustive controller fallback. Its whole-route query, bit-work and retained-state cost is not practically bounded. F07-B and F07-C remain open; neither challenge 47 nor 48 is accepted.",
+    "Uniform finite raw-word sources are part of the mathematical source model. No host random-generator law or fresh combined release build is claimed.",
+    "The two new sources were checked against locally cached imports. This is a component proof receipt, not a clean all-source build."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicSelectedRoute48.lean": "8a55dca21e05fc927710c73fb203ab93dfdfd0ba2c3a4b5757e61c1ff371e5ab",
+    "lean/AuditPaddingPublicSelectedRoute48.lean": "0f7fa2231215ec126d11f77e0852647934e220df476c25b47a87a18d0511d4da",
+    "lean/PaddingPublicFactorSelection48.lean": "0709ad6151e9f77811aeffc81cc7f9a049ce3187e0349687c100cafc29cf01e4",
+    "lean/PaddingPublicEarlySelectedAll48.lean": "b475c9efd4de79269b786e0aa6c8151aff5395e5c75e4b72fb4a993a0ef6d8f4",
+    "lean/PaddingSignedOracle48.lean": "fbdadb5030e079b343f2beac0390d0a0db089626f9f4e4a1583a502bd539f6b7",
+    "lean/lakefile.toml": "c6c44743d4dcfc30db387df20fa6938b2038fb62e61b02b8c51abda97abf54f3"
+  }
+}
