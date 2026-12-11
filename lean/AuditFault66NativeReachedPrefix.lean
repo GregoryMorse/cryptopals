@@ -1,0 +1,15 @@
+import Fault66NativeReachedPrefix
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Exact-name axiom boundary for whole-run reached-prefix causality. -/
+
+#print axioms Cryptopals.Fault66NativeReachedPrefix.native_visits_add_of_prior_success
+#print axioms Cryptopals.Fault66NativeReachedPrefix.native_visits_current_take
+#print axioms Cryptopals.Fault66NativeReachedPrefix.native_visits_reached_prefix_eq
+#print axioms Cryptopals.Fault66NativeReachedPrefix.indexed_reached_trial_iff_of_prior_slots
+#print axioms Cryptopals.Fault66NativeReachedPrefix.indexed_full_visits_reached_prefix_eq_of_prior_slots
+#print axioms Cryptopals.Fault66NativeReachedPrefix.indexed_reached_trial_iff_of_prior_raw_tables
+#print axioms Cryptopals.Fault66NativeReachedPrefix.indexed_full_visits_reached_prefix_eq_of_prior_raw_tables
+#print axioms Cryptopals.Fault66NativeReachedPrefix.indexed_reached_history_iff_of_prior_raw_tables

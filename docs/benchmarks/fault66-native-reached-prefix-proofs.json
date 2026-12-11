@@ -1,0 +1,34 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66NativeReachedPrefix",
+    "AuditFault66NativeReachedPrefix"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66NativeReachedPrefix.native_visits_add_of_prior_success",
+    "Cryptopals.Fault66NativeReachedPrefix.native_visits_current_take",
+    "Cryptopals.Fault66NativeReachedPrefix.native_visits_reached_prefix_eq",
+    "Cryptopals.Fault66NativeReachedPrefix.indexed_reached_trial_iff_of_prior_slots",
+    "Cryptopals.Fault66NativeReachedPrefix.indexed_full_visits_reached_prefix_eq_of_prior_slots",
+    "Cryptopals.Fault66NativeReachedPrefix.indexed_reached_trial_iff_of_prior_raw_tables",
+    "Cryptopals.Fault66NativeReachedPrefix.indexed_full_visits_reached_prefix_eq_of_prior_raw_tables",
+    "Cryptopals.Fault66NativeReachedPrefix.indexed_reached_history_iff_of_prior_raw_tables"
+  ],
+  "auditResult": "All eight exact theorem names depend only on propext, Classical.choice and Quot.sound; both modules compile with warnings as errors.",
+  "checkedClaim": "For a fixed shared output function and any indexed stage/trial count, if the earlier stages complete and the current stage reaches that count, changing raw reserved tables at or after the cutoff stage*attemptsPerStage+count leaves the reached-trial predicate, the current stage trace history and the full source-shaped modeled visit prefix unchanged. The generic loop proof accounts for early success and requires the trial count actually to have been reached.",
+  "sourceSha256": {
+    "lean/Fault66NativeReachedPrefix.lean": "3f823c682795f21fda4e9608769371df6b714ca1a3beb88784b76beb206922ff",
+    "lean/AuditFault66NativeReachedPrefix.lean": "f372a09d55a2521a2757eb8586125f106d4cb4012336469bab0590f6673126d2",
+    "lean/lakefile.toml": "2828e40c69e5e84db1c9e9310c1a31da5e40985585d45564854b0b16b4ff9f08"
+  },
+  "limitations": [
+    "The pointwise invariance is not yet a set-level factorization through a finite prior-state fiber of the full raw-table array and one shared output function. F21-A1 remains open until that event identification is checked.",
+    "This deterministic result does not prove a joint conditional next-table/output-function source law, sampler-abort probability, curveCountedEvent set inclusion, or the full Challenge 66 wrong-or-missing bound. F21-A2/A3 and F21-B remain open.",
+    "The theorem is about the indexed Lean model; literal Python/C# source, point, observation and terminal correspondence is still open. Cached imports were reused; a fresh combined build and measured physical-memory peak remain F26."
+  ]
+}
