@@ -8,7 +8,7 @@
 
 **RC4 boundary:** 56 is among the 63 only under the explicit unproved `H_RC4` population law and fresh-key premise. Lean proves the total operational bound, including calibration rejection, **conditional on those premises**. The empirical certificate supports the law and bounds false certification when validation passes; it does not prove the law or unconditionally bound validation rejection. An unconditional real-RC4 claim would reopen 56 as a fourth result. Neither impossibility nor a P-versus-NP comparison has been established.
 
-**Evidence cutoff:** only committed, exact-name/axiom-audited receipts are counted. The current uncommitted `Fault66PathPointQueryCoverage`, `Fault66ConsumedPathQueryCoverage`, and `Fault66CompletedPathOutputFiber` drafts and their audit files are **not accepted evidence**, even if local `.olean` files exist. Their intended contribution is confined to F21-A1; no challenge or gate count changes until they are compiled, audited, pinned and joined to the whole reached-history source law.
+**Evidence cutoff:** only committed, exact-name/axiom-audited receipts are counted. Local drafts and cached `.olean` files are not accepted evidence. The latest consumed-path receipt below adds a checked F21-A1 component, but neither a complete reached-history source law nor Challenge 66 acceptance.
 
 This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the live status authorities. A gate is an acceptance test, not a missing theorem count or an equal-sized work round. Dated “next,” “current,” and “deferred” statements in the topic ledgers are historical checkpoints.
 
@@ -21,7 +21,7 @@ This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the live sta
 
 The **17 work units** are exactly the currently identified exits, not a proof that no additional defect exists. The source and premise audits in F24/F25/F27 must report any newly discovered gap. “Mathematical” and “cryptographic” are not separate completion tracks: both belong to the same stated end-to-end claim.
 
-Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 41 checked component receipts. This accounting check does **not** reprove those receipts or validate their premises.
+Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 42 checked component receipts. This accounting check does **not** reprove those receipts or validate their premises.
 
 ### The answer in one screen
 
@@ -83,6 +83,8 @@ not a claim that unaudited implementation behavior is already correct.
 **F23 paired original-entry cost component, 2026-12-11:** [Six audited Lean theorems](benchmarks/curve-counter-paired-original-complexity-proofs.json) join the actual Schoof and SEA original-entry reports on matching admitted prime-field curves. Their results equal the same cardinality; the sum of their complete work and retention charges has an explicit finite bound, canonical default `O(n^58)` and supplied matching `O(n^(29d))` under stated growth assumptions. This is stronger than two disconnected counter receipts, but it does not establish the A6e.2 paper/domain attribution, edge cases, host entropy/native counter mapping or the fresh combined build. F23 and all 11 gates remain open. The audit needed Lean `-M 4096`; physical peak was not measured, and the 2 GiB preference was exceeded in this component check.
 
 **F23 same-source work and failure component, 2026-12-11:** [Five further audited names](benchmarks/curve-entry-paired-complexity-family-proofs.json) apply the canonical default `O(n^58)` bound and the finite joint bad-report `≤ 2^-128` count to the **same original paired source contract**. Default matching supplies its own nonnegative allowance. Prime-field, admitted-curve, canonical-width, bounded-setting and independent finite draw-pair premises remain explicit. This joins two previously separate scopes; it does not establish physical source behavior, literal host counters, edge-domain equivalence or the paper attribution. F23, 59's scoped status and all 11 gate counts are unchanged.
+
+**F21-A1 consumed-path query coverage, 2026-12-11:** [Six audited Lean names](benchmarks/fault66-consumed-path-query-coverage-proofs.json) prove each candidate point has a strict indexed prefix, its proposed inputs lie in the recorded history-pair set, the first-success consumed points equal the truncated path's point list, and agreement on that truncated path's pairs fixes all consumed classifier/victim observations. For fixed frames and keys, equal complete traces plus that agreement imply equal completed paths. The actual earlier raw/revealed-output fiber still must force the needed trace-prefix agreement and preserve complete histories across source worlds. No F21 gate closes.
 
 ### Work units inside the open gates
 

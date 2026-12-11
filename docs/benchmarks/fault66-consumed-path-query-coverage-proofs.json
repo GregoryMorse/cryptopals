@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Fixed-path proposed-query coverage, consumed-path observation invariance, and conditional completed-path equality for fixed frames and keys",
+  "theoremNames": [
+    "Cryptopals.Fault66PathPointQueryCoverage.host_path_point_has_prefix",
+    "Cryptopals.Fault66PathPointQueryCoverage.host_path_point_query_covered",
+    "Cryptopals.Fault66PathPointQueryCoverage.host_path_observations_eq_of_history_pairs",
+    "Cryptopals.Fault66ConsumedPathQueryCoverage.first_success_consumed_path_eq",
+    "Cryptopals.Fault66ConsumedPathQueryCoverage.consumed_path_observations_eq_of_history_pairs",
+    "Cryptopals.Fault66CompletedPathOutputFiber.completed_path_eq_of_history_output_agreement"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66PathPointQueryCoverage.lean": "45492d9a01833064fe0ccb2173a99af1eafe4ef6e9a186e426d7fac421236c08",
+    "lean/AuditFault66PathPointQueryCoverage.lean": "d6895a422b2840d0461400187ac7ad0a6edb451a8010785bc790d238236b0e03",
+    "lean/Fault66ConsumedPathQueryCoverage.lean": "7fe4779b2efdbaa818c25ae8ec5de7aa2e8a556854dd2d5563966e8a678c932c",
+    "lean/AuditFault66ConsumedPathQueryCoverage.lean": "297c51084d35ba1cfafd0223079b88a24aadfa8c8241f2dfc2c32f9ed69b4095",
+    "lean/Fault66CompletedPathOutputFiber.lean": "39b7e13ca32ddfe1cb0b9e27cecc4c3442447edd633873caac715a6b041cd640",
+    "lean/AuditFault66CompletedPathOutputFiber.lean": "692e6f06457b4ad325aa4b67dede94df682670d74b7cccacc2d61c86c957c625",
+    "lean/lakefile.toml": "d86c2e8ab06a6a3ff2bdadd9252a137ed9aaf47c925909e30ad203e9e74759e9"
+  },
+  "proved": [
+    "Every point of a fixed indexed path is generated from a strict prior prefix; its conservative proposed input pairs belong to the path's recorded history-pair set",
+    "The first-success consumed points equal the constructed point list of the corresponding truncated path",
+    "Agreement of two output functions on the consumed path's recorded history pairs fixes every consumed classifier and victim-oracle observation",
+    "For fixed frames and keys, equal complete traces and agreement on the first run's consumed history pairs imply equal completed paths"
+  ],
+  "notProvedByThisReceipt": [
+    "That the actual earlier raw/revealed-output fiber forces the trace-prefix equality needed for cross-world equality of actual completed histories",
+    "Factorization of the entire reached-history event and the source-specific fresh-output lower-mass law",
+    "Exact counted-good-child set inclusion and actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

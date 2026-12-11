@@ -78,9 +78,6 @@ def main() -> None:
             "Optional RC4 upgrade was accidentally made a release gate")
     require(data["finalReleaseStatus"].startswith("open"),
             "Final release was marked closed without the release gates")
-    require(len(data["unacceptedWorkingDrafts"]) == 3 and
-            all(entry["unit"] == "F21-A1" for entry in data["unacceptedWorkingDrafts"]),
-            "The three unaccepted Challenge 66 drafts are not clearly classified")
 
     classes = data["ledgerDocumentClasses"]
     for name in classes["liveAuthorities"] + classes["topicLedgersWithLivePointerAndHistoricalBody"] + classes["historicalSnapshots"]:
@@ -99,7 +96,7 @@ def main() -> None:
     status = (ROOT / data["authority"]).read_text(encoding="utf-8")
     front = status.split("## Evidence and gate detail", 1)[0]
     for token in ("63", "47", "48", "66", "17", "11", "H_RC4",
-                  "unassessed", "uncommitted"):
+                  "unassessed"):
         require(token in front, f"Canonical status front lacks {token}")
     for unit_id in unit_ids:
         require(f"**{unit_id}**" in front, f"Canonical status lacks unit {unit_id}")

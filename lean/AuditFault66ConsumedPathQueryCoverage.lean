@@ -1,0 +1,4 @@
+import Fault66ConsumedPathQueryCoverage
+
+#print axioms Cryptopals.Fault66ConsumedPathQueryCoverage.first_success_consumed_path_eq
+#print axioms Cryptopals.Fault66ConsumedPathQueryCoverage.consumed_path_observations_eq_of_history_pairs

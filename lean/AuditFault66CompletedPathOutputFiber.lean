@@ -1,0 +1,3 @@
+import Fault66CompletedPathOutputFiber
+
+#print axioms Cryptopals.Fault66CompletedPathOutputFiber.completed_path_eq_of_history_output_agreement

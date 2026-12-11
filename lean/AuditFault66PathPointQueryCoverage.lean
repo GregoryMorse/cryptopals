@@ -1,0 +1,5 @@
+import Fault66PathPointQueryCoverage
+
+#print axioms Cryptopals.Fault66PathPointQueryCoverage.host_path_point_has_prefix
+#print axioms Cryptopals.Fault66PathPointQueryCoverage.host_path_point_query_covered
+#print axioms Cryptopals.Fault66PathPointQueryCoverage.host_path_observations_eq_of_history_pairs
