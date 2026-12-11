@@ -4,6 +4,20 @@
 
 **Reconciled 2026-12-11 against the accepted result receipts and separately checked components. Full 1–66 closure is open.** There are **63 accepted challenge results on their stated Lean domains**, **three open challenge results (47, 48, 66)**, **no deferrals**, and **11 distinct open acceptance gates**. Four gates directly block the three challenge results; seven more block the complete research/source/build release. A gate is an acceptance test, not a missing theorem count or an equal-sized work round. An independently compiled component does not accept a challenge. This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the only live status authorities; dated “next,” “current,” and “deferred” statements elsewhere are historical checkpoints.
 
+### The answer in one screen
+
+| Question | Current answer |
+| --- | --- |
+| Which challenge **results** still need acceptance? | **47, 48, 66**. The first two share one route but each needs its own final result. No challenge is deferred. |
+| Which new proof joins are known to be missing? | **F07-B/C** for a practical, fully budgeted 47–48 route and both hosts; **F21-A/B** for 66's adaptive source law and both actual hosts; **F23** for the original-input Schoof/SEA scope and complete cost claim. F22 may expose a theorem mismatch during the paper audit. |
+| What else prevents a final 1–66 release? | **F22** paper/errata attribution; **F24–F26** frozen inventory, premise/axiom audit and fresh combined Lean 4.35.0-rc3 build; **F27** full Python/C# route and computational-evidence audit; **F28** final reconciliation. F27 is substantive source review. |
+| Is RC4 closed? | **56 is accepted conditionally** under the named, unproved `H_RC4` population-moment premise and fresh-key law. Its operational bound of at most `2^-128` counts calibration rejection. Empirical sampling supports the premise but does not prove the full RC4 population inequality. An unconditional upgrade is outside the currently adopted acceptance standard; no impossibility or P-versus-NP difficulty claim is established. |
+| Does 63/66 mean end-to-end native verification? | **No.** It counts scoped Lean challenge-result theorems, not literal Python/C# semantics, real OS randomness or fixed SHA/HMAC behavior. The final cross-challenge audit has not certified those joins. |
+
+**What “mathematical work” means here:** it includes the result theorem, its total wrong-or-missing probability (including exhaustion), its resource bound, and the formal/source correspondence needed to apply it. “Math,” “crypto,” “native,” and “release” are evidence labels, not separate standards of completeness. The 17 units below are the *currently identified* exits inside 11 gates. F24/F25/F27 can reveal another gap; until those audits run, no ledger can honestly certify that this list is exhaustive for literal implementations.
+
+**How to read the other ledgers:** This file and `LIVE_CLOSURE_LEDGER.json` are live. Topic ledgers, including `REMAINING_GAPS.md`, `PURE_MATH_NEXT.md`, `PURE_MATH_EXECUTION.md`, `MATH_60_66_PRIORITY.md`, `FAULT66_FULL_WIDTH_MATH.md`, `SCHOOF_COUNTER_COST_GAPS.md`, `RESEARCH_PAPERS.md` and `RC4_BIAS_AUDIT.md`, contain dated checkpoints below their live status pointers. `FINAL_OPEN_ENTRY_AUDIT.md` and `PURE_MATH_ROUNDS_HISTORY.md` are historical snapshots. The older 57/9 and 20-unit benchmark JSON files are immutable evidence, not current counters. The machine ledger enumerates every classified status document.
+
 ### Current disposition, by challenge
 
 | Challenge(s) | Scoped Lean result | What prevents final closure |
@@ -48,7 +62,11 @@ These are exit conditions, not estimates of equal effort. A checked helper theor
 | **F21-B3** | Join F21-A and clean-run/abort correspondence to one actual-result wrong-or-missing `≤ 2^-128` theorem and audit exact names/axioms for both hosts. | Depends on F21-A1–A3 and F21-B1/B2; the current theorem is conditional on host/source premises. |
 | **F22** | Resolve remaining primary-edition/errata and challenge-text claims, including Naito English/ICISC, P18 and Wang/Naito `P20-T1`–`P20-T4`; map each of 43 papers/256 clauses to final theorem scope or label it unverified. | A paper inventory is present, but not a final attribution audit. |
 | **F23** | State and prove the supported original-input Schoof/SEA domain and A6e.2 finite/asymptotic cost join, reconcile edge inputs, host entropy and native counter mapping, and make the build forecast deduplicated. | Existing scoped counter theorems do not establish this combined claim. |
-| **F24 → F28** | F24 freeze the complete accepted source/name/import inventory (including F15–F20); F25 audit checkout bytes, premises and axioms; F26 run a fresh combined Lean 4.35.0-rc3 build with measured physical peak; F27 reproduce both languages and computational evidence; F28 reconcile and publish the final verdict. | F27 has substantive source review. No clean all-66 combined receipt currently exists. |
+| **F24** | Freeze the accepted source/name/import inventory, including F15–F20, with deduplicated build registration and source/configuration pins. | Depends on accepted 47, 48 and 66 results; the candidate inventory is provisional. |
+| **F25** | Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact theorem names and allowed axioms. | Depends on F24's frozen inventory. |
+| **F26** | Run one fresh combined Lean 4.35.0-rc3 build and exact-name/axiom audit; publish measured physical memory separately from Lean `-M`. | Depends on F25; component builds do not substitute. |
+| **F27** | Reproduce adopted manual/reference Python and C# routes and pinned computational evidence against the same built state. | Depends on final 47/48/66 routes; this is substantive source review, wider than F07-C/F21-B. |
+| **F28** | Reconcile all 66 challenge results, paper scopes, theorem domains, assumptions and receipt pins into the final verdict. | Depends on F22/F23/F26/F27. |
 
 ### Eleven acceptance gates
 

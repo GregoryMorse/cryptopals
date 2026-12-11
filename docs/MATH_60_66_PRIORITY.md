@@ -1,5 +1,7 @@
 # Mathematical closure queue for challenges 60–66
 
+> **Current status (2026-12-11):** 60-65 have accepted *scoped* Lean results; 66 remains open at F21-A/B. Across all 66 challenges, 47 and 48 also remain open. F22-F28 still block the complete release. Challenge 56 is conditional on unproved `H_RC4`. [Live 17-unit checklist](CURRENT_STATUS.md#work-units-inside-the-open-gates) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 **Reconciled live index:** [Exact remaining work](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Six of these seven challenges, **60–65**, have accepted scoped results. Only **66** remains open in this dashboard, at F21-A/B; 47–48 and F22–F28 remain elsewhere in the full 1–66 goal. Historic “open” or “next” labels below do not reopen 60–65.
 
 **Live 66 checklist:** [F21-A1](CURRENT_STATUS.md#work-units-inside-the-open-gates) identify the reached state with its earlier sampled keys and revealed-output query set → **A2** prove and mix fresh-output fiber bounds into the checked `1/4097` lower-mass route, including abort and zero-mass cases → **A3** exact good-child set inclusion and whole modeled event. Independently, **F21-B1** maps both hosts' sequential source visits and aborts → **B2** maps points, observations, 123-stage control, terminal bit and counters → **B3** joins A/B into one audited actual-result `≤ 2^-128` theorem. The 60–65 scoped results remain accepted; F23's Schoof/SEA scope/cost audit still applies to 59. Earlier per-component updates below are checked history, not six more missing gates.

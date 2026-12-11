@@ -1,5 +1,7 @@
 # Challenge 56: bias and estimator audit
 
+> **Current status (2026-12-11):** Challenge 56 has a Lean whole-event bound under explicit unproved `H_RC4` and fresh-key premises. Its finite empirical test does not prove the true RC4 population law or bound calibration rejection unconditionally. An unconditional upgrade is optional under the adopted scope; requiring unconditional physical-source guarantees across all 66 would require a wider reaudit. [Live status](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 **Live status index, 2026-12-10:** [Exact closure ledger](CURRENT_STATUS.md) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted on the stated sampling model under unproved `H_RC4`. Its complete conditional recovery event includes calibration rejection, wrong recovery and no result. The separate empirical false-certification bound concerns validation **passing** and does not prove `H_RC4` or bound validation rejection. An unconditional population theorem is optional under the adopted scope. [Exact event split](RC4_REMEDIATION.md).
 
 Current mathematical scope acceptance, 2026-11-15: the

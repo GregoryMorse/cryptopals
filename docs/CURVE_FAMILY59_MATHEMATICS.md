@@ -1,5 +1,7 @@
 # Challenge 59: complete mathematical disposition
 
+> **Current status (2026-12-11):** Challenge 59's scoped Schoof/SEA results are accepted. F23 still requires the original-input domain, supported finite/asymptotic cost and native/source scope reconciliation before a full 1-66 release. The old 47-48 deferral below is historical; no challenge is deferred. [Live status](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 The mathematical client and both curve-ordering bonuses are checked. Thirteen
 fresh source/query checks cover 326 literal theorem names: 312 new declarations
 (including the segmented numerical certificates) and fourteen general original

@@ -1,5 +1,7 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+> **Current status (2026-12-11):** F22 still requires the 43-paper/256-clause attribution and errata reconciliation; F23 still requires the original-input Schoof/SEA domain and cost join. Challenge 56 is accepted only under unproved `H_RC4`; empirical data does not prove that premise. [Live status and 17-unit checklist](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 **Reconciled live index, 2026-12-11:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F22 still needs Naito English/ICISC and P18 raw-edition checks, Wang/Naito `P20-T1`–`P20-T4` dispositions, challenge-text matches and final theorem-domain reconciliation. F23 still needs the supported Schoof/SEA A6e.2 scope/complexity/source join. The 43-paper/256-clause inventory and scoped Challenge 59 result do not close these gates. Challenge 56 remains conditional on unproved `H_RC4`; a passing empirical sample does not prove that population law. The older dated counts below are historical.
 
 **Remaining research exits:** [F22 and F23 in the live 17-unit checklist](CURRENT_STATUS.md#work-units-inside-the-open-gates). `H_RC4` is a displayed premise for accepted 56; proving its exact full-population law would be a separate stronger result, not a secretly completed empirical proof or an established impossibility claim.

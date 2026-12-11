@@ -3,8 +3,16 @@
   "authority": "docs/CURRENT_STATUS.md",
   "status": "partial",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
+  "statusTiers": {
+    "scopedLeanChallengeResults": "63 accepted on displayed domains and source laws; 47, 48, 66 open",
+    "completeChallengeResultGates": "F07-B, F07-C, F21-A, F21-B are open; they cover total failure, work and the source/host joins for the three open results",
+    "crossChallengeRelease": "F22-F28 remain open; F22 paper attribution, F23 curve-order scope/cost and F27 native-route review are substantive",
+    "literalNativeAndPhysicalSources": "Not certified by the 63-result count; frozen source/premise inventory, native audit and fresh combined build are pending"
+  },
+  "mathematicalWorkMeaning": "Result theorem, whole wrong-or-missing probability including exhaustion, resource bound, and source/host correspondence needed to apply the theorem. Math/crypto/native/release labels describe evidence, not different standards of completion.",
+  "exhaustivenessLimit": "The 17 work units are the presently identified exits. F24/F25/F27 may reveal further source, premise or theorem mismatches; no pre-audit list can certify an exhaustive literal-code closure.",
   "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires all four challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
-  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive mathematical/evidence/source work; F24-F26 and F28 retain registration, fresh validation and publication work. Challenge 56 is accepted only under explicit unproved H_RC4. No deferrals. No fresh combined all-66 build.",
+  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive paper/curve/source work; F24-F26 and F28 retain inventory, premise, fresh-build and final reconciliation work. Challenge 56 is accepted only under explicit unproved H_RC4. No deferrals. No fresh combined all-66 build. The 63-result count is scoped Lean mathematics, not literal native or physical-source verification.",
   "closureStandards": {
     "adopted": "Premise-aware Lean results on stated domains plus final source/build/research audit; 63 accepted, 47/48/66 open",
     "unconditionalRealRC4": "Not achieved: H_RC4 is unproved; if this stronger standard is required, challenge 56 also reopens. The finite-sample certificate does not prove the true RC4 population law or bound validation rejection unconditionally; no exhaustive 2^128-key certificate exists here. No impossibility or P-versus-NP comparison is supported."
@@ -142,8 +150,14 @@
     "docs/benchmarks/mathematics-finish-rounds.json",
     "docs/benchmarks/pure-math-work-unit-status.json"
   ],
+  "ledgerDocumentClasses": {
+    "liveAuthorities": ["docs/CURRENT_STATUS.md", "docs/LIVE_CLOSURE_LEDGER.json"],
+    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/RC4_BIAS_AUDIT.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md"],
+    "historicalSnapshots": ["docs/FINAL_OPEN_ENTRY_AUDIT.md", "docs/PURE_MATH_ROUNDS_HISTORY.md"],
+    "frozenEvidenceRule": "Dated benchmark JSON receipts preserve their original conclusions and counts. Use this file's current counts; do not edit or add old 57/9 or 20-unit snapshots into live totals."
+  },
   "legacySnapshotWarning": "The three frozen 57-accepted/9-open challenge and probability receipts and the old 20-remaining pure-math work-unit JSON are dated evidence, not live counters. Do not edit their original conclusions or sum their units with this ledger. docs/benchmarks/mathematics-finish-rounds.json is explicitly planningOnly; docs/benchmarks/pure-math-work-unit-status.json is superseded even though it lacks such a machine flag. The only live counts are acceptedCount=63, openCount=3, openGateCount=11 and exactRemainingWorkUnitCount=17 in this file.",
   "freshCombinedAll66BuildPublished": false,
-  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/native work; F24-F26 and F28 register or verify claims. Challenge 56 is accepted only under explicit unproved H_RC4 and fresh-key sampling; its empirical test does not prove that law or bound calibration rejection unconditionally. An unconditional RC4 claim would reopen 56 and change the count, but is optional under the adopted scope. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
+  "interpretation": "The 11 open gates are four tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/curve/native work; F24-F26 and F28 register or verify claims. Challenge 56 is accepted only under explicit unproved H_RC4 and fresh-key sampling; its empirical test does not prove that law or bound calibration rejection unconditionally. An unconditional RC4 claim would reopen 56 and change the count, but is optional under the adopted scope. A demand for unconditional physical-source or fixed-hash guarantees across all 66 would also require reauditing other conditional results; no count for that stronger standard is established. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
   "fullEndToEndGoalComplete": false
 }

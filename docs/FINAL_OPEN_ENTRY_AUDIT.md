@@ -1,5 +1,7 @@
 # Open challenge acceptance audit
 
+> **Historical snapshot:** The nine-open table below is dated evidence, not the active count. The current count is 63 scoped results accepted, 47/48/66 open, 11 gates and 17 identified work units. [Live status](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 **Status correction, 2026-12-10:** This is a **historical nine-open baseline**, not a current audit. The [exact closure ledger](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) count 63 scoped Lean results accepted and 47, 48 and 66 open, with F07-B/C, F21-A/B and F22–F28 still required. Challenge 57 later gained a paired host-route [source bridge](SUBGROUP57_HOST_CORRESPONDENCE.md). The old obligations for 60–65 below are preserved as checkpoint evidence, not live open rows.
 
 **Superseding active list:** [17 exact remaining units](CURRENT_STATUS.md#work-units-inside-the-open-gates) inside 11 gates. In particular, rows 60–65 in the nine-open table below are **not currently open**; its 66 and 47–48 rows are superseded by F21-A/B and F07-B/C respectively. No challenge is deferred.

@@ -1,5 +1,7 @@
 # Remaining curve-counter cost mathematics
 
+> **Current status (2026-12-11):** Challenge 59 has an accepted scoped result. F23 remains open for its original-input Schoof/SEA domain, complete supported cost claim, source/native join and build forecast. This is substantive mathematical work even though 59 is counted among the 63 scoped results. [Live status](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
+
 **Live status, 2026-12-11:** [Exact F23 exit](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 59 has accepted scoped Schoof and SEA results on certified domains. **F23 remains open** for the original-route domain and supported A6e.2 complexity join, edge inputs, host entropy/native counter mapping and deduplicated build forecast. The November construction/work and “next” notices below are historical, not F23's live queue.
 
 **F23 exit checklist:** [Live work unit](CURRENT_STATUS.md#work-units-inside-the-open-gates). Acceptance of scoped Challenge 59 does not imply the complete original-input complexity/paper claim, and the historical “next” sections below do not change this gate's status.
