@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Actual current-stage trace-prefix event across separately regenerated indexed source worlds; fixed-world reached-event normalization through global-prior frame installation",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualCurrentTracePrefixFiber.actual_current_trace_prefix_iff_of_reached_prior",
+    "Cryptopals.Fault66ActualCurrentTracePrefixFiber.indexed_reached_trial_global_frames_iff",
+    "Cryptopals.Fault66ActualCurrentTracePrefixFiber.indexed_reached_history_global_frames_iff"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualCurrentTracePrefixFiber.lean": "4c2237f5d25b094dff6ca7ccdb3f38eb122335b958699140a11d7d6003168f7b",
+    "lean/AuditFault66ActualCurrentTracePrefixFiber.lean": "bc71c041df4909638e89e27cbcf33fbd2880a430e9da668db1c34a653b196ce6",
+    "lean/lakefile.toml": "04c19503d104279554ea61b1a0fba24189f122dbac122c2377ff23c6c66c8b23"
+  },
+  "proved": [
+    "For a bounded supplied current history, equality of the reached prior raw view and revealed shared outputs makes its actual current trace-prefix event equivalent in two worlds that separately generate keys, completed histories and global-prior frames",
+    "For a fixed source world, installing any bounded completed-history array in global-prior frames preserves the indexed reached-trial and reached-history predicates"
+  ],
+  "notProvedByThisReceipt": [
+    "Cross-world equality of the current stopping count or the whole reached-trial predicate when output functions differ",
+    "The source-specific whole reached-history event factor and conditional fresh-output 1/4097 lower-mass law",
+    "Exact counted-good-child inclusion or actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
