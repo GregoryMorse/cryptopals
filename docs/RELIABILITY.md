@@ -1,6 +1,6 @@
 # Reliability target: at most 2^-128 total failure
 
-> **Live verdict (2026-12-11; proof evidence through e0b98687):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The complete 1-66 release is OPEN, with no accepted final receipt: 17 identified units in 11 open gates. F22/F23/F27 are substantive end-to-end checks; F24-F26/F28 are inventory, premise, build and reconciliation gates. 56 is conditional on unproved `H_RC4`. [Live snapshot](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json). Earlier dated probability notes below are historical.
+> **Live verdict (2026-12-11; proof evidence through 100fff5e):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The complete 1-66 release is OPEN, with no accepted final receipt: 17 identified units in 11 open gates. F22/F23/F27 are substantive end-to-end checks; F24-F26/F28 are inventory, premise, build and reconciliation gates. 56 is conditional on unproved `H_RC4`. [Live snapshot](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json). Earlier dated probability notes below are historical.
 
 ## Live reliability status — 2026-12-11
 
