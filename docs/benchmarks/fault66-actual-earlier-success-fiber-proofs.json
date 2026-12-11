@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "All strictly earlier actual indexed stage results under one reached raw/output prior projection, with independently regenerated keys and completed histories",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.scan_with_counts_eq_of_local_agreement",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.scan_first_success_used_eq",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.scan_with_counts_first_success_result_eq",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.actual_earlier_used_points_eq_of_reached_prior",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.actual_earlier_scan_result_eq_of_reached_prior",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.earlier_lazy_result_eq_indexed",
+    "Cryptopals.Fault66ActualEarlierSuccessFiber.actual_earlier_lazy_result_eq_of_reached_prior"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualEarlierSuccessFiber.lean": "9dbbe619484125ee56ddd887fb112039d7d0ee8db20cf5b3842a2ee1e8867d7e",
+    "lean/AuditFault66ActualEarlierSuccessFiber.lean": "ceb1e9565537760aa95f6261a6961f1a18ad5ad633aa0731067b89bfe3700143",
+    "lean/lakefile.toml": "8b59ac276348ba4d96a43d8ac656763403ecd4241977db093af71864d6bc4c08"
+  },
+  "proved": [
+    "On a fixed candidate list, target and observation agreement only on that list fixes the full counted scan; the first-success consumed scan returns the same result as the complete candidate list",
+    "One reached raw/output prior projection fixes the first-success consumed point list for every strictly earlier actual indexed stage, despite separately regenerated source keys and completed histories",
+    "The same projection fixes the complete earlier-stage scan result and the source-shaped on-demand earlier-stage result on the displayed known/full template domain",
+    "The source-shaped on-demand earlier-stage result is definitionally identified with the indexedLazyPoints and scanWithCounts result at that stage"
+  ],
+  "notProvedByThisReceipt": [
+    "The entire indexed reached-history event factor through one prior projection, including the current-stage event, remains to be packaged as one source theorem",
+    "The fresh shared-output lower-mass law, counted successful-child inclusion, and the complete 123-stage result are not proved here",
+    "Literal Python/C# 125-bit host correspondence or Challenge 66 acceptance"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
