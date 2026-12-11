@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Current-stage indexed trace-prefix event under earlier raw-table equality and agreement of shared output functions on the actual key-dependent prior query set, with supplied completed histories",
+  "theoremNames": [
+    "Cryptopals.Fault66IndexedOutputPrefixCausality.host_trace_take_of_bounded",
+    "Cryptopals.Fault66IndexedOutputPrefixCausality.indexed_current_prefix_iff_of_prior_query_outputs",
+    "Cryptopals.Fault66IndexedOutputPrefixCausality.indexed_current_prefix_iff_of_prior_raw_and_outputs"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66IndexedOutputPrefixCausality.lean": "dd1c56705a047efcbc60ff8d592ce60d13b0ecf9d940ec2e65412a32a4932bd9",
+    "lean/AuditFault66IndexedOutputPrefixCausality.lean": "c34f9971040dae339fdb36d23956c668b6a4a0a0834857a718f0225ec6a6afd6",
+    "lean/lakefile.toml": "abd91e65eca4d086819896844332f9b6687d603058de09de2300b6c92e3fbad6"
+  },
+  "proved": [
+    "A bounded host trace's first k choices equal the k-step trace, regardless of later choices",
+    "For fixed raw source and supplied completed histories, agreement of two shared output functions on the computed key-dependent prior query set preserves whether the current trace prefix equals the specified history",
+    "For fixed frames generated from the first raw source, equality of earlier raw-table views and agreement on that prior output query set jointly preserve the current trace prefix event"
+  ],
+  "notProvedByThisReceipt": [
+    "Actual completed earlier-stage histories as a function of the finite past source",
+    "Preservation of the entire reached-history event when frames are regenerated from both raw sources",
+    "Fresh shared-output conditional law, 1/4097 good-child mass, sampler abort and zero-mass cases",
+    "Actual Python/C# 125-bit host correspondence or physical OS/SHA law"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

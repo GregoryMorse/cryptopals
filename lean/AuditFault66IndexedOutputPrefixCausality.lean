@@ -1,0 +1,5 @@
+import Fault66IndexedOutputPrefixCausality
+
+#print axioms Cryptopals.Fault66IndexedOutputPrefixCausality.host_trace_take_of_bounded
+#print axioms Cryptopals.Fault66IndexedOutputPrefixCausality.indexed_current_prefix_iff_of_prior_query_outputs
+#print axioms Cryptopals.Fault66IndexedOutputPrefixCausality.indexed_current_prefix_iff_of_prior_raw_and_outputs

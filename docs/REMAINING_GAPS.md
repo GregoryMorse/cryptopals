@@ -4,6 +4,8 @@
 
 **F23 follow-up:** [The original paired source contract](benchmarks/curve-entry-paired-complexity-family-proofs.json) now joins canonical default `O(n^58)` work and the finite joint `≤ 2^-128` bad-report count on the same input-and-draw family. F23 remains open for its paper/domain/edge/physical-source/native/build joins; the 63/3 and 11-gate totals do not change.
 
+**F21-A1 follow-up:** [The indexed current-stage output-prefix theorem](benchmarks/fault66-indexed-output-prefix-causality-proofs.json) passes for equal earlier raw tables and agreement on the computed prior output query set, with supplied completed histories. Actual earlier-stage histories and the complete reached-history output fiber, fresh-output law and counted-child join remain open; Challenge 66 is not accepted.
+
 ## Live closure pointer and historical evidence
 
 **Reconciled live index:** [Read the 11-gate closure table first](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only challenge results **47, 48 and 66** remain open; the additional F22/F23/F27 work is substantive, and F24–F26/F28 are validation and release gates. The many dated component reports below are evidence chronology, not additional open challenge results. `H_RC4` remains an explicit unproved premise for accepted Challenge 56.
