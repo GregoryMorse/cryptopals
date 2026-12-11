@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Identify the actual indexed reached-and-admitted event with the finite prior-cell union and transport its positive-mass ideal-source bound",
+  "theoremNames": [
+    "Cryptopals.FiniteIndexedAdmittedEvent.mem_union_cells_iff_reached_and_admitted",
+    "Cryptopals.Fault66ActualReachedEventBridge.mem_union_admitted_prior_cells_iff",
+    "Cryptopals.Fault66ActualReachedEventBridge.union_admitted_prior_cells_eq_actual_reached",
+    "Cryptopals.Fault66ActualReachedEventBridge.actual_reached_good_mass"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "FiniteIndexedAdmittedEvent": 2048,
+    "Fault66ActualReachedEventBridge": 4096,
+    "AuditFault66ActualReachedEventBridge": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteIndexedAdmittedEvent.lean": "8ab99261bf8c720c0779bd66c8f200e154f07a70552b88cc5c2f82bc6e653e59",
+    "lean/Fault66ActualReachedEventBridge.lean": "99bde9d603cd31881b67f884cccef863df6614932fa37e223bfe27e56b661a7e",
+    "lean/AuditFault66ActualReachedEventBridge.lean": "f019d2b15aa5db9f5edb4f3de72ada2892d4769a1809e7e1615e591ba0055465",
+    "lean/lakefile.toml": "0eb7a05cba602140ecdb88fc0923da14306c9a7b764ca8411b31e2c3924dbec8"
+  },
+  "proved": [
+    "For a finite prior index, the union of admitted cells equals the reached event intersected with admission when the reached predicate factors through that index",
+    "The actual indexed admitted prior-cell union is exactly the actual indexed reached-and-admitted event",
+    "For positive actual reached-and-admitted cardinality, the ideal-uniform conditional mass of the selected good-pair union is at least 1/4097"
+  ],
+  "notProvedByThisReceipt": [
+    "Inclusion of the selected good-pair union in the actual successful-child event",
+    "The zero-total-mass case, sampler abort and the adaptive LowerSourceLaw instantiation",
+    "Physical OS/SHA source behavior or literal Python/C# host correspondence",
+    "Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

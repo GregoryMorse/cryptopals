@@ -1,0 +1,9 @@
+import FiniteIndexedAdmittedEvent
+import Fault66ActualReachedEventBridge
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.FiniteIndexedAdmittedEvent.mem_union_cells_iff_reached_and_admitted
+#print axioms Cryptopals.Fault66ActualReachedEventBridge.mem_union_admitted_prior_cells_iff
+#print axioms Cryptopals.Fault66ActualReachedEventBridge.union_admitted_prior_cells_eq_actual_reached
+#print axioms Cryptopals.Fault66ActualReachedEventBridge.actual_reached_good_mass
