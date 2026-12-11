@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Complete actual indexed reached-history event across two source worlds whose reached prior raw views and revealed shared outputs agree",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualReachedHistoryFiber.indexed_reached_history_iff_prior_and_current",
+    "Cryptopals.Fault66ActualReachedHistoryFiber.earlier_lazy_result_global_frames_eq",
+    "Cryptopals.Fault66ActualReachedHistoryFiber.actual_reached_history_iff_of_reached_prior"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualReachedHistoryFiber.lean": "ce6515d0b9938d8fff67bd9c21ca1b058759cba042707a09077ea52d22b6f55f",
+    "lean/AuditFault66ActualReachedHistoryFiber.lean": "e2053c7a315ab952d74707b9ae470558c63878cc34c6c5a9fd9717aec2502c14",
+    "lean/lakefile.toml": "e3079db90dfcae4b15f4fe6e1ae323ea945fd93f7b6deb5cea1799bef5d55718"
+  },
+  "proved": [
+    "The indexed reached-history predicate is exactly the conjunction of all earlier on-demand stage successes and the current trace-prefix/consumed-count event",
+    "Changing a stage frame by the actual global prior installation preserves its source-shaped on-demand earlier-stage result",
+    "For two independently regenerated 123-stage indexed source worlds on the stated known/full template domain, one reached prior raw-view equality and agreement on its computed revealed-output query set make the entire actual reached-history event equivalent"
+  ],
+  "notProvedByThisReceipt": [
+    "An explicit finite prior-state index and counted successful-child event identification; the theorem establishes fiber invariance but does not calculate the conditional mass",
+    "The fresh shared-output 1/4097 lower-mass law, admitted-table/zero-mass/abort mixture and final 123-stage whole-event conclusion",
+    "Literal Python/C# 125-bit host correspondence or Challenge 66 acceptance"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

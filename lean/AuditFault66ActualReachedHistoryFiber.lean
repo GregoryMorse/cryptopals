@@ -1,0 +1,7 @@
+import Fault66ActualReachedHistoryFiber
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ActualReachedHistoryFiber.indexed_reached_history_iff_prior_and_current
+#print axioms Cryptopals.Fault66ActualReachedHistoryFiber.earlier_lazy_result_global_frames_eq
+#print axioms Cryptopals.Fault66ActualReachedHistoryFiber.actual_reached_history_iff_of_reached_prior
