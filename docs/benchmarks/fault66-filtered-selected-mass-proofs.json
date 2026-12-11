@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 actual reached-event mass after arbitrary finite prior-index filtering",
+  "theoremNames": [
+    "Cryptopals.FiniteFilteredCellUnconditionalMass.filtered_cell_uniform_lower_mass",
+    "Cryptopals.Fault66FilteredSelectedMass.filtered_selected_good_mass",
+    "Cryptopals.Fault66FilteredSelectedEvent.mem_filtered_admitted_iff",
+    "Cryptopals.Fault66FilteredSelectedEvent.filtered_union_eq_selected_actual_reached",
+    "Cryptopals.Fault66FilteredSelectedEvent.selected_actual_reached_good_mass"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteFilteredCellUnconditionalMass.lean": "09d551d724d2c877fb24fdf3e51cb903b5af1e5003143e793d85ee67072fe347",
+    "lean/Fault66FilteredSelectedMass.lean": "5db746bfb26ea78b530efcddac379e4c7a1d29a9dc78c75787b84557d38a98f6",
+    "lean/Fault66FilteredSelectedEvent.lean": "cee5f2df80f27eae475268c84dbf6d8c5e4b2405b68f568aa6983b4b7c9de779",
+    "lean/AuditFault66FilteredSelectedMass.lean": "d63e11017d611519dde9925fa4ca760b9972ed114fa955a02835fca621069276",
+    "lean/lakefile.toml": "2ebdacd285c5b8589e0da4e1e96289909040594874ac258104422bdf264d43fb"
+  },
+  "proved": [
+    "A disjoint finite-cell 1/4097 lower mass certificate remains valid after selecting any collection of cells, including an empty collection.",
+    "For Challenge 66, the filtered admitted-cell union is exactly the actual reached-and-admitted event restricted by its computed finite prior-state index.",
+    "Under the full finite uniform ideal source, that restricted actual event has mass divided by 4097 at most the matching selected-good-cell mass."
+  ],
+  "notProvedByThisReceipt": [
+    "A factor from the actual finite prior-state index to the observed PriorTraceState used in LowerSourceLaw.",
+    "The source-specific LowerSourceLaw instance, sampler-abort/source-law composition, or the final 123-stage wrong-or-missing bound on the actual source.",
+    "Literal Python/C# clean-run, abort, point, observation, terminal and counter correspondence.",
+    "Fresh combined all-66 build or final Challenge 66 acceptance."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

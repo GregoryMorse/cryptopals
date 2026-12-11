@@ -1,0 +1,10 @@
+import Fault66FilteredSelectedEvent
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FiniteFilteredCellUnconditionalMass.filtered_cell_uniform_lower_mass
+#print axioms Cryptopals.Fault66FilteredSelectedMass.filtered_selected_good_mass
+#print axioms Cryptopals.Fault66FilteredSelectedEvent.mem_filtered_admitted_iff
+#print axioms Cryptopals.Fault66FilteredSelectedEvent.filtered_union_eq_selected_actual_reached
+#print axioms Cryptopals.Fault66FilteredSelectedEvent.selected_actual_reached_good_mass
