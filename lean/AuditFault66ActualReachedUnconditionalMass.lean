@@ -1,0 +1,8 @@
+import FiniteDisjointCellUnconditionalMass
+import Fault66ActualReachedUnconditionalMass
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.FiniteDisjointCellUnconditionalMass.disjoint_cell_card_bound
+#print axioms Cryptopals.FiniteDisjointCellUnconditionalMass.disjoint_cell_uniform_univ_lower_mass
+#print axioms Cryptopals.Fault66ActualReachedUnconditionalMass.actual_reached_unconditional_good_mass

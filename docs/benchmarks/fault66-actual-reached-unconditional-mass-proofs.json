@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Unconditional finite-ideal-source mass inequality for the actual indexed reached-and-admitted event, including zero total mass",
+  "theoremNames": [
+    "Cryptopals.FiniteDisjointCellUnconditionalMass.disjoint_cell_card_bound",
+    "Cryptopals.FiniteDisjointCellUnconditionalMass.disjoint_cell_uniform_univ_lower_mass",
+    "Cryptopals.Fault66ActualReachedUnconditionalMass.actual_reached_unconditional_good_mass"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "FiniteDisjointCellUnconditionalMass": 2048,
+    "Fault66ActualReachedUnconditionalMass": 4096,
+    "AuditFault66ActualReachedUnconditionalMass": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteDisjointCellUnconditionalMass.lean": "0dccf2e59c71eeac611e9f5e801ba0676b445c664e7acfe804b49278fd1a43b3",
+    "lean/Fault66ActualReachedUnconditionalMass.lean": "0b2d1f4416219123a31d23461f50f3a5ef0994ce12d43a49e94e8f69949affaf",
+    "lean/AuditFault66ActualReachedUnconditionalMass.lean": "5a44c5ef591fdfeb8bf4ad14d002e19b3b273671a53caa9a68c58f15edcaf5be",
+    "lean/lakefile.toml": "ecba9caf8a175c09b4f403de1690a1ea8270d4f92220e0f20a60f29ea8968a93"
+  },
+  "proved": [
+    "The 4097-to-1 cardinal bound survives the disjoint finite mixture without a positive-mass assumption",
+    "Under the full finite uniform source, reached-and-admitted mass divided by 4097 is at most selected good-pair mass, including when the reached event is empty",
+    "The generic inequality applies to the actual indexed reached-and-admitted event using its proved prior-cell equality"
+  ],
+  "notProvedByThisReceipt": [
+    "Inclusion of the selected good-pair union in the actual successful-child event",
+    "Sampler-abort accounting and the adaptive LowerSourceLaw instantiation",
+    "Physical OS/SHA source behavior or literal Python/C# host correspondence",
+    "Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
