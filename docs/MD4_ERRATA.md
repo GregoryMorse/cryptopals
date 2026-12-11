@@ -2,6 +2,8 @@
 
 **Live F22 status, 2026-12-11:** [Exact remaining paper and errata gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The checked local MD4 mathematics and version-specific dispositions do not establish final paper-edition attribution. Naito English/ICISC raw editions and `P20-T1`–`P20-T4` still need the primary-evidence decisions recorded in [the errata audit](ERRATA_EVIDENCE.md). Challenge 55's scoped result is accepted; F22 remains open.
 
+**Live gate accounting:** 10 challenge-result units (F07-B/C and F21-A/B), 3 substantive paper/curve/native units (F22/F23/F27), and 4 inventory/build/handoff units (F24/F25/F26/F28) = **17 identified exits in 11 gates**. The 63 accepted results are scoped to their Lean domains and premises; the full 1-66 release is open. Challenge 56 still assumes unproved `H_RC4`. [Canonical exit table](CURRENT_STATUS.md#work-units-inside-the-open-gates).
+
 Current mathematical scope acceptance: the
 [P19-P20 receipt](benchmarks/paper-scope-p19-p20.json) joins all required
 modifier/collision results, the complete supported source work, explicit

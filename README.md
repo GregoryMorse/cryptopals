@@ -1,8 +1,13 @@
 # Cryptopals: solutions, proofs, and narrated Manim films
 
-All **66 challenges in Sets 1–8** now have reviewed Python and C#
-solutions and checked Lean **4.35.0-rc3** models. See the implementations and
-proof scope for [Set 1](docs/SET1.md), [Set 2](docs/SET2.md), [Set 3](docs/SET3.md),
+The repository contains Python and C# routes and Lean **4.35.0-rc3** work for
+all **66 challenges in Sets 1–8**. **Full formal closure is still open:** 63
+challenge results are accepted on their stated Lean domains and source laws;
+47, 48 and 66 lack complete result acceptance. The final source, research and
+combined-build audit also remains open, and Challenge 56 depends on an
+explicit unproved RC4 population hypothesis. See the [live closure ledger](docs/CURRENT_STATUS.md)
+for the exact remaining work. See the implementations and proof scope for
+[Set 1](docs/SET1.md), [Set 2](docs/SET2.md), [Set 3](docs/SET3.md),
 [Set 4](docs/SET4.md), [Set 5](docs/SET5.md), [Set 6](docs/SET6.md) and
 [Set 7](docs/SET7.md), and [Set 8](docs/SET8.md). Challenge-text corrections
 are tracked separately in the [Cryptopals errata ledger](docs/CRYPTOPALS_ERRATA.md).

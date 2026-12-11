@@ -2,6 +2,8 @@
 
 > **Current status (2026-12-11):** 63 scoped Lean challenge results are accepted; **47, 48 and 66 remain open**, with no deferrals. The 17 identified work units refine 11 gates. F22 (papers), F23 (Schoof/SEA scope and cost) and F27 (native routes) are substantive. Challenge 56 is conditional on unproved `H_RC4`. [Live status and exit checklist](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
 
+**Live gate accounting:** 10 challenge-result units (F07-B/C and F21-A/B), 3 substantive paper/curve/native units (F22/F23/F27), and 4 inventory/build/handoff units (F24/F25/F26/F28) = **17 identified exits in 11 gates**. The 63 accepted results are scoped to their Lean domains and premises; the full 1-66 release is open. Challenge 56 still assumes unproved `H_RC4`. [Canonical exit table](CURRENT_STATUS.md#work-units-inside-the-open-gates).
+
 **Reconciled live index:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only **47, 48 and 66** lack accepted scoped Lean results; the full release also needs F22–F28. The older `Next: 55/57` pointers and the older rows below are dated audit history, not the current frontier. Challenge 56 is conditional on unproved `H_RC4`, as stated in the live ledger.
 
 **Live ordered exit list:** [17 exact work units](CURRENT_STATUS.md#work-units-inside-the-open-gates), with 47 and 48 accepted separately after shared F07-B/C and 66 after F21-A/B. F22/F23/F27 contain substantive paper, curve and source review. The historical table below is evidence of prior challenge-by-challenge checks; it is not a current queue or a fresh combined 1–66 build.

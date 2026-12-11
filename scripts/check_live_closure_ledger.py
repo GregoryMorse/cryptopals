@@ -1,0 +1,110 @@
+"""Check the live Cryptopals closure ledger's counts and document pointers.
+
+This checks accounting and receipt presence, not the truth of Lean theorems or
+the validity of their source-law premises.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+LEDGER = ROOT / "docs" / "LIVE_CLOSURE_LEDGER.json"
+
+
+def require(condition: bool, message: str) -> None:
+    if not condition:
+        raise ValueError(message)
+
+
+def main() -> None:
+    data = json.loads(LEDGER.read_text(encoding="utf-8"))
+    accepted = data["acceptedChallengeIds"]
+    opened = data["openChallengeIds"]
+    deferred = data["deferredChallengeIds"]
+    all_ids = accepted + opened + deferred
+    require(len(all_ids) == len(set(all_ids)), "Challenge dispositions overlap")
+    require(set(all_ids) == set(range(1, 67)), "Challenge dispositions do not cover 1–66")
+    require(len(accepted) == data["acceptedCount"], "Accepted count differs from IDs")
+    require(len(opened) == data["openCount"], "Open count differs from IDs")
+    require(not deferred, "The live ledger unexpectedly has deferred challenges")
+    require(set(map(int, data["challengeResultWork"])) == set(opened),
+            "Open challenge detail differs from open challenge IDs")
+
+    gates = data["openAcceptanceGates"]
+    gate_ids = [entry["id"] for entry in gates]
+    require(len(gate_ids) == len(set(gate_ids)), "Duplicate open gate")
+    require(len(gate_ids) == data["openGateCount"], "Open gate count differs from entries")
+    require(data["openChallengeAcceptanceGateCount"] +
+            data["openCrossChallengeReleaseGateCount"] == len(gate_ids),
+            "Challenge and cross-challenge gate counts do not add up")
+    require(set(data["substantiveOpenGateIds"] +
+                data["registrationAndPublicationGateIds"]) == set(gate_ids),
+            "Substantive and publication gate lists do not cover the open gates")
+    units = data["exactRemainingWorkUnits"]
+    unit_ids = [entry["id"] for entry in units]
+    require(len(unit_ids) == len(set(unit_ids)), "Duplicate work unit")
+    require(len(unit_ids) == data["exactRemainingWorkUnitCount"],
+            "Work-unit count differs from entries")
+    require({entry["gate"] for entry in units} == set(gate_ids),
+            "Work units do not cover exactly the open gates")
+    for entry in units:
+        require(entry["status"] == "open", f"{entry['id']} is not open")
+        require(set(entry["dependsOn"]) <= set(unit_ids),
+                f"Unknown unit dependency in {entry['id']}")
+
+    layers = data["remainingByLayer"]
+    layer_names = ("challengeResults", "substantiveCrossChallenge", "inventoryBuildHandoff")
+    layer_gates = [gate for name in layer_names for gate in layers[name]["gateIds"]]
+    require(len(layer_gates) == len(set(layer_gates)) and set(layer_gates) == set(gate_ids),
+            "Remaining layers do not partition the open gates")
+    for name in layer_names:
+        count = sum(unit["gate"] in layers[name]["gateIds"] for unit in units)
+        require(count == layers[name]["workUnitCount"],
+                f"{name} work-unit count differs from detailed entries")
+    require(layers["challengeResults"]["challengeIds"] == opened,
+            "Challenge-result layer differs from open IDs")
+    require(len(layers["challengeResults"]["gateIds"]) ==
+            data["openChallengeAcceptanceGateCount"],
+            "Challenge-result gate count differs from layer")
+    require(len(gate_ids) - len(layers["challengeResults"]["gateIds"]) ==
+            data["openCrossChallengeReleaseGateCount"],
+            "Cross-challenge gate count differs from layer")
+    require(layers["optionalStrongerRC4"]["challengeId"] in accepted,
+            "RC4 optional upgrade is not an accepted conditional result")
+    require(layers["optionalStrongerRC4"]["gateCount"] == 0,
+            "Optional RC4 upgrade was accidentally made a release gate")
+
+    classes = data["ledgerDocumentClasses"]
+    for name in classes["liveAuthorities"] + classes["topicLedgersWithLivePointerAndHistoricalBody"] + classes["historicalSnapshots"]:
+        path = ROOT / name
+        require(path.is_file(), f"Missing status document: {name}")
+        if name != "docs/LIVE_CLOSURE_LEDGER.json":
+            content = path.read_text(encoding="utf-8")
+            require("CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
+                    f"Status document lacks canonical pointer: {name}")
+            if name in classes["topicLedgersWithLivePointerAndHistoricalBody"]:
+                require(any("**Live gate accounting:**" in line for line in content.splitlines()[:12]),
+                        f"Topic ledger lacks current accounting near top: {name}")
+
+    status = (ROOT / data["authority"]).read_text(encoding="utf-8")
+    front = status.split("## Evidence and gate detail", 1)[0]
+    for token in ("63", "47", "48", "66", "17", "11", "H_RC4"):
+        require(token in front, f"Canonical status front lacks {token}")
+    for unit_id in unit_ids:
+        require(f"**{unit_id}**" in front, f"Canonical status lacks unit {unit_id}")
+
+    receipts = data["checkedComponentsWithoutChallengeAcceptance"]
+    for entry in receipts:
+        require((ROOT / entry["receipt"]).is_file(),
+                f"Missing checked-component receipt: {entry['receipt']}")
+
+    print(f"Live ledger consistent: {len(accepted)} scoped accepted, "
+          f"{len(opened)} open, {len(gates)} gates, {len(units)} work units; "
+          f"{len(receipts)} component receipts present.")
+
+
+if __name__ == "__main__":
+    main()

@@ -4,6 +4,19 @@
 
 **Reconciled 2026-12-11 against the accepted result receipts and separately checked components. Full 1–66 closure is open.** There are **63 accepted challenge results on their stated Lean domains**, **three open challenge results (47, 48, 66)**, **no deferrals**, and **11 distinct open acceptance gates**. Four gates directly block the three challenge results; seven more block the complete research/source/build release. A gate is an acceptance test, not a missing theorem count or an equal-sized work round. An independently compiled component does not accept a challenge. This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the only live status authorities; dated “next,” “current,” and “deferred” statements elsewhere are historical checkpoints.
 
+**Plain-language verdict:** We are close in *scoped challenge-result coverage*, but are **not at final validation only**. Challenges **47, 48 and 66** still need new end-to-end proof joins. Challenge **59** has an accepted scoped result, while its Schoof/SEA paper/domain/native-cost claim still needs the F23 join. Challenge **56** has a complete `≤ 2^-128` theorem **conditional on the unproved `H_RC4` population law**; its empirical evidence cannot remove that premise. No claim has been made that proving or refuting that population law is impossible or comparable to P versus NP.
+
+| Remaining layer | Exact live count | Exit |
+| --- | ---: | --- |
+| Challenge-result acceptance | **3 challenges, 4 gates, 10 work units** | F07-B/C for 47 and 48; F21-A/B for 66. Each result needs the whole wrong-or-missing bound, a finite work bound and the stated source/host correspondence. |
+| Substantive cross-challenge review | **3 gates, 3 work units** | F22 paper/errata attribution; F23 Schoof/SEA scope and complete cost/source claim; F27 adopted Python/C# routes and computational evidence. These can expose new result work. |
+| Inventory, fresh build and handoff | **4 gates, 4 work units** | F24–F26 and F28: freeze evidence, audit premises, run a fresh combined Lean 4.35.0-rc3 build, then reconcile the verdict. |
+| Optional stronger RC4 claim | **outside the 17 units** | Prove `H_RC4` for the actual uniform-key population to remove Challenge 56's explicit premise. The current finite empirical certificate does not do this. |
+
+The **17 work units** are exactly the currently identified exits, not a proof that no additional defect exists. The source and premise audits in F24/F25/F27 must report any newly discovered gap. “Mathematical” and “cryptographic” are not separate completion tracks: both belong to the same stated end-to-end claim.
+
+Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 39 checked component receipts. This accounting check does **not** reprove those receipts or validate their premises.
+
 ### The answer in one screen
 
 **Closure accounting.** The 66 challenge IDs are partitioned exactly as

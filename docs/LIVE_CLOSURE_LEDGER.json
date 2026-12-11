@@ -1,6 +1,7 @@
 {
   "asOf": "2026-12-11",
   "authority": "docs/CURRENT_STATUS.md",
+  "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "statusTiers": {
@@ -8,6 +9,12 @@
     "completeChallengeResultGates": "F07-B, F07-C, F21-A, F21-B are open; they cover total failure, work and the source/host joins for the three open results",
     "crossChallengeRelease": "F22-F28 remain open; F22 paper attribution, F23 curve-order scope/cost and F27 native-route review are substantive",
     "literalNativeAndPhysicalSources": "Not certified by the 63-result count; frozen source/premise inventory, native audit and fresh combined build are pending"
+  },
+  "remainingByLayer": {
+    "challengeResults": {"challengeIds": [47, 48, 66], "gateIds": ["F07-B", "F07-C", "F21-A", "F21-B"], "workUnitCount": 10, "meaning": "New whole-result, total-failure, work and source/host joins are required; this is not final validation only."},
+    "substantiveCrossChallenge": {"gateIds": ["F22", "F23", "F27"], "workUnitCount": 3, "meaning": "Paper/errata, Schoof/SEA domain/cost/source and native/computational-evidence review remain; these audits may reveal further proof gaps."},
+    "inventoryBuildHandoff": {"gateIds": ["F24", "F25", "F26", "F28"], "workUnitCount": 4, "meaning": "Freeze inventory, audit premises and axioms, perform a fresh combined Lean 4.35.0-rc3 build and publish the reconciled verdict."},
+    "optionalStrongerRC4": {"challengeId": 56, "gateCount": 0, "workUnitCount": 0, "meaning": "An unconditional actual-population result would require proving H_RC4; current empirical validation does not establish it. This is outside the adopted premise-aware release gate and no hardness/impossibility claim is supported."}
   },
   "mathematicalWorkMeaning": "Result theorem, whole wrong-or-missing probability including exhaustion, resource bound, and source/host correspondence needed to apply the theorem. Math/crypto/native/release labels describe evidence, not different standards of completion.",
   "exhaustivenessLimit": "The 17 work units are the presently identified exits. F24/F25/F27 may reveal further source, premise or theorem mismatches; no pre-audit list can certify an exhaustive literal-code closure.",

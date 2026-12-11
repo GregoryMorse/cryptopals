@@ -2,6 +2,8 @@
 
 **Current status, 2026-12-11:** [Exact F22/F23 exits](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The 43-paper/256-bundle mapping is a checked local scope inventory. F22 primary-edition, errata and theorem-domain attribution remain. F23's [paired original-entry cost](benchmarks/curve-counter-paired-original-complexity-proofs.json) and [same-source finite failure/work](benchmarks/curve-entry-paired-complexity-family-proofs.json) proofs pass, while its paper/domain/edge/physical-source/native/build forecast join is open. This map is not a fresh all-source release build. It does not change the live 63/3 challenge count.
 
+**Live gate accounting:** 10 challenge-result units (F07-B/C and F21-A/B), 3 substantive paper/curve/native units (F22/F23/F27), and 4 inventory/build/handoff units (F24/F25/F26/F28) = **17 identified exits in 11 gates**. The 63 accepted results are scoped to their Lean domains and premises; the full 1-66 release is open. Challenge 56 still assumes unproved `H_RC4`. [Canonical exit table](CURRENT_STATUS.md#work-units-inside-the-open-gates).
+
 R10.4e.1 joins exactly the four accepted scope partitions: **15+9+13+6=43**.
 Its **256 result bundles** directly map **5507 distinct names**.
 The complete accepted result/supporting corpus has **8421 checked names** over **3749 pinned sources**.
