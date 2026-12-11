@@ -1,0 +1,19 @@
+import FiniteDisjointCellMixture
+import Fault66ActualReachedMixture
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.FiniteDisjointCellMixture.mem_union_cells
+#print axioms Cryptopals.FiniteDisjointCellMixture.union_cells_card
+#print axioms Cryptopals.FiniteDisjointCellMixture.union_cells_subset
+#print axioms Cryptopals.FiniteDisjointCellMixture.good_cells_disjoint
+#print axioms Cryptopals.FiniteDisjointCellMixture.disjoint_cell_uniform_good_mass
+
+#print axioms Cryptopals.Fault66ActualReachedMixture.mem_admitted_prior_cell
+#print axioms Cryptopals.Fault66ActualReachedMixture.admitted_prior_cells_disjoint
+#print axioms Cryptopals.Fault66ActualReachedMixture.good_for_witness_subset_admitted_prior_cell
+#print axioms Cryptopals.Fault66ActualReachedMixture.admitted_prior_cell_eq_pullback
+#print axioms Cryptopals.Fault66ActualReachedMixture.good_for_witness_card_bound
+#print axioms Cryptopals.Fault66ActualReachedMixture.selected_good_cell_subset
+#print axioms Cryptopals.Fault66ActualReachedMixture.selected_good_cell_card_bound
+#print axioms Cryptopals.Fault66ActualReachedMixture.actual_admitted_reached_mixture_good_mass

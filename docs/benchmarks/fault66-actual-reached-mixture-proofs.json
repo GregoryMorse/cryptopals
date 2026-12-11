@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Finite disjoint mixture of the actual indexed admitted prior cells under the ideal uniform source",
+  "theoremNames": [
+    "Cryptopals.FiniteDisjointCellMixture.mem_union_cells",
+    "Cryptopals.FiniteDisjointCellMixture.union_cells_card",
+    "Cryptopals.FiniteDisjointCellMixture.union_cells_subset",
+    "Cryptopals.FiniteDisjointCellMixture.good_cells_disjoint",
+    "Cryptopals.FiniteDisjointCellMixture.disjoint_cell_uniform_good_mass",
+    "Cryptopals.Fault66ActualReachedMixture.mem_admitted_prior_cell",
+    "Cryptopals.Fault66ActualReachedMixture.admitted_prior_cells_disjoint",
+    "Cryptopals.Fault66ActualReachedMixture.good_for_witness_subset_admitted_prior_cell",
+    "Cryptopals.Fault66ActualReachedMixture.admitted_prior_cell_eq_pullback",
+    "Cryptopals.Fault66ActualReachedMixture.good_for_witness_card_bound",
+    "Cryptopals.Fault66ActualReachedMixture.selected_good_cell_subset",
+    "Cryptopals.Fault66ActualReachedMixture.selected_good_cell_card_bound",
+    "Cryptopals.Fault66ActualReachedMixture.actual_admitted_reached_mixture_good_mass"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "FiniteDisjointCellMixture": 2048,
+    "Fault66ActualReachedMixture": 4096,
+    "AuditFault66ActualReachedMixture": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteDisjointCellMixture.lean": "f5c9f77c98061680d48f72eb123ad81796b4d2d93b220026000abcbb1eddbf56",
+    "lean/Fault66ActualReachedMixture.lean": "96a36b570d54d4dc38ce38effa2eb8997d27e681cd3ff11a5f78a3a6250aafaa",
+    "lean/AuditFault66ActualReachedMixture.lean": "f74de2c6c0d31660f172d697fea4f04f3861727f45cc6c42012edf21e278b2c7",
+    "lean/lakefile.toml": "0171435e368000533d5a00e4efccae6ef26c5bd666c47ad08571e0349d2cfe77"
+  },
+  "proved": [
+    "A common local 4097-to-1 cardinal bound survives a finite disjoint-cell mixture, with empty cells contributing zero",
+    "The actual indexed admitted prior-index cells are pairwise disjoint",
+    "Every nonempty actual admitted cell can choose its own witnessed reached output fiber and a good subset with the 4097-to-1 cardinal bound; empty cells choose the empty good set",
+    "For a positive union of actual admitted prior-index cells, the ideal-uniform conditional mass of the union of selected good subsets is at least 1/4097"
+  ],
+  "notProvedByThisReceipt": [
+    "The exact theorem identifying that union with the complete actual reached-and-admitted event; a direct elaboration exceeded Lean limits and needs a smaller interface",
+    "Inclusion of the selected counted-good union in the actual next successful-child event, sampler-abort accounting and the LowerSourceLaw instantiation",
+    "Physical OS/SHA source behavior or literal Python/C# host correspondence",
+    "Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
