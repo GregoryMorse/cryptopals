@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Actual reached prior-cell source coordinates and conditional ideal-source good-pair mass with a free raw-table tail",
+  "theoremNames": [
+    "Cryptopals.FiniteFreeTailGoodMass.admitted_cell_card",
+    "Cryptopals.FiniteFreeTailGoodMass.good_cell_card",
+    "Cryptopals.FiniteFreeTailGoodMass.admitted_cell_good_mass",
+    "Cryptopals.FiniteFreeTailGoodMass.pullback_uniform_mass",
+    "Cryptopals.Fault66ActualSourceCoordinates.source_reordered_prior",
+    "Cryptopals.Fault66ActualSourceCoordinates.source_reordered_next",
+    "Cryptopals.Fault66ActualSourceCoordinates.reached_cell_iff_reordered_old_coordinates",
+    "Cryptopals.Fault66ActualSourceCoordinates.reached_admitted_cell_eq_free_tail_product",
+    "Cryptopals.Fault66ReachedCellGoodMass.event_worlds_eq_reached_world_fiber",
+    "Cryptopals.Fault66ReachedCellGoodMass.fiber_event_determined",
+    "Cryptopals.Fault66ReachedCellGoodMass.curve_fiber_good_count",
+    "Cryptopals.Fault66ReachedCellGoodMass.curve_fiber_free_tail_mass",
+    "Cryptopals.Fault66ReachedCellGoodMass.actual_frame_prior_eq_reached_query_set",
+    "Cryptopals.Fault66ReachedCellGoodMass.actual_reached_cell_coordinate_good_mass",
+    "Cryptopals.Fault66ReachedCellGoodMass.actual_reached_cell_source_good_mass",
+    "Cryptopals.Fault66ReachedCellGoodMass.actual_reached_admitted_set_eq_source_cell",
+    "Cryptopals.Fault66ReachedCellGoodMass.actual_reached_admitted_good_mass"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "FiniteFreeTailGoodMass": 2048,
+    "Fault66ActualSourceCoordinates": 4096,
+    "Fault66ReachedCellGoodMass": 4096,
+    "AuditFault66ReachedCellGoodMass": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteFreeTailGoodMass.lean": "a386a38bc3c24f9312af2bd3510bd418fca9c2c801956e4fa93d31f57ac809ec",
+    "lean/Fault66ActualSourceCoordinates.lean": "e77a2cb5c84365622de90de3f171d0efb7a848e215ae53b4a3cfac10d36df6bb",
+    "lean/Fault66ReachedCellGoodMass.lean": "257a3cfb60b5ebef8531c23c62a82fd926523a8a1603842b71fcf67195734f68",
+    "lean/AuditFault66ReachedCellGoodMass.lean": "70b297fe1d65e7e837d1aeb279d82a8f5f7e61e4053ec1d2188b48b9363b1970",
+    "lean/lakefile.toml": "c3dafda937382bbbcc7353ac9c63d9c5b05595ad79eec5d8325e972f53a78f65"
+  },
+  "proved": [
+    "A free finite later raw-table tail cancels from the admitted-cell and good-cell cardinal ratio, preserving a local 1/4097 lower mass",
+    "For a reached actual prior index and witness, the reached-and-admitted source event is exactly the pullback of fixed old raw coordinates, unrestricted later raw tables, an admitted next table and output functions matching the witness on all earlier query pairs",
+    "The actual regenerated frame's prior pair set equals the witness's key-dependent prior query set",
+    "The existing curve good-pair count applies to that output fiber, and its finite uniform conditional mass is at least 1/4097 for each witnessed actual reached prior cell after transport back to the original indexed ideal source"
+  ],
+  "notProvedByThisReceipt": [
+    "A simultaneous mixture over all reached prior cells and zero-mass histories in the complete adaptive source law",
+    "Exact inclusion of the counted good-pair event in the next successful-child event, or accounting for sampler aborts",
+    "The physical OS/SHA source law or complete Python/C# 125-bit host correspondence",
+    "Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
