@@ -1,0 +1,34 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedStageCausality",
+    "AuditFault66IndexedStageCausality"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedStageCausality.slot_before_stage_boundary",
+    "Cryptopals.Fault66IndexedStageCausality.sampled_keys_eq_of_prior_stage_slots",
+    "Cryptopals.Fault66IndexedStageCausality.indexed_points_eq_of_prior_stage_slots",
+    "Cryptopals.Fault66IndexedStageCausality.indexed_lazy_points_eq_of_prior_stage_slots",
+    "Cryptopals.Fault66IndexedStageCausality.native_visits_eq_of_prior_stage_points",
+    "Cryptopals.Fault66IndexedStageCausality.native_visits_prefix_of_budget",
+    "Cryptopals.Fault66IndexedStageCausality.indexed_visits_until_eq_of_prior_slots",
+    "Cryptopals.Fault66IndexedStageCausality.indexed_full_visits_common_prior_stage_prefix"
+  ],
+  "auditResult": "All eight exact theorem names depend only on propext, Classical.choice and Quot.sound; both modules compile with warnings as errors.",
+  "checkedClaim": "For every stage boundary b <= 123 and fixed shared output function, equality of selected keys at reserved slots below b*attemptsPerStage makes every earlier stage's indexed candidate points and consumed points equal. The source-shaped nativeVisits schedule truncated to b stages is therefore equal. That truncated list is a prefix of each full 123-stage visit schedule, so the two full schedules have a common earlier-stage prefix even if later slots differ.",
+  "sourceSha256": {
+    "lean/Fault66IndexedStageCausality.lean": "e4bb669d410b55ebb624b3f1f45458a2dbc4d0f80b4456b26e8431e5d57c4b77",
+    "lean/AuditFault66IndexedStageCausality.lean": "fe390b5d7f655ad9e902bddf4aed173d562db7364407eb8d1a8d55a4dbb06806",
+    "lean/lakefile.toml": "4714c4532b31a5d490b579c6ba49019ded64d9ec68e240b3191eff2d5acc2dfe"
+  },
+  "limitations": [
+    "This is deterministic causality for complete earlier stages. The current stage's partial visited-trial prefix still requires the separate within-stage theorem to be joined to the whole schedule.",
+    "The theorem does not identify an actual reached history with a prior-state source event, prove the joint accepted-table/output-function conditional law, or discharge the counted-event set inclusion. F21-A1/A2/A3 and Challenge 66 remain open.",
+    "Literal Python/C# source correspondence and native abort mapping remain F21-B. Cached imports were reused; no fresh combined all-66 build or measured successful-run physical memory peak is claimed."
+  ]
+}

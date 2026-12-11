@@ -1,0 +1,15 @@
+import Fault66IndexedStageCausality
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Exact-name axiom boundary for all-stage prior-slot causality. -/
+
+#print axioms Cryptopals.Fault66IndexedStageCausality.slot_before_stage_boundary
+#print axioms Cryptopals.Fault66IndexedStageCausality.sampled_keys_eq_of_prior_stage_slots
+#print axioms Cryptopals.Fault66IndexedStageCausality.indexed_points_eq_of_prior_stage_slots
+#print axioms Cryptopals.Fault66IndexedStageCausality.indexed_lazy_points_eq_of_prior_stage_slots
+#print axioms Cryptopals.Fault66IndexedStageCausality.native_visits_eq_of_prior_stage_points
+#print axioms Cryptopals.Fault66IndexedStageCausality.native_visits_prefix_of_budget
+#print axioms Cryptopals.Fault66IndexedStageCausality.indexed_visits_until_eq_of_prior_slots
+#print axioms Cryptopals.Fault66IndexedStageCausality.indexed_full_visits_common_prior_stage_prefix
