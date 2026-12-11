@@ -1,5 +1,7 @@
 # Wang and Naito MD4 notes and errata
 
+**Live F22 status, 2026-12-11:** [Exact remaining paper and errata gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The checked local MD4 mathematics and version-specific dispositions do not establish final paper-edition attribution. Naito English/ICISC raw editions and `P20-T1`–`P20-T4` still need the primary-evidence decisions recorded in [the errata audit](ERRATA_EVIDENCE.md). Challenge 55's scoped result is accepted; F22 remains open.
+
 Current mathematical scope acceptance: the
 [P19-P20 receipt](benchmarks/paper-scope-p19-p20.json) joins all required
 modifier/collision results, the complete supported source work, explicit

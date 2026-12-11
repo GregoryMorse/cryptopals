@@ -1,0 +1,49 @@
+import Fault66NativeStreamWindows
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FirstAcceptedStreamExact.consume_full_table_some
+#print axioms Cryptopals.FirstAcceptedStreamExact.consume_full_table_some
+
+#check Cryptopals.FirstAcceptedStreamExact.consume_window_none
+#print axioms Cryptopals.FirstAcceptedStreamExact.consume_window_none
+
+#check Cryptopals.FirstAcceptedStreamExact.consume_window_some
+#print axioms Cryptopals.FirstAcceptedStreamExact.consume_window_some
+
+#check Cryptopals.FirstAcceptedStreamExact.consume_window_first
+#print axioms Cryptopals.FirstAcceptedStreamExact.consume_window_first
+
+#check Cryptopals.FirstAcceptedStreamWindows.consume_cost_le_cap
+#print axioms Cryptopals.FirstAcceptedStreamWindows.consume_cost_le_cap
+
+#check Cryptopals.FirstAcceptedStreamWindows.consume_length_conservation
+#print axioms Cryptopals.FirstAcceptedStreamWindows.consume_length_conservation
+
+#check Cryptopals.FirstAcceptedStreamWindows.successful_stream_has_full_windows
+#print axioms Cryptopals.FirstAcceptedStreamWindows.successful_stream_has_full_windows
+
+#check Cryptopals.FirstAcceptedStreamWindows.failed_stream_reaches_exhausted_window
+#print axioms Cryptopals.FirstAcceptedStreamWindows.failed_stream_reaches_exhausted_window
+
+#check Cryptopals.Fault66NativeRawStreamWindow.raw_window_as_list
+#print axioms Cryptopals.Fault66NativeRawStreamWindow.raw_window_as_list
+
+#check Cryptopals.Fault66NativeRawStreamWindow.chosen_raw_matches_stream
+#print axioms Cryptopals.Fault66NativeRawStreamWindow.chosen_raw_matches_stream
+
+#check Cryptopals.Fault66NativeRawStreamWindow.accepted_stream_scalar_and_remainder
+#print axioms Cryptopals.Fault66NativeRawStreamWindow.accepted_stream_scalar_and_remainder
+
+#check Cryptopals.Fault66NativeRawStreamWindow.exhausted_stream_full_window
+#print axioms Cryptopals.Fault66NativeRawStreamWindow.exhausted_stream_full_window
+
+#check Cryptopals.Fault66NativeStreamWindows.table_of_list_roundtrip
+#print axioms Cryptopals.Fault66NativeStreamWindows.table_of_list_roundtrip
+
+#check Cryptopals.Fault66NativeStreamWindows.successful_native_stream_has_reserved_tables
+#print axioms Cryptopals.Fault66NativeStreamWindows.successful_native_stream_has_reserved_tables
+
+#check Cryptopals.Fault66NativeStreamWindows.failed_native_stream_reaches_exhausted_table
+#print axioms Cryptopals.Fault66NativeStreamWindows.failed_native_stream_reaches_exhausted_table

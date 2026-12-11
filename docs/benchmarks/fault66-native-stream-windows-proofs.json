@@ -1,0 +1,40 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_only",
+  "challenge": 66,
+  "gate": "F21-B",
+  "toolchain": "Lean 4.35.0-rc3",
+  "check": "lean -M 2048 -DwarningAsError=true AuditFault66NativeStreamWindows.lean",
+  "exitCode": 0,
+  "checkedNames": [
+    "Cryptopals.FirstAcceptedStreamExact.consume_full_table_some",
+    "Cryptopals.FirstAcceptedStreamExact.consume_window_none",
+    "Cryptopals.FirstAcceptedStreamExact.consume_window_some",
+    "Cryptopals.FirstAcceptedStreamExact.consume_window_first",
+    "Cryptopals.FirstAcceptedStreamWindows.consume_cost_le_cap",
+    "Cryptopals.FirstAcceptedStreamWindows.consume_length_conservation",
+    "Cryptopals.FirstAcceptedStreamWindows.successful_stream_has_full_windows",
+    "Cryptopals.FirstAcceptedStreamWindows.failed_stream_reaches_exhausted_window",
+    "Cryptopals.Fault66NativeRawStreamWindow.raw_window_as_list",
+    "Cryptopals.Fault66NativeRawStreamWindow.chosen_raw_matches_stream",
+    "Cryptopals.Fault66NativeRawStreamWindow.accepted_stream_scalar_and_remainder",
+    "Cryptopals.Fault66NativeRawStreamWindow.exhausted_stream_full_window",
+    "Cryptopals.Fault66NativeStreamWindows.table_of_list_roundtrip",
+    "Cryptopals.Fault66NativeStreamWindows.successful_native_stream_has_reserved_tables",
+    "Cryptopals.Fault66NativeStreamWindows.failed_native_stream_reaches_exhausted_table"
+  ],
+  "axiomsObserved": ["propext", "Classical.choice", "Quot.sound"],
+  "claim": "For every supplied sequential raw stream with at least cap*requests words, the bounded first-accepted sampler uses at most cap words per request and conserves exact stream length. Every successful sequence yields a full cap-word table per reached request with identical selected raw words, scalar labels and a cap*requests raw-word bound. Every failed sequence has a successful prefix followed by a reached full exhausted table that consumes all cap words, with the same whole-prefix bound. Specialized to Challenge 66's 125-bit raw words and cap 256.",
+  "boundary": "The finite stream is a mathematical source tape, not a preallocated host array. The theorem does not assign extracted tables to the adaptive indexed visit list, prove Python/C# source-to-model control flow, derive OS-byte uniformity or the shared ideal output-function law. F21-A/B and Challenge 66 remain open.",
+  "hashConvention": "SHA-256 of Git blob bytes with CRLF normalized to LF; a CRLF working-tree checkout may have different raw byte hashes",
+  "sourceSha256": {
+    "lean/FirstAcceptedStreamExact.lean": "a31f7f58dba02c25aeffdc4602203a3f0ac8072e86ddd397cf6c534fbb33dc12",
+    "lean/FirstAcceptedStreamWindows.lean": "7ec2bd527fd3b1fab0082021bf642bcaa96057c1321c741eefc58b9f615891c9",
+    "lean/Fault66NativeRawStreamWindow.lean": "ad0824e8dbb73b55ae1933f4c4ec0971c4f8554f6970f20e72363bc399765c65",
+    "lean/Fault66NativeStreamWindows.lean": "31df8fa4922a3e0b5c9e59902c8797d8d99c08511e950da1242c354959362932",
+    "lean/AuditFault66NativeStreamWindows.lean": "a89777b51163a83d938de7994aa5f657bdfe33ab65cffd6fc8d2b8d3980bc0b2",
+    "lean/lakefile.toml": "cb0943629dbd5140a6b78a34f7392cabc344e49e85a56c075be2e3df28853f92",
+    "Python/Set8/Solution8_66.py": "6a8007a0ea80a23edbacca7a572dd9b5f73e59491b04ceccbd17c448c9054f5b",
+    "CSharp/Set8/Solution8_66.cs": "89a946e9592f5ef8fb228150aeae497821675ef947a08b687ba08eb011c301cb"
+  }
+}

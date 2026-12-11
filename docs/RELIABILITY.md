@@ -1,6 +1,12 @@
 # Reliability target: at most 2^-128 total failure
 
-## Current first-24 mathematical disposition acceptance - 2026-11-16
+## Live reliability status — 2026-12-11
+
+[The exact closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede the dated checkpoints below. **63/66** challenge results are accepted on their stated Lean domains; **47, 48 and 66** remain open, none deferred. F07-B must bound a *practical* 47–48 route's entire wrong-or-missing event, including exhaustion, by `2^-128`. F21-A/B must connect 66's already checked conditional modeled bound to the adaptive source law and both actual hosts. F22–F28 remain necessary for a complete 1–66 release; they include substantive paper, curve-order and native-route review as well as a fresh combined build.
+
+Challenge **56** has a proved whole-event bound `3·2^-130 < 2^-128` **conditional on the unproved `H_RC4` population moment law and fresh-key premise**. Passing empirical calibration bounds false certification; it neither proves `H_RC4` nor bounds calibration rejection unconditionally. An unconditional RC4 result is optional research under the adopted premise-aware standard and would reopen 56 under a stronger standard. The fixed-source scope of 61–62 and other named source/admission premises remain part of their accepted claims. No physical OS/SHA law or native runtime is certified merely by a Lean ideal-source theorem.
+
+## Historical first-24 mathematical disposition acceptance — 2026-11-16
 
 [Challenges 17-24](CHALLENGE_SET3_MATHEMATICS.md) join the earlier sixteen:
 **24 ordered mathematical rows accepted, 42 remaining, next Challenge 25**.

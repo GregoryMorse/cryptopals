@@ -6,6 +6,8 @@
 
 **Modeled visit freshness:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove strict chronological index order and no repeated raw-table slot in the bounded indexed loop. This does not establish a conditional source law; F21-A/B and challenge 66 remain open.
 
+**Sequential source-tape converse:** [Fifteen audited names](benchmarks/fault66-native-stream-windows-proofs.json) cover successful and first exhausted requests on any adequately long finite raw stream, extracting the matching full reserved tables and bounding consumed words. Assigning those tables to the actual adaptive visited slots and native Python/C# host trace is next; F21-A/B and 66 remain open.
+
 [F21-B's modeled-result join](benchmarks/fault66-native-modeled-host-result-proofs.json) now gives the source-shaped counted loop the same conditional `≤ 2^-128` full-result theorem. It does not change the F21-A/B or 63/66 status.
 
 [F21-A's C# raw mask component](benchmarks/fault66-csharp-raw-mask-proofs.json) proves the deterministic 16-byte to 125-bit map and eight-to-one finite count. The actual OS-byte law and adaptive reached-history certificate remain open.
