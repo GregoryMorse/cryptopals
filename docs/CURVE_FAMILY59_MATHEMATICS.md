@@ -2,8 +2,6 @@
 
 > **Current status (2026-12-11):** Challenge 59's scoped Schoof/SEA results are accepted. [Paired original-entry cost](benchmarks/curve-counter-paired-original-complexity-proofs.json) and [same-source finite failure/work](benchmarks/curve-entry-paired-complexity-family-proofs.json) pass under explicit premises. F23 still requires A6e.2 paper/domain and edge-input attribution, physical source/native counter reconciliation and the deduplicated full-build forecast. The old 47-48 deferral below is historical; no challenge is deferred. [Live status](CURRENT_STATUS.md#read-this-first-exact-remaining-work) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
 
-**Live closure index (2026-12-11):** [Canonical verdict and 17-unit exit table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) | [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open; 11 gates remain.** F22/F23/F27 still require substantive paper, curve and native-source work; F24-F26/F28 are inventory, premise, build and final checks. Challenge 56 assumes unproved `H_RC4`; empirical support does not remove it. Dated next/current/deferred statements below are historical checkpoints, and uncommitted drafts are not accepted evidence.
-
 The mathematical client and both curve-ordering bonuses are checked. Thirteen
 fresh source/query checks cover 326 literal theorem names: 312 new declarations
 (including the segmented numerical certificates) and fourteen general original

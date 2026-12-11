@@ -88,10 +88,14 @@ def main() -> None:
             require("CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
                     f"Status document lacks canonical pointer: {name}")
             if name in classes["topicLedgersWithLivePointerAndHistoricalBody"]:
-                require(any("**Live gate accounting:**" in line or
-                            "**Live closure index" in line
-                            for line in content.splitlines()[:12]),
-                        f"Topic ledger lacks current accounting near top: {name}")
+                opening = "\n".join(content.splitlines()[:12])
+                require("CURRENT_STATUS.md" in opening and
+                        "LIVE_CLOSURE_LEDGER.json" in opening,
+                        f"Topic ledger lacks both live pointers near top: {name}")
+                require(data["asOf"] in opening or "**Live gate accounting:**" in opening,
+                        f"Topic ledger lacks a current or live status label: {name}")
+                require("**Live closure index" not in opening,
+                        f"Topic ledger retains a duplicate generic banner: {name}")
 
     status = (ROOT / data["authority"]).read_text(encoding="utf-8")
     front = status.split("## Evidence and gate detail", 1)[0]
