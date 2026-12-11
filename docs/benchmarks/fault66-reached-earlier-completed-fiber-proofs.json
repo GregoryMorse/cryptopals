@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Actual completed histories at every stage strictly earlier than one reached stage, from one prior raw/output projection",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualCompletedOneStageFiber.actual_completed_stage_eq_of_fiber",
+    "Cryptopals.Fault66ReachedPriorProjection.prior_raw_view_restrict",
+    "Cryptopals.Fault66ReachedPriorProjection.earlier_stage_cutoff_le",
+    "Cryptopals.Fault66ReachedPriorProjection.earlier_stage_prior_raw_view_eq",
+    "Cryptopals.Fault66ReachedPriorProjection.earlier_global_prior_subset",
+    "Cryptopals.Fault66ReachedPriorProjection.earlier_stage_fiber_of_reached_prior",
+    "Cryptopals.Fault66ActualEarlierCompletedFiber.actual_earlier_completed_eq_of_reached_prior"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualCompletedOneStageFiber.lean": "6114de41587fccbd0da8bc7781ba3777d9b4a2531535aab0d0ac0aca0f2cdf01",
+    "lean/AuditFault66ActualCompletedOneStageFiber.lean": "80dd12c802d839cc48fbb5ef73983033d9fc7e5e7c9f4f8a64017aea1d191227",
+    "lean/Fault66ReachedPriorProjection.lean": "d90a45128186eac81b88fb9aa5713805bce4845af85757ebe7a1fc8b9d66b89d",
+    "lean/AuditFault66ReachedPriorProjection.lean": "e9dc5b1cf522ed38e18953f9e05d1894fff5956ee6b6a1c0c3c704a8364e4796",
+    "lean/Fault66ActualEarlierCompletedFiber.lean": "9b4b384503640ab4e8c2eb4b8dce2e7f29f6ce19be37e1b197a5a8854f294907",
+    "lean/AuditFault66ActualEarlierCompletedFiber.lean": "bf71b6bb2f6fe12857cc46277b6fee586ffb85a76bfe53cd5c0029350f5ed43f",
+    "lean/lakefile.toml": "b8032dcc0d9c2b3c75db91c04a72dbeab659d73f1d642937c522d4e739603d53"
+  },
+  "proved": [
+    "A stage-specific consumed raw/output fiber fixes that stage's actual completed history across two separately regenerated indexed source worlds",
+    "A single reached-stage prior raw view restricts to every earlier stage's reserved raw slots; the earlier completed-stage global query set is a subset of the reached-stage global query set",
+    "Agreement of the reached prior raw view and revealed shared outputs fixes every strictly earlier actual completed history, without any condition on future stages"
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of the current stage's consumed prefix at an arbitrary reached trial count, or equality of unread and future stages",
+    "Whole indexed reached-history event factorization through the actual raw/revealed-output projection",
+    "The conditional fresh-output 1/4097 lower-mass law, exact counted-good-child set inclusion and actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

@@ -1,0 +1,7 @@
+import Fault66ReachedPriorProjection
+
+#print axioms Cryptopals.Fault66ReachedPriorProjection.prior_raw_view_restrict
+#print axioms Cryptopals.Fault66ReachedPriorProjection.earlier_stage_cutoff_le
+#print axioms Cryptopals.Fault66ReachedPriorProjection.earlier_stage_prior_raw_view_eq
+#print axioms Cryptopals.Fault66ReachedPriorProjection.earlier_global_prior_subset
+#print axioms Cryptopals.Fault66ReachedPriorProjection.earlier_stage_fiber_of_reached_prior
