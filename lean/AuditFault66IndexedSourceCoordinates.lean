@@ -1,0 +1,16 @@
+import Fault66IndexedSourceCoordinates
+import FiniteSourceEquivUniform
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FinitePriorNextTailCoordinates.rawCoordinates
+#print axioms Cryptopals.FinitePriorNextTailCoordinates.sourceCoordinates
+#print axioms Cryptopals.FinitePriorNextTailCoordinates.source_prior
+#print axioms Cryptopals.FinitePriorNextTailCoordinates.source_next
+#print axioms Cryptopals.Fault66IndexedSourceCoordinates.current_slot_fresh
+#print axioms Cryptopals.Fault66IndexedSourceCoordinates.sourceCoordinates
+#print axioms Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_prior
+#print axioms Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_current
+#print axioms Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_reached_event
+#print axioms Cryptopals.FiniteSourceEquivUniform.uniform_equiv

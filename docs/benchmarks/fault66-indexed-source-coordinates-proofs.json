@@ -1,0 +1,40 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "FinitePriorNextTailCoordinates",
+    "Fault66IndexedSourceCoordinates",
+    "FiniteSourceEquivUniform",
+    "AuditFault66IndexedSourceCoordinates"
+  ],
+  "auditedNames": [
+    "Cryptopals.FinitePriorNextTailCoordinates.rawCoordinates",
+    "Cryptopals.FinitePriorNextTailCoordinates.sourceCoordinates",
+    "Cryptopals.FinitePriorNextTailCoordinates.source_prior",
+    "Cryptopals.FinitePriorNextTailCoordinates.source_next",
+    "Cryptopals.Fault66IndexedSourceCoordinates.current_slot_fresh",
+    "Cryptopals.Fault66IndexedSourceCoordinates.sourceCoordinates",
+    "Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_prior",
+    "Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_current",
+    "Cryptopals.Fault66IndexedSourceCoordinates.source_coordinates_reached_event",
+    "Cryptopals.FiniteSourceEquivUniform.uniform_equiv"
+  ],
+  "auditResult": "All ten exact names compile with warnings as errors and depend only on propext, Classical.choice and Quot.sound; current_slot_fresh uses a subset of these standard axioms.",
+  "checkedClaim": "For every stage and trial count strictly below attemptsPerStage, the entire indexed ideal source is bijective with (earlier reserved raw tables plus the one shared output function) times (the current raw table) times (all remaining raw tables). The actual indexed reached-history predicate is the pullback of a predicate on precisely the prior coordinate of that bijection. Separately, a generic theorem proves that any bijection between finite sources transports the uniform counting measure to the uniform counting measure on its coordinates.",
+  "sourceSha256": {
+    "lean/FinitePriorNextTailCoordinates.lean": "c5b6f8ad631dd59ac2e0acf1418b831d4963206c3c8f3d733a6cfac5a79e83ed",
+    "lean/Fault66IndexedSourceCoordinates.lean": "71748e52250ae9ff13d6391379700e68fe27db8d0a28b03b50bcf88d1b80b68f",
+    "lean/FiniteSourceEquivUniform.lean": "9c26182f78b7d744c14919544fa55e2d6044f5a727f6b228a28a0ce5127a7d05",
+    "lean/AuditFault66IndexedSourceCoordinates.lean": "ece196d3c685dd1ff22dffd67030d6de8e9feec3f2133aa795d7aab657dee69e",
+    "lean/lakefile.toml": "10fa7f14ae9a10e9fb9568c0e3b7ec084c09c5b2636954393ac045313098505e"
+  },
+  "limitations": [
+    "The uniform-transport theorem is generic. The curve-specific source has not yet been equipped with and checked against the exact finite ideal-source distribution at every reached history. In particular, this receipt does not prove the joint accepted-next-table/shared-output conditional law, sampler-abort or zero-mass cases, or identify the existing counted-source state interface.",
+    "Exact curveCountedEvent set inclusion, the modeled whole <=2^-128 event, native Python/C# source and full-host correspondence, and Challenge 66 acceptance remain open. No F21 gate is accepted by this component.",
+    "Cached imports were reused. Lean -M 2048 is not a physical 2 GiB bound; a fresh combined all-66 build and measured physical-memory peak remain F26."
+  ]
+}
