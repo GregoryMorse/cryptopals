@@ -1,0 +1,17 @@
+import Fault66IndexedIdealSourceLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FiniteReachedMapConditional.reached_admitted_next_uniform
+#print axioms Cryptopals.FinitePriorNextTailUniform.sourcePastNextCoordinates
+#print axioms Cryptopals.FinitePriorNextTailUniform.source_past_next_uniform
+#print axioms Cryptopals.FinitePriorNextTailUniform.source_reached_admitted_next_uniform
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.pastFintype
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.ideal_coordinates_prior
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.ideal_coordinates_current
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.reached_prior_event_iff
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.source_reached_iff_past_member
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.reached_past_positive_of_source
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.reached_admitted_event_eq
+#print axioms Cryptopals.Fault66IndexedIdealSourceLaw.ideal_reached_admitted_current_uniform

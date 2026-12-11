@@ -1,0 +1,42 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "FiniteReachedMapConditional",
+    "FinitePriorNextTailUniform",
+    "Fault66IndexedIdealSourceLaw",
+    "AuditFault66IndexedIdealSourceLaw"
+  ],
+  "auditedNames": [
+    "Cryptopals.FiniteReachedMapConditional.reached_admitted_next_uniform",
+    "Cryptopals.FinitePriorNextTailUniform.sourcePastNextCoordinates",
+    "Cryptopals.FinitePriorNextTailUniform.source_past_next_uniform",
+    "Cryptopals.FinitePriorNextTailUniform.source_reached_admitted_next_uniform",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.pastFintype",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.ideal_coordinates_prior",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.ideal_coordinates_current",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.reached_prior_event_iff",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.source_reached_iff_past_member",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.reached_past_positive_of_source",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.reached_admitted_event_eq",
+    "Cryptopals.Fault66IndexedIdealSourceLaw.ideal_reached_admitted_current_uniform"
+  ],
+  "auditResult": "All twelve exact names compile with warnings as errors and depend only on propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "For every stage and trial count strictly below attemptsPerStage, the actual indexed reached-history predicate has an exact finite past-state set under the complete prior/current/tail source bijection. A reached source witnesses that this set has positive cardinality. The pullback of its product with any admitted current raw-table set is exactly the event that the source reaches that history and its current table is admitted. On the finite ideal source uniformly sampled from all complete reserved raw-table arrays and one shared output function, conditioning on that event leaves the current raw table uniform on the admitted set. The abstract measurable-map theorem also transports this conditional law through any source map with the exact finite-product pushforward law.",
+  "sourceSha256": {
+    "lean/FiniteReachedMapConditional.lean": "1c27ac156b8889881f22df15fea409315f2a39df2be888ce599e3972c3b41257",
+    "lean/FinitePriorNextTailUniform.lean": "2545008ad4fd538891359ac30d77340d3a8480f3ca763621c39a7060bc30483b",
+    "lean/Fault66IndexedIdealSourceLaw.lean": "70263b28a9e4fdc6765f4d522aa8462a116ce8f2fc0fdb37bb8eb54f7d9737c0",
+    "lean/AuditFault66IndexedIdealSourceLaw.lean": "b75fd9033c4b7cc1bf10fa86b97f7c2e8698d6f9b693413acb5276397f7c6567",
+    "lean/lakefile.toml": "b0839b7d9bcab0399a8a69c0ab26595b7385ae71a5e857f0793f82573696ff79"
+  },
+  "limitations": [
+    "This is the marginal current-raw-table law under the explicitly uniform complete finite ideal source. It does not derive the joint conditional current-table and shared-output-function distribution expected by curveCountedSourceLaw, nor identify the reached event with the existing counted-source state and frame interface.",
+    "The theorem does not show that the physical OS byte stream or fixed SHA output has this ideal product law. Sampler-abort and zero-mass cases, exact counted-good-child set inclusion, the modeled whole <=2^-128 event, both native host correspondences and Challenge 66 acceptance remain open.",
+    "Cached imports were reused. Lean -M 2048 is not a physical 2 GiB bound; the fresh combined all-66 build and measured physical-memory peak remain F26."
+  ]
+}
