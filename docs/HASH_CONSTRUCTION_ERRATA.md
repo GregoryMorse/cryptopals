@@ -1,5 +1,7 @@
 # Hash-construction paper errata
 
+**Live gate accounting:** [Canonical verdict and 17-unit exit table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) | [machine ledger](LIVE_CLOSURE_LEDGER.json). The local hash-construction corrections below are checked components; F22's full 43-paper/256-clause edition and scope reconciliation remains open.
+
 This ledger covers the scoped Joux/Kelsey/Schneier/Kohno mathematics.
 It is separate from [MD4 paper errata](MD4_ERRATA.md) and
 [Cryptopals text errata](CRYPTOPALS_ERRATA.md). The

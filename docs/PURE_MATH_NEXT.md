@@ -2,7 +2,7 @@
 
 > **Current status (2026-12-11):** 47 and 48 remain open at F07-B/C; 66 remains open at F21-A/B. F22, F23 and F27 are substantive cross-challenge work. The old queue below is historical. [Live 17-unit checklist](CURRENT_STATUS.md#work-units-inside-the-open-gates) and [machine ledger](LIVE_CLOSURE_LEDGER.json).
 
-**Live gate accounting:** 10 challenge-result units (F07-B/C and F21-A/B), 3 substantive paper/curve/native units (F22/F23/F27), and 4 inventory/build/handoff units (F24/F25/F26/F28) = **17 identified exits in 11 gates**. The 63 accepted results are scoped to their Lean domains and premises; the full 1-66 release is open. Challenge 56 still assumes unproved `H_RC4`. [Canonical exit table](CURRENT_STATUS.md#work-units-inside-the-open-gates).
+**Live closure index (2026-12-11):** [Canonical verdict and 17-unit exit table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) | [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped Lean results accepted; 47, 48 and 66 open; 11 gates remain.** F22/F23/F27 still require substantive paper, curve and native-source work; F24-F26/F28 are inventory, premise, build and final checks. Challenge 56 assumes unproved `H_RC4`; empirical support does not remove it. Dated next/current/deferred statements below are historical checkpoints, and uncommitted drafts are not accepted evidence.
 
 **Reconciled live index:** [Exact remaining work](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F07-B/C are the two open gates shared by **47 and 48**; **66** remains separately open at F21-A/B. F22 and F23 also contain substantive mathematical/evidence work. The old nine-row queue and later “next” directions below are historical, not extra live obligations.
 

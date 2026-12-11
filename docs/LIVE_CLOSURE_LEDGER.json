@@ -3,6 +3,14 @@
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
+  "finalReleaseStatus": "open; no accepted final combined 1-66 release receipt",
+  "scopedVersusFinal": "The 63 accepted challenge results are scoped Lean statements on their displayed domains and source laws. The complete native/source/paper/build release has not been accepted; the final-release status of those 63 is unassessed rather than passed or failed.",
+  "knownWorkInventoryBoundary": "17 is the exact count of presently identified units in 11 gates. F24/F25/F27 can discover additional obligations, so this is not a claim that the final end-to-end audit is exhaustive before it runs.",
+  "unacceptedWorkingDrafts": [
+    {"unit": "F21-A1", "source": "lean/Fault66PathPointQueryCoverage.lean", "audit": "lean/AuditFault66PathPointQueryCoverage.lean", "status": "uncommitted, no accepted receipt"},
+    {"unit": "F21-A1", "source": "lean/Fault66ConsumedPathQueryCoverage.lean", "audit": "lean/AuditFault66ConsumedPathQueryCoverage.lean", "status": "uncommitted, no accepted receipt"},
+    {"unit": "F21-A1", "source": "lean/Fault66CompletedPathOutputFiber.lean", "audit": "lean/AuditFault66CompletedPathOutputFiber.lean", "status": "uncommitted, no accepted receipt"}
+  ],
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "statusTiers": {
     "scopedLeanChallengeResults": "63 accepted on displayed domains and source laws; 47, 48, 66 open",
@@ -165,7 +173,7 @@
   ],
   "ledgerDocumentClasses": {
     "liveAuthorities": ["docs/CURRENT_STATUS.md", "docs/LIVE_CLOSURE_LEDGER.json"],
-    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/PAPER_SCOPE_ALL_43.md", "docs/MD4_ERRATA.md", "docs/RC4_BIAS_AUDIT.md", "docs/RC4_REMEDIATION.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/CURVE_COUNTER_COMPLEXITY_WORK.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md"],
+    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/PAPER_SCOPE_ALL_43.md", "docs/MD4_ERRATA.md", "docs/RC4_BIAS_AUDIT.md", "docs/RC4_REMEDIATION.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/CURVE_COUNTER_COMPLEXITY_WORK.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md", "docs/ERRATA_EVIDENCE.md", "docs/CRYPTOPALS_ERRATA.md", "docs/HASH_CONSTRUCTION_ERRATA.md"],
     "historicalSnapshots": ["docs/FINAL_OPEN_ENTRY_AUDIT.md", "docs/PURE_MATH_ROUNDS_HISTORY.md"],
     "frozenEvidenceRule": "Dated benchmark JSON receipts preserve their original conclusions and counts. Use this file's current counts; do not edit or add old 57/9 or 20-unit snapshots into live totals."
   },

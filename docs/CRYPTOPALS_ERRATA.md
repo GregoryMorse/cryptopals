@@ -1,5 +1,7 @@
 # Cryptopals challenge-text errata and clarifications
 
+**Live gate accounting:** [Canonical verdict and 17-unit exit table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) | [machine ledger](LIVE_CLOSURE_LEDGER.json). F22 remains open until the public challenge editions, mathematical statements and Lean scopes have been reconciled. The entries below are evidence, not a closed release claim.
+
 **Live F22 status, 2026-12-11:** [Exact remaining research gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This ledger records candidate challenge-text corrections and checked local mathematics; it is **not** final primary-edition verification. The nine substantive entries and additional prose/numbering notes still need the exact public-edition and theorem-domain matching identified in [the evidence audit](ERRATA_EVIDENCE.md). F22 remains open.
 
 This ledger is separate from [`MD4_ERRATA.md`](MD4_ERRATA.md), which records
