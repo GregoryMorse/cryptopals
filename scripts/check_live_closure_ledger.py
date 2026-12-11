@@ -56,6 +56,19 @@ def main() -> None:
         require(set(entry["dependsOn"]) <= set(unit_ids),
                 f"Unknown unit dependency in {entry['id']}")
 
+    plan = data["gateExecutionPlan"]
+    require([entry["step"] for entry in plan] == list(range(1, len(plan) + 1)),
+            "Gate execution steps are not consecutive")
+    require({entry["gate"] for entry in plan} == set(gate_ids) and
+            len(plan) == len(gate_ids),
+            "Gate execution plan does not cover every open gate exactly once")
+    scheduled = set()
+    for entry in plan:
+        require(entry["status"] == "open", f"Scheduled gate {entry['gate']} is not open")
+        require(set(entry["dependsOn"]) <= scheduled,
+                f"Gate {entry['gate']} is scheduled before a prerequisite")
+        scheduled.add(entry["gate"])
+
     layers = data["remainingByLayer"]
     layer_names = ("challengeResults", "substantiveCrossChallenge", "inventoryBuildHandoff")
     layer_gates = [gate for name in layer_names for gate in layers[name]["gateIds"]]
@@ -106,6 +119,8 @@ def main() -> None:
                         f"Topic ledger retains a duplicate generic banner: {name}")
 
     status = (ROOT / data["authority"]).read_text(encoding="utf-8")
+    require("## Snapshot: what remains" in status,
+            "Canonical status has no short live snapshot")
     front = status.split("## Evidence and gate detail", 1)[0]
     for token in ("63", "47", "48", "66", "17", "11", "H_RC4",
                   data["proofEvidenceCutoffCommit"],

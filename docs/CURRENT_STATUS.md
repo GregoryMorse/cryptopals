@@ -1,52 +1,27 @@
 # Cryptopals 1–66: live closure ledger
 
+## Snapshot: what remains
+
+**The full project is open.** Exactly **63 of 66 scoped Lean challenge results** have accepted receipts on their stated domains and source assumptions. **47, 48, and 66** have no accepted complete result; none is deferred. This is a result count, not a certificate for every literal Python/C# execution or a fresh all-project build. The final-release receipt count is **zero**.
+
+| Work still required | Exact known count | Closure condition |
+| --- | ---: | --- |
+| Complete challenge results | **3 challenges, 10 work units, 4 gates** | F07-B/C: one practical bounded route and total failure theorem for 47 and 48, then both host correspondences and separate result receipts. F21-A/B: the adaptive source/event law for 66, then both complete 125-bit host correspondences and its final result receipt. |
+| Substantive project-wide evidence | **3 units, 3 gates** | F22: paper/errata attribution. F23: original-entry Schoof/SEA domain, source and cost claim. F27: adopted Python/C# routes and computational evidence. These are not merely formatting checks. |
+| Final verification and publication | **4 units, 4 gates** | F24: frozen source/name inventory. F25: premise and clean-checkout audit. F26: fresh combined Lean 4.35.0-rc3 build. F28: final reconciliation. |
+| **Total known work** | **17 units, 11 gates** | Each exact exit is listed [below](#work-units-inside-the-open-gates). Audits F24/F25/F27 may reveal further work; the count is exact for the *identified* queue, not a guarantee of exhaustive correctness. |
+
+**Challenge 56 / RC4:** The accepted result is conditional on the explicit, unproved `H_RC4` uniform-key population-moment law and fresh-key sampling. Given those premises, Lean bounds the *whole* calibration-rejection/wrong-or-missing event by `3·2^-130 < 2^-128`. The cached empirical study bounds false certification when validation passes; it does not prove `H_RC4` or bound rejection unconditionally. Proving the true full-population law is optional stronger research under the adopted premise-aware standard. No impossibility or P-versus-NP comparison is established.
+
+**Evidence cutoff:** commit `0be818404bc1d8fddf73a6f4a78e61e89c83cf0d` is the latest accepted component proof. The uncommitted `Fault66ActualSourceCoordinates.lean` draft and other local drafts are **not** counted. No new proof or fresh combined build is claimed by this ledger update. “Mathematical,” “cryptographic,” and “native” describe evidence, not independent tracks that can each close the result alone.
+
+**Next result work:** finish the 66 counted-child identification and finite source-fiber law (F21-A1/A2/A3); establish one practical fully budgeted 47–48 controller and its total failure bound (F07-B1/B2); then close the dependent host/result joins (F21-B1/B2/B3 and F07-C1/C2). The size of these units differs substantially; this is a dependency order, not an effort estimate. F22/F23 can be audited in parallel with result work, and F24–F28 complete the release after their prerequisites.
+
+The [structured ledger](LIVE_CLOSURE_LEDGER.json) is the machine-readable mirror. Run `python scripts/check_live_closure_ledger.py` for accounting consistency; it does not validate theorem truth or source premises. Older dated rounds are historical checkpoints. The former “first seven” means six accepted scoped rounds F15–F20 and one open joint 47–48 round F07; it does not mean seven open challenges.
+
 ## Read this first: exact remaining work
 
-**Release verdict as of 2026-12-11: OPEN.** This ledger counts **scoped Lean results** separately from a **complete 1–66 release**. On the adopted premise-aware standard, 63 challenge results have accepted receipts, while 47, 48, and 66 do not. None is deferred. The full release has **zero accepted final-release receipts** because the combined source, premise, native-route, paper, and fresh-build audit has not passed. This does not revoke the 63 scoped results or claim that all 63 have failed those audits; their full-release status is **unassessed**, not accepted.
-
-**Exactly what is known to remain:** ten result work units under four gates for 47/48/66; three substantive cross-challenge units for paper/errata attribution, Schoof/SEA scope and native-route evidence; four inventory/build/handoff units. These are **17 identified work units under 11 distinct gates**, with their individual exit tests below. F24/F25/F27 may reveal additional obligations, so the number is an exact count of the *known ledger*, not a proof that the final audit cannot find another defect. The terms “mathematical,” “cryptographic,” and “native” do not partition the end-to-end claim.
-
-**RC4 boundary:** 56 is among the 63 only under the explicit unproved `H_RC4` population law and fresh-key premise. Lean proves the total operational bound, including calibration rejection, **conditional on those premises**. The empirical certificate supports the law and bounds false certification when validation passes; it does not prove the law or unconditionally bound validation rejection. An unconditional real-RC4 claim would reopen 56 as a fourth result. Neither impossibility nor a P-versus-NP comparison has been established.
-
-**Evidence cutoff:** only committed, exact-name/axiom-audited receipts are counted. Local drafts and cached `.olean` files are not accepted evidence. The exact prior-index fiber receipt adds a checked F21-A1 component, but neither a per-cell source law nor Challenge 66 acceptance.
-
-**Proof evidence cutoff:** commit `0be818404bc1d8fddf73a6f4a78e61e89c83cf0d` (the latest checked component before this ledger reconciliation). Uncommitted Lean drafts are excluded. The 63/3 split remains the scoped-receipt disposition; this is not a new combined proof build.
-
-This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the live status authorities. A gate is an acceptance test, not a missing theorem count or an equal-sized work round. Dated “next,” “current,” and “deferred” statements in the topic ledgers are historical checkpoints.
-
-| Remaining layer | Exact live count | Exit |
-| --- | ---: | --- |
-| Challenge-result acceptance | **3 challenges, 4 gates, 10 work units** | F07-B/C for 47 and 48; F21-A/B for 66. Each result needs the whole wrong-or-missing bound, a finite work bound and the stated source/host correspondence. |
-| Substantive cross-challenge review | **3 gates, 3 work units** | F22 paper/errata attribution; F23 Schoof/SEA scope and complete cost/source claim; F27 adopted Python/C# routes and computational evidence. These can expose new result work. |
-| Inventory, fresh build and handoff | **4 gates, 4 work units** | F24–F26 and F28: freeze evidence, audit premises, run a fresh combined Lean 4.35.0-rc3 build, then reconcile the verdict. |
-| Optional stronger RC4 claim | **outside the 17 units** | Prove `H_RC4` for the actual uniform-key population to remove Challenge 56's explicit premise. The current finite empirical certificate does not do this. |
-
-The **17 work units** are exactly the currently identified exits, not a proof that no additional defect exists. The source and premise audits in F24/F25/F27 must report any newly discovered gap. “Mathematical” and “cryptographic” are not separate completion tracks: both belong to the same stated end-to-end claim.
-
-Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 53 checked component receipts. This accounting check does **not** reprove those receipts, validate their premises, or replace a fresh combined build.
-
-### The answer in one screen
-
-**Closure accounting.** The 66 challenge IDs are partitioned exactly as
-`{1–46, 49–65}` accepted on stated Lean domains and source laws (63 IDs), and
-`{47, 48, 66}` without an accepted complete result (3 IDs). There are no
-deferred IDs. The 17 rows below are the known remaining work units, grouped
-under 11 open gates; they are not 17 additional challenges or 11 equally sized
-proof rounds. The final source, premise, paper and fresh-build audits can reveal
-further defects, so this is an exact inventory of *currently identified* work,
-not a claim that unaudited implementation behavior is already correct.
-
-| Question | Current answer |
-| --- | --- |
-| Which challenge **results** still need acceptance? | **47, 48, 66**. The first two share one route but each needs its own final result. No challenge is deferred. |
-| Which new proof joins are known to be missing? | **F07-B/C** for a practical, fully budgeted 47–48 route and both hosts; **F21-A/B** for 66's adaptive source law and both actual hosts; **F23** for the original-input Schoof/SEA scope and complete cost claim. F22 may expose a theorem mismatch during the paper audit. |
-| What else prevents a final 1–66 release? | **F22** paper/errata attribution; **F24–F26** frozen inventory, premise/axiom audit and fresh combined Lean 4.35.0-rc3 build; **F27** full Python/C# route and computational-evidence audit; **F28** final reconciliation. F27 is substantive source review. |
-| Is RC4 closed? | **56 is accepted conditionally** under the named, unproved `H_RC4` population-moment premise and fresh-key law. Its operational bound of at most `2^-128` counts calibration rejection. Empirical sampling supports the premise but does not prove the full RC4 population inequality. An unconditional upgrade is outside the currently adopted acceptance standard; no impossibility or P-versus-NP difficulty claim is established. |
-| Does 63/66 mean end-to-end native verification? | **No.** It counts scoped Lean challenge-result theorems, not literal Python/C# semantics, real OS randomness or fixed SHA/HMAC behavior. The final cross-challenge audit has not certified those joins. |
-
-**What “mathematical work” means here:** it includes the result theorem, its total wrong-or-missing probability (including exhaustion), its resource bound, and the formal/source correspondence needed to apply it. “Math,” “crypto,” “native,” and “release” are evidence labels, not separate standards of completeness. The 17 units below are the *currently identified* exits inside 11 gates. F24/F25/F27 can reveal another gap; until those audits run, no ledger can honestly certify that this list is exhaustive for literal implementations.
-
-**How to read the other ledgers:** This file and `LIVE_CLOSURE_LEDGER.json` are live. Topic ledgers, including `REMAINING_GAPS.md`, `PURE_MATH_NEXT.md`, `PURE_MATH_EXECUTION.md`, `MATH_60_66_PRIORITY.md`, `FAULT66_FULL_WIDTH_MATH.md`, `SCHOOF_COUNTER_COST_GAPS.md`, `RESEARCH_PAPERS.md` and `RC4_BIAS_AUDIT.md`, contain dated checkpoints below their live status pointers. `FINAL_OPEN_ENTRY_AUDIT.md` and `PURE_MATH_ROUNDS_HISTORY.md` are historical snapshots. The older 57/9 and 20-unit benchmark JSON files are immutable evidence, not current counters. The machine ledger enumerates every classified status document.
+The snapshot above is the live verdict. The 63 scoped results are accepted on their stated Lean domains; complete literal-host and full-release status for those rows is **unassessed** pending F22-F28. The tables below give the exact known exits.
 
 ### Current disposition, by challenge
 

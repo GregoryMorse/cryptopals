@@ -76,22 +76,23 @@
     "open": ["F07"],
     "note": "Six scoped results checked and joint F07 open. F21 is an additional substantive round. This historical seven is not the seven F22-F28 release gates."
   },
+  "gateExecutionPlanMeaning": "Suggested dependency order for the 11 open gates, not an effort estimate or a claim that independent F22/F23 work must wait. F21-A and F07-B contain the main new result mathematics; F21-B and F07-C close host/result correspondence; F22/F23/F27 are substantive. F24-F26/F28 finalize evidence only after their prerequisites pass.",
   "gateExecutionPlan": [
-    {"step": 1, "gate": "F21-B", "dependsOn": [], "nextEvidence": "Actual sequential source/slot and both 125-bit host trace/abort correspondence; checked modeled schedule and one-sided abort components are inputs", "status": "open"},
-    {"step": 2, "gate": "F21-A", "dependsOn": [], "nextEvidence": "Counted-event set inclusion and conditional adaptive reached-history source law under explicit premises", "status": "open"},
-    {"step": 3, "gate": "F07-B", "dependsOn": [], "nextEvidence": "One practical 47-48 route with complete resource cap and same-route whole bad-event <=2^-128 theorem", "status": "open"},
-    {"step": 4, "gate": "F07-C", "dependsOn": ["F07-B"], "nextEvidence": "Python/C# service, arithmetic, terminal and counter correspondence; separate 47 and 48 acceptance", "status": "open"},
+    {"step": 1, "gate": "F21-A", "dependsOn": [], "nextEvidence": "Finish counted-child identification and the actual reached-cell fresh-output law; mix the 1/4097 lower mass and prove the exact good-child inclusion", "status": "open"},
+    {"step": 2, "gate": "F07-B", "dependsOn": [], "nextEvidence": "Choose one practical 47-48 public-input route with complete resource caps and a same-route whole wrong-or-missing <=2^-128 theorem", "status": "open"},
+    {"step": 3, "gate": "F21-B", "dependsOn": ["F21-A"], "nextEvidence": "Map sequential source/slots, actual points, observations, aborts, terminal result and counters of both 125-bit hosts to the accepted indexed result", "status": "open"},
+    {"step": 4, "gate": "F07-C", "dependsOn": ["F07-B"], "nextEvidence": "Map both Python/C# service, arithmetic, terminal and counter routes and publish separate 47 and 48 acceptance receipts", "status": "open"},
     {"step": 5, "gate": "F22", "dependsOn": [], "nextEvidence": "Primary editions, four Wang/Naito dispositions and 43-paper/256-clause theorem-domain reconciliation", "status": "open"},
-    {"step": 6, "gate": "F23", "dependsOn": [], "nextEvidence": "Join checked paired cost and same-source finite failure/work theorems to supported A6e.2 domain/paper attribution, edge inputs, physical source/native counters and final build forecast", "status": "open"},
-    {"step": 7, "gate": "F24", "dependsOn": ["F07-C", "F21-A", "F21-B"], "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration", "status": "open"},
-    {"step": 8, "gate": "F25", "dependsOn": ["F24"], "nextEvidence": "Clean-checkout byte, premise, name and standard-axiom audit", "status": "open"},
-    {"step": 9, "gate": "F26", "dependsOn": ["F25"], "nextEvidence": "Fresh complete Lean 4.35.0-rc3 build with measured physical memory", "status": "open"},
-    {"step": 10, "gate": "F27", "dependsOn": ["F07-C", "F21-B"], "nextEvidence": "Reproduction of adopted Python/C# manual/reference routes and computational evidence", "status": "open"},
+    {"step": 6, "gate": "F23", "dependsOn": [], "nextEvidence": "Join checked paired Schoof/SEA cost and same-source finite failure/work theorems to supported A6e.2 scope, edge inputs, source/counters and build forecast", "status": "open"},
+    {"step": 7, "gate": "F27", "dependsOn": ["F07-C", "F21-B"], "nextEvidence": "Reproduce adopted Python/C# manual/reference routes and computational evidence against the selected source state", "status": "open"},
+    {"step": 8, "gate": "F24", "dependsOn": ["F07-C", "F21-A", "F21-B"], "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration", "status": "open"},
+    {"step": 9, "gate": "F25", "dependsOn": ["F24"], "nextEvidence": "Clean-checkout byte, premise, name and standard-axiom audit", "status": "open"},
+    {"step": 10, "gate": "F26", "dependsOn": ["F25"], "nextEvidence": "Fresh complete Lean 4.35.0-rc3 build with measured physical memory", "status": "open"},
     {"step": 11, "gate": "F28", "dependsOn": ["F07-B", "F07-C", "F21-A", "F21-B", "F22", "F23", "F24", "F25", "F26", "F27"], "nextEvidence": "Reconcile and publish all challenge/paper/source/premise/evidence limits and final verdict", "status": "open"}
   ],
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {
-    "56": "H_RC4 population-moment and fresh-key sampling hypotheses; independent validation rejection excluded from separate joint theorem",
+    "56": "The whole operational bound includes calibration rejection, wrong recovery and no result under unproved H_RC4 population-moment and fresh-key premises. The separate empirical false-certification theorem conditions on validation passing and excludes rejection; it does not prove H_RC4.",
     "57": "Full-service derived-tag pair law; fixed SHA/HMAC not proved",
     "59": "Certified curve/selector domains; paired original-entry cost and same-source finite failure/work components pass, but F23 paper/domain/edge/physical-source/native/build joins remain open",
     "60": "Finite uniform KDF/MAC collision laws; fixed SHA/HMAC not proved",
@@ -182,7 +183,7 @@
   ],
   "ledgerDocumentClasses": {
     "liveAuthorities": ["docs/CURRENT_STATUS.md", "docs/LIVE_CLOSURE_LEDGER.json"],
-    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/PAPER_SCOPE_ALL_43.md", "docs/MD4_ERRATA.md", "docs/RC4_BIAS_AUDIT.md", "docs/RC4_REMEDIATION.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/CURVE_COUNTER_COMPLEXITY_WORK.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md", "docs/ERRATA_EVIDENCE.md", "docs/CRYPTOPALS_ERRATA.md", "docs/HASH_CONSTRUCTION_ERRATA.md"],
+    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/PAPER_SCOPE_ALL_43.md", "docs/MD4_ERRATA.md", "docs/RC4_BIAS_AUDIT.md", "docs/RC4_REMEDIATION.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/CURVE_COUNTER_COMPLEXITY_WORK.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md", "docs/ERRATA_EVIDENCE.md", "docs/CRYPTOPALS_ERRATA.md", "docs/HASH_CONSTRUCTION_ERRATA.md", "docs/PROOF_COVERAGE.md", "docs/RELIABILITY.md", "docs/PROGRESS_55_66.md"],
     "historicalSnapshots": ["docs/FINAL_OPEN_ENTRY_AUDIT.md", "docs/PURE_MATH_ROUNDS_HISTORY.md"],
     "frozenEvidenceRule": "Dated benchmark JSON receipts preserve their original conclusions and counts. Use this file's current counts; do not edit or add old 57/9 or 20-unit snapshots into live totals."
   },

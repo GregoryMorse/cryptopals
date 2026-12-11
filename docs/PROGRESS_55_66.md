@@ -1,5 +1,7 @@
 # Challenges 55–66 execution ledger
 
+> **Live verdict (2026-12-11; proof evidence through 0be81840):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The complete 1-66 release is OPEN, with no accepted final receipt: 17 identified units in 11 open gates. F22/F23/F27 are substantive end-to-end checks; F24-F26/F28 are inventory, premise, build and reconciliation gates. 56 is conditional on unproved `H_RC4`. [Live snapshot](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json). Earlier dated progress notes below are historical.
+
 **Live index, 2026-12-11:** [Current status](CURRENT_STATUS.md) and [machine ledger](LIVE_CLOSURE_LEDGER.json) supersede dated checkpoints below. Results 55–65 are accepted on their stated source domains; 66 remains open at F21-A/B. Its conditional indexed result, observed-state good-child theorem, deterministic sequential sampler and compatible nonexhausted modeled schedule are checked components. Counted-event set inclusion, adaptive reached-history source law and full 125-bit Python/C# clean-run/abort correspondence remain. The wider project also has 47 and 48 open at F07-B/C and seven release gates F22–F28. Challenge 56 is conditional on unproved `H_RC4`; this is an accepted premise-aware result, not an unconditional population certificate. All later “next” labels in this ledger are historical.
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
