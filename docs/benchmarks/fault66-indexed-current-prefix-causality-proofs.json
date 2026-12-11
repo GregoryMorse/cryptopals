@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedCurrentPrefixCausality",
+    "AuditFault66IndexedCurrentPrefixCausality"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.path_points_take",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.path_points_eq_of_prior_point_values",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_points_take_eq_of_prior_slots",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.first_success_split_take_eq_of_prefix",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_consumed_take_eq_of_prior_slots",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.first_success_split_prefix_idempotent",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.scan_with_counts_first_split_length",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.stage_visits_take",
+    "Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_stage_visit_prefix_eq_of_prior_slots"
+  ],
+  "auditResult": "All nine exact theorem names depend only on propext, Classical.choice and Quot.sound; both modules compile with warnings as errors.",
+  "checkedClaim": "For a fixed indexed stage and count k <= attemptsPerStage, equality of selected keys at that stage's reserved slots below k implies equality of the first k generated trace choices, candidate points, first-success consumed points and recorded visit slots. The scan counter on a first-success consumed point list equals its length, so the visit-prefix claim uses the source-shaped stage counter rather than an invented one.",
+  "sourceSha256": {
+    "lean/Fault66IndexedCurrentPrefixCausality.lean": "76f855f9da721990ff19e9437f796b4ee2db939f7de914155a929e270c33133e",
+    "lean/AuditFault66IndexedCurrentPrefixCausality.lean": "3c04e5256b744eee7b7df1cf4cca151fc80ef9307cf3195383443fd45b9aad2e",
+    "lean/lakefile.toml": "ff7b724853a1cfd0f3fc6559eaf98c7f7abb7bc6f61daf1ad5e57f2b8b8ca1be"
+  },
+  "limitations": [
+    "The current-stage visit-prefix theorem has not yet been joined to the completed-stage common prefix as a single reached-history event for the full adaptive 123-stage loop.",
+    "It does not prove that the reached-history event is measurable with respect to prior raw source coordinates and the one shared output function, or prove the joint conditional next-table law. F21-A1/A2/A3 and Challenge 66 remain open.",
+    "It does not establish literal Python/C# source correspondence or native abort mapping. Checks reused cached imports; the fresh combined all-66 build and measured physical-memory peak remain F26."
+  ]
+}

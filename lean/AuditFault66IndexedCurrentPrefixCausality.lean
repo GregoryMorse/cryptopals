@@ -1,0 +1,16 @@
+import Fault66IndexedCurrentPrefixCausality
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Exact-name axiom boundary for current-stage prior-slot prefixes. -/
+
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.path_points_take
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.path_points_eq_of_prior_point_values
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_points_take_eq_of_prior_slots
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.first_success_split_take_eq_of_prefix
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_consumed_take_eq_of_prior_slots
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.first_success_split_prefix_idempotent
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.scan_with_counts_first_split_length
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.stage_visits_take
+#print axioms Cryptopals.Fault66IndexedCurrentPrefixCausality.indexed_stage_visit_prefix_eq_of_prior_slots
