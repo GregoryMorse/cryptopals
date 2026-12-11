@@ -1,6 +1,6 @@
 # Wang and Naito MD4 notes and errata
 
-> **Live verdict (2026-12-11; proof evidence through 6a2aee79):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-11; proof evidence through 8dcfe2e5):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** F22: Naito English/ICISC editions and the four Wang/Naito P20-T1..T4 observations still need final primary-evidence dispositions. Earlier dated progress and queue statements below are historical evidence, not current gate dispositions.
 
 Current mathematical scope acceptance: the

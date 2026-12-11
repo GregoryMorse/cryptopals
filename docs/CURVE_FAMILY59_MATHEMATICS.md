@@ -1,6 +1,6 @@
 # Challenge 59: complete mathematical disposition
 
-> **Live verdict (2026-12-11; proof evidence through 6a2aee79):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-11; proof evidence through 8dcfe2e5):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** F23: the scoped 59 result is accepted; the supported Schoof/SEA original-input paper/domain and complete cost/source claim is not. Earlier dated progress and queue statements below are historical evidence, not current gate dispositions.
 
 The mathematical client and both curve-ordering bonuses are checked. Thirteen
