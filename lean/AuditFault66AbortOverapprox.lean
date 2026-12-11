@@ -1,0 +1,23 @@
+import Fault66AbortOverapprox
+import Fault66IndexedActualTransfer
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! The exact abort inclusion and the existing one-sided whole-result
+transfer. The latter requires clean-run agreement, not abort-trace equality. -/
+
+#check Cryptopals.Fault66AbortOverapprox.exhausted_slot_mem_sampler_event
+#print axioms Cryptopals.Fault66AbortOverapprox.exhausted_slot_mem_sampler_event
+
+#check Cryptopals.Fault66AbortOverapprox.clean_sample_has_no_exhausted_slot
+#print axioms Cryptopals.Fault66AbortOverapprox.clean_sample_has_no_exhausted_slot
+
+#check Cryptopals.Fault66AbortOverapprox.represented_abort_subset_sampler_event
+#print axioms Cryptopals.Fault66AbortOverapprox.represented_abort_subset_sampler_event
+
+#check Cryptopals.Fault66SyntheticAbortTransfer.actual_failure_of_synthetic_abort
+#print axioms Cryptopals.Fault66SyntheticAbortTransfer.actual_failure_of_synthetic_abort
+
+#check Cryptopals.Fault66IndexedActualTransfer.indexed_actual_failure_under_clean_correspondence
+#print axioms Cryptopals.Fault66IndexedActualTransfer.indexed_actual_failure_under_clean_correspondence

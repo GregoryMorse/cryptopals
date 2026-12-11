@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked-component-not-challenge-acceptance",
+  "challenge": 66,
+  "gate": "F21-B",
+  "toolchain": "Lean 4.35.0-rc3",
+  "check": "lean -M 2048 -DwarningAsError=true AuditFault66AbortOverapprox.lean",
+  "exitCode": 0,
+  "newNames": [
+    "Cryptopals.Fault66AbortOverapprox.exhausted_slot_mem_sampler_event",
+    "Cryptopals.Fault66AbortOverapprox.clean_sample_has_no_exhausted_slot",
+    "Cryptopals.Fault66AbortOverapprox.represented_abort_subset_sampler_event"
+  ],
+  "recheckedNames": [
+    "Cryptopals.Fault66SyntheticAbortTransfer.actual_failure_of_synthetic_abort",
+    "Cryptopals.Fault66IndexedActualTransfer.indexed_actual_failure_under_clean_correspondence"
+  ],
+  "axiomsObserved": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "claim": "An exhausted represented reserved slot belongs to samplerExhaustion. A run outside that event has no exhausted reserved slot. Therefore any actual-abort set whose aborts have such a slot witness is a subset of the modeled abort event. The existing one-sided transfer bounds the actual whole wrong-or-missing event using agreement only outside samplerExhaustion; exact first-abort trace or event equality is not a required premise.",
+  "boundary": "The native Python/C# source-to-reserved-slot witness for an actual abort and clean-run result correspondence are not proved here. The theorem does not establish the reached-history source law or accept F21-A/B or Challenge 66. Other physical OS failures require explicit premises or separate accounting.",
+  "hashConvention": "SHA-256 of exact staged Git blob bytes",
+  "sourceSha256": {
+    "lean/Fault66AbortOverapprox.lean": "9d955e4e6d5c2a17cedc4058163b6ba0ffbdf4eff9ca27b9bdba65de81a3fb06",
+    "lean/AuditFault66AbortOverapprox.lean": "79dce9b36fd07b1f2c31cd8d882c64e715fe7d17ea4abe91f8b1f0f0b5ffec9e",
+    "lean/Fault66SyntheticAbortTransfer.lean": "ece31bfc3a4b14fadf478cf35a6eae26a130a2b0286c9238c616a984a94c37e6",
+    "lean/Fault66IndexedActualTransfer.lean": "837ffa769932ab5fc35728077b019b59261fa9e3d20339ba5cd39fc89aadee59",
+    "lean/lakefile.toml": "aa8898ad0a1f77a28cb243d71f32ae104edfc8628b0635798ad1af6ccd9507c3"
+  }
+}

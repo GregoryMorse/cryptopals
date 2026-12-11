@@ -10,7 +10,9 @@
 
 **Frozen modeled-slot assignment:** [Eight audited names](benchmarks/fault66-indexed-stream-assignment-proofs.json) now assign those tables to the distinct chronological indexes of the original modeled visit list on both success and first exhaustion. The required next proof is that the replacement preserves the **resulting** adaptive visit list; Python/C# source mapping and F21-A's conditional law remain open. This does not accept 66.
 
-**Success-side modeled schedule join:** [Twelve audited names](benchmarks/fault66-indexed-stream-stability-proofs.json) now prove compatibility of selected raw outputs preserves the complete trace, point list and adaptive visited indexes. A finite sequential source witness exists for every nonexhausted modeled run with `≤256·visits` raw draws. The next deterministic obligation is first-abort adaptive prefix agreement, followed by actual sequential source/host mapping and F21-A's conditional law. The witness itself is not a proof of an OS distribution or native execution.
+**Success-side modeled schedule join:** [Twelve audited names](benchmarks/fault66-indexed-stream-stability-proofs.json) now prove compatibility of selected raw outputs preserves the complete trace, point list and adaptive visited indexes. A finite sequential source witness exists for every nonexhausted modeled run with `≤256·visits` raw draws. The witness itself is not a proof of an OS distribution or native execution.
+
+**Abort work-order correction:** [Three new and two rechecked names](benchmarks/fault66-abort-overapprox-proofs.json) show a represented exhausted slot belongs to the modeled abort event. The existing one-sided transfer does not require exact first-abort prefix equality. Next prove actual sequential source/host clean-run correspondence and a represented slot for any native sampler abort, then join F21-A's source law. The challenge and gate counts remain unchanged.
 
 [F21-B's modeled-result join](benchmarks/fault66-native-modeled-host-result-proofs.json) now gives the source-shaped counted loop the same conditional `≤ 2^-128` full-result theorem. It does not change the F21-A/B or 63/66 status.
 
