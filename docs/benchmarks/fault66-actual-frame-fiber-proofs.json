@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Deterministic actual current-frame equality across finite prior-index fibers",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualFrameFiber.global_frame_eq_of_prior_eq",
+    "Cryptopals.Fault66ActualFrameFiber.actual_global_frame_eq_of_prior_index"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "Fault66ActualFrameFiber": 4096,
+    "AuditFault66ActualFrameFiber": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualFrameFiber.lean": "f0f34942d45ec752044d12248b3238b777c0d0885de0d4c3af94cb7e32cf69be",
+    "lean/AuditFault66ActualFrameFiber.lean": "5ea21e74a864e03f47bad5a238412abf4e81d03d076471a4844f62ea243cf861",
+    "lean/lakefile.toml": "6f33a69f3e5073f0cf37aad3129d9957e68deaec60bc4bc15b0a72dc86b5579d"
+  },
+  "proved": [
+    "For a fixed template and reached history, equal generated global-prior sets yield equal installed current SourceFrame values",
+    "Equality of the actual finite prior index across two source worlds fixes their current global-prior SourceFrame despite separately generated completed histories"
+  ],
+  "notProvedByThisReceipt": [
+    "Membership of a selected witness good pair in the actual source frame's lifted good set; that attempted direct elaboration exceeded Lean recursion limits and was not retained",
+    "Inclusion of the selected good-pair union in the actual successful-child event",
+    "Sampler-abort accounting and the adaptive LowerSourceLaw instantiation",
+    "Physical OS/SHA source behavior, literal Python/C# host correspondence, Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

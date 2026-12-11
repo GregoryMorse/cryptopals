@@ -1,0 +1,6 @@
+import Fault66ActualFrameFiber
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ActualFrameFiber.global_frame_eq_of_prior_eq
+#print axioms Cryptopals.Fault66ActualFrameFiber.actual_global_frame_eq_of_prior_index
