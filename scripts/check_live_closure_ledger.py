@@ -7,6 +7,7 @@ the validity of their source-law premises.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 
@@ -78,6 +79,10 @@ def main() -> None:
             "Optional RC4 upgrade was accidentally made a release gate")
     require(data["finalReleaseStatus"].startswith("open"),
             "Final release was marked closed without the release gates")
+    require(re.fullmatch(r"[0-9a-f]{40}", data["proofEvidenceCutoffCommit"]) is not None,
+            "Proof evidence cutoff is not a full commit ID")
+    require("Uncommitted" in data["proofEvidenceCutoffMeaning"],
+            "Machine ledger does not exclude uncommitted drafts")
 
     classes = data["ledgerDocumentClasses"]
     for name in classes["liveAuthorities"] + classes["topicLedgersWithLivePointerAndHistoricalBody"] + classes["historicalSnapshots"]:
@@ -88,18 +93,22 @@ def main() -> None:
             require("CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
                     f"Status document lacks canonical pointer: {name}")
             if name in classes["topicLedgersWithLivePointerAndHistoricalBody"]:
-                opening = "\n".join(content.splitlines()[:12])
+                opening = "\n".join(content.splitlines()[:8])
                 require("CURRENT_STATUS.md" in opening and
                         "LIVE_CLOSURE_LEDGER.json" in opening,
                         f"Topic ledger lacks both live pointers near top: {name}")
-                require(data["asOf"] in opening or "**Live gate accounting:**" in opening,
-                        f"Topic ledger lacks a current or live status label: {name}")
+                for token in (data["asOf"], data["proofEvidenceCutoffCommit"][:8],
+                              "63/66", "47", "48", "66", "17", "11", "H_RC4",
+                              "F22/F23/F27", "OPEN"):
+                    require(token in opening,
+                            f"Topic ledger opening lacks {token}: {name}")
                 require("**Live closure index" not in opening,
                         f"Topic ledger retains a duplicate generic banner: {name}")
 
     status = (ROOT / data["authority"]).read_text(encoding="utf-8")
     front = status.split("## Evidence and gate detail", 1)[0]
     for token in ("63", "47", "48", "66", "17", "11", "H_RC4",
+                  data["proofEvidenceCutoffCommit"],
                   "unassessed"):
         require(token in front, f"Canonical status front lacks {token}")
     for unit_id in unit_ids:

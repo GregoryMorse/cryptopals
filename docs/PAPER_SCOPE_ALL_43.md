@@ -1,6 +1,7 @@
 # Complete 43-paper mathematical scope ledger
 
-**Current status, 2026-12-11:** [Exact F22/F23 exits](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The 43-paper/256-bundle mapping is a checked local scope inventory. F22 primary-edition, errata and theorem-domain attribution remain. F23's [paired original-entry cost](benchmarks/curve-counter-paired-original-complexity-proofs.json) and [same-source finite failure/work](benchmarks/curve-entry-paired-complexity-family-proofs.json) proofs pass, while its paper/domain/edge/physical-source/native/build forecast join is open. This map is not a fresh all-source release build. It does not change the live 63/3 challenge count.
+> **Live verdict (2026-12-11; proof evidence through 6a2aee79):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **This ledger:** F22: the 43-paper/256-clause mapping is an accepted local inventory, not the final primary-edition and theorem-domain audit. Earlier dated progress and queue statements below are historical evidence, not current gate dispositions.
 
 R10.4e.1 joins exactly the four accepted scope partitions: **15+9+13+6=43**.
 Its **256 result bundles** directly map **5507 distinct names**.
