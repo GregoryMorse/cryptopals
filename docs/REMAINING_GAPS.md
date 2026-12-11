@@ -8,6 +8,8 @@
 
 **F21-A1 follow-up:** [The indexed current-stage output-prefix theorem](benchmarks/fault66-indexed-output-prefix-causality-proofs.json) passes for equal earlier raw tables and agreement on the computed prior output query set, with supplied completed histories. Actual earlier-stage histories and the complete reached-history output fiber, fresh-output law and counted-child join remain open; Challenge 66 is not accepted.
 
+**F21-A1 completed-history update:** [Ten further audited names](benchmarks/fault66-actual-completed-history-proofs.json) construct the bounded first-success consumed-prefix histories and prove self-consistency under global-prior frame installation. The current-prefix theorem now allows both raw sources to regenerate their own frames for one shared completed history. Equality of the actual completed histories across two source worlds, the whole reached-history output fiber and fresh-output mass remain open; no gate or challenge result closes.
+
 ## Live closure pointer and historical evidence
 
 **Reconciled live index:** [Read the 11-gate closure table first](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only challenge results **47, 48 and 66** remain open; the additional F22/F23/F27 work is substantive, and F24–F26/F28 are validation and release gates. The many dated component reports below are evidence chronology, not additional open challenge results. `H_RC4` remains an explicit unproved premise for accepted Challenge 56.

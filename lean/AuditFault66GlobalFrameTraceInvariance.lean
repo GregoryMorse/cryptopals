@@ -1,0 +1,6 @@
+import Fault66GlobalFrameTraceInvariance
+
+#print axioms Cryptopals.Fault66GlobalFrameTraceInvariance.host_index_global_frames_val_eq
+#print axioms Cryptopals.Fault66GlobalFrameTraceInvariance.host_index_val_eq_of_fields
+#print axioms Cryptopals.Fault66GlobalFrameTraceInvariance.host_trace_global_frames_eq
+#print axioms Cryptopals.Fault66GlobalFrameTraceInvariance.indexed_trace_global_frames_eq

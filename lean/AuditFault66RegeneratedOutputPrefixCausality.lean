@@ -1,0 +1,3 @@
+import Fault66RegeneratedOutputPrefixCausality
+
+#print axioms Cryptopals.Fault66RegeneratedOutputPrefixCausality.indexed_current_prefix_iff_of_regenerated_frames

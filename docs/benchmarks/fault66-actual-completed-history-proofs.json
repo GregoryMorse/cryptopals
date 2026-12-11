@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Deterministic actual consumed-prefix completed histories and global-prior frame/trace/point invariance; current-stage raw/output prefix causality with both sides' frames regenerated from their own raw sources",
+  "theoremNames": [
+    "Cryptopals.Fault66GlobalFrameTraceInvariance.host_index_val_eq_of_fields",
+    "Cryptopals.Fault66GlobalFrameTraceInvariance.host_index_global_frames_val_eq",
+    "Cryptopals.Fault66GlobalFrameTraceInvariance.host_trace_global_frames_eq",
+    "Cryptopals.Fault66GlobalFrameTraceInvariance.indexed_trace_global_frames_eq",
+    "Cryptopals.Fault66RegeneratedOutputPrefixCausality.indexed_current_prefix_iff_of_regenerated_frames",
+    "Cryptopals.Fault66ActualCompletedHistory.completed_history_bound",
+    "Cryptopals.Fault66ActualCompletedHistory.indexed_points_global_frames_eq",
+    "Cryptopals.Fault66ActualCompletedHistory.indexed_lazy_points_global_frames_eq",
+    "Cryptopals.Fault66ActualCompletedHistory.completed_history_global_frames_eq",
+    "Cryptopals.Fault66ActualCompletedHistory.actual_completed_history_self_consistent"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66GlobalFrameTraceInvariance.lean": "8ed9fbd23ac761404d02193acf01e48e6ba89619ede1b6070e756e6891fda7f9",
+    "lean/AuditFault66GlobalFrameTraceInvariance.lean": "5f5ece543c1eacebc783290c318fe1c017850107f181fe6b1f6d72bea849e761",
+    "lean/Fault66RegeneratedOutputPrefixCausality.lean": "a0ea4174606a76413de1ca077030d13de60dfeb69dabaa447d5644e8f53bb012",
+    "lean/AuditFault66RegeneratedOutputPrefixCausality.lean": "ef93e422adf11e75811e06338a480ed7ecfe871d56d549ba1daafd37455a786b",
+    "lean/Fault66ActualCompletedHistory.lean": "094cdcca9fe14fbb7d0ddd50eff29a7a5a331c365a2edcb11242c133bfbcf32f",
+    "lean/AuditFault66ActualCompletedHistory.lean": "ed8a30384aa66e17a85d2c30673e47c43a1d2db6c82c8885a8c0dde17ef6b967",
+    "lean/lakefile.toml": "8bb2314495f26064fda36419d47ce34e74f94f43aeb7c70eef491a5dfb2fd6c2"
+  },
+  "proved": [
+    "The deterministic choice index depends on a frame's known bits, full bits and targeted bit, not its prior set or cap",
+    "Installing the global prior leaves the entire indexed trace and generated point list unchanged for any supplied bounded completed histories",
+    "The current trace-prefix event is invariant under equal prior raw tables and agreement on the computed prior output queries even when the two sides regenerate distinct global-prior frames from their own raw sources, with the same supplied completed histories",
+    "A stage's actual modeled completed history is the full trace truncated to the first-success consumed-point length, is bounded by the stage attempt budget, and is unchanged when its own completed histories are installed in the global-prior frames"
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of the actual completed earlier histories across two source worlds under only the earlier raw-table and revealed-output fiber",
+    "Factorization of the entire reached-history event through that finer output fiber",
+    "The fresh shared-output conditional law, 1/4097 good-child mass, exact counted-child inclusion, sampler abort and zero-mass cases",
+    "Actual Python/C# 125-bit host correspondence or physical OS/SHA law"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
