@@ -18,7 +18,7 @@ The user has explicitly deferred challenges 47, 48 and 60, without accepting the
 57 mathematical challenge rows are accepted; 9 remain. Challenges 47-48 remain deferred; next active work is F15, challenge 60. The plan has 15 pending execution rounds and 46 pending theorem/release obligations. See [the accepted result](CURVE_FAMILY59_MATHEMATICS.md). The goal is active; no native source was read or executed. Earlier notices below are historical.
 
 
-# Mathematics-first work queue
+# Historical mathematics-first work queue
 
 ## Historical checkpoint: F13 accepted - 2026-11-17
 

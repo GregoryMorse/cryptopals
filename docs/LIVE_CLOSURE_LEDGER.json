@@ -4,10 +4,10 @@
   "status": "partial",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires all four challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
-  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive mathematical/evidence/source work; F24-F26 and F28 retain registration, fresh validation and publication work. Challenge 56 is accepted only under explicit unproved H_RC4.",
+  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive mathematical/evidence/source work; F24-F26 and F28 retain registration, fresh validation and publication work. Challenge 56 is accepted only under explicit unproved H_RC4. No deferrals. No fresh combined all-66 build.",
   "closureStandards": {
     "adopted": "Premise-aware Lean results on stated domains plus final source/build/research audit; 63 accepted, 47/48/66 open",
-    "unconditionalRealRC4": "Not achieved: H_RC4 is unproved; if this stronger standard is required, challenge 56 also reopens. The empirical passing-validation result does not bound validation rejection unconditionally. No impossibility claim is supported."
+    "unconditionalRealRC4": "Not achieved: H_RC4 is unproved; if this stronger standard is required, challenge 56 also reopens. The finite-sample certificate does not prove the true RC4 population law or bound validation rejection unconditionally; no exhaustive 2^128-key certificate exists here. No impossibility or P-versus-NP comparison is supported."
   },
   "acceptedChallengeIds": [
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
@@ -27,7 +27,7 @@
     "48": {"status": "open", "gates": ["F07-B", "F07-C"], "checked": "Shares the checked F07 components with 47", "remaining": ["Apply the final practical bounded route and whole-event theorem to the challenge-48 result", "Prove and pair-check both hosts on that same route; accept 48 separately from 47"]},
     "66": {"status": "open", "gates": ["F21-A", "F21-B"], "checked": "Conditional indexed 123-stage <=2^-128 modeled result, finite work, deterministic sequential sampler, no-repeat visits, frozen assignment, compatible nonexhausted modeled schedule stability and one-sided abort overapproximation", "remaining": ["Package counted-good-event inclusion and identify adaptive reached-history source fibers under explicit source premises", "Connect the actual sequential source/visited-slot order and both 125-bit hosts' points, observations, terminal branch and counters to the indexed model on clean runs; show any actual sampler abort has an exhausted represented slot", "Join the source law and native correspondence to the whole bad-event theorem, then audit the exact final result"]}
   },
-  "conditionalResult56": {"status": "accepted-under-H_RC4", "proved": "Whole calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law", "unproved": "Uniform-key RC4 z16/z32 population-moment hypothesis H_RC4; passing empirical calibration does not prove it or bound calibration rejection unconditionally", "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"},
+  "conditionalResult56": {"status": "accepted-under-H_RC4", "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law", "empiricalEvidence": "Cached finite-sample study with a false-certification bound conditional on validation passing; it does not certify the full key population", "unproved": "Uniform-key RC4 z16/z32 population-moment hypothesis H_RC4; empirical validation does not bound its own rejection unconditionally", "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"},
   "substantiveOpenGateIds": ["F21-B", "F21-A", "F07-B", "F07-C", "F22", "F23", "F27"],
   "registrationAndPublicationGateIds": ["F24", "F25", "F26", "F28"],
   "historicalFirstSevenRounds": {
@@ -35,14 +35,18 @@
     "open": ["F07"],
     "note": "Six scoped results checked and joint F07 open. F21 is an additional substantive round. This historical seven is not the seven F22-F28 release gates."
   },
-  "nearTermWorkOrder": [
-    {"step": 1, "gate": "F21-B", "component": "Success-side compatible modeled schedule stability and one-sided abort charging are checked. Prove actual sequential source/visited-slot and both hosts' integer/canonical-coordinate, observation and 123-stage loop correspondence on clean runs; establish a represented exhausted slot for any actual sampler abort", "status": "open"},
-    {"step": 2, "gate": "F21-A", "component": "Use the checked strictly increasing/no-repeat modeled visit schedule, then prove counted-event set inclusion and adaptive reached-history source fibers under explicit ideal-source premises; index uniqueness alone does not establish conditional freshness", "status": "open"},
-    {"step": 3, "gate": "F21-B", "component": "Both complete 125-bit host loops, observations, terminal branch and counters; combine with F21-A to accept 66", "status": "open"},
-    {"step": 4, "gate": "F07-B", "component": "Practical 47-48 route with whole-route work cap and the same route's <=2^-128 wrong-or-missing bound", "status": "open"},
-    {"step": 5, "gate": "F07-C", "component": "Both native host correspondences for the selected practical route; accept 47 and 48 separately", "status": "open"},
-    {"step": 6, "gates": ["F22", "F23"], "component": "Paper/errata attribution and Schoof/SEA original-route scope and complexity; independent parts can start earlier", "status": "open"},
-    {"step": 7, "gates": ["F24", "F25", "F26", "F27", "F28"], "component": "Frozen inventory, clean checkout/premise audit, fresh combined build, native reproduction and final reconciliation", "status": "open"}
+  "gateExecutionPlan": [
+    {"step": 1, "gate": "F21-B", "dependsOn": [], "nextEvidence": "Actual sequential source/slot and both 125-bit host trace/abort correspondence; checked modeled schedule and one-sided abort components are inputs", "status": "open"},
+    {"step": 2, "gate": "F21-A", "dependsOn": [], "nextEvidence": "Counted-event set inclusion and conditional adaptive reached-history source law under explicit premises", "status": "open"},
+    {"step": 3, "gate": "F07-B", "dependsOn": [], "nextEvidence": "One practical 47-48 route with complete resource cap and same-route whole bad-event <=2^-128 theorem", "status": "open"},
+    {"step": 4, "gate": "F07-C", "dependsOn": ["F07-B"], "nextEvidence": "Python/C# service, arithmetic, terminal and counter correspondence; separate 47 and 48 acceptance", "status": "open"},
+    {"step": 5, "gate": "F22", "dependsOn": [], "nextEvidence": "Primary editions, four Wang/Naito dispositions and 43-paper/256-clause theorem-domain reconciliation", "status": "open"},
+    {"step": 6, "gate": "F23", "dependsOn": [], "nextEvidence": "Supported original-input Schoof/SEA domain, A6e.2 cost and native/source joins", "status": "open"},
+    {"step": 7, "gate": "F24", "dependsOn": ["F07-C", "F21-A", "F21-B"], "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration", "status": "open"},
+    {"step": 8, "gate": "F25", "dependsOn": ["F24"], "nextEvidence": "Clean-checkout byte, premise, name and standard-axiom audit", "status": "open"},
+    {"step": 9, "gate": "F26", "dependsOn": ["F25"], "nextEvidence": "Fresh complete Lean 4.35.0-rc3 build with measured physical memory", "status": "open"},
+    {"step": 10, "gate": "F27", "dependsOn": ["F07-C", "F21-B"], "nextEvidence": "Reproduction of adopted Python/C# manual/reference routes and computational evidence", "status": "open"},
+    {"step": 11, "gate": "F28", "dependsOn": ["F07-B", "F07-C", "F21-A", "F21-B", "F22", "F23", "F24", "F25", "F26", "F27"], "nextEvidence": "Reconcile and publish all challenge/paper/source/premise/evidence limits and final verdict", "status": "open"}
   ],
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {

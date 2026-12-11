@@ -1,4 +1,4 @@
-# Complete remaining mathematics: agent execution instructions
+# Historical mathematics execution instructions and live gate pointer
 
 **Live execution target, 2026-12-11:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-B/C and F21-A/B are the four challenge-result gates; F22–F28 are seven further gates, including substantive paper, curve-order and native-route work. [The latest 66 modeled visit/stream component](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) does not close F21. This file is the older mathematics-lane plan; its restrictions on native work and its numerical round allocations do **not** redefine the end-to-end scope. Use the live ledger for current acceptance.
 

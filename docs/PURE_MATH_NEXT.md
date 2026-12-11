@@ -1,4 +1,4 @@
-## Active mathematical work for challenges 47 and 48
+## Challenge 47–48 live gate pointer and historical work plan
 
 **Reconciled live index:** [Exact remaining work](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F07-B/C are the two open gates shared by **47 and 48**; **66** remains separately open at F21-A/B. F22 and F23 also contain substantive mathematical/evidence work. The old nine-row queue and later “next” directions below are historical, not extra live obligations.
 
@@ -6,7 +6,7 @@
 
 **Modeled visit freshness:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove strict chronological index order and no repeated raw-table slot in the bounded indexed loop. This does not establish a conditional source law; F21-A/B and challenge 66 remain open.
 
-**Sequential source-tape converse:** [Fifteen audited names](benchmarks/fault66-native-stream-windows-proofs.json) cover successful and first exhausted requests on any adequately long finite raw stream, extracting the matching full reserved tables and bounding consumed words. Assigning those tables to the actual adaptive visited slots and native Python/C# host trace is next; F21-A/B and 66 remain open.
+**Sequential source-tape converse:** [Fifteen audited names](benchmarks/fault66-native-stream-windows-proofs.json) cover successful and first exhausted requests on any adequately long finite raw stream, extracting the matching full reserved tables and bounding consumed words. Separate receipts now assign tables to modeled slots and preserve the compatible nonexhausted modeled visit list. Mapping an actual source and both native Python/C# traces remains; F21-A/B and 66 stay open.
 
 **Frozen modeled-slot assignment:** [Eight audited names](benchmarks/fault66-indexed-stream-assignment-proofs.json) now assign those tables to the distinct chronological indexes of the original modeled visit list on both success and first exhaustion. The required next proof is that the replacement preserves the **resulting** adaptive visit list; Python/C# source mapping and F21-A's conditional law remain open. This does not accept 66.
 

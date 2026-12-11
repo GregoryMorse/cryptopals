@@ -1,5 +1,7 @@
 # Challenge 56 conditional mathematical acceptance
 
+**Live disposition, 2026-12-11:** [The closure ledger](CURRENT_STATUS.md#read-this-first-exact-remaining-work) accepts this result under explicit unproved `H_RC4` and its stated fresh-key law. Lean's whole operational event includes calibration rejection, wrong recovery and no result and is bounded by `3·2^-130`. The cached empirical study does not prove the true RC4 population law or bound its own rejection unconditionally. An unconditional population theorem is outside the adopted gate and would reopen 56 under a stronger standard.
+
 F11 accepts the existing complete whole-cookie theorem under the user-approved
 `H_RC4` population premise. The P21–P24 source/axiom and cached-arithmetic
 receipt was revalidated; no new RC4 queries, population experiment or exhaustive

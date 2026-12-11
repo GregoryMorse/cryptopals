@@ -1,4 +1,4 @@
-## Current mathematical queue
+## Live status pointer and historical mathematical rounds
 
 **Reconciled live index, 2026-12-11:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The live challenge frontier is **47, 48, 66**, with four challenge gates and seven project-wide gates. [The modeled 66 visit/stream proof](benchmarks/fault66-indexed-native-stream-coupling-proofs.json), [no-repeat visits](benchmarks/fault66-native-visit-freshness-proofs.json) and [all-branch sequential sampler](benchmarks/fault66-native-stream-windows-proofs.json) are checked components, not closed gates. The old first-seven and 15-round totals are historical; any later “current,” “next,” or “deferred” statement in this long file is historical unless the live ledger explicitly adopts it.
 
