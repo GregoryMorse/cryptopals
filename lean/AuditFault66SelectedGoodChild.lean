@@ -1,0 +1,14 @@
+import Fault66ActualGoodPairChild
+import Fault66SelectedGoodReached
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66SelectedGoodReached.selected_good_cell_reached
+#print axioms Cryptopals.Fault66ActualReachedTracePrefix.prefix_of_take
+#print axioms Cryptopals.Fault66ActualReachedTracePrefix.actual_reached_trace_prefix
+#print axioms Cryptopals.Fault66ActualGoodPairChild.actual_table_current
+#print axioms Cryptopals.Fault66ActualGoodPairChild.actual_stage_trace_eq_tables
+#print axioms Cryptopals.Fault66ActualGoodPairChild.actual_good_pair_child
+#print axioms Cryptopals.Fault66ActualGoodPairChild.selected_good_cell_child
+#print axioms Cryptopals.Fault66ActualGoodPairChild.selected_good_union_child

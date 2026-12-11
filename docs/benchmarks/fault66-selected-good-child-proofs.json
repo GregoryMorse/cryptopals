@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Actual indexed selected-good union inclusion in a successful next child",
+  "theoremNames": [
+    "Cryptopals.Fault66SelectedGoodReached.selected_good_cell_reached",
+    "Cryptopals.Fault66ActualReachedTracePrefix.prefix_of_take",
+    "Cryptopals.Fault66ActualReachedTracePrefix.actual_reached_trace_prefix",
+    "Cryptopals.Fault66ActualGoodPairChild.actual_table_current",
+    "Cryptopals.Fault66ActualGoodPairChild.actual_stage_trace_eq_tables",
+    "Cryptopals.Fault66ActualGoodPairChild.actual_good_pair_child",
+    "Cryptopals.Fault66ActualGoodPairChild.selected_good_cell_child",
+    "Cryptopals.Fault66ActualGoodPairChild.selected_good_union_child"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66SelectedGoodReached.lean": "f61cb143123e393b39c0d8892864bede28a3a8744728669367bcd7844c17349c",
+    "lean/Fault66ActualReachedTracePrefix.lean": "4b40740f2c157c4ed80fb4ad3f8b9c8fe0ea652fcca09ace572f9615c33c480d",
+    "lean/Fault66ActualGoodPairChild.lean": "8cd468c13815cd26515cd627fb47086021ce90f370c2e07f3219a3cf2bf2246a",
+    "lean/AuditFault66SelectedGoodChild.lean": "d278b48927888a485098edc1dc6f484df52e4e55ac1908cd1bed90f2dbaa3df5",
+    "lean/lakefile.toml": "9c0fff625d3e1e2dad46ff0befc00f575733542358119b8027e2b29c641ab531"
+  },
+  "proved": [
+    "Membership in one selected good cell implies the actual indexed reached-history event for that source.",
+    "That actual reached event gives the exact current indexed trace prefix.",
+    "The actual current raw table agrees with the indexed stage table, and the actual indexed trace agrees with the corresponding bounded host trace.",
+    "Every source in the selected good-cell union has a finite next choice whose keep predicate is false and whose actual indexed trace extends the reached history by that choice."
+  ],
+  "notProvedByThisReceipt": [
+    "Sampler-abort/source-law composition and instantiation of LowerSourceLaw for the actual source.",
+    "The final 123-stage wrong-or-missing bound on the actual source.",
+    "Literal Python/C# clean-run, abort, point, observation, terminal and counter correspondence.",
+    "Fresh combined all-66 build or final Challenge 66 acceptance."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
