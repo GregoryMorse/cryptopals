@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Selected actual prior-cell good table/output pair under the source-specific current frame",
+  "theoremNames": [
+    "Cryptopals.FinitePullbackGoodPair.pullback_good_pair",
+    "Cryptopals.Fault66WitnessGoodCoordinates.good_for_witness_pair",
+    "Cryptopals.Fault66SelectedGoodActualPair.good_for_witness_is_actual_good_pair",
+    "Cryptopals.Fault66SelectedGoodCellWitness.selected_good_cell_witness",
+    "Cryptopals.Fault66SelectedGoodCellActualPair.selected_good_cell_actual_pair"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FinitePullbackGoodPair.lean": "44d4ec01aba0e209f4510b5da15b3ee7ddbf44812e0029b1aeda9c10fb014e19",
+    "lean/Fault66WitnessGoodCoordinates.lean": "b2b3f5e17c107cb351fc854da2c82ef1fb5b16d2f11c1144742ae2e942e71a4f",
+    "lean/Fault66SelectedGoodActualPair.lean": "adc797dc15d5cfc11f52d5cdcf20ef22c1febbc54e240e745925a17898481f0a",
+    "lean/AuditFault66SelectedGoodActualPair.lean": "eb3dc8b1080a2cb845bb0dda844d42cee79216add34afe33f835753f5645a794",
+    "lean/Fault66SelectedGoodCellWitness.lean": "40cc3ac4ce6f3ba61c383c0218a83437d49386b0b0b38ba7b3d9d655e1fe608b",
+    "lean/Fault66SelectedGoodCellActualPair.lean": "f7f9c4a85956bcd557ec8bdc14df4b51f5950569316d5e2b061feaa7bb302393",
+    "lean/AuditFault66SelectedGoodCellActualPair.lean": "3c23ce07f1ed0844a38e01f371bd21228230fa0f958ef43b956559897fbfccb4",
+    "lean/lakefile.toml": "470c7ca7cf07b548dc47689137b9bea763cc613f0fbedd4f9cabd9a8035cab1e"
+  },
+  "proved": [
+    "A pullback good cell projects to its actual table/output pair without expanding the source equivalence.",
+    "A selected good cell has a witness in the admitted prior-index cell; the witness and actual source have equal prior indices.",
+    "A good pair counted using that witness belongs to the lifted good set under the actual source frame, despite independently regenerated completed histories and frames."
+  ],
+  "notProvedByThisReceipt": [
+    "The selected good-cell union is included in the actual successful-child event.",
+    "Sampler abort charging and LowerSourceLaw instantiation.",
+    "Literal Python/C# clean-run and abort correspondence, final Challenge 66 result, or fresh combined all-66 build."
+  ],
+  "completeF21A1": false,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

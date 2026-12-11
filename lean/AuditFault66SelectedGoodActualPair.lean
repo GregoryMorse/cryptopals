@@ -1,0 +1,8 @@
+import Fault66SelectedGoodActualPair
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FinitePullbackGoodPair.pullback_good_pair
+#print axioms Cryptopals.Fault66WitnessGoodCoordinates.good_for_witness_pair
+#print axioms Cryptopals.Fault66SelectedGoodActualPair.good_for_witness_is_actual_good_pair

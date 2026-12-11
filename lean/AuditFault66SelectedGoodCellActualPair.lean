@@ -1,0 +1,7 @@
+import Fault66SelectedGoodCellActualPair
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66SelectedGoodCellWitness.selected_good_cell_witness
+#print axioms Cryptopals.Fault66SelectedGoodCellActualPair.selected_good_cell_actual_pair
