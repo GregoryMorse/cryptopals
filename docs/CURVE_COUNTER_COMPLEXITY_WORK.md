@@ -4,6 +4,8 @@
 
 **Paired original-entry update, 2026-12-11:** [Six exact-name/standard-axiom Lean checks](benchmarks/curve-counter-paired-original-complexity-proofs.json) compose the two reports for one matching admitted prime-field curve. They prove equal exact cardinality, an explicit finite bound on the **sum** of full work and retention charges, canonical default `O(n^58)`, and supplied matching `O(n^(29d))` under stated family assumptions. This closes the missing algebraic composition of the two existing bound families. F23 remains open for its paper/domain/edge/native-source and build-forecast joins. The check used Lean `-M 4096`; physical peak was not measured, and the 2 GiB preference was exceeded.
 
+**Same-source contract update, 2026-12-11:** [Five further audited names](benchmarks/curve-entry-paired-complexity-family-proofs.json) attach canonical default `O(n^58)` work and the finite joint bad-report `≤ 2^-128` count to the **same** original paired Schoof/SEA input-and-draw family. The default matching allowance is proved nonnegative from its definition. This is a finite independent-draw result under explicit prime, admission, width and budget premises; it is not a physical OS-entropy, native-counter, edge-domain or paper-attribution theorem. F23 remains open.
+
 F23-T1 uses the checked arithmetic-cost theorems for the original signed-input computations. The two source verifiers passed for 28 Schoof and 24 SEA exact names. The quantities bounded below are the sum of each report’s work and retained-state charges. [Schoof source receipt](benchmarks/schoof-complexity-source-checkpoint.json) · [SEA source receipt](benchmarks/sea-complexity-source-checkpoint.json)
 
 ## Finite work on the original inputs

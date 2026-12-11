@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Same original paired Schoof/SEA source contract: canonical default-matching work and finite bad-report count over independent finite draw pairs",
+  "theoremNames": [
+    "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_bound",
+    "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_isBigO",
+    "Cryptopals.CurveEntryPairedComplexityFamily.joint_failure_128",
+    "Cryptopals.CurveEntryPairedComplexityFamily.default_matching_nonnegative",
+    "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_and_failure"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/CurveEntryPairedComplexityFamily.lean": "386f984ffde4c5c30f65df5c4b8762f90a81f8d350fce6d5fb35f4bf66aa95bc",
+    "lean/AuditCurveEntryPairedComplexityFamily.lean": "9af516b49c743cc9c0bc407fa3eae5c03333c8b44e8c45abca76cd09b642d0d2",
+    "lean/lakefile.toml": "36f7b8b2642fa1f2722da0ad6dbcf1c3f4db27cf1a306d6655990229ced760ad"
+  },
+  "proved": [
+    "Every original paired default-matching report in a canonical prime-field family has full combined work plus retained-state charge bounded by one coefficient times (field bit width + 1)^58",
+    "The same paired report family has an O(field bit width^58) bound under canonical coefficient widths and uniformly bounded settings",
+    "The original paired contract's bad-report set has cardinality at most 2^-128 of the finite independent-draw-pair space when its stated curve admission, positive-round, round-cap and sample-cap premises hold",
+    "Default matching supplies its own nonnegative allowance; the final same-family work-and-failure theorem has no separate matching-sign premise"
+  ],
+  "notProvedByThisReceipt": [
+    "Actual OS-byte or fixed-hash entropy law",
+    "Literal Python/C# source and counter mapping",
+    "All edge-input and C# supported-domain equivalences",
+    "Primary-paper A6e.2 complexity attribution or fast SEA success without its stated premises",
+    "Fresh combined all-66 build"
+  ],
+  "challenge59ScopedResultAlreadyAccepted": true,
+  "completeF23": false,
+  "completeGoal": false
+}

@@ -2,6 +2,8 @@
 
 **Latest change:** [The paired original-entry Schoof/SEA cost proof](benchmarks/curve-counter-paired-original-complexity-proofs.json) passes on explicit matching-curve and family premises. F23 still needs paper/domain/edge/native-source/build forecast reconciliation. This component does not accept a new challenge result or close a gate. The 17-unit live table is [here](CURRENT_STATUS.md#work-units-inside-the-open-gates); the longer dated worklist below is historical.
 
+**F23 follow-up:** [The original paired source contract](benchmarks/curve-entry-paired-complexity-family-proofs.json) now joins canonical default `O(n^58)` work and the finite joint `≤ 2^-128` bad-report count on the same input-and-draw family. F23 remains open for its paper/domain/edge/physical-source/native/build joins; the 63/3 and 11-gate totals do not change.
+
 ## Live closure pointer and historical evidence
 
 **Reconciled live index:** [Read the 11-gate closure table first](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only challenge results **47, 48 and 66** remain open; the additional F22/F23/F27 work is substantive, and F24–F26/F28 are validation and release gates. The many dated component reports below are evidence chronology, not additional open challenge results. `H_RC4` remains an explicit unproved premise for accepted Challenge 56.

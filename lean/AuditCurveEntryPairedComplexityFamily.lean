@@ -1,0 +1,7 @@
+import CurveEntryPairedComplexityFamily
+
+#print axioms Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_bound
+#print axioms Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_isBigO
+#print axioms Cryptopals.CurveEntryPairedComplexityFamily.joint_failure_128
+#print axioms Cryptopals.CurveEntryPairedComplexityFamily.default_matching_nonnegative
+#print axioms Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_and_failure
