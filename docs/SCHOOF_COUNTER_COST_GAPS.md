@@ -2,6 +2,8 @@
 
 **Live status, 2026-12-11:** [Exact F23 exit](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 59 has accepted scoped Schoof and SEA results on certified domains. **F23 remains open** for the original-route domain and supported A6e.2 complexity join, edge inputs, host entropy/native counter mapping and deduplicated build forecast. The November construction/work and “next” notices below are historical, not F23's live queue.
 
+**F23 exit checklist:** [Live work unit](CURRENT_STATUS.md#work-units-inside-the-open-gates). Acceptance of scoped Challenge 59 does not imply the complete original-input complexity/paper claim, and the historical “next” sections below do not change this gate's status.
+
 ## Historical construction/work mathematics checkpoint - 2026-11-15
 
 The [construction/work map](COLLISION_CONSTRUCTION_WORK.md) and

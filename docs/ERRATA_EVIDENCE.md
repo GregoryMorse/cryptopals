@@ -2,6 +2,8 @@
 
 **Current status, 2026-12-11:** [Exact open F22 gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This is local evidence, not F22 acceptance. Naito English/ICISC and P18 raw editions, `P20-T1`–`P20-T4`, and the challenge-text mathematical/public-edition matches identified below remain to be reconciled. The 43-paper/256-clause inventory is not a substitute for those checks.
 
+**F22 exit checklist:** [Live work unit](CURRENT_STATUS.md#work-units-inside-the-open-gates). A paper or challenge correction is accepted only when the cited primary edition, exact mathematical statement, corresponding Lean domain/premises and final disposition agree; otherwise retain the claim as unverified. This errata file is evidence input, not a completed final audit.
+
 The edition checks and mathematical evidence below use the local research record. The [reconciliation receipt](benchmarks/errata-evidence-reconciliation.json) pins the editions, disposition records, and exact Lean declarations used here.
 
 ## Paper editions and mathematical dispositions

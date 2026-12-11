@@ -2,6 +2,8 @@
 
 **Reconciled live index:** [The 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) is the authoritative remaining list. F07-B/C and F21-A/B are four acceptance tests for the three open challenges **47, 48 and 66**. F22 and F23 still contain mathematical/evidence work; F27 still contains native correspondence. F24–F26/F28 are release gates. The 15 headings and their dated pending-unit counts are a historical plan, not 15 missing results or a current duration estimate.
 
+**Live round disposition:** F07 **open** (47 and 48; four work units B1/B2/C1/C2); F15–F20 **six scoped results accepted** (60–65, with their ordered final evidence registered in F24); F21 **open** (66; six work units A1/A2/A3/B1/B2/B3); F22 and F23 **open substantive attribution/curve scope**; F24–F28 **open release sequence**, with F27 substantive native reproduction. [Exact unit exit tests](CURRENT_STATUS.md#work-units-inside-the-open-gates) are the only live round checklist. The historical “first seven” was F07 plus F15–F20; it is **6 accepted + 1 open**, not seven open results. The historical 15-round count is neither a remaining theorem count nor a duration estimate.
+
 **Live status, 2026-12-11:** [The exact 11-gate table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped challenge results accepted; 47, 48 and 66 open.** Of the originally concerning first seven substantive rounds, F15–F20 have six scoped results and only joint F07 (47–48) is open. F21 (66) is another substantive round. F07-B/C and F21-A/B are four result gates; F22–F28 are seven further gates, including substantive F22, F23 and F27. The 15 headings are categories, not 15 missing results. Dated notes below retain historical evidence only.
 
 **Late-challenge whole-result gate: challenge 66.** Its 123-stage ideal source trial tree has a checked conditional `2^-128` wrong-or-missing event bound, and every counted good assignment gives an accepted correct-bit observation. Python and C# expose a bounded 125-bit fixed-framing route with no offline fallback. Lean proves pair encoding injectivity, the conditional source-event bound, bounded-stage control, and an all-terminal-path arithmetic cap below `2^63` bit-position units. The host failure-coverage bridge, reached-history OS-random-word and SHA-output laws, and a complete 125-bit run remain open. The fixed 32-bit route is a separate result. The contiguous accepted prefix remains 46 because challenges 47-48 are separately open. A checked component theorem or cost receipt does not advance the seven-result count.
@@ -299,7 +301,7 @@ Execute these consecutive blocks as sustained pushes. Commit each complete round
 **Required progress report:** After each complete round report: round and accepted rows; exact receipt/commit; deterministic or conditional whole-failure result and finite work; measured build time/peak; next full round; changed estimate and any precise new mathematical obligation. Partial saves retain the parent as pending.
 
 
-## Ordered queue
+## Historical ordered queue (superseded by the live 17-unit checklist)
 
 | Round | Complete deliverable | Parent gate | State | Focused hours |
 | --- | --- | --- | --- | ---: |

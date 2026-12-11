@@ -2,6 +2,8 @@
 
 **Current status index, 2026-12-11:** [Exact closure standards and 11-gate table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). Challenge 56 is accepted under named, **unproved** `H_RC4` and the stated fresh-key law. The passing-validation joint theorem does not bound validation rejection unconditionally; the cached empirical result supports but does not prove `H_RC4`. An unconditional exact-population RC4 theorem is optional under the adopted scope, **not one of the three open challenge results**. If required as a stronger standard, 56 reopens. No impossibility or P-versus-NP comparison is established.
 
+**Closure classification:** [Current challenge matrix](CURRENT_STATUS.md#current-disposition-by-challenge). The accepted `3·2^-130` total bound is conditional on `H_RC4` and includes calibration rejection, wrong recovery and no result. The separate empirical false-certification theorem concerns *validation passing*; it cannot be substituted for an unconditional failure bound that also counts validation rejection.
+
 **Operational cache and source refinement, 2026-10-24.** The completed
 calibration and attack checkpoints/results are committed in
 [`data/rc4_qualified_56`](../data/rc4_qualified_56/README.md). The current

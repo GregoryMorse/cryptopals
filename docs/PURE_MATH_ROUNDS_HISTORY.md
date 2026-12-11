@@ -2,6 +2,8 @@
 
 **Live status index, 2026-12-11:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). This file is historical planning evidence, not the live queue. **63 scoped results accepted; 47, 48 and 66 open; four challenge-result gates and seven wider gates remain.** F22, F23 and F27 contain substantive work. The separate [66 modeled visit/stream component](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) does not alter these counts.
 
+For today's executable checklist use the [17 live work units](CURRENT_STATUS.md#work-units-inside-the-open-gates); no R-round or “next” statement below is a current task assignment.
+
 ## Remaining-work review after the source-derived compression checkpoint - 2026-11-14
 
 Commit `f71c4f8e` preserves the 110-name/67-module checked source-derived
