@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedPriorQuerySet",
+    "AuditFault66IndexedPriorQuerySet"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedPriorQuerySet.source_keys_eq_of_prior_raw",
+    "Cryptopals.Fault66IndexedPriorQuerySet.history_pairs_eq_of_prior_raw",
+    "Cryptopals.Fault66IndexedPriorQuerySet.global_prior_eq_of_prior_raw",
+    "Cryptopals.Fault66IndexedPriorQuerySet.global_prior_eq_of_prior_view",
+    "Cryptopals.Fault66IndexedPriorQuerySet.prior_raw_view_extend",
+    "Cryptopals.Fault66IndexedPriorQuerySet.global_prior_factors_through_prior_raw_view",
+    "Cryptopals.Fault66IndexedPriorQuerySet.indexed_global_frame_prior_factors"
+  ],
+  "auditResult": "All seven exact theorem names compile with warnings as errors and depend only on propext, Classical.choice and Quot.sound; prior_raw_view_extend does not use Classical.choice.",
+  "checkedClaim": "For the actual indexed 256-word sampler and any bounded reached stage/trial, earlier reserved raw tables determine every sampled key appearing in the supplied completed earlier-stage histories and current trial prefix. Therefore the concrete key-dependent globalPrior pair set, and the SourceFrame.prior field installed by globalFrames, factor through the finite earlier-raw-table view when those completed histories are fixed.",
+  "sourceSha256": {
+    "lean/Fault66IndexedPriorQuerySet.lean": "d8b9b620fc95215502dcf59505a490a722d304945665a64fa40f7614e010cf0e",
+    "lean/AuditFault66IndexedPriorQuerySet.lean": "53001e00afd3a47236e67d9a88c48a5863d9cde8231ffa65b08cb1585c1dbc71",
+    "lean/lakefile.toml": "f3e4abf19112440bde5fa4d73a5e862dc51444d7559bcae0274a67b37a368e84"
+  },
+  "limitations": [
+    "The supplied completed earlier-stage histories are held fixed; this receipt does not yet prove that their actual values are determined by the revealed shared-output fiber, or identify the complete indexed reached-history event with that finer fiber.",
+    "It proves deterministic pair-set factorization, not conditional output-function freshness, the per-history 1/4097 good-child mass, sampler-abort/zero-mass handling, counted-good-child inclusion, literal Python/C# correspondence, or Challenge 66 acceptance.",
+    "Cached imports were reused. Lean -M 2048 is not a physical 2 GiB bound; the fresh combined build and measured peak remain F26."
+  ]
+}

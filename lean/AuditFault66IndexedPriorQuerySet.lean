@@ -1,0 +1,12 @@
+import Fault66IndexedPriorQuerySet
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.source_keys_eq_of_prior_raw
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.history_pairs_eq_of_prior_raw
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.global_prior_eq_of_prior_raw
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.global_prior_eq_of_prior_view
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.prior_raw_view_extend
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.global_prior_factors_through_prior_raw_view
+#print axioms Cryptopals.Fault66IndexedPriorQuerySet.indexed_global_frame_prior_factors
