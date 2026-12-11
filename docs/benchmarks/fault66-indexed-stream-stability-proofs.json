@@ -1,0 +1,39 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked-component-not-challenge-acceptance",
+  "challenge": 66,
+  "gate": "F21-B",
+  "toolchain": "Lean 4.35.0-rc3",
+  "check": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedStreamStable.lean",
+  "exitCode": 0,
+  "checkedNames": [
+    "Cryptopals.FiniteVisitObservation.assigned_observation_eq",
+    "Cryptopals.Fault66IndexedKeyStability.sampled_keys_eq_of_slot_keys_eq",
+    "Cryptopals.Fault66IndexedKeyStability.indexed_trace_eq_of_slot_keys_eq",
+    "Cryptopals.Fault66IndexedKeyStability.indexed_points_eq_of_slot_keys_eq",
+    "Cryptopals.Fault66IndexedKeyStability.indexed_lazy_points_eq_of_slot_keys_eq",
+    "Cryptopals.Fault66IndexedKeyStability.indexed_visits_eq_of_slot_keys_eq",
+    "Cryptopals.Fault66IndexedCompatibleAssignment.assigned_slot_key_eq",
+    "Cryptopals.Fault66IndexedCompatibleAssignment.compatible_assignment_preserves_indexed_visits",
+    "Cryptopals.Fault66IndexedCompatibleAssignment.compatible_of_common_raw_outputs",
+    "Cryptopals.Fault66IndexedCompatibleAssignment.common_raw_outputs_preserve_indexed_visits",
+    "Cryptopals.Fault66IndexedStreamStable.compatible_stream_preserves_indexed_schedule",
+    "Cryptopals.Fault66IndexedStreamStable.modeled_nonexhausted_run_has_stable_sequential_source"
+  ],
+  "axiomsObserved": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "claim": "Selected-key equality at all indexed slots preserves sampled keys, constructed traces, points, lazy points and the complete 123-stage modeled visit schedule. Matching selected raw outputs at the original visited slots and fallback at the others suffices. Every nonexhausted modeled run admits a finite sequential source witness with matching selected tables, the same resulting adaptive visit schedule and raw-word cost at most 256 times visited slots.",
+  "boundary": "The final theorem is existential from a given nonexhausted modeled run and pads a mathematical source list; it does not identify an arbitrary actual OS stream, prove its adaptive conditional distribution, cover first-abort schedule preservation, or prove literal Python/C# host correspondence. It does not accept Challenge 66 or F21-A/B.",
+  "hashConvention": "SHA-256 of exact staged Git blob bytes",
+  "sourceSha256": {
+    "lean/FiniteVisitObservation.lean": "9fad588f079f1fc9ef059b7da9d1c93e6317d16acc5129fe0022e70a57be1135",
+    "lean/Fault66IndexedKeyStability.lean": "433e5cae6e81cd38a01c183403c2f3ba843a15b4f8fff5a6b75bed5c235a1da2",
+    "lean/Fault66IndexedCompatibleAssignment.lean": "1ca3fbc2d589cc7167611e32c09d4e400873f0efbb126ea50fd672a1562a1433",
+    "lean/Fault66IndexedStreamStable.lean": "c722bc8d08b106a3cb11d2bc3d3e340f08250fbe44ee5e6ea7ffe94caeb06ea8",
+    "lean/AuditFault66IndexedStreamStable.lean": "790020ace23e19523524020eb499a491b48fa0324f18fc69c019fb15fd28e9cf",
+    "lean/lakefile.toml": "b7a9a88fc012a6953ede244388079b8de4b5cdb5624b818770d340432f5ab67d"
+  }
+}

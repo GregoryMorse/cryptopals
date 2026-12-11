@@ -10,6 +10,8 @@
 
 **Frozen modeled-slot assignment:** [Eight audited names](benchmarks/fault66-indexed-stream-assignment-proofs.json) now assign those tables to the distinct chronological indexes of the original modeled visit list on both success and first exhaustion. The required next proof is that the replacement preserves the **resulting** adaptive visit list; Python/C# source mapping and F21-A's conditional law remain open. This does not accept 66.
 
+**Success-side modeled schedule join:** [Twelve audited names](benchmarks/fault66-indexed-stream-stability-proofs.json) now prove compatibility of selected raw outputs preserves the complete trace, point list and adaptive visited indexes. A finite sequential source witness exists for every nonexhausted modeled run with `≤256·visits` raw draws. The next deterministic obligation is first-abort adaptive prefix agreement, followed by actual sequential source/host mapping and F21-A's conditional law. The witness itself is not a proof of an OS distribution or native execution.
+
 [F21-B's modeled-result join](benchmarks/fault66-native-modeled-host-result-proofs.json) now gives the source-shaped counted loop the same conditional `≤ 2^-128` full-result theorem. It does not change the F21-A/B or 63/66 status.
 
 [F21-A's C# raw mask component](benchmarks/fault66-csharp-raw-mask-proofs.json) proves the deterministic 16-byte to 125-bit map and eight-to-one finite count. The actual OS-byte law and adaptive reached-history certificate remain open.
