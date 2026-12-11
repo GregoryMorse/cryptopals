@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Finite raw-table/revealed-output index through which the actual indexed reached-history event factors",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualPriorStateIndex.prior_state_finite",
+    "Cryptopals.Fault66ActualPriorStateIndex.actual_prior_index_eq_implies_agreement",
+    "Cryptopals.Fault66ActualPriorStateIndex.actual_reached_event_eq_of_prior_index",
+    "Cryptopals.Fault66ActualPriorStateIndex.actual_reached_event_factors_through_prior_index"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualPriorStateIndex.lean": "4cb4526d5d45c45bab5e772a842201687c8d2723f3e97b693510be4cc151a50d",
+    "lean/AuditFault66ActualPriorStateIndex.lean": "131f37a48a7e55071d5db65150a0e18dc4d563d3d9d2bd12e959c111562f50d1",
+    "lean/lakefile.toml": "09969c492f0c7245fd465d9d124271e3eabe4e8f4772bd5cfb14b66c07ca7b4d"
+  },
+  "proved": [
+    "The prior-state type is finite: the bounded raw-slot function and masked shared-output function have finite domains and codomains, with an explicit injection of curve points into optional coordinate pairs",
+    "Equality of two actual prior indices forces equality of the reached raw view and agreement of shared outputs on the first world's computed prior query set",
+    "The complete actual indexed reached-history event is the pullback of a predicate on that explicit finite prior-state index under the displayed known/full template and bounded-history premises"
+  ],
+  "notProvedByThisReceipt": [
+    "The conditional distribution of fresh shared outputs given this index, including admitted-table, zero-mass and sampler-abort cases",
+    "Identification of the source-specific counted successful-child event and its exact inclusion in the actual next-stage success event",
+    "Literal Python/C# 125-bit host correspondence or Challenge 66 acceptance"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

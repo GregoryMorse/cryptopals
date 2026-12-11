@@ -1,0 +1,8 @@
+import Fault66ActualPriorStateIndex
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ActualPriorStateIndex.prior_state_finite
+#print axioms Cryptopals.Fault66ActualPriorStateIndex.actual_prior_index_eq_implies_agreement
+#print axioms Cryptopals.Fault66ActualPriorStateIndex.actual_reached_event_eq_of_prior_index
+#print axioms Cryptopals.Fault66ActualPriorStateIndex.actual_reached_event_factors_through_prior_index
