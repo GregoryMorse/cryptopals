@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Deterministic candidate observation invariance under agreement on proposed input pairs, first-success stability under agreement on consumed points only, and a completed-history equality interface",
+  "theoremNames": [
+    "Cryptopals.Fault66ProposedObservationInvariance.fault_eq_of_proposed_pair",
+    "Cryptopals.Fault66ProposedObservationInvariance.no_fault_on_trace_eq_of_agreement",
+    "Cryptopals.Fault66ProposedObservationInvariance.oracle_eq_of_proposed_agreement",
+    "Cryptopals.Fault66ProposedObservationInvariance.victim_observation_eq_of_proposed_agreement",
+    "Cryptopals.Fault66ProposedObservationInvariance.prefix_observation_eq_of_proposed_agreement",
+    "Cryptopals.Fault66ProposedObservationInvariance.classify_eq_of_fault_agreement",
+    "Cryptopals.Fault66ProposedObservationInvariance.classifier_observation_eq_of_proposed_agreement",
+    "Cryptopals.Fault66FirstSuccessObservationInvariance.scan_single_eq_of_local_agreement",
+    "Cryptopals.Fault66FirstSuccessObservationInvariance.first_success_split_eq_of_consumed_agreement",
+    "Cryptopals.Fault66CompletedHistoryObservationBridge.completed_history_eq_of_consumed_observation_agreement"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "proposedObservationAndHistoryBridge": 4096,
+    "firstSuccessSplit": 2048
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ProposedObservationInvariance.lean": "bacf6bcc47eb11f7303b2e3843aef966a459fbdf64a8ec86e859970a557ab841",
+    "lean/AuditFault66ProposedObservationInvariance.lean": "92cd4c587567165af346c4c8d2e8415f0a60f4829e680ca0dac66d20b45c4583",
+    "lean/Fault66FirstSuccessObservationInvariance.lean": "84851664bfcbb5bbc4cb4e4210dd2b05b07172c4978ed1085360cd66ca16d255",
+    "lean/AuditFault66FirstSuccessObservationInvariance.lean": "ce636a1a6794510e1dffd793d012c46b4c5c0d5af82443fd18d374067f041691",
+    "lean/Fault66CompletedHistoryObservationBridge.lean": "5ed2f84db1f87bca2444d01e5cbf0cf504c856359aef626c9dcc03aa96c8cf1d",
+    "lean/AuditFault66CompletedHistoryObservationBridge.lean": "b133f4849a6bb80874791778343fca34ec903b4bcf0b257eb9f10f1a9f49cd21",
+    "lean/lakefile.toml": "4f05453465f8fcb69149f068823c1599177d3448b9b154c9d6425b53bb2d5f35"
+  },
+  "proved": [
+    "Agreement of two shared output functions on a candidate's conservative proposed input pairs preserves each listed fault bit, the prefix and victim oracle results, and the classifier result",
+    "A first-success split is unchanged when target and observation functions agree only on the points consumed by the first split; no unread-suffix agreement is required",
+    "Equal indexed traces and point lists plus agreement of target and observation results on the first run's consumed points imply equal completed histories"
+  ],
+  "notProvedByThisReceipt": [
+    "That the earlier raw/revealed-output fiber forces equal trace and point lists and covers the proposed inputs of every actually consumed candidate",
+    "Cross-world equality of actual completed histories and factorization of the entire reached-history event through a finite past-output fiber",
+    "Fresh shared-output conditional mass, exact counted-child inclusion, sampler abort and zero-mass cases",
+    "Actual Python/C# 125-bit host correspondence or physical OS/SHA law"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

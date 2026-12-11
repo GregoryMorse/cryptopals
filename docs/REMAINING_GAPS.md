@@ -10,6 +10,8 @@
 
 **F21-A1 completed-history update:** [Ten further audited names](benchmarks/fault66-actual-completed-history-proofs.json) construct the bounded first-success consumed-prefix histories and prove self-consistency under global-prior frame installation. The current-prefix theorem now allows both raw sources to regenerate their own frames for one shared completed history. Equality of the actual completed histories across two source worlds, the whole reached-history output fiber and fresh-output mass remain open; no gate or challenge result closes.
 
+**F21-A1 observation update:** [Ten audited names](benchmarks/fault66-proposed-observation-invariance-proofs.json) establish candidate classifier/victim invariance from proposed-pair agreement and stopping-point stability from consumed-point agreement, yielding a generic equal-completed-history interface. The actual earlier raw/revealed-output fiber must still imply its trace, point and consumed-observation hypotheses. No source-specific probability bound or Challenge 66 result follows yet.
+
 ## Live closure pointer and historical evidence
 
 **Reconciled live index:** [Read the 11-gate closure table first](CURRENT_STATUS.md#read-this-first-exact-remaining-work). Only challenge results **47, 48 and 66** remain open; the additional F22/F23/F27 work is substantive, and F24–F26/F28 are validation and release gates. The many dated component reports below are evidence chronology, not additional open challenge results. `H_RC4` remains an explicit unproved premise for accepted Challenge 56.

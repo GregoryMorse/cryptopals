@@ -1,0 +1,4 @@
+import Fault66FirstSuccessObservationInvariance
+
+#print axioms Cryptopals.Fault66FirstSuccessObservationInvariance.scan_single_eq_of_local_agreement
+#print axioms Cryptopals.Fault66FirstSuccessObservationInvariance.first_success_split_eq_of_consumed_agreement

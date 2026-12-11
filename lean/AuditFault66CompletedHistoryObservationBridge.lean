@@ -1,0 +1,3 @@
+import Fault66CompletedHistoryObservationBridge
+
+#print axioms Cryptopals.Fault66CompletedHistoryObservationBridge.completed_history_eq_of_consumed_observation_agreement
