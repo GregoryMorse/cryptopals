@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Actual modeled 123-stage completed-history arrays under a stage-indexed family of consumed-prefix raw/output fiber agreements",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualCompletedStageForm.completed_history_at_stage_direct",
+    "Cryptopals.Fault66ActualCompletedArrayFiber.actual_completed_arrays_eq_of_stage_fibers"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualCompletedStageForm.lean": "9a6be9c4ee6d01dac45dcf7b1682fef90fd8b6c3f10ead34aef70872f8ccc2df",
+    "lean/AuditFault66ActualCompletedStageForm.lean": "6da166f403712b81d79665d466bf42161a7ce3d1847430b52581f3cb66c208d9",
+    "lean/Fault66ActualCompletedArrayFiber.lean": "9e54ccba3bba597ed82c537526d5e17ae16d2e7dd7fe64cc250056ac679e1187",
+    "lean/AuditFault66ActualCompletedArrayFiber.lean": "5bd748c5b1be70e5f69fb32e9d0061d755b536a881e7681e11d32218b95754a6",
+    "lean/lakefile.toml": "3bfdc877f537a18e8f7d982b856c846996d1a4c9451bac858a895d77cd522064"
+  },
+  "proved": [
+    "The actual indexed completedHistory at each stage equals the direct hostTrace prefix consumed by firstSuccessSplit with the stage's classifier and full victim oracle",
+    "For two complete raw/output sources, a family of equal prior raw views and revealed-output values indexed by each actual first-run consumed stage prefix forces equality of the two actual modeled completed-history arrays across all 123 stages"
+  ],
+  "notProvedByThisReceipt": [
+    "That one reached-history prior projection implies every stage-fiber premise of the whole-array theorem",
+    "That the entire adaptive reached-history event factors through the actual earlier raw/revealed-output fiber",
+    "The conditional fresh-output 1/4097 lower-mass law, exact counted-good-child set inclusion and actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

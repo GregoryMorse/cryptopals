@@ -1,0 +1,3 @@
+import Fault66ActualCompletedStageForm
+
+#print axioms Cryptopals.Fault66ActualCompletedStageForm.completed_history_at_stage_direct

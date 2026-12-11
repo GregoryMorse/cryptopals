@@ -1,0 +1,3 @@
+import Fault66ActualCompletedArrayFiber
+
+#print axioms Cryptopals.Fault66ActualCompletedArrayFiber.actual_completed_arrays_eq_of_stage_fibers

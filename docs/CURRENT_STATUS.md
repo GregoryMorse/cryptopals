@@ -21,7 +21,7 @@ This page and [its structured mirror](LIVE_CLOSURE_LEDGER.json) are the live sta
 
 The **17 work units** are exactly the currently identified exits, not a proof that no additional defect exists. The source and premise audits in F24/F25/F27 must report any newly discovered gap. “Mathematical” and “cryptographic” are not separate completion tracks: both belong to the same stated end-to-end claim.
 
-Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 44 checked component receipts. This accounting check does **not** reprove those receipts or validate their premises.
+Run `python scripts/check_live_closure_ledger.py` from the repository root to verify the challenge partition, unit/gate/layer counts, cross-ledger pointers and presence of the 45 checked component receipts. This accounting check does **not** reprove those receipts or validate their premises.
 
 ### The answer in one screen
 
@@ -89,6 +89,8 @@ not a claim that unaudited implementation behavior is already correct.
 **F21-A1 consumed-prefix output fiber, 2026-12-11:** [Three further audited Lean names](benchmarks/fault66-completed-prefix-output-fiber-proofs.json) remove the complete-trace equality premise from the fixed-frame/key completed-path interface. Equal output values on the first run's actually consumed history pairs force equal trace prefixes, equal first-success stopping points and equal completed paths; unread suffix values may differ. The next source-specific join must show that earlier raw/revealed-output fibers preserve the selected keys and regenerated frames across all preceding stages. This receipt does not prove that adaptive fiber, its fresh-output mass, or Challenge 66 acceptance.
 
 **F21-A1 indexed completed-stage fiber, 2026-12-11:** [One audited Lean theorem](benchmarks/fault66-indexed-completed-stage-fiber-proofs.json) now uses separately regenerated keys and global-prior frames on both source worlds. Given a common supplied completed-history array, equality of earlier raw views through the first run's consumed cutoff and agreement on its computed prior output queries force equality of that stage's completed histories. This is stronger than the fixed-key consumed-prefix theorem. It does **not** establish that the common supplied array equals both actual arrays over all 123 stages; that whole-run reached-history factor remains F21-A1's next proof. No source-specific probability, counted-child join or host acceptance follows.
+
+**F21-A1 actual completed-array fiber, 2026-12-11:** [Two audited Lean names](benchmarks/fault66-actual-completed-array-fiber-proofs.json) identify the actual indexed `completedHistory` with its direct trace/first-success form and show that a stage-indexed family of raw-view and revealed-output agreements on the first run's **actual consumed prefixes** forces equality of the two actual modeled 123-stage completed-history arrays. This removes the previously supplied common-history-array premise at the whole-array boundary. A **single reached-history prior projection** still must imply that family of agreements; the entire reached event, conditional fresh-output mass and counted-good-child inclusion remain open. No challenge or gate closes.
 
 ### Work units inside the open gates
 
