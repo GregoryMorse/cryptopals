@@ -1,0 +1,11 @@
+import Fault66ActualPriorCellPartition
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ActualPriorCellPartition.prior_cells_disjoint
+
+#print axioms Cryptopals.Fault66ActualPriorCellPartition.reached_sources_eq_iUnion_prior_cells
+
+#print axioms Cryptopals.Fault66ActualPriorCellPartition.finite_prior_cell_index
+
+#print axioms Cryptopals.Fault66ActualPriorCellPartition.reached_mass_eq_sum_prior_cells

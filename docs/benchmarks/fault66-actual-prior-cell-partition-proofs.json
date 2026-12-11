@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Disjoint finite prior-state partition and exact measured sum for the actual indexed reached-history source event",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualPriorCellPartition.prior_cells_disjoint",
+    "Cryptopals.Fault66ActualPriorCellPartition.reached_sources_eq_iUnion_prior_cells",
+    "Cryptopals.Fault66ActualPriorCellPartition.finite_prior_cell_index",
+    "Cryptopals.Fault66ActualPriorCellPartition.reached_mass_eq_sum_prior_cells"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualPriorCellPartition.lean": "d5832a4d6889f9b0c8274f7c7541b6ee83be60e1d68cbd0ef3d89077da75dec8",
+    "lean/AuditFault66ActualPriorCellPartition.lean": "0e60b9db9c1a93d69a0e0afc76cb35b02fcf357706d8ebefcfb49c17181ebbcb",
+    "lean/lakefile.toml": "a7ed56202b51d505275802aae2b5080eebd611c19bf8eb2f1c906aac0ea6ceb3"
+  },
+  "proved": [
+    "The actual indexed reached-history event is the union of cells indexed by the explicit finite prior raw-table/masked-output state; each cell combines an exact index value with the reached-prior predicate",
+    "Different prior indices define disjoint cells",
+    "For any finite measure with measurable cells, the real measure of the actual reached event equals the sum of the cell measures"
+  ],
+  "notProvedByThisReceipt": [
+    "Measurability of cells for a particular chosen source measure",
+    "The fresh shared-output law or 1/4097 successful-child mass within each reached cell",
+    "The exact curve counted-event inclusion, sampler-abort accounting, native Python/C# correspondence, or Challenge 66 acceptance"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
