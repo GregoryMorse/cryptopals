@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A2",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66StateDependentLowerSource",
+    "AuditFault66StateDependentLowerSource"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66StateDependentLowerSource.lower_source_good_total",
+    "Cryptopals.Fault66StateDependentLowerSource.state_dependent_failure_of_lower_source"
+  ],
+  "auditResult": "Both exact theorem names compile with warnings as errors and depend only on propext, Classical.choice and Quot.sound.",
+  "checkedClaim": "A source law that supplies at least 1/4097 of each reached state-prefix mass as a successful counted-good child, rather than one fixed exact goodCount/total fraction, feeds the already checked 123-stage result. Under the displayed measurable-state/child, per-reserved-table law, wrong-or-missing coverage, and sampler-exhaustion premises, the whole wrong-or-missing mass remains at most 2^-128. This lower-mass contract can represent a mixture of prior source fibers whose query sets vary with earlier sampled keys.",
+  "sourceSha256": {
+    "lean/Fault66StateDependentLowerSource.lean": "f063f91e52ac13c42c4fc3de48690a7bb34bb41f48bd0ca55fdecd7513b7112b",
+    "lean/AuditFault66StateDependentLowerSource.lean": "bf7d4fedc6c678f695a74f342beec6110cbd7614096b2474648d76afca7a8664",
+    "lean/lakefile.toml": "066375d44c68722ff188f96242cbfd2c3339c08d610f9e0d5d92548c74c1b59f"
+  },
+  "limitations": [
+    "The hard source-specific lowerMass premise is not established by this receipt. It must be derived by conditioning and mixing over the actual earlier raw tables and revealed shared-output values, with the run-dependent query set identified. The checked indexed ideal-source marginal current-table law does not by itself establish the fresh shared-output law.",
+    "The existing fixed curveCountedEvent/frame interface does not automatically identify the actual key-dependent prior query set: PriorTraceState records trace choices, while GlobalPriorFrames receives a separate key function. The new lower-mass route permits a per-prior-state fiber bound, but the concrete mixture, exact good-child inclusion, sampler-abort and zero-mass cases, native host correspondence, and Challenge 66 acceptance remain open.",
+    "Cached imports were reused. Lean -M 2048 is not a physical 2 GiB bound; substantial Windows paging occurred. The fresh combined build and measured physical-memory peak remain F26."
+  ]
+}

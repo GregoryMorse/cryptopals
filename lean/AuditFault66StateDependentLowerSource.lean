@@ -1,0 +1,7 @@
+import Fault66StateDependentLowerSource
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66StateDependentLowerSource.lower_source_good_total
+#print axioms Cryptopals.Fault66StateDependentLowerSource.state_dependent_failure_of_lower_source
