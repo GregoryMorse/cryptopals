@@ -1,0 +1,3 @@
+import Fault66TracePrefixQueryInvariance
+
+#print axioms Cryptopals.Fault66TracePrefixQueryInvariance.host_trace_prefix_eq_of_history_pair_agreement

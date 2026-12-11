@@ -1,0 +1,3 @@
+import Fault66CompletedPrefixOutputFiber
+
+#print axioms Cryptopals.Fault66CompletedPrefixOutputFiber.completed_path_eq_of_consumed_output_agreement

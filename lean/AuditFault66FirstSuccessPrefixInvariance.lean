@@ -1,0 +1,3 @@
+import Fault66FirstSuccessPrefixInvariance
+
+#print axioms Cryptopals.Fault66FirstSuccessPrefixInvariance.first_success_used_eq_of_consumed_prefix

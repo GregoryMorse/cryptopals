@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Fixed-frame and fixed-key trace-prefix and first-success invariance under agreement on the first run's actually consumed query pairs",
+  "theoremNames": [
+    "Cryptopals.Fault66TracePrefixQueryInvariance.host_trace_prefix_eq_of_history_pair_agreement",
+    "Cryptopals.Fault66FirstSuccessPrefixInvariance.first_success_used_eq_of_consumed_prefix",
+    "Cryptopals.Fault66CompletedPrefixOutputFiber.completed_path_eq_of_consumed_output_agreement"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": {
+    "tracePrefixAndCompletedPath": 4096,
+    "firstSuccessPrefix": 2048
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66TracePrefixQueryInvariance.lean": "2f1cfdeca0afbe5778db87136abb7955f8c15f773e47a7c0ac3c16243ccf9f6b",
+    "lean/AuditFault66TracePrefixQueryInvariance.lean": "0409af4f2a6d11990002f87b54c3896e3cfd72bdc9d18a72cf13b3ad4cfad870",
+    "lean/Fault66FirstSuccessPrefixInvariance.lean": "be6c9efefcb133b6056f9ec09046840235959f810d3eeeb4c9fb3e0f7b0980af",
+    "lean/AuditFault66FirstSuccessPrefixInvariance.lean": "9c664203150b6408b115f197075e5b823a631f59c02db546736da3895c529f94",
+    "lean/Fault66CompletedPrefixOutputFiber.lean": "b98bbfc78ff96d29fe289c785aeb27e7d958c87f68b69d5fe91aa3b776a3cc72",
+    "lean/AuditFault66CompletedPrefixOutputFiber.lean": "c25573c706d75822b7665a8f11429d450383ddb4f53b5ac100b683f4018cbb43",
+    "lean/lakefile.toml": "98f2648032e0952bcd6853c263304bdad9487e1cc180184a77f36daca8f3ee7d"
+  },
+  "proved": [
+    "A fixed stage trace's first count choices are determined by outputs on the history pairs recorded by that same prefix, with count bounded by the stage attempt count",
+    "For equal-length candidate tapes, a shared consumed prefix and agreement of target/observe on that prefix force the same first-success consumed list; unread suffixes need not agree",
+    "For fixed frames and keys, agreement on the first run's consumed history pairs forces equal completed paths without full-trace equality"
+  ],
+  "notProvedByThisReceipt": [
+    "Cross-world equality of actual selected keys, regenerated frames and completed histories on the earlier raw/revealed-output fiber over all stages",
+    "Factorization of the entire adaptive reached-history event and the source-specific fresh-output lower-mass law",
+    "Exact counted-good-child set inclusion and actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
