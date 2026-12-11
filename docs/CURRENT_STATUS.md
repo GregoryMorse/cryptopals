@@ -6,6 +6,15 @@
 
 ### The answer in one screen
 
+**Closure accounting.** The 66 challenge IDs are partitioned exactly as
+`{1–46, 49–65}` accepted on stated Lean domains and source laws (63 IDs), and
+`{47, 48, 66}` without an accepted complete result (3 IDs). There are no
+deferred IDs. The 17 rows below are the known remaining work units, grouped
+under 11 open gates; they are not 17 additional challenges or 11 equally sized
+proof rounds. The final source, premise, paper and fresh-build audits can reveal
+further defects, so this is an exact inventory of *currently identified* work,
+not a claim that unaudited implementation behavior is already correct.
+
 | Question | Current answer |
 | --- | --- |
 | Which challenge **results** still need acceptance? | **47, 48, 66**. The first two share one route but each needs its own final result. No challenge is deferred. |
@@ -46,6 +55,8 @@
 
 **F21-A1 indexed prior query set, 2026-12-11:** [Seven audited Lean names](benchmarks/fault66-indexed-prior-query-set-proofs.json) now prove that the *actual indexed raw-table sampler keys* used by supplied bounded earlier transcripts determine their proposed input pairs. The `globalPrior` pair set and the `SourceFrame.prior` installed by `globalFrames` factor through exactly the earlier raw-table view at a reached trial, with the completed histories held fixed. This removes the previously separate key-function mismatch for that fixed-history slice. Identifying the actual completed histories and revealed shared-output values as the finite reached-history fiber, and deriving its fresh-output `1/4097` mass, remain open. No F21 gate or challenge result closes.
 
+**F23 paired original-entry cost component, 2026-12-11:** [Six audited Lean theorems](benchmarks/curve-counter-paired-original-complexity-proofs.json) join the actual Schoof and SEA original-entry reports on matching admitted prime-field curves. Their results equal the same cardinality; the sum of their complete work and retention charges has an explicit finite bound, canonical default `O(n^58)` and supplied matching `O(n^(29d))` under stated growth assumptions. This is stronger than two disconnected counter receipts, but it does not establish the A6e.2 paper/domain attribution, edge cases, host entropy/native counter mapping or the fresh combined build. F23 and all 11 gates remain open. The audit needed Lean `-M 4096`; physical peak was not measured, and the 2 GiB preference was exceeded in this component check.
+
 ### Work units inside the open gates
 
 These are exit conditions, not estimates of equal effort. A checked helper theorem is credited only to the named unit it actually proves.
@@ -63,7 +74,7 @@ These are exit conditions, not estimates of equal effort. A checked helper theor
 | **F21-B2** | Transport native integer/field point construction, classifier/victim observations, all 123-stage control, terminal bit and counters to the same modeled run. | Manual affine/group and observation/control components pass separately; their literal whole-host join does not. Depends on B1. |
 | **F21-B3** | Join F21-A and clean-run/abort correspondence to one actual-result wrong-or-missing `≤ 2^-128` theorem and audit exact names/axioms for both hosts. | Depends on F21-A1–A3 and F21-B1/B2; the current theorem is conditional on host/source premises. |
 | **F22** | Resolve remaining primary-edition/errata and challenge-text claims, including Naito English/ICISC, P18 and Wang/Naito `P20-T1`–`P20-T4`; map each of 43 papers/256 clauses to final theorem scope or label it unverified. | A paper inventory is present, but not a final attribution audit. |
-| **F23** | State and prove the supported original-input Schoof/SEA domain and A6e.2 finite/asymptotic cost join, reconcile edge inputs, host entropy and native counter mapping, and make the build forecast deduplicated. | Existing scoped counter theorems do not establish this combined claim. |
+| **F23** | Apply the checked paired original-entry finite/default/supplied cost theorem to the supported A6e.2 paper/domain claim; reconcile edge inputs, host entropy, native counter/source mapping and a deduplicated build forecast. | [Six audited paired theorems](benchmarks/curve-counter-paired-original-complexity-proofs.json) prove exact shared cardinality on admitted matching curves, finite summed work and canonical `O(n^58)` / supplied `O(n^(29d))` under explicit family premises. The domain/paper/native/build joins are still open. |
 | **F24** | Freeze the accepted source/name/import inventory, including F15–F20, with deduplicated build registration and source/configuration pins. | Depends on accepted 47, 48 and 66 results; the candidate inventory is provisional. |
 | **F25** | Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact theorem names and allowed axioms. | Depends on F24's frozen inventory. |
 | **F26** | Run one fresh combined Lean 4.35.0-rc3 build and exact-name/axiom audit; publish measured physical memory separately from Lean `-M`. | Depends on F25; component builds do not substitute. |
@@ -79,7 +90,7 @@ These are exit conditions, not estimates of equal effort. A checked helper theor
 | **F21-A · 66** | Identify the actual key-dependent prior query/output fiber, prove its fresh shared-output law, mix the per-fiber `1/4097` good-child bound at adaptive reached histories, and cover accepted tables, abort and zero mass under explicit source premises. | [Whole-run causality](benchmarks/fault66-native-reached-prefix-proofs.json), [prior-view factorization](benchmarks/fault66-indexed-prior-source-fiber-proofs.json), [source coordinates](benchmarks/fault66-indexed-source-coordinates-proofs.json), [indexed marginal current-table law](benchmarks/fault66-indexed-ideal-source-law-proofs.json), and [lower-mass final-result interface](benchmarks/fault66-state-dependent-lower-source-proofs.json) pass. The source-specific fresh-output mixture and exact good-child inclusion remain open. |
 | **F21-B · 66** | Prove clean-run correspondence of both full 125-bit hosts with the indexed Lean route: actual sequential source/visited-slot mapping, literal integer/field points, observations, all 123 stages, final branch and counters; show any actual sampler abort has an exhausted represented slot or account for other abort causes in the source premise. Join F21-A and audit the full bad event. | Modeled visits are distinct. Stream/table extraction, frozen assignment and **success-side compatible schedule preservation** are checked. The modeled abort event already overapproximates any represented reached-table exhaustion, so exact first-abort prefix equivalence is unnecessary. The existential stream witness does not identify an OS stream or either host. |
 | **F22 · research** | Verify raw primary editions for Naito English/ICISC and P18; resolve Wang/Naito `P20-T1`–`P20-T4` and listed challenge-text matches; reconcile all **43 papers/256 clauses** with final theorem domains and premises. | The clause inventory exists. Unverified edition or erratum claims must stay labeled as such. |
-| **F23 · Schoof/SEA** | Compose the original-input finite/asymptotic cost and domain theorems into the supported A6e.2 claim; reconcile edge inputs, source entropy, native counter/source mapping and a deduplicated build forecast. | Both counters and scoped cost bounds exist; this full paper/complexity/source join has not passed. |
+| **F23 · Schoof/SEA** | Connect the checked paired original-input cost theorem to the supported A6e.2 paper/domain claim; reconcile edge inputs, source entropy, native counter/source mapping and a deduplicated build forecast. | The [paired theorem receipt](benchmarks/curve-counter-paired-original-complexity-proofs.json) passes on its explicit premises. The full paper/complexity/source join has not passed. |
 | **F24 · inventory** | Freeze deduplicated source, exact-name and import graph, include F15–F20 receipts, register serial build and source/configuration pins. | The 17,687-name candidate inventory is provisional. |
 | **F25 · premises** | Verify clean-checkout bytes, all adopted source-law and algorithmic premises, exact names and allowed axioms against that frozen inventory. | Depends on F24. |
 | **F26 · build** | Run one fresh combined **Lean 4.35.0-rc3** source/name/standard-axiom build; report actual memory separately from Lean `-M`. | Component receipts and cached imports do not substitute for this build; depends on F24–F25 and accepted routes. |

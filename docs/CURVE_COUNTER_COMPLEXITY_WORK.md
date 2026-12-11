@@ -2,6 +2,8 @@
 
 **Live F23 status, 2026-12-11:** [Exact remaining curve-order gate](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). The finite and asymptotic bounds below are checked on their displayed certified domains. F23 still needs the supported A6e.2 paper/domain join, edge-input disposition, host entropy and native-counter correspondence, plus the deduplicated final-build forecast. Challenge 59's scoped result is accepted; this project-wide gate is open.
 
+**Paired original-entry update, 2026-12-11:** [Six exact-name/standard-axiom Lean checks](benchmarks/curve-counter-paired-original-complexity-proofs.json) compose the two reports for one matching admitted prime-field curve. They prove equal exact cardinality, an explicit finite bound on the **sum** of full work and retention charges, canonical default `O(n^58)`, and supplied matching `O(n^(29d))` under stated family assumptions. This closes the missing algebraic composition of the two existing bound families. F23 remains open for its paper/domain/edge/native-source and build-forecast joins. The check used Lean `-M 4096`; physical peak was not measured, and the 2 GiB preference was exceeded.
+
 F23-T1 uses the checked arithmetic-cost theorems for the original signed-input computations. The two source verifiers passed for 28 Schoof and 24 SEA exact names. The quantities bounded below are the sum of each report’s work and retained-state charges. [Schoof source receipt](benchmarks/schoof-complexity-source-checkpoint.json) · [SEA source receipt](benchmarks/sea-complexity-source-checkpoint.json)
 
 ## Finite work on the original inputs

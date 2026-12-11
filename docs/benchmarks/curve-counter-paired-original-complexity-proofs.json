@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Paired original-entry Schoof/SEA result and arithmetic-plus-retention work on the same admitted prime-field curve; default and supplied SEA matching families",
+  "theoremNames": [
+    "Cryptopals.CurveCounterPairedOriginalComplexity.same_cardinality",
+    "Cryptopals.CurveCounterPairedOriginalComplexity.joint_order_and_finite_work",
+    "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_work_bound",
+    "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_order_and_asymptotic",
+    "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_work_bound",
+    "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_order_and_asymptotic"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/CurveCounterPairedOriginalComplexity.lean": "b6d58910e48e1aebc8392914b36794deeef5f7166f1ce306f5ba6a7e990643e6",
+    "lean/AuditCurveCounterPairedOriginalComplexity.lean": "ae6dcf9f46669d2e7fc71d799c38c03cd819d6a8c0f49e93c95471656c58d3c5",
+    "lean/lakefile.toml": "2d379fd7be92dae183b99d92d5efb928dc56e17e9341a4c04a73b838617df041"
+  },
+  "proved": [
+    "Exact same cardinality for the two original-entry reports, provided their modulus and coefficients agree and both admission predicates hold",
+    "Sum of complete original-entry work and retention charges bounded by the sum of Schoof degree-14 and SEA degree-29 finite bounds",
+    "Under canonical coefficient and bounded-setting premises, combined default-matching work is O(field-bit-width^58)",
+    "Under explicit supplied-matching growth of exponent d >= 1, combined work is O(field-bit-width^(29*d))"
+  ],
+  "notProvedByThisReceipt": [
+    "All edge-input and native supported-domain equivalences",
+    "Host entropy, native counter/source mapping and runtime behavior",
+    "Primary-paper complexity attribution or fast SEA success without its stated premises",
+    "Deduplicated fresh combined all-66 build"
+  ],
+  "challenge59ScopedResultAlreadyAccepted": true,
+  "completeF23": false,
+  "completeGoal": false
+}
