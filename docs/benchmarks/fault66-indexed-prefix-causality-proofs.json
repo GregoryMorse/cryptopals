@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedPrefixCausality",
+    "AuditFault66IndexedPrefixCausality"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedPrefixCausality.host_trace_take_eq_of_prior_keys",
+    "Cryptopals.Fault66IndexedPrefixCausality.indexed_trace_take_eq_of_prior_slots",
+    "Cryptopals.Fault66IndexedPrefixCausality.prefix_event_iff_take",
+    "Cryptopals.Fault66IndexedPrefixCausality.indexed_prefix_event_iff_of_prior_slots"
+  ],
+  "auditResult": "All four exact theorem names depend only on propext, Classical.choice and Quot.sound; both modules compiled with warnings as errors.",
+  "checkedClaim": "For a fixed shared output function, the first k choices of a stage's indexed trace depend only on sampled keys in that stage's reserved trial slots below k. Consequently membership in any reached prefix of length k is invariant under arbitrary changes to later slot tables, provided the earlier selected keys are unchanged. The generic prefix-event equivalence requires no lower bound on trace length; the indexed specialization requires k <= attemptsPerStage.",
+  "sourceSha256": {
+    "lean/Fault66IndexedPrefixCausality.lean": "e38ff2de09cecd940fb52a0cd0f03178010a86a4014a5a1b2fee37068a48cd1a",
+    "lean/AuditFault66IndexedPrefixCausality.lean": "ebf9992887c827692edf66fc54db18ea84996b78c855ef5c4e0d121f03f35134",
+    "lean/lakefile.toml": "a13faa853a5df1ff518c77307ccd59665af2146138f5bf6d14b9f9a09ddc1da1"
+  },
+  "limitations": [
+    "This deterministic within-stage theorem does not prove probability laws for the raw tables or shared output function, nor identify the actual Python/C# source with the indexed model.",
+    "Across-stage prior-state identification, sampler abort, the exact curveCountedEvent set inclusion, and the complete adaptive conditional law remain F21-A.",
+    "Checks reused cached imported artifacts; the fresh combined all-66 build and measured physical memory peak remain F26."
+  ]
+}

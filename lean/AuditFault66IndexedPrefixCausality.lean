@@ -1,0 +1,6 @@
+import Fault66IndexedPrefixCausality
+
+#print axioms Cryptopals.Fault66IndexedPrefixCausality.host_trace_take_eq_of_prior_keys
+#print axioms Cryptopals.Fault66IndexedPrefixCausality.indexed_trace_take_eq_of_prior_slots
+#print axioms Cryptopals.Fault66IndexedPrefixCausality.prefix_event_iff_take
+#print axioms Cryptopals.Fault66IndexedPrefixCausality.indexed_prefix_event_iff_of_prior_slots

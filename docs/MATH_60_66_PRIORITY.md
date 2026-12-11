@@ -6,6 +6,8 @@
 
 **F21-A arbitrary prior-event law, 2026-12-11:** [The audited Lean component](benchmarks/finite-adaptive-next-uniform-proofs.json) proves that a fresh coordinate in a finite uniform product stays uniform after conditioning on any nonempty prior-state event and its own admission. The prior state can contain previous draws and the shared output function. The actual 66 reached-history identification, full joint source law and counted-event inclusion are still open; this dashboard remains **6/7**.
 
+**F21-A within-stage indexed causality, 2026-12-11:** [Four audited theorems](benchmarks/fault66-indexed-prefix-causality-proofs.json) show that the first `k` indexed choices and prefix-event membership depend only on earlier sampled slot keys with the shared function fixed. Later table changes cannot alter the reached prefix. Across-stage source-fiber identification, the full joint law, counted-event set inclusion and actual hosts remain; **66 is still open**.
+
 **Latest F21-B component:** [Ten audited Lean names](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) prove modeled chronological visits, equality with the modeled candidate counter, and sequential consumed-prefix supply of visited reserved tables with a raw-word cap on nonexhausted modeled runs. Literal Python/C# visit order and F21-A source law remain open; the dashboard stays **6/7**.
 
 **Modeled visit freshness, 2026-12-11:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove the 123-stage indexed visit list is strictly increasing and duplicate-free, including early stops. Conditional freshness of the raw table contents and the host mapping remain open. The dashboard stays **6/7**.
