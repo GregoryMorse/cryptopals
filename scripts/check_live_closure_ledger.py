@@ -130,6 +130,13 @@ def main() -> None:
         require(f"**{unit_id}**" in front, f"Canonical status lacks unit {unit_id}")
 
     receipts = data["checkedComponentsWithoutChallengeAcceptance"]
+    require(len({entry["id"] for entry in receipts}) == len(receipts),
+            "Duplicate checked-component ID")
+    require(len({entry["receipt"] for entry in receipts}) == len(receipts),
+            "Duplicate checked-component receipt")
+    require(f"The {len(receipts)} checked component receipts" in
+            data["workUnitCountingRule"],
+            "Published component-receipt count differs from entries")
     for entry in receipts:
         require((ROOT / entry["receipt"]).is_file(),
                 f"Missing checked-component receipt: {entry['receipt']}")
