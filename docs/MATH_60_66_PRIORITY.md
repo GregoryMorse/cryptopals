@@ -10,6 +10,8 @@
 
 **All-branch sequential sampler, 2026-12-11:** [Fifteen audited names](benchmarks/fault66-native-stream-windows-proofs.json) map any adequately long raw stream to full reserved tables for every successful request and to the first reached exhausted table on failure, with exact consumed words and scalar labels. The mapping to adaptive indexed visits and the Python/C# host route remain open; the dashboard stays **6/7**.
 
+**Frozen indexed assignment, 2026-12-11:** [Eight audited names](benchmarks/fault66-indexed-stream-assignment-proofs.json) install these stream tables at the distinct indexes in a given modeled visit list, for both success and first exhaustion, leaving unvisited fallback slots unchanged. The proof does not show that the replaced tables produce the same adaptive visit list or match either actual host. F21-A/B and 66 stay open; this dashboard remains **6/7**.
+
 **New deterministic F21-B component:** [The sequential raw-stream coupling](benchmarks/fault66-sequential-raw-coupling-proofs.json) proves that any finite successful list of 256-word reserved tables can be supplied from one stream of only the consumed words, with matching scalars and exact draw count. A following reached exhausted table consumes all 256 words and aborts. This does not identify native visited-slot order or observations. Challenge 66 remains open.
 
 **New control bridge:** [The checked tail-recursive loop theorem and two-stage paired fixture](benchmarks/fault66-native-loop-schedule-proofs.json) agree with the indexed 123-stage result and counters. Full actual point/observation/slot correspondence and the adaptive source law remain F21-B/A obligations; this dashboard stays **6/7**.

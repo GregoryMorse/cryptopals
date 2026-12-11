@@ -12,6 +12,8 @@
 
 **F21-B sequential-stream converse, 2026-12-11:** [Fifteen checked names](benchmarks/fault66-native-stream-windows-proofs.json) map every completed multi-request raw stream to accepted 256-word tables and every failed run to a successful prefix plus its first reached exhausted table, with exact raw-word cost no greater than `256·requests`. F21-B must still join these tables to the indexed adaptive visit order and both native hosts; F21-A's conditional law remains open.
 
+**F21-B frozen indexed assignment, 2026-12-11:** [Eight checked names](benchmarks/fault66-indexed-stream-assignment-proofs.json) place the full stream tables at the distinct visited indexes of a given modeled run, including the first reached exhausted slot, with exact chosen scalars and unchanged unvisited slots. The remaining deterministic join is **schedule preservation after replacing the table function**; then both actual hosts and F21-A source/event law must be connected. This is a component, not a closed round or accepted Challenge 66.
+
 **F21-B modeled-result join:** [Two checked names](benchmarks/fault66-native-modeled-host-result-proofs.json) transfer the indexed conditional `≤ 2^-128` whole-result theorem to the source-shaped counted loop under exactly the existing source premises. The host mapping and F21-A source law remain open; no acceptance count changes.
 
 **F21-A native mask component:** [Eight checked names](benchmarks/fault66-csharp-raw-mask-proofs.json) identify C#'s 16-byte top-bit mask with the generic 125-bit sampler and its eight-to-one finite fibers. Uniform OS bytes and adaptive reached-history conditionality remain explicit premises. No acceptance count changes.

@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked-component-not-challenge-acceptance",
+  "challenge": 66,
+  "gate": "F21-B",
+  "toolchain": "Lean 4.35.0-rc3",
+  "check": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedStreamAssignment.lean",
+  "exitCode": 0,
+  "checkedNames": [
+    "Cryptopals.FiniteVisitAssignment.assign_unvisited",
+    "Cryptopals.FiniteVisitAssignment.assign_on_visits",
+    "Cryptopals.FiniteVisitAssignment.assign_fin_on_visits",
+    "Cryptopals.FiniteVisitAssignment.assign_fin_unvisited",
+    "Cryptopals.Fault66IndexedStreamAssignment.successful_stream_assigns_distinct_slots",
+    "Cryptopals.Fault66IndexedStreamAssignment.failed_stream_assigns_first_exhausted_slot",
+    "Cryptopals.Fault66IndexedStreamAssignment.indexed_successful_stream_has_exact_visited_tables",
+    "Cryptopals.Fault66IndexedStreamAssignment.indexed_failed_stream_has_first_exhausted_visited_table"
+  ],
+  "axiomsObserved": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "claim": "For a fixed distinct indexed visit schedule, every adequate finite sequential raw stream installs the successful bounded-draw tables or a successful prefix and first reached exhausted table at exactly those visited slots; selected scalar labels and raw-word costs agree, while unvisited slots retain their fallback.",
+  "boundary": "The indexed visit schedule is computed from the original modeled draws. This theorem does not prove that replacing the table function preserves that adaptive schedule, identify the actual Python/C# source trace, or establish an adaptive conditional source law. It does not accept Challenge 66 or F21-A/B.",
+  "hashConvention": "SHA-256 of exact staged Git blob bytes",
+  "sourceSha256": {
+    "lean/FiniteVisitAssignment.lean": "6a563747b4d54c8fb644c83ab2d6c8f2a0f72dce3d698031357d71ad9455f69a",
+    "lean/Fault66IndexedStreamAssignment.lean": "23982545a6a8e64cb7ba85400e93070be49d315988a6bec9184e33f22a84e13d",
+    "lean/AuditFault66IndexedStreamAssignment.lean": "f3992c1129162bdc6a0d4e7fff84b885de88b98dfad6a018247fc31fc7c99c06",
+    "lean/Fault66NativeStreamWindows.lean": "31df8fa4922a3e0b5c9e59902c8797d8d99c08511e950da1242c354959362932",
+    "lean/Fault66IndexedNativeVisitFreshness.lean": "9ca46811f63a49b0e3627c284225a7bbf1f47513d4020e845c0d535a05a9393e",
+    "lean/lakefile.toml": "add106425dee7609c4144a7837d50426c993722c953fdbb3e2621c7b88987bdf"
+  }
+}

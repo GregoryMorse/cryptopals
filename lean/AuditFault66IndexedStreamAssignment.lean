@@ -1,0 +1,31 @@
+import Fault66IndexedStreamAssignment
+
+set_option autoImplicit false
+set_option Elab.async false
+
+/-! Exact-name and axiom audit for the finite visit assignment and the
+Challenge 66 success/first-exhaustion indexed specializations. -/
+
+#check Cryptopals.FiniteVisitAssignment.assign_unvisited
+#print axioms Cryptopals.FiniteVisitAssignment.assign_unvisited
+
+#check Cryptopals.FiniteVisitAssignment.assign_on_visits
+#print axioms Cryptopals.FiniteVisitAssignment.assign_on_visits
+
+#check Cryptopals.FiniteVisitAssignment.assign_fin_on_visits
+#print axioms Cryptopals.FiniteVisitAssignment.assign_fin_on_visits
+
+#check Cryptopals.FiniteVisitAssignment.assign_fin_unvisited
+#print axioms Cryptopals.FiniteVisitAssignment.assign_fin_unvisited
+
+#check Cryptopals.Fault66IndexedStreamAssignment.successful_stream_assigns_distinct_slots
+#print axioms Cryptopals.Fault66IndexedStreamAssignment.successful_stream_assigns_distinct_slots
+
+#check Cryptopals.Fault66IndexedStreamAssignment.failed_stream_assigns_first_exhausted_slot
+#print axioms Cryptopals.Fault66IndexedStreamAssignment.failed_stream_assigns_first_exhausted_slot
+
+#check Cryptopals.Fault66IndexedStreamAssignment.indexed_successful_stream_has_exact_visited_tables
+#print axioms Cryptopals.Fault66IndexedStreamAssignment.indexed_successful_stream_has_exact_visited_tables
+
+#check Cryptopals.Fault66IndexedStreamAssignment.indexed_failed_stream_has_first_exhausted_visited_table
+#print axioms Cryptopals.Fault66IndexedStreamAssignment.indexed_failed_stream_has_first_exhausted_visited_table
