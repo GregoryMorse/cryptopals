@@ -1,0 +1,4 @@
+import Fault66ActualCurrentStoppingFiber
+
+#print axioms Cryptopals.Fault66ActualCurrentStoppingFiber.actual_current_reach_count_iff_of_reached_prior
+#print axioms Cryptopals.Fault66ActualCurrentStoppingFiber.actual_current_stage_reached_prefix_iff_of_reached_prior

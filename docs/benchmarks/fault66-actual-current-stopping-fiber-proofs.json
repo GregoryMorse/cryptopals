@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Current-stage candidate reach count and trace-prefix event across two actual indexed source worlds under one reached raw/output projection",
+  "theoremNames": [
+    "Cryptopals.Fault66FirstSuccessReachedPrefix.first_success_used_take",
+    "Cryptopals.Fault66FirstSuccessReachedPrefix.scan_reaches_count_iff_of_prefix_agreement",
+    "Cryptopals.Fault66FirstSuccessReachedPrefix.lazy_scan_reaches_count_iff_of_prefix_agreement",
+    "Cryptopals.Fault66ActualCurrentStoppingFiber.actual_current_reach_count_iff_of_reached_prior",
+    "Cryptopals.Fault66ActualCurrentStoppingFiber.actual_current_stage_reached_prefix_iff_of_reached_prior"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "componentMemoryOptionsMiB": {
+    "Fault66FirstSuccessReachedPrefix": 2048,
+    "Fault66ActualCurrentStoppingFiber": 4096
+  },
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66FirstSuccessReachedPrefix.lean": "19b618cf121f64600125251dea0bef05453fee00a722ebc16198407dc376a683",
+    "lean/AuditFault66FirstSuccessReachedPrefix.lean": "eee961753e3352fd9fc569d39b34a4b54fe78d0a4cd002159022a83055ab3e39",
+    "lean/Fault66ActualCurrentStoppingFiber.lean": "1768f7ed93e32a9c74698995901d291bee07e136bd67d7532b28574d01749cba",
+    "lean/AuditFault66ActualCurrentStoppingFiber.lean": "0fe10bbc156621acb2df80261dc45308596b735f4574aae98cac9b1b0bfed42c",
+    "lean/lakefile.toml": "47b9524226af297b04795d5ab32b0130225bb9c8f6f0a2e1658ebfcfa41de5da"
+  },
+  "proved": [
+    "A first-success scan reaches count if and only if a second scan does when the first count candidate prefixes and their local target/observation values agree; this holds for the actual on-demand consumed lists",
+    "Given a supplied history matching the first actual current trace, equality of the reached raw view and revealed shared outputs makes its on-demand consumed-count test equivalent across separately regenerated indexed source worlds",
+    "The combined current-stage trace-prefix and consumed-count event is equivalent across those worlds without agreement on unread or future stages"
+  ],
+  "notProvedByThisReceipt": [
+    "Equivalence of all strictly earlier stages' success results, which is needed for the entire indexed reached-history predicate",
+    "The whole reached-history source-event factor, fresh-output 1/4097 lower-mass law and exact counted-good-child inclusion",
+    "Actual Python/C# 125-bit host correspondence or Challenge 66 acceptance"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

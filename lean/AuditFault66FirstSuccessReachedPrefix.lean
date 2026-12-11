@@ -1,0 +1,5 @@
+import Fault66FirstSuccessReachedPrefix
+
+#print axioms Cryptopals.Fault66FirstSuccessReachedPrefix.first_success_used_take
+#print axioms Cryptopals.Fault66FirstSuccessReachedPrefix.scan_reaches_count_iff_of_prefix_agreement
+#print axioms Cryptopals.Fault66FirstSuccessReachedPrefix.lazy_scan_reaches_count_iff_of_prefix_agreement
