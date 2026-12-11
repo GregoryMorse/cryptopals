@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A1",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "Fault66IndexedPriorSourceFiber",
+    "AuditFault66IndexedPriorSourceFiber"
+  ],
+  "auditedNames": [
+    "Cryptopals.Fault66IndexedPriorSourceFiber.prior_view_eq_world",
+    "Cryptopals.Fault66IndexedPriorSourceFiber.prior_view_eq_raw_at",
+    "Cryptopals.Fault66IndexedPriorSourceFiber.source_reached_history_iff_of_prior_view",
+    "Cryptopals.Fault66IndexedPriorSourceFiber.source_reached_history_factors_through_prior_view"
+  ],
+  "auditResult": "All four exact theorem names depend only on propext, Classical.choice and Quot.sound; both modules compile with warnings as errors.",
+  "checkedClaim": "For every indexed stage, count <= attemptsPerStage and history, define the source as the complete reserved raw-table array paired with one shared ideal output function. The reached-history predicate factors exactly through a priorView containing only raw tables at slots below stage*attemptsPerStage+count and that same output function: there exists a predicate on the prior view whose pullback is the reached-history event for every complete source state. The proof uses the checked whole-run pointwise invariance under changes to later raw tables.",
+  "sourceSha256": {
+    "lean/Fault66IndexedPriorSourceFiber.lean": "a9c00fa1e749a0a70592dd40f36a1f54b4e9262c8c9444b52b532349dfadfba1",
+    "lean/AuditFault66IndexedPriorSourceFiber.lean": "bade2514bda243f0d972b0f918d23c941cd74f978d93649ca21c7cbc5b5f56b8",
+    "lean/lakefile.toml": "1708c638c68fc076b4f90d96135114330d057e8802f7dd2ab5cd08abd9175a3a"
+  },
+  "limitations": [
+    "The event-level factorization does not yet construct the complete-source bijection/counting measure as priorView times the next admitted table times the remaining source coordinates. It does not prove that the actual source is uniform or that the conditional next-table/shared-output law holds at positive-mass reached histories.",
+    "Sampler-abort law, zero-mass cases, exact curveCountedEvent set inclusion, observed-state/source-law interface and the whole <=2^-128 result remain F21-A. Literal Python/C# source and host correspondence remain F21-B. Challenge 66 is not accepted.",
+    "Cached imports were reused; a fresh combined all-66 build and measured physical-memory peak remain F26."
+  ]
+}
