@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_not_challenge_acceptance",
+  "challenge": 66,
+  "gate": "F21-A",
+  "toolchain": "Lean 4.35.0-rc3",
+  "command": "lean -M 2048 -DwarningAsError=true -o <module.olean> <module.lean>",
+  "checkedModules": [
+    "FiniteAdaptiveNextUniform",
+    "AuditFiniteAdaptiveNextUniform"
+  ],
+  "auditedNames": [
+    "Cryptopals.FiniteAdaptiveNextUniform.reached_prior_uniform_next"
+  ],
+  "auditResult": "The exact theorem depends only on propext, Classical.choice and Quot.sound; both modules compiled with warnings as errors.",
+  "checkedClaim": "For a finite uniform product of prior data and a fresh independent coordinate, conditioning on any nonempty reached subset of prior states and admission of the next coordinate leaves that coordinate uniform on its admitted set. The admitted set may be empty; prior data may encode previous source draws and one shared output function.",
+  "sourceSha256": {
+    "lean/FiniteAdaptiveNextUniform.lean": "bb992ce528f8d367aa6feaaaad8a7a02107529f41463acb56ccfa50b2c3c0cc7",
+    "lean/AuditFiniteAdaptiveNextUniform.lean": "a4a953777dbd590ef93bdbbcd7b1746e01ffd3c637c9815a1b5146059bd6b46c",
+    "lean/lakefile.toml": "9c22e59c72e15a1bdf2e9b315be4033089c96e0543c8e03e481dc88182e6ae0a"
+  },
+  "limitations": [
+    "This generic theorem does not show that Challenge 66's actual adaptive reached histories depend only on prior source coordinates; that host/source identification remains F21-A.",
+    "It does not establish a uniform joint next-table/shared-output-function law or the exact curveCountedEvent successful-child set inclusion.",
+    "The direct curve-specific set-inclusion draft exceeded Lean elaboration limits and was removed; no challenge or gate is accepted by this component.",
+    "Checks used cached imported artifacts. A fresh combined source build and physical memory peak audit remain F26."
+  ]
+}

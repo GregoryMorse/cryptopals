@@ -1,0 +1,3 @@
+import FiniteAdaptiveNextUniform
+
+#print axioms Cryptopals.FiniteAdaptiveNextUniform.reached_prior_uniform_next
