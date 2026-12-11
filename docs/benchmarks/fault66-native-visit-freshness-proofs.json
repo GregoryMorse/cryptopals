@@ -1,0 +1,31 @@
+{
+  "asOf": "2026-12-11",
+  "status": "checked_component_only",
+  "challenge": 66,
+  "gatesSupported": ["F21-A", "F21-B"],
+  "toolchain": "Lean 4.35.0-rc3",
+  "check": "lean -M 2048 -DwarningAsError=true AuditFault66IndexedNativeVisitFreshness.lean",
+  "exitCode": 0,
+  "checkedNames": [
+    "Cryptopals.Fault66NativeVisitFreshness.stage_visits_pairwise",
+    "Cryptopals.Fault66NativeVisitFreshness.stage_visit_lower",
+    "Cryptopals.Fault66NativeVisitFreshness.stage_visit_upper",
+    "Cryptopals.Fault66NativeVisitFreshness.native_visits_lower",
+    "Cryptopals.Fault66NativeVisitFreshness.native_visits_pairwise",
+    "Cryptopals.Fault66NativeVisitFreshness.native_visits_nodup",
+    "Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_pairwise",
+    "Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_nodup"
+  ],
+  "axiomsObserved": ["propext", "Classical.choice", "Quot.sound"],
+  "claim": "For every bounded source-shaped candidate schedule, the visited stage/trial indexes increase strictly across each stage and across successful stage transitions; the visit list has no duplicate. This specializes to every run of the indexed 123-stage Challenge 66 model, including early missing-stage termination.",
+  "boundary": "Index freshness does not prove independence or conditional uniformity of raw table contents. Literal Python/C# source-to-model correspondence, F21-A adaptive reached-history law, F21-B whole-host result and Challenge 66 acceptance remain open. The attempted counted-good-event set bridge was not accepted because a combined Lean import exceeded kernel memory; no theorem or receipt is claimed for it.",
+  "hashConvention": "SHA-256 of Git blob bytes with CRLF normalized to LF; a CRLF working-tree checkout may have different raw byte hashes",
+  "sourceSha256": {
+    "lean/Fault66NativeVisitFreshness.lean": "db0f81ff0f458897ea46fe2f10d6eaaf3eefe8efae5e182d75366d8754698355",
+    "lean/Fault66IndexedNativeVisitFreshness.lean": "9ca46811f63a49b0e3627c284225a7bbf1f47513d4020e845c0d535a05a9393e",
+    "lean/AuditFault66IndexedNativeVisitFreshness.lean": "3f28cf50d2444b17d918bfe8f693741ab977ea062b4008583f3d2681875afff9",
+    "lean/Fault66NativeVisitSchedule.lean": "f3c90ffd635846457192cb17b7f950b7e1f005875e986df4bb5264de9c8e09de",
+    "lean/Fault66IndexedNativeVisitSchedule.lean": "8e385c998ce0c97738fa8a0a685af91fe1bed4fc819bbc1590036ee421c6cbf9",
+    "lean/lakefile.toml": "50c93df47493f81a09ae29698fb5dc55b4bce1dee6cfc8f139895cb4a6015acd"
+  }
+}

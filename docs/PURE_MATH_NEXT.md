@@ -4,6 +4,8 @@
 
 **Live queue, 2026-12-11:** [The exact 11-gate table](CURRENT_STATUS.md#read-this-first-exact-remaining-work) · [machine ledger](LIVE_CLOSURE_LEDGER.json). **63 scoped results accepted; 47, 48 and 66 open.** F07-A is checked; F07-B/C remain for 47–48 and F21-A/B for 66. F22–F28 include substantive paper, curve-order and native-route work as well as release validation. [F21-B's modeled visit/stream coupling](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) and [123-stage control bridge](benchmarks/fault66-native-loop-schedule-proofs.json) are checked; literal host correspondence and the adaptive source law remain. Everything below this banner is a historical mathematical plan.
 
+**Modeled visit freshness:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove strict chronological index order and no repeated raw-table slot in the bounded indexed loop. This does not establish a conditional source law; F21-A/B and challenge 66 remain open.
+
 [F21-B's modeled-result join](benchmarks/fault66-native-modeled-host-result-proofs.json) now gives the source-shaped counted loop the same conditional `≤ 2^-128` full-result theorem. It does not change the F21-A/B or 63/66 status.
 
 [F21-A's C# raw mask component](benchmarks/fault66-csharp-raw-mask-proofs.json) proves the deterministic 16-byte to 125-bit map and eight-to-one finite count. The actual OS-byte law and adaptive reached-history certificate remain open.

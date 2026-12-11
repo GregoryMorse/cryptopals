@@ -6,6 +6,8 @@
 
 **2026-12-11 F21-B visit/stream advance:** [Ten audited names](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) prove modeled chronological reserved-slot visits, visit/candidate-count equality and sequential consumed-prefix supply with a finite raw-word cap. Actual Python/C# source-to-model and F21-A adaptive law remain open. No result or gate count changed.
 
+**2026-12-11 F21-A/B index-freshness advance:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove that modeled visited slots strictly increase and never repeat across early stage stops. This is the deterministic prerequisite for an adaptive fresh-table law, not that law itself. The attempted counted-good-event set bridge exceeded Lean kernel memory; F21-A/B and 66 remain open.
+
 **Latest F21-B component:** [The checked sequential raw-stream theorems](benchmarks/fault66-sequential-raw-coupling-proofs.json) match every finite successful list of reserved 256-word tables to a sequential stream of consumed prefixes with exact scalar and draw-count equality. A following reached exhausted table consumes all 256 words and aborts. Actual Python/C# visit order, observations and F21-A source law remain open; challenge and gate counts do not change.
 
 **F21-B loop-control component:** [The seven-name tail-recursive bridge](benchmarks/fault66-native-loop-schedule-proofs.json) agrees with the 123-stage indexed counted model on result, final-bit readout and counters. A paired Python/C# two-stage fixture with one rejected raw word passes. Actual point/observation mapping, visited-slot order and source law remain open; the challenge and gate counts do not change.

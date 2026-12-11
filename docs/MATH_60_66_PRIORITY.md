@@ -6,6 +6,8 @@
 
 **Latest F21-B component:** [Ten audited Lean names](benchmarks/fault66-indexed-native-stream-coupling-proofs.json) prove modeled chronological visits, equality with the modeled candidate counter, and sequential consumed-prefix supply of visited reserved tables with a raw-word cap on nonexhausted modeled runs. Literal Python/C# visit order and F21-A source law remain open; the dashboard stays **6/7**.
 
+**Modeled visit freshness, 2026-12-11:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove the 123-stage indexed visit list is strictly increasing and duplicate-free, including early stops. Conditional freshness of the raw table contents and the host mapping remain open. The dashboard stays **6/7**.
+
 **New deterministic F21-B component:** [The sequential raw-stream coupling](benchmarks/fault66-sequential-raw-coupling-proofs.json) proves that any finite successful list of 256-word reserved tables can be supplied from one stream of only the consumed words, with matching scalars and exact draw count. A following reached exhausted table consumes all 256 words and aborts. This does not identify native visited-slot order or observations. Challenge 66 remains open.
 
 **New control bridge:** [The checked tail-recursive loop theorem and two-stage paired fixture](benchmarks/fault66-native-loop-schedule-proofs.json) agree with the indexed 123-stage result and counters. Full actual point/observation/slot correspondence and the adaptive source law remain F21-B/A obligations; this dashboard stays **6/7**.

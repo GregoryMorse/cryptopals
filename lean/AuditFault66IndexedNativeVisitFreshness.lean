@@ -1,0 +1,28 @@
+import Fault66IndexedNativeVisitFreshness
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66NativeVisitFreshness.stage_visits_pairwise
+#print axioms Cryptopals.Fault66NativeVisitFreshness.stage_visits_pairwise
+
+#check Cryptopals.Fault66NativeVisitFreshness.stage_visit_lower
+#print axioms Cryptopals.Fault66NativeVisitFreshness.stage_visit_lower
+
+#check Cryptopals.Fault66NativeVisitFreshness.stage_visit_upper
+#print axioms Cryptopals.Fault66NativeVisitFreshness.stage_visit_upper
+
+#check Cryptopals.Fault66NativeVisitFreshness.native_visits_lower
+#print axioms Cryptopals.Fault66NativeVisitFreshness.native_visits_lower
+
+#check Cryptopals.Fault66NativeVisitFreshness.native_visits_pairwise
+#print axioms Cryptopals.Fault66NativeVisitFreshness.native_visits_pairwise
+
+#check Cryptopals.Fault66NativeVisitFreshness.native_visits_nodup
+#print axioms Cryptopals.Fault66NativeVisitFreshness.native_visits_nodup
+
+#check Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_pairwise
+#print axioms Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_pairwise
+
+#check Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_nodup
+#print axioms Cryptopals.Fault66IndexedNativeVisitFreshness.indexed_native_visits_nodup
