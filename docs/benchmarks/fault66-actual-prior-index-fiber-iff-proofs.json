@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Exact raw-prefix and revealed-output characterization of actual finite prior-index equality and reached cells",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualPriorIndexFiberIff.prior_query_set_eq_of_earlier_completed",
+    "Cryptopals.Fault66ActualPriorIndexFiberIff.actual_prior_index_eq_of_reached_agreement",
+    "Cryptopals.Fault66ActualPriorIndexFiberIff.actual_prior_index_eq_iff_reached_agreement",
+    "Cryptopals.Fault66ActualPriorIndexFiberIff.prior_cell_eq_fixed_reached_fiber"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualPriorIndexFiberIff.lean": "2def24af1741901fa8cf2fca4bb56a64afc5b2ffb65b8f7765cf7fd3f0e41010",
+    "lean/AuditFault66ActualPriorIndexFiberIff.lean": "23fed6b95c15bd09d1d4345fe3fbac1f0ba12a4e6eac0105132a88af229bcd0a",
+    "lean/lakefile.toml": "4bf859aef35afe9f56905cc86bf555b3de2fbe09cd258c8b09e85a6ad4e2f298"
+  },
+  "proved": [
+    "When all strictly earlier actual completed histories agree, the stage's conservative prior query set is identical for a fixed raw prior view",
+    "Under the displayed template and history-bound premises, two separately generated source worlds have equal actual prior indices exactly when their reached raw views agree and their shared outputs agree on the first world's computed prior query set",
+    "For a nonempty reached prior cell and a witness of its index, the entire cell is exactly the fixed raw-prefix and previously queried output fiber of that witness"
+  ],
+  "notProvedByThisReceipt": [
+    "A conditional distribution of fresh shared outputs and current accepted raw tables given the fixed prior cell",
+    "A 1/4097 successful-child lower mass, exact counted-child inclusion, sampler-abort accounting or literal Python/C# host correspondence",
+    "Challenge 66 acceptance or a fresh combined all-66 build"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

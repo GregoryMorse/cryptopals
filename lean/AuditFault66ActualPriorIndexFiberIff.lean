@@ -1,0 +1,11 @@
+import Fault66ActualPriorIndexFiberIff
+
+set_option autoImplicit false
+
+#print axioms Cryptopals.Fault66ActualPriorIndexFiberIff.prior_query_set_eq_of_earlier_completed
+
+#print axioms Cryptopals.Fault66ActualPriorIndexFiberIff.actual_prior_index_eq_of_reached_agreement
+
+#print axioms Cryptopals.Fault66ActualPriorIndexFiberIff.actual_prior_index_eq_iff_reached_agreement
+
+#print axioms Cryptopals.Fault66ActualPriorIndexFiberIff.prior_cell_eq_fixed_reached_fiber
