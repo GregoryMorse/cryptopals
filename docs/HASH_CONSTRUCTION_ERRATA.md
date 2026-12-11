@@ -1,6 +1,6 @@
 # Hash-construction paper errata
 
-> **Live verdict (2026-12-11; proof evidence through b757d4dd):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-11; proof evidence through 63984dfe):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The full 1-66 release is OPEN: 17 currently identified units in 11 gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive cross-project reviews; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Exact current exits](CURRENT_STATUS.md#work-units-inside-the-open-gates) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** F22: local corrected mathematics is checked; the complete paper-edition and clause reconciliation remains open. Earlier dated progress and queue statements below are historical evidence, not current gate dispositions.
 
 This ledger covers the scoped Joux/Kelsey/Schneier/Kohno mathematics.
