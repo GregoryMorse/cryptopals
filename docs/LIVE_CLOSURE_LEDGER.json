@@ -1,13 +1,13 @@
 {
   "asOf": "2026-12-11",
   "proofEvidenceCutoffCommit": "23e5c397c2fc81737a22adf46097372796c9a32b",
-  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited receipts through this commit count. Uncommitted Lean drafts and cached oleans are excluded; this status update does not itself add a proof or a fresh combined build.",
+  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited receipts through this commit count. Uncommitted Lean drafts, including the selected-good-pair bridge, and cached oleans are excluded; locally compiled helpers without a committed audit receipt add no accepted claim. This status update does not itself add a proof or fresh combined build.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
   "finalReleaseStatus": "open; no accepted final combined 1-66 release receipt",
   "scopedVersusFinal": "The 63 accepted challenge results are scoped Lean statements on their displayed domains and source laws. The complete native/source/paper/build release has not been accepted; the final-release status of those 63 is unassessed rather than passed or failed.",
-  "knownWorkInventoryBoundary": "17 is the exact count of presently identified units in 11 gates. F24/F25/F27 can discover additional obligations, so this is not a claim that the final end-to-end audit is exhaustive before it runs.",
+  "knownWorkInventoryBoundary": "17 is the exact count of presently identified exits in 11 gates, not an effort estimate or a theorem count. F24/F25/F27 can discover additional obligations; final end-to-end exhaustiveness is not established before those audits run.",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "statusTiers": {
     "scopedLeanChallengeResults": "63 accepted on displayed domains and source laws; 47, 48, 66 open",
@@ -172,7 +172,7 @@
     {"id": "F27", "challenges": [], "exit": "Reproduce adopted manual/reference Python and C# routes, source correspondence and pinned computational evidence against the same built state"},
     {"id": "F28", "challenges": [], "exit": "Reconcile all current ledgers, theorem domains, 66 challenge dispositions, 43 paper scopes, evidence pins and conditional assumptions; publish exact final handoff"}
   ],
-  "additionalReleaseRegistration": "F15–F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
+  "additionalReleaseRegistration": "F15-F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
   "optionalResearchNotReleaseGate": [
     "Unconditional exact RC4 z16/z32 uniform-key population theorem",
     "Fresh-source variants of the adopted fixed-source 61 and 62 results"

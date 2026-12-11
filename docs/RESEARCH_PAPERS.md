@@ -1,6 +1,6 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-> **Live verdict (2026-12-11; proof evidence through 23e5c397):** 63/66 scoped Lean results accepted; 47, 48, and 66 open; none deferred. The complete 1-66 release is OPEN, with no accepted final receipt: 17 identified units in 11 open gates. F07-B/C and F21-A/B are challenge-result gates; F22/F23/F27 are substantive end-to-end checks; F24-F26/F28 are inventory, premise, build, and final reconciliation. 56 is conditional on unproved `H_RC4`. [Live snapshot](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-11; checked proof cutoff 23e5c397):** 63/66 scoped Lean challenge results are accepted on stated domains and source laws; 47, 48, and 66 have no accepted full result; none is deferred. The complete 1-66 release is OPEN: 17 identified exit tests in 11 gates. F07-B/C and F21-A/B cover the three result claims; F22/F23/F27 still require substantive paper, curve/source, and host review; F24-F26/F28 freeze, audit, build, and reconcile. 56 is conditional on unproved `H_RC4`; its empirical sample does not prove the true population law. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** F22 must finish primary-edition, errata, and final theorem-scope attribution for the 43-paper/256-clause map; F23 must finish the Schoof/SEA scope and cost join. Earlier dated progress and queue statements below are historical evidence, not current gate dispositions.
 
 **Reconciled live index, 2026-12-11:** [Exact 11-gate closure table](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F22 still needs Naito English/ICISC and P18 raw-edition checks, Wang/Naito `P20-T1`–`P20-T4` dispositions, challenge-text matches and final theorem-domain reconciliation. F23 still needs the supported Schoof/SEA A6e.2 scope/complexity/source join. The 43-paper/256-clause inventory and scoped Challenge 59 result do not close these gates. Challenge 56 remains conditional on unproved `H_RC4`; a passing empirical sample does not prove that population law. The older dated counts below are historical.
@@ -287,7 +287,7 @@ rounds / 31 pending units**, with 95 ordered execution actions, exact input
 anchors, mathematical statements, dependencies, outputs, rejection checks,
 commit boundaries and allowances. The machine-checked
 [contracts](benchmarks/pure-math-execution-contracts.json) and
-[status register](benchmarks/pure-math-work-unit-status.json) are authoritative.
+[status register](benchmarks/pure-math-work-unit-status.json) were authoritative for that historical checkpoint; neither is the live remaining-work count.
 
 **Next: R10.4b.4/W4.b, version/table/example/errata matrix.** W1 and the general
 [corrected 124-condition paper collision](MD4_PAPER124_WORK.md) pass; W2 is
