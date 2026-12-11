@@ -111,7 +111,8 @@ def main() -> None:
                         "LIVE_CLOSURE_LEDGER.json" in opening,
                         f"Topic ledger lacks both live pointers near top: {name}")
                 for token in (data["asOf"], data["proofEvidenceCutoffCommit"][:8],
-                              "63/66", "47", "48", "66", "17", "11", "H_RC4",
+                              f"{data['acceptedCount']}/66", "47", "48", "66",
+                              str(data["exactRemainingWorkUnitCount"]), "11", "H_RC4",
                               "F22/F23/F27", "OPEN"):
                     require(token in opening,
                             f"Topic ledger opening lacks {token}: {name}")
@@ -122,7 +123,8 @@ def main() -> None:
     require("## Snapshot: what remains" in status,
             "Canonical status has no short live snapshot")
     front = status.split("## Evidence and gate detail", 1)[0]
-    for token in ("63", "47", "48", "66", "17", "11", "H_RC4",
+    for token in ("63", "47", "48", "66",
+                  str(data["exactRemainingWorkUnitCount"]), "11", "H_RC4",
                   data["proofEvidenceCutoffCommit"],
                   "unassessed"):
         require(token in front, f"Canonical status front lacks {token}")
