@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "asOf": "2026-12-11",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "One indexed stage with separately regenerated raw-source keys and global-prior frames, under a common supplied completed-history array",
+  "theoremNames": [
+    "Cryptopals.Fault66IndexedCompletedStageFiber.completed_stage_eq_of_prior_raw_and_revealed_outputs"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 4096,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66IndexedCompletedStageFiber.lean": "0da7a40e0d8132c1872084ded779198c8f7754269460057e7108c4dd126714f9",
+    "lean/AuditFault66IndexedCompletedStageFiber.lean": "22031819c1289afc68e31ec75ff54eb99bbf5e182f3c4f45b7ff519c8213df62",
+    "lean/lakefile.toml": "bfc8ed3e0f01bbefb1487df4d36ea2a249a56a6df73de00d4d22d6976d741487"
+  },
+  "proved": [
+    "For a fixed stage and common supplied completed-history array, equal raw views before the first run's consumed cutoff and equal output values on its key-dependent prior query set force equality of both completed stage paths",
+    "Each side uses its own sampled keys and its own regenerated global-prior frame family; unread candidate outputs and later raw tables are unrestricted"
+  ],
+  "notProvedByThisReceipt": [
+    "That the common supplied histories equal both actual completed-history arrays simultaneously across all 123 stages",
+    "Factorization of the entire reached-history event through earlier raw tables and revealed shared outputs",
+    "The source-specific fresh-output lower-mass law, exact counted-good-child set inclusion and actual Python/C# 125-bit host correspondence"
+  ],
+  "completeF21A1": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

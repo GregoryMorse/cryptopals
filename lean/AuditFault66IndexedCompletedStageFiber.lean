@@ -1,0 +1,3 @@
+import Fault66IndexedCompletedStageFiber
+
+#print axioms Cryptopals.Fault66IndexedCompletedStageFiber.completed_stage_eq_of_prior_raw_and_revealed_outputs
