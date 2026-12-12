@@ -457,6 +457,7 @@ def forecast(*, plan=None):
         "48-lower-bound": ["AuditPaddingBlindingUnitGap48", "AuditThreeUnitGap"],
         "47-48-common": ["AuditCommonFailure"],
         "66-numeric-domain": ["AuditFault66ScalarDomain"],
+        "59-edge-orders": ["AuditCurveEdgeOrders"],
         "59-paired-and-capacity": [
             "AuditCurveCounterPairedOriginalComplexity",
             "AuditCurveEntryPairedComplexityFamily",

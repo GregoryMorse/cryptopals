@@ -1,0 +1,126 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F23. Point periods, Hasse isolation and direct point counting for all eight native edge curves.",
+  "toolchain": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "freshModules": [
+    "CurveOrderIsolation",
+    "CurveEdgeOrders",
+    "AuditCurveEdgeOrders"
+  ],
+  "sourceSha256LF": {
+    "lean/CurveOrderIsolation.lean": "d98151e76d65f131be3c04a90ab03945ed49aa00f935eee2b3756cfa569e182e",
+    "lean/CurveEdgeOrders.lean": "e8e72d11b5b361c840e2400df520befda7355e335df8d36cc280b895f025f4ac",
+    "lean/AuditCurveEdgeOrders.lean": "36be0b05af25b16c1a2882244e3cd1bdfe0e155463ff3d94bc2b4ff353c2db76"
+  },
+  "leanMemoryOptionMiB": 2048,
+  "compilations": {
+    "CurveOrderIsolation": {
+      "exitCode": 0,
+      "seconds": 7.875,
+      "peakWorkingSetBytes": 838475776
+    },
+    "CurveEdgeOrders": {
+      "exitCode": 0,
+      "seconds": 7.414,
+      "peakWorkingSetBytes": 853413888
+    },
+    "AuditCurveEdgeOrders": {
+      "exitCode": 0,
+      "seconds": 7.479,
+      "peakWorkingSetBytes": 809562112
+    }
+  },
+  "theorems": [
+    "Cryptopals.CurveOrderIsolation.separated",
+    "Cryptopals.CurveOrderIsolation.isolated",
+    "Cryptopals.CurveOrderIsolation.of_period",
+    "Cryptopals.CurveEdgeOrders.mersenne31_prime",
+    "Cryptopals.CurveEdgeOrders.certify",
+    "Cryptopals.CurveEdgeOrders.order_5",
+    "Cryptopals.CurveEdgeOrders.order_7",
+    "Cryptopals.CurveEdgeOrders.order_11",
+    "Cryptopals.CurveEdgeOrders.order_101",
+    "Cryptopals.CurveEdgeOrders.order_1009_1",
+    "Cryptopals.CurveEdgeOrders.order_1009_2",
+    "Cryptopals.CurveEdgeOrders.order_8089",
+    "Cryptopals.CurveEdgeOrders.order_mersenne31"
+  ],
+  "theoremCount": 13,
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CurveOrderIsolation.separated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderIsolation.isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveOrderIsolation.of_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.mersenne31_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.certify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_101": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_1009_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_1009_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_8089": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.CurveEdgeOrders.order_mersenne31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exactNameAxiomAuditPassed": true,
+  "passed": true,
+  "limits": [
+    "Prebuilt prerequisites include the existing Hasse theorem. These modules were rebuilt in isolation.",
+    "The conclusions concern mathematical cardinality. The independent Python and C# comparisons are separate tests."
+  ]
+}
