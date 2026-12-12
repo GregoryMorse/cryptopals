@@ -1,0 +1,28 @@
+import FirstAcceptedStoppedSwap
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FirstAcceptedStoppedSwap.stopped_cost_prefix_stable
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.stopped_cost_prefix_stable
+
+#check Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_cost_stable
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_cost_stable
+
+#check Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_first_good_stable
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_first_good_stable
+
+#check Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_involutive
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_involutive
+
+#check Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_preserves_full_lengths
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_preserves_full_lengths
+
+#check Cryptopals.FirstAcceptedStoppedSwap.swap_full_involutive
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.swap_full_involutive
+
+#check Cryptopals.FirstAcceptedStoppedSwap.swapEquiv
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.swapEquiv
+
+#check Cryptopals.FirstAcceptedStoppedSwap.uniform_full_pair_swap
+#print axioms Cryptopals.FirstAcceptedStoppedSwap.uniform_full_pair_swap

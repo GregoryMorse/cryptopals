@@ -73,8 +73,10 @@ fixture run would not establish its `2^-128` guarantee.
    observable run unchanged: outputs, remaining words, charged words, stop
    reason and visited points. The remaining source-law theorem must show that
    independent uniform raw words plus independent filler induce independent
-   uniform indexed tables at the adaptive visited slots; it cannot take the
-   overlapping lookahead tables as independent.
+   uniform indexed tables at the adaptive visited slots. The [stopped-word swap](benchmarks/fault66-stopped-word-swap-proofs.json)
+   is an involution for one full request and preserves the uniform pair law;
+   composition across the whole adaptive schedule remains to be proved. The
+   overlapping lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

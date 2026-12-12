@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Generic finite one-request stopped-word suffix swap and uniform pair-law preservation for Challenge 66 source coupling",
+  "theoremNames": [
+    "Cryptopals.FirstAcceptedStoppedSwap.stopped_cost_prefix_stable",
+    "Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_cost_stable",
+    "Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_first_good_stable",
+    "Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_involutive",
+    "Cryptopals.FirstAcceptedStoppedSwap.stopped_swap_preserves_full_lengths",
+    "Cryptopals.FirstAcceptedStoppedSwap.swap_full_involutive",
+    "Cryptopals.FirstAcceptedStoppedSwap.swapEquiv",
+    "Cryptopals.FirstAcceptedStoppedSwap.uniform_full_pair_swap"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FirstAcceptedStoppedSwap.lean": "ef59ac002f6444910e5c406ef914424058c6a9036f01ea8f906c3002a84b7a98",
+    "lean/AuditFirstAcceptedStoppedSwap.lean": "52469ad49877269564e463024d07d3970252337a09ff9e43ae9c848fdf493036",
+    "lean/lakefile.toml": "ee08fc863853e056c3b3537a64087cd208dfa204bb3cebf85fd63771ce8be64d"
+  },
+  "proved": [
+    "Swapping a capped sampler's unread suffix with another full block preserves the stopping cost and the first accepted raw word or exhaustion result.",
+    "The stopped swap is an involutive equivalence on pairs of full capped blocks and preserves both block lengths.",
+    "For a finite uniform full-pair source, the stopped swap preserves its uniform measure."
+  ],
+  "notProvedByThisReceipt": [
+    "Composition of the one-request swap across the entire adaptive Challenge 66 schedule and its source law.",
+    "Literal Python/C# terminal and counter correspondence or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
