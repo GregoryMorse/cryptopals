@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-12-12T14:55:51.823617+00:00",
+  "recordedAtUtc": "2026-12-12T20:21:27.599767+00:00",
   "passed": true,
   "scope": "Full SEA host executions, not completed mathematical/source formalization",
   "sourceSha256": {
@@ -80,9 +80,9 @@
     "CSharp/Set5/Solution5_38.cs": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee",
     "CSharp/Set5/Solution5_39.cs": "373ec28dacf129f308c6379f8c2096835ee6e6fb6698f4eeca0c4cacb54d7287",
     "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
-    "CSharp/Set6/Bleichenbacher.cs": "972f96094d825fe599b032ce62bbaf41b836ce4e89d511dda18af35bb6d187ea",
+    "CSharp/Set6/Bleichenbacher.cs": "801ee4455badf2e9f56b6e8acfba43d2b2d29ff77826e29fc68192f2e1b55f21",
     "CSharp/Set6/BleichenbacherTrace.cs": "78db4c3dafcba0eaae5c096331d564a129386db031fa3378b16d2c9f12b80372",
-    "CSharp/Set6/Checks.cs": "372aff7c2b3308843b020f97fcb0a19201ac428eb31477b3de2c3480fe969af8",
+    "CSharp/Set6/Checks.cs": "f8b87e6f84de247a708d5cc30d92dc737b9b7864e68cb171ad1fd61fc36b21be",
     "CSharp/Set6/Dsa.cs": "290625d54176e462bef552cdbe6b7f7e73fb62d82c8a74fc8bd685faed408e27",
     "CSharp/Set6/Rsa.cs": "71884eb2bd4564003f8429bb72cdc0deb3777a9b103203bad7679d50f531ed96",
     "CSharp/Set6/Runner.cs": "6426625c53096224282a7d08dd3899c6e4e0dfd902eaaff979e09c6248e04831",
@@ -163,8 +163,8 @@
     "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
     "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64"
   },
-  "preservedChallengeRunnerSha256": "87223463166c84ec06f1c2f8a66a41a8458a323b4e0e554a3f439d1f2252c875",
-  "wallSeconds": 18.3,
+  "preservedChallengeRunnerSha256": "3b2ef02916d69c32c3463bdf75ef6d09b5e65c0ce3b3735db3077e26a90109a5",
+  "wallSeconds": 10.92,
   "cases": [
     {
       "case": {
@@ -624,7 +624,7 @@
         "matching_work": 0,
         "point_attempts": 10
       },
-      "pythonWallSeconds": 0.03
+      "pythonWallSeconds": 0.04
     },
     {
       "case": {
@@ -688,7 +688,7 @@
         "matching_work": 0,
         "point_attempts": 10
       },
-      "pythonWallSeconds": 0.04
+      "pythonWallSeconds": 0.03
     },
     {
       "case": {
@@ -755,7 +755,7 @@
         "matching_work": 9,
         "point_attempts": 10
       },
-      "pythonWallSeconds": 0.05
+      "pythonWallSeconds": 0.07
     },
     {
       "case": {
@@ -885,7 +885,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.47
+      "pythonWallSeconds": 0.45
     },
     {
       "case": {
@@ -948,7 +948,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.43
+      "pythonWallSeconds": 0.46
     },
     {
       "case": {
@@ -1029,7 +1029,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.17
+      "pythonWallSeconds": 0.22
     },
     {
       "case": {
@@ -1110,7 +1110,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.17
+      "pythonWallSeconds": 0.19
     },
     {
       "case": {
@@ -1175,7 +1175,7 @@
         "matching_work": 0,
         "point_attempts": 0
       },
-      "pythonWallSeconds": 0.49
+      "pythonWallSeconds": 0.48
     },
     {
       "case": {

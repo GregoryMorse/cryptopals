@@ -1,0 +1,102 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F23 supported paired original-entry domain, 80 rounds and 256 draws. Exact probability accounting on a fixed prime field.",
+  "toolchain": "Lean 4.35.0-rc3",
+  "freshModules": [
+    "CurvePairedAdmission59",
+    "CurvePairedReliability59",
+    "AuditCurvePairedReliability59"
+  ],
+  "theoremCount": 17,
+  "theorems": [
+    "Cryptopals.CurvePairedAdmission59.matching_iff",
+    "Cryptopals.CurvePairedAdmission59.guards_iff",
+    "Cryptopals.CurvePairedAdmission59.witness_valid",
+    "Cryptopals.CurvePairedAdmission59.necessary",
+    "Cryptopals.CurvePairedAdmission59.success_iff",
+    "Cryptopals.CurvePairedAdmission59.simultaneous_iff",
+    "Cryptopals.CurvePairedAdmission59.small_iff",
+    "Cryptopals.CurvePairedReliability59.monotone",
+    "Cryptopals.CurvePairedReliability59.possible",
+    "Cryptopals.CurvePairedReliability59.all_if_everywhere",
+    "Cryptopals.CurvePairedReliability59.table_bound",
+    "Cryptopals.CurvePairedReliability59.stream_bound",
+    "Cryptopals.CurvePairedReliability59.all_eq_witness",
+    "Cryptopals.CurvePairedReliability59.simultaneous_tables",
+    "Cryptopals.CurvePairedReliability59.simultaneous_stream",
+    "Cryptopals.CurvePairedReliability59.tables_target_iff",
+    "Cryptopals.CurvePairedReliability59.stream_target_iff"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256LF": {
+    "lean/CurvePairedAdmission59.lean": "bff7c0ee36a69a273e2c7987315959cc876a2c7272f85d177848cb17ee0459b7",
+    "lean/CurvePairedReliability59.lean": "1ccd5a7286af1f7441d83aca56932cdf0e008aa996b1145a896fb9f4eccbb567",
+    "lean/AuditCurvePairedReliability59.lean": "50e31ab8196e04be18fcf11ffefc853070d1a5bab0d4578f86a9d323089dc068"
+  },
+  "hostSourceSha256LF": {
+    "CSharp/Shared/Entropy.cs": "a674242487ce1d2c291f96a14843a0e9d827f445c801eb431d1a98f32be134e5",
+    "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64",
+    "CSharp/Set5/Arithmetic.cs": "26f87536b6078261568c14dd24b9fd6e413f455d8f83f1ae240cd31a038f80d2",
+    "CSharp/Set8/Schoof.cs": "32074953a8616219e40c4c9466afff379889ab18a46f37b31e21e7854d03cfce",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
+    "Python/entropy.py": "c8afebc6c2d406467fc525d0afaebca73ea096545becd141790b646ccee48045",
+    "Python/reliability.py": "134ea1de9089aa4289ec14f8e9373f4123bf97c5723f6d5a141ca97742cb36f5",
+    "Python/Set5/arithmetic.py": "2ea69982456881e92ae74ec32b4fa9de3bbe003016985c397bdd0bdb765e8c2b",
+    "Python/Set8/schoof.py": "ad30d6d79c4fcc6a795b00b2b3ab02389e403672abbf4e019151fadd8374fbbb",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
+    "scripts/check_curve_paired_tape.py": "14f9c1457e3f53e52e90836953de6c8f4be3acb299820f02770f98e837244290"
+  },
+  "passed": true,
+  "nativeResult": {
+    "tapes": 17,
+    "pairsPerHost": 34,
+    "decisionsPerHost": 68,
+    "transcriptSha256": "eb08bea0da717ab60551bceb3f343301228a5748572ac0a8ec022f46658ffcc5"
+  },
+  "nativeReplay": "python scripts/check_curve_paired_tape.py",
+  "exactNameAxiomAuditPassed": true,
+  "compilerOptions": [
+    "-M 4096",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "freshCompile": {
+    "CurvePairedAdmission59": {
+      "exitCode": 0,
+      "seconds": 85.04,
+      "peakWorkingSetBytes": 2590720000
+    },
+    "CurvePairedReliability59": {
+      "exitCode": 0,
+      "seconds": 32.01,
+      "peakWorkingSetBytes": 2587037696
+    },
+    "AuditCurvePairedReliability59": {
+      "exitCode": 0,
+      "seconds": 30.56,
+      "peakWorkingSetBytes": 2576187392
+    }
+  },
+  "peakWorkingSetBytes": 2590720000,
+  "memoryNote": "Lean -M 2048 failed with excessive memory consumption in the interpreter. The three fresh modules ran serially at -M 4096. Peak working set is physical memory for the largest individual Windows process. Dependencies were prebuilt.",
+  "replay": "python scripts/check_lean_components.py --memory-mib 4096 docs/benchmarks/curve-paired-admission59-proofs.json",
+  "claim": "At the default settings the joint 2^-128 requirement holds if and only if p >= 5, the discriminant is nonzero modulo p and a supplied budget is nonnegative, within the supported prime-field input type. Both original counts and the combined work bound are part of success.",
+  "argument": [
+    "An exact result implies SEA entry acceptance. This gives necessary discriminant, characteristic and budget conditions. They also imply the corresponding Schoof guard and the sign of the default allowance.",
+    "On this domain success is equivalent to readiness of the two draw tables. Below 2^64 the outcome is deterministic for every input tape.",
+    "For fixed p >= 5 the admissible witness a = 1, b = 0 makes the common event nonvacuous. Every supported admissible input succeeds on a given pair of draw tables exactly when the witness succeeds.",
+    "The joint cap is 2^-248 because 80 <= 2^7 and 248 + 1 + 7 = 256. The single sequential tape theorem uses the actual stopped first-window length. It does not assume the two overlapping windows are independent."
+  ],
+  "nativeScope": "17 controlled tapes, two choices of classical field screen followed by the manual SEA screen in both hosts. Check the decision and cumulative byte offset after each call, including an independently invoked second screen after first-call exhaustion.",
+  "limits": [
+    "The modulus is genuinely prime. No assertion about false positives on arbitrary composites follows.",
+    "One fixed prime field and one shared random source across settings. The uniform pair and uniform sequential tape are different experiments. Separate fresh runs require separate probability accounting.",
+    "Width and representability conditions are carried by Input. Full work includes retained-state charges. The native matching counter is only one part of that accounting.",
+    "Physical OS randomness, language semantics, allocation failures and the final combined release build are outside the claim."
+  ],
+  "completeF23": false
+}
