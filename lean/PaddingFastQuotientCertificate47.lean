@@ -7,6 +7,7 @@ namespace Cryptopals.PaddingFastQuotientCertificate47
 
 open PaddingFastQuotientWindow47
 open PaddingFastQuotientDepth47 PaddingFastQuotientSourceBudget47
+open PaddingFastQuotientSigned47 PaddingSourceSeek
 
 /-- A compact certificate for the first feasible quotient: no integer pair
     occurs before it, and its own window contains one. This can validate a
@@ -212,6 +213,26 @@ theorem hybrid_first_eq_fast
         omega
       exact empty_prefix_tail_eq_first lower upper modulus b first stop
         positiveB domain bounds prefixZero tailPositive
+
+/-- On every admitted source interval with a real byte width, the entire
+    eight-window hybrid returns the exact quotient selected by source `seek`.
+    This is an algorithmic equality, not a bound on the number of oracle calls. -/
+theorem hybrid_eq_source_seek
+    (lower upper modulus b first : Nat)
+    (largeB : 3 ≤ b) (positiveModulus : 0 < modulus)
+    (domain : 2 * b ≤ lower ∧ lower ≤ upper ∧ upper < 3 * b) :
+    (seek ((lower : Int), (upper : Int)) (modulus : Int)
+      (b : Int) (first : Int) (3 * (b : Int)).toNat).answer =
+      some ((hybridFirst lower upper modulus b first
+        (first + 3 * b) : Nat) : Int) := by
+  have positiveB : 0 < b := by omega
+  have positive := three_b_range_has_positive_count lower upper modulus b first
+    positiveB positiveModulus domain
+  have same := hybrid_first_eq_fast lower upper modulus b first
+    (first + 3 * b) positiveB domain (by omega) positive
+  rw [same]
+  exact fast_first_eq_three_b_seek lower upper modulus b first
+    positiveB positiveModulus domain
 
 /-- On the exact byte-power four-candidate family, Euclidean range-count
     bisection uses only a bit-length-sized number of counts per search. This

@@ -21,5 +21,8 @@ import PaddingFastQuotientCertificate47
 #check Cryptopals.PaddingFastQuotientCertificate47.hybrid_first_eq_fast
 #print axioms Cryptopals.PaddingFastQuotientCertificate47.hybrid_first_eq_fast
 
+#check Cryptopals.PaddingFastQuotientCertificate47.hybrid_eq_source_seek
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.hybrid_eq_source_seek
+
 #check Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
 #print axioms Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
