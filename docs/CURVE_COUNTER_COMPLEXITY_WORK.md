@@ -59,4 +59,14 @@ conditional-source statements on matching admitted curves. F23 still requires
 the native edge-domain/counter and physical-source review, plus a deduplicated
 build forecast. No faster SEA expectation is promoted to a worst-case theorem.
 
+**Fresh host edge check, 2026-12-12:** The [Schoof paired receipt](benchmarks/schoof-host-routes.json)
+repeats default and odd-prime counting in Python and C# on five prime-field
+curves, including fields 5 and 7; both hosts return identical orders and
+residue traces. The [SEA paired receipt](benchmarks/sea-host-routes.json)
+repeats 18 cases in each host across both relation layouts, including fields
+5 and 7, a 31-bit field and zero matching budget; order and control metadata
+agree. Both receipts pin the source hashes they executed. These runtime
+checks support the displayed edge routes, but they do not prove source-level
+equivalence to Lean counters or a physical entropy law. F23 remains open.
+
 The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.

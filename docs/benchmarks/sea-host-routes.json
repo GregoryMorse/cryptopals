@@ -1,26 +1,26 @@
 {
-  "recordedAtUtc": "2026-10-23T19:30:10.334595+00:00",
+  "recordedAtUtc": "2026-12-12T14:55:51.823617+00:00",
   "passed": true,
   "scope": "Full SEA host executions, not completed mathematical/source formalization",
   "sourceSha256": {
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
     "scripts/check_sea_count_routes.py": "37cd03859ba7e991ebbca9acdb55d945bfd491c8a4a0c283a20ffc905564f941",
-    "Python/Set8/sea.py": "31a595c02ac3dae26fa89892c8f92751526436357d12c06e47b234159502815e",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
     "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
     "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
     "Python/Set8/sea_regular.py": "5016835bdf0bcc76e2189af8d4dfa0f164fa15692f8a6e77aa3055d475118c45",
     "Python/Set8/sea_elkies.py": "99cd1a30d852da466d3daf6300a11e1fa03b77258f2eac8e4b4857c736eca28f",
     "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
     "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
-    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/schoof.py": "80f81b4bb5ee95c67a1a48cbe5364ccd9c739bd044bec542aaed698c5c2d1861",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
-    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
-    "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
-    "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",
+    "Python/Set8/division_polynomials.py": "b866b7a79ea599a88fa7284c63b8732d71a482fe095a5c117a560ad5c4640682",
+    "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
+    "Python/Set8/number_theory.py": "b6a3e8d60f6ae836b370b371d2de9a0fdf289cfcdee828c95667e5821dda62ef",
     "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
     "Python/Set8/Solution8_59.py": "e486e3c6281f2b0cb0f368c356c980f8e7429483f5b768ab6447795a23de9f2b",
     "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
-    "CSharp/Runner.cs": "286001ea4d131c5ab30c96b2d5bc2eedc7c386074dc7c6bfc7c8ef110f973a6c",
+    "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3",
     "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483",
     "CSharp/Set1/Checks.cs": "609de31de42db947577accc1d56d58c540ff1cabfe2d23c89ef4298670ffa122",
     "CSharp/Set1/Runner.cs": "5cd36d493a75d02f6fc3909d94c5b16f57dfbbb178c0b08ad6b87809a362b5d1",
@@ -80,7 +80,7 @@
     "CSharp/Set5/Solution5_38.cs": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee",
     "CSharp/Set5/Solution5_39.cs": "373ec28dacf129f308c6379f8c2096835ee6e6fb6698f4eeca0c4cacb54d7287",
     "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
-    "CSharp/Set6/Bleichenbacher.cs": "52f51e0b383bcdbea4b9d6bcef15bc8c75a2374dced4e523140d75ae52282f97",
+    "CSharp/Set6/Bleichenbacher.cs": "972f96094d825fe599b032ce62bbaf41b836ce4e89d511dda18af35bb6d187ea",
     "CSharp/Set6/BleichenbacherTrace.cs": "78db4c3dafcba0eaae5c096331d564a129386db031fa3378b16d2c9f12b80372",
     "CSharp/Set6/Checks.cs": "372aff7c2b3308843b020f97fcb0a19201ac428eb31477b3de2c3480fe969af8",
     "CSharp/Set6/Dsa.cs": "290625d54176e462bef552cdbe6b7f7e73fb62d82c8a74fc8bd685faed408e27",
@@ -93,7 +93,7 @@
     "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f",
     "CSharp/Set6/Solution6_46.cs": "ba4654a64d5875ce30d47cdd9e217c9d366eb1ddb17f0a8fade66c342dad18c4",
     "CSharp/Set6/Solution6_47.cs": "6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404",
-    "CSharp/Set6/Solution6_48.cs": "27cd998af1ee251e0e6546498261026922a71b17a1d2827e82e6523aae06a63a",
+    "CSharp/Set6/Solution6_48.cs": "36211696ac29a770be8270439e7ad47fd0f301c073885dd4b3b3d2d3bfb25590",
     "CSharp/Set7/Benchmark56.cs": "37c8156920aa4522b465bc55e6678cbc55450f82088bf90acddf73587f596e9e",
     "CSharp/Set7/CbcMac.cs": "9c920bd454474aa3d5f142174f09c0d520f73169a19c95b0c2caa85123dd94d4",
     "CSharp/Set7/Checks.cs": "6ad742c7daa86f4afef7977666ffdab0a00a6eea154bd0f6da11f17ebfb53479",
@@ -104,7 +104,7 @@
     "CSharp/Set7/MomentCalibration56.cs": "1e496884519f022e50d76fb2dc5e8a76a6f275620b37db722d7b5840abbc8f27",
     "CSharp/Set7/Rc4Qualification56.cs": "94150ba532a935a211651d075efcbdbdd04b5ff97b826b12cae02bb10c89d393",
     "CSharp/Set7/Rc4ScoreMoments.cs": "c33ce0856c4a1b090da6669c735a21f1240104f1cd3373aa87d63f13bddc2370",
-    "CSharp/Set7/ReferenceRun56.cs": "5480e955ec4950e2d554d737a1a6b589bc2ef427ffd82e6b8ffd919a2f94a563",
+    "CSharp/Set7/ReferenceRun56.cs": "5d60d27fd66ba72987d4ef5d70ef1effe73ba1549afa92014abff11fb87d1142",
     "CSharp/Set7/Runner.cs": "8207b0802854e706b00758d94351cf2cf6d7ca5a074312fc4f317d9b4e6c0384",
     "CSharp/Set7/Solution7_49.cs": "983d78d2070958f7b18001ae3edc2d0c5e1b7e12707fc1111fdbc82752c3d25b",
     "CSharp/Set7/Solution7_50.cs": "1edae33ca976e4328f927702fb34a89a111c25ba6286b10cb3fd75bb1c7fa34e",
@@ -113,47 +113,58 @@
     "CSharp/Set7/Solution7_53.cs": "a4d1c74aa8f772a33ec90f99000726807cd45a5b76f6bd4d5da6ed82943c09e9",
     "CSharp/Set7/Solution7_54.cs": "e6c31a85a6ffd24c3ba75ae8a4d904a330cac2338956579253a3a7358a405c55",
     "CSharp/Set7/Solution7_55.cs": "461cf59bf50799b6316f2051e3181b84d5510be384f70c98c5b09448e8088472",
-    "CSharp/Set7/Solution7_56.cs": "b863534cf851f9779170397c1ffac46fed1a4bad5bfef0ac3893a39c447346cb",
+    "CSharp/Set7/Solution7_56.cs": "6c7fd2f49991ca7291739825a17105b0fcec32042d11947894e377d553563477",
     "CSharp/Set7/ToyHash.cs": "0860ea8a2057cdaa4d76fb05f5025f3a0f861f9798184a19b025e7ad638a76eb",
-    "CSharp/Set8/BinaryMatrix.cs": "7bb0f423617ad96ee9df0f4babf8838ee9d0158f5c64727412ee24d7d2b66f14",
-    "CSharp/Set8/Checks.cs": "c039b33b76718e7223d13021f88bbfd4bdca6d191c3d2ddca7443d6823e8b80b",
+    "CSharp/Set8/BinaryMatrix.cs": "312bd9d6b8113b754881752b89979b2429dbd49dff1c1e3005d3fa3977db0b0e",
+    "CSharp/Set8/Checks.cs": "7644c0e23fb61bbbd6f86101ddeaaa07e06f2ce6c973452e568f02ac38ffc52c",
     "CSharp/Set8/EcBoundedLog.cs": "790823d49e5a3c1fccc3ff864b8d88244d31b6884bc0ac31fdcc4b14ca489c9f",
-    "CSharp/Set8/EllipticCurve.cs": "9c8492b68e190c14838289914e9c133b2b857fe0bfa50448fa77bdb00af336f0",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
     "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
-    "CSharp/Set8/Gcm.cs": "233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64",
-    "CSharp/Set8/Gf128.cs": "055a030b890d4193ae463c05a5f731e818229ec8b920d1264ac890bd6f79a1bb",
-    "CSharp/Set8/Lattice.cs": "f42a5c8c47de10946142c0a2c9b961320abaa8d0e29624e6874726252e85c4bf",
-    "CSharp/Set8/NumberTheory.cs": "c50872ac5ebe2a599ad515646c93c37974c0a8368ff9030ffae05c47700eb88a",
-    "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
+    "CSharp/Set8/Gcm.cs": "df5c5dd900f978b4713c0a8ee6d7c51fb0b1d18d8d98f572ef3646fcb7544891",
+    "CSharp/Set8/Gf128.cs": "03c475209ef36c31cdf5bb28e6cf166c1ecfe82d027aae4688f96aeb3dba75ca",
+    "CSharp/Set8/JacobianBatch.cs": "502db7d15ea70d1d88a2ff2cefab02ba1a91a3c7775e2870f7060f574d84878b",
+    "CSharp/Set8/JacobianScalar.cs": "6b530539d5cce3bc1ed5f77edac17f357ebf4e3fbbdc3908c1ccf9fe0afd25a5",
+    "CSharp/Set8/Lattice.cs": "0d84c1d5da2f2ab00df7a8b6bae90f635daa12eaf78ee2c1e5a2c8f0907f3787",
+    "CSharp/Set8/NumberTheory.cs": "6655007d280c5d2ec5aee66e17b73d0d8c70d42111e98a4273234edb2089c105",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
     "CSharp/Set8/P256Booth.cs": "64fea326bcb01d43ae6bd1c47f3c8fb6a0559b8da173442d8fcb3a7413b123ae",
     "CSharp/Set8/P256CarryFault.cs": "ac376940df8a741dc2999a824a698ef425a70bdf2455b307bc3960b70c98de6c",
+    "CSharp/Set8/P256RawScalar.cs": "e6060c48bbc0e66ccff3ca53f21dcf30fb44c80b85aeb6519a0782b533629786",
+    "CSharp/Set8/P256ScalarReduction.cs": "32cfb7b1c881a0f1231c95da4ff79b38456b93fbe269e4a5dde7306f92509009",
+    "CSharp/Set8/P256WindowSelect.cs": "259a6a34c9e41392bf827fe4231508669f9a5b9b75b2e721d37471af8fb2715f",
+    "CSharp/Set8/P256WindowTable.cs": "ba1541e884b2e322b03ac3605fd4c396e93857c85cdd210fd2d79c6c5e3c2383",
     "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
-    "CSharp/Set8/Protocol.cs": "3da8f050c32f82845472d02183d17a7b724a66f7a5a6a0d04e8f3e41a72aabcc",
+    "CSharp/Set8/Protocol.cs": "09d50ff470e53b195927d3bddcf99ee46de95871fdcbf807179929add0d27eb3",
     "CSharp/Set8/Runner.cs": "34b36247bf4d5058817639d4d565833a8750d316ce29d87990df0ae6c4a5b6fd",
-    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/Schoof.cs": "4e922dcb65f8d910730f6cc4978c68d038741a73e05c230ed44c5f5c9e0dc00d",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
     "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
+    "CSharp/Set8/SeaCandidateChecks.cs": "97953c7ffefbc96d7eab874d8c5dcb25ae778921d1f7ff303f749ead2924e2e1",
+    "CSharp/Set8/SeaCandidateSet.cs": "85a4dd811a1d433da5cacf04ddc7e34d227b7c4b460a625deb47e44b28238e24",
     "CSharp/Set8/SeaElkies.cs": "2e5fecbc45d5f45657c3a83ebdc6d2a75add6c5bc6725428a6be8c48c187dffe",
-    "CSharp/Set8/SeaPointCount.cs": "2207b810afa6430ba9fa194af98475dc9fac590bfeed907679923bf182785618",
+    "CSharp/Set8/SeaObservationOrdering.cs": "198bfe5c979ff1e1725bdf04e527def7e8f2dc225273a7975e319daf14707818",
+    "CSharp/Set8/SeaPointBuckets.cs": "770d9773aecf7a6c845c66750f2a767b13be1a3653c3a3c10a036c8658655185",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
     "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "CSharp/Set8/SeaRefinement.cs": "3d35b951f6909464b60562f163dc80b02e6fab8d42b76d151837aca94dbae81c",
     "CSharp/Set8/SeaRegular.cs": "a310e91cd2bd7cae67b5f3b3f5f2d3c1a23215e3e7243ec1aa7bbfe8f720ab72",
     "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
-    "CSharp/Set8/Solution8_57.cs": "7bb2c60f3713052ebd89cd384f3e5bb2d6d21eaa7705250e56d93aca5103a293",
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "CSharp/Set8/Solution8_58.cs": "fd212c43327f9721fbfd7b8b6fe0cb93f58a12da111a26558514cb100168fa0c",
     "CSharp/Set8/Solution8_59.cs": "035c976eef7c6b821245053801e1e16d78e61c87d7a5a444115e84cd9c33afbd",
-    "CSharp/Set8/Solution8_60.cs": "fd28397ff0633d90b36b74fc0e43e815ada7846da03fac3bf6840f5b648ea60a",
-    "CSharp/Set8/Solution8_61.cs": "c5e2f2640ea960ea62f9fe0f057b2ca9f49a93898112f7204a88e83d3c609252",
+    "CSharp/Set8/Solution8_60.cs": "32e3884041ab4ee1f74557015a8f58a5815dc1ffb2f3a30d1ca2e6eb0ba38318",
+    "CSharp/Set8/Solution8_61.cs": "6e26b5f1fd70e05c315b45b78d61fdbb1a4f22a710ea021322eec10bf5009adb",
     "CSharp/Set8/Solution8_62.cs": "7fcc2fede607b9ae8caad85650b8e406b671cf94a524948a3c12b1f2c6a015b4",
-    "CSharp/Set8/Solution8_63.cs": "d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb",
-    "CSharp/Set8/Solution8_64.cs": "70cbae525371376aca81829880a5a92c772398dcd996e9b22db9d6d4fe30a675",
-    "CSharp/Set8/Solution8_65.cs": "451f1f5b6c974552510807bd3aad735ba2fc8336d246627ffccf33a93a51d5cc",
-    "CSharp/Set8/Solution8_66.cs": "a587b547df42335fd5c69e2b0de7f409cfc61357c4192c223b27c3306e61f7b9",
+    "CSharp/Set8/Solution8_63.cs": "75936f0ed9a921ea84bb1065337209993622c06fbc64849a8dbfb5ce87dd9b5c",
+    "CSharp/Set8/Solution8_64.cs": "bdf6cc4b306537ba238e60201f6560a7bfcc58d1fd2be9387ab39f017f848004",
+    "CSharp/Set8/Solution8_65.cs": "c31d1b83461b829e6d4186dfcbfe1a099ebb8b1cecbc3aa4dbe89a4821d0a97e",
+    "CSharp/Set8/Solution8_66.cs": "64961a845305c8f06103d46ef50eea08e533ad1fd7f847ecef0c0ee5164c1bc2",
     "CSharp/Shared/Data.cs": "75da6e7ac36ade37d2f549f58f0106cae415e8aecaa88a1dec2ac83ff8da0fe2",
     "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
     "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64"
   },
-  "preservedChallengeRunnerSha256": "5b8b3619862934d977e9d55c48fe4feeca036dd583f5bddc3db8079e2a48a475",
-  "wallSeconds": 6.81,
+  "preservedChallengeRunnerSha256": "87223463166c84ec06f1c2f8a66a41a8458a323b4e0e554a3f439d1f2252c875",
+  "wallSeconds": 18.3,
   "cases": [
     {
       "case": {
@@ -492,7 +503,7 @@
         "matching_work": 7,
         "point_attempts": 7
       },
-      "pythonWallSeconds": 0.01
+      "pythonWallSeconds": 0.02
     },
     {
       "case": {
@@ -549,7 +560,7 @@
         "matching_work": 7,
         "point_attempts": 7
       },
-      "pythonWallSeconds": 0.01
+      "pythonWallSeconds": 0.02
     },
     {
       "case": {
@@ -611,137 +622,6 @@
         "schoof_refinements": 0,
         "schoof_cross_checks": 0,
         "matching_work": 0,
-        "point_attempts": 10
-      },
-      "pythonWallSeconds": 0.02
-    },
-    {
-      "case": {
-        "p": "1009",
-        "a": "1",
-        "b": "1",
-        "integer": true
-      },
-      "result": {
-        "field": 1009,
-        "a": 1,
-        "b": 1,
-        "order": 1034,
-        "trace": -24,
-        "modulus": 1155,
-        "observations": [
-          {
-            "ell": 3,
-            "method": "schoof",
-            "candidates": [
-              0
-            ],
-            "projective_order": null,
-            "diagnostic": null
-          },
-          {
-            "ell": 5,
-            "method": "elkies",
-            "candidates": [
-              1
-            ],
-            "projective_order": null,
-            "diagnostic": null
-          },
-          {
-            "ell": 7,
-            "method": "atkin",
-            "candidates": [
-              3,
-              4
-            ],
-            "projective_order": 4,
-            "diagnostic": null
-          },
-          {
-            "ell": 11,
-            "method": "elkies",
-            "candidates": [
-              9
-            ],
-            "projective_order": null,
-            "diagnostic": null
-          }
-        ],
-        "ordinary_witness": [
-          5,
-          1
-        ],
-        "schoof_refinements": 0,
-        "schoof_cross_checks": 0,
-        "matching_work": 0,
-        "point_attempts": 10
-      },
-      "pythonWallSeconds": 0.02
-    },
-    {
-      "case": {
-        "p": "1009",
-        "a": "2",
-        "b": "3",
-        "integer": false
-      },
-      "result": {
-        "field": 1009,
-        "a": 2,
-        "b": 3,
-        "order": 1068,
-        "trace": -58,
-        "modulus": 1155,
-        "observations": [
-          {
-            "ell": 3,
-            "method": "elkies",
-            "candidates": [
-              2
-            ],
-            "projective_order": null,
-            "diagnostic": null
-          },
-          {
-            "ell": 5,
-            "method": "atkin",
-            "candidates": [
-              2,
-              3
-            ],
-            "projective_order": 3,
-            "diagnostic": null
-          },
-          {
-            "ell": 7,
-            "method": "elkies",
-            "candidates": [
-              5
-            ],
-            "projective_order": null,
-            "diagnostic": null
-          },
-          {
-            "ell": 11,
-            "method": "atkin",
-            "candidates": [
-              1,
-              3,
-              8,
-              10
-            ],
-            "projective_order": 12,
-            "diagnostic": null
-          }
-        ],
-        "ordinary_witness": [
-          3,
-          2
-        ],
-        "schoof_refinements": 0,
-        "schoof_cross_checks": 0,
-        "matching_work": 9,
         "point_attempts": 10
       },
       "pythonWallSeconds": 0.03
@@ -749,6 +629,137 @@
     {
       "case": {
         "p": "1009",
+        "a": "1",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 1009,
+        "a": 1,
+        "b": 1,
+        "order": 1034,
+        "trace": -24,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              3,
+              4
+            ],
+            "projective_order": 4,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "elkies",
+            "candidates": [
+              9
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.04
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "2",
+        "b": "3",
+        "integer": false
+      },
+      "result": {
+        "field": 1009,
+        "a": 2,
+        "b": 3,
+        "order": 1068,
+        "trace": -58,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "atkin",
+            "candidates": [
+              2,
+              3
+            ],
+            "projective_order": 3,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "atkin",
+            "candidates": [
+              1,
+              3,
+              8,
+              10
+            ],
+            "projective_order": 12,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 9,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.05
+    },
+    {
+      "case": {
+        "p": "1009",
         "a": "2",
         "b": "3",
         "integer": true
@@ -811,7 +822,7 @@
         "matching_work": 9,
         "point_attempts": 10
       },
-      "pythonWallSeconds": 0.04
+      "pythonWallSeconds": 0.07
     },
     {
       "case": {
@@ -874,7 +885,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.23
+      "pythonWallSeconds": 0.47
     },
     {
       "case": {
@@ -937,7 +948,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.25
+      "pythonWallSeconds": 0.43
     },
     {
       "case": {
@@ -1018,7 +1029,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.11
+      "pythonWallSeconds": 0.17
     },
     {
       "case": {
@@ -1099,7 +1110,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.13
+      "pythonWallSeconds": 0.17
     },
     {
       "case": {
@@ -1164,7 +1175,7 @@
         "matching_work": 0,
         "point_attempts": 0
       },
-      "pythonWallSeconds": 0.27
+      "pythonWallSeconds": 0.49
     },
     {
       "case": {
@@ -1229,7 +1240,7 @@
         "matching_work": 0,
         "point_attempts": 0
       },
-      "pythonWallSeconds": 0.29
+      "pythonWallSeconds": 0.54
     }
   ]
 }

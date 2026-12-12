@@ -1,27 +1,27 @@
 {
-  "recordedAtUtc": "2026-10-22T23:02:36.970949+00:00",
+  "recordedAtUtc": "2026-12-12T14:56:20.016085+00:00",
   "scope": "Independent runtime executions; expected orders are used only to check returned results. Compiler verification and probability proofs are separate gates.",
   "measurement": "One fresh process per route; peakWorkingSetBytes is the OS process high-water mark including interpreter/runtime overhead. seconds times the counter; processWallSeconds also includes process startup.",
   "published": false,
   "sourceSha256": {
     "scripts/check_schoof_host_routes.py": "6766e51d59abf286b6657d419f8c4b28d4b34d503c9d7bbe9b61ab50df208111",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/schoof.py": "80f81b4bb5ee95c67a1a48cbe5364ccd9c739bd044bec542aaed698c5c2d1861",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
-    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set8/division_polynomials.py": "b866b7a79ea599a88fa7284c63b8732d71a482fe095a5c117a560ad5c4640682",
     "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
-    "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",
-    "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
+    "Python/Set8/number_theory.py": "b6a3e8d60f6ae836b370b371d2de9a0fdf289cfcdee828c95667e5821dda62ef",
+    "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
     "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
     "Python/Set8/Solution8_59.py": "e486e3c6281f2b0cb0f368c356c980f8e7429483f5b768ab6447795a23de9f2b",
-    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/Schoof.cs": "4e922dcb65f8d910730f6cc4978c68d038741a73e05c230ed44c5f5c9e0dc00d",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
-    "CSharp/Set8/NumberTheory.cs": "c50872ac5ebe2a599ad515646c93c37974c0a8368ff9030ffae05c47700eb88a",
-    "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
+    "CSharp/Set8/NumberTheory.cs": "6655007d280c5d2ec5aee66e17b73d0d8c70d42111e98a4273234edb2089c105",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
     "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
-    "CSharp/Runner.cs": "286001ea4d131c5ab30c96b2d5bc2eedc7c386074dc7c6bfc7c8ef110f973a6c"
+    "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3"
   },
-  "testedAssemblySha256": "e4235d7055ecf69668c507609c67224b83b9203055016974cc23b292494ef66a",
+  "testedAssemblySha256": "8a8b28d45da4f8c5ab17ed39f3bac48824456a8607630a30a47dd81373dfb845",
   "passed": true,
   "cases": [
     {
@@ -48,9 +48,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.007636800000909716,
-          "peakWorkingSetBytes": 26443776,
-          "processWallSeconds": 0.189
+          "seconds": 0.010080300009576604,
+          "peakWorkingSetBytes": 25657344,
+          "processWallSeconds": 0.222
         },
         "odd": {
           "order": "6",
@@ -66,9 +66,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.0057895000209100544,
-          "peakWorkingSetBytes": 26255360,
-          "processWallSeconds": 0.17
+          "seconds": 0.010068499977933243,
+          "peakWorkingSetBytes": 25886720,
+          "processWallSeconds": 0.23
         }
       },
       "csharp": {
@@ -90,9 +90,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.0294482,
-          "peakWorkingSetBytes": 31297536,
-          "processWallSeconds": 0.135
+          "seconds": 0.0507281,
+          "peakWorkingSetBytes": 31379456,
+          "processWallSeconds": 0.268
         },
         "odd": {
           "order": "6",
@@ -108,9 +108,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.0283793,
-          "peakWorkingSetBytes": 31215616,
-          "processWallSeconds": 0.135
+          "seconds": 0.0570139,
+          "peakWorkingSetBytes": 31375360,
+          "processWallSeconds": 0.282
         }
       }
     },
@@ -138,9 +138,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.005002600024454296,
-          "peakWorkingSetBytes": 26673152,
-          "processWallSeconds": 0.178
+          "seconds": 0.014918000000761822,
+          "peakWorkingSetBytes": 26013696,
+          "processWallSeconds": 0.264
         },
         "odd": {
           "order": "5",
@@ -156,9 +156,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.004864300019107759,
-          "peakWorkingSetBytes": 26947584,
-          "processWallSeconds": 0.167
+          "seconds": 0.009297799988416955,
+          "peakWorkingSetBytes": 26394624,
+          "processWallSeconds": 0.244
         }
       },
       "csharp": {
@@ -180,9 +180,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.02678,
-          "peakWorkingSetBytes": 30322688,
-          "processWallSeconds": 0.122
+          "seconds": 0.0588417,
+          "peakWorkingSetBytes": 30498816,
+          "processWallSeconds": 0.29
         },
         "odd": {
           "order": "5",
@@ -198,9 +198,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.0261793,
-          "peakWorkingSetBytes": 30474240,
-          "processWallSeconds": 0.133
+          "seconds": 0.0580153,
+          "peakWorkingSetBytes": 30621696,
+          "processWallSeconds": 0.286
         }
       }
     },
@@ -228,9 +228,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.006260499998461455,
-          "peakWorkingSetBytes": 26935296,
-          "processWallSeconds": 0.186
+          "seconds": 0.012739199999487028,
+          "peakWorkingSetBytes": 25964544,
+          "processWallSeconds": 0.238
         },
         "odd": {
           "order": "14",
@@ -250,9 +250,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.022720100008882582,
-          "peakWorkingSetBytes": 27058176,
-          "processWallSeconds": 0.199
+          "seconds": 0.056230699992738664,
+          "peakWorkingSetBytes": 25993216,
+          "processWallSeconds": 0.293
         }
       },
       "csharp": {
@@ -274,9 +274,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.0281182,
-          "peakWorkingSetBytes": 31506432,
-          "processWallSeconds": 0.122
+          "seconds": 0.0654625,
+          "peakWorkingSetBytes": 31649792,
+          "processWallSeconds": 0.31
         },
         "odd": {
           "order": "14",
@@ -296,9 +296,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.0463341,
-          "peakWorkingSetBytes": 35647488,
-          "processWallSeconds": 0.153
+          "seconds": 0.0904435,
+          "peakWorkingSetBytes": 35794944,
+          "processWallSeconds": 0.325
         }
       }
     },
@@ -330,9 +330,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.027405399945564568,
-          "peakWorkingSetBytes": 26951680,
-          "processWallSeconds": 0.203
+          "seconds": 0.05727869999827817,
+          "peakWorkingSetBytes": 25554944,
+          "processWallSeconds": 0.29
         },
         "odd": {
           "order": "96",
@@ -352,9 +352,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.026573200011625886,
-          "peakWorkingSetBytes": 26456064,
-          "processWallSeconds": 0.202
+          "seconds": 0.057081200007814914,
+          "peakWorkingSetBytes": 25903104,
+          "processWallSeconds": 0.273
         }
       },
       "csharp": {
@@ -380,9 +380,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.0476653,
-          "peakWorkingSetBytes": 35004416,
-          "processWallSeconds": 0.146
+          "seconds": 0.0909094,
+          "peakWorkingSetBytes": 35151872,
+          "processWallSeconds": 0.311
         },
         "odd": {
           "order": "96",
@@ -402,9 +402,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.0476262,
-          "peakWorkingSetBytes": 34996224,
-          "processWallSeconds": 0.145
+          "seconds": 0.0775023,
+          "peakWorkingSetBytes": 35098624,
+          "processWallSeconds": 0.283
         }
       }
     },
@@ -436,9 +436,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.04483509995043278,
-          "peakWorkingSetBytes": 26456064,
-          "processWallSeconds": 0.21
+          "seconds": 0.08209779998287559,
+          "peakWorkingSetBytes": 25554944,
+          "processWallSeconds": 0.288
         },
         "odd": {
           "order": "1068",
@@ -462,9 +462,9 @@
               "value": 8
             }
           ],
-          "seconds": 0.24779180000768974,
-          "peakWorkingSetBytes": 26628096,
-          "processWallSeconds": 0.435
+          "seconds": 0.4998810999968555,
+          "peakWorkingSetBytes": 25673728,
+          "processWallSeconds": 0.733
         }
       },
       "csharp": {
@@ -490,9 +490,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.0518781,
-          "peakWorkingSetBytes": 37232640,
-          "processWallSeconds": 0.148
+          "seconds": 0.0886151,
+          "peakWorkingSetBytes": 37265408,
+          "processWallSeconds": 0.29
         },
         "odd": {
           "order": "1068",
@@ -516,12 +516,11 @@
               "value": 8
             }
           ],
-          "seconds": 0.1837589,
-          "peakWorkingSetBytes": 47579136,
-          "processWallSeconds": 0.282
+          "seconds": 0.2796609,
+          "peakWorkingSetBytes": 47706112,
+          "processWallSeconds": 0.506
         }
       }
     }
-  ],
-  "resumedFromUtc": "2026-10-22T23:02:06.680868+00:00"
+  ]
 }
