@@ -79,11 +79,15 @@ fixture run would not establish its `2^-128` guarantee.
    strengthens this to a bijection for any fixed number of requests: an
    independent tape plus a vector of fresh filler blocks maps to a vector of
    full tables plus a residual tape, with exact finite uniform-measure
-   transport despite each data-dependent stopping position. What remains is
-   the deterministic correspondence between the spliced sequence and the
-   causal host run on its actually read prefix, including assignment of its
-   table vector to distinct adaptive slots. The overlapping lookahead tables
-   cannot be taken as independent.
+   transport despite each data-dependent stopping position. The
+   [whole-sequence observation proof](benchmarks/fault66-splice-observed-sequence-proofs.json)
+   now shows that every table's selected raw word or exhaustion outcome
+   matches the sequential sampler, and the original unread raw tape remains
+   a prefix of the residual tape throughout the full request sequence. The
+   remaining join assigns this table vector to the causal controller's
+   distinct adaptive slots and identifies its early-stop result and counters
+   with both literal hosts. The overlapping lookahead tables cannot be taken
+   as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

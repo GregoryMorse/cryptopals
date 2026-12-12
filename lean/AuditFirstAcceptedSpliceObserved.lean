@@ -1,0 +1,15 @@
+import FirstAcceptedSpliceObserved
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FirstAcceptedSpliceObserved.consume_append_of_enough
+#print axioms Cryptopals.FirstAcceptedSpliceObserved.consume_append_of_enough
+#check Cryptopals.FirstAcceptedSpliceObserved.stopped_cost_append_of_enough
+#print axioms Cryptopals.FirstAcceptedSpliceObserved.stopped_cost_append_of_enough
+#check Cryptopals.FirstAcceptedSpliceObserved.splice_observes_raw_prefix
+#print axioms Cryptopals.FirstAcceptedSpliceObserved.splice_observes_raw_prefix
+#check Cryptopals.FirstAcceptedSpliceObserved.consume_all_length
+#print axioms Cryptopals.FirstAcceptedSpliceObserved.consume_all_length
+#check Cryptopals.FirstAcceptedSpliceObserved.splice_sequence_observes_raw
+#print axioms Cryptopals.FirstAcceptedSpliceObserved.splice_sequence_observes_raw

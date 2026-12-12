@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Whole finite sequential raw sampler and stopped-splice table-vector observation correspondence for Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FirstAcceptedSpliceObserved.consume_append_of_enough",
+    "Cryptopals.FirstAcceptedSpliceObserved.stopped_cost_append_of_enough",
+    "Cryptopals.FirstAcceptedSpliceObserved.splice_observes_raw_prefix",
+    "Cryptopals.FirstAcceptedSpliceObserved.consume_all_length",
+    "Cryptopals.FirstAcceptedSpliceObserved.splice_sequence_observes_raw"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FirstAcceptedSpliceObserved.lean": "16339641f80642b8e8a7888d8d9e2077175578801f0d6cda4d9d75a8619497bb",
+    "lean/AuditFirstAcceptedSpliceObserved.lean": "5a7d740ea2d5c5787b5bf807ba2bdaf9971d67d09a86470db1987915c01c301c",
+    "lean/lakefile.toml": "6604df005fcc4c56dfc6f52d732e04577277421dfaf04971a3097fac5047bd4f"
+  },
+  "proved": [
+    "For any original raw prefix long enough for a capped request, appending arbitrary synthetic suffix does not change the first accepted raw word or consumed-word count; the unread original prefix remains at the front of the residual tape.",
+    "For any finite filler sequence with a raw tape of at least cap times the number of requests, the full spliced table-vector first-good outputs equal the complete sequential raw-sampler outcome list, including rejection/exhaustion outcomes.",
+    "After all requests, the original raw unread suffix is still a prefix of the spliced residual tape. This is pathwise for arbitrary fillers and composes through data-dependent stopping points."
+  ],
+  "notProvedByThisReceipt": [
+    "The Challenge 66 causal point controller and early-stop parser equal the abstract entire table-vector outcome traversal at every adaptive visited slot.",
+    "The fixed SHA-256 ideal-function law, OS random-source law, literal Python/C# final-result and counter correspondence, or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
