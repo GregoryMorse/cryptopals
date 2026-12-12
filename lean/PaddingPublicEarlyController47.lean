@@ -292,4 +292,94 @@ theorem small_recovers_without_queries (p q exponent inverseExponent : Nat)
       · simpa [correct] using found
       · rw [runPublic.eq_def, read]
 
+/-- On an honest reachable state, the early public check cannot return none.
+    All other no-result exits have consumed the entire supplied query fuel. -/
+theorem run_public_absent_exhausts (p q exponent inverseExponent : Nat)
+    (b : Int) (oracle : Int → Bool)
+    (hp : p.Prime) (hq : q.Prime) (different : p ≠ q)
+    (exponentPositive : 0 < exponent)
+    (inversePositive : 0 < inverseExponent)
+    (key : exponent * inverseExponent ≡ 1 [MOD (p - 1).lcm (q - 1)])
+    (positiveB : 0 < b) (width : 3 * b ≤ (p * q : Nat))
+    (actual : Fin (p * q))
+    (honest : ∀ multiplier, oracle multiplier = true ↔
+      PrefixAccepted ((actual.val : Int) * multiplier) (p * q : Nat) b) :
+    ∀ (state : State) (fuel : Nat), StateDomain b state →
+      ContainsAny state.intervals (actual.val : Int) →
+      (runPublic oracle (p * q) exponent
+        (powMod actual.val exponent (p * q)) b state fuel).answer = none →
+      (runPublic oracle (p * q) exponent
+        (powMod actual.val exponent (p * q)) b state fuel).calls = fuel := by
+  have positiveModulus : 0 < (p * q : Int) := by
+    exact_mod_cast Nat.mul_pos hp.pos hq.pos
+  intro state fuel domain inside absent
+  induction fuel using Nat.strongRecOn generalizing state with
+  | ind fuel ih =>
+    cases read : readout state.intervals with
+    | some value =>
+        rw [runPublic.eq_def, read] at absent
+        cases absent
+    | none =>
+        by_cases small : intervalTotal state.intervals ≤ 3
+        · have recovered := (small_recovers_without_queries p q exponent
+            inverseExponent b state fuel oracle hp hq different
+            exponentPositive inversePositive key positiveB width domain
+            actual inside honest small).1
+          rw [recovered] at absent
+          cases absent
+        · cases fuel with
+          | zero =>
+              rw [runPublic.eq_def, read]
+              simp [small]
+          | succ budget =>
+              have selected := choose_spec oracle (p * q : Nat) b state (budget + 1)
+              have geometry := choice_geometry oracle (p * q : Nat) b state
+                (budget + 1) positiveB positiveModulus domain
+                (containing_nonempty state.intervals (actual.val : Int) inside)
+              cases observed : (choose oracle (p * q : Nat) b state
+                  (budget + 1)).answer with
+              | none =>
+                  have exhausted := choice_absent_or_geometry oracle
+                    (p * q : Nat) b state (budget + 1) observed
+                  have count : (choose oracle (p * q : Nat) b state
+                      (budget + 1)).calls = budget + 1 := by
+                    rcases exhausted with count | failed
+                    · exact count
+                    · rw [geometry.1] at failed
+                      contradiction
+                  rw [runPublic.eq_def, read]
+                  simp only [small, ↓reduceIte, observed]
+                  exact count
+              | some hit =>
+                  have positive := choice_positive oracle (p * q : Nat) b
+                    state (budget + 1) hit positiveB positiveModulus domain observed
+                  have detail := selected.2.2.2 hit observed
+                  have nextDomain := selected_step_domain (p * q : Nat) b state
+                    (choose oracle (p * q : Nat) b state (budget + 1)) hit
+                    domain positive
+                  have nextInside : ContainsAny
+                      (nextState state (selectedStep (p * q : Nat) b state
+                        (choose oracle (p * q : Nat) b state
+                          (budget + 1)) hit)).intervals (actual.val : Int) := by
+                    change ContainsAny (PaddingOracleHostMerge.refine
+                      state.intervals hit (p * q : Nat) b) (actual.val : Int)
+                    rw [PaddingOracleHostMerge.refine_exact]
+                    exact (candidate_after_iff state.intervals hit
+                      (p * q : Nat) b (actual.val : Int) positive
+                      positiveModulus (by omega) positiveB width).mpr
+                      ⟨inside, (honest hit).mp detail.2.1⟩
+                  rw [runPublic.eq_def, read] at absent ⊢
+                  simp only [small, ↓reduceIte, observed] at absent ⊢
+                  rw [dite_eq_left positive, dite_eq_left detail.2.2] at absent ⊢
+                  have later := ih
+                    (budget + 1 - (choose oracle (p * q : Nat) b state
+                      (budget + 1)).calls) (by omega)
+                    (nextState state (selectedStep (p * q : Nat) b state
+                      (choose oracle (p * q : Nat) b state (budget + 1)) hit))
+                    nextDomain nextInside absent
+                  change (choose oracle (p * q : Nat) b state
+                    (budget + 1)).calls + _ = budget + 1
+                  have within := selected.1
+                  omega
+
 end Cryptopals.PaddingPublicEarlyController47

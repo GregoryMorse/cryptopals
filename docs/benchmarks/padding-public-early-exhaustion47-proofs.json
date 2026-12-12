@@ -1,0 +1,24 @@
+{
+  "scope": "F07 honest early public controller: no-result consumes all query fuel",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": ["-M 2048", "-DwarningAsError=true"],
+  "passed": true,
+  "freshExitCodes": {
+    "PaddingPublicEarlyController47": 0,
+    "AuditPaddingPublicEarlyController47": 0
+  },
+  "theorems": [
+    "Cryptopals.PaddingPublicEarlyController47.run_public_absent_exhausts"
+  ],
+  "theoremCount": 1,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "For every valid retained interval state containing the true canonical plaintext, distinct-prime RSA key with inverse exponent, and honest prefix callback, the actual recursive early public controller can return no plaintext only after consuming its entire supplied oracle-query fuel. The at-most-three public-candidate branch cannot silently return none; empty search, geometry and invalid-hit branches are excluded by the source controller's reachable-state lemmas.",
+  "limits": [
+    "This theorem does not show a practical fuel value suffices from every admitted input or bound the probability of budget exhaustion. F07-B1/B2 remain open.",
+    "It does not prove host-language control-flow equivalence, bit-work or retained-state bounds, or a physical oracle distribution. F07-C1/C2 remain open."
+  ],
+  "sourceSha256": {
+    "lean/PaddingPublicEarlyController47.lean": "05576a50c2bd04d252115940827bd6ba618600fc45c0cb99a051c00c32195bcf",
+    "lean/AuditPaddingPublicEarlyController47.lean": "d09adeacfe0f817ec6c90788cb3627c94dc57a2fb2b7b0201fa1d1e973a47941"
+  }
+}
