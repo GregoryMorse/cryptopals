@@ -90,6 +90,16 @@ def check_build_accounting(data: dict, front: str) -> None:
         + scanner["requiringGeneratedQueries"],
         "Theorem inventory counts differ",
     )
+    require(
+        scanner["queryNamesRoundTripped"]
+        == public + scanner["staticQueriesOutsideScannedDeclarations"]
+        and public - scanner["requiringGeneratedQueries"]
+        <= scanner["staticReferencesVisibleByImport"]
+        <= public
+        - scanner["requiringGeneratedQueries"]
+        + scanner["repeatedStaticQueries"],
+        "Axiom query schedule does not reconcile",
+    )
     coverage = (ROOT / "docs/PROOF_COVERAGE.md").read_text(encoding="utf-8")
     for count in (total, public):
         require(

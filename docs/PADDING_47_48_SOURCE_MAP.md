@@ -58,6 +58,41 @@ The current deterministic first stages rule out a general `2^-128` result
 under the following laws. These are counts of finite sets. Neither proof
 treats replies to successive queries as independent trials.
 
+### A common event across all choices
+
+The [finite-choice lemma](../lean/FiniteCommonFailure.lean) gives an exact
+minimum over arbitrary selectors. Each selector fails at least on the
+intersection of all failure sets. For nonempty choices, one selector
+attains that intersection by choosing a successful option whenever one
+exists. This last assertion is about sets and makes no complexity claim.
+
+The [47 proof](../lean/CommonFailure47.lean) improves the earlier count
+below. Fix the middle string. For each of the two prime divisors, at most
+one low digit can admit any payload for which the block is a multiple of
+that divisor. Two different low digits would produce two strictly ordered
+multiples closer than the divisor, even with different payloads. At least
+253 low digits therefore work for **all** payloads simultaneously. Summing
+over the middle strings gives
+
+```text
+253 * 255^16 / 255^28 = 253 / 255^12 > 2^-88.
+```
+
+This one set forces a missing result at every remaining budget through
+`2^31` for the certified key. The [48 proof](../lean/CommonFailure48.lean)
+shows that the intersection through a cap is exactly exhaustion at the cap.
+Its fraction bound holds on any uniform population between the units and
+all canonical residues, under the displayed width hypotheses.
+
+In both theorems a finite source can include arbitrary additional choices
+or randomness. Its projection onto the original input must be uniform.
+All attempts on that same sample still fail on the common set, even if the
+schedule depends on the sample. This statement concerns the specified
+family of attempts. Independent replacement samples or a separate terminal
+result require their own probability accounting.
+
+[Combined theorem and axiom receipt](benchmarks/common-failure47-48-proofs.json). The [fresh dependency replay](benchmarks/common-failure47-48-fresh-closure.json) checked all 244 root declarations in the selected import and Lake prerequisite closure. Only external package objects were reused. [Reproduction commands](PROOF_COVERAGE.md#tracked-lean-inventory).
+
 ### 47 under independent uniform nonzero padding
 
 The [Lean proof](../lean/PaddingRotationBudget47.lean) uses one
@@ -105,10 +140,11 @@ theorem with Lean's transitive axiom report.
 
 ```text
 python scripts/check_lean_components.py docs/benchmarks/padding-initial-rotation47-proofs.json docs/benchmarks/padding-consecutive-budget48-proofs.json docs/benchmarks/fault66-scalar-domain-proofs.json
+python scripts/check_lean_components.py docs/benchmarks/common-failure47-48-proofs.json
 ```
 
-The three receipts cover 32 distinct public theorems. The two counts share
-one theorem. F26 still requires a clean combined build.
+The three receipts in the first command cover 32 distinct public theorems. The two counts share
+one theorem. The second command checks 45 names including those two earlier groups. F26 still requires a clean combined build.
 
 ## Reviewed source SHA-256 (worktree bytes)
 

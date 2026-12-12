@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-12",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
-  "proofEvidenceCutoffCommit": "4c2e1510a1e2602f15f6693ea720174d638b4602",
-  "proofEvidenceCutoffMeaning": "The committed proof sources through this revision include the errata domain checks, both F07 budget obstructions, the numeric Challenge 66 result and the paired curve law. Affected-group audits reuse dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
+  "proofEvidenceCutoffCommit": "cbd1ab20986fc6e0f147d0112e05a75a67143d02",
+  "proofEvidenceCutoffMeaning": "The committed proof sources include the simultaneous 47/48 obstructions, the numeric 66 result, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -146,7 +146,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "The early controller discharges the two-value plateau. For one admissible key and any fixed one-byte payload, independent uniform nonzero padding gives missing probability >2^-96 for every remaining budget through 2^31. The fixed fixture still passes.",
+      "checked": "For one certified key more than 2^-88 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. The fixed fixture still passes.",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
         "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128",
@@ -159,7 +159,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "The consecutive first stage alone exhausts on more than 2^-41 of uniform units at 2000000 queries for the stated widths. With B >= 2^111, even an unrestricted counter would require at least 2^108 queries to meet the target on that law. The fixed fixture still passes.",
+      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 2^-41 on uniform units or residues under the stated widths, including retries on one input. At B >= 2^111 the 2^108 necessary budget still applies. The fixed fixture passes.",
       "remaining": [
         "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
         "Prove and pair-check both hosts on that same route; accept 48 separately from 47"
@@ -189,7 +189,7 @@
       "dependsOn": [
         "F07-B1"
       ],
-      "exit": "Prove the entire wrong-or-missing probability <=2^-128, including exhaustion, on the same bounded route under explicitly justified input and source laws. The current deterministic choices fail at the default and every positive signed 32-bit budget on the documented laws. The fixed fixtures and the separate finite-source theorem do not establish this bound."
+      "exit": "Prove the whole wrong-or-missing probability <=2^-128, including exhaustion, for the same bounded route under justified input and source laws. The fixed fixtures and conditional results cannot establish this. Random budget choices and repeated attempts within the proved common-event domains retain the lower bounds."
     },
     {
       "id": "F07-C1",
@@ -246,7 +246,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -294,7 +294,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 111 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 112 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -376,7 +376,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
       "status": "open"
     },
     {
@@ -1302,6 +1302,12 @@
       "challenges": [17, 28, 41, 60],
       "receipt": "docs/benchmarks/errata-domain-proofs.json",
       "claim": "Eight exact mathematical qualifications cover a valid non-singleton suffix, strict padded-word growth, the unit criterion and a prime-factor example, and the same-period and cross-period reflection laws. Five supplementary existing declarations were checked. Public-edition attribution remains open."
+    },
+    {
+      "id": "F07-B2-common-failure",
+      "challenges": [47, 48],
+      "receipt": "docs/benchmarks/common-failure47-48-proofs.json",
+      "claim": "The intersection of failure events is the minimum under unrestricted input-dependent selection. For 47 its mass exceeds 2^-88 simultaneously over all one-byte payloads and remaining budgets through 2^31 on the certified key. For 48 the common set equals the maximum-budget event. Both bounds lift to arbitrary repeated schedules with the stated uniform marginal on one unchanged sample. No positive end-to-end guarantee follows."
     }
   ],
   "openAcceptanceGates": [
@@ -1336,7 +1342,7 @@
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",

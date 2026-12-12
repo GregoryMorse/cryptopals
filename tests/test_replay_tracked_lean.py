@@ -1,0 +1,130 @@
+"""Test source-only selection and exact axiom checks without an existing Lake build."""
+
+import json
+import sys
+from hashlib import sha256
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+import replay_tracked_lean as replay  # noqa: E402
+
+
+def small_plan(order=("A", "B", "C")):
+    graphs = {"A": [], "B": ["A"], "C": []}
+    plan = {
+        "toolchain": "test",
+        "sourcePins": {},
+        "queries": {},
+        "serialOrder": list(order),
+        "allPrerequisites": graphs,
+        "projectImports": {"A": [], "B": [], "C": []},
+    }
+    digest = replay.fingerprint
+    expected = {
+        "toolchain": "test",
+        "graph": {
+            "graphSha256": digest(graphs),
+            "projectImportsSha256": digest(plan["projectImports"]),
+            "serialOrderSha256": digest(list(order)),
+        },
+        "sourceAndGitPinsSha256": digest({}),
+        "scanner": {"queryScheduleSha256": digest({})},
+        "focusedRoots": {"pair": ["B"]},
+        "focusedClosures": {"pair": {"moduleSetSha256": digest(["A", "B"])}},
+        "allTracked": {"moduleSetSha256": digest(["A", "B", "C"])},
+    }
+    return plan, expected
+
+
+def test_replay_includes_lake_prerequisites_and_separate_roots():
+    plan, forecast = small_plan()
+    assert replay.checked_scope(plan, forecast, "pair") == ["A", "B"]
+    assert replay.checked_scope(plan, forecast, "all") == ["A", "B", "C"]
+
+
+@pytest.mark.parametrize(
+    "section", ["queries", "sourcePins", "allPrerequisites", "projectImports"]
+)
+def test_modified_schedule_is_rejected(section):
+    plan, forecast = small_plan()
+    plan[section]["A"] = ["changed"]
+    with pytest.raises(ValueError, match="Stale build or query plan"):
+        replay.checked_scope(plan, forecast, "pair")
+
+
+def test_wrong_build_order_fails_even_when_pinned():
+    plan, forecast = small_plan(("B", "A", "C"))
+    with pytest.raises(ValueError, match="Bad prerequisite order"):
+        replay.checked_scope(plan, forecast, "pair")
+
+
+def test_exact_names_and_standard_axioms():
+    raw = "'N.x'' depends on axioms: [propext,\n Quot.sound]\n"
+    assert replay.exact_queries(raw, ["N.x'"]) == {"N.x'": ["Quot.sound", "propext"]}
+    with pytest.raises(ValueError, match="Unapproved"):
+        replay.exact_queries(raw.replace("propext", "other"), ["N.x'"])
+    with pytest.raises(ValueError, match="reordered"):
+        replay.exact_queries(raw, ["N.x"])
+    with pytest.raises(ValueError, match="Inconsistent"):
+        replay.exact_queries(
+            raw + raw.replace("propext", "Classical.choice"), ["N.x'", "N.x'"]
+        )
+
+
+def test_memory_caps_start_at_2048_and_use_configured_exceptions():
+    package = {"weakLeanArgs": ["-M", "4096"]}
+    assert replay.caps({}, package) == [2048, 4096]
+    assert replay.caps({"moreLeanArgs": ["-M", "3072"]}, package) == [2048, 3072, 4096]
+    with pytest.raises(ValueError, match="Unmodeled"):
+        replay.caps({"name": "A", "moreLeanArgs": ["-x"]}, package)
+
+
+def test_lean_path_excludes_previous_project_builds(monkeypatch, tmp_path):
+    project = tmp_path / "lean"
+    ext = project / ".lake/packages/mathlib/.lake/build/lib/lean"
+    ext.mkdir(parents=True)
+    work = tmp_path / "isolated"
+    work.mkdir()
+    monkeypatch.setattr(replay, "LEAN", project)
+    monkeypatch.setenv("LEAN_PATH", str(project / ".lake/build/lib/lean"))
+    path = replay.isolated_env(work)["LEAN_PATH"]
+    assert path.split(replay.os.pathsep) == [str(work.resolve()), str(ext.resolve())]
+
+
+def test_published_common_closure_matches_all_joint_proofs():
+    bench = replay.ROOT / "docs/benchmarks"
+    clean = json.loads((bench / "common-failure47-48-fresh-closure.json").read_bytes())
+    proof = json.loads((bench / "common-failure47-48-proofs.json").read_bytes())
+    tracked = json.loads(replay.forecast.TARGET.read_bytes())
+    expected = tracked["focusedClosures"]["47-48-common"]
+    assert clean["passed"] and clean["freshProjectSources"]
+    assert not clean["allTrackedProjectModules"]
+    assert clean["toolchain"] == tracked["toolchain"]
+    assert (
+        replay.fingerprint(sorted(clean["serialOrder"])) == expected["moduleSetSha256"]
+    )
+    assert (
+        len(set(clean["serialOrder"]))
+        == clean["summary"]["modules"]
+        == expected["modules"]
+    )
+    assert set(clean["sourcePins"]) == {
+        replay.forecast.module_file(m) for m in clean["serialOrder"]
+    } | set(replay.forecast.CONFIG_FILES)
+    for path, pins in clean["sourcePins"].items():
+        raw = replay.forecast.normalize_lf((replay.ROOT / path).read_bytes())
+        assert sha256(raw).hexdigest() == pins["sha256Lf"]
+    assert clean["summary"]["distinctNames"] == len(clean["axioms"]) == 244
+    assert (
+        len(clean["compilations"])
+        == expected["modules"] + clean["inventory"]["generatedBatches"]
+    )
+    assert set(clean["serialOrder"]) <= clean["compilations"].keys()
+    assert all(rows[-1]["exitCode"] == 0 for rows in clean["compilations"].values())
+    assert all(set(deps) <= replay.ALLOWED_AXIOMS for deps in clean["axioms"].values())
+    assert {name: clean["axioms"][name] for name in proof["theorems"]} == proof[
+        "axiomDependencies"
+    ]

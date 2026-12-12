@@ -1,0 +1,1633 @@
+{
+  "passed": true,
+  "scope": "47-48-common",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "summary": {
+    "modules": 33,
+    "queries": 244,
+    "distinctNames": 244,
+    "serialSeconds": 154.064,
+    "warnings": 0,
+    "memoryRetries": 0,
+    "peakWorkingSetBytes": 1459707904
+  },
+  "freshProjectSources": true,
+  "allTrackedProjectModules": false,
+  "sourcePins": {
+    "lean/AuditCommonFailure.lean": {
+      "gitBlob": "48a88f04bf8976e855564665388a536d4f16c06f",
+      "sha256Lf": "be6e60d2af944dba042e4596f35aae32a95c312b2e3dd43d1debb7dea78cd764"
+    },
+    "lean/CommonFailure47.lean": {
+      "gitBlob": "6e06a2288ee70426400086f706ea86f468968753",
+      "sha256Lf": "4f023f3d7c300fd1957782c1e186b6fbd8978a24450fbd80ed206c44a1ea2118"
+    },
+    "lean/CommonFailure48.lean": {
+      "gitBlob": "f633e24b17ddfec018d639e67151474e49862114",
+      "sha256Lf": "1a10f51216cab6e73056e5dca466234683c670bc0f60503331755f34a55304f7"
+    },
+    "lean/FiniteCommonFailure.lean": {
+      "gitBlob": "58d8ffe93ef264f7afdd676914d5b37d2fbc3281",
+      "sha256Lf": "5f64d75a982b3b2e65f0160e3c1640d45565291427f2a537ec29a2aa89258105"
+    },
+    "lean/IntegerRoots.lean": {
+      "gitBlob": "114e74d2eeb4d28680ab956fc6a7e91ccc664f31",
+      "sha256Lf": "8b56239efea28b183439cf42e2716272da54d52c75a903277840faf302065366"
+    },
+    "lean/ModularArithmetic.lean": {
+      "gitBlob": "90d76f35365419ce401480599c3648846680da6a",
+      "sha256Lf": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838"
+    },
+    "lean/PaddingBandProgress.lean": {
+      "gitBlob": "855f069f317f03df6ad075be44c44a66a214cffd",
+      "sha256Lf": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d"
+    },
+    "lean/PaddingBlindingUnitGap48.lean": {
+      "gitBlob": "b21705892aa2f16d87279ff1763b6819c7286f58",
+      "sha256Lf": "90eb6eefc6f50aa04aad650120fa3dd0600e30ae8bd5851bccdb283e278d081d"
+    },
+    "lean/PaddingInitialRotation47.lean": {
+      "gitBlob": "62e7a5e71cf05e93cb0bbbc02547d690a0415e66",
+      "sha256Lf": "0080541f4a348fe7bdf853baa2ff2db626c654ea55988879315273154e6b187c"
+    },
+    "lean/PaddingIntervals.lean": {
+      "gitBlob": "ea4812fa0d9203cfb221bf8fcbbc0382759ede48",
+      "sha256Lf": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de"
+    },
+    "lean/PaddingOracleHistory.lean": {
+      "gitBlob": "0ef4c4ea0a0b0120458f3148ccb1e240f39f9cf4",
+      "sha256Lf": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e"
+    },
+    "lean/PaddingOracleHostMerge.lean": {
+      "gitBlob": "edd40692bf5849d2adc49e82f625c7b8ccc4dece",
+      "sha256Lf": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499"
+    },
+    "lean/PaddingOracleHostRefine.lean": {
+      "gitBlob": "577fb0ddb9ae127cacd939b6ac5253fec52df5ee",
+      "sha256Lf": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b"
+    },
+    "lean/PaddingOracleSearchGap.lean": {
+      "gitBlob": "a8365127985f0b3e7ca297b6bf9004d5ba84c94f",
+      "sha256Lf": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795"
+    },
+    "lean/PaddingOracleSourceTrace.lean": {
+      "gitBlob": "a04fc08b28baebb815e93f1d6a71df8600a92f95",
+      "sha256Lf": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0"
+    },
+    "lean/PaddingPublicCandidateReadout47.lean": {
+      "gitBlob": "5aca57aa6973f773d6c0493650235192b1d4d003",
+      "sha256Lf": "ab1ad9737a50fa165ac7b9e76d108f5b6855df03587b2b452b5c8a5e0ffb4488"
+    },
+    "lean/PaddingPublicEarlyController47.lean": {
+      "gitBlob": "a4cdd2a947f9f702f8efa73f664b514f12b86480",
+      "sha256Lf": "05576a50c2bd04d252115940827bd6ba618600fc45c0cb99a051c00c32195bcf"
+    },
+    "lean/PaddingPublicIntervalReadout47.lean": {
+      "gitBlob": "21f7c92aaeb5733ac2dfa98ac3fc8d66aba1aeaf",
+      "sha256Lf": "af65c563f47ad13851cbfd186d4c1a01bd6d1606ce08081772170f7d050883df"
+    },
+    "lean/PaddingPublicTerminalController47.lean": {
+      "gitBlob": "e6044e32856dd242bcba7e0c588ab14756ac8caf",
+      "sha256Lf": "700e0b4d420dca07ef4fd8eab8f1b7d44e12ad16caca7a0f02e9254e485ea653"
+    },
+    "lean/PaddingRotationBudget47.lean": {
+      "gitBlob": "829015bc0c8d0efa2dd295e5c26b156d722e87a4",
+      "sha256Lf": "95415ac7c2f4b0af209fd6e055e89186872f85b0622f5e4740a4955939ff1882"
+    },
+    "lean/PaddingRotationPrimes47.lean": {
+      "gitBlob": "60b3de806406a213ba1e56ce50834fd6af313a62",
+      "sha256Lf": "0f3b6412b3b0a4bb5a00399fe868bb23e72c2ec9cf040d7ccff243ab2915e641"
+    },
+    "lean/PaddingSourceController.lean": {
+      "gitBlob": "cefd23943b6a1f8dac0832b6a8e4b4e50b6cf476",
+      "sha256Lf": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75"
+    },
+    "lean/PaddingSourceScan.lean": {
+      "gitBlob": "0d26c5e17a8d8d6ee72786665df7ee72c0110939",
+      "sha256Lf": "65e9969c7f403dc852e2ebb9b00bc7cdcbb6b078f3caac6d72894d9ff219fe0f"
+    },
+    "lean/PaddingSourceSeek.lean": {
+      "gitBlob": "bc4e965422fcc86d945725fe88a0909e9a075e09",
+      "sha256Lf": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c"
+    },
+    "lean/PaddingSourceSingle.lean": {
+      "gitBlob": "190ccaa3f98a51d4d063ead5b51e620ccd51eb07",
+      "sha256Lf": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815"
+    },
+    "lean/PrattField.lean": {
+      "gitBlob": "cecef40332c9e1920461cf1e186dae3b16fe1bac",
+      "sha256Lf": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c"
+    },
+    "lean/Solution5_39.lean": {
+      "gitBlob": "c11af013aecb75aedffb58a766c01bce8e5eb803",
+      "sha256Lf": "cb05a9b6ea8f1e46df1d85bf4fb3c8c512d1e761e30fc6b016ff0d877bad268d"
+    },
+    "lean/Solution5_40.lean": {
+      "gitBlob": "06ae42f1cab9c1cd1006702dfd421dea9d5592a6",
+      "sha256Lf": "22f4f0ce84d2b0f1418fc41ac2c179aee6a397d94580cff71c0cfaba1c843029"
+    },
+    "lean/Solution6_41.lean": {
+      "gitBlob": "e6a3b4603f77eb1d93ebb4529c7f6d98467dddd2",
+      "sha256Lf": "5de45acc172bc60ccdc04b0a2ae30791fe5d1513d708d3a2473ad7e0726a5b34"
+    },
+    "lean/Solution6_47.lean": {
+      "gitBlob": "fcbe6c035453b960693d22f390421a164db621b5",
+      "sha256Lf": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d"
+    },
+    "lean/Solution6_48.lean": {
+      "gitBlob": "8c06b47942d20794793931853c5b2a4d19074826",
+      "sha256Lf": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c"
+    },
+    "lean/ThreeUnitGap.lean": {
+      "gitBlob": "aecb4c08c861f2c7994b0b00bfc0ba2400cb2f85",
+      "sha256Lf": "be1f9e5fc34b1c20e7c9dd47da9a8d4406dbd3aeec505b28fd835397b47ce087"
+    },
+    "lean/TwoPrimePowerRoundtrip.lean": {
+      "gitBlob": "b29cd34fa250dfc5534118766f9d86936d8d4463",
+      "sha256Lf": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70"
+    },
+    "lean/lean-toolchain": {
+      "gitBlob": "f0e00b3338bac0d6f050d9a64e277314a9f7830f",
+      "sha256Lf": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47"
+    },
+    "lean/lake-manifest.json": {
+      "gitBlob": "60b4b10bf18989ec65e133040d8013024f4431f5",
+      "sha256Lf": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+    },
+    "lean/lakefile.toml": {
+      "gitBlob": "30d71d6025c55039be583653d2e92d406772a19b",
+      "sha256Lf": "1553f46ab88f0b3ceb03c47fd730c89a490ab9d5d44b2d95a462839916f9de7b"
+    }
+  },
+  "serialOrder": [
+    "ModularArithmetic",
+    "PaddingIntervals",
+    "PrattField",
+    "ThreeUnitGap",
+    "FiniteCommonFailure",
+    "IntegerRoots",
+    "Solution5_39",
+    "TwoPrimePowerRoundtrip",
+    "Solution6_47",
+    "PaddingRotationPrimes47",
+    "PaddingBlindingUnitGap48",
+    "Solution5_40",
+    "PaddingPublicCandidateReadout47",
+    "PaddingOracleHistory",
+    "CommonFailure48",
+    "Solution6_41",
+    "PaddingOracleHostRefine",
+    "Solution6_48",
+    "PaddingBandProgress",
+    "PaddingOracleSearchGap",
+    "PaddingOracleHostMerge",
+    "PaddingOracleSourceTrace",
+    "PaddingSourceScan",
+    "PaddingSourceSeek",
+    "PaddingSourceSingle",
+    "PaddingSourceController",
+    "PaddingInitialRotation47",
+    "PaddingPublicIntervalReadout47",
+    "PaddingPublicTerminalController47",
+    "PaddingPublicEarlyController47",
+    "PaddingRotationBudget47",
+    "CommonFailure47",
+    "AuditCommonFailure"
+  ],
+  "queryScheduleSha256": "25dec25e55eae3a94e24348567789a3baadd584dae825b34dd12ce8a9986d98e",
+  "inventory": {
+    "queryScheduleSha256": "25dec25e55eae3a94e24348567789a3baadd584dae825b34dd12ce8a9986d98e",
+    "queryNamesRoundTripped": 244,
+    "staticReferencesVisibleByImport": 19,
+    "publicNamesAtProjectRoot": 244,
+    "declarationsSha256": "23c3be694ed95b9b1df367a7870d661afb1984949537857695691920280cf5ab",
+    "distinctStaticQueries": 19,
+    "repeatedStaticQueries": 0,
+    "staticQueriesOutsideScannedDeclarations": 0,
+    "requiringGeneratedQueries": 225,
+    "generatedBatchTargetSize": 128,
+    "generatedBatches": 2,
+    "generatedAuditImports": 29,
+    "staticQueriesSha256": "3c10add4b7d13db06beb1193bdd58bd310e9d093f9faf3bcbd47d0802da763be"
+  },
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": {
+    "Cryptopals.FiniteCommonFailure.mem_common": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.mem_selected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.common_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.attainable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.exact_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.fibre_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.common_fibre_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.preimage_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.repeated_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.at_most_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.regular_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.regular_fails": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.common_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.repeated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.absent_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.exact_common": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.repeated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerRoots.between_bounds": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerRoots.cube_root_bounds": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerRoots.exact_cube": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerRoots.erratum_unreduced_root": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerRoots.adjacent_cubes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.powMod_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.powMod_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.reduced_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.nested_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.power_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.product_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.zero_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.modulus_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.multiple_positive_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ModularArithmetic.one_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.quotient_milestone_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.multiplier_milestone_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.milestone_residue": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.milestone_in_band": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.nonempty_band_within_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.nonempty_band_within_three_b": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.quotient_window_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBandProgress.all_empty_window_impossible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.three_consecutive_have_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.nextUnit_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.scan_consecutive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.scan_resources": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.unique": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.sound": [],
+    "Cryptopals.PaddingBlindingUnitGap48.small_input_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_card_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_fraction_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.failure_fraction_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.default_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.int32_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.necessary_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.width_and_exponent": [],
+    "Cryptopals.PaddingInitialRotation47.misses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.initial_scan_absent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.leading_bytes_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.ceiling_division": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.refinement_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.refinement_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.refinement_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.quotient_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.bounded_multiplier_search": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.euclidean_quotient_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.prefix_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingIntervals.singleton_recovers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHistory.candidate_after_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHistory.initial_represents": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHistory.advance_represents": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHistory.singleton_representation_recovers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.insertInterval_mem": [
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.sortIntervals_mem": [
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.sortIntervals_ordered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.containsAny_cons": [
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.sortIntervals_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.mergeStep_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.mergeSorted_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.refine_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostMerge.refine_represents": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostRefine.intRange_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostRefine.rawRefine_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleHostRefine.rawRefine_keeps_plaintext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSearchGap.gapCheck_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSearchGap.first_hit_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSearchGap.first_hit_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.band_valid_responses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.trace_refines_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.source_execution_transport": [
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.source_execution_transport_nonnegative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.source_execution_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.source_execution_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.trace_preserves_plaintext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.trace_query_accounting": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleSourceTrace.completed_trace_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.public_power_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.matching_candidates_singleton": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.checked_readout_answer": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.checked_readout_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.public_readout_list_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.public_readout_list_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.checked_readout_failure_iff_absent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.checked_readout_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.three_candidate_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicCandidateReadout47.matching_count_le_candidates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.small_stops_without_queries": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.run_public_calls_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.run_public_powers_le_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.run_public_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.small_recovers_without_queries": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicEarlyController47.run_public_absent_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.mem_nat_interval_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.interval_values_length": [
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.mem_interval_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.mem_interval_values_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.canonical_values_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.canonical_values_length_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.interval_candidate_retains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicIntervalReadout47.three_value_interval_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicTerminalController47.source_execution_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicTerminalController47.run_final_domain_and_retained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicTerminalController47.public_terminal_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicTerminalController47.run_terminal_of_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingPublicTerminalController47.run_terminal_failure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.initial_run_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.digits_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.high_bytes_in_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.unit_low_byte": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.entry_then_missing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.missing_card_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.padding_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingRotationPrimes47.primeQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingRotationPrimes47.primeP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.linear_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.choose_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.readout_some": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.readout_none": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.stopped_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.run_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.run_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.run_wrong_or_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_accounting": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_execution": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_wrong_or_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.raw_refine_domain": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.merge_step_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.merge_fold_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.refine_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.ceil_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.ceil_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.initial_quotient_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.single_shape_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.choice_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.choice_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.selected_step_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.initial_state_domain": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.containing_nonempty": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.run_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.linear_absent_exhausts": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.choice_absent_or_geometry": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.run_absent_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceController.entry_absent_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.scan_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.calls_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.found_properties": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.absent_properties": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.nonempty_consumes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.band_responses": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.band_query_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceScan.full_rejection_band": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.windows_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.found_shape": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.chain_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.skipped_empty": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.skipped_responses": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.skipped_query_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.seek_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.bounded_seek_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSeek.chain_append_shape": [],
+    "Cryptopals.PaddingSourceSingle.responses_append": [
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.successful_band_shape": [],
+    "Cryptopals.PaddingSourceSingle.search_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.calls_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.band_responses": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.query_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.found_properties": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.geometry_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingSourceSingle.absent_or_geometry": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.prime_of_lucas_factorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.prime_460116599": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.prime_6441632387": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.prime_362508457": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.prime_244025561787739511197397812601": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.field_lucas_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.published_field_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PrattField.published_field_prime_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.extended_gcd_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.inverse_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.inverse_bounds": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.inverse_vector": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.negative_bezout_coefficient": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.repeat_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.small_period_certificate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.small_rsa_all_residues": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSA.nonunit_examples": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.inverse_nat_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.raw_residue_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.raw_residue_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.raw_residue_third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.crt_residues": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.crt_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.residues_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.reconstruct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.message_cube_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.recover_broadcast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABroadcast.official_reduction_erratum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.blinded_decryption": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.inverse_unblinds": [
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.replay_rejected": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.fresh_ciphertext_decrypted": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RSABlinding.replay_filter_bypassed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SimplePaddingOracle.conforming_initial_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SimplePaddingOracle.oracle_refinement_keeps_plaintext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SimplePaddingOracle.strict_separator_not_implied": [],
+    "Cryptopals.SimplePaddingOracle.exact_single_interval_example": [],
+    "Cryptopals.CompletePaddingOracle.refinement_union_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompletePaddingOracle.merge_adjacent_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompletePaddingOracle.discard_empty_interval": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompletePaddingOracle.singleton_union_recovers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompletePaddingOracle.remove_initial_blinding": [
+      "propext"
+    ],
+    "Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ThreeUnitGap.three_spaced_have_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.exponent_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.congruence_of_prime_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_prime_of_congruence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.fixes_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.roundtrip_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.canonical_inverse_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.TwoPrimePowerRoundtrip.repeated_prime_fails": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilations": {
+    "ModularArithmetic": [
+      {
+        "seconds": 1.348,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 455245824,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingIntervals": [
+      {
+        "seconds": 1.153,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 461541376,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PrattField": [
+      {
+        "seconds": 6.577,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1262190592,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "ThreeUnitGap": [
+      {
+        "seconds": 9.523,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 909795328,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "FiniteCommonFailure": [
+      {
+        "seconds": 6.165,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 965455872,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "IntegerRoots": [
+      {
+        "seconds": 1.475,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 465383424,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "Solution5_39": [
+      {
+        "seconds": 1.255,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 465993728,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "TwoPrimePowerRoundtrip": [
+      {
+        "seconds": 7.647,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1419751424,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "Solution6_47": [
+      {
+        "seconds": 1.211,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 440451072,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingRotationPrimes47": [
+      {
+        "seconds": 7.581,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1262264320,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingBlindingUnitGap48": [
+      {
+        "seconds": 6.742,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 966656000,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "Solution5_40": [
+      {
+        "seconds": 1.28,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 456990720,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingPublicCandidateReadout47": [
+      {
+        "seconds": 8.153,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1439625216,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingOracleHistory": [
+      {
+        "seconds": 1.15,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 450572288,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "CommonFailure48": [
+      {
+        "seconds": 5.635,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 965357568,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "Solution6_41": [
+      {
+        "seconds": 1.101,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 444903424,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingOracleHostRefine": [
+      {
+        "seconds": 1.164,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 454594560,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "Solution6_48": [
+      {
+        "seconds": 1.178,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 447787008,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingBandProgress": [
+      {
+        "seconds": 1.447,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 452038656,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingOracleSearchGap": [
+      {
+        "seconds": 1.274,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 452018176,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingOracleHostMerge": [
+      {
+        "seconds": 1.192,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 462606336,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingOracleSourceTrace": [
+      {
+        "seconds": 1.593,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 475062272,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingSourceScan": [
+      {
+        "seconds": 2.065,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 482136064,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingSourceSeek": [
+      {
+        "seconds": 1.586,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 473841664,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingSourceSingle": [
+      {
+        "seconds": 1.641,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 486813696,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingSourceController": [
+      {
+        "seconds": 1.918,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 514985984,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingInitialRotation47": [
+      {
+        "seconds": 1.388,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 457449472,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingPublicIntervalReadout47": [
+      {
+        "seconds": 8.916,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1446748160,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingPublicTerminalController47": [
+      {
+        "seconds": 11.798,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1435668480,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingPublicEarlyController47": [
+      {
+        "seconds": 8.714,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1459707904,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "PaddingRotationBudget47": [
+      {
+        "seconds": 7.727,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1449246720,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "CommonFailure47": [
+      {
+        "seconds": 8.722,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1422348288,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "AuditCommonFailure": [
+      {
+        "seconds": 8.047,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1412235264,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "GeneratedClosureQuery0000": [
+      {
+        "seconds": 7.762,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1407119360,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "GeneratedClosureQuery0001": [
+      {
+        "seconds": 7.936,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1403260928,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ]
+  },
+  "limits": [
+    "Prebuilt external packages from the local Lean installation.",
+    "Direct Lean compilation with no clean-checkout Lake certification.",
+    "Queries cover selected root declarations and static audits.",
+    "Vendored declarations outside static audits are not enumerated."
+  ]
+}

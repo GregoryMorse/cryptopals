@@ -72,6 +72,76 @@ def check_program_audits():
     return history
 
 
+HISTORICAL_PARSER = "c325277ad6b95a9d952b8d73157bacff4a2b0439"
+PARSER = "scripts/check_proofs.py"
+
+
+def verify_query_replay(pins):
+    path = BENCH / "sea-axiom-query-coverage.json"
+    raw = normalize_lf(path.read_bytes())
+    require(
+        raw == normalize_lf(git("show", "HEAD:" + relative(path))),
+        "Changed query replay receipt",
+    )
+    data = json.loads(raw)
+    require(
+        data["passed"] and data["priorCommit"] == PRE_QUERY_COMMIT,
+        "Unverified SEA queries",
+    )
+    before = normalize_lf(git("show", HISTORICAL_PARSER + ":" + PARSER))
+    require(
+        pins[PARSER] == {sha256(before).hexdigest()},
+        "Original verification script changed",
+    )
+    for source, expected in data["sourceSha256LF"].items():
+        actual = normalize_lf(git("show", "HEAD:" + source))
+        require(
+            sha256(actual).hexdigest() == expected, f"Changed query source {source}"
+        )
+    for module, names in PROGRAM_AUDITS.items():
+        key = "Audit" + module
+        r = data["queries"][key]
+        current = normalize_lf(git("show", f"HEAD:lean/{key}.lean"))
+        require(
+            sha256(current).hexdigest() == r["sourceSha256LF"]
+            and list(r["axioms"]) == [f"Cryptopals.{module}.{n}" for n in names],
+            f"Wrong query list for {module}",
+        )
+    prime = data["queries"]["WitnessPrime"]
+    generated = data["generatedQuerySource"]
+    names = [
+        s.removeprefix("#print axioms ")
+        for s in generated.splitlines()
+        if s.startswith("#print axioms ")
+    ]
+    require(
+        sha256(generated.encode()).hexdigest() == prime["sourceSha256LF"]
+        and names == list(prime["axioms"])
+        and len(names) == 6
+        and names[-1] == names[-2] + "'",
+        "Missing primed declaration",
+    )
+    require(
+        all(
+            row["fresh"]["exitCode"] == 0
+            and all(set(used) <= ALLOWED_AXIOMS for used in row["axioms"].values())
+            for row in data["queries"].values()
+        ),
+        "Bad SEA query evidence",
+    )
+    return {
+        "queryReplaySha256Lf": sha256(raw).hexdigest(),
+        "priorParserCommit": HISTORICAL_PARSER,
+        "previousParserSha256Lf": sha256(before).hexdigest(),
+        "updatedParserSha256Lf": data["sourceSha256LF"][PARSER],
+        "updatedSharedPatternSha256Lf": data["sourceSha256LF"][
+            "scripts/check_proof_coverage.py"
+        ],
+        "newDefinitionQueries": sum(map(len, PROGRAM_AUDITS.values())),
+        "verifiedSourceArrayNames": len(names),
+    }
+
+
 def source_tree():
     rows = git(
         "ls-tree",
@@ -282,9 +352,13 @@ def snapshot():
                     pins[file].add(digest)
 
     program_history = check_program_audits()
+    parser_check = verify_query_replay(pins)
     layouts = json.loads(MIXED.read_bytes()) | json.loads(LAYOUTS.read_bytes())
     require(pins.keys() <= tree.keys(), "Uncommitted curve input")
     for path, lf in git_sources(sorted(pins), tree):
+        if path == PARSER:
+            # Both versions are independently pinned in verify_query_replay.
+            continue
         if path in program_history:
             # check_program_audits verified every added byte against HEAD.
             lf = program_history[path]
@@ -308,6 +382,7 @@ def snapshot():
         ),
         "passed": True,
         "inputsSha256Lf": inputs,
+        "parserCheck": parser_check,
         "programAudits": {
             "priorCommit": PRE_QUERY_COMMIT,
             "priorImportOnlySha256Lf": {

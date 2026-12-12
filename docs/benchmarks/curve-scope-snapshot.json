@@ -16,10 +16,45 @@
     "docs/benchmarks/sea-certified-default-edge-check.json": "da530a3cb4c242e8e370cf62f174b372345f4741d0a892a4f2e8eb86bd53bc76",
     "docs/benchmarks/sea-entry-arithmetic-routes.json": "8e951e1b90f2847e495e81e078d74755f8907ef60690b2719c6799cc56a214d0"
   },
-  "sourceBlobsSha256": "6adeb24c880c07dca5a18bccbbcb2da8648787d5899ea5e88e5ff5aff2b001d1",
+  "parserCheck": {
+    "queryReplaySha256Lf": "3ecd5725cb1b053e8b76cd168fb9b05d04f400afe479829909ccece185470eff",
+    "priorParserCommit": "c325277ad6b95a9d952b8d73157bacff4a2b0439",
+    "previousParserSha256Lf": "f13b1968ded87b53548dde38f9ee7da977edb1fd84c3b19e0fef9364ee113cc4",
+    "updatedParserSha256Lf": "c20314d865243988c1edda24a963b9530def82d906e4bb5bced06adbc98b1215",
+    "updatedSharedPatternSha256Lf": "a4a493e1abf1b063d5d21438b07e792760f3d98bb9648ca423e2b4eaeb695807",
+    "newDefinitionQueries": 6,
+    "verifiedSourceArrayNames": 6
+  },
+  "programAudits": {
+    "priorCommit": "d7c68c97f0afa3bf2eece3233182eebab6c7094d",
+    "priorImportOnlySha256Lf": {
+      "lean/AuditSEAAtkinWholeProgram.lean": "ac7bd4e155746781e2d302fa61a1d02f79450560dabb82274432d6040bb439b4",
+      "lean/AuditSEAElkiesScanProgram.lean": "3c30f7ae0166a77a2614a865573edfd5e46b2cc5f16d4e41a820141bd82ee95a"
+    },
+    "currentGitBlobs": {
+      "lean/AuditSEAAtkinWholeProgram.lean": "089e2efe7d0faf82c6c7ea0e6d026ac58c884973",
+      "lean/AuditSEAElkiesScanProgram.lean": "0af2efa089b4bf1222a494f2bc98fe9c11cb0f7c"
+    },
+    "addedQueries": {
+      "SEAAtkinWholeProgram": [
+        "compute",
+        "budget"
+      ],
+      "SEAElkiesScanProgram": [
+        "execute",
+        "reference",
+        "budget",
+        "post"
+      ]
+    },
+    "historicalPinsWithQueryOnlyChanges": [
+      "lean/AuditSEAElkiesScanProgram.lean"
+    ]
+  },
+  "sourceBlobsSha256": "e3cc7759a4bf89bf92480054d5717bb019ef45bfc40e9b02f86ade6f3516912f",
   "distinctPinnedFiles": 2924,
   "leanFiles": 2748,
-  "configurationSha256Lf": "ca0f166b48be762dda52dac704b3905e380a3ea942a450ed2189abbf3960377c",
+  "configurationSha256Lf": "1553f46ab88f0b3ceb03c47fd730c89a490ab9d5d44b2d95a462839916f9de7b",
   "olderConfigurationsCheckedForCompatibleExtension": {
     "curve-counter-paired-original-complexity-proofs": "42cefc2981691f25bf3b939540a07e044a16af72",
     "curve-entry-paired-complexity-family-proofs": "31de46da3b5904b57254adc2bf1e8fe2b481f930"
@@ -57,7 +92,7 @@
     "untimed": 1977,
     "measuredTargetSeconds": 34663.634,
     "timedWithLeanCapOver2048MiB": 155,
-    "illustrativeSerialHours": 16.517
+    "illustrativeSerialHours": 16.326
   },
   "limits": [
     "The original curves must be valid over genuine prime fields in the represented width domain.",

@@ -36,6 +36,7 @@ from audit_mathematics_source_graph import (
 )
 from check_proof_coverage import (
     DEFAULT_BATCH_SIZE,
+    DEPENDENCIES,
     PRINT,
     THEOREM,
     Declaration,
@@ -59,7 +60,7 @@ def module_file(name):
     return relative(source_path(name))
 
 
-def dependency_graph(exe, paths, config, manifest):
+def dependency_graph(exe, paths, config, manifest, *, imports_only=None):
     packages = (LEAN / manifest["packagesDir"]).resolve(strict=True)
     roots = {
         row["name"]: (packages / row["name"] / (row.get("subDir") or "")).resolve(
@@ -114,7 +115,10 @@ def dependency_graph(exe, paths, config, manifest):
                 f"Missing Lake prerequisite for {name}",
             )
             extra += len(needs - imports)
-            graph[name] = sorted({dep for dep in imports if dep in paths} | needs)
+            project = imports & paths.keys()
+            if imports_only is not None:
+                imports_only[name] = sorted(project)
+            graph[name] = sorted(project | needs)
         print(f"Lean headers {len(graph)}/{len(names)}", flush=True)
     order = list(TopologicalSorter(graph).static_order())
     check(
@@ -153,15 +157,57 @@ def closure(graph, roots):
     return visited
 
 
-def proof_inventory(paths):
-    declarations, static_names = {}, []
+def query_schedule(imports, declarations, static, generated):
+    """Check visibility from actual Lean imports. Lake needs do not open modules."""
+    queried, manual = [], {}
+    for module, names in static.items():
+        check(names, f"Empty static audit {module}")
+        available = closure(imports, [module])
+        for name in names:
+            if name in declarations:
+                check(declarations[name] in available, f"{module} cannot see {name}")
+            else:
+                manual.setdefault(name, []).append(module)
+        queried.extend(names)
+    jobs = []
+    for batch in generated:
+        modules = list(dict.fromkeys(item.module for item in batch))
+        names = [item.qualified_name for item in batch]
+        check(
+            all(
+                declarations[name] == item.module
+                for name, item in zip(names, batch, strict=True)
+            ),
+            "Mismatched generated audit import",
+        )
+        jobs.append({"imports": modules, "names": names})
+        queried.extend(names)
+    generated_names = [name for row in jobs for name in row["names"]]
+    missing = declarations.keys() - {name for row in static.values() for name in row}
+    check(
+        len(generated_names) == len(missing) and set(generated_names) == missing,
+        "Unexpected or missing generated query",
+    )
+    # These are format checks only. They catch identifiers that cannot survive
+    # the output parser before a long build. Lean must still answer the queries.
+    for name in set(queried):
+        sample = f"'{name}' depends on axioms: [propext,\n Quot.sound]"
+        check(
+            DEPENDENCIES.findall(sample) == [(name, "propext,\n Quot.sound")],
+            f"Cannot parse audit result for {name}",
+        )
+    return {"static": static, "generated": jobs, "outsideRootDeclarations": manual}
+
+
+def proof_inventory(paths, imports):
+    declarations, static_files = {}, {}
     for module, path in paths.items():
         code = without_comments((ROOT / path).read_text(encoding="utf-8"))
         reject_unproved_markers(path, code)
         if "." in module:
             continue
         if module.startswith("Audit"):
-            static_names.extend(PRINT.findall(code))
+            static_files[module] = PRINT.findall(code)
         names = THEOREM.findall(code)
         if names:
             namespace = model_namespace(code, path)
@@ -169,6 +215,7 @@ def proof_inventory(paths):
                 qualified = f"{namespace}.{name}"
                 check(qualified not in declarations, f"Duplicate name {qualified}")
                 declarations[qualified] = module
+    static_names = [n for row in static_files.values() for n in row]
     static = set(static_names)
     declared = [Declaration(module, name) for name, module in declarations.items()]
     generated = batches(declared, static, DEFAULT_BATCH_SIZE)
@@ -177,18 +224,30 @@ def proof_inventory(paths):
         sum(map(len, generated)) == len(declarations.keys() - static),
         "Generated audit coverage",
     )
-    return generated_modules, {
-        "publicNamesAtProjectRoot": len(declarations),
-        "declarationsSha256": fingerprint(declarations),
-        "distinctStaticQueries": len(static),
-        "repeatedStaticQueries": len(static_names) - len(static),
-        "staticQueriesOutsideScannedDeclarations": len(static - declarations.keys()),
-        "requiringGeneratedQueries": len(declarations.keys() - static),
-        "generatedBatchTargetSize": DEFAULT_BATCH_SIZE,
-        "generatedBatches": len(generated),
-        "generatedAuditImports": len(generated_modules),
-        "staticQueriesSha256": fingerprint(sorted(static_names)),
-    }
+    schedule = query_schedule(imports, declarations, static_files, generated)
+    return (
+        generated_modules,
+        schedule,
+        {
+            "queryScheduleSha256": fingerprint(schedule),
+            "queryNamesRoundTripped": len(set(declarations) | static),
+            "staticReferencesVisibleByImport": sum(
+                n in declarations for n in static_names
+            ),
+            "publicNamesAtProjectRoot": len(declarations),
+            "declarationsSha256": fingerprint(declarations),
+            "distinctStaticQueries": len(static),
+            "repeatedStaticQueries": len(static_names) - len(static),
+            "staticQueriesOutsideScannedDeclarations": len(
+                static - declarations.keys()
+            ),
+            "requiringGeneratedQueries": len(declarations.keys() - static),
+            "generatedBatchTargetSize": DEFAULT_BATCH_SIZE,
+            "generatedBatches": len(generated),
+            "generatedAuditImports": len(generated_modules),
+            "staticQueriesSha256": fingerprint(sorted(static_names)),
+        },
+    )
 
 
 def sources():
@@ -284,6 +343,8 @@ def timings(pins, object_format, toolchain):
         "sea-cumulative-matching59",
         "curve-paired-admission59",
         "errata-domain",
+        "fault66-scoped-replay",
+        "common-failure47-48",
     ):
         latest_path = BENCH / f"{name}-proofs.json"
         newest = normalize_lf(latest_path.read_bytes())
@@ -359,7 +420,7 @@ def current_pins(paths, files, object_format):
     }
 
 
-def forecast():
+def forecast(*, plan=None):
     head = git("rev-parse", "HEAD").decode().strip()
     object_format = git("rev-parse", "--show-object-format").decode().strip()
     files, paths = sources()
@@ -368,7 +429,11 @@ def forecast():
     exe = toolchain_path(pin, None)
     config = tomllib.loads((LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     manifest = json.loads((LEAN / "lake-manifest.json").read_bytes())
-    graph, order, summary = dependency_graph(exe, paths, config, manifest)
+    imports_only = {}
+    graph, order, summary = dependency_graph(
+        exe, paths, config, manifest, imports_only=imports_only
+    )
+    summary["projectImportsSha256"] = fingerprint(imports_only)
     check(not summary["missingRegistrations"], "Missing Lake libraries")
     default = closure(graph, config["defaultTargets"])
     audit = {m for m in paths if m.startswith("Audit") and "." not in m}
@@ -377,7 +442,7 @@ def forecast():
         paths.keys() - closure(graph, default | audit)
     )
     print("Checking declaration names and historical source pins", flush=True)
-    generated, names = proof_inventory(paths)
+    generated, schedule, names = proof_inventory(paths, imports_only)
     scheduled = closure(graph, default | audit | generated)
     summary["outsideDefaultsAndAllAuditImports"] = sorted(paths.keys() - scheduled)
     selected, provenance = timings(pins, object_format, pin)
@@ -390,6 +455,7 @@ def forecast():
             "AuditThreeUnitGap",
         ],
         "48-lower-bound": ["AuditPaddingBlindingUnitGap48", "AuditThreeUnitGap"],
+        "47-48-common": ["AuditCommonFailure"],
         "66-numeric-domain": ["AuditFault66ScalarDomain"],
         "59-paired-and-capacity": [
             "AuditCurveCounterPairedOriginalComplexity",
@@ -458,14 +524,31 @@ def forecast():
         current_pins(paths, files, object_format) == pins,
         "Inputs changed during inspection",
     )
+    if plan is not None:
+        plan.update(
+            {
+                "toolchain": pin,
+                "serialOrder": order,
+                "sourcePins": pins,
+                "queries": schedule,
+                "projectImports": imports_only,
+                "allPrerequisites": graph,
+            }
+        )
     return result, order
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("record", "verify"))
+    parser.add_argument(
+        "--emit-plan",
+        action="store_true",
+        help="Write the checked serial order, inputs and axiom jobs under outputs/",
+    )
     args = parser.parse_args()
-    result, _ = forecast()
+    plan = {} if args.emit_plan else None
+    result, _ = forecast(plan=plan)
     if args.mode == "record":
         TARGET.write_text(
             json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n"
@@ -475,6 +558,15 @@ def main():
             result == json.loads(TARGET.read_bytes()),
             "Tracked graph or estimate changed",
         )
+    if plan is not None:
+        path = ROOT / "outputs" / "proof-coverage" / "tracked-plan.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            json.dumps(plan, separators=(",", ":")) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+        print(f"Wrote {relative(path)}")
     print(json.dumps(result["allTracked"], indent=2))
 
 

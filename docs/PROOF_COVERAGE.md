@@ -1,25 +1,25 @@
 # Lean proof coverage
 
-> **Live verdict (2026-12-12; checked proof cutoff 4c2e1510):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-12; checked proof cutoff cbd1ab20):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
-The [new scoped replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) verifies 32 distinct public theorems under Lean 4.35.0-rc3. All 26 newly registered roots have registered local imports. This covers the two budget obstructions and the numeric 66 result. F24 still requires an accepted, frozen inventory.
+The [same-input proof group](benchmarks/common-failure47-48-proofs.json) verifies 45 exact names, including 19 new results for finite choice and the simultaneous 47 and 48 bounds. The [earlier replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) also includes the numeric 66 result. Some names overlap.
 
 ## Tracked Lean inventory
 
 The [planning receipt](benchmarks/tracked-lean-build-forecast.json) covers the
-committed source configuration at `4c2e1510`. All 15,255 Lean sources have
-Lake registrations. With the new domain proof and its audit, the project has
-5,649 default targets. The pinned Lean header parser found 29,895 project edges,
+committed source configuration at `cbd1ab20`. All 15,259 Lean sources have
+Lake registrations. The project has
+5,653 default targets. The pinned Lean header parser found 29,901 project edges,
 including 1,945 extra Lake prerequisites. A topological sort includes every
 tracked source once. Uncommitted files are excluded and a changed tracked
 file fails the source comparison, allowing for LF/CRLF checkout conversion.
 
 | Selection | Distinct modules | Matching timing records | Illustrative serial hours |
 | --- | ---: | ---: | ---: |
-| Imports and prerequisites of all default targets | 12,655 | 1,442 | 51.490 |
-| Default targets plus static and generated audit roots | 15,252 | 1,603 | 60.896 |
-| Every tracked module | 15,255 | 1,603 | 60.907 |
+| Imports and prerequisites of all default targets | 12,659 | 1,479 | 50.410 |
+| Default targets plus static and generated audit roots | 15,256 | 1,640 | 59.582 |
+| Every tracked module | 15,259 | 1,640 | 59.592 |
 
 The three remaining files are the separate `Runner.lean` entry point used
 by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
@@ -27,21 +27,30 @@ by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
 The clean all-source build must explicitly include these three if using the
 default and audit roots as its starting set.
 
-The root scanner identifies **56,269 candidate public theorem names**.
-The 3,752 static audit modules contain 38,494 distinct queries and 12,028
-repeated occurrences. Of those distinct queries, 38,301 match the root
-theorems. The remaining 193 include 178 definitions, two abbreviations,
+The root scanner identifies **56,288 candidate public theorem names**.
+The 3,753 static audit modules contain 38,519 distinct queries and 12,028
+repeated occurrences. Of those distinct queries, 38,320 match the root
+theorems. The remaining 199 include 184 definitions, two abbreviations,
 three instances and ten geometry queries in `AuditTauCetiSEAGeometry`.
 This leaves **17,968 generated queries** in 120 initial batches. The batcher
 keeps one module's declarations together, including groups larger than 128.
 These are source counts. Only Lean's exact-name and axiom checks on the final
 build can establish the release result.
 
+The inventory checks the import paths of all 50,348 static references to
+root theorems, including repeats. Lake build prerequisites alone do not
+establish visibility. It also checks the parser on the 56,487 distinct
+planned query names. [A separate Lean check](benchmarks/sea-axiom-query-coverage.json)
+covers six SEA definition queries added to two previously empty audits
+and six names from the source-array module. The parser now preserves the
+trailing apostrophe distinguishing two of those theorems.
+
 The timing comparison rechecks the historical source and graph fingerprints,
 keeps 1,525 observations with matching target bytes, drops three changed
-targets and incorporates the paired, errata and paper replays. The latest
-1,603 timings total 48,026.921 seconds. The 13,652 untimed targets use an
-illustrative median of 12.543 seconds. Newer runs replace overlapping timings.
+targets and incorporates the paired curve, paper, errata, numeric 66 and
+joint 47/48 replays. The 1,640 retained timings total 48,434.113 seconds.
+The other 13,619 targets use an illustrative median of 12.196 seconds.
+Newer runs replace overlapping timings.
 This limited sample cannot predict the final wall time reliably. Machine
 and dependency costs can vary. The estimate excludes dependency build time
 outside the project, repeated axiom queries, retries, Lake overhead and host
@@ -49,17 +58,38 @@ checks. Of the retained runs, 193 used a Lean cap above 2,048 MiB. Physical
 peak memory needs separate measurement.
 
 For the focused receipts, dependencies of the 47 and 48 lower bounds cover
-32 and four modules respectively. The numeric 66 result covers 310 and the
-paired 59 result with cumulative capacity covers 2,790. Their union has
-3,102 modules, removing 34 repeated occurrences. These four selections
+32 and four modules respectively. The joint 47/48 selection covers 33.
+The numeric 66 result covers 310 and the paired 59 result with cumulative
+capacity covers 2,790. Their union has
+3,106 modules, removing 63 repeated occurrences. These five selections
 describe particular receipts, not every theorem for each challenge.
 
-Run the following command from a full checkout with the pinned compiler,
+Run these commands from a full checkout with the pinned compiler,
 manifest packages and historical Git objects available.
 
 ```text
-python scripts/forecast_tracked_lean.py verify
+python scripts/forecast_tracked_lean.py verify --emit-plan
+python scripts/replay_tracked_lean.py 47-48-common
 ```
+
+The [isolated 47/48 build](benchmarks/common-failure47-48-fresh-closure.json)
+compiled all 33 project modules in that selection, with only external
+package objects on the search path alongside the fresh output directory.
+The static audit and two generated jobs checked 244 distinct names.
+All 45 names from the [joint proof receipt](benchmarks/common-failure47-48-proofs.json)
+had identical axiom lists. Peak compiler working set was 1,459,707,904
+bytes with no warnings or memory retries. The direct compilation took
+154.064 seconds in total on this machine.
+
+The first command validates and emits a plan at
+`outputs/proof-coverage/tracked-plan.json`. The second checks its graph,
+order, source and query fingerprints, then rebuilds the selected
+dependencies without the project's Lake object directory. It recalculates
+the generated queries for that selection so a missing external audit
+module cannot hide a local theorem. Receipts go under
+`outputs/proof-coverage/`. The `all` selection includes the three additional
+roots and is a long build. The direct compiler check does not attest
+external package builds or replace the separate frozen release checks.
 
 Regenerate with `record` after the final 47/48 sources and acceptance
 receipts are frozen. F24 must still match each accepted claim to its exact
