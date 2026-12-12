@@ -52,6 +52,64 @@ The nonunit route now aligns with the existing Lean factor theorem. It does
 not affect the two fixed unit-ciphertext transcripts or close the remaining
 unit-route resource and failure-probability obligations.
 
+## What the budget proofs establish
+
+The current deterministic first stages rule out a general `2^-128` result
+under the following laws. These are counts of finite sets. Neither proof
+treats replies to successive queries as independent trials.
+
+### 47 under independent uniform nonzero padding
+
+The [Lean proof](../lean/PaddingRotationBudget47.lean) uses one
+[certified pair of primes](../lean/PaddingRotationPrimes47.lean), a 256-bit
+modulus and exponent three. For every fixed one-byte payload, there are
+`255^28` equally likely padding strings. The [rotation lemma](../lean/PaddingInitialRotation47.lean)
+excludes every hit in the first `2^31` search positions for a whole interval
+of representatives. The count fixes eleven high bytes and varies sixteen
+middle bytes freely. For each middle string at least one of three low bytes
+makes a unit. Projecting back to the middle bytes proves the counted strings
+are distinct.
+
+Lean checks that the ciphertext is positive, below the modulus and coprime
+to it. The entry query succeeds. With any remaining budget through `2^31`,
+the early controller spends that budget, leaves the state unchanged and
+returns no answer. The failure probability is at least
+`255^16 / 255^28 = 255^-12 > 2^-96`. This refutes a per-key claim for all
+admissible keys. It supplies no average over a random key generator.
+
+### 48 under uniform canonical units
+
+The [consecutive scan proof](../lean/PaddingBlindingUnitGap48.lean) counts
+all `Q` queries from the start at two. There is no entry charge at one.
+The [three-term lemma](../lean/ThreeUnitGap.lean) bounds the number of
+coprimality checks by `3(Q+1)` on exhaustion, including the final refusal.
+The last possible queried value is at most `3Q+1`. Every small unit with
+`m(3Q+1) < 2B` stays below the window. The count includes only inputs
+already outside the window, while the denominator includes every unit.
+
+For `n = pq` with odd primes, `3B <= n < 65536B`, `B >= 2^(e+3)` and
+`Q < 2^e`, the exhausted count exceeds `n / 2^(e+20)`. Setting `e = 21`
+or `31` rules out the default or the entire signed 32-bit range respectively.
+Setting `e = 108` proves that any output rule returning no answer on
+exhaustion needs **at least** `2^108` queries to meet the whole-result
+target when `B >= 2^111`. This necessary condition gives no sufficient cap.
+The uniform-unit law is distinct from the padding law for 47 and the fixed
+inputs in both host checks.
+
+### Replaying the mathematical checks
+
+From the repository root with the pinned compiler and dependencies built,
+run the following command. It rebuilds the named modules into a temporary
+directory, checks normalized source hashes and compares every public
+theorem with Lean's transitive axiom report.
+
+```text
+python scripts/check_lean_components.py docs/benchmarks/padding-initial-rotation47-proofs.json docs/benchmarks/padding-consecutive-budget48-proofs.json docs/benchmarks/fault66-scalar-domain-proofs.json
+```
+
+The three receipts cover 32 distinct public theorems. The two counts share
+one theorem. F26 still requires a clean combined build.
+
 ## Reviewed source SHA-256 (worktree bytes)
 
 | File | SHA-256 |

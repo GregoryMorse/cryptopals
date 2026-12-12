@@ -20,6 +20,32 @@ def require(condition: bool, message: str) -> None:
         raise ValueError(message)
 
 
+def check_live_summaries(name: str, content: str, data: dict) -> None:
+    """Catch obsolete live indexes immediately below a correct banner."""
+    seen = set()
+    for line in content.splitlines()[:12]:
+        if line.startswith("## Historical"):
+            break
+        if not line.startswith(("> **Live verdict", "**Live ", "**Current index",
+                                "**Reconciled live index")):
+            continue
+        require(line not in seen, f"Duplicate live summary in {name}")
+        seen.add(line)
+        plain = line.replace("**", "")
+        for count, kind in re.findall(
+            r"\b(\d+)[ -](?:(?:exact|remaining|acceptance) )*"
+            r"(gates?|work units?|units?|identified exit tests?)\b", plain
+        ):
+            expected = (data["openGateCount"] if kind.startswith("gate")
+                        else data["exactRemainingWorkUnitCount"])
+            require(int(count) == expected, f"Stale {kind} count in {name}")
+        for challenge in re.findall(
+            r"\b(\d{1,2}) (?:is|remains|remains separately) open\b", plain
+        ):
+            require(int(challenge) in data["openChallengeIds"],
+                    f"Stale open challenge {challenge} in {name}")
+
+
 def main() -> None:
     data = json.loads(LEDGER.read_text(encoding="utf-8"))
     accepted = data["acceptedChallengeIds"]
@@ -111,6 +137,7 @@ def main() -> None:
             require("CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
                     f"Status document lacks canonical pointer: {name}")
             if name in classes["topicLedgersWithLivePointerAndHistoricalBody"]:
+                check_live_summaries(name, content, data)
                 opening = "\n".join(content.splitlines()[:8])
                 require("CURRENT_STATUS.md" in opening and
                         "LIVE_CLOSURE_LEDGER.json" in opening,
@@ -144,6 +171,8 @@ def main() -> None:
     require(f"The {len(receipts)} checked component receipts" in
             data["workUnitCountingRule"],
             "Published component-receipt count differs from entries")
+    require(f"The {len(receipts)} component receipts" in front,
+            "Canonical status has a stale component-receipt count")
     for entry in receipts:
         require((ROOT / entry["receipt"]).is_file(),
                 f"Missing checked-component receipt: {entry['receipt']}")

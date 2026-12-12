@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "c39fbd5a219a187e3fb72cdae5c24c7f3e6c6bcf",
-  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result, F07 early public fixture and no-result budget-exhaustion theorem, the scoped F23 one-invocation native counter capacity proof, the F07 four-candidate local quotient-window obstruction, and the F07 nine-name hybrid quotient/source-seek mathematics with paired current-host checks. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
+  "proofEvidenceCutoffCommit": "2fcdd4a37edb4a5051363b7c4a6db05e2011fe5e",
+  "proofEvidenceCutoffMeaning": "The committed proof sources through this revision include the Challenge 66 scalar-domain result, both F07 budget obstructions and all earlier accepted components. Exact-name audits use prebuilt dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -145,7 +145,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "Compact controller, public readout and a finite-source <=2^-128 hybrid are checked separately; the known two-candidate plateau is discharged by the early public check with zero further oracle calls",
+      "checked": "The early controller discharges the two-value plateau. For one admissible key and any fixed one-byte payload, independent uniform nonzero padding gives missing probability >2^-96 for every remaining budget through 2^31. The fixed fixture still passes.",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
         "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128",
@@ -158,7 +158,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "Shares the checked F07 components with 47; the same early public-check observation applies to the shared selector",
+      "checked": "The consecutive first stage alone exhausts on more than 2^-41 of uniform units at 2000000 queries for the stated widths. With B >= 2^111, even an unrestricted counter would require at least 2^108 queries to meet the target on that law. The fixed fixture still passes.",
       "remaining": [
         "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
         "Prove and pair-check both hosts on that same route; accept 48 separately from 47"
@@ -175,7 +175,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Choose one practical public-input no-trace controller and prove total query, bit-operation and retained-state caps including exhaustion. Early public readout bypasses the two-candidate plateau; the current no-trace hosts use a paired Euclidean fast quotient selector that bypasses the local four-candidate empty-window gap. Prove the complete host/Lean selector mapping and bound interval-refinement and remaining state costs. Optional per-window diagnostic tracing intentionally expands skipped windows and is outside this production resource contract; its output correctness remains checked on fixtures. Exhaustive fallback remains impractical."
+      "exit": "Choose a practical bounded mathematical route that addresses both initial-stage obstructions. Prove total query, bit-operation and retained-state bounds through every exit, including refinement and exhaustion. Retain the checked early finish and compact quotient equivalence where applicable. Diagnostic trace expansion is outside the production resource scope."
     },
     {
       "id": "F07-B2",
@@ -188,7 +188,7 @@
       "dependsOn": [
         "F07-B1"
       ],
-      "exit": "Prove the same bounded route's whole wrong-or-no-result event <=2^-128 on a stated input/source domain and an explicit certified query budget. Both hosts admit optional smaller positive budgets; those cannot all satisfy the guarantee (a unit ciphertext with budget one exhausts before the first search). The default 2000000-query budget is not yet certified."
+      "exit": "Prove the entire wrong-or-missing probability <=2^-128, including exhaustion, on the same bounded route under explicitly justified input and source laws. The current deterministic choices fail at the default and every positive signed 32-bit budget on the documented laws. The fixed fixtures and the separate finite-source theorem do not establish this bound."
     },
     {
       "id": "F07-C1",
@@ -293,7 +293,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 105 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 108 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -334,7 +334,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Choose one practical 47-48 public-input route with complete resource caps and a same-route whole wrong-or-missing <=2^-128 theorem",
+      "nextEvidence": "Give a practical mathematical route addressing the two proved initial-stage lower bounds, then prove total work and the whole wrong-or-missing probability <=2^-128 for that route.",
       "status": "open"
     },
     {
@@ -1265,6 +1265,24 @@
       "challenges": [47, 48],
       "receipt": "docs/benchmarks/padding-public-early-exhaustion47-proofs.json",
       "claim": "One audited standard-axiom Lean theorem proves that any no-result from the honest reachable early public controller consumes its entire query fuel. The at-most-three public branch cannot silently fail. This identifies the no-result event but does not bound its probability, provide a practical fuel/bit-work/state cap, or close F07."
+    },
+    {
+      "id": "F07-B2-initial-rotation47",
+      "challenges": [47],
+      "receipt": "docs/benchmarks/padding-initial-rotation47-proofs.json",
+      "claim": "The kernel checks the two primes, entry, full remaining fuel exhaustion and the count of valid padding strings for a single admissible 256-bit modulus. A per-key guarantee across all allowed keys fails under this padding law."
+    },
+    {
+      "id": "F07-B2-consecutive-budget48",
+      "challenges": [48],
+      "receipt": "docs/benchmarks/padding-consecutive-budget48-proofs.json",
+      "claim": "The unit-scan semantics, work counters and exact finite population bound imply a necessary 2^108 query budget under the displayed scale and uniform-unit assumptions. Sufficiency is not claimed."
+    },
+    {
+      "id": "F21-scalar-domain66",
+      "challenges": [66],
+      "receipt": "docs/benchmarks/fault66-scalar-domain-proofs.json",
+      "claim": "The numeric-domain theorem derives the bit suffix and instantiates the public point and probability space. The mass-one and host corollaries use the same finite ideal model as the accepted result."
     }
   ],
   "openAcceptanceGates": [
@@ -1382,7 +1400,7 @@
   "conditionalResult66": {
     "status": "accepted-under-uniform-raw-and-ideal-fault-world",
     "receipt": "docs/benchmarks/challenge66-scoped-result.json",
-    "proved": "Complete 123-stage sequential raw-word modeled wrong-or-missing event <=2^-128 for canonical 125-bit secrets, with explicit clean and sampler-abort path joins",
+    "proved": "For every numeric scalar in [2^124, challenge60Order), the concrete base and matching public point give modeled whole wrong-or-missing probability <=2^-128 over a normalized uniform finite source. The host version assumes both sampler and non-sampler return contracts.",
     "hostEvidence": "Algorithmic source-level Python/C# induction and 3/3 paired controlled-route tests; literal language semantics are outside Lean",
     "unproved": "Physical OS raw-word distribution and fixed deterministic SHA-256 ideal-function law",
     "unconditionalUpgrade": "Optional stronger research beyond the adopted premise-aware standard; F27 must recheck the native route on frozen bytes"

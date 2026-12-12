@@ -40,6 +40,13 @@ also proves that the 123 recovered positions and final public-point bit encode
 the scalar represented by all 124 post-leading bits. Thus no independent
 terminal-encoding equation is required of an admitted secret.
 
+**Numeric domain.** The [scalar-domain proof](../lean/Fault66ScalarDomain.lean)
+starts with any natural number in `[2^124, challenge60Order)`. It derives the
+124-bit suffix, reconstructs the scalar and specializes the base and public
+point. Lean proves the finite uniform source has mass one. The host version
+assumes the two return contracts below. The [six-name receipt](benchmarks/fault66-scalar-domain-proofs.json)
+records the replay command and source hashes.
+
 **Live status:** Challenge 66 has an accepted **scoped, conditional** result. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)
