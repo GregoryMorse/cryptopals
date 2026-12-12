@@ -24,6 +24,8 @@
     "docs/benchmarks/fault66-scalar-domain-proofs.json"
   ],
   "combinedScopedReplay": "docs/benchmarks/fault66-scoped-replay-proofs.json",
+  "freshDependencyReplay": "docs/benchmarks/fault66-supported-fresh-closure.json",
+  "freshDependencyReplaySha256Lf": "2b9957482932086a71ea0775cad312130f29366c089d78beb4fe72996e85fd9d",
   "replayScope": "23 fresh modules from seven groups including the completed-candidate join. 31 exact names with allowed axioms. Dependencies outside this group were prebuilt. The paired native checks remain separate evidence.",
   "hostReview": "docs/FAULT66_HOST_MAPPING.md",
   "nativeCheckReceipt": "docs/benchmarks/fault66-full-width-native-paths.json",

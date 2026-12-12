@@ -7,6 +7,42 @@ The [numeric result for 66](benchmarks/fault66-scalar-domain-proofs.json) covers
 
 The [combined proof replay](benchmarks/fault66-scoped-replay-proofs.json) checks 31 exact names across seven proof groups, including the intervening completed-candidate module. Lean 4.35.0-rc3 rebuilt 23 modules with prebuilt dependencies, no warnings and a maximum working set of 2,072,088,576 bytes. The [scoped result](benchmarks/challenge66-scoped-result.json) cites the numeric theorem and the separate deterministic host contract. Repeat with `python scripts/check_lean_components.py docs/benchmarks/fault66-scoped-replay-proofs.json`.
 
+## Dependency replay
+
+The [fresh dependency replay](benchmarks/fault66-supported-fresh-closure.json)
+covers all seven proof groups and their project dependencies. The first
+phase rebuilt 310 project modules for the numeric result. The second
+verified the hashes of all 310 new compiler objects before and after
+adding the other 15 modules. Only external package objects were prebuilt.
+The [package check](PROOF_COVERAGE.md#external-sources-and-project-checks)
+records the local Mathlib compatibility edit.
+
+Lean checked 1,629 names in the first phase and 28 in the second.
+The 11 shared names had identical axiom lists, giving 1,646 distinct
+names in total. All 31 conclusions in the earlier receipt matched.
+The union inventory would generate 13 supplemental batches. Running the
+two phases separately used 13 plus one, for 339 compiler jobs overall.
+
+Compiler time totaled 3,611.109 seconds. Peak working set was
+2,088,603,648 bytes (1.95 GiB), with no memory retries. All three warnings
+were unused `one_nsmul` simplifier arguments in `Solution8_66.lean`
+at lines 109, 184 and 230. An isolated copy compiled with warnings as
+errors after dropping those arguments. The archived replay keeps the
+original source so its hashes agree with prior evidence.
+
+Repeat both phases together from the repository root with the pinned
+toolchain and installed package dependencies.
+
+```text
+python scripts/forecast_tracked_lean.py verify --emit-plan
+python scripts/replay_tracked_lean.py 66-supported
+```
+
+The [ledger checker](../scripts/check_live_closure_ledger.py) checks the
+archived receipt digest, project source hashes, compiler results and
+agreement with the earlier axiom lists. Only the replay invokes Lean.
+The uniform raw source and ideal function remain assumptions.
+
 ## Historical component evidence
 
 **Exact reached-cell fiber (2026-12-11):** [Four audited Lean names](benchmarks/fault66-actual-prior-index-fiber-iff-proofs.json) prove the two-way raw/output agreement criterion for index equality and identify each nonempty reached cell with a witness's fixed old coordinates. The conditional distribution of the unqueried outputs is the next obligation.

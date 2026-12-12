@@ -70,6 +70,7 @@ manifest packages and historical Git objects available.
 ```text
 python scripts/forecast_tracked_lean.py verify --emit-plan
 python scripts/replay_tracked_lean.py 47-48-common
+python scripts/replay_tracked_lean.py 66-supported
 ```
 
 The [isolated 47/48 build](benchmarks/common-failure47-48-fresh-closure.json)
@@ -81,8 +82,15 @@ had identical axiom lists. Peak compiler working set was 1,459,707,904
 bytes with no warnings or memory retries. The direct compilation took
 154.064 seconds in total on this machine.
 
+The [isolated 66 build](benchmarks/fault66-supported-fresh-closure.json)
+rebuilt the 310 numeric dependencies and 15 additional support modules.
+All 31 names from the seven support groups have the same axiom lists as
+before. The two phases checked 1,657 queries for 1,646 distinct names,
+with three warnings and no memory retries. See the [replay details](FAULT66_FULL_WIDTH_MATH.md#dependency-replay)
+for the scope, warning review and timings.
+
 The first command validates and emits a plan at
-`outputs/proof-coverage/tracked-plan.json`. The second checks its graph,
+`outputs/proof-coverage/tracked-plan.json`. Each replay checks its graph,
 order, source and query fingerprints, then rebuilds the selected
 dependencies without the project's Lake object directory. It recalculates
 the generated queries for that selection so a missing external audit

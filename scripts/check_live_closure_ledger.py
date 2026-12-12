@@ -169,6 +169,57 @@ def check_scoped_result66(path: Path) -> None:
         ),
         "Unmatched Challenge 66 names or axioms",
     )
+    check_fresh_dependencies66(claim, replay)
+
+
+def check_fresh_dependencies66(claim: dict, replay: dict) -> None:
+    """Tie the seven support groups to their isolated project-source replay."""
+    raw = (ROOT / claim["freshDependencyReplay"]).read_bytes().replace(b"\r\n", b"\n")
+    require(
+        sha256(raw).hexdigest() == claim["freshDependencyReplaySha256Lf"],
+        "Changed Challenge 66 dependency receipt",
+    )
+    fresh = json.loads(raw)
+    order, pins = fresh["serialOrder"], fresh["sourcePins"]
+    summary, runs = fresh["summary"], fresh["compilations"]
+    require(
+        fresh["passed"]
+        and fresh["scope"] == "66-supported"
+        and fresh["toolchain"] == "leanprover/lean4:v4.35.0-rc3"
+        and fresh["freshProjectSources"]
+        and not fresh["allTrackedProjectModules"]
+        and len(order) == len(set(order)) == summary["modules"] == 325
+        and set(replay["freshModules"]) <= set(order) <= runs.keys()
+        and all(series and series[-1]["exitCode"] == 0 for series in runs.values()),
+        "Incomplete Challenge 66 dependency replay",
+    )
+    require(
+        {f"lean/{module}.lean" for module in order}
+        == {path for path in pins if path.endswith(".lean")},
+        "Missing Challenge 66 dependency pins",
+    )
+    for module in order:
+        path = f"lean/{module}.lean"
+        source = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+        require(
+            sha256(source).hexdigest() == pins[path]["sha256Lf"],
+            f"Changed Challenge 66 dependency {path}",
+        )
+    axioms = fresh["axioms"]
+    allowed = set(claim["axioms"])
+    require(
+        len(axioms)
+        == summary["distinctNames"]
+        == fresh["inventory"]["queryNamesRoundTripped"]
+        and len(axioms) <= summary["queries"]
+        and set(fresh["allowedAxioms"]) == allowed
+        and all(set(used) <= allowed for used in axioms.values())
+        and all(
+            axioms.get(name) == used
+            for name, used in replay["axiomDependencies"].items()
+        ),
+        "Unmatched Challenge 66 dependency names or axioms",
+    )
 
 
 def main() -> None:
