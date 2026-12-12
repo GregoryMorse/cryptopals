@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 deterministic steps toward reconstructing the actual frame from observed transcripts",
+  "theoremNames": [
+    "Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_host_index",
+    "Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_global_frame_index",
+    "Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_at_reached_choice",
+    "Cryptopals.Fault66ObservedHistoryInjective.encode_history_injective_on_bounded",
+    "Cryptopals.Fault66ObservedCompletedHistory.observed_fixes_earlier_completed"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66HostChoiceKeyRecovery.lean": "ccdb7fe87f87e4f05d92c084b4c0866103340b1885c236af46bdeb14e265c2c8",
+    "lean/Fault66ObservedHistoryInjective.lean": "73bb2b84931e00861f28b7421db5fbfdaa5fd3cafd439e8513fec663d216043b",
+    "lean/Fault66ObservedCompletedHistory.lean": "150cc251df6f4c5b3a4c3e37f666b50ee57ae880c63c34d18866495729307a09",
+    "lean/AuditFault66ObservedFrameReconstruction.lean": "ace6725672595b7b53344184da6daeb2bab09b9b6a102b35113c6de21ce9329a",
+    "lean/lakefile.toml": "e0db8ee74721902ddf6b01e07fcd3418404c0c802bcf7e72cdb64650c3b74cf2"
+  },
+  "proved": [
+    "An encoded bounded stage transcript uniquely determines its completed choice history and length.",
+    "Equal actual observed prior states therefore fix every completed earlier-stage choice history.",
+    "An actual source-choice index recovers its scalar key, including when a global-prior field is installed, and a reached next choice decodes to the key used at that prefix."
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of the entire actual SourceFrame from equal observed state and current history; prior query-set reconstruction still needs a path-wise key/pair join.",
+    "The exact LowerSourceLaw, conditional 123-stage result, both literal host correspondences, or Challenge 66 acceptance."
+  ],
+  "completeF21A2": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

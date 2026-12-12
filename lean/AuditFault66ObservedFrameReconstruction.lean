@@ -1,0 +1,11 @@
+import Fault66HostChoiceKeyRecovery
+import Fault66ObservedCompletedHistory
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_host_index
+#print axioms Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_global_frame_index
+#print axioms Cryptopals.Fault66HostChoiceKeyRecovery.decoded_key_at_reached_choice
+#print axioms Cryptopals.Fault66ObservedHistoryInjective.encode_history_injective_on_bounded
+#print axioms Cryptopals.Fault66ObservedCompletedHistory.observed_fixes_earlier_completed
