@@ -7,7 +7,7 @@ The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) ar
 
 **F07-B1 refinement:** [Three audited theorems](benchmarks/padding-early-plateau-discharge47-proofs.json) prove the known two-candidate 128-million-call plateau is bypassed with zero further oracle calls by the already checked early public controller. This removes that fixture as a lower bound for the adopted early route. A practical work cap from all admitted states with more than three candidates, or a new selector, is still required; F07-B1/B2/C1/C2 remain open.
 
-**F07 host alignment:** The Python/C# implementations now use that same at-most-three public-candidate check. The [paired host receipt](benchmarks/padding-public-early-host-alignment.json) records the 48 fixture returning after 124069 oracle queries, five fewer than its original 124074-query trace certificate. That certificate remains valid for the original controller; the current host route still needs its own full correspondence and practical whole-route proof. No gate count changes.
+**F07 host alignment:** The Python/C# implementations now use that same at-most-three public-candidate check. The [paired host receipt](benchmarks/padding-public-early-host-alignment.json) records the 48 fixture returning after 124069 oracle queries, five fewer than its original 124074-query trace certificate. The [Lean prefix certificate](benchmarks/padding-oracle-early-fixture48-proofs.json) verifies the exact 124069-query state and first public match. The original trace certificate remains valid; the current host route still needs full correspondence and a practical whole-route proof. No gate count changes.
 
 ## Dated component evidence
 

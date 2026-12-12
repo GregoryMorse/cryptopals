@@ -24,7 +24,7 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 | **47** | Open | F07-B/C: practical bounded public-input route, total `<= 2^-128` wrong-or-missing proof, both host mappings, separate receipt. |
 | **48** | Open | Same F07-B/C route, including factor/nonunit/terminal behavior, its own total bound and separate receipt. |
 
-**F07 host alignment in progress:** Python and C# now check a remaining interval population of at most three against the public ciphertext, matching the already proved early-readout branch. The [paired host receipt](benchmarks/padding-public-early-host-alignment.json) records the Challenge 48 fixture's five saved oracle queries (124069 instead of 124074); the older Lean trace certificate still describes the original controller. This source change does not close F07-B1/B2 or establish full F07-C1 correspondence.
+**F07 host alignment in progress:** Python and C# now check a remaining interval population of at most three against the public ciphertext, matching the already proved early-readout branch. The [paired host receipt](benchmarks/padding-public-early-host-alignment.json) records the Challenge 48 fixture's five saved oracle queries (124069 instead of 124074). The [new Lean prefix certificate](benchmarks/padding-oracle-early-fixture48-proofs.json) verifies the 735-step state and public finish; the older 737-step certificate remains intact. These fixture results do not close F07-B1/B2 or establish full F07-C1 correspondence.
 
 ### Work units inside the open gates
 

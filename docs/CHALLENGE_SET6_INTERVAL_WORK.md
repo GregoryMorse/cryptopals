@@ -28,7 +28,9 @@ queries; the corresponding original 48 trace certificate uses 124074 queries.
 The Python/C# public check of at most three remaining candidates now returns
 the same 48 plaintext after 124069 oracle queries. The older trace certificate
 remains evidence for its original controller, not an exact trace of this host
-optimization. Neither fixture certificate is a general completion theorem.
+optimization. The [Lean prefix certificate](benchmarks/padding-oracle-early-fixture48-proofs.json)
+checks the 735-step early state and first public match. Neither fixture
+certificate is a general completion theorem.
 
 The paper-scope receipt explicitly records that the paper's query analysis
 is heuristic. In particular, no theorem currently gives completion within

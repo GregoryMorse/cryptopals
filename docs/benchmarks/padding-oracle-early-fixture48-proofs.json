@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-12-12",
+  "component": "Challenge 48 certified trace prefix and public three-candidate finish",
+  "leanVersion": "4.35.0-rc3",
+  "leanMemoryOptionMiB": 2048,
+  "strictWarnings": true,
+  "sourceGitBlobSha256": {
+    "lean/PaddingOracleEarlyFixture48.lean": "5c1241106f2fbfeff7e9ed1229891c615741fef5da8acdd3384a48705d269b04",
+    "lean/AuditPaddingOracleEarlyFixture48.lean": "7b460e2c6dbab78ebf09e7de6c047748dae1e036081df7a95a4d4214892f0fbf",
+    "lean/lakefile.toml": "477e238dced612126ec47a7c21f35743fc30952cd42a87132440af253ca204e4"
+  },
+  "exactTheorems": [
+    "Cryptopals.PaddingOracleEarlyFixture48.early_trace_valid",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_queries",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_intervals",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_three_candidates",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_public_readout",
+    "Cryptopals.PaddingOracleEarlyFixture48.blinded_ciphertext_eq",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_public_readout_source_ciphertext",
+    "Cryptopals.PaddingOracleEarlyFixture48.early_unblinds_to_plaintext"
+  ],
+  "axiomsObserved": ["propext", "Classical.choice", "Quot.sound"],
+  "result": "The first 735 certified refinement steps form a valid trace prefix ending after 124069 private-oracle queries with exactly three consecutive represented candidates. The public RSA check against the source-shaped blinded ciphertext returns the true conforming representative on its first exponentiation. Unblinding gives the original plaintext. The original 737-step certificate remains intact.",
+  "checks": [
+    "PaddingOracleEarlyFixture48.lean compiled with -M 2048 -DwarningAsError=true",
+    "AuditPaddingOracleEarlyFixture48.lean compiled with -M 2048 -DwarningAsError=true; all eight exact names and axiom lists printed"
+  ],
+  "limitation": "This is a fixed-fixture prefix certificate. It does not prove a practical query/work bound or <=2^-128 total failure probability over every admitted 47/48 input, nor literal Python/C# source equivalence. F07-B1/B2/C1/C2 remain open."
+}
