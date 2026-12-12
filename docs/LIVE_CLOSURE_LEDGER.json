@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "33408264a2fffbdf87d262197bfc0812c3a79a6a",
+  "proofEvidenceCutoffCommit": "af5c22cf0951e3e9f02690d40cde6af347df7d4d",
   "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited receipts through this commit count. Uncommitted Lean drafts and cached oleans are excluded; locally compiled helpers without a committed audit receipt add no accepted claim. This status update does not itself add a proof or fresh combined build.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
