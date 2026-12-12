@@ -188,7 +188,7 @@
       "dependsOn": [
         "F07-B1"
       ],
-      "exit": "Prove the same bounded route's whole wrong-or-no-result event <=2^-128 on its exact admitted input/source domain."
+      "exit": "Prove the same bounded route's whole wrong-or-no-result event <=2^-128 on a stated input/source domain and an explicit certified query budget. Both hosts admit optional smaller positive budgets; those cannot all satisfy the guarantee (a unit ciphertext with budget one exhausts before the first search). The default 2000000-query budget is not yet certified."
     },
     {
       "id": "F07-C1",
